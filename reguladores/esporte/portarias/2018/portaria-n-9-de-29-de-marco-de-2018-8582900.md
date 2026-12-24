@@ -31,126 +31,1555 @@ LEANDRO CRUZ FRÓES DA SILVA
 
 ACRE:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>AC</p></td><td><p>008468/2018</p></td><td><p>MUNICIPIO DE MARECHAL THAUMATURGO</p></td><td><p>180</p></td></tr><tr><td><p>2º</p></td><td><p>AC</p></td><td><p>007861/2018</p></td><td><p>MUNICIPIO DE RODRIGUES ALVES</p></td><td><p>180</p></td></tr><tr><td><p>3º</p></td><td><p>AC</p></td><td><p>007907/2018</p></td><td><p>MUNICIPIO DE BRASILEIA</p></td><td><p>160</p></td></tr><tr><td><p>4º</p></td><td><p>AC</p></td><td><p>008217/2018</p></td><td><p>MUNICIPIO DE EPITACIOLANDIA</p></td><td><p>160</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | AC | 008468/2018 | MUNICIPIO DE MARECHAL THAUMATURGO | 180 |
+| 2º | AC | 007861/2018 | MUNICIPIO DE RODRIGUES ALVES | 180 |
+| 3º | AC | 007907/2018 | MUNICIPIO DE BRASILEIA | 160 |
+| 4º | AC | 008217/2018 | MUNICIPIO DE EPITACIOLANDIA | 160 |
 
 ALAGOAS:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Notal Final</p></td></tr><tr><td><p>1º</p></td><td><p>AL</p></td><td><p>007841/2018</p></td><td><p>MUNICIPIO DE INHAPI</p></td><td><p>200</p></td></tr><tr><td><p>2º</p></td><td><p>AL</p></td><td><p>008454/2018</p></td><td><p>MUNICIPIO DE OLIVENCA</p></td><td><p>200</p></td></tr><tr><td><p>3º</p></td><td><p>AL</p></td><td><p>008275/2018</p></td><td><p>MUNICIPIO DE BRANQUINHA</p></td><td><p>180</p></td></tr><tr><td><p>4º</p></td><td><p>AL</p></td><td><p>006228/2018</p></td><td><p>MUNICIPIO DE SENADOR RUI PALMEIRA</p></td><td><p>180</p></td></tr><tr><td><p>5º</p></td><td><p>AL</p></td><td><p>007176/2018</p></td><td><p>MUNICIPIO DE CARNEIROS</p></td><td><p>180</p></td></tr><tr><td><p>6º</p></td><td><p>AL</p></td><td><p>006189/2018</p></td><td><p>MUNICIPIO DE POCO DAS TRINCHEIRAS</p></td><td><p>180</p></td></tr><tr><td><p>7º</p></td><td><p>AL</p></td><td><p>006194/2018</p></td><td><p>MUNICIPIO DE DOIS RIACHOS</p></td><td><p>180</p></td></tr><tr><td><p>8º</p></td><td><p>AL</p></td><td><p>011642/2018</p></td><td><p>MUNICIPIO DE QUEBRANGULO</p></td><td><p>180</p></td></tr><tr><td><p>9º</p></td><td><p>AL</p></td><td><p>008223/2018</p></td><td><p>MUNICIPIO DE MINADOR DO NEGRAO</p></td><td><p>180</p></td></tr><tr><td><p>10º</p></td><td><p>AL</p></td><td><p>007867/2018</p></td><td><p>MUNICIPIO DE IGACI</p></td><td><p>180</p></td></tr><tr><td><p>11º</p></td><td><p>AL</p></td><td><p>006208/2018</p></td><td><p>MUNICIPIO DE OLHO D&amp;#039;AGUA DAS FLORES</p></td><td><p>180</p></td></tr><tr><td><p>12º</p></td><td><p>AL</p></td><td><p>006310/2018</p></td><td><p>MAJOR IZIDORO PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>13º</p></td><td><p>AL</p></td><td><p>006180/2018</p></td><td><p>PREFEITURA MUNICIPAL DE MARAVILHA</p></td><td><p>180</p></td></tr><tr><td><p>14º</p></td><td><p>AL</p></td><td><p>006288/2018</p></td><td><p>MUNICIPIO DE JACARE DOS HOMENS</p></td><td><p>180</p></td></tr><tr><td><p>15º</p></td><td><p>AL</p></td><td><p>007794/2018</p></td><td><p>MUNICIPIO DE PIRANHAS</p></td><td><p>180</p></td></tr><tr><td><p>16º</p></td><td><p>AL</p></td><td><p>004269/2018</p></td><td><p>MUNICIPIO DE DELMIRO GOUVEIA</p></td><td><p>160</p></td></tr><tr><td><p>17º</p></td><td><p>AL</p></td><td><p>008477/2018</p></td><td><p>MUNICIPIO DE PALMEIRA DOS INDIOS</p></td><td><p>160</p></td></tr><tr><td><p>18º</p></td><td><p>AL</p></td><td><p>007693/2018</p></td><td><p>MUNICIPIO DE MARECHAL DEODORO</p></td><td><p>160</p></td></tr><tr><td><p>19º</p></td><td><p>AL</p></td><td><p>003477/2018</p></td><td><p>MUNICIPIO DE RIO LARGO</p></td><td><p>160</p></td></tr><tr><td><p>20º</p></td><td><p>AL</p></td><td><p>004958/2018</p></td><td><p>MUNICIPIO DE ARAPIRACA</p></td><td><p>160</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Notal Final |
+| --- | --- | --- | --- | --- |
+| 1º | AL | 007841/2018 | MUNICIPIO DE INHAPI | 200 |
+| 2º | AL | 008454/2018 | MUNICIPIO DE OLIVENCA | 200 |
+| 3º | AL | 008275/2018 | MUNICIPIO DE BRANQUINHA | 180 |
+| 4º | AL | 006228/2018 | MUNICIPIO DE SENADOR RUI PALMEIRA | 180 |
+| 5º | AL | 007176/2018 | MUNICIPIO DE CARNEIROS | 180 |
+| 6º | AL | 006189/2018 | MUNICIPIO DE POCO DAS TRINCHEIRAS | 180 |
+| 7º | AL | 006194/2018 | MUNICIPIO DE DOIS RIACHOS | 180 |
+| 8º | AL | 011642/2018 | MUNICIPIO DE QUEBRANGULO | 180 |
+| 9º | AL | 008223/2018 | MUNICIPIO DE MINADOR DO NEGRAO | 180 |
+| 10º | AL | 007867/2018 | MUNICIPIO DE IGACI | 180 |
+| 11º | AL | 006208/2018 | MUNICIPIO DE OLHO D&amp;#039;AGUA DAS FLORES | 180 |
+| 12º | AL | 006310/2018 | MAJOR IZIDORO PREFEITURA | 180 |
+| 13º | AL | 006180/2018 | PREFEITURA MUNICIPAL DE MARAVILHA | 180 |
+| 14º | AL | 006288/2018 | MUNICIPIO DE JACARE DOS HOMENS | 180 |
+| 15º | AL | 007794/2018 | MUNICIPIO DE PIRANHAS | 180 |
+| 16º | AL | 004269/2018 | MUNICIPIO DE DELMIRO GOUVEIA | 160 |
+| 17º | AL | 008477/2018 | MUNICIPIO DE PALMEIRA DOS INDIOS | 160 |
+| 18º | AL | 007693/2018 | MUNICIPIO DE MARECHAL DEODORO | 160 |
+| 19º | AL | 003477/2018 | MUNICIPIO DE RIO LARGO | 160 |
+| 20º | AL | 004958/2018 | MUNICIPIO DE ARAPIRACA | 160 |
 
 AMAZONAS:
 
-<table><tr></tr><tr><td><p>N</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1</p></td><td><p>AM</p></td><td><p>001589/2018</p></td><td><p>MUNICIPIO DE ATALAIA DO NORTE</p></td><td><p>200</p></td></tr><tr><td><p>2</p></td><td><p>AM</p></td><td><p>007017/2018</p></td><td><p>MUNICIPIO DE BORBA</p></td><td><p>180</p></td></tr><tr><td><p>3º</p></td><td><p>AM</p></td><td><p>000776/2018</p></td><td><p>MUNICIPIO DE BOA VISTA DO RAMOS</p></td><td><p>180</p></td></tr><tr><td><p>4º</p></td><td><p>AM</p></td><td><p>004551/2018</p></td><td><p>MUNICIPIO DE BARREIRINHA</p></td><td><p>180</p></td></tr><tr><td><p>5º</p></td><td><p>AM</p></td><td><p>007447/2018</p></td><td><p>MUNICIPIO DE AUTAZES</p></td><td><p>180</p></td></tr><tr><td><p>6º</p></td><td><p>AM</p></td><td><p>007333/2018</p></td><td><p>MUNICIPIO DE HUMAITA</p></td><td><p>160</p></td></tr><tr><td><p>7º</p></td><td><p>AM</p></td><td><p>008063/2018</p></td><td><p>MUNICIPIO DE IRANDUBA</p></td><td><p>160</p></td></tr><tr><td><p>8º</p></td><td><p>AM</p></td><td><p>005074/2018</p></td><td><p>MUNICIPIO DE ITACOATIARA</p></td><td><p>160</p></td></tr><tr><td><p>9º</p></td><td><p>AM</p></td><td><p>000669/2018</p></td><td><p>MUNICIPIO DE PARINTINS</p></td><td><p>160</p></td></tr><tr><td><p>10º</p></td><td><p>AM</p></td><td><p>007872/2018</p></td><td><p>SECRETARIA MUNICIPAL DE JUVENTUDE, ESPORTE E LAZER</p></td><td><p>60</p></td></tr></table>
+| N | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1 | AM | 001589/2018 | MUNICIPIO DE ATALAIA DO NORTE | 200 |
+| 2 | AM | 007017/2018 | MUNICIPIO DE BORBA | 180 |
+| 3º | AM | 000776/2018 | MUNICIPIO DE BOA VISTA DO RAMOS | 180 |
+| 4º | AM | 004551/2018 | MUNICIPIO DE BARREIRINHA | 180 |
+| 5º | AM | 007447/2018 | MUNICIPIO DE AUTAZES | 180 |
+| 6º | AM | 007333/2018 | MUNICIPIO DE HUMAITA | 160 |
+| 7º | AM | 008063/2018 | MUNICIPIO DE IRANDUBA | 160 |
+| 8º | AM | 005074/2018 | MUNICIPIO DE ITACOATIARA | 160 |
+| 9º | AM | 000669/2018 | MUNICIPIO DE PARINTINS | 160 |
+| 10º | AM | 007872/2018 | SECRETARIA MUNICIPAL DE JUVENTUDE, ESPORTE E LAZER | 60 |
 
 AMAPÁ:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>AP</p></td><td><p>006586/2018</p></td><td><p>MUNICIPIO DE PEDRA BRANCA DO AMAPARI</p></td><td><p>160</p></td></tr><tr><td><p>2º</p></td><td><p>AP</p></td><td><p>006576/2018</p></td><td><p>MUNICIPIO DE FERREIRA GOMES</p></td><td><p>160</p></td></tr><tr><td><p>3º</p></td><td><p>AP</p></td><td><p>000089/2018</p></td><td><p>MUNICIPIO DE SANTANA</p></td><td><p>160</p></td></tr><tr><td><p>4º</p></td><td><p>AP</p></td><td><p>006601/2018</p></td><td><p>MUNICIPIO DE SERRA DO NAVIO</p></td><td><p>140</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | AP | 006586/2018 | MUNICIPIO DE PEDRA BRANCA DO AMAPARI | 160 |
+| 2º | AP | 006576/2018 | MUNICIPIO DE FERREIRA GOMES | 160 |
+| 3º | AP | 000089/2018 | MUNICIPIO DE SANTANA | 160 |
+| 4º | AP | 006601/2018 | MUNICIPIO DE SERRA DO NAVIO | 140 |
 
 BAHIA:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>BA</p></td><td><p>005959/2018</p></td><td><p>MUNICIPIO DE CAMPO ALEGRE DE LOURDES</p></td><td><p>230</p></td></tr><tr><td><p>2º</p></td><td><p>BA</p></td><td><p>001961/2018</p></td><td><p>MUNICIPIO DE SITIO DO MATO</p></td><td><p>230</p></td></tr><tr><td><p>3º</p></td><td><p>BA</p></td><td><p>007058/2018</p></td><td><p>CORDEIROS PREFEITURA</p></td><td><p>230</p></td></tr><tr><td><p>4º</p></td><td><p>BA</p></td><td><p>006226/2018</p></td><td><p>MUNICIPIO DE CAMPO FORMOSO</p></td><td><p>230</p></td></tr><tr><td><p>5º</p></td><td><p>BA</p></td><td><p>007044/2018</p></td><td><p>MUNICIPIO DE ITORORO</p></td><td><p>230</p></td></tr><tr><td><p>6º</p></td><td><p>BA</p></td><td><p>000097/2018</p></td><td><p>MUNICIPIO DE COCOS</p></td><td><p>230</p></td></tr><tr><td><p>7º</p></td><td><p>BA</p></td><td><p>000156/2018</p></td><td><p>MUNICIPIO DE CORRENTINA</p></td><td><p>210</p></td></tr><tr><td><p>8º</p></td><td><p>BA</p></td><td><p>000022/2018</p></td><td><p>MUNICIPIO DE ENTRE RIOS</p></td><td><p>210</p></td></tr><tr><td><p>9º</p></td><td><p>BA</p></td><td><p>006518/2018</p></td><td><p>MUNICIPIO DE SOBRADINHO</p></td><td><p>210</p></td></tr><tr><td><p>10º</p></td><td><p>BA</p></td><td><p>008451/2018</p></td><td><p>MUNICIPIO DE ITAPICURU</p></td><td><p>200</p></td></tr><tr><td><p>11º</p></td><td><p>BA</p></td><td><p>007999/2018</p></td><td><p>MUNICIPIO DE IBIQUERA</p></td><td><p>180</p></td></tr><tr><td><p>12º</p></td><td><p>BA</p></td><td><p>005752/2018</p></td><td><p>MUNICIPIO DE UMBURANAS</p></td><td><p>180</p></td></tr><tr><td><p>13º</p></td><td><p>BA</p></td><td><p>007406/2018</p></td><td><p>PREFEITURA MUNICIPAL DE MIRANTE</p></td><td><p>180</p></td></tr><tr><td><p>14º</p></td><td><p>BA</p></td><td><p>008529/2018</p></td><td><p>MUNICIPIO DE ARACI</p></td><td><p>180</p></td></tr><tr><td><p>15º</p></td><td><p>BA</p></td><td><p>007504/2018</p></td><td><p>MUNICIPIO DE CORONEL JOAO SA</p></td><td><p>180</p></td></tr><tr><td><p>16º</p></td><td><p>BA</p></td><td><p>008133/2018</p></td><td><p>MUNICIPIO DE WENCESLAU GUIMARAES</p></td><td><p>180</p></td></tr><tr><td><p>17º</p></td><td><p>BA</p></td><td><p>007653/2018</p></td><td><p>NOVA CANAA PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>18º</p></td><td><p>BA</p></td><td><p>000379/2018</p></td><td><p>SAO JOSE DA VITORIA PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>19º</p></td><td><p>BA</p></td><td><p>008448/2018</p></td><td><p>MUNICIPIO DE IPECAETA</p></td><td><p>180</p></td></tr><tr><td><p>20º</p></td><td><p>BA</p></td><td><p>008311/2018</p></td><td><p>MUNICIPIO DE BOA VISTA DO TUPIM</p></td><td><p>180</p></td></tr><tr><td><p>21º</p></td><td><p>BA</p></td><td><p>007206/2018</p></td><td><p>MUNICIPIO DE BARRA DO CHOCA</p></td><td><p>180</p></td></tr><tr><td><p>22º</p></td><td><p>BA</p></td><td><p>006738/2018</p></td><td><p>MUNICIPIO DE ITAQUARA</p></td><td><p>180</p></td></tr><tr><td><p>23º</p></td><td><p>BA</p></td><td><p>008508/2018</p></td><td><p>ARATACA PREFEITURA MUNICIPAL</p></td><td><p>180</p></td></tr><tr><td><p>24º</p></td><td><p>BA</p></td><td><p>000197/2018</p></td><td><p>MUNICIPIO DE GENTIO DO OURO</p></td><td><p>180</p></td></tr><tr><td><p>25º</p></td><td><p>BA</p></td><td><p>008127/2018</p></td><td><p>MUNICIPIO DE PLANALTO</p></td><td><p>180</p></td></tr><tr><td><p>26º</p></td><td><p>BA</p></td><td><p>006665/2018</p></td><td><p>MUNICIPIO DE CAMAMU</p></td><td><p>180</p></td></tr><tr><td><p>27º</p></td><td><p>BA</p></td><td><p>007717/2018</p></td><td><p>MUNICIPIO DE MANOEL VITORINO</p></td><td><p>180</p></td></tr><tr><td><p>28º</p></td><td><p>BA</p></td><td><p>002380/2018</p></td><td><p>MUNICIPIO DE NOVA REDENCAO</p></td><td><p>180</p></td></tr><tr><td><p>29º</p></td><td><p>BA</p></td><td><p>000805/2018</p></td><td><p>AURELINO LEAL PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>30º</p></td><td><p>BA</p></td><td><p>003886/2018</p></td><td><p>MUNICIPIO DE CASA NOVA</p></td><td><p>180</p></td></tr><tr><td><p>31º</p></td><td><p>BA</p></td><td><p>007395/2018</p></td><td><p>IRAMAIA PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>32º</p></td><td><p>BA</p></td><td><p>008177/2018</p></td><td><p>ITAETE PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>33º</p></td><td><p>BA</p></td><td><p>007268/2018</p></td><td><p>MUNICIPIO DE BELO CAMPO</p></td><td><p>180</p></td></tr><tr><td><p>34º</p></td><td><p>BA</p></td><td><p>008496/2018</p></td><td><p>MUNICIPIO DE TANHACU</p></td><td><p>180</p></td></tr><tr><td><p>35º</p></td><td><p>BA</p></td><td><p>004141/2018</p></td><td><p>MUNICIPIO DE PINDOBACU</p></td><td><p>180</p></td></tr><tr><td><p>36º</p></td><td><p>BA</p></td><td><p>000905/2018</p></td><td><p>MUNICIPIO DE MALHADA DE PEDRAS</p></td><td><p>180</p></td></tr><tr><td><p>37º</p></td><td><p>BA</p></td><td><p>008369/2018</p></td><td><p>MUNICIPIO DE RIACHAO DAS NEVES</p></td><td><p>180</p></td></tr><tr><td><p>38º</p></td><td><p>BA</p></td><td><p>007926/2018</p></td><td><p>MUNICIPIO DE ITAMBE</p></td><td><p>180</p></td></tr><tr><td><p>39º</p></td><td><p>BA</p></td><td><p>000574/2018</p></td><td><p>MUNICIPIO DE TUCANO</p></td><td><p>180</p></td></tr><tr><td><p>40º</p></td><td><p>BA</p></td><td><p>005209/2018</p></td><td><p>MUNICIPIO DE JAGUAQUARA</p></td><td><p>180</p></td></tr><tr><td><p>41º</p></td><td><p>BA</p></td><td><p>000222/2018</p></td><td><p>MUNICIPIO DE MASCOTE</p></td><td><p>180</p></td></tr><tr><td><p>42º</p></td><td><p>BA</p></td><td><p>003863/2018</p></td><td><p>MUNICIPIO DE CAMACAN</p></td><td><p>180</p></td></tr><tr><td><p>43º</p></td><td><p>BA</p></td><td><p>008227/2018</p></td><td><p>MUNICIPIO DE CICERO DANTAS</p></td><td><p>180</p></td></tr><tr><td><p>44º</p></td><td><p>BA</p></td><td><p>011796/2018</p></td><td><p>MUNICIPIO DE CANDEAL</p></td><td><p>180</p></td></tr><tr><td><p>45º</p></td><td><p>BA</p></td><td><p>007422/2018</p></td><td><p>MUNICIPIO DE PE DE SERRA</p></td><td><p>180</p></td></tr><tr><td><p>46º</p></td><td><p>BA</p></td><td><p>007433/2018</p></td><td><p>MUNICIPIO DE CANARANA</p></td><td><p>180</p></td></tr><tr><td><p>47º</p></td><td><p>BA</p></td><td><p>007162/2018</p></td><td><p>MUNICPIO DE PEDRAO</p></td><td><p>180</p></td></tr><tr><td><p>48º</p></td><td><p>BA</p></td><td><p>006065/2018</p></td><td><p>MUNICIPIO DE ARAMARI</p></td><td><p>180</p></td></tr><tr><td><p>49º</p></td><td><p>BA</p></td><td><p>008485/2018</p></td><td><p>MUNICIPIO DE BAIANOPOLIS</p></td><td><p>180</p></td></tr><tr><td><p>50º</p></td><td><p>BA</p></td><td><p>002263/2018</p></td><td><p>MUNICIPIO DE SERRA DO RAMALHO</p></td><td><p>180</p></td></tr><tr><td><p>51º</p></td><td><p>BA</p></td><td><p>000025/2018</p></td><td><p>MUNICIPIO DE NOVO HORIZONTE</p></td><td><p>180</p></td></tr><tr><td><p>52º</p></td><td><p>BA</p></td><td><p>001785/2018</p></td><td><p>MUNICIPIO DE TANQUINHO</p></td><td><p>180</p></td></tr><tr><td><p>53º</p></td><td><p>BA</p></td><td><p>008309/2018</p></td><td><p>MUNICIPIO DE CAPELA DO ALTO ALEGRE</p></td><td><p>180</p></td></tr><tr><td><p>54º</p></td><td><p>BA</p></td><td><p>007908/2018</p></td><td><p>MUNICIPIO DE TANQUE NOVO</p></td><td><p>180</p></td></tr><tr><td><p>55º</p></td><td><p>BA</p></td><td><p>000021/2018</p></td><td><p>MUNICIPIO DE BOQUIRA</p></td><td><p>160</p></td></tr><tr><td><p>56º</p></td><td><p>BA</p></td><td><p>011693/2018</p></td><td><p>MUNICIPIO DE MUCUGE</p></td><td><p>160</p></td></tr><tr><td><p>57º</p></td><td><p>BA</p></td><td><p>007891/2018</p></td><td><p>MUNICIPIO DE ITUBERA</p></td><td><p>160</p></td></tr><tr><td><p>58º</p></td><td><p>BA</p></td><td><p>006710/2018</p></td><td><p>MUNICIPIO DE OURICANGAS</p></td><td><p>160</p></td></tr><tr><td><p>59º</p></td><td><p>BA</p></td><td><p>005668/2018</p></td><td><p>MUNICIPIO DE SANTANA</p></td><td><p>160</p></td></tr><tr><td><p>60º</p></td><td><p>BA</p></td><td><p>007053/2018</p></td><td><p>PINTADAS PREFEITURA MUNICIPAL</p></td><td><p>160</p></td></tr><tr><td><p>61º</p></td><td><p>BA</p></td><td><p>000804/2018</p></td><td><p>PREFEITURA MUNICIPAL DE COARACI.</p></td><td><p>160</p></td></tr><tr><td><p>62º</p></td><td><p>BA</p></td><td><p>007381/2018</p></td><td><p>IBIRAPUA PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>63º</p></td><td><p>BA</p></td><td><p>007383/2018</p></td><td><p>MUNICIPIO DE PRESIDENTE DUTRA</p></td><td><p>160</p></td></tr><tr><td><p>64º</p></td><td><p>BA</p></td><td><p>001810/2018</p></td><td><p>SAPEACU PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>65º</p></td><td><p>BA</p></td><td><p>003762/2018</p></td><td><p>MUNICIPIO DE SANTA MARIA DA VITORIA</p></td><td><p>160</p></td></tr><tr><td><p>66º</p></td><td><p>BA</p></td><td><p>007720/2018</p></td><td><p>MUNICIPIO DE PARAMIRIM</p></td><td><p>160</p></td></tr><tr><td><p>67º</p></td><td><p>BA</p></td><td><p>007063/2018</p></td><td><p>MUNICIPIO DE IBIPEBA</p></td><td><p>160</p></td></tr><tr><td><p>68º</p></td><td><p>BA</p></td><td><p>007069/2018</p></td><td><p>MORTUGABA PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>69º</p></td><td><p>BA</p></td><td><p>008336/2018</p></td><td><p>MUNICIPIO DE IRARA</p></td><td><p>160</p></td></tr><tr><td><p>70º</p></td><td><p>BA</p></td><td><p>006044/2018</p></td><td><p>MUNICIPIO DE ITABERABA</p></td><td><p>160</p></td></tr><tr><td><p>71º</p></td><td><p>BA</p></td><td><p>008330/2018</p></td><td><p>MUNICIPIO DE CAPIM GROSSO</p></td><td><p>160</p></td></tr><tr><td><p>72º</p></td><td><p>BA</p></td><td><p>008351/2018</p></td><td><p>MUNICIPIO DE IBICARAI</p></td><td><p>160</p></td></tr><tr><td><p>73º</p></td><td><p>BA</p></td><td><p>003446/2018</p></td><td><p>MUNICIPIO DE RIACHAO DO JACUIPE</p></td><td><p>160</p></td></tr><tr><td><p>74º</p></td><td><p>BA</p></td><td><p>000210/2018</p></td><td><p>MUNICIPIO DE BARRA DO MENDES</p></td><td><p>160</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | BA | 005959/2018 | MUNICIPIO DE CAMPO ALEGRE DE LOURDES | 230 |
+| 2º | BA | 001961/2018 | MUNICIPIO DE SITIO DO MATO | 230 |
+| 3º | BA | 007058/2018 | CORDEIROS PREFEITURA | 230 |
+| 4º | BA | 006226/2018 | MUNICIPIO DE CAMPO FORMOSO | 230 |
+| 5º | BA | 007044/2018 | MUNICIPIO DE ITORORO | 230 |
+| 6º | BA | 000097/2018 | MUNICIPIO DE COCOS | 230 |
+| 7º | BA | 000156/2018 | MUNICIPIO DE CORRENTINA | 210 |
+| 8º | BA | 000022/2018 | MUNICIPIO DE ENTRE RIOS | 210 |
+| 9º | BA | 006518/2018 | MUNICIPIO DE SOBRADINHO | 210 |
+| 10º | BA | 008451/2018 | MUNICIPIO DE ITAPICURU | 200 |
+| 11º | BA | 007999/2018 | MUNICIPIO DE IBIQUERA | 180 |
+| 12º | BA | 005752/2018 | MUNICIPIO DE UMBURANAS | 180 |
+| 13º | BA | 007406/2018 | PREFEITURA MUNICIPAL DE MIRANTE | 180 |
+| 14º | BA | 008529/2018 | MUNICIPIO DE ARACI | 180 |
+| 15º | BA | 007504/2018 | MUNICIPIO DE CORONEL JOAO SA | 180 |
+| 16º | BA | 008133/2018 | MUNICIPIO DE WENCESLAU GUIMARAES | 180 |
+| 17º | BA | 007653/2018 | NOVA CANAA PREFEITURA | 180 |
+| 18º | BA | 000379/2018 | SAO JOSE DA VITORIA PREFEITURA | 180 |
+| 19º | BA | 008448/2018 | MUNICIPIO DE IPECAETA | 180 |
+| 20º | BA | 008311/2018 | MUNICIPIO DE BOA VISTA DO TUPIM | 180 |
+| 21º | BA | 007206/2018 | MUNICIPIO DE BARRA DO CHOCA | 180 |
+| 22º | BA | 006738/2018 | MUNICIPIO DE ITAQUARA | 180 |
+| 23º | BA | 008508/2018 | ARATACA PREFEITURA MUNICIPAL | 180 |
+| 24º | BA | 000197/2018 | MUNICIPIO DE GENTIO DO OURO | 180 |
+| 25º | BA | 008127/2018 | MUNICIPIO DE PLANALTO | 180 |
+| 26º | BA | 006665/2018 | MUNICIPIO DE CAMAMU | 180 |
+| 27º | BA | 007717/2018 | MUNICIPIO DE MANOEL VITORINO | 180 |
+| 28º | BA | 002380/2018 | MUNICIPIO DE NOVA REDENCAO | 180 |
+| 29º | BA | 000805/2018 | AURELINO LEAL PREFEITURA | 180 |
+| 30º | BA | 003886/2018 | MUNICIPIO DE CASA NOVA | 180 |
+| 31º | BA | 007395/2018 | IRAMAIA PREFEITURA | 180 |
+| 32º | BA | 008177/2018 | ITAETE PREFEITURA | 180 |
+| 33º | BA | 007268/2018 | MUNICIPIO DE BELO CAMPO | 180 |
+| 34º | BA | 008496/2018 | MUNICIPIO DE TANHACU | 180 |
+| 35º | BA | 004141/2018 | MUNICIPIO DE PINDOBACU | 180 |
+| 36º | BA | 000905/2018 | MUNICIPIO DE MALHADA DE PEDRAS | 180 |
+| 37º | BA | 008369/2018 | MUNICIPIO DE RIACHAO DAS NEVES | 180 |
+| 38º | BA | 007926/2018 | MUNICIPIO DE ITAMBE | 180 |
+| 39º | BA | 000574/2018 | MUNICIPIO DE TUCANO | 180 |
+| 40º | BA | 005209/2018 | MUNICIPIO DE JAGUAQUARA | 180 |
+| 41º | BA | 000222/2018 | MUNICIPIO DE MASCOTE | 180 |
+| 42º | BA | 003863/2018 | MUNICIPIO DE CAMACAN | 180 |
+| 43º | BA | 008227/2018 | MUNICIPIO DE CICERO DANTAS | 180 |
+| 44º | BA | 011796/2018 | MUNICIPIO DE CANDEAL | 180 |
+| 45º | BA | 007422/2018 | MUNICIPIO DE PE DE SERRA | 180 |
+| 46º | BA | 007433/2018 | MUNICIPIO DE CANARANA | 180 |
+| 47º | BA | 007162/2018 | MUNICPIO DE PEDRAO | 180 |
+| 48º | BA | 006065/2018 | MUNICIPIO DE ARAMARI | 180 |
+| 49º | BA | 008485/2018 | MUNICIPIO DE BAIANOPOLIS | 180 |
+| 50º | BA | 002263/2018 | MUNICIPIO DE SERRA DO RAMALHO | 180 |
+| 51º | BA | 000025/2018 | MUNICIPIO DE NOVO HORIZONTE | 180 |
+| 52º | BA | 001785/2018 | MUNICIPIO DE TANQUINHO | 180 |
+| 53º | BA | 008309/2018 | MUNICIPIO DE CAPELA DO ALTO ALEGRE | 180 |
+| 54º | BA | 007908/2018 | MUNICIPIO DE TANQUE NOVO | 180 |
+| 55º | BA | 000021/2018 | MUNICIPIO DE BOQUIRA | 160 |
+| 56º | BA | 011693/2018 | MUNICIPIO DE MUCUGE | 160 |
+| 57º | BA | 007891/2018 | MUNICIPIO DE ITUBERA | 160 |
+| 58º | BA | 006710/2018 | MUNICIPIO DE OURICANGAS | 160 |
+| 59º | BA | 005668/2018 | MUNICIPIO DE SANTANA | 160 |
+| 60º | BA | 007053/2018 | PINTADAS PREFEITURA MUNICIPAL | 160 |
+| 61º | BA | 000804/2018 | PREFEITURA MUNICIPAL DE COARACI. | 160 |
+| 62º | BA | 007381/2018 | IBIRAPUA PREFEITURA | 160 |
+| 63º | BA | 007383/2018 | MUNICIPIO DE PRESIDENTE DUTRA | 160 |
+| 64º | BA | 001810/2018 | SAPEACU PREFEITURA | 160 |
+| 65º | BA | 003762/2018 | MUNICIPIO DE SANTA MARIA DA VITORIA | 160 |
+| 66º | BA | 007720/2018 | MUNICIPIO DE PARAMIRIM | 160 |
+| 67º | BA | 007063/2018 | MUNICIPIO DE IBIPEBA | 160 |
+| 68º | BA | 007069/2018 | MORTUGABA PREFEITURA | 160 |
+| 69º | BA | 008336/2018 | MUNICIPIO DE IRARA | 160 |
+| 70º | BA | 006044/2018 | MUNICIPIO DE ITABERABA | 160 |
+| 71º | BA | 008330/2018 | MUNICIPIO DE CAPIM GROSSO | 160 |
+| 72º | BA | 008351/2018 | MUNICIPIO DE IBICARAI | 160 |
+| 73º | BA | 003446/2018 | MUNICIPIO DE RIACHAO DO JACUIPE | 160 |
+| 74º | BA | 000210/2018 | MUNICIPIO DE BARRA DO MENDES | 160 |
 
-<table><tr><td><p>75º</p></td><td><p>BA</p></td><td><p>006741/2018</p></td><td><p>BOM JESUS DA LAPA PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>76º</p></td><td><p>BA</p></td><td><p>007598/2018</p></td><td><p>MUNICIPIO DE CONCEICAO DA FEIRA</p></td><td><p>160</p></td></tr><tr><td><p>77º</p></td><td><p>BA</p></td><td><p>007498/2018</p></td><td><p>MUNICIPIO DE VALENTE</p></td><td><p>160</p></td></tr><tr><td><p>78º</p></td><td><p>BA</p></td><td><p>002168/2018</p></td><td><p>MUNICIPIO DE SAO FELIX DO CORIBE</p></td><td><p>160</p></td></tr><tr><td><p>79º</p></td><td><p>BA</p></td><td><p>007595/2018</p></td><td><p>MUNICIPIO DE NAZARE</p></td><td><p>160</p></td></tr><tr><td><p>80º</p></td><td><p>BA</p></td><td><p>000133/2018</p></td><td><p>MUNICIPIO DE SANTO AMARO</p></td><td><p>160</p></td></tr><tr><td><p>81º</p></td><td><p>BA</p></td><td><p>006579/2018</p></td><td><p>MUNICIPIO DE JACOBINA</p></td><td><p>160</p></td></tr><tr><td><p>82º</p></td><td><p>BA</p></td><td><p>000023/2018</p></td><td><p>MUNICIPIO DE SAO SEBASTIAO DO PASSE</p></td><td><p>160</p></td></tr><tr><td><p>83º</p></td><td><p>BA</p></td><td><p>007444/2018</p></td><td><p>MUNICIPIO DE JAGUARARI</p></td><td><p>160</p></td></tr><tr><td><p>84º</p></td><td><p>BA</p></td><td><p>007723/2018</p></td><td><p>JEQUIE PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>85º</p></td><td><p>BA</p></td><td><p>008302/2018</p></td><td><p>MUNICIPIO DE AMELIA RODRIGUES</p></td><td><p>160</p></td></tr><tr><td><p>86º</p></td><td><p>BA</p></td><td><p>006990/2018</p></td><td><p>MUNICIPIO DE POJUCA</p></td><td><p>160</p></td></tr><tr><td><p>87º</p></td><td><p>BA</p></td><td><p>006161/2018</p></td><td><p>MUNICIPIO DE SIMOES FILHO</p></td><td><p>160</p></td></tr><tr><td><p>88º</p></td><td><p>BA</p></td><td><p>006683/2018</p></td><td><p>MUNICIPIO DE ALAGOINHAS</p></td><td><p>160</p></td></tr><tr><td><p>89º</p></td><td><p>BA</p></td><td><p>006807/2018</p></td><td><p>MUNICIPIO DE TEIXEIRA DE FREITAS</p></td><td><p>160</p></td></tr><tr><td><p>90º</p></td><td><p>BA</p></td><td><p>008317/2018</p></td><td><p>MUNICIPIO DE IRECE</p></td><td><p>160</p></td></tr><tr><td><p>91º</p></td><td><p>BA</p></td><td><p>008094/2018</p></td><td><p>MADRE DE DEUS PREFEITURA MUNICIPAL</p></td><td><p>140</p></td></tr><tr><td><p>92º</p></td><td><p>BA</p></td><td><p>007041/2018</p></td><td><p>FUNDACAO ITABUNENSE DE CULTURA E CIDADANIA</p></td><td><p>140</p></td></tr><tr><td><p>93º</p></td><td><p>BA</p></td><td><p>006962/2018</p></td><td><p>MUNICIPIO DE FEIRA DE SANTANA</p></td><td><p>100</p></td></tr><tr><td><p>-</p></td><td><p>BA</p></td><td><p>007924/2018</p></td><td><p>CONSORCIO DE DESENVOLVIMENTO SUSTENTAVEL DO TERRITORIO PORTAL DO SERTAO</p></td><td><p>-</p></td></tr></table>
+| 75º | BA | 006741/2018 | BOM JESUS DA LAPA PREFEITURA | 160 |
+| --- | --- | --- | --- | --- |
+| 76º | BA | 007598/2018 | MUNICIPIO DE CONCEICAO DA FEIRA | 160 |
+| 77º | BA | 007498/2018 | MUNICIPIO DE VALENTE | 160 |
+| 78º | BA | 002168/2018 | MUNICIPIO DE SAO FELIX DO CORIBE | 160 |
+| 79º | BA | 007595/2018 | MUNICIPIO DE NAZARE | 160 |
+| 80º | BA | 000133/2018 | MUNICIPIO DE SANTO AMARO | 160 |
+| 81º | BA | 006579/2018 | MUNICIPIO DE JACOBINA | 160 |
+| 82º | BA | 000023/2018 | MUNICIPIO DE SAO SEBASTIAO DO PASSE | 160 |
+| 83º | BA | 007444/2018 | MUNICIPIO DE JAGUARARI | 160 |
+| 84º | BA | 007723/2018 | JEQUIE PREFEITURA | 160 |
+| 85º | BA | 008302/2018 | MUNICIPIO DE AMELIA RODRIGUES | 160 |
+| 86º | BA | 006990/2018 | MUNICIPIO DE POJUCA | 160 |
+| 87º | BA | 006161/2018 | MUNICIPIO DE SIMOES FILHO | 160 |
+| 88º | BA | 006683/2018 | MUNICIPIO DE ALAGOINHAS | 160 |
+| 89º | BA | 006807/2018 | MUNICIPIO DE TEIXEIRA DE FREITAS | 160 |
+| 90º | BA | 008317/2018 | MUNICIPIO DE IRECE | 160 |
+| 91º | BA | 008094/2018 | MADRE DE DEUS PREFEITURA MUNICIPAL | 140 |
+| 92º | BA | 007041/2018 | FUNDACAO ITABUNENSE DE CULTURA E CIDADANIA | 140 |
+| 93º | BA | 006962/2018 | MUNICIPIO DE FEIRA DE SANTANA | 100 |
+| - | BA | 007924/2018 | CONSORCIO DE DESENVOLVIMENTO SUSTENTAVEL DO TERRITORIO PORTAL DO SERTAO | - |
 
 CEARÁ:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>CE</p></td><td><p>007485/2018</p></td><td><p>MUNICIPIO DE GRANJA</p></td><td><p>230</p></td></tr><tr><td><p>2º</p></td><td><p>CE</p></td><td><p>004575/2018</p></td><td><p>MUNICIPIO DE GRACA</p></td><td><p>230</p></td></tr><tr><td><p>3º</p></td><td><p>CE</p></td><td><p>008358/2018</p></td><td><p>MUNICIPIO DE MOMBACA</p></td><td><p>230</p></td></tr><tr><td><p>4º</p></td><td><p>CE</p></td><td><p>010820/2018</p></td><td><p>MUNICIPIO DE UMARI</p></td><td><p>230</p></td></tr><tr><td><p>5º</p></td><td><p>CE</p></td><td><p>011214/2018</p></td><td><p>MUNICIPIO DE QUIXELO</p></td><td><p>230</p></td></tr><tr><td><p>6º</p></td><td><p>CE</p></td><td><p>011547/2018</p></td><td><p>MUNICIPIO DE MIRAIMA</p></td><td><p>230</p></td></tr><tr><td><p>7º</p></td><td><p>CE</p></td><td><p>007031/2018</p></td><td><p>MUNICIPIO DE CARNAUBAL</p></td><td><p>230</p></td></tr><tr><td><p>8º</p></td><td><p>CE</p></td><td><p>006549/2018</p></td><td><p>MUNICIPIO DE ACOPIARA</p></td><td><p>230</p></td></tr><tr><td><p>9º</p></td><td><p>CE</p></td><td><p>006739/2018</p></td><td><p>MUNICIPIO DE CARIRE</p></td><td><p>230</p></td></tr><tr><td><p>10º</p></td><td><p>CE</p></td><td><p>007850/2018</p></td><td><p>MUNICIPIO DE CARIUS</p></td><td><p>230</p></td></tr><tr><td><p>11º</p></td><td><p>CE</p></td><td><p>005776/2018</p></td><td><p>MUNICIPIO DE JUCAS</p></td><td><p>230</p></td></tr><tr><td><p>12º</p></td><td><p>CE</p></td><td><p>006092/2018</p></td><td><p>MUNICIPIO DE CHOROZINHO</p></td><td><p>210</p></td></tr><tr><td><p>13º</p></td><td><p>CE</p></td><td><p>002818/2018</p></td><td><p>MUNICIPIO DE IRAUCUBA</p></td><td><p>210</p></td></tr><tr><td><p>14º</p></td><td><p>CE</p></td><td><p>006605/2018</p></td><td><p>MUNICIPIO DE IBIAPINA</p></td><td><p>210</p></td></tr><tr><td><p>15º</p></td><td><p>CE</p></td><td><p>006968/2018</p></td><td><p>MUNICIPIO DE GUARACIABA DO NORTE</p></td><td><p>210</p></td></tr><tr><td><p>16º</p></td><td><p>CE</p></td><td><p>006470/2018</p></td><td><p>MUNICIPIO DE SAO BENEDITO</p></td><td><p>210</p></td></tr><tr><td><p>17º</p></td><td><p>CE</p></td><td><p>003366/2018</p></td><td><p>MUNICIPIO DE JARDIM</p></td><td><p>210</p></td></tr><tr><td><p>18º</p></td><td><p>CE</p></td><td><p>006304/2018</p></td><td><p>MUNICIPIO DE CATARINA</p></td><td><p>210</p></td></tr><tr><td><p>19º</p></td><td><p>CE</p></td><td><p>008536/2018</p></td><td><p>MUNICIPIO DE QUIXERE</p></td><td><p>210</p></td></tr><tr><td><p>20º</p></td><td><p>CE</p></td><td><p>010784/2018</p></td><td><p>MUNICIPIO DE BELA CRUZ</p></td><td><p>210</p></td></tr><tr><td><p>21º</p></td><td><p>CE</p></td><td><p>004918/2018</p></td><td><p>MUNICIPIO DE FORTIM</p></td><td><p>210</p></td></tr><tr><td><p>22º</p></td><td><p>CE</p></td><td><p>008436/2018</p></td><td><p>MUNICIPIO DE SOLONOPOLE</p></td><td><p>210</p></td></tr><tr><td><p>23º</p></td><td><p>CE</p></td><td><p>008348/2018</p></td><td><p>MUNICIPIO DE URUBURETAMA</p></td><td><p>210</p></td></tr><tr><td><p>24º</p></td><td><p>CE</p></td><td><p>003753/2018</p></td><td><p>MUNICIPIO DE ITAPIPOCA</p></td><td><p>210</p></td></tr><tr><td><p>25º</p></td><td><p>CE</p></td><td><p>007503/2018</p></td><td><p>MUNICIPIO DE BREJO SANTO</p></td><td><p>210</p></td></tr><tr><td><p>26º</p></td><td><p>CE</p></td><td><p>007416/2018</p></td><td><p>MUNICIPIO DE HORIZONTE</p></td><td><p>210</p></td></tr><tr><td><p>27º</p></td><td><p>CE</p></td><td><p>005129/2018</p></td><td><p>MUNICIPIO DE PACAJUS</p></td><td><p>210</p></td></tr><tr><td><p>28º</p></td><td><p>CE</p></td><td><p>007410/2018</p></td><td><p>MUNICIPIO DE RUSSAS</p></td><td><p>210</p></td></tr><tr><td><p>29º</p></td><td><p>CE</p></td><td><p>006732/2018</p></td><td><p>MUNICIPIO DE IGUATU</p></td><td><p>210</p></td></tr><tr><td><p>30º</p></td><td><p>CE</p></td><td><p>008494/2018</p></td><td><p>MUNICIPIO DE JUAZEIRO DO NORTE</p></td><td><p>210</p></td></tr><tr><td><p>31º</p></td><td><p>CE</p></td><td><p>007449/2018</p></td><td><p>MUNICIPIO DE EUSEBIO</p></td><td><p>190</p></td></tr><tr><td><p>32º</p></td><td><p>CE</p></td><td><p>007408/2018</p></td><td><p>MUNICIPIO DE CRATO</p></td><td><p>190</p></td></tr><tr><td><p>33º</p></td><td><p>CE</p></td><td><p>000136/2018</p></td><td><p>MUNICIPIO DE POTENGI</p></td><td><p>180</p></td></tr><tr><td><p>34º</p></td><td><p>CE</p></td><td><p>005044/2018</p></td><td><p>MUNICIPIO DE ITATIRA</p></td><td><p>180</p></td></tr><tr><td><p>35º</p></td><td><p>CE</p></td><td><p>000167/2018</p></td><td><p>MUNICIPIO DE ARARIPE</p></td><td><p>180</p></td></tr><tr><td><p>36º</p></td><td><p>CE</p></td><td><p>000886/2018</p></td><td><p>MUNICIPIO DE URUOCA</p></td><td><p>180</p></td></tr><tr><td><p>37º</p></td><td><p>CE</p></td><td><p>007459/2018</p></td><td><p>MUNICIPIO DE AIUABA</p></td><td><p>180</p></td></tr><tr><td><p>38º</p></td><td><p>CE</p></td><td><p>005766/2018</p></td><td><p>MUNICIPIO DE PARAMBU</p></td><td><p>180</p></td></tr><tr><td><p>39º</p></td><td><p>CE</p></td><td><p>004868/2018</p></td><td><p>MUNICIPIO DE BARROQUINHA</p></td><td><p>180</p></td></tr><tr><td><p>40º</p></td><td><p>CE</p></td><td><p>007838/2018</p></td><td><p>MUNICIPIO DE IPUEIRAS</p></td><td><p>180</p></td></tr><tr><td><p>41º</p></td><td><p>CE</p></td><td><p>006164/2018</p></td><td><p>MUNICIPIO DE TARRAFAS</p></td><td><p>180</p></td></tr><tr><td><p>42º</p></td><td><p>CE</p></td><td><p>006087/2018</p></td><td><p>MUNICIPIO DE IBARETAMA - PREFEITURA MUNICIPAL</p></td><td><p>180</p></td></tr><tr><td><p>43º</p></td><td><p>CE</p></td><td><p>006580/2018</p></td><td><p>MUNICIPIO DE IPAPORANGA</p></td><td><p>180</p></td></tr><tr><td><p>44º</p></td><td><p>CE</p></td><td><p>007043/2018</p></td><td><p>MUNICIPIO DE PARAMOTI</p></td><td><p>180</p></td></tr><tr><td><p>45º</p></td><td><p>CE</p></td><td><p>005015/2018</p></td><td><p>MUNICIPIO DE TEJUCUOCA</p></td><td><p>180</p></td></tr><tr><td><p>46º</p></td><td><p>CE</p></td><td><p>007483/2018</p></td><td><p>PREFEITURA MUNICIPAL DE CHORO</p></td><td><p>180</p></td></tr><tr><td><p>47º</p></td><td><p>CE</p></td><td><p>000863/2018</p></td><td><p>MUNICIPIO DE CHAVAL</p></td><td><p>180</p></td></tr><tr><td><p>48º</p></td><td><p>CE</p></td><td><p>008246/2018</p></td><td><p>MUNICIPIO DE UMIRIM</p></td><td><p>180</p></td></tr><tr><td><p>49º</p></td><td><p>CE</p></td><td><p>008159/2018</p></td><td><p>MUNICIPIO DE MORRINHOS</p></td><td><p>180</p></td></tr><tr><td><p>50º</p></td><td><p>CE</p></td><td><p>000873/2018</p></td><td><p>MUNICIPIO DE PIRES FERREIRA</p></td><td><p>180</p></td></tr><tr><td><p>51º</p></td><td><p>CE</p></td><td><p>008165/2018</p></td><td><p>MUNICIPIO DE CARIDADE</p></td><td><p>180</p></td></tr><tr><td><p>52º</p></td><td><p>CE</p></td><td><p>008157/2018</p></td><td><p>MUNICIPIO DE QUITERIANOPOLIS/PREFEITURA MUNICIPAL</p></td><td><p>180</p></td></tr><tr><td><p>53º</p></td><td><p>CE</p></td><td><p>007187/2018</p></td><td><p>MUNICIPIO DE OCARA</p></td><td><p>180</p></td></tr><tr><td><p>54º</p></td><td><p>CE</p></td><td><p>005866/2018</p></td><td><p>MUNICIPIO DE HIDROLANDIA</p></td><td><p>180</p></td></tr><tr><td><p>55º</p></td><td><p>CE</p></td><td><p>001966/2018</p></td><td><p>MUNICIPIO DE ANTONINA DO NORTE</p></td><td><p>180</p></td></tr><tr><td><p>56º</p></td><td><p>CE</p></td><td><p>008033/2018</p></td><td><p>MUNICIPIO DE BARRO</p></td><td><p>180</p></td></tr><tr><td><p>57º</p></td><td><p>CE</p></td><td><p>005101/2018</p></td><td><p>MUNICIPIO DE ALCANTARAS</p></td><td><p>160</p></td></tr><tr><td><p>58º</p></td><td><p>CE</p></td><td><p>007120/2018</p></td><td><p>MUNICIPIO DE PIQUET CARNEIRO</p></td><td><p>160</p></td></tr><tr><td><p>59º</p></td><td><p>CE</p></td><td><p>000466/2018</p></td><td><p>MUNICIPIO DE ASSARE</p></td><td><p>160</p></td></tr><tr><td><p>60º</p></td><td><p>CE</p></td><td><p>000860/2018</p></td><td><p>MUNICIPIO DE ALTO SANTO</p></td><td><p>160</p></td></tr><tr><td><p>61º</p></td><td><p>CE</p></td><td><p>011198/2018</p></td><td><p>RERIUTABA PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>62º</p></td><td><p>CE</p></td><td><p>008252/2018</p></td><td><p>MUNICIPIO DE ACARAU</p></td><td><p>160</p></td></tr><tr><td><p>63º</p></td><td><p>CE</p></td><td><p>007223/2018</p></td><td><p>MUNICIPIO DE PEDRA BRANCA</p></td><td><p>160</p></td></tr><tr><td><p>64º</p></td><td><p>CE</p></td><td><p>007826/2018</p></td><td><p>MUNICIPIO DE POTIRETAMA</p></td><td><p>160</p></td></tr><tr><td><p>65º</p></td><td><p>CE</p></td><td><p>006864/2018</p></td><td><p>MUNICIPIO DE ITAPIUNA</p></td><td><p>160</p></td></tr><tr><td><p>66º</p></td><td><p>CE</p></td><td><p>011304/2018</p></td><td><p>MUNICIPIO DE AURORA</p></td><td><p>160</p></td></tr><tr><td><p>67º</p></td><td><p>CE</p></td><td><p>006912/2018</p></td><td><p>MUNICIPIO DE NOVO ORIENTE</p></td><td><p>160</p></td></tr><tr><td><p>68º</p></td><td><p>CE</p></td><td><p>005548/2018</p></td><td><p>MUNICIPIO DE IBICUITINGA</p></td><td><p>160</p></td></tr><tr><td><p>69º</p></td><td><p>CE</p></td><td><p>007045/2018</p></td><td><p>MUNICIPIO DE IPAUMIRIM</p></td><td><p>160</p></td></tr><tr><td><p>70º</p></td><td><p>CE</p></td><td><p>007701/2018</p></td><td><p>MUNICIPIO DE MULUNGU PREFEITURA MUNICIPAL</p></td><td><p>160</p></td></tr><tr><td><p>71º</p></td><td><p>CE</p></td><td><p>007983/2018</p></td><td><p>PREFEITURA MUNICIPAL DE CATUNDA</p></td><td><p>160</p></td></tr><tr><td><p>72º</p></td><td><p>CE</p></td><td><p>003848/2018</p></td><td><p>MUNICIPIO DE MADALENA</p></td><td><p>160</p></td></tr><tr><td><p>73º</p></td><td><p>CE</p></td><td><p>000219/2018</p></td><td><p>MUNICIPIO DE MORADA NOVA</p></td><td><p>160</p></td></tr><tr><td><p>74º</p></td><td><p>CE</p></td><td><p>008112/2018</p></td><td><p>MUNICIPIO DE CAPISTRANO</p></td><td><p>160</p></td></tr><tr><td><p>75º</p></td><td><p>CE</p></td><td><p>006733/2018</p></td><td><p>MUNICIPIO DE SANTANA DO CARIRI</p></td><td><p>160</p></td></tr><tr><td><p>76º</p></td><td><p>CE</p></td><td><p>000524/2018</p></td><td><p>MUNICIPIO DE JAGUARETAMA</p></td><td><p>160</p></td></tr><tr><td><p>77º</p></td><td><p>CE</p></td><td><p>007462/2018</p></td><td><p>MUNICIPIO DE MARCO</p></td><td><p>160</p></td></tr><tr><td><p>78º</p></td><td><p>CE</p></td><td><p>003238/2018</p></td><td><p>MUNICIPIO DE NOVA RUSSAS</p></td><td><p>160</p></td></tr><tr><td><p>79º</p></td><td><p>CE</p></td><td><p>000579/2018</p></td><td><p>MUNICIPIO DE ARACOIABA</p></td><td><p>160</p></td></tr><tr><td><p>80º</p></td><td><p>CE</p></td><td><p>007005/2018</p></td><td><p>MUNICIPIO DE ICAPUI</p></td><td><p>160</p></td></tr><tr><td><p>81º</p></td><td><p>CE</p></td><td><p>008106/2018</p></td><td><p>MUNICIPIO DE BARREIRA</p></td><td><p>160</p></td></tr><tr><td><p>82º</p></td><td><p>CE</p></td><td><p>005299/2018</p></td><td><p>MUNICIPIO DE MASSAPE</p></td><td><p>160</p></td></tr><tr><td><p>83º</p></td><td><p>CE</p></td><td><p>008399/2018</p></td><td><p>MUNICIPIO DE GUAIUBA</p></td><td><p>160</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | CE | 007485/2018 | MUNICIPIO DE GRANJA | 230 |
+| 2º | CE | 004575/2018 | MUNICIPIO DE GRACA | 230 |
+| 3º | CE | 008358/2018 | MUNICIPIO DE MOMBACA | 230 |
+| 4º | CE | 010820/2018 | MUNICIPIO DE UMARI | 230 |
+| 5º | CE | 011214/2018 | MUNICIPIO DE QUIXELO | 230 |
+| 6º | CE | 011547/2018 | MUNICIPIO DE MIRAIMA | 230 |
+| 7º | CE | 007031/2018 | MUNICIPIO DE CARNAUBAL | 230 |
+| 8º | CE | 006549/2018 | MUNICIPIO DE ACOPIARA | 230 |
+| 9º | CE | 006739/2018 | MUNICIPIO DE CARIRE | 230 |
+| 10º | CE | 007850/2018 | MUNICIPIO DE CARIUS | 230 |
+| 11º | CE | 005776/2018 | MUNICIPIO DE JUCAS | 230 |
+| 12º | CE | 006092/2018 | MUNICIPIO DE CHOROZINHO | 210 |
+| 13º | CE | 002818/2018 | MUNICIPIO DE IRAUCUBA | 210 |
+| 14º | CE | 006605/2018 | MUNICIPIO DE IBIAPINA | 210 |
+| 15º | CE | 006968/2018 | MUNICIPIO DE GUARACIABA DO NORTE | 210 |
+| 16º | CE | 006470/2018 | MUNICIPIO DE SAO BENEDITO | 210 |
+| 17º | CE | 003366/2018 | MUNICIPIO DE JARDIM | 210 |
+| 18º | CE | 006304/2018 | MUNICIPIO DE CATARINA | 210 |
+| 19º | CE | 008536/2018 | MUNICIPIO DE QUIXERE | 210 |
+| 20º | CE | 010784/2018 | MUNICIPIO DE BELA CRUZ | 210 |
+| 21º | CE | 004918/2018 | MUNICIPIO DE FORTIM | 210 |
+| 22º | CE | 008436/2018 | MUNICIPIO DE SOLONOPOLE | 210 |
+| 23º | CE | 008348/2018 | MUNICIPIO DE URUBURETAMA | 210 |
+| 24º | CE | 003753/2018 | MUNICIPIO DE ITAPIPOCA | 210 |
+| 25º | CE | 007503/2018 | MUNICIPIO DE BREJO SANTO | 210 |
+| 26º | CE | 007416/2018 | MUNICIPIO DE HORIZONTE | 210 |
+| 27º | CE | 005129/2018 | MUNICIPIO DE PACAJUS | 210 |
+| 28º | CE | 007410/2018 | MUNICIPIO DE RUSSAS | 210 |
+| 29º | CE | 006732/2018 | MUNICIPIO DE IGUATU | 210 |
+| 30º | CE | 008494/2018 | MUNICIPIO DE JUAZEIRO DO NORTE | 210 |
+| 31º | CE | 007449/2018 | MUNICIPIO DE EUSEBIO | 190 |
+| 32º | CE | 007408/2018 | MUNICIPIO DE CRATO | 190 |
+| 33º | CE | 000136/2018 | MUNICIPIO DE POTENGI | 180 |
+| 34º | CE | 005044/2018 | MUNICIPIO DE ITATIRA | 180 |
+| 35º | CE | 000167/2018 | MUNICIPIO DE ARARIPE | 180 |
+| 36º | CE | 000886/2018 | MUNICIPIO DE URUOCA | 180 |
+| 37º | CE | 007459/2018 | MUNICIPIO DE AIUABA | 180 |
+| 38º | CE | 005766/2018 | MUNICIPIO DE PARAMBU | 180 |
+| 39º | CE | 004868/2018 | MUNICIPIO DE BARROQUINHA | 180 |
+| 40º | CE | 007838/2018 | MUNICIPIO DE IPUEIRAS | 180 |
+| 41º | CE | 006164/2018 | MUNICIPIO DE TARRAFAS | 180 |
+| 42º | CE | 006087/2018 | MUNICIPIO DE IBARETAMA - PREFEITURA MUNICIPAL | 180 |
+| 43º | CE | 006580/2018 | MUNICIPIO DE IPAPORANGA | 180 |
+| 44º | CE | 007043/2018 | MUNICIPIO DE PARAMOTI | 180 |
+| 45º | CE | 005015/2018 | MUNICIPIO DE TEJUCUOCA | 180 |
+| 46º | CE | 007483/2018 | PREFEITURA MUNICIPAL DE CHORO | 180 |
+| 47º | CE | 000863/2018 | MUNICIPIO DE CHAVAL | 180 |
+| 48º | CE | 008246/2018 | MUNICIPIO DE UMIRIM | 180 |
+| 49º | CE | 008159/2018 | MUNICIPIO DE MORRINHOS | 180 |
+| 50º | CE | 000873/2018 | MUNICIPIO DE PIRES FERREIRA | 180 |
+| 51º | CE | 008165/2018 | MUNICIPIO DE CARIDADE | 180 |
+| 52º | CE | 008157/2018 | MUNICIPIO DE QUITERIANOPOLIS/PREFEITURA MUNICIPAL | 180 |
+| 53º | CE | 007187/2018 | MUNICIPIO DE OCARA | 180 |
+| 54º | CE | 005866/2018 | MUNICIPIO DE HIDROLANDIA | 180 |
+| 55º | CE | 001966/2018 | MUNICIPIO DE ANTONINA DO NORTE | 180 |
+| 56º | CE | 008033/2018 | MUNICIPIO DE BARRO | 180 |
+| 57º | CE | 005101/2018 | MUNICIPIO DE ALCANTARAS | 160 |
+| 58º | CE | 007120/2018 | MUNICIPIO DE PIQUET CARNEIRO | 160 |
+| 59º | CE | 000466/2018 | MUNICIPIO DE ASSARE | 160 |
+| 60º | CE | 000860/2018 | MUNICIPIO DE ALTO SANTO | 160 |
+| 61º | CE | 011198/2018 | RERIUTABA PREFEITURA | 160 |
+| 62º | CE | 008252/2018 | MUNICIPIO DE ACARAU | 160 |
+| 63º | CE | 007223/2018 | MUNICIPIO DE PEDRA BRANCA | 160 |
+| 64º | CE | 007826/2018 | MUNICIPIO DE POTIRETAMA | 160 |
+| 65º | CE | 006864/2018 | MUNICIPIO DE ITAPIUNA | 160 |
+| 66º | CE | 011304/2018 | MUNICIPIO DE AURORA | 160 |
+| 67º | CE | 006912/2018 | MUNICIPIO DE NOVO ORIENTE | 160 |
+| 68º | CE | 005548/2018 | MUNICIPIO DE IBICUITINGA | 160 |
+| 69º | CE | 007045/2018 | MUNICIPIO DE IPAUMIRIM | 160 |
+| 70º | CE | 007701/2018 | MUNICIPIO DE MULUNGU PREFEITURA MUNICIPAL | 160 |
+| 71º | CE | 007983/2018 | PREFEITURA MUNICIPAL DE CATUNDA | 160 |
+| 72º | CE | 003848/2018 | MUNICIPIO DE MADALENA | 160 |
+| 73º | CE | 000219/2018 | MUNICIPIO DE MORADA NOVA | 160 |
+| 74º | CE | 008112/2018 | MUNICIPIO DE CAPISTRANO | 160 |
+| 75º | CE | 006733/2018 | MUNICIPIO DE SANTANA DO CARIRI | 160 |
+| 76º | CE | 000524/2018 | MUNICIPIO DE JAGUARETAMA | 160 |
+| 77º | CE | 007462/2018 | MUNICIPIO DE MARCO | 160 |
+| 78º | CE | 003238/2018 | MUNICIPIO DE NOVA RUSSAS | 160 |
+| 79º | CE | 000579/2018 | MUNICIPIO DE ARACOIABA | 160 |
+| 80º | CE | 007005/2018 | MUNICIPIO DE ICAPUI | 160 |
+| 81º | CE | 008106/2018 | MUNICIPIO DE BARREIRA | 160 |
+| 82º | CE | 005299/2018 | MUNICIPIO DE MASSAPE | 160 |
+| 83º | CE | 008399/2018 | MUNICIPIO DE GUAIUBA | 160 |
 
-<table><tr><td><p>84º</p></td><td><p>CE</p></td><td><p>007251/2018</p></td><td><p>MUNICIPIO DE JAGUARIBARA</p></td><td><p>160</p></td></tr><tr><td><p>85º</p></td><td><p>CE</p></td><td><p>005350/2018</p></td><td><p>MUNICIPIO DE MERUOCA</p></td><td><p>160</p></td></tr><tr><td><p>86º</p></td><td><p>CE</p></td><td><p>007377/2018</p></td><td><p>PREFEITURA MUNICIPAL DE APUIARES</p></td><td><p>160</p></td></tr><tr><td><p>87º</p></td><td><p>CE</p></td><td><p>003060/2018</p></td><td><p>SENADOR POMPEU PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>88º</p></td><td><p>CE</p></td><td><p>007866/2018</p></td><td><p>MUNICIPIO DE BATURITE</p></td><td><p>160</p></td></tr><tr><td><p>89º</p></td><td><p>CE</p></td><td><p>000877/2018</p></td><td><p>MUNICIPIO DE SAO LUIS DO CURU</p></td><td><p>160</p></td></tr><tr><td><p>90º</p></td><td><p>CE</p></td><td><p>002706/2018</p></td><td><p>CAMOCIM PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>91º</p></td><td><p>CE</p></td><td><p>006694/2018</p></td><td><p>MUNICIPIO DE JAGUARIBE</p></td><td><p>160</p></td></tr><tr><td><p>92º</p></td><td><p>CE</p></td><td><p>007060/2018</p></td><td><p>MUNICIPIO DE ARATUBA</p></td><td><p>160</p></td></tr><tr><td><p>93º</p></td><td><p>CE</p></td><td><p>008472/2018</p></td><td><p>MUNICIPIO DE PALMACIA</p></td><td><p>160</p></td></tr><tr><td><p>94º</p></td><td><p>CE</p></td><td><p>003693/2018</p></td><td><p>MUNICIPIO DE PORTEIRAS</p></td><td><p>160</p></td></tr><tr><td><p>95º</p></td><td><p>CE</p></td><td><p>000236/2018</p></td><td><p>MUNICIPIO DE MISSAO VELHA</p></td><td><p>160</p></td></tr><tr><td><p>96º</p></td><td><p>CE</p></td><td><p>005007/2018</p></td><td><p>MUNICIPIO DE ITAPAJE</p></td><td><p>160</p></td></tr><tr><td><p>97º</p></td><td><p>CE</p></td><td><p>006057/2018</p></td><td><p>MUNICIPIO DE JAGUARUANA</p></td><td><p>160</p></td></tr><tr><td><p>98º</p></td><td><p>CE</p></td><td><p>004925/2018</p></td><td><p>MUNICIPIO DE NOVA OLINDA</p></td><td><p>160</p></td></tr><tr><td><p>99º</p></td><td><p>CE</p></td><td><p>008355/2018</p></td><td><p>MUNICIPIO DE MILHA</p></td><td><p>160</p></td></tr><tr><td><p>100º</p></td><td><p>CE</p></td><td><p>008403/2018</p></td><td><p>MUNICIPIO DE REDENCAO</p></td><td><p>160</p></td></tr><tr><td><p>101º</p></td><td><p>CE</p></td><td><p>006442/2018</p></td><td><p>MUNICIPIO DE MILAGRES</p></td><td><p>160</p></td></tr><tr><td><p>102º</p></td><td><p>CE</p></td><td><p>007766/2018</p></td><td><p>MUNICIPIO DE PENTECOSTE</p></td><td><p>160</p></td></tr><tr><td><p>103º</p></td><td><p>CE</p></td><td><p>000228/2018</p></td><td><p>MUNICIPIO DE CAMPOS SALES</p></td><td><p>160</p></td></tr><tr><td><p>104º</p></td><td><p>CE</p></td><td><p>006284/2018</p></td><td><p>MUNICIPIO DE INDEPENDENCIA</p></td><td><p>160</p></td></tr><tr><td><p>105º</p></td><td><p>CE</p></td><td><p>004509/2018</p></td><td><p>MUNICIPIO DE GROAIRAS</p></td><td><p>160</p></td></tr><tr><td><p>106º</p></td><td><p>CE</p></td><td><p>000747/2018</p></td><td><p>MUNICIPIO DE FARIAS BRITO</p></td><td><p>160</p></td></tr><tr><td><p>107º</p></td><td><p>CE</p></td><td><p>008337/2018</p></td><td><p>MUNICIPIO DE TAUA</p></td><td><p>160</p></td></tr><tr><td><p>108º</p></td><td><p>CE</p></td><td><p>006399/2018</p></td><td><p>MUNICIPIO DE PINDORETAMA</p></td><td><p>160</p></td></tr><tr><td><p>109º</p></td><td><p>CE</p></td><td><p>008504/2018</p></td><td><p>MUNICIPIO DE OROS</p></td><td><p>160</p></td></tr><tr><td><p>110º</p></td><td><p>CE</p></td><td><p>008296/2018</p></td><td><p>MUNICIPIO DE GUARAMIRANGA</p></td><td><p>160</p></td></tr><tr><td><p>111º</p></td><td><p>CE</p></td><td><p>005620/2018</p></td><td><p>MUNICIPIO DE PARACURU</p></td><td><p>160</p></td></tr><tr><td><p>112º</p></td><td><p>CE</p></td><td><p>008085/2018</p></td><td><p>MUNICIPIO DE BEBERIBE</p></td><td><p>160</p></td></tr><tr><td><p>113º</p></td><td><p>CE</p></td><td><p>008342/2018</p></td><td><p>PREFEITURA MUNICIPAL DE QUIXERAMOBIM</p></td><td><p>160</p></td></tr><tr><td><p>114º</p></td><td><p>CE</p></td><td><p>007036/2018</p></td><td><p>MUNICIPIO DE CRATEUS</p></td><td><p>160</p></td></tr><tr><td><p>115º</p></td><td><p>CE</p></td><td><p>003033/2018</p></td><td><p>MUNICIPIO DE TABULEIRO DO NORTE</p></td><td><p>160</p></td></tr><tr><td><p>116º</p></td><td><p>CE</p></td><td><p>003731/2018</p></td><td><p>MUNICIPIO DE IRACEMA</p></td><td><p>160</p></td></tr><tr><td><p>117º</p></td><td><p>CE</p></td><td><p>007896/2018</p></td><td><p>MUNICIPIO DE JIJOCA DE JERICOACOARA</p></td><td><p>160</p></td></tr><tr><td><p>118º</p></td><td><p>CE</p></td><td><p>008170/2018</p></td><td><p>MUNICIPIO DE SAO J. DO JAGUARIBE - PREFEITURA MUNICIPAL</p></td><td><p>160</p></td></tr><tr><td><p>119º</p></td><td><p>CE</p></td><td><p>001699/2018</p></td><td><p>MUNICIPIO DE ARACATI</p></td><td><p>160</p></td></tr><tr><td><p>120º</p></td><td><p>CE</p></td><td><p>003409/2018</p></td><td><p>MUNICIPIO DE ITAICABA - PREFEITURA MUNICIPAL</p></td><td><p>160</p></td></tr><tr><td><p>121º</p></td><td><p>CE</p></td><td><p>011758/2018</p></td><td><p>MUNICIPIO DE TIANGUA</p></td><td><p>160</p></td></tr><tr><td><p>122º</p></td><td><p>CE</p></td><td><p>007552/2018</p></td><td><p>MUNICIPIO DE SAO GONCALO DO AMARANTE</p></td><td><p>160</p></td></tr><tr><td><p>123º</p></td><td><p>CE</p></td><td><p>005237/2018</p></td><td><p>MUNICIPIO DE LIMOEIRO DO NORTE</p></td><td><p>160</p></td></tr><tr><td><p>124º</p></td><td><p>CE</p></td><td><p>007306/2018</p></td><td><p>MUNICIPIO DE BARBALHA</p></td><td><p>160</p></td></tr><tr><td><p>125º</p></td><td><p>CE</p></td><td><p>006060/2018</p></td><td><p>SECRETARIA DO ESPORTE DO ESTADO DO CEARA</p></td><td><p>155,88</p></td></tr><tr><td><p>126º</p></td><td><p>CE</p></td><td><p>007227/2018</p></td><td><p>MUNICIPIO DE SOBRAL</p></td><td><p>140</p></td></tr><tr><td><p>127º</p></td><td><p>CE</p></td><td><p>000050/2018</p></td><td><p>MUNICIPIO DE CAUCAIA</p></td><td><p>120</p></td></tr><tr><td><p>128º</p></td><td><p>CE</p></td><td><p>005762/2018</p></td><td><p>MUNICIPIO DE FORTALEZA</p></td><td><p>60</p></td></tr></table>
+| 84º | CE | 007251/2018 | MUNICIPIO DE JAGUARIBARA | 160 |
+| --- | --- | --- | --- | --- |
+| 85º | CE | 005350/2018 | MUNICIPIO DE MERUOCA | 160 |
+| 86º | CE | 007377/2018 | PREFEITURA MUNICIPAL DE APUIARES | 160 |
+| 87º | CE | 003060/2018 | SENADOR POMPEU PREFEITURA | 160 |
+| 88º | CE | 007866/2018 | MUNICIPIO DE BATURITE | 160 |
+| 89º | CE | 000877/2018 | MUNICIPIO DE SAO LUIS DO CURU | 160 |
+| 90º | CE | 002706/2018 | CAMOCIM PREFEITURA | 160 |
+| 91º | CE | 006694/2018 | MUNICIPIO DE JAGUARIBE | 160 |
+| 92º | CE | 007060/2018 | MUNICIPIO DE ARATUBA | 160 |
+| 93º | CE | 008472/2018 | MUNICIPIO DE PALMACIA | 160 |
+| 94º | CE | 003693/2018 | MUNICIPIO DE PORTEIRAS | 160 |
+| 95º | CE | 000236/2018 | MUNICIPIO DE MISSAO VELHA | 160 |
+| 96º | CE | 005007/2018 | MUNICIPIO DE ITAPAJE | 160 |
+| 97º | CE | 006057/2018 | MUNICIPIO DE JAGUARUANA | 160 |
+| 98º | CE | 004925/2018 | MUNICIPIO DE NOVA OLINDA | 160 |
+| 99º | CE | 008355/2018 | MUNICIPIO DE MILHA | 160 |
+| 100º | CE | 008403/2018 | MUNICIPIO DE REDENCAO | 160 |
+| 101º | CE | 006442/2018 | MUNICIPIO DE MILAGRES | 160 |
+| 102º | CE | 007766/2018 | MUNICIPIO DE PENTECOSTE | 160 |
+| 103º | CE | 000228/2018 | MUNICIPIO DE CAMPOS SALES | 160 |
+| 104º | CE | 006284/2018 | MUNICIPIO DE INDEPENDENCIA | 160 |
+| 105º | CE | 004509/2018 | MUNICIPIO DE GROAIRAS | 160 |
+| 106º | CE | 000747/2018 | MUNICIPIO DE FARIAS BRITO | 160 |
+| 107º | CE | 008337/2018 | MUNICIPIO DE TAUA | 160 |
+| 108º | CE | 006399/2018 | MUNICIPIO DE PINDORETAMA | 160 |
+| 109º | CE | 008504/2018 | MUNICIPIO DE OROS | 160 |
+| 110º | CE | 008296/2018 | MUNICIPIO DE GUARAMIRANGA | 160 |
+| 111º | CE | 005620/2018 | MUNICIPIO DE PARACURU | 160 |
+| 112º | CE | 008085/2018 | MUNICIPIO DE BEBERIBE | 160 |
+| 113º | CE | 008342/2018 | PREFEITURA MUNICIPAL DE QUIXERAMOBIM | 160 |
+| 114º | CE | 007036/2018 | MUNICIPIO DE CRATEUS | 160 |
+| 115º | CE | 003033/2018 | MUNICIPIO DE TABULEIRO DO NORTE | 160 |
+| 116º | CE | 003731/2018 | MUNICIPIO DE IRACEMA | 160 |
+| 117º | CE | 007896/2018 | MUNICIPIO DE JIJOCA DE JERICOACOARA | 160 |
+| 118º | CE | 008170/2018 | MUNICIPIO DE SAO J. DO JAGUARIBE - PREFEITURA MUNICIPAL | 160 |
+| 119º | CE | 001699/2018 | MUNICIPIO DE ARACATI | 160 |
+| 120º | CE | 003409/2018 | MUNICIPIO DE ITAICABA - PREFEITURA MUNICIPAL | 160 |
+| 121º | CE | 011758/2018 | MUNICIPIO DE TIANGUA | 160 |
+| 122º | CE | 007552/2018 | MUNICIPIO DE SAO GONCALO DO AMARANTE | 160 |
+| 123º | CE | 005237/2018 | MUNICIPIO DE LIMOEIRO DO NORTE | 160 |
+| 124º | CE | 007306/2018 | MUNICIPIO DE BARBALHA | 160 |
+| 125º | CE | 006060/2018 | SECRETARIA DO ESPORTE DO ESTADO DO CEARA | 155,88 |
+| 126º | CE | 007227/2018 | MUNICIPIO DE SOBRAL | 140 |
+| 127º | CE | 000050/2018 | MUNICIPIO DE CAUCAIA | 120 |
+| 128º | CE | 005762/2018 | MUNICIPIO DE FORTALEZA | 60 |
 
 ESPÍRITO SANTO:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>ES</p></td><td><p>008396/2018</p></td><td><p>MUNICIPIO DE NOVA VENECIA</p></td><td><p>190</p></td></tr><tr><td><p>2º</p></td><td><p>ES</p></td><td><p>005774/2018</p></td><td><p>MUNICIPIO DE IRUPI</p></td><td><p>160</p></td></tr><tr><td><p>3º</p></td><td><p>ES</p></td><td><p>008507/2018</p></td><td><p>MUNICIPIO DE IBATIBA</p></td><td><p>160</p></td></tr><tr><td><p>4º</p></td><td><p>ES</p></td><td><p>007763/2018</p></td><td><p>MUNICIPIO DE MUCURICI</p></td><td><p>160</p></td></tr><tr><td><p>5º</p></td><td><p>ES</p></td><td><p>008547/2018</p></td><td><p>MUNICIPIO DE IUNA</p></td><td><p>160</p></td></tr><tr><td><p>6º</p></td><td><p>ES</p></td><td><p>007323/2018</p></td><td><p>MUNICIPIO DE SANTA MARIA DE JETIBA</p></td><td><p>160</p></td></tr><tr><td><p>7º</p></td><td><p>ES</p></td><td><p>008174/2018</p></td><td><p>MUNICIPIO DE ITARANA</p></td><td><p>160</p></td></tr><tr><td><p>8º</p></td><td><p>ES</p></td><td><p>006766/2018</p></td><td><p>MUNICIPIO DE MARATAIZES</p></td><td><p>160</p></td></tr><tr><td><p>9º</p></td><td><p>ES</p></td><td><p>004890/2018</p></td><td><p>MUNICIPIO DE CARIACICA</p></td><td><p>150</p></td></tr><tr><td><p>10º</p></td><td><p>ES</p></td><td><p>008528/2018</p></td><td><p>MUNICIPIO DE MARECHAL FLORIANO</p></td><td><p>140</p></td></tr><tr><td><p>11º</p></td><td><p>ES</p></td><td><p>007049/2018</p></td><td><p>MUNICIPIO DE IBIRACU</p></td><td><p>140</p></td></tr><tr><td><p>12º</p></td><td><p>ES</p></td><td><p>007852/2018</p></td><td><p>MUNICIPIO DE PIUMA</p></td><td><p>140</p></td></tr><tr><td><p>13º</p></td><td><p>ES</p></td><td><p>008036/2018</p></td><td><p>MUNICIPIO DE CACHOEIRO DE ITAPEMIRIM</p></td><td><p>140</p></td></tr><tr><td><p>14º</p></td><td><p>ES</p></td><td><p>006081/2018</p></td><td><p>MUNICIPIO DA SERRA</p></td><td><p>100</p></td></tr><tr><td><p>15º</p></td><td><p>ES</p></td><td><p>000168/2018</p></td><td><p>MUNICIPIO DE VILA VELHA</p></td><td><p>80</p></td></tr><tr><td><p>-</p></td><td><p>ES</p></td><td><p>UFES</p></td><td><p>Universidade Federal do Espírito Santo</p></td><td><p>-</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | ES | 008396/2018 | MUNICIPIO DE NOVA VENECIA | 190 |
+| 2º | ES | 005774/2018 | MUNICIPIO DE IRUPI | 160 |
+| 3º | ES | 008507/2018 | MUNICIPIO DE IBATIBA | 160 |
+| 4º | ES | 007763/2018 | MUNICIPIO DE MUCURICI | 160 |
+| 5º | ES | 008547/2018 | MUNICIPIO DE IUNA | 160 |
+| 6º | ES | 007323/2018 | MUNICIPIO DE SANTA MARIA DE JETIBA | 160 |
+| 7º | ES | 008174/2018 | MUNICIPIO DE ITARANA | 160 |
+| 8º | ES | 006766/2018 | MUNICIPIO DE MARATAIZES | 160 |
+| 9º | ES | 004890/2018 | MUNICIPIO DE CARIACICA | 150 |
+| 10º | ES | 008528/2018 | MUNICIPIO DE MARECHAL FLORIANO | 140 |
+| 11º | ES | 007049/2018 | MUNICIPIO DE IBIRACU | 140 |
+| 12º | ES | 007852/2018 | MUNICIPIO DE PIUMA | 140 |
+| 13º | ES | 008036/2018 | MUNICIPIO DE CACHOEIRO DE ITAPEMIRIM | 140 |
+| 14º | ES | 006081/2018 | MUNICIPIO DA SERRA | 100 |
+| 15º | ES | 000168/2018 | MUNICIPIO DE VILA VELHA | 80 |
+| - | ES | UFES | Universidade Federal do Espírito Santo | - |
 
 GOIÁS:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>GO</p></td><td><p>008366/2018</p></td><td><p>MUNICIPIO DE FORMOSA</p></td><td><p>190</p></td></tr><tr><td><p>2º</p></td><td><p>GO</p></td><td><p>000505/2018</p></td><td><p>SECRETARIA DE DESENVOLVIMENTO ECONOMICO, CIENTIFICO E TECNOLOGICO E DE AGRICULTURA, PECUARIA E IRRIGACAO</p></td><td><p>164</p></td></tr><tr><td><p>3º</p></td><td><p>GO</p></td><td><p>003839/2018</p></td><td><p>MUNICIPIO DE MAMBAI</p></td><td><p>160</p></td></tr><tr><td><p>4º</p></td><td><p>GO</p></td><td><p>007919/2018</p></td><td><p>MUNICIPIO DE GUARINOS</p></td><td><p>160</p></td></tr><tr><td><p>5º</p></td><td><p>GO</p></td><td><p>003777/2018</p></td><td><p>MUNICIPIO DE CABECEIRAS</p></td><td><p>160</p></td></tr><tr><td><p>6º</p></td><td><p>GO</p></td><td><p>000385/2018</p></td><td><p>MUNICIPIO DE DOVERLANDIA</p></td><td><p>160</p></td></tr><tr><td><p>7º</p></td><td><p>GO</p></td><td><p>008542/2018</p></td><td><p>MUNICIPIO DE PEROLANDIA</p></td><td><p>160</p></td></tr><tr><td><p>8º</p></td><td><p>GO</p></td><td><p>001195/2018</p></td><td><p>MUNICIPIO DE MAURILANDIA</p></td><td><p>160</p></td></tr><tr><td><p>9º</p></td><td><p>GO</p></td><td><p>004724/2018</p></td><td><p>MUNICIPIO DE AMORINOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>10º</p></td><td><p>GO</p></td><td><p>007631/2018</p></td><td><p>MUNICIPIO DE BONFINOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>11º</p></td><td><p>GO</p></td><td><p>000370/2018</p></td><td><p>MUNICIPIO DE NOVO GAMA</p></td><td><p>160</p></td></tr><tr><td><p>12º</p></td><td><p>GO</p></td><td><p>000383/2018</p></td><td><p>MUNICIPIO DE CALDAZINHA</p></td><td><p>160</p></td></tr><tr><td><p>13º</p></td><td><p>GO</p></td><td><p>008510/2018</p></td><td><p>PREFEITURA MUNICIPAL DE ITAJA</p></td><td><p>160</p></td></tr><tr><td><p>14º</p></td><td><p>GO</p></td><td><p>001184/2018</p></td><td><p>MUNICIPIO DE APARECIDA DO RIO DOCE</p></td><td><p>160</p></td></tr><tr><td><p>15º</p></td><td><p>GO</p></td><td><p>007993/2018</p></td><td><p>PREFEITURA MUNICIPAL DE HEITORAI</p></td><td><p>160</p></td></tr><tr><td><p>16º</p></td><td><p>GO</p></td><td><p>007967/2018</p></td><td><p>MUNICIPIO DE PALMEIRAS DE GOIAS</p></td><td><p>160</p></td></tr><tr><td><p>17º</p></td><td><p>GO</p></td><td><p>004720/2018</p></td><td><p>MUNICIPIO DE TRINDADE</p></td><td><p>160</p></td></tr><tr><td><p>18º</p></td><td><p>GO</p></td><td><p>000399/2018</p></td><td><p>MUNICIPIO DE APARECIDA DE GOIANIA</p></td><td><p>150</p></td></tr><tr><td><p>19º</p></td><td><p>GO</p></td><td><p>007360/2018</p></td><td><p>MUNICIPIO DE BRAZABRANTES</p></td><td><p>140</p></td></tr><tr><td><p>20º</p></td><td><p>GO</p></td><td><p>006100/2018</p></td><td><p>MUNICIPIO DE IPAMERI</p></td><td><p>140</p></td></tr><tr><td><p>21º</p></td><td><p>GO</p></td><td><p>000501/2018</p></td><td><p>MUNICIPIO DE LUZIANIA</p></td><td><p>140</p></td></tr><tr><td><p>22º</p></td><td><p>GO</p></td><td><p>007970/2018</p></td><td><p>MUNICIPIO DE MOSSAMEDES</p></td><td><p>140</p></td></tr><tr><td><p>23º</p></td><td><p>GO</p></td><td><p>007173/2018</p></td><td><p>MUNICIPIO DE GOIAS</p></td><td><p>140</p></td></tr><tr><td><p>24º</p></td><td><p>GO</p></td><td><p>008005/2018</p></td><td><p>MUNICIPIO DE NAZARIO</p></td><td><p>140</p></td></tr><tr><td><p>25º</p></td><td><p>GO</p></td><td><p>008556/2018</p></td><td><p>MUNICIPIO DE CACHOEIRA ALTA</p></td><td><p>140</p></td></tr><tr><td><p>26º</p></td><td><p>GO</p></td><td><p>008522/2018</p></td><td><p>PARANAIGUARA PREFEITURA</p></td><td><p>140</p></td></tr><tr><td><p>27º</p></td><td><p>GO</p></td><td><p>008168/2018</p></td><td><p>MUNICIPIO DE MINEIROS</p></td><td><p>140</p></td></tr><tr><td><p>28º</p></td><td><p>GO</p></td><td><p>005802/2018</p></td><td><p>MUNICIPIO DE PIRANHAS</p></td><td><p>140</p></td></tr><tr><td><p>29º</p></td><td><p>GO</p></td><td><p>003628/2018</p></td><td><p>MUNICIPIO DE AGUA LIMPA</p></td><td><p>140</p></td></tr><tr><td><p>30º</p></td><td><p>GO</p></td><td><p>008502/2018</p></td><td><p>CACU PREFEITURA MUNICIPAL</p></td><td><p>140</p></td></tr><tr><td><p>31º</p></td><td><p>GO</p></td><td><p>007068/2018</p></td><td><p>FUNDO MUNICIPAL DE EDUCACAO E CULTURA - FMEC</p></td><td><p>140</p></td></tr><tr><td><p>32º</p></td><td><p>GO</p></td><td><p>001201/2018</p></td><td><p>PREFEITURA MUNICIPAL DE MONTIVIDIU</p></td><td><p>140</p></td></tr><tr><td><p>33º</p></td><td><p>GO</p></td><td><p>000292/2018</p></td><td><p>MUNICIPIO DE VALPARAISO DE GOIAS</p></td><td><p>140</p></td></tr><tr><td><p>34º</p></td><td><p>GO</p></td><td><p>005729/2018</p></td><td><p>MUNICIPIO DE GOIANIA</p></td><td><p>60</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | GO | 008366/2018 | MUNICIPIO DE FORMOSA | 190 |
+| 2º | GO | 000505/2018 | SECRETARIA DE DESENVOLVIMENTO ECONOMICO, CIENTIFICO E TECNOLOGICO E DE AGRICULTURA, PECUARIA E IRRIGACAO | 164 |
+| 3º | GO | 003839/2018 | MUNICIPIO DE MAMBAI | 160 |
+| 4º | GO | 007919/2018 | MUNICIPIO DE GUARINOS | 160 |
+| 5º | GO | 003777/2018 | MUNICIPIO DE CABECEIRAS | 160 |
+| 6º | GO | 000385/2018 | MUNICIPIO DE DOVERLANDIA | 160 |
+| 7º | GO | 008542/2018 | MUNICIPIO DE PEROLANDIA | 160 |
+| 8º | GO | 001195/2018 | MUNICIPIO DE MAURILANDIA | 160 |
+| 9º | GO | 004724/2018 | MUNICIPIO DE AMORINOPOLIS | 160 |
+| 10º | GO | 007631/2018 | MUNICIPIO DE BONFINOPOLIS | 160 |
+| 11º | GO | 000370/2018 | MUNICIPIO DE NOVO GAMA | 160 |
+| 12º | GO | 000383/2018 | MUNICIPIO DE CALDAZINHA | 160 |
+| 13º | GO | 008510/2018 | PREFEITURA MUNICIPAL DE ITAJA | 160 |
+| 14º | GO | 001184/2018 | MUNICIPIO DE APARECIDA DO RIO DOCE | 160 |
+| 15º | GO | 007993/2018 | PREFEITURA MUNICIPAL DE HEITORAI | 160 |
+| 16º | GO | 007967/2018 | MUNICIPIO DE PALMEIRAS DE GOIAS | 160 |
+| 17º | GO | 004720/2018 | MUNICIPIO DE TRINDADE | 160 |
+| 18º | GO | 000399/2018 | MUNICIPIO DE APARECIDA DE GOIANIA | 150 |
+| 19º | GO | 007360/2018 | MUNICIPIO DE BRAZABRANTES | 140 |
+| 20º | GO | 006100/2018 | MUNICIPIO DE IPAMERI | 140 |
+| 21º | GO | 000501/2018 | MUNICIPIO DE LUZIANIA | 140 |
+| 22º | GO | 007970/2018 | MUNICIPIO DE MOSSAMEDES | 140 |
+| 23º | GO | 007173/2018 | MUNICIPIO DE GOIAS | 140 |
+| 24º | GO | 008005/2018 | MUNICIPIO DE NAZARIO | 140 |
+| 25º | GO | 008556/2018 | MUNICIPIO DE CACHOEIRA ALTA | 140 |
+| 26º | GO | 008522/2018 | PARANAIGUARA PREFEITURA | 140 |
+| 27º | GO | 008168/2018 | MUNICIPIO DE MINEIROS | 140 |
+| 28º | GO | 005802/2018 | MUNICIPIO DE PIRANHAS | 140 |
+| 29º | GO | 003628/2018 | MUNICIPIO DE AGUA LIMPA | 140 |
+| 30º | GO | 008502/2018 | CACU PREFEITURA MUNICIPAL | 140 |
+| 31º | GO | 007068/2018 | FUNDO MUNICIPAL DE EDUCACAO E CULTURA - FMEC | 140 |
+| 32º | GO | 001201/2018 | PREFEITURA MUNICIPAL DE MONTIVIDIU | 140 |
+| 33º | GO | 000292/2018 | MUNICIPIO DE VALPARAISO DE GOIAS | 140 |
+| 34º | GO | 005729/2018 | MUNICIPIO DE GOIANIA | 60 |
 
 MARANHÃO:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>MA</p></td><td><p>006511/2018</p></td><td><p>MUNICIPIO DE LAGOA GRANDE DO MARANHAO</p></td><td><p>180</p></td></tr><tr><td><p>2º</p></td><td><p>MA</p></td><td><p>007918/2018</p></td><td><p>MUNICIPIO DE CONCEICAO DO LAGO-ACU</p></td><td><p>180</p></td></tr><tr><td><p>3º</p></td><td><p>MA</p></td><td><p>007784/2018</p></td><td><p>MUNICIPIO DE ALDEIAS ALTAS</p></td><td><p>180</p></td></tr><tr><td><p>4º</p></td><td><p>MA</p></td><td><p>007988/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DO SOTER</p></td><td><p>180</p></td></tr><tr><td><p>5º</p></td><td><p>MA</p></td><td><p>006526/2018</p></td><td><p>PREFEITURA MUNICIPAL DE ITAIPAVA DO GRAJAU</p></td><td><p>180</p></td></tr><tr><td><p>6º</p></td><td><p>MA</p></td><td><p>007758/2018</p></td><td><p>MUNICIPIO DE AMAPA DO MARANHAO</p></td><td><p>180</p></td></tr><tr><td><p>7º</p></td><td><p>MA</p></td><td><p>007001/2018</p></td><td><p>MUNICIPIO DE ARAIOSES</p></td><td><p>180</p></td></tr><tr><td><p>8º</p></td><td><p>MA</p></td><td><p>011783/2018</p></td><td><p>MUNICIPIO DE HUMBERTO DE CAMPOS</p></td><td><p>180</p></td></tr><tr><td><p>9º</p></td><td><p>MA</p></td><td><p>001158/2018</p></td><td><p>MUNICIPIO DE BACURITUBA</p></td><td><p>180</p></td></tr><tr><td><p>10º</p></td><td><p>MA</p></td><td><p>008109/2018</p></td><td><p>MUNICIPIO DE SAO LUIS GONZAGA DO MARANHAO</p></td><td><p>180</p></td></tr><tr><td><p>11º</p></td><td><p>MA</p></td><td><p>006350/2018</p></td><td><p>MUNICIPIO DE PIO XII</p></td><td><p>180</p></td></tr><tr><td><p>12º</p></td><td><p>MA</p></td><td><p>008214/2018</p></td><td><p>MUNICIPIO DE VARGEM GRANDE</p></td><td><p>180</p></td></tr><tr><td><p>13º</p></td><td><p>MA</p></td><td><p>007183/2018</p></td><td><p>MUNICIPIO DE BOA VISTA DO GURUPI</p></td><td><p>180</p></td></tr><tr><td><p>14º</p></td><td><p>MA</p></td><td><p>008387/2018</p></td><td><p>MUNICIPIO DE ICATU</p></td><td><p>180</p></td></tr><tr><td><p>15º</p></td><td><p>MA</p></td><td><p>011436/2018</p></td><td><p>MUNICIPIO DE MARANHAOZINHO</p></td><td><p>180</p></td></tr><tr><td><p>16º</p></td><td><p>MA</p></td><td><p>007848/2018</p></td><td><p>MUNICIPIO DE SANTA LUZIA</p></td><td><p>180</p></td></tr><tr><td><p>17º</p></td><td><p>MA</p></td><td><p>007883/2018</p></td><td><p>MUNICIPIO DE BELA VISTA DO MARANHAO</p></td><td><p>180</p></td></tr><tr><td><p>18º</p></td><td><p>MA</p></td><td><p>008278/2018</p></td><td><p>MUNICIPIO DE PENALVA</p></td><td><p>180</p></td></tr><tr><td><p>19º</p></td><td><p>MA</p></td><td><p>005642/2018</p></td><td><p>MUNICIPIO DE AMARANTE DO MARANHAO</p></td><td><p>180</p></td></tr><tr><td><p>20º</p></td><td><p>MA</p></td><td><p>007897/2018</p></td><td><p>MUNICIPIO DE FORMOSA DA SERRA NEGRA</p></td><td><p>180</p></td></tr><tr><td><p>21º</p></td><td><p>MA</p></td><td><p>011231/2018</p></td><td><p>MUNICIPIO DE LAGO VERDE</p></td><td><p>180</p></td></tr><tr><td><p>22º</p></td><td><p>MA</p></td><td><p>007968/2018</p></td><td><p>MUNICIPIO DE BOM JESUS DAS SELVAS</p></td><td><p>180</p></td></tr><tr><td><p>23º</p></td><td><p>MA</p></td><td><p>007486/2018</p></td><td><p>MUNICIPIO DE JATOBA</p></td><td><p>180</p></td></tr><tr><td><p>24º</p></td><td><p>MA</p></td><td><p>007330/2018</p></td><td><p>MUNICIPIO DE PAULINO NEVES</p></td><td><p>180</p></td></tr><tr><td><p>25º</p></td><td><p>MA</p></td><td><p>005347/2018</p></td><td><p>MUNICIPIO DE BREJO</p></td><td><p>180</p></td></tr><tr><td><p>26º</p></td><td><p>MA</p></td><td><p>005763/2018</p></td><td><p>MUNICIPIO DE SITIO NOVO</p></td><td><p>180</p></td></tr><tr><td><p>27º</p></td><td><p>MA</p></td><td><p>008049/2018</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DOS LOPES</p></td><td><p>180</p></td></tr><tr><td><p>28º</p></td><td><p>MA</p></td><td><p>011607/2018</p></td><td><p>MUNICIPIO DE IGARAPE DO MEIO</p></td><td><p>180</p></td></tr><tr><td><p>29º</p></td><td><p>MA</p></td><td><p>011369/2018</p></td><td><p>MUNICIPIO DE GOVERNADOR NUNES FREIRE</p></td><td><p>180</p></td></tr><tr><td><p>30º</p></td><td><p>MA</p></td><td><p>008151/2018</p></td><td><p>MUNICIPIO DE VITORINO FREIRE</p></td><td><p>180</p></td></tr><tr><td><p>31º</p></td><td><p>MA</p></td><td><p>005741/2018</p></td><td><p>MUNICIPIO DE MONTES ALTOS</p></td><td><p>180</p></td></tr><tr><td><p>32º</p></td><td><p>MA</p></td><td><p>006522/2018</p></td><td><p>MUNICIPIO DE COROATA</p></td><td><p>180</p></td></tr><tr><td><p>33º</p></td><td><p>MA</p></td><td><p>005782/2018</p></td><td><p>MUNICIPIO DE VILA NOVA DOS MARTIRIOS</p></td><td><p>180</p></td></tr><tr><td><p>34º</p></td><td><p>MA</p></td><td><p>007975/2018</p></td><td><p>MUNICIPIO DE LIMA CAMPOS</p></td><td><p>180</p></td></tr><tr><td><p>35º</p></td><td><p>MA</p></td><td><p>002099/2018</p></td><td><p>MUNICIPIO DE ANAJATUBA</p></td><td><p>180</p></td></tr><tr><td><p>36º</p></td><td><p>MA</p></td><td><p>005670/2018</p></td><td><p>MUNICIPIO DE BURITIRANA</p></td><td><p>180</p></td></tr><tr><td><p>37º</p></td><td><p>MA</p></td><td><p>007495/2018</p></td><td><p>PREFEITURA MUNICIPAL DE SAO FRANCISCO DO BREJAO</p></td><td><p>180</p></td></tr><tr><td><p>38º</p></td><td><p>MA</p></td><td><p>008428/2018</p></td><td><p>MUNICIPIO DE NINA RODRIGUES</p></td><td><p>180</p></td></tr><tr><td><p>39º</p></td><td><p>MA</p></td><td><p>006362/2018</p></td><td><p>MUNICIPIO DE ESPERANTINOPOLIS</p></td><td><p>180</p></td></tr><tr><td><p>40º</p></td><td><p>MA</p></td><td><p>008183/2018</p></td><td><p>MUNICIPIO DE URBANO SANTOS</p></td><td><p>180</p></td></tr><tr><td><p>41º</p></td><td><p>MA</p></td><td><p>005779/2018</p></td><td><p>PREFEITURA MUNICIPAL DE LAJEADO NOVO</p></td><td><p>180</p></td></tr><tr><td><p>42º</p></td><td><p>MA</p></td><td><p>007394/2018</p></td><td><p>MUNICIPIO DE BARAO DE GRAJAU</p></td><td><p>180</p></td></tr><tr><td><p>43º</p></td><td><p>MA</p></td><td><p>007836/2018</p></td><td><p>MUNICIPIO DE CODO</p></td><td><p>180</p></td></tr><tr><td><p>44º</p></td><td><p>MA</p></td><td><p>003280/2018</p></td><td><p>MUNICIPIO DE PERI MIRIM</p></td><td><p>180</p></td></tr><tr><td><p>45º</p></td><td><p>MA</p></td><td><p>005688/2018</p></td><td><p>MUNICIPIO DE CIDELANDIA</p></td><td><p>160</p></td></tr><tr><td><p>46º</p></td><td><p>MA</p></td><td><p>007948/2018</p></td><td><p>MUNICIPIO DE LAGO DOS RODRIGUES</p></td><td><p>160</p></td></tr><tr><td><p>47º</p></td><td><p>MA</p></td><td><p>006138/2018</p></td><td><p>MUNICIPIO DE SENADOR LA ROCQUE</p></td><td><p>160</p></td></tr><tr><td><p>48º</p></td><td><p>MA</p></td><td><p>008046/2018</p></td><td><p>MUNICIPIO DE CEDRAL</p></td><td><p>160</p></td></tr><tr><td><p>49º</p></td><td><p>MA</p></td><td><p>005755/2018</p></td><td><p>MUNICIPIO DE SAO PEDRO DA AGUA BRANCA</p></td><td><p>160</p></td></tr><tr><td><p>50º</p></td><td><p>MA</p></td><td><p>004566/2018</p></td><td><p>MUNICIPIO DE TRIZIDELA DO VALE</p></td><td><p>160</p></td></tr><tr><td><p>51º</p></td><td><p>MA</p></td><td><p>006067/2018</p></td><td><p>MUNICIPIO DE BARRA DO CORDA</p></td><td><p>160</p></td></tr><tr><td><p>52º</p></td><td><p>MA</p></td><td><p>003372/2018</p></td><td><p>MUNICIPIO DE GRAJAU</p></td><td><p>160</p></td></tr><tr><td><p>53º</p></td><td><p>MA</p></td><td><p>006994/2018</p></td><td><p>MUNICIPIO DE PORTO RICO DO MARANHAO</p></td><td><p>160</p></td></tr><tr><td><p>54º</p></td><td><p>MA</p></td><td><p>002427/2018</p></td><td><p>MUNICIPIO DE RIBAMAR FIQUENE</p></td><td><p>160</p></td></tr><tr><td><p>55º</p></td><td><p>MA</p></td><td><p>007611/2018</p></td><td><p>MUNICIPIO DE FORTALEZA DOS NOGUEIRAS</p></td><td><p>160</p></td></tr><tr><td><p>56º</p></td><td><p>MA</p></td><td><p>006062/2018</p></td><td><p>MUNICIPIO DE SAO MATEUS DO MARANHAO</p></td><td><p>160</p></td></tr><tr><td><p>57º</p></td><td><p>MA</p></td><td><p>003453/2018</p></td><td><p>MUNICIPIO DE MIRINZAL - PREFEITURA MUNICIPAL</p></td><td><p>160</p></td></tr><tr><td><p>58º</p></td><td><p>MA</p></td><td><p>001771/2018</p></td><td><p>MUNICIPIO DE CAXIAS</p></td><td><p>160</p></td></tr><tr><td><p>59º</p></td><td><p>MA</p></td><td><p>005297/2018</p></td><td><p>MUNICIPIO DE GOVERNADOR EDISON LOBAO</p></td><td><p>160</p></td></tr><tr><td><p>60º</p></td><td><p>MA</p></td><td><p>006344/2018</p></td><td><p>MUNICIPIO DE ITINGA DO MARANHAO</p></td><td><p>160</p></td></tr><tr><td><p>61º</p></td><td><p>MA</p></td><td><p>008103/2018</p></td><td><p>MUNICIPIO DE ROSARIO</p></td><td><p>160</p></td></tr><tr><td><p>62º</p></td><td><p>MA</p></td><td><p>006725/2018</p></td><td><p>MUNICIPIO DE PINHEIRO</p></td><td><p>160</p></td></tr><tr><td><p>63º</p></td><td><p>MA</p></td><td><p>005720/2018</p></td><td><p>MUNICIPIO DE JOAO LISBOA</p></td><td><p>160</p></td></tr><tr><td><p>64º</p></td><td><p>MA</p></td><td><p>001190/2018</p></td><td><p>MUNICIPIO DE BACABAL</p></td><td><p>160</p></td></tr><tr><td><p>65º</p></td><td><p>MA</p></td><td><p>005705/2018</p></td><td><p>MUNICIPIO DE CAMPESTRE DO MARANHAO</p></td><td><p>160</p></td></tr><tr><td><p>66º</p></td><td><p>MA</p></td><td><p>002725/2018</p></td><td><p>MUNICIPIO DE ACAILANDIA</p></td><td><p>160</p></td></tr><tr><td><p>67º</p></td><td><p>MA</p></td><td><p>005398/2018</p></td><td><p>MUNICIPIO DE PORTO FRANCO</p></td><td><p>160</p></td></tr><tr><td><p>68º</p></td><td><p>MA</p></td><td><p>008388/2018</p></td><td><p>MUNICIPIO DE BALSAS</p></td><td><p>160</p></td></tr><tr><td><p>-</p></td><td><p>MA</p></td><td><p>011658/2018</p></td><td><p>CONSORCIO DOS MUNICIPIOS DA ESTRADA DE FERRO CARAJAS NO MARANHAO - COMEFC</p></td><td><p>-</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | MA | 006511/2018 | MUNICIPIO DE LAGOA GRANDE DO MARANHAO | 180 |
+| 2º | MA | 007918/2018 | MUNICIPIO DE CONCEICAO DO LAGO-ACU | 180 |
+| 3º | MA | 007784/2018 | MUNICIPIO DE ALDEIAS ALTAS | 180 |
+| 4º | MA | 007988/2018 | MUNICIPIO DE SAO JOAO DO SOTER | 180 |
+| 5º | MA | 006526/2018 | PREFEITURA MUNICIPAL DE ITAIPAVA DO GRAJAU | 180 |
+| 6º | MA | 007758/2018 | MUNICIPIO DE AMAPA DO MARANHAO | 180 |
+| 7º | MA | 007001/2018 | MUNICIPIO DE ARAIOSES | 180 |
+| 8º | MA | 011783/2018 | MUNICIPIO DE HUMBERTO DE CAMPOS | 180 |
+| 9º | MA | 001158/2018 | MUNICIPIO DE BACURITUBA | 180 |
+| 10º | MA | 008109/2018 | MUNICIPIO DE SAO LUIS GONZAGA DO MARANHAO | 180 |
+| 11º | MA | 006350/2018 | MUNICIPIO DE PIO XII | 180 |
+| 12º | MA | 008214/2018 | MUNICIPIO DE VARGEM GRANDE | 180 |
+| 13º | MA | 007183/2018 | MUNICIPIO DE BOA VISTA DO GURUPI | 180 |
+| 14º | MA | 008387/2018 | MUNICIPIO DE ICATU | 180 |
+| 15º | MA | 011436/2018 | MUNICIPIO DE MARANHAOZINHO | 180 |
+| 16º | MA | 007848/2018 | MUNICIPIO DE SANTA LUZIA | 180 |
+| 17º | MA | 007883/2018 | MUNICIPIO DE BELA VISTA DO MARANHAO | 180 |
+| 18º | MA | 008278/2018 | MUNICIPIO DE PENALVA | 180 |
+| 19º | MA | 005642/2018 | MUNICIPIO DE AMARANTE DO MARANHAO | 180 |
+| 20º | MA | 007897/2018 | MUNICIPIO DE FORMOSA DA SERRA NEGRA | 180 |
+| 21º | MA | 011231/2018 | MUNICIPIO DE LAGO VERDE | 180 |
+| 22º | MA | 007968/2018 | MUNICIPIO DE BOM JESUS DAS SELVAS | 180 |
+| 23º | MA | 007486/2018 | MUNICIPIO DE JATOBA | 180 |
+| 24º | MA | 007330/2018 | MUNICIPIO DE PAULINO NEVES | 180 |
+| 25º | MA | 005347/2018 | MUNICIPIO DE BREJO | 180 |
+| 26º | MA | 005763/2018 | MUNICIPIO DE SITIO NOVO | 180 |
+| 27º | MA | 008049/2018 | MUNICIPIO DE SANTO ANTONIO DOS LOPES | 180 |
+| 28º | MA | 011607/2018 | MUNICIPIO DE IGARAPE DO MEIO | 180 |
+| 29º | MA | 011369/2018 | MUNICIPIO DE GOVERNADOR NUNES FREIRE | 180 |
+| 30º | MA | 008151/2018 | MUNICIPIO DE VITORINO FREIRE | 180 |
+| 31º | MA | 005741/2018 | MUNICIPIO DE MONTES ALTOS | 180 |
+| 32º | MA | 006522/2018 | MUNICIPIO DE COROATA | 180 |
+| 33º | MA | 005782/2018 | MUNICIPIO DE VILA NOVA DOS MARTIRIOS | 180 |
+| 34º | MA | 007975/2018 | MUNICIPIO DE LIMA CAMPOS | 180 |
+| 35º | MA | 002099/2018 | MUNICIPIO DE ANAJATUBA | 180 |
+| 36º | MA | 005670/2018 | MUNICIPIO DE BURITIRANA | 180 |
+| 37º | MA | 007495/2018 | PREFEITURA MUNICIPAL DE SAO FRANCISCO DO BREJAO | 180 |
+| 38º | MA | 008428/2018 | MUNICIPIO DE NINA RODRIGUES | 180 |
+| 39º | MA | 006362/2018 | MUNICIPIO DE ESPERANTINOPOLIS | 180 |
+| 40º | MA | 008183/2018 | MUNICIPIO DE URBANO SANTOS | 180 |
+| 41º | MA | 005779/2018 | PREFEITURA MUNICIPAL DE LAJEADO NOVO | 180 |
+| 42º | MA | 007394/2018 | MUNICIPIO DE BARAO DE GRAJAU | 180 |
+| 43º | MA | 007836/2018 | MUNICIPIO DE CODO | 180 |
+| 44º | MA | 003280/2018 | MUNICIPIO DE PERI MIRIM | 180 |
+| 45º | MA | 005688/2018 | MUNICIPIO DE CIDELANDIA | 160 |
+| 46º | MA | 007948/2018 | MUNICIPIO DE LAGO DOS RODRIGUES | 160 |
+| 47º | MA | 006138/2018 | MUNICIPIO DE SENADOR LA ROCQUE | 160 |
+| 48º | MA | 008046/2018 | MUNICIPIO DE CEDRAL | 160 |
+| 49º | MA | 005755/2018 | MUNICIPIO DE SAO PEDRO DA AGUA BRANCA | 160 |
+| 50º | MA | 004566/2018 | MUNICIPIO DE TRIZIDELA DO VALE | 160 |
+| 51º | MA | 006067/2018 | MUNICIPIO DE BARRA DO CORDA | 160 |
+| 52º | MA | 003372/2018 | MUNICIPIO DE GRAJAU | 160 |
+| 53º | MA | 006994/2018 | MUNICIPIO DE PORTO RICO DO MARANHAO | 160 |
+| 54º | MA | 002427/2018 | MUNICIPIO DE RIBAMAR FIQUENE | 160 |
+| 55º | MA | 007611/2018 | MUNICIPIO DE FORTALEZA DOS NOGUEIRAS | 160 |
+| 56º | MA | 006062/2018 | MUNICIPIO DE SAO MATEUS DO MARANHAO | 160 |
+| 57º | MA | 003453/2018 | MUNICIPIO DE MIRINZAL - PREFEITURA MUNICIPAL | 160 |
+| 58º | MA | 001771/2018 | MUNICIPIO DE CAXIAS | 160 |
+| 59º | MA | 005297/2018 | MUNICIPIO DE GOVERNADOR EDISON LOBAO | 160 |
+| 60º | MA | 006344/2018 | MUNICIPIO DE ITINGA DO MARANHAO | 160 |
+| 61º | MA | 008103/2018 | MUNICIPIO DE ROSARIO | 160 |
+| 62º | MA | 006725/2018 | MUNICIPIO DE PINHEIRO | 160 |
+| 63º | MA | 005720/2018 | MUNICIPIO DE JOAO LISBOA | 160 |
+| 64º | MA | 001190/2018 | MUNICIPIO DE BACABAL | 160 |
+| 65º | MA | 005705/2018 | MUNICIPIO DE CAMPESTRE DO MARANHAO | 160 |
+| 66º | MA | 002725/2018 | MUNICIPIO DE ACAILANDIA | 160 |
+| 67º | MA | 005398/2018 | MUNICIPIO DE PORTO FRANCO | 160 |
+| 68º | MA | 008388/2018 | MUNICIPIO DE BALSAS | 160 |
+| - | MA | 011658/2018 | CONSORCIO DOS MUNICIPIOS DA ESTRADA DE FERRO CARAJAS NO MARANHAO - COMEFC | - |
 
 MINAS GERAIS:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>MG</p></td><td><p>007904/2018</p></td><td><p>MUNICIPIO DE BONITO DE MINAS</p></td><td><p>230</p></td></tr><tr><td><p>2º</p></td><td><p>MG</p></td><td><p>006266/2018</p></td><td><p>MUNICIPIO DE INDAIABIRA</p></td><td><p>210</p></td></tr><tr><td><p>3º</p></td><td><p>MG</p></td><td><p>004730/2018</p></td><td><p>MUNICIPIO DE VIRGEM DA LAPA</p></td><td><p>210</p></td></tr><tr><td><p>4º</p></td><td><p>MG</p></td><td><p>005805/2018</p></td><td><p>MUNICIPIO DE BERILO</p></td><td><p>210</p></td></tr><tr><td><p>5º</p></td><td><p>MG</p></td><td><p>000102/2018</p></td><td><p>MUNICIPIO DE JOSE GONCALVES DE MINAS</p></td><td><p>210</p></td></tr><tr><td><p>6º</p></td><td><p>MG</p></td><td><p>006051/2018</p></td><td><p>MUNICIPIO DE CARBONITA</p></td><td><p>210</p></td></tr><tr><td><p>7º</p></td><td><p>MG</p></td><td><p>004827/2018</p></td><td><p>MUNICIPIO DE ARINOS</p></td><td><p>210</p></td></tr><tr><td><p>8º</p></td><td><p>MG</p></td><td><p>003945/2018</p></td><td><p>MUNICIPIO DE BURITIS</p></td><td><p>210</p></td></tr><tr><td><p>9º</p></td><td><p>MG</p></td><td><p>004687/2018</p></td><td><p>MUNICIPIO DE DOM BOSCO</p></td><td><p>210</p></td></tr><tr><td><p>10º</p></td><td><p>MG</p></td><td><p>007740/2018</p></td><td><p>MUNICIPIO DE LAGOA DOURADA</p></td><td><p>210</p></td></tr><tr><td><p>11º</p></td><td><p>MG</p></td><td><p>008093/2018</p></td><td><p>MUNICIPIO DE TURMALINA</p></td><td><p>210</p></td></tr><tr><td><p>12º</p></td><td><p>MG</p></td><td><p>007687/2018</p></td><td><p>FUNDACAO MUNICIPAL DE ESPORTES E LAZER DE UBERABA - FUNEL</p></td><td><p>190</p></td></tr><tr><td><p>13º</p></td><td><p>MG</p></td><td><p>003498/2018</p></td><td><p>MUNICIPIO DE CARAI</p></td><td><p>180</p></td></tr><tr><td><p>14º</p></td><td><p>MG</p></td><td><p>007321/2018</p></td><td><p>MUNICIPIO DE CONGONHAS DO NORTE</p></td><td><p>180</p></td></tr><tr><td><p>15º</p></td><td><p>MG</p></td><td><p>003219/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DA PONTE</p></td><td><p>180</p></td></tr><tr><td><p>16º</p></td><td><p>MG</p></td><td><p>001048/2018</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DO RETIRO</p></td><td><p>180</p></td></tr><tr><td><p>17º</p></td><td><p>MG</p></td><td><p>000277/2018</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DO JACINTO</p></td><td><p>180</p></td></tr><tr><td><p>18º</p></td><td><p>MG</p></td><td><p>003237/2018</p></td><td><p>MUNICIPIO DE CRISTALIA</p></td><td><p>180</p></td></tr><tr><td><p>19º</p></td><td><p>MG</p></td><td><p>002057/2018</p></td><td><p>MUNICIPIO DE VERDELANDIA</p></td><td><p>180</p></td></tr><tr><td><p>20º</p></td><td><p>MG</p></td><td><p>004305/2018</p></td><td><p>MUNICIPIO DE IBIRACATU</p></td><td><p>180</p></td></tr><tr><td><p>21º</p></td><td><p>MG</p></td><td><p>002707/2018</p></td><td><p>MUNICIPIO DE JUVENILIA</p></td><td><p>180</p></td></tr><tr><td><p>22º</p></td><td><p>MG</p></td><td><p>007241/2018</p></td><td><p>MUNICIPIO DE PRESIDENTE KUBITSCHEK</p></td><td><p>180</p></td></tr><tr><td><p>23º</p></td><td><p>MG</p></td><td><p>008539/2018</p></td><td><p>MUNICIPIO DE OURO VERDE DE MINAS</p></td><td><p>180</p></td></tr><tr><td><p>24º</p></td><td><p>MG</p></td><td><p>007029/2018</p></td><td><p>PREFEITURA MUNICIPAL DE PONTO DOS VOLANTES</p></td><td><p>180</p></td></tr><tr><td><p>25º</p></td><td><p>MG</p></td><td><p>006300/2018</p></td><td><p>MUNICIPIO DE PADRE PARAISO</p></td><td><p>180</p></td></tr><tr><td><p>26º</p></td><td><p>MG</p></td><td><p>006920/2018</p></td><td><p>MUNICIPIO DE MATERLANDIA</p></td><td><p>180</p></td></tr><tr><td><p>27º</p></td><td><p>MG</p></td><td><p>000289/2018</p></td><td><p>MUNICIPIO DE PADRE CARVALHO</p></td><td><p>180</p></td></tr><tr><td><p>28º</p></td><td><p>MG</p></td><td><p>000253/2018</p></td><td><p>MUNICIPIO DE DIOGO DE VASCONCELOS</p></td><td><p>160</p></td></tr><tr><td><p>29º</p></td><td><p>MG</p></td><td><p>004929/2018</p></td><td><p>MUNICIPIO DE BOTUMIRIM</p></td><td><p>160</p></td></tr><tr><td><p>30º</p></td><td><p>MG</p></td><td><p>001964/2018</p></td><td><p>MUNICIPIO DE FRANCISCOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>31º</p></td><td><p>MG</p></td><td><p>000566/2018</p></td><td><p>MUNICIPIO DE BERIZAL</p></td><td><p>160</p></td></tr><tr><td><p>32º</p></td><td><p>MG</p></td><td><p>007962/2018</p></td><td><p>MUNICIPIO DE SANTA EFIGENIA DE MINAS</p></td><td><p>160</p></td></tr><tr><td><p>33º</p></td><td><p>MG</p></td><td><p>007473/2018</p></td><td><p>MUNICIPIO DE DIVISA ALEGRE</p></td><td><p>160</p></td></tr><tr><td><p>34º</p></td><td><p>MG</p></td><td><p>007294/2018</p></td><td><p>MUNICIPIO DE LUISBURGO</p></td><td><p>160</p></td></tr><tr><td><p>35º</p></td><td><p>MG</p></td><td><p>000049/2018</p></td><td><p>MUNICIPIO DE JAPONVAR</p></td><td><p>160</p></td></tr><tr><td><p>36º</p></td><td><p>MG</p></td><td><p>006498/2018</p></td><td><p>MUNICIPIO DE VERMELHO NOVO</p></td><td><p>160</p></td></tr><tr><td><p>37º</p></td><td><p>MG</p></td><td><p>006504/2018</p></td><td><p>CAMPANARIO PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>38º</p></td><td><p>MG</p></td><td><p>007236/2018</p></td><td><p>MUNICIPIO DE MALACACHETA</p></td><td><p>160</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | MG | 007904/2018 | MUNICIPIO DE BONITO DE MINAS | 230 |
+| 2º | MG | 006266/2018 | MUNICIPIO DE INDAIABIRA | 210 |
+| 3º | MG | 004730/2018 | MUNICIPIO DE VIRGEM DA LAPA | 210 |
+| 4º | MG | 005805/2018 | MUNICIPIO DE BERILO | 210 |
+| 5º | MG | 000102/2018 | MUNICIPIO DE JOSE GONCALVES DE MINAS | 210 |
+| 6º | MG | 006051/2018 | MUNICIPIO DE CARBONITA | 210 |
+| 7º | MG | 004827/2018 | MUNICIPIO DE ARINOS | 210 |
+| 8º | MG | 003945/2018 | MUNICIPIO DE BURITIS | 210 |
+| 9º | MG | 004687/2018 | MUNICIPIO DE DOM BOSCO | 210 |
+| 10º | MG | 007740/2018 | MUNICIPIO DE LAGOA DOURADA | 210 |
+| 11º | MG | 008093/2018 | MUNICIPIO DE TURMALINA | 210 |
+| 12º | MG | 007687/2018 | FUNDACAO MUNICIPAL DE ESPORTES E LAZER DE UBERABA - FUNEL | 190 |
+| 13º | MG | 003498/2018 | MUNICIPIO DE CARAI | 180 |
+| 14º | MG | 007321/2018 | MUNICIPIO DE CONGONHAS DO NORTE | 180 |
+| 15º | MG | 003219/2018 | MUNICIPIO DE SAO JOAO DA PONTE | 180 |
+| 16º | MG | 001048/2018 | MUNICIPIO DE SANTO ANTONIO DO RETIRO | 180 |
+| 17º | MG | 000277/2018 | MUNICIPIO DE SANTO ANTONIO DO JACINTO | 180 |
+| 18º | MG | 003237/2018 | MUNICIPIO DE CRISTALIA | 180 |
+| 19º | MG | 002057/2018 | MUNICIPIO DE VERDELANDIA | 180 |
+| 20º | MG | 004305/2018 | MUNICIPIO DE IBIRACATU | 180 |
+| 21º | MG | 002707/2018 | MUNICIPIO DE JUVENILIA | 180 |
+| 22º | MG | 007241/2018 | MUNICIPIO DE PRESIDENTE KUBITSCHEK | 180 |
+| 23º | MG | 008539/2018 | MUNICIPIO DE OURO VERDE DE MINAS | 180 |
+| 24º | MG | 007029/2018 | PREFEITURA MUNICIPAL DE PONTO DOS VOLANTES | 180 |
+| 25º | MG | 006300/2018 | MUNICIPIO DE PADRE PARAISO | 180 |
+| 26º | MG | 006920/2018 | MUNICIPIO DE MATERLANDIA | 180 |
+| 27º | MG | 000289/2018 | MUNICIPIO DE PADRE CARVALHO | 180 |
+| 28º | MG | 000253/2018 | MUNICIPIO DE DIOGO DE VASCONCELOS | 160 |
+| 29º | MG | 004929/2018 | MUNICIPIO DE BOTUMIRIM | 160 |
+| 30º | MG | 001964/2018 | MUNICIPIO DE FRANCISCOPOLIS | 160 |
+| 31º | MG | 000566/2018 | MUNICIPIO DE BERIZAL | 160 |
+| 32º | MG | 007962/2018 | MUNICIPIO DE SANTA EFIGENIA DE MINAS | 160 |
+| 33º | MG | 007473/2018 | MUNICIPIO DE DIVISA ALEGRE | 160 |
+| 34º | MG | 007294/2018 | MUNICIPIO DE LUISBURGO | 160 |
+| 35º | MG | 000049/2018 | MUNICIPIO DE JAPONVAR | 160 |
+| 36º | MG | 006498/2018 | MUNICIPIO DE VERMELHO NOVO | 160 |
+| 37º | MG | 006504/2018 | CAMPANARIO PREFEITURA | 160 |
+| 38º | MG | 007236/2018 | MUNICIPIO DE MALACACHETA | 160 |
 
-<table><tr><td><p>39º</p></td><td><p>MG</p></td><td><p>000377/2018</p></td><td><p>MUNICIPIO DE JACINTO</p></td><td><p>160</p></td></tr><tr><td><p>40º</p></td><td><p>MG</p></td><td><p>007161/2018</p></td><td><p>FRANCISCO BADARO PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>41º</p></td><td><p>MG</p></td><td><p>007875/2018</p></td><td><p>MUNICIPIO DE PEDRA DO ANTA</p></td><td><p>160</p></td></tr><tr><td><p>42º</p></td><td><p>MG</p></td><td><p>002941/2018</p></td><td><p>MUNICIPIO DE CAPARAO</p></td><td><p>160</p></td></tr><tr><td><p>43º</p></td><td><p>MG</p></td><td><p>002982/2018</p></td><td><p>MUNICIPIO DE FRANCISCO DUMONT</p></td><td><p>160</p></td></tr><tr><td><p>44º</p></td><td><p>MG</p></td><td><p>000104/2018</p></td><td><p>MUNICIPIO DE JOANESIA</p></td><td><p>160</p></td></tr><tr><td><p>45º</p></td><td><p>MG</p></td><td><p>007430/2018</p></td><td><p>MUNICIPIO DE PEDRA AZUL</p></td><td><p>160</p></td></tr><tr><td><p>46º</p></td><td><p>MG</p></td><td><p>002466/2018</p></td><td><p>MUNICIPIO DE ITACAMBIRA</p></td><td><p>160</p></td></tr><tr><td><p>47º</p></td><td><p>MG</p></td><td><p>006888/2018</p></td><td><p>MUNICIPIO DE LASSANCE</p></td><td><p>160</p></td></tr><tr><td><p>48º</p></td><td><p>MG</p></td><td><p>005923/2018</p></td><td><p>MUNICIPIO DE ACAIACA</p></td><td><p>160</p></td></tr><tr><td><p>49º</p></td><td><p>MG</p></td><td><p>007609/2018</p></td><td><p>MUNICIPIO DE VEREDINHA</p></td><td><p>160</p></td></tr><tr><td><p>50º</p></td><td><p>MG</p></td><td><p>000257/2018</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DO GRAMA</p></td><td><p>160</p></td></tr><tr><td><p>51º</p></td><td><p>MG</p></td><td><p>007453/2018</p></td><td><p>MUNICIPIO DE CAIANA</p></td><td><p>160</p></td></tr><tr><td><p>52º</p></td><td><p>MG</p></td><td><p>007258/2018</p></td><td><p>MUNICIPIO DE MINAS NOVAS</p></td><td><p>160</p></td></tr><tr><td><p>53º</p></td><td><p>MG</p></td><td><p>004870/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DA LAGOA</p></td><td><p>160</p></td></tr><tr><td><p>54º</p></td><td><p>MG</p></td><td><p>006762/2018</p></td><td><p>MUNICIPIO DE VARGEM GRANDE DO RIO PARDO</p></td><td><p>160</p></td></tr><tr><td><p>55º</p></td><td><p>MG</p></td><td><p>000078/2018</p></td><td><p>MUNICIPIO DE CHAPADA GAUCHA</p></td><td><p>160</p></td></tr><tr><td><p>56º</p></td><td><p>MG</p></td><td><p>007436/2018</p></td><td><p>MUNICIPIO DE DORES DE GUANHAES</p></td><td><p>160</p></td></tr><tr><td><p>57º</p></td><td><p>MG</p></td><td><p>006976/2018</p></td><td><p>MUNICIPIO DE PEDRO TEIXEIRA</p></td><td><p>160</p></td></tr><tr><td><p>58º</p></td><td><p>MG</p></td><td><p>001653/2018</p></td><td><p>JOAQUIM FELICIO PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>59º</p></td><td><p>MG</p></td><td><p>000256/2018</p></td><td><p>MUNICIPIO DE ORATORIOS</p></td><td><p>160</p></td></tr><tr><td><p>60º</p></td><td><p>MG</p></td><td><p>007532/2018</p></td><td><p>MUNICIPIO DE JAIBA</p></td><td><p>160</p></td></tr><tr><td><p>61º</p></td><td><p>MG</p></td><td><p>004775/2018</p></td><td><p>MUNICIPIO DE SAO FRANCISCO</p></td><td><p>160</p></td></tr><tr><td><p>62º</p></td><td><p>MG</p></td><td><p>006230/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DO MANTENINHA</p></td><td><p>160</p></td></tr><tr><td><p>63º</p></td><td><p>MG</p></td><td><p>007583/2018</p></td><td><p>MUNICIPIO DE MACHACALIS</p></td><td><p>160</p></td></tr><tr><td><p>64º</p></td><td><p>MG</p></td><td><p>004734/2018</p></td><td><p>MUNICIPIO DE NOVA PORTEIRINHA</p></td><td><p>160</p></td></tr><tr><td><p>65º</p></td><td><p>MG</p></td><td><p>006011/2018</p></td><td><p>MUNICIPIO DE ITACARAMBI</p></td><td><p>160</p></td></tr><tr><td><p>66º</p></td><td><p>MG</p></td><td><p>004796/2018</p></td><td><p>MUNICIPIO DE CORACAO DE JESUS</p></td><td><p>160</p></td></tr><tr><td><p>67º</p></td><td><p>MG</p></td><td><p>000563/2018</p></td><td><p>MUNICIPIO DE JEQUITAI</p></td><td><p>160</p></td></tr><tr><td><p>68º</p></td><td><p>MG</p></td><td><p>007969/2018</p></td><td><p>MUNICIPIO DE SAO MIGUEL DO ANTA</p></td><td><p>160</p></td></tr><tr><td><p>69º</p></td><td><p>MG</p></td><td><p>005243/2018</p></td><td><p>MUNICIPIO DE SENADOR FIRMINO</p></td><td><p>160</p></td></tr><tr><td><p>70º</p></td><td><p>MG</p></td><td><p>006728/2018</p></td><td><p>MUNICIPIO DE ANTONIO DIAS</p></td><td><p>160</p></td></tr><tr><td><p>71º</p></td><td><p>MG</p></td><td><p>003353/2018</p></td><td><p>MUNICIPIO DE AGUAS FORMOSAS</p></td><td><p>160</p></td></tr><tr><td><p>72º</p></td><td><p>MG</p></td><td><p>003322/2018</p></td><td><p>MUNICIPIO DE LONTRA</p></td><td><p>160</p></td></tr><tr><td><p>73º</p></td><td><p>MG</p></td><td><p>007164/2018</p></td><td><p>MUNICIPIO DE SANTANA DO JACARE</p></td><td><p>160</p></td></tr><tr><td><p>74º</p></td><td><p>MG</p></td><td><p>007684/2018</p></td><td><p>MUNICIPIO DE RIO MANSO</p></td><td><p>160</p></td></tr><tr><td><p>75º</p></td><td><p>MG</p></td><td><p>006102/2018</p></td><td><p>MUNICIPIO DE CABECEIRA GRANDE</p></td><td><p>160</p></td></tr><tr><td><p>76º</p></td><td><p>MG</p></td><td><p>011593/2018</p></td><td><p>GAMELEIRA PREFEITURA MUNICIPAL</p></td><td><p>160</p></td></tr><tr><td><p>77º</p></td><td><p>MG</p></td><td><p>000756/2018</p></td><td><p>MUNICIPIO DE TAQUARACU DE MINAS</p></td><td><p>160</p></td></tr><tr><td><p>78º</p></td><td><p>MG</p></td><td><p>007799/2018</p></td><td><p>MUNICIPIO DE IGARATINGA</p></td><td><p>160</p></td></tr><tr><td><p>79º</p></td><td><p>MG</p></td><td><p>007070/2018</p></td><td><p>MUNICIPIO DE SILVEIRANIA</p></td><td><p>160</p></td></tr><tr><td><p>80º</p></td><td><p>MG</p></td><td><p>006437/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DA MATA</p></td><td><p>160</p></td></tr><tr><td><p>81º</p></td><td><p>MG</p></td><td><p>007802/2018</p></td><td><p>MUNICIPIO DE BOM REPOUSO</p></td><td><p>160</p></td></tr><tr><td><p>82º</p></td><td><p>MG</p></td><td><p>007623/2018</p></td><td><p>MUNICIPIO DE PEDRA DOURADA</p></td><td><p>160</p></td></tr><tr><td><p>83º</p></td><td><p>MG</p></td><td><p>007593/2018</p></td><td><p>MUNICIPIO DE LAMIM</p></td><td><p>160</p></td></tr><tr><td><p>84º</p></td><td><p>MG</p></td><td><p>006899/2018</p></td><td><p>MUNICIPIO DE CHALE</p></td><td><p>160</p></td></tr><tr><td><p>85º</p></td><td><p>MG</p></td><td><p>005416/2018</p></td><td><p>MUNICIPIO DE MESQUITA</p></td><td><p>160</p></td></tr><tr><td><p>86º</p></td><td><p>MG</p></td><td><p>IFMG</p></td><td><p>Instituto Federal de Educação, Ciência e Tecnologia Norte de Minas Gerais - Campus Arinos</p></td><td><p>160</p></td></tr><tr><td><p>87º</p></td><td><p>MG</p></td><td><p>002415/2018</p></td><td><p>MUNICIPIO DE BRASILIA DE MINAS</p></td><td><p>160</p></td></tr><tr><td><p>88º</p></td><td><p>MG</p></td><td><p>003027/2018</p></td><td><p>MUNICIPIO DE DIVINESIA</p></td><td><p>160</p></td></tr><tr><td><p>89º</p></td><td><p>MG</p></td><td><p>007835/2018</p></td><td><p>MUNICIPIO DE IBERTIOGA</p></td><td><p>160</p></td></tr><tr><td><p>90º</p></td><td><p>MG</p></td><td><p>006387/2018</p></td><td><p>MUNICIPIO DE SAO FRANCISCO DE PAULA</p></td><td><p>160</p></td></tr><tr><td><p>91º</p></td><td><p>MG</p></td><td><p>004736/2018</p></td><td><p>MUNICIPIO DE LAJINHA</p></td><td><p>160</p></td></tr><tr><td><p>92º</p></td><td><p>MG</p></td><td><p>006770/2018</p></td><td><p>MUNICIPIO DE SAO TIAGO</p></td><td><p>160</p></td></tr><tr><td><p>93º</p></td><td><p>MG</p></td><td><p>003526/2018</p></td><td><p>MUNICIPIO DE SAO JOAQUIM DE BICAS</p></td><td><p>160</p></td></tr><tr><td><p>94º</p></td><td><p>MG</p></td><td><p>006476/2018</p></td><td><p>MUNICIPIO DE MIRADOURO</p></td><td><p>160</p></td></tr><tr><td><p>95º</p></td><td><p>MG</p></td><td><p>006744/2018</p></td><td><p>MUNICIPIO DE URUANA DE MINAS</p></td><td><p>160</p></td></tr><tr><td><p>96º</p></td><td><p>MG</p></td><td><p>008209/2018</p></td><td><p>MUNICIPIO DE MERCES</p></td><td><p>160</p></td></tr><tr><td><p>97º</p></td><td><p>MG</p></td><td><p>007316/2018</p></td><td><p>MUNICIPIO DE NEPOMUCENO</p></td><td><p>160</p></td></tr><tr><td><p>98º</p></td><td><p>MG</p></td><td><p>007083/2018</p></td><td><p>MUNICIPIO DE VIEIRAS</p></td><td><p>160</p></td></tr><tr><td><p>99º</p></td><td><p>MG</p></td><td><p>006119/2018</p></td><td><p>MUNICIPIO DE BUENOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>100º</p></td><td><p>MG</p></td><td><p>007558/2018</p></td><td><p>MUNICIPIO DE LEME DO PRADO</p></td><td><p>160</p></td></tr><tr><td><p>101º</p></td><td><p>MG</p></td><td><p>011372/2018</p></td><td><p>MUNICIPIO DE LIBERDADE</p></td><td><p>160</p></td></tr><tr><td><p>102º</p></td><td><p>MG</p></td><td><p>007361/2018</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DO AMPARO</p></td><td><p>160</p></td></tr><tr><td><p>103º</p></td><td><p>MG</p></td><td><p>008437/2018</p></td><td><p>SAO SEBASTIAO DO RIO VERDE PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>104º</p></td><td><p>MG</p></td><td><p>007761/2018</p></td><td><p>MUNICIPIO DE GUARACIAMA</p></td><td><p>160</p></td></tr><tr><td><p>105º</p></td><td><p>MG</p></td><td><p>007102/2018</p></td><td><p>MUNICIPIO DE CANDEIAS</p></td><td><p>160</p></td></tr><tr><td><p>106º</p></td><td><p>MG</p></td><td><p>003779/2018</p></td><td><p>MUNICIPIO DE GLAUCILANDIA</p></td><td><p>160</p></td></tr><tr><td><p>107º</p></td><td><p>MG</p></td><td><p>001740/2018</p></td><td><p>MUNICIPIO DE JAGUARACU</p></td><td><p>160</p></td></tr><tr><td><p>108º</p></td><td><p>MG</p></td><td><p>007973/2018</p></td><td><p>MUNICIPIO DE SALINAS</p></td><td><p>160</p></td></tr><tr><td><p>109º</p></td><td><p>MG</p></td><td><p>007072/2018</p></td><td><p>MUNICIPIO DE ARCEBURGO</p></td><td><p>160</p></td></tr><tr><td><p>110º</p></td><td><p>MG</p></td><td><p>007590/2018</p></td><td><p>MUNICIPIO DE ANTONIO PRADO DE MINAS</p></td><td><p>160</p></td></tr><tr><td><p>111º</p></td><td><p>MG</p></td><td><p>000248/2018</p></td><td><p>MUNICIPIO DE CATAS ALTAS</p></td><td><p>160</p></td></tr><tr><td><p>112º</p></td><td><p>MG</p></td><td><p>000744/2018</p></td><td><p>MUNICIPIO DE RIBEIRAO DAS NEVES</p></td><td><p>160</p></td></tr><tr><td><p>113º</p></td><td><p>MG</p></td><td><p>006785/2018</p></td><td><p>MUNICIPIO DE ESPIRITO SANTO DO DOURADO</p></td><td><p>160</p></td></tr><tr><td><p>114º</p></td><td><p>MG</p></td><td><p>006721/2018</p></td><td><p>MUNICIPIO DE SANTANA DO PARAISO</p></td><td><p>160</p></td></tr><tr><td><p>115º</p></td><td><p>MG</p></td><td><p>007920/2018</p></td><td><p>MUNICIPIO DE FARIA LEMOS</p></td><td><p>160</p></td></tr><tr><td><p>116º</p></td><td><p>MG</p></td><td><p>007250/2018</p></td><td><p>MUNICIPIO DE ITAMARATI DE MINAS</p></td><td><p>160</p></td></tr><tr><td><p>117º</p></td><td><p>MG</p></td><td><p>007680/2018</p></td><td><p>MUNICIPIO DE PRADOS</p></td><td><p>160</p></td></tr><tr><td><p>118º</p></td><td><p>MG</p></td><td><p>007226/2018</p></td><td><p>MUNICIPIO DE CARMO DA MATA</p></td><td><p>160</p></td></tr><tr><td><p>119º</p></td><td><p>MG</p></td><td><p>008095/2018</p></td><td><p>MUNICIPIO DE CAMANDUCAIA</p></td><td><p>160</p></td></tr><tr><td><p>120º</p></td><td><p>MG</p></td><td><p>000010/2018</p></td><td><p>MUNICIPIO DE ITAGUARA</p></td><td><p>160</p></td></tr><tr><td><p>121º</p></td><td><p>MG</p></td><td><p>007225/2018</p></td><td><p>MUNICIPIO DE DORESOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>122º</p></td><td><p>MG</p></td><td><p>008006/2018</p></td><td><p>MUNICIPIO DE SAO SEBASTIAO DA BELA VISTA</p></td><td><p>160</p></td></tr><tr><td><p>123º</p></td><td><p>MG</p></td><td><p>006394/2018</p></td><td><p>MUNICIPIO DE CRISTAIS</p></td><td><p>160</p></td></tr><tr><td><p>124º</p></td><td><p>MG</p></td><td><p>008335/2018</p></td><td><p>PREFEITURA MUNICIPAL DE GUIMARANIA</p></td><td><p>160</p></td></tr><tr><td><p>125º</p></td><td><p>MG</p></td><td><p>007235/2018</p></td><td><p>MUNICIPIO DE COQUEIRAL</p></td><td><p>160</p></td></tr><tr><td><p>126º</p></td><td><p>MG</p></td><td><p>005624/2018</p></td><td><p>MUNICIPIO DE ASTOLFO DUTRA</p></td><td><p>160</p></td></tr><tr><td><p>127º</p></td><td><p>MG</p></td><td><p>011308/2018</p></td><td><p>MUNICIPIO DE CRISTIANO OTONI</p></td><td><p>160</p></td></tr><tr><td><p>128º</p></td><td><p>MG</p></td><td><p>004783/2018</p></td><td><p>MUNICIPIO DE PRATA</p></td><td><p>160</p></td></tr><tr><td><p>129º</p></td><td><p>MG</p></td><td><p>008156/2018</p></td><td><p>MUNICIPIO DE CRUZEIRO DA FORTALEZA</p></td><td><p>160</p></td></tr><tr><td><p>130º</p></td><td><p>MG</p></td><td><p>007602/2018</p></td><td><p>MUNICIPIO DE TURVOLANDIA</p></td><td><p>160</p></td></tr><tr><td><p>131º</p></td><td><p>MG</p></td><td><p>003292/2018</p></td><td><p>MUNICIPIO DE ESTRELA DO SUL</p></td><td><p>160</p></td></tr><tr><td><p>132º</p></td><td><p>MG</p></td><td><p>000101/2018</p></td><td><p>MUNICIPIO DE JOAO PINHEIRO</p></td><td><p>160</p></td></tr><tr><td><p>133º</p></td><td><p>MG</p></td><td><p>006614/2018</p></td><td><p>MUNICIPIO DE IGARAPE</p></td><td><p>160</p></td></tr><tr><td><p>134º</p></td><td><p>MG</p></td><td><p>006585/2018</p></td><td><p>MUNICIPIO DE SILVIANOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>135º</p></td><td><p>MG</p></td><td><p>006818/2018</p></td><td><p>MUNICIPIO DE BOCAIUVA</p></td><td><p>140</p></td></tr><tr><td><p>136º</p></td><td><p>MG</p></td><td><p>004790/2018</p></td><td><p>MUNICIPIO DE GUARANESIA</p></td><td><p>140</p></td></tr><tr><td><p>137º</p></td><td><p>MG</p></td><td><p>003207/2018</p></td><td><p>MUNICIPIO DE NANUQUE</p></td><td><p>140</p></td></tr><tr><td><p>138º</p></td><td><p>MG</p></td><td><p>008199/2018</p></td><td><p>MUNICIPIO DE TEOFILO OTONI</p></td><td><p>140</p></td></tr><tr><td><p>139º</p></td><td><p>MG</p></td><td><p>001102/2018</p></td><td><p>INHAUMA PREFEITURA</p></td><td><p>140</p></td></tr><tr><td><p>140º</p></td><td><p>MG</p></td><td><p>007247/2018</p></td><td><p>MUNICIPIO DE MARIA DA FE</p></td><td><p>140</p></td></tr><tr><td><p>141º</p></td><td><p>MG</p></td><td><p>007893/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DA VARGINHA</p></td><td><p>140</p></td></tr><tr><td><p>142º</p></td><td><p>MG</p></td><td><p>007825/2018</p></td><td><p>MUNICIPIO DE CAMPO FLORIDO</p></td><td><p>140</p></td></tr><tr><td><p>143º</p></td><td><p>MG</p></td><td><p>008067/2018</p></td><td><p>MUNICIPIO DE SANTA CRUZ DE MINAS</p></td><td><p>140</p></td></tr><tr><td><p>144º</p></td><td><p>MG</p></td><td><p>002888/2018</p></td><td><p>MUNICIPIO DE SANTA JULIANA</p></td><td><p>140</p></td></tr><tr><td><p>145º</p></td><td><p>MG</p></td><td><p>006101/2018</p></td><td><p>RIO NOVO PREFEITURA</p></td><td><p>140</p></td></tr><tr><td><p>146º</p></td><td><p>MG</p></td><td><p>006577/2018</p></td><td><p>MUNICIPIO DE SAO JOAO NEPOMUCENO</p></td><td><p>140</p></td></tr><tr><td><p>147º</p></td><td><p>MG</p></td><td><p>007104/2018</p></td><td><p>PREFEITURA M PIRAPETINGA</p></td><td><p>140</p></td></tr><tr><td><p>148º</p></td><td><p>MG</p></td><td><p>003065/2018</p></td><td><p>MUNICIPIO DE ESTRELA DALVA</p></td><td><p>140</p></td></tr><tr><td><p>149º</p></td><td><p>MG</p></td><td><p>006919/2018</p></td><td><p>MUNICIPIO DE LIMA DUARTE</p></td><td><p>140</p></td></tr><tr><td><p>150º</p></td><td><p>MG</p></td><td><p>008054/2018</p></td><td><p>MUNICIPIO DE MONTE SANTO DE MINAS</p></td><td><p>140</p></td></tr><tr><td><p>151º</p></td><td><p>MG</p></td><td><p>007698/2018</p></td><td><p>MUNICIPIO DE CAMPO BELO</p></td><td><p>140</p></td></tr><tr><td><p>152º</p></td><td><p>MG</p></td><td><p>007952/2018</p></td><td><p>MUNICIPIO DE PLANURA</p></td><td><p>140</p></td></tr><tr><td><p>153º</p></td><td><p>MG</p></td><td><p>000261/2018</p></td><td><p>MUNICIPIO DE CONCEICAO DAS ALAGOAS</p></td><td><p>140</p></td></tr><tr><td><p>154º</p></td><td><p>MG</p></td><td><p>006130/2018</p></td><td><p>IJACI PREFEITURA</p></td><td><p>140</p></td></tr><tr><td><p>155º</p></td><td><p>MG</p></td><td><p>006809/2018</p></td><td><p>MUNICIPIO DE LARANJAL</p></td><td><p>140</p></td></tr><tr><td><p>156º</p></td><td><p>MG</p></td><td><p>005575/2018</p></td><td><p>MUNICIPIO DE RIO POMBA</p></td><td><p>140</p></td></tr><tr><td><p>157º</p></td><td><p>MG</p></td><td><p>007188/2018</p></td><td><p>MUNICIPIO DE MACHADO</p></td><td><p>140</p></td></tr><tr><td><p>158º</p></td><td><p>MG</p></td><td><p>001124/2018</p></td><td><p>MUNICIPIO DE GOIANA</p></td><td><p>140</p></td></tr><tr><td><p>159º</p></td><td><p>MG</p></td><td><p>006774/2018</p></td><td><p>MUNICIPIO DE DIAMANTINA</p></td><td><p>140</p></td></tr><tr><td><p>160º</p></td><td><p>MG</p></td><td><p>007450/2018</p></td><td><p>MUNICIPIO DE TOMBOS</p></td><td><p>140</p></td></tr><tr><td><p>161º</p></td><td><p>MG</p></td><td><p>011573/2018</p></td><td><p>MUNICIPIO DE ITAPEVA</p></td><td><p>140</p></td></tr><tr><td><p>162º</p></td><td><p>MG</p></td><td><p>005569/2018</p></td><td><p>MUNICIPIO DE MOEMA</p></td><td><p>140</p></td></tr><tr><td><p>163º</p></td><td><p>MG</p></td><td><p>000119/2018</p></td><td><p>MUNICIPIO DE CANAPOLIS</p></td><td><p>140</p></td></tr><tr><td><p>164º</p></td><td><p>MG</p></td><td><p>000134/2018</p></td><td><p>MUNICIPIO DE BARAO DE COCAIS</p></td><td><p>140</p></td></tr><tr><td><p>165º</p></td><td><p>MG</p></td><td><p>007786/2018</p></td><td><p>MUNICIPIO DE JURUAIA</p></td><td><p>140</p></td></tr><tr><td><p>166º</p></td><td><p>MG</p></td><td><p>000230/2018</p></td><td><p>MUNICIPIO DE CAPINOPOLIS</p></td><td><p>140</p></td></tr><tr><td><p>167º</p></td><td><p>MG</p></td><td><p>006656/2018</p></td><td><p>MUNICIPIO DE ARAPUA</p></td><td><p>140</p></td></tr></table>
+| 39º | MG | 000377/2018 | MUNICIPIO DE JACINTO | 160 |
+| --- | --- | --- | --- | --- |
+| 40º | MG | 007161/2018 | FRANCISCO BADARO PREFEITURA | 160 |
+| 41º | MG | 007875/2018 | MUNICIPIO DE PEDRA DO ANTA | 160 |
+| 42º | MG | 002941/2018 | MUNICIPIO DE CAPARAO | 160 |
+| 43º | MG | 002982/2018 | MUNICIPIO DE FRANCISCO DUMONT | 160 |
+| 44º | MG | 000104/2018 | MUNICIPIO DE JOANESIA | 160 |
+| 45º | MG | 007430/2018 | MUNICIPIO DE PEDRA AZUL | 160 |
+| 46º | MG | 002466/2018 | MUNICIPIO DE ITACAMBIRA | 160 |
+| 47º | MG | 006888/2018 | MUNICIPIO DE LASSANCE | 160 |
+| 48º | MG | 005923/2018 | MUNICIPIO DE ACAIACA | 160 |
+| 49º | MG | 007609/2018 | MUNICIPIO DE VEREDINHA | 160 |
+| 50º | MG | 000257/2018 | MUNICIPIO DE SANTO ANTONIO DO GRAMA | 160 |
+| 51º | MG | 007453/2018 | MUNICIPIO DE CAIANA | 160 |
+| 52º | MG | 007258/2018 | MUNICIPIO DE MINAS NOVAS | 160 |
+| 53º | MG | 004870/2018 | MUNICIPIO DE SAO JOAO DA LAGOA | 160 |
+| 54º | MG | 006762/2018 | MUNICIPIO DE VARGEM GRANDE DO RIO PARDO | 160 |
+| 55º | MG | 000078/2018 | MUNICIPIO DE CHAPADA GAUCHA | 160 |
+| 56º | MG | 007436/2018 | MUNICIPIO DE DORES DE GUANHAES | 160 |
+| 57º | MG | 006976/2018 | MUNICIPIO DE PEDRO TEIXEIRA | 160 |
+| 58º | MG | 001653/2018 | JOAQUIM FELICIO PREFEITURA | 160 |
+| 59º | MG | 000256/2018 | MUNICIPIO DE ORATORIOS | 160 |
+| 60º | MG | 007532/2018 | MUNICIPIO DE JAIBA | 160 |
+| 61º | MG | 004775/2018 | MUNICIPIO DE SAO FRANCISCO | 160 |
+| 62º | MG | 006230/2018 | MUNICIPIO DE SAO JOAO DO MANTENINHA | 160 |
+| 63º | MG | 007583/2018 | MUNICIPIO DE MACHACALIS | 160 |
+| 64º | MG | 004734/2018 | MUNICIPIO DE NOVA PORTEIRINHA | 160 |
+| 65º | MG | 006011/2018 | MUNICIPIO DE ITACARAMBI | 160 |
+| 66º | MG | 004796/2018 | MUNICIPIO DE CORACAO DE JESUS | 160 |
+| 67º | MG | 000563/2018 | MUNICIPIO DE JEQUITAI | 160 |
+| 68º | MG | 007969/2018 | MUNICIPIO DE SAO MIGUEL DO ANTA | 160 |
+| 69º | MG | 005243/2018 | MUNICIPIO DE SENADOR FIRMINO | 160 |
+| 70º | MG | 006728/2018 | MUNICIPIO DE ANTONIO DIAS | 160 |
+| 71º | MG | 003353/2018 | MUNICIPIO DE AGUAS FORMOSAS | 160 |
+| 72º | MG | 003322/2018 | MUNICIPIO DE LONTRA | 160 |
+| 73º | MG | 007164/2018 | MUNICIPIO DE SANTANA DO JACARE | 160 |
+| 74º | MG | 007684/2018 | MUNICIPIO DE RIO MANSO | 160 |
+| 75º | MG | 006102/2018 | MUNICIPIO DE CABECEIRA GRANDE | 160 |
+| 76º | MG | 011593/2018 | GAMELEIRA PREFEITURA MUNICIPAL | 160 |
+| 77º | MG | 000756/2018 | MUNICIPIO DE TAQUARACU DE MINAS | 160 |
+| 78º | MG | 007799/2018 | MUNICIPIO DE IGARATINGA | 160 |
+| 79º | MG | 007070/2018 | MUNICIPIO DE SILVEIRANIA | 160 |
+| 80º | MG | 006437/2018 | MUNICIPIO DE SAO JOAO DA MATA | 160 |
+| 81º | MG | 007802/2018 | MUNICIPIO DE BOM REPOUSO | 160 |
+| 82º | MG | 007623/2018 | MUNICIPIO DE PEDRA DOURADA | 160 |
+| 83º | MG | 007593/2018 | MUNICIPIO DE LAMIM | 160 |
+| 84º | MG | 006899/2018 | MUNICIPIO DE CHALE | 160 |
+| 85º | MG | 005416/2018 | MUNICIPIO DE MESQUITA | 160 |
+| 86º | MG | IFMG | Instituto Federal de Educação, Ciência e Tecnologia Norte de Minas Gerais - Campus Arinos | 160 |
+| 87º | MG | 002415/2018 | MUNICIPIO DE BRASILIA DE MINAS | 160 |
+| 88º | MG | 003027/2018 | MUNICIPIO DE DIVINESIA | 160 |
+| 89º | MG | 007835/2018 | MUNICIPIO DE IBERTIOGA | 160 |
+| 90º | MG | 006387/2018 | MUNICIPIO DE SAO FRANCISCO DE PAULA | 160 |
+| 91º | MG | 004736/2018 | MUNICIPIO DE LAJINHA | 160 |
+| 92º | MG | 006770/2018 | MUNICIPIO DE SAO TIAGO | 160 |
+| 93º | MG | 003526/2018 | MUNICIPIO DE SAO JOAQUIM DE BICAS | 160 |
+| 94º | MG | 006476/2018 | MUNICIPIO DE MIRADOURO | 160 |
+| 95º | MG | 006744/2018 | MUNICIPIO DE URUANA DE MINAS | 160 |
+| 96º | MG | 008209/2018 | MUNICIPIO DE MERCES | 160 |
+| 97º | MG | 007316/2018 | MUNICIPIO DE NEPOMUCENO | 160 |
+| 98º | MG | 007083/2018 | MUNICIPIO DE VIEIRAS | 160 |
+| 99º | MG | 006119/2018 | MUNICIPIO DE BUENOPOLIS | 160 |
+| 100º | MG | 007558/2018 | MUNICIPIO DE LEME DO PRADO | 160 |
+| 101º | MG | 011372/2018 | MUNICIPIO DE LIBERDADE | 160 |
+| 102º | MG | 007361/2018 | MUNICIPIO DE SANTO ANTONIO DO AMPARO | 160 |
+| 103º | MG | 008437/2018 | SAO SEBASTIAO DO RIO VERDE PREFEITURA | 160 |
+| 104º | MG | 007761/2018 | MUNICIPIO DE GUARACIAMA | 160 |
+| 105º | MG | 007102/2018 | MUNICIPIO DE CANDEIAS | 160 |
+| 106º | MG | 003779/2018 | MUNICIPIO DE GLAUCILANDIA | 160 |
+| 107º | MG | 001740/2018 | MUNICIPIO DE JAGUARACU | 160 |
+| 108º | MG | 007973/2018 | MUNICIPIO DE SALINAS | 160 |
+| 109º | MG | 007072/2018 | MUNICIPIO DE ARCEBURGO | 160 |
+| 110º | MG | 007590/2018 | MUNICIPIO DE ANTONIO PRADO DE MINAS | 160 |
+| 111º | MG | 000248/2018 | MUNICIPIO DE CATAS ALTAS | 160 |
+| 112º | MG | 000744/2018 | MUNICIPIO DE RIBEIRAO DAS NEVES | 160 |
+| 113º | MG | 006785/2018 | MUNICIPIO DE ESPIRITO SANTO DO DOURADO | 160 |
+| 114º | MG | 006721/2018 | MUNICIPIO DE SANTANA DO PARAISO | 160 |
+| 115º | MG | 007920/2018 | MUNICIPIO DE FARIA LEMOS | 160 |
+| 116º | MG | 007250/2018 | MUNICIPIO DE ITAMARATI DE MINAS | 160 |
+| 117º | MG | 007680/2018 | MUNICIPIO DE PRADOS | 160 |
+| 118º | MG | 007226/2018 | MUNICIPIO DE CARMO DA MATA | 160 |
+| 119º | MG | 008095/2018 | MUNICIPIO DE CAMANDUCAIA | 160 |
+| 120º | MG | 000010/2018 | MUNICIPIO DE ITAGUARA | 160 |
+| 121º | MG | 007225/2018 | MUNICIPIO DE DORESOPOLIS | 160 |
+| 122º | MG | 008006/2018 | MUNICIPIO DE SAO SEBASTIAO DA BELA VISTA | 160 |
+| 123º | MG | 006394/2018 | MUNICIPIO DE CRISTAIS | 160 |
+| 124º | MG | 008335/2018 | PREFEITURA MUNICIPAL DE GUIMARANIA | 160 |
+| 125º | MG | 007235/2018 | MUNICIPIO DE COQUEIRAL | 160 |
+| 126º | MG | 005624/2018 | MUNICIPIO DE ASTOLFO DUTRA | 160 |
+| 127º | MG | 011308/2018 | MUNICIPIO DE CRISTIANO OTONI | 160 |
+| 128º | MG | 004783/2018 | MUNICIPIO DE PRATA | 160 |
+| 129º | MG | 008156/2018 | MUNICIPIO DE CRUZEIRO DA FORTALEZA | 160 |
+| 130º | MG | 007602/2018 | MUNICIPIO DE TURVOLANDIA | 160 |
+| 131º | MG | 003292/2018 | MUNICIPIO DE ESTRELA DO SUL | 160 |
+| 132º | MG | 000101/2018 | MUNICIPIO DE JOAO PINHEIRO | 160 |
+| 133º | MG | 006614/2018 | MUNICIPIO DE IGARAPE | 160 |
+| 134º | MG | 006585/2018 | MUNICIPIO DE SILVIANOPOLIS | 160 |
+| 135º | MG | 006818/2018 | MUNICIPIO DE BOCAIUVA | 140 |
+| 136º | MG | 004790/2018 | MUNICIPIO DE GUARANESIA | 140 |
+| 137º | MG | 003207/2018 | MUNICIPIO DE NANUQUE | 140 |
+| 138º | MG | 008199/2018 | MUNICIPIO DE TEOFILO OTONI | 140 |
+| 139º | MG | 001102/2018 | INHAUMA PREFEITURA | 140 |
+| 140º | MG | 007247/2018 | MUNICIPIO DE MARIA DA FE | 140 |
+| 141º | MG | 007893/2018 | MUNICIPIO DE SAO JOSE DA VARGINHA | 140 |
+| 142º | MG | 007825/2018 | MUNICIPIO DE CAMPO FLORIDO | 140 |
+| 143º | MG | 008067/2018 | MUNICIPIO DE SANTA CRUZ DE MINAS | 140 |
+| 144º | MG | 002888/2018 | MUNICIPIO DE SANTA JULIANA | 140 |
+| 145º | MG | 006101/2018 | RIO NOVO PREFEITURA | 140 |
+| 146º | MG | 006577/2018 | MUNICIPIO DE SAO JOAO NEPOMUCENO | 140 |
+| 147º | MG | 007104/2018 | PREFEITURA M PIRAPETINGA | 140 |
+| 148º | MG | 003065/2018 | MUNICIPIO DE ESTRELA DALVA | 140 |
+| 149º | MG | 006919/2018 | MUNICIPIO DE LIMA DUARTE | 140 |
+| 150º | MG | 008054/2018 | MUNICIPIO DE MONTE SANTO DE MINAS | 140 |
+| 151º | MG | 007698/2018 | MUNICIPIO DE CAMPO BELO | 140 |
+| 152º | MG | 007952/2018 | MUNICIPIO DE PLANURA | 140 |
+| 153º | MG | 000261/2018 | MUNICIPIO DE CONCEICAO DAS ALAGOAS | 140 |
+| 154º | MG | 006130/2018 | IJACI PREFEITURA | 140 |
+| 155º | MG | 006809/2018 | MUNICIPIO DE LARANJAL | 140 |
+| 156º | MG | 005575/2018 | MUNICIPIO DE RIO POMBA | 140 |
+| 157º | MG | 007188/2018 | MUNICIPIO DE MACHADO | 140 |
+| 158º | MG | 001124/2018 | MUNICIPIO DE GOIANA | 140 |
+| 159º | MG | 006774/2018 | MUNICIPIO DE DIAMANTINA | 140 |
+| 160º | MG | 007450/2018 | MUNICIPIO DE TOMBOS | 140 |
+| 161º | MG | 011573/2018 | MUNICIPIO DE ITAPEVA | 140 |
+| 162º | MG | 005569/2018 | MUNICIPIO DE MOEMA | 140 |
+| 163º | MG | 000119/2018 | MUNICIPIO DE CANAPOLIS | 140 |
+| 164º | MG | 000134/2018 | MUNICIPIO DE BARAO DE COCAIS | 140 |
+| 165º | MG | 007786/2018 | MUNICIPIO DE JURUAIA | 140 |
+| 166º | MG | 000230/2018 | MUNICIPIO DE CAPINOPOLIS | 140 |
+| 167º | MG | 006656/2018 | MUNICIPIO DE ARAPUA | 140 |
 
-<table><tr><td><p>168º</p></td><td><p>MG</p></td><td><p>008213/2018</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DO MONTE</p></td><td><p>140</p></td></tr><tr><td><p>169º</p></td><td><p>MG</p></td><td><p>007291/2018</p></td><td><p>MUNICIPIO DE PARA DE MINAS</p></td><td><p>140</p></td></tr><tr><td><p>170º</p></td><td><p>MG</p></td><td><p>002025/2018</p></td><td><p>MUNICIPIO DE CACHOEIRA DOURADA</p></td><td><p>140</p></td></tr><tr><td><p>171º</p></td><td><p>MG</p></td><td><p>000343/2018</p></td><td><p>MUNICIPIO DE ALEM PARAIBA</p></td><td><p>140</p></td></tr><tr><td><p>172º</p></td><td><p>MG</p></td><td><p>004156/2018</p></td><td><p>MUNICIPIO DE GOVERNADOR VALADARES</p></td><td><p>140</p></td></tr><tr><td><p>173º</p></td><td><p>MG</p></td><td><p>006610/2018</p></td><td><p>MUNICIPIO DE PAINS</p></td><td><p>140</p></td></tr><tr><td><p>174º</p></td><td><p>MG</p></td><td><p>007921/2018</p></td><td><p>MUNICIPIO DE PEDRINOPOLIS</p></td><td><p>140</p></td></tr><tr><td><p>175º</p></td><td><p>MG</p></td><td><p>008413/2018</p></td><td><p>MUNICIPIO DE PRATAPOLIS</p></td><td><p>140</p></td></tr><tr><td><p>176º</p></td><td><p>MG</p></td><td><p>007903/2018</p></td><td><p>MUNICIPIO DE RAPOSOS</p></td><td><p>140</p></td></tr><tr><td><p>177º</p></td><td><p>MG</p></td><td><p>006971/2018</p></td><td><p>MUNICIPIO DE FRUTAL</p></td><td><p>140</p></td></tr><tr><td><p>178º</p></td><td><p>MG</p></td><td><p>000334/2018</p></td><td><p>MUNICIPIO DE PIRAPORA</p></td><td><p>140</p></td></tr><tr><td><p>179º</p></td><td><p>MG</p></td><td><p>000150/2018</p></td><td><p>MUNICIPIO DE SABARA</p></td><td><p>140</p></td></tr><tr><td><p>180º</p></td><td><p>MG</p></td><td><p>006859/2018</p></td><td><p>MUNICIPIO DE EXTREMA</p></td><td><p>140</p></td></tr><tr><td><p>181º</p></td><td><p>MG</p></td><td><p>004065/2018</p></td><td><p>MUNICIPIO DE UNAI</p></td><td><p>140</p></td></tr><tr><td><p>182º</p></td><td><p>MG</p></td><td><p>011596/2018</p></td><td><p>MUNICIPIO DE ITANHANDU</p></td><td><p>140</p></td></tr><tr><td><p>183º</p></td><td><p>MG</p></td><td><p>006507/2018</p></td><td><p>MUNICIPIO DE ITUIUTABA</p></td><td><p>140</p></td></tr><tr><td><p>184º</p></td><td><p>MG</p></td><td><p>006267/2018</p></td><td><p>PREFEITURA MUNICIPAL DE MARIANA</p></td><td><p>140</p></td></tr><tr><td><p>185º</p></td><td><p>MG</p></td><td><p>005259/2018</p></td><td><p>MUNICIPIO DE PERDOES</p></td><td><p>140</p></td></tr><tr><td><p>186º</p></td><td><p>MG</p></td><td><p>005545/2018</p></td><td><p>MUNICIPIO DE PARACATU</p></td><td><p>140</p></td></tr><tr><td><p>187º</p></td><td><p>MG</p></td><td><p>007713/2018</p></td><td><p>MUNICIPIO DE BRUMADINHO</p></td><td><p>140</p></td></tr><tr><td><p>188º</p></td><td><p>MG</p></td><td><p>006611/2018</p></td><td><p>MUNICIPIO DE BOM DESPACHO</p></td><td><p>140</p></td></tr><tr><td><p>189º</p></td><td><p>MG</p></td><td><p>002936/2018</p></td><td><p>MUNICIPIO DE CATAGUASES</p></td><td><p>140</p></td></tr><tr><td><p>190º</p></td><td><p>MG</p></td><td><p>004547/2018</p></td><td><p>MUNICIPIO DE CORONEL FABRICIANO</p></td><td><p>140</p></td></tr><tr><td><p>191º</p></td><td><p>MG</p></td><td><p>003759/2018</p></td><td><p>MUNICIPIO DE SETE LAGOAS</p></td><td><p>140</p></td></tr><tr><td><p>192º</p></td><td><p>MG</p></td><td><p>002071/2018</p></td><td><p>MUNICIPIO DE IPATINGA</p></td><td><p>140</p></td></tr><tr><td><p>193º</p></td><td><p>MG</p></td><td><p>007295/2018</p></td><td><p>MUNICIPIO DE ARAXA</p></td><td><p>140</p></td></tr><tr><td><p>194º</p></td><td><p>MG</p></td><td><p>008229/2018</p></td><td><p>MUNICIPIO DE POUSO ALEGRE</p></td><td><p>140</p></td></tr><tr><td><p>195º</p></td><td><p>MG</p></td><td><p>006921/2018</p></td><td><p>MUNICIPIO DE VICOSA</p></td><td><p>140</p></td></tr><tr><td><p>196º</p></td><td><p>MG</p></td><td><p>007118/2018</p></td><td><p>MUNICIPIO DE LAGOA SANTA</p></td><td><p>140</p></td></tr><tr><td><p>197º</p></td><td><p>MG</p></td><td><p>007326/2018</p></td><td><p>MUNICIPIO DE ITAJUBA</p></td><td><p>140</p></td></tr><tr><td><p>198º</p></td><td><p>MG</p></td><td><p>000871/2018</p></td><td><p>MUNICIPIO DE BETIM</p></td><td><p>100</p></td></tr><tr><td><p>199º</p></td><td><p>MG</p></td><td><p>008098/2018</p></td><td><p>MUNICIPIO DE CONTAGEM</p></td><td><p>100</p></td></tr><tr><td><p>200º</p></td><td><p>MG</p></td><td><p>006627/2018</p></td><td><p>MUNICIPIO DE MONTES CLAROS</p></td><td><p>100</p></td></tr></table>
+| 168º | MG | 008213/2018 | MUNICIPIO DE SANTO ANTONIO DO MONTE | 140 |
+| --- | --- | --- | --- | --- |
+| 169º | MG | 007291/2018 | MUNICIPIO DE PARA DE MINAS | 140 |
+| 170º | MG | 002025/2018 | MUNICIPIO DE CACHOEIRA DOURADA | 140 |
+| 171º | MG | 000343/2018 | MUNICIPIO DE ALEM PARAIBA | 140 |
+| 172º | MG | 004156/2018 | MUNICIPIO DE GOVERNADOR VALADARES | 140 |
+| 173º | MG | 006610/2018 | MUNICIPIO DE PAINS | 140 |
+| 174º | MG | 007921/2018 | MUNICIPIO DE PEDRINOPOLIS | 140 |
+| 175º | MG | 008413/2018 | MUNICIPIO DE PRATAPOLIS | 140 |
+| 176º | MG | 007903/2018 | MUNICIPIO DE RAPOSOS | 140 |
+| 177º | MG | 006971/2018 | MUNICIPIO DE FRUTAL | 140 |
+| 178º | MG | 000334/2018 | MUNICIPIO DE PIRAPORA | 140 |
+| 179º | MG | 000150/2018 | MUNICIPIO DE SABARA | 140 |
+| 180º | MG | 006859/2018 | MUNICIPIO DE EXTREMA | 140 |
+| 181º | MG | 004065/2018 | MUNICIPIO DE UNAI | 140 |
+| 182º | MG | 011596/2018 | MUNICIPIO DE ITANHANDU | 140 |
+| 183º | MG | 006507/2018 | MUNICIPIO DE ITUIUTABA | 140 |
+| 184º | MG | 006267/2018 | PREFEITURA MUNICIPAL DE MARIANA | 140 |
+| 185º | MG | 005259/2018 | MUNICIPIO DE PERDOES | 140 |
+| 186º | MG | 005545/2018 | MUNICIPIO DE PARACATU | 140 |
+| 187º | MG | 007713/2018 | MUNICIPIO DE BRUMADINHO | 140 |
+| 188º | MG | 006611/2018 | MUNICIPIO DE BOM DESPACHO | 140 |
+| 189º | MG | 002936/2018 | MUNICIPIO DE CATAGUASES | 140 |
+| 190º | MG | 004547/2018 | MUNICIPIO DE CORONEL FABRICIANO | 140 |
+| 191º | MG | 003759/2018 | MUNICIPIO DE SETE LAGOAS | 140 |
+| 192º | MG | 002071/2018 | MUNICIPIO DE IPATINGA | 140 |
+| 193º | MG | 007295/2018 | MUNICIPIO DE ARAXA | 140 |
+| 194º | MG | 008229/2018 | MUNICIPIO DE POUSO ALEGRE | 140 |
+| 195º | MG | 006921/2018 | MUNICIPIO DE VICOSA | 140 |
+| 196º | MG | 007118/2018 | MUNICIPIO DE LAGOA SANTA | 140 |
+| 197º | MG | 007326/2018 | MUNICIPIO DE ITAJUBA | 140 |
+| 198º | MG | 000871/2018 | MUNICIPIO DE BETIM | 100 |
+| 199º | MG | 008098/2018 | MUNICIPIO DE CONTAGEM | 100 |
+| 200º | MG | 006627/2018 | MUNICIPIO DE MONTES CLAROS | 100 |
 
 MATO GROSSO DO SUL:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>MS</p></td><td><p>007632/2018</p></td><td><p>MUNICIPIO DE MARACAJU</p></td><td><p>190</p></td></tr><tr><td><p>2º</p></td><td><p>MS</p></td><td><p>007216/2018</p></td><td><p>MUNICIPIO DE CORONEL SAPUCAIA</p></td><td><p>180</p></td></tr><tr><td><p>3º</p></td><td><p>MS</p></td><td><p>000117/2018</p></td><td><p>MUNICIPIO DE TACURU</p></td><td><p>180</p></td></tr><tr><td><p>4º</p></td><td><p>MS</p></td><td><p>000169/2018</p></td><td><p>MUNICIPIO DE ARAL MOREIRA</p></td><td><p>160</p></td></tr><tr><td><p>5º</p></td><td><p>MS</p></td><td><p>007240/2018</p></td><td><p>MUNICIPIO DE IGUATEMI</p></td><td><p>160</p></td></tr><tr><td><p>6º</p></td><td><p>MS</p></td><td><p>007906/2018</p></td><td><p>MUNICIPIO DE CORGUINHO</p></td><td><p>160</p></td></tr><tr><td><p>7º</p></td><td><p>MS</p></td><td><p>007660/2018</p></td><td><p>MUNICIPIO DE RIO VERDE DE MATO GROSSO</p></td><td><p>160</p></td></tr><tr><td><p>8º</p></td><td><p>MS</p></td><td><p>000246/2018</p></td><td><p>MUNICIPIO DE BATAYPORA</p></td><td><p>160</p></td></tr><tr><td><p>9º</p></td><td><p>MS</p></td><td><p>008089/2018</p></td><td><p>MUNICIPIO DE DOURADINA</p></td><td><p>160</p></td></tr><tr><td><p>10º</p></td><td><p>MS</p></td><td><p>007629/2018</p></td><td><p>MUNICIPIO DE PONTA PORA</p></td><td><p>140</p></td></tr><tr><td><p>11º</p></td><td><p>MS</p></td><td><p>004803/2018</p></td><td><p>MUNICIPIO DE VICENTINA</p></td><td><p>140</p></td></tr><tr><td><p>12º</p></td><td><p>MS</p></td><td><p>007062/2018</p></td><td><p>MUNICIPIO DE JARDIM</p></td><td><p>140</p></td></tr><tr><td><p>13º</p></td><td><p>MS</p></td><td><p>008325/2018</p></td><td><p>MUNICIPIO DE PARANAIBA</p></td><td><p>140</p></td></tr><tr><td><p>14º</p></td><td><p>MS</p></td><td><p>008487/2018</p></td><td><p>MUNICIPIO DE NOVA ANDRADINA</p></td><td><p>140</p></td></tr><tr><td><p>15º</p></td><td><p>MS</p></td><td><p>008498/2018</p></td><td><p>MUNICIPIO DE CASSILANDIA</p></td><td><p>140</p></td></tr><tr><td><p>16º</p></td><td><p>MS</p></td><td><p>007375/2018</p></td><td><p>MUNICIPIO DE SAO GABRIEL DO OESTE</p></td><td><p>140</p></td></tr><tr><td><p>17º</p></td><td><p>MS</p></td><td><p>011210/2018</p></td><td><p>MUNICIPIO DE TRES LAGOAS</p></td><td><p>140</p></td></tr><tr><td><p>18º</p></td><td><p>MS</p></td><td><p>006822/2018</p></td><td><p>MUNICIPIO DE CHAPADAO DO SUL</p></td><td><p>140</p></td></tr><tr><td><p>19º</p></td><td><p>MS</p></td><td><p>002719/2018</p></td><td><p>FUNDACAO MUNICIPAL DE ESPORTE - FUNESP</p></td><td><p>100</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | MS | 007632/2018 | MUNICIPIO DE MARACAJU | 190 |
+| 2º | MS | 007216/2018 | MUNICIPIO DE CORONEL SAPUCAIA | 180 |
+| 3º | MS | 000117/2018 | MUNICIPIO DE TACURU | 180 |
+| 4º | MS | 000169/2018 | MUNICIPIO DE ARAL MOREIRA | 160 |
+| 5º | MS | 007240/2018 | MUNICIPIO DE IGUATEMI | 160 |
+| 6º | MS | 007906/2018 | MUNICIPIO DE CORGUINHO | 160 |
+| 7º | MS | 007660/2018 | MUNICIPIO DE RIO VERDE DE MATO GROSSO | 160 |
+| 8º | MS | 000246/2018 | MUNICIPIO DE BATAYPORA | 160 |
+| 9º | MS | 008089/2018 | MUNICIPIO DE DOURADINA | 160 |
+| 10º | MS | 007629/2018 | MUNICIPIO DE PONTA PORA | 140 |
+| 11º | MS | 004803/2018 | MUNICIPIO DE VICENTINA | 140 |
+| 12º | MS | 007062/2018 | MUNICIPIO DE JARDIM | 140 |
+| 13º | MS | 008325/2018 | MUNICIPIO DE PARANAIBA | 140 |
+| 14º | MS | 008487/2018 | MUNICIPIO DE NOVA ANDRADINA | 140 |
+| 15º | MS | 008498/2018 | MUNICIPIO DE CASSILANDIA | 140 |
+| 16º | MS | 007375/2018 | MUNICIPIO DE SAO GABRIEL DO OESTE | 140 |
+| 17º | MS | 011210/2018 | MUNICIPIO DE TRES LAGOAS | 140 |
+| 18º | MS | 006822/2018 | MUNICIPIO DE CHAPADAO DO SUL | 140 |
+| 19º | MS | 002719/2018 | FUNDACAO MUNICIPAL DE ESPORTE - FUNESP | 100 |
 
 MATO GROSSO:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>MT</p></td><td><p>001425/2018</p></td><td><p>PORTO ALEGRE DO NORTE PREFEITURA MUNICIPAL</p></td><td><p>210</p></td></tr><tr><td><p>2º</p></td><td><p>MT</p></td><td><p>004450/2018</p></td><td><p>MUNICIPIO DE TERRA NOVA DO NORTE</p></td><td><p>210</p></td></tr><tr><td><p>3º</p></td><td><p>MT</p></td><td><p>006538/2018</p></td><td><p>JANGADA PREFEITURA MUNICIPAL</p></td><td><p>160</p></td></tr><tr><td><p>4º</p></td><td><p>MT</p></td><td><p>006178/2018</p></td><td><p>MUNICIPIO DE VILA BELA DA SANTISSIMA TRINDADE</p></td><td><p>160</p></td></tr><tr><td><p>5º</p></td><td><p>MT</p></td><td><p>008444/2018</p></td><td><p>MUNICIPIO DE NOVO SAO JOAQUIM</p></td><td><p>160</p></td></tr><tr><td><p>6º</p></td><td><p>MT</p></td><td><p>003830/2018</p></td><td><p>ALTO BOA VISTA PREFEITURA MUNICIPAL</p></td><td><p>160</p></td></tr><tr><td><p>7º</p></td><td><p>MT</p></td><td><p>004706/2018</p></td><td><p>MUNICIPIO DE UNIAO DO SUL</p></td><td><p>160</p></td></tr><tr><td><p>8º</p></td><td><p>MT</p></td><td><p>000152/2018</p></td><td><p>MUNICIPIO DE CANABRAVA DO NORTE</p></td><td><p>160</p></td></tr><tr><td><p>9º</p></td><td><p>MT</p></td><td><p>002715/2018</p></td><td><p>MUNICIPIO DE CONFRESA</p></td><td><p>160</p></td></tr><tr><td><p>10º</p></td><td><p>MT</p></td><td><p>005849/2018</p></td><td><p>MUNICIPIO DE PEDRA PRETA</p></td><td><p>160</p></td></tr><tr><td><p>11º</p></td><td><p>MT</p></td><td><p>006052/2018</p></td><td><p>MUNICIPIO DE MARCELANDIA</p></td><td><p>140</p></td></tr><tr><td><p>12º</p></td><td><p>MT</p></td><td><p>007959/2018</p></td><td><p>MUNICIPIO DE MIRASSOL D&amp;#039;OESTE</p></td><td><p>140</p></td></tr><tr><td><p>13º</p></td><td><p>MT</p></td><td><p>008359/2018</p></td><td><p>MUNICIPIO DE GUIRATINGA</p></td><td><p>140</p></td></tr><tr><td><p>14º</p></td><td><p>MT</p></td><td><p>000254/2018</p></td><td><p>MUNICIPIO DE CACERES</p></td><td><p>140</p></td></tr><tr><td><p>15º</p></td><td><p>MT</p></td><td><p>003423/2018</p></td><td><p>MUNICIPIO DE SANTA CARMEM</p></td><td><p>140</p></td></tr><tr><td><p>16º</p></td><td><p>MT</p></td><td><p>004649/2018</p></td><td><p>MUNICIPIO DE DIAMANTINO</p></td><td><p>140</p></td></tr><tr><td><p>17º</p></td><td><p>MT</p></td><td><p>007894/2018</p></td><td><p>MUNICIPIO DE AGUA BOA</p></td><td><p>140</p></td></tr><tr><td><p>18º</p></td><td><p>MT</p></td><td><p>005955/2018</p></td><td><p>MUNICIPIO DE SAPEZAL</p></td><td><p>140</p></td></tr><tr><td><p>19º</p></td><td><p>MT</p></td><td><p>007376/2018</p></td><td><p>MUNICIPIO DE JACIARA</p></td><td><p>140</p></td></tr><tr><td><p>20º</p></td><td><p>MT</p></td><td><p>000054/2018</p></td><td><p>MUNICIPIO DE PRIMAVERA DO LESTE</p></td><td><p>140</p></td></tr><tr><td><p>21º</p></td><td><p>MT</p></td><td><p>005987/2018</p></td><td><p>ESTADO DE MATO GROSSO</p></td><td><p>140</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | MT | 001425/2018 | PORTO ALEGRE DO NORTE PREFEITURA MUNICIPAL | 210 |
+| 2º | MT | 004450/2018 | MUNICIPIO DE TERRA NOVA DO NORTE | 210 |
+| 3º | MT | 006538/2018 | JANGADA PREFEITURA MUNICIPAL | 160 |
+| 4º | MT | 006178/2018 | MUNICIPIO DE VILA BELA DA SANTISSIMA TRINDADE | 160 |
+| 5º | MT | 008444/2018 | MUNICIPIO DE NOVO SAO JOAQUIM | 160 |
+| 6º | MT | 003830/2018 | ALTO BOA VISTA PREFEITURA MUNICIPAL | 160 |
+| 7º | MT | 004706/2018 | MUNICIPIO DE UNIAO DO SUL | 160 |
+| 8º | MT | 000152/2018 | MUNICIPIO DE CANABRAVA DO NORTE | 160 |
+| 9º | MT | 002715/2018 | MUNICIPIO DE CONFRESA | 160 |
+| 10º | MT | 005849/2018 | MUNICIPIO DE PEDRA PRETA | 160 |
+| 11º | MT | 006052/2018 | MUNICIPIO DE MARCELANDIA | 140 |
+| 12º | MT | 007959/2018 | MUNICIPIO DE MIRASSOL D&amp;#039;OESTE | 140 |
+| 13º | MT | 008359/2018 | MUNICIPIO DE GUIRATINGA | 140 |
+| 14º | MT | 000254/2018 | MUNICIPIO DE CACERES | 140 |
+| 15º | MT | 003423/2018 | MUNICIPIO DE SANTA CARMEM | 140 |
+| 16º | MT | 004649/2018 | MUNICIPIO DE DIAMANTINO | 140 |
+| 17º | MT | 007894/2018 | MUNICIPIO DE AGUA BOA | 140 |
+| 18º | MT | 005955/2018 | MUNICIPIO DE SAPEZAL | 140 |
+| 19º | MT | 007376/2018 | MUNICIPIO DE JACIARA | 140 |
+| 20º | MT | 000054/2018 | MUNICIPIO DE PRIMAVERA DO LESTE | 140 |
+| 21º | MT | 005987/2018 | ESTADO DE MATO GROSSO | 140 |
 
 PARÁ:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>PA</p></td><td><p>000954/2018</p></td><td><p>MUNICIPIO DE CHAVES</p></td><td><p>200</p></td></tr><tr><td><p>2º</p></td><td><p>PA</p></td><td><p>004349/2018</p></td><td><p>MUNICIPIO DE AFUA</p></td><td><p>200</p></td></tr><tr><td><p>3º</p></td><td><p>PA</p></td><td><p>000958/2018</p></td><td><p>MUNICIPIO DE CURRALINHO</p></td><td><p>180</p></td></tr><tr><td><p>4º</p></td><td><p>PA</p></td><td><p>011780/2018</p></td><td><p>MUNICIPIO DE BREVES</p></td><td><p>180</p></td></tr><tr><td><p>5º</p></td><td><p>PA</p></td><td><p>004990/2018</p></td><td><p>MUNICIPIO DE ACARA</p></td><td><p>180</p></td></tr><tr><td><p>6º</p></td><td><p>PA</p></td><td><p>006074/2018</p></td><td><p>MUNICIPIO DE OEIRAS DO PARA</p></td><td><p>180</p></td></tr><tr><td><p>7º</p></td><td><p>PA</p></td><td><p>002922/2018</p></td><td><p>MUNICIPIO DE NOVO REPARTIMENTO</p></td><td><p>180</p></td></tr><tr><td><p>8º</p></td><td><p>PA</p></td><td><p>007938/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DE PIRABAS</p></td><td><p>180</p></td></tr><tr><td><p>9º</p></td><td><p>PA</p></td><td><p>000947/2018</p></td><td><p>MUNICIPIO DE AVEIRO</p></td><td><p>180</p></td></tr><tr><td><p>10º</p></td><td><p>PA</p></td><td><p>000962/2018</p></td><td><p>MUNICIPIO DE QUATIPURU</p></td><td><p>180</p></td></tr><tr><td><p>11º</p></td><td><p>PA</p></td><td><p>007832/2018</p></td><td><p>MUNICIPIO DE SANTA MARIA DAS BARREIRAS</p></td><td><p>180</p></td></tr><tr><td><p>12º</p></td><td><p>PA</p></td><td><p>007936/2018</p></td><td><p>MUNICIPIO DE SANTA LUZIA DO PARA</p></td><td><p>180</p></td></tr><tr><td><p>13º</p></td><td><p>PA</p></td><td><p>000950/2018</p></td><td><p>MUNICIPIO DE CACHOEIRA DO ARARI</p></td><td><p>180</p></td></tr><tr><td><p>14º</p></td><td><p>PA</p></td><td><p>005751/2018</p></td><td><p>MUNICIPIO DE IGARAPE-MIRI</p></td><td><p>180</p></td></tr><tr><td><p>15º</p></td><td><p>PA</p></td><td><p>006098/2018</p></td><td><p>MUNICIPIO DE RUROPOLIS</p></td><td><p>180</p></td></tr><tr><td><p>16º</p></td><td><p>PA</p></td><td><p>000959/2018</p></td><td><p>MUNICIPIO DE PLACAS</p></td><td><p>180</p></td></tr><tr><td><p>17º</p></td><td><p>PA</p></td><td><p>006073/2018</p></td><td><p>MUNICIPIO DE GOIANESIA DO PARA</p></td><td><p>180</p></td></tr><tr><td><p>18º</p></td><td><p>PA</p></td><td><p>002772/2018</p></td><td><p>MUNICIPIO DE ELDORADO DOS CARAJAS</p></td><td><p>180</p></td></tr><tr><td><p>19º</p></td><td><p>PA</p></td><td><p>011785/2018</p></td><td><p>MUNICIPIO DE PONTA DE PEDRAS</p></td><td><p>180</p></td></tr><tr><td><p>20º</p></td><td><p>PA</p></td><td><p>002332/2018</p></td><td><p>MUNICIPIO DE FARO</p></td><td><p>180</p></td></tr><tr><td><p>21º</p></td><td><p>PA</p></td><td><p>000932/2018</p></td><td><p>MUNICIPIO DE OUREM</p></td><td><p>180</p></td></tr><tr><td><p>22º</p></td><td><p>PA</p></td><td><p>005248/2018</p></td><td><p>MUNICIPIO DE PAU D&amp;#039;ARCO</p></td><td><p>180</p></td></tr><tr><td><p>23º</p></td><td><p>PA</p></td><td><p>000925/2018</p></td><td><p>MUNICIPIO DE MOCAJUBA</p></td><td><p>180</p></td></tr><tr><td><p>24º</p></td><td><p>PA</p></td><td><p>000961/2018</p></td><td><p>MUNICIPIO DE PRIMAVERA</p></td><td><p>180</p></td></tr><tr><td><p>25º</p></td><td><p>PA</p></td><td><p>000974/2018</p></td><td><p>MUNICIPIO DE PEIXE-BOI</p></td><td><p>180</p></td></tr><tr><td><p>26º</p></td><td><p>PA</p></td><td><p>004898/2018</p></td><td><p>MUNICIPIO DE MEDICILANDIA</p></td><td><p>180</p></td></tr><tr><td><p>27º</p></td><td><p>PA</p></td><td><p>006715/2018</p></td><td><p>MUNICIPIO DE CURUCA</p></td><td><p>180</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | PA | 000954/2018 | MUNICIPIO DE CHAVES | 200 |
+| 2º | PA | 004349/2018 | MUNICIPIO DE AFUA | 200 |
+| 3º | PA | 000958/2018 | MUNICIPIO DE CURRALINHO | 180 |
+| 4º | PA | 011780/2018 | MUNICIPIO DE BREVES | 180 |
+| 5º | PA | 004990/2018 | MUNICIPIO DE ACARA | 180 |
+| 6º | PA | 006074/2018 | MUNICIPIO DE OEIRAS DO PARA | 180 |
+| 7º | PA | 002922/2018 | MUNICIPIO DE NOVO REPARTIMENTO | 180 |
+| 8º | PA | 007938/2018 | MUNICIPIO DE SAO JOAO DE PIRABAS | 180 |
+| 9º | PA | 000947/2018 | MUNICIPIO DE AVEIRO | 180 |
+| 10º | PA | 000962/2018 | MUNICIPIO DE QUATIPURU | 180 |
+| 11º | PA | 007832/2018 | MUNICIPIO DE SANTA MARIA DAS BARREIRAS | 180 |
+| 12º | PA | 007936/2018 | MUNICIPIO DE SANTA LUZIA DO PARA | 180 |
+| 13º | PA | 000950/2018 | MUNICIPIO DE CACHOEIRA DO ARARI | 180 |
+| 14º | PA | 005751/2018 | MUNICIPIO DE IGARAPE-MIRI | 180 |
+| 15º | PA | 006098/2018 | MUNICIPIO DE RUROPOLIS | 180 |
+| 16º | PA | 000959/2018 | MUNICIPIO DE PLACAS | 180 |
+| 17º | PA | 006073/2018 | MUNICIPIO DE GOIANESIA DO PARA | 180 |
+| 18º | PA | 002772/2018 | MUNICIPIO DE ELDORADO DOS CARAJAS | 180 |
+| 19º | PA | 011785/2018 | MUNICIPIO DE PONTA DE PEDRAS | 180 |
+| 20º | PA | 002332/2018 | MUNICIPIO DE FARO | 180 |
+| 21º | PA | 000932/2018 | MUNICIPIO DE OUREM | 180 |
+| 22º | PA | 005248/2018 | MUNICIPIO DE PAU D&amp;#039;ARCO | 180 |
+| 23º | PA | 000925/2018 | MUNICIPIO DE MOCAJUBA | 180 |
+| 24º | PA | 000961/2018 | MUNICIPIO DE PRIMAVERA | 180 |
+| 25º | PA | 000974/2018 | MUNICIPIO DE PEIXE-BOI | 180 |
+| 26º | PA | 004898/2018 | MUNICIPIO DE MEDICILANDIA | 180 |
+| 27º | PA | 006715/2018 | MUNICIPIO DE CURUCA | 180 |
 
-<table><tr><td><p>28º</p></td><td><p>PA</p></td><td><p>000979/2018</p></td><td><p>MUNICIPIO DE SANTAREM NOVO</p></td><td><p>180</p></td></tr><tr><td><p>29º</p></td><td><p>PA</p></td><td><p>007739/2018</p></td><td><p>MUNICIPIO DE BELTERRA</p></td><td><p>180</p></td></tr><tr><td><p>30º</p></td><td><p>PA</p></td><td><p>000966/2018</p></td><td><p>MUNICIPIO DE URUARA</p></td><td><p>180</p></td></tr><tr><td><p>31º</p></td><td><p>PA</p></td><td><p>000941/2018</p></td><td><p>MUNICIPIO DE SAO MIGUEL DO GUAMA</p></td><td><p>180</p></td></tr><tr><td><p>32º</p></td><td><p>PA</p></td><td><p>007710/2018</p></td><td><p>MUNICIPIO DE IGARAPE-ACU</p></td><td><p>180</p></td></tr><tr><td><p>33º</p></td><td><p>PA</p></td><td><p>005381/2018</p></td><td><p>MAGALHAES BARATA PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>34º</p></td><td><p>PA</p></td><td><p>007336/2018</p></td><td><p>MUNICIPIO DE SANTA MARIA DO PARA</p></td><td><p>180</p></td></tr><tr><td><p>35º</p></td><td><p>PA</p></td><td><p>005621/2018</p></td><td><p>MUNICIPIO DE BRAGANCA</p></td><td><p>160</p></td></tr><tr><td><p>36º</p></td><td><p>PA</p></td><td><p>007744/2018</p></td><td><p>MUNICIPIO DE SAO FRANCISCO DO PARA</p></td><td><p>160</p></td></tr><tr><td><p>37º</p></td><td><p>PA</p></td><td><p>001134/2018</p></td><td><p>MUNICIPIO DE DOM ELISEU</p></td><td><p>160</p></td></tr><tr><td><p>38º</p></td><td><p>PA</p></td><td><p>004385/2018</p></td><td><p>MUNICIPIO DE CONCEICAO DO ARAGUAIA</p></td><td><p>160</p></td></tr><tr><td><p>39º</p></td><td><p>PA</p></td><td><p>007747/2018</p></td><td><p>MUNICIPIO DE ITAITUBA</p></td><td><p>160</p></td></tr><tr><td><p>40º</p></td><td><p>PA</p></td><td><p>000918/2018</p></td><td><p>MUNICIPIO DE ALMEIRIM</p></td><td><p>160</p></td></tr><tr><td><p>41º</p></td><td><p>PA</p></td><td><p>000936/2018</p></td><td><p>MUNICIPIO DE SALINOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>42º</p></td><td><p>PA</p></td><td><p>007853/2018</p></td><td><p>MUNICIPIO DE BARCARENA</p></td><td><p>160</p></td></tr><tr><td><p>43º</p></td><td><p>PA</p></td><td><p>006296/2018</p></td><td><p>MUNICIPIO DE MARABA</p></td><td><p>160</p></td></tr><tr><td><p>44º</p></td><td><p>PA</p></td><td><p>007372/2018</p></td><td><p>MUNICIPIO DE REDENCAO</p></td><td><p>160</p></td></tr><tr><td><p>45º</p></td><td><p>PA</p></td><td><p>004583/2018</p></td><td><p>MUNICIPIO DE CASTANHAL</p></td><td><p>160</p></td></tr><tr><td><p>46º</p></td><td><p>PA</p></td><td><p>008532/2018</p></td><td><p>MUNICIPIO DE MARITUBA</p></td><td><p>160</p></td></tr><tr><td><p>47º</p></td><td><p>PA</p></td><td><p>000410/2018</p></td><td><p>MUNICIPIO DE SANTAREM</p></td><td><p>160</p></td></tr></table>
+| 28º | PA | 000979/2018 | MUNICIPIO DE SANTAREM NOVO | 180 |
+| --- | --- | --- | --- | --- |
+| 29º | PA | 007739/2018 | MUNICIPIO DE BELTERRA | 180 |
+| 30º | PA | 000966/2018 | MUNICIPIO DE URUARA | 180 |
+| 31º | PA | 000941/2018 | MUNICIPIO DE SAO MIGUEL DO GUAMA | 180 |
+| 32º | PA | 007710/2018 | MUNICIPIO DE IGARAPE-ACU | 180 |
+| 33º | PA | 005381/2018 | MAGALHAES BARATA PREFEITURA | 180 |
+| 34º | PA | 007336/2018 | MUNICIPIO DE SANTA MARIA DO PARA | 180 |
+| 35º | PA | 005621/2018 | MUNICIPIO DE BRAGANCA | 160 |
+| 36º | PA | 007744/2018 | MUNICIPIO DE SAO FRANCISCO DO PARA | 160 |
+| 37º | PA | 001134/2018 | MUNICIPIO DE DOM ELISEU | 160 |
+| 38º | PA | 004385/2018 | MUNICIPIO DE CONCEICAO DO ARAGUAIA | 160 |
+| 39º | PA | 007747/2018 | MUNICIPIO DE ITAITUBA | 160 |
+| 40º | PA | 000918/2018 | MUNICIPIO DE ALMEIRIM | 160 |
+| 41º | PA | 000936/2018 | MUNICIPIO DE SALINOPOLIS | 160 |
+| 42º | PA | 007853/2018 | MUNICIPIO DE BARCARENA | 160 |
+| 43º | PA | 006296/2018 | MUNICIPIO DE MARABA | 160 |
+| 44º | PA | 007372/2018 | MUNICIPIO DE REDENCAO | 160 |
+| 45º | PA | 004583/2018 | MUNICIPIO DE CASTANHAL | 160 |
+| 46º | PA | 008532/2018 | MUNICIPIO DE MARITUBA | 160 |
+| 47º | PA | 000410/2018 | MUNICIPIO DE SANTAREM | 160 |
 
 PARAÍBA:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>PB</p></td><td><p>003072/2018</p></td><td><p>MUNICIPIO DE CACIMBAS</p></td><td><p>180</p></td></tr><tr><td><p>2º</p></td><td><p>PB</p></td><td><p>003331/2018</p></td><td><p>MUNICIPIO DO LASTRO</p></td><td><p>180</p></td></tr><tr><td><p>3º</p></td><td><p>PB</p></td><td><p>003772/2018</p></td><td><p>MUNICIPIO DE SANTANA DE MANGUEIRA</p></td><td><p>180</p></td></tr><tr><td><p>4º</p></td><td><p>PB</p></td><td><p>003347/2018</p></td><td><p>MUNICIPIO DE MAE D&amp;#039;AGUA</p></td><td><p>180</p></td></tr><tr><td><p>5º</p></td><td><p>PB</p></td><td><p>003382/2018</p></td><td><p>MUNICIPIO DE MANAIRA</p></td><td><p>180</p></td></tr><tr><td><p>6º</p></td><td><p>PB</p></td><td><p>007427/2018</p></td><td><p>MUNICIPIO DE SERRARIA</p></td><td><p>180</p></td></tr><tr><td><p>7º</p></td><td><p>PB</p></td><td><p>005964/2018</p></td><td><p>ALGODAO DE JANDAIRA PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>8º</p></td><td><p>PB</p></td><td><p>006249/2018</p></td><td><p>MUNICIPIO DE TACIMA</p></td><td><p>180</p></td></tr><tr><td><p>9º</p></td><td><p>PB</p></td><td><p>006428/2018</p></td><td><p>MUNICIPIO DE SAO VICENTE DO SERIDO</p></td><td><p>180</p></td></tr><tr><td><p>10º</p></td><td><p>PB</p></td><td><p>007190/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DOS CORDEIROS</p></td><td><p>180</p></td></tr><tr><td><p>11º</p></td><td><p>PB</p></td><td><p>003247/2018</p></td><td><p>MUNICIPIO DE IMACULADA</p></td><td><p>180</p></td></tr><tr><td><p>12º</p></td><td><p>PB</p></td><td><p>001062/2018</p></td><td><p>BORBOREMA PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>13º</p></td><td><p>PB</p></td><td><p>005627/2018</p></td><td><p>MUNICIPIO DE SALGADINHO</p></td><td><p>180</p></td></tr><tr><td><p>14º</p></td><td><p>PB</p></td><td><p>003316/2018</p></td><td><p>MUNICIPIO DE LAGOA</p></td><td><p>180</p></td></tr><tr><td><p>15º</p></td><td><p>PB</p></td><td><p>007454/2018</p></td><td><p>MUNICIPIO DE CACIMBA DE DENTRO</p></td><td><p>180</p></td></tr><tr><td><p>16º</p></td><td><p>PB</p></td><td><p>007312/2018</p></td><td><p>MUNICIPIO DE VISTA SERRANA</p></td><td><p>180</p></td></tr><tr><td><p>17º</p></td><td><p>PB</p></td><td><p>007020/2018</p></td><td><p>MUNICIPIO DE CAMALAU</p></td><td><p>180</p></td></tr><tr><td><p>18º</p></td><td><p>PB</p></td><td><p>004980/2018</p></td><td><p>MUNICIPIO DE MASSARANDUBA</p></td><td><p>180</p></td></tr><tr><td><p>19º</p></td><td><p>PB</p></td><td><p>002121/2018</p></td><td><p>MUNICIPIO DE JUAZEIRINHO</p></td><td><p>180</p></td></tr><tr><td><p>20º</p></td><td><p>PB</p></td><td><p>007424/2018</p></td><td><p>MUNICIPIO DE ARARUNA</p></td><td><p>180</p></td></tr><tr><td><p>21º</p></td><td><p>PB</p></td><td><p>007793/2018</p></td><td><p>MUNICIPIO DE CALDAS BRANDAO</p></td><td><p>180</p></td></tr><tr><td><p>22º</p></td><td><p>PB</p></td><td><p>003268/2018</p></td><td><p>MUNICIPIO DE JURU</p></td><td><p>180</p></td></tr><tr><td><p>23º</p></td><td><p>PB</p></td><td><p>003741/2018</p></td><td><p>MUNICIPIO DE SANTA INES</p></td><td><p>180</p></td></tr><tr><td><p>24º</p></td><td><p>PB</p></td><td><p>003391/2018</p></td><td><p>MUNICIPIO DE MATUREIA</p></td><td><p>180</p></td></tr><tr><td><p>25º</p></td><td><p>PB</p></td><td><p>003427/2018</p></td><td><p>MUNICIPIO DE OLHO D&amp;#039;AGUA</p></td><td><p>180</p></td></tr><tr><td><p>26º</p></td><td><p>PB</p></td><td><p>003407/2018</p></td><td><p>MUNICIPIO DE NOVA OLINDA</p></td><td><p>180</p></td></tr><tr><td><p>27º</p></td><td><p>PB</p></td><td><p>000172/2018</p></td><td><p>MUNICIPIO DE SOBRADO</p></td><td><p>180</p></td></tr><tr><td><p>28º</p></td><td><p>PB</p></td><td><p>003104/2018</p></td><td><p>MUNICIPIO DE CATINGUEIRA</p></td><td><p>180</p></td></tr><tr><td><p>29º</p></td><td><p>PB</p></td><td><p>003805/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DO BONFIM</p></td><td><p>180</p></td></tr><tr><td><p>30º</p></td><td><p>PB</p></td><td><p>003709/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DO BREJO DO CRUZ</p></td><td><p>180</p></td></tr><tr><td><p>31º</p></td><td><p>PB</p></td><td><p>007425/2018</p></td><td><p>MUNICIPIO DE TENORIO</p></td><td><p>180</p></td></tr><tr><td><p>32º</p></td><td><p>PB</p></td><td><p>003117/2018</p></td><td><p>MUNICIPIO DE CONGO</p></td><td><p>180</p></td></tr><tr><td><p>33º</p></td><td><p>PB</p></td><td><p>007854/2018</p></td><td><p>MUNICIPIO DE ALAGOA GRANDE</p></td><td><p>180</p></td></tr><tr><td><p>34º</p></td><td><p>PB</p></td><td><p>007672/2018</p></td><td><p>MUNICIPIO DE LOGRADOURO</p></td><td><p>180</p></td></tr><tr><td><p>35º</p></td><td><p>PB</p></td><td><p>006042/2018</p></td><td><p>PARARI PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>36º</p></td><td><p>PB</p></td><td><p>002828/2018</p></td><td><p>MUNICIPIO DE UMBUZEIRO</p></td><td><p>180</p></td></tr><tr><td><p>37º</p></td><td><p>PB</p></td><td><p>002465/2018</p></td><td><p>PREFEITURA MUNICIPAL DE RIO TINTO</p></td><td><p>180</p></td></tr><tr><td><p>38º</p></td><td><p>PB</p></td><td><p>003822/2018</p></td><td><p>MUNICIPIO DE SERRA GRANDE</p></td><td><p>180</p></td></tr><tr><td><p>39º</p></td><td><p>PB</p></td><td><p>003230/2018</p></td><td><p>MUNICIPIO DE IBIARA</p></td><td><p>180</p></td></tr><tr><td><p>40º</p></td><td><p>PB</p></td><td><p>005022/2018</p></td><td><p>PAULISTA PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>41º</p></td><td><p>PB</p></td><td><p>003036/2018</p></td><td><p>MUNICIPIO DE BOM SUCESSO</p></td><td><p>180</p></td></tr><tr><td><p>42º</p></td><td><p>PB</p></td><td><p>006690/2018</p></td><td><p>MUNICIPIO DE CAICARA</p></td><td><p>180</p></td></tr><tr><td><p>43º</p></td><td><p>PB</p></td><td><p>003121/2018</p></td><td><p>MUNICIPIO DE DIAMANTE</p></td><td><p>180</p></td></tr><tr><td><p>44º</p></td><td><p>PB</p></td><td><p>003790/2018</p></td><td><p>MUNICIPIO DE SANTANA DOS GARROTES</p></td><td><p>180</p></td></tr><tr><td><p>45º</p></td><td><p>PB</p></td><td><p>003211/2018</p></td><td><p>MUNICIPIO DE EMAS</p></td><td><p>180</p></td></tr><tr><td><p>46º</p></td><td><p>PB</p></td><td><p>000663/2018</p></td><td><p>MUNICIPIO DE NOVA PALMEIRA</p></td><td><p>180</p></td></tr><tr><td><p>47º</p></td><td><p>PB</p></td><td><p>002080/2018</p></td><td><p>PIRPIRITUBA PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>48º</p></td><td><p>PB</p></td><td><p>003056/2018</p></td><td><p>MUNICIPIO DE CACIMBA DE AREIA</p></td><td><p>180</p></td></tr><tr><td><p>49º</p></td><td><p>PB</p></td><td><p>002850/2018</p></td><td><p>MUNICIPIO DE AGUIAR</p></td><td><p>180</p></td></tr><tr><td><p>50º</p></td><td><p>PB</p></td><td><p>003445/2018</p></td><td><p>MUNICIPIO DE PEDRA BRANCA</p></td><td><p>180</p></td></tr><tr><td><p>51º</p></td><td><p>PB</p></td><td><p>003018/2018</p></td><td><p>MUNICIPIO DE BOA VENTURA</p></td><td><p>180</p></td></tr><tr><td><p>52º</p></td><td><p>PB</p></td><td><p>003826/2018</p></td><td><p>MUNICIPIO DE TEIXEIRA</p></td><td><p>160</p></td></tr><tr><td><p>53º</p></td><td><p>PB</p></td><td><p>007785/2018</p></td><td><p>AMPARO PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>54º</p></td><td><p>PB</p></td><td><p>006874/2018</p></td><td><p>MUNICIPIO DE PRATA</p></td><td><p>160</p></td></tr><tr><td><p>55º</p></td><td><p>PB</p></td><td><p>006152/2018</p></td><td><p>MUNICIPIO DE MARIZOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>56º</p></td><td><p>PB</p></td><td><p>002457/2018</p></td><td><p>MUNICIPIO DE QUEIMADAS</p></td><td><p>160</p></td></tr><tr><td><p>57º</p></td><td><p>PB</p></td><td><p>001066/2018</p></td><td><p>CABACEIRAS PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>58º</p></td><td><p>PB</p></td><td><p>003670/2018</p></td><td><p>MUNICIPIO DE POCO DE JOSE DE MOURA</p></td><td><p>160</p></td></tr><tr><td><p>59º</p></td><td><p>PB</p></td><td><p>003724/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DO SABUGI</p></td><td><p>160</p></td></tr><tr><td><p>60º</p></td><td><p>PB</p></td><td><p>004945/2018</p></td><td><p>MUNICIPIO DE BREJO DOS SANTOS</p></td><td><p>160</p></td></tr><tr><td><p>61º</p></td><td><p>PB</p></td><td><p>003686/2018</p></td><td><p>MUNICIPIO DE QUIXABA</p></td><td><p>160</p></td></tr><tr><td><p>62º</p></td><td><p>PB</p></td><td><p>002337/2018</p></td><td><p>MUNICIPIO DE SANTAREM</p></td><td><p>160</p></td></tr><tr><td><p>63º</p></td><td><p>PB</p></td><td><p>006856/2018</p></td><td><p>MUNICIPIO DE ZABELE</p></td><td><p>160</p></td></tr><tr><td><p>64º</p></td><td><p>PB</p></td><td><p>007186/2018</p></td><td><p>MUNICIPIO DE ESPERANCA</p></td><td><p>160</p></td></tr><tr><td><p>65º</p></td><td><p>PB</p></td><td><p>006593/2018</p></td><td><p>MUNICIPIO DE SUME</p></td><td><p>160</p></td></tr><tr><td><p>66º</p></td><td><p>PB</p></td><td><p>006525/2018</p></td><td><p>MUNICIPIO DE LAGOA SECA</p></td><td><p>160</p></td></tr><tr><td><p>67º</p></td><td><p>PB</p></td><td><p>007204/2018</p></td><td><p>MUNICIPIO DE POMBAL</p></td><td><p>160</p></td></tr><tr><td><p>68º</p></td><td><p>PB</p></td><td><p>002815/2018</p></td><td><p>MUNICIPIO DE UIRAUNA</p></td><td><p>160</p></td></tr><tr><td><p>69º</p></td><td><p>PB</p></td><td><p>003112/2018</p></td><td><p>MUNICIPIO DE CATOLE DO ROCHA</p></td><td><p>160</p></td></tr><tr><td><p>70º</p></td><td><p>PB</p></td><td><p>000171/2018</p></td><td><p>MUNICIPIO DE FREI MARTINHO</p></td><td><p>160</p></td></tr><tr><td><p>71º</p></td><td><p>PB</p></td><td><p>003815/2018</p></td><td><p>MUNICIPIO DE SAO MAMEDE</p></td><td><p>160</p></td></tr><tr><td><p>72º</p></td><td><p>PB</p></td><td><p>003364/2018</p></td><td><p>MUNICIPIO DE MALTA</p></td><td><p>160</p></td></tr><tr><td><p>73º</p></td><td><p>PB</p></td><td><p>007438/2018</p></td><td><p>MUNICIPIO DE BOA VISTA</p></td><td><p>160</p></td></tr><tr><td><p>74º</p></td><td><p>PB</p></td><td><p>003096/2018</p></td><td><p>MUNICIPIO DE CAJAZEIRAS</p></td><td><p>160</p></td></tr><tr><td><p>75º</p></td><td><p>PB</p></td><td><p>003751/2018</p></td><td><p>MUNICIPIO DE SANTA LUZIA</p></td><td><p>160</p></td></tr><tr><td><p>76º</p></td><td><p>PB</p></td><td><p>003436/2018</p></td><td><p>MUNICIPIO DE PATOS</p></td><td><p>140</p></td></tr><tr><td><p>77º</p></td><td><p>PB</p></td><td><p>007568/2018</p></td><td><p>MUNICIPIO DE CABEDELO</p></td><td><p>140</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | PB | 003072/2018 | MUNICIPIO DE CACIMBAS | 180 |
+| 2º | PB | 003331/2018 | MUNICIPIO DO LASTRO | 180 |
+| 3º | PB | 003772/2018 | MUNICIPIO DE SANTANA DE MANGUEIRA | 180 |
+| 4º | PB | 003347/2018 | MUNICIPIO DE MAE D&amp;#039;AGUA | 180 |
+| 5º | PB | 003382/2018 | MUNICIPIO DE MANAIRA | 180 |
+| 6º | PB | 007427/2018 | MUNICIPIO DE SERRARIA | 180 |
+| 7º | PB | 005964/2018 | ALGODAO DE JANDAIRA PREFEITURA | 180 |
+| 8º | PB | 006249/2018 | MUNICIPIO DE TACIMA | 180 |
+| 9º | PB | 006428/2018 | MUNICIPIO DE SAO VICENTE DO SERIDO | 180 |
+| 10º | PB | 007190/2018 | MUNICIPIO DE SAO JOSE DOS CORDEIROS | 180 |
+| 11º | PB | 003247/2018 | MUNICIPIO DE IMACULADA | 180 |
+| 12º | PB | 001062/2018 | BORBOREMA PREFEITURA | 180 |
+| 13º | PB | 005627/2018 | MUNICIPIO DE SALGADINHO | 180 |
+| 14º | PB | 003316/2018 | MUNICIPIO DE LAGOA | 180 |
+| 15º | PB | 007454/2018 | MUNICIPIO DE CACIMBA DE DENTRO | 180 |
+| 16º | PB | 007312/2018 | MUNICIPIO DE VISTA SERRANA | 180 |
+| 17º | PB | 007020/2018 | MUNICIPIO DE CAMALAU | 180 |
+| 18º | PB | 004980/2018 | MUNICIPIO DE MASSARANDUBA | 180 |
+| 19º | PB | 002121/2018 | MUNICIPIO DE JUAZEIRINHO | 180 |
+| 20º | PB | 007424/2018 | MUNICIPIO DE ARARUNA | 180 |
+| 21º | PB | 007793/2018 | MUNICIPIO DE CALDAS BRANDAO | 180 |
+| 22º | PB | 003268/2018 | MUNICIPIO DE JURU | 180 |
+| 23º | PB | 003741/2018 | MUNICIPIO DE SANTA INES | 180 |
+| 24º | PB | 003391/2018 | MUNICIPIO DE MATUREIA | 180 |
+| 25º | PB | 003427/2018 | MUNICIPIO DE OLHO D&amp;#039;AGUA | 180 |
+| 26º | PB | 003407/2018 | MUNICIPIO DE NOVA OLINDA | 180 |
+| 27º | PB | 000172/2018 | MUNICIPIO DE SOBRADO | 180 |
+| 28º | PB | 003104/2018 | MUNICIPIO DE CATINGUEIRA | 180 |
+| 29º | PB | 003805/2018 | MUNICIPIO DE SAO JOSE DO BONFIM | 180 |
+| 30º | PB | 003709/2018 | MUNICIPIO DE SAO JOSE DO BREJO DO CRUZ | 180 |
+| 31º | PB | 007425/2018 | MUNICIPIO DE TENORIO | 180 |
+| 32º | PB | 003117/2018 | MUNICIPIO DE CONGO | 180 |
+| 33º | PB | 007854/2018 | MUNICIPIO DE ALAGOA GRANDE | 180 |
+| 34º | PB | 007672/2018 | MUNICIPIO DE LOGRADOURO | 180 |
+| 35º | PB | 006042/2018 | PARARI PREFEITURA | 180 |
+| 36º | PB | 002828/2018 | MUNICIPIO DE UMBUZEIRO | 180 |
+| 37º | PB | 002465/2018 | PREFEITURA MUNICIPAL DE RIO TINTO | 180 |
+| 38º | PB | 003822/2018 | MUNICIPIO DE SERRA GRANDE | 180 |
+| 39º | PB | 003230/2018 | MUNICIPIO DE IBIARA | 180 |
+| 40º | PB | 005022/2018 | PAULISTA PREFEITURA | 180 |
+| 41º | PB | 003036/2018 | MUNICIPIO DE BOM SUCESSO | 180 |
+| 42º | PB | 006690/2018 | MUNICIPIO DE CAICARA | 180 |
+| 43º | PB | 003121/2018 | MUNICIPIO DE DIAMANTE | 180 |
+| 44º | PB | 003790/2018 | MUNICIPIO DE SANTANA DOS GARROTES | 180 |
+| 45º | PB | 003211/2018 | MUNICIPIO DE EMAS | 180 |
+| 46º | PB | 000663/2018 | MUNICIPIO DE NOVA PALMEIRA | 180 |
+| 47º | PB | 002080/2018 | PIRPIRITUBA PREFEITURA | 180 |
+| 48º | PB | 003056/2018 | MUNICIPIO DE CACIMBA DE AREIA | 180 |
+| 49º | PB | 002850/2018 | MUNICIPIO DE AGUIAR | 180 |
+| 50º | PB | 003445/2018 | MUNICIPIO DE PEDRA BRANCA | 180 |
+| 51º | PB | 003018/2018 | MUNICIPIO DE BOA VENTURA | 180 |
+| 52º | PB | 003826/2018 | MUNICIPIO DE TEIXEIRA | 160 |
+| 53º | PB | 007785/2018 | AMPARO PREFEITURA | 160 |
+| 54º | PB | 006874/2018 | MUNICIPIO DE PRATA | 160 |
+| 55º | PB | 006152/2018 | MUNICIPIO DE MARIZOPOLIS | 160 |
+| 56º | PB | 002457/2018 | MUNICIPIO DE QUEIMADAS | 160 |
+| 57º | PB | 001066/2018 | CABACEIRAS PREFEITURA | 160 |
+| 58º | PB | 003670/2018 | MUNICIPIO DE POCO DE JOSE DE MOURA | 160 |
+| 59º | PB | 003724/2018 | MUNICIPIO DE SAO JOSE DO SABUGI | 160 |
+| 60º | PB | 004945/2018 | MUNICIPIO DE BREJO DOS SANTOS | 160 |
+| 61º | PB | 003686/2018 | MUNICIPIO DE QUIXABA | 160 |
+| 62º | PB | 002337/2018 | MUNICIPIO DE SANTAREM | 160 |
+| 63º | PB | 006856/2018 | MUNICIPIO DE ZABELE | 160 |
+| 64º | PB | 007186/2018 | MUNICIPIO DE ESPERANCA | 160 |
+| 65º | PB | 006593/2018 | MUNICIPIO DE SUME | 160 |
+| 66º | PB | 006525/2018 | MUNICIPIO DE LAGOA SECA | 160 |
+| 67º | PB | 007204/2018 | MUNICIPIO DE POMBAL | 160 |
+| 68º | PB | 002815/2018 | MUNICIPIO DE UIRAUNA | 160 |
+| 69º | PB | 003112/2018 | MUNICIPIO DE CATOLE DO ROCHA | 160 |
+| 70º | PB | 000171/2018 | MUNICIPIO DE FREI MARTINHO | 160 |
+| 71º | PB | 003815/2018 | MUNICIPIO DE SAO MAMEDE | 160 |
+| 72º | PB | 003364/2018 | MUNICIPIO DE MALTA | 160 |
+| 73º | PB | 007438/2018 | MUNICIPIO DE BOA VISTA | 160 |
+| 74º | PB | 003096/2018 | MUNICIPIO DE CAJAZEIRAS | 160 |
+| 75º | PB | 003751/2018 | MUNICIPIO DE SANTA LUZIA | 160 |
+| 76º | PB | 003436/2018 | MUNICIPIO DE PATOS | 140 |
+| 77º | PB | 007568/2018 | MUNICIPIO DE CABEDELO | 140 |
 
 PERNAMBUCO:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>PE</p></td><td><p>007493/2018</p></td><td><p>MUNICIPIO DE TRIUNFO</p></td><td><p>210</p></td></tr><tr><td><p>2º</p></td><td><p>PE</p></td><td><p>001189/2018</p></td><td><p>MUNICIPIO DE MANARI</p></td><td><p>200</p></td></tr><tr><td><p>3º</p></td><td><p>PE</p></td><td><p>000120/2018</p></td><td><p>MUNICIPIO DE JUREMA</p></td><td><p>180</p></td></tr><tr><td><p>4º</p></td><td><p>PE</p></td><td><p>000396/2018</p></td><td><p>MUNICIPIO DE CAETES</p></td><td><p>180</p></td></tr><tr><td><p>5º</p></td><td><p>PE</p></td><td><p>005363/2018</p></td><td><p>MUNICIPIO DE INAJA</p></td><td><p>180</p></td></tr><tr><td><p>6º</p></td><td><p>PE</p></td><td><p>006083/2018</p></td><td><p>MUNICIPIO DE AGUAS BELAS</p></td><td><p>180</p></td></tr><tr><td><p>7º</p></td><td><p>PE</p></td><td><p>000125/2018</p></td><td><p>IATI PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>8º</p></td><td><p>PE</p></td><td><p>002821/2018</p></td><td><p>MUNICIPIO DE SALGADINHO</p></td><td><p>180</p></td></tr><tr><td><p>9º</p></td><td><p>PE</p></td><td><p>000073/2018</p></td><td><p>MUNICIPIO DE MARAIAL</p></td><td><p>180</p></td></tr><tr><td><p>10º</p></td><td><p>PE</p></td><td><p>006679/2018</p></td><td><p>MUNICIPIO DE IPUBI</p></td><td><p>180</p></td></tr><tr><td><p>11º</p></td><td><p>PE</p></td><td><p>005612/2018</p></td><td><p>MUNICIPIO DE AGUA PRETA</p></td><td><p>180</p></td></tr><tr><td><p>12º</p></td><td><p>PE</p></td><td><p>000127/2018</p></td><td><p>MUNICIPIO DE SALOA</p></td><td><p>180</p></td></tr><tr><td><p>13º</p></td><td><p>PE</p></td><td><p>007469/2018</p></td><td><p>MUNICIPIO DE BOM CONSELHO</p></td><td><p>180</p></td></tr><tr><td><p>14º</p></td><td><p>PE</p></td><td><p>011789/2018</p></td><td><p>MUNICIPIO DE TACARATU</p></td><td><p>180</p></td></tr><tr><td><p>15º</p></td><td><p>PE</p></td><td><p>006193/2018</p></td><td><p>MUNICIPIO DE EXU</p></td><td><p>180</p></td></tr><tr><td><p>16º</p></td><td><p>PE</p></td><td><p>006021/2018</p></td><td><p>QUIXABA PREFEITURA MUNICIPAL</p></td><td><p>180</p></td></tr><tr><td><p>17º</p></td><td><p>PE</p></td><td><p>007716/2018</p></td><td><p>MUNICIPIO DE BARRA DE GUABIRABA</p></td><td><p>180</p></td></tr><tr><td><p>18º</p></td><td><p>PE</p></td><td><p>000315/2018</p></td><td><p>MUNICIPIO DE MACHADOS</p></td><td><p>180</p></td></tr><tr><td><p>19º</p></td><td><p>PE</p></td><td><p>000233/2018</p></td><td><p>MUNICIPIO DE BARREIROS</p></td><td><p>180</p></td></tr><tr><td><p>20º</p></td><td><p>PE</p></td><td><p>007815/2018</p></td><td><p>MUNICIPIO DE DORMENTES</p></td><td><p>180</p></td></tr><tr><td><p>21º</p></td><td><p>PE</p></td><td><p>004663/2018</p></td><td><p>MUNICIPIO DE SANTA MARIA DA BOA VISTA</p></td><td><p>180</p></td></tr><tr><td><p>22º</p></td><td><p>PE</p></td><td><p>008460/2018</p></td><td><p>MUNICIPIO DE SAO CAITANO</p></td><td><p>180</p></td></tr><tr><td><p>23º</p></td><td><p>PE</p></td><td><p>006343/2018</p></td><td><p>MUNICIPIO DE ITAPETIM</p></td><td><p>180</p></td></tr><tr><td><p>24º</p></td><td><p>PE</p></td><td><p>000011/2018</p></td><td><p>MUNICIPIO DE ARACOIABA</p></td><td><p>180</p></td></tr><tr><td><p>25º</p></td><td><p>PE</p></td><td><p>000123/2018</p></td><td><p>MUNICIPIO DE AGRESTINA</p></td><td><p>180</p></td></tr><tr><td><p>26º</p></td><td><p>PE</p></td><td><p>005147/2018</p></td><td><p>SANTA TEREZINHA PREFEITURA MUNICIPAL</p></td><td><p>180</p></td></tr><tr><td><p>27º</p></td><td><p>PE</p></td><td><p>007989/2018</p></td><td><p>MUNICIPIO DE SERRITA</p></td><td><p>180</p></td></tr><tr><td><p>28º</p></td><td><p>PE</p></td><td><p>006713/2018</p></td><td><p>MUNICIPIO DE TRINDADE</p></td><td><p>180</p></td></tr><tr><td><p>29º</p></td><td><p>PE</p></td><td><p>000626/2018</p></td><td><p>MUNICIPIO DE LAGOA GRANDE</p></td><td><p>180</p></td></tr><tr><td><p>30º</p></td><td><p>PE</p></td><td><p>007830/2018</p></td><td><p>MUNICIPIO DE ALTINHO</p></td><td><p>180</p></td></tr><tr><td><p>31º</p></td><td><p>PE</p></td><td><p>000046/2018</p></td><td><p>MUNICIPIO DE CHA GRANDE</p></td><td><p>180</p></td></tr><tr><td><p>32º</p></td><td><p>PE</p></td><td><p>006215/2018</p></td><td><p>MUNICIPIO DE MOREILANDIA</p></td><td><p>160</p></td></tr><tr><td><p>33º</p></td><td><p>PE</p></td><td><p>005089/2018</p></td><td><p>MUNICIPIO DE LAGOA DO ITAENGA</p></td><td><p>160</p></td></tr><tr><td><p>34º</p></td><td><p>PE</p></td><td><p>002693/2018</p></td><td><p>RIBEIRAO PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>35º</p></td><td><p>PE</p></td><td><p>000128/2018</p></td><td><p>MUNICIPIO DE SANHARO</p></td><td><p>160</p></td></tr><tr><td><p>36º</p></td><td><p>PE</p></td><td><p>008120/2018</p></td><td><p>MUNICIPIO DE GLORIA DO GOITA</p></td><td><p>160</p></td></tr><tr><td><p>37º</p></td><td><p>PE</p></td><td><p>007033/2018</p></td><td><p>MUNICIPIO DE VICENCIA</p></td><td><p>160</p></td></tr><tr><td><p>38º</p></td><td><p>PE</p></td><td><p>000218/2018</p></td><td><p>BEZERROS PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>39º</p></td><td><p>PE</p></td><td><p>005247/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DA COROA GRANDE</p></td><td><p>160</p></td></tr><tr><td><p>40º</p></td><td><p>PE</p></td><td><p>007829/2018</p></td><td><p>MUNICIPIO DE OROCO</p></td><td><p>160</p></td></tr><tr><td><p>41º</p></td><td><p>PE</p></td><td><p>002430/2018</p></td><td><p>MUNICIPIO DE OROBO</p></td><td><p>160</p></td></tr><tr><td><p>42º</p></td><td><p>PE</p></td><td><p>008247/2018</p></td><td><p>MUNICIPIO DE PESQUEIRA</p></td><td><p>160</p></td></tr><tr><td><p>43º</p></td><td><p>PE</p></td><td><p>000121/2018</p></td><td><p>MUNICIPIO DE LAJEDO</p></td><td><p>160</p></td></tr><tr><td><p>44º</p></td><td><p>PE</p></td><td><p>003938/2018</p></td><td><p>MUNICIPIO DE SERTANIA</p></td><td><p>160</p></td></tr><tr><td><p>45º</p></td><td><p>PE</p></td><td><p>003249/2018</p></td><td><p>MUNICIPIO DE PETROLANDIA</p></td><td><p>160</p></td></tr><tr><td><p>46º</p></td><td><p>PE</p></td><td><p>000232/2018</p></td><td><p>MUNICIPIO DE ESCADA</p></td><td><p>160</p></td></tr><tr><td><p>47º</p></td><td><p>PE</p></td><td><p>004228/2018</p></td><td><p>MUNICIPIO DE ITAPISSUMA</p></td><td><p>160</p></td></tr><tr><td><p>48º</p></td><td><p>PE</p></td><td><p>002810/2018</p></td><td><p>MUNICIPIO DE GRAVATA</p></td><td><p>160</p></td></tr><tr><td><p>49º</p></td><td><p>PE</p></td><td><p>006863/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DO EGITO</p></td><td><p>160</p></td></tr><tr><td><p>50º</p></td><td><p>PE</p></td><td><p>008353/2018</p></td><td><p>MUNICIPIO DE SURUBIM</p></td><td><p>160</p></td></tr><tr><td><p>51º</p></td><td><p>PE</p></td><td><p>000009/2018</p></td><td><p>MUNICIPIO DE TAQUARITINGA DO NORTE</p></td><td><p>160</p></td></tr><tr><td><p>52º</p></td><td><p>PE</p></td><td><p>000357/2018</p></td><td><p>MUNICIPIO DE JATOBA</p></td><td><p>160</p></td></tr><tr><td><p>53º</p></td><td><p>PE</p></td><td><p>000173/2018</p></td><td><p>MUNICIPIO DE SANTA CRUZ DO CAPIBARIBE</p></td><td><p>160</p></td></tr><tr><td><p>54º</p></td><td><p>PE</p></td><td><p>000004/2018</p></td><td><p>MUNICIPIO DE SERRA TALHADA</p></td><td><p>160</p></td></tr><tr><td><p>55º</p></td><td><p>PE</p></td><td><p>000052/2018</p></td><td><p>MUNICIPIO DE GARANHUNS</p></td><td><p>160</p></td></tr><tr><td><p>56º</p></td><td><p>PE</p></td><td><p>008401/2018</p></td><td><p>MUNICIPIO DE ARCOVERDE</p></td><td><p>160</p></td></tr><tr><td><p>57º</p></td><td><p>PE</p></td><td><p>005043/2018</p></td><td><p>MUNICIPIO DE SALGUEIRO</p></td><td><p>160</p></td></tr><tr><td><p>58º</p></td><td><p>PE</p></td><td><p>008281/2018</p></td><td><p>MUNICIPIO DE CARPINA</p></td><td><p>160</p></td></tr><tr><td><p>59º</p></td><td><p>PE</p></td><td><p>000085/2018</p></td><td><p>MUNICIPIO DO CABO DE SANTO AGOSTINHO</p></td><td><p>160</p></td></tr><tr><td><p>60º</p></td><td><p>PE</p></td><td><p>007844/2018</p></td><td><p>MUNICIPIO DE PETROLINA</p></td><td><p>160</p></td></tr><tr><td><p>61º</p></td><td><p>PE</p></td><td><p>000159/2018</p></td><td><p>MUNICIPIO DE CARUARU</p></td><td><p>120</p></td></tr><tr><td><p>62º</p></td><td><p>PE</p></td><td><p>002418/2018</p></td><td><p>MUNICIPIO DO RECIFE</p></td><td><p>110</p></td></tr><tr><td><p>63º</p></td><td><p>PE</p></td><td><p>000007/2018</p></td><td><p>MUNICIPIO DE PAULISTA</p></td><td><p>100</p></td></tr><tr><td><p>64º</p></td><td><p>PE</p></td><td><p>000086/2018</p></td><td><p>MUNICIPIO DE OLINDA</p></td><td><p>100</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | PE | 007493/2018 | MUNICIPIO DE TRIUNFO | 210 |
+| 2º | PE | 001189/2018 | MUNICIPIO DE MANARI | 200 |
+| 3º | PE | 000120/2018 | MUNICIPIO DE JUREMA | 180 |
+| 4º | PE | 000396/2018 | MUNICIPIO DE CAETES | 180 |
+| 5º | PE | 005363/2018 | MUNICIPIO DE INAJA | 180 |
+| 6º | PE | 006083/2018 | MUNICIPIO DE AGUAS BELAS | 180 |
+| 7º | PE | 000125/2018 | IATI PREFEITURA | 180 |
+| 8º | PE | 002821/2018 | MUNICIPIO DE SALGADINHO | 180 |
+| 9º | PE | 000073/2018 | MUNICIPIO DE MARAIAL | 180 |
+| 10º | PE | 006679/2018 | MUNICIPIO DE IPUBI | 180 |
+| 11º | PE | 005612/2018 | MUNICIPIO DE AGUA PRETA | 180 |
+| 12º | PE | 000127/2018 | MUNICIPIO DE SALOA | 180 |
+| 13º | PE | 007469/2018 | MUNICIPIO DE BOM CONSELHO | 180 |
+| 14º | PE | 011789/2018 | MUNICIPIO DE TACARATU | 180 |
+| 15º | PE | 006193/2018 | MUNICIPIO DE EXU | 180 |
+| 16º | PE | 006021/2018 | QUIXABA PREFEITURA MUNICIPAL | 180 |
+| 17º | PE | 007716/2018 | MUNICIPIO DE BARRA DE GUABIRABA | 180 |
+| 18º | PE | 000315/2018 | MUNICIPIO DE MACHADOS | 180 |
+| 19º | PE | 000233/2018 | MUNICIPIO DE BARREIROS | 180 |
+| 20º | PE | 007815/2018 | MUNICIPIO DE DORMENTES | 180 |
+| 21º | PE | 004663/2018 | MUNICIPIO DE SANTA MARIA DA BOA VISTA | 180 |
+| 22º | PE | 008460/2018 | MUNICIPIO DE SAO CAITANO | 180 |
+| 23º | PE | 006343/2018 | MUNICIPIO DE ITAPETIM | 180 |
+| 24º | PE | 000011/2018 | MUNICIPIO DE ARACOIABA | 180 |
+| 25º | PE | 000123/2018 | MUNICIPIO DE AGRESTINA | 180 |
+| 26º | PE | 005147/2018 | SANTA TEREZINHA PREFEITURA MUNICIPAL | 180 |
+| 27º | PE | 007989/2018 | MUNICIPIO DE SERRITA | 180 |
+| 28º | PE | 006713/2018 | MUNICIPIO DE TRINDADE | 180 |
+| 29º | PE | 000626/2018 | MUNICIPIO DE LAGOA GRANDE | 180 |
+| 30º | PE | 007830/2018 | MUNICIPIO DE ALTINHO | 180 |
+| 31º | PE | 000046/2018 | MUNICIPIO DE CHA GRANDE | 180 |
+| 32º | PE | 006215/2018 | MUNICIPIO DE MOREILANDIA | 160 |
+| 33º | PE | 005089/2018 | MUNICIPIO DE LAGOA DO ITAENGA | 160 |
+| 34º | PE | 002693/2018 | RIBEIRAO PREFEITURA | 160 |
+| 35º | PE | 000128/2018 | MUNICIPIO DE SANHARO | 160 |
+| 36º | PE | 008120/2018 | MUNICIPIO DE GLORIA DO GOITA | 160 |
+| 37º | PE | 007033/2018 | MUNICIPIO DE VICENCIA | 160 |
+| 38º | PE | 000218/2018 | BEZERROS PREFEITURA | 160 |
+| 39º | PE | 005247/2018 | MUNICIPIO DE SAO JOSE DA COROA GRANDE | 160 |
+| 40º | PE | 007829/2018 | MUNICIPIO DE OROCO | 160 |
+| 41º | PE | 002430/2018 | MUNICIPIO DE OROBO | 160 |
+| 42º | PE | 008247/2018 | MUNICIPIO DE PESQUEIRA | 160 |
+| 43º | PE | 000121/2018 | MUNICIPIO DE LAJEDO | 160 |
+| 44º | PE | 003938/2018 | MUNICIPIO DE SERTANIA | 160 |
+| 45º | PE | 003249/2018 | MUNICIPIO DE PETROLANDIA | 160 |
+| 46º | PE | 000232/2018 | MUNICIPIO DE ESCADA | 160 |
+| 47º | PE | 004228/2018 | MUNICIPIO DE ITAPISSUMA | 160 |
+| 48º | PE | 002810/2018 | MUNICIPIO DE GRAVATA | 160 |
+| 49º | PE | 006863/2018 | MUNICIPIO DE SAO JOSE DO EGITO | 160 |
+| 50º | PE | 008353/2018 | MUNICIPIO DE SURUBIM | 160 |
+| 51º | PE | 000009/2018 | MUNICIPIO DE TAQUARITINGA DO NORTE | 160 |
+| 52º | PE | 000357/2018 | MUNICIPIO DE JATOBA | 160 |
+| 53º | PE | 000173/2018 | MUNICIPIO DE SANTA CRUZ DO CAPIBARIBE | 160 |
+| 54º | PE | 000004/2018 | MUNICIPIO DE SERRA TALHADA | 160 |
+| 55º | PE | 000052/2018 | MUNICIPIO DE GARANHUNS | 160 |
+| 56º | PE | 008401/2018 | MUNICIPIO DE ARCOVERDE | 160 |
+| 57º | PE | 005043/2018 | MUNICIPIO DE SALGUEIRO | 160 |
+| 58º | PE | 008281/2018 | MUNICIPIO DE CARPINA | 160 |
+| 59º | PE | 000085/2018 | MUNICIPIO DO CABO DE SANTO AGOSTINHO | 160 |
+| 60º | PE | 007844/2018 | MUNICIPIO DE PETROLINA | 160 |
+| 61º | PE | 000159/2018 | MUNICIPIO DE CARUARU | 120 |
+| 62º | PE | 002418/2018 | MUNICIPIO DO RECIFE | 110 |
+| 63º | PE | 000007/2018 | MUNICIPIO DE PAULISTA | 100 |
+| 64º | PE | 000086/2018 | MUNICIPIO DE OLINDA | 100 |
 
 PIAUÍ:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>PI</p></td><td><p>005271/2018</p></td><td><p>MUNICIPIO DE BETANIA DO PIAUI</p></td><td><p>250</p></td></tr><tr><td><p>2º</p></td><td><p>PI</p></td><td><p>004017/2018</p></td><td><p>MUNICIPIO DE CAMPO LARGO DO PIAUI</p></td><td><p>230</p></td></tr><tr><td><p>3º</p></td><td><p>PI</p></td><td><p>007194/2018</p></td><td><p>MUNICIPIO DE CAMPO ALEGRE DO FIDALGO</p></td><td><p>230</p></td></tr><tr><td><p>4º</p></td><td><p>PI</p></td><td><p>008286/2018</p></td><td><p>MUNICIPIO DE CARIDADE DO PIAUI</p></td><td><p>230</p></td></tr><tr><td><p>5º</p></td><td><p>PI</p></td><td><p>005378/2018</p></td><td><p>MUNICIPIO DE CORONEL JOSE DIAS</p></td><td><p>230</p></td></tr><tr><td><p>6º</p></td><td><p>PI</p></td><td><p>007308/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DA VARJOTA</p></td><td><p>230</p></td></tr><tr><td><p>7º</p></td><td><p>PI</p></td><td><p>004667/2018</p></td><td><p>MUNICIPIO DE GEMINIANO</p></td><td><p>230</p></td></tr><tr><td><p>8º</p></td><td><p>PI</p></td><td><p>007002/2018</p></td><td><p>MUNICIPIO DE JUAZEIRO DO PIAUI</p></td><td><p>230</p></td></tr><tr><td><p>9º</p></td><td><p>PI</p></td><td><p>005393/2018</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DE LISBOA</p></td><td><p>230</p></td></tr><tr><td><p>10º</p></td><td><p>PI</p></td><td><p>007388/2018</p></td><td><p>MUNICIPIO DE ALEGRETE DO PIAUI</p></td><td><p>230</p></td></tr><tr><td><p>11º</p></td><td><p>PI</p></td><td><p>008323/2018</p></td><td><p>MUNICIPIO DE SANTA CRUZ DO PIAUI</p></td><td><p>210</p></td></tr><tr><td><p>12º</p></td><td><p>PI</p></td><td><p>003116/2018</p></td><td><p>MUNICIPIO DE FRANCISCO SANTOS</p></td><td><p>210</p></td></tr><tr><td><p>13º</p></td><td><p>PI</p></td><td><p>000999/2018</p></td><td><p>MUNICIPIO DE INHUMA</p></td><td><p>210</p></td></tr><tr><td><p>14º</p></td><td><p>PI</p></td><td><p>006040/2018</p></td><td><p>MUNICIPIO DE IPIRANGA DO PIAUI</p></td><td><p>210</p></td></tr><tr><td><p>15º</p></td><td><p>PI</p></td><td><p>004686/2018</p></td><td><p>MUNICIPIO DE BOCAINA</p></td><td><p>210</p></td></tr><tr><td><p>16º</p></td><td><p>PI</p></td><td><p>011173/2018</p></td><td><p>MUNICIPIO DE VERA MENDES</p></td><td><p>180</p></td></tr><tr><td><p>17º</p></td><td><p>PI</p></td><td><p>001197/2018</p></td><td><p>MUNICIPIO DE CARAUBAS DO PIAUI</p></td><td><p>180</p></td></tr><tr><td><p>18º</p></td><td><p>PI</p></td><td><p>008310/2018</p></td><td><p>MUNICIPIO DE GUARIBAS</p></td><td><p>180</p></td></tr><tr><td><p>19º</p></td><td><p>PI</p></td><td><p>006076/2018</p></td><td><p>PREFEITURA MUNICIPAL DE MILTON BRANDAO</p></td><td><p>180</p></td></tr><tr><td><p>20º</p></td><td><p>PI</p></td><td><p>011144/2018</p></td><td><p>MUNICIPIO DE PAQUETA</p></td><td><p>180</p></td></tr><tr><td><p>21º</p></td><td><p>PI</p></td><td><p>010955/2018</p></td><td><p>MUNICIPIO DE BREJO DO PIAUI</p></td><td><p>180</p></td></tr><tr><td><p>22º</p></td><td><p>PI</p></td><td><p>006169/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DA FRONTEIRA</p></td><td><p>180</p></td></tr><tr><td><p>23º</p></td><td><p>PI</p></td><td><p>007505/2018</p></td><td><p>MUNICIPIO DE QUEIMADA NOVA</p></td><td><p>180</p></td></tr><tr><td><p>24º</p></td><td><p>PI</p></td><td><p>002354/2018</p></td><td><p>MUNICIPIO DE AROEIRAS DO ITAIM</p></td><td><p>180</p></td></tr><tr><td><p>25º</p></td><td><p>PI</p></td><td><p>007984/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DO ARRAIAL</p></td><td><p>180</p></td></tr><tr><td><p>26º</p></td><td><p>PI</p></td><td><p>007754/2018</p></td><td><p>MUNICIPIO DE MASSAPE DO PIAUI</p></td><td><p>180</p></td></tr><tr><td><p>27º</p></td><td><p>PI</p></td><td><p>000305/2018</p></td><td><p>MUNICIPIO DE PAVUSSU</p></td><td><p>180</p></td></tr><tr><td><p>28º</p></td><td><p>PI</p></td><td><p>000866/2018</p></td><td><p>MUNICIPIO DE MURICI DOS PORTELAS</p></td><td><p>180</p></td></tr><tr><td><p>29º</p></td><td><p>PI</p></td><td><p>006333/2018</p></td><td><p>MUNICIPIO DE NOSSA SENHORA DOS REMEDIOS</p></td><td><p>180</p></td></tr><tr><td><p>30º</p></td><td><p>PI</p></td><td><p>001203/2018</p></td><td><p>MUNICIPIO DE SEBASTIAO BARROS</p></td><td><p>180</p></td></tr><tr><td><p>31º</p></td><td><p>PI</p></td><td><p>007490/2018</p></td><td><p>MUNICIPIO DE MIGUEL ALVES</p></td><td><p>180</p></td></tr><tr><td><p>32º</p></td><td><p>PI</p></td><td><p>001200/2018</p></td><td><p>MUNICIPIO DE LUIZ CORREIA</p></td><td><p>180</p></td></tr><tr><td><p>33º</p></td><td><p>PI</p></td><td><p>008287/2018</p></td><td><p>MUNICIPIO DE MORRO CABECA NO TEMPO</p></td><td><p>180</p></td></tr><tr><td><p>34º</p></td><td><p>PI</p></td><td><p>007730/2018</p></td><td><p>MUNICIPIO DE FARTURA DO PIAUI</p></td><td><p>180</p></td></tr><tr><td><p>35º</p></td><td><p>PI</p></td><td><p>006574/2018</p></td><td><p>MUNICIPIO DE DOM INOCENCIO</p></td><td><p>180</p></td></tr><tr><td><p>36º</p></td><td><p>PI</p></td><td><p>002078/2018</p></td><td><p>MUNICIPIO DE PORTO</p></td><td><p>180</p></td></tr><tr><td><p>37º</p></td><td><p>PI</p></td><td><p>000473/2018</p></td><td><p>MUNICIPIO DE FRANCISCO MACEDO</p></td><td><p>180</p></td></tr><tr><td><p>38º</p></td><td><p>PI</p></td><td><p>000607/2018</p></td><td><p>MUNICIPIO DE VARZEA BRANCA</p></td><td><p>180</p></td></tr><tr><td><p>39º</p></td><td><p>PI</p></td><td><p>001790/2018</p></td><td><p>MUNICIPIO DE SAO LUIS DO PIAUI</p></td><td><p>180</p></td></tr><tr><td><p>40º</p></td><td><p>PI</p></td><td><p>008482/2018</p></td><td><p>MUNICIPIO DE JUREMA</p></td><td><p>180</p></td></tr><tr><td><p>41º</p></td><td><p>PI</p></td><td><p>011139/2018</p></td><td><p>MUNICIPIO DE COCAL DE TELHA</p></td><td><p>180</p></td></tr><tr><td><p>42º</p></td><td><p>PI</p></td><td><p>007898/2018</p></td><td><p>MUNICIPIO DE PAJEU DO PIAUI</p></td><td><p>180</p></td></tr><tr><td><p>43º</p></td><td><p>PI</p></td><td><p>000240/2018</p></td><td><p>MUNICIPIO DE MARCOLANDIA</p></td><td><p>180</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | PI | 005271/2018 | MUNICIPIO DE BETANIA DO PIAUI | 250 |
+| 2º | PI | 004017/2018 | MUNICIPIO DE CAMPO LARGO DO PIAUI | 230 |
+| 3º | PI | 007194/2018 | MUNICIPIO DE CAMPO ALEGRE DO FIDALGO | 230 |
+| 4º | PI | 008286/2018 | MUNICIPIO DE CARIDADE DO PIAUI | 230 |
+| 5º | PI | 005378/2018 | MUNICIPIO DE CORONEL JOSE DIAS | 230 |
+| 6º | PI | 007308/2018 | MUNICIPIO DE SAO JOAO DA VARJOTA | 230 |
+| 7º | PI | 004667/2018 | MUNICIPIO DE GEMINIANO | 230 |
+| 8º | PI | 007002/2018 | MUNICIPIO DE JUAZEIRO DO PIAUI | 230 |
+| 9º | PI | 005393/2018 | MUNICIPIO DE SANTO ANTONIO DE LISBOA | 230 |
+| 10º | PI | 007388/2018 | MUNICIPIO DE ALEGRETE DO PIAUI | 230 |
+| 11º | PI | 008323/2018 | MUNICIPIO DE SANTA CRUZ DO PIAUI | 210 |
+| 12º | PI | 003116/2018 | MUNICIPIO DE FRANCISCO SANTOS | 210 |
+| 13º | PI | 000999/2018 | MUNICIPIO DE INHUMA | 210 |
+| 14º | PI | 006040/2018 | MUNICIPIO DE IPIRANGA DO PIAUI | 210 |
+| 15º | PI | 004686/2018 | MUNICIPIO DE BOCAINA | 210 |
+| 16º | PI | 011173/2018 | MUNICIPIO DE VERA MENDES | 180 |
+| 17º | PI | 001197/2018 | MUNICIPIO DE CARAUBAS DO PIAUI | 180 |
+| 18º | PI | 008310/2018 | MUNICIPIO DE GUARIBAS | 180 |
+| 19º | PI | 006076/2018 | PREFEITURA MUNICIPAL DE MILTON BRANDAO | 180 |
+| 20º | PI | 011144/2018 | MUNICIPIO DE PAQUETA | 180 |
+| 21º | PI | 010955/2018 | MUNICIPIO DE BREJO DO PIAUI | 180 |
+| 22º | PI | 006169/2018 | MUNICIPIO DE SAO JOAO DA FRONTEIRA | 180 |
+| 23º | PI | 007505/2018 | MUNICIPIO DE QUEIMADA NOVA | 180 |
+| 24º | PI | 002354/2018 | MUNICIPIO DE AROEIRAS DO ITAIM | 180 |
+| 25º | PI | 007984/2018 | MUNICIPIO DE SAO JOAO DO ARRAIAL | 180 |
+| 26º | PI | 007754/2018 | MUNICIPIO DE MASSAPE DO PIAUI | 180 |
+| 27º | PI | 000305/2018 | MUNICIPIO DE PAVUSSU | 180 |
+| 28º | PI | 000866/2018 | MUNICIPIO DE MURICI DOS PORTELAS | 180 |
+| 29º | PI | 006333/2018 | MUNICIPIO DE NOSSA SENHORA DOS REMEDIOS | 180 |
+| 30º | PI | 001203/2018 | MUNICIPIO DE SEBASTIAO BARROS | 180 |
+| 31º | PI | 007490/2018 | MUNICIPIO DE MIGUEL ALVES | 180 |
+| 32º | PI | 001200/2018 | MUNICIPIO DE LUIZ CORREIA | 180 |
+| 33º | PI | 008287/2018 | MUNICIPIO DE MORRO CABECA NO TEMPO | 180 |
+| 34º | PI | 007730/2018 | MUNICIPIO DE FARTURA DO PIAUI | 180 |
+| 35º | PI | 006574/2018 | MUNICIPIO DE DOM INOCENCIO | 180 |
+| 36º | PI | 002078/2018 | MUNICIPIO DE PORTO | 180 |
+| 37º | PI | 000473/2018 | MUNICIPIO DE FRANCISCO MACEDO | 180 |
+| 38º | PI | 000607/2018 | MUNICIPIO DE VARZEA BRANCA | 180 |
+| 39º | PI | 001790/2018 | MUNICIPIO DE SAO LUIS DO PIAUI | 180 |
+| 40º | PI | 008482/2018 | MUNICIPIO DE JUREMA | 180 |
+| 41º | PI | 011139/2018 | MUNICIPIO DE COCAL DE TELHA | 180 |
+| 42º | PI | 007898/2018 | MUNICIPIO DE PAJEU DO PIAUI | 180 |
+| 43º | PI | 000240/2018 | MUNICIPIO DE MARCOLANDIA | 180 |
 
-<table><tr><td><p>44º</p></td><td><p>PI</p></td><td><p>000917/2018</p></td><td><p>MUNICIPIO DE PIO IX</p></td><td><p>180</p></td></tr><tr><td><p>45º</p></td><td><p>PI</p></td><td><p>008425/2018</p></td><td><p>MUNICIPIO DE COIVARAS</p></td><td><p>180</p></td></tr><tr><td><p>46º</p></td><td><p>PI</p></td><td><p>001086/2018</p></td><td><p>MUNICIPIO DE BURITI DOS LOPES</p></td><td><p>180</p></td></tr><tr><td><p>47º</p></td><td><p>PI</p></td><td><p>007500/2018</p></td><td><p>MUNICIPIO DE RIO GRANDE DO PIAUI</p></td><td><p>180</p></td></tr><tr><td><p>48º</p></td><td><p>PI</p></td><td><p>001969/2018</p></td><td><p>MUNICIPIO DE SANTANA DO PIAUI</p></td><td><p>180</p></td></tr><tr><td><p>49º</p></td><td><p>PI</p></td><td><p>000220/2018</p></td><td><p>MUNICIPIO DE BOA HORA</p></td><td><p>180</p></td></tr><tr><td><p>50º</p></td><td><p>PI</p></td><td><p>001167/2018</p></td><td><p>MUNICIPIO DE SANTA CRUZ DOS MILAGRES</p></td><td><p>180</p></td></tr><tr><td><p>51º</p></td><td><p>PI</p></td><td><p>000915/2018</p></td><td><p>MUNICIPIO DE BARRA D&amp;#039;ALCANTARA</p></td><td><p>180</p></td></tr><tr><td><p>52º</p></td><td><p>PI</p></td><td><p>005372/2018</p></td><td><p>MUNICIPIO DE ALVORADA DO GURGUEIA</p></td><td><p>180</p></td></tr><tr><td><p>53º</p></td><td><p>PI</p></td><td><p>011676/2018</p></td><td><p>MUNICIPIO DE SUSSUAPARA</p></td><td><p>180</p></td></tr><tr><td><p>54º</p></td><td><p>PI</p></td><td><p>001155/2018</p></td><td><p>MUNICIPIO DE CASTELO DO PIAUI</p></td><td><p>180</p></td></tr><tr><td><p>55º</p></td><td><p>PI</p></td><td><p>000835/2018</p></td><td><p>MUNICIPIO DE REDENCAO DO GURGUEIA</p></td><td><p>180</p></td></tr><tr><td><p>56º</p></td><td><p>PI</p></td><td><p>000339/2018</p></td><td><p>MUNICIPIO DE JERUMENHA</p></td><td><p>180</p></td></tr><tr><td><p>57º</p></td><td><p>PI</p></td><td><p>002396/2018</p></td><td><p>MUNICIPIO DE SAO JULIAO</p></td><td><p>180</p></td></tr><tr><td><p>58º</p></td><td><p>PI</p></td><td><p>000195/2018</p></td><td><p>MUNICIPIO DE ANISIO DE ABREU</p></td><td><p>180</p></td></tr><tr><td><p>59º</p></td><td><p>PI</p></td><td><p>006661/2018</p></td><td><p>MUNICIPIO DE SAO LOURENCO DO PIAUI</p></td><td><p>180</p></td></tr><tr><td><p>60º</p></td><td><p>PI</p></td><td><p>007556/2018</p></td><td><p>MUNICIPIO DE AMARANTE</p></td><td><p>180</p></td></tr><tr><td><p>61º</p></td><td><p>PI</p></td><td><p>000927/2018</p></td><td><p>MUNICIPIO DE PAULISTANA</p></td><td><p>160</p></td></tr><tr><td><p>62º</p></td><td><p>PI</p></td><td><p>006984/2018</p></td><td><p>DOM EXPEDITO LOPES PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>63º</p></td><td><p>PI</p></td><td><p>007769/2018</p></td><td><p>MUNICIPIO DE RIBEIRO GONCALVES</p></td><td><p>160</p></td></tr><tr><td><p>64º</p></td><td><p>PI</p></td><td><p>001199/2018</p></td><td><p>PREFEITURA MUNICIPAL DE NAZARIA</p></td><td><p>160</p></td></tr><tr><td><p>65º</p></td><td><p>PI</p></td><td><p>007666/2018</p></td><td><p>MUNICIPIO DE MONSENHOR GIL</p></td><td><p>160</p></td></tr><tr><td><p>66º</p></td><td><p>PI</p></td><td><p>000840/2018</p></td><td><p>MUNICIPIO DE COLONIA DO GURGUEIA</p></td><td><p>160</p></td></tr><tr><td><p>67º</p></td><td><p>PI</p></td><td><p>000828/2018</p></td><td><p>MUNICIPIO DE URUCUI</p></td><td><p>160</p></td></tr><tr><td><p>68º</p></td><td><p>PI</p></td><td><p>008367/2018</p></td><td><p>MUNICIPIO DE AGUA BRANCA</p></td><td><p>160</p></td></tr><tr><td><p>69º</p></td><td><p>PI</p></td><td><p>008381/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DO PIAUI</p></td><td><p>160</p></td></tr><tr><td><p>70º</p></td><td><p>PI</p></td><td><p>UFPI</p></td><td><p>Universidade Federal do Piauí UFPI</p></td><td><p>160</p></td></tr><tr><td><p>71º</p></td><td><p>PI</p></td><td><p>007900/2018</p></td><td><p>MUNICIPIO DE PICOS</p></td><td><p>160</p></td></tr><tr><td><p>72º</p></td><td><p>PI</p></td><td><p>001198/2018</p></td><td><p>MUNICIPIO DE FLORIANO</p></td><td><p>140</p></td></tr><tr><td><p>73º</p></td><td><p>PI</p></td><td><p>007882/2018</p></td><td><p>MUNICIPIO DE TERESINA</p></td><td><p>100</p></td></tr></table>
+| 44º | PI | 000917/2018 | MUNICIPIO DE PIO IX | 180 |
+| --- | --- | --- | --- | --- |
+| 45º | PI | 008425/2018 | MUNICIPIO DE COIVARAS | 180 |
+| 46º | PI | 001086/2018 | MUNICIPIO DE BURITI DOS LOPES | 180 |
+| 47º | PI | 007500/2018 | MUNICIPIO DE RIO GRANDE DO PIAUI | 180 |
+| 48º | PI | 001969/2018 | MUNICIPIO DE SANTANA DO PIAUI | 180 |
+| 49º | PI | 000220/2018 | MUNICIPIO DE BOA HORA | 180 |
+| 50º | PI | 001167/2018 | MUNICIPIO DE SANTA CRUZ DOS MILAGRES | 180 |
+| 51º | PI | 000915/2018 | MUNICIPIO DE BARRA D&amp;#039;ALCANTARA | 180 |
+| 52º | PI | 005372/2018 | MUNICIPIO DE ALVORADA DO GURGUEIA | 180 |
+| 53º | PI | 011676/2018 | MUNICIPIO DE SUSSUAPARA | 180 |
+| 54º | PI | 001155/2018 | MUNICIPIO DE CASTELO DO PIAUI | 180 |
+| 55º | PI | 000835/2018 | MUNICIPIO DE REDENCAO DO GURGUEIA | 180 |
+| 56º | PI | 000339/2018 | MUNICIPIO DE JERUMENHA | 180 |
+| 57º | PI | 002396/2018 | MUNICIPIO DE SAO JULIAO | 180 |
+| 58º | PI | 000195/2018 | MUNICIPIO DE ANISIO DE ABREU | 180 |
+| 59º | PI | 006661/2018 | MUNICIPIO DE SAO LOURENCO DO PIAUI | 180 |
+| 60º | PI | 007556/2018 | MUNICIPIO DE AMARANTE | 180 |
+| 61º | PI | 000927/2018 | MUNICIPIO DE PAULISTANA | 160 |
+| 62º | PI | 006984/2018 | DOM EXPEDITO LOPES PREFEITURA | 160 |
+| 63º | PI | 007769/2018 | MUNICIPIO DE RIBEIRO GONCALVES | 160 |
+| 64º | PI | 001199/2018 | PREFEITURA MUNICIPAL DE NAZARIA | 160 |
+| 65º | PI | 007666/2018 | MUNICIPIO DE MONSENHOR GIL | 160 |
+| 66º | PI | 000840/2018 | MUNICIPIO DE COLONIA DO GURGUEIA | 160 |
+| 67º | PI | 000828/2018 | MUNICIPIO DE URUCUI | 160 |
+| 68º | PI | 008367/2018 | MUNICIPIO DE AGUA BRANCA | 160 |
+| 69º | PI | 008381/2018 | MUNICIPIO DE SAO JOAO DO PIAUI | 160 |
+| 70º | PI | UFPI | Universidade Federal do Piauí UFPI | 160 |
+| 71º | PI | 007900/2018 | MUNICIPIO DE PICOS | 160 |
+| 72º | PI | 001198/2018 | MUNICIPIO DE FLORIANO | 140 |
+| 73º | PI | 007882/2018 | MUNICIPIO DE TERESINA | 100 |
 
 PARANÁ:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>PR</p></td><td><p>005823/2018</p></td><td><p>MUNICIPIO DE DIAMANTE D&amp;#039;OESTE</p></td><td><p>210</p></td></tr><tr><td><p>2º</p></td><td><p>PR</p></td><td><p>007179/2018</p></td><td><p>MUNICIPIO DE RESERVA DO IGUACU</p></td><td><p>210</p></td></tr><tr><td><p>3º</p></td><td><p>PR</p></td><td><p>007615/2018</p></td><td><p>MUNICIPIO DE PRUDENTOPOLIS</p></td><td><p>210</p></td></tr><tr><td><p>4º</p></td><td><p>PR</p></td><td><p>006245/2018</p></td><td><p>MUNICIPIO DE CATANDUVAS</p></td><td><p>210</p></td></tr><tr><td><p>5º</p></td><td><p>PR</p></td><td><p>006402/2018</p></td><td><p>MUNICIPIO DE CAMPO BONITO</p></td><td><p>210</p></td></tr><tr><td><p>6º</p></td><td><p>PR</p></td><td><p>005476/2018</p></td><td><p>MUNICIPIO DE TRES BARRAS DO PARANA</p></td><td><p>210</p></td></tr><tr><td><p>7º</p></td><td><p>PR</p></td><td><p>007350/2018</p></td><td><p>MUNICIPIO DE SANTA LUCIA</p></td><td><p>210</p></td></tr><tr><td><p>8º</p></td><td><p>PR</p></td><td><p>007528/2018</p></td><td><p>MUNICIPIO DE IGUATU</p></td><td><p>190</p></td></tr><tr><td><p>9º</p></td><td><p>PR</p></td><td><p>006447/2018</p></td><td><p>MUNICIPIO DE CAPITAO LEONIDAS MARQUES</p></td><td><p>190</p></td></tr><tr><td><p>10º</p></td><td><p>PR</p></td><td><p>004847/2018</p></td><td><p>DIAMANTE DO SUL PREFEITURA MUNICIPAL</p></td><td><p>160</p></td></tr><tr><td><p>11º</p></td><td><p>PR</p></td><td><p>008138/2018</p></td><td><p>MUNICIPIO DE RIO BONITO DO IGUACU</p></td><td><p>160</p></td></tr><tr><td><p>12º</p></td><td><p>PR</p></td><td><p>004109/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DO TRIUNFO</p></td><td><p>160</p></td></tr><tr><td><p>13º</p></td><td><p>PR</p></td><td><p>001942/2018</p></td><td><p>MUNICIPIO DE CANTAGALO</p></td><td><p>160</p></td></tr><tr><td><p>14º</p></td><td><p>PR</p></td><td><p>006801/2018</p></td><td><p>MUNICIPIO DE SAO JERONIMO DA SERRA</p></td><td><p>160</p></td></tr><tr><td><p>15º</p></td><td><p>PR</p></td><td><p>005615/2018</p></td><td><p>MUNICIPIO DE ITAPERUCU</p></td><td><p>160</p></td></tr><tr><td><p>16º</p></td><td><p>PR</p></td><td><p>005806/2018</p></td><td><p>MUNICIPIO DE NOVA TEBAS</p></td><td><p>160</p></td></tr><tr><td><p>17º</p></td><td><p>PR</p></td><td><p>006405/2018</p></td><td><p>MUNICIPIO DE MAUA DA SERRA</p></td><td><p>160</p></td></tr><tr><td><p>18º</p></td><td><p>PR</p></td><td><p>008293/2018</p></td><td><p>MUNICIPIO DE GENERAL CARNEIRO</p></td><td><p>160</p></td></tr><tr><td><p>19º</p></td><td><p>PR</p></td><td><p>008180/2018</p></td><td><p>MUNICIPIO DE BOA VENTURA DE SAO ROQUE</p></td><td><p>160</p></td></tr><tr><td><p>20º</p></td><td><p>PR</p></td><td><p>000059/2018</p></td><td><p>MUNICIPIO DE MANDIRITUBA</p></td><td><p>160</p></td></tr><tr><td><p>21º</p></td><td><p>PR</p></td><td><p>000212/2018</p></td><td><p>MUNICIPIO DE CURIUVA</p></td><td><p>160</p></td></tr><tr><td><p>22º</p></td><td><p>PR</p></td><td><p>000186/2018</p></td><td><p>MUNICIPIO DE ROSARIO DO IVAI</p></td><td><p>160</p></td></tr><tr><td><p>23º</p></td><td><p>PR</p></td><td><p>002987/2018</p></td><td><p>MUNICIPIO DE CRUZ MACHADO</p></td><td><p>160</p></td></tr><tr><td><p>24º</p></td><td><p>PR</p></td><td><p>001016/2018</p></td><td><p>MUNICIPIO DE IRETAMA</p></td><td><p>160</p></td></tr><tr><td><p>25º</p></td><td><p>PR</p></td><td><p>000408/2018</p></td><td><p>MUNICIPIO DE AMAPORA</p></td><td><p>160</p></td></tr><tr><td><p>26º</p></td><td><p>PR</p></td><td><p>000229/2018</p></td><td><p>MUNICIPIO DE GODOY MOREIRA</p></td><td><p>160</p></td></tr><tr><td><p>27º</p></td><td><p>PR</p></td><td><p>006160/2018</p></td><td><p>MUNICIPIO DE MOREIRA SALES</p></td><td><p>160</p></td></tr><tr><td><p>28º</p></td><td><p>PR</p></td><td><p>003023/2018</p></td><td><p>MUNICIPIO DE RIO BRANCO DO SUL</p></td><td><p>160</p></td></tr><tr><td><p>29º</p></td><td><p>PR</p></td><td><p>007738/2018</p></td><td><p>MUNICIPIO DE LIDIANOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>30º</p></td><td><p>PR</p></td><td><p>008187/2018</p></td><td><p>MUNICIPIO DE BRASILANDIA DO SUL</p></td><td><p>160</p></td></tr><tr><td><p>31º</p></td><td><p>PR</p></td><td><p>004935/2018</p></td><td><p>MUNICIPIO DE SAO CARLOS DO IVAI</p></td><td><p>160</p></td></tr><tr><td><p>32º</p></td><td><p>PR</p></td><td><p>008545/2018</p></td><td><p>MUNICIPIO DE SAO PEDRO DO IGUACU</p></td><td><p>160</p></td></tr><tr><td><p>33º</p></td><td><p>PR</p></td><td><p>006756/2018</p></td><td><p>MUNICIPIO DE PORTO VITORIA</p></td><td><p>160</p></td></tr><tr><td><p>34º</p></td><td><p>PR</p></td><td><p>000217/2018</p></td><td><p>MUNICIPIO DE BOM SUCESSO</p></td><td><p>160</p></td></tr><tr><td><p>35º</p></td><td><p>PR</p></td><td><p>006491/2018</p></td><td><p>MUNICIPIO DE SANTANA DO ITARARE</p></td><td><p>160</p></td></tr><tr><td><p>36º</p></td><td><p>PR</p></td><td><p>000132/2018</p></td><td><p>MUNICIPIO DE JARDIM ALEGRE</p></td><td><p>160</p></td></tr><tr><td><p>37º</p></td><td><p>PR</p></td><td><p>007116/2018</p></td><td><p>MUNICIPIO DE MARILANDIA DO SUL</p></td><td><p>160</p></td></tr><tr><td><p>38º</p></td><td><p>PR</p></td><td><p>000091/2018</p></td><td><p>MUNICIPIO DE CAFEZAL DO SUL</p></td><td><p>160</p></td></tr><tr><td><p>39º</p></td><td><p>PR</p></td><td><p>000129/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DO IVAI</p></td><td><p>160</p></td></tr><tr><td><p>40º</p></td><td><p>PR</p></td><td><p>007932/2018</p></td><td><p>MUNICIPIO DE PIEN</p></td><td><p>160</p></td></tr><tr><td><p>41º</p></td><td><p>PR</p></td><td><p>008032/2018</p></td><td><p>MUNICIPIO DE SARANDI</p></td><td><p>160</p></td></tr><tr><td><p>42º</p></td><td><p>PR</p></td><td><p>007929/2018</p></td><td><p>MUNICIPIO DE JAPIRA</p></td><td><p>160</p></td></tr><tr><td><p>43º</p></td><td><p>PR</p></td><td><p>006110/2018</p></td><td><p>MUNICIPIO DE BARBOSA FERRAZ</p></td><td><p>160</p></td></tr><tr><td><p>44º</p></td><td><p>PR</p></td><td><p>005953/2018</p></td><td><p>MUNICIPIO DE TAPIRA</p></td><td><p>160</p></td></tr><tr><td><p>45º</p></td><td><p>PR</p></td><td><p>000111/2018</p></td><td><p>MUNICIPIO DE FLORESTOPOLIS</p></td><td><p>140</p></td></tr><tr><td><p>46º</p></td><td><p>PR</p></td><td><p>004829/2018</p></td><td><p>MUNICIPIO DE RIBEIRAO DO PINHAL</p></td><td><p>140</p></td></tr><tr><td><p>47º</p></td><td><p>PR</p></td><td><p>008245/2018</p></td><td><p>MUNICIPIO DE CAMPO MAGRO</p></td><td><p>140</p></td></tr><tr><td><p>48º</p></td><td><p>PR</p></td><td><p>005948/2018</p></td><td><p>MUNICIPIO DE MARIA HELENA</p></td><td><p>140</p></td></tr><tr><td><p>49º</p></td><td><p>PR</p></td><td><p>007940/2018</p></td><td><p>MUNICIPIO DE TAPEJARA</p></td><td><p>140</p></td></tr><tr><td><p>50º</p></td><td><p>PR</p></td><td><p>008237/2018</p></td><td><p>MUNICIPIO DE ARARUNA</p></td><td><p>140</p></td></tr><tr><td><p>51º</p></td><td><p>PR</p></td><td><p>008154/2018</p></td><td><p>MUNICIPIO DE CAMPINA DA LAGOA</p></td><td><p>140</p></td></tr><tr><td><p>52º</p></td><td><p>PR</p></td><td><p>006821/2018</p></td><td><p>MUNICIPIO DE INAJA</p></td><td><p>140</p></td></tr><tr><td><p>53º</p></td><td><p>PR</p></td><td><p>007131/2018</p></td><td><p>MUNICIPIO DE PLANALTO</p></td><td><p>140</p></td></tr><tr><td><p>54º</p></td><td><p>PR</p></td><td><p>006426/2018</p></td><td><p>MUNICIPIO DE CAPANEMA</p></td><td><p>140</p></td></tr><tr><td><p>55º</p></td><td><p>PR</p></td><td><p>008486/2018</p></td><td><p>MUNICIPIO DE LARANJEIRAS DO SUL</p></td><td><p>140</p></td></tr><tr><td><p>56º</p></td><td><p>PR</p></td><td><p>008080/2018</p></td><td><p>MUNICIPIO DE CRUZEIRO DO IGUACU</p></td><td><p>140</p></td></tr><tr><td><p>57º</p></td><td><p>PR</p></td><td><p>000098/2018</p></td><td><p>MUNICIPIO DE QUARTO CENTENARIO</p></td><td><p>140</p></td></tr><tr><td><p>58º</p></td><td><p>PR</p></td><td><p>005965/2018</p></td><td><p>MUNICIPIO DE NOVA OLIMPIA</p></td><td><p>140</p></td></tr><tr><td><p>59º</p></td><td><p>PR</p></td><td><p>000362/2018</p></td><td><p>MUNICIPIO DE IBAITI</p></td><td><p>140</p></td></tr><tr><td><p>60º</p></td><td><p>PR</p></td><td><p>006727/2018</p></td><td><p>MUNICIPIO DE FAROL</p></td><td><p>140</p></td></tr><tr><td><p>61º</p></td><td><p>PR</p></td><td><p>007783/2018</p></td><td><p>MUNICIPIO DE FENIX</p></td><td><p>140</p></td></tr><tr><td><p>62º</p></td><td><p>PR</p></td><td><p>000533/2018</p></td><td><p>MUNICIPIO DE BELA VISTA DO PARAISO</p></td><td><p>140</p></td></tr><tr><td><p>63º</p></td><td><p>PR</p></td><td><p>006607/2018</p></td><td><p>MUNICIPIO DE PAICANDU</p></td><td><p>140</p></td></tr><tr><td><p>64º</p></td><td><p>PR</p></td><td><p>007481/2018</p></td><td><p>MUNICIPIO DE SAO PEDRO DO IVAI</p></td><td><p>140</p></td></tr><tr><td><p>65º</p></td><td><p>PR</p></td><td><p>006983/2018</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DA PLATINA</p></td><td><p>140</p></td></tr><tr><td><p>66º</p></td><td><p>PR</p></td><td><p>006723/2018</p></td><td><p>MUNICIPIO DE MAMBORE</p></td><td><p>140</p></td></tr><tr><td><p>67º</p></td><td><p>PR</p></td><td><p>011649/2018</p></td><td><p>MUNICIPIO DE FAZENDA RIO GRANDE</p></td><td><p>140</p></td></tr><tr><td><p>68º</p></td><td><p>PR</p></td><td><p>000179/2018</p></td><td><p>MUNICIPIO DE KALORE</p></td><td><p>140</p></td></tr><tr><td><p>69º</p></td><td><p>PR</p></td><td><p>000180/2018</p></td><td><p>MUNICIPIO DE MARUMBI</p></td><td><p>140</p></td></tr><tr><td><p>70º</p></td><td><p>PR</p></td><td><p>006842/2018</p></td><td><p>MUNICIPIO DE URAI</p></td><td><p>140</p></td></tr><tr><td><p>71º</p></td><td><p>PR</p></td><td><p>000016/2018</p></td><td><p>MUNICIPIO DE SAO JORGE D&amp;#039;OESTE</p></td><td><p>140</p></td></tr><tr><td><p>72º</p></td><td><p>PR</p></td><td><p>000201/2018</p></td><td><p>MUNICIPIO DE ARAPOTI</p></td><td><p>140</p></td></tr><tr><td><p>73º</p></td><td><p>PR</p></td><td><p>007110/2018</p></td><td><p>MUNICIPIO DE GUAIRA</p></td><td><p>140</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | PR | 005823/2018 | MUNICIPIO DE DIAMANTE D&amp;#039;OESTE | 210 |
+| 2º | PR | 007179/2018 | MUNICIPIO DE RESERVA DO IGUACU | 210 |
+| 3º | PR | 007615/2018 | MUNICIPIO DE PRUDENTOPOLIS | 210 |
+| 4º | PR | 006245/2018 | MUNICIPIO DE CATANDUVAS | 210 |
+| 5º | PR | 006402/2018 | MUNICIPIO DE CAMPO BONITO | 210 |
+| 6º | PR | 005476/2018 | MUNICIPIO DE TRES BARRAS DO PARANA | 210 |
+| 7º | PR | 007350/2018 | MUNICIPIO DE SANTA LUCIA | 210 |
+| 8º | PR | 007528/2018 | MUNICIPIO DE IGUATU | 190 |
+| 9º | PR | 006447/2018 | MUNICIPIO DE CAPITAO LEONIDAS MARQUES | 190 |
+| 10º | PR | 004847/2018 | DIAMANTE DO SUL PREFEITURA MUNICIPAL | 160 |
+| 11º | PR | 008138/2018 | MUNICIPIO DE RIO BONITO DO IGUACU | 160 |
+| 12º | PR | 004109/2018 | MUNICIPIO DE SAO JOAO DO TRIUNFO | 160 |
+| 13º | PR | 001942/2018 | MUNICIPIO DE CANTAGALO | 160 |
+| 14º | PR | 006801/2018 | MUNICIPIO DE SAO JERONIMO DA SERRA | 160 |
+| 15º | PR | 005615/2018 | MUNICIPIO DE ITAPERUCU | 160 |
+| 16º | PR | 005806/2018 | MUNICIPIO DE NOVA TEBAS | 160 |
+| 17º | PR | 006405/2018 | MUNICIPIO DE MAUA DA SERRA | 160 |
+| 18º | PR | 008293/2018 | MUNICIPIO DE GENERAL CARNEIRO | 160 |
+| 19º | PR | 008180/2018 | MUNICIPIO DE BOA VENTURA DE SAO ROQUE | 160 |
+| 20º | PR | 000059/2018 | MUNICIPIO DE MANDIRITUBA | 160 |
+| 21º | PR | 000212/2018 | MUNICIPIO DE CURIUVA | 160 |
+| 22º | PR | 000186/2018 | MUNICIPIO DE ROSARIO DO IVAI | 160 |
+| 23º | PR | 002987/2018 | MUNICIPIO DE CRUZ MACHADO | 160 |
+| 24º | PR | 001016/2018 | MUNICIPIO DE IRETAMA | 160 |
+| 25º | PR | 000408/2018 | MUNICIPIO DE AMAPORA | 160 |
+| 26º | PR | 000229/2018 | MUNICIPIO DE GODOY MOREIRA | 160 |
+| 27º | PR | 006160/2018 | MUNICIPIO DE MOREIRA SALES | 160 |
+| 28º | PR | 003023/2018 | MUNICIPIO DE RIO BRANCO DO SUL | 160 |
+| 29º | PR | 007738/2018 | MUNICIPIO DE LIDIANOPOLIS | 160 |
+| 30º | PR | 008187/2018 | MUNICIPIO DE BRASILANDIA DO SUL | 160 |
+| 31º | PR | 004935/2018 | MUNICIPIO DE SAO CARLOS DO IVAI | 160 |
+| 32º | PR | 008545/2018 | MUNICIPIO DE SAO PEDRO DO IGUACU | 160 |
+| 33º | PR | 006756/2018 | MUNICIPIO DE PORTO VITORIA | 160 |
+| 34º | PR | 000217/2018 | MUNICIPIO DE BOM SUCESSO | 160 |
+| 35º | PR | 006491/2018 | MUNICIPIO DE SANTANA DO ITARARE | 160 |
+| 36º | PR | 000132/2018 | MUNICIPIO DE JARDIM ALEGRE | 160 |
+| 37º | PR | 007116/2018 | MUNICIPIO DE MARILANDIA DO SUL | 160 |
+| 38º | PR | 000091/2018 | MUNICIPIO DE CAFEZAL DO SUL | 160 |
+| 39º | PR | 000129/2018 | MUNICIPIO DE SAO JOAO DO IVAI | 160 |
+| 40º | PR | 007932/2018 | MUNICIPIO DE PIEN | 160 |
+| 41º | PR | 008032/2018 | MUNICIPIO DE SARANDI | 160 |
+| 42º | PR | 007929/2018 | MUNICIPIO DE JAPIRA | 160 |
+| 43º | PR | 006110/2018 | MUNICIPIO DE BARBOSA FERRAZ | 160 |
+| 44º | PR | 005953/2018 | MUNICIPIO DE TAPIRA | 160 |
+| 45º | PR | 000111/2018 | MUNICIPIO DE FLORESTOPOLIS | 140 |
+| 46º | PR | 004829/2018 | MUNICIPIO DE RIBEIRAO DO PINHAL | 140 |
+| 47º | PR | 008245/2018 | MUNICIPIO DE CAMPO MAGRO | 140 |
+| 48º | PR | 005948/2018 | MUNICIPIO DE MARIA HELENA | 140 |
+| 49º | PR | 007940/2018 | MUNICIPIO DE TAPEJARA | 140 |
+| 50º | PR | 008237/2018 | MUNICIPIO DE ARARUNA | 140 |
+| 51º | PR | 008154/2018 | MUNICIPIO DE CAMPINA DA LAGOA | 140 |
+| 52º | PR | 006821/2018 | MUNICIPIO DE INAJA | 140 |
+| 53º | PR | 007131/2018 | MUNICIPIO DE PLANALTO | 140 |
+| 54º | PR | 006426/2018 | MUNICIPIO DE CAPANEMA | 140 |
+| 55º | PR | 008486/2018 | MUNICIPIO DE LARANJEIRAS DO SUL | 140 |
+| 56º | PR | 008080/2018 | MUNICIPIO DE CRUZEIRO DO IGUACU | 140 |
+| 57º | PR | 000098/2018 | MUNICIPIO DE QUARTO CENTENARIO | 140 |
+| 58º | PR | 005965/2018 | MUNICIPIO DE NOVA OLIMPIA | 140 |
+| 59º | PR | 000362/2018 | MUNICIPIO DE IBAITI | 140 |
+| 60º | PR | 006727/2018 | MUNICIPIO DE FAROL | 140 |
+| 61º | PR | 007783/2018 | MUNICIPIO DE FENIX | 140 |
+| 62º | PR | 000533/2018 | MUNICIPIO DE BELA VISTA DO PARAISO | 140 |
+| 63º | PR | 006607/2018 | MUNICIPIO DE PAICANDU | 140 |
+| 64º | PR | 007481/2018 | MUNICIPIO DE SAO PEDRO DO IVAI | 140 |
+| 65º | PR | 006983/2018 | MUNICIPIO DE SANTO ANTONIO DA PLATINA | 140 |
+| 66º | PR | 006723/2018 | MUNICIPIO DE MAMBORE | 140 |
+| 67º | PR | 011649/2018 | MUNICIPIO DE FAZENDA RIO GRANDE | 140 |
+| 68º | PR | 000179/2018 | MUNICIPIO DE KALORE | 140 |
+| 69º | PR | 000180/2018 | MUNICIPIO DE MARUMBI | 140 |
+| 70º | PR | 006842/2018 | MUNICIPIO DE URAI | 140 |
+| 71º | PR | 000016/2018 | MUNICIPIO DE SAO JORGE D&amp;#039;OESTE | 140 |
+| 72º | PR | 000201/2018 | MUNICIPIO DE ARAPOTI | 140 |
+| 73º | PR | 007110/2018 | MUNICIPIO DE GUAIRA | 140 |
 
-<table><tr><td><p>74º</p></td><td><p>PR</p></td><td><p>000164/2018</p></td><td><p>MUNICIPIO DE SAO TOME</p></td><td><p>140</p></td></tr><tr><td><p>75º</p></td><td><p>PR</p></td><td><p>000165/2018</p></td><td><p>MUNICIPIO DE SERTANEJA</p></td><td><p>140</p></td></tr><tr><td><p>76º</p></td><td><p>PR</p></td><td><p>007592/2018</p></td><td><p>MUNICIPIO DE CAMBIRA</p></td><td><p>140</p></td></tr><tr><td><p>77º</p></td><td><p>PR</p></td><td><p>006556/2018</p></td><td><p>MUNICIPIO DE ANDIRA</p></td><td><p>140</p></td></tr><tr><td><p>78º</p></td><td><p>PR</p></td><td><p>005947/2018</p></td><td><p>MUNICIPIO DE IRATI</p></td><td><p>140</p></td></tr><tr><td><p>79º</p></td><td><p>PR</p></td><td><p>007286/2018</p></td><td><p>MUNICIPIO DE TERRA BOA</p></td><td><p>140</p></td></tr><tr><td><p>80º</p></td><td><p>PR</p></td><td><p>007106/2018</p></td><td><p>MUNICIPIO DE TELEMACO BORBA</p></td><td><p>140</p></td></tr><tr><td><p>81º</p></td><td><p>PR</p></td><td><p>007700/2018</p></td><td><p>MUNICIPIO DE ITAIPULANDIA</p></td><td><p>140</p></td></tr><tr><td><p>82º</p></td><td><p>PR</p></td><td><p>000082/2018</p></td><td><p>MUNICIPIO DE PORECATU</p></td><td><p>140</p></td></tr><tr><td><p>83º</p></td><td><p>PR</p></td><td><p>008020/2018</p></td><td><p>MUNICIPIO DE ROLANDIA</p></td><td><p>140</p></td></tr><tr><td><p>84º</p></td><td><p>PR</p></td><td><p>004419/2018</p></td><td><p>MUNICIPIO DE UNIAO DA VITORIA</p></td><td><p>140</p></td></tr><tr><td><p>85º</p></td><td><p>PR</p></td><td><p>007270/2018</p></td><td><p>MUNICIPIO DE DOUTOR CAMARGO</p></td><td><p>140</p></td></tr><tr><td><p>86º</p></td><td><p>PR</p></td><td><p>000161/2018</p></td><td><p>MUNICIPIO DE PATO BRAGADO</p></td><td><p>140</p></td></tr><tr><td><p>87º</p></td><td><p>PR</p></td><td><p>006535/2018</p></td><td><p>MUNICIPIO DE JANDAIA DO SUL</p></td><td><p>140</p></td></tr><tr><td><p>88º</p></td><td><p>PR</p></td><td><p>006170/2018</p></td><td><p>MUNICIPIO DE FOZ DO IGUACU</p></td><td><p>140</p></td></tr><tr><td><p>89º</p></td><td><p>PR</p></td><td><p>001601/2018</p></td><td><p>MUNICIPIO DE CAMPO MOURAO</p></td><td><p>140</p></td></tr><tr><td><p>90º</p></td><td><p>PR</p></td><td><p>007702/2018</p></td><td><p>MUNICIPIO DE CORNELIO PROCOPIO</p></td><td><p>140</p></td></tr><tr><td><p>91º</p></td><td><p>PR</p></td><td><p>005929/2018</p></td><td><p>MUNICIPIO DE MARECHAL CANDIDO RONDON</p></td><td><p>140</p></td></tr><tr><td><p>92º</p></td><td><p>PR</p></td><td><p>007678/2018</p></td><td><p>MUNICIPIO DE FRANCISCO BELTRAO</p></td><td><p>140</p></td></tr><tr><td><p>93º</p></td><td><p>PR</p></td><td><p>003204/2018</p></td><td><p>MUNICIPIO DE PATO BRANCO</p></td><td><p>140</p></td></tr><tr><td><p>94º</p></td><td><p>PR</p></td><td><p>005724/2018</p></td><td><p>MUNICIPIO DE CASCAVEL</p></td><td><p>140</p></td></tr><tr><td><p>95º</p></td><td><p>PR</p></td><td><p>006299/2018</p></td><td><p>MUNICIPIO DE QUATRO PONTES</p></td><td><p>140</p></td></tr></table>
+| 74º | PR | 000164/2018 | MUNICIPIO DE SAO TOME | 140 |
+| --- | --- | --- | --- | --- |
+| 75º | PR | 000165/2018 | MUNICIPIO DE SERTANEJA | 140 |
+| 76º | PR | 007592/2018 | MUNICIPIO DE CAMBIRA | 140 |
+| 77º | PR | 006556/2018 | MUNICIPIO DE ANDIRA | 140 |
+| 78º | PR | 005947/2018 | MUNICIPIO DE IRATI | 140 |
+| 79º | PR | 007286/2018 | MUNICIPIO DE TERRA BOA | 140 |
+| 80º | PR | 007106/2018 | MUNICIPIO DE TELEMACO BORBA | 140 |
+| 81º | PR | 007700/2018 | MUNICIPIO DE ITAIPULANDIA | 140 |
+| 82º | PR | 000082/2018 | MUNICIPIO DE PORECATU | 140 |
+| 83º | PR | 008020/2018 | MUNICIPIO DE ROLANDIA | 140 |
+| 84º | PR | 004419/2018 | MUNICIPIO DE UNIAO DA VITORIA | 140 |
+| 85º | PR | 007270/2018 | MUNICIPIO DE DOUTOR CAMARGO | 140 |
+| 86º | PR | 000161/2018 | MUNICIPIO DE PATO BRAGADO | 140 |
+| 87º | PR | 006535/2018 | MUNICIPIO DE JANDAIA DO SUL | 140 |
+| 88º | PR | 006170/2018 | MUNICIPIO DE FOZ DO IGUACU | 140 |
+| 89º | PR | 001601/2018 | MUNICIPIO DE CAMPO MOURAO | 140 |
+| 90º | PR | 007702/2018 | MUNICIPIO DE CORNELIO PROCOPIO | 140 |
+| 91º | PR | 005929/2018 | MUNICIPIO DE MARECHAL CANDIDO RONDON | 140 |
+| 92º | PR | 007678/2018 | MUNICIPIO DE FRANCISCO BELTRAO | 140 |
+| 93º | PR | 003204/2018 | MUNICIPIO DE PATO BRANCO | 140 |
+| 94º | PR | 005724/2018 | MUNICIPIO DE CASCAVEL | 140 |
+| 95º | PR | 006299/2018 | MUNICIPIO DE QUATRO PONTES | 140 |
 
 RIO DE JANEIRO:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>RJ</p></td><td><p>006315/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DE UBA</p></td><td><p>210</p></td></tr><tr><td><p>2º</p></td><td><p>RJ</p></td><td><p>000017/2018</p></td><td><p>MUNICIPIO DE TRAJANO DE MORAES</p></td><td><p>210</p></td></tr><tr><td><p>3º</p></td><td><p>RJ</p></td><td><p>003730/2018</p></td><td><p>MUNICIPIO DE ITATIAIA</p></td><td><p>190</p></td></tr><tr><td><p>4º</p></td><td><p>RJ</p></td><td><p>004383/2018</p></td><td><p>MUNICIPIO DE VALENCA</p></td><td><p>190</p></td></tr><tr><td><p>5º</p></td><td><p>RJ</p></td><td><p>006554/2018</p></td><td><p>MUNICIPIO DE PETROPOLIS</p></td><td><p>190</p></td></tr><tr><td><p>6º</p></td><td><p>RJ</p></td><td><p>008018/2018</p></td><td><p>MUNICIPIO DE CARDOSO MOREIRA</p></td><td><p>160</p></td></tr><tr><td><p>7º</p></td><td><p>RJ</p></td><td><p>002826/2018</p></td><td><p>MUNICIPIO DE SILVA JARDIM</p></td><td><p>160</p></td></tr><tr><td><p>8º</p></td><td><p>RJ</p></td><td><p>006850/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DO VALE DO RIO PRETO</p></td><td><p>160</p></td></tr><tr><td><p>9º</p></td><td><p>RJ</p></td><td><p>006024/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DA BARRA</p></td><td><p>160</p></td></tr><tr><td><p>10º</p></td><td><p>RJ</p></td><td><p>005102/2018</p></td><td><p>MUNICIPIO DE SAPUCAIA</p></td><td><p>160</p></td></tr><tr><td><p>11º</p></td><td><p>RJ</p></td><td><p>006191/2018</p></td><td><p>MUNICIPIO DE ITALVA</p></td><td><p>160</p></td></tr><tr><td><p>12º</p></td><td><p>RJ</p></td><td><p>007273/2018</p></td><td><p>MUNICIPIO DE ITABORAI</p></td><td><p>160</p></td></tr><tr><td><p>13º</p></td><td><p>RJ</p></td><td><p>008445/2018</p></td><td><p>MUNICIPIO DE CARMO</p></td><td><p>160</p></td></tr><tr><td><p>14º</p></td><td><p>RJ</p></td><td><p>000688/2018</p></td><td><p>MUNICIPIO DE PORCIUNCULA</p></td><td><p>160</p></td></tr><tr><td><p>15º</p></td><td><p>RJ</p></td><td><p>005892/2018</p></td><td><p>MUNICIPIO DE CACHOEIRAS DE MACACU</p></td><td><p>140</p></td></tr><tr><td><p>16º</p></td><td><p>RJ</p></td><td><p>005950/2018</p></td><td><p>PARAIBA DO SUL PREFEITURA</p></td><td><p>140</p></td></tr><tr><td><p>17º</p></td><td><p>RJ</p></td><td><p>002879/2018</p></td><td><p>MUNICIPIO DE CANTAGALO</p></td><td><p>140</p></td></tr><tr><td><p>18º</p></td><td><p>RJ</p></td><td><p>006328/2018</p></td><td><p>MUNICIPIO DE SAQUAREMA</p></td><td><p>140</p></td></tr><tr><td><p>19º</p></td><td><p>RJ</p></td><td><p>004315/2018</p></td><td><p>MUNICIPIO DE MAGE</p></td><td><p>140</p></td></tr><tr><td><p>20º</p></td><td><p>RJ</p></td><td><p>006258/2018</p></td><td><p>MUNICIPIO DE CONCEICAO DE MACABU</p></td><td><p>140</p></td></tr><tr><td><p>21º</p></td><td><p>RJ</p></td><td><p>007928/2018</p></td><td><p>MUNICIPIO DE SAO PEDRO DA ALDEIA</p></td><td><p>140</p></td></tr><tr><td><p>22º</p></td><td><p>RJ</p></td><td><p>004111/2018</p></td><td><p>MUNICIPIO DE PORTO REAL</p></td><td><p>140</p></td></tr><tr><td><p>23º</p></td><td><p>RJ</p></td><td><p>007103/2018</p></td><td><p>MUNICIPIO DE ITAOCARA</p></td><td><p>140</p></td></tr><tr><td><p>24º</p></td><td><p>RJ</p></td><td><p>003305/2018</p></td><td><p>MUNICIPIO DE VASSOURAS</p></td><td><p>140</p></td></tr><tr><td><p>25º</p></td><td><p>RJ</p></td><td><p>008061/2018</p></td><td><p>MUNICIPIO DE PINHEIRAL</p></td><td><p>140</p></td></tr><tr><td><p>26º</p></td><td><p>RJ</p></td><td><p>007652/2018</p></td><td><p>MUNICIPIO DE PARACAMBI</p></td><td><p>140</p></td></tr><tr><td><p>27º</p></td><td><p>RJ</p></td><td><p>007197/2018</p></td><td><p>MUNICIPIO DE ANGRA DOS REIS</p></td><td><p>140</p></td></tr><tr><td><p>28º</p></td><td><p>RJ</p></td><td><p>000028/2018</p></td><td><p>MUNICIPIO DE CASIMIRO DE ABREU</p></td><td><p>140</p></td></tr><tr><td><p>29º</p></td><td><p>RJ</p></td><td><p>004848/2018</p></td><td><p>MUNICIPIO DE BARRA MANSA</p></td><td><p>140</p></td></tr><tr><td><p>30º</p></td><td><p>RJ</p></td><td><p>007566/2018</p></td><td><p>MUNICIPIO DE NATIVIDADE</p></td><td><p>140</p></td></tr><tr><td><p>31º</p></td><td><p>RJ</p></td><td><p>006265/2018</p></td><td><p>MUNICIPIO DE CABO FRIO</p></td><td><p>140</p></td></tr><tr><td><p>32º</p></td><td><p>RJ</p></td><td><p>008491/2018</p></td><td><p>MUNICIPIO DE MESQUITA</p></td><td><p>140</p></td></tr><tr><td><p>33º</p></td><td><p>RJ</p></td><td><p>006521/2018</p></td><td><p>MUNICIPIO DE RESENDE</p></td><td><p>140</p></td></tr><tr><td><p>34º</p></td><td><p>RJ</p></td><td><p>005490/2018</p></td><td><p>MUNICIPIO DE VOLTA REDONDA</p></td><td><p>140</p></td></tr><tr><td><p>35º</p></td><td><p>RJ</p></td><td><p>006589/2018</p></td><td><p>MUNICIPIO DE RIO DAS OSTRAS</p></td><td><p>140</p></td></tr><tr><td><p>36º</p></td><td><p>RJ</p></td><td><p>000360/2018</p></td><td><p>MUNICIPIO DE NOVA IGUACU</p></td><td><p>100</p></td></tr><tr><td><p>37º</p></td><td><p>RJ</p></td><td><p>005039/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DE MERITI</p></td><td><p>100</p></td></tr><tr><td><p>-</p></td><td><p>RJ</p></td><td><p>004751/2018</p></td><td><p>SECRETARIA DE ESTADO DE ESPORTE, LAZER E JUVENTUDE</p></td><td><p>-</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | RJ | 006315/2018 | MUNICIPIO DE SAO JOSE DE UBA | 210 |
+| 2º | RJ | 000017/2018 | MUNICIPIO DE TRAJANO DE MORAES | 210 |
+| 3º | RJ | 003730/2018 | MUNICIPIO DE ITATIAIA | 190 |
+| 4º | RJ | 004383/2018 | MUNICIPIO DE VALENCA | 190 |
+| 5º | RJ | 006554/2018 | MUNICIPIO DE PETROPOLIS | 190 |
+| 6º | RJ | 008018/2018 | MUNICIPIO DE CARDOSO MOREIRA | 160 |
+| 7º | RJ | 002826/2018 | MUNICIPIO DE SILVA JARDIM | 160 |
+| 8º | RJ | 006850/2018 | MUNICIPIO DE SAO JOSE DO VALE DO RIO PRETO | 160 |
+| 9º | RJ | 006024/2018 | MUNICIPIO DE SAO JOAO DA BARRA | 160 |
+| 10º | RJ | 005102/2018 | MUNICIPIO DE SAPUCAIA | 160 |
+| 11º | RJ | 006191/2018 | MUNICIPIO DE ITALVA | 160 |
+| 12º | RJ | 007273/2018 | MUNICIPIO DE ITABORAI | 160 |
+| 13º | RJ | 008445/2018 | MUNICIPIO DE CARMO | 160 |
+| 14º | RJ | 000688/2018 | MUNICIPIO DE PORCIUNCULA | 160 |
+| 15º | RJ | 005892/2018 | MUNICIPIO DE CACHOEIRAS DE MACACU | 140 |
+| 16º | RJ | 005950/2018 | PARAIBA DO SUL PREFEITURA | 140 |
+| 17º | RJ | 002879/2018 | MUNICIPIO DE CANTAGALO | 140 |
+| 18º | RJ | 006328/2018 | MUNICIPIO DE SAQUAREMA | 140 |
+| 19º | RJ | 004315/2018 | MUNICIPIO DE MAGE | 140 |
+| 20º | RJ | 006258/2018 | MUNICIPIO DE CONCEICAO DE MACABU | 140 |
+| 21º | RJ | 007928/2018 | MUNICIPIO DE SAO PEDRO DA ALDEIA | 140 |
+| 22º | RJ | 004111/2018 | MUNICIPIO DE PORTO REAL | 140 |
+| 23º | RJ | 007103/2018 | MUNICIPIO DE ITAOCARA | 140 |
+| 24º | RJ | 003305/2018 | MUNICIPIO DE VASSOURAS | 140 |
+| 25º | RJ | 008061/2018 | MUNICIPIO DE PINHEIRAL | 140 |
+| 26º | RJ | 007652/2018 | MUNICIPIO DE PARACAMBI | 140 |
+| 27º | RJ | 007197/2018 | MUNICIPIO DE ANGRA DOS REIS | 140 |
+| 28º | RJ | 000028/2018 | MUNICIPIO DE CASIMIRO DE ABREU | 140 |
+| 29º | RJ | 004848/2018 | MUNICIPIO DE BARRA MANSA | 140 |
+| 30º | RJ | 007566/2018 | MUNICIPIO DE NATIVIDADE | 140 |
+| 31º | RJ | 006265/2018 | MUNICIPIO DE CABO FRIO | 140 |
+| 32º | RJ | 008491/2018 | MUNICIPIO DE MESQUITA | 140 |
+| 33º | RJ | 006521/2018 | MUNICIPIO DE RESENDE | 140 |
+| 34º | RJ | 005490/2018 | MUNICIPIO DE VOLTA REDONDA | 140 |
+| 35º | RJ | 006589/2018 | MUNICIPIO DE RIO DAS OSTRAS | 140 |
+| 36º | RJ | 000360/2018 | MUNICIPIO DE NOVA IGUACU | 100 |
+| 37º | RJ | 005039/2018 | MUNICIPIO DE SAO JOAO DE MERITI | 100 |
+| - | RJ | 004751/2018 | SECRETARIA DE ESTADO DE ESPORTE, LAZER E JUVENTUDE | - |
 
 RIO GRANDE DO NORTE:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>RN</p></td><td><p>000153/2018</p></td><td><p>MUNICIPIO DE PARAZINHO</p></td><td><p>230</p></td></tr><tr><td><p>2º</p></td><td><p>RN</p></td><td><p>000113/2018</p></td><td><p>MUNICIPIO DE PEDRO VELHO</p></td><td><p>230</p></td></tr><tr><td><p>3º</p></td><td><p>RN</p></td><td><p>005745/2018</p></td><td><p>MUNICIPIO DE JAPI</p></td><td><p>230</p></td></tr><tr><td><p>4º</p></td><td><p>RN</p></td><td><p>000147/2018</p></td><td><p>MUNICIPIO DE SITIO NOVO</p></td><td><p>230</p></td></tr><tr><td><p>5º</p></td><td><p>RN</p></td><td><p>000144/2018</p></td><td><p>MUNICIPIO DE SERRA DE SAO BENTO</p></td><td><p>230</p></td></tr><tr><td><p>6º</p></td><td><p>RN</p></td><td><p>006505/2018</p></td><td><p>MUNICIPIO DE SERRINHA</p></td><td><p>230</p></td></tr><tr><td><p>7º</p></td><td><p>RN</p></td><td><p>007778/2018</p></td><td><p>MUNICIPIO DE PASSA E FICA</p></td><td><p>210</p></td></tr><tr><td><p>8º</p></td><td><p>RN</p></td><td><p>000148/2018</p></td><td><p>MUNICIPIO DE MONTE ALEGRE</p></td><td><p>210</p></td></tr><tr><td><p>9º</p></td><td><p>RN</p></td><td><p>007283/2018</p></td><td><p>MUNICIPIO DE SANTO ANTONIO</p></td><td><p>210</p></td></tr><tr><td><p>10º</p></td><td><p>RN</p></td><td><p>000094/2018</p></td><td><p>MUNICIPIO DE ALMINO AFONSO</p></td><td><p>210</p></td></tr><tr><td><p>11º</p></td><td><p>RN</p></td><td><p>007922/2018</p></td><td><p>MUNICIPIO DE GOIANINHA</p></td><td><p>210</p></td></tr><tr><td><p>12º</p></td><td><p>RN</p></td><td><p>006743/2018</p></td><td><p>MUNICIPIO DE APODI</p></td><td><p>210</p></td></tr><tr><td><p>13º</p></td><td><p>RN</p></td><td><p>004004/2018</p></td><td><p>MUNICIPIO DE SERRA CAIADA</p></td><td><p>180</p></td></tr><tr><td><p>14º</p></td><td><p>RN</p></td><td><p>002670/2018</p></td><td><p>MUNICIPIO DE GALINHOS</p></td><td><p>180</p></td></tr><tr><td><p>15º</p></td><td><p>RN</p></td><td><p>002819/2018</p></td><td><p>MUNICIPIO DE JARDIM DE ANGICOS</p></td><td><p>180</p></td></tr><tr><td><p>16º</p></td><td><p>RN</p></td><td><p>001320/2018</p></td><td><p>MUNICIPIO DE BARCELONA</p></td><td><p>180</p></td></tr><tr><td><p>17º</p></td><td><p>RN</p></td><td><p>000416/2018</p></td><td><p>MUNICIPIO DE RIO DO FOGO</p></td><td><p>180</p></td></tr><tr><td><p>18º</p></td><td><p>RN</p></td><td><p>003840/2018</p></td><td><p>MUNICIPIO DE SENADOR GEORGINO AVELINO</p></td><td><p>180</p></td></tr><tr><td><p>19º</p></td><td><p>RN</p></td><td><p>004048/2018</p></td><td><p>MUNICIPIO DE TOUROS</p></td><td><p>180</p></td></tr><tr><td><p>20º</p></td><td><p>RN</p></td><td><p>000031/2018</p></td><td><p>MUNICIPIO DE BOA SAUDE</p></td><td><p>180</p></td></tr><tr><td><p>21º</p></td><td><p>RN</p></td><td><p>007654/2018</p></td><td><p>MUNICIPIO DE CORONEL JOAO PESSOA</p></td><td><p>180</p></td></tr><tr><td><p>22º</p></td><td><p>RN</p></td><td><p>007707/2018</p></td><td><p>MUNICIPIO DE CANGUARETAMA</p></td><td><p>180</p></td></tr><tr><td><p>23º</p></td><td><p>RN</p></td><td><p>001344/2018</p></td><td><p>MUNICIPIO DE BENTO FERNANDES</p></td><td><p>180</p></td></tr><tr><td><p>24º</p></td><td><p>RN</p></td><td><p>003821/2018</p></td><td><p>MUNICIPIO DE SENADOR ELOI DE SOUZA</p></td><td><p>180</p></td></tr><tr><td><p>25º</p></td><td><p>RN</p></td><td><p>003235/2018</p></td><td><p>MUNICIPIO DE OLHO D'AGUA DO BORGES</p></td><td><p>180</p></td></tr><tr><td><p>26º</p></td><td><p>RN</p></td><td><p>004463/2018</p></td><td><p>MUNICIPIO DE SAO TOME</p></td><td><p>180</p></td></tr><tr><td><p>27º</p></td><td><p>RN</p></td><td><p>004196/2018</p></td><td><p>MUNICIPIO DE CAICARA DO RIO DO VENTO</p></td><td><p>180</p></td></tr><tr><td><p>28º</p></td><td><p>RN</p></td><td><p>002388/2018</p></td><td><p>MUNICIPIO DE CORONEL EZEQUIEL</p></td><td><p>180</p></td></tr><tr><td><p>29º</p></td><td><p>RN</p></td><td><p>006001/2018</p></td><td><p>MUNICIPIO DE SAO PEDRO</p></td><td><p>180</p></td></tr><tr><td><p>30º</p></td><td><p>RN</p></td><td><p>003397/2018</p></td><td><p>MUNICIPIO DE SANTA MARIA</p></td><td><p>180</p></td></tr><tr><td><p>31º</p></td><td><p>RN</p></td><td><p>007622/2018</p></td><td><p>MUNICIPIO DE PORTO DO MANGUE</p></td><td><p>180</p></td></tr><tr><td><p>32º</p></td><td><p>RN</p></td><td><p>008200/2018</p></td><td><p>MUNICIPIO DE SAO MIGUEL DO GOSTOSO</p></td><td><p>180</p></td></tr><tr><td><p>33º</p></td><td><p>RN</p></td><td><p>006900/2018</p></td><td><p>MUNICIPIO DE SANTANA DO MATOS</p></td><td><p>180</p></td></tr><tr><td><p>34º</p></td><td><p>RN</p></td><td><p>004535/2018</p></td><td><p>MUNICIPIO DE SAO BENTO DO TRAIRI</p></td><td><p>180</p></td></tr><tr><td><p>35º</p></td><td><p>RN</p></td><td><p>003032/2018</p></td><td><p>MUNICIPIO DE JOAO CAMARA</p></td><td><p>180</p></td></tr><tr><td><p>36º</p></td><td><p>RN</p></td><td><p>002453/2018</p></td><td><p>MUNICIPIO DE FERNANDO PEDROZA</p></td><td><p>180</p></td></tr><tr><td><p>37º</p></td><td><p>RN</p></td><td><p>007487/2018</p></td><td><p>TRIUNFO POTIGUAR PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>38º</p></td><td><p>RN</p></td><td><p>002997/2018</p></td><td><p>MUNICIPIO DE IPANGUACU</p></td><td><p>160</p></td></tr><tr><td><p>39º</p></td><td><p>RN</p></td><td><p>007019/2018</p></td><td><p>MUNICIPIO DE RODOLFO FERNANDES</p></td><td><p>160</p></td></tr><tr><td><p>40º</p></td><td><p>RN</p></td><td><p>004738/2018</p></td><td><p>MUNICIPIO DE ALEXANDRIA</p></td><td><p>160</p></td></tr><tr><td><p>41º</p></td><td><p>RN</p></td><td><p>008495/2018</p></td><td><p>MUNICIPIO DE SAO FERNANDO</p></td><td><p>160</p></td></tr><tr><td><p>42º</p></td><td><p>RN</p></td><td><p>005968/2018</p></td><td><p>MUNICIPIO DE JOSE DA PENHA</p></td><td><p>160</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | RN | 000153/2018 | MUNICIPIO DE PARAZINHO | 230 |
+| 2º | RN | 000113/2018 | MUNICIPIO DE PEDRO VELHO | 230 |
+| 3º | RN | 005745/2018 | MUNICIPIO DE JAPI | 230 |
+| 4º | RN | 000147/2018 | MUNICIPIO DE SITIO NOVO | 230 |
+| 5º | RN | 000144/2018 | MUNICIPIO DE SERRA DE SAO BENTO | 230 |
+| 6º | RN | 006505/2018 | MUNICIPIO DE SERRINHA | 230 |
+| 7º | RN | 007778/2018 | MUNICIPIO DE PASSA E FICA | 210 |
+| 8º | RN | 000148/2018 | MUNICIPIO DE MONTE ALEGRE | 210 |
+| 9º | RN | 007283/2018 | MUNICIPIO DE SANTO ANTONIO | 210 |
+| 10º | RN | 000094/2018 | MUNICIPIO DE ALMINO AFONSO | 210 |
+| 11º | RN | 007922/2018 | MUNICIPIO DE GOIANINHA | 210 |
+| 12º | RN | 006743/2018 | MUNICIPIO DE APODI | 210 |
+| 13º | RN | 004004/2018 | MUNICIPIO DE SERRA CAIADA | 180 |
+| 14º | RN | 002670/2018 | MUNICIPIO DE GALINHOS | 180 |
+| 15º | RN | 002819/2018 | MUNICIPIO DE JARDIM DE ANGICOS | 180 |
+| 16º | RN | 001320/2018 | MUNICIPIO DE BARCELONA | 180 |
+| 17º | RN | 000416/2018 | MUNICIPIO DE RIO DO FOGO | 180 |
+| 18º | RN | 003840/2018 | MUNICIPIO DE SENADOR GEORGINO AVELINO | 180 |
+| 19º | RN | 004048/2018 | MUNICIPIO DE TOUROS | 180 |
+| 20º | RN | 000031/2018 | MUNICIPIO DE BOA SAUDE | 180 |
+| 21º | RN | 007654/2018 | MUNICIPIO DE CORONEL JOAO PESSOA | 180 |
+| 22º | RN | 007707/2018 | MUNICIPIO DE CANGUARETAMA | 180 |
+| 23º | RN | 001344/2018 | MUNICIPIO DE BENTO FERNANDES | 180 |
+| 24º | RN | 003821/2018 | MUNICIPIO DE SENADOR ELOI DE SOUZA | 180 |
+| 25º | RN | 003235/2018 | MUNICIPIO DE OLHO D'AGUA DO BORGES | 180 |
+| 26º | RN | 004463/2018 | MUNICIPIO DE SAO TOME | 180 |
+| 27º | RN | 004196/2018 | MUNICIPIO DE CAICARA DO RIO DO VENTO | 180 |
+| 28º | RN | 002388/2018 | MUNICIPIO DE CORONEL EZEQUIEL | 180 |
+| 29º | RN | 006001/2018 | MUNICIPIO DE SAO PEDRO | 180 |
+| 30º | RN | 003397/2018 | MUNICIPIO DE SANTA MARIA | 180 |
+| 31º | RN | 007622/2018 | MUNICIPIO DE PORTO DO MANGUE | 180 |
+| 32º | RN | 008200/2018 | MUNICIPIO DE SAO MIGUEL DO GOSTOSO | 180 |
+| 33º | RN | 006900/2018 | MUNICIPIO DE SANTANA DO MATOS | 180 |
+| 34º | RN | 004535/2018 | MUNICIPIO DE SAO BENTO DO TRAIRI | 180 |
+| 35º | RN | 003032/2018 | MUNICIPIO DE JOAO CAMARA | 180 |
+| 36º | RN | 002453/2018 | MUNICIPIO DE FERNANDO PEDROZA | 180 |
+| 37º | RN | 007487/2018 | TRIUNFO POTIGUAR PREFEITURA | 160 |
+| 38º | RN | 002997/2018 | MUNICIPIO DE IPANGUACU | 160 |
+| 39º | RN | 007019/2018 | MUNICIPIO DE RODOLFO FERNANDES | 160 |
+| 40º | RN | 004738/2018 | MUNICIPIO DE ALEXANDRIA | 160 |
+| 41º | RN | 008495/2018 | MUNICIPIO DE SAO FERNANDO | 160 |
+| 42º | RN | 005968/2018 | MUNICIPIO DE JOSE DA PENHA | 160 |
 
-<table><tr><td><p>43º</p></td><td><p>RN</p></td><td><p>006132/2018</p></td><td><p>MUNICIPIO DE LUIS GOMES</p></td><td><p>160</p></td></tr><tr><td><p>44º</p></td><td><p>RN</p></td><td><p>004021/2018</p></td><td><p>MUNICIPIO DE TANGARA</p></td><td><p>160</p></td></tr><tr><td><p>45º</p></td><td><p>RN</p></td><td><p>003009/2018</p></td><td><p>MUNICIPIO DE SAO RAFAEL</p></td><td><p>160</p></td></tr><tr><td><p>46º</p></td><td><p>RN</p></td><td><p>008012/2018</p></td><td><p>MUNICIPIO DE MAJOR SALES</p></td><td><p>160</p></td></tr><tr><td><p>47º</p></td><td><p>RN</p></td><td><p>003897/2018</p></td><td><p>MUNICIPIO DE SAO PAULO DO POTENGI</p></td><td><p>160</p></td></tr><tr><td><p>48º</p></td><td><p>RN</p></td><td><p>003110/2018</p></td><td><p>MUNICIPIO DE LAJES PINTADAS</p></td><td><p>160</p></td></tr><tr><td><p>49º</p></td><td><p>RN</p></td><td><p>002309/2018</p></td><td><p>MUNICIPIO DE CAMPO REDONDO</p></td><td><p>160</p></td></tr><tr><td><p>50º</p></td><td><p>RN</p></td><td><p>002432/2018</p></td><td><p>MUNICIPIO DE FELIPE GUERRA</p></td><td><p>160</p></td></tr><tr><td><p>51º</p></td><td><p>RN</p></td><td><p>006973/2018</p></td><td><p>MUNICIPIO DE CARAUBAS</p></td><td><p>160</p></td></tr><tr><td><p>52º</p></td><td><p>RN</p></td><td><p>003113/2018</p></td><td><p>MUNICIPIO DE MESSIAS TARGINO</p></td><td><p>160</p></td></tr><tr><td><p>53º</p></td><td><p>RN</p></td><td><p>000151/2018</p></td><td><p>MUNICIPIO DE TIBAU DO SUL</p></td><td><p>160</p></td></tr><tr><td><p>54º</p></td><td><p>RN</p></td><td><p>003637/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DO SABUGI</p></td><td><p>160</p></td></tr><tr><td><p>55º</p></td><td><p>RN</p></td><td><p>003714/2018</p></td><td><p>EXTREMOZ PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>56º</p></td><td><p>RN</p></td><td><p>007519/2018</p></td><td><p>MUNICIPIO DE ASSU</p></td><td><p>160</p></td></tr><tr><td><p>57º</p></td><td><p>RN</p></td><td><p>002764/2018</p></td><td><p>IPUEIRA PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>58º</p></td><td><p>RN</p></td><td><p>001082/2018</p></td><td><p>MUNICIPIO DE ACARI</p></td><td><p>160</p></td></tr><tr><td><p>59º</p></td><td><p>RN</p></td><td><p>001098/2018</p></td><td><p>MUNICIPIO DE AREIA BRANCA</p></td><td><p>160</p></td></tr><tr><td><p>60º</p></td><td><p>RN</p></td><td><p>007373/2018</p></td><td><p>MUNICIPIO DE CURRAIS NOVOS</p></td><td><p>160</p></td></tr><tr><td><p>61º</p></td><td><p>RN</p></td><td><p>003691/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DO SERIDO</p></td><td><p>160</p></td></tr><tr><td><p>62º</p></td><td><p>RN</p></td><td><p>007385/2018</p></td><td><p>MUNICIPIO DE CAICO</p></td><td><p>140</p></td></tr><tr><td><p>63º</p></td><td><p>RN</p></td><td><p>006734/2018</p></td><td><p>MUNICIPIO DE NATAL</p></td><td><p>100</p></td></tr></table>
+| 43º | RN | 006132/2018 | MUNICIPIO DE LUIS GOMES | 160 |
+| --- | --- | --- | --- | --- |
+| 44º | RN | 004021/2018 | MUNICIPIO DE TANGARA | 160 |
+| 45º | RN | 003009/2018 | MUNICIPIO DE SAO RAFAEL | 160 |
+| 46º | RN | 008012/2018 | MUNICIPIO DE MAJOR SALES | 160 |
+| 47º | RN | 003897/2018 | MUNICIPIO DE SAO PAULO DO POTENGI | 160 |
+| 48º | RN | 003110/2018 | MUNICIPIO DE LAJES PINTADAS | 160 |
+| 49º | RN | 002309/2018 | MUNICIPIO DE CAMPO REDONDO | 160 |
+| 50º | RN | 002432/2018 | MUNICIPIO DE FELIPE GUERRA | 160 |
+| 51º | RN | 006973/2018 | MUNICIPIO DE CARAUBAS | 160 |
+| 52º | RN | 003113/2018 | MUNICIPIO DE MESSIAS TARGINO | 160 |
+| 53º | RN | 000151/2018 | MUNICIPIO DE TIBAU DO SUL | 160 |
+| 54º | RN | 003637/2018 | MUNICIPIO DE SAO JOAO DO SABUGI | 160 |
+| 55º | RN | 003714/2018 | EXTREMOZ PREFEITURA | 160 |
+| 56º | RN | 007519/2018 | MUNICIPIO DE ASSU | 160 |
+| 57º | RN | 002764/2018 | IPUEIRA PREFEITURA | 160 |
+| 58º | RN | 001082/2018 | MUNICIPIO DE ACARI | 160 |
+| 59º | RN | 001098/2018 | MUNICIPIO DE AREIA BRANCA | 160 |
+| 60º | RN | 007373/2018 | MUNICIPIO DE CURRAIS NOVOS | 160 |
+| 61º | RN | 003691/2018 | MUNICIPIO DE SAO JOSE DO SERIDO | 160 |
+| 62º | RN | 007385/2018 | MUNICIPIO DE CAICO | 140 |
+| 63º | RN | 006734/2018 | MUNICIPIO DE NATAL | 100 |
 
 RONDÔNIA:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>RO</p></td><td><p>006712/2018</p></td><td><p>MUNICIPIO DE SERINGUEIRAS</p></td><td><p>180</p></td></tr><tr><td><p>2º</p></td><td><p>RO</p></td><td><p>007006/2018</p></td><td><p>MUNICIPIO DE ITAPUA DO OESTE</p></td><td><p>160</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | RO | 006712/2018 | MUNICIPIO DE SERINGUEIRAS | 180 |
+| 2º | RO | 007006/2018 | MUNICIPIO DE ITAPUA DO OESTE | 160 |
 
 RORAIMA:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>RR</p></td><td><p>005371/2018</p></td><td><p>MUNICIPIO DE CANTA</p></td><td><p>160</p></td></tr><tr><td><p>2º</p></td><td><p>RR</p></td><td><p>005738/2018</p></td><td><p>MUNICIPIO DE CARACARAI</p></td><td><p>160</p></td></tr><tr><td><p>3º</p></td><td><p>RR</p></td><td><p>011148/2018</p></td><td><p>MUNICIPIO DE MUCAJAI</p></td><td><p>160</p></td></tr><tr><td><p>4º</p></td><td><p>RR</p></td><td><p>008019/2018</p></td><td><p>ESTADO DE RORAIMA</p></td><td><p>100</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | RR | 005371/2018 | MUNICIPIO DE CANTA | 160 |
+| 2º | RR | 005738/2018 | MUNICIPIO DE CARACARAI | 160 |
+| 3º | RR | 011148/2018 | MUNICIPIO DE MUCAJAI | 160 |
+| 4º | RR | 008019/2018 | ESTADO DE RORAIMA | 100 |
 
 RIO GRANDE DO SUL:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>RS</p></td><td><p>007822/2018</p></td><td><p>MUNICIPIO DE BARRA DO QUARAI</p></td><td><p>210</p></td></tr><tr><td><p>2º</p></td><td><p>RS</p></td><td><p>005257/2018</p></td><td><p>MUNICIPIO DE PIRAPO</p></td><td><p>210</p></td></tr><tr><td><p>3º</p></td><td><p>RS</p></td><td><p>008070/2018</p></td><td><p>MUNICIPIO DE JAQUIRANA</p></td><td><p>160</p></td></tr><tr><td><p>4º</p></td><td><p>RS</p></td><td><p>001980/2018</p></td><td><p>MUNICIPIO DE PASSA SETE</p></td><td><p>160</p></td></tr><tr><td><p>5º</p></td><td><p>RS</p></td><td><p>006377/2018</p></td><td><p>MUNICIPIO DE VALE DO SOL</p></td><td><p>160</p></td></tr><tr><td><p>6º</p></td><td><p>RS</p></td><td><p>001122/2018</p></td><td><p>MUNICIPIO DE CAPAO DO LEAO</p></td><td><p>160</p></td></tr><tr><td><p>7º</p></td><td><p>RS</p></td><td><p>000224/2018</p></td><td><p>MUNICIPIO DE PEDRAS ALTAS</p></td><td><p>160</p></td></tr><tr><td><p>8º</p></td><td><p>RS</p></td><td><p>007749/2018</p></td><td><p>MUNICIPIO DE CRISTAL</p></td><td><p>160</p></td></tr><tr><td><p>9º</p></td><td><p>RS</p></td><td><p>000540/2018</p></td><td><p>MUNICIPIO DE SAO MARTINHO DA SERRA</p></td><td><p>160</p></td></tr><tr><td><p>10º</p></td><td><p>RS</p></td><td><p>007420/2018</p></td><td><p>MUNICIPIO DE VITORIA DAS MISSOES</p></td><td><p>160</p></td></tr><tr><td><p>11º</p></td><td><p>RS</p></td><td><p>006803/2018</p></td><td><p>MUNICIPIO DE FONTOURA XAVIER</p></td><td><p>160</p></td></tr><tr><td><p>12º</p></td><td><p>RS</p></td><td><p>001174/2018</p></td><td><p>MUNICIPIO DE BOA VISTA DAS MISSOES</p></td><td><p>160</p></td></tr><tr><td><p>13º</p></td><td><p>RS</p></td><td><p>006205/2018</p></td><td><p>MUNICIPIO DE MACAMBARA</p></td><td><p>160</p></td></tr><tr><td><p>14º</p></td><td><p>RS</p></td><td><p>008198/2018</p></td><td><p>MUNICIPIO DE SAO FRANCISCO DE PAULA</p></td><td><p>160</p></td></tr><tr><td><p>15º</p></td><td><p>RS</p></td><td><p>000802/2018</p></td><td><p>MUNICIPIO DE ACEGUA</p></td><td><p>160</p></td></tr><tr><td><p>16º</p></td><td><p>RS</p></td><td><p>008075/2018</p></td><td><p>MUNICIPIO DE TRINDADE DO SUL</p></td><td><p>160</p></td></tr><tr><td><p>17º</p></td><td><p>RS</p></td><td><p>000337/2018</p></td><td><p>MUNICIPIO DE MULITERNO</p></td><td><p>160</p></td></tr><tr><td><p>18º</p></td><td><p>RS</p></td><td><p>007604/2018</p></td><td><p>MUNICIPIO DE BOSSOROCA</p></td><td><p>160</p></td></tr><tr><td><p>19º</p></td><td><p>RS</p></td><td><p>006783/2018</p></td><td><p>MUNICIPIO DE BALNEARIO PINHAL</p></td><td><p>160</p></td></tr><tr><td><p>20º</p></td><td><p>RS</p></td><td><p>007634/2018</p></td><td><p>MUNICIPIO DE SAO GABRIEL</p></td><td><p>160</p></td></tr><tr><td><p>21º</p></td><td><p>RS</p></td><td><p>007621/2018</p></td><td><p>MUNICIPIO DE CACAPAVA DO SUL</p></td><td><p>140</p></td></tr><tr><td><p>22º</p></td><td><p>RS</p></td><td><p>007248/2018</p></td><td><p>MUNICIPIO DE DOUTOR MAURICIO CARDOSO</p></td><td><p>140</p></td></tr><tr><td><p>23º</p></td><td><p>RS</p></td><td><p>000311/2018</p></td><td><p>MUNICIPIO DE CHUI</p></td><td><p>140</p></td></tr><tr><td><p>24º</p></td><td><p>RS</p></td><td><p>001154/2018</p></td><td><p>MUNICIPIO DE DERRUBADAS</p></td><td><p>140</p></td></tr><tr><td><p>25º</p></td><td><p>RS</p></td><td><p>004766/2018</p></td><td><p>MUNICIPIO DE CAMPOS BORGES</p></td><td><p>140</p></td></tr><tr><td><p>26º</p></td><td><p>RS</p></td><td><p>007533/2018</p></td><td><p>MUNICIPIO DE PAULO BENTO</p></td><td><p>140</p></td></tr><tr><td><p>27º</p></td><td><p>RS</p></td><td><p>001132/2018</p></td><td><p>MUNICIPIO DE PINHEIRINHO DO VALE</p></td><td><p>140</p></td></tr><tr><td><p>28º</p></td><td><p>RS</p></td><td><p>007997/2018</p></td><td><p>MUNICIPIO DE PORTAO</p></td><td><p>140</p></td></tr><tr><td><p>29º</p></td><td><p>RS</p></td><td><p>004941/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DO HERVAL</p></td><td><p>140</p></td></tr><tr><td><p>30º</p></td><td><p>RS</p></td><td><p>002256/2018</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DA PATRULHA</p></td><td><p>140</p></td></tr><tr><td><p>31º</p></td><td><p>RS</p></td><td><p>000080/2018</p></td><td><p>MUNICIPIO DE CIRIACO</p></td><td><p>140</p></td></tr><tr><td><p>32º</p></td><td><p>RS</p></td><td><p>001142/2018</p></td><td><p>MUNICIPIO DE PALMITINHO</p></td><td><p>140</p></td></tr><tr><td><p>33º</p></td><td><p>RS</p></td><td><p>006274/2018</p></td><td><p>MUNICIPIO DE SEBERI</p></td><td><p>140</p></td></tr><tr><td><p>34º</p></td><td><p>RS</p></td><td><p>005868/2018</p></td><td><p>MUNICIPIO DE MIRAGUAI</p></td><td><p>140</p></td></tr><tr><td><p>35º</p></td><td><p>RS</p></td><td><p>002228/2018</p></td><td><p>MUNICIPIO DE SANTA BARBARA DO SUL</p></td><td><p>140</p></td></tr><tr><td><p>36º</p></td><td><p>RS</p></td><td><p>006654/2018</p></td><td><p>MUNICIPIO DE SAPUCAIA DO SUL</p></td><td><p>140</p></td></tr><tr><td><p>37º</p></td><td><p>RS</p></td><td><p>001475/2018</p></td><td><p>MUNICIPIO DE SANTANA DO LIVRAMENTO</p></td><td><p>140</p></td></tr><tr><td><p>38º</p></td><td><p>RS</p></td><td><p>001609/2018</p></td><td><p>MUNICIPIO DE IPE</p></td><td><p>140</p></td></tr><tr><td><p>39º</p></td><td><p>RS</p></td><td><p>004846/2018</p></td><td><p>MUNICIPIO DE ROCA SALES</p></td><td><p>140</p></td></tr><tr><td><p>40º</p></td><td><p>RS</p></td><td><p>000714/2018</p></td><td><p>MUNICIPIO DE SOLEDADE</p></td><td><p>140</p></td></tr><tr><td><p>41º</p></td><td><p>RS</p></td><td><p>006849/2018</p></td><td><p>MUNICIPIO DE TRIUNFO</p></td><td><p>140</p></td></tr><tr><td><p>42º</p></td><td><p>RS</p></td><td><p>007311/2018</p></td><td><p>MUNICIPIO DE BARRA DO GUARITA</p></td><td><p>140</p></td></tr><tr><td><p>43º</p></td><td><p>RS</p></td><td><p>007990/2018</p></td><td><p>MUNICIPIO DE GUARANI DAS MISSOES</p></td><td><p>140</p></td></tr><tr><td><p>44º</p></td><td><p>RS</p></td><td><p>008524/2018</p></td><td><p>MUNICIPIO DE SAO LEOPOLDO</p></td><td><p>140</p></td></tr><tr><td><p>45º</p></td><td><p>RS</p></td><td><p>007335/2018</p></td><td><p>MUNICIPIO DE BAGE</p></td><td><p>140</p></td></tr><tr><td><p>46º</p></td><td><p>RS</p></td><td><p>006461/2018</p></td><td><p>MUNICIPIO DE CAPAO DA CANOA</p></td><td><p>140</p></td></tr><tr><td><p>47º</p></td><td><p>RS</p></td><td><p>003512/2018</p></td><td><p>MUNICIPIO DE URUGUAIANA</p></td><td><p>140</p></td></tr><tr><td><p>48º</p></td><td><p>RS</p></td><td><p>006975/2018</p></td><td><p>MUNICIPIO DO RIO GRANDE</p></td><td><p>140</p></td></tr><tr><td><p>49º</p></td><td><p>RS</p></td><td><p>004242/2018</p></td><td><p>MUNICIPIO DE CHARQUEADAS</p></td><td><p>140</p></td></tr><tr><td><p>50º</p></td><td><p>RS</p></td><td><p>005180/2018</p></td><td><p>MUNICIPIO DE CANELA</p></td><td><p>140</p></td></tr><tr><td><p>51º</p></td><td><p>RS</p></td><td><p>007135/2018</p></td><td><p>MUNICIPIO DE ESTANCIA VELHA</p></td><td><p>140</p></td></tr><tr><td><p>52º</p></td><td><p>RS</p></td><td><p>005288/2018</p></td><td><p>MUNICIPIO DE TAPEJARA</p></td><td><p>140</p></td></tr><tr><td><p>53º</p></td><td><p>RS</p></td><td><p>007389/2018</p></td><td><p>MUNICIPIO DE FREDERICO WESTPHALEN</p></td><td><p>140</p></td></tr><tr><td><p>54º</p></td><td><p>RS</p></td><td><p>000461/2018</p></td><td><p>MUNICIPIO DE GRAMADO</p></td><td><p>140</p></td></tr><tr><td><p>55º</p></td><td><p>RS</p></td><td><p>006867/2018</p></td><td><p>MUNICIPIO DE PASSO FUNDO</p></td><td><p>140</p></td></tr><tr><td><p>56º</p></td><td><p>RS</p></td><td><p>000239/2018</p></td><td><p>MUNICIPIO DE LAJEADO</p></td><td><p>140</p></td></tr><tr><td><p>57º</p></td><td><p>RS</p></td><td><p>006118/2018</p></td><td><p>MUNICIPIO DE BENTO GONCALVES</p></td><td><p>140</p></td></tr><tr><td><p>58º</p></td><td><p>RS</p></td><td><p>008059/2018</p></td><td><p>MUNICIPIO DE IJUI</p></td><td><p>140</p></td></tr><tr><td><p>59º</p></td><td><p>RS</p></td><td><p>007837/2018</p></td><td><p>MUNICIPIO DE SANTA MARIA</p></td><td><p>140</p></td></tr><tr><td><p>60º</p></td><td><p>RS</p></td><td><p>002529/2018</p></td><td><p>MUNICIPIO DE PELOTAS</p></td><td><p>100</p></td></tr><tr><td><p>61º</p></td><td><p>RS</p></td><td><p>000181/2018</p></td><td><p>MUNICIPIO DE CANOAS</p></td><td><p>100</p></td></tr><tr><td><p>62º</p></td><td><p>RS</p></td><td><p>002576/2018</p></td><td><p>MUNICIPIO DE PORTO ALEGRE</p></td><td><p>40</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | RS | 007822/2018 | MUNICIPIO DE BARRA DO QUARAI | 210 |
+| 2º | RS | 005257/2018 | MUNICIPIO DE PIRAPO | 210 |
+| 3º | RS | 008070/2018 | MUNICIPIO DE JAQUIRANA | 160 |
+| 4º | RS | 001980/2018 | MUNICIPIO DE PASSA SETE | 160 |
+| 5º | RS | 006377/2018 | MUNICIPIO DE VALE DO SOL | 160 |
+| 6º | RS | 001122/2018 | MUNICIPIO DE CAPAO DO LEAO | 160 |
+| 7º | RS | 000224/2018 | MUNICIPIO DE PEDRAS ALTAS | 160 |
+| 8º | RS | 007749/2018 | MUNICIPIO DE CRISTAL | 160 |
+| 9º | RS | 000540/2018 | MUNICIPIO DE SAO MARTINHO DA SERRA | 160 |
+| 10º | RS | 007420/2018 | MUNICIPIO DE VITORIA DAS MISSOES | 160 |
+| 11º | RS | 006803/2018 | MUNICIPIO DE FONTOURA XAVIER | 160 |
+| 12º | RS | 001174/2018 | MUNICIPIO DE BOA VISTA DAS MISSOES | 160 |
+| 13º | RS | 006205/2018 | MUNICIPIO DE MACAMBARA | 160 |
+| 14º | RS | 008198/2018 | MUNICIPIO DE SAO FRANCISCO DE PAULA | 160 |
+| 15º | RS | 000802/2018 | MUNICIPIO DE ACEGUA | 160 |
+| 16º | RS | 008075/2018 | MUNICIPIO DE TRINDADE DO SUL | 160 |
+| 17º | RS | 000337/2018 | MUNICIPIO DE MULITERNO | 160 |
+| 18º | RS | 007604/2018 | MUNICIPIO DE BOSSOROCA | 160 |
+| 19º | RS | 006783/2018 | MUNICIPIO DE BALNEARIO PINHAL | 160 |
+| 20º | RS | 007634/2018 | MUNICIPIO DE SAO GABRIEL | 160 |
+| 21º | RS | 007621/2018 | MUNICIPIO DE CACAPAVA DO SUL | 140 |
+| 22º | RS | 007248/2018 | MUNICIPIO DE DOUTOR MAURICIO CARDOSO | 140 |
+| 23º | RS | 000311/2018 | MUNICIPIO DE CHUI | 140 |
+| 24º | RS | 001154/2018 | MUNICIPIO DE DERRUBADAS | 140 |
+| 25º | RS | 004766/2018 | MUNICIPIO DE CAMPOS BORGES | 140 |
+| 26º | RS | 007533/2018 | MUNICIPIO DE PAULO BENTO | 140 |
+| 27º | RS | 001132/2018 | MUNICIPIO DE PINHEIRINHO DO VALE | 140 |
+| 28º | RS | 007997/2018 | MUNICIPIO DE PORTAO | 140 |
+| 29º | RS | 004941/2018 | MUNICIPIO DE SAO JOSE DO HERVAL | 140 |
+| 30º | RS | 002256/2018 | MUNICIPIO DE SANTO ANTONIO DA PATRULHA | 140 |
+| 31º | RS | 000080/2018 | MUNICIPIO DE CIRIACO | 140 |
+| 32º | RS | 001142/2018 | MUNICIPIO DE PALMITINHO | 140 |
+| 33º | RS | 006274/2018 | MUNICIPIO DE SEBERI | 140 |
+| 34º | RS | 005868/2018 | MUNICIPIO DE MIRAGUAI | 140 |
+| 35º | RS | 002228/2018 | MUNICIPIO DE SANTA BARBARA DO SUL | 140 |
+| 36º | RS | 006654/2018 | MUNICIPIO DE SAPUCAIA DO SUL | 140 |
+| 37º | RS | 001475/2018 | MUNICIPIO DE SANTANA DO LIVRAMENTO | 140 |
+| 38º | RS | 001609/2018 | MUNICIPIO DE IPE | 140 |
+| 39º | RS | 004846/2018 | MUNICIPIO DE ROCA SALES | 140 |
+| 40º | RS | 000714/2018 | MUNICIPIO DE SOLEDADE | 140 |
+| 41º | RS | 006849/2018 | MUNICIPIO DE TRIUNFO | 140 |
+| 42º | RS | 007311/2018 | MUNICIPIO DE BARRA DO GUARITA | 140 |
+| 43º | RS | 007990/2018 | MUNICIPIO DE GUARANI DAS MISSOES | 140 |
+| 44º | RS | 008524/2018 | MUNICIPIO DE SAO LEOPOLDO | 140 |
+| 45º | RS | 007335/2018 | MUNICIPIO DE BAGE | 140 |
+| 46º | RS | 006461/2018 | MUNICIPIO DE CAPAO DA CANOA | 140 |
+| 47º | RS | 003512/2018 | MUNICIPIO DE URUGUAIANA | 140 |
+| 48º | RS | 006975/2018 | MUNICIPIO DO RIO GRANDE | 140 |
+| 49º | RS | 004242/2018 | MUNICIPIO DE CHARQUEADAS | 140 |
+| 50º | RS | 005180/2018 | MUNICIPIO DE CANELA | 140 |
+| 51º | RS | 007135/2018 | MUNICIPIO DE ESTANCIA VELHA | 140 |
+| 52º | RS | 005288/2018 | MUNICIPIO DE TAPEJARA | 140 |
+| 53º | RS | 007389/2018 | MUNICIPIO DE FREDERICO WESTPHALEN | 140 |
+| 54º | RS | 000461/2018 | MUNICIPIO DE GRAMADO | 140 |
+| 55º | RS | 006867/2018 | MUNICIPIO DE PASSO FUNDO | 140 |
+| 56º | RS | 000239/2018 | MUNICIPIO DE LAJEADO | 140 |
+| 57º | RS | 006118/2018 | MUNICIPIO DE BENTO GONCALVES | 140 |
+| 58º | RS | 008059/2018 | MUNICIPIO DE IJUI | 140 |
+| 59º | RS | 007837/2018 | MUNICIPIO DE SANTA MARIA | 140 |
+| 60º | RS | 002529/2018 | MUNICIPIO DE PELOTAS | 100 |
+| 61º | RS | 000181/2018 | MUNICIPIO DE CANOAS | 100 |
+| 62º | RS | 002576/2018 | MUNICIPIO DE PORTO ALEGRE | 40 |
 
 SANTA CATARINA:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>SC</p></td><td><p>007338/2018</p></td><td><p>MUNICIPIO DE CALMON</p></td><td><p>160</p></td></tr><tr><td><p>2º</p></td><td><p>SC</p></td><td><p>000020/2018</p></td><td><p>MUNICIPIO DE LEBON REGIS</p></td><td><p>160</p></td></tr><tr><td><p>3º</p></td><td><p>SC</p></td><td><p>000497/2018</p></td><td><p>MUNICIPIO DE MONTE CASTELO</p></td><td><p>160</p></td></tr><tr><td><p>4º</p></td><td><p>SC</p></td><td><p>005292/2018</p></td><td><p>MUNICIPIO DE MAJOR VIEIRA</p></td><td><p>160</p></td></tr><tr><td><p>5º</p></td><td><p>SC</p></td><td><p>005894/2018</p></td><td><p>MUNICIPIO DE ABELARDO LUZ</p></td><td><p>160</p></td></tr><tr><td><p>6º</p></td><td><p>SC</p></td><td><p>005988/2018</p></td><td><p>MUNICIPIO DE RIO DAS ANTAS</p></td><td><p>160</p></td></tr><tr><td><p>7º</p></td><td><p>SC</p></td><td><p>007941/2018</p></td><td><p>MUNICIPIO DE IRINEOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>8º</p></td><td><p>SC</p></td><td><p>005598/2018</p></td><td><p>MUNICIPIO DE MIRIM DOCE</p></td><td><p>140</p></td></tr><tr><td><p>9º</p></td><td><p>SC</p></td><td><p>007397/2018</p></td><td><p>MUNICIPIO DE IBICARE</p></td><td><p>140</p></td></tr><tr><td><p>10º</p></td><td><p>SC</p></td><td><p>011254/2018</p></td><td><p>APIUNA PREFEITURA MUNICIPAL</p></td><td><p>140</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | SC | 007338/2018 | MUNICIPIO DE CALMON | 160 |
+| 2º | SC | 000020/2018 | MUNICIPIO DE LEBON REGIS | 160 |
+| 3º | SC | 000497/2018 | MUNICIPIO DE MONTE CASTELO | 160 |
+| 4º | SC | 005292/2018 | MUNICIPIO DE MAJOR VIEIRA | 160 |
+| 5º | SC | 005894/2018 | MUNICIPIO DE ABELARDO LUZ | 160 |
+| 6º | SC | 005988/2018 | MUNICIPIO DE RIO DAS ANTAS | 160 |
+| 7º | SC | 007941/2018 | MUNICIPIO DE IRINEOPOLIS | 160 |
+| 8º | SC | 005598/2018 | MUNICIPIO DE MIRIM DOCE | 140 |
+| 9º | SC | 007397/2018 | MUNICIPIO DE IBICARE | 140 |
+| 10º | SC | 011254/2018 | APIUNA PREFEITURA MUNICIPAL | 140 |
 
-<table><tr><td><p>11º</p></td><td><p>SC</p></td><td><p>007337/2018</p></td><td><p>MUNICIPIO DE CATANDUVAS</p></td><td><p>140</p></td></tr><tr><td><p>12º</p></td><td><p>SC</p></td><td><p>008407/2018</p></td><td><p>MUNICIPIO DE CURITIBANOS</p></td><td><p>140</p></td></tr><tr><td><p>13º</p></td><td><p>SC</p></td><td><p>008194/2018</p></td><td><p>MUNICIPIO DE IRACEMINHA</p></td><td><p>140</p></td></tr><tr><td><p>14º</p></td><td><p>SC</p></td><td><p>006107/2018</p></td><td><p>MUNICIPIO DE AGROLANDIA</p></td><td><p>140</p></td></tr><tr><td><p>15º</p></td><td><p>SC</p></td><td><p>006748/2018</p></td><td><p>MUNICIPIO DE FRAIBURGO</p></td><td><p>140</p></td></tr><tr><td><p>16º</p></td><td><p>SC</p></td><td><p>001166/2018</p></td><td><p>MUNICIPIO DE CACADOR</p></td><td><p>140</p></td></tr><tr><td><p>17º</p></td><td><p>SC</p></td><td><p>000206/2018</p></td><td><p>MUNICIPIO DE PRESIDENTE NEREU</p></td><td><p>140</p></td></tr><tr><td><p>18º</p></td><td><p>SC</p></td><td><p>007127/2018</p></td><td><p>MUNICIPIO DE PALMITOS</p></td><td><p>140</p></td></tr><tr><td><p>19º</p></td><td><p>SC</p></td><td><p>006494/2018</p></td><td><p>MUNICIPIO DE ILHOTA</p></td><td><p>140</p></td></tr><tr><td><p>20º</p></td><td><p>SC</p></td><td><p>007056/2018</p></td><td><p>MORRO DA FUMACA PREFEITURA</p></td><td><p>140</p></td></tr><tr><td><p>21º</p></td><td><p>SC</p></td><td><p>008017/2018</p></td><td><p>MUNICIPIO DE ICARA</p></td><td><p>140</p></td></tr><tr><td><p>22º</p></td><td><p>SC</p></td><td><p>007618/2018</p></td><td><p>MUNICIPIO DE CAMPOS NOVOS</p></td><td><p>140</p></td></tr><tr><td><p>23º</p></td><td><p>SC</p></td><td><p>000969/2018</p></td><td><p>MUNICIPIO DE XAVANTINA</p></td><td><p>140</p></td></tr><tr><td><p>24º</p></td><td><p>SC</p></td><td><p>008327/2018</p></td><td><p>MUNICIPIO DE XAXIM</p></td><td><p>140</p></td></tr><tr><td><p>25º</p></td><td><p>SC</p></td><td><p>007649/2018</p></td><td><p>MUNICIPIO DE RANCHO QUEIMADO</p></td><td><p>140</p></td></tr><tr><td><p>26º</p></td><td><p>SC</p></td><td><p>007345/2018</p></td><td><p>MUNICIPIO DE FORQUILHINHA</p></td><td><p>140</p></td></tr><tr><td><p>27º</p></td><td><p>SC</p></td><td><p>007243/2018</p></td><td><p>MUNICIPIO DE GUABIRUBA</p></td><td><p>140</p></td></tr><tr><td><p>28º</p></td><td><p>SC</p></td><td><p>000193/2018</p></td><td><p>MUNICIPIO DE BALNEARIO DE PICARRAS</p></td><td><p>140</p></td></tr><tr><td><p>29º</p></td><td><p>SC</p></td><td><p>007688/2018</p></td><td><p>MUNICIPIO DE SCHROEDER</p></td><td><p>140</p></td></tr><tr><td><p>30º</p></td><td><p>SC</p></td><td><p>004031/2018</p></td><td><p>MUNICIPIO DE LAGES</p></td><td><p>140</p></td></tr><tr><td><p>31º</p></td><td><p>SC</p></td><td><p>007517/2018</p></td><td><p>MUNICIPIO DE INDAIAL</p></td><td><p>140</p></td></tr><tr><td><p>32º</p></td><td><p>SC</p></td><td><p>007341/2018</p></td><td><p>MUNICIPIO DE COCAL DO SUL</p></td><td><p>140</p></td></tr><tr><td><p>33º</p></td><td><p>SC</p></td><td><p>005518/2018</p></td><td><p>POMERODE PREFEITURA</p></td><td><p>140</p></td></tr><tr><td><p>34º</p></td><td><p>SC</p></td><td><p>005513/2018</p></td><td><p>MUNICIPIO DE RIO DO SUL</p></td><td><p>120</p></td></tr><tr><td><p>35º</p></td><td><p>SC</p></td><td><p>005283/2018</p></td><td><p>MUNICIPIO DE SAO JOSE</p></td><td><p>120</p></td></tr><tr><td><p>36º</p></td><td><p>SC</p></td><td><p>006482/2018</p></td><td><p>MUNICIPIO DE JOINVILLE</p></td><td><p>80</p></td></tr><tr><td><p>37º</p></td><td><p>SC</p></td><td><p>008331/2018</p></td><td><p>MUNICIPIO DE FLORIANOPOLIS</p></td><td><p>80</p></td></tr></table>
+| 11º | SC | 007337/2018 | MUNICIPIO DE CATANDUVAS | 140 |
+| --- | --- | --- | --- | --- |
+| 12º | SC | 008407/2018 | MUNICIPIO DE CURITIBANOS | 140 |
+| 13º | SC | 008194/2018 | MUNICIPIO DE IRACEMINHA | 140 |
+| 14º | SC | 006107/2018 | MUNICIPIO DE AGROLANDIA | 140 |
+| 15º | SC | 006748/2018 | MUNICIPIO DE FRAIBURGO | 140 |
+| 16º | SC | 001166/2018 | MUNICIPIO DE CACADOR | 140 |
+| 17º | SC | 000206/2018 | MUNICIPIO DE PRESIDENTE NEREU | 140 |
+| 18º | SC | 007127/2018 | MUNICIPIO DE PALMITOS | 140 |
+| 19º | SC | 006494/2018 | MUNICIPIO DE ILHOTA | 140 |
+| 20º | SC | 007056/2018 | MORRO DA FUMACA PREFEITURA | 140 |
+| 21º | SC | 008017/2018 | MUNICIPIO DE ICARA | 140 |
+| 22º | SC | 007618/2018 | MUNICIPIO DE CAMPOS NOVOS | 140 |
+| 23º | SC | 000969/2018 | MUNICIPIO DE XAVANTINA | 140 |
+| 24º | SC | 008327/2018 | MUNICIPIO DE XAXIM | 140 |
+| 25º | SC | 007649/2018 | MUNICIPIO DE RANCHO QUEIMADO | 140 |
+| 26º | SC | 007345/2018 | MUNICIPIO DE FORQUILHINHA | 140 |
+| 27º | SC | 007243/2018 | MUNICIPIO DE GUABIRUBA | 140 |
+| 28º | SC | 000193/2018 | MUNICIPIO DE BALNEARIO DE PICARRAS | 140 |
+| 29º | SC | 007688/2018 | MUNICIPIO DE SCHROEDER | 140 |
+| 30º | SC | 004031/2018 | MUNICIPIO DE LAGES | 140 |
+| 31º | SC | 007517/2018 | MUNICIPIO DE INDAIAL | 140 |
+| 32º | SC | 007341/2018 | MUNICIPIO DE COCAL DO SUL | 140 |
+| 33º | SC | 005518/2018 | POMERODE PREFEITURA | 140 |
+| 34º | SC | 005513/2018 | MUNICIPIO DE RIO DO SUL | 120 |
+| 35º | SC | 005283/2018 | MUNICIPIO DE SAO JOSE | 120 |
+| 36º | SC | 006482/2018 | MUNICIPIO DE JOINVILLE | 80 |
+| 37º | SC | 008331/2018 | MUNICIPIO DE FLORIANOPOLIS | 80 |
 
 SERGIPE:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>SE</p></td><td><p>006056/2018</p></td><td><p>MONTE ALEGRE DE SERGIPE PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>2°</p></td><td><p>SE</p></td><td><p>006934/2018</p></td><td><p>MUNICIPIO DE GARARU</p></td><td><p>180</p></td></tr><tr><td><p>3º</p></td><td><p>SE</p></td><td><p>004680/2018</p></td><td><p>INDIAROBA PREFEITURA</p></td><td><p>180</p></td></tr><tr><td><p>4º</p></td><td><p>SE</p></td><td><p>007833/2018</p></td><td><p>MUNICIPIO DE LAGARTO</p></td><td><p>160</p></td></tr><tr><td><p>5º</p></td><td><p>SE</p></td><td><p>003098/2018</p></td><td><p>MUNICIPIO DE CARMOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>6º</p></td><td><p>SE</p></td><td><p>007742/2018</p></td><td><p>MUNICIPIO DE ESTANCIA</p></td><td><p>160</p></td></tr><tr><td><p>7º</p></td><td><p>SE</p></td><td><p>006988/2018</p></td><td><p>MUNICIPIO DE SAO CRISTOVAO</p></td><td><p>160</p></td></tr><tr><td><p>8º</p></td><td><p>SE</p></td><td><p>007098/2018</p></td><td><p>MUNICIPIO DE NOSSA SENHORA DO SOCORRO</p></td><td><p>160</p></td></tr><tr><td><p>9º</p></td><td><p>SE</p></td><td><p>008518/2018</p></td><td><p>ESTADO DE SERGIPE</p></td><td><p>152</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | SE | 006056/2018 | MONTE ALEGRE DE SERGIPE PREFEITURA | 180 |
+| 2° | SE | 006934/2018 | MUNICIPIO DE GARARU | 180 |
+| 3º | SE | 004680/2018 | INDIAROBA PREFEITURA | 180 |
+| 4º | SE | 007833/2018 | MUNICIPIO DE LAGARTO | 160 |
+| 5º | SE | 003098/2018 | MUNICIPIO DE CARMOPOLIS | 160 |
+| 6º | SE | 007742/2018 | MUNICIPIO DE ESTANCIA | 160 |
+| 7º | SE | 006988/2018 | MUNICIPIO DE SAO CRISTOVAO | 160 |
+| 8º | SE | 007098/2018 | MUNICIPIO DE NOSSA SENHORA DO SOCORRO | 160 |
+| 9º | SE | 008518/2018 | ESTADO DE SERGIPE | 152 |
 
 SÃO PAULO:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>SP</p></td><td><p>000590/2018</p></td><td><p>MUNICIPIO DE RIBEIRAO CORRENTE</p></td><td><p>190</p></td></tr><tr><td><p>2º</p></td><td><p>SP</p></td><td><p>008189/2018</p></td><td><p>MUNICIPIO DE NARANDIBA</p></td><td><p>190</p></td></tr><tr><td><p>3º</p></td><td><p>SP</p></td><td><p>008208/2018</p></td><td><p>MUNICIPIO DE PARDINHO</p></td><td><p>190</p></td></tr><tr><td><p>4º</p></td><td><p>SP</p></td><td><p>007751/2018</p></td><td><p>MUNICIPIO DE SALESOPOLIS</p></td><td><p>190</p></td></tr><tr><td><p>5º</p></td><td><p>SP</p></td><td><p>004780/2018</p></td><td><p>MUNICIPIO DE ENGENHEIRO COELHO</p></td><td><p>190</p></td></tr><tr><td><p>6º</p></td><td><p>SP</p></td><td><p>000235/2018</p></td><td><p>MUNICIPIO DE PRESIDENTE VENCESLAU</p></td><td><p>190</p></td></tr><tr><td><p>7º</p></td><td><p>SP</p></td><td><p>004957/2018</p></td><td><p>MUNICIPIO DE SETE BARRAS</p></td><td><p>160</p></td></tr><tr><td><p>8º</p></td><td><p>SP</p></td><td><p>000143/2018</p></td><td><p>MUNICIPIO DE MARABA PAULISTA</p></td><td><p>160</p></td></tr><tr><td><p>9º</p></td><td><p>SP</p></td><td><p>007986/2018</p></td><td><p>MUNICIPIO DE NAZARE PAULISTA</p></td><td><p>160</p></td></tr><tr><td><p>10º</p></td><td><p>SP</p></td><td><p>010691/2018</p></td><td><p>MUNICIPIO DE ITAOCA</p></td><td><p>160</p></td></tr><tr><td><p>11º</p></td><td><p>SP</p></td><td><p>006781/2018</p></td><td><p>MUNICIPIO DE CANITAR</p></td><td><p>160</p></td></tr><tr><td><p>12º</p></td><td><p>SP</p></td><td><p>004802/2018</p></td><td><p>SAO JOSE DO BARREIRO PREFEITURA</p></td><td><p>160</p></td></tr><tr><td><p>13º</p></td><td><p>SP</p></td><td><p>006779/2018</p></td><td><p>MUNICIPIO DE ARANDU</p></td><td><p>160</p></td></tr><tr><td><p>14º</p></td><td><p>SP</p></td><td><p>001214/2018</p></td><td><p>MUNICIPIO DE ALVARO DE CARVALHO</p></td><td><p>160</p></td></tr><tr><td><p>15º</p></td><td><p>SP</p></td><td><p>007951/2018</p></td><td><p>PREFEITURA MUNICIPAL DE SAO JOSE DA BELA VISTA</p></td><td><p>160</p></td></tr><tr><td><p>16º</p></td><td><p>SP</p></td><td><p>006106/2018</p></td><td><p>MUNICIPIO DE ITABERA</p></td><td><p>160</p></td></tr><tr><td><p>17º</p></td><td><p>SP</p></td><td><p>003257/2018</p></td><td><p>MUNICIPIO DE CABRALIA PAULISTA</p></td><td><p>160</p></td></tr><tr><td><p>18º</p></td><td><p>SP</p></td><td><p>006736/2018</p></td><td><p>MUNICIPIO DE CAJATI</p></td><td><p>160</p></td></tr><tr><td><p>19º</p></td><td><p>SP</p></td><td><p>000227/2018</p></td><td><p>MUNICIPIO DE PEDRO DE TOLEDO</p></td><td><p>160</p></td></tr><tr><td><p>20º</p></td><td><p>SP</p></td><td><p>000631/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DO RIO PRETO</p></td><td><p>150</p></td></tr><tr><td><p>21º</p></td><td><p>SP</p></td><td><p>004127/2018</p></td><td><p>MUNICIPIO DE LUIZIANIA</p></td><td><p>140</p></td></tr><tr><td><p>22º</p></td><td><p>SP</p></td><td><p>003533/2018</p></td><td><p>MUNICIPIO DE FERNAO</p></td><td><p>140</p></td></tr><tr><td><p>23º</p></td><td><p>SP</p></td><td><p>006936/2018</p></td><td><p>MUNICIPIO DE ITARARE</p></td><td><p>140</p></td></tr><tr><td><p>24º</p></td><td><p>SP</p></td><td><p>008130/2018</p></td><td><p>MUNICIPIO DE FRANCISCO MORATO</p></td><td><p>140</p></td></tr><tr><td><p>25º</p></td><td><p>SP</p></td><td><p>005145/2018</p></td><td><p>MUNICIPIO DE BOREBI</p></td><td><p>140</p></td></tr><tr><td><p>26º</p></td><td><p>SP</p></td><td><p>003374/2018</p></td><td><p>MUNICIPIO DE CAMPOS NOVOS PAULISTA</p></td><td><p>140</p></td></tr><tr><td><p>27º</p></td><td><p>SP</p></td><td><p>003605/2018</p></td><td><p>MUNICIPIO DE GALIA</p></td><td><p>140</p></td></tr><tr><td><p>28º</p></td><td><p>SP</p></td><td><p>007534/2018</p></td><td><p>MUNICIPIO DE TAIACU</p></td><td><p>140</p></td></tr><tr><td><p>29º</p></td><td><p>SP</p></td><td><p>007626/2018</p></td><td><p>MUNICIPIO DE APIAI</p></td><td><p>140</p></td></tr><tr><td><p>30º</p></td><td><p>SP</p></td><td><p>004684/2018</p></td><td><p>URU PREFEITURA</p></td><td><p>140</p></td></tr><tr><td><p>31º</p></td><td><p>SP</p></td><td><p>000216/2018</p></td><td><p>MUNICIPIO DE FLORINEA</p></td><td><p>140</p></td></tr><tr><td><p>32º</p></td><td><p>SP</p></td><td><p>003737/2018</p></td><td><p>MUNICIPIO DE GUARANTA</p></td><td><p>140</p></td></tr><tr><td><p>33º</p></td><td><p>SP</p></td><td><p>000531/2018</p></td><td><p>MUNICIPIO DE BOM JESUS DOS PERDOES</p></td><td><p>140</p></td></tr><tr><td><p>34º</p></td><td><p>SP</p></td><td><p>004083/2018</p></td><td><p>MUNICIPIO DE JULIO MESQUITA</p></td><td><p>140</p></td></tr><tr><td><p>35º</p></td><td><p>SP</p></td><td><p>004669/2018</p></td><td><p>MUNICIPIO DE OCAUCU</p></td><td><p>140</p></td></tr><tr><td><p>36º</p></td><td><p>SP</p></td><td><p>003634/2018</p></td><td><p>MUNICIPIO DE GETULINA</p></td><td><p>140</p></td></tr><tr><td><p>37º</p></td><td><p>SP</p></td><td><p>007620/2018</p></td><td><p>MUNICIPIO DE PARANAPANEMA</p></td><td><p>140</p></td></tr><tr><td><p>38º</p></td><td><p>SP</p></td><td><p>004672/2018</p></td><td><p>MUNICIPIO DE PAULISTANIA</p></td><td><p>140</p></td></tr><tr><td><p>39º</p></td><td><p>SP</p></td><td><p>006768/2018</p></td><td><p>MUNICIPIO DE PLATINA</p></td><td><p>140</p></td></tr><tr><td><p>40º</p></td><td><p>SP</p></td><td><p>004681/2018</p></td><td><p>MUNICIPIO DE SALMOURAO</p></td><td><p>140</p></td></tr><tr><td><p>41º</p></td><td><p>SP</p></td><td><p>011362/2018</p></td><td><p>MUNICIPIO DE PARAIBUNA</p></td><td><p>140</p></td></tr><tr><td><p>42º</p></td><td><p>SP</p></td><td><p>007359/2018</p></td><td><p>MUNICIPIO DE GUARIBA</p></td><td><p>140</p></td></tr><tr><td><p>43º</p></td><td><p>SP</p></td><td><p>001903/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DAS DUAS PONTES</p></td><td><p>140</p></td></tr><tr><td><p>44º</p></td><td><p>SP</p></td><td><p>004203/2018</p></td><td><p>MUNICIPIO DE LUTECIA</p></td><td><p>140</p></td></tr><tr><td><p>45º</p></td><td><p>SP</p></td><td><p>007455/2018</p></td><td><p>ICEM PREFEITURA</p></td><td><p>140</p></td></tr><tr><td><p>46º</p></td><td><p>SP</p></td><td><p>004428/2018</p></td><td><p>MUNICIPIO DE SAO BENTO DO SAPUCAI</p></td><td><p>140</p></td></tr><tr><td><p>47º</p></td><td><p>SP</p></td><td><p>007581/2018</p></td><td><p>MUNICIPIO DE CACONDE</p></td><td><p>140</p></td></tr><tr><td><p>48º</p></td><td><p>SP</p></td><td><p>007933/2018</p></td><td><p>MUNICIPIO DE ANHEMBI</p></td><td><p>140</p></td></tr><tr><td><p>49º</p></td><td><p>SP</p></td><td><p>000223/2018</p></td><td><p>MUNICIPIO DE UCHOA</p></td><td><p>140</p></td></tr><tr><td><p>50º</p></td><td><p>SP</p></td><td><p>004043/2018</p></td><td><p>MUNICIPIO DE ALVINLANDIA</p></td><td><p>140</p></td></tr><tr><td><p>51º</p></td><td><p>SP</p></td><td><p>008259/2018</p></td><td><p>MUNICIPIO DE PANORAMA</p></td><td><p>140</p></td></tr><tr><td><p>52º</p></td><td><p>SP</p></td><td><p>000183/2018</p></td><td><p>MUNICIPIO DE TACIBA</p></td><td><p>140</p></td></tr><tr><td><p>53º</p></td><td><p>SP</p></td><td><p>000502/2018</p></td><td><p>MUNICIPIO DE RINOPOLIS</p></td><td><p>140</p></td></tr><tr><td><p>54º</p></td><td><p>SP</p></td><td><p>004171/2018</p></td><td><p>MUNICIPIO DE LUPERCIO</p></td><td><p>140</p></td></tr><tr><td><p>55º</p></td><td><p>SP</p></td><td><p>003633/2018</p></td><td><p>PREFEITURA MUNICIPAL DE MIRANTE DO PARANAPANEMA</p></td><td><p>140</p></td></tr><tr><td><p>56º</p></td><td><p>SP</p></td><td><p>006767/2018</p></td><td><p>MUNICIPIO DE NOVA GUATAPORANGA</p></td><td><p>140</p></td></tr><tr><td><p>57º</p></td><td><p>SP</p></td><td><p>007956/2018</p></td><td><p>MUNICIPIO DE IGUAPE</p></td><td><p>140</p></td></tr><tr><td><p>58º</p></td><td><p>SP</p></td><td><p>000575/2018</p></td><td><p>MUNICIPIO DE FLORA RICA</p></td><td><p>140</p></td></tr><tr><td><p>59º</p></td><td><p>SP</p></td><td><p>003761/2018</p></td><td><p>MUNICIPIO DE HERCULANDIA</p></td><td><p>140</p></td></tr><tr><td><p>60º</p></td><td><p>SP</p></td><td><p>007661/2018</p></td><td><p>MUNICIPIO DE SABINO</p></td><td><p>140</p></td></tr><tr><td><p>61º</p></td><td><p>SP</p></td><td><p>007697/2018</p></td><td><p>MUNICIPIO DE GUAIMBE</p></td><td><p>140</p></td></tr><tr><td><p>62º</p></td><td><p>SP</p></td><td><p>008043/2018</p></td><td><p>MUNICIPIO DE TUIUTI</p></td><td><p>140</p></td></tr><tr><td><p>63º</p></td><td><p>SP</p></td><td><p>008186/2018</p></td><td><p>MUNICIPIO DE CHAVANTES</p></td><td><p>140</p></td></tr><tr><td><p>64º</p></td><td><p>SP</p></td><td><p>006875/2018</p></td><td><p>MUNICIPIO DE LARANJAL PAULISTA</p></td><td><p>140</p></td></tr><tr><td><p>65º</p></td><td><p>SP</p></td><td><p>007129/2018</p></td><td><p>MUNICIPIO DE SERRANA</p></td><td><p>140</p></td></tr><tr><td><p>66º</p></td><td><p>SP</p></td><td><p>000708/2018</p></td><td><p>MUNICIPIO DE ADOLFO</p></td><td><p>140</p></td></tr><tr><td><p>67º</p></td><td><p>SP</p></td><td><p>001854/2018</p></td><td><p>MUNICIPIO DE IPIGUA</p></td><td><p>140</p></td></tr><tr><td><p>68º</p></td><td><p>SP</p></td><td><p>004063/2018</p></td><td><p>MUNICIPIO DE BORBOREMA</p></td><td><p>140</p></td></tr><tr><td><p>69º</p></td><td><p>SP</p></td><td><p>005655/2018</p></td><td><p>MUNICIPIO DE ITAJOBI</p></td><td><p>140</p></td></tr><tr><td><p>70º</p></td><td><p>SP</p></td><td><p>006123/2018</p></td><td><p>MUNICIPIO DE BERTIOGA</p></td><td><p>140</p></td></tr><tr><td><p>71º</p></td><td><p>SP</p></td><td><p>004834/2018</p></td><td><p>MUNICIPIO DE LUIS ANTONIO</p></td><td><p>140</p></td></tr><tr><td><p>72º</p></td><td><p>SP</p></td><td><p>004811/2018</p></td><td><p>MUNICIPIO DE COLINA</p></td><td><p>140</p></td></tr><tr><td><p>73º</p></td><td><p>SP</p></td><td><p>005550/2018</p></td><td><p>MUNICIPIO DE GUARAREMA</p></td><td><p>140</p></td></tr><tr><td><p>74º</p></td><td><p>SP</p></td><td><p>007518/2018</p></td><td><p>MUNICIPIO DE GUARANI D&amp;#039;OESTE</p></td><td><p>140</p></td></tr><tr><td><p>75º</p></td><td><p>SP</p></td><td><p>008053/2018</p></td><td><p>MUNICIPIO DE SANTO EXPEDITO</p></td><td><p>140</p></td></tr><tr><td><p>76º</p></td><td><p>SP</p></td><td><p>004675/2018</p></td><td><p>MUNICIPIO DE PIACATU</p></td><td><p>140</p></td></tr><tr><td><p>77º</p></td><td><p>SP</p></td><td><p>004107/2018</p></td><td><p>MUNICIPIO DE LUCIANOPOLIS</p></td><td><p>140</p></td></tr><tr><td><p>78º</p></td><td><p>SP</p></td><td><p>005600/2018</p></td><td><p>MUNICIPIO DE BANANAL</p></td><td><p>140</p></td></tr><tr><td><p>79º</p></td><td><p>SP</p></td><td><p>000199/2018</p></td><td><p>MUNICIPIO DE CRISTAIS PAULISTA</p></td><td><p>140</p></td></tr><tr><td><p>80º</p></td><td><p>SP</p></td><td><p>000204/2018</p></td><td><p>MUNICIPIO DE DIVINOLANDIA</p></td><td><p>140</p></td></tr><tr><td><p>81º</p></td><td><p>SP</p></td><td><p>005539/2018</p></td><td><p>MUNICIPIO DE NOVA INDEPENDENCIA</p></td><td><p>140</p></td></tr><tr><td><p>82º</p></td><td><p>SP</p></td><td><p>006202/2018</p></td><td><p>MUNICIPIO DE GLICERIO</p></td><td><p>140</p></td></tr><tr><td><p>83º</p></td><td><p>SP</p></td><td><p>003747/2018</p></td><td><p>MUNICIPIO DE ITAPEVI</p></td><td><p>140</p></td></tr><tr><td><p>84º</p></td><td><p>SP</p></td><td><p>011539/2018</p></td><td><p>MUNICIPIO DE EMBU DAS ARTES</p></td><td><p>140</p></td></tr><tr><td><p>85º</p></td><td><p>SP</p></td><td><p>008081/2018</p></td><td><p>MUNICIPIO DE CHARQUEADA</p></td><td><p>140</p></td></tr><tr><td><p>86º</p></td><td><p>SP</p></td><td><p>007405/2018</p></td><td><p>MUNICIPIO DE PARAPUA</p></td><td><p>140</p></td></tr><tr><td><p>87º</p></td><td><p>SP</p></td><td><p>001133/2018</p></td><td><p>MUNICIPIO DE PINDORAMA</p></td><td><p>140</p></td></tr><tr><td><p>88º</p></td><td><p>SP</p></td><td><p>006951/2018</p></td><td><p>ONDA VERDE PREFEITURA</p></td><td><p>140</p></td></tr><tr><td><p>89º</p></td><td><p>SP</p></td><td><p>007953/2018</p></td><td><p>MUNICIPIO DE DOURADO</p></td><td><p>140</p></td></tr><tr><td><p>90º</p></td><td><p>SP</p></td><td><p>006789/2018</p></td><td><p>MUNICIPIO DE CABREUVA</p></td><td><p>140</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | SP | 000590/2018 | MUNICIPIO DE RIBEIRAO CORRENTE | 190 |
+| 2º | SP | 008189/2018 | MUNICIPIO DE NARANDIBA | 190 |
+| 3º | SP | 008208/2018 | MUNICIPIO DE PARDINHO | 190 |
+| 4º | SP | 007751/2018 | MUNICIPIO DE SALESOPOLIS | 190 |
+| 5º | SP | 004780/2018 | MUNICIPIO DE ENGENHEIRO COELHO | 190 |
+| 6º | SP | 000235/2018 | MUNICIPIO DE PRESIDENTE VENCESLAU | 190 |
+| 7º | SP | 004957/2018 | MUNICIPIO DE SETE BARRAS | 160 |
+| 8º | SP | 000143/2018 | MUNICIPIO DE MARABA PAULISTA | 160 |
+| 9º | SP | 007986/2018 | MUNICIPIO DE NAZARE PAULISTA | 160 |
+| 10º | SP | 010691/2018 | MUNICIPIO DE ITAOCA | 160 |
+| 11º | SP | 006781/2018 | MUNICIPIO DE CANITAR | 160 |
+| 12º | SP | 004802/2018 | SAO JOSE DO BARREIRO PREFEITURA | 160 |
+| 13º | SP | 006779/2018 | MUNICIPIO DE ARANDU | 160 |
+| 14º | SP | 001214/2018 | MUNICIPIO DE ALVARO DE CARVALHO | 160 |
+| 15º | SP | 007951/2018 | PREFEITURA MUNICIPAL DE SAO JOSE DA BELA VISTA | 160 |
+| 16º | SP | 006106/2018 | MUNICIPIO DE ITABERA | 160 |
+| 17º | SP | 003257/2018 | MUNICIPIO DE CABRALIA PAULISTA | 160 |
+| 18º | SP | 006736/2018 | MUNICIPIO DE CAJATI | 160 |
+| 19º | SP | 000227/2018 | MUNICIPIO DE PEDRO DE TOLEDO | 160 |
+| 20º | SP | 000631/2018 | MUNICIPIO DE SAO JOSE DO RIO PRETO | 150 |
+| 21º | SP | 004127/2018 | MUNICIPIO DE LUIZIANIA | 140 |
+| 22º | SP | 003533/2018 | MUNICIPIO DE FERNAO | 140 |
+| 23º | SP | 006936/2018 | MUNICIPIO DE ITARARE | 140 |
+| 24º | SP | 008130/2018 | MUNICIPIO DE FRANCISCO MORATO | 140 |
+| 25º | SP | 005145/2018 | MUNICIPIO DE BOREBI | 140 |
+| 26º | SP | 003374/2018 | MUNICIPIO DE CAMPOS NOVOS PAULISTA | 140 |
+| 27º | SP | 003605/2018 | MUNICIPIO DE GALIA | 140 |
+| 28º | SP | 007534/2018 | MUNICIPIO DE TAIACU | 140 |
+| 29º | SP | 007626/2018 | MUNICIPIO DE APIAI | 140 |
+| 30º | SP | 004684/2018 | URU PREFEITURA | 140 |
+| 31º | SP | 000216/2018 | MUNICIPIO DE FLORINEA | 140 |
+| 32º | SP | 003737/2018 | MUNICIPIO DE GUARANTA | 140 |
+| 33º | SP | 000531/2018 | MUNICIPIO DE BOM JESUS DOS PERDOES | 140 |
+| 34º | SP | 004083/2018 | MUNICIPIO DE JULIO MESQUITA | 140 |
+| 35º | SP | 004669/2018 | MUNICIPIO DE OCAUCU | 140 |
+| 36º | SP | 003634/2018 | MUNICIPIO DE GETULINA | 140 |
+| 37º | SP | 007620/2018 | MUNICIPIO DE PARANAPANEMA | 140 |
+| 38º | SP | 004672/2018 | MUNICIPIO DE PAULISTANIA | 140 |
+| 39º | SP | 006768/2018 | MUNICIPIO DE PLATINA | 140 |
+| 40º | SP | 004681/2018 | MUNICIPIO DE SALMOURAO | 140 |
+| 41º | SP | 011362/2018 | MUNICIPIO DE PARAIBUNA | 140 |
+| 42º | SP | 007359/2018 | MUNICIPIO DE GUARIBA | 140 |
+| 43º | SP | 001903/2018 | MUNICIPIO DE SAO JOAO DAS DUAS PONTES | 140 |
+| 44º | SP | 004203/2018 | MUNICIPIO DE LUTECIA | 140 |
+| 45º | SP | 007455/2018 | ICEM PREFEITURA | 140 |
+| 46º | SP | 004428/2018 | MUNICIPIO DE SAO BENTO DO SAPUCAI | 140 |
+| 47º | SP | 007581/2018 | MUNICIPIO DE CACONDE | 140 |
+| 48º | SP | 007933/2018 | MUNICIPIO DE ANHEMBI | 140 |
+| 49º | SP | 000223/2018 | MUNICIPIO DE UCHOA | 140 |
+| 50º | SP | 004043/2018 | MUNICIPIO DE ALVINLANDIA | 140 |
+| 51º | SP | 008259/2018 | MUNICIPIO DE PANORAMA | 140 |
+| 52º | SP | 000183/2018 | MUNICIPIO DE TACIBA | 140 |
+| 53º | SP | 000502/2018 | MUNICIPIO DE RINOPOLIS | 140 |
+| 54º | SP | 004171/2018 | MUNICIPIO DE LUPERCIO | 140 |
+| 55º | SP | 003633/2018 | PREFEITURA MUNICIPAL DE MIRANTE DO PARANAPANEMA | 140 |
+| 56º | SP | 006767/2018 | MUNICIPIO DE NOVA GUATAPORANGA | 140 |
+| 57º | SP | 007956/2018 | MUNICIPIO DE IGUAPE | 140 |
+| 58º | SP | 000575/2018 | MUNICIPIO DE FLORA RICA | 140 |
+| 59º | SP | 003761/2018 | MUNICIPIO DE HERCULANDIA | 140 |
+| 60º | SP | 007661/2018 | MUNICIPIO DE SABINO | 140 |
+| 61º | SP | 007697/2018 | MUNICIPIO DE GUAIMBE | 140 |
+| 62º | SP | 008043/2018 | MUNICIPIO DE TUIUTI | 140 |
+| 63º | SP | 008186/2018 | MUNICIPIO DE CHAVANTES | 140 |
+| 64º | SP | 006875/2018 | MUNICIPIO DE LARANJAL PAULISTA | 140 |
+| 65º | SP | 007129/2018 | MUNICIPIO DE SERRANA | 140 |
+| 66º | SP | 000708/2018 | MUNICIPIO DE ADOLFO | 140 |
+| 67º | SP | 001854/2018 | MUNICIPIO DE IPIGUA | 140 |
+| 68º | SP | 004063/2018 | MUNICIPIO DE BORBOREMA | 140 |
+| 69º | SP | 005655/2018 | MUNICIPIO DE ITAJOBI | 140 |
+| 70º | SP | 006123/2018 | MUNICIPIO DE BERTIOGA | 140 |
+| 71º | SP | 004834/2018 | MUNICIPIO DE LUIS ANTONIO | 140 |
+| 72º | SP | 004811/2018 | MUNICIPIO DE COLINA | 140 |
+| 73º | SP | 005550/2018 | MUNICIPIO DE GUARAREMA | 140 |
+| 74º | SP | 007518/2018 | MUNICIPIO DE GUARANI D&amp;#039;OESTE | 140 |
+| 75º | SP | 008053/2018 | MUNICIPIO DE SANTO EXPEDITO | 140 |
+| 76º | SP | 004675/2018 | MUNICIPIO DE PIACATU | 140 |
+| 77º | SP | 004107/2018 | MUNICIPIO DE LUCIANOPOLIS | 140 |
+| 78º | SP | 005600/2018 | MUNICIPIO DE BANANAL | 140 |
+| 79º | SP | 000199/2018 | MUNICIPIO DE CRISTAIS PAULISTA | 140 |
+| 80º | SP | 000204/2018 | MUNICIPIO DE DIVINOLANDIA | 140 |
+| 81º | SP | 005539/2018 | MUNICIPIO DE NOVA INDEPENDENCIA | 140 |
+| 82º | SP | 006202/2018 | MUNICIPIO DE GLICERIO | 140 |
+| 83º | SP | 003747/2018 | MUNICIPIO DE ITAPEVI | 140 |
+| 84º | SP | 011539/2018 | MUNICIPIO DE EMBU DAS ARTES | 140 |
+| 85º | SP | 008081/2018 | MUNICIPIO DE CHARQUEADA | 140 |
+| 86º | SP | 007405/2018 | MUNICIPIO DE PARAPUA | 140 |
+| 87º | SP | 001133/2018 | MUNICIPIO DE PINDORAMA | 140 |
+| 88º | SP | 006951/2018 | ONDA VERDE PREFEITURA | 140 |
+| 89º | SP | 007953/2018 | MUNICIPIO DE DOURADO | 140 |
+| 90º | SP | 006789/2018 | MUNICIPIO DE CABREUVA | 140 |
 
-<table><tr><td><p>91º</p></td><td><p>SP</p></td><td><p>002358/2018</p></td><td><p>MUNICIPIO DE NOVA GRANADA</p></td><td><p>140</p></td></tr><tr><td><p>92º</p></td><td><p>SP</p></td><td><p>005954/2018</p></td><td><p>MUNICIPIO DE ESTRELA DO NORTE</p></td><td><p>140</p></td></tr><tr><td><p>93º</p></td><td><p>SP</p></td><td><p>007555/2018</p></td><td><p>MUNICIPIO DE MACEDONIA</p></td><td><p>140</p></td></tr><tr><td><p>94º</p></td><td><p>SP</p></td><td><p>011232/2018</p></td><td><p>MUNICIPIO DE SANTOPOLIS DO AGUAPEI</p></td><td><p>140</p></td></tr><tr><td><p>95º</p></td><td><p>SP</p></td><td><p>006773/2018</p></td><td><p>MUNICIPIO DE MONTE CASTELO</p></td><td><p>140</p></td></tr><tr><td><p>96º</p></td><td><p>SP</p></td><td><p>008193/2018</p></td><td><p>MUNICIPIO DE LINDOIA</p></td><td><p>140</p></td></tr><tr><td><p>97º</p></td><td><p>SP</p></td><td><p>007601/2018</p></td><td><p>MUNICIPIO DE BOCAINA</p></td><td><p>140</p></td></tr><tr><td><p>98º</p></td><td><p>SP</p></td><td><p>007892/2018</p></td><td><p>MUNICIPIO DE ITAPECERICA DA SERRA</p></td><td><p>140</p></td></tr><tr><td><p>99º</p></td><td><p>SP</p></td><td><p>006561/2018</p></td><td><p>MUNICIPIO DE MIRA ESTRELA</p></td><td><p>140</p></td></tr><tr><td><p>100º</p></td><td><p>SP</p></td><td><p>000182/2018</p></td><td><p>MUNICIPIO DE MENDONCA</p></td><td><p>140</p></td></tr><tr><td><p>101º</p></td><td><p>SP</p></td><td><p>004082/2018</p></td><td><p>MUNICIPIO DE AREALVA</p></td><td><p>140</p></td></tr><tr><td><p>102º</p></td><td><p>SP</p></td><td><p>001415/2018</p></td><td><p>MUNICIPIO DE ITAPOLIS</p></td><td><p>140</p></td></tr><tr><td><p>103º</p></td><td><p>SP</p></td><td><p>005522/2018</p></td><td><p>MUNICIPIO DE LEME</p></td><td><p>140</p></td></tr><tr><td><p>104º</p></td><td><p>SP</p></td><td><p>005943/2018</p></td><td><p>MUNICIPIO DE AMERICO DE CAMPOS</p></td><td><p>140</p></td></tr><tr><td><p>105º</p></td><td><p>SP</p></td><td><p>007181/2018</p></td><td><p>MUNICIPIO DE IACANGA</p></td><td><p>140</p></td></tr><tr><td><p>106º</p></td><td><p>SP</p></td><td><p>005816/2018</p></td><td><p>MUNICIPIO DE URUPES</p></td><td><p>140</p></td></tr><tr><td><p>107º</p></td><td><p>SP</p></td><td><p>007612/2018</p></td><td><p>MUNICIPIO DE SAO JOAO DE IRACEMA</p></td><td><p>140</p></td></tr><tr><td><p>108º</p></td><td><p>SP</p></td><td><p>007100/2018</p></td><td><p>MUNICIPIO DE TANABI</p></td><td><p>140</p></td></tr><tr><td><p>109º</p></td><td><p>SP</p></td><td><p>007412/2018</p></td><td><p>MUNICIPIO DE TAQUARITINGA</p></td><td><p>140</p></td></tr><tr><td><p>110º</p></td><td><p>SP</p></td><td><p>003221/2018</p></td><td><p>MUNICIPIO DE OSCAR BRESSANE</p></td><td><p>140</p></td></tr><tr><td><p>111º</p></td><td><p>SP</p></td><td><p>000060/2018</p></td><td><p>MUNICIPIO DE CATIGUA</p></td><td><p>140</p></td></tr><tr><td><p>112º</p></td><td><p>SP</p></td><td><p>008125/2018</p></td><td><p>MUNICIPIO DE BASTOS</p></td><td><p>140</p></td></tr><tr><td><p>113º</p></td><td><p>SP</p></td><td><p>000855/2018</p></td><td><p>MUNICIPIO DE GUARUJA</p></td><td><p>140</p></td></tr><tr><td><p>114º</p></td><td><p>SP</p></td><td><p>001284/2018</p></td><td><p>MUNICIPIO DE TARUMA</p></td><td><p>140</p></td></tr><tr><td><p>115º</p></td><td><p>SP</p></td><td><p>005800/2018</p></td><td><p>MUNICIPIO DE NOVO HORIZONTE</p></td><td><p>140</p></td></tr><tr><td><p>116º</p></td><td><p>SP</p></td><td><p>008305/2018</p></td><td><p>MUNICIPIO DE GUAIRA</p></td><td><p>140</p></td></tr><tr><td><p>117º</p></td><td><p>SP</p></td><td><p>000327/2018</p></td><td><p>MUNICIPIO DE BORACEIA</p></td><td><p>140</p></td></tr><tr><td><p>118º</p></td><td><p>SP</p></td><td><p>004685/2018</p></td><td><p>MUNICIPIO DE VERA CRUZ</p></td><td><p>140</p></td></tr><tr><td><p>119º</p></td><td><p>SP</p></td><td><p>007491/2018</p></td><td><p>MUNICIPIO DE MONGAGUA</p></td><td><p>140</p></td></tr><tr><td><p>120º</p></td><td><p>SP</p></td><td><p>007209/2018</p></td><td><p>MUNICIPIO DE REGISTRO</p></td><td><p>140</p></td></tr><tr><td><p>121º</p></td><td><p>SP</p></td><td><p>003981/2018</p></td><td><p>MUNICIPIO DE PRAIA GRANDE</p></td><td><p>140</p></td></tr><tr><td><p>122º</p></td><td><p>SP</p></td><td><p>004679/2018</p></td><td><p>MUNICIPIO DE PONGAI</p></td><td><p>140</p></td></tr><tr><td><p>123º</p></td><td><p>SP</p></td><td><p>006758/2018</p></td><td><p>MUNICIPIO DE AGUAS DE SANTA BARBARA</p></td><td><p>140</p></td></tr><tr><td><p>124º</p></td><td><p>SP</p></td><td><p>000142/2018</p></td><td><p>MUNICIPIO DE PRESIDENTE BERNARDES</p></td><td><p>140</p></td></tr><tr><td><p>125º</p></td><td><p>SP</p></td><td><p>007288/2018</p></td><td><p>MUNICIPIO DE CORDEIROPOLIS</p></td><td><p>140</p></td></tr><tr><td><p>126º</p></td><td><p>SP</p></td><td><p>000928/2018</p></td><td><p>MUNICIPIO DE ALVARES MACHADO</p></td><td><p>140</p></td></tr><tr><td><p>127º</p></td><td><p>SP</p></td><td><p>000188/2018</p></td><td><p>MUNICIPIO DE PIRAJU</p></td><td><p>140</p></td></tr><tr><td><p>128º</p></td><td><p>SP</p></td><td><p>008377/2018</p></td><td><p>MUNICIPIO DE MONTE ALEGRE DO SUL</p></td><td><p>140</p></td></tr><tr><td><p>129º</p></td><td><p>SP</p></td><td><p>007770/2018</p></td><td><p>MUNICIPIO DE PENAPOLIS</p></td><td><p>140</p></td></tr><tr><td><p>130º</p></td><td><p>SP</p></td><td><p>006515/2018</p></td><td><p>MUNICIPIO DE CARAGUATATUBA</p></td><td><p>140</p></td></tr><tr><td><p>131º</p></td><td><p>SP</p></td><td><p>004989/2018</p></td><td><p>MUNICIPIO DE DESCALVADO</p></td><td><p>140</p></td></tr><tr><td><p>132º</p></td><td><p>SP</p></td><td><p>005991/2018</p></td><td><p>MUNICIPIO DE SERTAOZINHO</p></td><td><p>140</p></td></tr><tr><td><p>133º</p></td><td><p>SP</p></td><td><p>001615/2018</p></td><td><p>MUNICIPIO DE PARAGUACU PAULISTA</p></td><td><p>140</p></td></tr><tr><td><p>134º</p></td><td><p>SP</p></td><td><p>005245/2018</p></td><td><p>MUNICIPIO DE ITUPEVA</p></td><td><p>140</p></td></tr><tr><td><p>135º</p></td><td><p>SP</p></td><td><p>008010/2018</p></td><td><p>MUNICIPIO DE SUMARE</p></td><td><p>140</p></td></tr><tr><td><p>136º</p></td><td><p>SP</p></td><td><p>001371/2018</p></td><td><p>MUNICIPIO DE BURITAMA</p></td><td><p>140</p></td></tr><tr><td><p>137º</p></td><td><p>SP</p></td><td><p>005671/2018</p></td><td><p>MUNICIPIO DE ITAPETININGA</p></td><td><p>140</p></td></tr><tr><td><p>138º</p></td><td><p>SP</p></td><td><p>003739/2018</p></td><td><p>PREFEITURA MUNICIPAL DE NOVA EUROPA</p></td><td><p>140</p></td></tr><tr><td><p>139º</p></td><td><p>SP</p></td><td><p>008228/2018</p></td><td><p>PREFEITURA MUNICIPAL DE ITUVERAVA</p></td><td><p>140</p></td></tr><tr><td><p>140º</p></td><td><p>SP</p></td><td><p>007976/2018</p></td><td><p>MUNICIPIO DE SUZANO</p></td><td><p>140</p></td></tr><tr><td><p>141º</p></td><td><p>SP</p></td><td><p>007915/2018</p></td><td><p>MUNICIPIO DE VOTORANTIM</p></td><td><p>140</p></td></tr><tr><td><p>142º</p></td><td><p>SP</p></td><td><p>002639/2018</p></td><td><p>MUNICIPIO DE IGARAPAVA</p></td><td><p>140</p></td></tr><tr><td><p>143º</p></td><td><p>SP</p></td><td><p>000369/2018</p></td><td><p>MUNICIPIO DE MONTE ALTO</p></td><td><p>140</p></td></tr><tr><td><p>144º</p></td><td><p>SP</p></td><td><p>004665/2018</p></td><td><p>MUNICIPIO DE GARCA</p></td><td><p>140</p></td></tr><tr><td><p>145º</p></td><td><p>SP</p></td><td><p>004670/2018</p></td><td><p>MUNICIPIO DE ORIENTE</p></td><td><p>140</p></td></tr><tr><td><p>146º</p></td><td><p>SP</p></td><td><p>005559/2018</p></td><td><p>MUNICIPIO DE TUPA</p></td><td><p>140</p></td></tr><tr><td><p>147º</p></td><td><p>SP</p></td><td><p>005873/2018</p></td><td><p>MUNICIPIO DE MONCOES</p></td><td><p>140</p></td></tr><tr><td><p>148º</p></td><td><p>SP</p></td><td><p>000042/2018</p></td><td><p>MUNICIPIO DE SALES OLIVEIRA</p></td><td><p>140</p></td></tr><tr><td><p>149º</p></td><td><p>SP</p></td><td><p>000149/2018</p></td><td><p>MUNICIPIO DE SAO SEBASTIAO</p></td><td><p>140</p></td></tr><tr><td><p>150º</p></td><td><p>SP</p></td><td><p>007978/2018</p></td><td><p>MUNICIPIO DE MATAO</p></td><td><p>140</p></td></tr><tr><td><p>151º</p></td><td><p>SP</p></td><td><p>000415/2018</p></td><td><p>MUNICIPIO DE PEDRINHAS PAULISTA</p></td><td><p>140</p></td></tr><tr><td><p>152º</p></td><td><p>SP</p></td><td><p>003236/2018</p></td><td><p>MUNICIPIO DE SAO JOSE DO RIO PARDO</p></td><td><p>140</p></td></tr><tr><td><p>153º</p></td><td><p>SP</p></td><td><p>007313/2018</p></td><td><p>MUNICIPIO DE MOGI-GUACU</p></td><td><p>140</p></td></tr><tr><td><p>154º</p></td><td><p>SP</p></td><td><p>007639/2018</p></td><td><p>MUNICIPIO DE ITATIBA</p></td><td><p>140</p></td></tr><tr><td><p>155º</p></td><td><p>SP</p></td><td><p>004835/2018</p></td><td><p>MUNICIPIO DE OURINHOS</p></td><td><p>140</p></td></tr><tr><td><p>156º</p></td><td><p>SP</p></td><td><p>008201/2018</p></td><td><p>MUNICIPIO DE BOITUVA</p></td><td><p>140</p></td></tr><tr><td><p>157º</p></td><td><p>SP</p></td><td><p>000312/2018</p></td><td><p>MUNICIPIO DE BEBEDOURO</p></td><td><p>140</p></td></tr><tr><td><p>158º</p></td><td><p>SP</p></td><td><p>005193/2018</p></td><td><p>MUNICIPIO DE RIBEIRAO PIRES</p></td><td><p>140</p></td></tr><tr><td><p>159º</p></td><td><p>SP</p></td><td><p>004425/2018</p></td><td><p>MUNICIPIO DE AMPARO</p></td><td><p>140</p></td></tr><tr><td><p>160º</p></td><td><p>SP</p></td><td><p>004965/2018</p></td><td><p>MUNICIPIO DE CATANDUVA</p></td><td><p>140</p></td></tr><tr><td><p>161º</p></td><td><p>SP</p></td><td><p>006368/2018</p></td><td><p>MUNICIPIO DE LINS</p></td><td><p>140</p></td></tr><tr><td><p>162º</p></td><td><p>SP</p></td><td><p>000018/2018</p></td><td><p>MUNICIPIO DE BARRETOS</p></td><td><p>140</p></td></tr><tr><td><p>163º</p></td><td><p>SP</p></td><td><p>008350/2018</p></td><td><p>CENTRO UNIVERSITARIO DE ADAMANTINA - UNIFAI</p></td><td><p>140</p></td></tr><tr><td><p>164º</p></td><td><p>SP</p></td><td><p>006590/2018</p></td><td><p>MUNICIPIO DE VOTUPORANGA</p></td><td><p>140</p></td></tr><tr><td><p>165º</p></td><td><p>SP</p></td><td><p>007403/2018</p></td><td><p>MUNICIPIO DE PAULINIA</p></td><td><p>140</p></td></tr><tr><td><p>166º</p></td><td><p>SP</p></td><td><p>001038/2018</p></td><td><p>MUNICIPIO DE SAO BERNARDO DO CAMPO</p></td><td><p>130</p></td></tr><tr><td><p>167º</p></td><td><p>SP</p></td><td><p>007814/2018</p></td><td><p>MUNICIPIO DE ASSIS</p></td><td><p>120</p></td></tr><tr><td><p>168º</p></td><td><p>SP</p></td><td><p>UFSCar</p></td><td><p>Universidade Federal de São Carlos</p></td><td><p>120</p></td></tr><tr><td><p>169º</p></td><td><p>SP</p></td><td><p>006432/2018</p></td><td><p>MUNICIPIO DE PRESIDENTE PRUDENTE</p></td><td><p>120</p></td></tr><tr><td><p>170º</p></td><td><p>SP</p></td><td><p>000139/2018</p></td><td><p>MUNICIPIO DE SANTANA DE PARNAIBA</p></td><td><p>120</p></td></tr><tr><td><p>171º</p></td><td><p>SP</p></td><td><p>007795/2018</p></td><td><p>MUNICIPIO DE SAO CAETANO DO SUL</p></td><td><p>120</p></td></tr><tr><td><p>172º</p></td><td><p>SP</p></td><td><p>005706/2018</p></td><td><p>MUNICIPIO DE ITAQUAQUECETUBA</p></td><td><p>100</p></td></tr><tr><td><p>173º</p></td><td><p>SP</p></td><td><p>006617/2018</p></td><td><p>MUNICIPIO DE CARAPICUIBA</p></td><td><p>100</p></td></tr><tr><td><p>174º</p></td><td><p>SP</p></td><td><p>007157/2018</p></td><td><p>MUNICIPIO DE SAO VICENTE</p></td><td><p>100</p></td></tr><tr><td><p>175º</p></td><td><p>SP</p></td><td><p>002910/2018</p></td><td><p>MUNICIPIO DE OSASCO</p></td><td><p>100</p></td></tr><tr><td><p>176º</p></td><td><p>SP</p></td><td><p>006201/2018</p></td><td><p>MUNICIPIO DE PIRACICABA</p></td><td><p>100</p></td></tr><tr><td><p>177º</p></td><td><p>SP</p></td><td><p>001349/2018</p></td><td><p>MUNICIPIO DE SOROCABA</p></td><td><p>100</p></td></tr><tr><td><p>178º</p></td><td><p>SP</p></td><td><p>003718/2018</p></td><td><p>MUNICIPIO DE SANTO ANDRE</p></td><td><p>80</p></td></tr><tr><td><p>179º</p></td><td><p>SP</p></td><td><p>005527/2018</p></td><td><p>MUNICIPIO DE JUNDIAI</p></td><td><p>80</p></td></tr><tr><td><p>180º</p></td><td><p>SP</p></td><td><p>008222/2018</p></td><td><p>MUNICIPIO DE SANTOS</p></td><td><p>80</p></td></tr></table>
+| 91º | SP | 002358/2018 | MUNICIPIO DE NOVA GRANADA | 140 |
+| --- | --- | --- | --- | --- |
+| 92º | SP | 005954/2018 | MUNICIPIO DE ESTRELA DO NORTE | 140 |
+| 93º | SP | 007555/2018 | MUNICIPIO DE MACEDONIA | 140 |
+| 94º | SP | 011232/2018 | MUNICIPIO DE SANTOPOLIS DO AGUAPEI | 140 |
+| 95º | SP | 006773/2018 | MUNICIPIO DE MONTE CASTELO | 140 |
+| 96º | SP | 008193/2018 | MUNICIPIO DE LINDOIA | 140 |
+| 97º | SP | 007601/2018 | MUNICIPIO DE BOCAINA | 140 |
+| 98º | SP | 007892/2018 | MUNICIPIO DE ITAPECERICA DA SERRA | 140 |
+| 99º | SP | 006561/2018 | MUNICIPIO DE MIRA ESTRELA | 140 |
+| 100º | SP | 000182/2018 | MUNICIPIO DE MENDONCA | 140 |
+| 101º | SP | 004082/2018 | MUNICIPIO DE AREALVA | 140 |
+| 102º | SP | 001415/2018 | MUNICIPIO DE ITAPOLIS | 140 |
+| 103º | SP | 005522/2018 | MUNICIPIO DE LEME | 140 |
+| 104º | SP | 005943/2018 | MUNICIPIO DE AMERICO DE CAMPOS | 140 |
+| 105º | SP | 007181/2018 | MUNICIPIO DE IACANGA | 140 |
+| 106º | SP | 005816/2018 | MUNICIPIO DE URUPES | 140 |
+| 107º | SP | 007612/2018 | MUNICIPIO DE SAO JOAO DE IRACEMA | 140 |
+| 108º | SP | 007100/2018 | MUNICIPIO DE TANABI | 140 |
+| 109º | SP | 007412/2018 | MUNICIPIO DE TAQUARITINGA | 140 |
+| 110º | SP | 003221/2018 | MUNICIPIO DE OSCAR BRESSANE | 140 |
+| 111º | SP | 000060/2018 | MUNICIPIO DE CATIGUA | 140 |
+| 112º | SP | 008125/2018 | MUNICIPIO DE BASTOS | 140 |
+| 113º | SP | 000855/2018 | MUNICIPIO DE GUARUJA | 140 |
+| 114º | SP | 001284/2018 | MUNICIPIO DE TARUMA | 140 |
+| 115º | SP | 005800/2018 | MUNICIPIO DE NOVO HORIZONTE | 140 |
+| 116º | SP | 008305/2018 | MUNICIPIO DE GUAIRA | 140 |
+| 117º | SP | 000327/2018 | MUNICIPIO DE BORACEIA | 140 |
+| 118º | SP | 004685/2018 | MUNICIPIO DE VERA CRUZ | 140 |
+| 119º | SP | 007491/2018 | MUNICIPIO DE MONGAGUA | 140 |
+| 120º | SP | 007209/2018 | MUNICIPIO DE REGISTRO | 140 |
+| 121º | SP | 003981/2018 | MUNICIPIO DE PRAIA GRANDE | 140 |
+| 122º | SP | 004679/2018 | MUNICIPIO DE PONGAI | 140 |
+| 123º | SP | 006758/2018 | MUNICIPIO DE AGUAS DE SANTA BARBARA | 140 |
+| 124º | SP | 000142/2018 | MUNICIPIO DE PRESIDENTE BERNARDES | 140 |
+| 125º | SP | 007288/2018 | MUNICIPIO DE CORDEIROPOLIS | 140 |
+| 126º | SP | 000928/2018 | MUNICIPIO DE ALVARES MACHADO | 140 |
+| 127º | SP | 000188/2018 | MUNICIPIO DE PIRAJU | 140 |
+| 128º | SP | 008377/2018 | MUNICIPIO DE MONTE ALEGRE DO SUL | 140 |
+| 129º | SP | 007770/2018 | MUNICIPIO DE PENAPOLIS | 140 |
+| 130º | SP | 006515/2018 | MUNICIPIO DE CARAGUATATUBA | 140 |
+| 131º | SP | 004989/2018 | MUNICIPIO DE DESCALVADO | 140 |
+| 132º | SP | 005991/2018 | MUNICIPIO DE SERTAOZINHO | 140 |
+| 133º | SP | 001615/2018 | MUNICIPIO DE PARAGUACU PAULISTA | 140 |
+| 134º | SP | 005245/2018 | MUNICIPIO DE ITUPEVA | 140 |
+| 135º | SP | 008010/2018 | MUNICIPIO DE SUMARE | 140 |
+| 136º | SP | 001371/2018 | MUNICIPIO DE BURITAMA | 140 |
+| 137º | SP | 005671/2018 | MUNICIPIO DE ITAPETININGA | 140 |
+| 138º | SP | 003739/2018 | PREFEITURA MUNICIPAL DE NOVA EUROPA | 140 |
+| 139º | SP | 008228/2018 | PREFEITURA MUNICIPAL DE ITUVERAVA | 140 |
+| 140º | SP | 007976/2018 | MUNICIPIO DE SUZANO | 140 |
+| 141º | SP | 007915/2018 | MUNICIPIO DE VOTORANTIM | 140 |
+| 142º | SP | 002639/2018 | MUNICIPIO DE IGARAPAVA | 140 |
+| 143º | SP | 000369/2018 | MUNICIPIO DE MONTE ALTO | 140 |
+| 144º | SP | 004665/2018 | MUNICIPIO DE GARCA | 140 |
+| 145º | SP | 004670/2018 | MUNICIPIO DE ORIENTE | 140 |
+| 146º | SP | 005559/2018 | MUNICIPIO DE TUPA | 140 |
+| 147º | SP | 005873/2018 | MUNICIPIO DE MONCOES | 140 |
+| 148º | SP | 000042/2018 | MUNICIPIO DE SALES OLIVEIRA | 140 |
+| 149º | SP | 000149/2018 | MUNICIPIO DE SAO SEBASTIAO | 140 |
+| 150º | SP | 007978/2018 | MUNICIPIO DE MATAO | 140 |
+| 151º | SP | 000415/2018 | MUNICIPIO DE PEDRINHAS PAULISTA | 140 |
+| 152º | SP | 003236/2018 | MUNICIPIO DE SAO JOSE DO RIO PARDO | 140 |
+| 153º | SP | 007313/2018 | MUNICIPIO DE MOGI-GUACU | 140 |
+| 154º | SP | 007639/2018 | MUNICIPIO DE ITATIBA | 140 |
+| 155º | SP | 004835/2018 | MUNICIPIO DE OURINHOS | 140 |
+| 156º | SP | 008201/2018 | MUNICIPIO DE BOITUVA | 140 |
+| 157º | SP | 000312/2018 | MUNICIPIO DE BEBEDOURO | 140 |
+| 158º | SP | 005193/2018 | MUNICIPIO DE RIBEIRAO PIRES | 140 |
+| 159º | SP | 004425/2018 | MUNICIPIO DE AMPARO | 140 |
+| 160º | SP | 004965/2018 | MUNICIPIO DE CATANDUVA | 140 |
+| 161º | SP | 006368/2018 | MUNICIPIO DE LINS | 140 |
+| 162º | SP | 000018/2018 | MUNICIPIO DE BARRETOS | 140 |
+| 163º | SP | 008350/2018 | CENTRO UNIVERSITARIO DE ADAMANTINA - UNIFAI | 140 |
+| 164º | SP | 006590/2018 | MUNICIPIO DE VOTUPORANGA | 140 |
+| 165º | SP | 007403/2018 | MUNICIPIO DE PAULINIA | 140 |
+| 166º | SP | 001038/2018 | MUNICIPIO DE SAO BERNARDO DO CAMPO | 130 |
+| 167º | SP | 007814/2018 | MUNICIPIO DE ASSIS | 120 |
+| 168º | SP | UFSCar | Universidade Federal de São Carlos | 120 |
+| 169º | SP | 006432/2018 | MUNICIPIO DE PRESIDENTE PRUDENTE | 120 |
+| 170º | SP | 000139/2018 | MUNICIPIO DE SANTANA DE PARNAIBA | 120 |
+| 171º | SP | 007795/2018 | MUNICIPIO DE SAO CAETANO DO SUL | 120 |
+| 172º | SP | 005706/2018 | MUNICIPIO DE ITAQUAQUECETUBA | 100 |
+| 173º | SP | 006617/2018 | MUNICIPIO DE CARAPICUIBA | 100 |
+| 174º | SP | 007157/2018 | MUNICIPIO DE SAO VICENTE | 100 |
+| 175º | SP | 002910/2018 | MUNICIPIO DE OSASCO | 100 |
+| 176º | SP | 006201/2018 | MUNICIPIO DE PIRACICABA | 100 |
+| 177º | SP | 001349/2018 | MUNICIPIO DE SOROCABA | 100 |
+| 178º | SP | 003718/2018 | MUNICIPIO DE SANTO ANDRE | 80 |
+| 179º | SP | 005527/2018 | MUNICIPIO DE JUNDIAI | 80 |
+| 180º | SP | 008222/2018 | MUNICIPIO DE SANTOS | 80 |
 
 TOCANTINS:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>Nº PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>Nota Final</p></td></tr><tr><td><p>1º</p></td><td><p>TO</p></td><td><p>008175/2018</p></td><td><p>MUNICIPIO DE LIZARDA</p></td><td><p>180</p></td></tr><tr><td><p>2º</p></td><td><p>TO</p></td><td><p>011150/2018</p></td><td><p>MUNICIPIO DE SAO SEBASTIAO DO TOCANTINS</p></td><td><p>180</p></td></tr><tr><td><p>3º</p></td><td><p>TO</p></td><td><p>008114/2018</p></td><td><p>MUNICIPIO DE GOIATINS</p></td><td><p>180</p></td></tr><tr><td><p>4º</p></td><td><p>TO</p></td><td><p>008431/2018</p></td><td><p>LAGOA DO TOCANTINS PREFEITURA MUNICIPAL</p></td><td><p>180</p></td></tr><tr><td><p>5º</p></td><td><p>TO</p></td><td><p>005747/2018</p></td><td><p>MUNICIPIO DE PRAIA NORTE</p></td><td><p>180</p></td></tr><tr><td><p>6º</p></td><td><p>TO</p></td><td><p>011224/2018</p></td><td><p>MUNICIPIO DE TOCANTINIA</p></td><td><p>180</p></td></tr><tr><td><p>7º</p></td><td><p>TO</p></td><td><p>005446/2018</p></td><td><p>MUNICIPIO DE ARAGOMINAS</p></td><td><p>180</p></td></tr><tr><td><p>8º</p></td><td><p>TO</p></td><td><p>008376/2018</p></td><td><p>MUNICIPIO DE ITAPIRATINS</p></td><td><p>160</p></td></tr><tr><td><p>9º</p></td><td><p>TO</p></td><td><p>006097/2018</p></td><td><p>MUNICIPIO DE BARRA DO OURO</p></td><td><p>160</p></td></tr><tr><td><p>10º</p></td><td><p>TO</p></td><td><p>011340/2018</p></td><td><p>MUNICIPIO DE SAMPAIO</p></td><td><p>160</p></td></tr><tr><td><p>11º</p></td><td><p>TO</p></td><td><p>004454/2018</p></td><td><p>MUNICIPIO DE MATEIROS</p></td><td><p>160</p></td></tr><tr><td><p>12º</p></td><td><p>TO</p></td><td><p>008467/2018</p></td><td><p>MUNICIPIO DE CHAPADA DE AREIA</p></td><td><p>160</p></td></tr><tr><td><p>13º</p></td><td><p>TO</p></td><td><p>007022/2018</p></td><td><p>MUNICIPIO DE IPUEIRAS</p></td><td><p>160</p></td></tr></table>
+| Nº | UF | Nº PROPOSTA | ENTIDADE | Nota Final |
+| --- | --- | --- | --- | --- |
+| 1º | TO | 008175/2018 | MUNICIPIO DE LIZARDA | 180 |
+| 2º | TO | 011150/2018 | MUNICIPIO DE SAO SEBASTIAO DO TOCANTINS | 180 |
+| 3º | TO | 008114/2018 | MUNICIPIO DE GOIATINS | 180 |
+| 4º | TO | 008431/2018 | LAGOA DO TOCANTINS PREFEITURA MUNICIPAL | 180 |
+| 5º | TO | 005747/2018 | MUNICIPIO DE PRAIA NORTE | 180 |
+| 6º | TO | 011224/2018 | MUNICIPIO DE TOCANTINIA | 180 |
+| 7º | TO | 005446/2018 | MUNICIPIO DE ARAGOMINAS | 180 |
+| 8º | TO | 008376/2018 | MUNICIPIO DE ITAPIRATINS | 160 |
+| 9º | TO | 006097/2018 | MUNICIPIO DE BARRA DO OURO | 160 |
+| 10º | TO | 011340/2018 | MUNICIPIO DE SAMPAIO | 160 |
+| 11º | TO | 004454/2018 | MUNICIPIO DE MATEIROS | 160 |
+| 12º | TO | 008467/2018 | MUNICIPIO DE CHAPADA DE AREIA | 160 |
+| 13º | TO | 007022/2018 | MUNICIPIO DE IPUEIRAS | 160 |
 
-<table><tr><td><p>14º</p></td><td><p>TO</p></td><td><p>011220/2018</p></td><td><p>MUNICIPIO DE CHAPADA DA NATIVIDADE</p></td><td><p>160</p></td></tr><tr><td><p>15º</p></td><td><p>TO</p></td><td><p>008492/2018</p></td><td><p>MUNICIPIO DE PIRAQUE</p></td><td><p>160</p></td></tr><tr><td><p>16º</p></td><td><p>TO</p></td><td><p>007756/2018</p></td><td><p>MUNICIPIO DE CACHOEIRINHA</p></td><td><p>160</p></td></tr><tr><td><p>17º</p></td><td><p>TO</p></td><td><p>011200/2018</p></td><td><p>MUNICIPIO DE BURITI DO TOCANTINS</p></td><td><p>160</p></td></tr><tr><td><p>18º</p></td><td><p>TO</p></td><td><p>000306/2018</p></td><td><p>LAGOA DA CONFUSAO PREFEITURA MUNICIPAL</p></td><td><p>160</p></td></tr><tr><td><p>19º</p></td><td><p>TO</p></td><td><p>005322/2018</p></td><td><p>MUNICIPIO DE PALMEIRAS DO TOCANTINS</p></td><td><p>160</p></td></tr><tr><td><p>20º</p></td><td><p>TO</p></td><td><p>002067/2018</p></td><td><p>MUNICIPIO DE ARAGUATINS (PREFEITURA MUNICIPAL)</p></td><td><p>160</p></td></tr><tr><td><p>21º</p></td><td><p>TO</p></td><td><p>008391/2018</p></td><td><p>PREFEITURA MUNICIPAL DE BANDEIRANTES DO TOCANTINS</p></td><td><p>160</p></td></tr><tr><td><p>22º</p></td><td><p>TO</p></td><td><p>008478/2018</p></td><td><p>MUNICIPIO DE CARMOLANDIA</p></td><td><p>160</p></td></tr><tr><td><p>23º</p></td><td><p>TO</p></td><td><p>006048/2018</p></td><td><p>MUNICIPIO DE BABACULANDIA</p></td><td><p>160</p></td></tr><tr><td><p>24º</p></td><td><p>TO</p></td><td><p>011176/2018</p></td><td><p>MUNICIPIO DE AGUIARNOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>25º</p></td><td><p>TO</p></td><td><p>005348/2018</p></td><td><p>MUNICIPIO DE ALIANCA DO TOCANTINS</p></td><td><p>160</p></td></tr><tr><td><p>26º</p></td><td><p>TO</p></td><td><p>008543/2018</p></td><td><p>MUNICIPIO DE CRISTALANDIA</p></td><td><p>160</p></td></tr><tr><td><p>27º</p></td><td><p>TO</p></td><td><p>005366/2018</p></td><td><p>MUNICIPIO DE PEIXE</p></td><td><p>160</p></td></tr><tr><td><p>28º</p></td><td><p>TO</p></td><td><p>000347/2018</p></td><td><p>MUNICIPIO DE SILVANOPOLIS</p></td><td><p>160</p></td></tr><tr><td><p>29º</p></td><td><p>TO</p></td><td><p>005361/2018</p></td><td><p>MUNICIPIO DE ARAGUACU</p></td><td><p>160</p></td></tr><tr><td><p>30º</p></td><td><p>TO</p></td><td><p>006737/2018</p></td><td><p>MUNICIPIO DE DUERE</p></td><td><p>160</p></td></tr><tr><td><p>31º</p></td><td><p>TO</p></td><td><p>004983/2018</p></td><td><p>MUNICIPIO DE GUARAI</p></td><td><p>140</p></td></tr><tr><td><p>32º</p></td><td><p>TO</p></td><td><p>007253/2018</p></td><td><p>MUNICIPIO DE ARAGUAINA</p></td><td><p>140</p></td></tr><tr><td><p>33º</p></td><td><p>TO</p></td><td><p>007222/2018</p></td><td><p>MUNICIPIO DE PALMAS</p></td><td><p>140</p></td></tr></table>
+| 14º | TO | 011220/2018 | MUNICIPIO DE CHAPADA DA NATIVIDADE | 160 |
+| --- | --- | --- | --- | --- |
+| 15º | TO | 008492/2018 | MUNICIPIO DE PIRAQUE | 160 |
+| 16º | TO | 007756/2018 | MUNICIPIO DE CACHOEIRINHA | 160 |
+| 17º | TO | 011200/2018 | MUNICIPIO DE BURITI DO TOCANTINS | 160 |
+| 18º | TO | 000306/2018 | LAGOA DA CONFUSAO PREFEITURA MUNICIPAL | 160 |
+| 19º | TO | 005322/2018 | MUNICIPIO DE PALMEIRAS DO TOCANTINS | 160 |
+| 20º | TO | 002067/2018 | MUNICIPIO DE ARAGUATINS (PREFEITURA MUNICIPAL) | 160 |
+| 21º | TO | 008391/2018 | PREFEITURA MUNICIPAL DE BANDEIRANTES DO TOCANTINS | 160 |
+| 22º | TO | 008478/2018 | MUNICIPIO DE CARMOLANDIA | 160 |
+| 23º | TO | 006048/2018 | MUNICIPIO DE BABACULANDIA | 160 |
+| 24º | TO | 011176/2018 | MUNICIPIO DE AGUIARNOPOLIS | 160 |
+| 25º | TO | 005348/2018 | MUNICIPIO DE ALIANCA DO TOCANTINS | 160 |
+| 26º | TO | 008543/2018 | MUNICIPIO DE CRISTALANDIA | 160 |
+| 27º | TO | 005366/2018 | MUNICIPIO DE PEIXE | 160 |
+| 28º | TO | 000347/2018 | MUNICIPIO DE SILVANOPOLIS | 160 |
+| 29º | TO | 005361/2018 | MUNICIPIO DE ARAGUACU | 160 |
+| 30º | TO | 006737/2018 | MUNICIPIO DE DUERE | 160 |
+| 31º | TO | 004983/2018 | MUNICIPIO DE GUARAI | 140 |
+| 32º | TO | 007253/2018 | MUNICIPIO DE ARAGUAINA | 140 |
+| 33º | TO | 007222/2018 | MUNICIPIO DE PALMAS | 140 |

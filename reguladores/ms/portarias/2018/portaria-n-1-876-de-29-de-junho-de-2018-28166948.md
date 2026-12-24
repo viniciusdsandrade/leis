@@ -47,4 +47,10 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município para a desabilitação do repasse</p></td><td><p>Fundo de repasse</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Período referenciado:</p></td><td><p>Valor mensal do repasse do incentivo de custeio a ser devolvido</p></td></tr><tr><td><p>ES</p></td><td><p>Cariacica</p></td><td><p>Estadual</p></td><td><p>7103646</p></td><td><p>Motocicleta (motolância)</p></td><td><p>de outubro de 2016 (até a publicação da Portaria de desabilitação)</p></td><td><p>R$ 7.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>Cariacica</p></td><td><p>Estadual</p></td><td><p>7103654</p></td><td><p>Motocicleta (motolância)</p></td><td><p>de outubro de 2016 (até a publicação da Portaria de desabilitação)</p></td><td><p>R$ 7.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>Vitória</p></td><td><p>Estadual</p></td><td><p>7074514</p></td><td><p>Motocicleta (motolância)</p></td><td><p>de outubro de 2016 (até a publicação da Portaria de desabilitação)</p></td><td><p>R$ 7.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>Vitória</p></td><td><p>Estadual</p></td><td><p>7074530</p></td><td><p>Motocicleta (motolância)</p></td><td><p>de outubro de 2016 (até a publicação da Portaria de desabilitação)</p></td><td><p>R$ 7.000,00</p></td></tr><tr><td><p>Total mensal</p></td><td><p>R$ 28.000,00</p></td></tr></table>
+| UF | Município para a desabilitação do repasse | Fundo de repasse | CNES | Descrição | Período referenciado: | Valor mensal do repasse do incentivo de custeio a ser devolvido |
+| --- | --- | --- | --- | --- | --- | --- |
+| ES | Cariacica | Estadual | 7103646 | Motocicleta (motolância) | de outubro de 2016 (até a publicação da Portaria de desabilitação) | R$ 7.000,00 |
+| ES | Cariacica | Estadual | 7103654 | Motocicleta (motolância) | de outubro de 2016 (até a publicação da Portaria de desabilitação) | R$ 7.000,00 |
+| ES | Vitória | Estadual | 7074514 | Motocicleta (motolância) | de outubro de 2016 (até a publicação da Portaria de desabilitação) | R$ 7.000,00 |
+| ES | Vitória | Estadual | 7074530 | Motocicleta (motolância) | de outubro de 2016 (até a publicação da Portaria de desabilitação) | R$ 7.000,00 |
+| Total mensal | R$ 28.000,00 |  |  |  |  |  |

@@ -21,7 +21,9 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>GO</p></td><td><p>Formosa</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>3.445</p></td><td><p>24/03/2020</p></td><td><p>59051.008719/2020-98</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| GO | Formosa | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 3.445 | 24/03/2020 | 59051.008719/2020-98 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

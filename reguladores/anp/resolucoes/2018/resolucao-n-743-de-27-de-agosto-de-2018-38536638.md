@@ -35,13 +35,27 @@ FRdb: Parcela fixa equivalente ao custo estimado de frete rodoviário, em R$/lit
 
 CTerb: Parcela fixa equivalente ao custo estimado de armazenamento e movimentação no terminal, em R$/litro, para a região "b" conforme Tabela I;
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Região (b)</p> 			</td> 			<td> 			<p>Argus Delivery South America ULSD</p>  			<p>ex - RVO (d - 2)</p> 			</td> 			<td> 			<p>FRdb</p> 			</td> 			<td> 			<p>CTerb</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Norte (-TO)</p> 			</td> 			<td> 			<p>Itaqui</p> 			</td> 			<td> 			<p>0,0062</p> 			</td> 			<td> 			<p>0,0367</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nordeste (+TO)</p> 			</td> 			<td> 			<p>50% Itaqui + 50% Suape</p> 			</td> 			<td> 			<p>0,0195</p> 			</td> 			<td> 			<p>0,0511</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Sudeste</p> 			</td> 			<td> 			<p>Santos</p> 			</td> 			<td> 			<p>0,0418</p> 			</td> 			<td> 			<p>0,0629</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Centro-Oeste</p> 			</td> 			<td> 			<p>Santos</p> 			</td> 			<td> 			<p>0,1235</p> 			</td> 			<td> 			<p>0,0629</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Sul</p> 			</td> 			<td> 			<p>Paranagua</p> 			</td> 			<td> 			<p>0,0430</p> 			</td> 			<td> 			<p>0,0413</p> 			</td> 		</tr> 	</tbody> </table>
+| Região (b) | Argus Delivery South America ULSD<br>ex - RVO (d - 2) | FRdb | CTerb |
+| --- | --- | --- | --- |
+| Norte (-TO) | Itaqui | 0,0062 | 0,0367 |
+| Nordeste (+TO) | 50% Itaqui + 50% Suape | 0,0195 | 0,0511 |
+| Sudeste | Santos | 0,0418 | 0,0629 |
+| Centro-Oeste | Santos | 0,1235 | 0,0629 |
+| Sul | Paranagua | 0,0430 | 0,0413 |
 
 Tabela I - Cotação Argus e custos fixos de frete rodoviário e terminal por região.
 
 Txcâmbio (d - 2) : cotação de venda do dólar norte-americano, publicada pelo Banco Central do Brasil, no dia "d-2".
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Dia (d)</p> 			</td> 			<td> 			<p>Dia (d-2)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>segunda-feira</p> 			</td> 			<td> 			<p>quinta-feira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>terça-feira</p> 			</td> 			<td> 			<p>sexta-feira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>quarta-feira</p> 			</td> 			<td> 			<p>segunda-feira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>quinta-feira</p> 			</td> 			<td> 			<p>terça-feira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>sexta-feira</p> 			</td> 			<td> 			<p>quarta-feira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>sábado</p> 			</td> 			<td> 			<p>quinta-feira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>domingo</p> 			</td> 			<td> 			<p>quinta-feira</p> 			</td> 		</tr> 	</tbody> </table>
+| Dia (d) | Dia (d-2) |
+| --- | --- |
+| segunda-feira | quinta-feira |
+| terça-feira | sexta-feira |
+| quarta-feira | segunda-feira |
+| quinta-feira | terça-feira |
+| sexta-feira | quarta-feira |
+| sábado | quinta-feira |
+| domingo | quinta-feira |
 
 Tabela II - Relação entre o dia (d) e dia (d-2) para cálculo do PR.
 

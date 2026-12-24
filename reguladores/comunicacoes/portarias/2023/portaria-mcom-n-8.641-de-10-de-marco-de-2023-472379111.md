@@ -29,4 +29,9 @@ JUSCELINO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal</p></td>      <td rowspan="1" colspan="1"><p>Classe do Canal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.012151/2021-12</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>E1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.012161/2021-58</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Florianópolis</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>A1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.012172/2021-38</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>Porto Velho</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>A2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.012162/2021-01</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>A2</p></td>     </tr>    </tbody>   </table>
+| Processo | UF | Município | Canal | Classe do Canal |
+| --- | --- | --- | --- | --- |
+| 53115.012151/2021-12 | RJ | Rio de Janeiro | 196 | E1 |
+| 53115.012161/2021-58 | SC | Florianópolis | 196 | A1 |
+| 53115.012172/2021-38 | RO | Porto Velho | 196 | A2 |
+| 53115.012162/2021-01 | CE | Fortaleza | 196 | A2 |

@@ -39,7 +39,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 14 SC 06</p></td></tr><tr><td rowspan="1" colspan="1"><p>XIII - membro: Passem Ahmad Jomaa, ortopedista e traumatologista, CRM 13701.</p></td></tr></table>
+Nº do SNT: 1 12 14 SC 06
+
+XIII - membro: Passem Ahmad Jomaa, ortopedista e traumatologista, CRM 13701.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada pelo art. 6° da Portaria nº 681/SAES/MS, de 06 de junho de 2019, publicada no Diário Oficial da União (DOU) nº 111, de 11 de junho de 2019, seção 1, página 61, os membros a seguir:
 
@@ -47,7 +49,11 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 11 SP 06</p></td></tr><tr><td rowspan="1" colspan="1"><p>XVIII - membro: Belise Kmentt Cavada de Sa, nefrologista pediátrica, CRM 142145;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XIX - membro: Vanessa Scaranti, nefrologista pediátrica, CRM 170488.</p></td></tr></table>
+Nº do SNT: 1 01 11 SP 06
+
+XVIII - membro: Belise Kmentt Cavada de Sa, nefrologista pediátrica, CRM 142145;
+
+XIX - membro: Vanessa Scaranti, nefrologista pediátrica, CRM 170488.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada pelo art. 6° da Portaria nº 681/SAES/MS, de 06 de junho de 2019, publicada no Diário Oficial da União (DOU) nº 111, de 11 de junho de 2019, seção 1, página 61, os membros a seguir:
 
@@ -55,7 +61,11 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 11 SP 08</p></td></tr><tr><td rowspan="1" colspan="1"><p>XIV - membro: Alexandre Eustaquio Buzetti de Sa, urologista, CRM 165121;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XV - membro: Luciana Neiva de Miranda, nefrologista, CRM 153378.</p></td></tr></table>
+Nº do SNT: 1 01 11 SP 08
+
+XIV - membro: Alexandre Eustaquio Buzetti de Sa, urologista, CRM 165121;
+
+XV - membro: Luciana Neiva de Miranda, nefrologista, CRM 153378.
 
 **Art. 4º** Ficam incluídos na equipe de transplante habilitada pelo art. 6° da Portaria nº 1.343/SAES/MS, de 22 de novembro de 2019, publicada no Diário Oficial da União (DOU) nº 228, de 26 de novembro de 2019, seção 1, página 54, os membros a seguir:
 
@@ -67,7 +77,11 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 DF 11</p></td></tr><tr><td rowspan="1" colspan="1"><p>V - membro: Martha Mariana de Almeida Santos Arruda, hematologista e hemoterapeuta, CRM 13739;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VI - membro: Amanda Bruder Rassi, hematologista e hemoterapeuta, CRM 23997.</p></td></tr></table>
+Nº do SNT: 1 21 19 DF 11
+
+V - membro: Martha Mariana de Almeida Santos Arruda, hematologista e hemoterapeuta, CRM 13739;
+
+VI - membro: Amanda Bruder Rassi, hematologista e hemoterapeuta, CRM 23997.
 
 **Art. 5º** Ficam incluídos na equipe de transplante habilitada pelo art. 5° da Portaria nº 267/SAS/MS, de 25 de fevereiro de 2019, publicada no Diário Oficial da União (DOU) nº 42, de 28 de fevereiro de 2019, seção 1, página 158, os membros a seguir:
 
@@ -75,7 +89,11 @@ RIM: 24.08
 
 PARAÍBA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 17 PB 01</p></td></tr><tr><td rowspan="1" colspan="1"><p>XII - membro: Juliana Santos de Santana, nefrologista, CRM 12231;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XIII - membro: Thiago Back de Lima e Moura, nefrologista, CRM 9498;</p></td></tr></table>
+Nº do SNT: 1 01 17 PB 01
+
+XII - membro: Juliana Santos de Santana, nefrologista, CRM 12231;
+
+XIII - membro: Thiago Back de Lima e Moura, nefrologista, CRM 9498;
 
 **Art. 6º** Esta Portaria entra em vigor na data da sua publicação.
 

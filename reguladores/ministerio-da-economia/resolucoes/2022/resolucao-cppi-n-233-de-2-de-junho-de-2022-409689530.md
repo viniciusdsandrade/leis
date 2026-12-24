@@ -41,4 +41,6 @@ Secretário Especial do Programa de Parcerias de Investimentos do Ministério da
 
 CRONOGRAMA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nova Concessão</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Estimativa de publicação de edital</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Estimativa de leilão</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aeroporto Internacional Tom Jobim - Galeão</p></td>      <td rowspan="1" colspan="1"><p>2º Semestre de 2023</p></td>      <td rowspan="1" colspan="1"><p>2º Semestre de 2023</p></td>     </tr>    </tbody>   </table>
+| **Nova Concessão** | **Estimativa de publicação de edital** | **Estimativa de leilão** |
+| --- | --- | --- |
+| Aeroporto Internacional Tom Jobim - Galeão | 2º Semestre de 2023 | 2º Semestre de 2023 |

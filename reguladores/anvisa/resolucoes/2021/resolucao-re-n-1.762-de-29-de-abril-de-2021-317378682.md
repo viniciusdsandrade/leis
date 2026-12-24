@@ -21,7 +21,10 @@ A Gerente de Laboratórios de Saúde Pública, no uso das atribuições que lhe 
 
 **Art. 1º** Habilitar, na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS), conforme o disposto na Resolução de Diretoria Colegiada - RDC nº 390, de 26 de maio de 2020, os laboratórios abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código na REBLAS  </p></td>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p></td>      <td rowspan="1" colspan="1"><p>Expediente</p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>023</p></td>      <td rowspan="1" colspan="1"><p>Control-Lab Controle de Qualidade Para Laboratórios Ltda.</p></td>      <td rowspan="1" colspan="1"><p>1346784/21-3</p></td>      <td rowspan="1" colspan="1"><p>Rua Ana Neri, 416 - Benfica</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro/RJ</p></td>      <td rowspan="1" colspan="1"><p>29.511.607/0001-18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>211</p></td>      <td rowspan="1" colspan="1"><p>Elementum Laboratório de Controle de Qualidade</p></td>      <td rowspan="1" colspan="1"><p>1239566/21-2</p></td>      <td rowspan="1" colspan="1"><p>Rua Salvador, 29 - Centro</p></td>      <td rowspan="1" colspan="1"><p>Ouro Verde do Oeste/PR</p></td>      <td rowspan="1" colspan="1"><p>09.944.196/0001-47</p></td>     </tr>    </tbody>   </table>
+| Código na REBLAS | Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ |
+| --- | --- | --- | --- | --- | --- |
+| 023 | Control-Lab Controle de Qualidade Para Laboratórios Ltda. | 1346784/21-3 | Rua Ana Neri, 416 - Benfica | Rio de Janeiro/RJ | 29.511.607/0001-18 |
+| 211 | Elementum Laboratório de Controle de Qualidade | 1239566/21-2 | Rua Salvador, 29 - Centro | Ouro Verde do Oeste/PR | 09.944.196/0001-47 |
 
 **Art. 2º** O período de vigência da habilitação será de quatro anos, a contar da data de publicação.
 

@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>Nova Santa Helena</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>020</p></td>      <td rowspan="1" colspan="1"><p>12/03/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011323/2021-17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Laje do Muriaé</p></td>      <td rowspan="1" colspan="1"><p>Granizo - 1.3.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>1603</p></td>      <td rowspan="1" colspan="1"><p>07/04/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011412/2021-55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Natividade</p></td>      <td rowspan="1" colspan="1"><p>Granizo - 1.3.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>059</p></td>      <td rowspan="1" colspan="1"><p>01/04/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011430/2021-37</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MT | Nova Santa Helena | Chuvas Intensas - 1.3.2.1.4 | 020 | 12/03/2021 | 59051.011323/2021-17 |
+| RJ | Laje do Muriaé | Granizo - 1.3.2.1.3 | 1603 | 07/04/2021 | 59051.011412/2021-55 |
+| RJ | Natividade | Granizo - 1.3.2.1.3 | 059 | 01/04/2021 | 59051.011430/2021-37 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

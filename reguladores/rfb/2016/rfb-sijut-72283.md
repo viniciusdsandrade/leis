@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72283/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72283/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72283"
-sha256_texto: "bc61103bcce269783ad4cc163016391f946c1534e25ff6ef8442fd05f0ffbef2"
+sha256_texto: "eef7c8c6def9760de88ad97f4787ec66944d657b2992608da48fbde66841ff24"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 21, de 14 de março de 2016
@@ -29,7 +29,9 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 84,
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Graspa</p>  		</td>  		<td>  			<p>Di  			Sarpa Cristofoli</p>  		</td>  		<td>  			<p>2208.20.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Graspa | Di Sarpa Cristofoli | 2208.20.00 | Não retornável | 750 ml |
 
 .”
 

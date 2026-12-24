@@ -29,7 +29,12 @@ Considerando a Portaria nº 6/GM/MS, de 28 de setembro de 2017, que trata da con
 
 **Art. 1º** Fica habilitado como Unidade de Internação em Cuidados Prolongados/UCP, o estabelecimento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>09.08 - Unidade de Internação em Cuidados Prolongados - UCP</p></td></tr><tr><td><p>Hospital</p></td><td><p>Hospital Nossa Senhora Auxiliadora</p></td></tr><tr><td><p>Nº de leitos</p></td><td><p>20</p></td></tr><tr><td><p>CNES</p></td><td><p>2756951</p></td></tr><tr><td><p>CNPJ</p></td><td><p>03.873.593/0001-99</p></td></tr></table>
+| Código | 09.08 - Unidade de Internação em Cuidados Prolongados - UCP |
+| --- | --- |
+| Hospital | Hospital Nossa Senhora Auxiliadora |
+| Nº de leitos | 20 |
+| CNES | 2756951 |
+| CNPJ | 03.873.593/0001-99 |
 
 Parágrafo Único. A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação n° 6, de 28 de setembro de 2017, Capítulo II, Seção XI, artigos 948 a 966 terão suspensos os efeitos de seu cadastramento.
 

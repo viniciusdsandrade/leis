@@ -25,7 +25,16 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 "Art. 1º........................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>QUANTITATIVO DE OPO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ATUAL</p><p>(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3550308</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>960.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3509502</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Campinas</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3543402</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Ribeirão Preto</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3549805</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>São José do Rio Preto</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3552205</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Sorocaba</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3529005</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Marília</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3507506</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Botucatu</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL R$</p></td>      <td rowspan="1" colspan="1"><p>2.400.000,00</p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | QUANTITATIVO DE OPO | VALOR ATUAL<br>(R$) |
+| --- | --- | --- | --- | --- |
+| 3550308 | SP | São Paulo | 04 | 960.000,00 |
+| 3509502 | SP | Campinas | 01 | 240.000,00 |
+| 3543402 | SP | Ribeirão Preto | 01 | 240.000,00 |
+| 3549805 | SP | São José do Rio Preto | 01 | 240.000,00 |
+| 3552205 | SP | Sorocaba | 01 | 240.000,00 |
+| 3529005 | SP | Marília | 01 | 240.000,00 |
+| 3507506 | SP | Botucatu | 01 | 240.000,00 |
+|  |  |  | TOTAL R$ | 2.400.000,00 |
 
 (NR)"
 

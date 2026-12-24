@@ -27,22 +27,36 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CEK SISTEMAS E ASSISTÊNCIA TÉCNICA LTDA</p> </td> <td> <p>03.011.944/0001-52</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0312017, nome: FrentePlus2, versão: 6.0, código MD5: 642977DD6E70982334E442D7FED3969D</p> <p>* PAFECFINFOTEC</p> </td> </tr><tr><td> <p>ZERONE SISTEMAS LTDA-ME</p> </td> <td> <p>10.140.922/0001-58</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0242017, nome: AUTCOM_PAF, versão: 4.00, código MD5:</p> <p>6A8AD8578EE471259836A4E8A9969E14 *AUTCOM_PAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CEK SISTEMAS E ASSISTÊNCIA TÉCNICA LTDA | 03.011.944/0001-52 | Laudo de Análise Funcional PAF-ECF número: POL0312017, nome: FrentePlus2, versão: 6.0, código MD5: 642977DD6E70982334E442D7FED3969D<br>\* PAFECFINFOTEC |
+| ZERONE SISTEMAS LTDA-ME | 10.140.922/0001-58 | Laudo de Análise Funcional PAF-ECF número: POL0242017, nome: AUTCOM\_PAF, versão: 4.00, código MD5:<br>6A8AD8578EE471259836A4E8A9969E14 \*AUTCOM\_PAF |
 
 2\. Fundação Visconde De Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>NESKI SOLUÇÕES LTDA-ME</p> </td> <td> <p>05.142.507/0001-01</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0142017, nome: NESKI PAF-ECF, versão: 16.016, código MD5:</p> <p>9104F0560644907B4C15EF70DA697017</p> <p>NESKI_PAF_ECF</p> </td> </tr><tr><td> <p>M. A. A. DA SILVA INFORMATICA - ME</p> </td> <td> <p>10.201.478/0001-33</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0212017, nome: IPDV, versão:2.2, código MD5:</p> <p>cd94889e2505da28626c0d88dfb38f0c</p> <p> IPDV</p> </td> </tr><tr><td> <p>SOLTIC COMERCIO E SERVICOS DE INFORMATICA LTDA - ME</p> </td> <td> <p>07.584.054/0001-90</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0222017, nome: SMARTPDV, versão: 2.0.0.0, código MD5:</p> <p>9A8AE51337FB5F892290329FF0481008</p> <p>PAFECF</p> </td> </tr><tr><td> <p>LINCOLN MONSEFFE DE CASTRO - ME</p> </td> <td> <p>21.628.043/0001-96</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0112017R2, nome: NEXUP, versão:1.5, código MD5: b7cf82831dafca880015dbd273c0d17e</p> <p>Caixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NESKI SOLUÇÕES LTDA-ME | 05.142.507/0001-01 | Laudo de Análise Funcional PAF-ECF número: FVC0142017, nome: NESKI PAF-ECF, versão: 16.016, código MD5:<br>9104F0560644907B4C15EF70DA697017<br>NESKI\_PAF\_ECF |
+| M. A. A. DA SILVA INFORMATICA - ME | 10.201.478/0001-33 | Laudo de Análise Funcional PAF-ECF número: FVC0212017, nome: IPDV, versão:2.2, código MD5:<br>cd94889e2505da28626c0d88dfb38f0c<br>IPDV |
+| SOLTIC COMERCIO E SERVICOS DE INFORMATICA LTDA - ME | 07.584.054/0001-90 | Laudo de Análise Funcional PAF-ECF número: FVC0222017, nome: SMARTPDV, versão: 2.0.0.0, código MD5:<br>9A8AE51337FB5F892290329FF0481008<br>PAFECF |
+| LINCOLN MONSEFFE DE CASTRO - ME | 21.628.043/0001-96 | Laudo de Análise Funcional PAF-ECF número: FVC0112017R2, nome: NEXUP, versão:1.5, código MD5: b7cf82831dafca880015dbd273c0d17e<br>Caixa |
 
 3\. Universidade Federal de Goiás - UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ESOLUTION TECNOLOGIA LTDA-EPP</p> </td> <td> <p>09.107.581/0001-30</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UFG0032017, nome:eSolution, versão: 2.1, código MD-5:424d2cea3e77a8248f7fb02f4dd3fd42</p> <p>*esPortalPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ESOLUTION TECNOLOGIA LTDA-EPP | 09.107.581/0001-30 | Laudo de Análise Funcional de PAF-ECF número: UFG0032017, nome:eSolution, versão: 2.1, código MD-5:424d2cea3e77a8248f7fb02f4dd3fd42<br>\*esPortalPAF |
 
 4\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CONNECTUS DESENVOLVIMENTO DE SOFTWARE LTDA</p> </td> <td> <p>09.133.975/0001-62</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número IFL0042017, nome: Solução Empresarial PDV, versão: 10.0.0.0, código MD-5:</p> <p>ACD2F18CDE9D1D6239B40E673AAB7DC1</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CONNECTUS DESENVOLVIMENTO DE SOFTWARE LTDA | 09.133.975/0001-62 | Laudo de Análise Funcional de PAF-ECF número IFL0042017, nome: Solução Empresarial PDV, versão: 10.0.0.0, código MD-5:<br>ACD2F18CDE9D1D6239B40E673AAB7DC1 |
 
 5\. Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ADDAMARK COMERCIO E SERVIÇOS DE TECNOLOGIA LTDA</p> </td> <td> <p>50.600.071/0001-01</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0022017R1, nome: RETAIL PRO, versão: 8.7.0.0, código MD-5:</p> <p>6E8931CFFF6459B69137DCECB4C4C8E8</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ADDAMARK COMERCIO E SERVIÇOS DE TECNOLOGIA LTDA | 50.600.071/0001-01 | Laudo de Análise Funcional de PAF-ECF número: PSP0022017R1, nome: RETAIL PRO, versão: 8.7.0.0, código MD-5:<br>6E8931CFFF6459B69137DCECB4C4C8E8 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

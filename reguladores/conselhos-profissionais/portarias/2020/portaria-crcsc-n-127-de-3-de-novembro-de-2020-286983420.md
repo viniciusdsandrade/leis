@@ -25,7 +25,18 @@ O PRESIDENTE DO CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SANTA CATARINA -
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional serão utilizados recursos provenientes da redução/anulação de igual importância das dotações conforme abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CÓDIGO</strong></p></td>      <td rowspan="1" colspan="1"><p>RUBRICAS</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTA</p></td>      <td rowspan="1" colspan="1"><p>ANULA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>EQUIPAMENTOS DE PROCESSAMENTO DE DADOS</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05.01.002</p></td>      <td rowspan="1" colspan="1"><p>SOFTWARES</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.008</p></td>      <td rowspan="1" colspan="1"><p>MATERIAIS DE INFORMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002</p></td>      <td rowspan="1" colspan="1"><p>MÁQUINAS E EQUIPAMENTOS</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.037</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE INTERNET</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>40.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>MATERIAIS DE EXPEDIENTE</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>MANUTENÇÃO E CONSERV. DOS BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.003</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS ADVOCATÍCIOS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.021</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE APOIO ADMINISTRATIVO E OPERACIONAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4.000,00</p></td>     </tr>    </tbody>   </table>
+| **CÓDIGO** | RUBRICAS | SUPLEMENTA | ANULA |
+| --- | --- | --- | --- |
+| 6.3.2.1.03.01.006 | EQUIPAMENTOS DE PROCESSAMENTO DE DADOS | 15.000,00 |  |
+| 6.3.2.1.05.01.002 | SOFTWARES | 30.000,00 |  |
+| 6.3.1.3.01.01.008 | MATERIAIS DE INFORMÁTICA | 30.000,00 |  |
+| 6.3.2.1.03.01.002 | MÁQUINAS E EQUIPAMENTOS | 10.000,00 |  |
+| 6.3.1.3.02.01.037 | SERVIÇOS DE INTERNET |  | 40.000,00 |
+| 6.3.1.3.02.01.026 | LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP. |  | 15.000,00 |
+| 6.3.1.3.01.01.001 | MATERIAIS DE EXPEDIENTE |  | 6.000,00 |
+| 6.3.1.3.02.01.030 | MANUTENÇÃO E CONSERV. DOS BENS IMÓVEIS |  | 10.000,00 |
+| 6.3.1.3.02.01.003 | SERVIÇOS ADVOCATÍCIOS |  | 10.000,00 |
+| 6.3.1.3.02.01.021 | SERVIÇOS DE APOIO ADMINISTRATIVO E OPERACIONAL |  | 4.000,00 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua assinatura.
 

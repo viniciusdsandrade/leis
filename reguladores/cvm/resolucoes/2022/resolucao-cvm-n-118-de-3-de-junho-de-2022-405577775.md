@@ -39,7 +39,22 @@ Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjun
 
 Correlação às Normas Internacionais de Contabilidade - IAS 28 (IASB - BV 2012)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>3 - 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INFLUÊNCIA SIGNIFICATIVA</p></td>      <td rowspan="1" colspan="1"><p>5 - 9A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÉTODO DA EQUIVALÊNCIA PATRIMONIAL</p></td>      <td rowspan="1" colspan="1"><p>10 - 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APLICAÇÃO DO MÉTODO DA EQUIVALÊNCIA PATRIMONIAL</p></td>      <td rowspan="1" colspan="1"><p>16 - 43A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exceções à aplicação do método da equivalência patrimonial</p></td>      <td rowspan="1" colspan="1"><p>17 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação como mantido para venda</p></td>      <td rowspan="1" colspan="1"><p>20 - 21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descontinuidade do uso do método da equivalência patrimonial</p></td>      <td rowspan="1" colspan="1"><p>22 - 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudanças na participação societária</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimentos para o método da equivalência patrimonial</p></td>      <td rowspan="1" colspan="1"><p>26 - 39A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perdas por redução ao valor recuperável</p></td>      <td rowspan="1" colspan="1"><p>40 - 43A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEMONSTRAÇÕES SEPARADAS</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISPOSIÇÕES TRANSITÓRIAS</p></td>      <td rowspan="1" colspan="1"><p>45 - 47</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 |
+| DEFINIÇÕES | 3 - 4 |
+| INFLUÊNCIA SIGNIFICATIVA | 5 - 9A |
+| MÉTODO DA EQUIVALÊNCIA PATRIMONIAL | 10 - 15 |
+| APLICAÇÃO DO MÉTODO DA EQUIVALÊNCIA PATRIMONIAL | 16 - 43A |
+| Exceções à aplicação do método da equivalência patrimonial | 17 - 19 |
+| Classificação como mantido para venda | 20 - 21 |
+| Descontinuidade do uso do método da equivalência patrimonial | 22 - 24 |
+| Mudanças na participação societária | 25 |
+| Procedimentos para o método da equivalência patrimonial | 26 - 39A |
+| Perdas por redução ao valor recuperável | 40 - 43A |
+| DEMONSTRAÇÕES SEPARADAS | 44 |
+| DISPOSIÇÕES TRANSITÓRIAS | 45 - 47 |
 
 Objetivo
 

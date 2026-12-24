@@ -25,10 +25,16 @@ Alterar a Portaria nº 341, de 23 de setembro de 2019, que publiciza a relação
 
 Onde se lê:
 
-<table><tr></tr><tr><td><p>METAS INTERMEDIÁRIAS</p></td></tr><tr><td><p>Nº</p></td><td><p>ÁREA</p></td><td><p>OBJETIVO ESTRATEGICO</p></td><td><p>META</p></td><td><p>INDICADOR</p></td><td><p>FÓRMULA</p></td></tr><tr><td><p>18</p></td><td><p>CEST/PI</p></td><td><p>Impulsionar o de senvolvimento socioeconômico suscetíveis à escassez Hídrica.</p></td><td><p>Distribuir 5.000.000 (cinco) milhões de Alevinos para povoamento em açude públicos</p></td><td><p>Alevinos distribuídos</p></td><td><p>Somatório de alevinos distribuídos</p></td></tr></table>
+| METAS INTERMEDIÁRIAS |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Nº | ÁREA | OBJETIVO ESTRATEGICO | META | INDICADOR | FÓRMULA |
+| 18 | CEST/PI | Impulsionar o de senvolvimento socioeconômico suscetíveis à escassez Hídrica. | Distribuir 5.000.000 (cinco) milhões de Alevinos para povoamento em açude públicos | Alevinos distribuídos | Somatório de alevinos distribuídos |
 
 Leia-se
 
-<table><tr></tr><tr><td><p>METAS INTERMEDIÁRIAS</p></td></tr><tr><td><p>Nº</p></td><td><p>ÁREA</p></td><td><p>OBJETIVO ESTRATEGICO</p></td><td><p>META</p></td><td><p>INDICADOR</p></td><td><p>FÓRMULA</p></td></tr><tr><td><p>18</p></td><td><p>CEST/PI</p></td><td><p>Impulsionar o de senvolvimento socioeconômico de áreas suscetíveis à escassez Hídrica.</p></td><td><p>Distribuir 2.200.00 (dois e duzentos) milhões de Alevinos para povoamento em açude públicos</p></td><td><p>Alevinos distribuídos</p></td><td><p>Somatório de alevinos distribuídos</p></td></tr></table>
+| METAS INTERMEDIÁRIAS |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Nº | ÁREA | OBJETIVO ESTRATEGICO | META | INDICADOR | FÓRMULA |
+| 18 | CEST/PI | Impulsionar o de senvolvimento socioeconômico de áreas suscetíveis à escassez Hídrica. | Distribuir 2.200.00 (dois e duzentos) milhões de Alevinos para povoamento em açude públicos | Alevinos distribuídos | Somatório de alevinos distribuídos |
 
 JOSÉ ROSILÔNIO MAGALHÃES DE ARAÚJO

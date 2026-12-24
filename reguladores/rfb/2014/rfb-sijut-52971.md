@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52971/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52971/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52971"
-sha256_texto: "ebcabc31ac0b3430c23d9b95b1502e5034d0aa78537fc8aa95af3003dc37b232"
+sha256_texto: "c717a6a2e1e72dc0e1ddfc6af03de7a0aee3b1b204ef2391c3f9f15ff39e51a9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 162, de 21 de maio de 2014
@@ -25,7 +25,9 @@ A DELEGADA SUBSTITUTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>FLASH EXPRESS IMPORTAÇÃO E EXPORTAÇÃO LTDA. ME</p>    </td>    <td>    <p>10.570.907/0001-40</p>    </td>    <td>    <p>19515.720290/2014-43</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| FLASH EXPRESS IMPORTAÇÃO E EXPORTAÇÃO LTDA. ME | 10.570.907/0001-40 | 19515.720290/2014-43 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 15, de 20 de março de 2014, publicado no DOU nº 57, de 25 de março de 2014, pág. 133, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

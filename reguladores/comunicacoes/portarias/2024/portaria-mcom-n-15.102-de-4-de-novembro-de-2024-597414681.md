@@ -31,8 +31,19 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO EDUCATIVA E CULTURAL AMAZÔNIA VIVA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO ALDO CARVALHO DE COMUNICAÇÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO GUAJARÁ LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>BELÉM RÁDIODIFUSÃO LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO CULTURAL DE RADIODIFUSÃO EDUCATIVA COSTA DOURADA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RC RADIODIFUSÃO LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° LUGAR<br>(EMPATE) | FUNDAÇÃO EDUCATIVA E CULTURAL AMAZÔNIA VIVA | HABILITADA |
+| 1° LUGAR<br>(EMPATE) | FUNDAÇÃO ALDO CARVALHO DE COMUNICAÇÃO SOCIAL | HABILITADA |
+| 3° LUGAR (EMPATE) | RÁDIO GUAJARÁ LTDA | HABILITADA |
+| 3° LUGAR (EMPATE) | BELÉM RÁDIODIFUSÃO LTDA | HABILITADA |
+| 5° LUGAR | FUNDAÇÃO CULTURAL DE RADIODIFUSÃO EDUCATIVA COSTA DOURADA | HABILITADA |
+| 6° LUGAR | RC RADIODIFUSÃO LTDA | HABILITADA |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 274/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.007617/2020-87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e REDE NORTE DE COMUNICAÇÃO LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 274/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.007617/2020-87 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e REDE NORTE DE COMUNICAÇÃO LTDA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

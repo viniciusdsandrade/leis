@@ -105,7 +105,8 @@ EDUARDO FORTUNATO BIM
 
 Equação 1
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p><strong>fa(i)= Xa(i)/Xn(i)</strong></p> 			</td> 			<td colspan="1" rowspan="1"> 			<p><strong>(1)</strong></p> 			</td> 		</tr> 	</tbody> </table>
+| **fa(i)= Xa(i)/Xn(i)** | **(1)** |
+| --- | --- |
 
 onde:
 
@@ -175,7 +176,8 @@ p) tipo de transmissão (manual ou automática) e número de marchas.
 
 Equação 2
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p><strong>Xa(i) + k .</strong><strong><em>sa</em></strong><strong>(i) £ L(i)</strong></p> 			</td> 			<td colspan="1" rowspan="1"> 			<p><strong>(2)</strong></p> 			</td> 		</tr> 	</tbody> </table>
+| **Xa(i) + k .*****sa*****(i) £ L(i)** | **(2)** |
+| --- | --- |
 
 onde:
 

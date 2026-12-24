@@ -31,8 +31,34 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 44000 - Ministério do Meio Ambiente</p></td></tr><tr><td><p>UNIDADE: 44201 - Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2050</p></td><td><p>Mudança do Clima</p></td><td><p>428.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 542</p></td><td><p>2050 214M</p></td><td><p>Prevenção e Controle de Incêndios Florestais nas Áreas Federais Prioritárias</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>428.000</p></td></tr><tr><td><p>18 542</p></td><td><p>2050 214M 0001</p></td><td><p>Prevenção e Controle de Incêndios Florestais nas Áreas Federais Prioritárias - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>428.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>428.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>428.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>428.000</p></td></tr></table>
+| ÓRGÃO: 44000 - Ministério do Meio Ambiente |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 44201 - Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2050 | Mudança do Clima | 428.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 542 | 2050 214M | Prevenção e Controle de Incêndios Florestais nas Áreas Federais Prioritárias |  |  |  |  |  |  | 428.000 |
+| 18 542 | 2050 214M 0001 | Prevenção e Controle de Incêndios Florestais nas Áreas Federais Prioritárias - Nacional |  |  |  |  |  |  | 428.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 300 | 428.000 |
+| TOTAL - FISCAL | 428.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 428.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25916 - Fundo de Garantia para Promoção da Competitividade - FGPC</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2047</p></td><td><p>Simplificação da Vida da Empresa e do Cidadão: Bem Mais Simples Brasil</p></td><td><p>428.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>2047 0473</p></td><td><p>Honra de Aval decorrente de Garantia do Risco das Operações de Financiamento a Micro, Pequenas e Médias Empresas (Lei nº 9.531, de 1997)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>428.000</p></td></tr><tr><td><p>28 846</p></td><td><p>2047 0473 0001</p></td><td><p>Honra de Aval decorrente de Garantia do Risco das Operações de Financiamento a Micro, Pequenas e Médias Empresas (Lei nº 9.531, de 1997) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>428.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>280</p></td><td><p>428.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>428.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>428.000</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25916 - Fundo de Garantia para Promoção da Competitividade - FGPC |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2047 | Simplificação da Vida da Empresa e do Cidadão: Bem Mais Simples Brasil | 428.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 2047 0473 | Honra de Aval decorrente de Garantia do Risco das Operações de Financiamento a Micro, Pequenas e Médias Empresas (Lei nº 9.531, de 1997) |  |  |  |  |  |  | 428.000 |
+| 28 846 | 2047 0473 0001 | Honra de Aval decorrente de Garantia do Risco das Operações de Financiamento a Micro, Pequenas e Médias Empresas (Lei nº 9.531, de 1997) - Nacional |  |  |  |  |  |  | 428.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 280 | 428.000 |
+| TOTAL - FISCAL | 428.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 428.000 |  |  |  |  |  |  |  |  |

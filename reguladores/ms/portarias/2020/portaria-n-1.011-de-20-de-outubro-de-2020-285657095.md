@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Felicio Rocho/ Fundação Felice Rosso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 17.214.149/0001-76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0026859</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Av. do Contorno, nº 9530, Bairro: Barro Preto, Belo Horizonte/MG, CEP: 30.110-934.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Felicio Rocho/ Fundação Felice Rosso
+
+II - CNPJ: 17.214.149/0001-76
+
+III - CNES: 0026859
+
+IV - endereço: Av. do Contorno, nº 9530, Bairro: Barro Preto, Belo Horizonte/MG, CEP: 30.110-934.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL C: 24.28
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Policlinica Pato Branco/ Instituto Policlinica PB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 12.651.010/0001-76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0017868</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pedro Ramires de Mello, nº 361, Bairro: Centro, Pato Branco /PR, CEP: 85.501-250.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Policlinica Pato Branco/ Instituto Policlinica PB
+
+II - CNPJ: 12.651.010/0001-76
+
+III - CNES: 0017868
+
+IV - endereço: Rua Pedro Ramires de Mello, nº 361, Bairro: Centro, Pato Branco /PR, CEP: 85.501-250.
 
 **Art. 3º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +67,13 @@ NÍVEL D: 24.29
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 62.779.145/0001-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2688689</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dr. Cesário Mota Junior, 112, Bairro: Vila Buarque, São Paulo/SP - CEP: 01.221-020.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade da Santa Casa de Misericórdia de São Paulo
+
+II - CNPJ: 62.779.145/0001-90
+
+III - CNES: 2688689
+
+IV - endereço: Rua Dr. Cesário Mota Junior, 112, Bairro: Vila Buarque, São Paulo/SP - CEP: 01.221-020.
 
 **Art. 4º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51940/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51940/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51940"
-sha256_texto: "d70a47c4695802e7c12b0fd4ca78a20894d75cae8a24fde75c21d75d2bf889b7"
+sha256_texto: "2e0d1e676dd792439fc3d97dc8140c80a85611c3c20c0e787d6963d51cc2de99"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 94, de 23 de abril de 2014
@@ -41,4 +41,7 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI.
 
-<table>  						<col>  						<col>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>CNPJ</p>  							</td>  							<td>  								<p>MARCA  								COMERCIAL</p>  							</td>  							<td>  								<p>CAPACIDADE  								(mililitros)</p>  							</td>  							<td>  								<p>CÓDIGO  								TIPI</p>  							</td>  							<td>  								<p>ENQUADRAMENTO  								(letra)</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>02.560.074/0001-08</p>  							</td>  							<td>  								<p>VINHO  								CARRETEIRO TINTO SUAVE 50 ANOS 750 ML (VINHO COMUM)</p>  							</td>  							<td>  								<p>De  								671ml até 1000ml</p>  							</td>  							<td>  								<p>2204.21.00</p>  							</td>  							<td>  								<p>J</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>33.856.394/0001-33</p>  							</td>  							<td>  								<p>MONTILLA  								ESQUENTE MEL E LIMÃO (BATIDAS)</p>  							</td>  							<td>  								<p>De  								671ml até 1000ml</p>  							</td>  							<td>  								<p>2208.90.00</p>  							</td>  							<td>  								<p>N</p>  							</td>  						</tr>  					</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 02.560.074/0001-08 | VINHO CARRETEIRO TINTO SUAVE 50 ANOS 750 ML (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | J |
+| 33.856.394/0001-33 | MONTILLA ESQUENTE MEL E LIMÃO (BATIDAS) | De 671ml até 1000ml | 2208.90.00 | N |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53707/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53707/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53707"
-sha256_texto: "a8ffbbe124d7ef18ae14caf6664c1bf98cadb9120a759352eb6c36bc5f60b069"
+sha256_texto: "cbb465369d89064d601c740c808a497704a01c875af1df37f0248b63836a29a1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 86, de 1º de julho de 2014
@@ -25,7 +25,21 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art.1°- Habilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações posteriores, nos exatos termos da Portaria SPDEMME nº 125, de 17 de dezembro de 2013, do Ministério das Minas e Energia, publicada no D.O.U de 18 de dezembro de 2013.
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			COPEL GERAÇÃO E TRANSMISSÃO S.A.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:   			04.370.282/0001-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOME  			DO PROJETO: Linha de Transmissão Assis – Paraguaçu  			Paulista II, em 230 kV e Subestação Paraguaçu  			Paulista II, 230-88/138 – 13,8 kV (Lote B do Leilão  			nº 07/2012 – ANEEL)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PORTARIA  			DE APROVAÇÃO DO PROJETO: Portaria SPDEMME nº  			125, de 17 de dezembro de 2013, DOU 18.12.13, Ministério de  			Minas e Energia.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: até dezembro/2014,  			conforme portaria acima.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:   			51.222.73290/74 -  Linha de Transmissão Assis –  			Paraguaçu Paulista II</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:   			51.222.85290/70 - Subestação Paraguaçu  			Paulista II</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Energia Elétrica.</p>  		</td>  	</tr>  </table>
+EMPRESA: COPEL GERAÇÃO E TRANSMISSÃO S.A.
+
+CNPJ: 04.370.282/0001-70
+
+NOME DO PROJETO: Linha de Transmissão Assis – Paraguaçu Paulista II, em 230 kV e Subestação Paraguaçu Paulista II, 230-88/138 – 13,8 kV (Lote B do Leilão nº 07/2012 – ANEEL)
+
+PORTARIA DE APROVAÇÃO DO PROJETO: Portaria SPDEMME nº 125, de 17 de dezembro de 2013, DOU 18.12.13, Ministério de Minas e Energia.
+
+PRAZO ESTIMADO DE EXECUÇÃO: até dezembro/2014, conforme portaria acima.
+
+CEI: 51.222.73290/74 - Linha de Transmissão Assis – Paraguaçu Paulista II
+
+CEI: 51.222.85290/70 - Subestação Paraguaçu Paulista II
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art.2°** A presente habilitação será cancelada de ofício caso se apure que o beneficiário não satisfazia ou deixou de satisfazer, ou não cumpria ou deixou de cumprir os requisitos para habilitação ao regime (inciso II, art. 10, do Dec. 6.144/07).
 

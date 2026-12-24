@@ -41,11 +41,27 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 23 RJ 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto Brasileiro de Assistência e Pesquisa - IBAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 27.774.561/0001-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 6610706</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Ernani do Amaral Peixoto, nº 36, Bairro: Centro, Niterói/RJ, CEP: 24.020-074.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 23 RJ 12
+
+I - denominação: Instituto Brasileiro de Assistência e Pesquisa - IBAP
+
+II - CNPJ: 27.774.561/0001-02
+
+III - CNES: 6610706
+
+IV - endereço: Avenida Ernani do Amaral Peixoto, nº 36, Bairro: Centro, Niterói/RJ, CEP: 24.020-074.
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 23 SC 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital de Olhos da Serra - Clínica de Olhos da Serra LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 26.629.673/0001-07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 9268146</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Belisario Ramos, nº 5.291, Bairro: Universitário, Lages/SC, CEP: 88.509-100.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 23 SC 04
+
+I - denominação: Hospital de Olhos da Serra - Clínica de Olhos da Serra LTDA
+
+II - CNPJ: 26.629.673/0001-07
+
+III - CNES: 9268146
+
+IV - endereço: Avenida Belisario Ramos, nº 5.291, Bairro: Universitário, Lages/SC, CEP: 88.509-100.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -53,15 +69,25 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 23 RJ 23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Andrew Alves Marinho, oftalmologista, CRM 52975664 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 23 RJ 23
+
+I - responsável técnico: Andrew Alves Marinho, oftalmologista, CRM 52975664 - RJ.
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 23 SC 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Jose Luiz Branco Ramos, oftalmologista, CRM 13808 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ederson Schweitzer de Oliveira, oftalmologista, CRM 10015 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Felipe Roberto Exterhotter Branco, oftalmologista, CRM 16522 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 23 SC 04
+
+I - responsável técnico: Jose Luiz Branco Ramos, oftalmologista, CRM 13808 - SC;
+
+II - membro: Ederson Schweitzer de Oliveira, oftalmologista, CRM 10015 - SC;
+
+III - membro: Felipe Roberto Exterhotter Branco, oftalmologista, CRM 16522 - SC.
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 23 MS 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Evelyn Silvia Barbosa Meira, oftalmologista, CRM 8562 - MS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 23 MS 06
+
+I - responsável técnico: Evelyn Silvia Barbosa Meira, oftalmologista, CRM 8562 - MS.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -73,7 +99,9 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 SP 39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ana Rita de Araujo Burgos Manhani, hematologista e hemoterapeuta, CRM 71175 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 SP 39
+
+I - responsável técnico: Ana Rita de Araujo Burgos Manhani, hematologista e hemoterapeuta, CRM 71175 - SP.
 
 **Art. 4º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

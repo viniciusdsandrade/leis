@@ -25,7 +25,9 @@ Considerando os pareceres favoráveis dos respectivos gestores locais do SUS, re
 
 **Art. 1º** Fica habilitada a unidade de saúde a seguir descrita no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 12 leitos, em regime de Hospital Dia, nos termos da Portaria de Consolidação n° 2/GM/MS, de 28 de setembro de 2017, das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde, Capítulo V - das Disposições Finais - Anexo 1 do Anexo XXIV - da modalidade de assistência em regime de Hospital Dia:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>SP</p></td><td><p>Santa Bárbara D'Oeste/SP</p></td><td><p>6212581</p></td><td><p>46.374.500/0137-68</p></td><td><p>AME Santa Bárbara D'Oeste</p><p></p></td><td><p>Estadual</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| SP | Santa Bárbara D'Oeste/SP | 6212581 | 46.374.500/0137-68 | AME Santa Bárbara D'Oeste | Estadual |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará alteração no teto financeiro do estado e/ou município.
 

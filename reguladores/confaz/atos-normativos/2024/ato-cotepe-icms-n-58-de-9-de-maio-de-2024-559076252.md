@@ -29,7 +29,15 @@ I - os itens 60 a 63 ao campo referente ao Estado do Rio de Janeiro:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>07.615.536/0001-60</p></td>      <td rowspan="1" colspan="1"><p>79.275.395</p></td>      <td rowspan="1" colspan="1"><p>TRELLEBORG OFF SHORE DO BRASIL - REPRES. COM. E ADM VENDAS LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03.669.753/0001-82</p></td>      <td rowspan="1" colspan="1"><p>76.201.250</p></td>      <td rowspan="1" colspan="1"><p>ESTALEIRO BRASFELS LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>32.319.931/0014-68</p></td>      <td rowspan="1" colspan="1"><p>82.887.881</p></td>      <td rowspan="1" colspan="1"><p>SCHLUMBERGER SERVIÇOS DE PETROLEO LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>17.299.172/0001-00</p></td>      <td rowspan="1" colspan="1"><p>79.987.832</p></td>      <td rowspan="1" colspan="1"><p>EM&amp;I BRASIL INTEGRITY SERVICOS TECNICOS LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>60</td><td>RJ</td><td>07.615.536/0001-60</td><td>79.275.395</td><td>TRELLEBORG OFF SHORE DO BRASIL - REPRES. COM. E ADM VENDAS LTDA</td></tr>
+<tr><td>61</td><td>RJ</td><td>03.669.753/0001-82</td><td>76.201.250</td><td>ESTALEIRO BRASFELS LTDA</td></tr>
+<tr><td>62</td><td>RJ</td><td>32.319.931/0014-68</td><td>82.887.881</td><td>SCHLUMBERGER SERVIÇOS DE PETROLEO LTDA</td></tr>
+<tr><td>63</td><td>RJ</td><td>17.299.172/0001-00</td><td>79.987.832</td><td>EM&amp;I BRASIL INTEGRITY SERVICOS TECNICOS LTDA</td></tr>
+</table>
 
 ";
 
@@ -37,7 +45,16 @@ II - os itens 29 a 33 ao campo referente ao Estado do Rio Grande do Norte:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO GRANDE DO NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>52.127.214/0005-50</p></td>      <td rowspan="1" colspan="1"><p>20.644.706-0</p></td>      <td rowspan="1" colspan="1"><p>3R RNCE S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>52.127.214/0006-31</p></td>      <td rowspan="1" colspan="1"><p>20.650.572-8</p></td>      <td rowspan="1" colspan="1"><p>3R RNCE S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>52.127.214/0007-12</p></td>      <td rowspan="1" colspan="1"><p>20.644.797-3</p></td>      <td rowspan="1" colspan="1"><p>3R RNCE S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>52.127.214/0009-84</p></td>      <td rowspan="1" colspan="1"><p>20.649.515-3</p></td>      <td rowspan="1" colspan="1"><p>3R RNCE S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>52.127.214/0010-18</p></td>      <td rowspan="1" colspan="1"><p>20.649.516-1</p></td>      <td rowspan="1" colspan="1"><p>3R RNCE S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO GRANDE DO NORTE</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>29</td><td>RN</td><td>52.127.214/0005-50</td><td>20.644.706-0</td><td>3R RNCE S.A.</td></tr>
+<tr><td>30</td><td>RN</td><td>52.127.214/0006-31</td><td>20.650.572-8</td><td>3R RNCE S.A.</td></tr>
+<tr><td>31</td><td>RN</td><td>52.127.214/0007-12</td><td>20.644.797-3</td><td>3R RNCE S.A.</td></tr>
+<tr><td>32</td><td>RN</td><td>52.127.214/0009-84</td><td>20.649.515-3</td><td>3R RNCE S.A.</td></tr>
+<tr><td>33</td><td>RN</td><td>52.127.214/0010-18</td><td>20.649.516-1</td><td>3R RNCE S.A.</td></tr>
+</table>
 
 ".
 

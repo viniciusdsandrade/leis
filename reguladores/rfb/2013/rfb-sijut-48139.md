@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48139/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48139/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48139"
-sha256_texto: "7a5ad3beeb9e665bb306158839deaad68d9c2e3dc9ad4650dc151d2ca2dfa1e0"
+sha256_texto: "8de70f70b411bd750608339758ba2291bdd64e7fd026b810a0597e3d887168d9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 333, de 18 de novembro de 2013
@@ -25,7 +25,10 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, tendo em vista a competê
 
 **Art. 1º** Tornar insubsistente a exclusão das pessoas jurídicas relacionadas no quadro abaixo, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PORTARIA DE EXCLUSÃO </p>    </td>   </tr>   <tr>    <td>    <p>11.944.774/0001-97 </p>    </td>    <td>    <p>14770.720.033/2013-96 </p>    </td>    <td>    <p>JOCKEY CLUB DE PERNAMBUCO </p>    </td>    <td>    <p>207 </p>    </td>   </tr>   <tr>    <td>    <p>35.518.562/0001-06 </p>    </td>    <td>    <p>11971.720.301/2013-15 </p>    </td>    <td>    <p>MOPF SERVIÇOS EDUCACIONAIS    LTDA -ME </p>    </td>    <td>    <p>208 </p>    </td>   </tr>  </table>
+| CNPJ | PROCESSO | NOME EMPRESARIAL | PORTARIA DE EXCLUSÃO |
+| --- | --- | --- | --- |
+| 11.944.774/0001-97 | 14770.720.033/2013-96 | JOCKEY CLUB DE PERNAMBUCO | 207 |
+| 35.518.562/0001-06 | 11971.720.301/2013-15 | MOPF SERVIÇOS EDUCACIONAIS LTDA -ME | 208 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

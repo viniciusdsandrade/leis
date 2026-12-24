@@ -35,7 +35,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 12 15 PR 04</p></td></tr><tr><td><p>II - denominação: Hospital Vita Curitiba</p></td></tr><tr><td><p>III - CNPJ: 00.694.303/0001-51</p></td></tr><tr><td><p>IV - CNES: 3000850</p></td></tr><tr><td><p>V - endereço: Rodovia BR 116, nº 4021, Bairro: Bairro Alto, Curitiba/PR, CEP: 82.590-200.</p></td></tr></table>
+I - Nº do SNT: 2 12 15 PR 04
+
+II - denominação: Hospital Vita Curitiba
+
+III - CNPJ: 00.694.303/0001-51
+
+IV - CNES: 3000850
+
+V - endereço: Rodovia BR 116, nº 4021, Bairro: Bairro Alto, Curitiba/PR, CEP: 82.590-200.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético às equipes de saúde a seguir identificadas:
 
@@ -43,7 +51,71 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 05 PR 05</p></td></tr><tr><td><p>II - responsável técnico: Mário Massatomo Namba, ortopedista e traumatologista, CRM 8382;</p><p>III - membro: Márcio Alves Barbosa, ortopedista e traumatologista, CRM 15351;</p></td></tr><tr><td><p>IV - membro: Edmar Stieven Filho, ortopedista e traumatologista, CRM 21449;</p><p>V - membro: Luís Antônio de Ridder Bauer, ortopedista e traumatologista, CRM 21360;</p></td></tr><tr><td><p>VI - membro: Luciano da Rocha Loures Pacheco, ortopedista e traumatologista, CRM 8480;</p><p>VII - membro: João Luiz Vieira da Silva, ortopedista e</p><p>traumatologista, CRM 13040;</p></td></tr><tr><td><p>VIII - membro: Bruno Arnaldo Bonancin Moura, ortopedista e traumatologista, CRM 16134;</p><p>IX - membro: Juan Rodolfo Capriotti, ortopedista e traumatologista, CRM 14992;</p></td></tr><tr><td><p>XIII - membro: Armando Romani Secundino, ortopedista e</p><p>traumatologista, CRM 18866;</p><p>XIV - membro: Murilo Cesar dos Santos, ortopedista e traumatologista, CRM 14471;</p></td></tr><tr><td><p>XV - membro: Christiano Saliba Uliana, ortopedista e</p><p>traumatologista, CRM 15945;</p><p>XVI - membro: Décio de Conti, ortopedista e traumatologista, CRM 12003;</p><p>XVII - membro: Cyro Pereira de Camargo Neto, ortopedista e</p></td></tr><tr><td><p>traumatologista, CRM 24895;</p><p>XVIII - membro: Márcio Fernando Aparecido de Moura, ortopedista e traumatologista, CRM 13354;</p><p>XIX - membro: Márcio Raphael Pozzi, ortopedista e</p></td></tr><tr><td><p>traumatologista, CRM 18670;</p><p>XX - membro: Vagner Messias Fruehling, ortopedista e traumatologista, CRM 24396;</p><p>XXI - membro: Rafael Eloy Kleinschmidt, ortopedista e</p></td></tr><tr><td><p>traumatologista, CRM 16497;</p><p>XXII - membro: Anna Carolina Pavalec Costa , ortopedista e traumatologista, CRM 19968;</p></td></tr><tr><td><p>XXIII - membro: Fernando Martins Rosa, ortopedista e traumatologista, CRM 29728;</p></td></tr><tr><td><p>XXIV - membro: João Vitor Godoy Magalhães, ortopedista e traumatologista, CRM 24803;</p><p>XXV - membro: Frederico Bishop Scherner, ortopedista e traumatologista, CRM 32687;</p></td></tr><tr><td><p>XXVI - membro: Flávio Mattuella, ortopedista e traumatologista, CRM 2339;</p><p>XXVII - membro: Dante Giovanni Carminati Grein, ortopedista e traumatologista, CRM20150;</p></td></tr><tr><td><p>XXVIII - membro: Ayrton Andrade Martins Neto, ortopedista e traumatologista, CRM 24339;</p><p>XXIX - membro: Bernardo Ferreira da Luz, ortopedista e traumatologista, CRM 24331;</p></td></tr><tr><td><p>XXX - membro: Richard Luzzi, ortopedista e traumatologista, CRM 16522;</p></td></tr></table>
+I - Nº do SNT: 1 12 05 PR 05
+
+II - responsável técnico: Mário Massatomo Namba, ortopedista e traumatologista, CRM 8382;
+
+III - membro: Márcio Alves Barbosa, ortopedista e traumatologista, CRM 15351;
+
+IV - membro: Edmar Stieven Filho, ortopedista e traumatologista, CRM 21449;
+
+V - membro: Luís Antônio de Ridder Bauer, ortopedista e traumatologista, CRM 21360;
+
+VI - membro: Luciano da Rocha Loures Pacheco, ortopedista e traumatologista, CRM 8480;
+
+VII - membro: João Luiz Vieira da Silva, ortopedista e
+
+traumatologista, CRM 13040;
+
+VIII - membro: Bruno Arnaldo Bonancin Moura, ortopedista e traumatologista, CRM 16134;
+
+IX - membro: Juan Rodolfo Capriotti, ortopedista e traumatologista, CRM 14992;
+
+XIII - membro: Armando Romani Secundino, ortopedista e
+
+traumatologista, CRM 18866;
+
+XIV - membro: Murilo Cesar dos Santos, ortopedista e traumatologista, CRM 14471;
+
+XV - membro: Christiano Saliba Uliana, ortopedista e
+
+traumatologista, CRM 15945;
+
+XVI - membro: Décio de Conti, ortopedista e traumatologista, CRM 12003;
+
+XVII - membro: Cyro Pereira de Camargo Neto, ortopedista e
+
+traumatologista, CRM 24895;
+
+XVIII - membro: Márcio Fernando Aparecido de Moura, ortopedista e traumatologista, CRM 13354;
+
+XIX - membro: Márcio Raphael Pozzi, ortopedista e
+
+traumatologista, CRM 18670;
+
+XX - membro: Vagner Messias Fruehling, ortopedista e traumatologista, CRM 24396;
+
+XXI - membro: Rafael Eloy Kleinschmidt, ortopedista e
+
+traumatologista, CRM 16497;
+
+XXII - membro: Anna Carolina Pavalec Costa , ortopedista e traumatologista, CRM 19968;
+
+XXIII - membro: Fernando Martins Rosa, ortopedista e traumatologista, CRM 29728;
+
+XXIV - membro: João Vitor Godoy Magalhães, ortopedista e traumatologista, CRM 24803;
+
+XXV - membro: Frederico Bishop Scherner, ortopedista e traumatologista, CRM 32687;
+
+XXVI - membro: Flávio Mattuella, ortopedista e traumatologista, CRM 2339;
+
+XXVII - membro: Dante Giovanni Carminati Grein, ortopedista e traumatologista, CRM20150;
+
+XXVIII - membro: Ayrton Andrade Martins Neto, ortopedista e traumatologista, CRM 24339;
+
+XXIX - membro: Bernardo Ferreira da Luz, ortopedista e traumatologista, CRM 24331;
+
+XXX - membro: Richard Luzzi, ortopedista e traumatologista, CRM 16522;
 
 **Art. 3º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

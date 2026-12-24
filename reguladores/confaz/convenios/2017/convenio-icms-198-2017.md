@@ -29,7 +29,10 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>62.0</p> </td> <td> <p>17.062.00</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Outros pães, exceto o classificado no CEST 17.062.03</p> </td> </tr><tr><td> <p>62.1</p> </td> <td> <p>17.062.01</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Outros bolos industrializados e produtos de panificação não especificados anteriormente, incluindo as pizzas; exceto os classificados nos CEST 17.062.02 e 17.062.03</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 62.0 | 17.062.00 | 1905.90.90 | Outros pães, exceto o classificado no CEST 17.062.03 |
+| 62.1 | 17.062.01 | 1905.90.90 | Outros bolos industrializados e produtos de panificação não especificados anteriormente, incluindo as pizzas; exceto os classificados nos CEST 17.062.02 e 17.062.03 |
 
 ”;
 
@@ -37,7 +40,9 @@ II - o CEST 17.062.00 do Anexo XXVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>17.062.00</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Outros pães, exceto o classificado no CEST 17.062.03</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+|  | 17.062.00 | 1905.90.90 | Outros pães, exceto o classificado no CEST 17.062.03 |
 
 ”.
 
@@ -47,7 +52,10 @@ I - os itens 62.2 e 62.3 ao Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>62.2</p> </td> <td> <p>17.062.02</p> </td> <td> <p>1905.90.20</p> <p>1905.90.90</p> </td> <td> <p>Casquinhas para sorvete</p> </td> </tr><tr><td> <p>62.3</p> </td> <td> <p>17.062.03</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Pão francês até 200g</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 62.2 | 17.062.02 | 1905.90.20<br>1905.90.90 | Casquinhas para sorvete |
+| 62.3 | 17.062.03 | 1905.90.90 | Pão francês até 200g |
 
 ”;
 
@@ -55,7 +63,11 @@ II - os CEST 17.062.01, 17.062.02 e 17.062.03 em “PRODUTOS DE PADARIA E DA IND
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>17.062.01</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Outros bolos industrializados e produtos de panificação não especificados anteriormente, incluindo as pizzas; exceto os classificados nos CEST 17.062.02 e 17.062.03</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>17.062.02</p> </td> <td> <p>1905.90.20</p> <p>1905.90.90</p> </td> <td> <p>Casquinhas para sorvete</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>17.062.03</p> </td> <td> <p>1905.90.90</p> </td> <td> <p>Pão francês até 200g</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+|  | 17.062.01 | 1905.90.90 | Outros bolos industrializados e produtos de panificação não especificados anteriormente, incluindo as pizzas; exceto os classificados nos CEST 17.062.02 e 17.062.03 |
+|  | 17.062.02 | 1905.90.20<br>1905.90.90 | Casquinhas para sorvete |
+|  | 17.062.03 | 1905.90.90 | Pão francês até 200g |
 
 ”.
 

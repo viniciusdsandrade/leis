@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica desabilitado o estabelecimento a seguir, como Unidade de Assistência de Alta Complexidade em Nefrologia com Hemodiálise e Unidade de Assistência de Alta Complexidade em Nefrologia com Diálise peritoneal, com a exclusão dos códigos de habilitação 15.04 e 15.05.
 
-<table><tr></tr><tr><td><p>ESTABELECIMENTO/ MUNICÍPIO/UF</p></td><td><p>GESTÃO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>TIPO DE HABILITAÇÃO</p></td><td><p>CÓDIGO DE HABILITAÇÃO</p></td></tr><tr><td><p>HOSPITAL EVANGELICO DR SRA GOLDSBY KING /ASSOCIAÇAO BENEFICENTE DOURADENSE / DOURADOS/MS</p></td><td><p>MUNICIPAL</p></td><td><p>2371375</p></td><td><p>03.604.782/0001-66</p></td><td><p>UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE (CÓD. 15.04) E UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM DIÁLISE PERITONEAL (CÓD. 15.05).</p></td><td><p>15.04 e 15.05</p></td></tr></table>
+| ESTABELECIMENTO/ MUNICÍPIO/UF | GESTÃO | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| HOSPITAL EVANGELICO DR SRA GOLDSBY KING /ASSOCIAÇAO BENEFICENTE DOURADENSE / DOURADOS/MS | MUNICIPAL | 2371375 | 03.604.782/0001-66 | UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE (CÓD. 15.04) E UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM DIÁLISE PERITONEAL (CÓD. 15.05). | 15.04 e 15.05 |
 
 Art. 2º- Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais nos sistemas de informações do SUS para a competência seguinte à da sua publicação.
 

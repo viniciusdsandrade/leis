@@ -41,4 +41,14 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFI-CAÇÃO</p></td><td><p>INCENTIVO (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td><p>CUSTEIO MENSAL</p></td></tr><tr><td><p>MG</p></td><td><p>500100</p></td><td><p>APARECIDA DO TABOADO</p></td><td><p>7061099</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>8.250,00</p></td></tr><tr><td><p>MG</p></td><td><p>317100</p></td><td><p>VAZANTE</p></td><td><p>5142997</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>8.250,00</p></td></tr><tr><td><p>PB</p></td><td><p>250120</p></td><td><p>AREIAL</p></td><td><p>7768540</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>8.250,00</p></td></tr><tr><td><p>PB</p></td><td><p>250310</p></td><td><p>CABACEIRAS</p></td><td><p>9421335</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>8.250,00</p></td></tr><tr><td><p>PE</p></td><td><p>261160</p></td><td><p>RECIFE</p></td><td><p>0001090</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>8.250,00</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>6215076</p></td><td><p>Municipal</p></td><td><p>III</p></td><td><p>19.250,00</p></td></tr><tr><td><p>RS</p></td><td><p>432100</p></td><td><p>TAPERA</p></td><td><p>7984359</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>8.250,00</p></td></tr><tr><td><p>SP</p></td><td><p>351310</p></td><td><p>CRAVINHOS</p></td><td><p>7620926</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>8.250,00</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFI-CAÇÃO | INCENTIVO (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | CEO TIPO | CUSTEIO MENSAL |
+| MG | 500100 | APARECIDA DO TABOADO | 7061099 | Municipal | I | 8.250,00 |
+| MG | 317100 | VAZANTE | 5142997 | Municipal | I | 8.250,00 |
+| PB | 250120 | AREIAL | 7768540 | Municipal | I | 8.250,00 |
+| PB | 250310 | CABACEIRAS | 9421335 | Municipal | I | 8.250,00 |
+| PE | 261160 | RECIFE | 0001090 | Municipal | I | 8.250,00 |
+| PI | 221100 | TERESINA | 6215076 | Municipal | III | 19.250,00 |
+| RS | 432100 | TAPERA | 7984359 | Municipal | I | 8.250,00 |
+| SP | 351310 | CRAVINHOS | 7620926 | Municipal | I | 8.250,00 |

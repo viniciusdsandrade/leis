@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa MAR GIRIUS CONTINENTAL INDUSTRIA DE CONT ELETRICOS LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 61.093.001/0001-12, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguinte produto e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>INTERRUPTORES E TOMADAS RESIDENCIAIS - USB</p></td><td><p>MODULO TOMADA CARREGADOR USB 1A-BIVOLT BR CLEAN; MODULO TOMADA CARREGADOR USB 1A-BIVOLT MF CLEAN; MODULO TOMADA CARREGADOR USB 1A-BIVOLT BR SLEEK; MODULO TOMADA CARREGADOR USB 1A-BIVOLT MF SLEEK; CONJ 1.</p></td></tr><tr><td></td><td><p>TOMADA CARREGADOR USB 1A-BIVOLT 4X2 BR CLEAN; CONJ 1 TOMADA CARREGADOR USB 1A-BIV 4X2 BR SLEEK; CONJ 1 TOMADA CARREGADOR USB 1A-BIV 4X2 MF SLEEK</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| INTERRUPTORES E TOMADAS RESIDENCIAIS - USB | MODULO TOMADA CARREGADOR USB 1A-BIVOLT BR CLEAN; MODULO TOMADA CARREGADOR USB 1A-BIVOLT MF CLEAN; MODULO TOMADA CARREGADOR USB 1A-BIVOLT BR SLEEK; MODULO TOMADA CARREGADOR USB 1A-BIVOLT MF SLEEK; CONJ 1. |
+|  | TOMADA CARREGADOR USB 1A-BIVOLT 4X2 BR CLEAN; CONJ 1 TOMADA CARREGADOR USB 1A-BIV 4X2 BR SLEEK; CONJ 1 TOMADA CARREGADOR USB 1A-BIV 4X2 MF SLEEK |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

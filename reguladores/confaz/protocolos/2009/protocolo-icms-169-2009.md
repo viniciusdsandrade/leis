@@ -122,16 +122,33 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 **ANEXO ÚNICO**
 
-<table><tr><td>      <p>               <strong>         Item         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         Código NCM/SH         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         Descrição         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         MVA (%) ORIGINAL         </strong></p><p></p>                          </td>    </tr><tr><td>      <p>               1        </p><p></p>                  </td>     <td>      <p>               8712.00        </p><p></p>                  </td>     <td>      <p>               Bicicletas e outros ciclos (incluídos os triciclos) sem    motor.        </p><p></p>                  </td>     <td>      <p>               47,00        </p><p></p>                  </td>    </tr><tr><td>      <p>               2        </p><p></p>                  </td>     <td>      <p>               4011.50.00        </p><p></p>                  </td>     <td>      <p>               Pneus novos de borracha dos tipos utilizados em bicicletas        </p><p></p>                  </td>     <td>      <p>               64,67        </p><p></p>                  </td>    </tr><tr><td>      <p>               3        </p><p></p>                  </td>     <td>      <p>               4013.20.00        </p><p></p>                  </td>     <td>      <p>               Câmaras de ar de borracha novas dos tipos utilizados em    bicicletas        </p><p></p>                  </td>     <td>      <p>               64,67        </p><p></p>                  </td>    </tr><tr><td>      <p>               4        </p><p></p>                  </td>     <td>      <p>               8512.10.00        </p><p></p>                  </td>     <td>      <p>               Aparelhos de iluminação ou de sinalização visual dos tipos    utilizados em bicicletas        </p><p></p>                  </td>     <td>      <p>               64,67        </p><p></p>                  </td>    </tr><tr><td>      <p>               5        </p><p></p>                  </td>     <td>      <p>               8714.9        </p><p></p>                  </td>     <td>      <p>               Partes e acessórios das bicicletas        </p><p></p>                  </td>     <td>      <p>               64,67        </p><p></p>                  </td>    </tr></table>
+| **Item** | **Código NCM/SH** | **Descrição** | **MVA (%) ORIGINAL** |
+| --- | --- | --- | --- |
+| 1 | 8712.00 | Bicicletas e outros ciclos (incluídos os triciclos) sem motor. | 47,00 |
+| 2 | 4011.50.00 | Pneus novos de borracha dos tipos utilizados em bicicletas | 64,67 |
+| 3 | 4013.20.00 | Câmaras de ar de borracha novas dos tipos utilizados em bicicletas | 64,67 |
+| 4 | 8512.10.00 | Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas | 64,67 |
+| 5 | 8714.9 | Partes e acessórios das bicicletas | 64,67 |
 
 **Redação anterior dada ao Anexo Único pelo Prot. ICMS 32/10, efeitos da data prevista em decreto do Poder Executivo de que trata o referido protocolo ate à data anterior a prevista em decreto do Poder Executivo de que trata o Prot. 121/10.**
 
 ANEXO ÚNICO
 
-<table><tr><td>     <p>             Código NCM/SH       </p><p></p>               </td>    <td>     <p>             Descrição       </p><p></p>               </td>   </tr><tr><td>     <p>             8712.00       </p><p></p>               </td>    <td>     <p>             Bicicletas e outros    ciclos (incluídos os triciclos) sem motor.       </p><p></p>               </td>   </tr><tr><td>     <p>             4011.50.00       </p><p></p>               </td>    <td>     <p>             Pneus novos de borracha    dos tipos utilizados em bicicletas       </p><p></p>               </td>   </tr><tr><td>     <p>             4013.20.00       </p><p></p>               </td>    <td>     <p>             Câmaras de ar de    borracha novas dos tipos utilizados em bicicletas       </p><p></p>               </td>   </tr><tr><td>     <p>             8512.10.00       </p><p></p>               </td>    <td>     <p>             Aparelhos de iluminação    ou de sinalização visual dos tipos utilizados em bicicletas       </p><p></p>               </td>   </tr><tr><td>     <p>             8714.9       </p><p></p>               </td>    <td>     <p>             Partes e acessórios das    bicicletas       </p><p></p>               </td>   </tr></table>
+| Código NCM/SH | Descrição |
+| --- | --- |
+| 8712.00 | Bicicletas e outros ciclos (incluídos os triciclos) sem motor. |
+| 4011.50.00 | Pneus novos de borracha dos tipos utilizados em bicicletas |
+| 4013.20.00 | Câmaras de ar de borracha novas dos tipos utilizados em bicicletas |
+| 8512.10.00 | Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas |
+| 8714.9 | Partes e acessórios das bicicletas |
 
 Redação original, **efeitos até a data prevista em decreto do Poder Executivo.**
 
 **ANEXO ÚNICO**
 
-<table><tr><td rowspan="2">      <p>               <strong>         Código    NCM/SH         </strong></p><p></p>                          </td>     <td rowspan="2">      <p>               <strong>         Descrição         </strong></p><p></p>                          </td>     <td>     </td>    </tr><tr><td>     </td>    </tr><tr><td>      <p>               8712.00        </p><p></p>                  </td>     <td>      <p>               Bicicletas e outros    ciclos (incluídos os triciclos) sem motor.        </p><p></p>                  </td>     <td>     </td>    </tr><tr><td>      <p>               8512.10.00        </p><p></p>                   <p>               8714.9 4011.50.00        </p><p></p>                   <p>               4013.20.00        </p><p></p>                  </td>     <td>      <p>               Partes, peças e    acessórios, incluídos pneus novos e câmaras-de-ar, de borracha, dos tipos    utilizados em bicicleta e aparelhos de iluminação e sinalização dos tipos    utilizados em bicicleta        </p><p></p>                  </td>     <td>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2"><strong>Código NCM/SH</strong></td><td rowspan="2"><strong>Descrição</strong></td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>8712.00</td><td>Bicicletas e outros ciclos (incluídos os triciclos) sem motor.</td><td></td></tr>
+<tr><td>8512.10.00<br>8714.9 4011.50.00<br>4013.20.00</td><td>Partes, peças e acessórios, incluídos pneus novos e câmaras-de-ar, de borracha, dos tipos utilizados em bicicleta e aparelhos de iluminação e sinalização dos tipos utilizados em bicicleta</td><td></td></tr>
+</table>

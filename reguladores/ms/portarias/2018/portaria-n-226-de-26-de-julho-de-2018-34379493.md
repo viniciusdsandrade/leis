@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.435809/2017-36</p></td><td><p>ADRIANA CARLA CASTELUCCI</p></td><td><p>1100421</p></td><td><p>RO</p></td><td><p>CACOAL</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.435809/2017-36 | ADRIANA CARLA CASTELUCCI | 1100421 | RO | CACOAL |

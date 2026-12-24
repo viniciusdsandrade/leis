@@ -37,84 +37,260 @@ MAURÍCIO NOGUEIRA DA CRUZ PESSOA
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA SELECIONADAS PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS ATUNS E AFINS - CPG ATUNS E AFINS, NO QUADRIÊNIO DE 2022 A 2026.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira das Indústrias de Pescados (ABIPESCA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira de Engenharia de Pesca (ABEP)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Municípios da Região da Foz do Rio Itajaí (AMFRI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Associação Nacional dos Armadores e Proprietários de Embarcações Pesqueiras (PESCA-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Coletivo Nacional da Pesca e Aquicultura (CONEPE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional dos Pescadores e Aquicultores (CNPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Trabalhadores em Transportes Aquaviários e Afins (FNTTAA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Sindicato da Indústria da Pesca, de Produtos Derivados da Pesca e Armadores de Pesca do Estado do Rio Grande do Sul (SINDIPESCA-RS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Sindicato da Indústria de Pesca do Estado do Rio Grande do Norte (SINDIPESCA-RN)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Sindicato das Indústrias de Frio e Pesca do Estado do Ceará (SINDIFRIO-CE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Sindicato das Indústrias de Pesca, da Aquicultura e das Empresas Armadoras, Armadores e Proprietários de Embarcações de Pesca do Estado do Pará (SINPESCA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Sindicato dos Armadores da Pesca do Estado do Rio Grande do Sul (SINDARPES-RS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Sindicato dos Armadores de Pesca do Estado do Rio de Janeiro (SAPERJ)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Sindicato dos Armadores e Indústrias da Pesca de Itajaí e Região (SINDIPI)</p></td>     </tr>    </tbody>   </table>
+| Nº | Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas |
+| --- | --- |
+| 1 | Associação Brasileira das Indústrias de Pescados (ABIPESCA) |
+| 2 | Associação Brasileira de Engenharia de Pesca (ABEP) |
+| 3 | Associação dos Municípios da Região da Foz do Rio Itajaí (AMFRI) |
+| 4 | Associação Nacional dos Armadores e Proprietários de Embarcações Pesqueiras (PESCA-BR) |
+| 5 | Coletivo Nacional da Pesca e Aquicultura (CONEPE) |
+| 6 | Confederação Nacional dos Pescadores e Aquicultores (CNPA) |
+| 7 | Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR) |
+| 8 | Federação Nacional dos Trabalhadores em Transportes Aquaviários e Afins (FNTTAA) |
+| 9 | Sindicato da Indústria da Pesca, de Produtos Derivados da Pesca e Armadores de Pesca do Estado do Rio Grande do Sul (SINDIPESCA-RS) |
+| 10 | Sindicato da Indústria de Pesca do Estado do Rio Grande do Norte (SINDIPESCA-RN) |
+| 11 | Sindicato das Indústrias de Frio e Pesca do Estado do Ceará (SINDIFRIO-CE) |
+| 12 | Sindicato das Indústrias de Pesca, da Aquicultura e das Empresas Armadoras, Armadores e Proprietários de Embarcações de Pesca do Estado do Pará (SINPESCA) |
+| 13 | Sindicato dos Armadores da Pesca do Estado do Rio Grande do Sul (SINDARPES-RS) |
+| 14 | Sindicato dos Armadores de Pesca do Estado do Rio de Janeiro (SAPERJ) |
+| 15 | Sindicato dos Armadores e Indústrias da Pesca de Itajaí e Região (SINDIPI) |
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA SELECIONADAS PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DAS LAGOSTAS - CPG LAGOSTA, NO QUADRIÊNIO DE 2022 A 2026.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira das Indústrias de Pescados (ABIPESCA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira de Engenharia de Pesca (ABEP)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Associação Nacional dos Armadores e Proprietários de Embarcações Pesqueiras (PESCA-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Centro de Desenvolvimento de Pesca Sustentável do Brasil (CEDEPESCA Brasil)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Coletivo Nacional da Pesca e Aquicultura (CONEPE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Colônia de Pescadores Z-33 do Distrito de Ponta do Mel Município de Areia Branca - RN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional dos Pescadores e Aquicultores (CNPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Cooperativa Mista de Pesca e Aquicultura da Região do Salgado (COOMPESCAR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Federação das Colônias e associações dos Pescadores e Aquicultores do Estado do Espírito Santo (FECOPES)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Oceana Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Sindicato da Indústria de Pesca do Estado do Rio Grande do Norte (SINDIPESCA-RN)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Sindicato das Indústrias de Frio e Pesca do Estado do Ceará (SINDIFRIO-CE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Sindicato das Indústrias de Pesca, da Aquicultura e das Empresas Armadoras, Armadores e Proprietários de Embarcações de Pesca do Estado do Pará (SINPESCA)</p></td>     </tr>    </tbody>   </table>
+| Nº | Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas |
+| --- | --- |
+| 1 | Associação Brasileira das Indústrias de Pescados (ABIPESCA) |
+| 2 | Associação Brasileira de Engenharia de Pesca (ABEP) |
+| 3 | Associação Nacional dos Armadores e Proprietários de Embarcações Pesqueiras (PESCA-BR) |
+| 4 | Centro de Desenvolvimento de Pesca Sustentável do Brasil (CEDEPESCA Brasil) |
+| 5 | Coletivo Nacional da Pesca e Aquicultura (CONEPE) |
+| 6 | Colônia de Pescadores Z-33 do Distrito de Ponta do Mel Município de Areia Branca - RN |
+| 7 | Confederação Nacional dos Pescadores e Aquicultores (CNPA) |
+| 8 | Cooperativa Mista de Pesca e Aquicultura da Região do Salgado (COOMPESCAR) |
+| 9 | Federação das Colônias e associações dos Pescadores e Aquicultores do Estado do Espírito Santo (FECOPES) |
+| 10 | Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR) |
+| 11 | Oceana Brasil |
+| 12 | Sindicato da Indústria de Pesca do Estado do Rio Grande do Norte (SINDIPESCA-RN) |
+| 13 | Sindicato das Indústrias de Frio e Pesca do Estado do Ceará (SINDIFRIO-CE) |
+| 14 | Sindicato das Indústrias de Pesca, da Aquicultura e das Empresas Armadoras, Armadores e Proprietários de Embarcações de Pesca do Estado do Pará (SINPESCA) |
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA SELECIONADAS PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO E DO USO SUSTENTÁVEL DOS ORGANISMOS AQUÁTICOS VIVOS PARA FINS DE ORNAMENTAÇÃO E AQUARIOFILIA - CPG ORNAMENTAIS, NO QUADRIÊNIO DE 2022 A 2026.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira de Lojas de Aquariofilia (ABLA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira de Nishikigoi (ABN)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Associação de Criadores e Lojas de Aquário do Ceará (ACLACE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>associação de Exportadores de Peixes Ornamentais do Amazonas (ADEPOAM)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Associação de Produtores e Lojistas de Organismos Aquáticos Ornamentais do Rio Grande do Norte (CARDUME POTIGUAR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Criadores e Exportadores de Peixes Ornamentais de Altamira (ACEPOAT)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Criadores e Exportadores de Peixes Ornamentais do Pará (ACEPOPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Engenheiros de Pesca do Estado do Ceará (AEPCE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional dos Pescadores e Aquicultores (CNPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Federação das Colônias e Associações dos Pescadores e Aquicultores do Estado do Espírito Santo (FECOPES)</p></td>     </tr>    </tbody>   </table>
+| Nº | Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas |
+| --- | --- |
+| 1 | Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR) |
+| 2 | Associação Brasileira de Lojas de Aquariofilia (ABLA) |
+| 3 | Associação Brasileira de Nishikigoi (ABN) |
+| 4 | Associação de Criadores e Lojas de Aquário do Ceará (ACLACE) |
+| 5 | associação de Exportadores de Peixes Ornamentais do Amazonas (ADEPOAM) |
+| 6 | Associação de Produtores e Lojistas de Organismos Aquáticos Ornamentais do Rio Grande do Norte (CARDUME POTIGUAR) |
+| 7 | Associação dos Criadores e Exportadores de Peixes Ornamentais de Altamira (ACEPOAT) |
+| 8 | Associação dos Criadores e Exportadores de Peixes Ornamentais do Pará (ACEPOPA) |
+| 9 | Associação dos Engenheiros de Pesca do Estado do Ceará (AEPCE) |
+| 10 | Confederação Nacional dos Pescadores e Aquicultores (CNPA) |
+| 11 | Federação das Colônias e Associações dos Pescadores e Aquicultores do Estado do Espírito Santo (FECOPES) |
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA SELECIONADAS PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS PELÁGICOS DAS REGIÕES NORTE E NORDESTE - CPG PELÁGICOS NORTE/NORDESTE, NO QUADRIÊNIO DE 2022 A 2026.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira das Indústrias de Pescados (ABIPESCA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira de Engenharia de Pesca (ABEP)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Associação Nacional dos Armadores e Proprietários de Embarcações Pesqueiras (PESCA-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Associação Rare Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Coletivo Nacional da Pesca e Aquicultura (CONEPE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional dos Pescadores e Aquicultores (CNPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Cooperativa Mista de Pesca e Aquicultura da Região do Salgado (COOMPESCAR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Sindicato da Indústria de Pesca do Estado do Rio Grande do Norte (SINDIPESCA-RN)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Sindicato das Indústrias de Frio e Pesca do Estado do Ceará (SINDIFRIO-CE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Sindicato das Indústrias de Pesca, da Aquicultura e das Empresas Armadoras, Armadores e Proprietários de Embarcações de Pesca do Estado do Pará (SINPESCA)</p></td>     </tr>    </tbody>   </table>
+| Nº | Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas |
+| --- | --- |
+| 1 | Associação Brasileira das Indústrias de Pescados (ABIPESCA) |
+| 2 | Associação Brasileira de Engenharia de Pesca (ABEP) |
+| 3 | Associação Nacional dos Armadores e Proprietários de Embarcações Pesqueiras (PESCA-BR) |
+| 4 | Associação Rare Brasil |
+| 5 | Coletivo Nacional da Pesca e Aquicultura (CONEPE) |
+| 6 | Confederação Nacional dos Pescadores e Aquicultores (CNPA) |
+| 7 | Cooperativa Mista de Pesca e Aquicultura da Região do Salgado (COOMPESCAR) |
+| 8 | Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR) |
+| 9 | Sindicato da Indústria de Pesca do Estado do Rio Grande do Norte (SINDIPESCA-RN) |
+| 10 | Sindicato das Indústrias de Frio e Pesca do Estado do Ceará (SINDIFRIO-CE) |
+| 11 | Sindicato das Indústrias de Pesca, da Aquicultura e das Empresas Armadoras, Armadores e Proprietários de Embarcações de Pesca do Estado do Pará (SINPESCA) |
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA SELECIONADAS PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS DEMERSAIS DAS REGIÕES NORTE E NORDESTE - CPG DEMERSAIS NORTE/NORDESTE, NO QUADRIÊNIO DE 2022 A 2026.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira das Indústrias de Pescados (ABIPESCA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira dos Produtores de Pargo (ABRAPPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Associação Nacional dos Armadores e Proprietários de Embarcações Pesqueiras (PESCA-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Centro de Desenvolvimento de Pesca Sustentável do Brasil (CEDEPESCA Brasil)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Coletivo Nacional da Pesca e Aquicultura (CONEPE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Colônia de Pescadores e Aquicultores Z-15 de Valença</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional dos Pescadores e Aquicultores (CNPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Cooperativa Mista de Pesca e Aquicultura da Região do Salgado (COOMPESCAR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Oceana Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Sindicato da Indústria de Pesca do Estado do Rio Grande do Norte (SINDIPESCA-RN)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Sindicato das Indústrias de Frio e Pesca do Estado do Ceará (SINDIFRIO-CE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Sindicato das Indústrias de Pesca, da Aquicultura e das Empresas Armadoras, Armadores e Proprietários de Embarcações de Pesca do Estado do Pará - SINPESCA</p></td>     </tr>    </tbody>   </table>
+| Nº | Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas |
+| --- | --- |
+| 1 | Associação Brasileira das Indústrias de Pescados (ABIPESCA) |
+| 2 | Associação Brasileira dos Produtores de Pargo (ABRAPPA) |
+| 3 | Associação Nacional dos Armadores e Proprietários de Embarcações Pesqueiras (PESCA-BR) |
+| 4 | Centro de Desenvolvimento de Pesca Sustentável do Brasil (CEDEPESCA Brasil) |
+| 5 | Coletivo Nacional da Pesca e Aquicultura (CONEPE) |
+| 6 | Colônia de Pescadores e Aquicultores Z-15 de Valença |
+| 7 | Confederação Nacional dos Pescadores e Aquicultores (CNPA) |
+| 8 | Cooperativa Mista de Pesca e Aquicultura da Região do Salgado (COOMPESCAR) |
+| 9 | Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR) |
+| 10 | Oceana Brasil |
+| 11 | Sindicato da Indústria de Pesca do Estado do Rio Grande do Norte (SINDIPESCA-RN) |
+| 12 | Sindicato das Indústrias de Frio e Pesca do Estado do Ceará (SINDIFRIO-CE) |
+| 13 | Sindicato das Indústrias de Pesca, da Aquicultura e das Empresas Armadoras, Armadores e Proprietários de Embarcações de Pesca do Estado do Pará - SINPESCA |
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA SELECIONADAS PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS PELÁGICOS DAS REGIÕES SUDESTE E SUL - CPG PELÁGICOS SUDESTE/SUL, NO QUADRIÊNIO DE 2022 A 2026.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira das Indústrias de Pescados (ABIPESCA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Associação de Pescadores Profissionais Artesanais de Emalhe Costeiro de Santa Catarina (APPAECSC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Municípios da Região da Foz do Rio Itajaí (AMFRI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Coletivo Nacional da Pesca e Aquicultura (CONEPE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Colônia de Pescadores e Aquicultores Z-5 (Porto Alegre - RS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional dos Pescadores e Aquicultores (CNPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional dos Trabalhadores em Transporte Aquaviário e Aéreo, na Pesca e nos Portos (CONTTMAF)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Federação das Colônias e Associações dos Pescadores e Aquicultores do Estado do Espírito Santo (FECOPES)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Federação dos Pescadores e Aquicultores do Rio Grande do Sul (FEPERS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Trabalhadores em Transportes de Aquaviários e Afins (FNTAA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Oceana Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Sindicato dos Armadores da Pesca do Estado do Rio Grande do Sul (SIDARPES -RS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Sindicato dos Armadores de Pesca do Estado do Rio de Janeiro (SAPERJ)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Sindicato dos Armadores e Indústrias da Pesca de Itajaí e Região (SINDIPI)</p></td>     </tr>    </tbody>   </table>
+| Nº | Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas |
+| --- | --- |
+| 1 | Associação Brasileira das Indústrias de Pescados (ABIPESCA) |
+| 2 | Associação de Pescadores Profissionais Artesanais de Emalhe Costeiro de Santa Catarina (APPAECSC) |
+| 3 | Associação dos Municípios da Região da Foz do Rio Itajaí (AMFRI) |
+| 4 | Coletivo Nacional da Pesca e Aquicultura (CONEPE) |
+| 5 | Colônia de Pescadores e Aquicultores Z-5 (Porto Alegre - RS) |
+| 6 | Confederação Nacional dos Pescadores e Aquicultores (CNPA) |
+| 7 | Confederação Nacional dos Trabalhadores em Transporte Aquaviário e Aéreo, na Pesca e nos Portos (CONTTMAF) |
+| 8 | Federação das Colônias e Associações dos Pescadores e Aquicultores do Estado do Espírito Santo (FECOPES) |
+| 9 | Federação dos Pescadores e Aquicultores do Rio Grande do Sul (FEPERS) |
+| 10 | Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR) |
+| 11 | Federação Nacional dos Trabalhadores em Transportes de Aquaviários e Afins (FNTAA) |
+| 12 | Oceana Brasil |
+| 13 | Sindicato dos Armadores da Pesca do Estado do Rio Grande do Sul (SIDARPES -RS) |
+| 14 | Sindicato dos Armadores de Pesca do Estado do Rio de Janeiro (SAPERJ) |
+| 15 | Sindicato dos Armadores e Indústrias da Pesca de Itajaí e Região (SINDIPI) |
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA SELECIONADAS PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS DEMERSAIS DAS REGIÕES SUDESTE E SUL - CPG DEMERSAIS SUDESTE/SUL, NO QUADRIÊNIO DE 2022 A 2026.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira das Indústrias de Pescados (ABIPESCA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Associação de Pescadores Profissionais Artesanais de Emalhe Costeiro de Santa Catarina (APPAECSC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Municípios da Região da Foz do Rio Itajaí (AMFRI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Pescadores Maricultores e Lazer do Sahy (ASSOPESCA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Centro de Desenvolvimento de Pesca Sustentável do Brasil (CEDEPESCA Brasil)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Coletivo Nacional da Pesca e Aquicultura (CONEPE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Colônia de Pescadores e Aquicultores Z-5 (Porto Alegre - RS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Colônia de Pescadores e Aquicultores, Profissionais Artesanais de Pelotas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional dos Pescadores e Aquicultores (CNPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Federação dos Pescadores e Aquicultores do Rio Grande do Sul (FEPERS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Oceana Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Sindicato dos Armadores da Pesca do Estado do Rio Grande do Sul (SINDARPES-RS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Sindicato dos Armadores de Pesca do Estado do Rio de Janeiro (SAPERJ)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Sindicato dos Armadores e Indústrias da Pesca de Itajaí e Região (SINDIPI)</p></td>     </tr>    </tbody>   </table>
+| Nº | Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas |
+| --- | --- |
+| 1 | Associação Brasileira das Indústrias de Pescados (ABIPESCA) |
+| 2 | Associação de Pescadores Profissionais Artesanais de Emalhe Costeiro de Santa Catarina (APPAECSC) |
+| 3 | Associação dos Municípios da Região da Foz do Rio Itajaí (AMFRI) |
+| 4 | Associação dos Pescadores Maricultores e Lazer do Sahy (ASSOPESCA) |
+| 5 | Centro de Desenvolvimento de Pesca Sustentável do Brasil (CEDEPESCA Brasil) |
+| 6 | Coletivo Nacional da Pesca e Aquicultura (CONEPE) |
+| 7 | Colônia de Pescadores e Aquicultores Z-5 (Porto Alegre - RS) |
+| 8 | Colônia de Pescadores e Aquicultores, Profissionais Artesanais de Pelotas |
+| 9 | Confederação Nacional dos Pescadores e Aquicultores (CNPA) |
+| 10 | Federação dos Pescadores e Aquicultores do Rio Grande do Sul (FEPERS) |
+| 11 | Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR) |
+| 12 | Oceana Brasil |
+| 13 | Sindicato dos Armadores da Pesca do Estado do Rio Grande do Sul (SINDARPES-RS) |
+| 14 | Sindicato dos Armadores de Pesca do Estado do Rio de Janeiro (SAPERJ) |
+| 15 | Sindicato dos Armadores e Indústrias da Pesca de Itajaí e Região (SINDIPI) |
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA SELECIONADAS PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS CONTINENTAIS DAS BACIAS AMAZÔNICA E TOCANTINS-ARAGUAIA - CPG NORTE, NO QUADRIÊNIO DE 2022 A 2026.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Ação Ecológica Guaporé (ECOPORÉ)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira das Indústrias de Pescados (ABIPESCA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira de Engenharia de Pesca (ABEP)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Associação Conservação da Vida Silvestre (WCS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Pescadores Profissionais do Estado do Tocantins (APPET)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Produtores Rurais de Carauari (ASPROC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Coletivo Nacional da Pesca e Aquicultura (CONEPE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional dos Pescadores e Aquicultores (CNPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Federação dos Pescadores do Estado do Amazonas e Roraima (FEPESCA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Movimento dos Pescadores e Pescadoras Artesanais do Oeste Pará e Baixo Amazonas (MOPEBAM)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Sociedade para a Pesquisa e Proteção do Meio Ambiente (SAPOPEMA)</p></td>     </tr>    </tbody>   </table>
+| Nº | Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas |
+| --- | --- |
+| 1 | Ação Ecológica Guaporé (ECOPORÉ) |
+| 2 | Associação Brasileira das Indústrias de Pescados (ABIPESCA) |
+| 3 | Associação Brasileira de Engenharia de Pesca (ABEP) |
+| 4 | Associação Conservação da Vida Silvestre (WCS) |
+| 5 | Associação dos Pescadores Profissionais do Estado do Tocantins (APPET) |
+| 6 | Associação dos Produtores Rurais de Carauari (ASPROC) |
+| 7 | Coletivo Nacional da Pesca e Aquicultura (CONEPE) |
+| 8 | Confederação Nacional dos Pescadores e Aquicultores (CNPA) |
+| 9 | Federação dos Pescadores do Estado do Amazonas e Roraima (FEPESCA) |
+| 10 | Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR) |
+| 11 | Movimento dos Pescadores e Pescadoras Artesanais do Oeste Pará e Baixo Amazonas (MOPEBAM) |
+| 12 | Sociedade para a Pesquisa e Proteção do Meio Ambiente (SAPOPEMA) |
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA SELECIONADAS PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS CONTINENTAIS DAS BACIAS DO SÃO FRANCISCO, PARNAÍBA, ATLÂNTICO NORDESTE OCIDENTAL, ATLÂNTICO NORDESTE ORIENTAL E ATLÂNTICO LESTE - CPG NORDESTE, NO QUADRIÊNIO DE 2022 A 2026.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira das Indústrias de Pescados (ABIPESCA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira de Engenharia de Pesca (ABEP)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional dos Pescadores e Aquicultores (CNPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Cooperativa de Produção e Industrialização da Aquicultura e Agricultura Familiar do Brasil (CINDEAS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Federação dos Pescadores do Estado de Sergipe (FEPESE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Sindicato das Indústrias de Frio e Pesca do Estado do Ceará (SINDIFRIO-CE)</p></td>     </tr>    </tbody>   </table>
+| Nº | Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas |
+| --- | --- |
+| 1 | Associação Brasileira das Indústrias de Pescados (ABIPESCA) |
+| 2 | Associação Brasileira de Engenharia de Pesca (ABEP) |
+| 3 | Confederação Nacional dos Pescadores e Aquicultores (CNPA) |
+| 4 | Cooperativa de Produção e Industrialização da Aquicultura e Agricultura Familiar do Brasil (CINDEAS) |
+| 5 | Federação dos Pescadores do Estado de Sergipe (FEPESE) |
+| 6 | Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR) |
+| 7 | Sindicato das Indústrias de Frio e Pesca do Estado do Ceará (SINDIFRIO-CE) |
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA SELECIONADAS PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS CONTINENTAIS DAS BACIAS DO PARAGUAI, PARANÁ, URUGUAI, ATLÂNTICO SUL E ATLÂNTICO SUDESTE - CPG CENTRO-SUL, NO QUADRIÊNIO DE 2022 A 2026.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Municípios da Região da Foz do Rio Itajaí (AMFRI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira das Indústrias de Pescados (ABIPESCA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Associação Corumbaense das Empresas Regionais de Turismo (ACERT)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional dos Pescadores e Aquicultores (CNPA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Federação das Colônias e Associação dos Pescadores e Aquicultores do Estado do Espírito Santo (FECOPES)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Federação dos Pescadores e Aquicultores do Rio Grande do Sul (FEPERS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Sindicato dos Armadores da Pesca do Estado do Rio Grande do Sul (SIDARPES -RS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Sindicato dos Pescadores de Jaguarão, Arroio Grande e Santa Vitória do Palmar - RS</p></td>     </tr>    </tbody>   </table>
+| Nº | Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas |
+| --- | --- |
+| 1 | Associação dos Municípios da Região da Foz do Rio Itajaí (AMFRI) |
+| 2 | Associação Brasileira das Indústrias de Pescados (ABIPESCA) |
+| 3 | Associação Corumbaense das Empresas Regionais de Turismo (ACERT) |
+| 4 | Confederação Nacional dos Pescadores e Aquicultores (CNPA) |
+| 5 | Federação das Colônias e Associação dos Pescadores e Aquicultores do Estado do Espírito Santo (FECOPES) |
+| 6 | Federação dos Pescadores e Aquicultores do Rio Grande do Sul (FEPERS) |
+| 7 | Federação Nacional dos Engenheiros de Pesca do Brasil (FAEP-BR) |
+| 8 | Sindicato dos Armadores da Pesca do Estado do Rio Grande do Sul (SIDARPES -RS) |
+| 9 | Sindicato dos Pescadores de Jaguarão, Arroio Grande e Santa Vitória do Palmar - RS |
 
 ## ANEXO II — LISTA DAS INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA INSERIDAS NO CADASTRO DE RESERVA
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA INSERIDAS NO CADASTRO DE RESERVA DO COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS ATUNS E AFINS - CPG ATUNS E AFINS, NO QUADRIÊNIO DE 2022 A 2026.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas inseridas no Cadastro de Reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Federação das Colônias e associações dos Pescadores e Aquicultores do Estado do Espírito Santo (FECOPES)</p></td>     </tr>    </tbody>   </table>
+| Nº | Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas inseridas no Cadastro de Reserva |
+| --- | --- |
+| 1 | Federação das Colônias e associações dos Pescadores e Aquicultores do Estado do Espírito Santo (FECOPES) |
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA INSERIDAS NO CADASTRO DE RESERVA DO COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS DEMERSAIS DAS REGIÕES SUDESTE E SUL - CPG DEMERSAIS SUDESTE/SUL, NO QUADRIÊNIO DE 2022 A 2026.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas inseridas no Cadastro de Reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Associação Nacional dos Armadores e Proprietários de Embarcações Pesqueiras (PESCA-BR)</p></td>     </tr>    </tbody>   </table>
+| Nº | Instituições da Sociedade Envolvidas com a Atividade Pesqueira Selecionadas inseridas no Cadastro de Reserva |
+| --- | --- |
+| 1 | Associação Nacional dos Armadores e Proprietários de Embarcações Pesqueiras (PESCA-BR) |
 
 ## ANEXO III — LISTA DAS INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA CONCORRENTES ÀS VAGAS REMANESCENTES E INDEFERIDAS, POR COMITÊ PERMANENTE DE GESTÃO
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA INDEFERIDAS REFERENTE ÀS VAGAS REMANESCENTES PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS ATUNS E AFINS - CPG ATUNS E AFINS.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CPG Atuns e Afins</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da sociedade Envolvidas com a atividade pesqueira indeferidas referente às vagas remanescentes</p></td>      <td rowspan="1" colspan="1"><p>Motivo do indeferimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</p></td>      <td rowspan="1" colspan="1"><p>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CPG Atuns e Afins</td></tr>
+<tr><td>Nº</td><td>Instituições da sociedade Envolvidas com a atividade pesqueira indeferidas referente às vagas remanescentes</td><td>Motivo do indeferimento</td></tr>
+<tr><td>1</td><td>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</td><td>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</td></tr>
+</table>
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA INDEFERIDAS REFERENTE ÀS VAGAS REMANESCENTES PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DAS LAGOSTAS - CPG LAGOSTA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CPG Lagosta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da sociedade analisadas referente às vagas remanescentes</p></td>      <td rowspan="1" colspan="1"><p>Motivo do indeferimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</p></td>      <td rowspan="1" colspan="1"><p>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CPG Lagosta</td></tr>
+<tr><td>Nº</td><td>Instituições da sociedade analisadas referente às vagas remanescentes</td><td>Motivo do indeferimento</td></tr>
+<tr><td>1</td><td>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</td><td>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</td></tr>
+</table>
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA INDEFERIDAS REFERENTE ÀS VAGAS REMANESCENTES PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO E DO USO SUSTENTÁVEL DOS ORGANISMOS AQUÁTICOS VIVOS PARA FINS DE ORNAMENTAÇÃO E AQUARIOFILIA - CPG ORNAMENTAIS.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CPG Ornamentais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da sociedade analisadas referente às vagas remanescentes</p></td>      <td rowspan="1" colspan="1"><p>Motivo do indeferimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</p></td>      <td rowspan="1" colspan="1"><p>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CPG Ornamentais</td></tr>
+<tr><td>Nº</td><td>Instituições da sociedade analisadas referente às vagas remanescentes</td><td>Motivo do indeferimento</td></tr>
+<tr><td>1</td><td>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</td><td>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</td></tr>
+</table>
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA INDEFERIDAS REFERENTE ÀS VAGAS REMANESCENTES PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS PELÁGICOS DAS REGIÕES NORTE E NORDESTE - CPG PELÁGICOS NORTE/NORDESTE.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CPG Pelágicos N/NE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da sociedade analisadas referente às vagas remanescentes</p></td>      <td rowspan="1" colspan="1"><p>Motivo do indeferimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</p></td>      <td rowspan="1" colspan="1"><p>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CPG Pelágicos N/NE</td></tr>
+<tr><td>Nº</td><td>Instituições da sociedade analisadas referente às vagas remanescentes</td><td>Motivo do indeferimento</td></tr>
+<tr><td>1</td><td>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</td><td>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</td></tr>
+</table>
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA INDEFERIDAS REFERENTE ÀS VAGAS REMANESCENTES PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS DEMERSAIS DAS REGIÕES NORTE E NORDESTE - CPG DEMERSAIS NORTE/NORDESTE.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CPG Demersais N/NE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da sociedade analisadas referente às vagas remanescentes</p></td>      <td rowspan="1" colspan="1"><p>Motivo do indeferimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</p></td>      <td rowspan="1" colspan="1"><p>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CPG Demersais N/NE</td></tr>
+<tr><td>Nº</td><td>Instituições da sociedade analisadas referente às vagas remanescentes</td><td>Motivo do indeferimento</td></tr>
+<tr><td>1</td><td>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</td><td>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</td></tr>
+</table>
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA INDEFERIDAS REFERENTE ÀS VAGAS REMANESCENTES PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS CONTINENTAIS DAS BACIAS AMAZÔNICA E TOCANTINS-ARAGUAIA - CPG NORTE.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CPG Norte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da sociedade analisadas referente às vagas remanescentes</p></td>      <td rowspan="1" colspan="1"><p>Motivo do indeferimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</p></td>      <td rowspan="1" colspan="1"><p>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CPG Norte</td></tr>
+<tr><td>Nº</td><td>Instituições da sociedade analisadas referente às vagas remanescentes</td><td>Motivo do indeferimento</td></tr>
+<tr><td>1</td><td>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</td><td>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</td></tr>
+</table>
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA INDEFERIDAS REFERENTE ÀS VAGAS REMANESCENTES PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS CONTINENTAIS DAS BACIAS DO SÃO FRANCISCO, PARNAÍBA, ATLÂNTICO NORDESTE OCIDENTAL, ATLÂNTICO NORDESTE ORIENTAL E ATLÂNTICO LESTE - CPG NORDESTE.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CPG Nordeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da sociedade analisadas referente às vagas remanescentes</p></td>      <td rowspan="1" colspan="1"><p>Motivo do indeferimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</p></td>      <td rowspan="1" colspan="1"><p>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CPG Nordeste</td></tr>
+<tr><td>Nº</td><td>Instituições da sociedade analisadas referente às vagas remanescentes</td><td>Motivo do indeferimento</td></tr>
+<tr><td>1</td><td>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</td><td>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</td></tr>
+</table>
 
 INSTITUIÇÕES DA SOCIEDADE ENVOLVIDAS COM A ATIVIDADE PESQUEIRA INDEFERIDAS REFERENTE ÀS VAGAS REMANESCENTES PARA COMPOR O COMITÊ PERMANENTE DE GESTÃO DA PESCA E DO USO SUSTENTÁVEL DOS RECURSOS PESQUEIROS CONTINENTAIS DAS BACIAS DO PARAGUAI, PARANÁ, URUGUAI, ATLÂNTICO SUL E ATLÂNTICO SUDESTE - CPG CENTRO-SUL.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CPG Centro-Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Instituições da sociedade analisadas referente às vagas remanescentes</p></td>      <td rowspan="1" colspan="1"><p>Motivo do indeferimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</p></td>      <td rowspan="1" colspan="1"><p>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CPG Centro-Sul</td></tr>
+<tr><td>Nº</td><td>Instituições da sociedade analisadas referente às vagas remanescentes</td><td>Motivo do indeferimento</td></tr>
+<tr><td>1</td><td>Confederação Brasileira dos Trabalhadores da Pesca e Aquicultura - CBPA</td><td>Em desacordo com alínea "c" do item 6.1.1 do item 6.1 do item 6 do Edital de Chamamento Público SAP/MAPA nº 3, de 23 de fevereiro de 2022.</td></tr>
+</table>

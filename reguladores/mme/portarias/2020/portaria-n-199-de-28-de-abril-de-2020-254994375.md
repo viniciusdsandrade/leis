@@ -155,14 +155,47 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Marcos Ferreira Meireles</p></td><td><p>CPF: 043.032.987-35</p></td></tr><tr><td><p>Responsável técnico: Marcos Ferreira Meireles</p></td><td><p>CPF: 043.032.987-35</p></td></tr><tr><td><p>Contador: Ricardo Fraga Lima</p></td><td><p>CPF: 117.915.547-50</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>77.973.210,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>14.995.740,00</p></td></tr><tr><td><p>Outros</p></td><td><p>3.281.050,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>96.250.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>75.227.410,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>14.467.670,00</p></td></tr><tr><td><p>Outros</p></td><td><p>3.165.510,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>92.860.590,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de junho de 2023 a 1º de janeiro de 2025.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Marcos Ferreira Meireles | CPF: 043.032.987-35 |
+| Responsável técnico: Marcos Ferreira Meireles | CPF: 043.032.987-35 |
+| Contador: Ricardo Fraga Lima | CPF: 117.915.547-50 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 77.973.210,00 |
+| Serviços | 14.995.740,00 |
+| Outros | 3.281.050,00 |
+| Total (1) | 96.250.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 75.227.410,00 |
+| Serviços | 14.467.670,00 |
+| Outros | 3.165.510,00 |
+| Total (2) | 92.860.590,00 |
+| Período de execução do projeto: De 1º de junho de 2023 a 1º de janeiro de 2025. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Rio Energy Fundo de Investimento em Participações Multiestratégia II</p></td><td><p>CNPJ</p><p>28.670.995/0001-17</p></td><td><p>Participação</p><p>100%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Rio Energy Fundo de Investimento em Participações Multiestratégia II | CNPJ<br>28.670.995/0001-17 | Participação<br>100% |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Caetité D</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>770.527</p></td><td><p>8.434.221</p></td></tr><tr><td><p>2</p></td><td><p>770.431</p></td><td><p>8.434.458</p></td></tr><tr><td><p>3</p></td><td><p>770.335</p></td><td><p>8.434.694</p></td></tr><tr><td><p>4</p></td><td><p>770.241</p></td><td><p>8.434.929</p></td></tr><tr><td><p>5</p></td><td><p>770.062</p></td><td><p>8.435.491</p></td></tr><tr><td><p>6</p></td><td><p>770.260</p></td><td><p>8.435.678</p></td></tr><tr><td><p>7</p></td><td><p>770.443</p></td><td><p>8.435.870</p></td></tr><tr><td><p>8</p></td><td><p>769.744</p></td><td><p>8.436.952</p></td></tr><tr><td><p>9</p></td><td><p>769.729</p></td><td><p>8.437.185</p></td></tr><tr><td><p>10</p></td><td><p>769.704</p></td><td><p>8.437.419</p></td></tr><tr><td><p>11</p></td><td><p>769.682</p></td><td><p>8.437.653</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Caetité D |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 770.527 | 8.434.221 |
+| 2 | 770.431 | 8.434.458 |
+| 3 | 770.335 | 8.434.694 |
+| 4 | 770.241 | 8.434.929 |
+| 5 | 770.062 | 8.435.491 |
+| 6 | 770.260 | 8.435.678 |
+| 7 | 770.443 | 8.435.870 |
+| 8 | 769.744 | 8.436.952 |
+| 9 | 769.729 | 8.437.185 |
+| 10 | 769.704 | 8.437.419 |
+| 11 | 769.682 | 8.437.653 |
 
 Fuso/Datum: 23S/SIRGAS2000.

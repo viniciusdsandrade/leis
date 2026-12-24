@@ -39,9 +39,19 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 24 RJ 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Banco de Olhos São Gonçalo/ Associação Hospitalar Olhos São Gonçalo Social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 31.778.304/0002-99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 4533690</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Salvatori, nº 99, Bairro: Centro, São Gonçalo/RJ, CEP: 24421-005.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 24 RJ 09
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Francisco Bandeira e Silva, oftalmologista, CRM 855120 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Camila Fernanda Cunha Diniz Tavares, oftalmologista, CRM 962767 - RJ.</p></td>     </tr>    </tbody>   </table>
+I - Denominação: Banco de Olhos São Gonçalo/ Associação Hospitalar Olhos São Gonçalo Social
+
+II - CNPJ: 31.778.304/0002-99
+
+III - CNES: 4533690
+
+IV - Endereço: Salvatori, nº 99, Bairro: Centro, São Gonçalo/RJ, CEP: 24421-005.
+
+I - Responsável Técnico: Francisco Bandeira e Silva, oftalmologista, CRM 855120 - RJ;
+
+II - Responsável Técnico Substituto: Camila Fernanda Cunha Diniz Tavares, oftalmologista, CRM 962767 - RJ.
 
 **Art. 2º** A autorização concedida por meio desta portaria terá validade de 2 (dois) anos.
 

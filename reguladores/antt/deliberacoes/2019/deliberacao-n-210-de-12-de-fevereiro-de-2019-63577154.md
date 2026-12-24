@@ -31,4 +31,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>CANTELLE VIAGENS &amp; TURISMO LTDA</p></td><td><p>88.327.960/0001-01</p></td><td><p>08</p></td></tr><tr><td><p>VIAÇÃO CIDADE DO AÇO LTDA</p></td><td><p>28.670.958/0001-09</p></td><td><p>07</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| CANTELLE VIAGENS &amp; TURISMO LTDA | 88.327.960/0001-01 | 08 |
+| VIAÇÃO CIDADE DO AÇO LTDA | 28.670.958/0001-09 | 07 |

@@ -75,4 +75,23 @@ Carlos Alberto Mello da Silva Muller
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Tabela de valores de anuidades e taxas válidas para o exercício do ano de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuidade de pessoa física:</p></td>      <td rowspan="1" colspan="2"><p>R$ 490,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuidade de pessoa física recém-formada:</p></td>      <td rowspan="1" colspan="2"><p>R$ 245,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuidade de pessoa jurídica, conforme o capital social:</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 745,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de</p><p>R$ 50.000,00 e até R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.486,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de</p><p>R$ 200.000,00 e até R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.230,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de</p><p>R$ 500.000,00 e até R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.945,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de</p><p>R$ 1.000.000,00 e até R$ 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.715,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de</p><p>R$ 2.000.000,00 e até R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.460,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de</p><p>R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.945,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emissão da Carteira de Identidade Profissional física:</p></td>      <td rowspan="1" colspan="2"><p>R$ 74,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emissão ou Manutenção da Carteira de Identidade Profissional digital:</p></td>      <td rowspan="1" colspan="2"><p>R$ 10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição de pessoa física:</p></td>      <td rowspan="1" colspan="2"><p>R$ 110,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição de pessoa jurídica:</p></td>      <td rowspan="1" colspan="2"><p>R$ 220,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Certificado de Registro:</p></td>      <td rowspan="1" colspan="2"><p>R$ 134,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Certificado de Responsabilidade Técnica:</p></td>      <td rowspan="1" colspan="2"><p>R$ 123,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Certidões:</p></td>      <td rowspan="1" colspan="2"><p>R$ 15,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Tabela de valores de anuidades e taxas válidas para o exercício do ano de 2025</td></tr>
+<tr><td>Anuidade de pessoa física:</td><td colspan="2">R$ 490,00</td></tr>
+<tr><td>Anuidade de pessoa física recém-formada:</td><td colspan="2">R$ 245,00</td></tr>
+<tr><td>Anuidade de pessoa jurídica, conforme o capital social:</td><td>Até R$ 50.000,00</td><td>R$ 745,00</td></tr>
+<tr><td></td><td>Acima de<br>R$ 50.000,00 e até R$ 200.000,00</td><td>R$ 1.486,00</td></tr>
+<tr><td></td><td>Acima de<br>R$ 200.000,00 e até R$ 500.000,00</td><td>R$ 2.230,00</td></tr>
+<tr><td></td><td>Acima de<br>R$ 500.000,00 e até R$ 1.000.000,00</td><td>R$ 2.945,00</td></tr>
+<tr><td></td><td>Acima de<br>R$ 1.000.000,00 e até R$ 2.000.000,00</td><td>R$ 3.715,00</td></tr>
+<tr><td></td><td>Acima de<br>R$ 2.000.000,00 e até R$ 10.000.000,00</td><td>R$ 4.460,00</td></tr>
+<tr><td></td><td>Acima de<br>R$ 10.000.000,00</td><td>R$ 5.945,00</td></tr>
+<tr><td>Emissão da Carteira de Identidade Profissional física:</td><td colspan="2">R$ 74,90</td></tr>
+<tr><td>Emissão ou Manutenção da Carteira de Identidade Profissional digital:</td><td colspan="2">R$ 10,00</td></tr>
+<tr><td>Inscrição de pessoa física:</td><td colspan="2">R$ 110,00</td></tr>
+<tr><td>Inscrição de pessoa jurídica:</td><td colspan="2">R$ 220,00</td></tr>
+<tr><td>Certificado de Registro:</td><td colspan="2">R$ 134,00</td></tr>
+<tr><td>Certificado de Responsabilidade Técnica:</td><td colspan="2">R$ 123,00</td></tr>
+<tr><td>Certidões:</td><td colspan="2">R$ 15,00</td></tr>
+</table>

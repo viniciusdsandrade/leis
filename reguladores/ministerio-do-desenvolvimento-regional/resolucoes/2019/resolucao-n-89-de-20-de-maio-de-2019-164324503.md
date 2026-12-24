@@ -23,7 +23,12 @@ O PRESIDENTE DO CONSELHO DELIBERATIVO DO DESENVOLVIMENTO DO CENTRO-OESTE (CONDEL
 
 Alterar o calendário para a realização das reuniões ordinárias do Conselho no exercício de 2019:
 
-<table><tr></tr><tr><td><p>Reunião</p></td><td><p>Data</p></td><td><p>Dia</p></td><td><p>Local-UF</p></td></tr><tr><td><p>11ª Reunião Ordinária</p></td><td><p>20/05/2019</p></td><td><p>segunda-feira</p></td><td><p>Brasília-DF</p></td></tr><tr><td><p>12ª Reunião Ordinária</p></td><td><p>02/08/2019</p></td><td><p>sexta-feira</p></td><td><p>Brasília-DF</p></td></tr><tr><td><p>13ª Reunião Ordinária</p></td><td><p>27/09/2019</p></td><td><p>sexta-feira</p></td><td><p>Brasília-DF</p></td></tr><tr><td><p>14ª Reunião Ordinária</p></td><td><p>29/11/2019</p></td><td><p>sexta-feira</p></td><td><p>Brasília-DF</p></td></tr></table>
+| Reunião | Data | Dia | Local-UF |
+| --- | --- | --- | --- |
+| 11ª Reunião Ordinária | 20/05/2019 | segunda-feira | Brasília-DF |
+| 12ª Reunião Ordinária | 02/08/2019 | sexta-feira | Brasília-DF |
+| 13ª Reunião Ordinária | 27/09/2019 | sexta-feira | Brasília-DF |
+| 14ª Reunião Ordinária | 29/11/2019 | sexta-feira | Brasília-DF |
 
 Ocorrendo problemas de natureza operacional ou legal, impeditivos do cumprimento do calendário fixado, bem como alteração do local da reunião, observando o critério de rodízio entre as unidades da federação, sempre que a reunião não acontecer em Brasília-DF, ficará a Secretaria-Executiva autorizada a suspender, antecipar, adiar ou informar o novo local das reuniões programadas, cientificando os Conselheiros, conforme o § 4º do art. 18 do Regimento Interno.
 

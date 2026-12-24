@@ -23,7 +23,9 @@ O SECRETÁRIO NACIONAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL , no uso das atribu
 
 **Art. 1º** Fica autorizada a OSCIP Associação Humana Povo para Povo Brasil a operacionalizar OBTV para o Convenente no Portal dos Convênios (SICONV) nos instrumentos de ajuste firmados com a União, por intermédio do Ministério do Desenvolvimento Social (MDS), conforme as condições e valores abaixo descritos:
 
-<table><tr></tr><tr><td><p>OSC Parceira</p></td><td><p>Nº Termo de Colaboração</p></td><td><p>Nº Siconv</p></td><td><p>Processo</p></td><td><p>Valor OBTV para Convenente</p></td></tr><tr><td><p>Associação Humana Povo para Povo Brasil</p></td><td><p>001/2017</p></td><td><p>859840</p></td><td><p>71000.009840/2014-90</p></td><td><p>R$ 226.445,92</p></td></tr></table>
+| OSC Parceira | Nº Termo de Colaboração | Nº Siconv | Processo | Valor OBTV para Convenente |
+| --- | --- | --- | --- | --- |
+| Associação Humana Povo para Povo Brasil | 001/2017 | 859840 | 71000.009840/2014-90 | R$ 226.445,92 |
 
 **Art. 2.** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -35,7 +35,9 @@ Considerando a Nota Técnica nº 316/2018, da Coordenação-Geral de Urgência e
 
 **Art. 1º** Fica sem efeito a suspensão do repasse de recurso financeiro destinado ao incentivo de custeio mensal da Unidade do Serviço de Atendimento Móvel de Urgência (SAMU 192), do município de Boa Esperança/MG, constante do Anexo da Portaria nº 2.044/GM/MS, de 5 de julho de 2018.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>TIPO</p></td><td><p>CNES</p></td><td><p>PORTARIA DE HABILITAÇÃO EM CUSTEIO</p></td><td><p>PORTARIA DE QUALIFICAÇÃO</p></td><td><p>VALOR ANUAL REPASSADO R$</p></td><td><p>GESTÃO DO RECURSO</p></td><td><p>FUNDO DE REPASSE</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>MG</p></td><td><p>Boa Esperança</p></td><td><p>310710</p></td><td><p>USB</p></td><td><p>7705344</p></td><td><p>Portaria nº 3.147/GM/MS, de 28 de dezembro de 2016</p></td><td><p>Portaria nº 2.577/GM/MS, de 5 de outubro de 2017</p></td><td><p>263.028,00</p></td><td><p>SES</p></td><td><p>Estadual</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | TIPO | CNES | PORTARIA DE HABILITAÇÃO EM CUSTEIO | PORTARIA DE QUALIFICAÇÃO | VALOR ANUAL REPASSADO R$ | GESTÃO DO RECURSO | FUNDO DE REPASSE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Boa Esperança | 310710 | USB | 7705344 | Portaria nº 3.147/GM/MS, de 28 de dezembro de 2016 | Portaria nº 2.577/GM/MS, de 5 de outubro de 2017 | 263.028,00 | SES | Estadual |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

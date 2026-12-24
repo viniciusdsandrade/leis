@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72470/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72470/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72470"
-sha256_texto: "e0f238fd2d6e31c6914fe422ab35ecd74e592eee0010e97d1150883d7be64b2f"
+sha256_texto: "0abfebaa85d2a75a8c46fca4a09c7def6c1c28853f252cab1fcff36bb15b4f08"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 8, de 21 de março de 2016
@@ -41,4 +41,7 @@ Relação dos CNPJ das pessoas jurídicas excluídas
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>02.515.097/0001-09</p>  		</td>  		<td>  			<p>48.582.969/0001-44  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.826.078/0001-58  			  			</p>  		</td>  		<td>  			<p>49.245.897/0001-02  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>48.208.110/0001-70</p>  		</td>  		<td>  			<p>55.562.839/0001-05</p>  		</td>  	</tr>  </table>
+| 02.515.097/0001-09 | 48.582.969/0001-44 |
+| --- | --- |
+| 03.826.078/0001-58 | 49.245.897/0001-02 |
+| 48.208.110/0001-70 | 55.562.839/0001-05 |

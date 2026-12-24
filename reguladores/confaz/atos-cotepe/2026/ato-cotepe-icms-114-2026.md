@@ -31,7 +31,11 @@ I – o item 18 ao campo referente ao Estado de Mato Grosso do Sul do Anexo ll:
 
 “ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/TRANSFERÊNCIA/<br> OPERAÇÃO INTERNA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/<br> OPERAÇÕES INTERNAS</p> </td> <td> <p>71.304.687/0058-32</p> </td> <td> <p>28.467.742-6</p> </td> <td> <p>PEDRA GROINDUSTRIAL S/A</p> </td> <td> <p>9.10.2026</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/TRANSFERÊNCIA/<br>OPERAÇÃO INTERNA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>18</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/<br>OPERAÇÕES INTERNAS</td><td>71.304.687/0058-32</td><td>28.467.742-6</td><td>PEDRA GROINDUSTRIAL S/A</td><td>9.10.2026</td></tr>
+</table>
 
 ”;
 
@@ -39,7 +43,11 @@ ll – o item 15 ao campo referente ao Estado de Mato Grosso do Sul do Anexo IV:
 
 “ANEXO IV
 
-<table><tbody><tr><td colspan="8"> <p><strong>MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (EAC)</p> </td> <td> <p>TIPO DE SUSPENSÃO<br> (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p> </td> <td> <p>71.304.687/0058-32</p> </td> <td> <p>28.467.742-6</p> </td> <td> <p>PEDRA GROINDUSTRIAL S/A</p> </td> <td> <p>9.10.2026</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO<br>(OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>15</td><td>MS</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>71.304.687/0058-32</td><td>28.467.742-6</td><td>PEDRA GROINDUSTRIAL S/A</td><td>9.10.2026</td></tr>
+</table>
 
 ”.
 

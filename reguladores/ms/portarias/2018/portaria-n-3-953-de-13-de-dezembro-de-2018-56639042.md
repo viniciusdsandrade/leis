@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo município de Muriaé/MG, solicit
 
 **Art. 1º** Fica alterada a classificação e habilitado o Centro de Atenção Psicossocial (CAPS) a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde (SUS):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO DO IBGE</p></td><td><p>TIPO</p></td><td><p>CNES</p></td><td><p>PLANO</p></td><td><p>CNPJ</p></td><td><p>GESTÃO</p></td><td><p>NÚMERO DA PROPOSTA SAIPS</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>MG</p></td><td><p>Muriaé</p></td><td><p>314390</p></td><td><p>CAPS AD III</p></td><td><p>7789025</p></td><td><p>RSM-CRACK</p></td><td><p>11.273.981/0001-67</p></td><td><p>Municipal</p></td><td><p>35493</p></td><td><p>782.640,00</p></td></tr></table>
+| UF | MUNICÍPIO | CÓDIGO DO IBGE | TIPO | CNES | PLANO | CNPJ | GESTÃO | NÚMERO DA PROPOSTA SAIPS | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Muriaé | 314390 | CAPS AD III | 7789025 | RSM-CRACK | 11.273.981/0001-67 | Municipal | 35493 | 782.640,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 782.640,00 (setecentos e oitenta e dois mil seiscentos e quarenta reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC) do Estado de Minas Gerais e Município de Muriaé.
 

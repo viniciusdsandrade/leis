@@ -31,7 +31,27 @@ Considerando a necessidade de uniformizar os procedimentos para a cobrança de A
 
 **Art. 1º** Alterar as Tabelas A e B contidas no parágrafo 1º do art. 2º da Resolução nº 1.067, de 25 de setembro de 2015, publicada no Diário Oficial da União - DOU, de 29 de setembro de 2015 - Seção 1, páginas 105 e 106, que passam a vigorar da seguinte forma:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p><strong>TABELA A</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>(Tabela de valor de contrato aplicada à ART de obra e serviço)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>OBRA OU SERVIÇO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXA</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO CONTRATO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Até 15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Acima de 15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TABELA B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>(Tabela de valor de contrato aplicada à ART de obra e serviço e rotina)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>OBRA OU SERVIÇO DE ROTINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXA</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO CONTRATO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Até 500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>De 500,01 até 1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>De 1.000,01 até 2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>De 2.000,01 até 3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>De 3.000,01 até 4.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>De 4.500,01 até 6.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>De 6.000,01 até 7.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>De 7.500,01 até 15.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2"><strong>TABELA A</strong></td></tr>
+<tr><td colspan="2">(Tabela de valor de contrato aplicada à ART de obra e serviço)</td></tr>
+<tr><td colspan="2">OBRA OU SERVIÇO</td></tr>
+<tr><td>FAIXA</td><td>VALOR DO CONTRATO (R$)</td></tr>
+<tr><td>1</td><td>Até 15.000,00</td></tr>
+<tr><td>2</td><td>Acima de 15.000,00</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">TABELA B</td></tr>
+<tr><td colspan="2">(Tabela de valor de contrato aplicada à ART de obra e serviço e rotina)</td></tr>
+<tr><td colspan="2">OBRA OU SERVIÇO DE ROTINA</td></tr>
+<tr><td>FAIXA</td><td>VALOR DO CONTRATO (R$)</td></tr>
+<tr><td>1</td><td>Até 500,00</td></tr>
+<tr><td>2</td><td>De 500,01 até 1.000,00</td></tr>
+<tr><td>3</td><td>De 1.000,01 até 2.000,00</td></tr>
+<tr><td>4</td><td>De 2.000,01 até 3.000,00</td></tr>
+<tr><td>5</td><td>De 3.000,01 até 4.500,00</td></tr>
+<tr><td>6</td><td>De 4.500,01 até 6.000,00</td></tr>
+<tr><td>7</td><td>De 6.000,01 até 7.500,00</td></tr>
+<tr><td>8</td><td>De 7.500,01 até 15.000,00</td></tr>
+</table>
 
 **Art. 2º** Revogar os §§ 2º e 3º do art. 2º da Resolução nº 1.067, de 25 de setembro de 2015, publicada no Diário Oficial da União - DOU, de 29 de setembro de 2015 - Seção 1, páginas 105 e 106.
 

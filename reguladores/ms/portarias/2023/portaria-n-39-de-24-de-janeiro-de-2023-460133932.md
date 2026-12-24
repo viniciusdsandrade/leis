@@ -41,7 +41,15 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 41 23 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto Presbiteriano Mackenzie - Hospital Universitário Evangélico Mackenzie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.967.551/0021-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Alameda Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 41 23 PR 01
+
+I - denominação: Instituto Presbiteriano Mackenzie - Hospital Universitário Evangélico Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - endereço: Alameda Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de válvula cardíaca humana à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,17 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 41 23 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Francisco Diniz Affonso da Costa, cirurgião cardiovascular, CRM 8448 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Andrea Dumsch de Aragon Ferreira, cirurgiã cardiovascular, CRM 13612 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Claudinei Collatusso, cirurgião cardiovascular, CRM 19994 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Daniele de Fatima Fornazari Collatusso, cirurgiã cardiovascular, CRM 24385 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Valdir Lippi Junior, cardiologista, CRM 24890 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 41 23 PR 01
+
+I - responsável técnico: Francisco Diniz Affonso da Costa, cirurgião cardiovascular, CRM 8448 - PR;
+
+II - membro: Andrea Dumsch de Aragon Ferreira, cirurgiã cardiovascular, CRM 13612 - PR;
+
+III - membro: Claudinei Collatusso, cirurgião cardiovascular, CRM 19994 - PR;
+
+IV - membro: Daniele de Fatima Fornazari Collatusso, cirurgiã cardiovascular, CRM 24385 - PR;
+
+V - membro: Valdir Lippi Junior, cardiologista, CRM 24890 - PR.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento de saúde e equipe especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -222,7 +222,12 @@ Redação anterior dada ao § 3º da cláusula terceira pelo Prot. ICMS 8/09, ef
 
 I - com relação ao § 1º:
 
-<table><tbody><tr><td rowspan="2"> <p> </p> </td> <td colspan="3"> <p>Alíquota interna na unidade federada de destino</p> </td> </tr><tr><td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>19%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>40,06%</p> </td> <td> <p>41,77%</p> </td> <td> <p>43,52%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 12%</p> </td> <td> <p>32,53%</p> </td> <td> <p>34,15%</p> </td> <td> <p>35,80%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>40,06%</td><td>41,77%</td><td>43,52%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>32,53%</td><td>34,15%</td><td>35,80%</td></tr>
+</table>
 
 II - nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do § 1º.
 
@@ -364,19 +369,86 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 129/13, efeitos a partir de 
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>ESPECIFICAÇÃO</p> </td> <td> <p>CÓDIGO NCM/SH</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>FITAS MAGNÉTICAS de largura não superior a 4 mm</p> <p>- em cassetes</p> <p>- outras</p> </td> <td> <p>8523.29.21</p> <p> </p> <p>8523.29.29</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>FITAS MAGNÉTICAS de largura superior a 4 mm mas não superior a 6,5 mm</p> </td> <td> <p>8523.29.22</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>FITAS MAGNÉTICAS de largura superior a 6,5 mm</p> <p>- em rolos ou carretéis, de largura inferior ou igual a 50,8 mm (2”)</p> <p>- em cassetes para gravação de vídeo</p> <p>- outras</p> </td> <td> <p> </p> <p>8523.29.23</p> <p> </p> <p>8523.29.24</p> <p>8523.29.29</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>DISCOS FONOGRÁFICOS</p> </td> <td> <p>8523.80.00</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" para reprodução apenas do som</p> </td> <td> <p>8523.49.10</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>OUTROS DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER"</p> </td> <td> <p>8523.49.90</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>OUTRAS FITAS MAGNÉTICAS de largura não superior a 4 mm</p> <p>- em cartuchos ou cassetes</p> <p>- outras</p> </td> <td> <p> </p> <p> </p> <p>8523.29.32</p> <p>8523.29.29</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>OUTRAS FITAS MAGNÉTICAS de largura superior a 4 mm mas não superior a 6,5 mm</p> </td> <td> <p>8523.29.39</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>OUTRAS FITAS MAGNÉTICAS de largura superior a 6,5 mm</p> </td> <td> <p>8523.29.33</p> </td> </tr><tr><td> <p>X</p> </td> <td> <p>OUTROS SUPORTES</p> <p>- discos para sistema de leitura por raio "laser" com possibilidade de serem gravados uma única vez (CD-R)</p> <p>- outros</p> </td> <td> <p>8523.41.10</p> <p>8523.29.90 8523.41.90</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" para reprodução de fenômenos diferentes do som ou da imagem</p> </td> <td> <p>8523.49.20</p> </td> </tr><tr><td> <p>XII</p> </td> <td> <p>FITAS MAGNÉTICAS PARA REPRODUÇÃO DE FENÔMENOS DIFERENTES DO SOM OU DA IMAGEM</p> </td> <td> <p>8523.29.31</p> </td> </tr></tbody></table>
+| ITEM | ESPECIFICAÇÃO | CÓDIGO NCM/SH |
+| --- | --- | --- |
+| I | FITAS MAGNÉTICAS de largura não superior a 4 mm<br>- em cassetes<br>- outras | 8523.29.21<br>8523.29.29 |
+| II | FITAS MAGNÉTICAS de largura superior a 4 mm mas não superior a 6,5 mm | 8523.29.22 |
+| III | FITAS MAGNÉTICAS de largura superior a 6,5 mm<br>- em rolos ou carretéis, de largura inferior ou igual a 50,8 mm (2”)<br>- em cassetes para gravação de vídeo<br>- outras | 8523.29.23<br>8523.29.24<br>8523.29.29 |
+| IV | DISCOS FONOGRÁFICOS | 8523.80.00 |
+| V | DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" para reprodução apenas do som | 8523.49.10 |
+| VI | OUTROS DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" | 8523.49.90 |
+| VII | OUTRAS FITAS MAGNÉTICAS de largura não superior a 4 mm<br>- em cartuchos ou cassetes<br>- outras | 8523.29.32<br>8523.29.29 |
+| VIII | OUTRAS FITAS MAGNÉTICAS de largura superior a 4 mm mas não superior a 6,5 mm | 8523.29.39 |
+| IX | OUTRAS FITAS MAGNÉTICAS de largura superior a 6,5 mm | 8523.29.33 |
+| X | OUTROS SUPORTES<br>- discos para sistema de leitura por raio "laser" com possibilidade de serem gravados uma única vez (CD-R)<br>- outros | 8523.41.10<br>8523.29.90 8523.41.90 |
+| XI | DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" para reprodução de fenômenos diferentes do som ou da imagem | 8523.49.20 |
+| XII | FITAS MAGNÉTICAS PARA REPRODUÇÃO DE FENÔMENOS DIFERENTES DO SOM OU DA IMAGEM | 8523.29.31 |
 
 Redação anterior dada ao Anexo Único pelo Protocolo ICMS 72/07, efeitos de 27.12.07 até 31.01.2014:
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>ESPECIFICAÇÃO</p> </td> <td> <p>CÓDIGO NCM - 2007</p> </td> </tr><tr><td rowspan="3"> <p> </p> <p>I</p> <p> </p> <p> </p> </td> <td> <p>FITAS MAGNÉTICAS De largura não superior a 4 mm</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>- em cassetes</p> </td> <td> <p>8523.29.21</p> </td> </tr><tr><td> <p>- outras</p> </td> <td> <p>8523.29.29</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>FITAS MAGNÉTICAS De largura superior a 4 mm mas não superior a 6,5 mm</p> </td> <td> <p>8523.29.22</p> </td> </tr><tr><td rowspan="4"> <p> </p> <p>III</p> <p> </p> <p> </p> <p> </p> </td> <td> <p>FITAS MAGNÉTICAS De largura superior a 6,5 mm</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>- em rolos ou carretéis, de largura inferior ou igual a 50,8 mm (2”)</p> </td> <td> <p>8523.29.23</p> </td> </tr><tr><td> <p>- em cassetes para gravação de vídeo</p> </td> <td> <p>8523.29.24</p> </td> </tr><tr><td> <p>- outras</p> </td> <td> <p>8523.29.29</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>DISCOS FONOGRÁFICOS</p> </td> <td> <p>8523.80.00</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>DISCOS PARA SISTEMAS DE LEITURA POR RAIO “LASER” Para reprodução apenas do som</p> </td> <td> <p>8523.40.21</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>OUTROS DISCOS PARA SISTEMAS DE LEITURA POR RAIO “LASER”</p> </td> <td> <p>8523.40.29</p> </td> </tr><tr><td rowspan="3"> <p>VII</p> <p> </p> <p> </p> </td> <td> <p>OUTRAS FITAS MAGNÉTICAS De largura não superior a 4 mm</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>- em cartuchos ou cassetes</p> </td> <td> <p>8523.29.32</p> </td> </tr><tr><td> <p>- outras</p> </td> <td> <p>8523.29.29</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>OUTRAS FITAS MAGNÉTICAS De largura superior a 4 mm mas não superior a 6,5 mm</p> </td> <td> <p>8523.29.39</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>OUTRAS FITAS MAGNÉTICAS De largura superior a 6,5 mm</p> </td> <td> <p>8523.29.33</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item X pelo Prot. ICMS 8/09, efeitos a partir de 01.06.09.</p> </td> </tr><tr><td> <p>    X</p> </td> <td> <p>OUTROS SUPORTES</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p>- discos para sistema de leitura por raio “laser” com possibilidade de serem gravados uma única vez (CD-R)</p> </td> <td> <p>8523.40.11</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>- outros</p> </td> <td> <p>8523.29.90, 8523.40.19</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item X pelo Prot. ICMS 72/07, efeitos de 27.12.07 a 31.05.09</p> </td> </tr><tr><td rowspan="3"> <p> </p> <p>X</p> </td> <td> <p>OUTROS SUPORTES não gravados</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>- discos para sistema de leitura por raio “laser” com possibilidade de serem gravados uma única vez (CD-R)</p> </td> <td> <p>8523.40.11</p> </td> </tr><tr><td> <p>- outros</p> </td> <td> <p>8523.29.90</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" Para reprodução de fenômenos diferentes do som ou da imagem</p> </td> <td> <p>8523.40.22</p> </td> </tr><tr><td> <p>XII</p> </td> <td> <p>FITAS MAGNÉTICAS PARA REPRODUÇÃO DE FENÔMENOS DIFERENTES DO SOM OU DA IMAGEM</p> </td> <td> <p>8523.29.31</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>ESPECIFICAÇÃO</td><td>CÓDIGO NCM - 2007</td></tr>
+<tr><td rowspan="3">I</td><td>FITAS MAGNÉTICAS De largura não superior a 4 mm</td><td></td></tr>
+<tr><td>- em cassetes</td><td>8523.29.21</td></tr>
+<tr><td>- outras</td><td>8523.29.29</td></tr>
+<tr><td>II</td><td>FITAS MAGNÉTICAS De largura superior a 4 mm mas não superior a 6,5 mm</td><td>8523.29.22</td></tr>
+<tr><td rowspan="4">III</td><td>FITAS MAGNÉTICAS De largura superior a 6,5 mm</td><td></td></tr>
+<tr><td>- em rolos ou carretéis, de largura inferior ou igual a 50,8 mm (2”)</td><td>8523.29.23</td></tr>
+<tr><td>- em cassetes para gravação de vídeo</td><td>8523.29.24</td></tr>
+<tr><td>- outras</td><td>8523.29.29</td></tr>
+<tr><td>IV</td><td>DISCOS FONOGRÁFICOS</td><td>8523.80.00</td></tr>
+<tr><td>V</td><td>DISCOS PARA SISTEMAS DE LEITURA POR RAIO “LASER” Para reprodução apenas do som</td><td>8523.40.21</td></tr>
+<tr><td>VI</td><td>OUTROS DISCOS PARA SISTEMAS DE LEITURA POR RAIO “LASER”</td><td>8523.40.29</td></tr>
+<tr><td rowspan="3">VII</td><td>OUTRAS FITAS MAGNÉTICAS De largura não superior a 4 mm</td><td></td></tr>
+<tr><td>- em cartuchos ou cassetes</td><td>8523.29.32</td></tr>
+<tr><td>- outras</td><td>8523.29.29</td></tr>
+<tr><td>VIII</td><td>OUTRAS FITAS MAGNÉTICAS De largura superior a 4 mm mas não superior a 6,5 mm</td><td>8523.29.39</td></tr>
+<tr><td>IX</td><td>OUTRAS FITAS MAGNÉTICAS De largura superior a 6,5 mm</td><td>8523.29.33</td></tr>
+<tr><td colspan="3">Nova redação dada ao item X pelo Prot. ICMS 8/09, efeitos a partir de 01.06.09.</td></tr>
+<tr><td>X</td><td>OUTROS SUPORTES</td><td></td></tr>
+<tr><td></td><td>- discos para sistema de leitura por raio “laser” com possibilidade de serem gravados uma única vez (CD-R)</td><td>8523.40.11</td></tr>
+<tr><td></td><td>- outros</td><td>8523.29.90, 8523.40.19</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item X pelo Prot. ICMS 72/07, efeitos de 27.12.07 a 31.05.09</td></tr>
+<tr><td rowspan="3">X</td><td>OUTROS SUPORTES não gravados</td><td></td></tr>
+<tr><td>- discos para sistema de leitura por raio “laser” com possibilidade de serem gravados uma única vez (CD-R)</td><td>8523.40.11</td></tr>
+<tr><td>- outros</td><td>8523.29.90</td></tr>
+<tr><td>XI</td><td>DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" Para reprodução de fenômenos diferentes do som ou da imagem</td><td>8523.40.22</td></tr>
+<tr><td>XII</td><td>FITAS MAGNÉTICAS PARA REPRODUÇÃO DE FENÔMENOS DIFERENTES DO SOM OU DA IMAGEM</td><td>8523.29.31</td></tr>
+</table>
 
 Redação anterior dada ao Anexo Único pelo Prot. ICMS 07/00, efeitos a partir de 03.04.00 a 26.12.07.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="2"> <p>ITEM</p> </td> <td> <p>ESPECIFICAÇÃO</p> </td> <td> <p>CÓDIGO NBM/SH</p> </td> </tr><tr><td colspan="2"> <p>I</p> </td> <td> <p>FITAS MAGNÉTICAS De largura não superior a 4 mm</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p>- em cassetes</p> </td> <td> <p>8523.11.10</p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p>- outras</p> </td> <td> <p>8523.11. 90</p> </td> </tr><tr><td colspan="2"> <p>II</p> </td> <td> <p>FITAS MAGNÉTICAS De largura superior a 4 mm mas não superior a 6,5 mm</p> </td> <td> <p>8523.12.00</p> </td> </tr><tr><td colspan="2"> <p>III</p> </td> <td> <p>FITAS MAGNÉTICAS De largura superior a 6,5 mm</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p>- em rolos ou carretéis, de largura inferior ou igual a 50,8 mm (2”)</p> </td> <td> <p>8523.13.10</p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p>- em cassetes para gravação de vídeo</p> </td> <td> <p>8523.13.20</p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p>- outras</p> </td> <td> <p>8523.13.90</p> </td> </tr><tr><td colspan="2"> <p>IV</p> </td> <td> <p>DISCOS FONOGRÁFICOS</p> </td> <td> <p>8524.10.00</p> </td> </tr><tr><td colspan="2"> <p>V</p> </td> <td> <p>DISCOS PARA SISTEMAS DE LEITURA POR RAIO “LASER” Para reprodução apenas do som</p> </td> <td> <p>8524.32.00</p> </td> </tr><tr><td colspan="2"> <p>VI</p> </td> <td> <p>OUTROS DISCOS PARA SISTEMAS DE LEITURA POR RAIO “LASER”</p> </td> <td> <p>8524.39.00</p> </td> </tr><tr><td colspan="2"> <p>VII</p> </td> <td> <p>OUTRAS FITAS MAGNÉTICAS De largura não superior a 4 mm</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p>- em cartuchos ou cassetes</p> </td> <td> <p>8524.51.10</p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p>- outras</p> </td> <td> <p>8524.51.90</p> </td> </tr><tr><td colspan="2"> <p>VIII</p> </td> <td> <p>OUTRAS FITAS MAGNÉTICAS De largura superior a 4 mm mas não superior a 6,5 mm</p> </td> <td> <p>8524.52.00</p> </td> </tr><tr><td colspan="2"> <p>IX</p> </td> <td> <p>OUTRAS FITAS MAGNÉTICAS De largura superior a 6,5 mm</p> </td> <td> <p>8524.53.00</p> </td> </tr><tr><td colspan="4"> <p>Acrescido o item X pelo Prot. ICMS 12/06, efeitos a partir de 01.09.06.</p> </td> </tr><tr><td> <p>X</p> </td> <td colspan="2"> <p>OUTROS SUPORTES não gravados</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p>- discos para sistema de leitura por raio “laser” com possibilidade de serem gravados uma única vez (CD-R)</p> </td> <td> <p>8523.90.10</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p>- outros</p> </td> <td> <p>8523.90.90</p> </td> </tr><tr><td colspan="4"> <p>Acrescido o item XI pelo Prot. ICMS 12/06, efeitos a partir de 01.09.06.</p> </td> </tr><tr><td> <p>XI</p> </td> <td colspan="2"> <p>DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" Para reprodução de fenômenos diferentes do som ou da imagem</p> </td> <td> <p>8524.31.00</p> </td> </tr><tr><td colspan="4"> <p>Acrescido o item XII pelo Prot. ICMS 12/06, efeitos a partir de 01.09.06.</p> </td> </tr><tr><td> <p>XII</p> </td> <td colspan="2"> <p>FITAS MAGNÉTICAS PARA REPRODUÇÃO DE FENÔMENOS DIFERENTES DO SOM OU DA IMAGEM</p> </td> <td> <p>8524.40.00</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">ITEM</td><td>ESPECIFICAÇÃO</td><td>CÓDIGO NBM/SH</td></tr>
+<tr><td colspan="2">I</td><td>FITAS MAGNÉTICAS De largura não superior a 4 mm</td><td></td></tr>
+<tr><td colspan="2"></td><td>- em cassetes</td><td>8523.11.10</td></tr>
+<tr><td colspan="2"></td><td>- outras</td><td>8523.11. 90</td></tr>
+<tr><td colspan="2">II</td><td>FITAS MAGNÉTICAS De largura superior a 4 mm mas não superior a 6,5 mm</td><td>8523.12.00</td></tr>
+<tr><td colspan="2">III</td><td>FITAS MAGNÉTICAS De largura superior a 6,5 mm</td><td></td></tr>
+<tr><td colspan="2"></td><td>- em rolos ou carretéis, de largura inferior ou igual a 50,8 mm (2”)</td><td>8523.13.10</td></tr>
+<tr><td colspan="2"></td><td>- em cassetes para gravação de vídeo</td><td>8523.13.20</td></tr>
+<tr><td colspan="2"></td><td>- outras</td><td>8523.13.90</td></tr>
+<tr><td colspan="2">IV</td><td>DISCOS FONOGRÁFICOS</td><td>8524.10.00</td></tr>
+<tr><td colspan="2">V</td><td>DISCOS PARA SISTEMAS DE LEITURA POR RAIO “LASER” Para reprodução apenas do som</td><td>8524.32.00</td></tr>
+<tr><td colspan="2">VI</td><td>OUTROS DISCOS PARA SISTEMAS DE LEITURA POR RAIO “LASER”</td><td>8524.39.00</td></tr>
+<tr><td colspan="2">VII</td><td>OUTRAS FITAS MAGNÉTICAS De largura não superior a 4 mm</td><td></td></tr>
+<tr><td colspan="2"></td><td>- em cartuchos ou cassetes</td><td>8524.51.10</td></tr>
+<tr><td colspan="2"></td><td>- outras</td><td>8524.51.90</td></tr>
+<tr><td colspan="2">VIII</td><td>OUTRAS FITAS MAGNÉTICAS De largura superior a 4 mm mas não superior a 6,5 mm</td><td>8524.52.00</td></tr>
+<tr><td colspan="2">IX</td><td>OUTRAS FITAS MAGNÉTICAS De largura superior a 6,5 mm</td><td>8524.53.00</td></tr>
+<tr><td colspan="4">Acrescido o item X pelo Prot. ICMS 12/06, efeitos a partir de 01.09.06.</td></tr>
+<tr><td>X</td><td colspan="2">OUTROS SUPORTES não gravados</td><td></td></tr>
+<tr><td></td><td colspan="2">- discos para sistema de leitura por raio “laser” com possibilidade de serem gravados uma única vez (CD-R)</td><td>8523.90.10</td></tr>
+<tr><td></td><td colspan="2">- outros</td><td>8523.90.90</td></tr>
+<tr><td colspan="4">Acrescido o item XI pelo Prot. ICMS 12/06, efeitos a partir de 01.09.06.</td></tr>
+<tr><td>XI</td><td colspan="2">DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" Para reprodução de fenômenos diferentes do som ou da imagem</td><td>8524.31.00</td></tr>
+<tr><td colspan="4">Acrescido o item XII pelo Prot. ICMS 12/06, efeitos a partir de 01.09.06.</td></tr>
+<tr><td>XII</td><td colspan="2">FITAS MAGNÉTICAS PARA REPRODUÇÃO DE FENÔMENOS DIFERENTES DO SOM OU DA IMAGEM</td><td>8524.40.00</td></tr>
+</table>
 
 Revogado, tacitamente, o Anexo pelo Prot. ICMS 07/00, efeitos a partir de 03.04.00.
 

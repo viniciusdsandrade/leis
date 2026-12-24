@@ -41,4 +41,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>RAZÃO SOCIAL</strong></p></td><td><p><strong>CNPJ</strong></p></td><td><p><strong>TAR</strong></p></td></tr><tr><td><p>CARVALHO TURISMO LTDA</p></td><td><p>07.783.041/0001-40</p></td><td><p>232</p></td></tr><tr><td><p>RODOVIÁRIA BORBOREMA LTDA</p></td><td><p>24.441.891/0001-80</p></td><td><p>233</p></td></tr></table>
+| **RAZÃO SOCIAL** | **CNPJ** | **TAR** |
+| --- | --- | --- |
+| CARVALHO TURISMO LTDA | 07.783.041/0001-40 | 232 |
+| RODOVIÁRIA BORBOREMA LTDA | 24.441.891/0001-80 | 233 |

@@ -217,23 +217,46 @@ CONFORME RESOLUÇÃO GMC Nº 19/19
 
 O presente Certificado Veterinário Internacional terá validade de trinta (30) dias corridos contados a partir da data de sua emissão.
 
-<table><tr></tr><tr><td><p>Nº do Certificado</p></td><td><p></p></td></tr><tr><td><p>Nº do lacre do país de origem</p></td><td><p></p></td></tr><tr><td><p>Data de emissão</p></td><td><p></p></td></tr></table>
+Nº do Certificado
+
+Nº do lacre do país de origem
+
+Data de emissão
 
 I - PROCEDÊNCIA
 
-<table><tr></tr><tr><td><p>País de Origem do sêmen</p></td><td><p></p></td></tr><tr><td><p>Nome e endereço do exportador</p></td><td><p></p></td></tr><tr><td><p>Nome e endereço do Centro de Coleta e Processamento de Sêmen (CCPS)</p></td><td><p></p></td></tr><tr><td><p>Número de Registro do CCPS</p></td><td><p></p></td></tr><tr><td><p>Quantidade de botijões (em números e letras)</p></td><td><p></p></td></tr><tr><td><p>Lacres dos botijões N°</p></td><td><p></p></td></tr></table>
+País de Origem do sêmen
+
+Nome e endereço do exportador
+
+Nome e endereço do Centro de Coleta e Processamento de Sêmen (CCPS)
+
+Número de Registro do CCPS
+
+Quantidade de botijões (em números e letras)
+
+Lacres dos botijões N°
 
 II - DESTINO
 
-<table><tr></tr><tr><td><p>Estado Parte de Destino</p></td><td><p></p></td></tr><tr><td><p>Nome do importador</p></td><td><p></p></td></tr><tr><td><p>Endereço do importador</p></td><td><p></p></td></tr><tr><td><p>Número da Autorização de Importação</p></td><td><p></p></td></tr></table>
+Estado Parte de Destino
+
+Nome do importador
+
+Endereço do importador
+
+Número da Autorização de Importação
 
 III - TRANSPORTE
 
-<table><tr></tr><tr><td><p>Meio de Transporte</p></td><td><p></p></td></tr><tr><td><p>Local de saída</p></td><td><p></p></td></tr></table>
+Meio de Transporte
+
+Local de saída
 
 IV - IDENTIFICAÇÃO DO SÊMEN
 
-<table><tr></tr><tr><td><p>Nome do doador</p></td><td><p>N o de registro do doador</p></td><td><p>Identificação da palheta</p></td><td><p>Data da coleta</p></td><td><p>Raça</p></td><td><p>Número de doses</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Nome do doador | N o de registro do doador | Identificação da palheta | Data da coleta | Raça | Número de doses |
+| --- | --- | --- | --- | --- | --- |
 
 As palhetas deverão ser permanentemente marcadas, de forma indelével, com a identificação do CCPS, número de registro do doador e data de coleta ou código correspondente.
 
@@ -243,13 +266,23 @@ A Autoridade Veterinária do país exportador deverá incluir no presente certif
 
 VI - TESTES DE DIAGNÓSTICO
 
-<table><tr></tr><tr><td><p>DOENÇA</p></td><td><p>TIPO DE TESTE *</p></td><td><p>DATA/S</p></td><td><p>RESULTADO</p></td><td><p>PAÍS/ZONA LIVRE</p></td></tr><tr><td><p>Brucelose</p></td><td><p>Rosa de bengala ou BPA/AAT/ELISA/ FC/ 2 -mercaptoetanol</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Tuberculose</p></td><td><p>Tuberculinização intradérmica com tuberculina PPD</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Língua azul</p></td><td><p>AGID/ELISA/PCR</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Aborto enzoótico da ovelha</p></td><td><p>ELISA/FC</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Artrite encefalite caprina</p></td><td><p>AGID/ELISA</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Febre do Vale do Rift</p></td><td><p>ELISA</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Febre Aftosa</p></td><td><p>Detecção de ant. não estruturais</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| DOENÇA | TIPO DE TESTE \* | DATA/S | RESULTADO | PAÍS/ZONA LIVRE |
+| --- | --- | --- | --- | --- |
+| Brucelose | Rosa de bengala ou BPA/AAT/ELISA/ FC/ 2 -mercaptoetanol |  |  |  |
+| Tuberculose | Tuberculinização intradérmica com tuberculina PPD |  |  |  |
+| Língua azul | AGID/ELISA/PCR |  |  |  |
+| Aborto enzoótico da ovelha | ELISA/FC |  |  |  |
+| Artrite encefalite caprina | AGID/ELISA |  |  |  |
+| Febre do Vale do Rift | ELISA |  |  |  |
+| Febre Aftosa | Detecção de ant. não estruturais |  |  |  |
 
 (\*) Riscar o que não se aplica
 
 VII - VACINAÇÕES (QUANDO CORRESPONDA)
 
-<table><tr></tr><tr><td><p></p></td><td><p>Data</p></td><td><p>Nome comercial</p></td><td><p>Série</p></td><td><p>Lote</p></td></tr><tr><td><p>Febre do Vale do Rift</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+|  | Data | Nome comercial | Série | Lote |
+| --- | --- | --- | --- | --- |
+| Febre do Vale do Rift |  |  |  |  |
 
 VIII - DA COLETA, PROCESSAMENTO E ARMAZENAMENTO DO SÊMEN
 

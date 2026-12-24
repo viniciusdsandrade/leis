@@ -25,43 +25,73 @@ O REITOR EM EXERCÍCIO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA
 
 REGIME DE TRABALHO: 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Candidato(a)</strong></p></td>      <td rowspan="1" colspan="1"><p>Prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga preta/parda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TEREZA VIOLETA DE QUEIROZ MARTINEZ</p></td>      <td rowspan="1" colspan="1"><p>2,00</p></td>      <td rowspan="1" colspan="1"><p>7,97</p></td>      <td rowspan="1" colspan="1"><p>5,98</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CESAR FERNANDO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>2,00</p></td>      <td rowspan="1" colspan="1"><p>7,67</p></td>      <td rowspan="1" colspan="1"><p>5,78</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| **Candidato(a)** | Prova de Títulos | Prova de Desempenho Didático | Nota Final | Classificação | Reserva de vaga preta/parda |
+| --- | --- | --- | --- | --- | --- |
+| TEREZA VIOLETA DE QUEIROZ MARTINEZ | 2,00 | 7,97 | 5,98 | 1º | - |
+| CESAR FERNANDO DE OLIVEIRA | 2,00 | 7,67 | 5,78 | 2º | - |
 
 ÁREA: ATENDIMENTO EDUCACIONAL ESPECIALIZADO
 
 REGIME DE TRABALHO: 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato(a)</p></td>      <td rowspan="1" colspan="1"><p>Prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga preta/parda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUSANE MENDES SANTOS</p></td>      <td rowspan="1" colspan="1"><p>3,50</p></td>      <td rowspan="1" colspan="1"><p>8,70</p></td>      <td rowspan="1" colspan="1"><p>6,97</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Deferido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCIEL PEREIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>4,00</p></td>      <td rowspan="1" colspan="1"><p>7,17</p></td>      <td rowspan="1" colspan="1"><p>6,11</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Deferido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOADILA PINTO FRANÇ<strong>A</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>2,00</strong></p></td>      <td rowspan="1" colspan="1"><p>6,67</p></td>      <td rowspan="1" colspan="1"><p>5,11</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MOISES RIBEIRO DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>2,05</p></td>      <td rowspan="1" colspan="1"><p>6,00</p></td>      <td rowspan="1" colspan="1"><p>4,68</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Candidato(a) | Prova de Títulos | Prova de Desempenho Didático | Nota Final | Classificação | Reserva de vaga preta/parda |
+| --- | --- | --- | --- | --- | --- |
+| SUSANE MENDES SANTOS | 3,50 | 8,70 | 6,97 | 1º | Deferido |
+| MARCIEL PEREIRA DA SILVA | 4,00 | 7,17 | 6,11 | 2º | Deferido |
+| JOADILA PINTO FRANÇ**A** | **2,00** | 6,67 | 5,11 | 3º | - |
+| MOISES RIBEIRO DO NASCIMENTO | 2,05 | 6,00 | 4,68 | 4º | - |
 
 ÁREA: FILOSOFIA
 
 REGIME DE TRABALHO: 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato(a)</p></td>      <td rowspan="1" colspan="1"><p>Prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga preta/parda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GLAUCIA SILVA DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>2,30</p></td>      <td rowspan="1" colspan="1"><p>9,57</p></td>      <td rowspan="1" colspan="1"><p>7,15</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IRAMAYA MONICK SANTOS DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>3,25</p></td>      <td rowspan="1" colspan="1"><p>7,03</p></td>      <td rowspan="1" colspan="1"><p>5,77</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMANDA<strong>DA SILVA FEITOSA</strong></p></td>      <td rowspan="1" colspan="1"><p>3,00</p></td>      <td rowspan="1" colspan="1"><p>7,00</p></td>      <td rowspan="1" colspan="1"><p>5,70</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Candidato(a) | Prova de Títulos | Prova de Desempenho Didático | Nota Final | Classificação | Reserva de vaga preta/parda |
+| --- | --- | --- | --- | --- | --- |
+| GLAUCIA SILVA DO NASCIMENTO | 2,30 | 9,57 | 7,15 | 1º | - |
+| IRAMAYA MONICK SANTOS DE OLIVEIRA | 3,25 | 7,03 | 5,77 | 2º | - |
+| AMANDA**DA SILVA FEITOSA** | 3,00 | 7,00 | 5,70 | 3º | - |
 
 ÁREA: FÍSICA
 
 REGIME DE TRABALHO: 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato(a)</p></td>      <td rowspan="1" colspan="1"><p>Prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga preta/parda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JESSICA FERREIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>3,00</p></td>      <td rowspan="1" colspan="1"><p>8,46</p></td>      <td rowspan="1" colspan="1"><p>6,64</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LÍVIA LIMA ALVES SOUZA</p></td>      <td rowspan="1" colspan="1"><p>2,00</p></td>      <td rowspan="1" colspan="1"><p>7,12</p></td>      <td rowspan="1" colspan="1"><p>5,41</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Candidato(a) | Prova de Títulos | Prova de Desempenho Didático | Nota Final | Classificação | Reserva de vaga preta/parda |
+| --- | --- | --- | --- | --- | --- |
+| JESSICA FERREIRA DA SILVA | 3,00 | 8,46 | 6,64 | 1º | - |
+| LÍVIA LIMA ALVES SOUZA | 2,00 | 7,12 | 5,41 | 2º | - |
 
 ÁREA: GEOGRAFIA
 
 REGIME DE TRABALHO: 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato(a)</p></td>      <td rowspan="1" colspan="1"><p>Prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga preta/parda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALINE PEREIRA ROCHA</p></td>      <td rowspan="1" colspan="1"><p>6,50</p></td>      <td rowspan="1" colspan="1"><p>9,53</p></td>      <td rowspan="1" colspan="1"><p>8,52</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SANDRA FREITAS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>4,50</p></td>      <td rowspan="1" colspan="1"><p>9,20</p></td>      <td rowspan="1" colspan="1"><p>7,63</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Deferido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SIVAL RIBEIRO DE SENA</p></td>      <td rowspan="1" colspan="1"><p>5,00</p></td>      <td rowspan="1" colspan="1"><p>8,83</p></td>      <td rowspan="1" colspan="1"><p>7,55</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JEAN LUCAS VINHAS MEDEIROS DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>4,50</p></td>      <td rowspan="1" colspan="1"><p>6,40</p></td>      <td rowspan="1" colspan="1"><p>5,77</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Candidato(a) | Prova de Títulos | Prova de Desempenho Didático | Nota Final | Classificação | Reserva de vaga preta/parda |
+| --- | --- | --- | --- | --- | --- |
+| ALINE PEREIRA ROCHA | 6,50 | 9,53 | 8,52 | 1º | - |
+| SANDRA FREITAS SANTOS | 4,50 | 9,20 | 7,63 | 2º | Deferido |
+| SIVAL RIBEIRO DE SENA | 5,00 | 8,83 | 7,55 | 3º | - |
+| JEAN LUCAS VINHAS MEDEIROS DE CARVALHO | 4,50 | 6,40 | 5,77 | 4º | - |
 
 ÁREA: LETRAS - PORTUGUÊS/INGLÊS
 
 REGIME DE TRABALHO: 20h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato(a)</p></td>      <td rowspan="1" colspan="1"><p>Prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga preta/parda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FRANCISCO SOUZA SILVA</p></td>      <td rowspan="1" colspan="1"><p>3,00</p></td>      <td rowspan="1" colspan="1"><p>8,93</p></td>      <td rowspan="1" colspan="1"><p>6,95</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TAMYRES MELO DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>4,50</p></td>      <td rowspan="1" colspan="1"><p>7,67</p></td>      <td rowspan="1" colspan="1"><p>6,61</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DANILO DE OLIVEIRA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>4,25</p></td>      <td rowspan="1" colspan="1"><p>7,23</p></td>      <td rowspan="1" colspan="1"><p>5,27</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Candidato(a) | Prova de Títulos | Prova de Desempenho Didático | Nota Final | Classificação | Reserva de vaga preta/parda |
+| --- | --- | --- | --- | --- | --- |
+| FRANCISCO SOUZA SILVA | 3,00 | 8,93 | 6,95 | 1º | - |
+| TAMYRES MELO DE FREITAS | 4,50 | 7,67 | 6,61 | 2º | - |
+| DANILO DE OLIVEIRA DOS SANTOS | 4,25 | 7,23 | 5,27 | 3º | - |
 
 ÁREA: HISTÓRIA
 
 REGIME DE TRABALHO: 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato(a)</p></td>      <td rowspan="1" colspan="1"><p>Prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Reserva de vaga preta/parda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADEMAR OLIVEIRA CIRNE FILHO</p></td>      <td rowspan="1" colspan="1"><p>6,70</p></td>      <td rowspan="1" colspan="1"><p>9,60</p></td>      <td rowspan="1" colspan="1"><p>8,63</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Deferido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DANDARA DOS SANTOS SILVA</p></td>      <td rowspan="1" colspan="1"><p>3,75</p></td>      <td rowspan="1" colspan="1"><p>8,70</p></td>      <td rowspan="1" colspan="1"><p>7,05</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TALITA FONTES MIRANDA</p></td>      <td rowspan="1" colspan="1"><p>3,50</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>      <td rowspan="1" colspan="1"><p>6,77</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRE LUIS RODRIGUES SANTOS</p></td>      <td rowspan="1" colspan="1"><p>3,60</p></td>      <td rowspan="1" colspan="1"><p>6,90</p></td>      <td rowspan="1" colspan="1"><p>5,80</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Deferido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LEVI SENA CUNHA</p></td>      <td rowspan="1" colspan="1"><p>3,50</p></td>      <td rowspan="1" colspan="1"><p>6,80</p></td>      <td rowspan="1" colspan="1"><p>5,70</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Candidato(a) | Prova de Títulos | Prova de Desempenho Didático | Nota Final | Classificação | Reserva de vaga preta/parda |
+| --- | --- | --- | --- | --- | --- |
+| ADEMAR OLIVEIRA CIRNE FILHO | 6,70 | 9,60 | 8,63 | 1º | Deferido |
+| DANDARA DOS SANTOS SILVA | 3,75 | 8,70 | 7,05 | 2º | - |
+| TALITA FONTES MIRANDA | 3,50 | 8,40 | 6,77 | 3º | - |
+| ANDRE LUIS RODRIGUES SANTOS | 3,60 | 6,90 | 5,80 | 4º | Deferido |
+| LEVI SENA CUNHA | 3,50 | 6,80 | 5,70 | 5º | - |
 
 **Art. 2º** - Esta Portaria entra em vigor na data da sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54507/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54507/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54507"
-sha256_texto: "d7df63cf098cbde61e7dd582e75d83cfdbe44edb93771add1b2d89b75d1ef6cc"
+sha256_texto: "4f6f37dda9ccb0430261336896cfa89c32b9eb8d0db4b415f2adbf369bd5b484"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 67, de 25 de julho de 2014
@@ -33,4 +33,9 @@ FRANCISCO JOSE BRANCO PESSOA
 
 ## ANEXO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.599.259/0001-66</p>  		</td>  		<td>  			<p>WIBA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.599.259/0001-66</p>  		</td>  		<td>  			<p>WIBA!  			BRANCA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.599.259/0001-66</p>  		</td>  		<td>  			<p>WIBA!  			AMBURANA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.599.259/0001-66</p>  		</td>  		<td>  			<p>WIBA!  			BLEND CARVALHOS</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 18.599.259/0001-66 | WIBA | De 376ml até 670ml | 2208.40.00 | N |
+| 18.599.259/0001-66 | WIBA! BRANCA | De 376ml até 670ml | 2208.40.00 | N |
+| 18.599.259/0001-66 | WIBA! AMBURANA | De 376ml até 670ml | 2208.40.00 | N |
+| 18.599.259/0001-66 | WIBA! BLEND CARVALHOS | De 376ml até 670ml | 2208.40.00 | N |

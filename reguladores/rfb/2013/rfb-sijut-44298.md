@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44298/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44298/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44298"
-sha256_texto: "24d119d91f6ce0bdaf94b625fc5e85062fcf3cdb3c492672e6306b335955addb"
+sha256_texto: "5b11a1b656588bd77a8cadf203763eb8c4cb674b1da98fdd43a85dfdce38a63e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 204, de 30 de julho de 2013
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 **Artigo 1º.** Baixada a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por inexistência de fato conforme disposto no artigo 27, inciso II, letra a da IN RFB nº 1.183/2011 e de acordo com o apurado nos respectivos processos administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>BRAMAX IMPORTAÇÃO, EXPORTAÇÃO E COMÉRCIO DE    MÁQUINAS LTDA</p>    </td>    <td>    <p>04.225.537/0001-00</p>    </td>    <td>    <p>10907.720072/2012-69</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| BRAMAX IMPORTAÇÃO, EXPORTAÇÃO E COMÉRCIO DE MÁQUINAS LTDA | 04.225.537/0001-00 | 10907.720072/2012-69 |
 
 ARTHUR CEZAR ROCHA CAZELLA

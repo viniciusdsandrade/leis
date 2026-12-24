@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58210/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58210/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58210"
-sha256_texto: "f18d70eef3038aee0646a3a6f57752440d41e0952fdb6323357b54645edf8081"
+sha256_texto: "bb2c5d70567b663336650076361569acd9a8c4511894a8f0730dc16a439726ba"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 32, de 13 de novembro de 2014
@@ -47,4 +47,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ da pessoa jurídica excluída
 
-<table>  	<col>  	<tr>  		<td>  			<p>92.027.556/0001-90  			  			</p>  		</td>  	</tr>  </table>
+92.027.556/0001-90

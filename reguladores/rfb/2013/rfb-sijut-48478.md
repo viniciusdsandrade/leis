@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48478/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48478/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48478"
-sha256_texto: "73df85fb8cf4169dd90e1b9412f060ea77afee2ee4502d4eb603620620059fd3"
+sha256_texto: "1db5e9010ba34e4ea21d813fa651b2b81889ba10ff62afaeb9bb47aaf036f901"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/GRU nº 42, de 10 de dezembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO AEROPORTO INTERNA
 
 **Art. 1º** Fica OUTORGADO O CREDENCIAMENTO, a título precário, no período de 01/01/2014 a 31/12/2015, tendo em vista a liminar deferida, para o exercício das atividades de assistência técnica para identificação e quantificação de mercadorias importadas ou a exportar, ao perito, abaixo descrito na área de especialidade:
 
-<table>   <tr>    <td>    <p>ELETRÔNICA E TELECOMUNICAÇÃO    </p>    </td>   </tr>   <tr>    <td>    <p>Rui Barbosa Boanova </p>    </td>   </tr>  </table>
+ELETRÔNICA E TELECOMUNICAÇÃO
+
+Rui Barbosa Boanova
 
 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68993/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68993/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68993"
-sha256_texto: "4c771f3d6637c5ccf94152e483b85880ae90ad2959d0c872929015b6fe3321c6"
+sha256_texto: "838a45ca028e88220006a9efc66136bbe32b9f64ac0fdaae871e76b51d81667f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 61, de 29 de outubro de 2015
@@ -45,4 +45,4 @@ CNPJ da pessoa jurídica excluída
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>01.687.939/0001-39</p>  		</td>  	</tr>  </table>
+01.687.939/0001-39

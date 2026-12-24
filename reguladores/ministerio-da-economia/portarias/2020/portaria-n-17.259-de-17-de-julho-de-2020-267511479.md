@@ -25,7 +25,10 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, as seguintes naturezas de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.9.9.0.15.0.0</p></td><td><p>Transação Resolutiva de Litígios</p></td></tr><tr><td><p>1.9.9.0.15.1.0</p></td><td><p>Transação Resolutiva de Litígios de Receitas Não Administradas pela RFB</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.9.0.15.0.0 | Transação Resolutiva de Litígios |
+| 1.9.9.0.15.1.0 | Transação Resolutiva de Litígios de Receitas Não Administradas pela RFB |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

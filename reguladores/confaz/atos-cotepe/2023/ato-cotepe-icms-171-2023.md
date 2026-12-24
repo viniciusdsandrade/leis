@@ -29,7 +29,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Fazenda do Rio 
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>RJ</p> </td> <td> <p>15916060000398</p> </td> <td> <p>12399944</p> </td> <td> <p>QATARENERGY BRASIL LTDA</p> </td> </tr></tbody></table>
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 33 | RJ | 15916060000398 | 12399944 | QATARENERGY BRASIL LTDA |
 
 ”.
 

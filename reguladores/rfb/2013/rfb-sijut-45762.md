@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45762/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45762/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45762"
-sha256_texto: "132e02831aa6124c8216a9637ce4675d8c7689d45f03d7d5bd89ef7eea3f1cc1"
+sha256_texto: "205d3722f9c0751fbeaa0f1d5ecf61b1b8ff987485f0d308505fd4e0c5169b04"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PVO nº 22, de 3 de setembro de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.929.608/0001-68 </p>    </td>    <td>    <p>05.683.677/0001-95 </p>    </td>    <td>    <p>84.748.532/0001-00 </p>    </td>   </tr>  </table>
+| 01.929.608/0001-68 | 05.683.677/0001-95 | 84.748.532/0001-00 |
+| --- | --- | --- |

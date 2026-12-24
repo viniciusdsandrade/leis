@@ -49,4 +49,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>UPA 24h</p></td><td><p>CÓD</p></td><td><p>Gestão</p></td><td><p>Valor anual</p></td><td><p>Proposta</p></td></tr><tr><td><p>MA</p></td><td><p>Balsas</p></td><td><p>210140</p></td><td><p>9475117</p></td><td><p>Opção III</p></td><td><p>82.41</p></td><td><p>Municipal</p></td><td><p>R$ 1.560.000,00</p></td><td><p>39173</p></td></tr></table>
+| UF | Município | IBGE | CNES | UPA 24h | CÓD | Gestão | Valor anual | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | Balsas | 210140 | 9475117 | Opção III | 82.41 | Municipal | R$ 1.560.000,00 | 39173 |

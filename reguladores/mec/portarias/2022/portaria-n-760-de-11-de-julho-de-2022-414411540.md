@@ -27,4 +27,10 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código do endereço</p></td>      <td rowspan="1" colspan="1"><p><em>Campi</em>fora de sede</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1092111</p></td>      <td rowspan="1" colspan="1"><p>Curitiba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1092119</p></td>      <td rowspan="1" colspan="1"><p>Guarapuava</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1092115</p></td>      <td rowspan="1" colspan="1"><p>Londrina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1092113</p></td>      <td rowspan="1" colspan="1"><p>Ponta Grossa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1092118</p></td>      <td rowspan="1" colspan="1"><p>Arapongas</p></td>     </tr>    </tbody>   </table>
+| Código do endereço | *Campi*fora de sede |
+| --- | --- |
+| 1092111 | Curitiba |
+| 1092119 | Guarapuava |
+| 1092115 | Londrina |
+| 1092113 | Ponta Grossa |
+| 1092118 | Arapongas |

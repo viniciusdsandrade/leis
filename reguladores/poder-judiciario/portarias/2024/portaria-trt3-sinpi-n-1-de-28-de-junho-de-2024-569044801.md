@@ -43,4 +43,5 @@ ANEXO ÚNICO
 
 TABELA DE DOTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO DE PCE</p><p>Nº ITEM</p></td>      <td rowspan="1" colspan="1"><p>GRUPO DE PCE</p></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA DO PRODUTO</p></td>      <td rowspan="1" colspan="1"><p>COMPLEMENTO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| TIPO DE PCE<br>Nº ITEM | GRUPO DE PCE | NOMENCLATURA DO PRODUTO | COMPLEMENTO | TIPO | QUANTIDADE |
+| --- | --- | --- | --- | --- | --- |

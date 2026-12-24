@@ -87,4 +87,44 @@ II - produzirá efeitos no período compreendido entre 1° de agosto de 2006 e 3
 
 ANEXO ÚNICO
 
-<table><tr><td>     <p>      1 - FILIAL - Aratiba     </p>     <p>      Endereço completo: Rua Padre Manoel da    Nóbrega, 122, sala 02, Centro, Aratiba, RS.     </p>     <p>      Inscrição Estadual n° 004/0009939     </p>     <p>      CNPJ n°83.573.212/0059-01     </p>    </td>   </tr><tr><td>     <p>      2 - FILIAL- Severiano de Almeida     </p>     <p>      Endereço completo: Rua Augusto Zago, 04, Sala    02, Centro, Severiano de Almeida, RS.     </p>     <p>      Inscrição Estadual n° 230/005039     </p>     <p>      CNPJ n° 83.573.212/0060-45     </p>    </td>   </tr><tr><td>     <p>      3 - FILIAL- Gaurama     </p>     <p>      Endereço completo: Rua João Armandio Sperb,    565, Sala 101 e 102, Centro, Gaurama, RS.     </p>     <p>      Inscrição Estadual n°051/0010377     </p>     <p>      CNPJ n°83.573.212/0061-26     </p>    </td>   </tr><tr><td>     <p>      4 - FILIAL- Três Arroios     </p>     <p>      Endereço completo: Rua Felipe Kops, 267, Sala    02, Centro, Três Arroios, RS.     </p>     <p>      Inscrição Estadual n° 321/0003051     </p>     <p>      CNPJ n°83.573.212/0062-07     </p>    </td>   </tr><tr><td>     <p>      Acrescido o item 5 ao Anexo Único pelo Prot. ICMS    84/09, efeitos a partir de 01.08.09.     </p>     <p>      5 - FILIAL - Capo-Erê     </p>     <p>      Endereço completo: Rua Principal, s/n,    interior, Distrito de Capo- Erê, Erechim, RS     </p>     <p>      Inscrição Estadual n° 039/0136816     </p>     <p>      CNPJ 83.573.212/0063-98.     </p>    </td>   </tr></table>
+1 - FILIAL - Aratiba
+
+Endereço completo: Rua Padre Manoel da Nóbrega, 122, sala 02, Centro, Aratiba, RS.
+
+Inscrição Estadual n° 004/0009939
+
+CNPJ n°83.573.212/0059-01
+
+2 - FILIAL- Severiano de Almeida
+
+Endereço completo: Rua Augusto Zago, 04, Sala 02, Centro, Severiano de Almeida, RS.
+
+Inscrição Estadual n° 230/005039
+
+CNPJ n° 83.573.212/0060-45
+
+3 - FILIAL- Gaurama
+
+Endereço completo: Rua João Armandio Sperb, 565, Sala 101 e 102, Centro, Gaurama, RS.
+
+Inscrição Estadual n°051/0010377
+
+CNPJ n°83.573.212/0061-26
+
+4 - FILIAL- Três Arroios
+
+Endereço completo: Rua Felipe Kops, 267, Sala 02, Centro, Três Arroios, RS.
+
+Inscrição Estadual n° 321/0003051
+
+CNPJ n°83.573.212/0062-07
+
+Acrescido o item 5 ao Anexo Único pelo Prot. ICMS 84/09, efeitos a partir de 01.08.09.
+
+5 - FILIAL - Capo-Erê
+
+Endereço completo: Rua Principal, s/n, interior, Distrito de Capo- Erê, Erechim, RS
+
+Inscrição Estadual n° 039/0136816
+
+CNPJ 83.573.212/0063-98.

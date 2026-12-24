@@ -23,7 +23,12 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 **Art. 1º** Habilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa MULTILASER INDUSTRIAL LTDA?., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 59.717.553/0006-17?, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação do seguinte produto e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Fonte de Alimentação (Conversor AC/DC) Para Bens de Informática</p></td><td><p>KH241; KH041</p></td></tr><tr><td><p>Fonte de alimentação (Conversor CA/CC) para bens de informática aplicados à telecomunicações</p></td><td><p>KL371; KL361; KL481</p></td></tr><tr><td><p>Fonte de Alimentação (Conversor CA/CC) para Unidades de Processamento Digitais de Pequena Capacidade</p></td><td><p>LA11; LA21; LB31; LB21</p></td></tr><tr><td><p>Fonte de Alimentação (Conversor AC/DC) Para Terminais de Transferência Eletrônica de Débito e Crédito</p></td><td><p>KH241; KH041</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Fonte de Alimentação (Conversor AC/DC) Para Bens de Informática | KH241; KH041 |
+| Fonte de alimentação (Conversor CA/CC) para bens de informática aplicados à telecomunicações | KL371; KL361; KL481 |
+| Fonte de Alimentação (Conversor CA/CC) para Unidades de Processamento Digitais de Pequena Capacidade | LA11; LA21; LB31; LB21 |
+| Fonte de Alimentação (Conversor AC/DC) Para Terminais de Transferência Eletrônica de Débito e Crédito | KH241; KH041 |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46431/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46431/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46431"
-sha256_texto: "d7c25a2ae9ca374014e387d9dc6b6d86cacc559482bedcc2a46a4704d3159aa5"
+sha256_texto: "dfdbe59ab578de724d6d0e3cad93ee5124ad25593ccb546b9e71b4cc0fa560a1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CCI nº 25, de 23 de setembro de 2013
@@ -27,7 +27,14 @@ O AUDITOR-FISCAL DA RECEITA FEDERAL DO BRASIL abaixo identificado, no uso da com
 
 **Art. 2º** - Vincular o presente ADE ao projeto aprovado pela Portaria do Ministério de Minas e Energia MME nº 96, de 12 de setembro de 2012 (DOU de 13/9/12), e ao Contrato de Empreitada Integral por Preço Global para a Implantação do Parque Eólico Santo Antônio, celebrado entre o interessado e a empresa CENTRAL EÓ-LICA SANTO ANTÔNIO DE PÁDUA S/A, CNPJ nº 09.601.233/0001-14, pessoa jurídica habilitada no REIDI, conforme abaixo:
 
-<table>   <tr>    <td>    <p>Identificação do Projeto </p>    </td>    <td>    <p>EOL SANTO ANTÔNIO DE PÁDUA </p>    </td>   </tr>   <tr>    <td>    <p>Localização </p>    </td>    <td>    <p>Município de Trairi/CE </p>    </td>   </tr>   <tr>    <td>    <p>Matrícula CEI </p>    </td>    <td>    <p>51.217.59862/78 </p>    </td>   </tr>   <tr>    <td>    <p>Setor da infraestrutura    favorecido </p>    </td>    <td>    <p>Energia </p>    </td>   </tr>   <tr>    <td>    <p>Tipo </p>    </td>    <td>    <p>Central Geradora Eólica </p>    </td>   </tr>   <tr>    <td>    <p>Prazo estimado para execução    </p>    </td>    <td>    <p>Março/2014 </p>    </td>   </tr>   <tr>    <td>    <p>Enquadramento </p>    </td>    <td>    <p>Art. 3º, II, da Portaria MME    nº 319, de 26/9/08 </p>    </td>   </tr>  </table>
+| Identificação do Projeto | EOL SANTO ANTÔNIO DE PÁDUA |
+| --- | --- |
+| Localização | Município de Trairi/CE |
+| Matrícula CEI | 51.217.59862/78 |
+| Setor da infraestrutura favorecido | Energia |
+| Tipo | Central Geradora Eólica |
+| Prazo estimado para execução | Março/2014 |
+| Enquadramento | Art. 3º, II, da Portaria MME nº 319, de 26/9/08 |
 
 **Art. 3º** - O prazo para fruição do beneficio extingue-se após decorridos 5 (cinco) anos contados da data da HABILITAÇÃO da pessoa jurídica titular do projeto.
 

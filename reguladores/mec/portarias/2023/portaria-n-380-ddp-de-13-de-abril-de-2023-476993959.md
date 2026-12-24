@@ -29,7 +29,12 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PAULO GONSIORKIEWICZ RIGON</p></td>      <td rowspan="1" colspan="1"><p>7,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>DEIVID LUIS VIEIRA STEFEN</p></td>      <td rowspan="1" colspan="1"><p>7,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MICHELE RENATA REVERS MENEGUZZO</p></td>      <td rowspan="1" colspan="1"><p>7,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>GISELLE REGINA RODOLFO</p></td>      <td rowspan="1" colspan="1"><p>7,57</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | JOÃO PAULO GONSIORKIEWICZ RIGON | 7,94 |
+| 2º | DEIVID LUIS VIEIRA STEFEN | 7,91 |
+| 3º | MICHELE RENATA REVERS MENEGUZZO | 7,78 |
+| 4º | GISELLE REGINA RODOLFO | 7,57 |
 
 Lista de Pessoas com Deficiência:
 

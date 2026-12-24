@@ -31,7 +31,9 @@ O Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vig
 
 "
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      91     </p>    </td>    <td>               <p>      BRASIL TELECOM S/A     </p>    </td>    <td>               <p>      Brasília - DF     </p>    </td>    <td>               <p>      Todo Território Nacional     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 91 | BRASIL TELECOM S/A | Brasília - DF | Todo Território Nacional |
 
 ".
 
@@ -41,7 +43,10 @@ Convênio ICMS 126/98 , de 11 de dezembro de 1998, passam a vigorar com a seguin
 
 "
 
-<table><tr><td>               <p>       Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      5     </p>    </td>    <td>               <p>      TRANSIT DO BRASIL LTDA     </p>    </td>    <td>               <p>      São Paulo - SP     </p>    </td>    <td>               <p>      PR, SC, SP, RS, RJ e MG     </p>    </td>   </tr><tr><td>               <p>      77     </p>    </td>    <td>               <p>      TIM CELULAR S/A     </p>    </td>    <td>               <p>      São Paulo - SP     </p>    </td>    <td>               <p>      Todo Território Nacional (STFC em LDN e LDI) e SP, RJ, ES, AM, RR, AP, PA, MA, RO, TO, MS, GO, DF, RS, AC, MT e Londrina(SMP).     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 5 | TRANSIT DO BRASIL LTDA | São Paulo - SP | PR, SC, SP, RS, RJ e MG |
+| 77 | TIM CELULAR S/A | São Paulo - SP | Todo Território Nacional (STFC em LDN e LDI) e SP, RJ, ES, AM, RR, AP, PA, MA, RO, TO, MS, GO, DF, RS, AC, MT e Londrina(SMP). |
 
 ".
 

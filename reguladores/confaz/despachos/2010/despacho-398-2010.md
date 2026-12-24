@@ -27,6 +27,18 @@ ZPM - Identificação eletrônica de arquivos do eECFc.
 
 **Nº 398 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,em conformidade com o disposto no inciso I do art. 3º do Ato COTEPE/ICMS nº10/09, de 19 de março de 2009, divulga a identificação eletrônica por meio docódigo MD-5 (Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demaisarquivos auxiliares necessários ao funcionamento do programa eECFc com osequipamentos ECF da marca ZPM, fabricados pela ZPM Ind.e Com. Ltda, CNPJ nº00.908.118/0001-12, ficando cancelado o Despachonº 79, de 19 de março de 2009 :
 
-<table><tr><td>     <p>      NOME     </p>    </td>    <td>     <p>      DATA     </p>    </td>    <td>     <p>      AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)     </p>    </td>   </tr><tr><td>     <p>      DLLeECFc.dll     </p>    </td>    <td>     <p>      03/02/2009     </p>    </td>    <td>     <p>      83B000236CBD93A1EC2718582FAF05CD     </p>    </td>   </tr><tr><td>     <p>      DLLG2.dll     </p>    </td>    <td>     <p>      10/03/2008     </p>    </td>    <td>     <p>      C7C6301ACC0BB5FEA69198956352AD23     </p>    </td>   </tr><tr><td>     <p>      Leitura.dll     </p>    </td>    <td>     <p>      03/02/2009     </p>    </td>    <td>     <p>      74DB18B4C001320D2D4DD34D9F2AE9CF     </p>    </td>   </tr><tr><td>     <p>      ZPMirror.dll     </p>    </td>    <td>     <p>      05/02/2009     </p>    </td>    <td>     <p>      8D3E72AA4B3165BADE59EB085B385FB1     </p>    </td>   </tr><tr><td>     <p>      Ato17.dll     </p>    </td>    <td>     <p>      25/08/2009     </p>    </td>    <td>     <p>      FEE8D64919A77C66C3ECAAB9AA18C100     </p>    </td>   </tr><tr><td>     <p>      BmpZPM.exe     </p>    </td>    <td>     <p>      05/02/2009     </p>    </td>    <td>     <p>      CAE137644808B89E3E05E6B0D1BEDA44     </p>    </td>   </tr><tr><td>     <p>      ZPDLL.DLL     </p>    </td>    <td>     <p>      25/09/2009     </p>    </td>    <td>     <p>      BC6D25AD5373B441E43DB98509246124     </p>    </td>   </tr><tr><td>     <p>      ZPDLL-1.DLL     </p>    </td>    <td>     <p>      17/04/2009     </p>    </td>    <td>     <p>      14BB79788277819A26F1C32AF0BD9A7B     </p>    </td>   </tr><tr><td>     <p>      ZPDLL-2.EXE     </p>    </td>    <td>     <p>      17/04/2009     </p>    </td>    <td>     <p>      EAFB36CBD530D653A099FF389B2D5850     </p>    </td>   </tr><tr><td>     <p>      ZPDLL-3.DLL     </p>    </td>    <td>     <p>      17/04/2009     </p>    </td>    <td>     <p>      B110233530FD30A94BFE8A9DE766AA26     </p>    </td>   </tr><tr><td>     <p>      ZPDLL-4.DLL     </p>    </td>    <td>     <p>      17/04/2009     </p>    </td>    <td>     <p>      DD8AEEB6C61AFA1E1B1C77EC03E39796     </p>    </td>   </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
+| DLLeECFc.dll | 03/02/2009 | 83B000236CBD93A1EC2718582FAF05CD |
+| DLLG2.dll | 10/03/2008 | C7C6301ACC0BB5FEA69198956352AD23 |
+| Leitura.dll | 03/02/2009 | 74DB18B4C001320D2D4DD34D9F2AE9CF |
+| ZPMirror.dll | 05/02/2009 | 8D3E72AA4B3165BADE59EB085B385FB1 |
+| Ato17.dll | 25/08/2009 | FEE8D64919A77C66C3ECAAB9AA18C100 |
+| BmpZPM.exe | 05/02/2009 | CAE137644808B89E3E05E6B0D1BEDA44 |
+| ZPDLL.DLL | 25/09/2009 | BC6D25AD5373B441E43DB98509246124 |
+| ZPDLL-1.DLL | 17/04/2009 | 14BB79788277819A26F1C32AF0BD9A7B |
+| ZPDLL-2.EXE | 17/04/2009 | EAFB36CBD530D653A099FF389B2D5850 |
+| ZPDLL-3.DLL | 17/04/2009 | B110233530FD30A94BFE8A9DE766AA26 |
+| ZPDLL-4.DLL | 17/04/2009 | DD8AEEB6C61AFA1E1B1C77EC03E39796 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

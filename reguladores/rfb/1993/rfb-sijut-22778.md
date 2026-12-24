@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/22778/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/22778/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "22778"
-sha256_texto: "6028e04414440ef19a7a6cc921fc55d97f7fee093e8200715ade90b5cddaabd1"
+sha256_texto: "4816d0f924bed5ccd1166a9907e313ca896eed8cf6aa79ff6d5e6b736c0b9a1c"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 86, de 17 de dezembro de 1993
@@ -27,7 +27,9 @@ O MINISTRO DE ESTADO DA FAZENDA, de acordo com o artigo 16, inciso III, alínea 
 
 CÓDIGO NBM/SH MERCADORIA ùDIREITO"Antidumping" ¦Alíquota"ad valorem" ¦ (%) ---------------------------------------------------------- ù 3105.40.0000 Diidrogeno-ortofosfato de¦ amônio (fosfato monoamô- ¦ nico ou monoamoniacal)¦ mesmo misturado com hi-¦ drogeno-ortofos fato de ¦ diamônio (fosfato diamô- ¦ nio ou diamoniacal) ù 23,6% ù ----------------------------------------------------------
 
-<table>   <tr>    <td>    <p>CÓDIGO NBM/SH</p>    </td>    <td>    <p>MERCADORIA</p>    </td>    <td>DIREITO"Antidumping"    <p>Alíquota"ad    valorem"</p>    <p>%</p>    </td>   </tr>   <tr>    <td>    <p>3105.40.0000</p>    </td>    <td>    <p>Diidrogeno-ortofosfato    de amônio (fosfato monoamônico ou monoamoniacal) mesmo misturado com    hidrogeno-ortofos fato de diamônio (fosfato diamônio ou diamoniacal)</p>    </td>    <td>    <p>23,6%</p>    </td>   </tr>  </table>
+| CÓDIGO NBM/SH | MERCADORIA | DIREITO"Antidumping"<br>Alíquota"ad valorem"<br>% |
+| --- | --- | --- |
+| 3105.40.0000 | Diidrogeno-ortofosfato de amônio (fosfato monoamônico ou monoamoniacal) mesmo misturado com hidrogeno-ortofos fato de diamônio (fosfato diamônio ou diamoniacal) | 23,6% |
 
 **Art. 2º** Tornar público os fatos que justificaram o estabelecimento do direito "antidumping":
 

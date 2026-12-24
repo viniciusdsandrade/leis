@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCESSO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.126026/2019-26</p></td>      <td rowspan="1" colspan="1"><p>DANIELLA BARBOSA LOPES DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>1600273</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>    </tbody>   </table>
+| **PROCESSO** | **NOME** | **RMS** | **UF** | **MUNICÍPIO** |
+| --- | --- | --- | --- | --- |
+| 25000.126026/2019-26 | DANIELLA BARBOSA LOPES DE SOUZA | 1600273 | SP | REGISTRO |

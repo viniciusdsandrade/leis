@@ -31,7 +31,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>NELSON LIBARDI JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>9,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANDRÉ AGUIAR BATTISTELLI</p></td>      <td rowspan="1" colspan="1"><p>8,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ALEXANDRE GIACOBBO</p></td>      <td rowspan="1" colspan="1"><p>8,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO COSTA PUERARI</p></td>      <td rowspan="1" colspan="1"><p>8,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ CARLOS ALVES BARROSO JÚNIOR</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | NELSON LIBARDI JUNIOR | 9,46 |
+| 2º | ANDRÉ AGUIAR BATTISTELLI | 8,93 |
+| 3º | ALEXANDRE GIACOBBO | 8,52 |
+| 4º | RODRIGO COSTA PUERARI | 8,41 |
+| 5º | JOSÉ CARLOS ALVES BARROSO JÚNIOR | 8,03 |
 
 Lista de Pessoas com Deficiência:
 

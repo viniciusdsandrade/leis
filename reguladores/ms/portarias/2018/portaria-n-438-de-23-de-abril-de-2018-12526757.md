@@ -37,7 +37,13 @@ HOSPITAL DIA: 12.04
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - denominação: CEPON - Centro de Pesquisas Oncológicas</p></td></tr><tr><td><p>II - CNPJ: 82.951.245/0023-74</p></td></tr><tr><td><p>III - CNES: 0019445</p></td></tr><tr><td><p>IV - endereço: Rua Admar Gonzaga, nº 655, Bairro: Itacorubi, Florianópolis/SC, CEP: 88.034-000.</p></td></tr></table>
+I - denominação: CEPON - Centro de Pesquisas Oncológicas
+
+II - CNPJ: 82.951.245/0023-74
+
+III - CNES: 0019445
+
+IV - endereço: Rua Admar Gonzaga, nº 655, Bairro: Itacorubi, Florianópolis/SC, CEP: 88.034-000.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

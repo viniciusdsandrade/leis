@@ -157,25 +157,38 @@ PLANILHAS A SEREM PREENCHIDAS PELA COOPERATIVA
 
 1) NÚMERO DE ASSOCIADOS POR CLASSE DE TENSÃO: / (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Média Tensão (34,5 ou 13,8 kV)</p></td>      <td rowspan="1" colspan="1"><p>Baixa Tensão (440/380/220/127 Volts)</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Média Tensão (34,5 ou 13,8 kV) | Baixa Tensão (440/380/220/127 Volts) | Total |
+| --- | --- | --- |
 
 (1)mês e ano da prestação da informação.
 
 2) DISTRIBUIÇÃO DE ASSOCIADOS POR MUNICÍPIO DA ÁREA DE ATUAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="2"><p>/ (1)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nº.</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Município/UF</td><td colspan="2">/ (1)</td></tr>
+<tr><td></td><td>Nº.</td><td>Percentual</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 (1)mês e ano da prestação da informação.
 
 3) NÚMERO DE EMPREGADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>/ Nota (1)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administrativos</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnicos</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terceirizados</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Descrição | / Nota (1) |
+| --- | --- |
+| Administrativos |  |
+| Técnicos |  |
+| Terceirizados |  |
 
 (1)mês e ano da prestação da informação.
 
 4) CARACTERÍSTICAS DA REDE DE MÉDIA TENSÃO (MT)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Circuito (2)</p></td>      <td rowspan="1" colspan="1"><p>Nº. Fases</p><p>[3Φ, 2Φ, 1Φ ou MRT]</p></td>      <td rowspan="1" colspan="1"><p>Tensão [kV]</p></td>      <td rowspan="1" colspan="1"><p>Extensão [km]</p></td>      <td rowspan="1" colspan="1"><p>Característica Construtiva (3)</p></td>      <td rowspan="1" colspan="1"><p>Condições Técnicas (4)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Circuito (2) | Nº. Fases<br>[3Φ, 2Φ, 1Φ ou MRT] | Tensão [kV] | Extensão [km] | Característica Construtiva (3) | Condições Técnicas (4) |
+| --- | --- | --- | --- | --- | --- |
 
 (2) denominação;
 
@@ -185,7 +198,8 @@ PLANILHAS A SEREM PREENCHIDAS PELA COOPERATIVA
 
 5) CARACTERÍSTICAS DA REDE DE BAIXA TENSÃO (BT)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tensão [V]</p></td>      <td rowspan="1" colspan="1"><p>Extensão [km]</p></td>      <td rowspan="1" colspan="1"><p>Característica Construtiva (3)</p></td>      <td rowspan="1" colspan="1"><p>Condições Técnicas (4)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Tensão [V] | Extensão [km] | Característica Construtiva (3) | Condições Técnicas (4) |
+| --- | --- | --- | --- |
 
 (3) aérea ou subterrânea;
 
@@ -193,11 +207,19 @@ PLANILHAS A SEREM PREENCHIDAS PELA COOPERATIVA
 
 6) CARACTERÍSTICAS DOS TRANSFORMADORES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Potência Nominal [kVA]</p></td>      <td rowspan="1" colspan="1"><p>Tensão [kV]</p></td>      <td rowspan="1" colspan="1"><p>Tipo</p><p>(3Φ, 2Φ, 1Φ ou MRT)</p></td>      <td rowspan="1" colspan="1"><p>Qtde. de Transformadores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Potência Nominal [kVA] | Tensão [kV] | Tipo<br>(3Φ, 2Φ, 1Φ ou MRT) | Qtde. de Transformadores |
+| --- | --- | --- | --- |
 
 7) SUPRIMENTO DE ENERGIA ELÉTRICA - PONTOS DE CONEXÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº. Ponto</p></td>      <td rowspan="1" colspan="1"><p>Supridor</p><p>(5)</p></td>      <td rowspan="1" colspan="1"><p>Tensão [kV]</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="3"><p>Valores medidos (6)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demanda média</p><p>(KW)</p></td>      <td rowspan="1" colspan="1"><p>Energia (MWh/ano)</p></td>      <td rowspan="1" colspan="1"><p>Nº. associados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nº. Ponto</td><td>Supridor<br>(5)</td><td>Tensão [kV]</td><td>Município/UF</td><td colspan="3">Valores medidos (6)</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>Demanda média<br>(KW)</td><td>Energia (MWh/ano)</td><td>Nº. associados</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 (5) concessionária ou permissionária supridora;
 

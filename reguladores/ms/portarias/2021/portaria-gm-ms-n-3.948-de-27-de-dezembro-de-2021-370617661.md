@@ -43,4 +43,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CENTRAL DE REGULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>PORTE</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p><p>(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>240325</p></td>      <td rowspan="1" colspan="1"><p>SMS</p></td>      <td rowspan="1" colspan="1"><p>Parnamirim</p></td>      <td rowspan="1" colspan="1"><p>Ambulatorial</p></td>      <td rowspan="1" colspan="1"><p>7299222</p></td>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>194.400,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | ENTIDADE | MUNICÍPIO | CENTRAL DE REGULAÇÃO | CNES | PORTE | VALOR ANUAL<br>(R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | 240325 | SMS | Parnamirim | Ambulatorial | 7299222 | I | 194.400,00 |

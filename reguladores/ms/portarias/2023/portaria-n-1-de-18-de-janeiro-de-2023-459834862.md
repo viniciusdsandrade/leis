@@ -41,7 +41,15 @@ PELE: 24.24
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 13 23 DF 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Distrito Federal Secretaria de Saúde - HRAN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.394.700/0012-60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0010464</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: SMHN Quadra, nº 101, Bairro: Plano Piloto, Brasília/DF, CEP: 70.710-100.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 13 23 DF 02
+
+I - denominação: Distrito Federal Secretaria de Saúde - HRAN
+
+II - CNPJ: 00.394.700/0012-60
+
+III - CNES: 0010464
+
+IV - endereço: SMHN Quadra, nº 101, Bairro: Plano Piloto, Brasília/DF, CEP: 70.710-100.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de pele à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,19 @@ PELE: 24.24
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 13 23 DF 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Fernando Pontes Andrade, cirurgião plástico, CRM 12298 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Gilberto de Aguiar, cirurgião plástico, CRM 9531 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Ricardo de Lauro Machado Homem, cirurgião plástico, CRM 10021 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Fabio Gomes Faria, cirurgião plástico, CRM 11314 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Giorgiana Ribeiro Salgado, cirurgiã plástica, CRM 13011 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Bruno Peixoto Esteves, cirurgião plástico, CRM 15775 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 13 23 DF 03
+
+I - responsável técnico: Fernando Pontes Andrade, cirurgião plástico, CRM 12298 - DF;
+
+II - membro: Gilberto de Aguiar, cirurgião plástico, CRM 9531 - DF;
+
+III - membro: Ricardo de Lauro Machado Homem, cirurgião plástico, CRM 10021 - DF;
+
+IV - membro: Fabio Gomes Faria, cirurgião plástico, CRM 11314 - DF;
+
+V - membro: Giorgiana Ribeiro Salgado, cirurgiã plástica, CRM 13011 - DF;
+
+VI - membro: Bruno Peixoto Esteves, cirurgião plástico, CRM 15775 - DF.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento de saúde e equipe especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

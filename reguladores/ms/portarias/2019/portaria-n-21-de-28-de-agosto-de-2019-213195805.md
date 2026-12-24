@@ -29,7 +29,10 @@ Considerando a Portaria nº 2.477/GM/MS, de 22 de outubro de 2013, que dispõe s
 
 **Art. 1º** Alterar o Anexo da Portaria SGTES/MS nº 53, de 12 de abril de 2019, publicada no Diário Oficial da União nº 72, de 15 de abril de 2019, Seção 1, págs. 154 a 155, para excluir os profissionais relacionados abaixo, participantes do Projeto Mais Médicos para o Brasil com adesão na seleção do Edital SGTES/MS nº 22, de 7 de dezembro de 2018 (17º ciclo) por meio de decisão liminar, posteriormente revogada em sede de recurso, o que resultou no desligamento dos profissionais do Projeto à época e cancelamento dos respectivos registros únicos expedidos.
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.008605/2019-98</p></td><td><p>JUAN LUIS PEREZ JORGE</p></td><td><p>2700232</p></td><td><p>AL</p></td><td><p>OLHO D'AGUA DAS FLORES</p></td></tr><tr><td><p>25000.006593/2019-67</p></td><td><p>LISBETH SANCHEZ CARRERA</p></td><td><p>2700231</p></td><td><p>AL</p></td><td><p>IGREJA NOVA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.008605/2019-98 | JUAN LUIS PEREZ JORGE | 2700232 | AL | OLHO D'AGUA DAS FLORES |
+| 25000.006593/2019-67 | LISBETH SANCHEZ CARRERA | 2700231 | AL | IGREJA NOVA |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos retroativos a 12 de abril de 2019.
 

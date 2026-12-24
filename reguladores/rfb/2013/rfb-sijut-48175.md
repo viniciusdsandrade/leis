@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48175/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48175/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48175"
-sha256_texto: "8ca69c29057b518540071d2eb055b284290fa04ebc7c4b63013889577ef5df93"
+sha256_texto: "64ed73611da2f4860c5459fe29bbde20f737fc36ee1d9529476d64e092426a40"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 284, de 28 de novembro de 2013
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>21.793.096/0001-62</p>    </td>    <td>    <p>TRAPEZIO S/A</p>    </td>   </tr>  </table>
+| 21.793.096/0001-62 | TRAPEZIO S/A |
+| --- | --- |

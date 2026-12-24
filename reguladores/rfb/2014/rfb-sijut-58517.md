@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58517/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58517/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58517"
-sha256_texto: "090e4d287c51c095f284cf8014141c3388d6519f53379e2a0803acdf2486b538"
+sha256_texto: "e789ba156e6dd7431ea590d500ff904fcf4be18d616f65ce1a0be7107acf1c70"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SCS nº 62, de 19 de novembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM SANTA CRUZ DO SUL/RS, te
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – Refis, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - não auferimento de receita bruta por nove meses consecutivos, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme proposta formalizada constante no processo administrativo de representação a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  		<td>  			<p>DT.EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>91.365.130/0001-83</p>  		</td>  		<td>  			<p> LEAO  			ORLANDO HARTMANN</p>  		</td>  		<td>  			<p>13005.722059/2014-68</p>  		</td>  		<td>  			<p>01/12/2010</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO Nº | DT.EFEITO |
+| --- | --- | --- | --- |
+| 91.365.130/0001-83 | LEAO ORLANDO HARTMANN | 13005.722059/2014-68 | 01/12/2010 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

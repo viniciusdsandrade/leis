@@ -27,18 +27,29 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VB SYSTEM AUTOMAÇÃO LTDA</p> </td> <td> <p>07.193.169/0001-54</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0632017, nome: VB SYSTEM FRENTE DE CAIXA,versão:5.0,código MD5:44A19F4287031F85643703ED24346054 VBS_PAFECF</p> </td> </tr><tr><td> <p>Datagold Assessoria e Informática Ltda</p> </td> <td> <p>00.718.461/0001-02</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0642017,nome:  DGCOM,</p> <p>versão:6.18,código MD5:5b13c42d95515785946f76bc8e5cbe3e DgcomVB6PAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VB SYSTEM AUTOMAÇÃO LTDA | 07.193.169/0001-54 | Laudo de Análise Funcional PAF-ECF número: FVC0632017, nome: VB SYSTEM FRENTE DE CAIXA,versão:5.0,código MD5:44A19F4287031F85643703ED24346054 VBS\_PAFECF |
+| Datagold Assessoria e Informática Ltda | 00.718.461/0001-02 | Laudo de Análise Funcional PAF-ECF número:FVC0642017,nome: DGCOM,<br>versão:6.18,código MD5:5b13c42d95515785946f76bc8e5cbe3e DgcomVB6PAF |
 
 2\. Universidade Comunitária da Região de Chapecó - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Microsys Sistemas Ltda</p> </td> <td> <p>86.910.502/0001-75</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2712017, nome: MSYSPDV versão: 2.4, código MD5:</p> <p>BD70841D695022D94F10ECCF5BB20D13</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Microsys Sistemas Ltda | 86.910.502/0001-75 | Laudo de Análise Funcional PAF-ECF número: UNO2712017, nome: MSYSPDV versão: 2.4, código MD5:<br>BD70841D695022D94F10ECCF5BB20D13 |
 
 3.Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p> </p> <p>54.517.628/0001.98</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0242017, nome: Linx.OmniPOS versão: 9.1.0, código MD5: B83728498608A11F2C8464E747344C48</p> </td> </tr><tr><td> <p> </p> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p> </p> <p>54.517.628/0001.98</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0302017, nome: SSG PREMIUM versão: 5.6.0.0, código MD5: 9943FE090D2A014A743A945E0DF26DFC</p> </td> </tr><tr><td> <p>RDI SOFTWARE LTDA</p> </td> <td> <p>09.203.932/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0312017, nome:NP61 versão: 6.1.27códigoMD5: e091abe627da48829aead6643fd6f60a</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001.98 | Laudo de Análise Funcional PAF-ECF número: PSP0242017, nome: Linx.OmniPOS versão: 9.1.0, código MD5: B83728498608A11F2C8464E747344C48 |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001.98 | Laudo de Análise Funcional PAF-ECF número: PSP0302017, nome: SSG PREMIUM versão: 5.6.0.0, código MD5: 9943FE090D2A014A743A945E0DF26DFC |
+| RDI SOFTWARE LTDA | 09.203.932/0001-06 | Laudo de Análise Funcional PAF-ECF número: PSP0312017, nome:NP61 versão: 6.1.27códigoMD5: e091abe627da48829aead6643fd6f60a |
 
 4\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VMS SOLUCOES LTDA</p> </td> <td> <p>13.284.396/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0252017, nome: VIASOFT PETROSHOW PDV versão: 5.0.17.120 código MD5: 7B07C4A68329706A88C0099267F51125</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VMS SOLUCOES LTDA | 13.284.396/0001-98 | Laudo de Análise Funcional PAF-ECF número: IFL0252017, nome: VIASOFT PETROSHOW PDV versão: 5.0.17.120 código MD5: 7B07C4A68329706A88C0099267F51125 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

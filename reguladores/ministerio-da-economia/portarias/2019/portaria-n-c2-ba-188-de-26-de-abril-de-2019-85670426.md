@@ -23,7 +23,12 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Commbox Tecnologia Eireli., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 07.662.932/0001-49, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Controlador lógico programável</p></td><td><p>MIO 400; MIO 402; MIO 800; MIO 816; MIO 2408.</p></td></tr><tr><td><p>Placa de circuito impresso com componentes elétricos e eletrônicos montados para equipamento eletrônico de controle de acesso.</p></td><td><p>MCA 10; MCA 10 v2; MCA 10 v3; UPS 1383; placa MCA; PLACA FONTE MCA</p></td></tr><tr><td><p>Teclado para central de alarme contendo leitor de cartão e leitor biométrico</p></td><td><p>KP 100; KP 100W; KP 110; KP110W; KP 200; KP 200U; KP 300; KP 400</p></td></tr><tr><td><p>Equipamento microprocessado para controle de acesso</p></td><td><p>MCA 10; MCA 10 v2; MCA 10 v3; UPS 1383</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Controlador lógico programável | MIO 400; MIO 402; MIO 800; MIO 816; MIO 2408. |
+| Placa de circuito impresso com componentes elétricos e eletrônicos montados para equipamento eletrônico de controle de acesso. | MCA 10; MCA 10 v2; MCA 10 v3; UPS 1383; placa MCA; PLACA FONTE MCA |
+| Teclado para central de alarme contendo leitor de cartão e leitor biométrico | KP 100; KP 100W; KP 110; KP110W; KP 200; KP 200U; KP 300; KP 400 |
+| Equipamento microprocessado para controle de acesso | MCA 10; MCA 10 v2; MCA 10 v3; UPS 1383 |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

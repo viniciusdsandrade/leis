@@ -29,7 +29,8 @@ baixado_em: 2026-11-23
 
 “(...)
 
-<table><tr><td>      <p>               8209.00        </p><p></p>                  </td>     <td>      <p>               Plaquetas, varetas, pontas e objetos semelhantes para    ferramentas, não montados, de ceramais ("cermets")        </p><p></p>                  </td>     <td>      <p>               47,98        </p><p></p>                  </td>    </tr></table>
+| 8209.00 | Plaquetas, varetas, pontas e objetos semelhantes para ferramentas, não montados, de ceramais ("cermets") | 47,98 |
+| --- | --- | --- |
 
 (...)”
 

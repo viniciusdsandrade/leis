@@ -37,7 +37,13 @@ Considerando que não foram cumpridos os requisitos de habilitação descritos n
 
 **Art. 1º** Fica suspenso o repasse de recurso financeiro destinado ao incentivo de custeio de habilitação das Unidades Móveis destinadas ao Serviço de Atendimento Móvel de Urgência (SAMU 192) do Município de Vila Velha (ES), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>PORTARIA HABILITAÇÃO EM CUSTEIO</p></td><td><p>INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$</p></td><td><p>VALOR ANUAL DO INCREMENTO DE CUSTEIO EM 2013</p></td><td><p>VALOR DO REPASSE A SER SUSPENSO ANUAL R$</p></td></tr><tr><td><p>320520</p></td><td><p>ES</p></td><td><p>VILA VELHA</p></td><td><p>7108672</p></td><td><p>ESTADUAL</p></td><td><p>USA</p></td><td><p>Portaria nº 449/GM/MS, de 06 de março de 2006</p></td><td><p>330.000,00</p></td><td><p>132.000,00</p></td><td><p>462.000,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7100477</p></td><td></td><td><p>USB</p></td><td></td><td><p>150.000,00</p></td><td><p>7.500,00</p></td><td><p>157.500,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7100485</p></td><td></td><td><p>USB</p></td><td></td><td><p>150.000,00</p></td><td><p>7.500,00</p></td><td><p>157.500,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7100469</p></td><td></td><td><p>USB</p></td><td></td><td><p>150.000,00</p></td><td><p>7.500,00</p></td><td><p>157.500,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>934.500,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA HABILITAÇÃO EM CUSTEIO | INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$ | VALOR ANUAL DO INCREMENTO DE CUSTEIO EM 2013 | VALOR DO REPASSE A SER SUSPENSO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 320520 | ES | VILA VELHA | 7108672 | ESTADUAL | USA | Portaria nº 449/GM/MS, de 06 de março de 2006 | 330.000,00 | 132.000,00 | 462.000,00 |
+|  |  |  | 7100477 |  | USB |  | 150.000,00 | 7.500,00 | 157.500,00 |
+|  |  |  | 7100485 |  | USB |  | 150.000,00 | 7.500,00 | 157.500,00 |
+|  |  |  | 7100469 |  | USB |  | 150.000,00 | 7.500,00 | 157.500,00 |
+| TOTAL | 934.500,00 |  |  |  |  |  |  |  |  |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

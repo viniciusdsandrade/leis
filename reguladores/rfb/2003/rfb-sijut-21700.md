@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/21700/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/21700/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "21700"
-sha256_texto: "55d412fc2fcddf55a7adee51051f5b60b7d54fecaeea2d3fc2afcda851478448"
+sha256_texto: "3ddaf90e2669406c11f89507963a4bbf08b3d21cab173411e5b965aac11e3c2f"
 baixado_em: "2026-10-21"
 ---
 # Portaria Coana nº 33, de 16 de dezembro de 2003
@@ -51,18 +51,117 @@ MPF - Mandado de Procedimento Fiscal - Documento, de caráter externo, que insta
 
 PERFIS
 
-<table>  	<tr>  		<td>  			<p><strong>1  			- Perfil</strong></p>  		</td>  		<td>  			<p><strong>AFA_Consulta_Pleno  			(Remoto)</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1.1  			- Classificação:</p>  		</td>  		<td>  			<p>Gerencial</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1.2  			- Permitida a habilitação de usuários  			externos:</p>  		</td>  		<td>  			<p>Não</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1.3  			- Usuários:</p>  		</td>  		<td>  			<p>Coordenador-Geral  			da Coana, Coordenador da Coana/Cofin, Chefe</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>da  			Coana/Cofin/Difia, Superintendentes da Receita Federal, seus</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>substitutos  			e/ou servidor por um deles autorizado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1.4  			- Resumo das transações:</p>  		</td>  		<td>  			<p>Transações  			que permitam consultas</p>  		</td>  	</tr>  </table>
+| **1 - Perfil** | **AFA\_Consulta\_Pleno (Remoto)** |
+| --- | --- |
+| 1.1 - Classificação: | Gerencial |
+| 1.2 - Permitida a habilitação de usuários externos: | Não |
+| 1.3 - Usuários: | Coordenador-Geral da Coana, Coordenador da Coana/Cofin, Chefe |
+|  | da Coana/Cofin/Difia, Superintendentes da Receita Federal, seus |
+|  | substitutos e/ou servidor por um deles autorizado |
+| 1.4 - Resumo das transações: | Transações que permitam consultas |
 
-<table>  	<tr>  		<td>  			<p><strong>TRANSAÇÃO</strong></p>  		</td>  		<td>  			<p><strong>NOME</strong></p>  		</td>  		<td>  			<p><strong>DESCRIÇÃO</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCC502</p>  		</td>  		<td>  			<p>CONSULTA  			PROGRAMAÇÃO</p>  		</td>  		<td>  			<p>Consulta  			as programações registradas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR603</p>  		</td>  		<td>  			<p>EXTRATO  			DE PRORROGAÇÕES</p>  		</td>  		<td>  			<p>Consulta  			as prorrogações de MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCC515</p>  		</td>  		<td>  			<p>CONSULTA  			AFRF EM GRUPO FISCAL</p>  		</td>  		<td>  			<p>Consulta  			os grupos fiscais</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCP517</p>  		</td>  		<td>  			<p>DOSSIÊ  			CAC</p>  		</td>  		<td>  			<p>Emite  			Dossiê CAC com informações</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>sobre  			as fiscalizações abertas para cada</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>contribuinte</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR604</p>  		</td>  		<td>  			<p>RELATÓRIO  			DOSSIÊ</p>  		</td>  		<td>  			<p>Emite  			relatório dossiê de cada contribuinte</p>  		</td>  	</tr>  </table>
+| **TRANSAÇÃO** | **NOME** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| FISCC502 | CONSULTA PROGRAMAÇÃO | Consulta as programações registradas |
+| FISCR603 | EXTRATO DE PRORROGAÇÕES | Consulta as prorrogações de MPF |
+| FISCC515 | CONSULTA AFRF EM GRUPO FISCAL | Consulta os grupos fiscais |
+| FISCP517 | DOSSIÊ CAC | Emite Dossiê CAC com informações |
+|  |  | sobre as fiscalizações abertas para cada |
+|  |  | contribuinte |
+| FISCR604 | RELATÓRIO DOSSIÊ | Emite relatório dossiê de cada contribuinte |
 
-<table>  	<tr>  		<td>  			<p><strong>2  			- Perfil</strong></p>  		</td>  		<td>  			<p><strong>AFA_Cadastra_GrupoRH  			(Remoto)</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.1  			- Classificação:</p>  		</td>  		<td>  			<p>Operacional</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.2  			- Permitida a habilitação de usuários  			externos:</p>  		</td>  		<td>  			<p>Não</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.3  			- Usuários:</p>  		</td>  		<td>  			<p>Superintendentes  			da Receita Federal e Chefes da Divisão de</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>Administração  			Aduaneira (Diana), seus substitutos e/ou servidor</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>lotado  			e em exercício em Diana autorizado pelo chefe desta e/ou</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>servidores  			em exercício nessas unidades autorizados pelo respectivo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>chefe  			de unidade ou substituto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.4  			- Resumo das transações:</p>  		</td>  		<td>  			<p>Transações  			que permitam consultas e cadastramento de AFRF em Grupo Fiscal</p>  		</td>  	</tr>  </table>
+| **2 - Perfil** | **AFA\_Cadastra\_GrupoRH (Remoto)** |
+| --- | --- |
+| 2.1 - Classificação: | Operacional |
+| 2.2 - Permitida a habilitação de usuários externos: | Não |
+| 2.3 - Usuários: | Superintendentes da Receita Federal e Chefes da Divisão de |
+|  | Administração Aduaneira (Diana), seus substitutos e/ou servidor |
+|  | lotado e em exercício em Diana autorizado pelo chefe desta e/ou |
+|  | servidores em exercício nessas unidades autorizados pelo respectivo |
+|  | chefe de unidade ou substituto |
+| 2.4 - Resumo das transações: | Transações que permitam consultas e cadastramento de AFRF em Grupo Fiscal |
 
-<table>  	<tr>  		<td>  			<p><strong>TRANSAÇÃO</strong></p>  		</td>  		<td>  			<p><strong>NOME</strong></p>  		</td>  		<td>  			<p><strong>DESCRIÇÃO</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCC502</p>  		</td>  		<td>  			<p>CONSULTA  			PROGRAMAÇÃO</p>  		</td>  		<td>  			<p>Consulta  			as programações registradas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR603</p>  		</td>  		<td>  			<p>EXTRATO  			DE PRORROGAÇÕES</p>  		</td>  		<td>  			<p>Consulta  			as prorrogações de MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCC515</p>  		</td>  		<td>  			<p>CONSULTA  			AFRF EM GRUPO FISCAL</p>  		</td>  		<td>  			<p>Consulta  			os grupos fiscais</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT516</p>  		</td>  		<td>  			<p>CADASTRAMENTO  			AFRF EM GRUPO FISCAL</p>  		</td>  		<td>  			<p>Realização  			manutenção de grupos fiscais</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCP517</p>  		</td>  		<td>  			<p>DOSSIÊ  			CAC</p>  		</td>  		<td>  			<p>Emite  			Dossiê CAC com informações</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>sobre  			as fiscalizações abertas para</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>cada  			contribuinte</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR604</p>  		</td>  		<td>  			<p>RELATÓRIO  			DOSSIÊ</p>  		</td>  		<td>  			<p>Emite  			relatório dossiê de cada contribuinte</p>  		</td>  	</tr>  </table>
+| **TRANSAÇÃO** | **NOME** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| FISCC502 | CONSULTA PROGRAMAÇÃO | Consulta as programações registradas |
+| FISCR603 | EXTRATO DE PRORROGAÇÕES | Consulta as prorrogações de MPF |
+| FISCC515 | CONSULTA AFRF EM GRUPO FISCAL | Consulta os grupos fiscais |
+| FISCT516 | CADASTRAMENTO AFRF EM GRUPO FISCAL | Realização manutenção de grupos fiscais |
+| FISCP517 | DOSSIÊ CAC | Emite Dossiê CAC com informações |
+|  |  | sobre as fiscalizações abertas para |
+|  |  | cada contribuinte |
+| FISCR604 | RELATÓRIO DOSSIÊ | Emite relatório dossiê de cada contribuinte |
 
-<table>  	<tr>  		<td>  			<p>3  			- Perfil</p>  		</td>  		<td>  			<p>AFA_ProgramaAF  			(Remoto)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.1  			- Classificação:</p>  		</td>  		<td>  			<p>Operacional</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.2  			- Permitida a habilitação de usuários  			externos:</p>  		</td>  		<td>  			<p>Não</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.3  			- Usuários:</p>  		</td>  		<td>  			<p>Responsável  			pelo setor de programação da atividade fiscal</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>aduaneira  			na Coana, nas SRRF, nas DRF, nas IRF e nas ALF e/ou</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>servidores  			em exercício nessas unidades autorizados pelo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>respectivo  			chefe de unidade ou substituto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.4  			- Resumo das transações:</p>  		</td>  		<td>  			<p>Programações  			e consultas, ficando desabilitadas a distribuição de</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>RPF,  			a prorrogação de MPF e o cadastramento de AFRF em  			grupo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>fiscal</p>  		</td>  	</tr>  </table>
+| 3 - Perfil | AFA\_ProgramaAF (Remoto) |
+| --- | --- |
+| 3.1 - Classificação: | Operacional |
+| 3.2 - Permitida a habilitação de usuários externos: | Não |
+| 3.3 - Usuários: | Responsável pelo setor de programação da atividade fiscal |
+|  | aduaneira na Coana, nas SRRF, nas DRF, nas IRF e nas ALF e/ou |
+|  | servidores em exercício nessas unidades autorizados pelo |
+|  | respectivo chefe de unidade ou substituto |
+| 3.4 - Resumo das transações: | Programações e consultas, ficando desabilitadas a distribuição de |
+|  | RPF, a prorrogação de MPF e o cadastramento de AFRF em grupo |
+|  | fiscal |
 
-<table>  	<tr>  		<td>  			<p><strong>TRANSAÇÃO</strong></p>  		</td>  		<td>  			<p><strong>NOME</strong></p>  		</td>  		<td>  			<p><strong>DESCRIÇÃO</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCC502</p>  		</td>  		<td>  			<p>CONSULTA  			PROGRAMAÇÃO</p>  		</td>  		<td>  			<p>Consulta  			as programações registradas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT503</p>  		</td>  		<td>  			<p>RETIFICAÇÃO  			PROGRAMAÇÃO</p>  		</td>  		<td>  			<p>Retifica  			informações de programação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCP504</p>  		</td>  		<td>  			<p>CANCELAMENTO  			PROGRAMAÇÃO</p>  		</td>  		<td>  			<p>Permite  			o cancelamento de programação de fiscalização</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT500</p>  		</td>  		<td>  			<p>CADASTRAMENTO  			PROGRAMAÇÃO</p>  		</td>  		<td>  			<p>Permite  			o cadastramento de programação de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCP501</p>  		</td>  		<td>  			<p>EMISSÃO  			RPF/MPF</p>  		</td>  		<td>  			<p>Permite  			a emissão de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT508</p>  		</td>  		<td>  			<p>RETIFICAÇÃO  			RPF</p>  		</td>  		<td>  			<p>Permite  			a retificação de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCP510</p>  		</td>  		<td>  			<p>ENCERRAMENTO  			MANUAL</p>  		</td>  		<td>  			<p>Permite  			o encerramento não eletrônico de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR601</p>  		</td>  		<td>  			<p>DOCUMENTO</p>  		</td>  		<td>  			<p>Consulta  			Documento</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR600</p>  		</td>  		<td>  			<p>DOCUMENTO  			RPF</p>  		</td>  		<td>  			<p>Consulta  			Documento RPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR602</p>  		</td>  		<td>  			<p>DOCUMENTO  			PRORROGAÇÃO MPF</p>  		</td>  		<td>  			<p>Permite  			consulta ao relatório de prorrogação de MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR603</p>  		</td>  		<td>  			<p>EXTRATO  			DE PRORROGAÇÕES</p>  		</td>  		<td>  			<p>Consulta  			extrato de prorrogação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT511</p>  		</td>  		<td>  			<p>CONVERSÃO  			DE AÇÃO FISCAL</p>  		</td>  		<td>  			<p>Permite  			a conversão/transformação de fiscalização</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT512</p>  		</td>  		<td>  			<p>ENCERRAMENTO  			COM EXAME</p>  		</td>  		<td>  			<p>Permite  			o encerramento com exame de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT513</p>  		</td>  		<td>  			<p>ENCERRAMENTO  			SEM EXAME</p>  		</td>  		<td>  			<p>Permite  			o encerramento sem exame de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT514</p>  		</td>  		<td>  			<p>ENCERRAMENTO  			POR CANCELAMENTO</p>  		</td>  		<td>  			<p>Permite  			o encerramento por cancelamento de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCC515</p>  		</td>  		<td>  			<p>CONSULTA  			AFRF EM GRUPO FISCAL</p>  		</td>  		<td>  			<p>Consulta  			os grupos fiscais</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCP517</p>  		</td>  		<td>  			<p>DOSSIÊ  			CAC</p>  		</td>  		<td>  			<p>Emite  			Dossiê CAC com informações</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>sobre  			as fiscalizações abertas para cada</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>contribuinte</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR604</p>  		</td>  		<td>  			<p>RELATÓRIO  			DOSSIÊ</p>  		</td>  		<td>  			<p>Emite  			relatório dossiê de cada contribuinte</p>  		</td>  	</tr>  </table>
+| **TRANSAÇÃO** | **NOME** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| FISCC502 | CONSULTA PROGRAMAÇÃO | Consulta as programações registradas |
+| FISCT503 | RETIFICAÇÃO PROGRAMAÇÃO | Retifica informações de programação |
+| FISCP504 | CANCELAMENTO PROGRAMAÇÃO | Permite o cancelamento de programação de fiscalização |
+| FISCT500 | CADASTRAMENTO PROGRAMAÇÃO | Permite o cadastramento de programação de RPF/MPF |
+| FISCP501 | EMISSÃO RPF/MPF | Permite a emissão de RPF/MPF |
+| FISCT508 | RETIFICAÇÃO RPF | Permite a retificação de RPF/MPF |
+| FISCP510 | ENCERRAMENTO MANUAL | Permite o encerramento não eletrônico de RPF/MPF |
+| FISCR601 | DOCUMENTO | Consulta Documento |
+| FISCR600 | DOCUMENTO RPF | Consulta Documento RPF |
+| FISCR602 | DOCUMENTO PRORROGAÇÃO MPF | Permite consulta ao relatório de prorrogação de MPF |
+| FISCR603 | EXTRATO DE PRORROGAÇÕES | Consulta extrato de prorrogação |
+| FISCT511 | CONVERSÃO DE AÇÃO FISCAL | Permite a conversão/transformação de fiscalização |
+| FISCT512 | ENCERRAMENTO COM EXAME | Permite o encerramento com exame de RPF/MPF |
+| FISCT513 | ENCERRAMENTO SEM EXAME | Permite o encerramento sem exame de RPF/MPF |
+| FISCT514 | ENCERRAMENTO POR CANCELAMENTO | Permite o encerramento por cancelamento de RPF/MPF |
+| FISCC515 | CONSULTA AFRF EM GRUPO FISCAL | Consulta os grupos fiscais |
+| FISCP517 | DOSSIÊ CAC | Emite Dossiê CAC com informações |
+|  |  | sobre as fiscalizações abertas para cada |
+|  |  | contribuinte |
+| FISCR604 | RELATÓRIO DOSSIÊ | Emite relatório dossiê de cada contribuinte |
 
-<table>  	<tr>  		<td>  			<p><strong>4-  			Perfil</strong></p>  		</td>  		<td>  			<p><strong>AFA_Distribui_MPF  			(Remoto)</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4.1  			- Classificação:</p>  		</td>  		<td>  			<p>Operacional</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4.2  			- Permitida a habilitação de usuários  			externos:</p>  		</td>  		<td>  			<p>Não</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4.3  			- Usuários:</p>  		</td>  		<td>  			<p>Coordenador-Geral  			da Coana, Coordenador da Coana/Cofin, Chefe</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>da  			Coana/Cofin/Difia, Superintendentes da Receita Federal, Chefes</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>da  			Divisão de Administração Aduaneira (Diana),  			Delegados da</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>Receita  			Federal, Inspetores da Receita Federal e da Alfândega,</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>chefes  			de setor, serviço ou seção de fiscalização  			aduaneira, seus</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>substitutos  			e/ou servidores autorizados pelo respectivo chefe de</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4.4  			- Resumo das transações:</p>  		</td>  		<td>  			<p>Todas  			as transações do sistema</p>  		</td>  	</tr>  </table>
+| **4- Perfil** | **AFA\_Distribui\_MPF (Remoto)** |
+| --- | --- |
+| 4.1 - Classificação: | Operacional |
+| 4.2 - Permitida a habilitação de usuários externos: | Não |
+| 4.3 - Usuários: | Coordenador-Geral da Coana, Coordenador da Coana/Cofin, Chefe |
+|  | da Coana/Cofin/Difia, Superintendentes da Receita Federal, Chefes |
+|  | da Divisão de Administração Aduaneira (Diana), Delegados da |
+|  | Receita Federal, Inspetores da Receita Federal e da Alfândega, |
+|  | chefes de setor, serviço ou seção de fiscalização aduaneira, seus |
+|  | substitutos e/ou servidores autorizados pelo respectivo chefe de |
+|  | unidade |
+| 4.4 - Resumo das transações: | Todas as transações do sistema |
 
-<table>  	<tr>  		<td>  			<p><strong>TRANSAÇÃO</strong></p>  		</td>  		<td>  			<p><strong>NOME</strong></p>  		</td>  		<td>  			<p><strong>DESCRIÇÃO</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCC502</p>  		</td>  		<td>  			<p>CONSULTA  			PROGRAMAÇÃO</p>  		</td>  		<td>  			<p>Consulta  			programação de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT503</p>  		</td>  		<td>  			<p>RETIFICAÇÃO  			PROGRAMAÇÃO</p>  		</td>  		<td>  			<p>Permite  			retificação de programação de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCP504</p>  		</td>  		<td>  			<p>CANCELAMENTO  			PROGRAMAÇÃO</p>  		</td>  		<td>  			<p>Permite  			o cancelamento de programação de fiscalização</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT500</p>  		</td>  		<td>  			<p>CADASTRAMENTO  			PROGRAMAÇÃO</p>  		</td>  		<td>  			<p>Permite  			cadastrar programação de fiscalização</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT505</p>  		</td>  		<td>  			<p>DISTRIBUIÇÃO  			RPF</p>  		</td>  		<td>  			<p>Permite  			distribuição de RPF a algum AFRF de um grupo fiscal</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCP501</p>  		</td>  		<td>  			<p>EMISSÃO  			RPF/MPF</p>  		</td>  		<td>  			<p>Permite  			a emissão de RPC/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT508</p>  		</td>  		<td>  			<p>RETIFICAÇÃO  			RPF</p>  		</td>  		<td>  			<p>Permite  			retificação de RPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCP510</p>  		</td>  		<td>  			<p>ENCERRAMENTO  			MANUAL</p>  		</td>  		<td>  			<p>Permite  			encerramento não eletrônico de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCP518</p>  		</td>  		<td>  			<p>PRORROGAÇÃO  			MPF</p>  		</td>  		<td>  			<p>Permite  			prorrogação de MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR601</p>  		</td>  		<td>  			<p>DOCUMENTO  			MPF</p>  		</td>  		<td>  			<p>Consulta  			documento MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR600</p>  		</td>  		<td>  			<p>DOCUMENTO  			RPF</p>  		</td>  		<td>  			<p>Consulta  			documento RPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR602</p>  		</td>  		<td>  			<p>DOCUMENTO  			PRORROGAÇÃO MPF</p>  		</td>  		<td>  			<p>Permite  			consulta ao relatório de prorrogação de MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR603</p>  		</td>  		<td>  			<p>EXTRATO  			DE PRORROGAÇÕES</p>  		</td>  		<td>  			<p>Consulta  			extrato de prorrogações</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT511</p>  		</td>  		<td>  			<p>CONVERSÃO  			DE AÇÃO FISCAL</p>  		</td>  		<td>  			<p>Permite  			conversão/transformação de MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT512</p>  		</td>  		<td>  			<p>ENCERRAMENTO  			COM EXAME</p>  		</td>  		<td>  			<p>Permite  			o encerramento com exame de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT513</p>  		</td>  		<td>  			<p>ENCERRAMENTO  			SEM EXAME</p>  		</td>  		<td>  			<p>Permite  			o encerramento sem exame de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT514</p>  		</td>  		<td>  			<p>ENCERRAMENTO  			POR CANCELAMENTO</p>  		</td>  		<td>  			<p>Permite  			o encerramento por cancelamento de RPF/MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCC515</p>  		</td>  		<td>  			<p>CONSULTA  			AFRF EM GRUPO FISCAL</p>  		</td>  		<td>  			<p>Consulta  			os grupos fiscais</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCT516</p>  		</td>  		<td>  			<p>CADASTRAMENTO  			AFRF EM GRUPO FISCAL</p>  		</td>  		<td>  			<p>Permite  			cadastramento e manutenção de AFRF em grupo fiscal</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCP517</p>  		</td>  		<td>  			<p>DOSSIÊ  			CAC</p>  		</td>  		<td>  			<p>Emite  			Dossiê CAC com informações</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>sobre  			as fiscalizações abertas para cada</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>contribuinte</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FISCR604</p>  		</td>  		<td>  			<p>RELATÓRIO  			DOSSIÊ</p>  		</td>  		<td>  			<p>Emite  			relatório dossiê de cada contribuinte</p>  		</td>  	</tr>  </table>
+| **TRANSAÇÃO** | **NOME** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| FISCC502 | CONSULTA PROGRAMAÇÃO | Consulta programação de RPF/MPF |
+| FISCT503 | RETIFICAÇÃO PROGRAMAÇÃO | Permite retificação de programação de RPF/MPF |
+| FISCP504 | CANCELAMENTO PROGRAMAÇÃO | Permite o cancelamento de programação de fiscalização |
+| FISCT500 | CADASTRAMENTO PROGRAMAÇÃO | Permite cadastrar programação de fiscalização |
+| FISCT505 | DISTRIBUIÇÃO RPF | Permite distribuição de RPF a algum AFRF de um grupo fiscal |
+| FISCP501 | EMISSÃO RPF/MPF | Permite a emissão de RPC/MPF |
+| FISCT508 | RETIFICAÇÃO RPF | Permite retificação de RPF |
+| FISCP510 | ENCERRAMENTO MANUAL | Permite encerramento não eletrônico de RPF/MPF |
+| FISCP518 | PRORROGAÇÃO MPF | Permite prorrogação de MPF |
+| FISCR601 | DOCUMENTO MPF | Consulta documento MPF |
+| FISCR600 | DOCUMENTO RPF | Consulta documento RPF |
+| FISCR602 | DOCUMENTO PRORROGAÇÃO MPF | Permite consulta ao relatório de prorrogação de MPF |
+| FISCR603 | EXTRATO DE PRORROGAÇÕES | Consulta extrato de prorrogações |
+| FISCT511 | CONVERSÃO DE AÇÃO FISCAL | Permite conversão/transformação de MPF |
+| FISCT512 | ENCERRAMENTO COM EXAME | Permite o encerramento com exame de RPF/MPF |
+| FISCT513 | ENCERRAMENTO SEM EXAME | Permite o encerramento sem exame de RPF/MPF |
+| FISCT514 | ENCERRAMENTO POR CANCELAMENTO | Permite o encerramento por cancelamento de RPF/MPF |
+| FISCC515 | CONSULTA AFRF EM GRUPO FISCAL | Consulta os grupos fiscais |
+| FISCT516 | CADASTRAMENTO AFRF EM GRUPO FISCAL | Permite cadastramento e manutenção de AFRF em grupo fiscal |
+| FISCP517 | DOSSIÊ CAC | Emite Dossiê CAC com informações |
+|  |  | sobre as fiscalizações abertas para cada |
+|  |  | contribuinte |
+| FISCR604 | RELATÓRIO DOSSIÊ | Emite relatório dossiê de cada contribuinte |

@@ -41,4 +41,15 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420000</p></td>      <td rowspan="1" colspan="1"><p>SANTA CATARINA</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>993.662,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420240</p></td>      <td rowspan="1" colspan="1"><p>BLUMENAU</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>878.966,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420420</p></td>      <td rowspan="1" colspan="1"><p>CHAPECO</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>627.363,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420460</p></td>      <td rowspan="1" colspan="1"><p>CRICIUMA</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>819.288,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420890</p></td>      <td rowspan="1" colspan="1"><p>JARAGUA DO SUL</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>323.706,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420910</p></td>      <td rowspan="1" colspan="1"><p>JOINVILLE</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>390.853,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420930</p></td>      <td rowspan="1" colspan="1"><p>LAGES</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>573.678,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.607.519,49</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>VALOR ANUAL R$</td></tr>
+<tr><td>SC</td><td>420000</td><td>SANTA CATARINA</td><td>E</td><td>993.662,27</td></tr>
+<tr><td>SC</td><td>420240</td><td>BLUMENAU</td><td>M</td><td>878.966,79</td></tr>
+<tr><td>SC</td><td>420420</td><td>CHAPECO</td><td>M</td><td>627.363,70</td></tr>
+<tr><td>SC</td><td>420460</td><td>CRICIUMA</td><td>M</td><td>819.288,38</td></tr>
+<tr><td>SC</td><td>420890</td><td>JARAGUA DO SUL</td><td>M</td><td>323.706,10</td></tr>
+<tr><td>SC</td><td>420910</td><td>JOINVILLE</td><td>M</td><td>390.853,34</td></tr>
+<tr><td>SC</td><td>420930</td><td>LAGES</td><td>M</td><td>573.678,91</td></tr>
+<tr><td colspan="4">TOTAL</td><td>4.607.519,49</td></tr>
+</table>

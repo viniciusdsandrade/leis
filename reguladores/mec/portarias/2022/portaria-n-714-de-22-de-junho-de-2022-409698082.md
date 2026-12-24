@@ -29,4 +29,8 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>32.168.938/0001-01</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIACAO SANTA TERESINHA DE MOSSORO</p></td>      <td rowspan="1" colspan="1"><p>Mossoró - RN</p></td>      <td rowspan="1" colspan="1"><p>23000.029491/2021-17</p></td>      <td rowspan="1" colspan="1"><p>331/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CNPJ</td><td>Nome da Entidade</td><td>Local</td><td>Nº do Processo</td><td>Nota Técnica</td></tr>
+<tr><td>1</td><td>32.168.938/0001-01</td><td>ASSOCIACAO SANTA TERESINHA DE MOSSORO</td><td>Mossoró - RN</td><td>23000.029491/2021-17</td><td>331/2022</td></tr>
+</table>

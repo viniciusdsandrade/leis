@@ -21,7 +21,23 @@ O MINISTRO DE ESTADO DA CIÊNCIA, TECNOLOGIA, INOVAÇÕES E COMUNICAÇÕES, no u
 
 **Art. 2º.** A autorização prevista no art. 1º desta Portaria compreende a participação nos trabalhos de campo dos seguintes pesquisadores estrangeiros:
 
-<table><tr></tr><tr><td><p>Pesquisadores</p></td><td><p>Nacionalidade</p></td><td><p>Instituição</p></td></tr><tr><td><p>Dennis Gene Dye</p></td><td><p>Norte-americana</p></td><td><p>U.S Geological Survey, Western Geographic Science Center</p></td></tr><tr><td><p>Marielle Nathasha Smith</p></td><td><p>Inglesa</p></td><td><p>University of Arizona, Department of Ecology and Evolutionary Biology / USA</p></td></tr><tr><td><p>Valeriy Ivanov</p></td><td><p>Russa</p></td><td><p>University of Michigan, Department of Civil and Environmental Engineering / USA</p></td></tr><tr><td><p>Bradley O''Donnell Christoffersen</p></td><td><p>Norte-americana</p></td><td><p>University of Arizona, Department of Ecology and Evolutionary Biology / USA [&amp; School of Geosciences, University of Edinburgh</p></td></tr><tr><td><p>Darin Jay Law</p></td><td><p>Norte-americana</p></td><td><p>University of Arizona, School of Natural Resources and the Environment / USA</p></td></tr><tr><td><p>David Dale Breshears</p></td><td><p>Norte-americana</p></td><td><p>University of Arizona, School of Natural Resources and the Environment / USA</p></td></tr><tr><td><p>Jin Wu</p></td><td><p>Chinesa</p></td><td><p>University of Arizona, Department of Ecology and Evolutionary Biology / USA</p></td></tr><tr><td><p>Joost Lambertus Maria Van Haren</p></td><td><p>Norte-americana</p></td><td><p>University of Arizona, Department of Ecology and Evolutionary Biology / USA</p></td></tr><tr><td><p>Loren Parker Albert</p></td><td><p>Norte-americana</p></td><td><p>University of Arizona, Department of Ecology and Evolutionary Biology / USA</p></td></tr><tr><td><p>Neill Prohaska</p></td><td><p>Norte-americana</p></td><td><p>University of Arizona, Department of Ecology and Evolutionary Biology / USA</p></td></tr><tr><td><p>Scott Reid Saleska</p></td><td><p>Norte-americana</p></td><td><p>University of Arizona, Department of Ecology and Evolutionary Biology / USA</p></td></tr><tr><td><p> Scott Christopher Stark</p></td><td><p>Norte-americana</p></td><td><p>Michigan State University, Department of Forestry / USA</p></td></tr><tr><td><p>Elizabeth Ann Agee</p></td><td><p>Norte-americana</p></td><td><p>University of Michigan, Department of Civil and Environmental Engineering / USA</p></td></tr><tr><td><p>Juan Camilo Villegas Palacio</p></td><td><p>Colombiana</p></td><td><p>University of Arizona, Tucson</p></td></tr><tr><td><p>Simone Fatichi</p></td><td><p>Italiana</p></td><td><p>ETH Zurich, Institute of Environmental Engineering / Switzerland</p></td></tr></table>
+| Pesquisadores | Nacionalidade | Instituição |
+| --- | --- | --- |
+| Dennis Gene Dye | Norte-americana | U.S Geological Survey, Western Geographic Science Center |
+| Marielle Nathasha Smith | Inglesa | University of Arizona, Department of Ecology and Evolutionary Biology / USA |
+| Valeriy Ivanov | Russa | University of Michigan, Department of Civil and Environmental Engineering / USA |
+| Bradley O''Donnell Christoffersen | Norte-americana | University of Arizona, Department of Ecology and Evolutionary Biology / USA [&amp; School of Geosciences, University of Edinburgh |
+| Darin Jay Law | Norte-americana | University of Arizona, School of Natural Resources and the Environment / USA |
+| David Dale Breshears | Norte-americana | University of Arizona, School of Natural Resources and the Environment / USA |
+| Jin Wu | Chinesa | University of Arizona, Department of Ecology and Evolutionary Biology / USA |
+| Joost Lambertus Maria Van Haren | Norte-americana | University of Arizona, Department of Ecology and Evolutionary Biology / USA |
+| Loren Parker Albert | Norte-americana | University of Arizona, Department of Ecology and Evolutionary Biology / USA |
+| Neill Prohaska | Norte-americana | University of Arizona, Department of Ecology and Evolutionary Biology / USA |
+| Scott Reid Saleska | Norte-americana | University of Arizona, Department of Ecology and Evolutionary Biology / USA |
+| Scott Christopher Stark | Norte-americana | Michigan State University, Department of Forestry / USA |
+| Elizabeth Ann Agee | Norte-americana | University of Michigan, Department of Civil and Environmental Engineering / USA |
+| Juan Camilo Villegas Palacio | Colombiana | University of Arizona, Tucson |
+| Simone Fatichi | Italiana | ETH Zurich, Institute of Environmental Engineering / Switzerland |
 
 **Art. 3º.** O prazo previsto no art. 1º desta Portaria poderá ser prorrogado, mediante a apresentação, antes de seu término, de pedido específico pelo representante da contraparte brasileira, acompanhado de relatório parcial das atividades realizadas.
 

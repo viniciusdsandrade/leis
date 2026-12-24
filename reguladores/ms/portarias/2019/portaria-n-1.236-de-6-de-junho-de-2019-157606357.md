@@ -37,7 +37,10 @@ Considerando as documentações apresentadas pelo Estado da Bahia no SAIPS nº 1
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo Pediátrica, Tipo II, do Hospital Martagão Gesteira - Liga Álvaro Bahia Contra a Mortalidade Infantil de Salvador (BA) a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 15.192</p></td><td><p>Gestão</p></td><td><p>Nº leitos Novos</p></td><td><p>Nº leitos Existentes</p></td><td><p>Total Nº leitos</p></td></tr><tr><td><p>Hospital Martagão Gesteira - Liga Álvaro Bahia Contra a Mortalidade Infantil - CNES 0004278 - Salvador/BA</p></td><td><p>Estadual</p></td><td><p>10</p></td><td><p>10</p></td><td><p>20</p></td></tr><tr><td><p>Leito: 26.03 Pediátrica - Código de incentivo 82.18</p></td><td></td><td></td><td></td><td></td></tr></table>
+| Proposta SAIPS: 15.192 | Gestão | Nº leitos Novos | Nº leitos Existentes | Total Nº leitos |
+| --- | --- | --- | --- | --- |
+| Hospital Martagão Gesteira - Liga Álvaro Bahia Contra a Mortalidade Infantil - CNES 0004278 - Salvador/BA | Estadual | 10 | 10 | 20 |
+| Leito: 26.03 Pediátrica - Código de incentivo 82.18 |  |  |  |  |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

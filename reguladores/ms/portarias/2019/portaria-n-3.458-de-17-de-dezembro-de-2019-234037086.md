@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Aramari na Proposta
 
 **Art. 1º** Fica habilitado como Laboratório de Exame Citopatológico do Colo do Útero, Tipo I, o estabelecimento descrito no quadro seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>BA</p></td><td><p>290220</p></td><td><p>ARAMARI</p></td><td><p>LABORATÓRIO DE ANÁLISES CLÍNICAS E CITOPATOLÓGICOS EIRELI</p></td><td><p>6552684</p></td><td><p>MUNICIPAL</p></td><td><p>67478</p></td><td><p>TIPO I</p></td><td><p>32.02 - LABORATÓRIO DE EXAMES CITOPATOLÓGICOS DO COLO DE ÚTERO - TIPO I</p></td><td><p>109.500,0</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 290220 | ARAMARI | LABORATÓRIO DE ANÁLISES CLÍNICAS E CITOPATOLÓGICOS EIRELI | 6552684 | MUNICIPAL | 67478 | TIPO I | 32.02 - LABORATÓRIO DE EXAMES CITOPATOLÓGICOS DO COLO DE ÚTERO - TIPO I | 109.500,0 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 109.500,00 (cento e nove mil e quinhentos reais) a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado da Bahia e Município de Aramari.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45458/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45458/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45458"
-sha256_texto: "d7beb0892aa184d2b3da7eb49ddc2f262ab90ed65da5ee080ab178dcf7bb7f3c"
+sha256_texto: "da36346ea03615cb97600e318d2fd348a6651ae4c8b20b6f8c3a423fb7dbc896"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 35, de 29 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVA IGUAÇU, no uso das atribuiçõe
 
 **Art. 1º** Excluir do Registro de Ajudante de Despachante Aduaneiro, em razão do pedido formalizado no processo abaixo, a seguinte inscrição :
 
-<table>   <tr>    <td>    <p>INSCRIÇÃO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>7A/04.824 </p>    </td>    <td>    <p>DIOGO ROBERTO DE OLIVEIRA </p>    </td>    <td>    <p>089.367.797-37    </p>    </td>    <td>    <p>12749.000159/2010-40    </p>    </td>   </tr>  </table>
+| INSCRIÇÃO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7A/04.824 | DIOGO ROBERTO DE OLIVEIRA | 089.367.797-37 | 12749.000159/2010-40 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -33,13 +33,19 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 CXXXVII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 72, de 22 de julho de 2020, publicada no D.O.U. de 23 de julho de 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td><td rowspan="1" colspan="1"><p>QUANTIDADE</p></td><td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>2832.10.10</p></td><td rowspan="1" colspan="1"><p>De dissódio</p></td><td rowspan="1" colspan="1"><p>2%</p></td><td rowspan="1" colspan="1"><p>24.650 toneladas</p></td><td rowspan="1" colspan="1"><p>18/09/2020 a 17/09/2021</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Ex 001 - Metabissulfito de sódio, com teor de Na2S2O5 igual ou superior a 98%, em peso</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2832.10.10 | De dissódio | 2% | 24.650 toneladas | 18/09/2020 a 17/09/2021 |
+|  | Ex 001 - Metabissulfito de sódio, com teor de Na2S2O5 igual ou superior a 98%, em peso |  |  |  |
 
 ................................................................................
 
 CXXXIX - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 72, de 22 de julho de 2020, publicada no D.O.U. de 23 de julho de 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td><td rowspan="1" colspan="1"><p>QUANTIDADE</p></td><td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>9001.30.00</p></td><td rowspan="1" colspan="1"><p>- Lentes de contato</p></td><td rowspan="1" colspan="1"><p>2%</p></td><td rowspan="1" colspan="1"><p>6.500.000 unidades</p></td><td rowspan="1" colspan="1"><p>18/09/2020 a 17/09/2021</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Ex 001 - Lentes de contato, de silicone-hidrogel, concebidas para o tratamento de miopia, hipermetropia e astigmatismo</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 9001.30.00 | - Lentes de contato | 2% | 6.500.000 unidades | 18/09/2020 a 17/09/2021 |
+|  | Ex 001 - Lentes de contato, de silicone-hidrogel, concebidas para o tratamento de miopia, hipermetropia e astigmatismo |  |  |  |
 
 ................................................................................
 

@@ -33,7 +33,18 @@ C O N V Ê N I O
 
 “**ANEXO ÚNICO**
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="7"> <p>74</p> </td> <td rowspan="7"> <p>Sulfato de Morfina Pentaidratada</p> </td> <td rowspan="7"> <p>3003.49.90/<br> 3004.49.90</p> </td> <td> <p>Sulfato de Morfina Pentaidratada 10 mg/ml - solução oral - por frasco de 60 ml</p> </td> <td rowspan="7"> <p>3004.49.90</p> </td> </tr><tr><td> <p>Sulfato de Morfina Pentaidratada 10 mg/ml - por ampola de 1 ml</p> </td> </tr><tr><td> <p>Sulfato de Morfina Pentaidratada 10 mg - por comprimido</p> </td> </tr><tr><td> <p>Sulfato de Morfina Pentaidratada 30 mg - por comprimido</p> </td> </tr><tr><td> <p>Sulfato de Morfina Pentaidratada LC 30 mg - por cápsula</p> </td> </tr><tr><td> <p>Sulfato de Morfina Pentaidratada LC 60 mg - por cápsula</p> </td> </tr><tr><td> <p>Sulfato de Morfina Pentaidratada LC 100 mg - por cápsula</p> </td> </tr><tr><td> <p>267</p> </td> <td> <p>Aflibercepte</p> </td> <td> <p>3002.13.00</p> </td> <td> <p>40 mg/ml - Solução incivitct 1 favd trans x 0,2278 ml + AGU<br> 114,3 mg/ml - Sol injivitct 1 favd trans x 0,263 ml + AGU</p> </td> <td> <p>3002.15.90</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="7">74</td><td rowspan="7">Sulfato de Morfina Pentaidratada</td><td rowspan="7">3003.49.90/<br>3004.49.90</td><td>Sulfato de Morfina Pentaidratada 10 mg/ml - solução oral - por frasco de 60 ml</td><td rowspan="7">3004.49.90</td></tr>
+<tr><td>Sulfato de Morfina Pentaidratada 10 mg/ml - por ampola de 1 ml</td></tr>
+<tr><td>Sulfato de Morfina Pentaidratada 10 mg - por comprimido</td></tr>
+<tr><td>Sulfato de Morfina Pentaidratada 30 mg - por comprimido</td></tr>
+<tr><td>Sulfato de Morfina Pentaidratada LC 30 mg - por cápsula</td></tr>
+<tr><td>Sulfato de Morfina Pentaidratada LC 60 mg - por cápsula</td></tr>
+<tr><td>Sulfato de Morfina Pentaidratada LC 100 mg - por cápsula</td></tr>
+<tr><td>267</td><td>Aflibercepte</td><td>3002.13.00</td><td>40 mg/ml - Solução incivitct 1 favd trans x 0,2278 ml + AGU<br>114,3 mg/ml - Sol injivitct 1 favd trans x 0,263 ml + AGU</td><td>3002.15.90</td></tr>
+</table>
 
 ”.
 
@@ -41,7 +52,13 @@ C O N V Ê N I O
 
 “**ANEXO ÚNICO**
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="3"> <p>278</p> </td> <td rowspan="3"> <p>Alfaeptacogue ativado (fator recombinante de coagulação VII ativado - rFVIIa)</p> </td> <td rowspan="3"> <p>3002.12.39</p> </td> <td> <p>1 mg (50.000 UI) - pó para solução injetável</p> </td> <td rowspan="3"> <p>3002.15.90</p> </td> </tr><tr><td> <p>2 mg (100.000 UI) - pó para solução injetável</p> </td> </tr><tr><td> <p>5 mg (250.000 UI) - pó para solução injetável</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="3">278</td><td rowspan="3">Alfaeptacogue ativado (fator recombinante de coagulação VII ativado - rFVIIa)</td><td rowspan="3">3002.12.39</td><td>1 mg (50.000 UI) - pó para solução injetável</td><td rowspan="3">3002.15.90</td></tr>
+<tr><td>2 mg (100.000 UI) - pó para solução injetável</td></tr>
+<tr><td>5 mg (250.000 UI) - pó para solução injetável</td></tr>
+</table>
 
 ”.
 

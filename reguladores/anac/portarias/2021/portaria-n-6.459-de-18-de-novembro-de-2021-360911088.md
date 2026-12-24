@@ -23,11 +23,17 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DE AVIAÇÃO CIVIL - ANAC, no uso da a
 
 **Art. 2º** Os vencedores por categoria são:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria</p></td>      <td rowspan="1" colspan="1"><p>Título</p></td>      <td rowspan="1" colspan="1"><p>Autor(es)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações de inovação</p></td>      <td rowspan="1" colspan="1"><p><em>AVCAST - Programa de Treinamentos em AVSEC</em></p></td>      <td rowspan="1" colspan="1"><p>Cleber Silva Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ideias inovadoras</p></td>      <td rowspan="1" colspan="1"><p><em>Tecnologia e Controle de Acesso Eficiente</em></p></td>      <td rowspan="1" colspan="1"><p>Natalia França da Silva</p></td>     </tr>    </tbody>   </table>
+| Categoria | Título | Autor(es) |
+| --- | --- | --- |
+| Ações de inovação | *AVCAST - Programa de Treinamentos em AVSEC* | Cleber Silva Santos |
+| Ideias inovadoras | *Tecnologia e Controle de Acesso Eficiente* | Natalia França da Silva |
 
 **Art. 3º** Por decisão da Banca Examinadora são concedidas menções honrosas às seguintes ações e ideias inovadoras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria</p></td>      <td rowspan="1" colspan="1"><p>Título</p></td>      <td rowspan="1" colspan="1"><p>Autor(es)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações de inovação</p></td>      <td rowspan="1" colspan="1"><p><em>Portal de Gerenciamento AVSEC</em></p></td>      <td rowspan="1" colspan="1"><p>Keldo Gabriel Campos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ideias inovadoras</p></td>      <td rowspan="1" colspan="1"><p><em>Sistema de Vigilância Móvel Aeroportuária (SISVIMA)</em></p></td>      <td rowspan="1" colspan="1"><p>Newton Duarte Chaves</p><p>Mariane Araújo Guerra</p></td>     </tr>    </tbody>   </table>
+| Categoria | Título | Autor(es) |
+| --- | --- | --- |
+| Ações de inovação | *Portal de Gerenciamento AVSEC* | Keldo Gabriel Campos |
+| Ideias inovadoras | *Sistema de Vigilância Móvel Aeroportuária (SISVIMA)* | Newton Duarte Chaves<br>Mariane Araújo Guerra |
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

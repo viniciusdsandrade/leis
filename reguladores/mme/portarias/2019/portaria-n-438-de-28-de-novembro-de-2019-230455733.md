@@ -107,8 +107,27 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Gustavo dos Reis Vajda</p></td><td><p>CPF: 223.519.538-51</p></td></tr><tr><td><p>Responsável técnico: Daniel Casari Carlos</p></td><td><p>CPF: 282.198.088-45</p></td></tr><tr><td><p>Contador: Raul Pinheiro Gomes</p></td><td><p>CPF: 316.640.388-41</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>145.596.320,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>28.859.020,00</p></td></tr><tr><td><p>Outros</p></td><td><p>3.426.610,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>177.881.950,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>132.128.660,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>26.189.560,00</p></td></tr><tr><td><p>Outros</p></td><td><p>3.426.610,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>161.744.830,00</p></td></tr><tr><td><p>Período de execução do projeto: De 7 de janeiro de 2022 a 7 de dezembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Gustavo dos Reis Vajda | CPF: 223.519.538-51 |
+| Responsável técnico: Daniel Casari Carlos | CPF: 282.198.088-45 |
+| Contador: Raul Pinheiro Gomes | CPF: 316.640.388-41 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 145.596.320,00 |
+| Serviços | 28.859.020,00 |
+| Outros | 3.426.610,00 |
+| Total (1) | 177.881.950,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 132.128.660,00 |
+| Serviços | 26.189.560,00 |
+| Outros | 3.426.610,00 |
+| Total (2) | 161.744.830,00 |
+| Período de execução do projeto: De 7 de janeiro de 2022 a 7 de dezembro de 2022. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Canadian Solar Inc.</p><p>CEI Solar Empreendimentos Energéticos S.A.</p></td><td><p>CNPJ</p><p>16.968.044/0001-40</p><p>14.889.951/0001-78</p></td><td><p>Participação</p><p>99,99 %</p><p>0,01 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Canadian Solar Inc.<br>CEI Solar Empreendimentos Energéticos S.A. | CNPJ<br>16.968.044/0001-40<br>14.889.951/0001-78 | Participação<br>99,99 %<br>0,01 % |

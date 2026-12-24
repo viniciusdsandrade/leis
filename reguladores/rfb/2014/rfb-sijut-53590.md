@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53590/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53590/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53590"
-sha256_texto: "354ad62b7f3284fdef70c056c6ba9505795f64c40f713f9ae7b3ac2299bc7f41"
+sha256_texto: "23d81d44568f65a5e0cf59134ed2d6f39ff41480ea59c623f5b2f3d363e64532"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SJC nº 65, de 24 de junho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO JOSÉ DOS CAMPOS, tendo em vista
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - Inadimplência, por três meses consecutivos ou seis meses alternados, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir 01/07/2014, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.320.845/0001-32</p>  		</td>  		<td>  			<p>COPIADORA  			CENTRAL DE SÃO SEBASTIÃO LTDA</p>  		</td>  		<td>  			<p>16062.720135/2014-12</p>  		</td>  	</tr>  </table>
+| CNPJ | CONTRIBUINTE | PROCESSO |
+| --- | --- | --- |
+| 50.320.845/0001-32 | COPIADORA CENTRAL DE SÃO SEBASTIÃO LTDA | 16062.720135/2014-12 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

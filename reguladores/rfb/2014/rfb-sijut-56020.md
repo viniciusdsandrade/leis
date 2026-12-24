@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56020/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56020/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56020"
-sha256_texto: "eb65958b4f229157554f5ead487a55e7a6efac9e48e1c466e84cf8da6278e39f"
+sha256_texto: "d342b1fad71c26c90cd13fa668a2210edf50090b5717d622c33414b7b8326223"
 baixado_em: "2026-10-20"
 ---
 # Portaria ALF/SPO nº 643, de 9 de setembro de 2014
@@ -33,4 +33,10 @@ JOÃO DE FIGUEIREDO CRUZ
 
 ## Anexo
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="4">  			<p>NCM</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7113.20.00</p>  		</td>  		<td>  			<p>7103.10.00</p>  		</td>  		<td>  			<p>4404.10.00</p>  		</td>  		<td>  			<p>4415.10.00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>0712.31.00</p>  		</td>  		<td>  			<p>7303.99.00</p>  		</td>  		<td>  			<p>4411.13.10</p>  		</td>  		<td>  			<p>7116.20.90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7103.99.00</p>  		</td>  		<td>  			<p>7113.11.00</p>  		</td>  		<td>  			<p>7103.39.00</p>  		</td>  		<td>  			<p>2712.90.00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7113.20.90</p>  		</td>  		<td>  			<p>4414.00.00</p>  		</td>  		<td>  			<p>0901.11.10</p>  		</td>  		<td>  			<p>-</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="4">NCM</td></tr>
+<tr><td>7113.20.00</td><td>7103.10.00</td><td>4404.10.00</td><td>4415.10.00</td></tr>
+<tr><td>0712.31.00</td><td>7303.99.00</td><td>4411.13.10</td><td>7116.20.90</td></tr>
+<tr><td>7103.99.00</td><td>7113.11.00</td><td>7103.39.00</td><td>2712.90.00</td></tr>
+<tr><td>7113.20.90</td><td>4414.00.00</td><td>0901.11.10</td><td>-</td></tr>
+</table>

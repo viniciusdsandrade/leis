@@ -27,4 +27,9 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARIA LUIZA NUNES VIÇOSA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>19925</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SABRINA APARECIDA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>19725</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEVERTON GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>19544</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANGELICA JANTSCH ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>18645</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| MARIA LUIZA NUNES VIÇOSA DE SOUZA | 19925 | RS |
+| SABRINA APARECIDA DE SOUZA | 19725 | RS |
+| DEVERTON GONÇALVES | 19544 | RS |
+| ANGELICA JANTSCH ALMEIDA | 18645 | RS |

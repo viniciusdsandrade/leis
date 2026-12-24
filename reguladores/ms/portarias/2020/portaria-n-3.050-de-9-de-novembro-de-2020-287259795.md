@@ -39,4 +39,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>I</strong>BGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>OPÇÃO DE CUSTEIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO REPASSE A SER SUSPENSO ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>210300</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>CAXIAS</p></td>      <td rowspan="1" colspan="1"><p>9037780</p></td>      <td rowspan="1" colspan="1"><p>OPÇÃO VIII</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 2.248/GM/MS, DE 5 DE SETEMBRO DE 2017</p></td>      <td rowspan="1" colspan="1"><p>3.900.000,00</p></td>     </tr>    </tbody>   </table>
+| **I**BGE | UF | MUNICÍPIO | CNES | OPÇÃO DE CUSTEIO | GESTÃO | PORTARIA DE HABILITAÇÃO | VALOR DO REPASSE A SER SUSPENSO ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 210300 | MA | CAXIAS | 9037780 | OPÇÃO VIII | MUNICIPAL | PORTARIA Nº 2.248/GM/MS, DE 5 DE SETEMBRO DE 2017 | 3.900.000,00 |

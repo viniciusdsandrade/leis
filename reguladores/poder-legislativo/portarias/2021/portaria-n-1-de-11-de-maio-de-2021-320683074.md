@@ -33,4 +33,18 @@ Arthur Lira
 
 CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2021
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS DESPESAS CORRENTES E INVESTIMENTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro</p></td>      <td rowspan="1" colspan="1"><p>550.369.000</p></td>      <td rowspan="1" colspan="1"><p>112.342.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até fevereiro</p></td>      <td rowspan="1" colspan="1"><p>967.338.000</p></td>      <td rowspan="1" colspan="1"><p>224.684.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até março</p></td>      <td rowspan="1" colspan="1"><p>1.384.307.000</p></td>      <td rowspan="1" colspan="1"><p>337.026.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até abril</p></td>      <td rowspan="1" colspan="1"><p>1.801.276.000</p></td>      <td rowspan="1" colspan="1"><p>449.368.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até maio</p></td>      <td rowspan="1" colspan="1"><p>2.218.245.000</p></td>      <td rowspan="1" colspan="1"><p>561.710.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até junho</p></td>      <td rowspan="1" colspan="1"><p>2.635.214.000</p></td>      <td rowspan="1" colspan="1"><p>674.052.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até julho</p></td>      <td rowspan="1" colspan="1"><p>3.052.183.000</p></td>      <td rowspan="1" colspan="1"><p>786.394.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até agosto</p></td>      <td rowspan="1" colspan="1"><p>3.469.152.000</p></td>      <td rowspan="1" colspan="1"><p>898.736.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até setembro</p></td>      <td rowspan="1" colspan="1"><p>3.886.121.000</p></td>      <td rowspan="1" colspan="1"><p>1.011.078.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até outubro</p></td>      <td rowspan="1" colspan="1"><p>4.303.090.000</p></td>      <td rowspan="1" colspan="1"><p>1.123.420.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até novembro</p></td>      <td rowspan="1" colspan="1"><p>4.720.059.000</p></td>      <td rowspan="1" colspan="1"><p>1.235.762.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até dezembro</p></td>      <td rowspan="1" colspan="1"><p>5.113.797.708</p></td>      <td rowspan="1" colspan="1"><p>1.348.109.075</p></td>     </tr>    </tbody>   </table>
+|  |  | R$1,00 |
+| --- | --- | --- |
+| MÊS | PESSOAL E ENCARGOS SOCIAIS | OUTRAS DESPESAS CORRENTES E INVESTIMENTOS |
+| Janeiro | 550.369.000 | 112.342.000 |
+| Até fevereiro | 967.338.000 | 224.684.000 |
+| Até março | 1.384.307.000 | 337.026.000 |
+| Até abril | 1.801.276.000 | 449.368.000 |
+| Até maio | 2.218.245.000 | 561.710.000 |
+| Até junho | 2.635.214.000 | 674.052.000 |
+| Até julho | 3.052.183.000 | 786.394.000 |
+| Até agosto | 3.469.152.000 | 898.736.000 |
+| Até setembro | 3.886.121.000 | 1.011.078.000 |
+| Até outubro | 4.303.090.000 | 1.123.420.000 |
+| Até novembro | 4.720.059.000 | 1.235.762.000 |
+| Até dezembro | 5.113.797.708 | 1.348.109.075 |

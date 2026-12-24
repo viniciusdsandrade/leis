@@ -39,7 +39,11 @@ Considerando o monitoramento realizado pela Coordenação-Geral de Saúde da Pes
 
 **Art. 1º** Fica restabelecida a transferência de recursos do Bloco de Custeio da Ações e Serviços Públicos de Saúde incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC) do Estado do Mato Grosso, destinado ao custeio do Centro Especializado em Reabilitação descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MT</p></td><td><p>510000</p></td><td><p>CUIABÁ</p></td><td><p>CENTRO DE REABILITAÇÃO INTEGRAL DOM AQUINO CORRÊA - CRIDACI</p></td><td><p>2393417</p></td><td><p>ESTADUAL</p></td><td><p>CER III</p></td><td><p>22.08 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE FÍSICA</p></td><td><p>82.24 - CENTRO ESPECIALIZADO EM REABILITAÇÃO III (CER III)</p></td><td><p>R$ 2.400.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>22.09 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE INTELECTUAL</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>22.10 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE AUDITIVA</p></td><td></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | 510000 | CUIABÁ | CENTRO DE REABILITAÇÃO INTEGRAL DOM AQUINO CORRÊA - CRIDACI | 2393417 | ESTADUAL | CER III | 22.08 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE FÍSICA | 82.24 - CENTRO ESPECIALIZADO EM REABILITAÇÃO III (CER III) | R$ 2.400.000,00 |
+|  |  |  |  |  |  |  | 22.09 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE INTELECTUAL |  |  |
+|  |  |  |  |  |  |  | 22.10 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE AUDITIVA |  |  |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

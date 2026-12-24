@@ -23,7 +23,9 @@ O SECRETÁRIO-GERAL DO CONSELHO DA JUSTIÇA FEDERAL, usando de suas atribuiçõe
 
 **Art. 1º** Tornar público o demonstrativo de saldo das autorizações para provimento de cargos e funções, relativo ao exercício de 2023, que poderão ser utilizadas no exercício de 2024, desde que comprovada a existência de disponibilidade orçamentária para o atendimento dos seus impactos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Autorizações para provimento de cargos e funções vagos constantes do Anexo V da Lei Orçamentária de 2023</p></td>      <td rowspan="1" colspan="1"><p>Cargos providos em 2023</p></td>      <td rowspan="1" colspan="1"><p>Saldo não utilizado em 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Justiça Federal</p></td>      <td rowspan="1" colspan="1"><p>850</p></td>      <td rowspan="1" colspan="1"><p>836</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>    </tbody>   </table>
+| Órgão | Autorizações para provimento de cargos e funções vagos constantes do Anexo V da Lei Orçamentária de 2023 | Cargos providos em 2023 | Saldo não utilizado em 2023 |
+| --- | --- | --- | --- |
+| Justiça Federal | 850 | 836 | 14 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

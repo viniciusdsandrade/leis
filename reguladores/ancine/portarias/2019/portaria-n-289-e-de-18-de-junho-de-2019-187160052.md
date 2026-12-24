@@ -21,7 +21,11 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Durban FilmMart", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE nº 27-E de 15 de janeiro de 2019, conforme abaixo discriminado, na ordem de pontuação conferida segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table><tr></tr><tr><td><p>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS INTERNACIONAIS 2019 DURBAN FILMMART</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Blessed Programadora de Tv Eireli EPP</p></td></tr><tr><td><p>2</p></td><td><p>Sabujo Filmes Eireli ME</p></td></tr></table>
+| PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS INTERNACIONAIS 2019 DURBAN FILMMART |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Blessed Programadora de Tv Eireli EPP |
+| 2 | Sabujo Filmes Eireli ME |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

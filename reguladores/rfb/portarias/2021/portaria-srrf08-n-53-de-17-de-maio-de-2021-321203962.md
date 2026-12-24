@@ -45,4 +45,10 @@ MARCELO KOJI KAWABATA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor</p></td>      <td rowspan="1" colspan="1"><p>Matrícula Siapecad</p></td>      <td rowspan="1" colspan="1"><p>Lotação</p></td>      <td rowspan="1" colspan="1"><p>Localização Física</p></td>      <td rowspan="1" colspan="2"><p>Setor de Exercício DE/PARA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reinaldo de Paiva Lopes</p></td>      <td rowspan="1" colspan="1"><p>01571582</p></td>      <td rowspan="1" colspan="1"><p>DRF/SOR</p></td>      <td rowspan="1" colspan="1"><p>DRF/SOR</p></td>      <td rowspan="1" colspan="1"><p>Gabin/DRF/SOR</p></td>      <td rowspan="1" colspan="1"><p>Gabin/DRF/SOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emílio Cláudio de Oliveira Tieppo</p></td>      <td rowspan="1" colspan="1"><p>00883356</p></td>      <td rowspan="1" colspan="1"><p>DRF/RPO</p></td>      <td rowspan="1" colspan="1"><p>DRF/RPO</p></td>      <td rowspan="1" colspan="1"><p>Eqrat1/DRF/SOR</p></td>      <td rowspan="1" colspan="1"><p>Gabin/DRF/SOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José de Jesus</p></td>      <td rowspan="1" colspan="1"><p>00057517</p></td>      <td rowspan="1" colspan="1"><p>DRF/SOR</p></td>      <td rowspan="1" colspan="1"><p>DRF/SOR</p></td>      <td rowspan="1" colspan="1"><p>Gabin/DRF/SOR</p></td>      <td rowspan="1" colspan="1"><p>Gabin/DRF/SOR</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Servidor</td><td>Matrícula Siapecad</td><td>Lotação</td><td>Localização Física</td><td colspan="2">Setor de Exercício DE/PARA:</td></tr>
+<tr><td>Reinaldo de Paiva Lopes</td><td>01571582</td><td>DRF/SOR</td><td>DRF/SOR</td><td>Gabin/DRF/SOR</td><td>Gabin/DRF/SOR</td></tr>
+<tr><td>Emílio Cláudio de Oliveira Tieppo</td><td>00883356</td><td>DRF/RPO</td><td>DRF/RPO</td><td>Eqrat1/DRF/SOR</td><td>Gabin/DRF/SOR</td></tr>
+<tr><td>José de Jesus</td><td>00057517</td><td>DRF/SOR</td><td>DRF/SOR</td><td>Gabin/DRF/SOR</td><td>Gabin/DRF/SOR</td></tr>
+</table>

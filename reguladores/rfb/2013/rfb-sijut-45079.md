@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45079/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45079/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45079"
-sha256_texto: "08a605d60b5b6403c52022057c76f11e27601f64a4155db182b03618ea72a0bb"
+sha256_texto: "d9f9e8f2090b2b372b33b029d7de4bcd1e9f3896b24100614e705941b2e3d4ea"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 18, de 21 de agosto de 2013
@@ -25,6 +25,8 @@ O CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO - SACAT - DE PONTA G
 
 Artigo único. Declarar o cancelamento no Cadastro de Pessoas Físicas (CPF) da inscrição abaixo identificada, por constatar multiplicidade de inscrição apurada no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>ROBERTO VOIGT </p>    </td>    <td>    <p>025.418.979-28 </p>    </td>    <td>    <p>10940.721327/2013-85 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| ROBERTO VOIGT | 025.418.979-28 | 10940.721327/2013-85 |
 
 LUIZA HELENA MACHADO DE SOUSA LESSA

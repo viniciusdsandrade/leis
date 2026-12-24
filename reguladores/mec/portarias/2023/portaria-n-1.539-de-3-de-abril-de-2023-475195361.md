@@ -27,4 +27,6 @@ Carlos Cesar Teixeira Ferreira
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Edital de Homologação</p></td>      <td rowspan="1" colspan="1"><p>Validade do Concurso Público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edital de Homologação nº. 84 de 13 de maio de 2022, publicado no DOU de 17/05/2022 - Processo Seletivo para Contratação de Professor Substituto do<em>Campus</em>São Luís - Centro Histórico - Área/Disciplina: Educação</p></td>      <td rowspan="1" colspan="1"><p>01 ano, a partir de 17/05/2023.</p></td>     </tr>    </tbody>   </table>
+| Edital de Homologação | Validade do Concurso Público |
+| --- | --- |
+| Edital de Homologação nº. 84 de 13 de maio de 2022, publicado no DOU de 17/05/2022 - Processo Seletivo para Contratação de Professor Substituto do*Campus*São Luís - Centro Histórico - Área/Disciplina: Educação | 01 ano, a partir de 17/05/2023. |

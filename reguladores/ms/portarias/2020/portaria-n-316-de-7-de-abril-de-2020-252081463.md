@@ -35,7 +35,23 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 14 MG 01</p></td></tr><tr><td><p>VII - membro: Salim Anderson Khouri Ferreira, urologista, CRM 61761;</p></td></tr><tr><td><p>VIII - membro: Jean Khoury José, urologista, CRM 41466;</p></td></tr><tr><td><p>IX - membro: Fabiano Libório Campos, urologista, CRM 52128;</p></td></tr><tr><td><p>X - membro: Vinícius Mesquita Pires, urologista, CRM 62318;</p></td></tr><tr><td><p>XI- membro: Daniel Marcos Silveira Barletta, cirurgião vascular, CRM 43132;</p></td></tr><tr><td><p>XII- membro: Davi Pinto Colen, cirurgião geral, CRM 45054;</p></td></tr><tr><td><p>XIII- membro: Guilherme Bicalho Civinelli de Almeida, cirurgião geral, CRM 70436;</p></td></tr><tr><td><p>XIV- membro: Victor Silvestre Soares Fanni, cirurgião geral, CRM 54743;</p></td></tr></table>
+Nº do SNT: 1 01 14 MG 01
+
+VII - membro: Salim Anderson Khouri Ferreira, urologista, CRM 61761;
+
+VIII - membro: Jean Khoury José, urologista, CRM 41466;
+
+IX - membro: Fabiano Libório Campos, urologista, CRM 52128;
+
+X - membro: Vinícius Mesquita Pires, urologista, CRM 62318;
+
+XI- membro: Daniel Marcos Silveira Barletta, cirurgião vascular, CRM 43132;
+
+XII- membro: Davi Pinto Colen, cirurgião geral, CRM 45054;
+
+XIII- membro: Guilherme Bicalho Civinelli de Almeida, cirurgião geral, CRM 70436;
+
+XIV- membro: Victor Silvestre Soares Fanni, cirurgião geral, CRM 54743;
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art.6° da Portaria nº 563/SAS/MS, de 9 de maio de 2018, publicada no Diário Oficial da União nº 92, de 15 de maio de 2018, Seção 1, páginas 43 e 44, o membro a seguir:
 
@@ -43,7 +59,9 @@ RIM: 24.08
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 18 SC 01</p></td></tr><tr><td><p>VIII - membro: Alessandro Corrêa Prudente dos Santos, urologista, CRM 2629.</p></td></tr></table>
+Nº do SNT 1 01 18 SC 01
+
+VIII - membro: Alessandro Corrêa Prudente dos Santos, urologista, CRM 2629.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

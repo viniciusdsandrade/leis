@@ -257,7 +257,12 @@ IX - não serão devidos encargos na fase de execução dos serviços ou das obr
 
 I - para o beneficiário contemplado com regularização fundiária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Renda Familiar Mensal (RFM)</p></td>      <td rowspan="1" colspan="1"><p>Valor de retorno por lote</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até R$ 2.850,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 2.850,01 a R$ 4.700,00</p></td>      <td rowspan="1" colspan="1"><p>5% da renda familiar mensal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 4.700,01 a R$ 8.000,00</p></td>      <td rowspan="1" colspan="1"><p>7,5 % da renda familiar mensal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de R$ 8 mil</p></td>      <td rowspan="1" colspan="1"><p>100% do valor do financiamento</p></td>     </tr>    </tbody>   </table>
+| Renda Familiar Mensal (RFM) | Valor de retorno por lote |
+| --- | --- |
+| Até R$ 2.850,00 | R$ 80,00 |
+| De R$ 2.850,01 a R$ 4.700,00 | 5% da renda familiar mensal |
+| De R$ 4.700,01 a R$ 8.000,00 | 7,5 % da renda familiar mensal |
+| Acima de R$ 8 mil | 100% do valor do financiamento |
 
 II - para o beneficiário contemplado com melhoria habitacional: valor equivalente a 1% (um por cento) do valor de financiamento.
 

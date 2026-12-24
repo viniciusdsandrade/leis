@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42257/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42257/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42257"
-sha256_texto: "47f6e5ee9e6cdc8ff2b575bcde021aaec0dc864e3755d50e59cd31eae631ef0c"
+sha256_texto: "384790e273858656239301bd97b96e4d8357ea46ea44291f5f2d2ad6120f11c7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CBA nº 161, de 23 de maio de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>03.275.757/0001-86 </p>    </td>    <td>    <p>03.573.098/0001-64 </p>    </td>   </tr>   <tr>    <td>    <p>24.707.085/0001-00 </p>    </td>    <td>    <p>86.856.283/0001-93 </p>    </td>   </tr>  </table>
+| 03.275.757/0001-86 | 03.573.098/0001-64 |
+| --- | --- |
+| 24.707.085/0001-00 | 86.856.283/0001-93 |

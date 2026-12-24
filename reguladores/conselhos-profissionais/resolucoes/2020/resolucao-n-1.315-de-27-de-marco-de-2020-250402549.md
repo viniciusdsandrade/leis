@@ -25,11 +25,13 @@ O PRESIDENTE DO CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da prer
 
 Onde se lê:
 
-<table><tr></tr><tr><td><p>De 8 de SETEMBRO até 7 de OUTUBRO de 2020</p></td><td><p>PERÍODO PARA ELEIÇÃO DE DELEGADO-ELEITO</p></td><td><p>§ 4º do art. 19 do Decreto nº 64.704/1969, alterado pelo Decreto nº 8.770/2016</p></td></tr></table>
+| De 8 de SETEMBRO até 7 de OUTUBRO de 2020 | PERÍODO PARA ELEIÇÃO DE DELEGADO-ELEITO | § 4º do art. 19 do Decreto nº 64.704/1969, alterado pelo Decreto nº 8.770/2016 |
+| --- | --- | --- |
 
 Leia-se:
 
-<table><tr></tr><tr><td><p>De 8 de SETEMBRO até 8 de OUTUBRO de 2020</p></td><td><p>PERÍODO PARA ELEIÇÃO DE DELEGADO-ELEITO</p></td><td><p>§ 4º do art. 19 do Decreto nº 64.704/1969, alterado pelo Decreto nº 8.770/2016</p></td></tr></table>
+| De 8 de SETEMBRO até 8 de OUTUBRO de 2020 | PERÍODO PARA ELEIÇÃO DE DELEGADO-ELEITO | § 4º do art. 19 do Decreto nº 64.704/1969, alterado pelo Decreto nº 8.770/2016 |
+| --- | --- | --- |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação, mantendo-se inalteradas as demais datas constantes do Calendário Eleitoral de 2020 (Anexo I da Resolução CFMV n° 1313, de 2020), à exceção daquela retificada na forma do artigo 1º desta resolução.
 

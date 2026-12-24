@@ -41,4 +41,20 @@ RELAÇÃO DOS MUNICÍPIOS FOLHA MAIO 2023
 
 (Safra 2021/2022)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Brumado</p></td>      <td rowspan="1" colspan="1"><p>2904605</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Pedro Alexandre</p></td>      <td rowspan="1" colspan="1"><p>2924207</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Jaçanã</p></td>      <td rowspan="1" colspan="1"><p>2405009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Jandaíra</p></td>      <td rowspan="1" colspan="1"><p>2405108</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Japi</p></td>      <td rowspan="1" colspan="1"><p>2405405</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Jardim de Angicos</p></td>      <td rowspan="1" colspan="1"><p>2405504</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Lajes</p></td>      <td rowspan="1" colspan="1"><p>2406700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Lajes Pintadas</p></td>      <td rowspan="1" colspan="1"><p>2406809</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Santa Cruz</p></td>      <td rowspan="1" colspan="1"><p>2411205</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria</p></td>      <td rowspan="1" colspan="1"><p>2409332</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São Bento do Trairí</p></td>      <td rowspan="1" colspan="1"><p>2411700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São Paulo do Potengi</p></td>      <td rowspan="1" colspan="1"><p>2412609</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Sítio Novo</p></td>      <td rowspan="1" colspan="1"><p>2413706</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Tangará</p></td>      <td rowspan="1" colspan="1"><p>2414001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Touros</p></td>      <td rowspan="1" colspan="1"><p>2414407</p></td>     </tr>    </tbody>   </table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| BA | Brumado | 2904605 |
+| BA | Pedro Alexandre | 2924207 |
+| RN | Jaçanã | 2405009 |
+| RN | Jandaíra | 2405108 |
+| RN | Japi | 2405405 |
+| RN | Jardim de Angicos | 2405504 |
+| RN | Lajes | 2406700 |
+| RN | Lajes Pintadas | 2406809 |
+| RN | Santa Cruz | 2411205 |
+| RN | Santa Maria | 2409332 |
+| RN | São Bento do Trairí | 2411700 |
+| RN | São Paulo do Potengi | 2412609 |
+| RN | Sítio Novo | 2413706 |
+| RN | Tangará | 2414001 |
+| RN | Touros | 2414407 |

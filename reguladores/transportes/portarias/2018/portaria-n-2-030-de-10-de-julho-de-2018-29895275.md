@@ -33,7 +33,9 @@ LUIZ FELIPE CARDOSO DE CARVALHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: AMAZONAS</p><p>Processo nº 50000.039980/2017-65</p></td></tr></table>
+Unidade da Federação: AMAZONAS
+
+Processo nº 50000.039980/2017-65
 
 PROGRAMA DE TRABALHO PARA 2018 - 1ª Alteração
 
@@ -43,10 +45,22 @@ Relação de Empreendimentos
 
 A - Programa de manutenção, recuperação e conservação de rodovias
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo(R$1,00)</p></td></tr><tr><td><p>01. AM-010</p></td><td><p>Km 17 (Ponte da Bolívia) - Km 269 (Itacoatiara).</p></td><td><p>17.165.818,64</p></td></tr><tr><td><p>02. Estrada Novo Remanso</p></td><td><p>Km 0 (Entroncamento AM-010) - Km 43,50 (Vila Novo Remanso).</p></td><td><p>7.104.372,56</p></td></tr><tr><td><p>03. AM-352</p></td><td><p>Km 0 (Novo Airão) - Km 98,54 (Entroncamento AM-070).</p></td><td><p>7.234.618,62</p></td></tr><tr><td><p>04. AM-254</p></td><td><p>Km 0 (Entroncamento BR-319) - Km 93,86 (Rio Autáz Açú) Autazes.</p></td><td><p>4.204.267,98</p></td></tr><tr><td><p>05. AM-070</p></td><td><p>Km 30 (Iranduba) - Km-78,14 (Manacapuru).</p></td><td><p>556.679,23</p></td></tr><tr><td><p>06. AM-452</p></td><td><p>Km 0 - Km-11,70 (Entroncamento AM-070) - Estrada do Caldeirão.</p></td><td><p>3.925.803,51</p></td></tr><tr><td><p>Total do Programa</p></td><td><p>40.191.560,54</p></td></tr></table>
+| Rodovia | Trecho | Custo(R$1,00) |
+| --- | --- | --- |
+| 01. AM-010 | Km 17 (Ponte da Bolívia) - Km 269 (Itacoatiara). | 17.165.818,64 |
+| 02. Estrada Novo Remanso | Km 0 (Entroncamento AM-010) - Km 43,50 (Vila Novo Remanso). | 7.104.372,56 |
+| 03. AM-352 | Km 0 (Novo Airão) - Km 98,54 (Entroncamento AM-070). | 7.234.618,62 |
+| 04. AM-254 | Km 0 (Entroncamento BR-319) - Km 93,86 (Rio Autáz Açú) Autazes. | 4.204.267,98 |
+| 05. AM-070 | Km 30 (Iranduba) - Km-78,14 (Manacapuru). | 556.679,23 |
+| 06. AM-452 | Km 0 - Km-11,70 (Entroncamento AM-070) - Estrada do Caldeirão. | 3.925.803,51 |
+| Total do Programa | 40.191.560,54 |  |
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Discriminação</p></td><td><p>Trimestre</p></td><td><p>Total</p><p>Programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>A - Programa de manutenção, recuperação e conservação de rodovias</p></td><td><p>4.588.893,16</p></td><td><p>2.459.517,59</p></td><td><p>15.924.956,07</p></td><td><p>17.218.193,72</p></td><td><p>40.191.560,54</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>4.588.893,16</p></td><td><p>2.459.517,59</p></td><td><p>15.924.956,07</p></td><td><p>17.218.193,72</p></td><td><p>40.191.560,54</p></td></tr></table>
+| Discriminação | Trimestre | Total<br>Programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| A - Programa de manutenção, recuperação e conservação de rodovias | 4.588.893,16 | 2.459.517,59 | 15.924.956,07 | 17.218.193,72 | 40.191.560,54 |
+| Total da Unidade da Federação | 4.588.893,16 | 2.459.517,59 | 15.924.956,07 | 17.218.193,72 | 40.191.560,54 |

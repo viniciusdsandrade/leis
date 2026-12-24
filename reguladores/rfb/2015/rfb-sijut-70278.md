@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70278/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70278/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70278"
-sha256_texto: "87236113ce9e9631095acd1dc977d1d43afaa91663f62eceba9f92e603099991"
+sha256_texto: "6165ea26459a59a99a460ec89a9f1ebde8ba736576206c5bb1ece3f0a27b2b71"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 16, de 8 de dezembro de 2015
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>RODRIGO  				DE CARVALHO SOUZA PINTO</p>  			</td>  			<td>  				<p>067.125.786-20</p>  			</td>  			<td>  				<p>12466.720926/2015-11</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| RODRIGO DE CARVALHO SOUZA PINTO | 067.125.786-20 | 12466.720926/2015-11 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

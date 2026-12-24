@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67281/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67281/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67281"
-sha256_texto: "ea7f9626c365db4cb35ca5a5606ceae008c9ea1c1db43941ca98047367068e52"
+sha256_texto: "4ec01d17766bd3208a1cd604a2be1b6eea4850b636688a9537e589e3ca0f7aa9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 13, de 20 de agosto de 2015
@@ -27,7 +27,12 @@ DECLARA:
 
 **Art. 1º** Ficam alterados os Atos Declaratórios Executivos nºs 28, de 7 de outubro de 2014; 1, de 17 de março de 2015; 7, de 29 de maio de 2015; e 12, de 14 de agosto de 2015, por erro material, no item referente ao nº do processo:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			ATO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>28/2014</p>  		</td>  		<td>  			<p>DANIEL  			LUBE MARTINELLI</p>  		</td>  		<td>  			<p>129.427.247-06</p>  		</td>  		<td>  			<p>12466.720685/2015-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01/2015</p>  		</td>  		<td>  			<p>ARILSON  			MOREIRA DA SILVA</p>  		</td>  		<td>  			<p>106.862.677-10</p>  		</td>  		<td>  			<p>12466.720687/2015-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07/2015</p>  		</td>  		<td>  			<p>CRISTINA  			SOTERIO DA SILVA</p>  		</td>  		<td>  			<p>098.002.357-28</p>  		</td>  		<td>  			<p>12466.720686/2015-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12/2015</p>  		</td>  		<td>  			<p>GEOVANNA  			SHIRLEY ROSA SCHUMACHER</p>  		</td>  		<td>  			<p>076.757.517-28</p>  		</td>  		<td>  			<p>12466.720688/2015-44</p>  		</td>  	</tr>  </table>
+| Nº ATO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 28/2014 | DANIEL LUBE MARTINELLI | 129.427.247-06 | 12466.720685/2015-19 |
+| 01/2015 | ARILSON MOREIRA DA SILVA | 106.862.677-10 | 12466.720687/2015-08 |
+| 07/2015 | CRISTINA SOTERIO DA SILVA | 098.002.357-28 | 12466.720686/2015-55 |
+| 12/2015 | GEOVANNA SHIRLEY ROSA SCHUMACHER | 076.757.517-28 | 12466.720688/2015-44 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

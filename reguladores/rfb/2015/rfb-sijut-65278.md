@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65278/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65278/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65278"
-sha256_texto: "0f782aca1b3fe8eefb04d550a7af12aa73f0d8b6b55e1fe2e420ff46c0931c2b"
+sha256_texto: "ddea34a507bc35bd3d0536ff1838813519f60e43fea0576afc75a156ffd7e303"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 12, de 18 de junho de 2015
@@ -27,7 +27,14 @@ Art.1º.- O estabelecimento da empresa MM ARAÚJO & ARAÚJO LTDA - ME, CNPJ 04.4
 
 Art. 2º.- O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			DO RECIPIENTE (ml)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AGUARDENTE  			COMPOSTA</p>  		</td>  		<td>  			<p>COQUINHO  			DA FLORESTA</p>  		</td>  		<td>  			<p>500</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COQUETEL  			ALCOÓLICO</p>  		</td>  		<td>  			<p>FLOR  			DE AMOR</p>  		</td>  		<td>  			<p>900</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			  			</p>  		</td>  		<td>  			<p>FLOR  			DE AMOR PRATA (Tonel de Jequitibá)   			</p>  		</td>  		<td>  			<p>50,  			600, 700 e 1000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			  			</p>  		</td>  		<td>  			<p>FLOR   			DE AMOR OURO (Tonel de Carvalho)   			</p>  		</td>  		<td>  			<p>50,  			600, 700 e 1000   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA</p>  		</td>  		<td>  			<p>FLORESTA  			PRATA   			</p>  		</td>  		<td>  			<p>355,490,  			670 e 970</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA</p>  		</td>  		<td>  			<p>FLORESTA  			OURO</p>  		</td>  		<td>  			<p>355,490,  			670 e 970</p>  		</td>  	</tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE (ml) |
+| --- | --- | --- |
+| AGUARDENTE COMPOSTA | COQUINHO DA FLORESTA | 500 |
+| COQUETEL ALCOÓLICO | FLOR DE AMOR | 900 |
+| CACHAÇA | FLOR DE AMOR PRATA (Tonel de Jequitibá) | 50, 600, 700 e 1000 |
+| CACHAÇA | FLOR DE AMOR OURO (Tonel de Carvalho) | 50, 600, 700 e 1000 |
+| CACHAÇA | FLORESTA PRATA | 355,490, 670 e 970 |
+| CACHAÇA | FLORESTA OURO | 355,490, 670 e 970 |
 
 **Art. 3º** – A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

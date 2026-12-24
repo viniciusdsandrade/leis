@@ -27,7 +27,9 @@ CONSIDERANDO os valores da média móvel dos preços médios praticados ao consu
 
 **Art. 1º** O item 20 do Ato COTEPE/ICMS nº 106, de 24 de novembro de 2022, referente ao Estado do Rio Grande do Norte, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DIESEL S10 (R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>ÓLEO DIESEL (R$/ litro)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>*4,5122</p></td>      <td rowspan="1" colspan="1"><p>*4,3328</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | DIESEL S10 (R$/ litro) | ÓLEO DIESEL (R$/ litro) |
+| --- | --- | --- | --- |
+| 20 | RN | \*4,5122 | \*4,3328 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

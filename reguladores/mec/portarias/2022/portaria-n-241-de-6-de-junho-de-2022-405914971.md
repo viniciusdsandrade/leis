@@ -27,10 +27,19 @@ Homologar o Resultado Final do Processo Seletivo Simplificado destinado à Contr
 
 Área de Estudo/Disciplina: INFORMÁTICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Allan Costa Jardim</p></td>      <td rowspan="1" colspan="1"><p>80,20</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Haron Calegari Fanticelli</p></td>      <td rowspan="1" colspan="1"><p>77,20</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Pedro Alexandre Aparecido da Silva</p></td>      <td rowspan="1" colspan="1"><p>75,60</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 14 | Allan Costa Jardim | 80,20 | 1° |
+| 5 | Haron Calegari Fanticelli | 77,20 | 2° |
+| 8 | Pedro Alexandre Aparecido da Silva | 75,60 | 3º |
 
 Área de Estudo/Disciplina: MECÂNICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Heitor Mendes Vieira da Silva</p></td>      <td rowspan="1" colspan="1"><p>63,30</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Luana Miranda de Souza</p></td>      <td rowspan="1" colspan="1"><p>62,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Victor Magalhães Cosme</p></td>      <td rowspan="1" colspan="1"><p>57,70</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Maysa Santos Pacheco de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>57,60</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 16 | Heitor Mendes Vieira da Silva | 63,30 | 1° |
+| 3 | Luana Miranda de Souza | 62,80 | 2º |
+| 11 | Victor Magalhães Cosme | 57,70 | 3º |
+| 7 | Maysa Santos Pacheco de Oliveira | 57,60 | 4º |
 
 EROS SILVA SPALLA

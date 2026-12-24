@@ -475,6 +475,27 @@ Diretor-Presidente
 
 Critérios para demonstrar similaridade quantitativa para medicamentos contendo fármacos Classe III.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Dentro do contexto de similaridade quantitativa, diferenças nos excipientes para medicamentos contendo fármacos Classe III não devem exceder os seguintes alvos:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe de excipientes</p></td>      <td rowspan="1" colspan="1"><p>% da quantidade de excipiente no medicamento comparador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>1. Excipientes que podem afetar a absorção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1 Por excipiente</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2 Soma das diferenças:</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Diferença percentual em relação ao peso do núcleo* (p/p)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2. Todos os excipientes:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1 Diluente</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2.2 Desintegrante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.2.1 Amido</p></td>      <td rowspan="1" colspan="1"><p>6%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.2.2 Outros</p></td>      <td rowspan="1" colspan="1"><p>2%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3 Aglutinante</p></td>      <td rowspan="1" colspan="1"><p>1%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2.4 Lubrificante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.1 Estearatos</p></td>      <td rowspan="1" colspan="1"><p>0,5%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.2 Outros</p></td>      <td rowspan="1" colspan="1"><p>2%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2.5 Deslizantes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.5.1 Talco</p></td>      <td rowspan="1" colspan="1"><p>2%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.5.2 Outros</p></td>      <td rowspan="1" colspan="1"><p>0,2%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. % de alteração total permitida para todos os excipientes (incluindo excipientes que podem afetar a absorção):</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Dentro do contexto de similaridade quantitativa, diferenças nos excipientes para medicamentos contendo fármacos Classe III não devem exceder os seguintes alvos:</td></tr>
+<tr><td>Classe de excipientes</td><td>% da quantidade de excipiente no medicamento comparador</td></tr>
+<tr><td colspan="2">1. Excipientes que podem afetar a absorção</td></tr>
+<tr><td>1.1 Por excipiente</td><td>10%</td></tr>
+<tr><td>1.2 Soma das diferenças:</td><td>10%</td></tr>
+<tr><td></td><td>Diferença percentual em relação ao peso do núcleo* (p/p)</td></tr>
+<tr><td colspan="2">2. Todos os excipientes:</td></tr>
+<tr><td>2.1 Diluente</td><td>10%</td></tr>
+<tr><td colspan="2">2.2 Desintegrante</td></tr>
+<tr><td>2.2.1 Amido</td><td>6%</td></tr>
+<tr><td>2.2.2 Outros</td><td>2%</td></tr>
+<tr><td>2.3 Aglutinante</td><td>1%</td></tr>
+<tr><td colspan="2">2.4 Lubrificante</td></tr>
+<tr><td>2.4.1 Estearatos</td><td>0,5%</td></tr>
+<tr><td>2.4.2 Outros</td><td>2%</td></tr>
+<tr><td colspan="2">2.5 Deslizantes</td></tr>
+<tr><td>2.5.1 Talco</td><td>2%</td></tr>
+<tr><td>2.5.2 Outros</td><td>0,2%</td></tr>
+<tr><td>3. % de alteração total permitida para todos os excipientes (incluindo excipientes que podem afetar a absorção):</td><td>10%</td></tr>
+</table>
 
 \* Nota: o núcleo não inclui película de revestimento de comprimido ou invólucro de cápsula.

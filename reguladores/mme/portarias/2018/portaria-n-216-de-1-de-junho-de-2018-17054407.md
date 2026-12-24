@@ -129,8 +129,27 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Nelson Dornelas.</p></td><td><p>CPF: 401.974.419-04.</p></td></tr><tr><td><p>Responsável técnico: Nelson Dornelas.</p></td><td><p>CPF: 401.974.419-04.</p></td></tr><tr><td><p>Contador: Andreza Terezinha dos Santos.</p></td><td><p>CPF: 024.869.749-89.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>21.539.180,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>25.425.360,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>9.960.910,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>56.925.450,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>20.569.910,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>24.497.330,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>9.597.340,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>54.664.580,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de setembro de 2020 a 1º de fevereiro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Nelson Dornelas. | CPF: 401.974.419-04. |
+| Responsável técnico: Nelson Dornelas. | CPF: 401.974.419-04. |
+| Contador: Andreza Terezinha dos Santos. | CPF: 024.869.749-89. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 21.539.180,00. |
+| Serviços | 25.425.360,00. |
+| Outros | 9.960.910,00. |
+| Total (1) | 56.925.450,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 20.569.910,00. |
+| Serviços | 24.497.330,00. |
+| Outros | 9.597.340,00. |
+| Total (2) | 54.664.580,00. |
+| Período de execução do projeto: De 1º de setembro de 2020 a 1º de fevereiro de 2022. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social ou Nome de Pessoa Física</p><p>Roberto Parizotto Geração de Energia Elétrica Ltda.</p><p>Centrais Elétricas Camponovenses do Rio Santa Cruz Ltda.</p><p>Múltipla Participações Ltda.</p><p>Outros Acionistas</p></td><td><p>CNPJ ou CPF</p><p>22.521.514/0001-25</p><p>08.731.354/0001-18</p><p>11.649.715/0001-96</p><p>-</p></td><td><p>Participação</p><p>64,00 %</p><p>13,00 %</p><p>10,00 %</p><p>13,00 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social ou Nome de Pessoa Física<br>Roberto Parizotto Geração de Energia Elétrica Ltda.<br>Centrais Elétricas Camponovenses do Rio Santa Cruz Ltda.<br>Múltipla Participações Ltda.<br>Outros Acionistas | CNPJ ou CPF<br>22.521.514/0001-25<br>08.731.354/0001-18<br>11.649.715/0001-96<br>- | Participação<br>64,00 %<br>13,00 %<br>10,00 %<br>13,00 % |

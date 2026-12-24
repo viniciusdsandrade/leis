@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72604/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72604/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72604"
-sha256_texto: "742b016844573d12aaec764c4f90b8ea45c2d522f00ebfca40421682a5444896"
+sha256_texto: "a14ea1b34beb93b4520c589f4a8ba1c433fdb24e5038a487040da40691b40a55"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 4, de 22 de março de 2016
@@ -27,7 +27,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLA  			ROSA DE ALBUQUERQUE INÁCIO</p>  		</td>  		<td>  			<p>014.442.360-08</p>  		</td>  		<td>  			<p>10909.720316/2016-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINÍCIUS  			KRÜGER GALARÇA</p>  		</td>  		<td>  			<p>071.760.179-05</p>  		</td>  		<td>  			<p>10909.720407/2016-52</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| CARLA ROSA DE ALBUQUERQUE INÁCIO | 014.442.360-08 | 10909.720316/2016-17 |
+| VINÍCIUS KRÜGER GALARÇA | 071.760.179-05 | 10909.720407/2016-52 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados, também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

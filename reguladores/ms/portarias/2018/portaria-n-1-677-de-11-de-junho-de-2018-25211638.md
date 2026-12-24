@@ -55,4 +55,27 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Código IBGE</p></td><td><p>Municípios</p></td><td><p>Total Anual (R$):</p></td><td><p>Valor Mensal (R$):</p></td></tr><tr><td><p>MS</p></td><td><p>500000</p></td><td><p>SES MS</p></td><td><p>885.300,00</p></td><td><p>73.775,00</p></td></tr><tr><td><p>MS</p></td><td><p>500070</p></td><td><p>Anastácio</p></td><td><p>96.000,00</p></td><td><p>8.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500230</p></td><td><p>Brasilândia</p></td><td><p>20.000,00</p></td><td><p>1.666,66</p></td></tr><tr><td><p>MS</p></td><td><p>500240</p></td><td><p>Caarapó</p></td><td><p>25.000,00</p></td><td><p>2.083,33</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>Campo Grande</p></td><td><p>825.000,00</p></td><td><p>68.750,00</p></td></tr><tr><td><p>MS</p></td><td><p>500320</p></td><td><p>Corumbá</p></td><td><p>140.000,00</p></td><td><p>11.666,66</p></td></tr><tr><td><p>MS</p></td><td><p>500330</p></td><td><p>Coxim</p></td><td><p>96.000,00</p></td><td><p>8.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500370</p></td><td><p>Dourados</p></td><td><p>263.000,00</p></td><td><p>21.916,66</p></td></tr><tr><td><p>MS</p></td><td><p>500430</p></td><td><p>Iguatemi</p></td><td><p>25.000,00</p></td><td><p>2.083,33</p></td></tr><tr><td><p>MS</p></td><td><p>500470</p></td><td><p>Ivinhema</p></td><td><p>25.000,00</p></td><td><p>2.083,33</p></td></tr><tr><td><p>MS</p></td><td><p>500500</p></td><td><p>Jardim</p></td><td><p>96.000,00</p></td><td><p>8.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500540</p></td><td><p>Maracaju</p></td><td><p>25.000,00</p></td><td><p>2.083,33</p></td></tr><tr><td><p>MS</p></td><td><p>500568</p></td><td><p>Mundo Novo</p></td><td><p>20.000,00</p></td><td><p>1.666,66</p></td></tr><tr><td><p>MS</p></td><td><p>500570</p></td><td><p>Naviraí</p></td><td><p>96.000,00</p></td><td><p>8.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500620</p></td><td><p>Nova Andradina</p></td><td><p>96.000,00</p></td><td><p>8.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500630</p></td><td><p>Paranaíba</p></td><td><p>96.000,00</p></td><td><p>8.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500660</p></td><td><p>Ponta Porã</p></td><td><p>180.000,00</p></td><td><p>15.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500710</p></td><td><p>Ribas do Rio Pardo</p></td><td><p>20.000,00</p></td><td><p>1.666,66</p></td></tr><tr><td><p>MS</p></td><td><p>500740</p></td><td><p>Rio Verde de Mato Grosso</p></td><td><p>30.000,00</p></td><td><p>2.500,00</p></td></tr><tr><td><p>MS</p></td><td><p>500769</p></td><td><p>São Gabriel do Oeste</p></td><td><p>30.000,00</p></td><td><p>2.500,00</p></td></tr><tr><td><p>MS</p></td><td><p>500830</p></td><td><p>Três Lagoas</p></td><td><p>197.000,00</p></td><td><p>16.416,66</p></td></tr><tr><td><p>Total</p></td><td><p>3.286.300,00</p></td><td><p>273.858,28</p></td></tr></table>
+| UF | Código IBGE | Municípios | Total Anual (R$): | Valor Mensal (R$): |
+| --- | --- | --- | --- | --- |
+| MS | 500000 | SES MS | 885.300,00 | 73.775,00 |
+| MS | 500070 | Anastácio | 96.000,00 | 8.000,00 |
+| MS | 500230 | Brasilândia | 20.000,00 | 1.666,66 |
+| MS | 500240 | Caarapó | 25.000,00 | 2.083,33 |
+| MS | 500270 | Campo Grande | 825.000,00 | 68.750,00 |
+| MS | 500320 | Corumbá | 140.000,00 | 11.666,66 |
+| MS | 500330 | Coxim | 96.000,00 | 8.000,00 |
+| MS | 500370 | Dourados | 263.000,00 | 21.916,66 |
+| MS | 500430 | Iguatemi | 25.000,00 | 2.083,33 |
+| MS | 500470 | Ivinhema | 25.000,00 | 2.083,33 |
+| MS | 500500 | Jardim | 96.000,00 | 8.000,00 |
+| MS | 500540 | Maracaju | 25.000,00 | 2.083,33 |
+| MS | 500568 | Mundo Novo | 20.000,00 | 1.666,66 |
+| MS | 500570 | Naviraí | 96.000,00 | 8.000,00 |
+| MS | 500620 | Nova Andradina | 96.000,00 | 8.000,00 |
+| MS | 500630 | Paranaíba | 96.000,00 | 8.000,00 |
+| MS | 500660 | Ponta Porã | 180.000,00 | 15.000,00 |
+| MS | 500710 | Ribas do Rio Pardo | 20.000,00 | 1.666,66 |
+| MS | 500740 | Rio Verde de Mato Grosso | 30.000,00 | 2.500,00 |
+| MS | 500769 | São Gabriel do Oeste | 30.000,00 | 2.500,00 |
+| MS | 500830 | Três Lagoas | 197.000,00 | 16.416,66 |
+| Total | 3.286.300,00 | 273.858,28 |  |  |

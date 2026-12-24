@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54054/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54054/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54054"
-sha256_texto: "78191afca3aaee57eb57adf859fddc7c6ac0caa5d87f7cd96e0ab2879a961f42"
+sha256_texto: "145b852f99c0ba649644f6cf2f91a9efa52e462ad7becfc3fac6937cf2a0fe14"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 171, de 2 de julho de 2014
@@ -41,4 +41,10 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>  	<col>  	<tr>  		<td>  			<p>RELAÇÃO  			DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS (DRF 07108)  			LOTE 61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.482.956/0001-77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>31.428.568/0001-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>68.560.341/0001-55</p>  		</td>  	</tr>  </table>
+RELAÇÃO DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS (DRF 07108) LOTE 61
+
+00.482.956/0001-77
+
+31.428.568/0001-31
+
+68.560.341/0001-55

@@ -29,7 +29,13 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>48.0</p> </td> <td> <p>17.048.00</p> </td> <td> <p>1902</p> </td> <td> <p>Massas alimentícias, cozidas ou recheadas (de carne ou de outras substâncias) ou preparadas de outro modo, exceto as descritas nos CEST 17.047.00, 17.048.01, e 17.048.02</p> </td> </tr><tr><td> <p>49.0</p> </td> <td> <p>17.049.00</p> </td> <td> <p>1902.1</p> </td> <td> <p>Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.03</p> </td> </tr><tr><td> <p>49.1</p> </td> <td> <p>17.049.01</p> </td> <td> <p>1902.1</p> </td> <td> <p>Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.04</p> </td> </tr><tr><td> <p>49.2</p> </td> <td> <p>17.049.02</p> </td> <td> <p>1902.1</p> </td> <td> <p>Massas alimentícias do tipo granoduro, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.05</p> </td> </tr><tr><td> <p>79.0</p> </td> <td> <p>17.079.00</p> </td> <td> <p>1602</p> </td> <td> <p>Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06</p> </td> </tr><tr><td> <p>80.0</p> </td> <td> <p>17.080.00</p> </td> <td> <p>1604</p> </td> <td> <p>Preparações e conservas de peixes; caviar e seus sucedâneos preparados a partir de ovas de peixe; exceto os descritos nos CEST 17.080.01 e 17.081.00</p> </td> </tr></tbody></table>
+| 48.0 | 17.048.00 | 1902 | Massas alimentícias, cozidas ou recheadas (de carne ou de outras substâncias) ou preparadas de outro modo, exceto as descritas nos CEST 17.047.00, 17.048.01, e 17.048.02 |
+| --- | --- | --- | --- |
+| 49.0 | 17.049.00 | 1902.1 | Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.03 |
+| 49.1 | 17.049.01 | 1902.1 | Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.04 |
+| 49.2 | 17.049.02 | 1902.1 | Massas alimentícias do tipo granoduro, não cozidas, nem recheadas, nem preparadas de outro modo, exceto a descrita no CEST 17.049.05 |
+| 79.0 | 17.079.00 | 1602 | Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06 |
+| 80.0 | 17.080.00 | 1604 | Preparações e conservas de peixes; caviar e seus sucedâneos preparados a partir de ovas de peixe; exceto os descritos nos CEST 17.080.01 e 17.081.00 |
 
 “.
 
@@ -37,7 +43,18 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>48.2</p> </td> <td> <p>17.048.02</p> </td> <td> <p>1902.20.00</p> </td> <td> <p>Massas alimentícias recheadas (mesmo cozidas ou preparadas de outro modo)</p> </td> </tr><tr><td> <p>49.3</p> </td> <td> <p>17.049.03</p> </td> <td> <p>1902.19.00</p> </td> <td> <p>Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos</p> </td> </tr><tr><td> <p>49.4</p> </td> <td> <p>17.049.04</p> </td> <td> <p>1902.19.00</p> </td> <td> <p>Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos</p> </td> </tr><tr><td> <p>49.5</p> </td> <td> <p>17.049.05</p> </td> <td> <p>1902.19.00</p> </td> <td> <p>Massas alimentícias do tipo granoduro, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos</p> </td> </tr><tr><td> <p>79.1</p> </td> <td> <p>17.079.01</p> </td> <td> <p>1602.31.00</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de peruas e de perus.</p> </td> </tr><tr><td> <p>79.2</p> </td> <td> <p>17.079.02</p> </td> <td> <p>1602.32.10</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, não cozidas</p> </td> </tr><tr><td> <p>79.3</p> </td> <td> <p>17.079.03</p> </td> <td> <p>1602.32.20</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, todas de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, cozidas</p> </td> </tr><tr><td> <p>79.4</p> </td> <td> <p>17.079.04</p> </td> <td> <p>1602.41.00</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: pernas e respectivos pedaços</p> </td> </tr><tr><td> <p>79.5</p> </td> <td> <p>17.079.05</p> </td> <td> <p>1602.49.00</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: outras, incluindo as misturas</p> </td> </tr><tr><td> <p>79.6</p> </td> <td> <p>17.079.06</p> </td> <td> <p>1602.50.00</p> </td> <td> <p>Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie bovina</p> </td> </tr><tr><td> <p>80.1</p> </td> <td> <p>17.080.01</p> </td> <td> <p>1604.20.10</p> </td> <td> <p>Outras preparações e conservas de atuns</p> </td> </tr></tbody></table>
+| 48.2 | 17.048.02 | 1902.20.00 | Massas alimentícias recheadas (mesmo cozidas ou preparadas de outro modo) |
+| --- | --- | --- | --- |
+| 49.3 | 17.049.03 | 1902.19.00 | Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos |
+| 49.4 | 17.049.04 | 1902.19.00 | Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos |
+| 49.5 | 17.049.05 | 1902.19.00 | Massas alimentícias do tipo granoduro, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos |
+| 79.1 | 17.079.01 | 1602.31.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de peruas e de perus. |
+| 79.2 | 17.079.02 | 1602.32.10 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, não cozidas |
+| 79.3 | 17.079.03 | 1602.32.20 | Outras preparações e conservas de carne, de miudezas ou de sangue, todas de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, cozidas |
+| 79.4 | 17.079.04 | 1602.41.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: pernas e respectivos pedaços |
+| 79.5 | 17.079.05 | 1602.49.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie suína: outras, incluindo as misturas |
+| 79.6 | 17.079.06 | 1602.50.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, da espécie bovina |
+| 80.1 | 17.080.01 | 1604.20.10 | Outras preparações e conservas de atuns |
 
 ”.
 

@@ -31,4 +31,6 @@ GERALDO JOSÉ RODRIGUES ALCKMIN FILHO
 
 Meta global e respectivo indicador de avaliação de desempenho institucional
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Meta Global</p></td>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Fórmula de Cálculo</p></td>      <td rowspan="1" colspan="1"><p>Fonte de Informação</p></td>      <td rowspan="1" colspan="1"><p>Resultado Previsto (Anual)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Organizar e gerenciar informações estratégicas da indústria, comércio e serviços.</p></td>      <td rowspan="1" colspan="1"><p>Índice de realização de ações de controle, de instruções de processos e consolidação de informações</p></td>      <td rowspan="1" colspan="1"><p>[Processos concluídos/processos tramitados]*100%</p></td>      <td rowspan="1" colspan="1"><p>Sistema Eletrônico de Informações (SEI/MDIC)</p></td>      <td rowspan="1" colspan="1"><p>85%</p></td>     </tr>    </tbody>   </table>
+| Meta Global | Indicador | Fórmula de Cálculo | Fonte de Informação | Resultado Previsto (Anual) |
+| --- | --- | --- | --- | --- |
+| Organizar e gerenciar informações estratégicas da indústria, comércio e serviços. | Índice de realização de ações de controle, de instruções de processos e consolidação de informações | [Processos concluídos/processos tramitados]\*100% | Sistema Eletrônico de Informações (SEI/MDIC) | 85% |

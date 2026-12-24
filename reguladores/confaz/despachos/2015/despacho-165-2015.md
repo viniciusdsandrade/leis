@@ -25,6 +25,8 @@ Habilitação para exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 165 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p> </p> <p>SOFT POSTOS LTDA ME</p> </td> <td> <p> </p> <p>11.780.088/0001-28</p> <p> </p> </td> <td> <p> AV CHAGAS BEZERRA, 42</p> <p>BAIRRO: SANTA LUZIA</p> <p>CIDADE: CRATO, CEARA</p> <p>CEP: 63.122-030  </p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| SOFT POSTOS LTDA ME | 11.780.088/0001-28 | AV CHAGAS BEZERRA, 42<br>BAIRRO: SANTA LUZIA<br>CIDADE: CRATO, CEARA<br>CEP: 63.122-030 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

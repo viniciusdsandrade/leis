@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/982/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/982/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "982"
-sha256_texto: "3e0e56981bef3df155df29ed48bea0da65605b2fe869e8f558aa512903cb9891"
+sha256_texto: "b8e7b7d06879ffea5c86b5f232223bd03f05fc540d71d607878a8acd8e079837"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 14, de 1º de março de 2000
@@ -27,6 +27,46 @@ ANEXO ÚNICO
 
 ---------------------------------------------------------- Nome do veículo: Kombi Versão: escolar Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (gasolina e álcool Cilindradas: 1.584 cm3 Marca: VW Fabricante: Volkswagen do Brasil Ltda Ano/modelo: 2000 ---------------------------------------------------------- Nome do veículo: Kombi Versão: lotação Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (gasolina e álcool) Cilindradas: 1.584 cm3 Marca: VW Fabricante: Volkswagen do Brasil Ltda Ano/modelo: 2000 ----------------------------------------------------------
 
-<table>    <tr>      <td>        <div>          ----------------------------------------------------------        </div>        <div>          Nome do veículo: Kombi        </div>        <div>          Versão: escolar        </div>        <div>          Capacidade de transporte: 15 (quinze) pessoas sentadas,        </div>        <div>          incluindo o condutor        </div>        <div>          Tipo de Ignição: por centelha (gasolina e álcool        </div>        <div>          Cilindradas: 1.584 cm3        </div>        <div>          Marca: VW        </div>        <div>          Fabricante: Volkswagen do Brasil Ltda        </div>        <div>          Ano/modelo: 2000        </div>        <div>          ----------------------------------------------------------        </div>        <div>          Nome do veículo: Kombi        </div>        <div>          Versão: lotação        </div>        <div>          Capacidade de transporte: 12 (doze) pessoas sentadas,        </div>        <div>          incluindo o condutor        </div>        <div>          Tipo de Ignição: por centelha (gasolina e álcool)        </div>        <div>          Cilindradas: 1.584 cm3        </div>        <div>          Marca: VW        </div>        <div>          Fabricante: Volkswagen do Brasil Ltda        </div>        <div>          Ano/modelo: 2000        </div>        <div>          ----------------------------------------------------------        </div>      </td>    </tr>  </table>
+----------------------------------------------------------
+
+Nome do veículo: Kombi
+
+Versão: escolar
+
+Capacidade de transporte: 15 (quinze) pessoas sentadas,
+
+incluindo o condutor
+
+Tipo de Ignição: por centelha (gasolina e álcool
+
+Cilindradas: 1.584 cm3
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Ltda
+
+Ano/modelo: 2000
+
+----------------------------------------------------------
+
+Nome do veículo: Kombi
+
+Versão: lotação
+
+Capacidade de transporte: 12 (doze) pessoas sentadas,
+
+incluindo o condutor
+
+Tipo de Ignição: por centelha (gasolina e álcool)
+
+Cilindradas: 1.584 cm3
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Ltda
+
+Ano/modelo: 2000
+
+----------------------------------------------------------
 
 EVERARDO MACIEL

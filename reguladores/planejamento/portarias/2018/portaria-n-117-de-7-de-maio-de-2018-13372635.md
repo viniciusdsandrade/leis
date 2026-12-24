@@ -33,4 +33,11 @@ AMPLIAÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>52000</p></td><td><p>Ministério da Defesa</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>35.332.000</p></td><td><p>35.332.000</p></td></tr><tr><td><p>54000</p></td><td><p>Ministério do Turismo</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2.500.000</p></td><td><p>2.500.000</p></td></tr><tr><td><p>55000</p></td><td><p>Ministério do Desenvolvimento Social</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>17.000.000</p></td><td><p>17.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>54.832.000</p></td><td><p>54.832.000</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 52000 | Ministério da Defesa | 0 | 0 | 0 | 35.332.000 | 35.332.000 |
+| 54000 | Ministério do Turismo | 0 | 0 | 0 | 2.500.000 | 2.500.000 |
+| 55000 | Ministério do Desenvolvimento Social | 0 | 0 | 0 | 17.000.000 | 17.000.000 |
+|  | TOTAL | 0 | 0 | 0 | 54.832.000 | 54.832.000 |

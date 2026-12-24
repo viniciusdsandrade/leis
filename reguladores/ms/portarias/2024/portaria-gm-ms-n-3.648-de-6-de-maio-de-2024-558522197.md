@@ -41,4 +41,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Estabelecimento</p></td>      <td rowspan="1" colspan="1"><p>Nº da proposta SAIPS</p></td>      <td rowspan="1" colspan="1"><p>Valor (Parcela única)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Piancó</p></td>      <td rowspan="1" colspan="1"><p>251130</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>UAI</p></td>      <td rowspan="1" colspan="1"><p>190324</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | Município | IBGE | Gestão | Estabelecimento | Nº da proposta SAIPS | Valor (Parcela única) |
+| --- | --- | --- | --- | --- | --- | --- |
+| PB | Piancó | 251130 | Municipal | UAI | 190324 | R$ 70.000,00 |

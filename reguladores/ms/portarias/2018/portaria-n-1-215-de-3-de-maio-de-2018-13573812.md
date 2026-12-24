@@ -45,4 +45,6 @@ GILBERTO OCCHI
 
 Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Descrição</p></td><td><p>CNES</p></td><td><p>Portaria de habilitação</p><p>em custeio</p></td><td><p>Valor mensal do repasse do custeio a ser suspenso</p></td><td><p>Gestão</p></td></tr><tr><td><p>GO</p></td><td><p>Doverlândia</p></td><td><p>520725</p></td><td><p>USB</p></td><td><p>6698670</p></td><td><p>Portaria nº 306/GM/MS, de 25/2/2011</p></td><td><p>R$ 13.125,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | Descrição | CNES | Portaria de habilitação<br>em custeio | Valor mensal do repasse do custeio a ser suspenso | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Doverlândia | 520725 | USB | 6698670 | Portaria nº 306/GM/MS, de 25/2/2011 | R$ 13.125,00 | Municipal |

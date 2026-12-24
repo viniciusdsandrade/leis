@@ -23,7 +23,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam incluídos no Anexo II da Resolução nº 125, de 15 de dezembro de 2016, da Câmara de Comércio Exterior, os produtos conforme descrições e alíquotas a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALIQUOTA%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8801.00.00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Balões e dirigíveis; planadores, asas voadoras e outros veículos aéreos, não concebidos para propulsão a motor.</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8903.99.00</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>- Motos aquáticas (jet-skis)</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | DESCRIÇÃO | ALIQUOTA% |
+| --- | --- | --- | --- |
+| 8801.00.00 | - | Balões e dirigíveis; planadores, asas voadoras e outros veículos aéreos, não concebidos para propulsão a motor. | 0 |
+| 8903.99.00 | 001 | - Motos aquáticas (jet-skis) | 0 |
 
 **Art. 2º** No Anexo I da Resolução da Câmara de Comércio Exterior nº 125, de 2016, as alíquotas correspondentes aos códigos 8801.00.00 e 8903.99.00 da Nomenclatura Comum do Mercosul - NCM passam a ser assinaladas com o sinal gráfico "#", enquanto vigorarem as correspondentes alterações tarifárias.
 

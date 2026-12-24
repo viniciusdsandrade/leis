@@ -25,7 +25,10 @@ Considerando o disposto nas Decisões nºs58/10 e 26/15 do Conselho Mercado Comu
 
 I - incluir, por um período de 6 (seis) meses, o código 8428.60.00 da Nomenclatura Comum do Mercosul - NCM, conforme descrições e alíquotas do imposto de importação a seguir discriminadas:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>Alíquota (%)</p></td></tr><tr><td><p>8428.60.00</p></td><td><p>- Teleféricos (incluindo as telecadeiras e os telesquis); mecanismos de tração para funiculares</p></td><td><p>14</p></td></tr><tr><td></td><td><p>Ex - 002 Conjunto de equipamentos, cabos e polias destinado a parques de diversão que, quando montado, compõe um tipo de teleférico com carrinho de passageiros para duas pessoas, suspenso por um cabo instalado em inclinação, dotado de um sistema de acionamento com motor elétrico e um sistema auxiliar capaz de recuperar o carrinho de volta à estação de embarque e fornecer forças de aceleração adicionais, e de um sistema de freios a ar.</p></td><td><p>0</p></td></tr></table>
+| NCM | DESCRIÇÃO | Alíquota (%) |
+| --- | --- | --- |
+| 8428.60.00 | - Teleféricos (incluindo as telecadeiras e os telesquis); mecanismos de tração para funiculares | 14 |
+|  | Ex - 002 Conjunto de equipamentos, cabos e polias destinado a parques de diversão que, quando montado, compõe um tipo de teleférico com carrinho de passageiros para duas pessoas, suspenso por um cabo instalado em inclinação, dotado de um sistema de acionamento com motor elétrico e um sistema auxiliar capaz de recuperar o carrinho de volta à estação de embarque e fornecer forças de aceleração adicionais, e de um sistema de freios a ar. | 0 |
 
 **Art. 2º** A alíquota correspondente ao código 8428.60.00 da NCM, constante do Anexo I da Resolução nº 125, de 2016, passa a ser assinalada com o sinal gráfico "#", enquanto vigorar a referida redução tarifária.
 

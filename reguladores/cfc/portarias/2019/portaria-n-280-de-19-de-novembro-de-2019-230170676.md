@@ -33,13 +33,47 @@ Considerando a necessidade de suplementar a despesa estimada anteriormente, para
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>1.875.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.465.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.1.5</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>1.400.000,00</p></td></tr><tr><td><p>6.3.1.5.01</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>1.400.000,00</p></td></tr><tr><td><p>6.3.1.5.01.01</p></td><td><p>SUBVENÇÕES</p></td><td><p>1.400.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>410.000,00</p></td></tr><tr><td><p>6.3.2.2</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>300.000,00</p></td></tr><tr><td><p>6.3.2.2.01</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>300.000,00</p></td></tr><tr><td><p>6.3.2.2.01.01</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>300.000,00</p></td></tr><tr><td><p>6.3.2.4</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>110.000,00</p></td></tr><tr><td><p>6.3.2.4.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>110.000,00</p></td></tr><tr><td><p>6.3.2.4.01.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>110.000,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>1.875.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 1.875.000,00 |
+| 6.3.1 | DESPESAS CORRENTES | 1.465.000,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 65.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 65.000,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 65.000,00 |
+| 6.3.1.5 | TRANSFERÊNCIAS CORRENTES | 1.400.000,00 |
+| 6.3.1.5.01 | TRANSFERÊNCIAS CORRENTES | 1.400.000,00 |
+| 6.3.1.5.01.01 | SUBVENÇÕES | 1.400.000,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 410.000,00 |
+| 6.3.2.2 | EMPRÉSTIMOS CONCEDIDOS | 300.000,00 |
+| 6.3.2.2.01 | EMPRÉSTIMOS CONCEDIDOS | 300.000,00 |
+| 6.3.2.2.01.01 | EMPRÉSTIMOS CONCEDIDOS | 300.000,00 |
+| 6.3.2.4 | TRANSFERÊNCIAS DE CAPITAL | 110.000,00 |
+| 6.3.2.4.01 | TRANSFERÊNCIAS DE CAPITAL | 110.000,00 |
+| 6.3.2.4.01.01 | TRANSFERÊNCIAS DE CAPITAL | 110.000,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 1.875.000,00 |  |
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
 ANULAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>1.875.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.875.000,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>PESSOAL E ENCARGOS</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>PESSOAL E ENCARGOS</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.1.1.01.03</p></td><td><p>BENEFICIOS A PESSOAL</p></td><td><p>65.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>1.560.000,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>40.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>40.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>1.520.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>1.160.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>DIÁRIAS</p></td><td><p>200.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>PASSAGENS</p></td><td><p>160.000,00</p></td></tr><tr><td><p>6.3.1.4</p></td><td><p>FINANCEIRAS</p></td><td><p>250.000,00</p></td></tr><tr><td><p>6.3.1.4.01</p></td><td><p>FINANCEIRAS</p></td><td><p>250.000,00</p></td></tr><tr><td><p>6.3.1.4.01.02</p></td><td><p>SERVIÇOS BANCÁRIOS</p></td><td><p>250.000,00</p></td></tr><tr><td><p>TOTAL DAS ANULAÇÕES</p></td><td><p>1.875.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 1.875.000,00 |
+| 6.3.1 | DESPESAS CORRENTES | 1.875.000,00 |
+| 6.3.1.1 | PESSOAL E ENCARGOS | 65.000,00 |
+| 6.3.1.1.01 | PESSOAL E ENCARGOS | 65.000,00 |
+| 6.3.1.1.01.03 | BENEFICIOS A PESSOAL | 65.000,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 1.560.000,00 |
+| 6.3.1.3.01 | MATERIAL DE CONSUMO | 40.000,00 |
+| 6.3.1.3.01.01 | MATERIAL DE CONSUMO | 40.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 1.520.000,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 1.160.000,00 |
+| 6.3.1.3.02.03 | DIÁRIAS | 200.000,00 |
+| 6.3.1.3.02.04 | PASSAGENS | 160.000,00 |
+| 6.3.1.4 | FINANCEIRAS | 250.000,00 |
+| 6.3.1.4.01 | FINANCEIRAS | 250.000,00 |
+| 6.3.1.4.01.02 | SERVIÇOS BANCÁRIOS | 250.000,00 |
+| TOTAL DAS ANULAÇÕES | 1.875.000,00 |  |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

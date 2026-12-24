@@ -23,7 +23,11 @@ O AUDITOR-FISCAL DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhes
 
 **Art. 1º** Habilitada de maneira definitiva no Programa Mais Leite Saudável a seguinte pessoa jurídica:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Empresarial:</p></td>      <td rowspan="1" colspan="1"><p>A M C LATICÍNIO LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>      <td rowspan="1" colspan="1"><p>07.136.639/0001-48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo MAPA:</p></td>      <td rowspan="1" colspan="1"><p>21052.009674/2020-96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo de execução:</p></td>      <td rowspan="1" colspan="1"><p>01/09/2020 a 28/02/2023</p></td>     </tr>    </tbody>   </table>
+| Nome Empresarial: | A M C LATICÍNIO LTDA |
+| --- | --- |
+| CNPJ: | 07.136.639/0001-48 |
+| Processo MAPA: | 21052.009674/2020-96 |
+| Prazo de execução: | 01/09/2020 a 28/02/2023 |
 
 **Art. 2º** Cessada a vigência da habilitação provisória, estando convalidados os seus efeitos.
 

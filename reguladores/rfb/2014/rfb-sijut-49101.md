@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49101/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49101/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49101"
-sha256_texto: "380269d986fc3f2a6ed7726c42d88cc3d979518c300de4dd94f46c71b1ee506a"
+sha256_texto: "f2197d67ac4bc9a06ce91bc7e9f929739910fd62ccf331551ba2bc2d6d6980df"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 1, de 7 de janeiro de 2014
@@ -25,6 +25,8 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1.Autorizar o fornecimento de 60.300(sessenta mil e trezentos) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidades </p>    </td>   </tr>   <tr>    <td>    <p>BLACK &amp; WHITE </p>    </td>    <td>    <p>Caixas de 6 garrafas de    1.000 ml, 40 GL, idade até 8 anos</p>    </td>    <td>    <p>60.300 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| BLACK &amp; WHITE | Caixas de 6 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 60.300 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

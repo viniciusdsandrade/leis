@@ -29,4 +29,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>NO_PROPOSTA</p></td><td><p>VALOR_PROPOSTA</p></td><td><p>CÓDIGO_EMENDA</p></td><td><p>VALOR_PARLAMENTAR</p></td><td><p>FUNCIONAL_PROGRAMÁTICA</p></td></tr><tr><td><p>AC</p></td><td><p>JORDÃO</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000285179201900</p></td><td><p>1.712,00</p></td><td><p>29140007</p></td><td><p>1.712,00</p></td><td><p>1030120152E890012</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CÓDIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AC | JORDÃO | FUNDO MUNICIPAL DE SAÚDE | 36000285179201900 | 1.712,00 | 29140007 | 1.712,00 | 1030120152E890012 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64405/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64405/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64405"
-sha256_texto: "0d2b754cf50943a6a278a65dd9462d718aece32f45108a54a4f2b8bbd6369b3a"
+sha256_texto: "9fc45b0b7ca1f5d9aa3087bccd2d842700d85a72fecd69e64bace0c198750234"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 83, de 20 de maio de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro nos artigos 27, IV, 31 e 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VISÃO  			SERVIÇOS MÉDICOS LTDA</p>  		</td>  		<td>  			<p>11.411.842/0001-52</p>  		</td>  		<td>  			<p>19515.720435/2015-97</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| VISÃO SERVIÇOS MÉDICOS LTDA | 11.411.842/0001-52 | 19515.720435/2015-97 |
 
 **Art. 2º** A presente baixa de ofício baseia-se em informação do órgão de registro competente – Junta Comercial do Estado de São Paulo, no qual o registro foi cancelado, em face de documento datado de 24/02/2012, protocolizado sob o nº 068.133/12-1.
 

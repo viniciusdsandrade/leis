@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431870</p></td>      <td rowspan="1" colspan="1"><p>SAO LEOPOLDO</p></td>      <td rowspan="1" colspan="1"><p>CLÍNICA DE HEMODIÁLISE SÃO LEOPOLDO</p></td>      <td rowspan="1" colspan="1"><p>2229374</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>200007</p></td>      <td rowspan="1" colspan="1"><p>15.06- ATENÇÃO ESPECIALIZADA EM DRC NOS ESTÁGIOS 4 E 5 PRÉ-DIALÍTICO</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431870 | SAO LEOPOLDO | CLÍNICA DE HEMODIÁLISE SÃO LEOPOLDO | 2229374 | MUNICIPAL | 200007 | 15.06- ATENÇÃO ESPECIALIZADA EM DRC NOS ESTÁGIOS 4 E 5 PRÉ-DIALÍTICO |

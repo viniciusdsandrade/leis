@@ -71,4 +71,21 @@ RELAÇÃO / QUANTIDADE DE MERCADORIAS IMPORTADAS E ARMAZENADAS
 
 PREVISÃO
 
-<table><tbody><tr><td> <p> <strong>PRODUTO</strong></p> </td> <td> <p><strong>ARMAZENAMENTO EM TONELADAS</strong></p> </td> </tr><tr><td> <p>KCL</p> </td> <td> <p>100.000</p> </td> </tr><tr><td> <p>SULFATO AMONIA</p> </td> <td> <p>20.000</p> </td> </tr><tr><td> <p>SSP 19%</p> </td> <td> <p>30.000</p> </td> </tr><tr><td> <p>SSP 18%</p> </td> <td> <p>30.000</p> </td> </tr><tr><td> <p>SSP 20%</p> </td> <td> <p>30.000</p> </td> </tr><tr><td> <p>FOSFATO NATURAL 28%</p> </td> <td> <p>30.000</p> </td> </tr><tr><td> <p>FOSFATO NATURAL 30%</p> </td> <td> <p>30.000</p> </td> </tr><tr><td> <p>FOSFATO NATURAL 32,5%</p> </td> <td> <p>30.000</p> </td> </tr><tr><td> <p>TSP (TRIPLO)</p> </td> <td> <p>15.000</p> </td> </tr><tr><td> <p>NP 11-44</p> </td> <td> <p>20.000</p> </td> </tr><tr><td> <p>MAP 10-50</p> </td> <td> <p>20.000</p> </td> </tr><tr><td> <p>MAP 12-52</p> </td> <td> <p>30.000</p> </td> </tr><tr><td> <p>MAP 11-52</p> </td> <td> <p>30.000</p> </td> </tr><tr><td> <p>NP 33-03</p> </td> <td> <p>15.000</p> </td> </tr><tr><td> <p>NPK 21-01-21</p> </td> <td> <p>20.000</p> </td> </tr><tr><td> <p>UREIA</p> </td> <td> <p>20.000</p> </td> </tr></tbody></table>
+| **PRODUTO** | **ARMAZENAMENTO EM TONELADAS** |
+| --- | --- |
+| KCL | 100.000 |
+| SULFATO AMONIA | 20.000 |
+| SSP 19% | 30.000 |
+| SSP 18% | 30.000 |
+| SSP 20% | 30.000 |
+| FOSFATO NATURAL 28% | 30.000 |
+| FOSFATO NATURAL 30% | 30.000 |
+| FOSFATO NATURAL 32,5% | 30.000 |
+| TSP (TRIPLO) | 15.000 |
+| NP 11-44 | 20.000 |
+| MAP 10-50 | 20.000 |
+| MAP 12-52 | 30.000 |
+| MAP 11-52 | 30.000 |
+| NP 33-03 | 15.000 |
+| NPK 21-01-21 | 20.000 |
+| UREIA | 20.000 |

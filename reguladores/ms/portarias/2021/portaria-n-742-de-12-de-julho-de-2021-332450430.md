@@ -37,7 +37,25 @@ CORAÇÃO: 24.11
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 01 MG 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Marconi de Oliveira Ruas, cirurgião cardiovascular, CRM 27212 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Dielson Teixeira Sampaio, cirurgião cardiovascular, CRM 11872 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Claudio Azevedo Salles, cirurgião cardiovascular, CRM 5311 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Manoel Domingos de Carvalho Oliveira, cardiologista, CRM 16683 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Fábio Ávila Tofani, cardiologista, CRM 28715 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: João Batista Gusmão, cardiologista, CRM 18005 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Tânia Felix Lorenzato Fonsexa, cardiologista, CRM 23575 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Maria Costa Neves Santos, cardiologista, CRM 50220 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII - membro: Charles Simão Filho, cirurgião cardiovascular, CRM 16151 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 01 MG 02
+
+II - responsável técnico: Marconi de Oliveira Ruas, cirurgião cardiovascular, CRM 27212 - MG;
+
+III - membro: Dielson Teixeira Sampaio, cirurgião cardiovascular, CRM 11872 - MG;
+
+VI - membro: Claudio Azevedo Salles, cirurgião cardiovascular, CRM 5311 - MG;
+
+X - membro: Manoel Domingos de Carvalho Oliveira, cardiologista, CRM 16683 - MG;
+
+XII - membro: Fábio Ávila Tofani, cardiologista, CRM 28715 - MG;
+
+XIII - membro: João Batista Gusmão, cardiologista, CRM 18005 - MG;
+
+XV - membro: Tânia Felix Lorenzato Fonsexa, cardiologista, CRM 23575 - MG;
+
+XVI - membro: Maria Costa Neves Santos, cardiologista, CRM 50220 - MG;
+
+XVIII - membro: Charles Simão Filho, cirurgião cardiovascular, CRM 16151 - MG.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada no art. 3º da Portaria SAES/MS nº 1.310, de 12 de novembro de 2019, publicada no Diário Oficial da União nº 223, de 19 de novembro de 2019, Seção 1, página 179, o membro a seguir:
 
@@ -45,7 +63,9 @@ CORAÇÃO: 24.11
 
 ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 19 AL 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Artur Gomes Neto, cirurgião torácico, CRM 2503 - AL.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 19 AL 01
+
+II - membro: Artur Gomes Neto, cirurgião torácico, CRM 2503 - AL.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada no art. 16 da Portaria SAS/MS nº 601, de 20 de maio de 2019, publicada no Diário Oficial da União nº 99, de 24 de maio de 2019, Seção 1, páginas 57, 58 e 59, os membros a seguir:
 
@@ -53,7 +73,11 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 09 SP 60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Fabiola Lucia Padovan, nefrologista pediatrica, CRM 128450 - SP.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Flávio Jota de Paula, nefrologista, CRM 30612 - SP;</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 09 SP 60
+
+X - membro: Fabiola Lucia Padovan, nefrologista pediatrica, CRM 128450 - SP.
+
+XI - membro: Flávio Jota de Paula, nefrologista, CRM 30612 - SP;
 
 **Art. 4º** Fica excluído da equipe de transplante habilitada no art. 7º da Portaria SAES/MS nº 1.101, de 18 de setembro de 2019, publicada no Diário Oficial da União nº 184, de 23 de setembro de 2019, Seção 1, página 80, o membro a seguir:
 
@@ -61,7 +85,9 @@ CORAÇÃO: 24.11
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 19 RJ 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Jefferson Cavalcanti Chaves, cirurgião cardiovascular, CRM 5200690350 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 19 RJ 32
+
+II - responsável técnico: Jefferson Cavalcanti Chaves, cirurgião cardiovascular, CRM 5200690350 - RJ.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

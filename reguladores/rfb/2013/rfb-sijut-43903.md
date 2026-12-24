@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43903/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43903/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43903"
-sha256_texto: "f5f22b4399ca16ef4e89ac9711cdac5bc1126a75abb702848c475bf8fb579b04"
+sha256_texto: "8428a85a7a19bab4adb53cfd5411ce98676ce5346593cbe711950ef4e311f0f0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 60, de 15 de julho de 2013
@@ -27,7 +27,16 @@ INSCRITO NO REGISTRO ESPECIAL sob nº 08125/033, como PRODUTOR/ENGARRAFADOR, o e
 
 Este Ato Declaratório Executivo autoriza o estabelecimento acima descrito a engarrafar os seguintes produtos:
 
-<table>   <tr>    <td>    <p>PRODUTO </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>TIPO DE RECIPIENTE </p>    </td>    <td>    <p>CAPACIDADE </p>    </td>   </tr>   <tr>    <td>    <p>Aguardente de Cana </p>    </td>    <td>    <p>Coroada </p>    </td>    <td>    <p>Vidro não retornável </p>    </td>    <td>    <p>500 ml </p>    </td>   </tr>   <tr>    <td>    <p>Aguardente de Cana </p>    </td>    <td>    <p>Coroada </p>    </td>    <td>    <p>Vidro retornável </p>    </td>    <td>    <p>960 ml </p>    </td>   </tr>   <tr>    <td>    <p>Cachaça Envelhecida </p>    </td>    <td>    <p>Terra Nossa </p>    </td>    <td>    <p>Vidro não retornável </p>    </td>    <td>    <p>700 ml </p>    </td>   </tr>   <tr>    <td>    <p>Bebida Alc. Mista Limão </p>    </td>    <td>    <p>Coroada </p>    </td>    <td>    <p>Vidro não retornável </p>    </td>    <td>    <p>700 ml </p>    </td>   </tr>   <tr>    <td>    <p>Bebida Alc. Mista Canela </p>    </td>    <td>    <p>Coroada </p>    </td>    <td>    <p>Vidro não retornável </p>    </td>    <td>    <p>700 ml </p>    </td>   </tr>   <tr>    <td>    <p>Bebida Alc. Mista Morango </p>    </td>    <td>    <p>Coroada </p>    </td>    <td>    <p>Vidro não retornável </p>    </td>    <td>    <p>700 ml </p>    </td>   </tr>   <tr>    <td>    <p>Bebida Alc. Mista Abacaxi </p>    </td>    <td>    <p>Coroada </p>    </td>    <td>    <p>Vidro não retornável </p>    </td>    <td>    <p>700 ml </p>    </td>   </tr>   <tr>    <td>    <p>Bebida Alc. Mista Maracujá </p>    </td>    <td>    <p>Coroada </p>    </td>    <td>    <p>Vidro não retornável </p>    </td>    <td>    <p>700 ml </p>    </td>   </tr>  </table>
+| PRODUTO | MARCA COMERCIAL | TIPO DE RECIPIENTE | CAPACIDADE |
+| --- | --- | --- | --- |
+| Aguardente de Cana | Coroada | Vidro não retornável | 500 ml |
+| Aguardente de Cana | Coroada | Vidro retornável | 960 ml |
+| Cachaça Envelhecida | Terra Nossa | Vidro não retornável | 700 ml |
+| Bebida Alc. Mista Limão | Coroada | Vidro não retornável | 700 ml |
+| Bebida Alc. Mista Canela | Coroada | Vidro não retornável | 700 ml |
+| Bebida Alc. Mista Morango | Coroada | Vidro não retornável | 700 ml |
+| Bebida Alc. Mista Abacaxi | Coroada | Vidro não retornável | 700 ml |
+| Bebida Alc. Mista Maracujá | Coroada | Vidro não retornável | 700 ml |
 
 De acordo com o artigo 8º da IN SRF nº 504, a empresa fica obrigada a encaminhar a esta Delegacia cópia dos documentos das alterações ocorridas nos elementos constantes do Art. 4º, no prazo de 30 dias, contados da data de sua efetivação, bem como continuar atendendo a todos os requisitos que condicionaram a concessão do Registo Especial, sob pena de suspensão ou cancelamento do mesmo.
 

@@ -45,4 +45,12 @@ Tesoureiro
 
 CONSELHO FEDERAL DE MEDICINA - 1ª Reformulação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita</p></td>      <td rowspan="1" colspan="1"><p>Situação anterior (R$)</p></td>      <td rowspan="1" colspan="1"><p>Situação atual (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>200.624.989,00</p></td>      <td rowspan="1" colspan="1"><p>200.624.989,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>51.070.801,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de receitas</p></td>      <td rowspan="1" colspan="1"><p>200.624.989,00</p></td>      <td rowspan="1" colspan="1"><p>251.695.790,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas</p></td>      <td rowspan="1" colspan="1"><p>Situação anterior (R$)</p></td>      <td rowspan="1" colspan="1"><p>Situação atual (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>188.712.909,00</p></td>      <td rowspan="1" colspan="1"><p>196.532.135,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>11.912.080,00</p></td>      <td rowspan="1" colspan="1"><p>55.163.655,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total das despesas</p></td>      <td rowspan="1" colspan="1"><p>200.624.989,00</p></td>      <td rowspan="1" colspan="1"><p>251.695.790,00</p></td>     </tr>    </tbody>   </table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 200.624.989,00 | 200.624.989,00 |
+| Receitas de capital |  | 51.070.801,00 |
+| Total de receitas | 200.624.989,00 | 251.695.790,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 188.712.909,00 | 196.532.135,00 |
+| Despesas de capital | 11.912.080,00 | 55.163.655,00 |
+| Total das despesas | 200.624.989,00 | 251.695.790,00 |

@@ -83,4 +83,62 @@ b) a expressão "Procedimento autorizado pelo Protocolo ICMS 73, de 4 de julho d
 
 ANEXO ÚNICO - ESTABELECIMENTO REMETENTE
 
-<table><tr><td>     <p>             1 - FILIAL GURUPI       </p><p></p>                <p>             BENGE ALIMENTOS S.A.       </p><p></p>                <p>             CNPJ    84.046.101/0470-76       </p><p></p>                <p>             I.    E. 29.378.793-0       </p><p></p>                <p>             Rodovia    TO-280, km-0, s/nº, Zona Rural       </p><p></p>                <p>             GURUPI – TO       </p><p></p>               </td>   </tr><tr><td>     <p>             2 - FILIAL PEDRO    AFONSO       </p><p></p>                <p>             BENGE ALIMENTOS S.A.       </p><p></p>                <p>             CNPJ    84.046.101/0185-64       </p><p></p>                <p>             I.    E. 29.052.228-5       </p><p></p>                <p>             Rodovia    TO-010, km-2, s/nº, Sala 1, Zona Rural       </p><p></p>                <p>             PEDRO AFONSO - TO       </p><p></p>               </td>   </tr><tr><td>     <p>             3 - FILIAL CAMPOS    LINDOS       </p><p></p>                <p>             BENGE ALIMENTOS S.A.       </p><p></p>                <p>             CNPJ    84.046.101/0404-97       </p><p></p>                <p>             I.    E. 29.089.403-4       </p><p></p>                <p>             Fazenda    Panambi Serra do Centro, s/nº, Zona Rural       </p><p></p>                <p>             CAMPOS LINDOS - TO       </p><p></p>               </td>   </tr><tr><td>     <p>             4 - FILIAL PORTO    NACIOANL       </p><p></p>                <p>             BENGE ALIMENTOS S.A.       </p><p></p>                <p>             CNPJ    84.046.101/0459-60       </p><p></p>                <p>             I.    E. 29.373.024-0       </p><p></p>                <p>             Rodovia    TO-050, KM-1, Zona Rural       </p><p></p>                <p>             PORTO NACIONAL - TO       </p><p></p>               </td>   </tr><tr><td>     <p>             5 - FILIAL GUARAÍ       </p><p></p>                <p>             BENGE ALIMENTOS S.A.       </p><p></p>                <p>             CNPJ    84.046.101/0480-48       </p><p></p>                <p>             I.    E. 29.381.001-0       </p><p></p>                <p>             Rodovia    BR-153, KM-347, Zona Rural       </p><p></p>                <p>             GUARAÍ – TO       </p><p></p>               </td>   </tr></table>
+1 - FILIAL GURUPI
+
+BENGE ALIMENTOS S.A.
+
+CNPJ 84.046.101/0470-76
+
+I. E. 29.378.793-0
+
+Rodovia TO-280, km-0, s/nº, Zona Rural
+
+GURUPI – TO
+
+2 - FILIAL PEDRO AFONSO
+
+BENGE ALIMENTOS S.A.
+
+CNPJ 84.046.101/0185-64
+
+I. E. 29.052.228-5
+
+Rodovia TO-010, km-2, s/nº, Sala 1, Zona Rural
+
+PEDRO AFONSO - TO
+
+3 - FILIAL CAMPOS LINDOS
+
+BENGE ALIMENTOS S.A.
+
+CNPJ 84.046.101/0404-97
+
+I. E. 29.089.403-4
+
+Fazenda Panambi Serra do Centro, s/nº, Zona Rural
+
+CAMPOS LINDOS - TO
+
+4 - FILIAL PORTO NACIOANL
+
+BENGE ALIMENTOS S.A.
+
+CNPJ 84.046.101/0459-60
+
+I. E. 29.373.024-0
+
+Rodovia TO-050, KM-1, Zona Rural
+
+PORTO NACIONAL - TO
+
+5 - FILIAL GUARAÍ
+
+BENGE ALIMENTOS S.A.
+
+CNPJ 84.046.101/0480-48
+
+I. E. 29.381.001-0
+
+Rodovia BR-153, KM-347, Zona Rural
+
+GUARAÍ – TO

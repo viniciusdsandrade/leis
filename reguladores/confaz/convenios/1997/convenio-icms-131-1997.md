@@ -103,7 +103,13 @@ O item 8 do Manual de Orientação do Convênio ICMS 57/95, de 28 de junho de 19
 
 8.1. - O arquivo deverá ser composto pelos seguintes conjuntos de registros, classificados na ordem abaixo:
 
-<table><tr><td>               <p>      Tipos de     </p>     <p>      Registros     </p>    </td>    <td>               <p>      Posições de     </p>     <p>      Classificação     </p>    </td>    <td>               <p>      A/D     </p>    </td>    <td>               <p>      Denominação dos Campos     </p>     <p>      de Classificação     </p>    </td>    <td>               <p>      Observações     </p>    </td>   </tr><tr><td>               <p>      10     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>               <p>      1º registro     </p>    </td>   </tr><tr><td>               <p>      11     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr><tr><td>               <p>      50, 51, 53,     </p>     <p>      54*, 55, 60,     </p>     <p>      61, 70 e 71     </p>    </td>    <td>               <p>      1 a 2     </p>     <p>      31 a 38     </p>     <p>     </p>    </td>    <td>               <p>      A     </p>     <p>      A     </p>    </td>    <td>               <p>      Tipo     </p>     <p>      Data     </p>    </td>    <td>               <p>      * no tipo 54 o campo data está nas posições de classificação 17 a 24     </p>    </td>   </tr><tr><td>               <p>      75     </p>    </td>    <td>               <p>      3 a 16     </p>     <p>      17 a 26     </p>    </td>    <td>               <p>      A     </p>     <p>      A     </p>    </td>    <td>               <p>      CGC/MF     </p>     <p>      Código do Produto     </p>    </td>    <td>               <p>     </p>    </td>   </tr><tr><td>               <p>      90     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>               <p>      Últimos registros     </p>    </td>   </tr></table>
+| Tipos de<br>Registros | Posições de<br>Classificação | A/D | Denominação dos Campos<br>de Classificação | Observações |
+| --- | --- | --- | --- | --- |
+| 10 |  |  |  | 1º registro |
+| 11 |  |  |  |  |
+| 50, 51, 53,<br>54\*, 55, 60,<br>61, 70 e 71 | 1 a 2<br>31 a 38 | A<br>A | Tipo<br>Data | \* no tipo 54 o campo data está nas posições de classificação 17 a 24 |
+| 75 | 3 a 16<br>17 a 26 | A<br>A | CGC/MF<br>Código do Produto |  |
+| 90 |  |  |  | Últimos registros |
 
 8.2. - A indicação "A/D" significa "ascendente/descendente"."
 
@@ -115,7 +121,13 @@ O subitem 9.1.2 do Manual de Orientação do Convênio ICMS 57/95, de 28 de junh
 
 Tabela de Finalidades da Apresentação do Arquivo Magnético
 
-<table><tr><td>               <p>      Código     </p>    </td>    <td>               <p>      Descrição do padrão     </p>    </td>   </tr><tr><td>               <p>      1     </p>    </td>    <td>               <p>      Normal     </p>    </td>   </tr><tr><td>               <p>      2     </p>    </td>    <td>               <p>      Retificação total de arquivo: substituição total de informações prestadas pelo contribuinte referentes a este período     </p>    </td>   </tr><tr><td>               <p>      3     </p>    </td>    <td>               <p>      Retificação aditiva de arquivo: acréscimo de informação não incluída em arquivos já apresentados     </p>    </td>   </tr><tr><td>               <p>      4     </p>    </td>    <td>               <p>      Retificação corretiva de arquivo: substituição de informação relativa a documento já informado     </p>    </td>   </tr><tr><td>               <p>      5     </p>    </td>    <td>               <p>      Desfazimento: arquivo de informação referente a desfazimento de negócio. Neste caso, o arquivo deverá conter, além dos registros tipo 10 e tipo 90, apenas os registros referentes as operações/prestações não efetivadas".     </p>    </td>   </tr></table>
+| Código | Descrição do padrão |
+| --- | --- |
+| 1 | Normal |
+| 2 | Retificação total de arquivo: substituição total de informações prestadas pelo contribuinte referentes a este período |
+| 3 | Retificação aditiva de arquivo: acréscimo de informação não incluída em arquivos já apresentados |
+| 4 | Retificação corretiva de arquivo: substituição de informação relativa a documento já informado |
+| 5 | Desfazimento: arquivo de informação referente a desfazimento de negócio. Neste caso, o arquivo deverá conter, além dos registros tipo 10 e tipo 90, apenas os registros referentes as operações/prestações não efetivadas". |
 
 Cláusula quarta
 
@@ -125,7 +137,17 @@ O item 10 do Manual de Orientação do Convênio ICMS 57/95, de 28 de junho de 1
 
 Dados Complementares do Informante
 
-<table><tr><td>               <p>      Nº     </p>    </td>    <td>               <p>      Denominação do Campo     </p>    </td>    <td>               <p>      Conteúdo     </p>    </td>    <td>               <p>      Tamanho     </p>    </td>    <td colspan="3">               <p>      Posição     </p>     <p>     </p>    </td>    <td>               <p>      Formato     </p>    </td>   </tr><tr><td>               <p>      01     </p>    </td>    <td>               <p>      Tipo     </p>    </td>    <td>               <p>      "11"     </p>    </td>    <td>               <p>      02     </p>    </td>    <td>               <p>      1     </p>    </td>    <td>               <p>      2     </p>    </td>    <td colspan="2">               <p>      N     </p>    </td>   </tr><tr><td>               <p>      02     </p>    </td>    <td>               <p>      Logradouro     </p>    </td>    <td>               <p>      Logradouro     </p>    </td>    <td>               <p>      34     </p>    </td>    <td>               <p>      3     </p>    </td>    <td>               <p>      36     </p>    </td>    <td colspan="2">               <p>      X     </p>    </td>   </tr><tr><td>               <p>      03     </p>    </td>    <td>               <p>      Número     </p>    </td>    <td>               <p>      Número     </p>    </td>    <td>               <p>      5     </p>    </td>    <td>               <p>      37     </p>    </td>    <td>               <p>      41     </p>    </td>    <td colspan="2">               <p>      N     </p>    </td>   </tr><tr><td>               <p>      04     </p>    </td>    <td>               <p>      Complemento     </p>    </td>    <td>               <p>      Complemento     </p>    </td>    <td>               <p>      22     </p>    </td>    <td>               <p>      42     </p>    </td>    <td>               <p>      63     </p>    </td>    <td colspan="2">               <p>      X     </p>    </td>   </tr><tr><td>               <p>      05     </p>    </td>    <td>               <p>      Bairro     </p>    </td>    <td>               <p>      Bairro     </p>    </td>    <td>               <p>      15     </p>    </td>    <td>               <p>      64     </p>    </td>    <td>               <p>      78     </p>    </td>    <td colspan="2">               <p>      X     </p>    </td>   </tr><tr><td>               <p>      06     </p>    </td>    <td>               <p>      CEP     </p>    </td>    <td>               <p>      Código de Endereçamento Postal     </p>    </td>    <td>               <p>      8     </p>    </td>    <td>               <p>      79     </p>    </td>    <td>               <p>      86     </p>    </td>    <td colspan="2">               <p>      N     </p>    </td>   </tr><tr><td>               <p>      07     </p>    </td>    <td>               <p>      Nome do Contato     </p>    </td>    <td>               <p>      Pessoa responsável para contatos     </p>    </td>    <td>               <p>      28     </p>    </td>    <td>               <p>      87     </p>    </td>    <td>               <p>      114     </p>    </td>    <td colspan="2">               <p>      X     </p>    </td>   </tr><tr><td>               <p>      08     </p>    </td>    <td>               <p>      Telefone     </p>    </td>    <td>               <p>      Número dos telefones para contatos     </p>    </td>    <td>               <p>      12     </p>    </td>    <td>               <p>      115     </p>    </td>    <td>               <p>      126     </p>    </td>    <td colspan="2">               <p>      N     </p>    </td>   </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="3">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"11"</td><td>02</td><td>1</td><td>2</td><td colspan="2">N</td></tr>
+<tr><td>02</td><td>Logradouro</td><td>Logradouro</td><td>34</td><td>3</td><td>36</td><td colspan="2">X</td></tr>
+<tr><td>03</td><td>Número</td><td>Número</td><td>5</td><td>37</td><td>41</td><td colspan="2">N</td></tr>
+<tr><td>04</td><td>Complemento</td><td>Complemento</td><td>22</td><td>42</td><td>63</td><td colspan="2">X</td></tr>
+<tr><td>05</td><td>Bairro</td><td>Bairro</td><td>15</td><td>64</td><td>78</td><td colspan="2">X</td></tr>
+<tr><td>06</td><td>CEP</td><td>Código de Endereçamento Postal</td><td>8</td><td>79</td><td>86</td><td colspan="2">N</td></tr>
+<tr><td>07</td><td>Nome do Contato</td><td>Pessoa responsável para contatos</td><td>28</td><td>87</td><td>114</td><td colspan="2">X</td></tr>
+<tr><td>08</td><td>Telefone</td><td>Número dos telefones para contatos</td><td>12</td><td>115</td><td>126</td><td colspan="2">N</td></tr>
+</table>
 
 Cláusula quinta
 

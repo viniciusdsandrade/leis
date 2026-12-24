@@ -29,4 +29,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>SP</p></td><td><p>BERNARDINO DE CAMPOS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE BERNARDINO DE CAMPOS-SP</p></td><td><p>36000303652202000</p></td><td><p>41320002</p></td><td><p>300.000,00</p></td><td><p>300.000,00</p></td><td><p>1030150192E890035</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | BERNARDINO DE CAMPOS | FUNDO MUNICIPAL DE SAUDE DE BERNARDINO DE CAMPOS-SP | 36000303652202000 | 41320002 | 300.000,00 | 300.000,00 | 1030150192E890035 |

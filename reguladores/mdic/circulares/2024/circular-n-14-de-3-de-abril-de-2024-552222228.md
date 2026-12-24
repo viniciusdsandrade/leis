@@ -21,7 +21,9 @@ A SECRETÁRIA DE COMÉRCIO EXTERIOR, DO MINISTÉRIO DESENVOLVIMENTO, INDÚSTRIA,
 
 1\. Tornar públicos os novos prazos que servirão de parâmetro para o restante da referida revisão, iniciada pela Circular SECEX nº 45, de 26 de outubro de 2023, publicada em 27 de outubro de 2023, tendo em vista a divulgação da Nota Técnica de fatos essenciais SEI nº 449/2024/MDIC em 27 de março de 2024, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disposição legal - Decreto nº 8.058, de 2013</p></td>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Datas previstas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 62</p></td>      <td rowspan="1" colspan="1"><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td>      <td rowspan="1" colspan="1"><p>16/04/2024</p></td>     </tr>    </tbody>   </table>
+| Disposição legal - Decreto nº 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 16/04/2024 |
 
 2\. Prorrogar por até 3 meses, a partir de 27 de abril de 2024, o prazo para conclusão da revisão mencionada no caput, iniciada por intermédio da Circular SECEX nº 45, de 26 de outubro de 2023, publicada no Diário Oficial da União - D.O.U. de 27 de outubro de 2023, nos termos dos arts. 5º e 128 do Decreto nº 8.058, de 26 de julho de 2013.
 

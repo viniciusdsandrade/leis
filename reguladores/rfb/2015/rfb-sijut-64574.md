@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64574/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64574/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64574"
-sha256_texto: "e2c028ccdf55890ef0bf78932f4a315b66c6a53f9fde86ceff6ec335fa24625a"
+sha256_texto: "22d6897d5fe247739b8fbbbe9c41ff82fd0b00bfc2563f64bdd8fca45ab2bed2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 336, de 22 de maio de 2015
@@ -27,13 +27,37 @@ Declarar BAIXADAS de ofício as inscrições abaixo, no Cadastro Nacional de Pes
 
 A declaração de baixa baseia-se na ausência de regularização cadastral e pelo não atendimento do edital de intimação publicado no DOU, nos termos do § 2º do art. 29 da IN supracitada, sendo constatada a inexistência de fato dos contribuintes de acordo com a alínea “a” do inciso II do artigo 27 daquela IN, devido a não comprovação de que disponham de patrimônio e capacidade operacional necessários à realização de seu objeto, ou, de acordo com a alínea “b” do inciso II do artigo 27 da IN, devido a não localização no endereço constante do CNPJ, bem como a não localização dos integrantes do seu QSA, seu representante no CNPJ e seu preposto, ou, de acordo com a alínea “c” do inciso II do artigo 27 da mesma IN, devido se encontrarem com as atividades paralisadas, não sendo empresa domiciliada no Exterior, não tendo solicitado a baixa de sua inscrição e não tendo informado a paralisação temporária de suas atividades.
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 10803.720002/2015-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			EMPREITEIRA RIGIDEZ LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			05.279.268/0001-28</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Pela  			alínea “a”.</p>  		</td>  	</tr>  </table>
+PROCESSO N.º: 10803.720002/2015-11
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 10803.720001/2015-77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			RCI SOFTWARE E HARDWARE LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			08.227.325/0001-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Pela  			alínea “a”.</p>  		</td>  	</tr>  </table>
+CONTRIBUINTE: EMPREITEIRA RIGIDEZ LTDA
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 10803.720003/2015-66</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			MURANNO BRASIL MARKETING LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			09.198.025/0001-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Pela  			alínea “a”.</p>  		</td>  	</tr>  </table>
+CNPJ: 05.279.268/0001-28
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 19311.720008/2015-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			JURECE COMERCIO DE CONFECÇÕES LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			12.755.478/0001-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Pela  			alínea “b”.</p>  		</td>  	</tr>  </table>
+Pela alínea “a”.
+
+PROCESSO N.º: 10803.720001/2015-77
+
+CONTRIBUINTE: RCI SOFTWARE E HARDWARE LTDA
+
+CNPJ: 08.227.325/0001-13
+
+Pela alínea “a”.
+
+PROCESSO N.º: 10803.720003/2015-66
+
+CONTRIBUINTE: MURANNO BRASIL MARKETING LTDA - ME
+
+CNPJ: 09.198.025/0001-16
+
+Pela alínea “a”.
+
+PROCESSO N.º: 19311.720008/2015-03
+
+CONTRIBUINTE: JURECE COMERCIO DE CONFECÇÕES LTDA
+
+CNPJ: 12.755.478/0001-00
+
+Pela alínea “b”.
 
 Data de efeito a partir da publicação deste.
 

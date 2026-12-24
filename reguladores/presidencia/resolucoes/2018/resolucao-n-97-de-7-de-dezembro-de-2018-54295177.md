@@ -65,7 +65,33 @@ P3 - janeiro a dezembro de 2015.
 
 Quadro 1 - Montantes da medida antidumping definitiva recomendada
 
-<table><tr></tr><tr><td></td><td><p>Produtor/Exportador</p></td><td><p>Medida</p><p>Antidumping (US$/t)</p></td><td><p>Equivalente</p><p>Ad valorem</p></td></tr><tr><td><p>China</p></td><td><p>Grupo Baosteel:</p></td><td><p>77,72</p></td><td><p>13,9%</p></td></tr><tr><td></td><td><p>Baoshan Iron &amp; Steel Co., Ltd.</p></td><td></td><td></td></tr><tr><td></td><td><p>Shanghai Meishan Iron &amp; Steel Co., Ltd.</p></td><td></td><td></td></tr><tr><td></td><td><p>Guangdong Shaoguan Iron &amp; Steel Co., Ltd.</p></td><td></td><td></td></tr><tr><td></td><td><p>Xinjiang Bayi Iron &amp; Steel Co., Ltd.</p></td><td></td><td></td></tr><tr><td></td><td><p>Grupo Bengang:</p></td><td><p>44,08</p></td><td><p>7,9%</p></td></tr><tr><td></td><td><p>Bengang Steel Plates Co. Ltd.</p></td><td></td><td></td></tr><tr><td></td><td><p>Maanshan Iron &amp; Steel Company Ltd.</p></td><td><p>154,68</p></td><td><p>27,6%</p></td></tr><tr><td></td><td><p>Grupo Hesteel:</p></td><td><p>206,04</p></td><td><p>36,8%</p></td></tr><tr><td></td><td><p>Tangshan Iron &amp; Steel Group Co., Ltd.</p></td><td></td><td></td></tr><tr><td></td><td><p>Handan Iron &amp; Steel Group Co. Ltd.</p></td><td></td><td></td></tr><tr><td></td><td><p>Chengde Iron &amp; Steel Group Co. Ltd</p></td><td></td><td></td></tr><tr><td></td><td><p>Angang Steel Company Limited.</p></td><td><p>184,49</p></td><td><p>32,9%</p></td></tr><tr><td></td><td><p>Hunan Valin Lian Yuan Iron and Steel Co. Ltd.</p></td><td></td><td></td></tr><tr><td></td><td><p>Inner Mongolia Baotou Steel Union Co Ltd</p></td><td></td><td></td></tr><tr><td></td><td><p>Jiangyin Xingcheng Special Steel Works Co. Ltd</p></td><td></td><td></td></tr><tr><td></td><td><p>Qingdao Sino Steel Co. Ltd.</p></td><td></td><td></td></tr><tr><td></td><td><p>Rizhao Steel Holding Group Co., Ltd</p></td><td></td><td></td></tr><tr><td></td><td><p>Shenzhen Sm Parts Co Ltd</p></td><td></td><td></td></tr><tr><td></td><td><p>Shenzhou City Yuxin Metal Products Co.</p></td><td></td><td></td></tr><tr><td></td><td><p>Tangshan Ruiyin International Trade Co., Ltd.</p></td><td></td><td></td></tr><tr><td></td><td><p>Tangshan Yanshan Iron &amp; Steel Co., Ltd.</p></td><td></td><td></td></tr><tr><td></td><td><p>Demais Empresas</p></td><td><p>226,58</p></td><td><p>40,4%</p></td></tr><tr><td><p>Rússia</p></td><td><p>JSC Severstal</p></td><td><p>118,50</p></td><td><p>22,6%</p></td></tr><tr><td></td><td><p>Demais Empresas</p></td><td><p>207,43</p></td><td><p>39,5%</p></td></tr></table>
+|  | Produtor/Exportador | Medida<br>Antidumping (US$/t) | Equivalente<br>Ad valorem |
+| --- | --- | --- | --- |
+| China | Grupo Baosteel: | 77,72 | 13,9% |
+|  | Baoshan Iron &amp; Steel Co., Ltd. |  |  |
+|  | Shanghai Meishan Iron &amp; Steel Co., Ltd. |  |  |
+|  | Guangdong Shaoguan Iron &amp; Steel Co., Ltd. |  |  |
+|  | Xinjiang Bayi Iron &amp; Steel Co., Ltd. |  |  |
+|  | Grupo Bengang: | 44,08 | 7,9% |
+|  | Bengang Steel Plates Co. Ltd. |  |  |
+|  | Maanshan Iron &amp; Steel Company Ltd. | 154,68 | 27,6% |
+|  | Grupo Hesteel: | 206,04 | 36,8% |
+|  | Tangshan Iron &amp; Steel Group Co., Ltd. |  |  |
+|  | Handan Iron &amp; Steel Group Co. Ltd. |  |  |
+|  | Chengde Iron &amp; Steel Group Co. Ltd |  |  |
+|  | Angang Steel Company Limited. | 184,49 | 32,9% |
+|  | Hunan Valin Lian Yuan Iron and Steel Co. Ltd. |  |  |
+|  | Inner Mongolia Baotou Steel Union Co Ltd |  |  |
+|  | Jiangyin Xingcheng Special Steel Works Co. Ltd |  |  |
+|  | Qingdao Sino Steel Co. Ltd. |  |  |
+|  | Rizhao Steel Holding Group Co., Ltd |  |  |
+|  | Shenzhen Sm Parts Co Ltd |  |  |
+|  | Shenzhou City Yuxin Metal Products Co. |  |  |
+|  | Tangshan Ruiyin International Trade Co., Ltd. |  |  |
+|  | Tangshan Yanshan Iron &amp; Steel Co., Ltd. |  |  |
+|  | Demais Empresas | 226,58 | 40,4% |
+| Rússia | JSC Severstal | 118,50 | 22,6% |
+|  | Demais Empresas | 207,43 | 39,5% |
 
 **II.2 Nota Técnica nº 1/2018/COPOL/SUREC/SAIN/MF-DF**
 
@@ -229,13 +255,19 @@ II - a pedido de qualquer órgão da Administração Pública Federal direta.
 
 Quadro 2 - Quantidade importada do produto objeto em 2015 e em 2018
 
-<table><tr></tr><tr><td></td><td><p>2015</p><p>(P3)</p></td><td><p>Participação no total (2015)</p></td><td><p>2018</p><p>(jan-out)</p></td><td><p>Participação no total (2018)</p></td><td><p>Variação 2018-2015 (%)</p></td></tr><tr><td><p>Importações Investigadas (t)</p></td><td><p>319.411</p></td><td><p>72%</p></td><td><p>24.057</p></td><td><p>22%</p></td><td><p>- 91%</p></td></tr><tr><td><p>Importações Demais Origens (t)</p></td><td><p>123.581</p></td><td><p>28%</p></td><td><p>87.359</p></td><td><p>78%</p></td><td><p>- 15%</p></td></tr><tr><td><p>Importações</p><p>Totais (t)</p></td><td><p>442.992</p></td><td></td><td><p>111.415</p></td><td></td><td><p>- 70%</p></td></tr></table>
+|  | 2015<br>(P3) | Participação no total (2015) | 2018<br>(jan-out) | Participação no total (2018) | Variação 2018-2015 (%) |
+| --- | --- | --- | --- | --- | --- |
+| Importações Investigadas (t) | 319.411 | 72% | 24.057 | 22% | - 91% |
+| Importações Demais Origens (t) | 123.581 | 28% | 87.359 | 78% | - 15% |
+| Importações<br>Totais (t) | 442.992 |  | 111.415 |  | - 70% |
 
 25\. Seguindo a análise dos dados disponíveis no mesmo portal, o preço médio das importações investigadas aumentou 28,1% entre 2015 e 2018, conforme mostra o Quadro 3.
 
 Quadro 3 - Preço médio das importações brasileiras de laminados provenientes das origens investigadas
 
-<table><tr></tr><tr><td></td><td><p>2015 (P3)</p></td><td><p>2018</p></td><td><p>Variação</p><p>Percentual</p></td></tr><tr><td><p>Preço Médio das Importações Investigadas (Valor FOB US$/t)</p></td><td><p>514,59</p></td><td><p>659,04</p></td><td><p>28,1%</p></td></tr></table>
+|  | 2015 (P3) | 2018 | Variação<br>Percentual |
+| --- | --- | --- | --- |
+| Preço Médio das Importações Investigadas (Valor FOB US$/t) | 514,59 | 659,04 | 28,1% |
 
 26\. De fato, segundo o relatório Steel Market Developments - Q2 2018 da Organização para a Cooperação e o Desenvolvimento Econômico - OCDE, os preços do aço chinês têm subido nos últimos anos, conforme o trecho a seguir:
 
@@ -245,7 +277,49 @@ Quadro 3 - Preço médio das importações brasileiras de laminados provenientes
 
 Quadro 4 - Lista de mercados importadores para o produto 7208 exportado pela China em 2017
 
-<table><tr></tr><tr><td></td><td><p>Importers</p></td><td><p>Value exported in 2017 (USD thousand)</p></td><td><p>Trade balance 2017 (USD thousand)</p></td><td><p>Share in China's exports (%)</p></td></tr><tr><td></td><td><p>World</p></td><td><p>241016</p></td><td><p>-1824795</p></td><td><p>100</p></td></tr><tr><td><p>1</p></td><td><p>Korea, Democratic People's Republic of</p></td><td><p>28830</p></td><td><p>28830</p></td><td><p>12</p></td></tr><tr><td><p>2</p></td><td><p>Viet Nam</p></td><td><p>26400</p></td><td><p>26400</p></td><td><p>11</p></td></tr><tr><td><p>3</p></td><td><p>Indonesia</p></td><td><p>23661</p></td><td><p>23623</p></td><td><p>9.8</p></td></tr><tr><td><p>4</p></td><td><p>Lao People's Democratic Republic</p></td><td><p>21303</p></td><td><p>21303</p></td><td><p>8.8</p></td></tr><tr><td><p>5</p></td><td><p>Pakistan</p></td><td><p>15689</p></td><td><p>15689</p></td><td><p>6.5</p></td></tr><tr><td><p>6</p></td><td><p>Bangladesh</p></td><td><p>13077</p></td><td><p>13077</p></td><td><p>5.4</p></td></tr><tr><td><p>7</p></td><td><p>Egypt</p></td><td><p>10225</p></td><td><p>10224</p></td><td><p>4.2</p></td></tr><tr><td><p>8</p></td><td><p>Malaysia</p></td><td><p>6324</p></td><td><p>6324</p></td><td><p>2.6</p></td></tr><tr><td><p>9</p></td><td><p>Thailand</p></td><td><p>6242</p></td><td><p>6193</p></td><td><p>2.6</p></td></tr><tr><td><p>10</p></td><td><p>Australia</p></td><td><p>5009</p></td><td><p>4997</p></td><td><p>2.1</p></td></tr><tr><td><p>11</p></td><td><p>Taipei, Chinese</p></td><td><p>4136</p></td><td><p>-93272</p></td><td><p>1.7</p></td></tr><tr><td><p>12</p></td><td><p>Algeria</p></td><td><p>3257</p></td><td><p>3257</p></td><td><p>1.4</p></td></tr><tr><td><p>13</p></td><td><p>Angola</p></td><td><p>3152</p></td><td><p>3152</p></td><td><p>1.3</p></td></tr><tr><td><p>14</p></td><td><p>Nigeria</p></td><td><p>2860</p></td><td><p>2860</p></td><td><p>1.2</p></td></tr><tr><td><p>15</p></td><td><p>Iran, Islamic Republic of</p></td><td><p>2781</p></td><td><p>2781</p></td><td><p>1.2</p></td></tr><tr><td><p>16</p></td><td><p>Mongolia</p></td><td><p>2725</p></td><td><p>2725</p></td><td><p>1.1</p></td></tr><tr><td><p>17</p></td><td><p>Myanmar</p></td><td><p>2561</p></td><td><p>2561</p></td><td><p>1.1</p></td></tr><tr><td><p>18</p></td><td><p>Sri Lanka</p></td><td><p>2533</p></td><td><p>2533</p></td><td><p>1.1</p></td></tr><tr><td><p>19</p></td><td><p>Kenya</p></td><td><p>2520</p></td><td><p>2520</p></td><td><p>1</p></td></tr><tr><td><p>20</p></td><td><p>Cuba</p></td><td><p>2513</p></td><td><p>2513</p></td><td><p>1</p></td></tr><tr><td><p>21</p></td><td><p>Colombia</p></td><td><p>2356</p></td><td><p>2356</p></td><td><p>1</p></td></tr><tr><td><p>22</p></td><td><p>Kuwait</p></td><td><p>2235</p></td><td><p>2235</p></td><td><p>0.9</p></td></tr><tr><td><p>23</p></td><td><p>Mexico</p></td><td><p>2182</p></td><td><p>2072</p></td><td><p>0.9</p></td></tr><tr><td><p>24</p></td><td><p>Congo, Democratic Republic of the</p></td><td><p>1944</p></td><td><p>1944</p></td><td><p>0.8</p></td></tr><tr><td><p>25</p></td><td><p>Ethiopia</p></td><td><p>1660</p></td><td><p>1660</p></td><td><p>0.7</p></td></tr><tr><td><p>26</p></td><td><p>Nepal</p></td><td><p>1648</p></td><td><p>1648</p></td><td><p>0.7</p></td></tr><tr><td><p>27</p></td><td><p>Philippines</p></td><td><p>1516</p></td><td><p>1516</p></td><td><p>0.6</p></td></tr><tr><td><p>28</p></td><td><p>Hong Kong, China</p></td><td><p>1497</p></td><td><p>1491</p></td><td><p>0.6</p></td></tr><tr><td><p>29</p></td><td><p>Brunei Darussalam</p></td><td><p>1462</p></td><td><p>1462</p></td><td><p>0.6</p></td></tr><tr><td><p>30</p></td><td><p>India</p></td><td><p>1447</p></td><td><p>1433</p></td><td><p>0.6</p></td></tr><tr><td><p>31</p></td><td><p>Chile</p></td><td><p>1356</p></td><td><p>1356</p></td><td><p>0.6</p></td></tr><tr><td><p>32</p></td><td><p>Tanzania, United Republic of</p></td><td><p>1356</p></td><td><p>1356</p></td><td><p>0.6</p></td></tr><tr><td><p>33</p></td><td><p>Saudi Arabia</p></td><td><p>1353</p></td><td><p>1353</p></td><td><p>0.6</p></td></tr><tr><td><p>34</p></td><td><p>Madagascar</p></td><td><p>1348</p></td><td><p>1348</p></td><td><p>0.6</p></td></tr><tr><td><p>35</p></td><td><p>Georgia</p></td><td><p>1294</p></td><td><p>1294</p></td><td><p>0.5</p></td></tr><tr><td><p>36</p></td><td><p>Japan</p></td><td><p>1240</p></td><td><p>-1392945</p></td><td><p>0.5</p></td></tr><tr><td><p>37</p></td><td><p>Senegal</p></td><td><p>1145</p></td><td><p>1145</p></td><td><p>0.5</p></td></tr><tr><td><p>38</p></td><td><p>Guinea</p></td><td><p>1127</p></td><td><p>1127</p></td><td><p>0.5</p></td></tr><tr><td><p>39</p></td><td><p>Zambia</p></td><td><p>1126</p></td><td><p>1126</p></td><td><p>0.5</p></td></tr><tr><td><p>40</p></td><td><p>Brazil</p></td><td><p>1126</p></td><td><p>1052</p></td><td><p>0.5</p></td></tr></table>
+|  | Importers | Value exported in 2017 (USD thousand) | Trade balance 2017 (USD thousand) | Share in China's exports (%) |
+| --- | --- | --- | --- | --- |
+|  | World | 241016 | -1824795 | 100 |
+| 1 | Korea, Democratic People's Republic of | 28830 | 28830 | 12 |
+| 2 | Viet Nam | 26400 | 26400 | 11 |
+| 3 | Indonesia | 23661 | 23623 | 9.8 |
+| 4 | Lao People's Democratic Republic | 21303 | 21303 | 8.8 |
+| 5 | Pakistan | 15689 | 15689 | 6.5 |
+| 6 | Bangladesh | 13077 | 13077 | 5.4 |
+| 7 | Egypt | 10225 | 10224 | 4.2 |
+| 8 | Malaysia | 6324 | 6324 | 2.6 |
+| 9 | Thailand | 6242 | 6193 | 2.6 |
+| 10 | Australia | 5009 | 4997 | 2.1 |
+| 11 | Taipei, Chinese | 4136 | -93272 | 1.7 |
+| 12 | Algeria | 3257 | 3257 | 1.4 |
+| 13 | Angola | 3152 | 3152 | 1.3 |
+| 14 | Nigeria | 2860 | 2860 | 1.2 |
+| 15 | Iran, Islamic Republic of | 2781 | 2781 | 1.2 |
+| 16 | Mongolia | 2725 | 2725 | 1.1 |
+| 17 | Myanmar | 2561 | 2561 | 1.1 |
+| 18 | Sri Lanka | 2533 | 2533 | 1.1 |
+| 19 | Kenya | 2520 | 2520 | 1 |
+| 20 | Cuba | 2513 | 2513 | 1 |
+| 21 | Colombia | 2356 | 2356 | 1 |
+| 22 | Kuwait | 2235 | 2235 | 0.9 |
+| 23 | Mexico | 2182 | 2072 | 0.9 |
+| 24 | Congo, Democratic Republic of the | 1944 | 1944 | 0.8 |
+| 25 | Ethiopia | 1660 | 1660 | 0.7 |
+| 26 | Nepal | 1648 | 1648 | 0.7 |
+| 27 | Philippines | 1516 | 1516 | 0.6 |
+| 28 | Hong Kong, China | 1497 | 1491 | 0.6 |
+| 29 | Brunei Darussalam | 1462 | 1462 | 0.6 |
+| 30 | India | 1447 | 1433 | 0.6 |
+| 31 | Chile | 1356 | 1356 | 0.6 |
+| 32 | Tanzania, United Republic of | 1356 | 1356 | 0.6 |
+| 33 | Saudi Arabia | 1353 | 1353 | 0.6 |
+| 34 | Madagascar | 1348 | 1348 | 0.6 |
+| 35 | Georgia | 1294 | 1294 | 0.5 |
+| 36 | Japan | 1240 | -1392945 | 0.5 |
+| 37 | Senegal | 1145 | 1145 | 0.5 |
+| 38 | Guinea | 1127 | 1127 | 0.5 |
+| 39 | Zambia | 1126 | 1126 | 0.5 |
+| 40 | Brazil | 1126 | 1052 | 0.5 |
 
 28\. Assim, diante do cenário descrito, os fatos reforçam alguns argumentos trazidos pelas empresas representantes da cadeia a jusante. Ao mesmo tempo, esses elementos são suficientes para refutar os argumentos apresentados pelas peticionárias da medida de defesa comercial baseados na possibilidade de a reestruturação do mercado mundial de aço provocar um desvio de comércio significativo para o Brasil.
 

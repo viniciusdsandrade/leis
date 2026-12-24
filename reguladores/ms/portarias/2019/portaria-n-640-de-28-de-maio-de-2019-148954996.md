@@ -35,7 +35,15 @@ RIM: 24.08
 
 ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 00 ES 02</p></td></tr><tr><td><p>II - membro: Diego Genelhu de Abreu Cobe, urologista, CRM 10629;</p></td></tr><tr><td><p>III - membro: Ivan Lima, anestesiologista, CRM 4563;</p></td></tr><tr><td><p>IV - membro: Gustavo Miranda Vieira, urologista, CRM 10140;</p></td></tr><tr><td><p>V - membro: Nilson Mesquita Filho, nefrologista CRM 2319.</p></td></tr></table>
+I - Nº do SNT 1 01 00 ES 02
+
+II - membro: Diego Genelhu de Abreu Cobe, urologista, CRM 10629;
+
+III - membro: Ivan Lima, anestesiologista, CRM 4563;
+
+IV - membro: Gustavo Miranda Vieira, urologista, CRM 10140;
+
+V - membro: Nilson Mesquita Filho, nefrologista CRM 2319.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

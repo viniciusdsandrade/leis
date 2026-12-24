@@ -27,7 +27,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 20: Departamento de Enfermagem Materno Infantil e Saúde Pública - Processo nº 23071.908262/2022-98 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PALOMA RODRIGUES SALAZAR</p></td>      <td rowspan="1" colspan="1"><p>7,78</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | PALOMA RODRIGUES SALAZAR | 7,78 |
 
 2 - Edital nº 29/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 22: Departamento de Farmacologia - Processo nº 23071.907907/2022-80 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JULIANNA OLIVEIRA DE LUCAS XAVIER</p></td>      <td rowspan="1" colspan="1"><p>8,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>BRUNA GONÇALVES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,89</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | JULIANNA OLIVEIRA DE LUCAS XAVIER | 8,67 |
+| 2º | BRUNA GONÇALVES DE OLIVEIRA | 7,89 |
 
 3 - Edital nº 31/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +48,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 23: Departamento de Física - Processo nº 23071.909019/2022-29 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TIAGO GARCIA RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>8,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>NILSEIA APARECIDA BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>8,17</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | TIAGO GARCIA RIBEIRO | 8,87 |
+| 2º | NILSEIA APARECIDA BARBOSA | 8,17 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

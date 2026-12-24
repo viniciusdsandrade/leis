@@ -34,7 +34,8 @@ baixado_em: 2026-11-28
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>36</p> </td> <td> <p>68.09</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00</p> </td> </tr></tbody></table>
+| 36 | 68.09 | Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 |
+| --- | --- | --- |
 
 ”.
 

@@ -33,7 +33,12 @@ RODRIGO AUGUSTO VERLY DE OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1ATIVIDADES</p></td>      <td rowspan="1" colspan="2"><p>2CHT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3META</p></td>      <td rowspan="1" colspan="1"><p>4RESULTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formulação e análise de atos relacionados aos processos de trabalho da Tributação</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,21</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>1ATIVIDADES</td><td colspan="2">2CHT</td></tr>
+<tr><td></td><td>3META</td><td>4RESULTADO</td></tr>
+<tr><td>Formulação e análise de atos relacionados aos processos de trabalho da Tributação</td><td>1,00</td><td>1,21</td></tr>
+</table>
 
 1 Atividades cuja execução na modalidade de teletrabalho estão autorizadas, conforme o Anexo Único da Portaria RFB nº 390, de 21 de fevereiro de 2019.
 

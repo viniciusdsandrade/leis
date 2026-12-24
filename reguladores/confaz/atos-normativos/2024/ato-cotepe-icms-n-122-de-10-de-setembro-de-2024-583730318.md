@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>104</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>36.892.549/0001-85</p></td>      <td rowspan="1" colspan="1"><p>13.397.406</p></td>      <td rowspan="1" colspan="1"><p>YINSON BERGENIA SERVIÇOS DE OPERAÇÃO LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>36.892.549/0002-66</p></td>      <td rowspan="1" colspan="1"><p>13.397.996</p></td>      <td rowspan="1" colspan="1"><p>YINSON BERGENIA SERVIÇOS DE OPERAÇÃO LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>104</td><td>RJ</td><td>36.892.549/0001-85</td><td>13.397.406</td><td>YINSON BERGENIA SERVIÇOS DE OPERAÇÃO LTDA</td></tr>
+<tr><td>105</td><td>RJ</td><td>36.892.549/0002-66</td><td>13.397.996</td><td>YINSON BERGENIA SERVIÇOS DE OPERAÇÃO LTDA</td></tr>
+</table>
 
 ".
 

@@ -29,7 +29,9 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos novos da Unidade de Tratamento Intensivo Adulto, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>CNES</p></td><td><p>Proposta SAIPS</p></td><td><p>Tipo de Leito e Código de Habilitação</p></td><td><p>Leitos Novos SUS</p></td><td><p>Total leitos Habilitados SUS</p></td><td><p>Valor do Custeio Anual R$</p></td></tr><tr><td><p>RS</p></td><td><p>Viamão</p></td><td><p>Instituto de Cardiologia Hospital Viamão</p></td><td><p>Estadual</p></td><td><p>5223962</p></td><td><p>98.860</p></td><td><p>UTI Adulto Tipo II - Cód. 26.01</p></td><td><p>09 UTI Adulto Tipo II</p></td><td><p>15 UTI Adulto Tipo II</p></td><td><p>1.258.076,16</p></td></tr></table>
+| UF | Município | Estabelecimento | Gestão | CNES | Proposta SAIPS | Tipo de Leito e Código de Habilitação | Leitos Novos SUS | Total leitos Habilitados SUS | Valor do Custeio Anual R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Viamão | Instituto de Cardiologia Hospital Viamão | Estadual | 5223962 | 98.860 | UTI Adulto Tipo II - Cód. 26.01 | 09 UTI Adulto Tipo II | 15 UTI Adulto Tipo II | 1.258.076,16 |
 
 **Art. 2º** Fica determinado que as referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação GM/MS nº 3, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

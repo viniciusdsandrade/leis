@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58723/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58723/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58723"
-sha256_texto: "34fa656503a448888f16d20e3bbe3f20ba2314bd4827ef56aba061c5abc8a9bf"
+sha256_texto: "49ae237d41cb00f03d50fdc043643af8b76cab190c9aea9b2536da9a09c914f4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 48, de 24 de novembro de 2014
@@ -27,7 +27,9 @@ DECLARA:
 
 **Art. 1º** Fica incluída no Registro de Ajudantes de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CLAYTON  			BRITTO DE FARIAS</p>  		</td>  		<td>  			<p>265.207.858-57</p>  		</td>  		<td>  			<p>10840.723624/2014-74</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| CLAYTON BRITTO DE FARIAS | 265.207.858-57 | 10840.723624/2014-74 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

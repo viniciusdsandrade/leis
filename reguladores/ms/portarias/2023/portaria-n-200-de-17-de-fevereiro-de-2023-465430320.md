@@ -39,7 +39,13 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 17 SP 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Amanda Pinter Carvalheiro da Silva Boteon, cirurgiã do aparelho digestivo, CRM 144598 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Yuri Longatto Boteon, cirurgião do aparelho digestivo, CRM 144829 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Rafael Antonio Arruda Pecora, cirurgião do aparelho digestivo, CRM 93933 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 17 SP 15
+
+X - membro: Amanda Pinter Carvalheiro da Silva Boteon, cirurgiã do aparelho digestivo, CRM 144598 - SP;
+
+XII - membro: Yuri Longatto Boteon, cirurgião do aparelho digestivo, CRM 144829 - SP;
+
+XIII - membro: Rafael Antonio Arruda Pecora, cirurgião do aparelho digestivo, CRM 93933 - SP.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

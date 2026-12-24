@@ -25,47 +25,85 @@ A Plenária do CONSELHO NACIONAL DE ASSISTÊNCIA SOCIAL (CNAS), em reunião ordi
 
 Fevereiro
 
-<table><tr></tr><tr><td><p>Dia 5</p></td><td><p>Reunião das Comissões Temáticas</p></td></tr><tr><td><p>Dias 6 e 7</p></td><td><p>272ª Reunião Plenária</p></td></tr></table>
+| Dia 5 | Reunião das Comissões Temáticas |
+| --- | --- |
+| Dias 6 e 7 | 272ª Reunião Plenária |
 
 Março
 
-<table><tr></tr><tr><td><p>Dia 5</p></td><td><p>Carnaval</p></td></tr><tr><td><p>Dia 11</p></td><td><p>Reunião Trimestral</p></td></tr><tr><td><p>Dia 12</p></td><td><p>Reunião das Comissões Temáticas</p></td></tr><tr><td><p>Dias 13 e 14</p></td><td><p>273ª Reunião Plenária</p></td></tr></table>
+| Dia 5 | Carnaval |
+| --- | --- |
+| Dia 11 | Reunião Trimestral |
+| Dia 12 | Reunião das Comissões Temáticas |
+| Dias 13 e 14 | 273ª Reunião Plenária |
 
 Abril
 
-<table><tr></tr><tr><td><p>Dia 8</p></td><td><p>Reunião das Comissões Temáticas</p></td></tr><tr><td><p>Dias 9 e 10</p></td><td><p>274ª Reunião Plenária</p></td></tr><tr><td><p>Dia 19</p></td><td><p>Sexta-feira Santa</p></td></tr><tr><td><p>Dia 21</p></td><td><p>Tiradente</p></td></tr><tr><td><p>Dias 24 e 25</p></td><td><p>Reunião Regional (a definir)</p></td></tr><tr><td><p>Dias 29 e 30</p></td><td><p>Reunião Regional (a definir)</p></td></tr></table>
+| Dia 8 | Reunião das Comissões Temáticas |
+| --- | --- |
+| Dias 9 e 10 | 274ª Reunião Plenária |
+| Dia 19 | Sexta-feira Santa |
+| Dia 21 | Tiradente |
+| Dias 24 e 25 | Reunião Regional (a definir) |
+| Dias 29 e 30 | Reunião Regional (a definir) |
 
 Maio
 
-<table><tr></tr><tr><td><p>Dia 1</p></td><td><p>Dia do Trabalhador</p></td></tr><tr><td><p>Dia 5</p></td><td><p>Reunião das Comissões Temáticas</p></td></tr><tr><td><p>Dias 6 e 7</p></td><td><p>275ª Reunião Plenária</p></td></tr></table>
+| Dia 1 | Dia do Trabalhador |
+| --- | --- |
+| Dia 5 | Reunião das Comissões Temáticas |
+| Dias 6 e 7 | 275ª Reunião Plenária |
 
 Junho
 
-<table><tr></tr><tr><td><p>Dia 4</p></td><td><p>Reunião Trimestral</p></td></tr><tr><td><p>Dia 5</p></td><td><p>Reunião das Comissões Temáticas</p></td></tr><tr><td><p>Dias 6 e 7</p></td><td><p>276ª Reunião Plenária</p></td></tr><tr><td><p>Dia 20</p></td><td><p>Corpus Christi</p></td></tr></table>
+| Dia 4 | Reunião Trimestral |
+| --- | --- |
+| Dia 5 | Reunião das Comissões Temáticas |
+| Dias 6 e 7 | 276ª Reunião Plenária |
+| Dia 20 | Corpus Christi |
 
 Julho
 
-<table><tr></tr><tr><td><p>Dia 8</p></td><td><p>Reunião das Comissões Temáticas</p></td></tr><tr><td><p>Dias 9 e 10</p></td><td><p>277ª Reunião Plenária</p></td></tr></table>
+| Dia 8 | Reunião das Comissões Temáticas |
+| --- | --- |
+| Dias 9 e 10 | 277ª Reunião Plenária |
 
 Agosto
 
-<table><tr></tr><tr><td><p>Dia 5</p></td><td><p>Reunião das Comissões Temáticas</p></td></tr><tr><td><p>Dias 6 e 7</p></td><td><p>278ª Reunião Plenária</p></td></tr></table>
+| Dia 5 | Reunião das Comissões Temáticas |
+| --- | --- |
+| Dias 6 e 7 | 278ª Reunião Plenária |
 
 Setembro
 
-<table><tr></tr><tr><td><p>Dia 7</p></td><td><p>Independência do Brasil</p></td></tr><tr><td><p>Dia 11</p></td><td><p>Reunião Trimestral</p></td></tr><tr><td><p>Dia 12</p></td><td><p>Reunião das Comissões Temáticas</p></td></tr><tr><td><p>Dias 13 e 14</p></td><td><p>279ª Reunião Plenária</p></td></tr></table>
+| Dia 7 | Independência do Brasil |
+| --- | --- |
+| Dia 11 | Reunião Trimestral |
+| Dia 12 | Reunião das Comissões Temáticas |
+| Dias 13 e 14 | 279ª Reunião Plenária |
 
 Outubro
 
-<table><tr></tr><tr><td><p>Dia 8</p></td><td><p>Reunião das Comissões Temáticas</p></td></tr><tr><td><p>Dias 9 e 10</p></td><td><p>280ª Reunião Plenária</p></td></tr><tr><td><p>Dia 12</p></td><td><p>Padroeira do Brasil</p></td></tr></table>
+| Dia 8 | Reunião das Comissões Temáticas |
+| --- | --- |
+| Dias 9 e 10 | 280ª Reunião Plenária |
+| Dia 12 | Padroeira do Brasil |
 
 Novembro
 
-<table><tr></tr><tr><td><p>Dia 2</p></td><td><p>Finados</p></td></tr><tr><td><p>Dia 5</p></td><td><p>Reunião das Comissões Temáticas</p></td></tr><tr><td><p>Dias 6 e 7</p></td><td><p>281ª Reunião Plenária</p></td></tr><tr><td><p>Dia 15</p></td><td><p>Proclamação da República</p></td></tr><tr><td><p>Dias 19 e 20</p></td><td><p>Reunião Regional (a definir)</p></td></tr><tr><td><p>Dias 26 e 27</p></td><td><p>Reunião Regional (a definir)</p></td></tr></table>
+| Dia 2 | Finados |
+| --- | --- |
+| Dia 5 | Reunião das Comissões Temáticas |
+| Dias 6 e 7 | 281ª Reunião Plenária |
+| Dia 15 | Proclamação da República |
+| Dias 19 e 20 | Reunião Regional (a definir) |
+| Dias 26 e 27 | Reunião Regional (a definir) |
 
 Dezembro
 
-<table><tr></tr><tr><td><p>Dias 5 a 8</p></td><td><p>Conferência Nacional</p></td></tr><tr><td><p>Dia 25</p></td><td><p>Natal</p></td></tr></table>
+| Dias 5 a 8 | Conferência Nacional |
+| --- | --- |
+| Dia 25 | Natal |
 
 **Art. 2º** - Esta Resolução entra em vigor na data de sua publicação.
 

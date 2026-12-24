@@ -33,4 +33,12 @@ Presidente do Conselho
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>PROPOSTA DE CALENDÁRIO DE REUNIÕES CONDEL/SUDAM - EXERCÍCIO 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REUNIÃO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>LOCAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>11 de fevereiro de 2021 (quinta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Belém-PA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>6 de maio de 2021 (quinta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Belém-PA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>12 de agosto de 2021 (quinta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Belém-PA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>10 de dezembro de 2021 (sexta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Belém-PA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">PROPOSTA DE CALENDÁRIO DE REUNIÕES CONDEL/SUDAM - EXERCÍCIO 2021</td></tr>
+<tr><td>REUNIÃO</td><td>DATA</td><td>LOCAL</td></tr>
+<tr><td>22ª Reunião Ordinária</td><td>11 de fevereiro de 2021 (quinta-feira)</td><td>Belém-PA.</td></tr>
+<tr><td>23ª Reunião Ordinária</td><td>6 de maio de 2021 (quinta-feira)</td><td>Belém-PA.</td></tr>
+<tr><td>24ª Reunião Ordinária</td><td>12 de agosto de 2021 (quinta-feira)</td><td>Belém-PA.</td></tr>
+<tr><td>25ª Reunião Ordinária</td><td>10 de dezembro de 2021 (sexta-feira)</td><td>Belém-PA.</td></tr>
+</table>

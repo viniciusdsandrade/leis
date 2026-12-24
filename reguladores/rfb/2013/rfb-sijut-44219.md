@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44219/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44219/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44219"
-sha256_texto: "0c9de3d72a9928b28e3644c9d34961e17628b665eb234d844fd3675f1a822a1d"
+sha256_texto: "b2e87c58b0b0c82ed43d76650c829f723b374164783be669768cc1bb8039ecbc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CON nº 41, de 26 de julho de 2013
@@ -35,10 +35,21 @@ ORLANDO SOARES DOS SANTOS
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ    </p>    </td>    <td>    <p>MARCA    COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE    (mililitros) </p>    </td>    <td>    <p>CÓDIGO    TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO    letra) </p>    </td>   </tr>   <tr>    <td>    <p>42.955.856/0001-60    </p>    </td>    <td>    <p>INHOTIM    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De    376ml até 670ml </p>    </td>    <td>    <p>2208.40.00    </p>    </td>    <td>    <p>N    </p>    </td>   </tr>   <tr>    <td>    <p>42.955.856/0001-60    </p>    </td>    <td>    <p>INHOTIM    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>Até    180ml </p>    </td>    <td>    <p>2208.40.00    </p>    </td>    <td>    <p>G    </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO letra) |
+| --- | --- | --- | --- | --- |
+| 42.955.856/0001-60 | INHOTIM (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 42.955.856/0001-60 | INHOTIM (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | G |
 
 ## ANEXO II
 
 Reenquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO letra) </p>    </td>   </tr>   <tr>    <td>    <p>05.086.029/0001-51 </p>    </td>    <td>    <p>PRAZER DE MINAS - PRATA (RECIPIENTE NAO-RETORNAVEL)    </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>07.171.103/0001-63 </p>    </td>    <td>    <p>TRADIÇÃO PRATA NAVEL) (RECIPIENTE NAO-RETORNÁVEL</p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>P </p>    </td>   </tr>   <tr>    <td>    <p>12.866.767/0001-87 </p>    </td>    <td>    <p>ESTIVA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>42.955.856/0001-60 </p>    </td>    <td>    <p>BRUMADO VELHO OURO (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>42.955.856/0001-60 </p>    </td>    <td>    <p>BRUMADO VELHO OURO (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>G </p>    </td>   </tr>   <tr>    <td>    <p>42.955.856/0001-60 </p>    </td>    <td>    <p>BRUMADO VELHO PRATA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>G </p>    </td>   </tr>   <tr>    <td>    <p>42.955.856/0001-60 </p>    </td>    <td>    <p>BRUMADO VELHO PRATA (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO letra) |
+| --- | --- | --- | --- | --- |
+| 05.086.029/0001-51 | PRAZER DE MINAS - PRATA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 07.171.103/0001-63 | TRADIÇÃO PRATA NAVEL) (RECIPIENTE NAO-RETORNÁVEL | De 671ml até 1000ml | 2208.40.00 | P |
+| 12.866.767/0001-87 | ESTIVA (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 42.955.856/0001-60 | BRUMADO VELHO OURO (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 42.955.856/0001-60 | BRUMADO VELHO OURO (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | G |
+| 42.955.856/0001-60 | BRUMADO VELHO PRATA (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | G |
+| 42.955.856/0001-60 | BRUMADO VELHO PRATA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |

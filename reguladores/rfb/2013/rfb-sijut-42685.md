@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42685/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42685/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42685"
-sha256_texto: "67aa6da1ec0310e2e436460d115e4ad07f0f56a15cfc29c093d4c1be9fb5bc80"
+sha256_texto: "128bee27c0fbd521084f1468fd5c76f4da485702ffde0aac78af105440271e1e"
 baixado_em: "2026-10-21"
 ---
 # Portaria Sutri nº 718, de 7 de junho de 2013
@@ -35,8 +35,15 @@ ANEXO ÚNICO
 
 Processos com competência para julgamento transferida para a DRJ - Belém (PA):
 
-<table>   <tr>    <td>    <p>13896720696201321    </p>    </td>    <td>    <p>13896902712201131    </p>    </td>    <td>    <p>10880902442201149    </p>    </td>    <td>    <p>16682721032201111    </p>    </td>   </tr>   <tr>    <td>    <p>13896902110201001    </p>    </td>    <td>    <p>10880666384201184    </p>    </td>    <td>    <p>10880937200201257    </p>    </td>    <td>    <p>1668290139201136    </p>    </td>   </tr>   <tr>    <td>    <p>13896902711201196    </p>    </td>    <td>    <p>10880917584201020    </p>    </td>    <td>    <p>16682904302201128    </p>    </td>    <td>    <p>16682900337201198    </p>    </td>   </tr>   <tr>    <td>    <p>13896902709201117    </p>    </td>    <td>    <p>10880935981201083    </p>    </td>    <td>    <p>16682901480201016    </p>    </td>    <td>    <p>10880958477200918    </p>    </td>   </tr>   <tr>    <td>    <p>13896902710201141    </p>    </td>    <td>    <p>10880924051201185    </p>    </td>    <td>    <p>15374900180201031    </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>13896905028201119    </p>    </td>    <td>    <p>10880666383201130    </p>    </td>    <td>    <p>16682902830201142    </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 13896720696201321 | 13896902712201131 | 10880902442201149 | 16682721032201111 |
+| --- | --- | --- | --- |
+| 13896902110201001 | 10880666384201184 | 10880937200201257 | 1668290139201136 |
+| 13896902711201196 | 10880917584201020 | 16682904302201128 | 16682900337201198 |
+| 13896902709201117 | 10880935981201083 | 16682901480201016 | 10880958477200918 |
+| 13896902710201141 | 10880924051201185 | 15374900180201031 |  |
+| 13896905028201119 | 10880666383201130 | 16682902830201142 |  |
 
 Processos com competência para julgamento transferida para a DRJ - Juiz de Fora (MG):
 
-<table>   <tr>    <td>    <p>10380726503201015 </p>    </td>    <td>    <p>10380726505201012</p>    </td>    <td>    <p>10380726504201060 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 10380726503201015 | 10380726505201012 | 10380726504201060 |
+| --- | --- | --- |

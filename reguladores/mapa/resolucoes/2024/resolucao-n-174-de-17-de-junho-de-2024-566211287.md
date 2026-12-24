@@ -23,7 +23,12 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Não tomar conhecimento do recurso, por unanimidade na votação, aos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.019134/2022-23</p></td>      <td rowspan="1" colspan="1"><p>Evandro Carlos Bertella</p></td>      <td rowspan="1" colspan="1"><p>20210904635</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.019132/2022-34</p></td>      <td rowspan="1" colspan="1"><p>Gabriela Kempfer</p></td>      <td rowspan="1" colspan="1"><p>20211134536</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.018948/2022-41</p></td>      <td rowspan="1" colspan="1"><p>Rogerio Miguel Petry</p></td>      <td rowspan="1" colspan="1"><p>20211386725</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.019386/2022-52</p></td>      <td rowspan="1" colspan="1"><p>Ronaldo Alfredo Cassol</p></td>      <td rowspan="1" colspan="1"><p>20211797324</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.019134/2022-23 | Evandro Carlos Bertella | 20210904635 | Mais |
+| 2 | 21066.019132/2022-34 | Gabriela Kempfer | 20211134536 | Mais |
+| 3 | 21066.018948/2022-41 | Rogerio Miguel Petry | 20211386725 | Mais |
+| 4 | 21066.019386/2022-52 | Ronaldo Alfredo Cassol | 20211797324 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

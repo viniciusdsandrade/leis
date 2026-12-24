@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59719/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59719/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59719"
-sha256_texto: "7d6210d2abbc2506437576c6f0425a9811e64207341a152428e46d282e9eb7e7"
+sha256_texto: "56c03583ef02c839c560e541bc6ee52f5a04386081459751c87bd8f6145f2945"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CCI nº 34, de 23 de dezembro de 2014
@@ -27,7 +27,13 @@ O AUDITOR-FISCAL DA RECEITA FEDERAL DO BRASIL abaixo identificado, no uso da com
 
 **Art. 2º** - Vincular o presente ADE ao projeto aprovado pela Portaria do Ministério de Minas e Energia MME nº 98, de 21 de março de 2014 (DOU de 24/3/14), e ao Contrato de Fornecimento, Transporte, Montagem, Colocação em Operação e Teste de Aerogeradores para a Implantação da Central Geradora Eólica EOL Ventos de Campo Formoso I, celebrado entre o interessado e o Consórcio Morrinhos, CNPJ nº 15.583.871/0001-52.
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Identificação  				do Projeto   				</p>  			</td>  			<td>  				<p>EOL  				Ventos de Campo Formoso I</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Localização</p>  			</td>  			<td>  				<p>Município  				de Campo Formoso/BA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Matrícula  				CEI</p>  			</td>  			<td>  				<p>51.224.35840/77</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Setor  				da infraestrutura favorecido</p>  			</td>  			<td>  				<p> Energia</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Tipo</p>  			</td>  			<td>  				<p>Central  				Geradora Eólica</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Prazo  				estimado para execução   				</p>  			</td>  			<td>  				<p>31/12/2015</p>  			</td>  		</tr>  	</table>
+| Identificação do Projeto | EOL Ventos de Campo Formoso I |
+| --- | --- |
+| Localização | Município de Campo Formoso/BA |
+| Matrícula CEI | 51.224.35840/77 |
+| Setor da infraestrutura favorecido | Energia |
+| Tipo | Central Geradora Eólica |
+| Prazo estimado para execução | 31/12/2015 |
 
 **Art. 3º** - O prazo para fruição do beneficio extingue-se após decorridos 5 (cinco) anos contados da data da HABILITAÇÃO da pessoa jurídica titular do projeto ou enquanto durar a validade da liminar concedida no Mandado de Segurança n° 37337-61.2014.4.01.3300, o que ocorrer primeiro.
 

@@ -23,7 +23,14 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Ficam alterados os códigos tarifários da Nomenclatura Comum do Mercosul, que compõem a Tarifa Externa Comum - TEC, de que trata o Anexo I da Resolução nº 125, de 15 de dezembro de 2016, da Câmara de Comércio Exterior, conforme quadro a seguir:
 
-<table><tr></tr><tr><td rowspan="1" colspan="3"><p>SITUAÇÃO ATUAL</p></td><td rowspan="1" colspan="3"><p>MODIFICAÇÃO APROVADA</p></td></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>TEC %</p></td><td rowspan="1" colspan="1"><p>NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>TEC %</p></td></tr><tr><td rowspan="1" colspan="1"><p>3923.30.00</p><p></p><p></p></td><td rowspan="1" colspan="1"><p>- Garrafões, garrafas, frascos e artigos semelhantes</p><p></p><p></p></td><td rowspan="1" colspan="1"><p>18</p><p></p><p></p></td><td rowspan="1" colspan="1"><p>3923.30</p></td><td rowspan="1" colspan="1"><p>- Garrafões, garrafas, frascos e artigos semelhantes</p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>3923.30.10</p></td><td rowspan="1" colspan="1"><p>Recipientes para gás liquefeito de petróleo (GLP)</p></td><td rowspan="1" colspan="1"><p>2</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>3923.30.90</p></td><td rowspan="1" colspan="1"><p>Outros</p></td><td rowspan="1" colspan="1"><p>18</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">SITUAÇÃO ATUAL</td><td colspan="3">MODIFICAÇÃO APROVADA</td></tr>
+<tr><td>NCM</td><td>DESCRIÇÃO</td><td>TEC %</td><td>NCM</td><td>DESCRIÇÃO</td><td>TEC %</td></tr>
+<tr><td>3923.30.00</td><td>- Garrafões, garrafas, frascos e artigos semelhantes</td><td>18</td><td>3923.30</td><td>- Garrafões, garrafas, frascos e artigos semelhantes</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>3923.30.10</td><td>Recipientes para gás liquefeito de petróleo (GLP)</td><td>2</td></tr>
+<tr><td></td><td></td><td></td><td>3923.30.90</td><td>Outros</td><td>18</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entrará em vigor na data de sua publicação, produzindo efeitos no dia 1º de janeiro de 2021.
 

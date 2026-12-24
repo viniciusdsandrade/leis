@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67614/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67614/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67614"
-sha256_texto: "172a67a6455febb44853d1515d419678b5b7e7a354931065542297b67af083ff"
+sha256_texto: "8f66d2b603ad7bd0a99a2664630a7406981bd314096cfb39f58f29cae08703d5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LON nº 44, de 2 de setembro de 2015
@@ -25,7 +25,15 @@ O Delegado Adjunto da Receita Federal do Brasil em Londrina-PR, no uso das atrib
 
 **Art.1º.** Para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o artigo 1º. Da Lei nº. 7.798, de 10 de julho de 1989, os produtos a seguir passam a ser classificados ou a ter sua classificação alterada nos seguintes termos:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				(mililitros)</p>  			</td>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>ENQUADRAMENTO  				(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.656.672/0001-03</p>  			</td>  			<td>  				<p>CAIDEIRA  				(RECIPIENTE RETORNÁVEL)</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>D</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.656.672/0001-03</p>  			</td>  			<td>  				<p>CAIDEIRA  				(RECIPIENTE  NÃO-RETORNÁVEL)</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>D</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.656.672/0001-03</p>  			</td>  			<td>  				<p>FRIKOV  				(RECIPIENTE RETORNÁVEL)</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>K</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.656.672/0001-03</p>  			</td>  			<td>  				<p>FRIKOV  				(RECIPIENTE  NÃO-RETORNÁVEL)</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>L</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.656.672/0001-03</p>  			</td>  			<td>  				<p>MEROLINHA  				(RECIPIENTE RETORNÁVEL)</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>K</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.656.672/0001-03</p>  			</td>  			<td>  				<p>MEROLINHA  				( RECIPIENTE NÃO-RETORNÁVEL)</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>L</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>19.802.621/0001  				-17</p>  			</td>  			<td>  				<p>VALE  				DO SOL ORGNICOS( RECIPIENTE  NÃO-RETORNÁVEL)</p>  			</td>  			<td>  				<p>De  				376ml até 670ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>D</p>  			</td>  		</tr>  	</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 10.656.672/0001-03 | CAIDEIRA (RECIPIENTE RETORNÁVEL) | De 671ml até 1000ml | 2206.00.90 | D |
+| 10.656.672/0001-03 | CAIDEIRA (RECIPIENTE NÃO-RETORNÁVEL) | De 671ml até 1000ml | 2206.00.90 | D |
+| 10.656.672/0001-03 | FRIKOV (RECIPIENTE RETORNÁVEL) | De 671ml até 1000ml | 2206.00.90 | K |
+| 10.656.672/0001-03 | FRIKOV (RECIPIENTE NÃO-RETORNÁVEL) | De 671ml até 1000ml | 2206.00.90 | L |
+| 10.656.672/0001-03 | MEROLINHA (RECIPIENTE RETORNÁVEL) | De 671ml até 1000ml | 2206.00.90 | K |
+| 10.656.672/0001-03 | MEROLINHA ( RECIPIENTE NÃO-RETORNÁVEL) | De 671ml até 1000ml | 2206.00.90 | L |
+| 19.802.621/0001 -17 | VALE DO SOL ORGNICOS( RECIPIENTE NÃO-RETORNÁVEL) | De 376ml até 670ml | 2208.40.00 | D |
 
 **Parágrafo único.** A presente classificação não convalida a Classificação Fiscal informada pelo contribuinte, tampouco produz os efeitos de Solução de Consulta sobre Classificação de Mercadorias.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43253/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43253/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43253"
-sha256_texto: "110284c8dc2500e1406b8437bd816739adfdacc59ef9e73314bfb3c278f02c66"
+sha256_texto: "21595ada127d6d221655a5f11f533142ded6052bf9309fc7d2ea63c9a72cdeb8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 147, de 17 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro nos artigos 27, IV, 31 e 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>OFFICE SERVICE CENTRO AUTOMOTIVO LTDA. </p>    </td>    <td>    <p>07.631.233/0001-31 </p>    </td>    <td>    <p>19515.721218/2013-52 </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| OFFICE SERVICE CENTRO AUTOMOTIVO LTDA. | 07.631.233/0001-31 | 19515.721218/2013-52 |
 
 **Art. 2º** A presente baixa de ofício baseia-se em informação do órgão de registro competente - Junta Comercial do Estado de São Paulo, no qual o registro foi cancelado, em face de distrato social datado de 29/02/2012, protocolizado sob o nº 116.500/12-8.
 

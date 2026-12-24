@@ -29,11 +29,19 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Josefina Bertoli</p></td>      <td rowspan="1" colspan="1"><p>8,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Marcio Rogerio Delfes Branco</p></td>      <td rowspan="1" colspan="1"><p>8,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Kauê Hahn Turnes</p></td>      <td rowspan="1" colspan="1"><p>7,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Léo Fernandes Pereira</p></td>      <td rowspan="1" colspan="1"><p>7,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Dreyhanne Silva Freitas</p></td>      <td rowspan="1" colspan="1"><p>7,04</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Josefina Bertoli | 8,70 |
+| 2º | Marcio Rogerio Delfes Branco | 8,06 |
+| 3º | Kauê Hahn Turnes | 7,45 |
+| 4º | Léo Fernandes Pereira | 7,40 |
+| 5º | Dreyhanne Silva Freitas | 7,04 |
 
 Lista de pessoas candidatas negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marcio Rogerio Delfes Branco</p></td>      <td rowspan="1" colspan="1"><p>8,06</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Marcio Rogerio Delfes Branco | 8,06 |
 
 Lista de pessoas candidatas trans:
 

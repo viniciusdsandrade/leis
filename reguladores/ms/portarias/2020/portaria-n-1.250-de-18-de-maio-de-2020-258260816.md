@@ -29,4 +29,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>SP</p></td><td><p>FRANCA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE FRANCA</p></td><td><p>36000310383202000</p></td><td><p>41320002</p></td><td><p>300.000,00</p></td><td><p>400.000,00</p></td><td><p>1030150192E890035</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>40360003</p></td><td><p>100.000,00</p></td><td></td><td><p>1030150192E890035</p></td></tr><tr><td><p>SP</p></td><td><p>MAUA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000293001202000</p></td><td><p>41320002</p></td><td><p>1.000.000,00</p></td><td><p>1.000.000,00</p></td><td><p>1030150192E890035</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | FRANCA | FUNDO MUNICIPAL DE SAÚDE DE FRANCA | 36000310383202000 | 41320002 | 300.000,00 | 400.000,00 | 1030150192E890035 |
+|  |  |  |  | 40360003 | 100.000,00 |  | 1030150192E890035 |
+| SP | MAUA | FUNDO MUNICIPAL DE SAÚDE | 36000293001202000 | 41320002 | 1.000.000,00 | 1.000.000,00 | 1030150192E890035 |

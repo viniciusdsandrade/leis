@@ -35,7 +35,10 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica habilitado, como Unidade de Assistência de Alta Complexidade em Terapia Nutricional Enteral/Parenteral, o estabelecimento descrito a seguir.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MG</p></td><td><p>312090</p></td><td><p>CURVELO</p></td><td><p>Hospital Imaculada Conceição</p></td><td><p>214829</p></td><td><p>MUNICIPAL</p></td><td><p>23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL</p></td><td><p>123.632,91</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.04 - ENTERAL E PARENTERAL</p></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 312090 | CURVELO | Hospital Imaculada Conceição | 214829 | MUNICIPAL | 23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL | 123.632,91 |
+|  |  |  |  |  |  | 23.04 - ENTERAL E PARENTERAL |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 123.632,91 (cento e vinte e três mil e seiscentos e trinta e dois reais e noventa e um centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Minas Gerais e Município de Curvelo.
 

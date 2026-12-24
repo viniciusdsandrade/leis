@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48254/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48254/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48254"
-sha256_texto: "2f75dbe3f0825c21e1c78563ee4822c629d880422b7094c06baab648757b9efe"
+sha256_texto: "89c0f124555fa77b1fc56a5c02cc3dc6d2f82421098d918dee1c230e7bc9d5d9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 89, de 2 de dezembro de 2013
@@ -27,11 +27,20 @@ O Delegado da Receita Federal do Brasil em Piracicaba, no uso da atribuição qu
 
 **Artigo 2º** - A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais serão remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Ferro fundido bruto não    ligado, que contenha, em peso, mais de 0,5% de fósforo. </p>    </td>    <td>    <p>7201.20.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| Ferro fundido bruto não ligado, que contenha, em peso, mais de 0,5% de fósforo. | 7201.20.00 | 5% |
 
 **Artigo 3º** - Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir relacionados:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Billets </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7207.11.10 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Produtos semimanufaturados de ferro ou aço não ligado, que contenham,    em peso, 0,25% ou mais de carbono. </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7207.20.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Barras de ferro ou aço não ligado, simplesmente forjadas, laminadas,    estiradas ou extrudadas, a quente, incluindo as que tenham sido submetidas a torção    após laminagem, dentadas, com nervuras, sulcos ou relevos, obtidos durante a    laminagem, ou torcidas após laminagem. </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7214.20.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Barras de ferro ou aço não ligado, simplesmente forjadas, laminadas,    estiradas ou extrudadas, a quente, incluindo as que tenham sido submetidas a torção    após laminagem, dentadas, com nervuras, sulcos ou relevos, obtidos durante a    laminagem, ou torcidas após laminagem. </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7214.20.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Barras de ferro ou aço não ligado, simplesmente forjadas, laminadas,    estiradas ou extrudadas, a quente, incluindo as que tenham sido submetidas a    torção após laminagem, outras, de seção circular. </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7214.99.10 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Outras barras de ferro ou aço não ligado, com um teor de carbono    inferior ou igual a 0,6% em peso. </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7215.90.10 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Billets | Industrialização | 7207.11.10 | 5% |
+| Produtos semimanufaturados de ferro ou aço não ligado, que contenham, em peso, 0,25% ou mais de carbono. | Industrialização | 7207.20.00 | 5% |
+| Barras de ferro ou aço não ligado, simplesmente forjadas, laminadas, estiradas ou extrudadas, a quente, incluindo as que tenham sido submetidas a torção após laminagem, dentadas, com nervuras, sulcos ou relevos, obtidos durante a laminagem, ou torcidas após laminagem. | Industrialização | 7214.20.00 | 0% |
+| Barras de ferro ou aço não ligado, simplesmente forjadas, laminadas, estiradas ou extrudadas, a quente, incluindo as que tenham sido submetidas a torção após laminagem, dentadas, com nervuras, sulcos ou relevos, obtidos durante a laminagem, ou torcidas após laminagem. | Industrialização | 7214.20.00 | 0% |
+| Barras de ferro ou aço não ligado, simplesmente forjadas, laminadas, estiradas ou extrudadas, a quente, incluindo as que tenham sido submetidas a torção após laminagem, outras, de seção circular. | Industrialização | 7214.99.10 | 0% |
+| Outras barras de ferro ou aço não ligado, com um teor de carbono inferior ou igual a 0,6% em peso. | Industrialização | 7215.90.10 | 5% |
 
 **Artigo 4º** - Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

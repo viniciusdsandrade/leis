@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55984/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55984/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55984"
-sha256_texto: "1589be0013d8c9b49ea217f1082ced3e2e7b8c1b97866ff57400df06857126fd"
+sha256_texto: "ab02700e98b2d876057d3f744ea39631a0f0fa1e5f586ea37bb9443a007bc060"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGD nº 6, de 5 de setembro de 2014
@@ -43,4 +43,7 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>09.195.363/0001-02</p>  			</td>  			<td>  				<p>09.332.651/0001-53</p>  			</td>  			<td>  				<p>11.964.202/0001-70</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12.609.277/0001-03</p>  			</td>  			<td>  				<p>24.118.044/0001-89</p>  			</td>  			<td>  				<p>35.486.075/0001-09</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>70.103.916/0001-52</p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  		</tr>  	</table>
+| 09.195.363/0001-02 | 09.332.651/0001-53 | 11.964.202/0001-70 |
+| --- | --- | --- |
+| 12.609.277/0001-03 | 24.118.044/0001-89 | 35.486.075/0001-09 |
+| 70.103.916/0001-52 |  |  |

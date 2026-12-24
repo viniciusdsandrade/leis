@@ -23,13 +23,21 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 CFN - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RECEITAS - R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESPESAS - R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 16.286.174,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 17.386.174,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 9.706.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 8.606.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 25.992.174,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 25.992.174,00</p></td>     </tr>    </tbody>   </table>
+| **RECEITAS - R$** | **DESPESAS - R$** |
+| --- | --- |
+| Receita Corrente: 16.286.174,00 | Despesa Corrente: 17.386.174,00 |
+| Receita Capital: 9.706.000,00 | Despesa Capital: 8.606.000,00 |
+| TOTAL: 25.992.174,00 | TOTAL: 25.992.174,00 |
 
 **Art. 2º** Homologar a 1ª REFORMULAÇÃO ORÇAMENTÁRIA do Conselho Regional de Nutricionistas da 1ª Região (CRN-1), para o exercício de 2022, na forma do resumo abaixo:
 
 CRN-1 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RECEITAS - R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESPESAS - R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 4.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 4.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 260.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 260.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 4.260.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 4.260.000,00</p></td>     </tr>    </tbody>   </table>
+| **RECEITAS - R$** | **DESPESAS - R$** |
+| --- | --- |
+| Receita Corrente: 4.000.000,00 | Despesa Corrente: 4.000.000,00 |
+| Receita Capital: 260.000,00 | Despesa Capital: 260.000,00 |
+| TOTAL: 4.260.000,00 | TOTAL: 4.260.000,00 |
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
 

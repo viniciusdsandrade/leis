@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA INFRAESTRUTURA, no uso das atribuições que lhe confere
 
 **Art. 1º** Fica aprovada a incorporação ao Sistema Federal de Viação do segmento da rodovia estadual MG-135, existente e coincidente com a rodovia federal BR-135/MG, com extensão de 55,8 km, discriminado a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGOS</p></td>      <td rowspan="1" colspan="1"><p>LOCAL DE INÍCIO</p></td>      <td rowspan="1" colspan="1"><p>LOCAL DE FIM</p></td>      <td rowspan="1" colspan="1"><p>KM INICIAL</p></td>      <td rowspan="1" colspan="1"><p>KM FINAL</p></td>      <td rowspan="1" colspan="1"><p>EXTENSÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL COINCIDENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>135BMG0665/0670/0675/068</p></td>      <td rowspan="1" colspan="1"><p>MANGA</p></td>      <td rowspan="1" colspan="1"><p>ITACARAMBÍ</p></td>      <td rowspan="1" colspan="1"><p>82,0</p></td>      <td rowspan="1" colspan="1"><p>137,8</p></td>      <td rowspan="1" colspan="1"><p>55,8</p></td>      <td rowspan="1" colspan="1"><p>MG-135</p></td>     </tr>    </tbody>   </table>
+| CÓDIGOS | LOCAL DE INÍCIO | LOCAL DE FIM | KM INICIAL | KM FINAL | EXTENSÃO | ESTADUAL COINCIDENTE |
+| --- | --- | --- | --- | --- | --- | --- |
+| 135BMG0665/0670/0675/068 | MANGA | ITACARAMBÍ | 82,0 | 137,8 | 55,8 | MG-135 |
 
 **Art. 2º** A incorporação de que trata esta Portaria observará o disposto no art. 2º da Portaria MT nº 69, de 25 de abril de 2006.
 

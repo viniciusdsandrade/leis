@@ -27,6 +27,10 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Vitor Ciampolini</p></td>      <td rowspan="1" colspan="1"><p>9,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Marcela Almeida Zequinão</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Carlos Ewerton Fernandes Palheta</p></td>      <td rowspan="1" colspan="1"><p>7,69</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Vitor Ciampolini | 9,51 |
+| 2º | Marcela Almeida Zequinão | 8,40 |
+| 3º | Carlos Ewerton Fernandes Palheta | 7,69 |
 
 ELIETE WARQUEN BAHIA COSTA

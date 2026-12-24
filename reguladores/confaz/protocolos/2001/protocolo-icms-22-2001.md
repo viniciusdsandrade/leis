@@ -39,25 +39,47 @@ A fiscalização compartilhada se dá nos seguintes postos fiscais de divisa:
 
 I - entre o Estado de Goiás e o Estado de Mato Grosso:
 
-<table><tr><td>                  <p>       Postos Fiscais de Goiás      </p>     </td>     <td>                  <p>       Postos Fiscais do Mato Grosso      </p>     </td>    </tr><tr><td>                  <p>       Aragarças      </p>     </td>     <td>                  <p>       Pontal do Araguaia      </p>     </td>    </tr><tr><td>                  <p>       Balisa      </p>     </td>     <td>                  <p>       União      </p>     </td>    </tr><tr><td>                  <p>       Ponte Nova      </p>     </td>     <td>                  <p>       Ribeirãozinho      </p>     </td>    </tr><tr><td>                  <p>       Ponte Branca      </p>     </td>     <td>                  <p>       Ponte Branca      </p>     </td>    </tr><tr><td>                  <p>       Ivapé      </p>     </td>     <td>                  <p>       Alto Araguaia      </p>     </td>    </tr><tr><td>                  <p>       Registro do Araguaia      </p>     </td>     <td>                  <p>       Araguaiana      </p>     </td>    </tr><tr><td>                  <p>       Itacaiu      </p>     </td>     <td>                  <p>       Itacaiu      </p>     </td>    </tr><tr><td>                  <p>       Cocalinho      </p>     </td>     <td>                  <p>       Cocalinho      </p>     </td>    </tr></table>
+| Postos Fiscais de Goiás | Postos Fiscais do Mato Grosso |
+| --- | --- |
+| Aragarças | Pontal do Araguaia |
+| Balisa | União |
+| Ponte Nova | Ribeirãozinho |
+| Ponte Branca | Ponte Branca |
+| Ivapé | Alto Araguaia |
+| Registro do Araguaia | Araguaiana |
+| Itacaiu | Itacaiu |
+| Cocalinho | Cocalinho |
 
 II - entre o Estado de Goiás e Estado do Mato Grosso do Sul:
 
-<table><tr><td>                  <p>       Posto Fiscal de Goiás      </p>     </td>     <td>                  <p>       Posto Fiscal do Mato Grosso do Sul      </p>     </td>    </tr><tr><td>                  <p>       Cassilândia      </p>     </td>     <td>                  <p>       Cassilândia      </p>     </td>    </tr></table>
+| Posto Fiscal de Goiás | Posto Fiscal do Mato Grosso do Sul |
+| --- | --- |
+| Cassilândia | Cassilândia |
 
 III - entre o Estado do Mato Grosso e o Estado do Mato Grosso do Sul:
 
-<table><tr><td>                  <p>       Posto Fiscal de Mato Grosso      </p>     </td>     <td>                  <p>       Posto Fiscal do Mato Grosso do Sul      </p>     </td>    </tr><tr><td>                  <p>       Correntes      </p>     </td>     <td>                  <p>       Sonora      </p>     </td>    </tr></table>
+| Posto Fiscal de Mato Grosso | Posto Fiscal do Mato Grosso do Sul |
+| --- | --- |
+| Correntes | Sonora |
 
 IV - entre o Estado do Mato Grosso e o Estado de Rondônia:
 
-<table><tr><td>                  <p>       Posto Fiscal do Mato Grosso      </p>     </td>     <td>                  <p>       Posto Fiscal de Rondônia      </p>     </td>    </tr><tr><td>                  <p>       Doze de Outubro      </p>     </td>     <td>                  <p>       Vilhena (Portal da Amazônia)      </p>     </td>    </tr></table>
+| Posto Fiscal do Mato Grosso | Posto Fiscal de Rondônia |
+| --- | --- |
+| Doze de Outubro | Vilhena (Portal da Amazônia) |
 
 Acrescido o inciso V ao caput da cláusula 2ª pelo Protocolo ICMS 30/01, efeitos a partir de 04.10.01.
 
 V - entre o Estado do Tocantins e o Estado de Goiás:
 
-<table><tr><td>                  <p>       Postos Fiscais do Tocantins      </p>     </td>     <td>                  <p>       Postos Fiscais de Goiás      </p>     </td>    </tr><tr><td>                  <p>       Talismã      </p>     </td>     <td>                  <p>       Everlan Soares      </p>     </td>    </tr><tr><td>                  <p>       Duas Cabeceiras      </p>     </td>     <td>                  <p>       Tataíra      </p>     </td>    </tr><tr><td>                  <p>       Novo Planalto      </p>     </td>     <td>                  <p>       Sem correspondente      </p>     </td>    </tr><tr><td>                  <p>       Jaú      </p>     </td>     <td>                  <p>       Sem correspondente      </p>     </td>    </tr><tr><td>                  <p>       Bezerra I      </p>     </td>     <td>                  <p>       Sem correspondente      </p>     </td>    </tr><tr><td>                  <p>       Novo Alegre      </p>     </td>     <td>                  <p>       Sem correspondente      </p>     </td>    </tr></table>
+| Postos Fiscais do Tocantins | Postos Fiscais de Goiás |
+| --- | --- |
+| Talismã | Everlan Soares |
+| Duas Cabeceiras | Tataíra |
+| Novo Planalto | Sem correspondente |
+| Jaú | Sem correspondente |
+| Bezerra I | Sem correspondente |
+| Novo Alegre | Sem correspondente |
 
 Cláusula terceira
 

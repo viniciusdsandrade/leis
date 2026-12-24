@@ -27,7 +27,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 13: Departamento de Clínica Odontológica - Processo nº 23071.907157/2024-13 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUCIANO AMBROSIO FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>9,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ISABELA MADDALENA DE SOUZA LIMA DIAS</p></td>      <td rowspan="1" colspan="1"><p>8,61</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LUCIANO AMBROSIO FERREIRA | 9,68 |
+| 2º | ISABELA MADDALENA DE SOUZA LIMA DIAS | 8,61 |
 
 2 - Edital nº 19/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 14: Departamento de Engenharia Mecânica - Processo nº 23071.954178/2023-39 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUÍS PEDRO VIEIRA VIDIGAL</p></td>      <td rowspan="1" colspan="1"><p>6,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LUÍS PEDRO VIEIRA VIDIGAL | 6,60 |
 
 3 - Edital nº 20/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +48,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 15: Departamento de Cirurgia - Processo nº 23071.953462/2023-98 - Nº Vagas: 02 (duas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ROBERTA OLIVEIRA RAIMUNDO BORSATO</p></td>      <td rowspan="1" colspan="1"><p>8,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LEATRICE SCHUBERT GUILHON DE CASTRO</p></td>      <td rowspan="1" colspan="1"><p>7,08</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ROBERTA OLIVEIRA RAIMUNDO BORSATO | 8,07 |
+| 2º | LEATRICE SCHUBERT GUILHON DE CASTRO | 7,08 |
 
 4 - Edital nº 23/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +59,11 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 4.1.1 - Seleção nº 18: Departamento de Ciências Naturais - Processo nº 23071.909180/2024-34 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LARA CASARIM LEITE</p></td>      <td rowspan="1" colspan="1"><p>8,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>BÁRBARA ALBUQUERQUE CARPINTER</p></td>      <td rowspan="1" colspan="1"><p>7,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>JULIANA MAINENTI LEAL LOPES</p></td>      <td rowspan="1" colspan="1"><p>7,08</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LARA CASARIM LEITE | 8,02 |
+| 2º | BÁRBARA ALBUQUERQUE CARPINTER | 7,64 |
+| 3º | JULIANA MAINENTI LEAL LOPES | 7,08 |
 
 5 - Edital nº 24/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -59,7 +71,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 5.1.1 - Seleção nº 19: Departamento de Geociências - Processo nº 23071.905750/2024-17 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>KÉSIA ANASTÁCIO ALVES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,20</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | KÉSIA ANASTÁCIO ALVES DA SILVA | 8,20 |
 
 6 - Edital nº 26/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -67,7 +81,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 6.1.1 - Seleção nº 21: Departamento de Ciências Naturais - Processo nº 23071.910794/2024-69 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LÍVIA CRISTINA EITERER BRUGGER</p></td>      <td rowspan="1" colspan="1"><p>6,70</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LÍVIA CRISTINA EITERER BRUGGER | 6,70 |
 
 7 - Edital nº 27/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -75,7 +91,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 7.1.1 - Seleção nº 22: Departamento de Química - Processo nº 23071.909551/2024-88 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO LESSA PACHECO</p></td>      <td rowspan="1" colspan="1"><p>8,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CAMILA APARECIDA DA SILVA DOS REIS CONDÉ</p></td>      <td rowspan="1" colspan="1"><p>8,08</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LEONARDO LESSA PACHECO | 8,12 |
+| 2º | CAMILA APARECIDA DA SILVA DOS REIS CONDÉ | 8,08 |
 
 8 - Edital nº 28/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -83,7 +102,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 8.1.1 - Seleção nº 23: Departamento de Letras e Artes - Processo nº 23071.912006/2024-79 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CAMILA KREPE DE OLIVEIRA FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>DEBORAH EVANGELISTA DAMASCENO</p></td>      <td rowspan="1" colspan="1"><p>6,74</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | CAMILA KREPE DE OLIVEIRA FERREIRA | 7,53 |
+| 2º | DEBORAH EVANGELISTA DAMASCENO | 6,74 |
 
 9 - Edital nº 29/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -91,7 +113,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 9.1.1 - Seleção nº 24: Departamento de Geociências - Processo nº 23071.911768/2024-58 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>SAMARANE FONSECA DE SOUZA BARROS</p></td>      <td rowspan="1" colspan="1"><p>7,85</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | SAMARANE FONSECA DE SOUZA BARROS | 7,85 |
 
 10 - Edital nº 30/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -99,7 +123,11 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 10.1.1 - Seleção nº 25: Departamento de Bioquímica - Processo nº 23071.912154/2024-93 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LARA MELO CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>7,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>VICTOR CAMPANA LEITE</p></td>      <td rowspan="1" colspan="1"><p>6,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>NAYARA BRAGA SARAIVA</p></td>      <td rowspan="1" colspan="1"><p>6,44</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LARA MELO CAMPOS | 7,29 |
+| 2º | VICTOR CAMPANA LEITE | 6,77 |
+| 3º | NAYARA BRAGA SARAIVA | 6,44 |
 
 11 - Edital nº 31/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -107,7 +135,7 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 11.1.1 - Seleção nº 26: Departamento de Letras e Artes - Processo nº 23071.912133/2024-78 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATOS APROVADOS</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATOS APROVADOS
 
 12 - Edital nº 32/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -115,7 +143,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 12.1.1 - Seleção nº 27: Departamento de Fisioterapia do Idoso, do Adulto e Materno-Infantil - Processo nº 23071.912953/2024-60 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA ALVES TREVIZANI</p></td>      <td rowspan="1" colspan="1"><p>8,76</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | GABRIELA ALVES TREVIZANI | 8,76 |
 
 13 - Edital nº 33/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -123,7 +153,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 13.1.1 - Seleção nº 28: Departamento de Desportos - Processo nº 23071.913465/2024-70 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ALINE APARECIDA DE SOUZA RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ALINE APARECIDA DE SOUZA RIBEIRO | 9,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -143,7 +143,12 @@ CHEFIA DE....
 
 SUBCHEFIA DE....
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo :</p></td>      <td rowspan="1" colspan="1"><p>Inserir o NUP.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem:</p></td>      <td rowspan="1" colspan="1"><p>Serviço de Informações ao Cidadão - SIC/MD.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado(a):</p></td>      <td rowspan="1" colspan="1"><p>Inserir o nome do Cidadão(ã).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assunto:</p></td>      <td rowspan="1" colspan="1"><p>LAI - Pedido de Informação. O(A) interessado(a) solicita ... (descrição sucinta do pedido de informação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Referência:</p></td>      <td rowspan="1" colspan="1"><p>Inserir o documento que encaminhou o Despacho do Chefe do Gabinete do EMCFA.</p></td>     </tr>    </tbody>   </table>
+| Processo : | Inserir o NUP. |
+| --- | --- |
+| Origem: | Serviço de Informações ao Cidadão - SIC/MD. |
+| Interessado(a): | Inserir o nome do Cidadão(ã). |
+| Assunto: | LAI - Pedido de Informação. O(A) interessado(a) solicita ... (descrição sucinta do pedido de informação) |
+| Referência: | Inserir o documento que encaminhou o Despacho do Chefe do Gabinete do EMCFA. |
 
 RESPOSTA A PEDIDO DE INFORMAÇÃO
 
@@ -189,7 +194,12 @@ CHEFIA DE....
 
 SUBCHEFIA DE....
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo :</p></td>      <td rowspan="1" colspan="1"><p>Inserir o NUP.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem:</p></td>      <td rowspan="1" colspan="1"><p>Serviço de Informações ao Cidadão - SIC/MD.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado(a):</p></td>      <td rowspan="1" colspan="1"><p>Inserir o nome do Cidadão(ã).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assunto:</p></td>      <td rowspan="1" colspan="1"><p>LAI - Pedido de Informação. O(A) interessado(a) solicita ... (descrição sucinta do pedido de informação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Referência:</p></td>      <td rowspan="1" colspan="1"><p>Inserir o documento que encaminhou o Despacho do Chefe do Gabinete do EMCFA.</p></td>     </tr>    </tbody>   </table>
+| Processo : | Inserir o NUP. |
+| --- | --- |
+| Origem: | Serviço de Informações ao Cidadão - SIC/MD. |
+| Interessado(a): | Inserir o nome do Cidadão(ã). |
+| Assunto: | LAI - Pedido de Informação. O(A) interessado(a) solicita ... (descrição sucinta do pedido de informação) |
+| Referência: | Inserir o documento que encaminhou o Despacho do Chefe do Gabinete do EMCFA. |
 
 RESPOSTA A PEDIDO DE INFORMAÇÃO
 

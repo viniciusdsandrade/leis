@@ -33,4 +33,6 @@ PROPOSTA SELECIONADA
 
 MODALIDADE URBANIZAÇÃO E REGULARIZAÇÃO DE ASSENTAMENTOS PRECÁRIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Tipologia</p></td>      <td rowspan="1" colspan="1"><p>Área de Intervenção</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor Financiamento R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município de Barra do Corda-MA</p></td>      <td rowspan="1" colspan="1"><p>Barra do Corda-MA</p></td>      <td rowspan="1" colspan="1"><p>000273.1.62/2021-19</p></td>      <td rowspan="1" colspan="1"><p>Regularização Fundiária</p></td>      <td rowspan="1" colspan="1"><p>Nossa Senhora das Dores</p></td>      <td rowspan="1" colspan="1"><p>CAIXA</p></td>      <td rowspan="1" colspan="1"><p>1.844.150,00</p></td>     </tr>    </tbody>   </table>
+| Proponente | Município Beneficiado | Protocolo | Tipologia | Área de Intervenção | Agente Financeiro | Valor Financiamento R$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| Município de Barra do Corda-MA | Barra do Corda-MA | 000273.1.62/2021-19 | Regularização Fundiária | Nossa Senhora das Dores | CAIXA | 1.844.150,00 |

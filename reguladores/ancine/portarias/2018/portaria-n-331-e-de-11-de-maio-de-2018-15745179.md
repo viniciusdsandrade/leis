@@ -21,7 +21,15 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Meetmarket", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 64 de 09 de janeiro de 2018, conforme abaixo discriminado e obedecendo à ordem de pontuação segundo os critérios expostos no mesmo regulamento:
 
-<table><tr></tr><tr><td><p>AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA</p><p>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS</p><p>INTERNACIONAIS - 2018</p><p>MEETMARKET</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Filmart Produções Artísticas Ltda.</p></td></tr><tr><td><p>2</p></td><td><p>TVa2 Produções Ltda ME</p></td></tr><tr><td><p>3</p></td><td><p>USI- Usina de Imagens Ltda. - EPP</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Aiuê Produtora e Editora Ltda</p></td></tr><tr><td><p>2</p></td><td><p>Paula Um Mi Kim Produções - ME</p></td></tr></table>
+| AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS<br>INTERNACIONAIS - 2018<br>MEETMARKET |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Filmart Produções Artísticas Ltda. |
+| 2 | TVa2 Produções Ltda ME |
+| 3 | USI- Usina de Imagens Ltda. - EPP |
+| RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Aiuê Produtora e Editora Ltda |
+| 2 | Paula Um Mi Kim Produções - ME |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

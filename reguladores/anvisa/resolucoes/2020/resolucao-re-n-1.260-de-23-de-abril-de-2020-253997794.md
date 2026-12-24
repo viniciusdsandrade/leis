@@ -27,4 +27,8 @@ LEANDRO RODRIGUES PEREIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social - CNPJ</p></td><td><p>Nº do Processo</p></td><td><p>Expediente do Pedido de Desistência</p></td><td><p>Expediente da Petição</p></td><td><p>Assunto</p></td></tr><tr><td><p>BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. - 10.818.693/0001-88</p></td><td><p>25351.061630/2014-14</p></td><td><p>1039196/20-7</p></td><td><p>0871331/20-6</p></td><td><p>80153 - MATERIAL - Alteração de informações em cadastro</p></td></tr><tr><td><p>LIFEMED INDUSTRIAL DE EQUIPAMENTOS E ARTiGOS MÉDICOS E HOSPITALARES S.A - 02.357.251/0001-53</p></td><td><p>25351.320441/2019-94</p></td><td><p>1052346/20-4</p></td><td><p>0695090/20-6</p></td><td><p>80153 - MATERIAL - Alteração de informações em cadastro</p></td></tr><tr><td><p>RECKITT BENCKISER (BRASIL) LTDA - 59.557.124/0001-15</p></td><td><p>25351.000015/2015-80</p></td><td><p>1076491/20-7</p></td><td><p>0536751/19-4</p></td><td><p>80153 - MATERIAL - Alteração de informações em cadastro</p></td></tr></table>
+| Razão Social - CNPJ | Nº do Processo | Expediente do Pedido de Desistência | Expediente da Petição | Assunto |
+| --- | --- | --- | --- | --- |
+| BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. - 10.818.693/0001-88 | 25351.061630/2014-14 | 1039196/20-7 | 0871331/20-6 | 80153 - MATERIAL - Alteração de informações em cadastro |
+| LIFEMED INDUSTRIAL DE EQUIPAMENTOS E ARTiGOS MÉDICOS E HOSPITALARES S.A - 02.357.251/0001-53 | 25351.320441/2019-94 | 1052346/20-4 | 0695090/20-6 | 80153 - MATERIAL - Alteração de informações em cadastro |
+| RECKITT BENCKISER (BRASIL) LTDA - 59.557.124/0001-15 | 25351.000015/2015-80 | 1076491/20-7 | 0536751/19-4 | 80153 - MATERIAL - Alteração de informações em cadastro |

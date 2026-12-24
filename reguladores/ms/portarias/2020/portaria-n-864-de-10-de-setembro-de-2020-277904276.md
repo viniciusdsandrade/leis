@@ -29,7 +29,11 @@ Considerando a avaliação das áreas técnicas do Departamento de Atenção Esp
 
 **Art. 1º** Ficam alterados, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, os atributos de procedimento e compatibilidades, conforme descrito a seguir:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO</p></td><td rowspan="1" colspan="1"><p>PROCEDIMENTO</p></td><td rowspan="1" colspan="1"><p>ALTERAÇÕES</p></td><td rowspan="1" colspan="1"><p>QQT</p></td></tr><tr><td rowspan="1" colspan="1"><p>07.02.03.101-1</p></td><td rowspan="1" colspan="1"><p>PLACA EM TREVO 3,5 MM (INCLUI PARAFUSOS)</p></td><td rowspan="1" colspan="1"><p>Alterar a quantidade máxima para: 2</p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>INCLUIR A COMPATIBILIDADE COM O PROCEDIMENTO: 04.08.05.054-3 - TRATAMENTO CIRÚRGICO DE FRATURA DO PILÃO TIBIAL.</p></td><td rowspan="1" colspan="1"><p>01</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>INCLUIR EXCLUDENTE OPM X OPM: 07.02.03.102-0 - PLACA EM TREVO 4,5 MM (INCLUI PARAFUSOS).</p></td><td rowspan="1" colspan="1"><p></p></td></tr></table>
+| CÓDIGO | PROCEDIMENTO | ALTERAÇÕES | QQT |
+| --- | --- | --- | --- |
+| 07.02.03.101-1 | PLACA EM TREVO 3,5 MM (INCLUI PARAFUSOS) | Alterar a quantidade máxima para: 2 |  |
+|  |  | INCLUIR A COMPATIBILIDADE COM O PROCEDIMENTO: 04.08.05.054-3 - TRATAMENTO CIRÚRGICO DE FRATURA DO PILÃO TIBIAL. | 01 |
+|  |  | INCLUIR EXCLUDENTE OPM X OPM: 07.02.03.102-0 - PLACA EM TREVO 4,5 MM (INCLUI PARAFUSOS). |  |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle (CGSI/DRAC/SAES) a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde-RTS.
 

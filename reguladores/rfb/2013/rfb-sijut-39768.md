@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39768/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39768/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39768"
-sha256_texto: "c5bd9c9e6938251f9b3e6a2d6a10ac81aa7d7a164cef6d267a501f26f6358424"
+sha256_texto: "500ebf25fe42866e50f46f1d815063b8c7149d114dfdc0f9e2827c9f00561fda"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SJR nº 6, de 27 de fevereiro de 2013
@@ -39,4 +39,7 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento de IPI.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade (mililitros) </p>    </td>    <td>    <p>Código TIPI </p>    </td>    <td>    <p>Enquadramento (letra) </p>    </td>   </tr>   <tr>    <td>    <p>53.051.124/0001-62 </p>    </td>    <td>    <p>ENGENHO SANTO MARIO - BRANCA (RECIPIENTE NÃO RETIORNAVEL    ) </p>    </td>    <td>    <p>De 671 ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>53.051.124/0001-62 </p>    </td>    <td>    <p>ENGENHO SANTO MARIO - AMARELA (RECIPIENTE NÃO    RETORNAVEL)  </p>    </td>    <td>    <p>De 671 ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>  </table>
+| CNPJ | Marca Comercial | Capacidade (mililitros) | Código TIPI | Enquadramento (letra) |
+| --- | --- | --- | --- | --- |
+| 53.051.124/0001-62 | ENGENHO SANTO MARIO - BRANCA (RECIPIENTE NÃO RETIORNAVEL ) | De 671 ml até 1000ml | 2208.40.00 | M |
+| 53.051.124/0001-62 | ENGENHO SANTO MARIO - AMARELA (RECIPIENTE NÃO RETORNAVEL) | De 671 ml até 1000ml | 2208.40.00 | N |

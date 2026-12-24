@@ -69,4 +69,14 @@ NELSON TEICH
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Município</p></td><td><p>Estabelecimento de Saúde</p></td><td><p>Programa</p></td><td><p>Modalidade</p></td></tr><tr><td><p>1</p></td><td><p>Rio de Janeiro</p></td><td><p>Hospital Universitário Clementino Fraga Filho</p></td><td><p>PER-SUS</p></td><td><p>Casamata vazia Ampliação</p></td></tr><tr><td><p>2</p></td><td><p>Rio de Janeiro</p></td><td><p>Hospital Federal do Andaraí</p></td><td><p>PER-SUS</p></td><td><p>Ampliação</p></td></tr><tr><td><p>3</p></td><td><p>Rio de Janeiro</p></td><td><p>Hospital do Câncer I</p></td><td><p>PER-SUS</p></td><td><p>Substituição</p></td></tr><tr><td><p>4</p></td><td><p>Rio de Janeiro</p></td><td><p>Hospital do Câncer III</p></td><td><p>PER-SUS</p></td><td><p>Substituição</p></td></tr><tr><td><p>5</p></td><td><p>Rio de Janeiro</p></td><td><p>Hospital do Câncer III</p></td><td><p>PER-SUS</p></td><td><p>Ampliação</p></td></tr><tr><td><p>6</p></td><td><p>Rio Bonito</p></td><td><p>Hospital Regional Darcy Vargas</p></td><td><p>PER-SUS</p></td><td><p>Criação</p></td></tr><tr><td><p>7</p></td><td><p>Vassouras</p></td><td><p>Hospital Universitário Severino Sombra</p></td><td><p>PER-SUS</p></td><td><p>Criação</p></td></tr><tr><td><p>8</p></td><td><p>Teresópolis</p></td><td><p>Hospital São José</p></td><td><p>PER-SUS</p></td><td><p>Criação</p></td></tr><tr><td><p>9</p></td><td><p>Rio de Janeiro</p></td><td><p>Hospital Universitário Clementino Fraga Filho</p></td><td><p>PER-SUS</p></td><td><p>Substituição</p></td></tr></table>
+| Item | Município | Estabelecimento de Saúde | Programa | Modalidade |
+| --- | --- | --- | --- | --- |
+| 1 | Rio de Janeiro | Hospital Universitário Clementino Fraga Filho | PER-SUS | Casamata vazia Ampliação |
+| 2 | Rio de Janeiro | Hospital Federal do Andaraí | PER-SUS | Ampliação |
+| 3 | Rio de Janeiro | Hospital do Câncer I | PER-SUS | Substituição |
+| 4 | Rio de Janeiro | Hospital do Câncer III | PER-SUS | Substituição |
+| 5 | Rio de Janeiro | Hospital do Câncer III | PER-SUS | Ampliação |
+| 6 | Rio Bonito | Hospital Regional Darcy Vargas | PER-SUS | Criação |
+| 7 | Vassouras | Hospital Universitário Severino Sombra | PER-SUS | Criação |
+| 8 | Teresópolis | Hospital São José | PER-SUS | Criação |
+| 9 | Rio de Janeiro | Hospital Universitário Clementino Fraga Filho | PER-SUS | Substituição |

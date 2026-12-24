@@ -33,4 +33,15 @@ Diretor-Geral Substituto
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Meta (TKU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Baixada Santista</p></td>      <td rowspan="1" colspan="1"><p>577.263.571</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPTM</p></td>      <td rowspan="1" colspan="1"><p>138.378.808</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ferrovia do Aço</p></td>      <td rowspan="1" colspan="1"><p>27.190.748.558</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha do Centro</p></td>      <td rowspan="1" colspan="1"><p>270.153.290</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portos do Rio</p></td>      <td rowspan="1" colspan="1"><p>8.100.557.802</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Carga Min.</p></td>      <td rowspan="1" colspan="1"><p>5.483.508.099</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saudade-Barra</p></td>      <td rowspan="1" colspan="1"><p>4.380.781.746</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segregação Leste</p></td>      <td rowspan="1" colspan="1"><p>103.612.587</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vale do Paraíba</p></td>      <td rowspan="1" colspan="1"><p>1.511.204.721</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>47.756.209.181</p></td>     </tr>    </tbody>   </table>
+| Trecho | Meta (TKU) |
+| --- | --- |
+| Baixada Santista | 577.263.571 |
+| CPTM | 138.378.808 |
+| Ferrovia do Aço | 27.190.748.558 |
+| Linha do Centro | 270.153.290 |
+| Portos do Rio | 8.100.557.802 |
+| Região Carga Min. | 5.483.508.099 |
+| Saudade-Barra | 4.380.781.746 |
+| Segregação Leste | 103.612.587 |
+| Vale do Paraíba | 1.511.204.721 |
+| Total | 47.756.209.181 |

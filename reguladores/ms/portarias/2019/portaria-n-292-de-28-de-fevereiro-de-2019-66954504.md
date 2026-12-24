@@ -39,13 +39,17 @@ Considerando a avaliação da Coordenação Geral de Atenção Especializada - C
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito como serviço de tratamento do glaucoma com medicamentos - código 05.06, no âmbito da Política Nacional de Atenção Oftalmológica:
 
-<table><tr></tr><tr><td><p>Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Estabelecimento /Gestão</p></td><td><p>Código de Habilitação</p></td></tr><tr><td><p>Sousa/PB</p></td><td><p>7870884</p></td><td><p>19.300.913/0001-51</p></td><td><p>Clínica Nova Visão/ Municipal</p></td><td><p>05.06</p></td></tr></table>
+| Município/UF | CNES | CNPJ | Estabelecimento /Gestão | Código de Habilitação |
+| --- | --- | --- | --- | --- |
+| Sousa/PB | 7870884 | 19.300.913/0001-51 | Clínica Nova Visão/ Municipal | 05.06 |
 
 **Parágrafo único.** A habilitação de que trata o no caput deste artigo não acarretará impacto financeiro para o Ministério da Saúde.
 
 **Art. 2º** - Fica desabilitado, no âmbito da Política Nacional de Atenção Oftalmológica, o estabelecimento a seguir descrito, como serviço de tratamento do glaucoma com medicamentos - código 05.06:
 
-<table><tr></tr><tr><td><p>Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Estabelecimento /Gestão</p></td><td><p>Código de Habilitação</p></td></tr><tr><td><p>Sousa/PB</p></td><td><p>7329555</p></td><td><p>07.678.950/0003-80</p></td><td><p>Sistema de Assistência Social e de Saúde/Municipal</p></td><td><p>05.06</p></td></tr></table>
+| Município/UF | CNES | CNPJ | Estabelecimento /Gestão | Código de Habilitação |
+| --- | --- | --- | --- | --- |
+| Sousa/PB | 7329555 | 07.678.950/0003-80 | Sistema de Assistência Social e de Saúde/Municipal | 05.06 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -45,4 +45,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431020</p></td>      <td rowspan="1" colspan="1"><p>IJUI</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DE CARIDADE DE IJUI</p></td>      <td rowspan="1" colspan="1"><p>2261057</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>15.06 - ATENÇÃO ESPECIALIZADA EM DRC NOS ESTAGIOS 4 E 5 (PRÉ-DIALÍTICO)</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | 431020 | IJUI | HOSPITAL DE CARIDADE DE IJUI | 2261057 | ESTADUAL | 15.06 - ATENÇÃO ESPECIALIZADA EM DRC NOS ESTAGIOS 4 E 5 (PRÉ-DIALÍTICO) |

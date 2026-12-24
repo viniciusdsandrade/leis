@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48331/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48331/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48331"
-sha256_texto: "35badee3569ad43838c815cb01e26e7d61fd87fae3c986cf97a0d4f67669d678"
+sha256_texto: "21ecae459a5656cfb7e2d36b9001689ef77482411dd19bdc7d8ecdd4584a808b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 51, de 2 de dezembro de 2013
@@ -25,11 +25,15 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º.** INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11075.721731/2013-68 </p>    </td>    <td>    <p>JESUS BENITES VALENÇA </p>    </td>    <td>    <p>569.455.400-06 </p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.721731/2013-68 | JESUS BENITES VALENÇA | 569.455.400-06 |
 
 **Art. 2º.** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, a seguinte pessoa.
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11075.002363/2007-15</p>    </td>    <td>    <p>JESUS BENITES VALENÇA </p>    </td>    <td>    <p>569.455.400-06 </p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.002363/2007-15 | JESUS BENITES VALENÇA | 569.455.400-06 |
 
 **Art. 3º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

@@ -23,44 +23,84 @@ A Presidente do Conselho Federal de Nutricionistas (CFN), no uso das atribuiçõ
 
 CFN - PROPOSTA ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 13.725.000,00</p></td><td><p>Despesa Corrente: 13.725.000,00</p></td></tr><tr><td><p>Receita Capital: 1.370.000,00</p></td><td><p>Despesa Capital: 1.370.000,00</p></td></tr><tr><td><p>TOTAL: 15.095.000,00</p></td><td><p>TOTAL: 15.095.000,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 13.725.000,00 | Despesa Corrente: 13.725.000,00 |
+| Receita Capital: 1.370.000,00 | Despesa Capital: 1.370.000,00 |
+| TOTAL: 15.095.000,00 | TOTAL: 15.095.000,00 |
 
 **Art. 2º.** Homologar as Propostas Orçamentárias dos Conselhos Regionais de Nutricionistas da 1ª Região (CRN-1), da 2ª Região (CRN-2), da 3ª Região (CRN-3), da 5ª Região (CRN-5), da 6ª Região (CRN-6), da 7ª Região (CRN-7), da 8ª Região (CRN-8), da 9ª Região (CRN-9) e da 10ª Região (CRN-10) para o exercício de 2020, na forma dos resumos abaixo:
 
 CRN-1 - PROPOSTA ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 4.200.000,00</p></td><td><p>Despesa Corrente: 4.050.000,00</p></td></tr><tr><td><p>Receita Capital: --</p></td><td><p>Despesa Capital: 150.000,00</p></td></tr><tr><td><p>TOTAL: 4.200.000,00</p></td><td><p>TOTAL: 4.200.000,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 4.200.000,00 | Despesa Corrente: 4.050.000,00 |
+| Receita Capital: -- | Despesa Capital: 150.000,00 |
+| TOTAL: 4.200.000,00 | TOTAL: 4.200.000,00 |
 
 CRN-2 - PROPOSTA ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 3.735.611,44</p></td><td><p>Despesa Corrente: 3.735.611,44</p></td></tr><tr><td><p>Receita Capital: 41.388,56</p></td><td><p>Despesa Capital: 41.388,56</p></td></tr><tr><td><p>TOTAL: 3.777.000,00</p></td><td><p>TOTAL: 3.777.000,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.735.611,44 | Despesa Corrente: 3.735.611,44 |
+| Receita Capital: 41.388,56 | Despesa Capital: 41.388,56 |
+| TOTAL: 3.777.000,00 | TOTAL: 3.777.000,00 |
 
 CRN-3 - PROPOSTA ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 15.806.000,00</p></td><td><p>Despesa Corrente: 15.806.000,00</p></td></tr><tr><td><p>Receita Capital: 2.515.000,00</p></td><td><p>Despesa Capital: 2.515.000,00</p></td></tr><tr><td><p>TOTAL: 18.321.000,00</p></td><td><p>TOTAL: 18.321.000,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 15.806.000,00 | Despesa Corrente: 15.806.000,00 |
+| Receita Capital: 2.515.000,00 | Despesa Capital: 2.515.000,00 |
+| TOTAL: 18.321.000,00 | TOTAL: 18.321.000,00 |
 
 CRN-5 - PROPOSTA ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 3.700.000,00</p></td><td><p>Despesa Corrente: 3.700.000,00</p></td></tr><tr><td><p>Receita Capital: 600.000,00</p></td><td><p>Despesa Capital: 600.000,00</p></td></tr><tr><td><p>TOTAL: 4.300.000,00</p></td><td><p>TOTAL: 4.300.000,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.700.000,00 | Despesa Corrente: 3.700.000,00 |
+| Receita Capital: 600.000,00 | Despesa Capital: 600.000,00 |
+| TOTAL: 4.300.000,00 | TOTAL: 4.300.000,00 |
 
 CRN-6 - PROPOSTA ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 8.515.446,56</p></td><td><p>Despesa Corrente: 8.459.969,92</p></td></tr><tr><td><p>Receita Capital: 3.500.000,00</p></td><td><p>Despesa Capital: 3.555.476,64</p></td></tr><tr><td><p>TOTAL: 12.015.446,56</p></td><td><p>TOTAL: 12.015.446,56</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 8.515.446,56 | Despesa Corrente: 8.459.969,92 |
+| Receita Capital: 3.500.000,00 | Despesa Capital: 3.555.476,64 |
+| TOTAL: 12.015.446,56 | TOTAL: 12.015.446,56 |
 
 CRN-7 - PROPOSTA ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 3.071.458,83</p></td><td><p>Despesa Corrente: 3.071.458,83</p></td></tr><tr><td><p>Receita Capital: 1.100.000,00</p></td><td><p>Despesa Capital: 1.100.000,00</p></td></tr><tr><td><p>TOTAL: 4.171.458,83</p></td><td><p>TOTAL: 4.171.458,83</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.071.458,83 | Despesa Corrente: 3.071.458,83 |
+| Receita Capital: 1.100.000,00 | Despesa Capital: 1.100.000,00 |
+| TOTAL: 4.171.458,83 | TOTAL: 4.171.458,83 |
 
 CRN-8 - PROPOSTA ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 3.116.550,00</p></td><td><p>Despesa Corrente: 3.116.550,00</p></td></tr><tr><td><p>Receita Capital: 779.300,00</p></td><td><p>Despesa Capital: 779.300,00</p></td></tr><tr><td><p>TOTAL: 3.895.850,00</p></td><td><p>TOTAL: 3.895.850,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.116.550,00 | Despesa Corrente: 3.116.550,00 |
+| Receita Capital: 779.300,00 | Despesa Capital: 779.300,00 |
+| TOTAL: 3.895.850,00 | TOTAL: 3.895.850,00 |
 
 CRN-9 - PROPOSTA ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 5.877.227,00</p></td><td><p>Despesa Corrente: 5.877.227,00</p></td></tr><tr><td><p>Receita Capital: 750.000,00</p></td><td><p>Despesa Capital: 750.000,00</p></td></tr><tr><td><p>TOTAL: 6.627.227,00</p></td><td><p>TOTAL: 6.627.227,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 5.877.227,00 | Despesa Corrente: 5.877.227,00 |
+| Receita Capital: 750.000,00 | Despesa Capital: 750.000,00 |
+| TOTAL: 6.627.227,00 | TOTAL: 6.627.227,00 |
 
 CRN-10 - PROPOSTA ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 2.143.458,68</p></td><td><p>Despesa Corrente: 2.143.458,68</p></td></tr><tr><td><p>Receita Capital: 725.332,24</p></td><td><p>Despesa Capital: 725.332,24</p></td></tr><tr><td><p>TOTAL: 2.868.790,92</p></td><td><p>TOTAL: 2.868.790,92</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 2.143.458,68 | Despesa Corrente: 2.143.458,68 |
+| Receita Capital: 725.332,24 | Despesa Capital: 725.332,24 |
+| TOTAL: 2.868.790,92 | TOTAL: 2.868.790,92 |
 
 RITA DE CÁSSIA FERREIRA FRUMENTO

@@ -49,4 +49,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>NUP-SEI</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>CE</p></td><td><p>Maranguape</p></td><td><p>230770</p></td><td><p>6893295</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.063813/2012-83</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td><td><p>48573</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | CÓD | NUP-SEI | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Maranguape | 230770 | 6893295 | Opção V | 82.02 | 25000.063813/2012-83 | R$ 1.500.000,00 | Municipal | 48573 |

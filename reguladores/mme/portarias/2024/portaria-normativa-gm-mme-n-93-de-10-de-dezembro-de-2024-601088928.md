@@ -121,7 +121,59 @@ ALEXANDRE SILVEIRA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FORMULÁRIO PRÉVIO AO REGISTRO DA OFERTA PÚBLICA DOS VALORES MOBILIÁRIOS DE PROJETOS DE INVESTIMENTO CONSIDERADOS COMO PRIORITÁRIOS AOS SUBSETORES DE ENERGIA DE QUE TRATA A PORTARIA NORMATIVA GM/MME Nº 93, DE 10 DE DEZEMBRO DE 2024.</p><p>(PROJETOS PRIORITÁRIOS DE INFRAESTRUTURA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. O Projeto Requer Aprovação Ministerial Prévia nos termos desta Portaria Normativa?</p><p>( ) NÃO - art. 4º,<em>caput</em>( ) SIM - art. 5º,<em>caput</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Nome Empresarial e Número de Inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ, próprios e do titular do projeto, quando se tratar de pessoas jurídicas distintas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Nomes dos Representantes Legais da Sociedade Titular do Projeto, com respectivos números de Cadastro Nacional da Pessoa Física - CPF, correio eletrônico e telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Número e Data do Ato Administrativo (outorga de autorização, concessão ou equivalente) emitido pela Agência Nacional de Petróleo, Gás Natural e Biocombustíveis - ANP (art. 4º) ou pelo órgão estadual competente em caso projetos que envolvam serviços públicos de titularidade dos entes subnacionais (art. 5º):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Subsetor Prioritário de Energia em que o Projeto se Enquadra (conforme o art. 4º ou art. 5º):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Denominação do Projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Objeto do Projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Objetivo do Projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Localização do Projeto (Municípios e Unidades da Federação):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Descrição do Projeto e Indicação dos Principais Elementos Constitutivos e Características:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11. Cronograma de Execução do Projeto no qual conste as datas estimadas para o início e para o encerramento do projeto ou, na hipótese de projetos já em curso, a data de início efetivo, a descrição da fase atual e das próximas fases e a data estimada para o encerramento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12. Benefícios Sociais ou Ambientais Advindos da Implementação do Projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13. Caso se trate de Projeto que requeira Aprovação Ministerial Prévia conforme o item 1 deste Formulário, assinalar abaixo a opção desejada com relação à Aprovação Prévia prevista no inciso II do art. 7º da Portaria Normativa GM/MME Nº 93, de 10 de dezembro de 2024:</p><p>( ) Solicito prioridade no trâmite da aprovação e anexo ao presente requerimento o relatório de avaliação externa específica que atesta os benefícios descritos no item 12 deste Formulário.</p><p>( ) Não solicito prioridade no trâmite da aprovação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14. Detalhar Intervenções Complementares que Tenham a Finalidade de Reduzir ou Mitigar Emissões de Gases de Efeito Estufa no Âmbito do Projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15. Volume Estimado dos Recursos Financeiros Totais necessários Para a Realização do Projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16. Volume de Recursos Financeiros que se Estima Captar com a Emissão dos Títulos ou Valores Mobiliários, e Respectivo Percentual Frente à Necessidade Total de Recursos Financeiros do Projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17. Observação: encaminhar, juntamente com este Formulário, documentos que comprovem as informações dos itens 2, 3, 4, 12, 13, quando for o caso, e 14.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DECLARAÇÃO</p><p>Eu, (nome de um dos representantes legais da sociedade titular do projeto) declaro, sob as penas da lei, que as informações apresentadas no presente Formulário e os documentos encaminhados juntamente com ele são verdadeiros e conferem com os respectivos registros originais.</p><p>(Local), (dia) de (mês) de (ano).</p><p>__________________________________________________</p><p>Assinatura do(s) Representante(s) Legal(is)</p></td>     </tr>    </tbody>   </table>
+FORMULÁRIO PRÉVIO AO REGISTRO DA OFERTA PÚBLICA DOS VALORES MOBILIÁRIOS DE PROJETOS DE INVESTIMENTO CONSIDERADOS COMO PRIORITÁRIOS AOS SUBSETORES DE ENERGIA DE QUE TRATA A PORTARIA NORMATIVA GM/MME Nº 93, DE 10 DE DEZEMBRO DE 2024.
+
+(PROJETOS PRIORITÁRIOS DE INFRAESTRUTURA)
+
+1. O Projeto Requer Aprovação Ministerial Prévia nos termos desta Portaria Normativa?
+
+( ) NÃO - art. 4º,*caput*( ) SIM - art. 5º,*caput*
+
+2. Nome Empresarial e Número de Inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ, próprios e do titular do projeto, quando se tratar de pessoas jurídicas distintas:
+
+3. Nomes dos Representantes Legais da Sociedade Titular do Projeto, com respectivos números de Cadastro Nacional da Pessoa Física - CPF, correio eletrônico e telefone:
+
+4. Número e Data do Ato Administrativo (outorga de autorização, concessão ou equivalente) emitido pela Agência Nacional de Petróleo, Gás Natural e Biocombustíveis - ANP (art. 4º) ou pelo órgão estadual competente em caso projetos que envolvam serviços públicos de titularidade dos entes subnacionais (art. 5º):
+
+5. Subsetor Prioritário de Energia em que o Projeto se Enquadra (conforme o art. 4º ou art. 5º):
+
+6. Denominação do Projeto:
+
+7. Objeto do Projeto:
+
+8. Objetivo do Projeto:
+
+9. Localização do Projeto (Municípios e Unidades da Federação):
+
+10. Descrição do Projeto e Indicação dos Principais Elementos Constitutivos e Características:
+
+11. Cronograma de Execução do Projeto no qual conste as datas estimadas para o início e para o encerramento do projeto ou, na hipótese de projetos já em curso, a data de início efetivo, a descrição da fase atual e das próximas fases e a data estimada para o encerramento:
+
+12. Benefícios Sociais ou Ambientais Advindos da Implementação do Projeto:
+
+13. Caso se trate de Projeto que requeira Aprovação Ministerial Prévia conforme o item 1 deste Formulário, assinalar abaixo a opção desejada com relação à Aprovação Prévia prevista no inciso II do art. 7º da Portaria Normativa GM/MME Nº 93, de 10 de dezembro de 2024:
+
+( ) Solicito prioridade no trâmite da aprovação e anexo ao presente requerimento o relatório de avaliação externa específica que atesta os benefícios descritos no item 12 deste Formulário.
+
+( ) Não solicito prioridade no trâmite da aprovação.
+
+14. Detalhar Intervenções Complementares que Tenham a Finalidade de Reduzir ou Mitigar Emissões de Gases de Efeito Estufa no Âmbito do Projeto:
+
+15. Volume Estimado dos Recursos Financeiros Totais necessários Para a Realização do Projeto:
+
+16. Volume de Recursos Financeiros que se Estima Captar com a Emissão dos Títulos ou Valores Mobiliários, e Respectivo Percentual Frente à Necessidade Total de Recursos Financeiros do Projeto:
+
+17. Observação: encaminhar, juntamente com este Formulário, documentos que comprovem as informações dos itens 2, 3, 4, 12, 13, quando for o caso, e 14.
+
+DECLARAÇÃO
+
+Eu, (nome de um dos representantes legais da sociedade titular do projeto) declaro, sob as penas da lei, que as informações apresentadas no presente Formulário e os documentos encaminhados juntamente com ele são verdadeiros e conferem com os respectivos registros originais.
+
+(Local), (dia) de (mês) de (ano).
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Assinatura do(s) Representante(s) Legal(is)
 
 ## ANEXO II — DECLARAÇÃO DE AUTENTICIDADE DO PROJETO PARA A PRESTAÇÃO DOS SERVIÇOS LOCAIS DE GÁS CANALIZADO
 

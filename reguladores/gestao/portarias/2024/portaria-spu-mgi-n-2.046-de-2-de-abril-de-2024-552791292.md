@@ -21,7 +21,9 @@ O SECRETÁRIO DO PATRIMÔNIO DA UNIÃO DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃO
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União no Pará a realizar os procedimentos para a permuta do bem a seguir discriminado, de acordo com o Contrato de Promessa de Permuta celebrado entre a União e o Estado do Pará, com interveniência do Comando da Aeronáutica:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Valor da Avaliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Belém</p></td>      <td rowspan="1" colspan="1"><p>Avenida Doutor Freitas, s/n, ângulo com Avenida Almirante Barroso - Terreno nº 02, Marco</p></td>      <td rowspan="1" colspan="1"><p>Terreno</p></td>      <td rowspan="1" colspan="1"><p>Terreno: 140.109,50 m²</p><p>Benfeitorias: 6.905,18 m²</p></td>      <td rowspan="1" colspan="1"><p>R$ 55.319.323,67</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Logradouro | Descrição | Área | Valor da Avaliação |
+| --- | --- | --- | --- | --- | --- |
+| PA | Belém | Avenida Doutor Freitas, s/n, ângulo com Avenida Almirante Barroso - Terreno nº 02, Marco | Terreno | Terreno: 140.109,50 m²<br>Benfeitorias: 6.905,18 m² | R$ 55.319.323,67 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

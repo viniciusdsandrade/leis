@@ -27,10 +27,14 @@ Em 23 de julho de 2015
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>K9 Tecnologia Ltda</p> <p> </p> <p> </p> <p> </p> <p> </p> </td> <td> <p> </p> <p> 05.011.433/0001-66</p> <p> </p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1242015, nome: Riser Frente de Caixa, versão: 2.21, código MD-5:</p> <p>62B7B499875CF358258591A66FBD8B75 *RISERFCX</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| K9 Tecnologia Ltda | 05.011.433/0001-66 | Laudo de Análise Funcional de PAF-ECF número: POL1242015, nome: Riser Frente de Caixa, versão: 2.21, código MD-5:<br>62B7B499875CF358258591A66FBD8B75 \*RISERFCX |
 
 2\. Instituto de Tecnologia do Paraná – TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>MÓDULA SOFTWARE LTDA</p> </td> <td> <p> </p> <p>85.305.431/0001-19</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0112015, nome: MODULA PDV, versão: 2.0.1, código MD-5:</p> <p>6C75E16198D3B029F15A37FC99C5DBD</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MÓDULA SOFTWARE LTDA | 85.305.431/0001-19 | Laudo de Análise Funcional de PAF-ECF número: TEC0112015, nome: MODULA PDV, versão: 2.0.1, código MD-5:<br>6C75E16198D3B029F15A37FC99C5DBD |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

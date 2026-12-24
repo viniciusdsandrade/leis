@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64589/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64589/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64589"
-sha256_texto: "a97a0d3096acf70ba8a4ff5fbadcbf3bb799af25bf02b85324b0bbd4ca581b1f"
+sha256_texto: "617f2dae38d5be83b905ec5f69718f476c6141b3bbd2413850f286a67e2d24d6"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 69, de 26 de maio de 2015
@@ -33,4 +33,11 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 Anexo Único
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Número  			da Família</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Origem</p>  		</td>  		<td>  			<p>CNPJ  			básico (8 posições)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>265486985303021517030355</p>  		</td>  		<td>  			<p>Derat  			– SP</p>  		</td>  		<td>  			<p>60.342.425</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>175258073603021517028887</p>  		</td>  		<td>  			<p>Derat  			– SP</p>  		</td>  		<td>  			<p>60.342.425</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>368714568411091317031904</p>  		</td>  		<td>  			<p>Derat  			– SP</p>  		</td>  		<td>  			<p>60.342.425</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>262238186710091317026710</p>  		</td>  		<td>  			<p>Derat  			– SP</p>  		</td>  		<td>  			<p>60.342.425</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>348258326422041317023302</p>  		</td>  		<td>  			<p>Derat  			– SP</p>  		</td>  		<td>  			<p>60.342.425</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>267956036024101313027359</p>  		</td>  		<td>  			<p>Derat  			– SP</p>  		</td>  		<td>  			<p>62.545.686</p>  		</td>  	</tr>  </table>
+| Número da Família | Delegacia da Receita Federal do Brasil de Origem | CNPJ básico (8 posições) |
+| --- | --- | --- |
+| 265486985303021517030355 | Derat – SP | 60.342.425 |
+| 175258073603021517028887 | Derat – SP | 60.342.425 |
+| 368714568411091317031904 | Derat – SP | 60.342.425 |
+| 262238186710091317026710 | Derat – SP | 60.342.425 |
+| 348258326422041317023302 | Derat – SP | 60.342.425 |
+| 267956036024101313027359 | Derat – SP | 62.545.686 |

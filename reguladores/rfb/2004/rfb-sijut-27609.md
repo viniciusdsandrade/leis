@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/27609/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/27609/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "27609"
-sha256_texto: "959c9be4a90eed6c21878ef7f56a9208edd3d94407c6db066395b3f6d1934766"
+sha256_texto: "63f8261e16d9832c9ffa0019706acfe15654799d3482061f8c28acb50859d0a0"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 414, de 29 de dezembro de 2004
@@ -29,7 +29,9 @@ Valores em R$ milhões
 
 PERÍODO META GIFA PRÓ-LABORE ARRECADAÇÃO E F E T I VA ÍNDICE REALIZA- ÇÃO DA META até novembro 2004 254.511 256.747 100,88%
 
-<table>    <tbody><tr>    <td>    <p>PERÍODO</p>      </td>    <td>    <p>META GIFA</p>      <p>PRÓ-LABORE</p>       </td>    <td>    <p>ARRECADAÇÃO</p>      <p>E F E T I VA</p>      </td>    <td>    <p>ÍNDICE    REALIZA-</p>       <p>ÇÃO DA META</p>      </td>    </tr>   <tr>    <td>    <p>até novembro 2004</p>      </td>    <td>     <p>254.511</p>      </td>    <td>    <p>256.747</p>      </td>    <td>    <p>100,88%</p>            </td>    </tr>  </tbody></table>
+| PERÍODO | META GIFA<br>PRÓ-LABORE | ARRECADAÇÃO<br>E F E T I VA | ÍNDICE REALIZA-<br>ÇÃO DA META |
+| --- | --- | --- | --- |
+| até novembro 2004 | 254.511 | 256.747 | 100,88% |
 
 **Art. 2º** Para fins de atribuição da GIFA institucional, referente ao período de avaliação correspondente ao mês de novembro de 2004, o percentual a ser atribuído aos integrantes da Carreira Auditoria da Receita Federal é de 45% (quarenta e cinco por cento), conforme art. 15 do Decreto nº 5.189, de 19 de agosto de 2004.
 

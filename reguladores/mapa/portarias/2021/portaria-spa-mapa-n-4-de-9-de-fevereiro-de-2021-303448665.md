@@ -41,6 +41,149 @@ RELAÇÃO DOS MUNICÍPIOS FOLHA FEVEREIRO 2021
 
 Safra 2019/2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Belo Monte</p></td>      <td rowspan="1" colspan="1"><p>2700904</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Monteirópolis</p></td>      <td rowspan="1" colspan="1"><p>2705408</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Pão de Açúcar</p></td>      <td rowspan="1" colspan="1"><p>2706406</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>São José da Tapera</p></td>      <td rowspan="1" colspan="1"><p>2708402</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Traipu</p></td>      <td rowspan="1" colspan="1"><p>2709202</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Belo Campo</p></td>      <td rowspan="1" colspan="1"><p>2903508</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Candiba</p></td>      <td rowspan="1" colspan="1"><p>2906600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Cordeiros</p></td>      <td rowspan="1" colspan="1"><p>2909000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Feira da Mata</p></td>      <td rowspan="1" colspan="1"><p>2910776</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Orós</p></td>      <td rowspan="1" colspan="1"><p>2309508</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Pereiro</p></td>      <td rowspan="1" colspan="1"><p>2310803</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Tabuleiro do Norte</p></td>      <td rowspan="1" colspan="1"><p>2313104</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Aracati</p></td>      <td rowspan="1" colspan="1"><p>2301109</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Choró</p></td>      <td rowspan="1" colspan="1"><p>2303931</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Itaiçaba</p></td>      <td rowspan="1" colspan="1"><p>2306207</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Jaguaribara</p></td>      <td rowspan="1" colspan="1"><p>2306801</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Jaguaribe</p></td>      <td rowspan="1" colspan="1"><p>2306900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Jaguaruana</p></td>      <td rowspan="1" colspan="1"><p>2307007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Limoeiro do Norte</p></td>      <td rowspan="1" colspan="1"><p>2307601</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Palhano</p></td>      <td rowspan="1" colspan="1"><p>2310001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Quixadá</p></td>      <td rowspan="1" colspan="1"><p>2311306</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Quixeramobim</p></td>      <td rowspan="1" colspan="1"><p>2311405</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Quixeré</p></td>      <td rowspan="1" colspan="1"><p>2311504</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Russas</p></td>      <td rowspan="1" colspan="1"><p>2311801</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Solonópole</p></td>      <td rowspan="1" colspan="1"><p>2313005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Tururu</p></td>      <td rowspan="1" colspan="1"><p>2313559</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Buritizeiro</p></td>      <td rowspan="1" colspan="1"><p>3109402</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Cônego Marinho</p></td>      <td rowspan="1" colspan="1"><p>3117836</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Mamonas</p></td>      <td rowspan="1" colspan="1"><p>3139250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Novorizonte</p></td>      <td rowspan="1" colspan="1"><p>3145372</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Pedra Azul</p></td>      <td rowspan="1" colspan="1"><p>3148707</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Aguiar</p></td>      <td rowspan="1" colspan="1"><p>2500205</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Areia de Baraúnas</p></td>      <td rowspan="1" colspan="1"><p>2501153</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Cajazeirinhas</p></td>      <td rowspan="1" colspan="1"><p>2503753</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Camalaú</p></td>      <td rowspan="1" colspan="1"><p>2503902</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Coremas</p></td>      <td rowspan="1" colspan="1"><p>2504801</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Curral Velho</p></td>      <td rowspan="1" colspan="1"><p>2505303</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Igaracy</p></td>      <td rowspan="1" colspan="1"><p>2502607</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Mãe D'Água</p></td>      <td rowspan="1" colspan="1"><p>2508703</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Manaíra</p></td>      <td rowspan="1" colspan="1"><p>2509008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Monteiro</p></td>      <td rowspan="1" colspan="1"><p>2509701</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Passagem</p></td>      <td rowspan="1" colspan="1"><p>2510709</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Patos</p></td>      <td rowspan="1" colspan="1"><p>2510808</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Piancó</p></td>      <td rowspan="1" colspan="1"><p>2511301</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Prata</p></td>      <td rowspan="1" colspan="1"><p>2512200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Princesa Isabel</p></td>      <td rowspan="1" colspan="1"><p>2512309</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Quixaba</p></td>      <td rowspan="1" colspan="1"><p>2512606</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Salgadinho</p></td>      <td rowspan="1" colspan="1"><p>2513000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Santa Luzia</p></td>      <td rowspan="1" colspan="1"><p>2513406</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>São Domingos de Pombal</p></td>      <td rowspan="1" colspan="1"><p>2513968</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>São João do Cariri</p></td>      <td rowspan="1" colspan="1"><p>2514008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>São João do Tigre</p></td>      <td rowspan="1" colspan="1"><p>2514107</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>São José da Lagoa Tapada</p></td>      <td rowspan="1" colspan="1"><p>2514206</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>São José de Espinharas</p></td>      <td rowspan="1" colspan="1"><p>2514404</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>São José de Princesa</p></td>      <td rowspan="1" colspan="1"><p>2514552</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>São Mamede</p></td>      <td rowspan="1" colspan="1"><p>2514909</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>São Sebastião do Umbuzeiro</p></td>      <td rowspan="1" colspan="1"><p>2515203</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Taperoá</p></td>      <td rowspan="1" colspan="1"><p>2516508</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Várzea</p></td>      <td rowspan="1" colspan="1"><p>2517100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Zabelê</p></td>      <td rowspan="1" colspan="1"><p>2517407</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Algodão de Jandaíra</p></td>      <td rowspan="1" colspan="1"><p>2500577</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Arara</p></td>      <td rowspan="1" colspan="1"><p>2500908</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Areial</p></td>      <td rowspan="1" colspan="1"><p>2501203</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Barra de São Miguel</p></td>      <td rowspan="1" colspan="1"><p>2501708</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Boa Vista</p></td>      <td rowspan="1" colspan="1"><p>2502151</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Boqueirão</p></td>      <td rowspan="1" colspan="1"><p>2502508</p></td>     </tr>    </tbody>   </table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| AL | Belo Monte | 2700904 |
+| AL | Monteirópolis | 2705408 |
+| AL | Pão de Açúcar | 2706406 |
+| AL | São José da Tapera | 2708402 |
+| AL | Traipu | 2709202 |
+| BA | Belo Campo | 2903508 |
+| BA | Candiba | 2906600 |
+| BA | Cordeiros | 2909000 |
+| BA | Feira da Mata | 2910776 |
+| CE | Orós | 2309508 |
+| CE | Pereiro | 2310803 |
+| CE | Tabuleiro do Norte | 2313104 |
+| CE | Aracati | 2301109 |
+| CE | Choró | 2303931 |
+| CE | Itaiçaba | 2306207 |
+| CE | Jaguaribara | 2306801 |
+| CE | Jaguaribe | 2306900 |
+| CE | Jaguaruana | 2307007 |
+| CE | Limoeiro do Norte | 2307601 |
+| CE | Palhano | 2310001 |
+| CE | Quixadá | 2311306 |
+| CE | Quixeramobim | 2311405 |
+| CE | Quixeré | 2311504 |
+| CE | Russas | 2311801 |
+| CE | Solonópole | 2313005 |
+| CE | Tururu | 2313559 |
+| MG | Buritizeiro | 3109402 |
+| MG | Cônego Marinho | 3117836 |
+| MG | Mamonas | 3139250 |
+| MG | Novorizonte | 3145372 |
+| MG | Pedra Azul | 3148707 |
+| PB | Aguiar | 2500205 |
+| PB | Areia de Baraúnas | 2501153 |
+| PB | Cajazeirinhas | 2503753 |
+| PB | Camalaú | 2503902 |
+| PB | Coremas | 2504801 |
+| PB | Curral Velho | 2505303 |
+| PB | Igaracy | 2502607 |
+| PB | Mãe D'Água | 2508703 |
+| PB | Manaíra | 2509008 |
+| PB | Monteiro | 2509701 |
+| PB | Passagem | 2510709 |
+| PB | Patos | 2510808 |
+| PB | Piancó | 2511301 |
+| PB | Prata | 2512200 |
+| PB | Princesa Isabel | 2512309 |
+| PB | Quixaba | 2512606 |
+| PB | Salgadinho | 2513000 |
+| PB | Santa Luzia | 2513406 |
+| PB | São Domingos de Pombal | 2513968 |
+| PB | São João do Cariri | 2514008 |
+| PB | São João do Tigre | 2514107 |
+| PB | São José da Lagoa Tapada | 2514206 |
+| PB | São José de Espinharas | 2514404 |
+| PB | São José de Princesa | 2514552 |
+| PB | São Mamede | 2514909 |
+| PB | São Sebastião do Umbuzeiro | 2515203 |
+| PB | Taperoá | 2516508 |
+| PB | Várzea | 2517100 |
+| PB | Zabelê | 2517407 |
+| PB | Algodão de Jandaíra | 2500577 |
+| PB | Arara | 2500908 |
+| PB | Areial | 2501203 |
+| PB | Barra de São Miguel | 2501708 |
+| PB | Boa Vista | 2502151 |
+| PB | Boqueirão | 2502508 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Cabaceiras</p></td>      <td rowspan="1" colspan="1"><p>2503100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Campina Grande</p></td>      <td rowspan="1" colspan="1"><p>2504009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Casserengue</p></td>      <td rowspan="1" colspan="1"><p>2504157</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Caturité</p></td>      <td rowspan="1" colspan="1"><p>2504355</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Esperança</p></td>      <td rowspan="1" colspan="1"><p>2506004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Fagundes</p></td>      <td rowspan="1" colspan="1"><p>2506103</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Frei Martinho</p></td>      <td rowspan="1" colspan="1"><p>2506202</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Gado Bravo</p></td>      <td rowspan="1" colspan="1"><p>2506251</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Lagoa Seca</p></td>      <td rowspan="1" colspan="1"><p>2508307</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Matinhas</p></td>      <td rowspan="1" colspan="1"><p>2509339</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Olivedos</p></td>      <td rowspan="1" colspan="1"><p>2510501</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Picuí</p></td>      <td rowspan="1" colspan="1"><p>2511400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Pilar</p></td>      <td rowspan="1" colspan="1"><p>2511509</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Pocinhos</p></td>      <td rowspan="1" colspan="1"><p>2512002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Puxinanã</p></td>      <td rowspan="1" colspan="1"><p>2512408</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Queimadas</p></td>      <td rowspan="1" colspan="1"><p>2512507</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Riachão do Bacamarte</p></td>      <td rowspan="1" colspan="1"><p>2512754</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Santa Cecília</p></td>      <td rowspan="1" colspan="1"><p>2513158</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>São Domingos do Cariri</p></td>      <td rowspan="1" colspan="1"><p>2513943</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>São Sebastião de Lagoa de Roça</p></td>      <td rowspan="1" colspan="1"><p>2515104</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Serraria</p></td>      <td rowspan="1" colspan="1"><p>2515906</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Solânea</p></td>      <td rowspan="1" colspan="1"><p>2516003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Umbuzeiro</p></td>      <td rowspan="1" colspan="1"><p>2517001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Belém do São Francisco</p></td>      <td rowspan="1" colspan="1"><p>2601607</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Bodocó</p></td>      <td rowspan="1" colspan="1"><p>2602001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Cabrobó</p></td>      <td rowspan="1" colspan="1"><p>2603009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Calumbi</p></td>      <td rowspan="1" colspan="1"><p>2603405</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Flores</p></td>      <td rowspan="1" colspan="1"><p>2605608</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Floresta</p></td>      <td rowspan="1" colspan="1"><p>2605707</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Ibimirim</p></td>      <td rowspan="1" colspan="1"><p>2606606</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Ipubi</p></td>      <td rowspan="1" colspan="1"><p>2607307</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Itacuruba</p></td>      <td rowspan="1" colspan="1"><p>2607406</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Jatobá</p></td>      <td rowspan="1" colspan="1"><p>2608057</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Lagoa Grande</p></td>      <td rowspan="1" colspan="1"><p>2608750</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Ouricuri</p></td>      <td rowspan="1" colspan="1"><p>2609907</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Petrolina</p></td>      <td rowspan="1" colspan="1"><p>2611101</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Salgueiro</p></td>      <td rowspan="1" colspan="1"><p>2612208</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Santa Cruz da Baixa Verde</p></td>      <td rowspan="1" colspan="1"><p>2612471</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria da Boa Vista</p></td>      <td rowspan="1" colspan="1"><p>2612604</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Tacaratu</p></td>      <td rowspan="1" colspan="1"><p>2614808</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Trindade</p></td>      <td rowspan="1" colspan="1"><p>2615607</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Triunfo</p></td>      <td rowspan="1" colspan="1"><p>2615706</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Verdejante</p></td>      <td rowspan="1" colspan="1"><p>2616100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Alagoinha</p></td>      <td rowspan="1" colspan="1"><p>2600609</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Arcoverde</p></td>      <td rowspan="1" colspan="1"><p>2601201</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Casinhas</p></td>      <td rowspan="1" colspan="1"><p>2604155</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Orobó</p></td>      <td rowspan="1" colspan="1"><p>2609709</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Pesqueira</p></td>      <td rowspan="1" colspan="1"><p>2610905</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Poção</p></td>      <td rowspan="1" colspan="1"><p>2611200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Sanharó</p></td>      <td rowspan="1" colspan="1"><p>2612406</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Santa Cruz do Capibaribe</p></td>      <td rowspan="1" colspan="1"><p>2612505</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria do Cambucá</p></td>      <td rowspan="1" colspan="1"><p>2612703</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Surubim</p></td>      <td rowspan="1" colspan="1"><p>2614501</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Taquaritinga do Norte</p></td>      <td rowspan="1" colspan="1"><p>2615003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Acauã</p></td>      <td rowspan="1" colspan="1"><p>2200053</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Betânia do Piauí</p></td>      <td rowspan="1" colspan="1"><p>2201739</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Bocaína</p></td>      <td rowspan="1" colspan="1"><p>2201804</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Campo Grande do Piauí</p></td>      <td rowspan="1" colspan="1"><p>2202133</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Caridade do Piauí</p></td>      <td rowspan="1" colspan="1"><p>2202554</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Curral Novo do Piauí</p></td>      <td rowspan="1" colspan="1"><p>2203271</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Francisco Santos</p></td>      <td rowspan="1" colspan="1"><p>2204204</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Fronteiras</p></td>      <td rowspan="1" colspan="1"><p>2204303</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Jacobina do Piauí</p></td>      <td rowspan="1" colspan="1"><p>2205151</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Oeiras</p></td>      <td rowspan="1" colspan="1"><p>2207009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Paquetá</p></td>      <td rowspan="1" colspan="1"><p>2207553</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Paulistana</p></td>      <td rowspan="1" colspan="1"><p>2207801</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Picos</p></td>      <td rowspan="1" colspan="1"><p>2208007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Santana do Piauí</p></td>      <td rowspan="1" colspan="1"><p>2209351</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>São João da Canabrava</p></td>      <td rowspan="1" colspan="1"><p>2209856</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>São Luis do Piauí</p></td>      <td rowspan="1" colspan="1"><p>2210375</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Sussuapara</p></td>      <td rowspan="1" colspan="1"><p>2210938</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Vila Nova do Piaui</p></td>      <td rowspan="1" colspan="1"><p>2211605</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>Frei Paulo</p></td>      <td rowspan="1" colspan="1"><p>2802304</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>Nossa Senhora Aparecida</p></td>      <td rowspan="1" colspan="1"><p>2804458</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>Pedra Mole</p></td>      <td rowspan="1" colspan="1"><p>2805000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>Tobias Barreto</p></td>      <td rowspan="1" colspan="1"><p>2807402</p></td>     </tr>    </tbody>   </table>
+| PB | Cabaceiras | 2503100 |
+| --- | --- | --- |
+| PB | Campina Grande | 2504009 |
+| PB | Casserengue | 2504157 |
+| PB | Caturité | 2504355 |
+| PB | Esperança | 2506004 |
+| PB | Fagundes | 2506103 |
+| PB | Frei Martinho | 2506202 |
+| PB | Gado Bravo | 2506251 |
+| PB | Lagoa Seca | 2508307 |
+| PB | Matinhas | 2509339 |
+| PB | Olivedos | 2510501 |
+| PB | Picuí | 2511400 |
+| PB | Pilar | 2511509 |
+| PB | Pocinhos | 2512002 |
+| PB | Puxinanã | 2512408 |
+| PB | Queimadas | 2512507 |
+| PB | Riachão do Bacamarte | 2512754 |
+| PB | Santa Cecília | 2513158 |
+| PB | São Domingos do Cariri | 2513943 |
+| PB | São Sebastião de Lagoa de Roça | 2515104 |
+| PB | Serraria | 2515906 |
+| PB | Solânea | 2516003 |
+| PB | Umbuzeiro | 2517001 |
+| PE | Belém do São Francisco | 2601607 |
+| PE | Bodocó | 2602001 |
+| PE | Cabrobó | 2603009 |
+| PE | Calumbi | 2603405 |
+| PE | Flores | 2605608 |
+| PE | Floresta | 2605707 |
+| PE | Ibimirim | 2606606 |
+| PE | Ipubi | 2607307 |
+| PE | Itacuruba | 2607406 |
+| PE | Jatobá | 2608057 |
+| PE | Lagoa Grande | 2608750 |
+| PE | Ouricuri | 2609907 |
+| PE | Petrolina | 2611101 |
+| PE | Salgueiro | 2612208 |
+| PE | Santa Cruz da Baixa Verde | 2612471 |
+| PE | Santa Maria da Boa Vista | 2612604 |
+| PE | Tacaratu | 2614808 |
+| PE | Trindade | 2615607 |
+| PE | Triunfo | 2615706 |
+| PE | Verdejante | 2616100 |
+| PE | Alagoinha | 2600609 |
+| PE | Arcoverde | 2601201 |
+| PE | Casinhas | 2604155 |
+| PE | Orobó | 2609709 |
+| PE | Pesqueira | 2610905 |
+| PE | Poção | 2611200 |
+| PE | Sanharó | 2612406 |
+| PE | Santa Cruz do Capibaribe | 2612505 |
+| PE | Santa Maria do Cambucá | 2612703 |
+| PE | Surubim | 2614501 |
+| PE | Taquaritinga do Norte | 2615003 |
+| PI | Acauã | 2200053 |
+| PI | Betânia do Piauí | 2201739 |
+| PI | Bocaína | 2201804 |
+| PI | Campo Grande do Piauí | 2202133 |
+| PI | Caridade do Piauí | 2202554 |
+| PI | Curral Novo do Piauí | 2203271 |
+| PI | Francisco Santos | 2204204 |
+| PI | Fronteiras | 2204303 |
+| PI | Jacobina do Piauí | 2205151 |
+| PI | Oeiras | 2207009 |
+| PI | Paquetá | 2207553 |
+| PI | Paulistana | 2207801 |
+| PI | Picos | 2208007 |
+| PI | Santana do Piauí | 2209351 |
+| PI | São João da Canabrava | 2209856 |
+| PI | São Luis do Piauí | 2210375 |
+| PI | Sussuapara | 2210938 |
+| PI | Vila Nova do Piaui | 2211605 |
+| SE | Frei Paulo | 2802304 |
+| SE | Nossa Senhora Aparecida | 2804458 |
+| SE | Pedra Mole | 2805000 |
+| SE | Tobias Barreto | 2807402 |

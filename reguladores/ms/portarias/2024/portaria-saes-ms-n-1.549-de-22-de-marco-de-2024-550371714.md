@@ -39,4 +39,28 @@ NILTON PEREIRA JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento</p></td>      <td rowspan="1" colspan="1"><p>04.09.06.031-3 - LAQUEADURA TUBÁRIA NA MESMA INTERNAÇÃO DE PARTO NORMAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>PROCEDIMENTO CIRÚRGICO QUE CONSISTE NA LIGADURA COM OU SEM RESSECÇÃO PARCIAL DAS TUBAS UTERINAS, BILATERAL, EXCETO QUANDO HOUVER APENAS UMA TUBA UTERINA. COMO MÉTODO DE ESTERILIZAÇÃO VOLUNTÁRIA COM OBJETIVO DE PROMOVER A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CONTRACEPÇÃO DEFINITIVA APÓS DESEJO CLARO DE VONTADE DO SOLICITANTE E CUMPRIDOS TODOS OS REQUISITOS LEGAIS COM BASE NA LEI DO PLANEJAMENTO FAMILIAR. REALIZADA NA MESMA INTERNAÇÃO EM ATÉ 72 HORAS APÓS O PARTO NORMAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>Hospitalar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>Média Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento</p></td>      <td rowspan="1" colspan="1"><p>Média e Alta Complexidade (MAC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>03 - AIH (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Feminino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média de Permanência</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>21 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>60 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributos Complementares</p></td>      <td rowspan="1" colspan="1"><p>001 - Inclui valor da anestesia; 004 - Admite permanência à maior; 049 - Permite Informação de Equipe Cirúrgica;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Ambulatorial</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Ambulatorial</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Hospitalar</p></td>      <td rowspan="1" colspan="1"><p>286,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Profissional</p></td>      <td rowspan="1" colspan="1"><p>199,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Hospitalar</p></td>      <td rowspan="1" colspan="1"><p>485,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID</p></td>      <td rowspan="1" colspan="1"><p>Z302</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p>2252-25 - Médico cirurgião geral</p><p>2252-50 - Médico ginecologista e obstetra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leito</p></td>      <td rowspan="1" colspan="1"><p>01 - Cirúrgico; 02 - Obstétricos;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Habilitação</p></td>      <td rowspan="1" colspan="1"><p>1901 - Laqueadura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renases</p></td>      <td rowspan="1" colspan="1"><p>138 - Cirurgia Geral</p></td>     </tr>    </tbody>   </table>
+| Procedimento | 04.09.06.031-3 - LAQUEADURA TUBÁRIA NA MESMA INTERNAÇÃO DE PARTO NORMAL |
+| --- | --- |
+| Descrição | PROCEDIMENTO CIRÚRGICO QUE CONSISTE NA LIGADURA COM OU SEM RESSECÇÃO PARCIAL DAS TUBAS UTERINAS, BILATERAL, EXCETO QUANDO HOUVER APENAS UMA TUBA UTERINA. COMO MÉTODO DE ESTERILIZAÇÃO VOLUNTÁRIA COM OBJETIVO DE PROMOVER A |
+|  | CONTRACEPÇÃO DEFINITIVA APÓS DESEJO CLARO DE VONTADE DO SOLICITANTE E CUMPRIDOS TODOS OS REQUISITOS LEGAIS COM BASE NA LEI DO PLANEJAMENTO FAMILIAR. REALIZADA NA MESMA INTERNAÇÃO EM ATÉ 72 HORAS APÓS O PARTO NORMAL |
+| Modalidade de Atendimento | Hospitalar |
+| Complexidade | Média Complexidade |
+| Financiamento | Média e Alta Complexidade (MAC) |
+| Instrumento de Registro | 03 - AIH (Proc. Principal) |
+| Sexo | Feminino |
+| Média de Permanência | 2 |
+| Quantidade Máxima | 1 |
+| Idade Mínima | 21 anos |
+| Idade Máxima | 60 anos |
+| Pontos | 200 |
+| Atributos Complementares | 001 - Inclui valor da anestesia; 004 - Admite permanência à maior; 049 - Permite Informação de Equipe Cirúrgica; |
+| Serviço Ambulatorial | 0,00 |
+| Total Ambulatorial | 0,00 |
+| Serviço Hospitalar | 286,47 |
+| Serviço Profissional | 199,01 |
+| Total Hospitalar | 485,85 |
+| CID | Z302 |
+| CBO | 2252-25 - Médico cirurgião geral<br>2252-50 - Médico ginecologista e obstetra |
+| Leito | 01 - Cirúrgico; 02 - Obstétricos; |
+| Habilitação | 1901 - Laqueadura |
+| Renases | 138 - Cirurgia Geral |

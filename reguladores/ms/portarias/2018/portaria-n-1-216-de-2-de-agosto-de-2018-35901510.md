@@ -39,4 +39,7 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO DE ORIGEM</p></td><td><p>GESTÃO</p></td><td><p>IBGE DE DESTINO</p></td><td><p>MUNICIPIO DE DESTINO</p></td><td><p>GESTÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>353080</p></td><td><p>MOGI MIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>350000</p></td><td><p>SÃO PAULO</p></td><td><p>ESTADUAL</p></td><td><p>R$78.606,62</p></td></tr><tr><td><p>351880</p></td><td><p>GUARULHOS</p></td><td><p>MUNICIPAL</p></td><td><p>350000</p></td><td><p>SÃO PAULO</p></td><td><p>ESTADUAL</p></td><td><p>R$800.000,00</p></td></tr></table>
+| IBGE | MUNICIPIO DE ORIGEM | GESTÃO | IBGE DE DESTINO | MUNICIPIO DE DESTINO | GESTÃO | VALOR |
+| --- | --- | --- | --- | --- | --- | --- |
+| 353080 | MOGI MIRIM | MUNICIPAL | 350000 | SÃO PAULO | ESTADUAL | R$78.606,62 |
+| 351880 | GUARULHOS | MUNICIPAL | 350000 | SÃO PAULO | ESTADUAL | R$800.000,00 |

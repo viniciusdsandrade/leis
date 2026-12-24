@@ -25,7 +25,13 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições conferida
 
 **Art. 2º** Para efeito de parcela institucional da avaliação de desempenho, calculada de acordo com a Portaria nº 246/2021, consideram-se os seguintes percentuais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição das Metas</p></td>      <td rowspan="1" colspan="1"><p>% de Alcance</p></td>      <td rowspan="1" colspan="1"><p>Peso</p></td>      <td rowspan="1" colspan="1"><p>Resultado em %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metas Globais</p></td>      <td rowspan="1" colspan="1"><p>151,28</p></td>      <td rowspan="1" colspan="1"><p>0,60</p></td>      <td rowspan="1" colspan="1"><p>90,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metas Intermediárias</p></td>      <td rowspan="1" colspan="1"><p>176,00</p></td>      <td rowspan="1" colspan="1"><p>0,40</p></td>      <td rowspan="1" colspan="1"><p>70,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Grau de Desempenho = £( Metas Globais + Metas Intermediárias)</p></td>      <td rowspan="1" colspan="1"><p>161,17</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Descrição das Metas</td><td>% de Alcance</td><td>Peso</td><td>Resultado em %</td></tr>
+<tr><td>Metas Globais</td><td>151,28</td><td>0,60</td><td>90,77</td></tr>
+<tr><td>Metas Intermediárias</td><td>176,00</td><td>0,40</td><td>70,40</td></tr>
+<tr><td colspan="3">Grau de Desempenho = £( Metas Globais + Metas Intermediárias)</td><td>161,17</td></tr>
+</table>
 
 **Parágrafo único.** A avaliação de desempenho institucional da Fundação Cultural Palmares atingiu o Grau de Desempenho "F", entre 90,1 % e 100,0% (cem por cento), conforme anexo II da Portaria nº 246/2021, totalizando 80 pontos.
 

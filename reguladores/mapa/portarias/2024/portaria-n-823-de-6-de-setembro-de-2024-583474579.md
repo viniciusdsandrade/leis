@@ -21,7 +21,40 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA E PECUÁRIA NO ESTADO DE SÃO PAULO - S
 
 **Art. 1** - HABILITAR os Médicos Veterinários abaixo discriminados para a colheita de material e envio de amostras aos laboratórios credenciados para o diagnóstico de Mormo, observando as normas e dispositivos legais em vigor:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>ALIRIO BRITTO QUIRINO</p></td>      <td rowspan="1" colspan="1"><p>63781</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>BARTIRA GLORIA TAMASSIA</p></td>      <td rowspan="1" colspan="1"><p>47125</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>BRUNO RICARDO DE OLIVEIRA CAMARGO</p></td>      <td rowspan="1" colspan="1"><p>62764</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>CARINA DE BARROS PAES</p></td>      <td rowspan="1" colspan="1"><p>29279</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>CLOVIS FORTI JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>49748</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>DAMARIS FERNANDA SILVA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>67653</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>FELIPE AUGUSTO BERNARDO PRADO</p></td>      <td rowspan="1" colspan="1"><p>52966</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>FELIPE RODRIGUES FERRAZ</p></td>      <td rowspan="1" colspan="1"><p>61969</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>FLAVIANE JANUARIO BUENO</p></td>      <td rowspan="1" colspan="1"><p>47843</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>FREDERICO AUGUSTO ARANTES CARVALHO BOTEGA</p></td>      <td rowspan="1" colspan="1"><p>66505</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL CANTADEIRO</p></td>      <td rowspan="1" colspan="1"><p>66371</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL SILVA MARTINEZ</p></td>      <td rowspan="1" colspan="1"><p>62214</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>GIULIA MARIA RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>68450</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME FRANCA DE PROENCA</p></td>      <td rowspan="1" colspan="1"><p>67424</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>ISABELLA BARROS DE SOUZA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>42873</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>JENNIFER CAIVANO</p></td>      <td rowspan="1" colspan="1"><p>54759</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>JESSICA CRISTINA PATRIZZI DE MORAES</p></td>      <td rowspan="1" colspan="1"><p>63865</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>JOAO FLAVIO GUIMARAES DA SILVA MARCHIO</p></td>      <td rowspan="1" colspan="1"><p>49890</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>JOAO RENATO SILVEIRA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>32961</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>LETICIA ALENCAR MAILHO RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>60979</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>LUIZ EDUARDO DOS SANTOS CARDOSO</p></td>      <td rowspan="1" colspan="1"><p>66984</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>MARIA EDUARDA SANTANNA RODRIGUES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>67378</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>MARIA JULIA FUGUTA</p></td>      <td rowspan="1" colspan="1"><p>67089</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>MARINA MC GOWAN COSTA PASSIANOTO</p></td>      <td rowspan="1" colspan="1"><p>60302</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>MATHEUS DE LIMA RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>67556</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>NATHALIE GALLO SILVA</p></td>      <td rowspan="1" colspan="1"><p>58862</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>NEILSON RODRIGO PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>48879</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>OSMAR NUNES JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>66951</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>PEDRO CAVALLINI NETO</p></td>      <td rowspan="1" colspan="1"><p>3657</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>RAFAELA TRAJANO SANTANA</p></td>      <td rowspan="1" colspan="1"><p>61430</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO SAVIO MAZETTO</p></td>      <td rowspan="1" colspan="1"><p>41587</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>WAGNER MATHEWS DE SOUZA E SILVA</p></td>      <td rowspan="1" colspan="1"><p>63775</p></td>     </tr>    </tbody>   </table>
+| Ordem | NOME | CRMV-SP |
+| --- | --- | --- |
+| 1 | ALIRIO BRITTO QUIRINO | 63781 |
+| 2 | BARTIRA GLORIA TAMASSIA | 47125 |
+| 3 | BRUNO RICARDO DE OLIVEIRA CAMARGO | 62764 |
+| 4 | CARINA DE BARROS PAES | 29279 |
+| 5 | CLOVIS FORTI JUNIOR | 49748 |
+| 6 | DAMARIS FERNANDA SILVA DE OLIVEIRA | 67653 |
+| 7 | FELIPE AUGUSTO BERNARDO PRADO | 52966 |
+| 8 | FELIPE RODRIGUES FERRAZ | 61969 |
+| 9 | FLAVIANE JANUARIO BUENO | 47843 |
+| 10 | FREDERICO AUGUSTO ARANTES CARVALHO BOTEGA | 66505 |
+| 11 | GABRIEL CANTADEIRO | 66371 |
+| 12 | GABRIEL SILVA MARTINEZ | 62214 |
+| 13 | GIULIA MARIA RODRIGUES | 68450 |
+| 14 | GUILHERME FRANCA DE PROENCA | 67424 |
+| 15 | ISABELLA BARROS DE SOUZA PEREIRA | 42873 |
+| 16 | JENNIFER CAIVANO | 54759 |
+| 17 | JESSICA CRISTINA PATRIZZI DE MORAES | 63865 |
+| 18 | JOAO FLAVIO GUIMARAES DA SILVA MARCHIO | 49890 |
+| 19 | JOAO RENATO SILVEIRA DE SOUZA | 32961 |
+| 20 | LETICIA ALENCAR MAILHO RODRIGUES | 60979 |
+| 21 | LUIZ EDUARDO DOS SANTOS CARDOSO | 66984 |
+| 22 | MARIA EDUARDA SANTANNA RODRIGUES DA SILVA | 67378 |
+| 23 | MARIA JULIA FUGUTA | 67089 |
+| 24 | MARINA MC GOWAN COSTA PASSIANOTO | 60302 |
+| 25 | MATHEUS DE LIMA RIBEIRO | 67556 |
+| 26 | NATHALIE GALLO SILVA | 58862 |
+| 27 | NEILSON RODRIGO PEREIRA | 48879 |
+| 28 | OSMAR NUNES JUNIOR | 66951 |
+| 29 | PEDRO CAVALLINI NETO | 3657 |
+| 30 | RAFAELA TRAJANO SANTANA | 61430 |
+| 31 | RODRIGO SAVIO MAZETTO | 41587 |
+| 32 | WAGNER MATHEWS DE SOUZA E SILVA | 63775 |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente.
 

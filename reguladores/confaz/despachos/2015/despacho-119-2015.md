@@ -27,10 +27,14 @@ Em 18 de junho de 2015
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Alsoft Informática Ltda</p> </td> <td> <p>06.247.768/0001-40</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1202015, nome: ALSOFT, versão: 2.0, código MD-5:</p> <p>9863804DDAB7C19F2274AB04D089AA01 *PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Alsoft Informática Ltda | 06.247.768/0001-40 | Laudo de Análise Funcional de PAF-ECF número: POL1202015, nome: ALSOFT, versão: 2.0, código MD-5:<br>9863804DDAB7C19F2274AB04D089AA01 \*PDV |
 
 2\. Instituto Filadélfia de Londrina – UNIFIL – IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Terasoft Sistemas em Informática LTDA</p> </td> <td> <p>09.020.312/0001-31</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0142015, nome: SysPAF, versão: 3.5.0.3, código MD-5: 973416ac7b341948a03b2f595d1795c0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Terasoft Sistemas em Informática LTDA | 09.020.312/0001-31 | Laudo de Análise Funcional de PAF-ECF número: IFL0142015, nome: SysPAF, versão: 3.5.0.3, código MD-5: 973416ac7b341948a03b2f595d1795c0 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

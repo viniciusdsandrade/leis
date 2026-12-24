@@ -25,11 +25,19 @@ Altera o Anexo Único do Ato Cotepe ICMS nº 10/08, que relaciona as empresas pr
 
 **Art. 1º** Fica acrescido dos itens 121 a 123, com a seguinte redação, o Anexo Único do Ato COTEPE ICMS nº 10/2008 de 29 de 04 de 2008:
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      121     </p>    </td>    <td>     <p>      HIT TELECOMUNICAÇÕES LTDA.     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      Todo o território nacional (STFC Local, LDN, LDI)             </p><p></p>               </td>   </tr><tr><td>     <p>             122       </p><p></p>               </td>    <td>     <p>             GLOBAL    OSI       </p><p></p>               </td>    <td>     <p>      São Paulo - SP             </p><p></p>               </td>    <td>     <p>      Todo o território nacional (STFC Local, LDN, LDI)             </p><p></p>               </td>   </tr><tr><td>     <p>      123     </p>    </td>    <td>     <p>      NORTELPA ENGENHARIA LTDA.     </p>    </td>    <td>     <p>      Belem - PA     </p>    </td>    <td>     <p>      Municípios de Altamira, Barcarena, Capanema,    Marabá, Paragominas, Parauapebas, Redenção, Tucuruí - PA e Município de    Santana - AP     </p>     <p>             (STFC    Local, LDN e LDI)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 121 | HIT TELECOMUNICAÇÕES LTDA. | São Paulo - SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 122 | GLOBAL OSI | São Paulo - SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 123 | NORTELPA ENGENHARIA LTDA. | Belem - PA | Municípios de Altamira, Barcarena, Capanema, Marabá, Paragominas, Parauapebas, Redenção, Tucuruí - PA e Município de Santana - AP<br>(STFC Local, LDN e LDI) |
 
 **Art. 2º** Ficam alterados os item 08, 49 e 54, com a seguinte redação, do Anexo Único do Ato COTEPE ICMS nº 10/2008 :
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      08     </p>    </td>    <td>     <p>      CLARO S.A.     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      Todo o território nacional (STFC Local, LDN, LDI)             </p><p></p>               </td>   </tr><tr><td>     <p>      49     </p>    </td>    <td>     <p>      DIALDATA TELECOMUNICAÇÕES LTDA.     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      SP (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      54     </p>    </td>    <td>     <p>             SERCOMTEL    S/A TELECOMUNICAÇÕES       </p><p></p>               </td>    <td>     <p>             Londrina    - PR       </p><p></p>               </td>    <td>     <p>      PR (STFC Local, LDN, LDI)     </p>     <p>             </p><p></p>         </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 08 | CLARO S.A. | São Paulo - SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 49 | DIALDATA TELECOMUNICAÇÕES LTDA. | São Paulo - SP | SP (STFC Local, LDN e LDI) |
+| 54 | SERCOMTEL S/A TELECOMUNICAÇÕES | Londrina - PR | PR (STFC Local, LDN, LDI) |
 
 **Art. 3º Ficam revogados os itens 07 e 80 do Anexo Único do** COTEPE ICMS nº 10/2008 :
 

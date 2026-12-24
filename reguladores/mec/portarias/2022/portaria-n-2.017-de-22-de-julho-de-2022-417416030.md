@@ -27,7 +27,10 @@ I - Onde se lê:
 
 Assistente em Administração - PCD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>PontuaçãoFinal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Kelly da Silva Campos</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Amanda Paula Gualberto Sousa</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | PontuaçãoFinal |
+| --- | --- | --- |
+| 1º | Kelly da Silva Campos | 56 |
+| 2º | Amanda Paula Gualberto Sousa | 55 |
 
 [...]
 
@@ -37,7 +40,10 @@ II - Leia-se:
 
 Assistente em Administração - PCD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>PontuaçãoFinal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Amanda Paula Gualberto Sousa</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Kelly da Silva Campos</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | PontuaçãoFinal |
+| --- | --- | --- |
+| 1º | Amanda Paula Gualberto Sousa | 55 |
+| 2º | Kelly da Silva Campos | 56 |
 
 [...]
 

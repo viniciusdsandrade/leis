@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71160/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71160/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71160"
-sha256_texto: "c871ca1ae8fc0194964258aa6e061ac9b5aaa6b134f35f5ceb9a15bc66fe1ba8"
+sha256_texto: "c56c0e0d2fb0c6f9e522dd42453a7137da6edb5964bd05dbbf5f66586ab234cf"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Cofis nº 1, de 22 de janeiro de 2016
@@ -27,7 +27,15 @@ Art. 1~~º~~ Fica o estabelecimento da empresa Souza Cruz S.A., CNPJ 33.009.911/
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>1)  			País de Origem</p>  		</td>  		<td colspan="2">  			<p>Cuba</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2)  			Marca Comercial</p>  		</td>  		<td>  			<p>3)  			Preço de Venda a Varejo</p>  		</td>  		<td>  			<p>4)  			Quantidade autorizada de vintenas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.1)  			Plaza Gold KS</p>  		</td>  		<td>  			<p>3.1)  			R$ 6,25 / vintena</p>  		</td>  		<td>  			<p>4.1)  			1.800.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5)  			Cigarro</p>  		</td>  		<td colspan="2">  			<p>King  			Size 83mm</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6)  			Embalagem</p>  		</td>  		<td colspan="2">  			<p>Maço</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7)  			Valor Taxa Art. 13 Lei nº  			12.995/2014 – Cor dos Selos de Controle</p>  		</td>  		<td colspan="2">  			<p>R$  			0,01 / vintena – Selo Vermelho</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8)  			Unidade da RFB para recebimento dos selos de controle</p>  		</td>  		<td colspan="2">  			<p>Delegacia  			da Receita Federal do Brasil em Uberlândia/MG</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>1) País de Origem</td><td colspan="2">Cuba</td></tr>
+<tr><td>2) Marca Comercial</td><td>3) Preço de Venda a Varejo</td><td>4) Quantidade autorizada de vintenas</td></tr>
+<tr><td>2.1) Plaza Gold KS</td><td>3.1) R$ 6,25 / vintena</td><td>4.1) 1.800.000</td></tr>
+<tr><td>5) Cigarro</td><td colspan="2">King Size 83mm</td></tr>
+<tr><td>6) Embalagem</td><td colspan="2">Maço</td></tr>
+<tr><td>7) Valor Taxa Art. 13 Lei nº 12.995/2014 – Cor dos Selos de Controle</td><td colspan="2">R$ 0,01 / vintena – Selo Vermelho</td></tr>
+<tr><td>8) Unidade da RFB para recebimento dos selos de controle</td><td colspan="2">Delegacia da Receita Federal do Brasil em Uberlândia/MG</td></tr>
+</table>
 
 Art. 2~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

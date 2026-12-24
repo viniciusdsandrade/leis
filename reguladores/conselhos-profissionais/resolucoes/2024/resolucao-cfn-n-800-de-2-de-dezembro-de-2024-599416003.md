@@ -25,11 +25,19 @@ A Presidenta do Conselho Federal de Nutrição (CFN), no exercício das competê
 
 CRN-2 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 4.876.452,63</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 4.876.452,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 440.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 440.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 5.226.452,63</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 5.226.452,63</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 4.876.452,63 | Despesa Corrente: 4.876.452,63 |
+| Receita Capital: 440.000,00 | Despesa Capital: 440.000,00 |
+| TOTAL: 5.226.452,63 | TOTAL: 5.226.452,63 |
 
 CRN-8 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 6.455.800,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 6.455.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 2.031.840,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 2.031.840,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 8.487.640,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 8.487.640,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 6.455.800,00 | Despesa Corrente: 6.455.800,00 |
+| Receita Capital: 2.031.840,00 | Despesa Capital: 2.031.840,00 |
+| TOTAL: 8.487.640,00 | TOTAL: 8.487.640,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

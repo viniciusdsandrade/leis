@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51351/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51351/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51351"
-sha256_texto: "489f8d2b03cef27fc9ccd05ed829aeda63236475f0611efc7e9f2b3cca0311fc"
+sha256_texto: "f6dd843ae335828bc6191a3699530d44a79372f178975eadcd3b37e4cf544092"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 13, de 2 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>RAZÃO SOCIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>03.834.063/0001-31</p>    </td>    <td>    <p>VALDO WILSON MORAIS MANHAES</p>    </td>    <td>    <p>1580.720101/2014-84</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 03.834.063/0001-31 | VALDO WILSON MORAIS MANHAES | 1580.720101/2014-84 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

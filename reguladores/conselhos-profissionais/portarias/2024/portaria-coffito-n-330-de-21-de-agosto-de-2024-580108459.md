@@ -55,4 +55,8 @@ SANDROVAL FRANCISCO TORRES
 
 ## Anexo I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA FG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG chefia</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.419,8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG Assessor nível II</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.564,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG Assessor nível I</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.538,91</p></td>     </tr>    </tbody>   </table>
+| FUNÇÃO | QUANTIDADE | VALOR DA FG |
+| --- | --- | --- |
+| FG chefia | 03 | R$ 3.419,8 |
+| FG Assessor nível II | 04 | R$ 2.564,85 |
+| FG Assessor nível I | 03 | R$ 1.538,91 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70755/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70755/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70755"
-sha256_texto: "ea62e3ed7a2bf79cfdee6c7795da15d7fefef22d5a47215cf6b74db14c94035d"
+sha256_texto: "0aac93092595ef7a1f041b8c4d1e8410b89d05eac720f1237c804db6f39101ad"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 1, de 4 de janeiro de 2016
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>01.714.479/0001-90</p>  		</td>  		<td>  			<p>AGRO  			TERRA 02 IRMAOS LTDA - ME</p>  		</td>  	</tr>  </table>
+| 01.714.479/0001-90 | AGRO TERRA 02 IRMAOS LTDA - ME |
+| --- | --- |

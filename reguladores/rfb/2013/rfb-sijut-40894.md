@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40894/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40894/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40894"
-sha256_texto: "cefcb83bd89567534d3e83f5c97d4221b0761351f4f3d303da0766b7bdf9f673"
+sha256_texto: "da189192fa25c1da912a001b9463fd33ba60b4eb721dc596cb0159a2b3166c5d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 98, de 3 de abril de 2013
@@ -25,7 +25,9 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Cancelado o seguinte registro de inscrição de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>CARLOS    AUGUSTO DO ROSÁRIO QUEIROZ</p>    </td>    <td>    <p>374.995.647-20</p>    </td>    <td>    <p>10074.720886/2013-24</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| CARLOS AUGUSTO DO ROSÁRIO QUEIROZ | 374.995.647-20 | 10074.720886/2013-24 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

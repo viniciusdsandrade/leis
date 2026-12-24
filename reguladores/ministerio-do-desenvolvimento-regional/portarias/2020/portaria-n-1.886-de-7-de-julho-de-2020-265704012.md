@@ -21,7 +21,9 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>PE</p></td><td><p>Sairé</p></td><td><p>Enxurrada - 1.2.2.0.0</p></td><td><p>026</p></td><td><p>22/06/2020</p></td><td><p>59051.009228/2020-64</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PE | Sairé | Enxurrada - 1.2.2.0.0 | 026 | 22/06/2020 | 59051.009228/2020-64 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

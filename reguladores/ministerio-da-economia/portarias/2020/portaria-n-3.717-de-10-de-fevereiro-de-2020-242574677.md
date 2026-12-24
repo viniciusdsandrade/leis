@@ -25,7 +25,10 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir no Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, as seguintes naturezas de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.3.4.1.05.0.0</p></td><td><p>Receitas Imobiliárias Decorrentes da Exploração de Petróleo e Gás Natural - Contrato de Concessão</p></td></tr><tr><td><p>1.3.4.1.05.1.0</p></td><td><p>Participação do Proprietário da Terra - Contrato de Concessão</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.3.4.1.05.0.0 | Receitas Imobiliárias Decorrentes da Exploração de Petróleo e Gás Natural - Contrato de Concessão |
+| 1.3.4.1.05.1.0 | Participação do Proprietário da Terra - Contrato de Concessão |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

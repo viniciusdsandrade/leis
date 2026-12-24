@@ -30,7 +30,11 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 Tabela 1 - Trigo em grão com origem em Estado não Signatário do Protocolo ICMS 46/00
 
-<table><tbody><tr><td> <p>Tipo</p> </td> <td> <p>Unidade</p> </td> <td> <p>Peso/Embalagem</p> </td> <td> <p>Valor de Referência do ICMS</p> </td> </tr><tr><td> <p>Trigo Panificável</p> </td> <td rowspan="2"> <p>kg</p> </td> <td rowspan="2"> <p>1.000</p> </td> <td> <p>261,68</p> </td> </tr><tr><td> <p>Trigo Brando</p> </td> <td> <p>245,85</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Tipo</td><td>Unidade</td><td>Peso/Embalagem</td><td>Valor de Referência do ICMS</td></tr>
+<tr><td>Trigo Panificável</td><td rowspan="2">kg</td><td rowspan="2">1.000</td><td>261,68</td></tr>
+<tr><td>Trigo Brando</td><td>245,85</td></tr>
+</table>
 
 **§ 1º** Para se obter o valor do imposto a recolher, deve-se excluir do valor da operação o ICMS destacado e o ICMS do frete (FOB), aplicar o percentual de 40% e comparar com o valor de referência da tabela 1, prevalecendo, como imposto devido, o de maior valor;
 
@@ -42,7 +46,18 @@ Tabela 1 - Trigo em grão com origem em Estado não Signatário do Protocolo ICM
 
 Tabela 2 - Farinha de trigo com origem no Exterior ou em Estado não Signatária do Protocolo ICMS 46/00
 
-<table><tbody><tr><td> <p>Tipo</p> </td> <td> <p>Unidade</p> </td> <td> <p>Peso/Embalagem</p> </td> <td> <p>Valor de Referência do ICMS</p> </td> </tr><tr><td rowspan="3"> <p>Especial</p> </td> <td rowspan="3"> <p>kg</p> </td> <td> <p>50</p> </td> <td> <p>25,72</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>12,86</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>2,57</p> </td> </tr><tr><td rowspan="2"> <p>Comum</p> </td> <td rowspan="2"> <p>kg</p> </td> <td> <p>50</p> </td> <td> <p>21,45</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>10,73</p> </td> </tr><tr><td rowspan="2"> <p>Pré-mistura/mistura</p> </td> <td rowspan="2"> <p>kg</p> </td> <td> <p>50</p> </td> <td> <p>26,99</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>13,49</p> </td> </tr><tr><td> <p>Doméstica Especial</p> </td> <td> <p>kg</p> </td> <td> <p>10</p> </td> <td> <p>5,11</p> </td> </tr><tr><td> <p>Doméstica c/ Fermento</p> </td> <td> <p>kg</p> </td> <td> <p>10</p> </td> <td> <p>5,49</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Tipo</td><td>Unidade</td><td>Peso/Embalagem</td><td>Valor de Referência do ICMS</td></tr>
+<tr><td rowspan="3">Especial</td><td rowspan="3">kg</td><td>50</td><td>25,72</td></tr>
+<tr><td>25</td><td>12,86</td></tr>
+<tr><td>5</td><td>2,57</td></tr>
+<tr><td rowspan="2">Comum</td><td rowspan="2">kg</td><td>50</td><td>21,45</td></tr>
+<tr><td>25</td><td>10,73</td></tr>
+<tr><td rowspan="2">Pré-mistura/mistura</td><td rowspan="2">kg</td><td>50</td><td>26,99</td></tr>
+<tr><td>25</td><td>13,49</td></tr>
+<tr><td>Doméstica Especial</td><td>kg</td><td>10</td><td>5,11</td></tr>
+<tr><td>Doméstica c/ Fermento</td><td>kg</td><td>10</td><td>5,49</td></tr>
+</table>
 
 **§ 1º** Para se obter o valor do imposto a recolher, deve-se excluir do valor da operação o ICMS destacado e o ICMS do frete (FOB), aplicar o percentual de 36,36% e comparar com o valor de referência da tabela 2, prevalecendo, como imposto devido, o de maior valor;
 
@@ -52,7 +67,13 @@ Tabela 2 - Farinha de trigo com origem no Exterior ou em Estado não Signatária
 
 Tabela 3 - Farinha de trigo com origem em Estado Signatário do Protocolo ICMS 46/00
 
-<table><tbody><tr><td> <p>Tipo</p> </td> <td> <p>Unidade</p> </td> <td> <p>Peso/Embalagem</p> </td> <td> <p>Valor de Referência</p> </td> <td> <p>ICMS a ser Repassado       (70% do Valor de Referência)</p> </td> </tr><tr><td rowspan="4"> <p>Todos</p> </td> <td rowspan="4"> <p>kg</p> </td> <td> <p>5</p> </td> <td> <p>2,24</p> </td> <td> <p>1,57</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>4,53</p> </td> <td> <p>3,17</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>11,34</p> </td> <td> <p>7,94</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>22,42</p> </td> <td> <p>15,69</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Tipo</td><td>Unidade</td><td>Peso/Embalagem</td><td>Valor de Referência</td><td>ICMS a ser Repassado (70% do Valor de Referência)</td></tr>
+<tr><td rowspan="4">Todos</td><td rowspan="4">kg</td><td>5</td><td>2,24</td><td>1,57</td></tr>
+<tr><td>10</td><td>4,53</td><td>3,17</td></tr>
+<tr><td>25</td><td>11,34</td><td>7,94</td></tr>
+<tr><td>50</td><td>22,42</td><td>15,69</td></tr>
+</table>
 
 **Art. 4º** Em relação às embalagens distintas das previstas neste ato, os valores serão determinados de forma proporcional.
 

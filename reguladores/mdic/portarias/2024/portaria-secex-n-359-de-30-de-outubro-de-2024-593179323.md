@@ -29,7 +29,28 @@ CERTIFICADO DE AUTORIZAÇÃO DE QUOTAS MERCOSUL
 
 Acordo MERCOSUL \_\_\_\_\_\_
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>1. Exportador (Nome, Endereço, País)</p></td>      <td rowspan="1" colspan="1"><p>2. Certificado Nº.</p><p>[Número de Certificado]</p><p>IDD: uts.e.tomurr</p></td>      <td rowspan="1" colspan="1"><p>[Bandeira do Estado Parte emissor]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>      <td rowspan="1" colspan="1"><p>3. Órgão Emissor</p></td>      <td rowspan="1" colspan="1"><p>ORIGINAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>4. Importador (Nome, Endereço, País)</p></td>      <td rowspan="1" colspan="2"><p>5. Meio de Transporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Posição Tarifária</p><p>NCM:</p><p>HS:</p></td>      <td rowspan="1" colspan="2"><p>7. Descrição da Mercadoria</p><p>(Descrição das mercadorias, Marcas, Números e Natureza dos Volumes)</p></td>      <td rowspan="1" colspan="1"><p>8. Peso Bruto (Kgs.)</p></td>      <td rowspan="1" colspan="1"><p>9. Peso Líquido (Kgs.)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>10. Peso Bruto por escrito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>11. Peso Líquido por escrito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>12. Observações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>13. Certificação do Órgão Emissor</p><p>Quem subscreve, certifica que a mercadoria descrita no presente certificado corresponde às especificações indicadas no cabeçalho.</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cidade, País</p></td>      <td rowspan="1" colspan="3"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>Assinatura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>(Espaço para inclusão de assinatura digital visível)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>IDD: uts.e.tomurr</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Este certificado é válido durante o ano de data de sua emissão e para um único embarque.</p><p>Este certificado não será válido caso apresentar rasuras, emendas ou qualquer outro vestígio de adulteração.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">1. Exportador (Nome, Endereço, País)</td><td>2. Certificado Nº.<br>[Número de Certificado]<br>IDD: uts.e.tomurr</td><td>[Bandeira do Estado Parte emissor]</td></tr>
+<tr><td colspan="3"></td><td>3. Órgão Emissor</td><td>ORIGINAL</td></tr>
+<tr><td colspan="3">4. Importador (Nome, Endereço, País)</td><td colspan="2">5. Meio de Transporte</td></tr>
+<tr><td>6. Posição Tarifária<br>NCM:<br>HS:</td><td colspan="2">7. Descrição da Mercadoria<br>(Descrição das mercadorias, Marcas, Números e Natureza dos Volumes)</td><td>8. Peso Bruto (Kgs.)</td><td>9. Peso Líquido (Kgs.)</td></tr>
+<tr><td colspan="5">10. Peso Bruto por escrito</td></tr>
+<tr><td colspan="5">11. Peso Líquido por escrito</td></tr>
+<tr><td colspan="5">12. Observações</td></tr>
+<tr><td colspan="5">13. Certificação do Órgão Emissor<br>Quem subscreve, certifica que a mercadoria descrita no presente certificado corresponde às especificações indicadas no cabeçalho.</td></tr>
+<tr><td colspan="2">Cidade, País</td><td colspan="3">Data</td></tr>
+<tr><td colspan="2"></td><td colspan="3">Assinatura</td></tr>
+<tr><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td colspan="2"></td><td colspan="3">(Espaço para inclusão de assinatura digital visível)</td></tr>
+<tr><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td colspan="2"></td><td colspan="3">IDD: uts.e.tomurr</td></tr>
+<tr><td colspan="5">Este certificado é válido durante o ano de data de sua emissão e para um único embarque.<br>Este certificado não será válido caso apresentar rasuras, emendas ou qualquer outro vestígio de adulteração.</td></tr>
+</table>
 
 ..........................................................................." (NR)
 

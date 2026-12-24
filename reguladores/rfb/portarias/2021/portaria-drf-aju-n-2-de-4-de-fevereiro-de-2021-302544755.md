@@ -23,7 +23,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM ARACAJU(SE), no uso das atribuições
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS a pessoa jurídica relacionada no quadro abaixo, por estar configurada a incidência na hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereiro de 2000 - , conforme despacho decisório exarado no processo administrativo em destaque.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13.218.664/0001-73</p></td>      <td rowspan="1" colspan="1"><p>JORNAL BAHIA HOJE LTDA</p></td>      <td rowspan="1" colspan="1"><p>10168-001620/2009-53</p></td>     </tr>    </tbody>   </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 13.218.664/0001-73 | JORNAL BAHIA HOJE LTDA | 10168-001620/2009-53 |
 
 **Art. 2º** Os efeitos da exclusão dar-se-ão a partir do mês subsequente àquele em que for cientificado o contribuinte, nos termos previstos pelo art. 5º, § 2º, da Lei nº 9.964, de 2000.
 

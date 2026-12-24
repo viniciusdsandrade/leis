@@ -35,7 +35,18 @@ LUCIANA SANTOS
 
 CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DO INSTITUTO NACIONAL DE PESQUISAS DA AMAZÔNIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INPA</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO NACIONAL DE PESQUISAS DA AMAZÔNIA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COAPF</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Apoio aos Processos e Atos Finalísticos</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGGE</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Planejamento, Administração e Gestão Estratégica</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COGPE</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td>INPA</td><td>INSTITUTO NACIONAL DE PESQUISAS DA AMAZÔNIA</td><td>1</td><td>Diretor</td><td>CCE 1.15</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>COAPF</td><td>Coordenação de Apoio aos Processos e Atos Finalísticos</td><td>1</td><td>Coordenador</td><td>CCE 1.10</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>CGGE</td><td>Coordenação-Geral de Planejamento, Administração e Gestão Estratégica</td><td>1</td><td>Coordenador-Geral</td><td>FCE 1.13</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>COGPE</td><td>Coordenação de Gestão de Pessoas</td><td>1</td><td>Coordenador</td><td>FCE 1.10</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 ....................................................................................................................." (NR)
 

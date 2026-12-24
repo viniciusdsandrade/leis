@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45835/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45835/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45835"
-sha256_texto: "d8277d8d28e5e5ee628a08882b77071e700aa9a1b3d508a259a241613ae5fc5e"
+sha256_texto: "597db7c61d4458bf525cc7485f7d8c8a64fc81aff82affa6f4c3e7ddc0a06585"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJR nº 33, de 9 de setembro de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento de qualquer dos 
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>00.377.830/0001-32 </p>    </td>    <td>    <p>01.647.057/0001-40 </p>    </td>    <td>    <p>67.531.814/0001-23 </p>    </td>   </tr>   <tr>    <td>    <p>68.463.678/0001-44 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.377.830/0001-32 | 01.647.057/0001-40 | 67.531.814/0001-23 |
+| --- | --- | --- |
+| 68.463.678/0001-44 |  |  |

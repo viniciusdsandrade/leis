@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47500/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47500/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47500"
-sha256_texto: "4d0dae30b92bb4989ce9f93d55f0832e4ece9bf6f40afd1ff9113aa214ff343a"
+sha256_texto: "85ee40e25c74bedf7893203920369fa10bba5f46f08c9d281ace9815397aef90"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 134, de 1º de novembro de 2013
@@ -25,7 +25,12 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 37, inciso I, e 38, § 2º, da Instrução Normativa RFB nº 1.183, em virtude de encontrarem-se omissas de declarações e demonstrativos em 2 (dois), ou mais, exercícios consecutivos:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>15463.721970/2013-03 </p>    </td>    <td>    <p>06.253.997/0001-78 </p>    </td>    <td>    <p>LA PLAGE PRESENTES LTDA. -    ME </p>    </td>   </tr>   <tr>    <td>    <p>10425.720575/2013-38 </p>    </td>    <td>    <p>30.504.666/0001-48 </p>    </td>    <td>    <p>PREDIAL ABAL LTDA. </p>    </td>   </tr>   <tr>    <td>    <p>12448.725864/2013-91 </p>    </td>    <td>    <p>08.916.685/0001-22 </p>    </td>    <td>    <p>MAESTRO SERVIÇOS E    EMPREENDIMENTOS LTDA. - ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.728321/2013-25 </p>    </td>    <td>    <p>28.276.996/0001-81 </p>    </td>    <td>    <p>KRAMMER INDÚSTRIA E COMÉRCIO    LTDA. - ME </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 15463.721970/2013-03 | 06.253.997/0001-78 | LA PLAGE PRESENTES LTDA. - ME |
+| 10425.720575/2013-38 | 30.504.666/0001-48 | PREDIAL ABAL LTDA. |
+| 12448.725864/2013-91 | 08.916.685/0001-22 | MAESTRO SERVIÇOS E EMPREENDIMENTOS LTDA. - ME |
+| 12448.728321/2013-25 | 28.276.996/0001-81 | KRAMMER INDÚSTRIA E COMÉRCIO LTDA. - ME |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

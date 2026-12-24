@@ -29,7 +29,11 @@ Considerando a necessidade de manter os valores dos custos e serviços para expe
 
 **Art. 1º** - Aprovar os valores correspondentes aos custos de serviços e expedição de documentos, entre outros, intrínsecos ao CRF/GO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIÇOS E EXPEDIÇÃO DE DOCUMENTOS</p></td>      <td rowspan="1" colspan="1"><p>VALORES EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços de Expedição ou Substituição de Carteira ou Cédula</p></td>      <td rowspan="1" colspan="1"><p>87,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços de expedição de Certidão de Anotação de Atividade Profissional Farmacêutica (AAPF)</p></td>      <td rowspan="1" colspan="1"><p>9,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cópia de processos administrativos acima de 30 (trinta) folhas</p></td>      <td rowspan="1" colspan="1"><p>0,30 - a contar da primeira folha</p></td>     </tr>    </tbody>   </table>
+| SERVIÇOS E EXPEDIÇÃO DE DOCUMENTOS | VALORES EM R$ |
+| --- | --- |
+| Serviços de Expedição ou Substituição de Carteira ou Cédula | 87,12 |
+| Serviços de expedição de Certidão de Anotação de Atividade Profissional Farmacêutica (AAPF) | 9,17 |
+| Cópia de processos administrativos acima de 30 (trinta) folhas | 0,30 - a contar da primeira folha |
 
 **Art. 2º** - O pagamento dos valores estabelecidos deverá ser feito no ato do requerimento dos respectivos serviços ou documentos.
 

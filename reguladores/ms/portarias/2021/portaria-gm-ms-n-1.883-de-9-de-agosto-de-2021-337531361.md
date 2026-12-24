@@ -31,4 +31,8 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 MUNICÍPIOS EXCLUÍDOS DO ANEXO DA PORTARIA GM/MS Nº 866, DE 17 DE ABRIL DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Novos credenciamentos de eAP</p></td>      <td rowspan="1" colspan="1"><p>Total eAP após credenciamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>320130</p></td>      <td rowspan="1" colspan="1"><p>CARIACICA</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>261070</p></td>      <td rowspan="1" colspan="1"><p>PAULISTA</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412550</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOSÉ DOS PINHAIS</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | Município | Novos credenciamentos de eAP | Total eAP após credenciamento |
+| --- | --- | --- | --- | --- |
+| ES | 320130 | CARIACICA | 3 | 29 |
+| PE | 261070 | PAULISTA | 3 | 6 |
+| PR | 412550 | SÃO JOSÉ DOS PINHAIS | 10 | 20 |

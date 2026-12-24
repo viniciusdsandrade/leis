@@ -21,7 +21,17 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Macaúbas</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>0068-B</p></td><td><p>05/06/2020</p></td><td><p>59051.009247/2020-91</p></td></tr><tr><td><p>RS</p></td><td><p>Coronel Pilar</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>070</p></td><td><p>15/06/2020</p></td><td><p>59051.009232/2020-22</p></td></tr><tr><td><p>SC</p></td><td><p>Laurentino</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.343</p></td><td><p>06/04/2020</p></td><td><p>59051.009204/2020-13</p></td></tr><tr><td><p>SC</p></td><td><p>Tubarão</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>5.059</p></td><td><p>22/04/2020</p></td><td><p>59051.009254/2020-92</p></td></tr><tr><td><p>SC</p></td><td><p>Santa Rosa do Sul</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>036</p></td><td><p>15/05/2020</p></td><td><p>59051.009200/2020-27</p></td></tr><tr><td><p>SC</p></td><td><p>Vargem</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1048</p></td><td><p>12/05/2020</p></td><td><p>59051.009209/2020-38</p></td></tr><tr><td><p>SC</p></td><td><p>Cocal do Sul</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>410</p></td><td><p>30/06/2020</p></td><td><p>59051.009214/2020-41</p></td></tr><tr><td><p>SC</p></td><td><p>Nova Erechim</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>143</p></td><td><p>25/05/2020</p></td><td><p>59051.009211/2020-15</p></td></tr><tr><td><p>SC</p></td><td><p>Armazém</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>25</p></td><td><p>01/06/2020</p></td><td><p>59051.009233/2020-77</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Macaúbas | Estiagem - 1.4.1.1.0 | 0068-B | 05/06/2020 | 59051.009247/2020-91 |
+| RS | Coronel Pilar | Estiagem - 1.4.1.1.0 | 070 | 15/06/2020 | 59051.009232/2020-22 |
+| SC | Laurentino | Estiagem - 1.4.1.1.0 | 1.343 | 06/04/2020 | 59051.009204/2020-13 |
+| SC | Tubarão | Estiagem - 1.4.1.1.0 | 5.059 | 22/04/2020 | 59051.009254/2020-92 |
+| SC | Santa Rosa do Sul | Estiagem - 1.4.1.1.0 | 036 | 15/05/2020 | 59051.009200/2020-27 |
+| SC | Vargem | Estiagem - 1.4.1.1.0 | 1048 | 12/05/2020 | 59051.009209/2020-38 |
+| SC | Cocal do Sul | Estiagem - 1.4.1.1.0 | 410 | 30/06/2020 | 59051.009214/2020-41 |
+| SC | Nova Erechim | Estiagem - 1.4.1.1.0 | 143 | 25/05/2020 | 59051.009211/2020-15 |
+| SC | Armazém | Estiagem - 1.4.1.1.0 | 25 | 01/06/2020 | 59051.009233/2020-77 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

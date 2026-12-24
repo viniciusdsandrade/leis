@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68320/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68320/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68320"
-sha256_texto: "fda8718e817237a22a17a09938200817d9c6b0e8ffecc96f96cb8a2373ae3bd8"
+sha256_texto: "6a62cfea0ccfedacd61fe43a695c9b948dfebcdaf890cf7801e6e7bdd7f0c8e9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 18, de 2 de outubro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO BERNARDO DO CAMPO, SP, no uso da
 
 **Art. 1º** - Autorizado o fornecimento de 12.000 (doze mil) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para os produtos e quantidades a seguir especificados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CARACTERÍSTICA  			DO PRODUTO</p>  		</td>  		<td>  			<p>QUANT.  			CAIXAS</p>  		</td>  		<td>  			<p>QUANT.  			UNIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JIM  			BEAM WHITE BOURBON WHISKEY</p>  		</td>  		<td>  			<p>Caixa  			com 12 garrafas de 1 litro, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>1.000</p>  		</td>  		<td>  			<p>12.000</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. CAIXAS | QUANT. UNIDADES |
+| --- | --- | --- | --- |
+| JIM BEAM WHITE BOURBON WHISKEY | Caixa com 12 garrafas de 1 litro, 40 GL, idade até 8 anos | 1.000 | 12.000 |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

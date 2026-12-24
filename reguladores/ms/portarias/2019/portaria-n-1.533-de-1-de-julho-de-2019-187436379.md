@@ -45,4 +45,146 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIOS CREDENCIADOS - PROGRAMA ACADEMIA DA SAÚDE
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>CNES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>270090</p> 			</td> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>BELO MONTE</p> 			</td> 			<td> 			<p>9016678</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>270140</p> 			</td> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>CAMPO ALEGRE</p> 			</td> 			<td> 			<p>9540458</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>270170</p> 			</td> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>CAPELA</p> 			</td> 			<td> 			<p>7851413</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>270235</p> 			</td> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>CRAIBAS</p> 			</td> 			<td> 			<p>7808852</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>270290</p> 			</td> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>GIRAU DO PONCIANO</p> 			</td> 			<td> 			<p>7858043</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>270310</p> 			</td> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>IGACI</p> 			</td> 			<td> 			<p>7989628</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>270570</p> 			</td> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>OLHO D'AGUA DAS FLORES</p> 			</td> 			<td> 			<p>9151850</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>270630</p> 			</td> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>PALMEIRA DOS INDIOS</p> 			</td> 			<td> 			<p>6886906</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>270750</p> 			</td> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>PORTO REAL DO COLEGIO</p> 			</td> 			<td> 			<p>9465170</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>270915</p> 			</td> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>TEOTONIO VILELA</p> 			</td> 			<td> 			<p>9531378</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>290550</p> 			</td> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>CALDEIRAO GRANDE</p> 			</td> 			<td> 			<p>9433635</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>290720</p> 			</td> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>CASA NOVA</p> 			</td> 			<td> 			<p>9239596</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>290840</p> 			</td> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>CONCEICAO DO COITE</p> 			</td> 			<td> 			<p>6941672</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>290840</p> 			</td> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>CONCEICAO DO COITE</p> 			</td> 			<td> 			<p>9617124</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>290840</p> 			</td> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>CONCEICAO DO COITE</p> 			</td> 			<td> 			<p>9617132</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>291072</p> 			</td> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>EUNAPOLIS</p> 			</td> 			<td> 			<p>6880622</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>291200</p> 			</td> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>IBIASSUCE</p> 			</td> 			<td> 			<p>3912051</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>291905</p> 			</td> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>LAJEDO DO TABOCAL</p> 			</td> 			<td> 			<p>9528601</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>293080</p> 			</td> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>SOUTO SOARES</p> 			</td> 			<td> 			<p>9015590</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>230960</p> 			</td> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>PACAJUS</p> 			</td> 			<td> 			<p>7764510</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>231070</p> 			</td> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>PENTECOSTE</p> 			</td> 			<td> 			<p>7397747</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>231080</p> 			</td> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>PEREIRO</p> 			</td> 			<td> 			<p>7664168</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>231290</p> 			</td> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>SOBRAL</p> 			</td> 			<td> 			<p>9045112</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>231290</p> 			</td> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>SOBRAL</p> 			</td> 			<td> 			<p>7879865</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>520340</p> 			</td> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>BOM JARDIM DE GOIAS</p> 			</td> 			<td> 			<p>7431090</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>520340</p> 			</td> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>BOM JARDIM DE GOIAS</p> 			</td> 			<td> 			<p>7431112</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>520380</p> 			</td> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>BRITANIA</p> 			</td> 			<td> 			<p>9653295</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>520400</p> 			</td> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>CABECEIRAS</p> 			</td> 			<td> 			<p>9331867</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>520490</p> 			</td> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>CAMPOS BELOS</p> 			</td> 			<td> 			<p>9002812</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>520815</p> 			</td> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>GAMELEIRA DE GOIAS</p> 			</td> 			<td> 			<p>9594922</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>520995</p> 			</td> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>INDIARA</p> 			</td> 			<td> 			<p>7502052</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>521020</p> 			</td> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>IPORA</p> 			</td> 			<td> 			<p>7963351</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>521971</p> 			</td> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>SANTO ANTONIO DA BARRA</p> 			</td> 			<td> 			<p>7915489</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>522205</p> 			</td> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>VICENTINOPOLIS</p> 			</td> 			<td> 			<p>6954286</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>210135</p> 			</td> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>BACURITUBA</p> 			</td> 			<td> 			<p>9633243</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>210350</p> 			</td> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>COLINAS</p> 			</td> 			<td> 			<p>9016627</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>210596</p> 			</td> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>LAGOA GRANDE DO MARANHAO</p> 			</td> 			<td> 			<p>9618414</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>210725</p> 			</td> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>NOVA COLINAS</p> 			</td> 			<td> 			<p>9199004</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>211250</p> 			</td> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>TUTOIA</p> 			</td> 			<td> 			<p>7948816</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>310310</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>ANTONIO PRADO DE MINAS</p> 			</td> 			<td> 			<p>6875971</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>311260</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>CAPINOPOLIS</p> 			</td> 			<td> 			<p>7846398</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>311730</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>CONCEICAO DAS ALAGOAS</p> 			</td> 			<td> 			<p>9378987</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>312340</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>DORESOPOLIS</p> 			</td> 			<td> 			<p>6864724</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>312380</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>ENGENHEIRO NAVARRO</p> 			</td> 			<td> 			<p>9496440</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>312480</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>ESTRELA DO SUL</p> 			</td> 			<td> 			<p>9572821</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>313260</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>ITAMARATI DE MINAS</p> 			</td> 			<td> 			<p>9610685</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>313652</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>JOSE GONCALVES DE MINAS</p> 			</td> 			<td> 			<p>9476709</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>313970</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>MARAVILHAS</p> 			</td> 			<td> 			<p>7948425</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>314467</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>NOVA BELEM</p> 			</td> 			<td> 			<p>9058257</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>314800</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>PATOS DE MINAS</p> 			</td> 			<td> 			<p>9043020</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>315050</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>PIMENTA</p> 			</td> 			<td> 			<p>9051945</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>315217</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>PONTO DOS VOLANTES</p> 			</td> 			<td> 			<p>9575480</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>315240</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>POTE</p> 			</td> 			<td> 			<p>7941536</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>316225</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>SAO JOAO DA LAGOA</p> 			</td> 			<td> 			<p>9572732</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>316420</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>SAO ROMAO</p> 			</td> 			<td> 			<p>9584013</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>317060</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>VARGEM BONITA</p> 			</td> 			<td> 			<p>7394489</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>317160</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>VIRGEM DA LAPA</p> 			</td> 			<td> 			<p>7730535</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>500110</p> 			</td> 			<td> 			<p>MS</p> 			</td> 			<td> 			<p>AQUIDAUANA</p> 			</td> 			<td> 			<p>9008950</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>510619</p> 			</td> 			<td> 			<p>MT</p> 			</td> 			<td> 			<p>NOVA SANTA HELENA</p> 			</td> 			<td> 			<p>7480482</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>150215</p> 			</td> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>CANAA DOS CARAJAS</p> 			</td> 			<td> 			<p>9181717</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>150240</p> 			</td> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>CASTANHAL</p> 			</td> 			<td> 			<p>7468660</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>150503</p> 			</td> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>NOVO PROGRESSO</p> 			</td> 			<td> 			<p>9571809</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>150503</p> 			</td> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>NOVO PROGRESSO</p> 			</td> 			<td> 			<p>9571795</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>150520</p> 			</td> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>OEIRAS DO PARA</p> 			</td> 			<td> 			<p>9228810</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>150613</p> 			</td> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>REDENCAO</p> 			</td> 			<td> 			<p>9013849</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>150658</p> 			</td> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>SANTA MARIA DAS BARREIRAS</p> 			</td> 			<td> 			<p>9153918</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>150715</p> 			</td> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>SAO DOMINGOS DO ARAGUAIA</p> 			</td> 			<td> 			<p>9261893</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>250153</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>BARAUNA</p> 			</td> 			<td> 			<p>7372329</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>250190</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>BELEM</p> 			</td> 			<td> 			<p>7623488</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>250375</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>CAJAZEIRINHAS</p> 			</td> 			<td> 			<p>7391420</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>250470</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>CONGO</p> 			</td> 			<td> 			<p>9139656</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>250540</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>DESTERRO</p> 			</td> 			<td> 			<p>9207198</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>250700</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>ITAPORANGA</p> 			</td> 			<td> 			<p>9658432</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>250820</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>LAGOA DE DENTRO</p> 			</td> 			<td> 			<p>9241116</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>250900</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>MANAIRA</p> 			</td> 			<td> 			<p>9481095</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>251030</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>NOVA PALMEIRA</p> 			</td> 			<td> 			<p>9116826</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>251040</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>OLHO D'AGUA</p> 			</td> 			<td> 			<p>7615302</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>251090</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>PAULISTA</p> 			</td> 			<td> 			<p>9402535</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>251200</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>POCINHOS</p> 			</td> 			<td> 			<p>9288147</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>251310</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>SALGADO DE SAO FELIX</p> 			</td> 			<td> 			<p>9239502</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>251620</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>SOUSA</p> 			</td> 			<td> 			<p>7576641</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>251700</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>UMBUZEIRO</p> 			</td> 			<td> 			<p>7274076</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>260400</p> 			</td> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>CARPINA</p> 			</td> 			<td> 			<p>7499213</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>260490</p> 			</td> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>CUMARU</p> 			</td> 			<td> 			<p>9311017</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>260740</p> 			</td> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>ITACURUBA</p> 			</td> 			<td> 			<p>6498477</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>261070</p> 			</td> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>PAULISTA</p> 			</td> 			<td> 			<p>9553789</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>261090</p> 			</td> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>PESQUEIRA</p> 			</td> 			<td> 			<p>9495614</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>261090</p> 			</td> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>PESQUEIRA</p> 			</td> 			<td> 			<p>9147381</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>261090</p> 			</td> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>PESQUEIRA</p> 			</td> 			<td> 			<p>9147373</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>261630</p> 			</td> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>VICENCIA</p> 			</td> 			<td> 			<p>9505180</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>220140</p> 			</td> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>BARRO DURO</p> 			</td> 			<td> 			<p>9350608</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>220220</p> 			</td> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>CAMPO MAIOR</p> 			</td> 			<td> 			<p>9115056</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>220470</p> 			</td> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>INHUMA</p> 			</td> 			<td> 			<p>9222073</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>220527</p> 			</td> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>JATOBA DO PIAUI</p> 			</td> 			<td> 			<p>9622004</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>220670</p> 			</td> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>NAZARE DO PIAUI</p> 			</td> 			<td> 			<p>9431470</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>220793</p> 			</td> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>PEDRO LAURENTINO</p> 			</td> 			<td> 			<p>7881673</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>411605</p> 			</td> 			<td> 			<p>PR</p> 			</td> 			<td> 			<p>MISSAL</p> 			</td> 			<td> 			<p>9372407</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>411729</p> 			</td> 			<td> 			<p>PR</p> 			</td> 			<td> 			<p>NOVO ITACOLOMI</p> 			</td> 			<td> 			<p>9586199</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>412280</p> 			</td> 			<td> 			<p>PR</p> 			</td> 			<td> 			<p>SALGADO FILHO</p> 			</td> 			<td> 			<p>9485090</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>412730</p> 			</td> 			<td> 			<p>PR</p> 			</td> 			<td> 			<p>TERRA RICA</p> 			</td> 			<td> 			<p>9067515</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>241200</p> 			</td> 			<td> 			<p>RN</p> 			</td> 			<td> 			<p>SAO GONCALO DO AMARANTE</p> 			</td> 			<td> 			<p>9342362</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>110037</p> 			</td> 			<td> 			<p>RO</p> 			</td> 			<td> 			<p>ALTO ALEGRE DOS PARECIS</p> 			</td> 			<td> 			<p>7617917</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>140002</p> 			</td> 			<td> 			<p>RR</p> 			</td> 			<td> 			<p>AMAJARI</p> 			</td> 			<td> 			<p>7293720</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>430020</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>AJURICABA</p> 			</td> 			<td> 			<p>9019855</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>430187</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>BARRA DO QUARAI</p> 			</td> 			<td> 			<p>7372213</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>430340</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>CAICARA</p> 			</td> 			<td> 			<p>7291981</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>430462</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>CAPAO BONITO DO SUL</p> 			</td> 			<td> 			<p>7777167</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>430550</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>CIRIACO</p> 			</td> 			<td> 			<p>9572104</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>430605</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>CRISTAL</p> 			</td> 			<td> 			<p>6299318</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>430950</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>GUARANI DAS MISSOES</p> 			</td> 			<td> 			<p>9283889</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>430950</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>GUARANI DAS MISSOES</p> 			</td> 			<td> 			<p>9283897</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>431080</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>IVOTI</p> 			</td> 			<td> 			<p>9648887</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>431160</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>LIBERATO SALZANO</p> 			</td> 			<td> 			<p>7824017</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>431173</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>MAMPITUBA</p> 			</td> 			<td> 			<p>2224569</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>431339</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>NOVO CABRAIS</p> 			</td> 			<td> 			<p>9090983</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>431846</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>SAO JOSE DO HERVAL</p> 			</td> 			<td> 			<p>7860900</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>431936</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>SAO PEDRO DAS MISSOES</p> 			</td> 			<td> 			<p>7907656</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>432032</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>SENADOR SALGADO FILHO</p> 			</td> 			<td> 			<p>2250608</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>432085</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>TABAI</p> 			</td> 			<td> 			<p>9627650</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>432280</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>VERANOPOLIS</p> 			</td> 			<td> 			<p>9466975</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>432280</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>VERANOPOLIS</p> 			</td> 			<td> 			<p>9466983</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>432350</p> 			</td> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>VISTA ALEGRE</p> 			</td> 			<td> 			<p>9574425</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>420320</p> 			</td> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>CAMBORIU</p> 			</td> 			<td> 			<p>7688741</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>420500</p> 			</td> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>DIONISIO CERQUEIRA</p> 			</td> 			<td> 			<p>7506422</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>421070</p> 			</td> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>MATOS COSTA</p> 			</td> 			<td> 			<p>9232753</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>421720</p> 			</td> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>SAO MIGUEL DO OESTE</p> 			</td> 			<td> 			<p>9625828</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>421795</p> 			</td> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>TIGRINHOS</p> 			</td> 			<td> 			<p>7751222</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>280760</p> 			</td> 			<td> 			<p>SE</p> 			</td> 			<td> 			<p>UMBAUBA</p> 			</td> 			<td> 			<p>9421459</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>350860</p> 			</td> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>CACHOEIRA PAULISTA</p> 			</td> 			<td> 			<p>7907176</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>351780</p> 			</td> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>GUARACAI</p> 			</td> 			<td> 			<p>7603436</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>353050</p> 			</td> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>MOCOCA</p> 			</td> 			<td> 			<p>9409548</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>353390</p> 			</td> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>OLIMPIA</p> 			</td> 			<td> 			<p>9537708</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>354560</p> 			</td> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>SANTA ADELIA</p> 			</td> 			<td> 			<p>9610057</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>355050</p> 			</td> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>SAO PEDRO DO TURVO</p> 			</td> 			<td> 			<p>9168265</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>355495</p> 			</td> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>TUIUTI</p> 			</td> 			<td> 			<p>9649484</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>170360</p> 			</td> 			<td> 			<p>TO</p> 			</td> 			<td> 			<p>BRASILANDIA DO TOCANTINS</p> 			</td> 			<td> 			<p>9192018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>171195</p> 			</td> 			<td> 			<p>TO</p> 			</td> 			<td> 			<p>LAGOA DO TOCANTINS</p> 			</td> 			<td> 			<p>7662793</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>171820</p> 			</td> 			<td> 			<p>TO</p> 			</td> 			<td> 			<p>PORTO NACIONAL</p> 			</td> 			<td> 			<p>9276157</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>171880</p> 			</td> 			<td> 			<p>TO</p> 			</td> 			<td> 			<p>SAMPAIO</p> 			</td> 			<td> 			<p>9441476</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>172208</p> 			</td> 			<td> 			<p>TO</p> 			</td> 			<td> 			<p>WANDERLANDIA</p> 			</td> 			<td> 			<p>6876056</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL</p> 			</td> 			<td> 			<p>140</p> 			</td> 		</tr> 	</tbody> </table>
+| IBGE | UF | Município | CNES |
+| --- | --- | --- | --- |
+| 270090 | AL | BELO MONTE | 9016678 |
+| 270140 | AL | CAMPO ALEGRE | 9540458 |
+| 270170 | AL | CAPELA | 7851413 |
+| 270235 | AL | CRAIBAS | 7808852 |
+| 270290 | AL | GIRAU DO PONCIANO | 7858043 |
+| 270310 | AL | IGACI | 7989628 |
+| 270570 | AL | OLHO D'AGUA DAS FLORES | 9151850 |
+| 270630 | AL | PALMEIRA DOS INDIOS | 6886906 |
+| 270750 | AL | PORTO REAL DO COLEGIO | 9465170 |
+| 270915 | AL | TEOTONIO VILELA | 9531378 |
+| 290550 | BA | CALDEIRAO GRANDE | 9433635 |
+| 290720 | BA | CASA NOVA | 9239596 |
+| 290840 | BA | CONCEICAO DO COITE | 6941672 |
+| 290840 | BA | CONCEICAO DO COITE | 9617124 |
+| 290840 | BA | CONCEICAO DO COITE | 9617132 |
+| 291072 | BA | EUNAPOLIS | 6880622 |
+| 291200 | BA | IBIASSUCE | 3912051 |
+| 291905 | BA | LAJEDO DO TABOCAL | 9528601 |
+| 293080 | BA | SOUTO SOARES | 9015590 |
+| 230960 | CE | PACAJUS | 7764510 |
+| 231070 | CE | PENTECOSTE | 7397747 |
+| 231080 | CE | PEREIRO | 7664168 |
+| 231290 | CE | SOBRAL | 9045112 |
+| 231290 | CE | SOBRAL | 7879865 |
+| 520340 | GO | BOM JARDIM DE GOIAS | 7431090 |
+| 520340 | GO | BOM JARDIM DE GOIAS | 7431112 |
+| 520380 | GO | BRITANIA | 9653295 |
+| 520400 | GO | CABECEIRAS | 9331867 |
+| 520490 | GO | CAMPOS BELOS | 9002812 |
+| 520815 | GO | GAMELEIRA DE GOIAS | 9594922 |
+| 520995 | GO | INDIARA | 7502052 |
+| 521020 | GO | IPORA | 7963351 |
+| 521971 | GO | SANTO ANTONIO DA BARRA | 7915489 |
+| 522205 | GO | VICENTINOPOLIS | 6954286 |
+| 210135 | MA | BACURITUBA | 9633243 |
+| 210350 | MA | COLINAS | 9016627 |
+| 210596 | MA | LAGOA GRANDE DO MARANHAO | 9618414 |
+| 210725 | MA | NOVA COLINAS | 9199004 |
+| 211250 | MA | TUTOIA | 7948816 |
+| 310310 | MG | ANTONIO PRADO DE MINAS | 6875971 |
+| 311260 | MG | CAPINOPOLIS | 7846398 |
+| 311730 | MG | CONCEICAO DAS ALAGOAS | 9378987 |
+| 312340 | MG | DORESOPOLIS | 6864724 |
+| 312380 | MG | ENGENHEIRO NAVARRO | 9496440 |
+| 312480 | MG | ESTRELA DO SUL | 9572821 |
+| 313260 | MG | ITAMARATI DE MINAS | 9610685 |
+| 313652 | MG | JOSE GONCALVES DE MINAS | 9476709 |
+| 313970 | MG | MARAVILHAS | 7948425 |
+| 314467 | MG | NOVA BELEM | 9058257 |
+| 314800 | MG | PATOS DE MINAS | 9043020 |
+| 315050 | MG | PIMENTA | 9051945 |
+| 315217 | MG | PONTO DOS VOLANTES | 9575480 |
+| 315240 | MG | POTE | 7941536 |
+| 316225 | MG | SAO JOAO DA LAGOA | 9572732 |
+| 316420 | MG | SAO ROMAO | 9584013 |
+| 317060 | MG | VARGEM BONITA | 7394489 |
+| 317160 | MG | VIRGEM DA LAPA | 7730535 |
+| 500110 | MS | AQUIDAUANA | 9008950 |
+| 510619 | MT | NOVA SANTA HELENA | 7480482 |
+| 150215 | PA | CANAA DOS CARAJAS | 9181717 |
+| 150240 | PA | CASTANHAL | 7468660 |
+| 150503 | PA | NOVO PROGRESSO | 9571809 |
+| 150503 | PA | NOVO PROGRESSO | 9571795 |
+| 150520 | PA | OEIRAS DO PARA | 9228810 |
+| 150613 | PA | REDENCAO | 9013849 |
+| 150658 | PA | SANTA MARIA DAS BARREIRAS | 9153918 |
+| 150715 | PA | SAO DOMINGOS DO ARAGUAIA | 9261893 |
+| 250153 | PB | BARAUNA | 7372329 |
+| 250190 | PB | BELEM | 7623488 |
+| 250375 | PB | CAJAZEIRINHAS | 7391420 |
+| 250470 | PB | CONGO | 9139656 |
+| 250540 | PB | DESTERRO | 9207198 |
+| 250700 | PB | ITAPORANGA | 9658432 |
+| 250820 | PB | LAGOA DE DENTRO | 9241116 |
+| 250900 | PB | MANAIRA | 9481095 |
+| 251030 | PB | NOVA PALMEIRA | 9116826 |
+| 251040 | PB | OLHO D'AGUA | 7615302 |
+| 251090 | PB | PAULISTA | 9402535 |
+| 251200 | PB | POCINHOS | 9288147 |
+| 251310 | PB | SALGADO DE SAO FELIX | 9239502 |
+| 251620 | PB | SOUSA | 7576641 |
+| 251700 | PB | UMBUZEIRO | 7274076 |
+| 260400 | PE | CARPINA | 7499213 |
+| 260490 | PE | CUMARU | 9311017 |
+| 260740 | PE | ITACURUBA | 6498477 |
+| 261070 | PE | PAULISTA | 9553789 |
+| 261090 | PE | PESQUEIRA | 9495614 |
+| 261090 | PE | PESQUEIRA | 9147381 |
+| 261090 | PE | PESQUEIRA | 9147373 |
+| 261630 | PE | VICENCIA | 9505180 |
+| 220140 | PI | BARRO DURO | 9350608 |
+| 220220 | PI | CAMPO MAIOR | 9115056 |
+| 220470 | PI | INHUMA | 9222073 |
+| 220527 | PI | JATOBA DO PIAUI | 9622004 |
+| 220670 | PI | NAZARE DO PIAUI | 9431470 |
+| 220793 | PI | PEDRO LAURENTINO | 7881673 |
+| 411605 | PR | MISSAL | 9372407 |
+| 411729 | PR | NOVO ITACOLOMI | 9586199 |
+| 412280 | PR | SALGADO FILHO | 9485090 |
+| 412730 | PR | TERRA RICA | 9067515 |
+| 241200 | RN | SAO GONCALO DO AMARANTE | 9342362 |
+| 110037 | RO | ALTO ALEGRE DOS PARECIS | 7617917 |
+| 140002 | RR | AMAJARI | 7293720 |
+| 430020 | RS | AJURICABA | 9019855 |
+| 430187 | RS | BARRA DO QUARAI | 7372213 |
+| 430340 | RS | CAICARA | 7291981 |
+| 430462 | RS | CAPAO BONITO DO SUL | 7777167 |
+| 430550 | RS | CIRIACO | 9572104 |
+| 430605 | RS | CRISTAL | 6299318 |
+| 430950 | RS | GUARANI DAS MISSOES | 9283889 |
+| 430950 | RS | GUARANI DAS MISSOES | 9283897 |
+| 431080 | RS | IVOTI | 9648887 |
+| 431160 | RS | LIBERATO SALZANO | 7824017 |
+| 431173 | RS | MAMPITUBA | 2224569 |
+| 431339 | RS | NOVO CABRAIS | 9090983 |
+| 431846 | RS | SAO JOSE DO HERVAL | 7860900 |
+| 431936 | RS | SAO PEDRO DAS MISSOES | 7907656 |
+| 432032 | RS | SENADOR SALGADO FILHO | 2250608 |
+| 432085 | RS | TABAI | 9627650 |
+| 432280 | RS | VERANOPOLIS | 9466975 |
+| 432280 | RS | VERANOPOLIS | 9466983 |
+| 432350 | RS | VISTA ALEGRE | 9574425 |
+| 420320 | SC | CAMBORIU | 7688741 |
+| 420500 | SC | DIONISIO CERQUEIRA | 7506422 |
+| 421070 | SC | MATOS COSTA | 9232753 |
+| 421720 | SC | SAO MIGUEL DO OESTE | 9625828 |
+| 421795 | SC | TIGRINHOS | 7751222 |
+| 280760 | SE | UMBAUBA | 9421459 |
+| 350860 | SP | CACHOEIRA PAULISTA | 7907176 |
+| 351780 | SP | GUARACAI | 7603436 |
+| 353050 | SP | MOCOCA | 9409548 |
+| 353390 | SP | OLIMPIA | 9537708 |
+| 354560 | SP | SANTA ADELIA | 9610057 |
+| 355050 | SP | SAO PEDRO DO TURVO | 9168265 |
+| 355495 | SP | TUIUTI | 9649484 |
+| 170360 | TO | BRASILANDIA DO TOCANTINS | 9192018 |
+| 171195 | TO | LAGOA DO TOCANTINS | 7662793 |
+| 171820 | TO | PORTO NACIONAL | 9276157 |
+| 171880 | TO | SAMPAIO | 9441476 |
+| 172208 | TO | WANDERLANDIA | 6876056 |
+| TOTAL | 140 |  |  |

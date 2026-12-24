@@ -27,7 +27,13 @@ CONSIDERANDO as solicitações encaminhadas pela Secretaria de Fazenda do Estado
 
 **Art. 1º** Ficam incluídos no Anexo Único do Ato COTEPE/ICMS 67/19, de 3 de dezembro de 2019, os itens 541, 542 e 543, no campo referente ao Estado de São Paulo, com as seguintes redações:
 
-<table><tr></tr><tr><td rowspan="1" colspan="2"><p>SÃO PAULO</p></td></tr><tr><td rowspan="1" colspan="1"><p>541.</p></td><td rowspan="1" colspan="1"><p>CRUZEIRO DO SUL AVIAÇÃO LTDA</p><p>CNPJ: 03.144.928/0006-42</p><p>IE: 122.210.338.112</p></td></tr><tr><td rowspan="1" colspan="1"><p>542.</p></td><td rowspan="1" colspan="1"><p>CRUZEIRO DO SUL AVIAÇÃO LTDA</p><p>CNPJ: 03.144.928/0005-61</p><p>IE: 224.276.220.116</p></td></tr><tr><td rowspan="1" colspan="1"><p>543.</p></td><td rowspan="1" colspan="1"><p>AMÉRICA SUL MATERIAIS AERONÁUTICOS LTDA</p><p>CNPJ: 94.121.803/0003-00</p><p>IE: 116.846.011.115</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>541.</td><td>CRUZEIRO DO SUL AVIAÇÃO LTDA<br>CNPJ: 03.144.928/0006-42<br>IE: 122.210.338.112</td></tr>
+<tr><td>542.</td><td>CRUZEIRO DO SUL AVIAÇÃO LTDA<br>CNPJ: 03.144.928/0005-61<br>IE: 224.276.220.116</td></tr>
+<tr><td>543.</td><td>AMÉRICA SUL MATERIAIS AERONÁUTICOS LTDA<br>CNPJ: 94.121.803/0003-00<br>IE: 116.846.011.115</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

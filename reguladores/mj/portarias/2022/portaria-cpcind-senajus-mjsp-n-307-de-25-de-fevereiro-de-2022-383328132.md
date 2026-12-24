@@ -19,6 +19,24 @@ PORTARIA CPCIND/SENAJUS/MJSP Nº 307, DE 25 DE FEVEREIRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Filme: NO RITMO DA VIDA (JUMP, DARLING, Canadá - 2020)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Phil Connel/Katie Corbridge</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Phil Connel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): A2 DISTRIBUIDORA DE FILMES LTDA EPP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Drama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Violência, Conteúdo Sexual e Drogas Lícitas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.000254/2022-74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: A2 DISTRIBUIDORA DE FILMES LTDA EPP</p></td>     </tr>    </tbody>   </table>
+Filme: NO RITMO DA VIDA (JUMP, DARLING, Canadá - 2020)
+
+Produtor(es): Phil Connel/Katie Corbridge
+
+Diretor(es): Phil Connel
+
+Distribuidor(es): A2 DISTRIBUIDORA DE FILMES LTDA EPP
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Violência, Conteúdo Sexual e Drogas Lícitas
+
+Processo: 08017.000254/2022-74
+
+Requerente: A2 DISTRIBUIDORA DE FILMES LTDA EPP
 
 EDUARDO DE ARAÚJO NEPOMUCENO

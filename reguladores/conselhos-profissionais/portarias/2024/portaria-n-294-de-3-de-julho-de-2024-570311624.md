@@ -105,7 +105,14 @@ Presidente
 
 ANEXO I - EMPREGOS E REQUISITOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empregos em Comissão</p></td>      <td rowspan="1" colspan="1"><p>Requisitos Necessários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendente</p></td>      <td rowspan="1" colspan="1"><p>- Graduação em nível superior e pós-graduação em Gestão Pública ou similar.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>- Graduação em nível superior e pós-graduação;</p><p>- Empregado(a) do PCS do sistema COFFITO/CREFITOs.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Departamento</p></td>      <td rowspan="1" colspan="1"><p>- Graduação em nível superior e pós-graduação ou experiência mínima de 3 (três) anos em atividades relacionadas ao cargo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Setor</p></td>      <td rowspan="1" colspan="1"><p>- Graduação em nível superior ou curso técnico na área de atuação; ou nível médio com experiência mínima de 3 (três) anos em atividades relacionadas ao cargo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Especial</p></td>      <td rowspan="1" colspan="1"><p>- Graduação em nível superior ou médio, com experiência mínima de 3 (três) anos em atividades relacionadas ao cargo ou curso técnico na área de atuação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>- Graduação mínima de nível médio, com conhecimento especializado em assessoramento; ou experiência mínima de 2 (dois) anos em atividades correlatas.</p></td>     </tr>    </tbody>   </table>
+| Empregos em Comissão | Requisitos Necessários |
+| --- | --- |
+| Superintendente | - Graduação em nível superior e pós-graduação em Gestão Pública ou similar. |
+| Coordenador-Geral | - Graduação em nível superior e pós-graduação;<br>- Empregado(a) do PCS do sistema COFFITO/CREFITOs. |
+| Chefe de Departamento | - Graduação em nível superior e pós-graduação ou experiência mínima de 3 (três) anos em atividades relacionadas ao cargo. |
+| Chefe de Setor | - Graduação em nível superior ou curso técnico na área de atuação; ou nível médio com experiência mínima de 3 (três) anos em atividades relacionadas ao cargo. |
+| Assessor Especial | - Graduação em nível superior ou médio, com experiência mínima de 3 (três) anos em atividades relacionadas ao cargo ou curso técnico na área de atuação. |
+| Assessor | - Graduação mínima de nível médio, com conhecimento especializado em assessoramento; ou experiência mínima de 2 (dois) anos em atividades correlatas. |
 
 ANEXO II - DESCRIÇÃO E ATRIBUIÇÕES DOS EMPREGOS EM COMISSÃO
 
@@ -123,8 +130,25 @@ ANEXO II - DESCRIÇÃO E ATRIBUIÇÕES DOS EMPREGOS EM COMISSÃO
 
 ANEXO III - NÍVEIS E SALÁRIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empregos em comissão</p></td>      <td rowspan="1" colspan="1"><p>Nível</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendente</p></td>      <td rowspan="1" colspan="1"><p>Nível VI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>Nível V</p><p>Nível IV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Departamento</p></td>      <td rowspan="1" colspan="1"><p>Nível VI</p><p>Nível V</p><p>Nível IV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Setor</p></td>      <td rowspan="1" colspan="1"><p>Nível IV</p><p>Nível III</p><p>Nível II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Especial</p></td>      <td rowspan="1" colspan="1"><p>Nível V</p><p>Nível IV</p><p>Nível III</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>Nível II</p><p>Nível I</p></td>     </tr>    </tbody>   </table>
+| Empregos em comissão | Nível |
+| --- | --- |
+| Superintendente | Nível VI |
+| Coordenador-Geral | Nível V<br>Nível IV |
+| Chefe de Departamento | Nível VI<br>Nível V<br>Nível IV |
+| Chefe de Setor | Nível IV<br>Nível III<br>Nível II |
+| Assessor Especial | Nível V<br>Nível IV<br>Nível III |
+| Assessor | Nível II<br>Nível I |
 
 Salário - Emprego Comissionado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível VI: R$36.658,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível V: R$28.194,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível IV: R$20.024,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível III: R$15.510,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível II: R$11.703,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível I: R$4.274,75</p></td>     </tr>    </tbody>   </table>
+Nível VI: R$36.658,33
+
+Nível V: R$28.194,77
+
+Nível IV: R$20.024,50
+
+Nível III: R$15.510,02
+
+Nível II: R$11.703,60
+
+Nível I: R$4.274,75

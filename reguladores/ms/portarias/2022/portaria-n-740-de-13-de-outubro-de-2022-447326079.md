@@ -37,7 +37,11 @@ RETIRADA DE ÓRGÃOS E TECIDOS: 24.20
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 71 20 RS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Cristine Suzana Trein, cirurgiã geral e cirurgiã pediátrica, CRM 35859 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Fabian Silva Pires, cirurgião geral e urologista, CRM 19148 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 71 20 RS 03
+
+III - membro: Cristine Suzana Trein, cirurgiã geral e cirurgiã pediátrica, CRM 35859 - RS;
+
+V - membro: Fabian Silva Pires, cirurgião geral e urologista, CRM 19148 - RS.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

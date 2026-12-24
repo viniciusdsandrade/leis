@@ -29,4 +29,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>CNES</p></td><td><p>VALOR</p></td></tr><tr><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>FUNDO ESTADUAL DE SAÚDE - FUNDES</p></td><td><p>36000215645201800</p></td><td><p>400.000,00</p></td><td><p>29150007</p></td><td><p>400.000,00</p></td><td><p>10122201545250054</p></td><td><p>2090236</p></td><td><p>400.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | SÃO PAULO | FUNDO ESTADUAL DE SAÚDE - FUNDES | 36000215645201800 | 400.000,00 | 29150007 | 400.000,00 | 10122201545250054 | 2090236 | 400.000,00 |

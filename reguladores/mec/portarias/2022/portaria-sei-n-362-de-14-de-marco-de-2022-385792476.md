@@ -31,7 +31,10 @@ A - CAMPUS JUIZ DE FORA
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CORA HISAE MONTEIRO DA SILVA HAGINO</p></td>      <td rowspan="1" colspan="1"><p>8,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ARTHUR BASTOS RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>7,41</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | CORA HISAE MONTEIRO DA SILVA HAGINO | 8,12 |
+| 2º | ARTHUR BASTOS RODRIGUES | 7,41 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

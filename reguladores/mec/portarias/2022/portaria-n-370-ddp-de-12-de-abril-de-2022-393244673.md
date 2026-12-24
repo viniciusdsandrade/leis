@@ -29,7 +29,11 @@ Classe/Denominação/Nível: A/Adjunto/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>FLÁVIA LUCENA ZACCHI</p></td>      <td rowspan="1" colspan="1"><p>8,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>SIMONE SUHNEL</p></td>      <td rowspan="1" colspan="1"><p>8,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>SCHEILA ANELISE PEREIRA DUTRA</p></td>      <td rowspan="1" colspan="1"><p>8,77</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | FLÁVIA LUCENA ZACCHI | 8,97 |
+| 2º | SIMONE SUHNEL | 8,89 |
+| 3º | SCHEILA ANELISE PEREIRA DUTRA | 8,77 |
 
 Lista de Pessoas com Deficiência:
 

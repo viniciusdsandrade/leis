@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49823/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49823/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49823"
-sha256_texto: "c92dcc1cdf8bb44b8c72d346e5556e45d841943f116b5f02df73ce83e8d9cdcd"
+sha256_texto: "32a513c04fab43b95155cc628a08b7e4041751df601dc88f9a788c383e5b3ff0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 13, de 27 de janeiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>ALPHALOG COOPERATIVA DE    TRABALHO DE PRESTADORESDE SERVIÇOS DE TELEMARKETING E LOGÍSTICA</p>    </td>    <td>    <p>06.915.257/0001-50</p>    </td>    <td>    <p>19515.722162/2013-53</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| ALPHALOG COOPERATIVA DE TRABALHO DE PRESTADORESDE SERVIÇOS DE TELEMARKETING E LOGÍSTICA | 06.915.257/0001-50 | 19515.722162/2013-53 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 57, de 4 de novembro de 2013, publicado no DOU nº 219, de 11 de novembro de 2013, pág. 173, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

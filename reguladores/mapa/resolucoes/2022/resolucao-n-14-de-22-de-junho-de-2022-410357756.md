@@ -23,7 +23,9 @@ A Comissão Especial de Recursos (CER) do Programa de Garantia da Atividade Agro
 
 **Art. 1º** Conceder pedido de vista, pelo membro do colegiado representante do Bacen, ao processo abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Item</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>N° CER</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Mutuário</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Ref Bac</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Proagro</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.008436/2021-95</p></td>      <td rowspan="1" colspan="1"><p>Sara Camila Schaffer</p></td>      <td rowspan="1" colspan="1"><p>20200932885</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| **Item** | **N° CER** | **Mutuário** | **Ref Bac** | **Proagro** |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.008436/2021-95 | Sara Camila Schaffer | 20200932885 | Mais |
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
 

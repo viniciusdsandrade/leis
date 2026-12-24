@@ -35,7 +35,15 @@ PELE: 24.24
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 13 18 SP 17</p></td></tr><tr><td><p>III - membro: Andreza Cristina Camacho Varoni, cirurgião plástico, CRM 130777;</p></td></tr><tr><td><p>IV - membro: Brenda Artuzi Reno, cirurgiã plástica, CRM 129480;</p></td></tr><tr><td><p>VIII - membro: Luis Fernando Déo Trevisolli, cirurgião plástico, CRM 135028;</p></td></tr><tr><td><p>IX - membro: Maria Aparecida Lima, cirurgiã plástica, CRM 98971.</p></td></tr></table>
+Nº do SNT 1 13 18 SP 17
+
+III - membro: Andreza Cristina Camacho Varoni, cirurgião plástico, CRM 130777;
+
+IV - membro: Brenda Artuzi Reno, cirurgiã plástica, CRM 129480;
+
+VIII - membro: Luis Fernando Déo Trevisolli, cirurgião plástico, CRM 135028;
+
+IX - membro: Maria Aparecida Lima, cirurgiã plástica, CRM 98971.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5623/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5623/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5623"
-sha256_texto: "80522cc83002b277d11a125ac107c031ef1ea64c82bbb9b34febf382fae305ac"
+sha256_texto: "e469ca2ff5a1a2a69fc521f217bafdcb905fe7f4952f1f492bb03f9635ece796"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Interpretativo Coana nº 9, de 18 de junho de 2003
@@ -27,6 +27,9 @@ Artigo único. O regime aduaneiro especial de exportação e importação de ben
 
 BEM NCM Equipamento constituído por um conjunto de válvulas e conexões, utilizado na cimentação de paredes de poços de petróleo, através do qual são bombeados os fluidos, denominado comercialmente " Cabeça de cimentação13-3/8" " . 8481.80.99 Cabo blindado composto por um condutor, isolamento à base de copolímero de etileno-propileno e diâmetro de 0,23 polegadas, utilizado na perfilagem de poços de petróleo, denominado comercialmente " cabo elétrico de dupla armadura, modelo 1-23P" . 8544.59.00
 
-<table>      <tbody><tr>     <td>     <p>BEM</p>     </td>          <td>     <p>NCM</p>     </td>         </tr>      <tr>     <td>     <p>Equipamento     constituído por um conjunto de válvulas e conexões, utilizado na cimentação     de paredes de poços de petróleo, através do qual são bombeados os fluidos,     denominado comercialmente " Cabeça de cimentação13-3/8" " .</p>     </td>          <td>     <p>8481.80.99</p>     </td>         </tr>      <tr>     <td>     <p>Cabo blindado     composto por um condutor, isolamento à base de copolímero de     etileno-propileno e diâmetro de 0,23 polegadas, utilizado na perfilagem de     poços de petróleo, denominado comercialmente " cabo elétrico de dupla     armadura, modelo 1-23P" .</p>     </td>          <td>     <p>8544.59.00</p>     </td>         </tr>     </tbody></table>
+| BEM | NCM |
+| --- | --- |
+| Equipamento constituído por um conjunto de válvulas e conexões, utilizado na cimentação de paredes de poços de petróleo, através do qual são bombeados os fluidos, denominado comercialmente " Cabeça de cimentação13-3/8" " . | 8481.80.99 |
+| Cabo blindado composto por um condutor, isolamento à base de copolímero de etileno-propileno e diâmetro de 0,23 polegadas, utilizado na perfilagem de poços de petróleo, denominado comercialmente " cabo elétrico de dupla armadura, modelo 1-23P" . | 8544.59.00 |
 
 RONALDO LÁZARO MEDINA

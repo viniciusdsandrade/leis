@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49219/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49219/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49219"
-sha256_texto: "5d292963c44fc14d23099719a4cda9722b57108184cd2f233007b303de6b1f2d"
+sha256_texto: "c7be3a76ed0efd58db1b48d185ef74cbf1ec8f66b3a470cb7503bca823cf5bb0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 8, de 15 de janeiro de 2014
@@ -43,4 +43,9 @@ ARI SILVIO DE SOUZA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO (letra/ nº    recibo) </p>    </td>   </tr>   <tr>    <td>    <p>05.113.878/0001-57 </p>    </td>    <td>    <p>CASA DEL SOLE </p>    </td>    <td>    <p>750 </p>    </td>    <td>    <p>2204.21.00-04 </p>    </td>    <td>    <p>06034458743443 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>05.113.878/0001-57 </p>    </td>    <td>    <p>CASA DEL SOLE </p>    </td>    <td>    <p>750 </p>    </td>    <td>    <p>2204.21.00-03 </p>    </td>    <td>    <p>06034565743444 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>05.113.878/0001-57 </p>    </td>    <td>    <p>TREVISOL COLONIAL </p>    </td>    <td>    <p>2000 </p>    </td>    <td>    <p>2204.21.00-03 </p>    </td>    <td>    <p>06045026743549 </p>    </td>    <td>    <p>C </p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo)</td></tr>
+<tr><td>05.113.878/0001-57</td><td>CASA DEL SOLE</td><td>750</td><td>2204.21.00-04</td><td>06034458743443</td><td>I</td></tr>
+<tr><td>05.113.878/0001-57</td><td>CASA DEL SOLE</td><td>750</td><td>2204.21.00-03</td><td>06034565743444</td><td>I</td></tr>
+<tr><td>05.113.878/0001-57</td><td>TREVISOL COLONIAL</td><td>2000</td><td>2204.21.00-03</td><td>06045026743549</td><td>C</td></tr>
+</table>

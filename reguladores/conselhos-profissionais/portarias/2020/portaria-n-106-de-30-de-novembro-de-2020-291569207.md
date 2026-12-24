@@ -25,11 +25,19 @@ Parágrafo único: O valor adicional de R$ 234.000,00 (duzentos e trinta e quatr
 
 1ª Dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.564.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 120.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.684.600,00</p></td>     </tr>    </tbody>   </table>
+| Discriminação | Valor |
+| --- | --- |
+| CORRENTE | R$ 7.564.600,00 |
+| CAPITAL | R$ 120.000,00 |
+| TOTAL | R$ 7.684.600,00 |
 
 1ª Reformulação Orçamentária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INICIAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.684.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>R$ 234.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.918.600,00</p></td>     </tr>    </tbody>   </table>
+| Discriminação | Valor |
+| --- | --- |
+| INICIAL | R$ 7.684.600,00 |
+| SUPLEMENTAÇÃO | R$ 234.000,00 |
+| TOTAL | R$ 7.918.600,00 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

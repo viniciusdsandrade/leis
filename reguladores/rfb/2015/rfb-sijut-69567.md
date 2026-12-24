@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69567/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69567/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69567"
-sha256_texto: "af177f517d0c0f4dd69278148fed793f8193dc779e84e8558698fb3e87aa1f1c"
+sha256_texto: "e9110865b346e381bfb403ec37ccfe701147deda24568bf29e2f29cadea697fd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 118, de 16 de novembro de 2015
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 a
 
-<table>  						<col>  						<tr>  							<td>  								<p>Nome  								Empresarial: Algar Multimídia S/A</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>CNPJ:  								04.622.116/0001-13</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Nome  								do Projeto: Projeto Novas Fronteiras - São José  								dos Campos</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>N<del>º</del>  								da Portaria de Autorização do Projeto: Portaria  								n<del>º</del> 2.406, de 3 de junho de 2015, do  								Departamento de Indústria, Ciência e Tecnologia  								do Ministério das Comunicações,  								publicada no DOU de 11 de junho de 2015, seção  								1, pág. 35.</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Prazo  								Estimado do Projeto: 01/04/2015 a 30/12/2016.</p>  							</td>  						</tr>  					</table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto Novas Fronteiras - São José dos Campos
+
+N~~º~~ da Portaria de Autorização do Projeto: Portaria n~~º~~ 2.406, de 3 de junho de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 11 de junho de 2015, seção 1, pág. 35.
+
+Prazo Estimado do Projeto: 01/04/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

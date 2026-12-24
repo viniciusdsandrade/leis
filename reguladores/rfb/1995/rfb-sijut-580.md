@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/580/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/580/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "580"
-sha256_texto: "57fe9094a5e6cc8c77ba069d5391591230e96bcc7b8e4d667f25f96ad16bcfc5"
+sha256_texto: "4a83777143b89939043f0c8d4062ba8562f1e39b484af51789ad406c3c7f8376"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 6, de 21 de fevereiro de 1995
@@ -27,6 +27,6 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 Empresa Classe Valor Vigência CIAMÉRICA-Cigarros Americana Ltda A R$ 26,26 15 de fevereiro de 1995 CIBRASA Indústria e Comércio de Tabacos SA A R$ 26,26 11 de fevereiro de 1995 SUDAN Indústria e Comércio de Cigarros Ltda A R$ 26,26 11 de fevereiro de 1995
 
-<table>    <tbody>      <tr>        <td>          <div>            Empresa              Classe   Valor         Vigência  CIAMÉRICA-Cigarros  Americana Ltda         A     R$ 26,26  15 de fevereiro de 1995  CIBRASA Indústria e  Comércio de Tabacos  SA                     A    R$ 26,26   11 de fevereiro de 1995  SUDAN Indústria e  Comércio de  Cigarros Ltda          A    R$ 26,26   11 de fevereiro de 1995          </div>        </td>      </tr>    </tbody>  </table>
+Empresa Classe Valor Vigência CIAMÉRICA-Cigarros Americana Ltda A R$ 26,26 15 de fevereiro de 1995 CIBRASA Indústria e Comércio de Tabacos SA A R$ 26,26 11 de fevereiro de 1995 SUDAN Indústria e Comércio de Cigarros Ltda A R$ 26,26 11 de fevereiro de 1995
 
 EVERARDO MACIEL

@@ -29,7 +29,11 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO/DESCRIÇÃO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>XXI</p> </td> <td> <p>Fornos de micro-ondas</p> </td> <td> <p>8516.50.00</p> </td> </tr><tr><td> <p>XXII</p> </td> <td> <p>Secadores de cabelo</p> </td> <td> <p>8516.31.00</p> </td> </tr><tr><td> <p>XXIII</p> </td> <td> <p>Outros aparelhos para arranjos do cabelo</p> </td> <td> <p>8516.32.00</p> </td> </tr></tbody></table>
+| ITEM | PRODUTO/DESCRIÇÃO | NCM |
+| --- | --- | --- |
+| XXI | Fornos de micro-ondas | 8516.50.00 |
+| XXII | Secadores de cabelo | 8516.31.00 |
+| XXIII | Outros aparelhos para arranjos do cabelo | 8516.32.00 |
 
 ”.
 

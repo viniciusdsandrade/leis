@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3590/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3590/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3590"
-sha256_texto: "62840649b4f73be312ea73eff791b8cc77fda14dfa81c68851b776adcd929314"
+sha256_texto: "2ec4a15d7d3b89a22566f87c602247ae93c23567b1586825e26240831365f33b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 10, de 25 de março de 2004
@@ -37,4 +37,35 @@ TABELA DE ENQUADRAMENTO DE MARCAS DE CIGARRO DA EMPRESA PHILIP MORRIS BRASIL IND
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA II Benson & Hedges Benson & Hedges Gold 01/08/2003 II Benson & Hedges Benson & Hedges Menthol 01/08/2003 II Chanceller Chanceller 01/08/2003 III-R Parliament Parliament 01/08/2003 III-R Parliament Parliament LI 01/08/2003 II Galaxy Galaxy Slims 01/08/2003 III-R Galaxy Galaxy 1 FT 01/08/2003 III-R Galaxy Galaxy 5 FT 01/08/2003 III-R Galaxy Galaxy FT 01/08/2003 III-M Galaxy Galaxy SP 01/08/2003 III-R Marlboro Marlboro FF FT 01/08/2003 III-M Marlboro Marboro FF SP 01/08/2003 III-R Marlboro Marlboro LI FT 01/08/2003 III-M Marlboro Marlboro LI SP 01/08/2003 I L&M L&M Filter 01/08/2003 I L&M L&M SV 01/08/2003 I L&M L&M LI 01/08/2003 I L&M L&M menthol 01/08/2003 I Dallas Dallas Filtro 01/08/2003 I Dallas Dallas SV 01/08/2003 I Dallas Dallas ES 01/08/2003 I Shelton Shelton LS 01/08/2003 I Shelton Shelton KS SP 26/12/2003 I Shelton Shelton LI KS SP 26/12/2003 I Shelton Shelton UL KS SP 26/12/2003 II Shelton Shelton Slims 01/08/2003 I Lark Lark 01/08/2003 II Luxor Luxor Extra Slims 01/08/2003 I Mustang Mustang 01/08/2003 II Palace Palace Slims 01/08/2003
 
-<table>   <tbody><tr>    <td>    <p>CLASSE    FISCAL</p>     </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>VERSÃO</p>    </td>    <td>     <p>VIGÊNCIA</p>    </td>    </tr>   <tr>    <td>    <p>II</p>    </td>    <td>     <p>Benson &amp; Hedges</p>    </td>    <td>    <p>Benson &amp; Hedges Gold</p>    </td>    <td>     <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>    <p>II</p>    </td>    <td>     <p>Benson &amp; Hedges</p>    </td>    <td>    <p>Benson &amp; Hedges Menthol</p>    </td>    <td>     <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>    <p>II</p>    </td>    <td>     <p>Chanceller</p>    </td>    <td>    <p>Chanceller</p>    </td>    <td>    <p>01/08/2003</p>     </td>    </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>Parliament</p>     </td>    <td>    <p>Parliament</p>    </td>    <td>    <p>01/08/2003</p>    </td>    </tr>    <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>Parliament</p>    </td>    <td>     <p>Parliament LI</p>    </td>    <td>    <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>     <p>II</p>    </td>    <td>    <p>Galaxy</p>    </td>    <td>    <p>Galaxy Slims</p>     </td>    <td>    <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>    <p>III-R</p>     </td>    <td>    <p>Galaxy</p>    </td>    <td>    <p>Galaxy 1    FT</p>    </td>    <td>     <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>     <p>Galaxy</p>    </td>    <td>    <p>Galaxy 5 FT</p>    </td>    <td>    <p>01/08/2003</p>     </td>    </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>Galaxy</p>     </td>    <td>    <p>Galaxy FT</p>    </td>    <td>    <p>01/08/2003</p>    </td>    </tr>    <tr>    <td>    <p>III-M</p>    </td>    <td>    <p>Galaxy</p>    </td>    <td>     <p>Galaxy SP</p>    </td>    <td>    <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>     <p>III-R</p>    </td>    <td>    <p>Marlboro</p>    </td>    <td>    <p>Marlboro    FF FT</p>     </td>    <td>    <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>    <p>III-M</p>     </td>    <td>    <p>Marlboro</p>    </td>    <td>    <p>Marboro    FF SP</p>    </td>    <td>     <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>     <p>Marlboro</p>    </td>    <td>    <p>Marlboro    LI FT</p>    </td>    <td>    <p>01/08/2003</p>     </td>    </tr>   <tr>    <td>    <p>III-M</p>    </td>    <td>    <p>Marlboro</p>     </td>    <td>    <p>Marlboro    LI SP</p>    </td>    <td>    <p>01/08/2003</p>    </td>    </tr>    <tr>    <td>    <p>I</p>    </td>    <td>    <p>L&amp;M</p>    </td>     <td>    <p>L&amp;M Filter</p>    </td>    <td>    <p>01/08/2003</p>    </td>    </tr>    <tr>    <td>    <p>I</p>    </td>    <td>    <p>L&amp;M</p>    </td>     <td>    <p>L&amp;M SV</p>    </td>    <td>    <p>01/08/2003</p>    </td>    </tr>    <tr>    <td>    <p>I</p>    </td>    <td>    <p>L&amp;M</p>    </td>     <td>    <p>L&amp;M LI</p>    </td>    <td>    <p>01/08/2003</p>    </td>    </tr>    <tr>    <td>    <p>I</p>    </td>    <td>    <p>L&amp;M</p>    </td>     <td>    <p>L&amp;M menthol</p>    </td>    <td>    <p>01/08/2003</p>    </td>    </tr>    <tr>    <td>    <p>I</p>    </td>    <td>    <p>Dallas</p>    </td>    <td>     <p>Dallas Filtro</p>    </td>    <td>    <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>     <p>I</p>    </td>    <td>    <p>Dallas</p>    </td>    <td>    <p>Dallas SV</p>     </td>    <td>    <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>    <p>I</p>     </td>    <td>    <p>Dallas</p>    </td>    <td>    <p>Dallas ES</p>    </td>    <td>     <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>    <p>I</p>    </td>    <td>     <p>Shelton</p>    </td>    <td>    <p>Shelton LS</p>    </td>    <td>    <p>01/08/2003</p>     </td>    </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>Shelton</p>     </td>    <td>    <p>Shelton KS SP</p>    </td>    <td>    <p>26/12/2003</p>    </td>    </tr>    <tr>    <td>    <p>I</p>    </td>    <td>    <p>Shelton</p>    </td>    <td>     <p>Shelton LI KS SP</p>    </td>    <td>    <p>26/12/2003</p>    </td>    </tr>   <tr>    <td>     <p>I</p>    </td>    <td>    <p>Shelton</p>    </td>    <td>    <p>Shelton UL KS SP</p>     </td>    <td>    <p>26/12/2003</p>    </td>    </tr>   <tr>    <td>    <p>II</p>     </td>    <td>    <p>Shelton</p>    </td>    <td>    <p>Shelton Slims </p>    </td>    <td>     <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>    <p>I</p>    </td>    <td>     <p>Lark</p>    </td>    <td>    <p>Lark</p>    </td>    <td>    <p>01/08/2003</p>     </td>    </tr>   <tr>    <td>    <p>II</p>    </td>    <td>    <p>Luxor</p>     </td>    <td>    <p>Luxor    Extra Slims</p>    </td>    <td>    <p>01/08/2003</p>    </td>    </tr>    <tr>    <td>    <p>I</p>    </td>    <td>    <p>Mustang</p>    </td>    <td>     <p>Mustang</p>    </td>    <td>    <p>01/08/2003</p>    </td>    </tr>   <tr>    <td>     <p>II</p>    </td>    <td>    <p>Palace</p>    </td>    <td>    <p>Palace Slims</p>     </td>    <td>    <p>01/08/2003</p>    </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| II | Benson &amp; Hedges | Benson &amp; Hedges Gold | 01/08/2003 |
+| II | Benson &amp; Hedges | Benson &amp; Hedges Menthol | 01/08/2003 |
+| II | Chanceller | Chanceller | 01/08/2003 |
+| III-R | Parliament | Parliament | 01/08/2003 |
+| III-R | Parliament | Parliament LI | 01/08/2003 |
+| II | Galaxy | Galaxy Slims | 01/08/2003 |
+| III-R | Galaxy | Galaxy 1 FT | 01/08/2003 |
+| III-R | Galaxy | Galaxy 5 FT | 01/08/2003 |
+| III-R | Galaxy | Galaxy FT | 01/08/2003 |
+| III-M | Galaxy | Galaxy SP | 01/08/2003 |
+| III-R | Marlboro | Marlboro FF FT | 01/08/2003 |
+| III-M | Marlboro | Marboro FF SP | 01/08/2003 |
+| III-R | Marlboro | Marlboro LI FT | 01/08/2003 |
+| III-M | Marlboro | Marlboro LI SP | 01/08/2003 |
+| I | L&amp;M | L&amp;M Filter | 01/08/2003 |
+| I | L&amp;M | L&amp;M SV | 01/08/2003 |
+| I | L&amp;M | L&amp;M LI | 01/08/2003 |
+| I | L&amp;M | L&amp;M menthol | 01/08/2003 |
+| I | Dallas | Dallas Filtro | 01/08/2003 |
+| I | Dallas | Dallas SV | 01/08/2003 |
+| I | Dallas | Dallas ES | 01/08/2003 |
+| I | Shelton | Shelton LS | 01/08/2003 |
+| I | Shelton | Shelton KS SP | 26/12/2003 |
+| I | Shelton | Shelton LI KS SP | 26/12/2003 |
+| I | Shelton | Shelton UL KS SP | 26/12/2003 |
+| II | Shelton | Shelton Slims | 01/08/2003 |
+| I | Lark | Lark | 01/08/2003 |
+| II | Luxor | Luxor Extra Slims | 01/08/2003 |
+| I | Mustang | Mustang | 01/08/2003 |
+| II | Palace | Palace Slims | 01/08/2003 |

@@ -33,4 +33,15 @@ DANIELLE CALAZANS
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE ORÇAMENTÁRIA</p></td>      <td rowspan="1" colspan="1"><p>Limite Orçamentário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25101 - MINISTÉRIO DA ECONOMIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 430.561.750,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25203 - COMISSÃO DE VALORES MOBILIÁRIOS - CVM</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.600.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47205 - INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA - IBGE</p></td>      <td rowspan="1" colspan="1"><p>R$5.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28203 -INSTITUTO NACIONAL DA PROPRIEDADE INDUSTRIAL - INPI</p></td>      <td rowspan="1" colspan="1"><p>R$ 870.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25300 - INSTITUTO DE PESQUISA ECONÔMICA APLICADA - IPEA</p></td>      <td rowspan="1" colspan="1"><p>R$1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28233 -SUPERINTENDÊNCIA DA ZONA FRANCA DE MANAUS - SUFRAMA</p></td>      <td rowspan="1" colspan="1"><p>R$4.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25208 - SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25302 - FUNDACAO ESCOLA DE ADMINISTRACAO PUBLICA - ENAP</p></td>      <td rowspan="1" colspan="1"><p>R$200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25296 - INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMETRO</p></td>      <td rowspan="1" colspan="1"><p>R$1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 479.431.750,00</p></td>     </tr>    </tbody>   </table>
+| UNIDADE ORÇAMENTÁRIA | Limite Orçamentário |
+| --- | --- |
+| 25101 - MINISTÉRIO DA ECONOMIA | R$ 430.561.750,00 |
+| 25203 - COMISSÃO DE VALORES MOBILIÁRIOS - CVM | R$ 26.600.000,00 |
+| 47205 - INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA - IBGE | R$5.000.000,00 |
+| 28203 -INSTITUTO NACIONAL DA PROPRIEDADE INDUSTRIAL - INPI | R$ 870.000,00 |
+| 25300 - INSTITUTO DE PESQUISA ECONÔMICA APLICADA - IPEA | R$1.000.000,00 |
+| 28233 -SUPERINTENDÊNCIA DA ZONA FRANCA DE MANAUS - SUFRAMA | R$4.000.000,00 |
+| 25208 - SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP | R$ 10.200.000,00 |
+| 25302 - FUNDACAO ESCOLA DE ADMINISTRACAO PUBLICA - ENAP | R$200.000,00 |
+| 25296 - INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMETRO | R$1.000.000,00 |
+| TOTAL | R$ 479.431.750,00 |

@@ -31,7 +31,12 @@ O PRESIDENTE DO CONSELHO DELIBERATIVO DO DESENVOLVIMENTO DO CENTRO-OESTE (CONDEL
 
 Tabela 1: Indicadores e das Metas de Gestão de Desempenho do FCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Alínea</p></td>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>1 - Indicadores Quantitativos de Avaliação da Política Pública de Desenvolvimento Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI</p></td>      <td rowspan="1" colspan="1"><p>Índice de Desconcentração do Crédito (em R$ 1,00) - IDC</p></td>      <td rowspan="1" colspan="1"><p>R$ 400.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Alínea</td><td>Indicador</td><td>Meta</td></tr>
+<tr><td colspan="3">1 - Indicadores Quantitativos de Avaliação da Política Pública de Desenvolvimento Regional</td></tr>
+<tr><td>VI</td><td>Índice de Desconcentração do Crédito (em R$ 1,00) - IDC</td><td>R$ 400.000</td></tr>
+</table>
 
 ............................................"
 

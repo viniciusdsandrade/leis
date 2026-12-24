@@ -107,7 +107,11 @@ PAULO GUEDES
 
 Quantitativos de Gratificações Temporárias do Sistema de Administração dos Recursos de Tecnologia da Informação - § 3º do art. 287 da Lei nº 11.907, de 2 de fevereiro de 2009.
 
-<table><tr></tr><tr><td><p>Nível do cargo</p></td><td><p>Quantitativos estabelecidos por meio da Portaria nº 350, de 3 de novembro de 2017</p></td><td><p>Novos quantitativos</p></td></tr><tr><td><p>Superior</p></td><td><p>568</p></td><td><p>579</p></td></tr><tr><td><p>Intermediário</p></td><td><p>106</p></td><td><p>88</p></td></tr><tr><td><p>Total</p></td><td><p>674</p></td><td><p>667</p></td></tr></table>
+| Nível do cargo | Quantitativos estabelecidos por meio da Portaria nº 350, de 3 de novembro de 2017 | Novos quantitativos |
+| --- | --- | --- |
+| Superior | 568 | 579 |
+| Intermediário | 106 | 88 |
+| Total | 674 | 667 |
 
 ## ANEXO II
 
@@ -115,16 +119,52 @@ Fixação dos quantitativos de Gratificações Temporárias do Sistema de Admini
 
 Órgão Central
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Gratificações de nível superior</p></td><td><p>Gratificações de nível intermediário</p></td><td><p>Total de gratificações</p></td></tr><tr><td><p>Secretaria de Governo Digital - SGD</p></td><td><p>524</p></td><td><p>9</p></td><td><p>533</p></td></tr></table>
+| Órgão | Gratificações de nível superior | Gratificações de nível intermediário | Total de gratificações |
+| --- | --- | --- | --- |
+| Secretaria de Governo Digital - SGD | 524 | 9 | 533 |
 
 Órgãos Setoriais
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Gratificações de nível superior</p></td><td><p>Gratificações de nível intermediário</p></td><td><p>Total de gratificações</p></td></tr><tr><td><p>Coordenação-Geral de Infraestrutura e Governança de Tecnologia da Informação do Ministério da Justiça e Segurança Pública</p></td><td><p>2</p></td><td><p>3</p></td><td><p>5</p></td></tr><tr><td><p>Subsecretaria de Tecnologia da Informação do Ministério da Cidadania</p></td><td><p>4</p></td><td><p>7</p></td><td><p>11</p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação do Ministério do Desenvolvimento Regional</p></td><td><p>0</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação do Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação do Ministério de Minas e Energia</p></td><td><p>0</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação do Ministério do Turismo</p></td><td><p>2</p></td><td><p>5</p></td><td><p>7</p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação do Ministério da Infraestrutura</p></td><td><p>0</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia de Informação e Informática do Ministério do Meio Ambiente</p></td><td><p>5</p></td><td><p>3</p></td><td><p>8</p></td></tr><tr><td><p>Departamento de Informática do SUS do Ministério da Saúde</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>Departamento de Tecnologia da Informação do Ministério da Defesa</p></td><td><p>4</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>Diretoria de Tecnologia da Informação do Ministério da Economia</p></td><td><p>14</p></td><td><p>18</p></td><td><p>32</p></td></tr><tr><td><p>Diretoria de Tecnologia da Informação da Advocacia-Geral da União</p></td><td><p>2</p></td><td><p>2</p></td><td><p>4</p></td></tr><tr><td><p>Diretoria de Tecnologia da Informação do Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>3</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>Diretoria de Tecnologia da Informação do Ministério da Educação</p></td><td><p>5</p></td><td><p>4</p></td><td><p>9</p></td></tr><tr><td><p>Diretoria de Tecnologia da Informação do Ministério da Transparência e Controladoria-Geral da União</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>Diretoria de Tecnologia da Secretaria-Geral da Presidência da República</p></td><td><p>2</p></td><td><p>8</p></td><td><p>10</p></td></tr></table>
+| Órgão | Gratificações de nível superior | Gratificações de nível intermediário | Total de gratificações |
+| --- | --- | --- | --- |
+| Coordenação-Geral de Infraestrutura e Governança de Tecnologia da Informação do Ministério da Justiça e Segurança Pública | 2 | 3 | 5 |
+| Subsecretaria de Tecnologia da Informação do Ministério da Cidadania | 4 | 7 | 11 |
+| Coordenação-Geral de Tecnologia da Informação do Ministério do Desenvolvimento Regional | 0 | 2 | 2 |
+| Coordenação-Geral de Tecnologia da Informação do Ministério da Agricultura, Pecuária e Abastecimento | 1 | 2 | 3 |
+| Coordenação-Geral de Tecnologia da Informação do Ministério de Minas e Energia | 0 | 3 | 3 |
+| Coordenação-Geral de Tecnologia da Informação do Ministério do Turismo | 2 | 5 | 7 |
+| Coordenação-Geral de Tecnologia da Informação do Ministério da Infraestrutura | 0 | 3 | 3 |
+| Coordenação-Geral de Tecnologia de Informação e Informática do Ministério do Meio Ambiente | 5 | 3 | 8 |
+| Departamento de Informática do SUS do Ministério da Saúde | 1 | 1 | 2 |
+| Departamento de Tecnologia da Informação do Ministério da Defesa | 4 | 2 | 6 |
+| Diretoria de Tecnologia da Informação do Ministério da Economia | 14 | 18 | 32 |
+| Diretoria de Tecnologia da Informação da Advocacia-Geral da União | 2 | 2 | 4 |
+| Diretoria de Tecnologia da Informação do Ministério da Ciência, Tecnologia, Inovações e Comunicações | 3 | 4 | 7 |
+| Diretoria de Tecnologia da Informação do Ministério da Educação | 5 | 4 | 9 |
+| Diretoria de Tecnologia da Informação do Ministério da Transparência e Controladoria-Geral da União | 0 | 1 | 1 |
+| Diretoria de Tecnologia da Secretaria-Geral da Presidência da República | 2 | 8 | 10 |
 
 Órgãos Seccionais
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Gratificações de nível superior</p></td><td><p>Gratificações de nível intermediário</p></td><td><p>Total de gratificações</p></td></tr><tr><td><p>Centro de Informática da Fundação Universidade de Brasília</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>Coordenação de Tecnologia da Informação e Comunicação do Instituto Chico Mendes de Conservação da Biodiversidade</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>Coordenação-Geral de Gestão em Tecnologia da Informação da Fundação Nacional do Índio</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação do Departamento Nacional de Infraestrutura de Transportes</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação do Instituto Brasileiro de Turismo</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação do Instituto do Patrimônio Histórico e Artístico Nacional</p></td><td><p>2</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação e Geoprocessamento do Departamento Nacional de Produção Mineral</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Coordenação-Geral de Tecnologia e Gestão da Informação do Instituto Nacional de Colonização e Reforma Agrária</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>Diretoria de Gestão e Tecnologia da Informação do Conselho Nacional de Desenvolvimento Científico e Tecnológico</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>Diretoria de Tecnologia da Informação da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>Diretoria de Tecnologia da Informação e Comunicação do Instituto Federal de Educação, Ciência e Tecnologia de Brasília</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>Diretoria de Tecnologia e Disseminação de Informações Educacionais do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira</p></td><td><p>2</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>Diretoria de Tecnologia e Inovação do Fundo Nacional de Desenvolvimento da Educação</p></td><td><p>1</p></td><td><p>3</p></td><td><p>4</p></td></tr><tr><td><p>Superintendência de Gestão Técnica da Informação da Agência Nacional de Energia Elétrica</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr></table>
+| Órgão | Gratificações de nível superior | Gratificações de nível intermediário | Total de gratificações |
+| --- | --- | --- | --- |
+| Centro de Informática da Fundação Universidade de Brasília | 1 | 1 | 2 |
+| Coordenação de Tecnologia da Informação e Comunicação do Instituto Chico Mendes de Conservação da Biodiversidade | 1 | 1 | 2 |
+| Coordenação-Geral de Gestão em Tecnologia da Informação da Fundação Nacional do Índio | 0 | 1 | 1 |
+| Coordenação-Geral de Tecnologia da Informação do Departamento Nacional de Infraestrutura de Transportes | 1 | 0 | 1 |
+| Coordenação-Geral de Tecnologia da Informação do Instituto Brasileiro de Turismo | 0 | 1 | 1 |
+| Coordenação-Geral de Tecnologia da Informação do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis | 0 | 1 | 1 |
+| Coordenação-Geral de Tecnologia da Informação do Instituto do Patrimônio Histórico e Artístico Nacional | 2 | 0 | 2 |
+| Coordenação-Geral de Tecnologia da Informação e Geoprocessamento do Departamento Nacional de Produção Mineral | 0 | 0 | 0 |
+| Coordenação-Geral de Tecnologia e Gestão da Informação do Instituto Nacional de Colonização e Reforma Agrária | 0 | 1 | 1 |
+| Diretoria de Gestão e Tecnologia da Informação do Conselho Nacional de Desenvolvimento Científico e Tecnológico | 0 | 1 | 1 |
+| Diretoria de Tecnologia da Informação da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior | 1 | 0 | 1 |
+| Diretoria de Tecnologia da Informação e Comunicação do Instituto Federal de Educação, Ciência e Tecnologia de Brasília | 1 | 1 | 2 |
+| Diretoria de Tecnologia e Disseminação de Informações Educacionais do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira | 2 | 0 | 2 |
+| Diretoria de Tecnologia e Inovação do Fundo Nacional de Desenvolvimento da Educação | 1 | 3 | 4 |
+| Superintendência de Gestão Técnica da Informação da Agência Nacional de Energia Elétrica | 0 | 0 | 0 |
 
 TOTAL
 
-<table><tr></tr><tr><td><p>Total de gratificações distribuídas</p></td><td><p>579</p></td><td><p>88</p></td><td><p>667</p></td></tr></table>
+| Total de gratificações distribuídas | 579 | 88 | 667 |
+| --- | --- | --- | --- |

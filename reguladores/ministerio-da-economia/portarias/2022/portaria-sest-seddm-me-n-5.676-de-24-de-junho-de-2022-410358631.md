@@ -23,7 +23,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS DA SECRETARIA
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Companhia Nacional de Abastecimento - Conab, conforme disposto no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>Quadro Permanente</p></td>      <td rowspan="1" colspan="1"><p>Quadro em Extinção</p></td>      <td rowspan="1" colspan="1"><p>Quadro Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conab</p></td>      <td rowspan="1" colspan="1"><p>2.170</p></td>      <td rowspan="1" colspan="1"><p>1.619</p></td>      <td rowspan="1" colspan="1"><p>3.789</p></td>     </tr>    </tbody>   </table>
+| Empresa | Quadro Permanente | Quadro em Extinção | Quadro Total |
+| --- | --- | --- | --- |
+| Conab | 2.170 | 1.619 | 3.789 |
 
 Parágrafo Primeiro: As vagas destinadas aos empregados temporários/readmitidos sob a condição de anistiados ou reintegrados, cujos quantitativos estão especificados nesta Portaria, deverão ser extintas ao término dos contratos de seus atuais ocupantes.
 

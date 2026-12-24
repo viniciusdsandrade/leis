@@ -41,19 +41,26 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 LXXVI - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 86, de 9 de setembro de 2020, publicada no D.O.U. de 10 de setembro de 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td><td rowspan="1" colspan="1"><p>QUANTIDADE</p></td><td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>3804.00.20</p></td><td rowspan="1" colspan="1"><p>Lignossulfonatos</p></td><td rowspan="1" colspan="1"><p>2%</p></td><td rowspan="1" colspan="1"><p>72.000 toneladas</p></td><td rowspan="1" colspan="1"><p>14/09/2020 a 13/09/2021</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3804.00.20 | Lignossulfonatos | 2% | 72.000 toneladas | 14/09/2020 a 13/09/2021 |
 
 .....................................................................................
 
 CXXVII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 86, de 9 de setembro de 2020, publicada no D.O.U. de 10 de setembro de 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td><td rowspan="1" colspan="1"><p>QUANTIDADE</p></td><td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>5501.30.00</p></td><td rowspan="1" colspan="1"><p>Acrílicos ou modacrílicos</p></td><td rowspan="1" colspan="1"><p>2%</p></td><td rowspan="1" colspan="1"><p>6.240 toneladas</p></td><td rowspan="1" colspan="1"><p>14/09/2020 a 13/09/2021</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5501.30.00 | Acrílicos ou modacrílicos | 2% | 6.240 toneladas | 14/09/2020 a 13/09/2021 |
 
 .....................................................................................
 
 CLI - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 86, de 9 de setembro de 2020, publicada no D.O.U. de 10 de setembro de 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td><td rowspan="1" colspan="1"><p>QUANTIDADE</p></td><td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>7506.20.00</p></td><td rowspan="1" colspan="1"><p>De Ligas de Níquel</p></td><td rowspan="1" colspan="1"><p>2%</p></td><td rowspan="1" colspan="1"><p>2.500 toneladas</p></td><td rowspan="1" colspan="1"><p>14/09/2020 a 13/09/2021</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Ex 001 - Chapas de liga níquel-cromo-molibdênio com largura igual ou superior a 200 mm, mas não superior a 1.300 mm, espessura igual ou superior a 2 mm, mas não superior a 10 mm, próprias para a fabricação de tubos a serem usados como revestimento interno de outros tubos de ferro ou aço usados em oleodutos ou gasodutos.</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 7506.20.00 | De Ligas de Níquel | 2% | 2.500 toneladas | 14/09/2020 a 13/09/2021 |
+|  | Ex 001 - Chapas de liga níquel-cromo-molibdênio com largura igual ou superior a 200 mm, mas não superior a 1.300 mm, espessura igual ou superior a 2 mm, mas não superior a 10 mm, próprias para a fabricação de tubos a serem usados como revestimento interno de outros tubos de ferro ou aço usados em oleodutos ou gasodutos. |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

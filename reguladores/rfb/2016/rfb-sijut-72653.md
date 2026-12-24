@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72653/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72653/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72653"
-sha256_texto: "ddb7648d6ae2de53a0083549e0b885f04c962b7044aef33404e22d6d1ba02c2a"
+sha256_texto: "0f5bb184cfb50a2a7be743f46610e17c41e530ef616306050bc915bb2c47ee60"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/PTG nº 9, de 29 de março de 2016
@@ -27,7 +27,16 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal – REFIS, por estar co
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Contribuinte</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Processo  			Administrativo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MW  			COMERCIO DE FERRO E AÇO LTDA ME</p>  		</td>  		<td>  			<p>01.374.237/0001-03</p>  		</td>  		<td>  			<p>10940.720422/2016-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ITARARE  			TURISMO EIRELI EPP</p>  		</td>  		<td>  			<p>50.054.907/0001-01</p>  		</td>  		<td>  			<p>10940.720423/2016-59</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAMANDAN  			AGIAS SADIKLARI ME</p>  		</td>  		<td>  			<p>77.957.595/0001-00</p>  		</td>  		<td>  			<p>10940.720424/2016-01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANJELINO  			DOS SANTOS ME</p>  		</td>  		<td>  			<p>75.689.315/0001-97</p>  		</td>  		<td>  			<p>10940.720425/2016-48</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANDRE  			SILVA REFEIÇÕES INDUSTRIAIS LTDA</p>  		</td>  		<td>  			<p>01.264.320/0001-11</p>  		</td>  		<td>  			<p>10940.720426/2016-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VIAMAX  			INFORMATICA LTDA</p>  		</td>  		<td>  			<p>02.041.744/0001-80</p>  		</td>  		<td>  			<p>10940.720427/2016-37</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ORNELU  			COM. GENEROS ALIMENTICIOS LTDA ME</p>  		</td>  		<td>  			<p>82.222.373/0001-71</p>  		</td>  		<td>  			<p>10940.720428/2016-81</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>E  			B TEIXEIRA ME</p>  		</td>  		<td>  			<p>78.079.456/0001-86</p>  		</td>  		<td>  			<p>10940.720429/2016-26</p>  		</td>  	</tr>  </table>
+| Contribuinte | CNPJ | Processo Administrativo |
+| --- | --- | --- |
+| MW COMERCIO DE FERRO E AÇO LTDA ME | 01.374.237/0001-03 | 10940.720422/2016-12 |
+| ITARARE TURISMO EIRELI EPP | 50.054.907/0001-01 | 10940.720423/2016-59 |
+| RAMANDAN AGIAS SADIKLARI ME | 77.957.595/0001-00 | 10940.720424/2016-01 |
+| ANJELINO DOS SANTOS ME | 75.689.315/0001-97 | 10940.720425/2016-48 |
+| ANDRE SILVA REFEIÇÕES INDUSTRIAIS LTDA | 01.264.320/0001-11 | 10940.720426/2016-92 |
+| VIAMAX INFORMATICA LTDA | 02.041.744/0001-80 | 10940.720427/2016-37 |
+| ORNELU COM. GENEROS ALIMENTICIOS LTDA ME | 82.222.373/0001-71 | 10940.720428/2016-81 |
+| E B TEIXEIRA ME | 78.079.456/0001-86 | 10940.720429/2016-26 |
 
 GUSTAVO LUIS HORN
 

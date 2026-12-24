@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143468
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143468/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143468"
-sha256_texto: "239d8d82fec27f1ff37c1dd137125d09342e631dcda89ebbc4e36e9f2c981a19"
+sha256_texto: "7dba998cc7a38d43d28ec1b028d5894d2254079987d28337c0d43e1abaa8805d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 132, de 21 de julho de 1989
@@ -25,7 +25,13 @@ O COORDENADOR DO SISTEMA DE TRIBUTACÃO, no uso de suas atribuições, tendo em 
 
 DECLARA que o valor diário do BTN Fiscal, no período de 18 a 24 de julho de 1989, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>18/07/89</p>    </td>    <td>    <p>1,8321</p>    </td>   </tr>   <tr>    <td>    <p>19/07/89</p>    </td>    <td>    <p>1,8541</p>    </td>   </tr>   <tr>    <td>    <p>20/07/89</p>    </td>    <td>    <p>1,8763</p>    </td>   </tr>   <tr>    <td>    <p>21/07/89</p>    </td>    <td>    <p>1,8987</p>    </td>   </tr>   <tr>    <td>    <p>24/07/89</p>    </td>    <td>    <p>1,9215</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 18/07/89 | 1,8321 |
+| 19/07/89 | 1,8541 |
+| 20/07/89 | 1,8763 |
+| 21/07/89 | 1,8987 |
+| 24/07/89 | 1,9215 |
 
 SANDRO MARTINS SILVA
 

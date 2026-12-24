@@ -31,7 +31,11 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Estado da Fazenda do
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>ES</p> </td> <td> <p>04.672.503/0002-45</p> </td> <td> <p>083.939.07-5</p> </td> <td> <p>BW ENERGY MAROMBA DO BRASIL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: ESPÍRITO SANTO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>17</td><td>ES</td><td>04.672.503/0002-45</td><td>083.939.07-5</td><td>BW ENERGY MAROMBA DO BRASIL LTDA</td></tr>
+</table>
 
 ”
 
@@ -57,7 +61,11 @@ I – o item 17 ao campo referente ao Estado do Espírito Santo:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>ES</p> </td> <td> <p>04.672.503/0002-45</p> </td> <td> <p>083.939.07-5</p> </td> <td> <p>BW ENERGY MAROMBA DO BRASIL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: ESPÍRITO SANTO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>17</td><td>ES</td><td>04.672.503/0002-45</td><td>083.939.07-5</td><td>BW ENERGY MAROMBA DO BRASIL LTDA</td></tr>
+</table>
 
 ”;
 
@@ -65,7 +73,11 @@ II – o item 23 ao campo referente ao Estado do Rio Grande do Norte:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO GRANDE DO NORTE</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>RN</p> </td> <td> <p>70.157.896/0001-00</p> </td> <td> <p>20.069.651-3</p> </td> <td> <p>COMPANHIA POTIGUAR DE GÁS POTIGÁS</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO GRANDE DO NORTE</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>23</td><td>RN</td><td>70.157.896/0001-00</td><td>20.069.651-3</td><td>COMPANHIA POTIGUAR DE GÁS POTIGÁS</td></tr>
+</table>
 
 ”.”;
 
@@ -75,7 +87,11 @@ II – o item 23 ao campo referente ao Estado do Rio Grande do Norte:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>ES</p> </td> <td> <p>04.672.503/0002-45</p> </td> <td> <p>083.939.07-5</p> </td> <td> <p>BW ENERGY MAROMBA DO BRASIL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: ESPÍRITO SANTO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>17</td><td>ES</td><td>04.672.503/0002-45</td><td>083.939.07-5</td><td>BW ENERGY MAROMBA DO BRASIL LTDA</td></tr>
+</table>
 
 “.”
 

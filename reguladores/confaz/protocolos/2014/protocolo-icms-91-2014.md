@@ -29,10 +29,16 @@ baixado_em: 2026-11-23
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p><br> “ITEM</p> </td> <td> <p><br>  CÓDIGO NCM/SH</p> </td> <td> <p><br> DESCRIÇÃO</p> </td> </tr><tr><td> <p><br> 4</p> </td> <td> <p><br> 3401.20.90<br> 3402.20.00</p> </td> <td> <p><br> Sabões ou detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes; sabão líquido</p> </td> </tr><tr><td> <p><br> 5</p> </td> <td> <p><br> 3402.20.00</p> </td> <td> <p><br> Detergentes líquidos, exceto para lavar roupa</p> </td> </tr><tr><td> <p><br> 14</p> </td> <td> <p><br> 22.07</p> </td> <td> <p><br> Álcool etílico para limpeza”</p> </td> </tr></tbody></table>
+| “ITEM | CÓDIGO NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 4 | 3401.20.90<br>3402.20.00 | Sabões ou detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes; sabão líquido |
+| 5 | 3402.20.00 | Detergentes líquidos, exceto para lavar roupa |
+| 14 | 22.07 | Álcool etílico para limpeza” |
 
 **Cláusula segunda** Fica acrescentado o item 5.1 ao Anexo Único do Protocolo ICMS 197, de 11 de dezembro de 2009, com a seguinte redação:
 
-<table><tbody><tr><td> <p><br> “ITEM</p> </td> <td> <p><br>  CÓDIGO NCM/SH</p> </td> <td> <p><br> DESCRIÇÃO</p> </td> </tr><tr><td> <p><br> 5.1</p> </td> <td> <p><br> 3402.20.00</p> </td> <td> <p><br> Detergente líquido para lavar roupa”</p> </td> </tr></tbody></table>
+| “ITEM | CÓDIGO NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 5.1 | 3402.20.00 | Detergente líquido para lavar roupa” |
 
 **Cláusula terceira** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir da data prevista em Decreto do Poder Executivo.

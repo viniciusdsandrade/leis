@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140766/2023-51</p></td>      <td rowspan="1" colspan="1"><p>XXX.772.446-XX</p></td>      <td rowspan="1" colspan="1"><p>CLAUDIA APARECIDA DA SILVEIRA VILELA</p></td>      <td rowspan="1" colspan="1"><p>3305995</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>07/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138738/2023-74</p></td>      <td rowspan="1" colspan="1"><p>XXX.047.797-XX</p></td>      <td rowspan="1" colspan="1"><p>JANINE AUGUSTA DARDOT</p></td>      <td rowspan="1" colspan="1"><p>3106142</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>SENHORA DOS REMÉDIOS</p></td>      <td rowspan="1" colspan="1"><p>05/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.140766/2023-51 | XXX.772.446-XX | CLAUDIA APARECIDA DA SILVEIRA VILELA | 3305995 | RJ | RIO DE JANEIRO | 07/12/2023 |
+| 25000.138738/2023-74 | XXX.047.797-XX | JANINE AUGUSTA DARDOT | 3106142 | MG | SENHORA DOS REMÉDIOS | 05/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140766/2023-51</p></td>      <td rowspan="1" colspan="1"><p>XXX.772.446-XX</p></td>      <td rowspan="1" colspan="1"><p>CLAUDIA APARECIDA DA SILVEIRA VILELA</p></td>      <td rowspan="1" colspan="1"><p>3106550</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>SENHORA DOS REMÉDIOS</p></td>      <td rowspan="1" colspan="1"><p>07/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138738/2023-74</p></td>      <td rowspan="1" colspan="1"><p>XXX.047.797-XX</p></td>      <td rowspan="1" colspan="1"><p>JANINE AUGUSTA DARDOT</p></td>      <td rowspan="1" colspan="1"><p>3306409</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>05/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.140766/2023-51 | XXX.772.446-XX | CLAUDIA APARECIDA DA SILVEIRA VILELA | 3106550 | MG | SENHORA DOS REMÉDIOS | 07/12/2023 |
+| 25000.138738/2023-74 | XXX.047.797-XX | JANINE AUGUSTA DARDOT | 3306409 | RJ | RIO DE JANEIRO | 05/12/2023 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

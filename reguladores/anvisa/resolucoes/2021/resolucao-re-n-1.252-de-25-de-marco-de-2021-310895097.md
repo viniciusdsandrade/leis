@@ -27,4 +27,6 @@ LEANDRO RODRIGUES PEREIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p><p></p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nº do Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nome Comercial</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nº do Registro</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05427006000163</p><p></p></td>      <td rowspan="1" colspan="1"><p>COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO BIO-SCAN LTDA</p><p></p></td>      <td rowspan="1" colspan="1"><p>25351031757200946</p><p></p></td>      <td rowspan="1" colspan="1"><p>0724580217</p><p></p></td>      <td rowspan="1" colspan="1"><p>EQUIPAMENTO PARA AVALIAÇÃO DE FUNÇÃO PULMONAR</p><p></p></td>      <td rowspan="1" colspan="1"><p>80187730002</p><p></p></td>     </tr>    </tbody>   </table>
+| CNPJ | Razão Social | Nº do Processo | Nº do Expediente | Nome Comercial | Nº do Registro |
+| --- | --- | --- | --- | --- | --- |
+| 05427006000163 | COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO BIO-SCAN LTDA | 25351031757200946 | 0724580217 | EQUIPAMENTO PARA AVALIAÇÃO DE FUNÇÃO PULMONAR | 80187730002 |

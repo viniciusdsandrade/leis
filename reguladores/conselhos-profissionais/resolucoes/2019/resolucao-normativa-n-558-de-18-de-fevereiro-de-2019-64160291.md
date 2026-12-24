@@ -125,19 +125,53 @@ Presidente do Conselho
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>NIVEL</p></td><td><p>DIÁRIA</p><p>(R$)</p></td><td><p>½ DIÁRIA</p><p>(R$)</p></td></tr><tr><td><p>Conselheiros</p></td><td><p>866,00</p></td><td><p>433,00</p></td></tr><tr><td><p>Empregados de Nível Superior e Colaboradores Assemelhados</p></td><td><p>720,00</p></td><td><p>360,00</p></td></tr><tr><td><p>Empregados de Níveis Médio e Básico e Colaboradores Assemelhados</p></td><td><p>600,00</p></td><td><p>300,00</p></td></tr><tr><td><p>Diária e Adicional de Deslocamento para deslocamento na jurisdição do CRA</p></td><td><p>Até 70% em relação aos valores fixados nesta Tabela</p></td></tr><tr><td><p>Adicional de Deslocamento</p></td><td><p>R$ 563,00</p></td></tr><tr><td><p>Indenização de Deslocamento e Alimentação para Conselheiro Federal residente no Município que sediar Reuniões Plenárias, da Diretoria Executiva, de Câmaras e de Comissões do CFA</p></td><td><p>R$ 433,00</p></td></tr><tr><td><p>Jeton</p></td><td><p>Presidente</p></td><td><p>Conselheiro</p></td></tr><tr><td></td><td><p>R$ 640,00 (por dia de reunião plenária)</p></td><td><p>R$ 500,00 (por dia de reunião plenária)</p></td></tr></table>
+| NIVEL | DIÁRIA<br>(R$) | ½ DIÁRIA<br>(R$) |
+| --- | --- | --- |
+| Conselheiros | 866,00 | 433,00 |
+| Empregados de Nível Superior e Colaboradores Assemelhados | 720,00 | 360,00 |
+| Empregados de Níveis Médio e Básico e Colaboradores Assemelhados | 600,00 | 300,00 |
+| Diária e Adicional de Deslocamento para deslocamento na jurisdição do CRA | Até 70% em relação aos valores fixados nesta Tabela |  |
+| Adicional de Deslocamento | R$ 563,00 |  |
+| Indenização de Deslocamento e Alimentação para Conselheiro Federal residente no Município que sediar Reuniões Plenárias, da Diretoria Executiva, de Câmaras e de Comissões do CFA | R$ 433,00 |  |
+| Jeton | Presidente | Conselheiro |
+|  | R$ 640,00 (por dia de reunião plenária) | R$ 500,00 (por dia de reunião plenária) |
 
 ## ANEXO II — VALORES DE DIÁRIAS INTERNACIONAIS
 
-<table><tr></tr><tr><td><p>GRUPOS</p></td><td><p>PAÍSES</p></td><td><p>CLASSE</p><p>I</p></td><td><p>CLASSE</p><p>II</p></td><td><p>CLASSE</p><p>III</p></td><td><p>CLASSE</p><p>IV</p></td><td><p>CLASSE</p><p>V</p></td></tr><tr><td><p>A</p></td><td><p>Afeganistão, Armênia, Bangladesh, Belarus Benin, Bolívia, Burkina-Fasso, Butão, Chile, Comores, República Popular Democrática da Coréia Costa Rica, El Salvador, Equador, Eslovênia, Filipinas, Gâmbia, Guiana, Guiné Bissau, Guiné, Honduras, Indonésia, Irã, Iraque, Laos, Líbano, Malásia, Maldivas, Marrocos, Mongólia, Myanmar, Namíbia, Nauru, Nepal, Nicarágua, Panamá, Paraguai, República Centro Africana, República Togolesa, Salomão, Samoa, Serra Leoa, Síria, Somália, Sri Lanka, Suriname, Tadjiquistão, Tailândia, Timor Leste, Tonga, Tunísia, Turcomenistão, Turquia, Tuvalu, Vietnã, Zimbábue.</p></td><td><p>220</p></td><td><p>200</p></td><td><p>190</p></td><td><p>180</p></td><td><p>170</p></td></tr><tr><td><p>B</p></td><td><p>África do Sul, Albânia, Andorra, Argélia, Argentina, Austrália, Belize, Bósnia-Herzegóvina, Burundi, Cabo Verde, Camarões, Camboja, Catar, Chade, China, Chipre, Colômbia, Dominica, Egito, Eritréia, Estônia, Etiópia, Gana, Geórgia, Guiné-Equatorial, Haiti, Hungria, Iêmen, Ilhas Marshall, índia, Kiribati, Lesoto, Líbia, Macedônia, Madagascar, Malauí, Micronésia, Moçambique, Moldávia, Niger, Nigéria, Nova Zelândia, Palau, Papua Nova Guiné, Paquistão, Peru, Polônia, Quênia, República Dominicana, República Eslovaca, Romênia, Ruanda, São Tomé e Príncipe, Senegal, Sudão, Tanzânia, Uruguai, Uzbequistão, Venezuela.</p></td><td><p>300</p></td><td><p>280</p></td><td><p>270</p></td><td><p>260</p></td><td><p>250</p></td></tr><tr><td><p>C</p></td><td><p>Antígua e Barbuda, Arábia Saudita, Azerbaidjão, Bahamas, Bareine, Botsuana, Brunei Darussalam, Bulgária, Canadá, Cingapura, Congo, Costa do Marfim, Cuba, Djibuti, Emirados Árabes. Fiji, Gabão, Guatemala, Jamaica, Jordânia, Letônia, Libéria, Lituânia, Mali, Malta, Maurício, Mauritânia, México, República Democrática do Congo, República Tcheca, Rússia, San Marino, Santa Lúcia, São Cristóvão e Névis, São Vicente e Granadinas, Taiwan, Trinidad e Tobago, Ucrânia, Uganda, Zâmbia.</p></td><td><p>350</p></td><td><p>330</p></td><td><p>320</p></td><td><p>310</p></td><td><p>300</p></td></tr><tr><td><p>D</p></td><td><p>Alemanha, Angola, Áustria, Barbados, Bélgica, Cazaquistão, Coréia do Sul, Croácia, Dinamarca, Espanha, Estados Unidos da América, Finlândia, França, Granada, Grécia, Hong Kong, Irlanda, Islândia, Israel, Itália, Japão, Kuaite, Liechtenstein, Luxemburgo, Mônaco, Montenegro, Noruega, Omã, Países Baixos, Portugal, Reino Unido, República Quirguiz, Seicheles, Sérvia, Suazilândia, Suécia, Suíça. Vanuatu</p></td><td><p>460</p></td><td><p>420</p></td><td><p>390</p></td><td><p>370</p></td><td><p>350</p></td></tr></table>
+| GRUPOS | PAÍSES | CLASSE<br>I | CLASSE<br>II | CLASSE<br>III | CLASSE<br>IV | CLASSE<br>V |
+| --- | --- | --- | --- | --- | --- | --- |
+| A | Afeganistão, Armênia, Bangladesh, Belarus Benin, Bolívia, Burkina-Fasso, Butão, Chile, Comores, República Popular Democrática da Coréia Costa Rica, El Salvador, Equador, Eslovênia, Filipinas, Gâmbia, Guiana, Guiné Bissau, Guiné, Honduras, Indonésia, Irã, Iraque, Laos, Líbano, Malásia, Maldivas, Marrocos, Mongólia, Myanmar, Namíbia, Nauru, Nepal, Nicarágua, Panamá, Paraguai, República Centro Africana, República Togolesa, Salomão, Samoa, Serra Leoa, Síria, Somália, Sri Lanka, Suriname, Tadjiquistão, Tailândia, Timor Leste, Tonga, Tunísia, Turcomenistão, Turquia, Tuvalu, Vietnã, Zimbábue. | 220 | 200 | 190 | 180 | 170 |
+| B | África do Sul, Albânia, Andorra, Argélia, Argentina, Austrália, Belize, Bósnia-Herzegóvina, Burundi, Cabo Verde, Camarões, Camboja, Catar, Chade, China, Chipre, Colômbia, Dominica, Egito, Eritréia, Estônia, Etiópia, Gana, Geórgia, Guiné-Equatorial, Haiti, Hungria, Iêmen, Ilhas Marshall, índia, Kiribati, Lesoto, Líbia, Macedônia, Madagascar, Malauí, Micronésia, Moçambique, Moldávia, Niger, Nigéria, Nova Zelândia, Palau, Papua Nova Guiné, Paquistão, Peru, Polônia, Quênia, República Dominicana, República Eslovaca, Romênia, Ruanda, São Tomé e Príncipe, Senegal, Sudão, Tanzânia, Uruguai, Uzbequistão, Venezuela. | 300 | 280 | 270 | 260 | 250 |
+| C | Antígua e Barbuda, Arábia Saudita, Azerbaidjão, Bahamas, Bareine, Botsuana, Brunei Darussalam, Bulgária, Canadá, Cingapura, Congo, Costa do Marfim, Cuba, Djibuti, Emirados Árabes. Fiji, Gabão, Guatemala, Jamaica, Jordânia, Letônia, Libéria, Lituânia, Mali, Malta, Maurício, Mauritânia, México, República Democrática do Congo, República Tcheca, Rússia, San Marino, Santa Lúcia, São Cristóvão e Névis, São Vicente e Granadinas, Taiwan, Trinidad e Tobago, Ucrânia, Uganda, Zâmbia. | 350 | 330 | 320 | 310 | 300 |
+| D | Alemanha, Angola, Áustria, Barbados, Bélgica, Cazaquistão, Coréia do Sul, Croácia, Dinamarca, Espanha, Estados Unidos da América, Finlândia, França, Granada, Grécia, Hong Kong, Irlanda, Islândia, Israel, Itália, Japão, Kuaite, Liechtenstein, Luxemburgo, Mônaco, Montenegro, Noruega, Omã, Países Baixos, Portugal, Reino Unido, República Quirguiz, Seicheles, Sérvia, Suazilândia, Suécia, Suíça. Vanuatu | 460 | 420 | 390 | 370 | 350 |
 
 ## ANEXO III — CLASSES
 
-<table><tr></tr><tr><td><p>CLASSE</p></td><td><p>CARGO, FUNÇÃO, EMPREGO</p></td></tr><tr><td><p>I</p></td><td><p>Presidentes do CFA e dos CRAs.</p></td></tr><tr><td><p>II</p></td><td><p>Diretores do CFA, dos CRAs e Conselheiros Federais e Regionais</p></td></tr><tr><td><p>III</p></td><td><p>Empregados e Colaboradores de Nível Superior</p></td></tr><tr><td><p>IV</p></td><td><p>Empregados e Colaboradores de Nível Médio e de Nível Básico.</p></td></tr></table>
+| CLASSE | CARGO, FUNÇÃO, EMPREGO |
+| --- | --- |
+| I | Presidentes do CFA e dos CRAs. |
+| II | Diretores do CFA, dos CRAs e Conselheiros Federais e Regionais |
+| III | Empregados e Colaboradores de Nível Superior |
+| IV | Empregados e Colaboradores de Nível Médio e de Nível Básico. |
 
 ## ANEXO IV
 
-<table><tr></tr><tr><td><p>RELATÓRIO DE ATIVIDADES - VIAGEM NACIONAL/INTERNACIONAL</p></td></tr><tr><td><p>IDENTIFICAÇÃO DO: ( ) CONSELHEIRO / ( ) EMPREGADO ( ) COLABORADOR</p></td></tr><tr><td><p>Nome:</p></td></tr><tr><td><p>Cargo:</p></td><td><p>Matrícula :</p></td><td><p>Lotação:</p></td></tr><tr><td><p>IDENTIFICAÇÃO DO AFASTAMENTO</p></td></tr><tr><td><p>Evento/Motivo:</p></td></tr><tr><td><p>Percurso:</p></td></tr><tr><td><p>Data de Saída:</p></td><td><p>Data de Chegada:</p></td></tr><tr><td><p>Quantidades de Diárias Recebidas:</p></td><td></td></tr><tr><td><p>MOTIVO DA VIAGEM: ( ) Despacho Administrativo ( ) Reunião Plenária ( ) Reunião Direx ( ) Assembleia de Presidentes ( ) Reunião de Comissão ( ) Participar de Evento ( ) Serviço Externo ( ) Outros - Especificar:______________________________________________________________________ ________________________________________________________________________________________</p></td></tr><tr><td><p>DESCRIÇÃO SUCINTA DO RELATÓRIO</p></td></tr><tr><td><p>Data</p></td><td><p>Atividade(s) desenvolvida(s)</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>Data: ____/____/_____</p><p>__________________________________________</p><p>Assinatura do Conselheiro / Empregado / Colaborador</p></td></tr><tr><td><p>SETOR RESPONSÁVEL PELA PRESTAÇÃO DE CONTAS</p><p>Este relatório deverá ser entregue para arquivamento no processo do pagamento das diárias.</p></td></tr><tr><td><p>Nome:</p></td><td><p>Data de recebimento do relatório:</p></td></tr></table>
+| RELATÓRIO DE ATIVIDADES - VIAGEM NACIONAL/INTERNACIONAL |  |  |
+| --- | --- | --- |
+| IDENTIFICAÇÃO DO: ( ) CONSELHEIRO / ( ) EMPREGADO ( ) COLABORADOR |  |  |
+| Nome: |  |  |
+| Cargo: | Matrícula : | Lotação: |
+| IDENTIFICAÇÃO DO AFASTAMENTO |  |  |
+| Evento/Motivo: |  |  |
+| Percurso: |  |  |
+| Data de Saída: | Data de Chegada: |  |
+| Quantidades de Diárias Recebidas: |  |  |
+| MOTIVO DA VIAGEM: ( ) Despacho Administrativo ( ) Reunião Plenária ( ) Reunião Direx ( ) Assembleia de Presidentes ( ) Reunião de Comissão ( ) Participar de Evento ( ) Serviço Externo ( ) Outros - Especificar:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |  |  |
+| DESCRIÇÃO SUCINTA DO RELATÓRIO |  |  |
+| Data | Atividade(s) desenvolvida(s) |  |
+| Data: \_\_\_\_/\_\_\_\_/\_\_\_\_\_<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura do Conselheiro / Empregado / Colaborador |  |  |
+| SETOR RESPONSÁVEL PELA PRESTAÇÃO DE CONTAS<br>Este relatório deverá ser entregue para arquivamento no processo do pagamento das diárias. |  |  |
+| Nome: | Data de recebimento do relatório: |  |
 
 ## ANEXO V — CONSELHO FEDERAL DE ADMINISTRAÇÃO
 
@@ -145,7 +179,9 @@ REEMBOLSO QUILOMETRAGEM
 
 Beneficiário: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ CRA- \_\_\_\_\_\_\_
 
-<table><tr></tr><tr><td><p>Veículo</p></td></tr><tr><td><p>Marca:</p></td><td><p>Modelo:</p></td><td><p>Placa:</p></td><td><p>Odômetro</p><p>Inicial: Final: Km percorrido:</p></td></tr></table>
+| Veículo |  |  |  |
+| --- | --- | --- | --- |
+| Marca: | Modelo: | Placa: | Odômetro<br>Inicial: Final: Km percorrido: |
 
 \_\_\_\_\_\_\_/\_\_\_, de \_\_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_\_\_\_
 

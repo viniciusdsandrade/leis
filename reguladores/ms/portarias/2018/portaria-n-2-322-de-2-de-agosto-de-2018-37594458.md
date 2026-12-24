@@ -45,4 +45,13 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>INSTITUIÇÃO</p></td><td><p>PROJETO</p></td><td><p>PERÍODO DE PRORROGAÇÃO</p></td></tr><tr><td><p>AC</p></td><td><p>Secretaria de Estado da Saúde do Acre</p></td><td><p>PCCS</p></td><td><p>24 meses</p></td></tr><tr><td><p>AL</p></td><td><p>Secretaria de Estado da Saúde de alagoas</p></td><td><p>PCCS</p></td><td><p>36 meses</p></td></tr><tr><td><p>AM</p></td><td><p>Secretaria de Estado da Saúde do Amazonas</p></td><td><p>Desprecarização</p></td><td><p>24 meses</p></td></tr><tr><td><p>CE</p></td><td><p>Secretaria de Saúde do Estado do Ceará</p></td><td><p>PCCS</p></td><td><p>36 meses</p></td></tr><tr><td><p>DF</p></td><td><p>Secretaria de Estado de Saúde do Distrito Federal / Fundação de Ensino e Pesquisa em Ciências da Saúde (fepecs)</p></td><td><p>PCCS</p></td><td><p>36 meses</p></td></tr><tr><td><p>MS</p></td><td><p>Secretaria de Estado de Saúde de Mato Grosso do Sul</p></td><td><p>Mesa de Negociação</p></td><td><p>18 meses</p></td></tr><tr><td><p>MT</p></td><td><p>Secretaria de Estado de Saúde de Mato Grosso</p></td><td><p>PCCS</p></td><td><p>36 meses</p></td></tr><tr><td><p>RO</p></td><td><p>Secretaria de Estado de Saúde de Rondônia</p></td><td><p>Desprecarização</p></td><td><p>24 meses</p></td></tr></table>
+| UF | INSTITUIÇÃO | PROJETO | PERÍODO DE PRORROGAÇÃO |
+| --- | --- | --- | --- |
+| AC | Secretaria de Estado da Saúde do Acre | PCCS | 24 meses |
+| AL | Secretaria de Estado da Saúde de alagoas | PCCS | 36 meses |
+| AM | Secretaria de Estado da Saúde do Amazonas | Desprecarização | 24 meses |
+| CE | Secretaria de Saúde do Estado do Ceará | PCCS | 36 meses |
+| DF | Secretaria de Estado de Saúde do Distrito Federal / Fundação de Ensino e Pesquisa em Ciências da Saúde (fepecs) | PCCS | 36 meses |
+| MS | Secretaria de Estado de Saúde de Mato Grosso do Sul | Mesa de Negociação | 18 meses |
+| MT | Secretaria de Estado de Saúde de Mato Grosso | PCCS | 36 meses |
+| RO | Secretaria de Estado de Saúde de Rondônia | Desprecarização | 24 meses |

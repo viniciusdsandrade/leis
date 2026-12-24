@@ -25,7 +25,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>GT74 - Compartilhamento de Informações</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos, propor normas, ações e instrumentos, em conjunto com a Secretaria Especial da Receita Federal do Brasil - RFB - e com o Encontro Nacional de Coordenadores e Administradores Tributários Estaduais - ENCAT, CNM e ABRASF, de forma a aperfeiçoar o compartilhamento de informações cadastrais, fiscais e econômico-fiscais entre as administrações tributárias da União, dos Estados e do Distrito Federal.</p></td>     </tr>    </tbody>   </table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 38 | GT74 - Compartilhamento de Informações | Debater, promover estudos, propor normas, ações e instrumentos, em conjunto com a Secretaria Especial da Receita Federal do Brasil - RFB - e com o Encontro Nacional de Coordenadores e Administradores Tributários Estaduais - ENCAT, CNM e ABRASF, de forma a aperfeiçoar o compartilhamento de informações cadastrais, fiscais e econômico-fiscais entre as administrações tributárias da União, dos Estados e do Distrito Federal. |
 
 ".
 
@@ -33,7 +35,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.12</p></td>      <td rowspan="1" colspan="1"><p>SubGT SCANC</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos detalhados e propor matérias relacionadas ao tratamento dado pelas unidades federadas no que concerne ao SCANC.</p></td>     </tr>    </tbody>   </table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 1.12 | SubGT SCANC | Debater, promover estudos detalhados e propor matérias relacionadas ao tratamento dado pelas unidades federadas no que concerne ao SCANC. |
 
 ".
 

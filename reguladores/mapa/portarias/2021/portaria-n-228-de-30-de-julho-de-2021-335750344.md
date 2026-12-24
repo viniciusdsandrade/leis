@@ -23,11 +23,15 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 EQUÍDEOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1144 - SP</p></td>      <td rowspan="1" colspan="1"><p>Isabela Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>46.436</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1144 - SP | Isabela Ribeiro | 46.436 |
 
 EGRESSOS DE EVENTOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1154 - SP</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Carolina Cremasco Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>44.787</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1154 - SP | Fernanda Carolina Cremasco Rodrigues | 44.787 |
 
 **Artigo 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

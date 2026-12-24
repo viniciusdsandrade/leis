@@ -27,4 +27,17 @@ CONRADO LUIZ ALVES DIAS
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>4º RELATÓRIO TRIMESTRAL DO PROGRAMA DE GESTÃO</p><p>MINISTÉRIO DO DESENVOLVIMENTO REGIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE DE SERVIDORES NO PROGRAMA DE GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>META ALCANÇADA NA UNIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessoria Especial de Controle Interno (AECI/SE)</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Consultoria Jurídica (Conjur)</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Saneamento (SNS)</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Habitação (SNH)</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Mobilidade e Desenvolvimento Regional e Urbano (SMDRU)</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento de Obras de Proteção e Defesa Civil da Secretaria de Proteção e Defesa Civil (DOP/Sedec)</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Prestação de Contas de Convênios e de Tomadas de Contas Especial (CGPC/Diorf/Secog)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corregedoria Geral (Corregedoria)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Segurança Hídrica (SNSH)</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">4º RELATÓRIO TRIMESTRAL DO PROGRAMA DE GESTÃO<br>MINISTÉRIO DO DESENVOLVIMENTO REGIONAL</td></tr>
+<tr><td>UNIDADE</td><td>QUANTIDADE DE SERVIDORES NO PROGRAMA DE GESTÃO</td><td>META ALCANÇADA NA UNIDADE</td></tr>
+<tr><td>Assessoria Especial de Controle Interno (AECI/SE)</td><td>2</td><td>Sim</td></tr>
+<tr><td>Consultoria Jurídica (Conjur)</td><td>2</td><td>Sim</td></tr>
+<tr><td>Secretaria Nacional de Saneamento (SNS)</td><td>8</td><td>Sim</td></tr>
+<tr><td>Secretaria Nacional de Habitação (SNH)</td><td>5</td><td>Sim</td></tr>
+<tr><td>Secretaria Nacional de Mobilidade e Desenvolvimento Regional e Urbano (SMDRU)</td><td>9</td><td>Sim</td></tr>
+<tr><td>Departamento de Obras de Proteção e Defesa Civil da Secretaria de Proteção e Defesa Civil (DOP/Sedec)</td><td>6</td><td>Sim</td></tr>
+<tr><td>Coordenação-Geral de Prestação de Contas de Convênios e de Tomadas de Contas Especial (CGPC/Diorf/Secog)</td><td>1</td><td>Sim</td></tr>
+<tr><td>Corregedoria Geral (Corregedoria)</td><td>1</td><td>Sim</td></tr>
+<tr><td>Secretaria Nacional de Segurança Hídrica (SNSH)</td><td>5</td><td>Sim</td></tr>
+</table>

@@ -33,7 +33,10 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica habilitado o estabelecimento descrito a seguir, como Unidade de Atenção Especializada em Doença Renal Crônica (DRC).
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>BA</p></td><td><p>291470</p></td><td><p>ITABERABA</p></td><td><p>INSTITUTO DO RIM DE ITABERABA</p></td><td><p>7833415</p></td><td><p>ESTADUAL</p></td><td><p>15.04 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.06 - UNIDADE ESPECIALIZADA EM DRC</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | 291470 | ITABERABA | INSTITUTO DO RIM DE ITABERABA | 7833415 | ESTADUAL | 15.04 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE |
+|  |  |  |  |  |  | 15.06 - UNIDADE ESPECIALIZADA EM DRC |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência dos recursos financeiros ao Fundo Estadual de Saúde da Bahia, IBGE 290000, após a apuração da produção na Base de Dados dos Sistemas de Informações do SUS, mediante processo autorizativo encaminhado pela Secretaria de Atenção Especializada à Saúde.
 

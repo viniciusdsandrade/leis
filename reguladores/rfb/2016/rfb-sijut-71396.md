@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71396/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71396/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71396"
-sha256_texto: "ebd4d3a651e9fbdc09b51c08d6883c465d8dc96b4f7093dcf808f2834e29a6a7"
+sha256_texto: "a1616de6809c1a1fe372b425b28ee9285bc602fefe3a68292d4c7b53e5eac6af"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SLS nº 2, de 3 de fevereiro de 2016
@@ -25,7 +25,12 @@ A Delegada Substituta da Delegacia da Receita Federal do Brasil em São Luís (M
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GEOVANE  			GALVÃO DE OLIVEIRA</p>  		</td>  		<td>  			<p>14  			425 456/0001-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WALTON  			JOSE PEREIRA MELO</p>  		</td>  		<td>  			<p>14  			141 219/0001-15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GIOVANNI  			SANTOS NASCIMENTO</p>  		</td>  		<td>  			<p>13  			642 074/0001-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JORGE  			FELLYPE PINHEIRO EVANGELISTA</p>  		</td>  		<td>  			<p>11  			658 872/0001-68</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | CNPJ |
+| --- | --- |
+| GEOVANE GALVÃO DE OLIVEIRA | 14 425 456/0001-08 |
+| WALTON JOSE PEREIRA MELO | 14 141 219/0001-15 |
+| GIOVANNI SANTOS NASCIMENTO | 13 642 074/0001-73 |
+| JORGE FELLYPE PINHEIRO EVANGELISTA | 11 658 872/0001-68 |
 
 A baixa a que se refere este Ato Declaratório terá efeitos a partir do termo inicial de vigência do ato cadastral declarado nulo.
 

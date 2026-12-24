@@ -21,11 +21,26 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, em 
 
 **Art. 1º** Agregar os valores das funções comissionadas abaixo relacionados, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>515</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Secretaria de Administração Predial- SEAP</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7878</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Secretaria de Administração Predial- SEAP</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.331,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Saldo proveniente das Portarias 614/2024 e 712/2024</p></td>      <td rowspan="1" colspan="1"><p>R$ 205,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.044,87</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>código FC</td><td>origem (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>515</td><td>FC-05 da Secretaria de Administração Predial- SEAP</td><td>R$ 2.508,30</td></tr>
+<tr><td>2</td><td>7878</td><td>FC-02 da Secretaria de Administração Predial- SEAP</td><td>R$ 1.331,52</td></tr>
+<tr><td colspan="3">Saldo proveniente das Portarias 614/2024 e 712/2024</td><td>R$ 205,05</td></tr>
+<tr><td colspan="3">total</td><td>R$ 4.044,87</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação das funções comissionadas abaixo relacionadas, destinando-as conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Secretaria de Administração Predial- SEAP</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Secretaria de Administração Predial- SEAP</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.331,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Posto de Serviço Predial do Fórum José Júlio Leal Fagundes</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.026,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 18,69</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>destino (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>FC-03 da Secretaria de Administração Predial- SEAP</td><td>R$ 1.549,52</td></tr>
+<tr><td>2</td><td>FC-02 da Secretaria de Administração Predial- SEAP</td><td>R$ 1.331,52</td></tr>
+<tr><td>3</td><td>FC-01 do Posto de Serviço Predial do Fórum José Júlio Leal Fagundes</td><td>R$ 1.145,14</td></tr>
+<tr><td colspan="2">total</td><td>R$ 4.026,18</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 18,69</td></tr>
+</table>
 
 **Art. 3º** O saldo proveniente desta Portaria será utilizado em momento oportuno a critério da Presidência do TJDFT.
 

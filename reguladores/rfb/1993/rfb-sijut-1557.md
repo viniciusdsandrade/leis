@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1557/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1557/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1557"
-sha256_texto: "e51a1f8883fefeaf8235ddc9f45971eea170ab0bdad57b1218aec28bffd18f7a"
+sha256_texto: "c6d33e7f7924736b7fc832f5e156255aa9bed71142baf28983647075aa79fa99"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 32, de 5 de abril de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 6 a 12 de abril de 
 
 DIAS CR$ 06/04/93 15.913,54 07/04/93 16.116,99 12/04/93 16.323,05
 
-<table>        <tbody>          <tr>            <td>                           DIAS                CR$                         06/04/93           15.913,54                         07/04/93           16.116,99                         12/04/93           16.323,05            </td>          </tr>        </tbody>      </table>
+DIAS CR$ 06/04/93 15.913,54 07/04/93 16.116,99 12/04/93 16.323,05
 
 ANTÔNIO CARLOS MONTEIRO

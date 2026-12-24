@@ -23,7 +23,13 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º Dar provimento, por unanimidade na votação, nos pedidos de revisão dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.004488/2020-10</p></td>      <td rowspan="1" colspan="1"><p>Claudiomiro Andreola</p></td>      <td rowspan="1" colspan="1"><p>20190735070</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.012840/2021-63</p></td>      <td rowspan="1" colspan="1"><p>César Francisco Barp</p></td>      <td rowspan="1" colspan="1"><p>20201238780</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.012856/2021-76</p></td>      <td rowspan="1" colspan="1"><p>Joel Varela Piva</p></td>      <td rowspan="1" colspan="1"><p>20200697385</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.012848/2021-20</p></td>      <td rowspan="1" colspan="1"><p>Leonilde Maria Cappellari</p></td>      <td rowspan="1" colspan="1"><p>20201312668</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>21066.012834/2021-14</p></td>      <td rowspan="1" colspan="1"><p>Odanir Accordi</p></td>      <td rowspan="1" colspan="1"><p>20200887222</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.004488/2020-10 | Claudiomiro Andreola | 20190735070 | Mais |
+| 2 | 21066.012840/2021-63 | César Francisco Barp | 20201238780 | Mais |
+| 3 | 21066.012856/2021-76 | Joel Varela Piva | 20200697385 | Mais |
+| 4 | 21066.012848/2021-20 | Leonilde Maria Cappellari | 20201312668 | Mais |
+| 5 | 21066.012834/2021-14 | Odanir Accordi | 20200887222 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

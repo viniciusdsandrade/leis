@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57853/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57853/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57853"
-sha256_texto: "e4f122a7ff66e4e3a56cbab026b759e271c91df5e7e0a064b85c025d3063c42f"
+sha256_texto: "48e058e3480211f9112f00961827749f3e314ca685deafec84b96c91e23cb96f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 31, de 3 de novembro de 2014
@@ -27,7 +27,9 @@ DECLARA:
 
 **Art. 1º** Cancelar no Registro de Despachantes Aduaneiros, A PEDIDO, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7D/01.472</p>  		</td>  		<td>  			<p>THIAGO  			DE SOUZA CARDOSO</p>  		</td>  		<td>  			<p>051.837.177-88</p>  		</td>  		<td>  			<p>10120.004359/1014-01</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7D/01.472 | THIAGO DE SOUZA CARDOSO | 051.837.177-88 | 10120.004359/1014-01 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

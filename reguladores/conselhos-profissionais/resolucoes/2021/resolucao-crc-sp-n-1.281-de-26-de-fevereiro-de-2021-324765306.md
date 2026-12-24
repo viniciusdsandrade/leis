@@ -33,7 +33,14 @@ CONSIDERANDO que no referido estudo consta que a dotação orçamentária para s
 
 SUPLEMENTA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3 - EXECUÇÃO DA DESPESA</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1 - DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1 - PESSOAL E ENCARGOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01 - PESSOAL E ENCARGOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01 - REMUNERAÇÃO DE PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.010 - Indenizações Trabalhistas</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.000.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.3 - EXECUÇÃO DA DESPESA |  |
+| --- | --- |
+| 6.3.1 - DESPESAS CORRENTES |  |
+| 6.3.1.1 - PESSOAL E ENCARGOS |  |
+| 6.3.1.1.01 - PESSOAL E ENCARGOS |  |
+| 6.3.1.1.01.01 - REMUNERAÇÃO DE PESSOAL |  |
+| 6.3.1.1.01.01.010 - Indenizações Trabalhistas | R$ 5.000.000,00 |
+| TOTAL | R$ 5.000.000,00 |
 
 **Parágrafo único** - O valor do presente crédito será coberto com recursos provenientes de parte do superávit financeiro apurado no balanço patrimonial do exercício de 2020.
 

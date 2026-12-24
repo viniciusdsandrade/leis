@@ -35,7 +35,11 @@ FÍGADO: 24.09
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 01 MG 04</p></td></tr><tr><td><p>II - membro: Ricardo de Castro Gontijo, cirurgião geral, CRM 34252;</p><p>III - membro: Silvério Leonardo Macedo Garcia, cirurgião geral, CRM 34373.</p></td></tr></table>
+I - Nº do SNT 1 02 01 MG 04
+
+II - membro: Ricardo de Castro Gontijo, cirurgião geral, CRM 34252;
+
+III - membro: Silvério Leonardo Macedo Garcia, cirurgião geral, CRM 34373.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 912/SAS/MS, de 21 de junho de 2018, publicada no Diário Oficial da União nº 128, de 5 de julho de 2018, Seção 1, páginas 62 e 63, o membro a seguir:
 
@@ -43,7 +47,9 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 12 02 SP 180</p></td></tr><tr><td><p>II - membro: Marcos Barbieri Mestriner, ortopedista, CRM 136031.</p></td></tr></table>
+I - Nº do SNT 1 12 02 SP 180
+
+II - membro: Marcos Barbieri Mestriner, ortopedista, CRM 136031.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 2.019/SAS/MS, de 24 de dezembro de 2018, publicada no Diário Oficial da União nº 249, de 28 de dezembro de 2018, Seção 1, página 429, o membro a seguir:
 
@@ -51,7 +57,9 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 16 SP 58</p></td></tr><tr><td><p>II - membro: Rodrigo Paschoal Braga, cirurgião geral, CRM 119912 .</p></td></tr></table>
+I - Nº do SNT 1 02 16 SP 58
+
+II - membro: Rodrigo Paschoal Braga, cirurgião geral, CRM 119912 .
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.038/SAS/MS, de 5 de junho de 2017, publicada no Diário Oficial da União nº 107, de 6 de junho de 2017, Seção 1, páginas 50 a 53, os membros a seguir:
 
@@ -59,7 +67,11 @@ PÂNCREAS: 24.04
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 32 11 SP 03</p></td></tr><tr><td><p>II - membro: Beimar Edmundo Z. Sempertegui, cirurgião gastroenterologista, CRM132247;</p></td></tr><tr><td><p>III - membro: Francisco A. Sergi Filho, cirurgião do aparelho digestivo, CRM146990.</p></td></tr></table>
+I - Nº do SNT 1 32 11 SP 03
+
+II - membro: Beimar Edmundo Z. Sempertegui, cirurgião gastroenterologista, CRM132247;
+
+III - membro: Francisco A. Sergi Filho, cirurgião do aparelho digestivo, CRM146990.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pela Portaria nº 2.046/SAS/MS, de 28 de dezembro de 2018, publicada no Diário Oficial da União nº 250, de 31 de dezembro de 2018, Seção 1, páginas 122 e 123, os membros a seguir:
 
@@ -67,7 +79,11 @@ PÂNCREAS: 24.04
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 32 18 SP 41</p></td></tr><tr><td><p>II - membro: Beimar Edmundo Z. Sempertegui, cirurgião gastroenterologista, CRM132247;</p></td></tr><tr><td><p>III - membro: Francisco A. Sergi Filho, cirurgião do aparelho digestivo, CRM146990.</p></td></tr></table>
+I - Nº do SNT 1 32 18 SP 41
+
+II - membro: Beimar Edmundo Z. Sempertegui, cirurgião gastroenterologista, CRM132247;
+
+III - membro: Francisco A. Sergi Filho, cirurgião do aparelho digestivo, CRM146990.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

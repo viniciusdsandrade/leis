@@ -31,4 +31,6 @@ MANUEL DOS ANJOS MARQUES TEIXEIRA
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Telebrás Copa S.A</p> </td> <td> <p>17.729.836/0001-24</p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 01 | Telebrás Copa S.A | 17.729.836/0001-24 |

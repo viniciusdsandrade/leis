@@ -45,8 +45,21 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I — RELAÇÃO DOS MUNICÍPIOS BLOQUEADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Município (IBGE)</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>312720</p></td>      <td rowspan="1" colspan="1"><p>Funilandia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314370</p></td>      <td rowspan="1" colspan="1"><p>Morro do Pilar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314640</p></td>      <td rowspan="1" colspan="1"><p>Paineiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>311850</p></td>      <td rowspan="1" colspan="1"><p>Consolação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412430</p></td>      <td rowspan="1" colspan="1"><p>Santo Antônio do Paraíso</p></td>     </tr>    </tbody>   </table>
+| UF | Código Município (IBGE) | Município |
+| --- | --- | --- |
+| MG | 312720 | Funilandia |
+| MG | 314370 | Morro do Pilar |
+| MG | 314640 | Paineiras |
+| MG | 311850 | Consolação |
+| PR | 412430 | Santo Antônio do Paraíso |
 
 ## ANEXO II — RELAÇÃO DOS MUNICÍPIOS DESBLOQUEADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Município (IBGE)</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412320</p></td>      <td rowspan="1" colspan="1"><p>Santa Cecília do Pavão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420417</p></td>      <td rowspan="1" colspan="1"><p>Cerro Negro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420419</p></td>      <td rowspan="1" colspan="1"><p>Chapadão do Lageado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431912</p></td>      <td rowspan="1" colspan="1"><p>São Martinho da Cerra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>432035</p></td>      <td rowspan="1" colspan="1"><p>Sentinela do Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>500627</p></td>      <td rowspan="1" colspan="1"><p>Paraíso das Águas</p></td>     </tr>    </tbody>   </table>
+| UF | Código Município (IBGE) | Município |
+| --- | --- | --- |
+| PR | 412320 | Santa Cecília do Pavão |
+| SC | 420417 | Cerro Negro |
+| SC | 420419 | Chapadão do Lageado |
+| RS | 431912 | São Martinho da Cerra |
+| RS | 432035 | Sentinela do Sul |
+| MS | 500627 | Paraíso das Águas |

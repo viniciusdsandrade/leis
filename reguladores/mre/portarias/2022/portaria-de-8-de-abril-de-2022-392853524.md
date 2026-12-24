@@ -21,6 +21,8 @@ O SECRETÁRIO-GERAL DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art. 
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto nº 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Missão</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ellison Soares Machado</p></td>      <td rowspan="1" colspan="1"><p>Capitão da Polícia Militar do Estado da Bahia</p></td>      <td rowspan="1" colspan="1"><p>Missão de paz na Somália</p></td>      <td rowspan="1" colspan="1"><p>Polícia Militar do Estado da Bahia</p></td>      <td rowspan="1" colspan="1"><p>04/10/2024</p></td>     </tr>    </tbody>   </table>
+| Nomes | Cargo | Missão | Orgão | Validade do passaporte |
+| --- | --- | --- | --- | --- |
+| Ellison Soares Machado | Capitão da Polícia Militar do Estado da Bahia | Missão de paz na Somália | Polícia Militar do Estado da Bahia | 04/10/2024 |
 
 FERNANDO SIMAS MAGALHÃES

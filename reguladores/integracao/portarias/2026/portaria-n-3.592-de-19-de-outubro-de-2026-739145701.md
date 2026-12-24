@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL - SUBSTITUTO, no uso da comp
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Alvinópolis</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>3986</p></td>      <td rowspan="1" colspan="1"><p>05/10/2026</p></td>      <td rowspan="1" colspan="1"><p>59051.048581/2026-55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Joaíma</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>15/09/2026</p></td>      <td rowspan="1" colspan="1"><p>59051.048562/2026-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Varginha</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>12.696</p></td>      <td rowspan="1" colspan="1"><p>01/09/2026</p></td>      <td rowspan="1" colspan="1"><p>59051.048533/2026-67</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Alvinópolis | Vendaval - 1.3.2.1.5 | 3986 | 05/10/2026 | 59051.048581/2026-55 |
+| MG | Joaíma | Seca - 1.4.1.2.0 | 43 | 15/09/2026 | 59051.048562/2026-29 |
+| MG | Varginha | Vendaval - 1.3.2.1.5 | 12.696 | 01/09/2026 | 59051.048533/2026-67 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

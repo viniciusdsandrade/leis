@@ -39,7 +39,15 @@ CÓRNEA/ESCLERA: 24.07
 
 MATO GROSSO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 11 20 MT 01</p></td></tr><tr><td><p>I - denominação: Centro Cuiabano de Excelência em Oftalmologia LTDA</p></td></tr><tr><td><p>II - CNPJ: 09.644.578/0001-55</p></td></tr><tr><td><p>III - CNES: 6331378</p></td></tr><tr><td><p>IV - endereço: Rua Desembargador Trigo de Loureiro, nº 71, Bairro: Araes, Cuiabá/MT, CEP: 78.005-690.</p></td></tr></table>
+Nº do SNT: 2 11 20 MT 01
+
+I - denominação: Centro Cuiabano de Excelência em Oftalmologia LTDA
+
+II - CNPJ: 09.644.578/0001-55
+
+III - CNES: 6331378
+
+IV - endereço: Rua Desembargador Trigo de Loureiro, nº 71, Bairro: Araes, Cuiabá/MT, CEP: 78.005-690.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +57,15 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 11 09 SP 11</p></td></tr><tr><td><p>I - denominação: Clinica de Olhos Diadema/ Clinica de Olhos Diadema SS LTDA</p></td></tr><tr><td><p>II - CNPJ: 49.522.741/0001-21</p></td></tr><tr><td><p>III - CNES: 3322092</p></td></tr><tr><td><p>IV - endereço: Rua Graciosa, nº 61, Bairro: Centro, Diadema/SP, CEP: 09910-660.</p></td></tr></table>
+Nº do SNT: 2 11 09 SP 11
+
+I - denominação: Clinica de Olhos Diadema/ Clinica de Olhos Diadema SS LTDA
+
+II - CNPJ: 49.522.741/0001-21
+
+III - CNES: 3322092
+
+IV - endereço: Rua Graciosa, nº 61, Bairro: Centro, Diadema/SP, CEP: 09910-660.
 
 **Art. 3°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -57,7 +73,11 @@ CÓRNEA/ESCLERA: 24.07
 
 MATO GROSSO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 20 MT 01</p></td></tr><tr><td><p>I - responsável técnico: Miguel José Calix Neto, oftalmologista, CRM 4005;</p></td></tr><tr><td><p>II - membro: Renato José Beth Correia, oftalmologista, CRM 4313;</p></td></tr></table>
+Nº do SNT 1 11 20 MT 01
+
+I - responsável técnico: Miguel José Calix Neto, oftalmologista, CRM 4005;
+
+II - membro: Renato José Beth Correia, oftalmologista, CRM 4313;
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -65,7 +85,21 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 15 SP 18</p></td></tr><tr><td><p>I - responsável técnico: Mário Nogueira Júnior, urologista, CRM 78501;</p></td></tr><tr><td><p>II - membro: Ana Paula Fernandes Bertocchi, nefrologista, CRM 78063;</p></td></tr><tr><td><p>III - membro: Leonardo Otero Pertusier, urologista, CRM 113140;</p></td></tr><tr><td><p>IV - membro: Lúcio Roberto Requião Moura, nefrologista, CRM 113181;</p></td></tr><tr><td><p>V - membro: José Daniel Braz Cardone, anestesiologista, CRM 119745;</p></td></tr><tr><td><p>VI - membro: Ana Cristina Carvalho de Matos, nefrologista, CRM 77702;</p></td></tr><tr><td><p>VII - membro: Eduardo José Tonato, nefrologista, CRM 60692.</p></td></tr></table>
+Nº do SNT 1 01 15 SP 18
+
+I - responsável técnico: Mário Nogueira Júnior, urologista, CRM 78501;
+
+II - membro: Ana Paula Fernandes Bertocchi, nefrologista, CRM 78063;
+
+III - membro: Leonardo Otero Pertusier, urologista, CRM 113140;
+
+IV - membro: Lúcio Roberto Requião Moura, nefrologista, CRM 113181;
+
+V - membro: José Daniel Braz Cardone, anestesiologista, CRM 119745;
+
+VI - membro: Ana Cristina Carvalho de Matos, nefrologista, CRM 77702;
+
+VII - membro: Eduardo José Tonato, nefrologista, CRM 60692.
 
 **Art. 5º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -31,7 +31,11 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LORENA RAPHAEL RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>8,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LAURA XIMENA LOVISA OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>KETHLINN RAMOS</p></td>      <td rowspan="1" colspan="1"><p>7,91</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | LORENA RAPHAEL RODRIGUES | 8,84 |
+| 2º | LAURA XIMENA LOVISA OLIVEIRA | 8,02 |
+| 3º | KETHLINN RAMOS | 7,91 |
 
 Lista de Pessoas com Deficiência:
 

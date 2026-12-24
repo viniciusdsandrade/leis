@@ -27,14 +27,24 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>W.M. DE SANTANA SOFTWARES</p> </td> <td> <p> </p> <p>03.652.170/0001-49</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0792017,nome:FUTURAPDV</p> <p>PAF, versão: 4.0, código MD-5:</p> <p>82D5319BEE75758B6EA8787240FD0B74 *FUTURAPDVPAF</p> </td> </tr><tr><td> <p> </p> <p>Optidados Solucoes Opticas Ltda – ME</p> </td> <td> <p> </p> <p>09.492.015/0001-99</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0812017,nome: OPTISOUL ECF, versão: 1.00, código MD-5:</p> <p>B2B54F72066282142026B672C01253B3 *PAF</p> </td> </tr><tr><td> <p> </p> <p>KA SOLUTION TECNOLOGIA EM SOFTWARE LTDA</p> </td> <td> <p> </p> <p>71.966.436/0001-88.</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0822017,nome: KALUNGA - MODULO CAIXA ECF, versão: 3.05.00, código MD-5:</p> <p>8E03868DD8D72AB0904A2445AF720F89 *KA_LOJA_ECF</p> </td> </tr><tr><td> <p> </p> <p>BGA PROCESSAMENTO DE DADOS LTDA.</p> </td> <td> <p> </p> <p>06.068.494/0001-22.</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0452017,nome: LISTO, versão: 5.0.0, código MD-5:</p> <p>4E53B14EECC78B4AD2E372562DE59163 *LISTO</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| W.M. DE SANTANA SOFTWARES | 03.652.170/0001-49 | Laudo de Análise Funcional de PAF-ECF número:POL0792017,nome:FUTURAPDV<br>PAF, versão: 4.0, código MD-5:<br>82D5319BEE75758B6EA8787240FD0B74 \*FUTURAPDVPAF |
+| Optidados Solucoes Opticas Ltda – ME | 09.492.015/0001-99 | Laudo de Análise Funcional de PAF-ECF número:POL0812017,nome: OPTISOUL ECF, versão: 1.00, código MD-5:<br>B2B54F72066282142026B672C01253B3 \*PAF |
+| KA SOLUTION TECNOLOGIA EM SOFTWARE LTDA | 71.966.436/0001-88. | Laudo de Análise Funcional de PAF-ECF número:POL0822017,nome: KALUNGA - MODULO CAIXA ECF, versão: 3.05.00, código MD-5:<br>8E03868DD8D72AB0904A2445AF720F89 \*KA\_LOJA\_ECF |
+| BGA PROCESSAMENTO DE DADOS LTDA. | 06.068.494/0001-22. | Laudo de Análise Funcional de PAF-ECF número:POL0452017,nome: LISTO, versão: 5.0.0, código MD-5:<br>4E53B14EECC78B4AD2E372562DE59163 \*LISTO |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>INFOMASTER EQUIP E SERV P/ INFORMATICA LTDA ME</p> </td> <td> <p> </p> <p>02.895.627/0001-83</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número IFL0112017, nome:</p> <p>MASTER, versão: 1.7, código MD-5:</p> <p>3AF31342CD98F4778EEC19B759BA208C</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFOMASTER EQUIP E SERV P/ INFORMATICA LTDA ME | 02.895.627/0001-83 | Laudo de Análise Funcional de PAF-ECF número IFL0112017, nome:<br>MASTER, versão: 1.7, código MD-5:<br>3AF31342CD98F4778EEC19B759BA208C |
 
 3\. Faculdades Integradas Espírito-Santenses - FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Prodados Informática - Eireli Me</p> <p> </p> </td> <td> <p> </p> <p>31.769.821/0001-10</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número FAE0072017, nome: Vulcano Suite 3.0 PD, versão: 3.000.000, código MD-5:</p> <p>774826C9E8C2E4BA855090F4F3DC5FC1</p> </td> </tr><tr><td> <p> </p> <p>SOFT TECH INFORMÁTICA LTDA</p> <p> </p> </td> <td> <p> </p> <p>02.991.419/0001-88</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número FAE0082017, nome: SG3 – PAF/ECF, versão: 2017, código MD-5:</p> <p>B1C9B2B2544634075818C3825CAFE492</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Prodados Informática - Eireli Me | 31.769.821/0001-10 | Laudo de Análise Funcional de PAF-ECF número FAE0072017, nome: Vulcano Suite 3.0 PD, versão: 3.000.000, código MD-5:<br>774826C9E8C2E4BA855090F4F3DC5FC1 |
+| SOFT TECH INFORMÁTICA LTDA | 02.991.419/0001-88 | Laudo de Análise Funcional de PAF-ECF número FAE0082017, nome: SG3 – PAF/ECF, versão: 2017, código MD-5:<br>B1C9B2B2544634075818C3825CAFE492 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

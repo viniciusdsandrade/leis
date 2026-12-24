@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71229/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71229/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71229"
-sha256_texto: "9491fd306c9ab9a015de70e142b2dfeb71f16ecff17c6a9c472adc06b3e7090d"
+sha256_texto: "1cfbbfbd5d8a4164b72c2a89ac69ea8eaa0c9fdbca84f0d8f548d56cd12e7fc2"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 1, de 27 de janeiro de 2016
@@ -27,7 +27,11 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das atribui�
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CAROLINE  			FERNANDES REGERT</p>  		</td>  		<td>  			<p>011.001.200-33</p>  		</td>  		<td>  			<p>11065.723806/2015-26</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JANAINA  			ELISABET FORELL</p>  		</td>  		<td>  			<p>673.374.900-97</p>  		</td>  		<td>  			<p>11065.723808/2015-15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AMANDA  			MORBACH</p>  		</td>  		<td>  			<p>020.107.970-43</p>  		</td>  		<td>  			<p>11065.723807/2015-71</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| CAROLINE FERNANDES REGERT | 011.001.200-33 | 11065.723806/2015-26 |
+| JANAINA ELISABET FORELL | 673.374.900-97 | 11065.723808/2015-15 |
+| AMANDA MORBACH | 020.107.970-43 | 11065.723807/2015-71 |
 
 Art. 2~~º~~ Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

@@ -25,13 +25,63 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 SUPLEMENTA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>46.324,70</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>46.324,70</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>41.724,70</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>41.724,70</p></td></tr><tr><td><p>6.3.1.1.01.03</p></td><td><p>Benefícios a Pessoal</p></td><td><p>41.724,70</p></td></tr><tr><td><p>6.3.1.1.01.01.010</p></td><td><p>Programa de Aliment. Ao Trabalhador - PAT</p></td><td><p>41.724,70</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>4.600,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>4.600,00</p></td></tr><tr><td><p>6.3.1.3.02.01.033</p></td><td><p>Serviços de Água e Esgoto</p></td><td><p>4.600,00</p></td></tr><tr><td><p>Total</p></td><td><p></p></td><td><p>46.324,70</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 46.324,70 |
+| 6.3.1 | Despesas Correntes | 46.324,70 |
+| 6.3.1.1 | Pessoal e Encargos | 41.724,70 |
+| 6.3.1.1.01 | Pessoal e Encargos | 41.724,70 |
+| 6.3.1.1.01.03 | Benefícios a Pessoal | 41.724,70 |
+| 6.3.1.1.01.01.010 | Programa de Aliment. Ao Trabalhador - PAT | 41.724,70 |
+| 6.3.1.3.02 | Serviços | 4.600,00 |
+| 6.3.1.3.02.01 | Serviços | 4.600,00 |
+| 6.3.1.3.02.01.033 | Serviços de Água e Esgoto | 4.600,00 |
+| Total |  | 46.324,70 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações:
 
 ANULA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>46.224,70</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>46.224,70</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>43.624,70</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>Material de Consumo</p></td><td><p>5.184,70</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>Material de Consumo</p></td><td><p>5.184,70</p></td></tr><tr><td><p>6.3.1.3.01.01.010</p></td><td><p>Materiais Elétricos e de telefonia</p></td><td><p>600,00</p></td></tr><tr><td><p>6.3.1.3.01.01.011</p></td><td><p>Materiais para Manut. De Bens Imóveis</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01.012</p></td><td><p>Materiais para Manut. De Bens Móveis</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01.013</p></td><td><p>Material de Copa e Cozinha</p></td><td><p>1.793,70</p></td></tr><tr><td><p>6.3.1.3.01.01.015</p></td><td><p>Gênero de Alimentação</p></td><td><p>91,00</p></td></tr><tr><td><p>6.3.1.3.01.01.016</p></td><td><p>Mat. De Higiene, Limpeza e Conservação</p></td><td><p>700,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>38.440,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>18.440,00</p></td></tr><tr><td><p>6.3.1.3.02.01.004</p></td><td><p>Serviços de Instrutores</p></td><td><p>3.800,00</p></td></tr><tr><td><p>6.3.1.3.02.01.008</p></td><td><p>Serv. De Limpeza, Conserv. E Jardinagem</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.018</p></td><td><p>Serviço de Divulgação Institucional</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.027</p></td><td><p>Locação de Bens Imóveis</p></td><td><p>4.140,00</p></td></tr><tr><td><p>6.3.1.3.02.01.045</p></td><td><p>Cópias e Microfilmagem de Documentos</p></td><td><p>2.500,00</p></td></tr><tr><td><p>6.3.1.3.02.01.047</p></td><td><p>Inscrições</p></td><td><p>5.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>Diárias</p></td><td><p>3.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03.001</p></td><td><p>Diárias - Funcionários</p></td><td><p>3.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>Passagens</p></td><td><p>17.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04.001</p></td><td><p>Passagens - Funcionários</p></td><td><p>8.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04.002</p></td><td><p>Passagens - Conselheiros</p></td><td><p>9.000,00</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>Tributárias e Contributivas</p></td><td><p>1.600,00</p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>Tributárias e Contributivas</p></td><td><p>1.600,00</p></td></tr><tr><td><p>6.3.1.6.01.01</p></td><td><p>Tributos</p></td><td><p>1.600,00</p></td></tr><tr><td><p>6.3.1.6.01.01.002</p></td><td><p>Impostos e Taxas</p></td><td><p>1.600,00</p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>Outras Despesas Correntes</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.9.01</p></td><td><p>Outras Despesas Correntes</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01</p></td><td><p>Demais Despesas Correntes</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01.002</p></td><td><p>Indenizações, Restituições e Reposições</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>Despesas de Capital</p></td><td><p>100,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p>100,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>100,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>100,00</p></td></tr><tr><td><p>6.3.2.1.03.01.004</p></td><td><p>Utensílios de Copas e Cozinha</p></td><td><p>100,00</p></td></tr><tr><td><p>Total</p></td><td><p></p></td><td><p>46.324,70</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 46.224,70 |
+| 6.3.1 | Despesas Correntes | 46.224,70 |
+| 6.3.1.3 | Uso de Bens e Serviços | 43.624,70 |
+| 6.3.1.3.01 | Material de Consumo | 5.184,70 |
+| 6.3.1.3.01.01 | Material de Consumo | 5.184,70 |
+| 6.3.1.3.01.01.010 | Materiais Elétricos e de telefonia | 600,00 |
+| 6.3.1.3.01.01.011 | Materiais para Manut. De Bens Imóveis | 1.000,00 |
+| 6.3.1.3.01.01.012 | Materiais para Manut. De Bens Móveis | 1.000,00 |
+| 6.3.1.3.01.01.013 | Material de Copa e Cozinha | 1.793,70 |
+| 6.3.1.3.01.01.015 | Gênero de Alimentação | 91,00 |
+| 6.3.1.3.01.01.016 | Mat. De Higiene, Limpeza e Conservação | 700,00 |
+| 6.3.1.3.02 | Serviços | 38.440,00 |
+| 6.3.1.3.02.01 | Serviços | 18.440,00 |
+| 6.3.1.3.02.01.004 | Serviços de Instrutores | 3.800,00 |
+| 6.3.1.3.02.01.008 | Serv. De Limpeza, Conserv. E Jardinagem | 2.000,00 |
+| 6.3.1.3.02.01.018 | Serviço de Divulgação Institucional | 1.000,00 |
+| 6.3.1.3.02.01.027 | Locação de Bens Imóveis | 4.140,00 |
+| 6.3.1.3.02.01.045 | Cópias e Microfilmagem de Documentos | 2.500,00 |
+| 6.3.1.3.02.01.047 | Inscrições | 5.000,00 |
+| 6.3.1.3.02.03 | Diárias | 3.000,00 |
+| 6.3.1.3.02.03.001 | Diárias - Funcionários | 3.000,00 |
+| 6.3.1.3.02.04 | Passagens | 17.000,00 |
+| 6.3.1.3.02.04.001 | Passagens - Funcionários | 8.000,00 |
+| 6.3.1.3.02.04.002 | Passagens - Conselheiros | 9.000,00 |
+| 6.3.1.6 | Tributárias e Contributivas | 1.600,00 |
+| 6.3.1.6.01 | Tributárias e Contributivas | 1.600,00 |
+| 6.3.1.6.01.01 | Tributos | 1.600,00 |
+| 6.3.1.6.01.01.002 | Impostos e Taxas | 1.600,00 |
+| 6.3.1.9 | Outras Despesas Correntes | 1.000,00 |
+| 6.3.1.9.01 | Outras Despesas Correntes | 1.000,00 |
+| 6.3.1.9.01.01 | Demais Despesas Correntes | 1.000,00 |
+| 6.3.1.9.01.01.002 | Indenizações, Restituições e Reposições | 1.000,00 |
+| 6.3.2 | Despesas de Capital | 100,00 |
+| 6.3.2.1 | Investimentos | 100,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 100,00 |
+| 6.3.2.1.03.01 | Equipamentos e Materiais Permanentes | 100,00 |
+| 6.3.2.1.03.01.004 | Utensílios de Copas e Cozinha | 100,00 |
+| Total |  | 46.324,70 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

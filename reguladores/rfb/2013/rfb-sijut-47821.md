@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47821/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47821/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47821"
-sha256_texto: "3b76a4a72686f2d8c399581085b81cdf4e467ca2ee80daf2be3608e6eb12253a"
+sha256_texto: "348051a3532ab3191852e064039e536a13aa3b3f2d51ae0fc423e797075f343e"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SAN nº 49, de 4 de novembro de 2013
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM SANTARÉM-PA, tendo em vista a compet
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme registrado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Nome Empresarial </p>    </td>    <td>    <p>Processo </p>    </td>    <td>    <p>Data do Efeito </p>    </td>   </tr>   <tr>    <td>    <p>05.015.755/0001-83 </p>    </td>    <td>    <p>HOSPITAL DOM BOSCO LTDA -    EPP </p>    </td>    <td>    <p>10215.720.252/2010-77 </p>    </td>    <td>    <p>01/12/2013 </p>    </td>   </tr>  </table>
+| CNPJ | Nome Empresarial | Processo | Data do Efeito |
+| --- | --- | --- | --- |
+| 05.015.755/0001-83 | HOSPITAL DOM BOSCO LTDA - EPP | 10215.720.252/2010-77 | 01/12/2013 |
 
 **Art. 2º** A exclusão deve-se ao fato de que foi caracterizada a incidência na hipótese prevista no art. 5º, III da Lei nº 9.964, de 10 de abril de 2000 (constatação, caracterizada por lançamento de ofício, de débito correspondente a tributo ou contribuição abrangidos pelo Refis e não incluídos na confissão a que se refere o inciso I do caput do art. 3º, salvo se integralmente pago no prazo de trinta dias, contado da ciência do lançamento ou da decisão definitiva na esfera administrativa ou judicial). Tal ocorrência consta detalhada nos autos do processo acima discriminado.
 

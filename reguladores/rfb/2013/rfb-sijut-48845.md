@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48845/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48845/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48845"
-sha256_texto: "e6a2a704d8e63f52a2b123bb54c13519e705fe54a01ce32dea19a339b95e196b"
+sha256_texto: "298a4c8cf936f65e8bba06fc6cae3c1398db51201db5d685ba543e81d3f88f73"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 44, de 19 de dezembro de 2013
@@ -25,11 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das atribui�
 
 **Art. 1º** Incluídas no Registro de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>VANESSA    ESTRASULAS FRIEDRICH</p>    </td>    <td>    <p>832.926.750-49</p>    </td>    <td>    <p>11065.722960/2013-19</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| VANESSA ESTRASULAS FRIEDRICH | 832.926.750-49 | 11065.722960/2013-19 |
 
 **Art. 2º** Cancelada a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, das seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>VANESSA    ESTRASULAS FRIEDRICH</p>    </td>    <td>    <p>832.926.750-49</p>    </td>    <td>    <p>11065.722960/2013-19</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| VANESSA ESTRASULAS FRIEDRICH | 832.926.750-49 | 11065.722960/2013-19 |
 
 **Art. 3º** Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

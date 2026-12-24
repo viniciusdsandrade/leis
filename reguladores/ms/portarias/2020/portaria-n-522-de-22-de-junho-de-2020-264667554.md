@@ -37,7 +37,9 @@ FÍGADO: 24.09
 
 PARAÍBA
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 02 17 PB 03</p></td></tr><tr><td><p>IX - membro: Raphael Camerini Maciel, cirurgião geral, CRM 12946.</p></td></tr></table>
+Nº do SNT 1 02 17 PB 03
+
+IX - membro: Raphael Camerini Maciel, cirurgião geral, CRM 12946.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 3° da Portaria nº 1.158/SAES/MS, de 7 de outubro de 2019, publicada no Diário Oficial da União nº 197, de 10 de outubro de 2019, Seção 1, página 108, o membro a seguir:
 
@@ -45,7 +47,9 @@ CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 19 DF 10</p></td></tr><tr><td><p>III - membro: Jeová Alves Soares Júnior, oftalmologista, CRM 20897.</p></td></tr></table>
+Nº do SNT 1 11 19 DF 10
+
+III - membro: Jeová Alves Soares Júnior, oftalmologista, CRM 20897.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 12 da Portaria nº 637/SAS/MS, de 28 de maio de 2019, publicada no Diário Oficial da União nº 104, de 31 de maio de 2019, Seção 1, páginas 62 e 63, o membro a seguir:
 
@@ -53,7 +57,9 @@ FÍGADO: 24.09
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 02 11 MG 17</p></td></tr><tr><td><p>XV - membro: João Bernardo Sancio Rocha Rodrigues, cirurgião geral e do aparelho digestivo, CRM 62443.</p></td></tr></table>
+Nº do SNT 1 02 11 MG 17
+
+XV - membro: João Bernardo Sancio Rocha Rodrigues, cirurgião geral e do aparelho digestivo, CRM 62443.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

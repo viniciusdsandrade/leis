@@ -35,11 +35,15 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica desabilitado, como Unidade de Assistência de Alta Complexidade em Nefrologia (código 15.01), o estabelecimento de saúde descrito a seguir:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>57.722.118/0001-40</p></td><td><p>2082187</p></td><td><p>HOSPITAL DAS CLINICAS FAEPA RIBEIRAO PRETO/ FUNDACAO DE APOIO AO ENSINO PESQUISA E ASSISTENCIA HCFMRP/ RIBEIRAO PRETO / SP</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 57.722.118/0001-40 | 2082187 | HOSPITAL DAS CLINICAS FAEPA RIBEIRAO PRETO/ FUNDACAO DE APOIO AO ENSINO PESQUISA E ASSISTENCIA HCFMRP/ RIBEIRAO PRETO / SP |
 
 **Art. 2º** Fica habilitado, como Unidade Especializada em DRC com TRS/Diálise tipo IV com hemodiálise e como Unidade Especializada em DRC com TRS/Diálise tipo IV com diálise peritoneal (códigos 15.13 e 15.14), o estabelecimento de saúde descrito a seguir:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>57.722.118/0001-40</p></td><td><p>2082187</p></td><td><p>HOSPITAL DAS CLINICAS FAEPA RIBEIRAO PRETO/ FUNDACAO DE APOIO AO ENSINO PESQUISA E ASSISTENCIA HCFMRP/ RIBEIRAO PRETO / SP</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 57.722.118/0001-40 | 2082187 | HOSPITAL DAS CLINICAS FAEPA RIBEIRAO PRETO/ FUNDACAO DE APOIO AO ENSINO PESQUISA E ASSISTENCIA HCFMRP/ RIBEIRAO PRETO / SP |
 
 **Art. 3º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação-FAEC no montante anual de R$ 587.813,88 (quinhentos e oitenta e sete mil e oitocentos e treze reais e oitenta e oito centavos), ao Estado de São Paulo, destinado ao custeio da Nefrologia.
 

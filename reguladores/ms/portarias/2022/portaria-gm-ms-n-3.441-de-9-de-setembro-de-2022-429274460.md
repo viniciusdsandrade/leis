@@ -57,8 +57,19 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Resolução</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 033/2022 - CIB/AP, de 12 de agosto de 2022</p></td>     </tr>    </tbody>   </table>
+| UF | Resolução |
+| --- | --- |
+| AP | Resolução nº 033/2022 - CIB/AP, de 12 de agosto de 2022 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código IBGE</p></td>      <td rowspan="1" colspan="1"><p>Municípios</p></td>      <td rowspan="1" colspan="1"><p>Valor Anual</p></td>      <td rowspan="1" colspan="1"><p>Valor Mensal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>160027</p></td>      <td rowspan="1" colspan="1"><p>Laranjal do Jari</p></td>      <td rowspan="1" colspan="1"><p>120.000,00</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>160030</p></td>      <td rowspan="1" colspan="1"><p>Macapá</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>      <td rowspan="1" colspan="1"><p>16.666,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>160050</p></td>      <td rowspan="1" colspan="1"><p>Oiapoque</p></td>      <td rowspan="1" colspan="1"><p>120.000,00</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>160060</p></td>      <td rowspan="1" colspan="1"><p>Santana</p></td>      <td rowspan="1" colspan="1"><p>140.000,00</p></td>      <td rowspan="1" colspan="1"><p>11.666,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>160000</p></td>      <td rowspan="1" colspan="1"><p>SES - Amapá</p></td>      <td rowspan="1" colspan="1"><p>420.000,00</p></td>      <td rowspan="1" colspan="1"><p>35.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>83.333,33</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Código IBGE</td><td>Municípios</td><td>Valor Anual</td><td>Valor Mensal</td></tr>
+<tr><td>160027</td><td>Laranjal do Jari</td><td>120.000,00</td><td>10.000,00</td></tr>
+<tr><td>160030</td><td>Macapá</td><td>200.000,00</td><td>16.666,66</td></tr>
+<tr><td>160050</td><td>Oiapoque</td><td>120.000,00</td><td>10.000,00</td></tr>
+<tr><td>160060</td><td>Santana</td><td>140.000,00</td><td>11.666,66</td></tr>
+<tr><td>160000</td><td>SES - Amapá</td><td>420.000,00</td><td>35.000,00</td></tr>
+<tr><td colspan="2">Total</td><td>1.000.000,00</td><td>83.333,33</td></tr>
+</table>

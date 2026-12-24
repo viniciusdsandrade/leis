@@ -55,8 +55,13 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — Unidades de Apoio das ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Unidade de Apoio</p></td><td><p>Número de Unidade de Apoio</p></td></tr><tr><td><p>AM</p></td><td><p>1300409</p></td><td><p>Barcelos</p></td><td><p>0000007358</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Unidade de Apoio | Número de Unidade de Apoio |
+| --- | --- | --- | --- | --- | --- |
+| AM | 1300409 | Barcelos | 0000007358 | - | 2 |
 
 ## ANEXO II — Número de profissionais acrescidos à composição mínima das ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1300409</p></td><td><p>Barcelos</p></td><td><p>0000007358</p></td><td><p>-</p></td><td><p>6</p></td><td><p>7</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1302207</p></td><td><p>Juruá</p></td><td><p>0001627082</p></td><td><p>6</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| UF | IBGE | Município | INE | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1300409 | Barcelos | 0000007358 | - | 6 | 7 | - | - |
+| AM | 1302207 | Juruá | 0001627082 | 6 | - | - | - | - |

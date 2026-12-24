@@ -31,8 +31,22 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>FISTEL: 08008001500 - Canal: 232</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>FISTEL: 50416256708 - Canal: 226</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>VTV COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>SKC COMUNICAÇÃO E EVENTOS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>SISTEMA ALELUIA DE COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESISTENTE</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>DESISTENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INABILITADA</p></td>      <td rowspan="1" colspan="1"><p>L DE J DOS SANTOS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>INABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° LUGAR (EMPATE) | RÁDIO MIRANTE LTDA. | HABILITADA |
+| 1° LUGAR (EMPATE) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>FISTEL: 08008001500 - Canal: 232 | HABILITADA |
+| 1° LUGAR (EMPATE) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>FISTEL: 50416256708 - Canal: 226 | HABILITADA |
+| 4° LUGAR | VTV COMUNICAÇÃO LTDA. | HABILITADA |
+| 5° LUGAR | SKC COMUNICAÇÃO E EVENTOS LTDA. | HABILITADA |
+| 6° LUGAR (EMPATE) | AURORA FM LTDA. | HABILITADA |
+| 6° LUGAR (EMPATE) | SISTEMA ALELUIA DE COMUNICAÇÃO LTDA. | HABILITADA |
+| DESISTENTE | RÁDIO CURIMÃ LTDA. | DESISTENTE |
+| INABILITADA | L DE J DOS SANTOS LTDA. | INABILITADA |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 282/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.008619/2020-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO MIRANTE LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 282/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.008619/2020-93 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO MIRANTE LTDA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

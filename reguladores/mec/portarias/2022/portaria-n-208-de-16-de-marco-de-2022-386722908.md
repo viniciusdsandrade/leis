@@ -25,10 +25,30 @@ Retificar a Portaria Nº 62, de 07 de fevereiro de 2022, publicada no D.O.U. de 
 
 Onde se lê: (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Engenharia Mecânica/Térmicas e Fluidos</p><p>Processo Principal: 23007.000027561/2021-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nível:</p><p>Assistente A</p></td>      <td rowspan="1" colspan="1"><p>Regime:</p><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Centro:</p><p>CETEC</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="4"><p>RICARDO SOARES GOMES</p></td>      <td rowspan="1" colspan="1"><p>23007.00027563/2021-48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(...)</p></td>      <td rowspan="1" colspan="4"><p>(...)</p></td>      <td rowspan="1" colspan="1"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Matemática/Matemática e Estatística</p><p>Processo principal: 23007.000027598/2021-73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nível:</p><p>Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime:</p><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Centro:</p><p>CETEC</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="4"><p>GIVANILDO DONIZETE DE MELO</p></td>      <td rowspan="1" colspan="1"><p>23007.00027602/2021-62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(...)</p></td>      <td rowspan="1" colspan="4"><p>(...)</p></td>      <td rowspan="1" colspan="1"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Engenharia Mecânica/Térmicas e Fluidos<br>Processo Principal: 23007.000027561/2021-05</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Nível:<br>Assistente A</td><td>Regime:<br>DE</td><td>Centro:<br>CETEC</td><td>Processo</td></tr>
+<tr><td>1º Lugar</td><td colspan="4">RICARDO SOARES GOMES</td><td>23007.00027563/2021-48</td></tr>
+<tr><td>(...)</td><td colspan="4">(...)</td><td>(...)</td></tr>
+<tr><td colspan="6">Matemática/Matemática e Estatística<br>Processo principal: 23007.000027598/2021-73</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Nível:<br>Adjunto A</td><td>Regime:<br>DE</td><td>Centro:<br>CETEC</td><td>Processo</td></tr>
+<tr><td>1º Lugar</td><td colspan="4">GIVANILDO DONIZETE DE MELO</td><td>23007.00027602/2021-62</td></tr>
+<tr><td>(...)</td><td colspan="4">(...)</td><td>(...)</td></tr>
+</table>
 
 Leia-se: (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Engenharia Mecânica/Térmicas e Fluidos</p><p>Processo Principal: 23007.000027561/2021-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nível:</p><p>Assistente A</p></td>      <td rowspan="1" colspan="1"><p>Regime</p><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Centro:</p><p>CETEC</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="4"><p>RICARDO SOARES GOMEZ</p></td>      <td rowspan="1" colspan="1"><p>23007.00027563/2021-48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(...)</p></td>      <td rowspan="1" colspan="4"><p>(...)</p></td>      <td rowspan="1" colspan="1"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Matemática/Matemática e Estatística</p><p>Processo principal: 23007.000027598/2021-73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nível:</p><p>Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime:</p><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Centro:</p><p>CETEC</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="4"><p>GIVANILDO DONIZETI DE MELO</p></td>      <td rowspan="1" colspan="1"><p>23007.00027602/2021-62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(...)</p></td>      <td rowspan="1" colspan="4"><p>(...)</p></td>      <td rowspan="1" colspan="1"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Engenharia Mecânica/Térmicas e Fluidos<br>Processo Principal: 23007.000027561/2021-05</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Nível:<br>Assistente A</td><td>Regime<br>DE</td><td>Centro:<br>CETEC</td><td>Processo</td></tr>
+<tr><td>1º Lugar</td><td colspan="4">RICARDO SOARES GOMEZ</td><td>23007.00027563/2021-48</td></tr>
+<tr><td>(...)</td><td colspan="4">(...)</td><td>(...)</td></tr>
+<tr><td colspan="6">Matemática/Matemática e Estatística<br>Processo principal: 23007.000027598/2021-73</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Nível:<br>Adjunto A</td><td>Regime:<br>DE</td><td>Centro:<br>CETEC</td><td>Processo</td></tr>
+<tr><td>1º Lugar</td><td colspan="4">GIVANILDO DONIZETI DE MELO</td><td>23007.00027602/2021-62</td></tr>
+<tr><td>(...)</td><td colspan="4">(...)</td><td>(...)</td></tr>
+</table>
 
 Fábio Josué Souza dos Santos

@@ -31,7 +31,10 @@ Classe/Nível: D I/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>SARA FARIAS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>9,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JANAINA JENIFER DE SALES</p></td>      <td rowspan="1" colspan="1"><p>7,66</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | SARA FARIAS DA SILVA | 9,05 |
+| 2º | JANAINA JENIFER DE SALES | 7,66 |
 
 Lista de Pessoas com Deficiência:
 

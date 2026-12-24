@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55735/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55735/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55735"
-sha256_texto: "f11a70bb1d4c990f91be34773828e05172986ffd9daaa581c91c44e6f118d57f"
+sha256_texto: "4b0e8263ba65d5bac5a6854aa96dcf6c99bfa70dfde47d5d4455419d92f58d33"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 54, de 29 de agosto de 2014
@@ -27,11 +27,17 @@ O Delegado da Receita Federal do Brasil em Piracicaba, no uso da atribuição qu
 
 **Artigo 2º** – A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais serão remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Descrição  				do Produto</p>  			</td>  			<td>  				<p>Código/TIPI</p>  			</td>  			<td>  				<p>Alíquota</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cartucho  				p/sabões de toucador</p>  			</td>  			<td>  				<p>4819.20.00</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cartucho  				p/sabões de toucador</p>  			</td>  			<td>  				<p>4819.40.00</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Separador  				Bula</p>  			</td>  			<td>  				<p>4819.20.00</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  	</table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| Cartucho p/sabões de toucador | 4819.20.00 | 15% |
+| Cartucho p/sabões de toucador | 4819.40.00 | 15% |
+| Separador Bula | 4819.20.00 | 15% |
 
 **Artigo 3º** – Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizado para a industrialização do produto a seguir relacionado:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Descrição  				do Produto</p>  			</td>  			<td>  				<p>Finalidade</p>  			</td>  			<td>  				<p>Código/TIPI</p>  			</td>  			<td>  				<p>Alíquota</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Estojo  				sabões toucador em barra</p>  			</td>  			<td>  				<p>Industrialização</p>  			</td>  			<td>  				<p>3401.11.90  				EX 01</p>  			</td>  			<td>  				<p>0%</p>  			</td>  		</tr>  	</table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Estojo sabões toucador em barra | Industrialização | 3401.11.90 EX 01 | 0% |
 
 **Artigo 4º** - Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

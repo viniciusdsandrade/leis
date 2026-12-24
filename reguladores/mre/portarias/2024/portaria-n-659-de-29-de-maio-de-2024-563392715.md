@@ -21,6 +21,8 @@ A SECRETÁRIA-GERAL DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art. 
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto nº 5.978, de 44 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Missão</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raony Kambará Rocha Osório</p></td>      <td rowspan="1" colspan="1"><p>Cabo da Polícia Militar do Estado de Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>Missão de paz na Somália</p></td>      <td rowspan="1" colspan="1"><p>Polícia Militar do Estado de Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>09/05/2025</p></td>     </tr>    </tbody>   </table>
+| Nome | Cargo | Missão | Orgão | Validade do passaporte |
+| --- | --- | --- | --- | --- |
+| Raony Kambará Rocha Osório | Cabo da Polícia Militar do Estado de Santa Catarina | Missão de paz na Somália | Polícia Militar do Estado de Santa Catarina | 09/05/2025 |
 
 MARIA LAURA DA ROCHA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70427/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70427/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70427"
-sha256_texto: "19ae3a0d0602cdbf5cc5367fc5c22f582f4705cdc30392c530d7cbde33bc7b0f"
+sha256_texto: "fa12bb2ace6e6320c084ed2d7126c8d0a40e4a8894037c1cbe9b0e51e918d49a"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 19, de 16 de dezembro de 2015
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANDRÉ  			LUIZ DE FREITAS</p>  		</td>  		<td>  			<p>098.540.339-02</p>  		</td>  		<td>  			<p>10909.722332/2015-63</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JACKELYNE  			DA SILVA GUANDALIM</p>  		</td>  		<td>  			<p>018.309.401-80</p>  		</td>  		<td>  			<p>10909.722496/2015-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THIAGO  			AMÉRICO SAGÁS</p>  		</td>  		<td>  			<p>082.650.579-11</p>  		</td>  		<td>  			<p>10909.721817/2015-30</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| ANDRÉ LUIZ DE FREITAS | 098.540.339-02 | 10909.722332/2015-63 |
+| JACKELYNE DA SILVA GUANDALIM | 018.309.401-80 | 10909.722496/2015-91 |
+| THIAGO AMÉRICO SAGÁS | 082.650.579-11 | 10909.721817/2015-30 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados, também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

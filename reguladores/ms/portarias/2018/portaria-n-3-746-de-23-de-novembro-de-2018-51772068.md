@@ -61,4 +61,8 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RJ</p></td><td><p>NITEROI</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE NITEROI</p></td><td><p>11249035000118008</p></td><td><p>249.600,00</p></td><td><p>0000</p></td><td><p>10302201520R40001</p></td></tr><tr><td><p>RJ</p></td><td><p>RIO DE JANEIRO</p></td><td><p>FUNDO ESTADUAL DE SAUDE FES</p></td><td><p>35949791000118012</p></td><td><p>249.960,00</p></td><td><p>0000</p></td><td><p>10302201520R40001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>2 PROPOSTA(S)</p></td><td><p>499.560,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| RJ | NITEROI | FUNDO MUNICIPAL DE SAUDE DE NITEROI | 11249035000118008 | 249.600,00 | 0000 | 10302201520R40001 |
+| RJ | RIO DE JANEIRO | FUNDO ESTADUAL DE SAUDE FES | 35949791000118012 | 249.960,00 | 0000 | 10302201520R40001 |
+|  |  | TOTAL | 2 PROPOSTA(S) | 499.560,00 |  |  |

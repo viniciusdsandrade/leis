@@ -27,28 +27,43 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Smart Sistemas Ltda</p> <p>Av Capitao Pedro Fernandes, 1200, Urussanguinha</p> <p>Araranguá/SC</p> <p>CEP: 88.905-010</p> </td> <td> <p>06.079.307/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0302018</p> <p>Nome: SMART SIGA</p> <p>Versão: 18.060.01</p> <p>Código MD5: 8c9df0b7f21a85f91554628358e01d72 SigaPDVPAF</p> <p>Data do término da análise: 09/08/2018</p> </td> </tr><tr><td> <p>Ideall Desenvolvimento de Software Ltda</p> <p>Rua Governador Jorge Lacerda, 1333, Centro</p> <p>Braço do Norte/SC</p> <p>CEP: 88.750-000</p> </td> <td> <p>17.961.567/0001-27</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0312018</p> <p>Nome: IDEALL PAF</p> <p>Versão: 3.06</p> <p>Código MD5: a4e1f128f935211a4a1698903cbf5249 eq015.VD7</p> <p>Data do término da análise: 15/08/2018</p> </td> </tr><tr><td> <p>Time Informatica Ltda ME</p> <p>R Antônio Candido de Figueiredo, 155, Vila Nova</p> <p>Blumenau/SC</p> <p>CEP: 89.035-310</p> </td> <td> <p>00.562.734/0001-64</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0322018</p> <p>Nome: TBYTE</p> <p>Versão: 2020</p> <p>Código MD5: 3ca05e65897a5b80b6b762b1ffd77589 tbyte</p> <p>Data do término da análise: 16/08/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Smart Sistemas Ltda<br>Av Capitao Pedro Fernandes, 1200, Urussanguinha<br>Araranguá/SC<br>CEP: 88.905-010 | 06.079.307/0001-06 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0302018<br>Nome: SMART SIGA<br>Versão: 18.060.01<br>Código MD5: 8c9df0b7f21a85f91554628358e01d72 SigaPDVPAF<br>Data do término da análise: 09/08/2018 |
+| Ideall Desenvolvimento de Software Ltda<br>Rua Governador Jorge Lacerda, 1333, Centro<br>Braço do Norte/SC<br>CEP: 88.750-000 | 17.961.567/0001-27 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0312018<br>Nome: IDEALL PAF<br>Versão: 3.06<br>Código MD5: a4e1f128f935211a4a1698903cbf5249 eq015.VD7<br>Data do término da análise: 15/08/2018 |
+| Time Informatica Ltda ME<br>R Antônio Candido de Figueiredo, 155, Vila Nova<br>Blumenau/SC<br>CEP: 89.035-310 | 00.562.734/0001-64 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0322018<br>Nome: TBYTE<br>Versão: 2020<br>Código MD5: 3ca05e65897a5b80b6b762b1ffd77589 tbyte<br>Data do término da análise: 16/08/2018 |
 
 b) FUNDAÇÃO VISCONDE DE CAIRU - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Softsa Sistemas de Informação Ltda</p> <p>Rua Toshinobu Katayama, 1774, Vila Planauto</p> <p>Dourados/MS</p> <p>CEP: 79.806-030</p> </td> <td> <p>09.245.842/0001-88</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0062018</p> <p>Nome: PDV S/A</p> <p>Versão: 3.0</p> <p>Código MD5: 74bc16c8695c17786b090acff7b41342 PDVSA</p> <p>Data do término da análise: 10/08/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Softsa Sistemas de Informação Ltda<br>Rua Toshinobu Katayama, 1774, Vila Planauto<br>Dourados/MS<br>CEP: 79.806-030 | 09.245.842/0001-88 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0062018<br>Nome: PDV S/A<br>Versão: 3.0<br>Código MD5: 74bc16c8695c17786b090acff7b41342 PDVSA<br>Data do término da análise: 10/08/2018 |
 
 c) Instituto Filadélfia de Londrina – UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>JETPDV Soluções Ltda - ME</p> <p>Rua Tamioi, 900, Centro</p> <p>Pato Branco/PR</p> <p>CEP: 85.501-054</p> </td> <td> <p>23.417.308/0001-32</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0172018</p> <p>Nome: JETPDV</p> <p>Versão: 2.12t</p> <p>Código MD5: 941DC4D4EC3A4A08D97CCDBA68AEBCE6</p> <p>Data do término da análise: 09/08/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JETPDV Soluções Ltda - ME<br>Rua Tamioi, 900, Centro<br>Pato Branco/PR<br>CEP: 85.501-054 | 23.417.308/0001-32 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0172018<br>Nome: JETPDV<br>Versão: 2.12t<br>Código MD5: 941DC4D4EC3A4A08D97CCDBA68AEBCE6<br>Data do término da análise: 09/08/2018 |
 
 II - Constatado “não conformidade”:
 
 a) Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Agnaldo Botelho Cardoso Eireli ME</p> <p>Av. Selim José de Sales, 1.548, 2º Andar, Sala 101-104, Canaã</p> <p>Ipatinga/MG</p> <p>CEP: 35.164-506</p> </td> <td> <p>02.695.980/0001-10</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0512018</p> <p>Nome: Digifarma</p> <p>Versão: 7.8.0.0</p> <p>Código MD5: AEF8BAD933761A08765D9C3888D915CD * DIGIFARMA</p> <p>Data do término da análise: 31/07/2018</p> </td> </tr><tr><td> <p>Kuiper Informática Eireli – EPP Rua Tobias Barreto, 994, Alto da Mooca</p> <p>São Paulo/SP</p> <p>CEP: 03.176-001</p> </td> <td> <p>27.484.198/0001-82</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0522018</p> <p>Nome: Sistema Kuiper</p> <p>Versão: 1.0</p> <p>Código MD5: AE2A356B8FB04E8C7680FAA23B154B17 *PDV</p> <p>Data do término da análise: 02/08/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Agnaldo Botelho Cardoso Eireli ME<br>Av. Selim José de Sales, 1.548, 2º Andar, Sala 101-104, Canaã<br>Ipatinga/MG<br>CEP: 35.164-506 | 02.695.980/0001-10 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0512018<br>Nome: Digifarma<br>Versão: 7.8.0.0<br>Código MD5: AEF8BAD933761A08765D9C3888D915CD \* DIGIFARMA<br>Data do término da análise: 31/07/2018 |
+| Kuiper Informática Eireli – EPP Rua Tobias Barreto, 994, Alto da Mooca<br>São Paulo/SP<br>CEP: 03.176-001 | 27.484.198/0001-82 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0522018<br>Nome: Sistema Kuiper<br>Versão: 1.0<br>Código MD5: AE2A356B8FB04E8C7680FAA23B154B17 \*PDV<br>Data do término da análise: 02/08/2018 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>H&amp;S Hardware e Software Ltda Rua Pio XII 464-D, Centro</p> <p>Chapecó /SC</p> <p>CEP: 89.801-010</p> <p> </p> </td> <td> <p>79.821.559/0001-32</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO2942018</p> <p>Nome: HSPDV<br> Versão: 8.08.18<br> Código MD5: 4FB042E21324FC8EE79C8B80F3A61AE3</p> <p>Data do término da análise: 15/08/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| H&amp;S Hardware e Software Ltda Rua Pio XII 464-D, Centro<br>Chapecó /SC<br>CEP: 89.801-010 | 79.821.559/0001-32 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO2942018<br>Nome: HSPDV<br>Versão: 8.08.18<br>Código MD5: 4FB042E21324FC8EE79C8B80F3A61AE3<br>Data do término da análise: 15/08/2018 |
 
 c) Pontifícia Universidade Católica do Rio Grande do Sul – PUC/RS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Cervantes – Tecnologia Ltda – ME</p> <p>Rua Coronel Pacheco, 101, Sala 3 e 4</p> <p>Torres/RS</p> <p>CEP: 95.560-000</p> <p> </p> </td> <td> <p>08.833.101/0001-55</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0152018</p> <p>Nome: Link PAF<br> Versão: 1.0.0.390<br> Código MD5: cef9a274def0f7eac8e235c38ee3fc4d *Link Paf</p> <p>Data do término da análise: 09/08/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Cervantes – Tecnologia Ltda – ME<br>Rua Coronel Pacheco, 101, Sala 3 e 4<br>Torres/RS<br>CEP: 95.560-000 | 08.833.101/0001-55 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0152018<br>Nome: Link PAF<br>Versão: 1.0.0.390<br>Código MD5: cef9a274def0f7eac8e235c38ee3fc4d \*Link Paf<br>Data do término da análise: 09/08/2018 |
 
 BRUNO PESSANHA NEGRIS

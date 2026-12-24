@@ -45,4 +45,6 @@ SERGIO YOSHIMASA OKANE
 
 Santa Catarina
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Deliberação CIB/SC</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Número de Cadastros de DVMO/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 001/2022</p></td>      <td rowspan="1" colspan="1"><p>Florianópolis/SC</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>Centro de Hematologia e Hemoterapia de Santa Catarina - HEMOSC CNES 4059956</p></td>      <td rowspan="1" colspan="1"><p>5.539</p></td>     </tr>    </tbody>   </table>
+| Deliberação CIB/SC | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 001/2022 | Florianópolis/SC | Estadual | Centro de Hematologia e Hemoterapia de Santa Catarina - HEMOSC CNES 4059956 | 5.539 |

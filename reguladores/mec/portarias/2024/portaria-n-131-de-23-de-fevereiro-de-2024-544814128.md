@@ -21,10 +21,34 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar os resultados dos Concursos Públicos para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 02/2023, publicado no Diário Oficial da União de 29/09/2023, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Terapia ocupacional na infância e adolescência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.001708/2024-02</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord. Classif. Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Aline Silva de Moura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Isis Daniella Carvalho Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>João Gabriel Trajano Dantas</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Faculdade de Medicina |
+| --- | --- |
+| Departamento: Saúde da Família | Área de Conhecimento: Terapia ocupacional na infância e adolescência |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente A / A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.001708/2024-02 | Vagas: 1 |
+| Ord. Classif. Geral | Nome: |
+| 1º | Aline Silva de Moura |
+| 2º | Isis Daniella Carvalho Silva |
+| 3º | João Gabriel Trajano Dantas |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Terapia ocupacional na reabilitação física do adulto e do idoso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.001711/2024-18</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord. Classif. Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Mattos Vogler</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Faculdade de Medicina |
+| --- | --- |
+| Departamento: Saúde da Família | Área de Conhecimento: Terapia ocupacional na reabilitação física do adulto e do idoso |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente A / A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.001711/2024-18 | Vagas: 2 |
+| Ord. Classif. Geral | Nome: |
+| 1º | Fernanda Mattos Vogler |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Terapia ocupacional, saúde e trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.001725/2024-31</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord. Classif. Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Andréa Garboggini Melo Andrade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Ana Marcia Duarte Nunes Nascimento</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Faculdade de Medicina |
+| --- | --- |
+| Departamento: Saúde da Família | Área de Conhecimento: Terapia ocupacional, saúde e trabalho |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente A / A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.001725/2024-31 | Vagas: 1 |
+| Ord. Classif. Geral | Nome: |
+| 1º | Andréa Garboggini Melo Andrade |
+| 2º | Ana Marcia Duarte Nunes Nascimento |
 
 Jeilson Barreto Andrade

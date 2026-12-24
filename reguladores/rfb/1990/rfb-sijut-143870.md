@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143870
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143870/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143870"
-sha256_texto: "cf761e514676427fb599616a54ba091ea5eb8582982c70614ac3fe2494c3ea60"
+sha256_texto: "e8636d755d8f1d13ab729f9b066f4d7efb2b69fef495bb73abfb89818b89f103"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 125, de 6 de julho de 1990
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO EM EXERCÍCIO, no uso de suas atribuiç
 
 DECLARA que o valor do BTN Fiscal, no período de 03 a 09 de julho de 1990, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>03.07.90</p>    </td>    <td>    <p>48,4072</p>    </td>   </tr>   <tr>    <td>    <p>04.07.90</p>    </td>    <td>    <p>48,6095</p>    </td>   </tr>   <tr>    <td>    <p>05.07.90</p>    </td>    <td>    <p>48,8127</p>    </td>   </tr>   <tr>    <td>    <p>06.07.90</p>    </td>    <td>    <p>49,0167</p>    </td>   </tr>   <tr>    <td>    <p>07.07.90</p>    </td>    <td>    <p>49,2216</p>    </td>   </tr>   <tr>    <td>    <p>08.07.90</p>    </td>    <td>    <p>49,2216</p>    </td>   </tr>   <tr>    <td>    <p>09.07.90</p>    </td>    <td>    <p>49,2216</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 03.07.90 | 48,4072 |
+| 04.07.90 | 48,6095 |
+| 05.07.90 | 48,8127 |
+| 06.07.90 | 49,0167 |
+| 07.07.90 | 49,2216 |
+| 08.07.90 | 49,2216 |
+| 09.07.90 | 49,2216 |
 
 HEITOR TEIXEIRA DE ARGÔLO
 

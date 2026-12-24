@@ -39,4 +39,11 @@ MINISTÉRIO DA INFRAESTRUTURA
 
 PERÍODO: 2 DE JANEIRO DE 2020 A 1º DE JANEIRO DE 2021.
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DA META</p></td><td><p>INDICADOR</p></td><td><p>FÓRMULA DE CÁLCULO</p></td><td><p>UNIDADE DE MEDIDA</p></td><td><p>META PREVISTA</p></td></tr><tr><td><p>Execução de 40 (quarenta) obras no modal rodoviário.</p></td><td><p>Empenho Realizado</p></td><td><p>Porcentagem do limite orçamentário disponibilizado empenhado.</p></td><td><p>percentual</p></td><td><p>50</p></td></tr><tr><td><p>Execução de 3 (três) obras no modal aquaviário.</p></td><td><p>Empenho Realizado</p></td><td><p>Porcentagem do limite orçamentário disponibilizado empenhado.</p></td><td><p>percentual</p></td><td><p>50</p></td></tr><tr><td><p>Execução de 10 (dez) obras no modal aeroviário.</p></td><td><p>Empenho Realizado</p></td><td><p>Porcentagem do limite orçamentário disponibilizado empenhado.</p></td><td><p>percentual</p></td><td><p>50</p></td></tr><tr><td><p>Realização de 9 (nove) arrendamentos no modal aquaviário</p></td><td><p>Leilão realizado</p></td><td><p>Nº de Leilões realizados</p></td><td><p>percentual</p></td><td><p>44,50</p></td></tr><tr><td><p>Realização de 7 (sete) concessões no modal rodoviário</p></td><td><p>Leilão realizado</p></td><td><p>Nº de Leilões realizados</p></td><td><p>percentual</p></td><td><p>42,85</p></td></tr><tr><td><p>Realização de 6 (seis) concessões no modal ferroviário</p></td><td><p>Leilão realizado</p></td><td><p>Nº de Leilões realizados</p></td><td><p>percentual</p></td><td><p>50</p></td></tr></table>
+| DESCRIÇÃO DA META | INDICADOR | FÓRMULA DE CÁLCULO | UNIDADE DE MEDIDA | META PREVISTA |
+| --- | --- | --- | --- | --- |
+| Execução de 40 (quarenta) obras no modal rodoviário. | Empenho Realizado | Porcentagem do limite orçamentário disponibilizado empenhado. | percentual | 50 |
+| Execução de 3 (três) obras no modal aquaviário. | Empenho Realizado | Porcentagem do limite orçamentário disponibilizado empenhado. | percentual | 50 |
+| Execução de 10 (dez) obras no modal aeroviário. | Empenho Realizado | Porcentagem do limite orçamentário disponibilizado empenhado. | percentual | 50 |
+| Realização de 9 (nove) arrendamentos no modal aquaviário | Leilão realizado | Nº de Leilões realizados | percentual | 44,50 |
+| Realização de 7 (sete) concessões no modal rodoviário | Leilão realizado | Nº de Leilões realizados | percentual | 42,85 |
+| Realização de 6 (seis) concessões no modal ferroviário | Leilão realizado | Nº de Leilões realizados | percentual | 50 |

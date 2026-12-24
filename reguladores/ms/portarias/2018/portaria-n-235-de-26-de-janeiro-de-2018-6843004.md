@@ -27,11 +27,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica excluído o número de leitos das Unidades de Terapia Intensiva Neonatal - UTIN, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td><td><p>Proposta SAIPS</p></td></tr><tr><td><p>2662914</p></td><td><p>Hospital Infantil Seara do Bem - Associação Beneficente Seara do Bem - Lages/SC</p></td><td></td><td></td></tr><tr><td><p>26.02</p></td><td></td><td><p>03</p></td><td><p>24.073</p></td></tr></table>
+| CNES | Hospital | Nº leitos | Proposta SAIPS |
+| --- | --- | --- | --- |
+| 2662914 | Hospital Infantil Seara do Bem - Associação Beneficente Seara do Bem - Lages/SC |  |  |
+| 26.02 |  | 03 | 24.073 |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Terapia Intensiva Neonatal - UTIN do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td><td><p>Proposta SAIPS</p></td></tr><tr><td><p>2662914</p></td><td><p>Hospital Infantil Seara do Bem - Associação Beneficente Seara do Bem - Lages/SC</p></td><td></td><td></td></tr><tr><td><p>26.10 UTIN</p></td><td></td><td><p>03</p></td><td><p>24.073</p></td></tr></table>
+| CNES | Hospital | Nº leitos | Proposta SAIPS |
+| --- | --- | --- | --- |
+| 2662914 | Hospital Infantil Seara do Bem - Associação Beneficente Seara do Bem - Lages/SC |  |  |
+| 26.10 UTIN |  | 03 | 24.073 |
 
 **Art. 3º** As referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título IV da Portaria nº 03/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

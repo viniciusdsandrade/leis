@@ -27,4 +27,20 @@ José Cleber Dias de Souza
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EVELYN SOUZA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>21361</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRUNO WENDT ASSMANN</p></td>      <td rowspan="1" colspan="1"><p>21618</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NATHALÍ CAVALHEIRO DI LETA</p></td>      <td rowspan="1" colspan="1"><p>21636</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NIKOLAS BONAPACE PAZ</p></td>      <td rowspan="1" colspan="1"><p>20811</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARTUR MATTE TERRA</p></td>      <td rowspan="1" colspan="1"><p>21405</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDA DORNELLES FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>20367</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EBER RODRIGO FERREIRA SILVEIRA</p></td>      <td rowspan="1" colspan="1"><p>21511</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAFAELA BASTOS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>21121</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOÃO ANTÔNIO B. CANTARELLI</p></td>      <td rowspan="1" colspan="1"><p>19411</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROBSON CORREA ZAMBRANO</p></td>      <td rowspan="1" colspan="1"><p>20550</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCAS REIS DOS REIS</p></td>      <td rowspan="1" colspan="1"><p>21581</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LAVINEA DE CÁSSIA BASTOS SOUZA</p></td>      <td rowspan="1" colspan="1"><p>21435</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRUNO MARTINS</p></td>      <td rowspan="1" colspan="1"><p>17631</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDA QUINTANA DE MELLO</p></td>      <td rowspan="1" colspan="1"><p>21359</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMANDA SCHUSTER</p></td>      <td rowspan="1" colspan="1"><p>21681</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| EVELYN SOUZA DA SILVA | 21361 | RS |
+| BRUNO WENDT ASSMANN | 21618 | RS |
+| NATHALÍ CAVALHEIRO DI LETA | 21636 | RS |
+| NIKOLAS BONAPACE PAZ | 20811 | RS |
+| ARTUR MATTE TERRA | 21405 | RS |
+| FERNANDA DORNELLES FERREIRA | 20367 | RS |
+| EBER RODRIGO FERREIRA SILVEIRA | 21511 | RS |
+| RAFAELA BASTOS DA SILVA | 21121 | RS |
+| JOÃO ANTÔNIO B. CANTARELLI | 19411 | RS |
+| ROBSON CORREA ZAMBRANO | 20550 | RS |
+| LUCAS REIS DOS REIS | 21581 | RS |
+| LAVINEA DE CÁSSIA BASTOS SOUZA | 21435 | RS |
+| BRUNO MARTINS | 17631 | RS |
+| FERNANDA QUINTANA DE MELLO | 21359 | RS |
+| AMANDA SCHUSTER | 21681 | RS |

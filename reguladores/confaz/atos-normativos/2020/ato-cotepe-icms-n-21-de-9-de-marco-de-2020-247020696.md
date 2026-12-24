@@ -25,7 +25,10 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Sant
 
 **Art. 1º** Fica acrescido o campo referente ao Estado de Santa Catarina, com o item 1, ao Anexo Único do Ato COTEPE/ICMS 02/20, de 3 de janeiro de 2020, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>Unidade Federada: SANTA CATARINA</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>SC</p></td><td><p>86.864.543/0001-72</p></td><td><p>253028655</p></td><td><p>COMPANHIA DE GÁS DE SANTA CARATINA - SCGAS</p></td></tr></table>
+| Unidade Federada: SANTA CATARINA |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | SC | 86.864.543/0001-72 | 253028655 | COMPANHIA DE GÁS DE SANTA CARATINA - SCGAS |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

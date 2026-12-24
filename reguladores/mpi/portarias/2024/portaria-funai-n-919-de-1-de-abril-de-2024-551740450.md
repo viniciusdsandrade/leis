@@ -39,10 +39,20 @@ JOENIA WAPICHANA
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE PROMOÇÃO AO DESENVOLVIMENTO SUSTENTÁVEL</p></td>      <td rowspan="1" colspan="1"><p>DPDS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Promoção dos Direitos Sociais</p></td>      <td rowspan="1" colspan="1"><p>CGPDS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Monitoramento e Avaliação</p></td>      <td rowspan="1" colspan="1"><p>Semav</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.05</p></td>     </tr>    </tbody>   </table>
+| DIRETORIA DE PROMOÇÃO AO DESENVOLVIMENTO SUSTENTÁVEL | DPDS | 1 | Diretor | CCE 1.15 |
+| --- | --- | --- | --- | --- |
+| [...] |  |  |  |  |
+| Coordenação-Geral de Promoção dos Direitos Sociais | CGPDS | 1 | Coordenador-Geral | FCE 1.13 |
+| [...] |  |  |  |  |
+| Serviço de Monitoramento e Avaliação | Semav | 1 | Chefe | FCE 1.05 |
 
 ..................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES DESCENTRALIZADAS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Frente de Proteção Etnoambiental Yanomami e Ye'kuana</p></td>      <td rowspan="1" colspan="1"><p>CFPE-YY</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Técnica Local em Barcelos I</p></td>      <td rowspan="1" colspan="1"><p>CTL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.05</p></td>     </tr>    </tbody>   </table>
+| UNIDADES DESCENTRALIZADAS |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| [...] |  |  |  |  |
+| Coordenação de Frente de Proteção Etnoambiental Yanomami e Ye'kuana | CFPE-YY | 1 | Coordenador | CCE 1.10 |
+| [...] |  |  |  |  |
+| Coordenação Técnica Local em Barcelos I | CTL | 1 | Chefe | CCE 1.05 |
 
 ......................................................................................................................." (NR)

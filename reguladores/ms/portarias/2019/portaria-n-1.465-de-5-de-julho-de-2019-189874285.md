@@ -53,4 +53,15 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Código IBGE</p></td><td><p>Estado / Municípios</p></td><td><p>Valor Anual</p></td><td><p>Valor Mensal</p></td></tr><tr><td><p>140002</p></td><td><p>Amajari</p></td><td><p>30.000,00</p></td><td><p>2.500,00</p></td></tr><tr><td><p>140010</p></td><td><p>Boa Vista</p></td><td><p>200.459,00</p></td><td><p>16.704,92</p></td></tr><tr><td><p>140015</p></td><td><p>Bonfim</p></td><td><p>30.000,00</p></td><td><p>2.500,00</p></td></tr><tr><td><p>140017</p></td><td><p>Cantá</p></td><td><p>30.000,00</p></td><td><p>2.500,00</p></td></tr><tr><td><p>140020</p></td><td><p>Caracarai</p></td><td><p>40.000,00</p></td><td><p>3.333,33</p></td></tr><tr><td><p>140030</p></td><td><p>Mucajaí</p></td><td><p>30.000,00</p></td><td><p>2.500,00</p></td></tr><tr><td><p>140045</p></td><td><p>Pacaraima</p></td><td><p>40.000,00</p></td><td><p>3.333,33</p></td></tr><tr><td><p>140047</p></td><td><p>Rorainópolis</p></td><td><p>40.000,00</p></td><td><p>3.333,33</p></td></tr><tr><td><p>140000</p></td><td><p>SES - Roraima</p></td><td><p>288.000,00</p></td><td><p>24.000,00</p></td></tr><tr><td><p></p></td><td><p>Total</p></td><td><p>728.459,00</p></td><td><p>60.704,91</p></td></tr></table>
+| Código IBGE | Estado / Municípios | Valor Anual | Valor Mensal |
+| --- | --- | --- | --- |
+| 140002 | Amajari | 30.000,00 | 2.500,00 |
+| 140010 | Boa Vista | 200.459,00 | 16.704,92 |
+| 140015 | Bonfim | 30.000,00 | 2.500,00 |
+| 140017 | Cantá | 30.000,00 | 2.500,00 |
+| 140020 | Caracarai | 40.000,00 | 3.333,33 |
+| 140030 | Mucajaí | 30.000,00 | 2.500,00 |
+| 140045 | Pacaraima | 40.000,00 | 3.333,33 |
+| 140047 | Rorainópolis | 40.000,00 | 3.333,33 |
+| 140000 | SES - Roraima | 288.000,00 | 24.000,00 |
+|  | Total | 728.459,00 | 60.704,91 |

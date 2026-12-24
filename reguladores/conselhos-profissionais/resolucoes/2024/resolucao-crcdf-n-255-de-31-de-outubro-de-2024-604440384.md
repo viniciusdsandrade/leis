@@ -29,13 +29,28 @@ CONSIDERANDO a análise da execução orçamentária, foi verificada a necessida
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.</p></td>      <td rowspan="1" colspan="1"><p>CONTROLES DO ORÇAMENTO - EXECUÇÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>EXECUÇÃO DA DESPESA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>DESPESA CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>PESSOAL E ENCARGOS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>PESSOAL E ENCARGOS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>Remuneração Pessoal</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>301.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>Encargos Patronais</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03</p></td>      <td rowspan="1" colspan="1"><p>Benefícios a Pessoal</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>40.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>401.000,00</p></td>     </tr>    </tbody>   </table>
+| 6. | CONTROLES DO ORÇAMENTO - EXECUÇÃO |  |  |
+| --- | --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA |  |  |
+| 6.3.1 | DESPESA CORRENTES |  |  |
+| 6.3.1.1 | PESSOAL E ENCARGOS |  |  |
+| 6.3.1.1.01 | PESSOAL E ENCARGOS |  |  |
+| 6.3.1.1.01.01 | Remuneração Pessoal | R$ | 301.000,00 |
+| 6.3.1.1.01.02 | Encargos Patronais | R$ | 60.000,00 |
+| 6.3.1.1.01.03 | Benefícios a Pessoal | R$ | 40.000,00 |
+|  | TOTAL | R$ | 401.000,00 |
 
 **Art. 2º** - Para a abertura do presente Crédito Adicional será utilizado recursos advindos do Superávit Financeiro do exercício de 2023, em conformidade com o item I do § 1º, art. 43, da Lei nº 4.320/64, conforme dotação descriminada abaixo.
 
 SUPERÁVIT FINANCEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>CONTROLES DO ORÇAMENTO - EXECUÇÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2</p></td>      <td rowspan="1" colspan="1"><p>EXECUÇÃO DA RECEITA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3</p></td>      <td rowspan="1" colspan="1"><p>PREVISÃO ADICIONAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1</p></td>      <td rowspan="1" colspan="1"><p>PREVISÃO ADICIONAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01</p></td>      <td rowspan="1" colspan="1"><p>Superávit Financeiro</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>401.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>401.000,00</p></td>     </tr>    </tbody>   </table>
+| 6 | CONTROLES DO ORÇAMENTO - EXECUÇÃO |  |  |
+| --- | --- | --- | --- |
+| 6.2 | EXECUÇÃO DA RECEITA |  |  |
+| 6.2.3 | PREVISÃO ADICIONAL |  |  |
+| 6.2.3.1 | PREVISÃO ADICIONAL |  |  |
+| 6.2.3.1.01 | Superávit Financeiro | R$ | 401.000,00 |
+|  | TOTAL | R$ | 401.000,00 |
 
 **Art. 3º** - Esta Resolução entra em vigor na data de sua assinatura.
 

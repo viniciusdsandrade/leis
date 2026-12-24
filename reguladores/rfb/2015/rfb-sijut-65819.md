@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65819/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65819/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65819"
-sha256_texto: "fbf179ab6d9f4f0e0c93e4ecd5af710f740852abf9a0e7c843821a05eb35b1cb"
+sha256_texto: "35f99023bd4ca07f08c8563c114dbbbe8bd48d976e473b1b38c8513810320f16"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 39, de 3 de julho de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ/SP, no uso das atribuições
 
 **Artigo 1º** – Autorizar o fornecimento de 7.440 (sete mil, quatrocentos e quarenta) selos de controle (Tipo/Cor) “Vinho/Amarelo”, para produto estrangeiro a ser selado no exterior, conforme pedido protocolado em 24/06/2015, ao contribuinte PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA, CNPJ nº 33.856.394/0018-81, inscrito no Registro Especial para atividade de Importador de bebidas alcoólicas, sob nº 08124/060 – ADE nº 22, de 14 de abril de 2011, conforme tabela abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  		<td>  			<p>Unidades</p>  		</td>  		<td>  			<p>Caixas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Espumante  			Mumm Cuvee Brut Controle</p>  		</td>  		<td>  			<p>Caixas  			com 6 garrafas de 750 ml de espumante, de graduação  			alcoólica de 13,5%</p>  		</td>  		<td>  			<p>7.440</p>  		</td>  		<td>  			<p>1.240</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do produto | Unidades | Caixas |
+| --- | --- | --- | --- |
+| Espumante Mumm Cuvee Brut Controle | Caixas com 6 garrafas de 750 ml de espumante, de graduação alcoólica de 13,5% | 7.440 | 1.240 |
 
 **Artigo 2º** – O importador terá o prazo de quinze dias, contados da publicação deste Ato Declaratório Executivo, para efetuar o pagamento dos selos e retirá-los nesta Delegacia da Receita Federal do Brasil.
 

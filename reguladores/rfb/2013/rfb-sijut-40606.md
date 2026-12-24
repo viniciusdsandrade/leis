@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40606/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40606/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40606"
-sha256_texto: "f9fb7520de552eb4cd5447fc87c5b6b3dd0ce448a0ec3475496a022379b8bd5c"
+sha256_texto: "32a0a87f9b7059e1e3c0218b51122c5fa5714b03550f2df57f13c998dd5ee881"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 39, de 21 de março de 2013
@@ -27,6 +27,8 @@ MARTA AQUINO DE OLIVEIRA REGO, Chefe da Seção de Programação, Avaliação e 
 
 Marca Comercial Características do Produto Quantidade de Unidade ROYAL SALUTE21 YO Caixas de 6 garrafas de 700 ml, 40 GL, idade 21 anos 1.080
 
-<table>   <tr>    <td>    Marca    Comercial    </td>    <td>    Características    do Produto    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    ROYAL SALUTE    21 YO    </td>    <td>    Caixas de    6 garrafas de 700 ml, 40 GL, idade 21 anos    </td>    <td>    <p>1.080</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| ROYAL SALUTE 21 YO | Caixas de 6 garrafas de 700 ml, 40 GL, idade 21 anos | 1.080 |
 
 MARTA AQUINO DE OLIVEIRA REGO

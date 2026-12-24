@@ -75,7 +75,16 @@ DOS PRAZOS
 
 5\. O presente Edital obedecerá ao seguinte cronograma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Etapa</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abertura das inscrições de candidaturas</p></td>      <td rowspan="1" colspan="1"><p>03/05/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Último dia de inscrição de candidaturas</p></td>      <td rowspan="1" colspan="1"><p>17/05/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Publicação do resultado da etapa de habilitação</p></td>      <td rowspan="1" colspan="1"><p>24/05/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo para interposição de recurso sobre o resultado da habilitação</p></td>      <td rowspan="1" colspan="1"><p>31/05/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado dos recursos de habilitação e seleção das organizações</p></td>      <td rowspan="1" colspan="1"><p>07/06/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo para formalização por Ofício da indicação dos representantes</p></td>      <td rowspan="1" colspan="1"><p>12/06/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reunião virtual para ajuste da composição final do CC-CITSB, conforme o item 4.3</p></td>      <td rowspan="1" colspan="1"><p>14/06/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Envio da composição do CC-CITSB para publicação no DOU</p></td>      <td rowspan="1" colspan="1"><p>17/07/2024</p></td>     </tr>    </tbody>   </table>
+| Etapa | Data |
+| --- | --- |
+| Abertura das inscrições de candidaturas | 03/05/2024 |
+| Último dia de inscrição de candidaturas | 17/05/2024 |
+| Publicação do resultado da etapa de habilitação | 24/05/2024 |
+| Prazo para interposição de recurso sobre o resultado da habilitação | 31/05/2024 |
+| Resultado dos recursos de habilitação e seleção das organizações | 07/06/2024 |
+| Prazo para formalização por Ofício da indicação dos representantes | 12/06/2024 |
+| Reunião virtual para ajuste da composição final do CC-CITSB, conforme o item 4.3 | 14/06/2024 |
+| Envio da composição do CC-CITSB para publicação no DOU | 17/07/2024 |
 
 DAS INSCRIÇÕES
 

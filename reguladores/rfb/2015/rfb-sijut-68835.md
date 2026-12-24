@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68835/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68835/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68835"
-sha256_texto: "314093bc1094118090bd60e6686707e5588566f29418a2edccff10f2d57fad62"
+sha256_texto: "35317a060db5bac512e5911d631363e2221afe85c56551d2bc47f71c2bc3825c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 459, de 26 de outubro de 2015
@@ -41,4 +41,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NI</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.866.956/0001-70</p>  		</td>  		<td>  			<p>SKY  			EXPRESS COURIER S/C. LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>27.029.685/0001-55</p>  		</td>  		<td>  			<p>MARMOARIA  			COLONIAL IND E COM DE MARM E GRANITOS LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>73.477.846/0001-90</p>  		</td>  		<td>  			<p>JOSE  			AMERICO PINTURAS LTDA - ME</p>  		</td>  	</tr>  </table>
+| NI | NOME |
+| --- | --- |
+| 00.866.956/0001-70 | SKY EXPRESS COURIER S/C. LTDA - ME |
+| 27.029.685/0001-55 | MARMOARIA COLONIAL IND E COM DE MARM E GRANITOS LTDA |
+| 73.477.846/0001-90 | JOSE AMERICO PINTURAS LTDA - ME |

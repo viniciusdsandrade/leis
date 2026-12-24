@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59108/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59108/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59108"
-sha256_texto: "6477afaf5187638325dbd4d81933351a4b4b15e1081d40105f5a010e89a1e057"
+sha256_texto: "4a68f8b294e691cfb467c391b76a647a64995e8b91271fbe692481c90dcc19a2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 157, de 4 de dezembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por ter sido inscrita pessoa física indevidamente como pessoa jurídica, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SEDU  			PROTÁGIO BRANCO JUNIOR</p>  		</td>  		<td>  			<p>78.131.851/0001-60</p>  		</td>  		<td>  			<p>10980.002702/2007-70</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| SEDU PROTÁGIO BRANCO JUNIOR | 78.131.851/0001-60 | 10980.002702/2007-70 |
 
 ARTHUR CEZAR ROCHA CAZELLA

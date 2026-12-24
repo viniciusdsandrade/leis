@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "CLVII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 127, de 10 de dezembro de 2020, publicada no D.O.U. de 11 de dezembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3904.10.10</p></td>      <td rowspan="1" colspan="1"><p>Obtido por processo de suspensão</p></td>      <td rowspan="1" colspan="1"><p>4%</p></td>      <td rowspan="1" colspan="1"><p>160.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>12/12/2020 a 11/03/2021</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3904.10.10 | Obtido por processo de suspensão | 4% | 160.000 toneladas | 12/12/2020 a 11/03/2021 |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

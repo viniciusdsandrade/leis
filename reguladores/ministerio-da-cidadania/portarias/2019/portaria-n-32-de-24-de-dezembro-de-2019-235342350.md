@@ -37,16 +37,26 @@ MARCELO TERRA CAMARGO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>142150</p></td><td><p>Projeto Gaveta - Festival</p></td><td><p>Giovanna Nader</p></td><td><p>Realização de um festival com duas edições baseado na abordagem da moda a partir do uso sustentável das roupas.</p></td><td><p>180.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 142150 | Projeto Gaveta - Festival | Giovanna Nader | Realização de um festival com duas edições baseado na abordagem da moda a partir do uso sustentável das roupas. | 180.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>138278</p></td><td><p>José Botelho</p></td><td><p>Tentáculos Espetáculos LTDA.-ME</p></td><td><p>Produção do CD José Botelho, com tiragem de mil cópias, e a realização de uma turnê nacional.</p></td><td><p>100.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 138278 | José Botelho | Tentáculos Espetáculos LTDA.-ME | Produção do CD José Botelho, com tiragem de mil cópias, e a realização de uma turnê nacional. | 100.000,00 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>1012786</p></td><td><p>Nonato Luiz 35 ANOS</p></td><td><p>Raimundo N de Oliveira Prod. Musical</p></td><td><p>Realizar uma turnê nacional, devidamente registrada em vídeo, para a construção e lançamento do DVD comemorativo.</p></td><td><p>65.000,00</p></td></tr><tr><td><p>150652</p></td><td><p>Cosmologias - um livro aberto para um novo mundo</p></td><td><p>Dois + Dois Comunicacoes LTDA - EPP</p></td><td><p>Investigação de conhecimentos produzidos por diferentes povos e culturas e publicação do livro completo..</p></td><td><p>76.731,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 1012786 | Nonato Luiz 35 ANOS | Raimundo N de Oliveira Prod. Musical | Realizar uma turnê nacional, devidamente registrada em vídeo, para a construção e lançamento do DVD comemorativo. | 65.000,00 |
+| 150652 | Cosmologias - um livro aberto para um novo mundo | Dois + Dois Comunicacoes LTDA - EPP | Investigação de conhecimentos produzidos por diferentes povos e culturas e publicação do livro completo.. | 76.731,00 |
 
 ## ANEXO IV
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td><td><p>VALOR A SER RESTITUÍDO AO FNC (R$)</p></td></tr><tr><td><p>154512</p></td><td><p>A tecnologia vai dar samba</p></td><td><p>Assoc. Grêmio Recreativo Escola de Samba Imperadores de Jurerê</p></td><td><p>Desfile de carnaval pelas ruas do Bairro de Jurerê.</p></td><td><p>41.000,00</p></td><td><p>50.864,49</p></td></tr><tr><td><p>108148</p></td><td><p>DNA - Turnê Verão</p></td><td><p>CRB Edição e Comércio Ltda.ME</p></td><td><p>Realizar a circulação do espetáculo DNA.</p></td><td><p>1.294.950,00</p></td><td><p>1.991.500,76</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO | VALOR A SER RESTITUÍDO AO FNC (R$) |
+| --- | --- | --- | --- | --- | --- |
+| 154512 | A tecnologia vai dar samba | Assoc. Grêmio Recreativo Escola de Samba Imperadores de Jurerê | Desfile de carnaval pelas ruas do Bairro de Jurerê. | 41.000,00 | 50.864,49 |
+| 108148 | DNA - Turnê Verão | CRB Edição e Comércio Ltda.ME | Realizar a circulação do espetáculo DNA. | 1.294.950,00 | 1.991.500,76 |

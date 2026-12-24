@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65958/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65958/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65958"
-sha256_texto: "b4521c9d33d65ffa7eaeb599fb5549272a3b03a4b174fdf3956323dd05294c48"
+sha256_texto: "f753fdacc51f4fda4c5476ab33cf58cdafba0a19983163e8fad1a178db59470a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 7, de 3 de julho de 2015
@@ -25,19 +25,44 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM SÃO PAULO, no us
 
 1\. Incluir no Registro de Ajudantes de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>411.392.418-00</p>  		</td>  		<td>  			<p>CESAR  			AUGUSTO RODRIGUES DA GRACA</p>  		</td>  		<td>  			<p>10314.722683/2015-64</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>378.665.478-66</p>  		</td>  		<td>  			<p>FLAVIO  			ALVES DE CASTRO</p>  		</td>  		<td>  			<p>10314.723410/2015-37</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>319.670.798-97</p>  		</td>  		<td>  			<p>ANDREIA  			MICHIKO OTANI IWAMOTO</p>  		</td>  		<td>  			<p>10314.723776/2015-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>308.198.798-94</p>  		</td>  		<td>  			<p>ANTONIO  			ALEXANDRE DE SOUSA NETO</p>  		</td>  		<td>  			<p>10314.723848/2015-15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>214.687.768-51</p>  		</td>  		<td>  			<p>JULIO  			CESAR ANTONIO FILHO</p>  		</td>  		<td>  			<p>10314.723931/2015-94</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>450.635.148-71</p>  		</td>  		<td>  			<p>VINICIUS  			DOS SANTOS PINHEIRO</p>  		</td>  		<td>  			<p>10314.723999/2015-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>435.192.608-24</p>  		</td>  		<td>  			<p>BRUNA  			FRANCISCO</p>  		</td>  		<td>  			<p>10314.724045/2015-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>354.423.128-00</p>  		</td>  		<td>  			<p>DAIANA  			MAROSTIGA SILVA</p>  		</td>  		<td>  			<p>10314.724141/2015-26</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>378.776.988-95</p>  		</td>  		<td>  			<p>MAURICIO  			EDGAR ALBUQUERQUE ANTONIO</p>  		</td>  		<td>  			<p>10314.724446/2015-38</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 411.392.418-00 | CESAR AUGUSTO RODRIGUES DA GRACA | 10314.722683/2015-64 |
+| 378.665.478-66 | FLAVIO ALVES DE CASTRO | 10314.723410/2015-37 |
+| 319.670.798-97 | ANDREIA MICHIKO OTANI IWAMOTO | 10314.723776/2015-14 |
+| 308.198.798-94 | ANTONIO ALEXANDRE DE SOUSA NETO | 10314.723848/2015-15 |
+| 214.687.768-51 | JULIO CESAR ANTONIO FILHO | 10314.723931/2015-94 |
+| 450.635.148-71 | VINICIUS DOS SANTOS PINHEIRO | 10314.723999/2015-73 |
+| 435.192.608-24 | BRUNA FRANCISCO | 10314.724045/2015-88 |
+| 354.423.128-00 | DAIANA MAROSTIGA SILVA | 10314.724141/2015-26 |
+| 378.776.988-95 | MAURICIO EDGAR ALBUQUERQUE ANTONIO | 10314.724446/2015-38 |
 
 2\. Incluir no Registro de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>339.383.798-20</p>  		</td>  		<td>  			<p>ELISSON  			GUIDO SANTOS MARTINS</p>  		</td>  		<td>  			<p>10314.722687/2015-42</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>294.499.408-51</p>  		</td>  		<td>  			<p>MARCEL  			COELHO RODRIGUES</p>  		</td>  		<td>  			<p>10314.723439/2015-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>769.353.108-49</p>  		</td>  		<td>  			<p>VILMA  			SALGADO</p>  		</td>  		<td>  			<p>10314.723808/2015-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>216.342.838-99</p>  		</td>  		<td>  			<p>FERNANDO  			ROCHA SENA</p>  		</td>  		<td>  			<p>11610.723918/2015-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>315.988.998-05</p>  		</td>  		<td>  			<p>RAQUEL  			DA SILVA SANTIAGO</p>  		</td>  		<td>  			<p>10314.724268/2015-45</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 339.383.798-20 | ELISSON GUIDO SANTOS MARTINS | 10314.722687/2015-42 |
+| 294.499.408-51 | MARCEL COELHO RODRIGUES | 10314.723439/2015-19 |
+| 769.353.108-49 | VILMA SALGADO | 10314.723808/2015-73 |
+| 216.342.838-99 | FERNANDO ROCHA SENA | 11610.723918/2015-53 |
+| 315.988.998-05 | RAQUEL DA SILVA SANTIAGO | 10314.724268/2015-45 |
 
 3\. Cancelar, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições, em virtude da inclusão dos interessados no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>339.383.798-20</p>  		</td>  		<td>  			<p>ELISSON  			GUIDO SANTOS MARTINS</p>  		</td>  		<td>  			<p>10314.722687/2015-42</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>294.499.408-51</p>  		</td>  		<td>  			<p>MARCEL  			COELHO RODRIGUES</p>  		</td>  		<td>  			<p>10314.723439/2015-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>769.353.108-49</p>  		</td>  		<td>  			<p>VILMA  			SALGADO</p>  		</td>  		<td>  			<p>10314.723808/2015-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>216.342.838-99</p>  		</td>  		<td>  			<p>FERNANDO  			ROCHA SENA</p>  		</td>  		<td>  			<p>11610.723918/2015-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>315.988.998-05</p>  		</td>  		<td>  			<p>RAQUEL  			DA SILVA SANTIAGO</p>  		</td>  		<td>  			<p>10314.724268/2015-45</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 339.383.798-20 | ELISSON GUIDO SANTOS MARTINS | 10314.722687/2015-42 |
+| 294.499.408-51 | MARCEL COELHO RODRIGUES | 10314.723439/2015-19 |
+| 769.353.108-49 | VILMA SALGADO | 10314.723808/2015-73 |
+| 216.342.838-99 | FERNANDO ROCHA SENA | 11610.723918/2015-53 |
+| 315.988.998-05 | RAQUEL DA SILVA SANTIAGO | 10314.724268/2015-45 |
 
 4\. Cancelar, no Registro de Despachantes Aduaneiros, as seguintes inscrições, em virtude de renúncia expressa dos interessados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>011.488.268-15</p>  		</td>  		<td>  			<p>DANIEL  			SOARES</p>  		</td>  		<td>  			<p>10314.724089/2015-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>187.256.838-61</p>  		</td>  		<td>  			<p>LEANDRO  			MONTEZELLO LEITAO</p>  		</td>  		<td>  			<p>10314.724492/2015-37</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 011.488.268-15 | DANIEL SOARES | 10314.724089/2015-16 |
+| 187.256.838-61 | LEANDRO MONTEZELLO LEITAO | 10314.724492/2015-37 |
 
 ADALTON JOSE DE CASTRO
 

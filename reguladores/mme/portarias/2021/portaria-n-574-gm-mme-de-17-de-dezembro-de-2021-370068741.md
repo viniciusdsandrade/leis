@@ -151,8 +151,27 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>92.100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>17.320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (1)</p></td>      <td rowspan="1" colspan="1"><p>109.820.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>83.580.750,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>15.717.900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>363.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (2)</p></td>      <td rowspan="1" colspan="1"><p>99.661.650,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de execução do projeto: De 1º de janeiro de 2023 a 1º de janeiro de 2024.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>92.100.000,00</td></tr>
+<tr><td>Serviços</td><td>17.320.000,00</td></tr>
+<tr><td>Outros</td><td>400.000,00</td></tr>
+<tr><td>Total (1)</td><td>109.820.000,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>83.580.750,00</td></tr>
+<tr><td>Serviços</td><td>15.717.900,00</td></tr>
+<tr><td>Outros</td><td>363.000,00</td></tr>
+<tr><td>Total (2)</td><td>99.661.650,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 1º de janeiro de 2023 a 1º de janeiro de 2024.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social</p><p>European Energy A.S.</p><p>Eólica Tecnologia Ltda.</p><p>Solar Tecnologia Ltda.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p><p>23.762.940/0001-13</p><p>04.135.980/0001-90</p><p>15.312.198/0001-16</p></td>      <td rowspan="1" colspan="1"><p>Participação</p><p>80%</p><p>19,99%</p><p>0,01%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social<br>European Energy A.S.<br>Eólica Tecnologia Ltda.<br>Solar Tecnologia Ltda.</td><td>CNPJ<br>23.762.940/0001-13<br>04.135.980/0001-90<br>15.312.198/0001-16</td><td>Participação<br>80%<br>19,99%<br>0,01%</td></tr>
+</table>

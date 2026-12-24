@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60688/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60688/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60688"
-sha256_texto: "3eaa136dea0baf23a06fa7a5b883528a90b35aca9b8a4953384985760c4d9d22"
+sha256_texto: "170931f13ee59be44f4649367971b25714459568179a396a2bef63ecc59f2bcb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 87, de 29 de janeiro de 2015
@@ -25,7 +25,33 @@ A DELEGADA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO
 
 Declarar INAPTAS as inscrições abaixo, no Cadastro Nacional de Pessoa Jurídica (CNPJ), por localização desconhecida, nos termos do inciso II do artigo 37 e do artigo 39 da supracitada IN.
 
-<table>  		<col>  		<tr>  			<td>  				<p>PROCESSO N.º: 10880.724612/2014-91</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CONTRIBUINTE: ENGENHARIA, TERRAPLENAGEM E  				LOCAÇÃO DE</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>EQUIPAMENTOS SDS LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ: 10.444.576/0001-00</p>  			</td>  		</tr>  		<tr>  			<td>  				<p><br>  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PROCESSO N.º: 10880.724782/2014-75</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CONTRIBUINTE: EDH HOLDING S/A</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ: 08.450.643/0001-49</p>  			</td>  		</tr>  		<tr>  			<td>  				<p><br>  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PROCESSO N.º: 10437.720790/2014-81</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CONTRIBUINTE: FERMACO INDUSTRIA, COMERCIO E</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>REPRESENTAÇÕES DE PLASTICOS -  				EIRELI</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ: 67.043.943/0001-72</p>  			</td>  		</tr>  		<tr>  			<td>  				<p><br>  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PROCESSO N.º: 10803.720090/2014-71</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CONTRIBUINTE: SUNSET GLOBAL INVESTIMENTOS E  				PARTICIPAÇÕES LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ: 18.108.754/0001-25</p>  			</td>  		</tr>  	</table>
+PROCESSO N.º: 10880.724612/2014-91
+
+CONTRIBUINTE: ENGENHARIA, TERRAPLENAGEM E LOCAÇÃO DE
+
+EQUIPAMENTOS SDS LTDA
+
+CNPJ: 10.444.576/0001-00
+
+PROCESSO N.º: 10880.724782/2014-75
+
+CONTRIBUINTE: EDH HOLDING S/A
+
+CNPJ: 08.450.643/0001-49
+
+PROCESSO N.º: 10437.720790/2014-81
+
+CONTRIBUINTE: FERMACO INDUSTRIA, COMERCIO E
+
+REPRESENTAÇÕES DE PLASTICOS - EIRELI
+
+CNPJ: 67.043.943/0001-72
+
+PROCESSO N.º: 10803.720090/2014-71
+
+CONTRIBUINTE: SUNSET GLOBAL INVESTIMENTOS E PARTICIPAÇÕES LTDA
+
+CNPJ: 18.108.754/0001-25
 
 Efeitos a partir da publicação deste.
 

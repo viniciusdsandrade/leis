@@ -59,4 +59,9 @@ PAZUELLO
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>GO</p></td><td><p>GOIANIA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>37623352000120008</p></td><td><p>39740003</p></td><td><p>138.000,00</p></td><td><p>138.000,00</p></td><td><p>10301501920YL0052</p></td></tr><tr><td><p>RJ</p></td><td><p>PORTO REAL</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE PORTO REAL</p></td><td><p>12107049000120003</p></td><td><p>30390011</p></td><td><p>90.000,00</p></td><td><p>90.000,00</p></td><td><p>10301501920YL3332</p></td></tr><tr><td><p>RJ</p></td><td><p>PORTO REAL</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE PORTO REAL</p></td><td><p>12107049000120004</p></td><td><p>30390011</p></td><td><p>138.000,00</p></td><td><p>138.000,00</p></td><td><p>10301501920YL3332</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>366.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | GOIANIA | FUNDO MUNICIPAL DE SAUDE | 37623352000120008 | 39740003 | 138.000,00 | 138.000,00 | 10301501920YL0052 |
+| RJ | PORTO REAL | FUNDO MUNICIPAL DE SAUDE DE PORTO REAL | 12107049000120003 | 30390011 | 90.000,00 | 90.000,00 | 10301501920YL3332 |
+| RJ | PORTO REAL | FUNDO MUNICIPAL DE SAUDE DE PORTO REAL | 12107049000120004 | 30390011 | 138.000,00 | 138.000,00 | 10301501920YL3332 |
+| TOTAL | 3 PROPOSTAS |  | 366.000,00 |  |  |  |  |

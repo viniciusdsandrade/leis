@@ -27,15 +27,22 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>RELATAR SISTEMAS LTDA - EPP</p> </td> <td> <p> </p> <p>10.273.279/0001-30</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1252016, nome: Netz PAF-ECF, versão: 6.0, código MD5:</p> <p>28B14E19DEA4272788C17926A85A7B3B *NETZ.PAF-ECF</p> </td> </tr><tr><td> <p> </p> <p>AOB SOFTWARE INFORMÁTICA LTDA</p> </td> <td> <p> </p> <p>07.232.3780001-60</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1192016, nome: Megasale PAF-ECF, versão: 4.0, código MD5:</p> <p>B9291B66DF6750403023A19610A51E2F *VENDAS</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RELATAR SISTEMAS LTDA - EPP | 10.273.279/0001-30 | Laudo de Análise Funcional PAF-ECF número: POL1252016, nome: Netz PAF-ECF, versão: 6.0, código MD5:<br>28B14E19DEA4272788C17926A85A7B3B \*NETZ.PAF-ECF |
+| AOB SOFTWARE INFORMÁTICA LTDA | 07.232.3780001-60 | Laudo de Análise Funcional PAF-ECF número: POL1192016, nome: Megasale PAF-ECF, versão: 4.0, código MD5:<br>B9291B66DF6750403023A19610A51E2F \*VENDAS |
 
 2\. Instituto Filadélfia de Londrina – IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>MWA SISTEMAS LTDA</p> </td> <td> <p> </p> <p>03.902.771/0001-62</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0112016, nome: ECF_MWA, versão: 3.0, código MD5: e0a150167dce002adc6633f9bda7c8ac</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MWA SISTEMAS LTDA | 03.902.771/0001-62 | Laudo de Análise Funcional PAF-ECF número: IFL0112016, nome: ECF\_MWA, versão: 3.0, código MD5: e0a150167dce002adc6633f9bda7c8ac |
 
 3\. Instituto de Tecnologia do Paraná – TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>MAX WORK AUTOMAÇÕES LTDA</p> </td> <td> <p> </p> <p>05.210.314/0001-32</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: TEC0122016, nome: MAXPDV, versão: 5.00, código MD5: Cc6308172a8602526e43e34417ef4656</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MAX WORK AUTOMAÇÕES LTDA | 05.210.314/0001-32 | Laudo de Análise Funcional PAF-ECF número: TEC0122016, nome: MAXPDV, versão: 5.00, código MD5: Cc6308172a8602526e43e34417ef4656 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

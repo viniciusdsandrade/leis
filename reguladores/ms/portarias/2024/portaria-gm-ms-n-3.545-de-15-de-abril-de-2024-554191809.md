@@ -47,12 +47,27 @@ NÍSIA TRINDADE LIMA
 
 ANEXO IUNIDADE BÁSICA DE SAÚDE FLUVIAL CREDENCIADA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>UBSF COM CONSULTÓRIO ODONTOLÓGICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130165</p></td>      <td rowspan="1" colspan="1"><p>GUAJARÁ</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>UBSF COM CONSULTÓRIO ODONTOLÓGICO</td></tr>
+<tr><td>AM</td><td>130165</td><td>GUAJARÁ</td><td>1</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1</td></tr>
+</table>
 
 ANEXO IIQUANTIDADE DE UNIDADES DE APOIO E EMBARCAÇÕES DE PEQUENO PORTE CREDENCIADAS POR INE DA ESF DA UBSF
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>INE da UBSF</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de Unidade de Apoio</p></td>      <td rowspan="1" colspan="1"><p>Quantidade da Embarcação de pequeno porte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130165</p></td>      <td rowspan="1" colspan="1"><p>GUAJARÁ</p></td>      <td rowspan="1" colspan="1"><p>0002293889</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>INE da UBSF</td><td>Quantidade de Unidade de Apoio</td><td>Quantidade da Embarcação de pequeno porte</td></tr>
+<tr><td>AM</td><td>130165</td><td>GUAJARÁ</td><td>0002293889</td><td>4</td><td>4</td></tr>
+<tr><td colspan="4">Total</td><td>4</td><td>4</td></tr>
+</table>
 
 ANEXO IIIQUANTIDADE DE PROFISSIONAIS EXTRAS CREDENCIADOS CREDENCIADOS E ACRESCIDOS À COMPOSIÇÃO MÍNIMA POR INE DA ESF DA UBSF
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>INE da UBSF</p></td>      <td rowspan="1" colspan="1"><p>Agente Comunitário de Saúde</p></td>      <td rowspan="1" colspan="1"><p>Microscopista</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar/Técnico de Enfermagem</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar/Técnico de Saúde Bucal</p></td>      <td rowspan="1" colspan="1"><p>Profissional de nível superior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130165</p></td>      <td rowspan="1" colspan="1"><p>GUAJARÁ</p></td>      <td rowspan="1" colspan="1"><p>0002293889</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>INE da UBSF</td><td>Agente Comunitário de Saúde</td><td>Microscopista</td><td>Auxiliar/Técnico de Enfermagem</td><td>Auxiliar/Técnico de Saúde Bucal</td><td>Profissional de nível superior</td></tr>
+<tr><td>AM</td><td>130165</td><td>GUAJARÁ</td><td>0002293889</td><td>3</td><td>12</td><td>11</td><td>1</td><td>2</td></tr>
+<tr><td colspan="4">Total</td><td>3</td><td>12</td><td>11</td><td>1</td><td>2</td></tr>
+</table>

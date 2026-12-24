@@ -23,7 +23,8 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 179ª Reunião Ord
 
 **Art. 1º** Fica acrescido o item 25 ao Anexo Único do Ato COTEPE/ICMS 19/07, de 18 de dezembro de 2007, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>25</p></td><td><p>Rumo Malha Central S.A</p></td><td><p>Ferrovia Norte Sul Tramo Central</p></td><td><p>Goiás, Minas Gerais e São Paulo</p></td></tr></table>
+| 25 | Rumo Malha Central S.A | Ferrovia Norte Sul Tramo Central | Goiás, Minas Gerais e São Paulo |
+| --- | --- | --- | --- |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

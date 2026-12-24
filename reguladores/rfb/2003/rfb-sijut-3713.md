@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3713/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3713/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3713"
-sha256_texto: "541ca3d369d622b3047fa03b7323502c7db5fc1d33714733b4b520b3b788cbcf"
+sha256_texto: "d4b7b9bdb811ac17cfb312b04cb52ad7bed840bd914ae5f634415fd820de2556"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 13, de 7 de abril de 2003
@@ -31,4 +31,34 @@ ANEXO ÚNICO
 
 Nome do veículo: Citroën Jumper MBS 33M15 Versão: Minibus Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: Citroën Fabricante: Iveco Fiat do Brasil Ltda. Ano/modelo: 2003 Nome do veículo: Citroën Jumper MBS 33M16 Versão: Minibus Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: Citroën Fabricante: Iveco Fiat do Brasil Ltda. Ano/modelo: 2003
 
-<table>   <tbody><tr>    <td>    <p>Nome do    veículo: Citroën Jumper MBS 33M15</p>    <p>Versão:    Minibus</p>    <p>Capacidade de    transporte: 15 (quinze) pessoas sentadas, incluindo o condutor </p>     <p>Tipo de    Ignição: por compressão a diesel</p>    <p>Cilindradas:    2.800cm³</p>    <p>Marca:    Citroën</p>    <p>Fabricante:    Iveco Fiat do Brasil Ltda.</p>    <p>Ano/modelo:    2003</p>    </td>     </tr>   <tr>    <td>    <p>Nome do    veículo: Citroën Jumper MBS 33M16 </p>    <p>Versão:    Minibus</p>    <p>Capacidade de    transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor </p>    <p>Tipo de    Ignição: por compressão a diesel</p>     <p>Cilindradas:    2.800cm³</p>    <p>Marca:    Citroën</p>    <p>Fabricante:    Iveco Fiat do Brasil Ltda.</p>    <p>Ano/modelo:    2003</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Citroën Jumper MBS 33M15
+
+Versão: Minibus
+
+Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: Citroën
+
+Fabricante: Iveco Fiat do Brasil Ltda.
+
+Ano/modelo: 2003
+
+Nome do veículo: Citroën Jumper MBS 33M16
+
+Versão: Minibus
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: Citroën
+
+Fabricante: Iveco Fiat do Brasil Ltda.
+
+Ano/modelo: 2003

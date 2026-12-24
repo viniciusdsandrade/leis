@@ -23,7 +23,13 @@ O MINISTRO DE ESTADO DA CIDADANIA, no uso das competências que lhe foram atribu
 
 **Art. 1º** Prorrogar de Ofício a vigência dos Convênios a seguir relacionados, celebrados pela União, por intermédio do Ministério da Cidadania, em decorrência do atraso no cumprimento do cronograma de desembolso e na liberação de recursos, conforme apurado nas Notas Técnica nº 362/2018 e nº 10/2019 constantes no processo nº 71000.056268/2018-81.
 
-<table><tr></tr><tr><td><p>Ordem</p></td><td><p>Nº do Processo</p></td><td><p>Convenente/UF</p></td><td><p>Convênio</p></td><td><p>SICONV</p></td><td><p>Data Final da Vigência Alterada</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>De</p></td><td><p>Para</p></td></tr><tr><td><p>1</p></td><td><p>71000.024414/2013-03</p></td><td><p>Consórcio de Desenvolvimento Sustentável do Território do Portal do Sertão/BA</p></td><td><p>016/2013</p></td><td><p>794638</p></td><td><p>01/04/2019</p></td><td><p>30/06/2020</p></td></tr><tr><td><p>2</p></td><td><p>71000.009863/2014-02</p></td><td><p>Consórcio Público de Desenvolvimento Sustentável do Território do Sisal - CONSISAL /BA</p></td><td><p>006/2014</p></td><td><p>813093</p></td><td><p>01/04/2019</p></td><td><p>16/02/2020</p></td></tr><tr><td><p>3</p></td><td><p>71000.034386/2010-81</p></td><td><p>Estado do Ceará/CE</p></td><td><p>009/2010</p></td><td><p>733049</p></td><td><p>30/06/2019</p></td><td><p>30/06/2020</p></td></tr><tr><td><p>4</p></td><td><p>71000.071689/2012-47</p></td><td><p>Estado do Rio Grande do Norte/RN</p></td><td><p>046/2012</p></td><td><p>775967</p></td><td><p>30/06/2019</p></td><td><p>31/12/2020</p></td></tr></table>
+| Ordem | Nº do Processo | Convenente/UF | Convênio | SICONV | Data Final da Vigência Alterada |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | De | Para |
+| 1 | 71000.024414/2013-03 | Consórcio de Desenvolvimento Sustentável do Território do Portal do Sertão/BA | 016/2013 | 794638 | 01/04/2019 | 30/06/2020 |
+| 2 | 71000.009863/2014-02 | Consórcio Público de Desenvolvimento Sustentável do Território do Sisal - CONSISAL /BA | 006/2014 | 813093 | 01/04/2019 | 16/02/2020 |
+| 3 | 71000.034386/2010-81 | Estado do Ceará/CE | 009/2010 | 733049 | 30/06/2019 | 30/06/2020 |
+| 4 | 71000.071689/2012-47 | Estado do Rio Grande do Norte/RN | 046/2012 | 775967 | 30/06/2019 | 31/12/2020 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

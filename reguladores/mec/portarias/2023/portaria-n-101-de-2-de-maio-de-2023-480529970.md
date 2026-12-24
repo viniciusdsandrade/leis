@@ -27,4 +27,6 @@ MARCOS ANTONIO DE ALMEIDA PIRES
 
 Área de Estudo/Disciplina: EDUCAÇÃO - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSC.</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-02</p></td>      <td rowspan="1" colspan="1"><p>Ana Carla Nunes Pereira</p></td>      <td rowspan="1" colspan="1"><p>67,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| INSC. | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| E-02 | Ana Carla Nunes Pereira | 67,60 | 1º |

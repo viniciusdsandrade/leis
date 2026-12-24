@@ -23,11 +23,29 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no uso de suas atribuições 
 
 **Art. 1º** Fica aprovado crédito adicional suplementar no orçamento do CFC para o exercício financeiro de 2024, no valor de R$225.600,00 (duzentos e vinte e cinco mil e seiscentos reais) para as seguintes rubricas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>R$225.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>R$225.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências de capital</p></td>      <td rowspan="1" colspan="1"><p>R$225.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4.01</p></td>      <td rowspan="1" colspan="1"><p>Transferências de capital</p></td>      <td rowspan="1" colspan="1"><p>R$225.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Auxílios</p></td>      <td rowspan="1" colspan="1"><p>R$225.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>R$225.600,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>R$225.600,00</td></tr>
+<tr><td>6.3.2</td><td>Despesas de capital</td><td>R$225.600,00</td></tr>
+<tr><td>6.3.2.4</td><td>Transferências de capital</td><td>R$225.600,00</td></tr>
+<tr><td>6.3.2.4.01</td><td>Transferências de capital</td><td>R$225.600,00</td></tr>
+<tr><td>6.3.2.4.01.01.001</td><td>Auxílios</td><td>R$225.600,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>R$225.600,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos oriundos da Anulação Parcial de Dotações Orçamentária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>R$225.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>R$225.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>R$225.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01</p></td>      <td rowspan="1" colspan="1"><p>Material de consumo</p></td>      <td rowspan="1" colspan="1"><p>R$225.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.018</p></td>      <td rowspan="1" colspan="1"><p>Materiais de distribuição gratuita</p></td>      <td rowspan="1" colspan="1"><p>R$225.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>R$225.600,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>R$225.600,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>R$225.600,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>R$225.600,00</td></tr>
+<tr><td>6.3.1.3.01</td><td>Material de consumo</td><td>R$225.600,00</td></tr>
+<tr><td>6.3.1.3.01.01.018</td><td>Materiais de distribuição gratuita</td><td>R$225.600,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>R$225.600,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor em 19 de setembro de 2024.
 

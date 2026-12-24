@@ -31,7 +31,150 @@ C O N V Ê N I O
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>DESCRIÇÃO DO PRODUTO</p> </td> <td> <p>CLASSIFICAÇÃO NCM/SH</p> </td> </tr><tr><td colspan="3"> <p>I - VACINAS</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Vacina Tríplice Viral (sarampo, caxumba e rubéola)</p> </td> <td> <p>3002.20.26</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Vacina Tríplice DPT ( tétano, difteria e coqueluche)</p> </td> <td> <p>3002.20.27</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Vacina contra Sarampo</p> </td> <td> <p>3002.20.24</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p> Vacina c/ Haemóphilus Influenza "B" </p><p></p>  </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Vacina contra Hepatite "B"</p> </td> <td> <p>3002.20.23</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Vacina Inativa contra Pólio</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Vacina Liofilizada contra Raiva</p> </td> <td> <p>3002.30.10</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Vacina contra Pneumococo</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Vacina contra Febre Tifóide</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Vacina oral contra Poliomielite</p> </td> <td> <p>3002.20.22</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Vacina contra Meningite B + C</p> </td> <td> <p>3002.20.25</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Vacina Dupla Adulto DT (difteria e tétano)</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Vacina contra Meningite A + C</p> </td> <td> <p>3002.20.25</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Vacina contra Meningite B</p> </td> <td> <p>3002.20.25</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Vacina contra Rubéola</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Vacina Dupla Infantil (sarampo e coqueluche)</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Vacina Dupla Viral (sarampo e rubéola)</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Vacina contra Hepatite A</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Vacina Tríplice Acelular (DTPa)</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Vacina contra Varicela</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Vacina contra Influenza</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Vacina contra Rotavirus</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Vacina Pentavalente</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Outras vacinas para medicina humana</p> </td> <td> <p>3002.20.29</p> </td> </tr><tr><td colspan="3"> <p>II - IMUNOGLOBULINAS</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Anti-Hepatite "B"</p> </td> <td> <p>3002.10.39</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Anti Varicella Zoster</p> </td> <td> <p>3002.10.39</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Anti-Tetânica</p> </td> <td> <p>3002.10.39</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Anti-rábica</p> </td> <td> <p>3002.10.39</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Outras imunoglobulinas</p> </td> <td> <p>3002.10.39</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Outras frações do sangue, produtos imunológicos modificados exceto medicamento</p> </td> <td> <p>3002.10.29</p> </td> </tr><tr><td colspan="3"> <p>III - SOROS</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Anti Rábico</p> </td> <td> <p>3002.10.19</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Toxóide Tetânico</p> </td> <td> <p>3002.10.19</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Anti-tetânico</p> </td> <td> <p>3002.10.12</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Outros anti-soros</p> </td> <td> <p>3002.10.19</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Soro Anti - Botulínico</p> </td> <td> <p>3002.1019</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Outros anti - soros específicos de animais/pessoas imunizadas</p> </td> <td> <p>3002.1019</p> </td> </tr><tr><td colspan="3"> <p>IV - MEDICAMENTOS</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Antimonial Pentavalente</p> </td> <td> <p>3003.90.39</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Clindamicina 300 mg</p> </td> <td> <p>3004.20.99</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Doxiciclina 100 mg</p> </td> <td> <p>3004.20.99</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Mefloquina</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Cloroquina</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Praziquantel</p> </td> <td> <p>3004.90.63</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Mectizam</p> </td> <td> <p>3004.90.59</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Primaquina</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Oximiniquina</p> </td> <td> <p>3004.90.69</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Cypemetrina</p> </td> <td> <p>3003.90.56</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Artemeter</p> </td> <td> <p>3003.90.99</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Artezunato</p> </td> <td> <p>3003.90.99</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Benzonidazol</p> </td> <td> <p>3003.90.99</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Clindamicina</p> </td> <td> <p>3003.20.99</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Mansil</p> </td> <td> <p>3003.20.99</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Quinina</p> </td> <td> <p>2939.21.00</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Rifampicina</p> </td> <td> <p>3003.20.32</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Sulfadiazina</p> </td> <td> <p>3003.90.82</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Sulfametoxazol + Trimetropina</p> </td> <td> <p>3003.90.82</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Tetraciclina</p> </td> <td> <p>2941.30.99</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Interferon Gama</p> </td> <td> <p>3004.20.99</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Terizidona</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Acetato de Medrox Progesterona</p> </td> <td> <p>3004.39.39</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Anfotericina B</p> </td> <td> <p>3002.10.39</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Anfotericina B Lipossomal</p> </td> <td> <p>3002.10.39</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Ciclocerina</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Clofazimina</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Dietilcarbamazina</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Dicloridreto de Quinina</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Isotionato de Pentamidina</p> </td> <td> <p>3004.90.19</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Outros medicamentos não especificados</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Sulfato de Quinina</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>Zidovudina</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Zidovudina (AZT)</p> </td> <td> <p>2934.99.22</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>Zidovudina (AZT)</p> </td> <td> <p>3004.90.79</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>Dicloridrato de Quinina</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>Dicloridrato de Quinina</p> </td> <td> <p>2939.21.00</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>Artequin</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td colspan="3"> <p>V - INSETICIDAS</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Piretróide Deltrametrina</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Fenitrothion</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Cythion</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Etofenprox</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Bendiocarb</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Temefós Granulado 1%</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Bromadiolone (raticida)</p> </td> <td> <p>3808.90.26</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Bacillus Thuringiensis subsp. Israelensis (BTI)</p> </td> <td> <p>3808.10.21</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Carbamato</p> </td> <td> <p>3808.90.29</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Malathion</p> </td> <td> <p>3808.90.29</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Moluscocida</p> </td> <td> <p>3808.90.29</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Piretróides</p> </td> <td> <p>2926.90.29</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Rodenticida</p> </td> <td> <p>3808.90.29</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>S-metoprene</p> </td> <td> <p>3808.90.29</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Bacillus Sphaericus (biolarvicida)</p> </td> <td> <p>3808.90.20</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>DDT 4.0% apresentado em forma de papel impregnado</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>MALATHION 0,8% apresentado em forma de papel impregnado</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>CIPERMETRINA 0.1% apresentado em forma de papel impregnado</p> </td> <td> <p>3808.10.22</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Piriproxifen</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Diflerbenzuron</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>A base de Cipermetrina</p> </td> <td> <p>3808.10.23</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>A base de Cipermetrina</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>A base de óleo mineral</p> </td> <td> <p>3808.10.27</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Alphacipermetrina</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Niclosamida</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Organofosforado</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Piretróides sintéticos</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Pirimifos</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Outros inseticidas</p> </td> <td> <p>3808.90.29</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Outros inseticidas apresentados de outro modo</p> </td> <td> <p>3808.10.29</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Desinfetante</p> </td> <td> <p>3808.99.99</p> </td> </tr><tr><td colspan="3"> <p>VI - OUTROS</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Artesunato</p> </td> <td> <p>3004.90.99</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Vitamina “A”</p> </td> <td> <p>3004.50.40</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Kits para diagnóstico de Malária</p> </td> <td> <p>3006.30.29</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Kits para diagnóstico de Sarampo</p> </td> <td> <p>3006.30.29</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Kits para diagnóstico de Rubéola</p> </td> <td> <p>3006.30.29</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Kits para diagnóstico de Hepatite e Hepatite Viral</p> </td> <td> <p>3006.30.29</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Kits para diagnóstico de Influenza A e B, Parainfluenza 1, 2 e 3, Adenovirus e írus Respiratório Sincicial</p> </td> <td> <p>3006.30.29</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Kits para diagnóstico de írus Respiratórios</p> </td> <td> <p>3006.30.29</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Outros Kits de Diagnósticos para administração em pacientes</p> </td> <td> <p>3006.30.29</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Papel para controle de piretróide (silicone)</p> </td> <td> <p>4811.90.90</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Papel para controle de organofosforado (óleo)</p> </td> <td> <p>4811.90.90</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Cones plásticos para prova de parede (mosquitos)</p> </td> <td> <p>3917.29.00</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Armadilhas luminosas tipo CDC</p> </td> <td> <p>3919.33.00</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Kits para diagnóstico (diversos)</p> </td> <td> <p>3006.30.29</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Kits Rotavirus</p> </td> <td> <p>3006.30.29</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Reagentes de origem microbiana</p> </td> <td> <p>3002.90.10</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Armadilhas para mosquito (cone plástico e nylon)</p> </td> <td> <p>3917.33.00</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Dispositivo Intra Uterino (DIU)</p> </td> <td> <p>3926.90.90</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Outras frações de sangue (medicamento)</p> </td> <td> <p>3002.10.39</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Outras frações de sangue (exceto medicamento) - Kits</p> </td> <td> <p>3002.10.29</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Tuberculina</p> </td> <td> <p>3002.90.30</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Qiaamp Viral RNA Mini Kit</p> </td> <td> <p>3822.00.90</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Qiaquick Gel Extraction Kit</p> </td> <td> <p>3822.00.90</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Platinum TAQ DNA Polymerase</p> </td> <td> <p>3507.90.29</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>100mM dNTP set</p> </td> <td> <p>3822.00.90</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Random Primers</p> </td> <td> <p>2934.99.34</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>RNaseOUT Recombinant Ribonuclease Inhibitor</p> </td> <td> <p>3504.00.11</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>UltraPure Agarose</p> </td> <td> <p>3913.90.90</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>M-MLV Reverse Transcriptase</p> </td> <td> <p>3507.90.49</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>SuperScript III One-Step RT-PCR System with Platinum Taq</p> </td> <td> <p>3822.00.90</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Item</td><td>DESCRIÇÃO DO PRODUTO</td><td>CLASSIFICAÇÃO NCM/SH</td></tr>
+<tr><td colspan="3">I - VACINAS</td></tr>
+<tr><td>1</td><td>Vacina Tríplice Viral (sarampo, caxumba e rubéola)</td><td>3002.20.26</td></tr>
+<tr><td>2</td><td>Vacina Tríplice DPT ( tétano, difteria e coqueluche)</td><td>3002.20.27</td></tr>
+<tr><td>3</td><td>Vacina contra Sarampo</td><td>3002.20.24</td></tr>
+<tr><td>4</td><td>Vacina c/ Haemóphilus Influenza "B"</td><td>3002.20.29</td></tr>
+<tr><td>5</td><td>Vacina contra Hepatite "B"</td><td>3002.20.23</td></tr>
+<tr><td>6</td><td>Vacina Inativa contra Pólio</td><td>3002.20.29</td></tr>
+<tr><td>7</td><td>Vacina Liofilizada contra Raiva</td><td>3002.30.10</td></tr>
+<tr><td>8</td><td>Vacina contra Pneumococo</td><td>3002.20.29</td></tr>
+<tr><td>9</td><td>Vacina contra Febre Tifóide</td><td>3002.20.29</td></tr>
+<tr><td>10</td><td>Vacina oral contra Poliomielite</td><td>3002.20.22</td></tr>
+<tr><td>11</td><td>Vacina contra Meningite B + C</td><td>3002.20.25</td></tr>
+<tr><td>12</td><td>Vacina Dupla Adulto DT (difteria e tétano)</td><td>3002.20.29</td></tr>
+<tr><td>13</td><td>Vacina contra Meningite A + C</td><td>3002.20.25</td></tr>
+<tr><td>14</td><td>Vacina contra Meningite B</td><td>3002.20.25</td></tr>
+<tr><td>15</td><td>Vacina contra Rubéola</td><td>3002.20.29</td></tr>
+<tr><td>16</td><td>Vacina Dupla Infantil (sarampo e coqueluche)</td><td>3002.20.29</td></tr>
+<tr><td>17</td><td>Vacina Dupla Viral (sarampo e rubéola)</td><td>3002.20.29</td></tr>
+<tr><td>18</td><td>Vacina contra Hepatite A</td><td>3002.20.29</td></tr>
+<tr><td>19</td><td>Vacina Tríplice Acelular (DTPa)</td><td>3002.20.29</td></tr>
+<tr><td>20</td><td>Vacina contra Varicela</td><td>3002.20.29</td></tr>
+<tr><td>21</td><td>Vacina contra Influenza</td><td>3002.20.29</td></tr>
+<tr><td>22</td><td>Vacina contra Rotavirus</td><td>3002.20.29</td></tr>
+<tr><td>23</td><td>Vacina Pentavalente</td><td>3002.20.29</td></tr>
+<tr><td>24</td><td>Outras vacinas para medicina humana</td><td>3002.20.29</td></tr>
+<tr><td colspan="3">II - IMUNOGLOBULINAS</td></tr>
+<tr><td>1</td><td>Anti-Hepatite "B"</td><td>3002.10.39</td></tr>
+<tr><td>2</td><td>Anti Varicella Zoster</td><td>3002.10.39</td></tr>
+<tr><td>3</td><td>Anti-Tetânica</td><td>3002.10.39</td></tr>
+<tr><td>4</td><td>Anti-rábica</td><td>3002.10.39</td></tr>
+<tr><td>5</td><td>Outras imunoglobulinas</td><td>3002.10.39</td></tr>
+<tr><td>6</td><td>Outras frações do sangue, produtos imunológicos modificados exceto medicamento</td><td>3002.10.29</td></tr>
+<tr><td colspan="3">III - SOROS</td></tr>
+<tr><td>1</td><td>Anti Rábico</td><td>3002.10.19</td></tr>
+<tr><td>2</td><td>Toxóide Tetânico</td><td>3002.10.19</td></tr>
+<tr><td>3</td><td>Anti-tetânico</td><td>3002.10.12</td></tr>
+<tr><td>4</td><td>Outros anti-soros</td><td>3002.10.19</td></tr>
+<tr><td>5</td><td>Soro Anti - Botulínico</td><td>3002.1019</td></tr>
+<tr><td>6</td><td>Outros anti - soros específicos de animais/pessoas imunizadas</td><td>3002.1019</td></tr>
+<tr><td colspan="3">IV - MEDICAMENTOS</td></tr>
+<tr><td>1</td><td>Antimonial Pentavalente</td><td>3003.90.39</td></tr>
+<tr><td>2</td><td>Clindamicina 300 mg</td><td>3004.20.99</td></tr>
+<tr><td>3</td><td>Doxiciclina 100 mg</td><td>3004.20.99</td></tr>
+<tr><td>4</td><td>Mefloquina</td><td>3004.90.99</td></tr>
+<tr><td>5</td><td>Cloroquina</td><td>3004.90.99</td></tr>
+<tr><td>6</td><td>Praziquantel</td><td>3004.90.63</td></tr>
+<tr><td>7</td><td>Mectizam</td><td>3004.90.59</td></tr>
+<tr><td>8</td><td>Primaquina</td><td>3004.90.99</td></tr>
+<tr><td>9</td><td>Oximiniquina</td><td>3004.90.69</td></tr>
+<tr><td>10</td><td>Cypemetrina</td><td>3003.90.56</td></tr>
+<tr><td>11</td><td>Artemeter</td><td>3003.90.99</td></tr>
+<tr><td>12</td><td>Artezunato</td><td>3003.90.99</td></tr>
+<tr><td>13</td><td>Benzonidazol</td><td>3003.90.99</td></tr>
+<tr><td>14</td><td>Clindamicina</td><td>3003.20.99</td></tr>
+<tr><td>15</td><td>Mansil</td><td>3003.20.99</td></tr>
+<tr><td>16</td><td>Quinina</td><td>2939.21.00</td></tr>
+<tr><td>17</td><td>Rifampicina</td><td>3003.20.32</td></tr>
+<tr><td>18</td><td>Sulfadiazina</td><td>3003.90.82</td></tr>
+<tr><td>19</td><td>Sulfametoxazol + Trimetropina</td><td>3003.90.82</td></tr>
+<tr><td>20</td><td>Tetraciclina</td><td>2941.30.99</td></tr>
+<tr><td>21</td><td>Interferon Gama</td><td>3004.20.99</td></tr>
+<tr><td>22</td><td>Terizidona</td><td>3004.90.99</td></tr>
+<tr><td>23</td><td>Acetato de Medrox Progesterona</td><td>3004.39.39</td></tr>
+<tr><td>24</td><td>Anfotericina B</td><td>3002.10.39</td></tr>
+<tr><td>25</td><td>Anfotericina B Lipossomal</td><td>3002.10.39</td></tr>
+<tr><td>26</td><td>Ciclocerina</td><td>3004.90.99</td></tr>
+<tr><td>27</td><td>Clofazimina</td><td>3004.90.99</td></tr>
+<tr><td>28</td><td>Dietilcarbamazina</td><td>3004.90.99</td></tr>
+<tr><td>29</td><td>Dicloridreto de Quinina</td><td>3004.90.99</td></tr>
+<tr><td>30</td><td>Isotionato de Pentamidina</td><td>3004.90.19</td></tr>
+<tr><td>31</td><td>Outros medicamentos não especificados</td><td>3004.90.99</td></tr>
+<tr><td>32</td><td>Sulfato de Quinina</td><td>3004.90.99</td></tr>
+<tr><td>33</td><td>Zidovudina</td><td>3004.90.99</td></tr>
+<tr><td>34</td><td>Zidovudina (AZT)</td><td>2934.99.22</td></tr>
+<tr><td>35</td><td>Zidovudina (AZT)</td><td>3004.90.79</td></tr>
+<tr><td>36</td><td>Dicloridrato de Quinina</td><td>3004.90.99</td></tr>
+<tr><td>37</td><td>Dicloridrato de Quinina</td><td>2939.21.00</td></tr>
+<tr><td>38</td><td>Artequin</td><td>3004.90.99</td></tr>
+<tr><td colspan="3">V - INSETICIDAS</td></tr>
+<tr><td>1</td><td>Piretróide Deltrametrina</td><td>3808.10.29</td></tr>
+<tr><td>2</td><td>Fenitrothion</td><td>3808.10.29</td></tr>
+<tr><td>3</td><td>Cythion</td><td>3808.10.29</td></tr>
+<tr><td>4</td><td>Etofenprox</td><td>3808.10.29</td></tr>
+<tr><td>5</td><td>Bendiocarb</td><td>3808.10.29</td></tr>
+<tr><td>6</td><td>Temefós Granulado 1%</td><td>3808.10.29</td></tr>
+<tr><td>7</td><td>Bromadiolone (raticida)</td><td>3808.90.26</td></tr>
+<tr><td>8</td><td>Bacillus Thuringiensis subsp. Israelensis (BTI)</td><td>3808.10.21</td></tr>
+<tr><td>9</td><td>Carbamato</td><td>3808.90.29</td></tr>
+<tr><td>10</td><td>Malathion</td><td>3808.90.29</td></tr>
+<tr><td>11</td><td>Moluscocida</td><td>3808.90.29</td></tr>
+<tr><td>12</td><td>Piretróides</td><td>2926.90.29</td></tr>
+<tr><td>13</td><td>Rodenticida</td><td>3808.90.29</td></tr>
+<tr><td>14</td><td>S-metoprene</td><td>3808.90.29</td></tr>
+<tr><td>15</td><td>Bacillus Sphaericus (biolarvicida)</td><td>3808.90.20</td></tr>
+<tr><td>16</td><td>DDT 4.0% apresentado em forma de papel impregnado</td><td>3808.10.29</td></tr>
+<tr><td>17</td><td>MALATHION 0,8% apresentado em forma de papel impregnado</td><td>3808.10.29</td></tr>
+<tr><td>18</td><td>CIPERMETRINA 0.1% apresentado em forma de papel impregnado</td><td>3808.10.22</td></tr>
+<tr><td>19</td><td>Piriproxifen</td><td>3808.10.29</td></tr>
+<tr><td>20</td><td>Diflerbenzuron</td><td>3808.10.29</td></tr>
+<tr><td>21</td><td>A base de Cipermetrina</td><td>3808.10.23</td></tr>
+<tr><td>22</td><td>A base de Cipermetrina</td><td>3808.10.29</td></tr>
+<tr><td>23</td><td>A base de óleo mineral</td><td>3808.10.27</td></tr>
+<tr><td>24</td><td>Alphacipermetrina</td><td>3808.10.29</td></tr>
+<tr><td>25</td><td>Niclosamida</td><td>3808.10.29</td></tr>
+<tr><td>26</td><td>Organofosforado</td><td>3808.10.29</td></tr>
+<tr><td>27</td><td>Piretróides sintéticos</td><td>3808.10.29</td></tr>
+<tr><td>28</td><td>Pirimifos</td><td>3808.10.29</td></tr>
+<tr><td>29</td><td>Outros inseticidas</td><td>3808.90.29</td></tr>
+<tr><td>30</td><td>Outros inseticidas apresentados de outro modo</td><td>3808.10.29</td></tr>
+<tr><td>31</td><td>Desinfetante</td><td>3808.99.99</td></tr>
+<tr><td colspan="3">VI - OUTROS</td></tr>
+<tr><td>1</td><td>Artesunato</td><td>3004.90.99</td></tr>
+<tr><td>2</td><td>Vitamina “A”</td><td>3004.50.40</td></tr>
+<tr><td>3</td><td>Kits para diagnóstico de Malária</td><td>3006.30.29</td></tr>
+<tr><td>4</td><td>Kits para diagnóstico de Sarampo</td><td>3006.30.29</td></tr>
+<tr><td>5</td><td>Kits para diagnóstico de Rubéola</td><td>3006.30.29</td></tr>
+<tr><td>6</td><td>Kits para diagnóstico de Hepatite e Hepatite Viral</td><td>3006.30.29</td></tr>
+<tr><td>7</td><td>Kits para diagnóstico de Influenza A e B, Parainfluenza 1, 2 e 3, Adenovirus e írus Respiratório Sincicial</td><td>3006.30.29</td></tr>
+<tr><td>8</td><td>Kits para diagnóstico de írus Respiratórios</td><td>3006.30.29</td></tr>
+<tr><td>9</td><td>Outros Kits de Diagnósticos para administração em pacientes</td><td>3006.30.29</td></tr>
+<tr><td>10</td><td>Papel para controle de piretróide (silicone)</td><td>4811.90.90</td></tr>
+<tr><td>11</td><td>Papel para controle de organofosforado (óleo)</td><td>4811.90.90</td></tr>
+<tr><td>12</td><td>Cones plásticos para prova de parede (mosquitos)</td><td>3917.29.00</td></tr>
+<tr><td>13</td><td>Armadilhas luminosas tipo CDC</td><td>3919.33.00</td></tr>
+<tr><td>14</td><td>Kits para diagnóstico (diversos)</td><td>3006.30.29</td></tr>
+<tr><td>15</td><td>Kits Rotavirus</td><td>3006.30.29</td></tr>
+<tr><td>16</td><td>Reagentes de origem microbiana</td><td>3002.90.10</td></tr>
+<tr><td>17</td><td>Armadilhas para mosquito (cone plástico e nylon)</td><td>3917.33.00</td></tr>
+<tr><td>18</td><td>Dispositivo Intra Uterino (DIU)</td><td>3926.90.90</td></tr>
+<tr><td>19</td><td>Outras frações de sangue (medicamento)</td><td>3002.10.39</td></tr>
+<tr><td>20</td><td>Outras frações de sangue (exceto medicamento) - Kits</td><td>3002.10.29</td></tr>
+<tr><td>21</td><td>Tuberculina</td><td>3002.90.30</td></tr>
+<tr><td>22</td><td>Qiaamp Viral RNA Mini Kit</td><td>3822.00.90</td></tr>
+<tr><td>23</td><td>Qiaquick Gel Extraction Kit</td><td>3822.00.90</td></tr>
+<tr><td>24</td><td>Platinum TAQ DNA Polymerase</td><td>3507.90.29</td></tr>
+<tr><td>25</td><td>100mM dNTP set</td><td>3822.00.90</td></tr>
+<tr><td>26</td><td>Random Primers</td><td>2934.99.34</td></tr>
+<tr><td>27</td><td>RNaseOUT Recombinant Ribonuclease Inhibitor</td><td>3504.00.11</td></tr>
+<tr><td>28</td><td>UltraPure Agarose</td><td>3913.90.90</td></tr>
+<tr><td>29</td><td>M-MLV Reverse Transcriptase</td><td>3507.90.49</td></tr>
+<tr><td>30</td><td>SuperScript III One-Step RT-PCR System with Platinum Taq</td><td>3822.00.90</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional.
 

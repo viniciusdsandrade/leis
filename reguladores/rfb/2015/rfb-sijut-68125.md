@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68125/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68125/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68125"
-sha256_texto: "790b265612eae983fba09ab822f581342d1bb772ab40e82953057c9fd8a779ea"
+sha256_texto: "5bc0a951c51e19c10f6a0fe473b807f7e5ff809794a878516939f0af0de430fb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAB nº 1, de 25 de setembro de 2015
@@ -25,7 +25,9 @@ O Inspetor da Receita Federal do Brasil em Cabedelo - PB, no uso da competência
 
 **Art. 1º** - Nos termos do que dispõem os §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica inscrito no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o interessado abaixo identificado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			Inscrição</p>  		</td>  		<td>  			<p>Nome  			do Interessado</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4.A.0646</p>  		</td>  		<td>  			<p>Marcos  			Felipe Cabral Barbosa Alves</p>  		</td>  		<td>  			<p>075.424.254-47</p>  		</td>  	</tr>  </table>
+| Nº Inscrição | Nome do Interessado | CPF |
+| --- | --- | --- |
+| 4.A.0646 | Marcos Felipe Cabral Barbosa Alves | 075.424.254-47 |
 
 **Art. 2º** - Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

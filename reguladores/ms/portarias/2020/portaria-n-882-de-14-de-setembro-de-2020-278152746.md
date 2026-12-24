@@ -37,7 +37,13 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 02 18 PR 01</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - responsável técnico: Andre Cosme de Oliveira, cirurgião</p><p>geral e hepatologista, CRM 34993 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - membro: Jose Eduardo Brasileiro Piffer Tomasi Baldez Silva, cirurgião geral, CRM 28929 - PR.</p></td></tr></table>
+Nº do SNT 1 02 18 PR 01
+
+II - responsável técnico: Andre Cosme de Oliveira, cirurgião
+
+geral e hepatologista, CRM 34993 - PR;
+
+III - membro: Jose Eduardo Brasileiro Piffer Tomasi Baldez Silva, cirurgião geral, CRM 28929 - PR.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

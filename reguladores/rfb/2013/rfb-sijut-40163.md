@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40163/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40163/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40163"
-sha256_texto: "de9ad0df0c71f940d75f1de3f1aa120864b65473fea509d5950e680fe991f47a"
+sha256_texto: "89d64369dc9e4fd7eedaa644bd0e5ce9faf0d92a2ab46437e04a8506908a502e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/URA nº 14, de 12 de março de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou Seis parcelas alternadas sem recolhimento ou com 
 
 Relação da pessoa excluída
 
-<table>   <tr>    <td>    <p>93.728.483/0001-26 </p>    </td>    <td>    <p>METALURGICA UM LTDA ULRICH E    MOLINA - ME </p>    </td>   </tr>  </table>
+| 93.728.483/0001-26 | METALURGICA UM LTDA ULRICH E MOLINA - ME |
+| --- | --- |

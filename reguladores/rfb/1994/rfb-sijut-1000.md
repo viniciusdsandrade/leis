@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1000/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1000/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1000"
-sha256_texto: "d07814db8920a4b20cfd416ce84d484da28ac075e1786d06c254f88148a717fc"
+sha256_texto: "a6c6834f375b5df7ff0207cd723efec56aa3b31f08bd3cb4b04c3c03a6d8c892"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 15, de 7 de fevereiro de 1994
@@ -31,4 +31,4 @@ OSIRIS DE AZEVEDO LOPES FILHO
 
 ------------------------------------------------------------- Letra Nº do CGC Código da TIPI Marca Comercial Capac. ------------------------------------------------------------- G 95.257.481/0001-21 2208.20.0100 Santeiro 980 I 96.241,955/0001/21 2208.90.0599 Jarinu Coco 970 L 95.257.481/0001-21 2208.90.0201 Santeiro 950 30.538.045/0001-85 2208.90.0201 Volshoi 900 N 95.257.481/0001-21 2208.30.0400 Santeiro 980 -------------------------------------------------------------
 
-<table>    <tbody>      <tr>        <td>                                   ANEXO  -------------------------------------------------------------  Letra   Nº do CGC       Código da TIPI Marca Comercial Capac.  -------------------------------------------------------------  G      95.257.481/0001-21  2208.20.0100    Santeiro     980  I      96.241,955/0001/21  2208.90.0599    Jarinu Coco  970  L      95.257.481/0001-21  2208.90.0201    Santeiro     950         30.538.045/0001-85  2208.90.0201    Volshoi      900  N      95.257.481/0001-21  2208.30.0400    Santeiro     980  -------------------------------------------------------------          </td>      </tr>    </tbody>  </table>
+ANEXO ------------------------------------------------------------- Letra Nº do CGC Código da TIPI Marca Comercial Capac. ------------------------------------------------------------- G 95.257.481/0001-21 2208.20.0100 Santeiro 980 I 96.241,955/0001/21 2208.90.0599 Jarinu Coco 970 L 95.257.481/0001-21 2208.90.0201 Santeiro 950 30.538.045/0001-85 2208.90.0201 Volshoi 900 N 95.257.481/0001-21 2208.30.0400 Santeiro 980 -------------------------------------------------------------

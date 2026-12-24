@@ -21,8 +21,27 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 01/2021, publicado no DOU de 04/08/2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Instituto de Geociências</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Geologia</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Mineralogia Básica/Geoquímica Endógena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 40 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.021755/22-01</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Letícia Freitas Guimarães</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Jailson Júnior Alves Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Larissa Colombo Carniel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Adelino da Silva</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Instituto de Geociências |
+| --- | --- |
+| Departamento: Geologia | Área de Conhecimento: Mineralogia Básica/Geoquímica Endógena |
+| Classe: Adjunto A | Regime de Trabalho: 40 horas |
+| Processo: 23066.021755/22-01 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | Letícia Freitas Guimarães |
+| 2º | Jailson Júnior Alves Santos |
+| 3º | Larissa Colombo Carniel |
+| 4º | Daniel Adelino da Silva |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Instituto de Letras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Coordenação Acadêmica de Ensino de Letras</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Teoria da Literatura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.029360/22-48</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Alves do Nascimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Rodrigues de Miranda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Danielle Henrique Magalhães</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Filipe Bitencourt Manzoni</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Edma Cristina Alencar de Góis</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Instituto de Letras |
+| --- | --- |
+| Departamento: Coordenação Acadêmica de Ensino de Letras | Área de Conhecimento: Teoria da Literatura |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo: 23066.029360/22-48 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | Rodrigo Alves do Nascimento |
+| 2º | Fernanda Rodrigues de Miranda |
+| 3º | Danielle Henrique Magalhães |
+| 4º | Filipe Bitencourt Manzoni |
+| 5º | Edma Cristina Alencar de Góis |
 
 DENISE VIEIRA DA SILVA

@@ -45,7 +45,11 @@ II - Cursos Superiores de Tecnologia."
 
 Cronograma Provável de Início das Atividades
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Início provável dos trabalhos das Comissões Assessoras de Área</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Educação;</p><p>Saúde e Bem-Estar;</p><p>Engenharia, Produção e Construção;</p><p>Educação a distância; e</p><p>Cursos Superiores de Tecnologia.</p></td>      <td rowspan="1" colspan="1"><p>A partir de Janeiro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Artes e Humanidades;</p><p>Ciências Sociais, Comunicações e Informações;</p><p>Negócios, Administração e Direito; e</p><p>Ciências Naturais, Matemática e Estatística.</p></td>      <td rowspan="1" colspan="1"><p>A partir de Maio de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Computação e Tecnologias da Informação e Comunicação;</p><p>Agricultura, Silvicultura, Pesca e Veterinária; e</p><p>Serviços.</p></td>      <td rowspan="1" colspan="1"><p>A partir de Setembro de 2024</p></td>     </tr>    </tbody>   </table>
+| Início provável dos trabalhos das Comissões Assessoras de Área | Data |
+| --- | --- |
+| Educação;<br>Saúde e Bem-Estar;<br>Engenharia, Produção e Construção;<br>Educação a distância; e<br>Cursos Superiores de Tecnologia. | A partir de Janeiro de 2024 |
+| Artes e Humanidades;<br>Ciências Sociais, Comunicações e Informações;<br>Negócios, Administração e Direito; e<br>Ciências Naturais, Matemática e Estatística. | A partir de Maio de 2024 |
+| Computação e Tecnologias da Informação e Comunicação;<br>Agricultura, Silvicultura, Pesca e Veterinária; e<br>Serviços. | A partir de Setembro de 2024 |
 
 **Art. 3º** Os demais dispositivos da Portaria nº 548, de 13 de dezembro de 2023, permanecem inalterados.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2863/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2863/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2863"
-sha256_texto: "02c97f0715cb3b72b81d3df1c0b74d56d84fd4ec7c6ccd29efc24091d5af0c89"
+sha256_texto: "ae07f7e2a5f8b75bbeb5ee10aa7e08e94408d6dc9f1e80fbc8a66dcf2e0e34d8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 149, de 7 de outubro de 1993
@@ -27,6 +27,6 @@ a expressão monetária da UFIR diária para os dias 11, 13, 14 e 15 de outubro 
 
 DIA CR$ 11/10/93 82,96 13/10/93 84,22 14/10/93 85,50 15/10/93 86,79
 
-<table>    <tbody>      <tr>        <td>          <div>                             DIA           CR$                11/10/93         82,96                13/10/93         84,22                14/10/93         85,50                15/10/93         86,79          </div>        </td>      </tr>    </tbody>  </table>
+DIA CR$ 11/10/93 82,96 13/10/93 84,22 14/10/93 85,50 15/10/93 86,79
 
 SÁLVIO MEDEIROS COSTA

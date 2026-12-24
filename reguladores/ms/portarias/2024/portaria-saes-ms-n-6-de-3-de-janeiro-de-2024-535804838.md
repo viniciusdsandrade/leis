@@ -39,7 +39,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 17 RJ 81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Frederico Nogueira Pércope Rodrigues Guerra, oftalmologista, CRM 52753696 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 17 RJ 81
+
+I - responsável técnico: Frederico Nogueira Pércope Rodrigues Guerra, oftalmologista, CRM 52753696 - RJ.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim às equipes de saúde a seguir identificada:
 
@@ -47,7 +49,19 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 22 RJ 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo Ribas de Almeida Leite, cirurgião geral e urologista, CRM 52871850-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Patricia Elizabeth de Sa Finni, nefrologista, CRM 52679798-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Cláudia Gonçalves Fagundes Pereira, nefrologista, CRM 52750433-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Leandro Tavares Barbosa de Matos, cirurgião geral, CRM 52883271-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Felippe Luiz Guimarães Fonseca, cirurgião vascular, CRM 52885410-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Rivaldo Jose Melo Tavares, cirurgião geral e vascular, CRM 52872652-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 22 RJ 03
+
+I - responsável técnico: Ricardo Ribas de Almeida Leite, cirurgião geral e urologista, CRM 52871850-RJ;
+
+II - membro: Patricia Elizabeth de Sa Finni, nefrologista, CRM 52679798-RJ;
+
+III - membro: Cláudia Gonçalves Fagundes Pereira, nefrologista, CRM 52750433-RJ;
+
+IV - membro: Leandro Tavares Barbosa de Matos, cirurgião geral, CRM 52883271-RJ;
+
+V - membro: Felippe Luiz Guimarães Fonseca, cirurgião vascular, CRM 52885410-RJ;
+
+VI - membro: Rivaldo Jose Melo Tavares, cirurgião geral e vascular, CRM 52872652-RJ.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

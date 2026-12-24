@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Fundação Instituto Nacional de Telecomunicações -FINATEL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             CHB  Com. Sistemas S/C Ltda       </p><p></p>               </td>    <td>     <p>             04.222.866/0001-06       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0372011, nome: Xavfrent, versão:  GX_2011, código MD-5: 34724f18397b027043f2f7ce22bd4d16       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CHB Com. Sistemas S/C Ltda | 04.222.866/0001-06 | Laudo de Análise Funcional de PAF-ECF número INA0372011, nome: Xavfrent, versão: GX\_2011, código MD-5: 34724f18397b027043f2f7ce22bd4d16 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -31,7 +31,15 @@ Considerando o fim do prazo da Cláusula Suspensiva fornecido ao proponente com 
 
 **Art. 1º** Extinguir os processos listados nesta Portaria em face de ausência de adoção, por parte dos respectivos Convenentes, das medidas saneadoras requeridas pela Diretoria Executiva do Fundo Nacional de Assistência Social, bem como por força do Decreto nº 9.086, de 30 de junho de 2017, que extingue os restos a pagar não processados no exercício de 2015.
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>CONVÊNIO</p></td><td><p>ENTE</p></td><td><p>CONVENENTE</p></td><td><p>UF</p></td></tr><tr><td><p>71001.032195/2015-80</p></td><td><p>817676/2015</p></td><td><p>Município</p></td><td><p>Miracema do Tocantins</p></td><td><p>TO</p></td></tr><tr><td><p>71001.032204/2015-32</p></td><td><p>817677/2015</p></td><td><p>Município</p></td><td><p>Santo Ângelo</p></td><td><p>RS</p></td></tr><tr><td><p>71001.033843/2015-15</p></td><td><p>823560/2015</p></td><td><p>Município</p></td><td><p>São José de Ubá</p></td><td><p>RJ</p></td></tr><tr><td><p>71001.032192/2015-46</p></td><td><p>817683/2015</p></td><td><p>Município</p></td><td><p>Irupi</p></td><td><p>ES</p></td></tr><tr><td><p>71001.032176/2015-53</p></td><td><p>817342/2015</p></td><td><p>Município</p></td><td><p>Alegre</p></td><td><p>ES</p></td></tr><tr><td><p>71001.026820/2015-54</p></td><td><p>817292/2015</p></td><td><p>Município</p></td><td><p>Sabará</p></td><td><p>MG</p></td></tr><tr><td><p>71001.028662/2015-77</p></td><td><p>823416/2015</p></td><td><p>Município</p></td><td><p>Santo Antônio do Caiuá</p></td><td><p>PR</p></td></tr></table>
+| PROCESSO | CONVÊNIO | ENTE | CONVENENTE | UF |
+| --- | --- | --- | --- | --- |
+| 71001.032195/2015-80 | 817676/2015 | Município | Miracema do Tocantins | TO |
+| 71001.032204/2015-32 | 817677/2015 | Município | Santo Ângelo | RS |
+| 71001.033843/2015-15 | 823560/2015 | Município | São José de Ubá | RJ |
+| 71001.032192/2015-46 | 817683/2015 | Município | Irupi | ES |
+| 71001.032176/2015-53 | 817342/2015 | Município | Alegre | ES |
+| 71001.026820/2015-54 | 817292/2015 | Município | Sabará | MG |
+| 71001.028662/2015-77 | 823416/2015 | Município | Santo Antônio do Caiuá | PR |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua assinatura.
 

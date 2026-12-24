@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69630/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69630/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69630"
-sha256_texto: "c2fddb4ce8116e1060e408f732ffa3b05b1aa6d1a36d559332ba79b120f5f1e1"
+sha256_texto: "be2b7cc91d63ebb48e70b70206d7ced7faa69c08bec1f6adcc84987a15ce6693"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 211, de 18 de novembro de 2015
@@ -27,7 +27,10 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 73,
 
 “Art. 2~~º~~ O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Descrição  				do Produto</p>  			</td>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Classificação  				Fiscal</p>  			</td>  			<td>  				<p>Tipo  				do Recipiente</p>  			</td>  			<td>  				<p>Capacidade  				do Recipiente</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cooler  				de Vinho Branco e Suco de Abacaxi</p>  			</td>  			<td>  				<p>Debon</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>retornável</p>  			</td>  			<td>  				<p>4.600  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Cooler  				de Vinho Rosado e Suco de Pêssego</p>  			</td>  			<td>  				<p>Debon</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>retornável</p>  			</td>  			<td>  				<p>4.600  				ml</p>  			</td>  		</tr>  	</table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Cooler de Vinho Branco e Suco de Abacaxi | Debon | 2206.00.90 | retornável | 4.600 ml |
+| Cooler de Vinho Rosado e Suco de Pêssego | Debon | 2206.00.90 | retornável | 4.600 ml |
 
 “
 

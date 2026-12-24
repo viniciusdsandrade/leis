@@ -23,7 +23,12 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa ENERSYS BRASIL LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 05.260.429/0002-12, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Acumulador elétrico de chumbo, para conversores estáticos, de peso superior a 1.000 kg</p></td><td><p>2OPzS100; 3OPzS150; 4OPzS200; 5OPzS250; 6OPzS300; 5OPzS350; 6OPzS420; 7OPzS490; 6OPzS600; 7OPzS700; 8OPzS800; 9OpzS900; 10OPzs1000; 11OPzS1100; 12OPzS1200; 11OPzS1375; 12OPzS1500;</p></td></tr><tr><td></td><td><p>13OPzS1625; 14OPzS1750; 15OPzS1875; 16OPzS2000; 17OPzS2125; 18OPzS2250; 19OPzS2375; 20OPzS2500; 22OPzS2750; 24OPzS3000</p></td></tr><tr><td><p>Acumulador elétrico de chumbo, para conversores estáticos, de peso inferior ou igual a 1.000 kg</p></td><td><p>2OPzS100; 3OPzS150; 4OPzS200; 5OPzS250; 6OPzS300; 5OPzS350; 6OPzS420; 7OPzS490; 6OPzS600; 7OPzS700; 8OPzS800; 9OpzS900; 10OPzs1000; 11OPzS1100; 12OPzS1200; 11ºPzS1375; 12OPzS1500;</p></td></tr><tr><td></td><td><p>13OPzS1625; 14OPzS1750; 15OPzS1875; 16OPzS2000; 17OPzS2125; 18OPzS2250; 19OPzS2375; 20OPzS2500; 22OPzS2750; 24OPzS3000</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Acumulador elétrico de chumbo, para conversores estáticos, de peso superior a 1.000 kg | 2OPzS100; 3OPzS150; 4OPzS200; 5OPzS250; 6OPzS300; 5OPzS350; 6OPzS420; 7OPzS490; 6OPzS600; 7OPzS700; 8OPzS800; 9OpzS900; 10OPzs1000; 11OPzS1100; 12OPzS1200; 11OPzS1375; 12OPzS1500; |
+|  | 13OPzS1625; 14OPzS1750; 15OPzS1875; 16OPzS2000; 17OPzS2125; 18OPzS2250; 19OPzS2375; 20OPzS2500; 22OPzS2750; 24OPzS3000 |
+| Acumulador elétrico de chumbo, para conversores estáticos, de peso inferior ou igual a 1.000 kg | 2OPzS100; 3OPzS150; 4OPzS200; 5OPzS250; 6OPzS300; 5OPzS350; 6OPzS420; 7OPzS490; 6OPzS600; 7OPzS700; 8OPzS800; 9OpzS900; 10OPzs1000; 11OPzS1100; 12OPzS1200; 11ºPzS1375; 12OPzS1500; |
+|  | 13OPzS1625; 14OPzS1750; 15OPzS1875; 16OPzS2000; 17OPzS2125; 18OPzS2250; 19OPzS2375; 20OPzS2500; 22OPzS2750; 24OPzS3000 |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

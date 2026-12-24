@@ -31,7 +31,11 @@ I - o item 21 ao campo referente ao Estado da Bahia:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: BAHIA</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>BA</p> </td> <td> <p>03.342.704/0001-30</p> </td> <td> <p>053.780.638</p> </td> <td> <p>PETRORECONCAVO S/A</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>21</td><td>BA</td><td>03.342.704/0001-30</td><td>053.780.638</td><td>PETRORECONCAVO S/A</td></tr>
+</table>
 
 ”;
 
@@ -39,7 +43,11 @@ II - o item 36 ao campo referente ao Estado do Rio Grande do Norte:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO GRANDE DO NORTE</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>RN</p> </td> <td> <p>15.031.293/0001-41</p> </td> <td> <p>20.268.393-1</p> </td> <td> <p>EMPRESA BRASILEIRA DE SERVIÇOS E PERFURAÇÃO LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO GRANDE DO NORTE</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>36</td><td>RN</td><td>15.031.293/0001-41</td><td>20.268.393-1</td><td>EMPRESA BRASILEIRA DE SERVIÇOS E PERFURAÇÃO LTDA</td></tr>
+</table>
 
 ”.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70067/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70067/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70067"
-sha256_texto: "fa5834fcab1e074b7841e47f42ca2c4534d73676d8a2e2b802d370a39ab15367"
+sha256_texto: "8adcadf9b0d28fac2a21a05a9c7240afa308f0840a16b95afed79cc636bac3c0"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 22, de 2 de dezembro de 2015
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 a
 
-<table>  		<col>  		<tr>  			<td>  				<p>01.782.124/0001-39</p>  			</td>  		</tr>  	</table>
+01.782.124/0001-39

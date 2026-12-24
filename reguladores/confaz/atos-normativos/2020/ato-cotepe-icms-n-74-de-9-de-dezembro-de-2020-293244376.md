@@ -33,4 +33,10 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Projeto Candidato</p></td>      <td rowspan="1" colspan="1"><p>Fornecedor</p></td>      <td rowspan="1" colspan="1"><p>Cidade/ Estado</p></td>      <td rowspan="1" colspan="1"><p>Preço da empresa brasileira</p></td>      <td rowspan="1" colspan="1"><p>Preço da empresa brasileira (1EUR = 2,98543 BRL)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C-13-12</p></td>      <td rowspan="1" colspan="1"><p>Válvulas de suspiro dos tanques de lastro</p></td>      <td rowspan="1" colspan="1"><p>ISSARTEL DO BRASIL.INDUSTRIA MECANICA</p><p>LTDA.</p><p>CNPJ: 14.163.482/0001-05</p><p>IE: 645.386.757.111</p></td>      <td rowspan="1" colspan="1"><p>São Jose dos</p><p>Campos - SP</p></td>      <td rowspan="1" colspan="1"><p>611.074,80 €</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.824.626,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Endereço: Av. Shishima Hifumi, 2911, Parque</p><p>Tecnológico Urbanova</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">São Paulo</td></tr>
+<tr><td colspan="2">Projeto Candidato</td><td>Fornecedor</td><td>Cidade/ Estado</td><td>Preço da empresa brasileira</td><td>Preço da empresa brasileira (1EUR = 2,98543 BRL)</td></tr>
+<tr><td>C-13-12</td><td>Válvulas de suspiro dos tanques de lastro</td><td>ISSARTEL DO BRASIL.INDUSTRIA MECANICA<br>LTDA.<br>CNPJ: 14.163.482/0001-05<br>IE: 645.386.757.111</td><td>São Jose dos<br>Campos - SP</td><td>611.074,80 €</td><td>R$ 1.824.626,58</td></tr>
+<tr><td></td><td></td><td>Endereço: Av. Shishima Hifumi, 2911, Parque<br>Tecnológico Urbanova</td><td></td><td></td><td></td></tr>
+</table>

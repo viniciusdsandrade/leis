@@ -35,7 +35,9 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 18 CE 03</p></td></tr><tr><td><p>II - membro: Daniel Mazza Matos, hematologista e hemoterapeuta, CRM 7010.</p></td></tr></table>
+I - Nº do SNT 1 21 18 CE 03
+
+II - membro: Daniel Mazza Matos, hematologista e hemoterapeuta, CRM 7010.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -31,7 +31,14 @@ Considerando o fim do prazo da Cláusula Suspensiva fornecido ao proponente com 
 
 **Art. 1º** Extinguir os processos listados nesta Portaria em face de ausência de adoção, por parte dos respectivos Convenentes, das medidas saneadoras requeridas pela Diretoria Executiva do Fundo Nacional de Assistência Social, bem como por força dos Decretos nº 93.872, de 23 de dezembro de 1986 e nº 8.795, de 30 de junho de 2016, que extingue os restos a pagar não processados no exercício de 2014.
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>CONVÊNIO</p></td><td><p>CONVENENTE</p></td><td><p>UF</p></td></tr><tr><td><p>71001.008893/2014-83</p></td><td><p>813649</p></td><td><p>CUIABÁ</p></td><td><p>MT</p></td></tr><tr><td><p>71001.012490/2014-39</p></td><td><p>802189</p></td><td><p>CAMPOS DOS GOYTACAZES</p></td><td><p>RJ</p></td></tr><tr><td><p>71001.011544/2014-49</p></td><td><p>812246</p></td><td><p>GUARULHOS</p></td><td><p>SP</p></td></tr><tr><td><p>71001.018566/2014-30</p></td><td><p>802151</p></td><td><p>PEDRO CANARIO</p></td><td><p>ES</p></td></tr><tr><td><p>71001.019798/2014-13</p></td><td><p>802227</p></td><td><p>SANTANA</p></td><td><p>AP</p></td></tr><tr><td><p>71001.053141/2014-77</p></td><td><p>812243</p></td><td><p>SANTANA</p></td><td><p>AP</p></td></tr></table>
+| PROCESSO | CONVÊNIO | CONVENENTE | UF |
+| --- | --- | --- | --- |
+| 71001.008893/2014-83 | 813649 | CUIABÁ | MT |
+| 71001.012490/2014-39 | 802189 | CAMPOS DOS GOYTACAZES | RJ |
+| 71001.011544/2014-49 | 812246 | GUARULHOS | SP |
+| 71001.018566/2014-30 | 802151 | PEDRO CANARIO | ES |
+| 71001.019798/2014-13 | 802227 | SANTANA | AP |
+| 71001.053141/2014-77 | 812243 | SANTANA | AP |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua assinatura.
 

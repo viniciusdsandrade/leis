@@ -39,4 +39,48 @@ ELY HARASAWA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>DATA PREENCHIMENTO GESTÃO</p></td><td><p>QUANTIDADE MENSAL DE METAS ACEITAS</p></td></tr><tr><td><p>AC</p></td><td><p>Rio Branco</p></td><td><p>27/02/2020</p></td><td><p>700</p></td></tr><tr><td><p>AL</p></td><td><p>Marechal Deodoro</p></td><td><p>19/02/2020</p></td><td><p>150</p></td></tr><tr><td><p>AP</p></td><td><p>Serra do Navio</p></td><td><p>10/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>AP</p></td><td><p>Mazagão</p></td><td><p>06/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>AP</p></td><td><p>Tartarugalzinho</p></td><td><p>21/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Barreiras</p></td><td><p>14/02/2020</p></td><td><p>400</p></td></tr><tr><td><p>BA</p></td><td><p>Caém</p></td><td><p>03/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Caldeirão Grande</p></td><td><p>03/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Macaúbas</p></td><td><p>05/02/2020</p></td><td><p>150</p></td></tr><tr><td><p>BA</p></td><td><p>Santa Cruz da Vitória</p></td><td><p>07/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Sítio do Mato</p></td><td><p>10/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>CE</p></td><td><p>Guaiúba</p></td><td><p>14/02/2020</p></td><td><p>150</p></td></tr><tr><td><p>CE</p></td><td><p>Icapuí</p></td><td><p>14/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>GO</p></td><td><p>Campos Belos</p></td><td><p>21/02/2020</p></td><td><p>50</p></td></tr><tr><td><p>GO</p></td><td><p>São Miguel do Araguaia</p></td><td><p>26/02/2020</p></td><td><p>50</p></td></tr><tr><td><p>GO</p></td><td><p>Vila Boa</p></td><td><p>11/02/2020</p></td><td><p>50</p></td></tr><tr><td><p>MA</p></td><td><p>Itinga do Maranhão</p></td><td><p>13/02/2020</p></td><td><p>150</p></td></tr><tr><td><p>MA</p></td><td><p>Presidente Sarney</p></td><td><p>18/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>Timbiras</p></td><td><p>07/02/2020</p></td><td><p>150</p></td></tr><tr><td><p>MG</p></td><td><p>Chapada Gaúcha</p></td><td><p>06/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Claro dos Poções</p></td><td><p>06/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Juvenília</p></td><td><p>18/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Pavão</p></td><td><p>03/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>MT</p></td><td><p>Lucas do Rio Verde</p></td><td><p>21/02/2020</p></td><td><p>200</p></td></tr><tr><td><p>PA</p></td><td><p>Igarapé-Açu</p></td><td><p>20/02/2020</p></td><td><p>150</p></td></tr><tr><td><p>PA</p></td><td><p>Sapucaia</p></td><td><p>19/02/2020</p></td><td><p>50</p></td></tr><tr><td><p>PB</p></td><td><p>Bernardino Batista</p></td><td><p>06/02/2020</p></td><td><p>50</p></td></tr><tr><td><p>PB</p></td><td><p>Cajazeiras</p></td><td><p>18/02/2020</p></td><td><p>600</p></td></tr><tr><td><p>PB</p></td><td><p>Poço Dantas</p></td><td><p>04/02/2020</p></td><td><p>50</p></td></tr><tr><td><p>PB</p></td><td><p>São João do Cariri</p></td><td><p>18/02/2020</p></td><td><p>50</p></td></tr><tr><td><p>PI</p></td><td><p>Fronteiras</p></td><td><p>28/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Milton Brandão</p></td><td><p>03/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>São João da Varjota</p></td><td><p>10/02/2020</p></td><td><p>50</p></td></tr><tr><td><p>PI</p></td><td><p>União</p></td><td><p>05/02/2020</p></td><td><p>150</p></td></tr><tr><td><p>PR</p></td><td><p>Roncador</p></td><td><p>13/02/2020</p></td><td><p>50</p></td></tr><tr><td><p>RN</p></td><td><p>Caiçara do Norte</p></td><td><p>06/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>RN</p></td><td><p>Pedra Grande</p></td><td><p>10/02/2020</p></td><td><p>50</p></td></tr><tr><td><p>RO</p></td><td><p>Alta Floresta D'Oeste</p></td><td><p>21/02/2020</p></td><td><p>150</p></td></tr><tr><td><p>SE</p></td><td><p>Lagarto</p></td><td><p>19/02/2020</p></td><td><p>200</p></td></tr><tr><td><p>SE</p></td><td><p>Nossa Senhora da Glória</p></td><td><p>27/02/2020</p></td><td><p>150</p></td></tr><tr><td><p>SP</p></td><td><p>Riversul</p></td><td><p>11/02/2020</p></td><td><p>50</p></td></tr><tr><td><p>TO</p></td><td><p>Goianorte</p></td><td><p>21/02/2020</p></td><td><p>50</p></td></tr><tr><td><p>TO</p></td><td><p>Itaguatins</p></td><td><p>06/02/2020</p></td><td><p>100</p></td></tr></table>
+| UF | MUNICÍPIO | DATA PREENCHIMENTO GESTÃO | QUANTIDADE MENSAL DE METAS ACEITAS |
+| --- | --- | --- | --- |
+| AC | Rio Branco | 27/02/2020 | 700 |
+| AL | Marechal Deodoro | 19/02/2020 | 150 |
+| AP | Serra do Navio | 10/02/2020 | 100 |
+| AP | Mazagão | 06/02/2020 | 100 |
+| AP | Tartarugalzinho | 21/02/2020 | 100 |
+| BA | Barreiras | 14/02/2020 | 400 |
+| BA | Caém | 03/02/2020 | 100 |
+| BA | Caldeirão Grande | 03/02/2020 | 100 |
+| BA | Macaúbas | 05/02/2020 | 150 |
+| BA | Santa Cruz da Vitória | 07/02/2020 | 100 |
+| BA | Sítio do Mato | 10/02/2020 | 100 |
+| CE | Guaiúba | 14/02/2020 | 150 |
+| CE | Icapuí | 14/02/2020 | 100 |
+| GO | Campos Belos | 21/02/2020 | 50 |
+| GO | São Miguel do Araguaia | 26/02/2020 | 50 |
+| GO | Vila Boa | 11/02/2020 | 50 |
+| MA | Itinga do Maranhão | 13/02/2020 | 150 |
+| MA | Presidente Sarney | 18/02/2020 | 100 |
+| MA | Timbiras | 07/02/2020 | 150 |
+| MG | Chapada Gaúcha | 06/02/2020 | 100 |
+| MG | Claro dos Poções | 06/02/2020 | 100 |
+| MG | Juvenília | 18/02/2020 | 100 |
+| MG | Pavão | 03/02/2020 | 100 |
+| MT | Lucas do Rio Verde | 21/02/2020 | 200 |
+| PA | Igarapé-Açu | 20/02/2020 | 150 |
+| PA | Sapucaia | 19/02/2020 | 50 |
+| PB | Bernardino Batista | 06/02/2020 | 50 |
+| PB | Cajazeiras | 18/02/2020 | 600 |
+| PB | Poço Dantas | 04/02/2020 | 50 |
+| PB | São João do Cariri | 18/02/2020 | 50 |
+| PI | Fronteiras | 28/02/2020 | 100 |
+| PI | Milton Brandão | 03/02/2020 | 100 |
+| PI | São João da Varjota | 10/02/2020 | 50 |
+| PI | União | 05/02/2020 | 150 |
+| PR | Roncador | 13/02/2020 | 50 |
+| RN | Caiçara do Norte | 06/02/2020 | 100 |
+| RN | Pedra Grande | 10/02/2020 | 50 |
+| RO | Alta Floresta D'Oeste | 21/02/2020 | 150 |
+| SE | Lagarto | 19/02/2020 | 200 |
+| SE | Nossa Senhora da Glória | 27/02/2020 | 150 |
+| SP | Riversul | 11/02/2020 | 50 |
+| TO | Goianorte | 21/02/2020 | 50 |
+| TO | Itaguatins | 06/02/2020 | 100 |

@@ -23,7 +23,10 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta de dados estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patience Louise Epps</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Texas em Austin (EUA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Karolin Obert</p></td>      <td rowspan="1" colspan="1"><p>Alemã</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Lund, na Suécia</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Patience Louise Epps | Americana | Universidade de Texas em Austin (EUA) |
+| Karolin Obert | Alemã | Universidade de Lund, na Suécia |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para a localidade do Médio e Alto Rio Negro estado de Amazonas, nos municípios de São Gabriel da Cachoeira e Santa Isabel do Rio Negro.
 

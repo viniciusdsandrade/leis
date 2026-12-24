@@ -29,15 +29,23 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LOJAS RIACHUELO S.A.</p> </td> <td> <p>33.200.056/0001-49</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3262014, nome: PDVR, versão: 4.0.0, código MD-5:</p> <p>7780606DFE25BB238FF424270B59BC2</p> <p>*AUT-PDVR-PAF</p> </td> </tr><tr><td> <p>VIA LÓGICA SISTEMAS E SERVIÇOS LTDA</p> </td> <td> <p>03.053.945/0001-60</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3252014, nome: Infarma PDV, versão: 7.00, código MD-5:</p> <p>F16EB883C43980BFB8324BF0206CF6BA *VMDPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LOJAS RIACHUELO S.A. | 33.200.056/0001-49 | Laudo de Análise Funcional de PAF-ECF número: POL3262014, nome: PDVR, versão: 4.0.0, código MD-5:<br>7780606DFE25BB238FF424270B59BC2<br>\*AUT-PDVR-PAF |
+| VIA LÓGICA SISTEMAS E SERVIÇOS LTDA | 03.053.945/0001-60 | Laudo de Análise Funcional de PAF-ECF número: POL3252014, nome: Infarma PDV, versão: 7.00, código MD-5:<br>F16EB883C43980BFB8324BF0206CF6BA \*VMDPDV |
 
 2\. Universidade Vale do Rio Doce - FPF
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SYSLINK INFORMÁTICA LTDA</p> </td> <td> <p> </p> <p>04.705.234/0001-95</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FPF0182014, nome: Syslink Gestão Empresarial, versão: 2.20, código MD-5:</p> <p>ac7ce4ea37fd20bda181226b3c19b5bb</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SYSLINK INFORMÁTICA LTDA | 04.705.234/0001-95 | Laudo de Análise Funcional de PAF-ECF número: FPF0182014, nome: Syslink Gestão Empresarial, versão: 2.20, código MD-5:<br>ac7ce4ea37fd20bda181226b3c19b5bb |
 
 3\. Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LINK SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p> </p> <p> </p> <p>54.517.628/0001-98</p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0802014, nome: DEALERSYSTEM, versão: 2.5.2, código MD-5:</p> <p>45697c6d1f73195a59e9365df585739a</p> </td> </tr><tr><td> <p>LINK SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p> </p> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0542014R1, nome: SPRESSCOM, versão: 2.5.2, código MD-5:</p> <p>1f974fab40c8216808e5bfb8d9d661e8</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINK SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: PSP0802014, nome: DEALERSYSTEM, versão: 2.5.2, código MD-5:<br>45697c6d1f73195a59e9365df585739a |
+| LINK SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: PSP0542014R1, nome: SPRESSCOM, versão: 2.5.2, código MD-5:<br>1f974fab40c8216808e5bfb8d9d661e8 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

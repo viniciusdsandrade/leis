@@ -25,6 +25,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 **Nº 155 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, torna público que a Comissão Técnica Permanente do ICMS - COTEPE/ICMS na sua 165ª reunião ordinária, realizada em Brasília, DF, nos dias 31 de agosto a 2 de setembro de 2016, aprovou o credenciamento da empresa fabricante - convertedora a seguir identificada para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>DELTA ETIQUETAS &amp; RÓTULOS LTDA - ME</p> </td> <td> <p>Rua Treze de Junho, nº 355 – Vila Rosário – Araguaína – TO – CEP 77.823-110</p> </td> <td> <p>03.300.740/0001-31</p> </td> <td> <p>29.064.655-3</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| DELTA ETIQUETAS &amp; RÓTULOS LTDA - ME | Rua Treze de Junho, nº 355 – Vila Rosário – Araguaína – TO – CEP 77.823-110 | 03.300.740/0001-31 | 29.064.655-3 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

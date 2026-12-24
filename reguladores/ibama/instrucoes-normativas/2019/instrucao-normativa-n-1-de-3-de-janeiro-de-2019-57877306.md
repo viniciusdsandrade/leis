@@ -77,31 +77,144 @@ Anexo D FORMULÁRIO DE FONTES ENERGÉTICAS POLUENTES
 
 **Art. 5º** Atualizar os Anexos III, V, VII, XV, XVIII, XX, XXI, XXII, XXIII, XXV, XXVI, XXVII da Instrução Normativa nº 06, de 24 de março de 2014, que passam a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>Anexo III</p></td></tr><tr><td><p>Cód.</p></td><td><p>Descrição</p></td><td><p>Formulários a serem preenchidos</p></td></tr><tr><td><p>3-1</p></td><td><p>Fabricação de aço e de produtos siderúrgicos.</p></td><td><p>Matéria Prima/Insumo - (Anexo A)</p><p>Produtos e Subprodutos Industriais - (Anexo B)</p><p>Efluentes Líquidos - (Anexo C)</p><p>Fontes Energéticas Poluidoras - (Anexo D)</p><p>Poluentes Atmosféricos - (Anexo E)</p><p>Resíduos Sólidos - Gerador - (Anexo F)</p></td></tr><tr><td><p>3-2</p></td><td><p>Produção de fundidos de ferro e aço, forjados, arames, relaminados com ou sem tratamento de superfície, inclusive galvanoplastia</p></td><td></td></tr><tr><td><p>3-3</p></td><td><p>Metalurgia dos metais não-ferrosos em formas primárias e secundárias inclusive ouro</p></td><td></td></tr><tr><td><p>3-4</p></td><td><p>Produção de laminados, ligas, artefatos de metais não-ferrosos com ou sem tratamento de superfície, inclusive galvanoplastia</p></td><td></td></tr><tr><td><p>3-5</p></td><td><p>Relaminação de metais não-ferrosos, inclusive ligas</p></td><td></td></tr><tr><td><p>3-6</p></td><td><p>Produção de soldas e anodos</p></td><td></td></tr><tr><td><p>3-7</p></td><td><p>Metalurgia de metais preciosos</p></td><td></td></tr><tr><td><p>3-8</p></td><td><p>Metalurgia do pó, inclusive peças moldadas</p></td><td></td></tr><tr><td><p>3-9</p></td><td><p>Fabricação de estruturas metálicas com ou sem tratamento de superfície, inclusive galvanoplastia</p></td><td></td></tr><tr><td><p>3-10</p></td><td><p>Fabricação de artefatos de ferro, aço e de metais não-ferrosos com ou sem tratamento de superfície, inclusive galvanoplastia</p></td><td></td></tr><tr><td><p>3-11</p></td><td><p>Têmpera e cementação de aço, recozimento de arames, tratamento de superfície</p></td><td></td></tr><tr><td><p>3-12</p></td><td><p>Metalurgia de metais preciosos - Decreto no97.634/1989</p></td><td><p>Matéria Prima/Insumos - (Anexo A)</p><p>Produtos e Subprodutos Industriais - (Anexo B)</p><p>Efluentes Líquidos - (Anexo C)</p><p>Resíduos Sólidos - Gerador - (Anexo F)</p></td></tr></table>
+| Anexo III |  |  |
+| --- | --- | --- |
+| Cód. | Descrição | Formulários a serem preenchidos |
+| 3-1 | Fabricação de aço e de produtos siderúrgicos. | Matéria Prima/Insumo - (Anexo A)<br>Produtos e Subprodutos Industriais - (Anexo B)<br>Efluentes Líquidos - (Anexo C)<br>Fontes Energéticas Poluidoras - (Anexo D)<br>Poluentes Atmosféricos - (Anexo E)<br>Resíduos Sólidos - Gerador - (Anexo F) |
+| 3-2 | Produção de fundidos de ferro e aço, forjados, arames, relaminados com ou sem tratamento de superfície, inclusive galvanoplastia |  |
+| 3-3 | Metalurgia dos metais não-ferrosos em formas primárias e secundárias inclusive ouro |  |
+| 3-4 | Produção de laminados, ligas, artefatos de metais não-ferrosos com ou sem tratamento de superfície, inclusive galvanoplastia |  |
+| 3-5 | Relaminação de metais não-ferrosos, inclusive ligas |  |
+| 3-6 | Produção de soldas e anodos |  |
+| 3-7 | Metalurgia de metais preciosos |  |
+| 3-8 | Metalurgia do pó, inclusive peças moldadas |  |
+| 3-9 | Fabricação de estruturas metálicas com ou sem tratamento de superfície, inclusive galvanoplastia |  |
+| 3-10 | Fabricação de artefatos de ferro, aço e de metais não-ferrosos com ou sem tratamento de superfície, inclusive galvanoplastia |  |
+| 3-11 | Têmpera e cementação de aço, recozimento de arames, tratamento de superfície |  |
+| 3-12 | Metalurgia de metais preciosos - Decreto no97.634/1989 | Matéria Prima/Insumos - (Anexo A)<br>Produtos e Subprodutos Industriais - (Anexo B)<br>Efluentes Líquidos - (Anexo C)<br>Resíduos Sólidos - Gerador - (Anexo F) |
 
-<table><tr></tr><tr><td><p>Anexo V</p></td></tr><tr><td><p>Cód.</p></td><td><p>Descrição</p></td><td><p>Formulários a serem preenchidos</p></td></tr><tr><td><p>5-1</p></td><td><p>Fabricação de pilhas, baterias e outros acumuladores</p></td><td><p>Matéria Prima/Insumo - (Anexo A)</p><p>Produtos e Subprodutos Industriais - (Anexo B)</p><p>Efluentes Líquidos - (Anexo C)</p><p>Fontes Energéticas Poluidoras - (Anexo D)</p><p>Poluentes Atmosféricos - (Anexo E)</p><p>Resíduos Sólidos - Gerador - (Anexo F)</p><p>Pilhas e Baterias - Fabricante Nacional - (Anexo J)</p></td></tr><tr><td><p>5-2</p></td><td><p>Fabricação de material elétrico, eletrônico e equipamentos para telecomunicação e informática</p></td><td></td></tr><tr><td><p>5-3</p></td><td><p>Fabricação de aparelhos elétricos e eletrodomésticos</p></td><td><p>Matéria Prima/Insumo - (Anexo A)</p><p>Produtos e Subprodutos Industriais - (Anexo B)</p><p>Efluentes Líquidos - (Anexo C)</p><p>Fontes Energéticas Poluidoras - (Anexo D)</p><p>Poluentes Atmosféricos - (Anexo E)</p><p>Resíduos Sólidos - Gerador - (Anexo F)</p></td></tr><tr><td><p>5-4</p></td><td><p>Fabricação de material elétrico, eletrônico e equipamentos para telecomunicação e informática - Lei no 12.305/10: art. 33, V</p></td><td></td></tr></table>
+| Anexo V |  |  |
+| --- | --- | --- |
+| Cód. | Descrição | Formulários a serem preenchidos |
+| 5-1 | Fabricação de pilhas, baterias e outros acumuladores | Matéria Prima/Insumo - (Anexo A)<br>Produtos e Subprodutos Industriais - (Anexo B)<br>Efluentes Líquidos - (Anexo C)<br>Fontes Energéticas Poluidoras - (Anexo D)<br>Poluentes Atmosféricos - (Anexo E)<br>Resíduos Sólidos - Gerador - (Anexo F)<br>Pilhas e Baterias - Fabricante Nacional - (Anexo J) |
+| 5-2 | Fabricação de material elétrico, eletrônico e equipamentos para telecomunicação e informática |  |
+| 5-3 | Fabricação de aparelhos elétricos e eletrodomésticos | Matéria Prima/Insumo - (Anexo A)<br>Produtos e Subprodutos Industriais - (Anexo B)<br>Efluentes Líquidos - (Anexo C)<br>Fontes Energéticas Poluidoras - (Anexo D)<br>Poluentes Atmosféricos - (Anexo E)<br>Resíduos Sólidos - Gerador - (Anexo F) |
+| 5-4 | Fabricação de material elétrico, eletrônico e equipamentos para telecomunicação e informática - Lei no 12.305/10: art. 33, V |  |
 
-<table><tr></tr><tr><td><p>Anexo VII</p></td></tr><tr><td><p>Cód.</p></td><td><p>Descrição</p></td><td><p>Formulários a serem preenchidos</p></td></tr><tr><td><p>7-1</p></td><td><p>Serraria e desdobramento de madeira</p></td><td><p>Matéria Prima/Insumo - (Anexo A)</p><p>Produtos e Subprodutos Industriais - (Anexo B)</p><p>Efluentes Líquidos - (Anexo C)</p><p>Fontes Energéticas Poluidoras - (Anexo D)</p></td></tr><tr><td><p>7-2</p></td><td><p>Preservação de madeira</p></td><td></td></tr><tr><td></td><td></td><td><p>Poluentes Atmosféricos - (Anexo E)</p></td></tr><tr><td><p>7-3</p></td><td><p>Fabricação de chapas, placas de madeira aglomerada, prensada e compensada</p></td><td><p>Resíduos Sólidos - Gerador - (Anexo F)</p></td></tr><tr><td><p>7-4</p></td><td><p>Fabricação de estruturas de madeira e móveis</p></td><td></td></tr></table>
+| Anexo VII |  |  |
+| --- | --- | --- |
+| Cód. | Descrição | Formulários a serem preenchidos |
+| 7-1 | Serraria e desdobramento de madeira | Matéria Prima/Insumo - (Anexo A)<br>Produtos e Subprodutos Industriais - (Anexo B)<br>Efluentes Líquidos - (Anexo C)<br>Fontes Energéticas Poluidoras - (Anexo D) |
+| 7-2 | Preservação de madeira |  |
+|  |  | Poluentes Atmosféricos - (Anexo E) |
+| 7-3 | Fabricação de chapas, placas de madeira aglomerada, prensada e compensada | Resíduos Sólidos - Gerador - (Anexo F) |
+| 7-4 | Fabricação de estruturas de madeira e móveis |  |
 
-<table><tr></tr><tr><td><p>Anexo XV</p></td></tr><tr><td><p>Cód.</p></td><td><p>Descrição</p></td><td><p>Formulários a serem preenchidos</p></td></tr><tr><td><p>15-1</p></td><td><p>Produção de substâncias e fabricação de produtos químicos</p></td><td><p>Matéria Prima/Insumo - (Anexo A)</p><p>Produtos e Subprodutos Industriais - (Anexo B)</p><p>Efluentes Líquidos - (Anexo C)</p><p>Fontes Energéticas Poluidoras - (Anexo D)</p><p>Poluentes Atmosféricos - (Anexo E)</p></td></tr><tr><td><p>15-2</p></td><td><p>Fabricação de produtos derivados do processamento de petróleo, de rochas betuminosas e da madeira</p></td><td></td></tr><tr><td></td><td></td><td><p>Resíduos Sólidos - Gerador - (Anexo F)</p></td></tr></table>
+| Anexo XV |  |  |
+| --- | --- | --- |
+| Cód. | Descrição | Formulários a serem preenchidos |
+| 15-1 | Produção de substâncias e fabricação de produtos químicos | Matéria Prima/Insumo - (Anexo A)<br>Produtos e Subprodutos Industriais - (Anexo B)<br>Efluentes Líquidos - (Anexo C)<br>Fontes Energéticas Poluidoras - (Anexo D)<br>Poluentes Atmosféricos - (Anexo E) |
+| 15-2 | Fabricação de produtos derivados do processamento de petróleo, de rochas betuminosas e da madeira |  |
+|  |  | Resíduos Sólidos - Gerador - (Anexo F) |
 
-<table><tr></tr><tr><td><p>15-3</p></td><td><p>Fabricação de combustíveis não derivados de petróleo</p></td><td></td></tr><tr><td><p>15-4</p></td><td><p>Produção de óleos, gorduras, ceras, vegetais e animais, óleos essenciais, vegetais e produtos similares, da destilação da madeira</p></td><td></td></tr><tr><td><p>15-5</p></td><td><p>Fabricação de resinas e de fibras e fios artificiais e sintéticos e de borracha e látex sintéticos</p></td><td></td></tr><tr><td><p>15-6</p></td><td><p>Fabricação de pólvora, explosivos, detonantes, munição para caça e desporto, fósforo de segurança e artigos pirotécnicos</p></td><td></td></tr><tr><td><p>15-7</p></td><td><p>Recuperação e refino de solventes, óleos minerais, vegetais e animais</p></td><td></td></tr><tr><td><p>15-8</p></td><td><p>Fabricação de concentrados aromáticos naturais, artificiais e sintéticos</p></td><td></td></tr><tr><td><p>15-9</p></td><td><p>Fabricação de preparados para limpeza e polimento, desinfetantes, inseticidas, germicidas e fungicidas</p></td><td></td></tr><tr><td><p>15-10</p></td><td><p>Fabricação de tintas, esmaltes, lacas, vernizes, impermeabilizantes, solventes e secantes</p></td><td></td></tr><tr><td><p>15-11</p></td><td><p>Fabricação de fertilizantes e agroquímicos</p></td><td></td></tr><tr><td><p>15-12</p></td><td><p>Fabricação de produtos farmacêuticos e veterinários</p></td><td></td></tr><tr><td><p>15-13</p></td><td><p>Fabricação de sabões, detergentes e velas</p></td><td></td></tr><tr><td><p>15-14</p></td><td><p>Fabricação de perfumarias e cosméticos</p></td><td></td></tr><tr><td><p>15-15</p></td><td><p>Produção de álcool etílico, metanol e similares</p></td><td></td></tr><tr><td><p>15-17</p></td><td><p>Produção de substâncias e fabricação de produtos químicos - fabricação de preservativos de madeira</p></td><td></td></tr><tr><td><p>15-19</p></td><td><p>Produção de óleos - Resolução CONAMA nº 362/2005</p></td><td></td></tr><tr><td><p>15-20</p></td><td><p>Produção de substâncias e fabricação de produtos químicos - uso de mercúrio metálico</p></td><td></td></tr><tr><td><p>15-21</p></td><td><p>Produção de substâncias e fabricação de produtos químicos - fabricação, formulação e /ou manipulação de produtos remediadores físico-químicos</p></td><td></td></tr><tr><td><p>15-22</p></td><td><p>Fabricação de preparados para limpeza e polimento, desinfetantes, inseticidas, germicidas e fungicidas - saneantes de uso domissanitário</p></td><td></td></tr><tr><td><p>15-23</p></td><td><p>Fabricação de produtos derivados do processamento de petróleo, de rochas betuminosas e da madeira - Resolução CONAMA nº 362/2005: art. 2º, XIV</p></td><td></td></tr></table>
+| 15-3 | Fabricação de combustíveis não derivados de petróleo |
+| --- | --- |
+| 15-4 | Produção de óleos, gorduras, ceras, vegetais e animais, óleos essenciais, vegetais e produtos similares, da destilação da madeira |
+| 15-5 | Fabricação de resinas e de fibras e fios artificiais e sintéticos e de borracha e látex sintéticos |
+| 15-6 | Fabricação de pólvora, explosivos, detonantes, munição para caça e desporto, fósforo de segurança e artigos pirotécnicos |
+| 15-7 | Recuperação e refino de solventes, óleos minerais, vegetais e animais |
+| 15-8 | Fabricação de concentrados aromáticos naturais, artificiais e sintéticos |
+| 15-9 | Fabricação de preparados para limpeza e polimento, desinfetantes, inseticidas, germicidas e fungicidas |
+| 15-10 | Fabricação de tintas, esmaltes, lacas, vernizes, impermeabilizantes, solventes e secantes |
+| 15-11 | Fabricação de fertilizantes e agroquímicos |
+| 15-12 | Fabricação de produtos farmacêuticos e veterinários |
+| 15-13 | Fabricação de sabões, detergentes e velas |
+| 15-14 | Fabricação de perfumarias e cosméticos |
+| 15-15 | Produção de álcool etílico, metanol e similares |
+| 15-17 | Produção de substâncias e fabricação de produtos químicos - fabricação de preservativos de madeira |
+| 15-19 | Produção de óleos - Resolução CONAMA nº 362/2005 |
+| 15-20 | Produção de substâncias e fabricação de produtos químicos - uso de mercúrio metálico |
+| 15-21 | Produção de substâncias e fabricação de produtos químicos - fabricação, formulação e /ou manipulação de produtos remediadores físico-químicos |
+| 15-22 | Fabricação de preparados para limpeza e polimento, desinfetantes, inseticidas, germicidas e fungicidas - saneantes de uso domissanitário |
+| 15-23 | Fabricação de produtos derivados do processamento de petróleo, de rochas betuminosas e da madeira - Resolução CONAMA nº 362/2005: art. 2º, XIV |
 
-<table><tr></tr><tr><td><p>Anexo XVIII</p></td></tr><tr><td><p>Cód.</p></td><td><p>Descrição</p></td><td><p>Formulários a serem preenchidos</p></td></tr><tr><td><p>17-4</p></td><td><p>Destinação de resíduos de esgotos sanitários e de resíduos sólidos urbanos, inclusive aqueles provenientes de fossas</p></td><td><p>Matéria Prima/Insumo - (Anexo A)</p><p>Produtos e Subprodutos Industriais - (Anexo B)</p><p>Efluentes Líquidos - (Anexo C)</p><p>Fontes Energéticas Poluidoras - (Anexo D)</p><p>Poluentes Atmosféricos - (Anexo E)</p></td></tr><tr><td><p>17-57</p></td><td><p>Tratamento e destinação de resíduos industriais líquidos e sólidos - Decreto nº 7.404/2010: art. 36</p></td><td></td></tr><tr><td></td><td></td><td><p>Resíduos Sólidos - Gerador - (Anexo F)</p><p>Resíduos Sólidos - Destinador - (Anexo G)</p><p>Resíduos Sólidos - Armazenador - (Anexo H)</p></td></tr><tr><td><p>17-58</p></td><td><p>Tratamento e destinação de resíduos industriais líquidos e sólidos - Lei nº 12.305/2010: art. 3º, VIII</p></td><td></td></tr><tr><td><p>17-59</p></td><td><p>Tratamento e destinação de resíduos industriais líquidos e sólidos - Lei nº 12.305/2010: art. 13, I, "f", "k"</p></td><td></td></tr><tr><td><p>17-60</p></td><td><p>Tratamento e destinação de resíduos industriais líquidos e sólidos - Lei nº 12.305/2010: art. 3º, XIV</p></td><td></td></tr><tr><td><p>17-61</p></td><td><p>Disposição de resíduos especiais: Lei nº 12.305/2010: art. 33, I</p></td><td></td></tr><tr><td><p>17-63</p></td><td><p>Disposição de resíduos especiais: Lei nº 12.305/2010: art. 33, III</p></td><td></td></tr><tr><td><p>17-64</p></td><td><p>Disposição de resíduos especiais: Lei nº 12.305/2010: art. 13, I, "g"</p></td><td></td></tr><tr><td><p>17-65</p></td><td><p>Disposição de resíduos especiais: Lei nº 12.305/2010: art. 13, I, "h"</p></td><td></td></tr><tr><td><p>17-66</p></td><td><p>Disposição de resíduos especiais: Protocolo de Montreal</p></td><td></td></tr><tr><td><p>17-62</p></td><td><p>Disposição de resíduos especiais: Lei nº 12.305/2010: art. 33, II</p></td><td><p>Matéria Prima/Insumo - (Anexo A)</p><p>Produtos e Subprodutos Industriais - (Anexo B)</p><p>Efluentes Líquidos - (Anexo C)</p><p>Resíduos Sólidos - Gerador - (Anexo F)</p><p>Pilhas e Baterias - Reciclador - (Anexo K)</p></td></tr></table>
+| Anexo XVIII |  |  |
+| --- | --- | --- |
+| Cód. | Descrição | Formulários a serem preenchidos |
+| 17-4 | Destinação de resíduos de esgotos sanitários e de resíduos sólidos urbanos, inclusive aqueles provenientes de fossas | Matéria Prima/Insumo - (Anexo A)<br>Produtos e Subprodutos Industriais - (Anexo B)<br>Efluentes Líquidos - (Anexo C)<br>Fontes Energéticas Poluidoras - (Anexo D)<br>Poluentes Atmosféricos - (Anexo E) |
+| 17-57 | Tratamento e destinação de resíduos industriais líquidos e sólidos - Decreto nº 7.404/2010: art. 36 |  |
+|  |  | Resíduos Sólidos - Gerador - (Anexo F)<br>Resíduos Sólidos - Destinador - (Anexo G)<br>Resíduos Sólidos - Armazenador - (Anexo H) |
+| 17-58 | Tratamento e destinação de resíduos industriais líquidos e sólidos - Lei nº 12.305/2010: art. 3º, VIII |  |
+| 17-59 | Tratamento e destinação de resíduos industriais líquidos e sólidos - Lei nº 12.305/2010: art. 13, I, "f", "k" |  |
+| 17-60 | Tratamento e destinação de resíduos industriais líquidos e sólidos - Lei nº 12.305/2010: art. 3º, XIV |  |
+| 17-61 | Disposição de resíduos especiais: Lei nº 12.305/2010: art. 33, I |  |
+| 17-63 | Disposição de resíduos especiais: Lei nº 12.305/2010: art. 33, III |  |
+| 17-64 | Disposição de resíduos especiais: Lei nº 12.305/2010: art. 13, I, "g" |  |
+| 17-65 | Disposição de resíduos especiais: Lei nº 12.305/2010: art. 13, I, "h" |  |
+| 17-66 | Disposição de resíduos especiais: Protocolo de Montreal |  |
+| 17-62 | Disposição de resíduos especiais: Lei nº 12.305/2010: art. 33, II | Matéria Prima/Insumo - (Anexo A)<br>Produtos e Subprodutos Industriais - (Anexo B)<br>Efluentes Líquidos - (Anexo C)<br>Resíduos Sólidos - Gerador - (Anexo F)<br>Pilhas e Baterias - Reciclador - (Anexo K) |
 
-<table><tr></tr><tr><td><p>Anexo XX</p></td></tr><tr><td><p>Cód.</p></td><td><p>Descrição</p></td><td><p>Formulários a serem preenchidos</p></td></tr><tr><td><p>17-67</p></td><td><p>Recuperação de áreas degradadas</p></td><td><p>Efluentes Líquidos - (Anexo C)</p><p>Fontes Energéticas Poluidoras - (Anexo D)</p><p>Poluentes Atmosféricos - (Anexo E)</p><p>Resíduos Sólidos - Gerador - (Anexo F)</p></td></tr><tr><td><p>17-68</p></td><td><p>Recuperação de áreas contaminadas</p></td><td></td></tr></table>
+| Anexo XX |  |  |
+| --- | --- | --- |
+| Cód. | Descrição | Formulários a serem preenchidos |
+| 17-67 | Recuperação de áreas degradadas | Efluentes Líquidos - (Anexo C)<br>Fontes Energéticas Poluidoras - (Anexo D)<br>Poluentes Atmosféricos - (Anexo E)<br>Resíduos Sólidos - Gerador - (Anexo F) |
+| 17-68 | Recuperação de áreas contaminadas |  |
 
-<table><tr></tr><tr><td><p>Anexo XXI</p></td></tr><tr><td><p>Cód.</p></td><td><p>Descrição</p></td><td><p>Formulários a serem preenchidos</p></td></tr><tr><td><p>18-1</p></td><td><p>Transporte de cargas perigosas</p></td><td><p>Resíduos Sólidos - Gerador - (Anexo F)</p><p>Resíduos Sólidos - Transportador - (Anexo I)</p><p>Transporte de Produtos Químicos Perigosos ou Combustíveis - (Anexo N)</p></td></tr><tr><td><p>18-2</p></td><td><p>Transporte por dutos</p></td><td></td></tr><tr><td><p>18-74</p></td><td><p>Transporte de cargas perigosas - Lei nº 12.305/2010</p></td><td></td></tr><tr><td><p>18-83</p></td><td><p>Transporte de cargas perigosas - Lei Complementar nº 140/2011: art. 7º, XIV, "g"</p></td><td></td></tr><tr><td><p>18-14</p></td><td><p>Transporte de cargas perigosas - Resolução CONAMA nº 362/2005</p></td><td><p>Efluentes Líquidos - (Anexo C)</p><p>Resíduos Sólidos - Gerador - (Anexo F)</p><p>Resíduos Sólidos - Transportador - (Anexo I)</p><p>Transporte de Produtos Químicos Perigosos ou Combustíveis - (Anexo N)</p></td></tr></table>
+| Anexo XXI |  |  |
+| --- | --- | --- |
+| Cód. | Descrição | Formulários a serem preenchidos |
+| 18-1 | Transporte de cargas perigosas | Resíduos Sólidos - Gerador - (Anexo F)<br>Resíduos Sólidos - Transportador - (Anexo I)<br>Transporte de Produtos Químicos Perigosos ou Combustíveis - (Anexo N) |
+| 18-2 | Transporte por dutos |  |
+| 18-74 | Transporte de cargas perigosas - Lei nº 12.305/2010 |  |
+| 18-83 | Transporte de cargas perigosas - Lei Complementar nº 140/2011: art. 7º, XIV, "g" |  |
+| 18-14 | Transporte de cargas perigosas - Resolução CONAMA nº 362/2005 | Efluentes Líquidos - (Anexo C)<br>Resíduos Sólidos - Gerador - (Anexo F)<br>Resíduos Sólidos - Transportador - (Anexo I)<br>Transporte de Produtos Químicos Perigosos ou Combustíveis - (Anexo N) |
 
-<table><tr></tr><tr><td><p>Anexo XXII</p></td></tr><tr><td><p>Cód.</p></td><td><p>Descrição</p></td><td><p>Formulários a serem preenchidos</p></td></tr><tr><td><p>18-3</p></td><td><p>Marinas, portos e aeroportos</p></td><td><p>Resíduos Sólidos - Gerador - (Anexo F)</p><p>Resíduos Sólidos - Armazenador - (Anexo H)</p></td></tr><tr><td><p>18-4</p></td><td><p>Terminais de minério, petróleo e derivados e produtos químicos</p></td><td></td></tr><tr><td><p>18-5</p></td><td><p>Depósitos de produtos químicos e produtos perigosos</p></td><td></td></tr><tr><td><p>18-80</p></td><td><p>Depósito de produtos químicos e produtos perigosos - Lei nº 12.305/2010</p></td><td></td></tr></table>
+| Anexo XXII |  |  |
+| --- | --- | --- |
+| Cód. | Descrição | Formulários a serem preenchidos |
+| 18-3 | Marinas, portos e aeroportos | Resíduos Sólidos - Gerador - (Anexo F)<br>Resíduos Sólidos - Armazenador - (Anexo H) |
+| 18-4 | Terminais de minério, petróleo e derivados e produtos químicos |  |
+| 18-5 | Depósitos de produtos químicos e produtos perigosos |  |
+| 18-80 | Depósito de produtos químicos e produtos perigosos - Lei nº 12.305/2010 |  |
 
-<table><tr></tr><tr><td><p>Anexo XXIII</p></td></tr><tr><td><p>Cód.</p></td><td><p>Descrição</p></td><td><p>Formulários a serem preenchidos</p></td></tr><tr><td><p>18-6</p></td><td><p>Comércio de combustíveis e derivados de petróleo</p></td><td><p>Resíduos Sólidos - Gerador - (Anexo F)</p><p>Comerciante de Produtos Químicos, Produtos Perigosos, Pneus, Combustíveis e Derivados - (Anexo M)</p></td></tr><tr><td><p>18-7</p></td><td><p>Comércio de produtos químicos e produtos perigosos</p></td><td></td></tr><tr><td><p>18-8</p></td><td><p>Comércio de produtos químicos e produtos perigosos - Decreto nº 97.634/1989</p></td><td></td></tr><tr><td><p>18-13</p></td><td><p>Comércio de produtos químicos e produtos perigosos - Resolução CONAMA nº 362/2005</p></td><td></td></tr><tr><td><p>18-79</p></td><td><p>Comércio de produtos químicos e produtos perigosos - Decreto nº 875/1993</p></td><td></td></tr><tr><td><p>18-10</p></td><td><p>Comércio de produtos químicos e produtos perigosos - Protocolo de Montreal</p></td><td><p>Resíduos Sólidos - Gerador - (Anexo F)</p></td></tr><tr><td><p>18-66</p></td><td><p>Comércio de produtos químicos e produtos perigosos - Lei nº 7.802/1989</p></td><td></td></tr><tr><td><p>18-17</p></td><td><p>Comércio de produtos químicos e produtos perigosos - Convenção de Estocolmo / PI nº 292/1989</p></td><td><p>Comerciante de Produtos Químicos, Produtos Perigosos, Pneus, Combustíveis e Derivados - (Anexo M)</p></td></tr><tr><td><p>18-64</p></td><td><p>Comércio de produtos químicos e produtos perigosos - Resolução CONAMA nº 463/2014 / Resolução CONAMA nº 472/2015</p></td><td></td></tr></table>
+| Anexo XXIII |  |  |
+| --- | --- | --- |
+| Cód. | Descrição | Formulários a serem preenchidos |
+| 18-6 | Comércio de combustíveis e derivados de petróleo | Resíduos Sólidos - Gerador - (Anexo F)<br>Comerciante de Produtos Químicos, Produtos Perigosos, Pneus, Combustíveis e Derivados - (Anexo M) |
+| 18-7 | Comércio de produtos químicos e produtos perigosos |  |
+| 18-8 | Comércio de produtos químicos e produtos perigosos - Decreto nº 97.634/1989 |  |
+| 18-13 | Comércio de produtos químicos e produtos perigosos - Resolução CONAMA nº 362/2005 |  |
+| 18-79 | Comércio de produtos químicos e produtos perigosos - Decreto nº 875/1993 |  |
+| 18-10 | Comércio de produtos químicos e produtos perigosos - Protocolo de Montreal | Resíduos Sólidos - Gerador - (Anexo F) |
+| 18-66 | Comércio de produtos químicos e produtos perigosos - Lei nº 7.802/1989 |  |
+| 18-17 | Comércio de produtos químicos e produtos perigosos - Convenção de Estocolmo / PI nº 292/1989 | Comerciante de Produtos Químicos, Produtos Perigosos, Pneus, Combustíveis e Derivados - (Anexo M) |
+| 18-64 | Comércio de produtos químicos e produtos perigosos - Resolução CONAMA nº 463/2014 / Resolução CONAMA nº 472/2015 |  |
 
-<table><tr></tr><tr><td><p>Anexo XXV</p></td></tr><tr><td><p>Cód.</p></td><td><p>Descrição</p></td><td><p>Formulários a serem preenchidos</p></td></tr><tr><td><p>20-60</p></td><td><p>Silvicultura - Lei nº 12.651/2012: art. 35, §§ 1º, 3º</p></td><td><p>Resíduos Sólidos - Gerador - (Anexo F)</p><p>Silvicultura - (Anexo U)</p></td></tr><tr><td><p>20-61</p></td><td><p>Silvicultura - Lei nº 12.651/2012: art. 35, § 1º</p></td><td></td></tr><tr><td><p>20-2</p></td><td><p>Exploração econômica da madeira ou lenha e subprodutos florestais</p></td><td><p>Resíduos Sólidos - Gerador - (Anexo F)</p><p>Exploração Econômica da Madeira ou Lenha e Subprodutos Florestais - (Anexo W)</p></td></tr><tr><td><p>20-63</p></td><td><p>Exploração econômica da madeira ou lenha e subprodutos florestais - Instrução Normativa IBAMA nº 21/2014: 7º, II</p></td><td></td></tr><tr><td><p>20-22</p></td><td><p>Importação ou exportação de flora nativa brasileira</p></td><td><p>Importação e Exportação de Fauna e Flora- (Anexo S)</p></td></tr></table>
+| Anexo XXV |  |  |
+| --- | --- | --- |
+| Cód. | Descrição | Formulários a serem preenchidos |
+| 20-60 | Silvicultura - Lei nº 12.651/2012: art. 35, §§ 1º, 3º | Resíduos Sólidos - Gerador - (Anexo F)<br>Silvicultura - (Anexo U) |
+| 20-61 | Silvicultura - Lei nº 12.651/2012: art. 35, § 1º |  |
+| 20-2 | Exploração econômica da madeira ou lenha e subprodutos florestais | Resíduos Sólidos - Gerador - (Anexo F)<br>Exploração Econômica da Madeira ou Lenha e Subprodutos Florestais - (Anexo W) |
+| 20-63 | Exploração econômica da madeira ou lenha e subprodutos florestais - Instrução Normativa IBAMA nº 21/2014: 7º, II |  |
+| 20-22 | Importação ou exportação de flora nativa brasileira | Importação e Exportação de Fauna e Flora- (Anexo S) |
 
-<table><tr></tr><tr><td><p>Anexo XXVI</p></td></tr><tr><td><p>Cód.</p></td><td><p>Descrição</p></td><td><p>Formulários a serem preenchidos</p></td></tr><tr><td><p>20-25</p></td><td><p>Atividade de criação e exploração econômica de fauna exótica e de fauna silvestre - Instrução Normativa IBAMA nº 7/2015: art. 3º, X</p></td><td><p>Resíduos Sólidos - Gerador - (Anexo F)</p><p>Sisfauna - Plantel Exato - (Anexo O)</p><p>Sisfauna - Plantel Estimado - (Anexo P)</p><p>Sisfauna - Comercialização de Partes &amp; Produtos - (Anexo Q)</p></td></tr><tr><td><p>20-6</p></td><td><p>Exploração de recursos aquáticos vivos</p></td><td><p>Resíduos Sólidos - Gerador - (Anexo F)</p><p>Efluentes Líquidos - (Anexo C)</p></td></tr><tr><td><p>20-54</p></td><td><p>Exploração de recursos aquátcos vivos - Lei nº 11.959/2009: art. 2º, II</p></td><td></td></tr><tr><td><p>20-21</p></td><td><p>Importação ou exportação de fauna nativa brasileira</p></td><td><p>Importação e Exportação de Fauna e Flora - (Anexo S)</p></td></tr><tr><td><p>20-23</p></td><td><p>Atividade de criação e exploração econômica de fauna exótica e de fauna silvestre - Instrução Normativa IBAMA nº7/2015: art. 3º, VII</p></td><td><p>Sisfauna - Plantel Exato - (Anexo O)</p><p>Sisfauna - Plantel Estimado - (Anexo P)</p><p>Sisfauna - Comercialização de Partes &amp; Produtos - (Anexo Q)</p></td></tr></table>
+| Anexo XXVI |  |  |
+| --- | --- | --- |
+| Cód. | Descrição | Formulários a serem preenchidos |
+| 20-25 | Atividade de criação e exploração econômica de fauna exótica e de fauna silvestre - Instrução Normativa IBAMA nº 7/2015: art. 3º, X | Resíduos Sólidos - Gerador - (Anexo F)<br>Sisfauna - Plantel Exato - (Anexo O)<br>Sisfauna - Plantel Estimado - (Anexo P)<br>Sisfauna - Comercialização de Partes &amp; Produtos - (Anexo Q) |
+| 20-6 | Exploração de recursos aquáticos vivos | Resíduos Sólidos - Gerador - (Anexo F)<br>Efluentes Líquidos - (Anexo C) |
+| 20-54 | Exploração de recursos aquátcos vivos - Lei nº 11.959/2009: art. 2º, II |  |
+| 20-21 | Importação ou exportação de fauna nativa brasileira | Importação e Exportação de Fauna e Flora - (Anexo S) |
+| 20-23 | Atividade de criação e exploração econômica de fauna exótica e de fauna silvestre - Instrução Normativa IBAMA nº7/2015: art. 3º, VII | Sisfauna - Plantel Exato - (Anexo O)<br>Sisfauna - Plantel Estimado - (Anexo P)<br>Sisfauna - Comercialização de Partes &amp; Produtos - (Anexo Q) |
 
-<table><tr></tr><tr><td><p>Anexo XXVII</p></td></tr><tr><td><p>Cód.</p></td><td><p>Descrição</p></td><td><p>Formulários a serem preenchidos</p></td></tr><tr><td><p>20-5</p></td><td><p>Utilização do patrimônio genético natural</p></td><td><p>Uso do Patrimônio Genético Natural ou Introdução de Espécies Exóticas ou Geneticamente Modificadas - (Anexo T)</p></td></tr><tr><td><p>20-26</p></td><td><p>Introdução de espécies exóticas, exceto para melhoramento genético vegetal e uso na agricultura</p></td><td></td></tr><tr><td><p>20-35</p></td><td><p>Introdução de espécies geneticamente modificadas previamente identificadas pela CTNBio como potencialmente causadoras de significativa degradação do meio ambiente</p></td><td></td></tr><tr><td><p>20-37</p></td><td><p>Uso da diversidade biológica pela biotecnologia em atividades previamente identificadas pela CTNBio como potencialmente causadoras de significativa degradação do meio ambiente</p></td><td></td></tr></table>
+| Anexo XXVII |  |  |
+| --- | --- | --- |
+| Cód. | Descrição | Formulários a serem preenchidos |
+| 20-5 | Utilização do patrimônio genético natural | Uso do Patrimônio Genético Natural ou Introdução de Espécies Exóticas ou Geneticamente Modificadas - (Anexo T) |
+| 20-26 | Introdução de espécies exóticas, exceto para melhoramento genético vegetal e uso na agricultura |  |
+| 20-35 | Introdução de espécies geneticamente modificadas previamente identificadas pela CTNBio como potencialmente causadoras de significativa degradação do meio ambiente |  |
+| 20-37 | Uso da diversidade biológica pela biotecnologia em atividades previamente identificadas pela CTNBio como potencialmente causadoras de significativa degradação do meio ambiente |  |
 
 **Art. 6º** Esta Instrução Normativa entra em vigor na data de sua publicação.
 

@@ -41,4 +41,8 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td><td><p>INCENTIVO (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td><p>CUSTEIO MENSAL</p></td></tr><tr><td><p>150140</p></td><td><p>Belém</p></td><td><p>9108904</p></td><td><p>Municipal</p></td><td><p>II</p></td><td><p>11.000,00</p></td></tr><tr><td><p>330452</p></td><td><p>Rio das Ostras</p></td><td><p>7831145</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>8.250,00</p></td></tr></table>
+| CÓD. M. | MUNICÍPIO | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO | INCENTIVO (R$) |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | CEO TIPO | CUSTEIO MENSAL |
+| 150140 | Belém | 9108904 | Municipal | II | 11.000,00 |
+| 330452 | Rio das Ostras | 7831145 | Municipal | I | 8.250,00 |

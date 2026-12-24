@@ -31,7 +31,11 @@ Paulo, no dia 31 de janeiro de 2022, registrada no processo SEI nº 12004.100942
 
 **Art. 1º** O item 70 do campo referente ao Estado de São Paulo do Anexo Único do Ato COTEPE/ICMS nº 67, de 3 de dezembro de 2019, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70.</p></td>      <td rowspan="1" colspan="1"><p>SAAB SENSORES E SERVIÇOS BRASIL LTDA</p><p>CNPJ: 06.916.109/0001-50</p><p>IE: 799.420.271.116</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>70.</td><td>SAAB SENSORES E SERVIÇOS BRASIL LTDA<br>CNPJ: 06.916.109/0001-50<br>IE: 799.420.271.116</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

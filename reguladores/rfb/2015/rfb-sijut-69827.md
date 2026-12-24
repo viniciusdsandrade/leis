@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69827/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69827/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69827"
-sha256_texto: "15f8d699a16938e052fa452ff546c27fb1b0e049f5526be7681a8061d3e6c7ef"
+sha256_texto: "779a237a70882aa308665c7c3b7586996e9009873b08b7b280f98c79503e51b1"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 93, de 25 de novembro de 2015
@@ -27,7 +27,17 @@ O DELEGADO DA DELEGACIA DA SECRETARIA DA RECEITA FEDERAL DO BRASIL EM GUARULHOS/
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>PROCESSO</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>CONTRIBUINTE</p>  			</td>  			<td>  				<p>FUND.  				LEGAL -INC.II, art. 27 da IN 1470-ALÍNEA:</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>16095720041/2015-39</p>  			</td>  			<td>  				<p>06951413/0001-38</p>  			</td>  			<td>  				<p>A.M.R.I  				COMERCIAL LTDA. ME</p>  			</td>  			<td>  				<p>“b”</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>16095720059/2015-31</p>  			</td>  			<td>  				<p>11661458/0001-08</p>  			</td>  			<td>  				<p>OURO  				FLAN COMERC. LTDA ME</p>  			</td>  			<td>  				<p>“b”</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>16095720033/2015-92</p>  			</td>  			<td>  				<p>09491195/0001-94</p>  			</td>  			<td>  				<p>CITRINO  				QUÍMICA  LTDA ME</p>  			</td>  			<td>  				<p>“c”</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>16095720034/2015-37</p>  			</td>  			<td>  				<p>17447487/0001-58</p>  			</td>  			<td>  				<p>J.E  				METAIS E LIGAS EIRELI</p>  			</td>  			<td>  				<p>“a”</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>16095720043/2015-28</p>  			</td>  			<td>  				<p>16632902/0001-80</p>  			</td>  			<td>  				<p>WESLEY  				ANDRADE SAMPAIO</p>  			</td>  			<td>  				<p>“b”</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>16095720063/2015-07</p>  			</td>  			<td>  				<p>20502590/0001-68</p>  			</td>  			<td>  				<p>ALFA  				PACK C. I. EIRELI EPP</p>  			</td>  			<td>  				<p>“b”</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>16095720071/2015-45</p>  			</td>  			<td>  				<p>18965203/0001-88</p>  			</td>  			<td>  				<p>LEANDRO  				A. J. C. F. A. EIRELI ME</p>  			</td>  			<td>  				<p>“a”  				e “b”</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>16095720070/2015-09</p>  			</td>  			<td>  				<p>17917735/0001-87</p>  			</td>  			<td>  				<p>CHAPAMIST  				C. METAIS EIRELI</p>  			</td>  			<td>  				<p>“a  				e “b”</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>16095720069/2015-76</p>  			</td>  			<td>  				<p>20010527/0001-04</p>  			</td>  			<td>  				<p>JACKSON  				ASSIS S. C. F. A. EIRELI ME</p>  			</td>  			<td>  				<p>“b”</p>  			</td>  		</tr>  	</table>
+| PROCESSO | CNPJ | CONTRIBUINTE | FUND. LEGAL -INC.II, art. 27 da IN 1470-ALÍNEA: |
+| --- | --- | --- | --- |
+| 16095720041/2015-39 | 06951413/0001-38 | A.M.R.I COMERCIAL LTDA. ME | “b” |
+| 16095720059/2015-31 | 11661458/0001-08 | OURO FLAN COMERC. LTDA ME | “b” |
+| 16095720033/2015-92 | 09491195/0001-94 | CITRINO QUÍMICA LTDA ME | “c” |
+| 16095720034/2015-37 | 17447487/0001-58 | J.E METAIS E LIGAS EIRELI | “a” |
+| 16095720043/2015-28 | 16632902/0001-80 | WESLEY ANDRADE SAMPAIO | “b” |
+| 16095720063/2015-07 | 20502590/0001-68 | ALFA PACK C. I. EIRELI EPP | “b” |
+| 16095720071/2015-45 | 18965203/0001-88 | LEANDRO A. J. C. F. A. EIRELI ME | “a” e “b” |
+| 16095720070/2015-09 | 17917735/0001-87 | CHAPAMIST C. METAIS EIRELI | “a e “b” |
+| 16095720069/2015-76 | 20010527/0001-04 | JACKSON ASSIS S. C. F. A. EIRELI ME | “b” |
 
 **Art. 2º** - São considerados tributariamente ineficazes os documentos emitidos pelo citado contribuinte a partir da publicação do presente Ato Declaratório Executivo.
 

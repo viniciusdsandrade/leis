@@ -31,4 +31,8 @@ MAXIMILIANO SALVADORI MARTINHÃO
 
 ANEXO I - RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Município</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Canal Digital</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Caráter</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Manifestação de Interesse</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>BENJAMIN CONSTANT</p></td>      <td rowspan="1" colspan="1"><p>41 (quarenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Secundário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R06016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>CODAJÁS</p></td>      <td rowspan="1" colspan="1"><p>41 (quarenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Secundário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R06015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>PARINTINS</p></td>      <td rowspan="1" colspan="1"><p>40 (quarenta)</p></td>      <td rowspan="1" colspan="1"><p>Secundário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R06020</p></td>     </tr>    </tbody>   </table>
+| **UF** | **Município** | **Canal Digital** | **Caráter** | **Manifestação de Interesse** |
+| --- | --- | --- | --- | --- |
+| AM | BENJAMIN CONSTANT | 41 (quarenta e um) | Secundário | SEQ-R06016 |
+| AM | CODAJÁS | 41 (quarenta e um) | Secundário | SEQ-R06015 |
+| AM | PARINTINS | 40 (quarenta) | Secundário | SEQ-R06020 |

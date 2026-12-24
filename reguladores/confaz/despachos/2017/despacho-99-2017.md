@@ -27,18 +27,27 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. FUNDAÇÃO VISCONDE DE CAIRU -FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TECH SISTEMAS LTDA</p> </td> <td> <p> </p> <p>10.577.560/0001-67</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número FVC0362017, nome: LiveCom, versão:2.0, código MD-5:</p> <p>8f37b1d7b31fb49da00c5382532d7dde</p> <p>LiveCom</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TECH SISTEMAS LTDA | 10.577.560/0001-67 | Laudo de Análise Funcional de PAF-ECF número FVC0362017, nome: LiveCom, versão:2.0, código MD-5:<br>8f37b1d7b31fb49da00c5382532d7dde<br>LiveCom |
 
 2\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>FALCON TECNOLOGIA INFORMÁTICA EIRELI.</p> <p> </p> </td> <td> <p>08.935.404/0001-89</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0062017, nome: FalconStore, versão:1.0.6, código MD-5:</p> <p>CE618B472F8F7A9ECDC385FFD80E105B</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| FALCON TECNOLOGIA INFORMÁTICA EIRELI. | 08.935.404/0001-89 | Laudo de Análise Funcional de PAF-ECF número: INA0062017, nome: FalconStore, versão:1.0.6, código MD-5:<br>CE618B472F8F7A9ECDC385FFD80E105B |
 
 3\. Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0062017R1, nome: P2K - TELECOM, versão: 06.00.00, código MD-5:</p> <p>FBBF90751E01A7301E043B03EDB06AF9</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: PSP0062017R1, nome: P2K - TELECOM, versão: 06.00.00, código MD-5:<br>FBBF90751E01A7301E043B03EDB06AF9 |
 
 4\. Universidade Federal de Tocantins - UFT
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MAXDATA SISTEMAS EIRELI EPP</p> </td> <td> <p>10.221.986/0001-83</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UFT0022017, nome:MAX-PDV, versão: 2.4, código MD-5:</p> <p>c6eae13af61140c686dcfbb062f9800e</p> </td> </tr><tr><td> <p>MAXDATA SISTEMAS EIRELI EPP</p> </td> <td> <p>10.221.986/0001-83</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UFT0032017, nome:MAX-POSTO, versão: 2.4, código MD-5:</p> <p>b560d51151822e99a80011129f76a778</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MAXDATA SISTEMAS EIRELI EPP | 10.221.986/0001-83 | Laudo de Análise Funcional de PAF-ECF número: UFT0022017, nome:MAX-PDV, versão: 2.4, código MD-5:<br>c6eae13af61140c686dcfbb062f9800e |
+| MAXDATA SISTEMAS EIRELI EPP | 10.221.986/0001-83 | Laudo de Análise Funcional de PAF-ECF número: UFT0032017, nome:MAX-POSTO, versão: 2.4, código MD-5:<br>b560d51151822e99a80011129f76a778 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

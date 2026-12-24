@@ -401,11 +401,20 @@ Nos termos da Lei nº 12.527, de 18 de novembro de 2011, e de sua regulamentaç�
 
 Dados da Informação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome(s) completo(s) do(s) titular(es) da informação</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da Informação</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Finalidade do acesso</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Forma de acesso</p></td>      <td rowspan="1" colspan="1"><p>[acesso local], [cópia]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data do acesso</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo de acesso (quando aplicável)</p></td>      <td rowspan="1" colspan="1"><p>entre [00:00] e [00:00]</p></td>     </tr>    </tbody>   </table>
+| Nome(s) completo(s) do(s) titular(es) da informação |  |
+| --- | --- |
+| Descrição da Informação |  |
+| Finalidade do acesso |  |
+| Forma de acesso | [acesso local], [cópia] |
+| Data do acesso |  |
+| Prazo de acesso (quando aplicável) | entre [00:00] e [00:00] |
 
 Dados do requerente:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Documento de Identificação</p></td>      <td rowspan="1" colspan="1"><p>[CPF/RG]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço residencial</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Documento de Identificação | [CPF/RG] |
+| --- | --- |
+| Endereço residencial |  |
+| Telefone |  |
 
 Nome completo
 
@@ -437,17 +446,59 @@ GRAU DE SIGILO: RESERVADO\*
 
 \*Quando delegada a competência para a classificação, pelo Ministro de Estado da Justiça e Segurança Pública, a ocupantes de Funções Comissionadas Executivas - FCE de nível 1.13, equivalentes ou superiores, ou a Superintendentes da Polícia Rodoviária Federal nos Estados, vedada a subdelegação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>TERMO DE CLASSIFICAÇÃO DE INFORMAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO/ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO DE INDEXAÇÃO</p><p>(Conforme Anexo II do Decreto nº 7.845/2012)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRAU DE SIGILO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA NA QUAL SE ENQUADRA A INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO DE DOCUMENTO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE PRODUÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNDAMENTO LEGAL PARA CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÕES PARA A CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRAZO DA RESTRIÇÃO DE ACESSO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUTORIDADE CLASSIFICADORA (NOME)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">TERMO DE CLASSIFICAÇÃO DE INFORMAÇÃO</td></tr>
+<tr><td>ÓRGÃO/ENTIDADE</td><td></td></tr>
+<tr><td>CÓDIGO DE INDEXAÇÃO<br>(Conforme Anexo II do Decreto nº 7.845/2012)</td><td></td></tr>
+<tr><td>GRAU DE SIGILO</td><td></td></tr>
+<tr><td>CATEGORIA NA QUAL SE ENQUADRA A INFORMAÇÃO</td><td></td></tr>
+<tr><td>TIPO DE DOCUMENTO</td><td></td></tr>
+<tr><td>DATA DE PRODUÇÃO</td><td></td></tr>
+<tr><td>FUNDAMENTO LEGAL PARA CLASSIFICAÇÃO</td><td></td></tr>
+<tr><td>RAZÕES PARA A CLASSIFICAÇÃO</td><td></td></tr>
+<tr><td>PRAZO DA RESTRIÇÃO DE ACESSO</td><td></td></tr>
+<tr><td>DATA DE CLASSIFICAÇÃO</td><td></td></tr>
+<tr><td>AUTORIDADE CLASSIFICADORA (NOME)</td><td></td></tr>
+</table>
 
 TERMO DE CLASSIFICAÇÃO DE INFORMAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AUTORIDADE RATIFICADORA</p><p>(quando aplicável)</p></td>      <td rowspan="1" colspan="1"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CARGO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCLASSIFICAÇÃO EM / / .</p><p>(quando aplicável)</p></td>      <td rowspan="1" colspan="1"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CARGO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECLASSIFICAÇÃO EM / / .</p><p>(quando aplicável)</p></td>      <td rowspan="1" colspan="1"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CARGO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REDUÇÃO DE PRAZO EM / / .</p><p>(quando aplicável)</p></td>      <td rowspan="1" colspan="1"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CARGO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRORROGAÇÃO DE PRAZO EM / / .</p><p>(quando aplicável)</p></td>      <td rowspan="1" colspan="1"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CARGO:</p></td>     </tr>    </tbody>   </table>
+| AUTORIDADE RATIFICADORA<br>(quando aplicável) | NOME: |
+| --- | --- |
+|  | CARGO: |
+| DESCLASSIFICAÇÃO EM / / .<br>(quando aplicável) | NOME: |
+|  | CARGO: |
+| RECLASSIFICAÇÃO EM / / .<br>(quando aplicável) | NOME: |
+|  | CARGO: |
+| REDUÇÃO DE PRAZO EM / / .<br>(quando aplicável) | NOME: |
+|  | CARGO: |
+| PRORROGAÇÃO DE PRAZO EM / / .<br>(quando aplicável) | NOME: |
+|  | CARGO: |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSINATURA DA AUTORIDADE CLASSIFICADORA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSINATURA DA AUTORIDADE RATIFICADORA (quando aplicável)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSINATURA DA AUTORIDADE responsável por DESCLASSIFICAÇÃO (quando aplicável)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSINATURA DA AUTORIDADE responsável por RECLASSIFICAÇÃO (quando aplicável)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSINATURA DA AUTORIDADE responsável por REDUÇÃO DE PRAZO (quando aplicável)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSINATURA DA AUTORIDADE responsável por PRORROGAÇÃO DE PRAZO (quando aplicável)</p></td>     </tr>    </tbody>   </table>
+ASSINATURA DA AUTORIDADE CLASSIFICADORA
+
+ASSINATURA DA AUTORIDADE RATIFICADORA (quando aplicável)
+
+ASSINATURA DA AUTORIDADE responsável por DESCLASSIFICAÇÃO (quando aplicável)
+
+ASSINATURA DA AUTORIDADE responsável por RECLASSIFICAÇÃO (quando aplicável)
+
+ASSINATURA DA AUTORIDADE responsável por REDUÇÃO DE PRAZO (quando aplicável)
+
+ASSINATURA DA AUTORIDADE responsável por PRORROGAÇÃO DE PRAZO (quando aplicável)
 
 ## ANEXO IV — MAPA DE INFORMAÇÕES DO PROCESSO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>MAPA DE INFORMAÇÕES COM RESTRIÇÃO DE ACESSO NUP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Documento</p></td>      <td rowspan="1" colspan="1"><p>Número do Documento</p></td>      <td rowspan="1" colspan="1"><p>Assunto</p></td>      <td rowspan="1" colspan="1"><p>Fundamento Legal</p></td>      <td rowspan="1" colspan="1"><p>Grau de sigilo</p><p>(se classificado nos termos da LAI)</p></td>      <td rowspan="1" colspan="1"><p>Folha nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">MAPA DE INFORMAÇÕES COM RESTRIÇÃO DE ACESSO NUP:</td></tr>
+<tr><td>Tipo de Documento</td><td>Número do Documento</td><td>Assunto</td><td>Fundamento Legal</td><td>Grau de sigilo<br>(se classificado nos termos da LAI)</td><td>Folha nº</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO V — TERMO DE CUSTÓDIA DE DOCUMENTO CLASSIFICADO EM GRAU DE SIGILO
 
@@ -455,7 +506,17 @@ Por este ato, compromete-se a Polícia Rodoviária Federal, nos termos do Decret
 
 No ato de recebimento, atestou-se a integridade do lacre do envelope e a autenticidade do Documento/Processo nele contido.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do Documento</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data do documento</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão de Origem</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NUP do respectivo processo</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundamento legal da restrição de acesso</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo de custódia (quando aplicável)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Número do Documento
+
+Data do documento
+
+Órgão de Origem
+
+NUP do respectivo processo
+
+Fundamento legal da restrição de acesso
+
+Prazo de custódia (quando aplicável)
 
 ## ANEXO VI — RECIBO DE DOCUMENTO COM ACESSO RESTRITO
 

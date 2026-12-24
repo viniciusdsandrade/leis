@@ -27,10 +27,14 @@ baixado_em: 2026-11-28
 
 1\. CentroUniversitário Filadélfia – UNIFIL
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Falken  Sistemas e Automação Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      05.436.230/0001-11      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de Análise Funcional de PAF-ECF número IFL0562012, nome: STOREPDV,  versão: 3.0, código MD-5:      </strong></p><p></p>             <p>     <strong>      fb846d47d87692128f00746b71dbe67b      </strong></p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Falken Sistemas e Automação Ltda** | **05.436.230/0001-11** | **Laudo de Análise Funcional de PAF-ECF número IFL0562012, nome: STOREPDV, versão: 3.0, código MD-5:**<br>**fb846d47d87692128f00746b71dbe67b** |
 
 2.Instituto de Tecnologia do Paraná - TECPAR
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Mannesoft  Informática Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      72.112.733/0001-29      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de Análise Funcional de PAF-ECF número TEC0222012, nome: PDV  MANNESOFT, versão: 3.7, código MD-5:      </strong></p><p></p>             <p>     <strong>      085FACD4F80C93F388FED271F2900DFA      </strong></p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Mannesoft Informática Ltda** | **72.112.733/0001-29** | **Laudo de Análise Funcional de PAF-ECF número TEC0222012, nome: PDV MANNESOFT, versão: 3.7, código MD-5:**<br>**085FACD4F80C93F388FED271F2900DFA** |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

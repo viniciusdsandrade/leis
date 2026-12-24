@@ -29,8 +29,23 @@ ANEXO - V
 
 a) Tabela de cargos do grupo-Direção e Assessoramento Superiores - DAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Vigência em DAS-Unitário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Até 31/12/2018</p></td>      <td rowspan="1" colspan="1"><p>A partir de 1º/07/2019</p></td>      <td rowspan="1" colspan="1"><p>A partir de 1º/07/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete da Presidência</p></td>      <td rowspan="1" colspan="1"><p>2,10</p></td>      <td rowspan="1" colspan="1"><p>2,10</p></td>      <td rowspan="1" colspan="1"><p>2,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente de Gabinete da Presidência co</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procurador Jurídico Autárquico</p></td>      <td rowspan="1" colspan="1"><p>2,41</p></td>      <td rowspan="1" colspan="1"><p>3,84</p></td>      <td rowspan="1" colspan="1"><p>3,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente Jurídico</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,27</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td colspan="3">Vigência em DAS-Unitário</td></tr>
+<tr><td>Cargo</td><td>Até 31/12/2018</td><td>A partir de 1º/07/2019</td><td>A partir de 1º/07/2021</td></tr>
+<tr><td>Chefe de Gabinete da Presidência</td><td>2,10</td><td>2,10</td><td>2,10</td></tr>
+<tr><td>Assistente de Gabinete da Presidência co</td><td>1,00</td><td>1,00</td><td>1,00</td></tr>
+<tr><td>Procurador Jurídico Autárquico</td><td>2,41</td><td>3,84</td><td>3,84</td></tr>
+<tr><td>Assistente Jurídico</td><td>1,00</td><td>1,00</td><td>1,27</td></tr>
+</table>
 
 b) Tabela de gratificação de Função Comissionada - Nível Superior
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Vigência em DAS-Unitário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Até 31 de dezembro de 2018</p></td>      <td rowspan="1" colspan="1"><p>A partir de 1º de julho de 2019</p></td>      <td rowspan="1" colspan="1"><p>A partir de 1º de julho de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Auxiliar de Administração</p></td>      <td rowspan="1" colspan="1"><p>0,46</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendente</p></td>      <td rowspan="1" colspan="1"><p>2,14</p></td>      <td rowspan="1" colspan="1"><p>3,84</p></td>      <td rowspan="1" colspan="1"><p>3,84</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td colspan="3">Vigência em DAS-Unitário</td></tr>
+<tr><td>Cargo</td><td>Até 31 de dezembro de 2018</td><td>A partir de 1º de julho de 2019</td><td>A partir de 1º de julho de 2021</td></tr>
+<tr><td>Coordenador Auxiliar de Administração</td><td>0,46</td><td>1,00</td><td>1,00</td></tr>
+<tr><td>Coordenador</td><td>1,00</td><td>1,00</td><td>1,00</td></tr>
+<tr><td>Superintendente</td><td>2,14</td><td>3,84</td><td>3,84</td></tr>
+</table>

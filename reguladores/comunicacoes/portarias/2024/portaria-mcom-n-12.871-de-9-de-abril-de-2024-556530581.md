@@ -33,4 +33,9 @@ JUSCELINO FILHO
 
 ANEXO RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Reuso de Canal</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>BARROSO</p></td>      <td rowspan="1" colspan="1"><p>21 (vinte e um)</p></td>      <td rowspan="1" colspan="1"><p>Prados/MG</p></td>      <td rowspan="1" colspan="1"><p>SEQ-G10972</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>CURVELO</p></td>      <td rowspan="1" colspan="1"><p>36 (trinta e seis)</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>SEQ-G08873</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>PERDIGÃO</p></td>      <td rowspan="1" colspan="1"><p>20 (vinte)</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>Petição (11389513)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>PRADOS</p></td>      <td rowspan="1" colspan="1"><p>21 (vinte e um)</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>Petição (11389513)</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Reuso de Canal | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| MG | BARROSO | 21 (vinte e um) | Prados/MG | SEQ-G10972 |
+| MG | CURVELO | 36 (trinta e seis) | Não | SEQ-G08873 |
+| MG | PERDIGÃO | 20 (vinte) | Não | Petição (11389513) |
+| MG | PRADOS | 21 (vinte e um) | Não | Petição (11389513) |

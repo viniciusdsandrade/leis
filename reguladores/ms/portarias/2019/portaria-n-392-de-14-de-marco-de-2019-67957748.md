@@ -51,14 +51,32 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — Municípios com credenciamento de ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESFR</p></td></tr><tr><td><p>AM</p></td><td><p>1301001</p></td><td><p>Carauari</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301308</p></td><td><p>Codajás</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1500800</p></td><td><p>Ananindeua</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>4</p></td><td><p>5</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESFR |
+| --- | --- | --- | --- |
+| AM | 1301001 | Carauari | 2 |
+| AM | 1301308 | Codajás | 1 |
+| AM | 1301852 | Iranduba | 1 |
+| PA | 1500800 | Ananindeua | 1 |
+| Total | - | 4 | 5 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>INE da ESFR</p></td><td><p>NÚMERO DE UNIDADE DE APOIO</p></td><td><p>NÚMERO DE EMBARCAÇÃO</p></td></tr><tr><td><p>AM</p></td><td><p>1301001</p></td><td><p>Carauari</p></td><td><p>0001673033</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1301001</p></td><td><p>Carauari</p></td><td><p>0000008079</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>0000009202</p></td><td><p>3</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301308</p></td><td><p>Codajás</p></td><td><p>0000008559</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>PA</p></td><td><p>1500800</p></td><td><p>Ananindeua</p></td><td><p>0001615114</p></td><td><p>3</p></td><td><p>3</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | INE da ESFR | NÚMERO DE UNIDADE DE APOIO | NÚMERO DE EMBARCAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| AM | 1301001 | Carauari | 0001673033 | 4 | 4 |
+| AM | 1301001 | Carauari | 0000008079 | 4 | 4 |
+| AM | 1301852 | Iranduba | 0000009202 | 3 | 2 |
+| AM | 1301308 | Codajás | 0000008559 | 4 | 4 |
+| PA | 1500800 | Ananindeua | 0001615114 | 3 | 3 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>INE da ESFR</p></td><td><p>AGENTE COMUNITÁRIO DE SAÚDE</p></td><td><p>MICROSCOPISTA</p></td><td><p>AUXILIAR OU TÉCNICO DE ENFERMAGEM</p></td><td><p>AUXILIAR OU TÉCNICO DE SAÚDE BUCAL</p></td><td><p>PROFISSIONAL DE NÍVEL SUPERIOR</p></td></tr><tr><td><p>AM</p></td><td><p>1301001</p></td><td><p>Carauari</p></td><td><p>0001673033</p></td><td><p>-</p></td><td><p>4</p></td><td><p>11</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301001</p></td><td><p>Carauari</p></td><td><p>0000008079</p></td><td><p>-</p></td><td><p>4</p></td><td><p>11</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>0000009202</p></td><td><p>5*</p></td><td><p>2</p></td><td><p>3</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301308</p></td><td><p>Codajás</p></td><td><p>0000008559</p></td><td><p>10*</p></td><td><p>6</p></td><td><p>11</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1500800</p></td><td><p>Ananindeua</p></td><td><p>0001615114</p></td><td><p>-</p></td><td><p>1</p></td><td><p>3</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | INE da ESFR | AGENTE COMUNITÁRIO DE SAÚDE | MICROSCOPISTA | AUXILIAR OU TÉCNICO DE ENFERMAGEM | AUXILIAR OU TÉCNICO DE SAÚDE BUCAL | PROFISSIONAL DE NÍVEL SUPERIOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301001 | Carauari | 0001673033 | - | 4 | 11 | 1 | 2 |
+| AM | 1301001 | Carauari | 0000008079 | - | 4 | 11 | 1 | 2 |
+| AM | 1301852 | Iranduba | 0000009202 | 5\* | 2 | 3 | 1 | 2 |
+| AM | 1301308 | Codajás | 0000008559 | 10\* | 6 | 11 | - | 1 |
+| PA | 1500800 | Ananindeua | 0001615114 | - | 1 | 3 | - | - |
 
 (\*) Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFF já se encontram credenciados para o respectivo município.

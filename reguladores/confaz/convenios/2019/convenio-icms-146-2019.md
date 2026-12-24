@@ -103,4 +103,20 @@ ANEXO ÚNICO
 
 Extração de Petróleo e Gás Natural (E&P) e Processamento de Gás Natural (UPGN)
 
-<table><tbody><tr><td colspan="4"> <p><strong>TABELA - LIMITES MÁXIMOS DE CRÉDITO PRESUMIDO</strong></p> </td> </tr><tr><td rowspan="2"> <p><strong>UF</strong></p> </td> <td rowspan="2"> <p><strong>Município</strong></p> </td> <td rowspan="2"> <p><strong>Unidade</strong></p> </td> <td> <p> </p> </td> </tr><tr><td> <p><strong>% Limite (Vlr da Operação)</strong></p> </td> </tr><tr><td> <p>AL</p> </td> <td> <p>Marechal Deodoro</p> </td> <td> <p>E&amp;P</p> </td> <td> <p>7,26%</p> </td> </tr><tr><td> <p>AL</p> </td> <td> <p>Pilar</p> </td> <td> <p>E&amp;P</p> </td> <td> <p>1,79%</p> </td> </tr><tr><td> <p>AM</p> </td> <td> <p>Coari (Urucu)</p> </td> <td> <p>UO-AM</p> </td> <td> <p>0,20%</p> </td> </tr><tr><td> <p>BA</p> </td> <td> <p>Catu</p> </td> <td> <p>UO-BA</p> </td> <td> <p>6,44%</p> </td> </tr><tr><td colspan="4"> <p>Nova redação dada a linha ES pelo Conv. ICMS 49/20, efeitos a partir de 17.08.20.</p> </td> </tr><tr><td> <p>ES</p> </td> <td> <p>Vitória</p> </td> <td> <p>UO-ES</p> </td> <td> <p>2,00%</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 16.08.20</p> </td> </tr><tr><td> <p>ES</p> </td> <td> <p>Vitória</p> </td> <td> <p>UO-ES</p> </td> <td> <p>0,95%</p> </td> </tr><tr><td> <p>ES</p> </td> <td> <p>Linhares</p> </td> <td> <p>UTG-C</p> </td> <td> <p>3,91%</p> </td> </tr><tr><td> <p>ES</p> </td> <td> <p>Anchieta</p> </td> <td> <p>UTG-S</p> </td> <td> <p>2,73%</p> </td> </tr><tr><td> <p>RN</p> </td> <td> <p>Natal</p> </td> <td> <p>UO-RN</p> </td> <td> <p>1,17%</p> </td> </tr><tr><td> <p>SE</p> </td> <td> <p>Aracajú</p> </td> <td> <p>UO-SE</p> </td> <td> <p>1,44%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="4"><strong>TABELA - LIMITES MÁXIMOS DE CRÉDITO PRESUMIDO</strong></td></tr>
+<tr><td rowspan="2"><strong>UF</strong></td><td rowspan="2"><strong>Município</strong></td><td rowspan="2"><strong>Unidade</strong></td><td></td></tr>
+<tr><td><strong>% Limite (Vlr da Operação)</strong></td></tr>
+<tr><td>AL</td><td>Marechal Deodoro</td><td>E&amp;P</td><td>7,26%</td></tr>
+<tr><td>AL</td><td>Pilar</td><td>E&amp;P</td><td>1,79%</td></tr>
+<tr><td>AM</td><td>Coari (Urucu)</td><td>UO-AM</td><td>0,20%</td></tr>
+<tr><td>BA</td><td>Catu</td><td>UO-BA</td><td>6,44%</td></tr>
+<tr><td colspan="4">Nova redação dada a linha ES pelo Conv. ICMS 49/20, efeitos a partir de 17.08.20.</td></tr>
+<tr><td>ES</td><td>Vitória</td><td>UO-ES</td><td>2,00%</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 16.08.20</td></tr>
+<tr><td>ES</td><td>Vitória</td><td>UO-ES</td><td>0,95%</td></tr>
+<tr><td>ES</td><td>Linhares</td><td>UTG-C</td><td>3,91%</td></tr>
+<tr><td>ES</td><td>Anchieta</td><td>UTG-S</td><td>2,73%</td></tr>
+<tr><td>RN</td><td>Natal</td><td>UO-RN</td><td>1,17%</td></tr>
+<tr><td>SE</td><td>Aracajú</td><td>UO-SE</td><td>1,44%</td></tr>
+</table>

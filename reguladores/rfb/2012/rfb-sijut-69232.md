@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69232/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69232/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69232"
-sha256_texto: "32961ea75efb16ebc2e46886a811a5114d15c155f6212689c6f0751fb939ffc3"
+sha256_texto: "66ebf52bc6affe0451dfe9548f0c5733a4227a7662cff4da09b464b2dffe4ee5"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/PFO nº 18, de 21 de setembro de 2012
@@ -27,7 +27,18 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM PASSO FUNDO/RS , tendo em vista a co
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL   				</p>  			</td>  			<td>  				<p>PROCESSO  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.399.065/0001-51  				  				</p>  			</td>  			<td>  				<p>ELIZ  				GRAZZI COMERCIO DE CONFECCOES LTDA   				</p>  			</td>  			<td>  				<p>19802.000.257/2010-34  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.488.423/0001-00  				  				</p>  			</td>  			<td>  				<p>JULIO  				VITORIO ALIPRANDINI AENLHE - ME   				</p>  			</td>  			<td>  				<p>19802.000.265/2010-81  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>87.629.515/0001-33  				  				</p>  			</td>  			<td>  				<p>CONSTRUCAR  				- CONSTRUCAO E SERVICOS LTDA   				</p>  			</td>  			<td>  				<p>19802.000.260/2010-58  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>89.753.503/0001-41  				  				</p>  			</td>  			<td>  				<p>MARTINI  				VEICULOS LTDA   				</p>  			</td>  			<td>  				<p>19802.000.246/2010-54  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>89.786.602/0001-20  				  				</p>  			</td>  			<td>  				<p>SODER  				E CIA LTDA   				</p>  			</td>  			<td>  				<p>19802.000.255/2010-45  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>90.180.035/0001-42  				  				</p>  			</td>  			<td>  				<p>PRIMMAZ  				&amp; CIA LTDA   				</p>  			</td>  			<td>  				<p>19802.000.274/2010-71  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>90.239.682/0001-82  				  				</p>  			</td>  			<td>  				<p>FERCRIS  				AVIACAO AGRICOLA UWA LTDA   				</p>  			</td>  			<td>  				<p>19802.000.261/2010-01  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>91.545.376/0001-37  				  				</p>  			</td>  			<td>  				<p>INDUSTRIA  				COMERCIO E METALURGICA TREVISA   				</p>  			</td>  			<td>  				<p>19802.000.249/2010-98  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>91.740.043/0001-69  				  				</p>  			</td>  			<td>  				<p>ISABELY  				MOVEIS TUBULARES LTDA   				</p>  			</td>  			<td>  				<p>19802.000.270/2010-93  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>97.318.703/0001-02  				  				</p>  			</td>  			<td>  				<p>AUTO  				MECANICA SARANDI LTDA   				</p>  			</td>  			<td>  				<p>19802.000.269/2010-69</p>  			</td>  		</tr>  	</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 00.399.065/0001-51 | ELIZ GRAZZI COMERCIO DE CONFECCOES LTDA | 19802.000.257/2010-34 |
+| 00.488.423/0001-00 | JULIO VITORIO ALIPRANDINI AENLHE - ME | 19802.000.265/2010-81 |
+| 87.629.515/0001-33 | CONSTRUCAR - CONSTRUCAO E SERVICOS LTDA | 19802.000.260/2010-58 |
+| 89.753.503/0001-41 | MARTINI VEICULOS LTDA | 19802.000.246/2010-54 |
+| 89.786.602/0001-20 | SODER E CIA LTDA | 19802.000.255/2010-45 |
+| 90.180.035/0001-42 | PRIMMAZ &amp; CIA LTDA | 19802.000.274/2010-71 |
+| 90.239.682/0001-82 | FERCRIS AVIACAO AGRICOLA UWA LTDA | 19802.000.261/2010-01 |
+| 91.545.376/0001-37 | INDUSTRIA COMERCIO E METALURGICA TREVISA | 19802.000.249/2010-98 |
+| 91.740.043/0001-69 | ISABELY MOVEIS TUBULARES LTDA | 19802.000.270/2010-93 |
+| 97.318.703/0001-02 | AUTO MECANICA SARANDI LTDA | 19802.000.269/2010-69 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

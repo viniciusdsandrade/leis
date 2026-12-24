@@ -447,17 +447,48 @@ Nova redação dada ao inciso I do § 3º do art.14 do Anexo I pelo Ato COTEPE 2
 
 I - referente ao universo de contribuintes existentes em seus cadastros:
 
-<table><tbody><tr><td> <p>CAMPO</p> </td> <td> <p>TAMANHO</p> </td> <td> <p>TIPO</p> </td> <td> <p>OBSERVAÇÃO</p> </td> </tr><tr><td> <p>CNPJ</p> </td> <td> <p>14</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>14</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p>   </p> </td> </tr><tr><td> <p>UF</p> </td> <td> <p>2</p> </td> <td> <p>Alfabético</p> </td> <td> <p>   </p> </td> </tr><tr><td> <p>REGIÃO FISCAL</p> </td> <td> <p>10</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p>   </p> </td> </tr><tr><td> <p>REGIME DE APURAÇÃO</p> </td> <td> <p>1</p> </td> <td> <p>Numérico</p> </td> <td> <p>0 = Documento fiscal emitido por esta inscrição não gera crédito ao destinatário</p> <p>1 = Gera crédito</p> </td> </tr><tr><td> <p>CNAE FISCAL</p> </td> <td> <p>8</p> </td> <td> <p>Numérico</p> </td> <td> <p>Deve ser informada a CNAE Fiscal principal</p> </td> </tr><tr><td> <p>DATA INÍCIO ATIVIDADE</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p>Padrão aaaammdd</p> </td> </tr><tr><td> <p>DATA FIM DE HABILITAÇÃO</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p>Padrão aaaammdd; deve ser preenchidos com zeros quando estiver em atividade (habilitado)</p> </td> </tr><tr><td> <p>DATA INÍCIO DE CONTROLE</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p>Padrão aaaammdd; deve ser preenchidos com zeros quando não estiver obrigado à entrega dos arquivos digitais Sintegra</p> </td> </tr><tr><td> <p>DATA FIM DE CONTROLE</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p>Padrão aaaammdd; a data final deve ser informada somente se o contribuinte obrigado a entregar arquivos for desobrigado posteriormente. Deve ser preenchida com zeros nas hipóteses do contribuinte nunca ter sido obrigado (data início controle zerada) ou encontrar-se com a obrigação em curso”</p> </td> </tr><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>35</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| CAMPO | TAMANHO | TIPO | OBSERVAÇÃO |
+| --- | --- | --- | --- |
+| CNPJ | 14 | Alfanumérico |  |
+| INSCRIÇÃO ESTADUAL | 14 | Alfanumérico |  |
+| UF | 2 | Alfabético |  |
+| REGIÃO FISCAL | 10 | Alfanumérico |  |
+| REGIME DE APURAÇÃO | 1 | Numérico | 0 = Documento fiscal emitido por esta inscrição não gera crédito ao destinatário<br>1 = Gera crédito |
+| CNAE FISCAL | 8 | Numérico | Deve ser informada a CNAE Fiscal principal |
+| DATA INÍCIO ATIVIDADE | 8 | Data | Padrão aaaammdd |
+| DATA FIM DE HABILITAÇÃO | 8 | Data | Padrão aaaammdd; deve ser preenchidos com zeros quando estiver em atividade (habilitado) |
+| DATA INÍCIO DE CONTROLE | 8 | Data | Padrão aaaammdd; deve ser preenchidos com zeros quando não estiver obrigado à entrega dos arquivos digitais Sintegra |
+| DATA FIM DE CONTROLE | 8 | Data | Padrão aaaammdd; a data final deve ser informada somente se o contribuinte obrigado a entregar arquivos for desobrigado posteriormente. Deve ser preenchida com zeros nas hipóteses do contribuinte nunca ter sido obrigado (data início controle zerada) ou encontrar-se com a obrigação em curso” |
+| RAZÃO SOCIAL | 35 | Alfanumérico |  |
 
 Redação anterior dada ao inciso I pelo Ato COTEPE 26/04, efeitos de 11.06.04 a 20.06.05.
 
 I - referente ao universo de contribuintes existentes em seus cadastros:
 
-<table><tbody><tr><td> <p>CAMPO</p> </td> <td> <p>TAMANHO</p> </td> <td> <p>TIPO</p> </td> <td> <p>OBSERVAÇÃO</p> </td> </tr><tr><td> <p>CNPJ</p> </td> <td> <p>14</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>14</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>UF</p> </td> <td> <p>2</p> </td> <td> <p>Alfabético</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>REGIÃO FISCAL</p> </td> <td> <p>10</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p>   </p> </td> </tr><tr><td> <p>REGIME DE APURAÇÃO</p> </td> <td> <p>1</p> </td> <td> <p>Numérico</p> </td> <td> <p>0 = Documento fiscal emitido por esta inscrição não gera crédito ao destinatário</p> <p>1 = Gera crédito</p> </td> </tr><tr><td> <p>CNAE FISCAL</p> </td> <td> <p>8</p> </td> <td> <p>Numérico</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>DATA INÍCIO ATIVIDADE</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p>Padrão aaaammdd</p> </td> </tr><tr><td> <p>DATA FIM DE HABILITAÇÃO</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p>Padrão aaaammdd; deve ser preenchido com zeros quando estiver em atividade (habilitado)</p> </td> </tr><tr><td> <p>DATA INÍCIO DE CONTROLE</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p>Padrão aaaammdd; deve ser preenchido com zeros quando não estiver obrigado à entrega dos arquivos digitais Sintegra</p> </td> </tr><tr><td> <p>DATA FIM DE CONTROLE</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p>Padrão aaaammdd; a data final deve ser informada somente se o contribuinte obrigado a entregar arquivos for desobrigado posteriormente. Deve ser preenchida com zeros nas hipóteses do contribuinte nunca ter sido obrigado (data início controle zerada) ou encontrar-se com a obrigação em curso</p> </td> </tr></tbody></table>
+| CAMPO | TAMANHO | TIPO | OBSERVAÇÃO |
+| --- | --- | --- | --- |
+| CNPJ | 14 | Alfanumérico |  |
+| INSCRIÇÃO ESTADUAL | 14 | Alfanumérico |  |
+| UF | 2 | Alfabético |  |
+| REGIÃO FISCAL | 10 | Alfanumérico |  |
+| REGIME DE APURAÇÃO | 1 | Numérico | 0 = Documento fiscal emitido por esta inscrição não gera crédito ao destinatário<br>1 = Gera crédito |
+| CNAE FISCAL | 8 | Numérico |  |
+| DATA INÍCIO ATIVIDADE | 8 | Data | Padrão aaaammdd |
+| DATA FIM DE HABILITAÇÃO | 8 | Data | Padrão aaaammdd; deve ser preenchido com zeros quando estiver em atividade (habilitado) |
+| DATA INÍCIO DE CONTROLE | 8 | Data | Padrão aaaammdd; deve ser preenchido com zeros quando não estiver obrigado à entrega dos arquivos digitais Sintegra |
+| DATA FIM DE CONTROLE | 8 | Data | Padrão aaaammdd; a data final deve ser informada somente se o contribuinte obrigado a entregar arquivos for desobrigado posteriormente. Deve ser preenchida com zeros nas hipóteses do contribuinte nunca ter sido obrigado (data início controle zerada) ou encontrar-se com a obrigação em curso |
 
 II - referente aos contribuintes omissos na entrega de seus arquivos magnéticos:
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>NOME DO CAMPO</p> </td> <td> <p>TAMANHO</p> </td> <td colspan="2"> <p>POSIÇÃO</p> </td> <td> <p>FORMATO</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>UF do Contribuinte</p> </td> <td> <p>2</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ do Contribuinte</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>IE do Contribuinte</p> </td> <td> <p>14</p> </td> <td> <p>17</p> </td> <td> <p>30</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Nome do Contribuinte</p> </td> <td> <p>35</p> </td> <td> <p>31</p> </td> <td> <p>65</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Mês da Omissão</p> </td> <td> <p>2</p> </td> <td> <p>66</p> </td> <td> <p>67</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Ano da Omissão</p> </td> <td> <p>4</p> </td> <td> <p>68</p> </td> <td> <p>71</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>NOME DO CAMPO</td><td>TAMANHO</td><td colspan="2">POSIÇÃO</td><td>FORMATO</td></tr>
+<tr><td>01</td><td>UF do Contribuinte</td><td>2</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ do Contribuinte</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>IE do Contribuinte</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Nome do Contribuinte</td><td>35</td><td>31</td><td>65</td><td>X</td></tr>
+<tr><td>05</td><td>Mês da Omissão</td><td>2</td><td>66</td><td>67</td><td>N</td></tr>
+<tr><td>06</td><td>Ano da Omissão</td><td>4</td><td>68</td><td>71</td><td>N</td></tr>
+</table>
 
 Redação original, efeitos até 10.06.05.
 
@@ -465,7 +496,15 @@ Redação original, efeitos até 10.06.05.
 
 I - A relação de omissos prevista neste parágrafo deverá ser disponibilizada no leiaute abaixo:
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>NOME DO CAMPO</p> </td> <td> <p>TAMANHO</p> </td> <td colspan="2"> <p>POSIÇÃO</p> </td> <td> <p>FORMATO</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>UF do Contribuinte</p> </td> <td> <p>2</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ do Contribuinte</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>IE do Contribuinte</p> </td> <td> <p>14</p> </td> <td> <p>17</p> </td> <td> <p>30</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Nome do Contribuinte</p> </td> <td> <p>35</p> </td> <td> <p>31</p> </td> <td> <p>65</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Mês da Omissão</p> </td> <td> <p>2</p> </td> <td> <p>66</p> </td> <td> <p>67</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Ano da Omissão</p> </td> <td> <p>4</p> </td> <td> <p>68</p> </td> <td> <p>71</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>NOME DO CAMPO</td><td>TAMANHO</td><td colspan="2">POSIÇÃO</td><td>FORMATO</td></tr>
+<tr><td>01</td><td>UF do Contribuinte</td><td>2</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ do Contribuinte</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>IE do Contribuinte</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Nome do Contribuinte</td><td>35</td><td>31</td><td>65</td><td>X</td></tr>
+<tr><td>05</td><td>Mês da Omissão</td><td>2</td><td>66</td><td>67</td><td>N</td></tr>
+<tr><td>06</td><td>Ano da Omissão</td><td>4</td><td>68</td><td>71</td><td>N</td></tr>
+</table>
 
 Nova redação dada ao § 4º do art.14 do Anexo I pelo Ato COTEPE 22/05, efeitos a partir de 21.06.05.
 
@@ -567,7 +606,25 @@ II - disponibilizar mensalmente, abrangendo um período de até oito anos anteri
 
 **§ 1º** A relação dos documentos declarados inidôneos prevista neste Título deverá ser disponibilizada na forma de arquivos, para serem copiados via FTP, no leiaute abaixo:
 
-<table><tbody><tr><td> <p>N</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>"31"</p> </td> <td> <p>2</p> </td> <td> <p>1-2</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>UF</p> </td> <td> <p>Unidade Federada</p> </td> <td> <p>2</p> </td> <td> <p>3-4</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ /CPF</p> </td> <td> <p>14</p> </td> <td> <p>5-18</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Inscrição Estadual</p> </td> <td> <p>Inscrição Estadual</p> </td> <td> <p>14</p> </td> <td> <p>19-32</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Número da AIDF</p> </td> <td> <p>Número da AIDF.</p> </td> <td> <p>14</p> </td> <td> <p>33-46</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Código</p> </td> <td> <p>Código do motivo da declaração</p> </td> <td> <p>2</p> </td> <td> <p>47-48</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Descrição Código</p> </td> <td> <p> Descrição do código do motivo da declaração.   </p> </td> <td> <p>100</p> </td> <td> <p>49-148</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Modelo</p> </td> <td> <p>Código do modelo do documento fiscal</p> </td> <td> <p>2</p> </td> <td> <p>149-150</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Série</p> </td> <td> <p>Série do documento fiscal</p> </td> <td> <p>3</p> </td> <td> <p>151-153</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Subsérie</p> </td> <td> <p>Subsérie do documento fiscal</p> </td> <td> <p>3</p> </td> <td> <p>154-156</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>11</p> <p>   </p> </td> <td> <p>Número</p> <p>inferior do      intervalo  </p> </td> <td> <p>Número do primeiro documento fiscal ou formulário do intervalo</p> </td> <td> <p>9</p> </td> <td> <p>157-165</p> </td> <td> <p>N</p> <p>   </p> </td> </tr><tr><td> <p>12</p> <p>   </p> </td> <td> <p>Número</p> <p>superior do      intervalo  </p> </td> <td> <p>Número do último documento fiscal ou formulário do intervalo</p> </td> <td> <p>9</p> </td> <td> <p>166-174</p> </td> <td> <p>N</p> <p>   </p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Data Início</p> </td> <td> <p>Data a partir da qual todos os documentos emitidos são considerados inidôneos (AAAAMMDD).</p> </td> <td> <p>8</p> </td> <td> <p>175-182</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Data da Publicação</p> </td> <td> <p>Data da Publicação do Documento Oficial ou data da entrada do registro (AAAAMMDD)</p> </td> <td> <p>8</p> </td> <td> <p>183-190</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Diário</p> </td> <td> <p>Número do Documento Oficial da Publicação e Número de ordem (se existir)</p> </td> <td> <p>14</p> </td> <td> <p>191-204</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>ATO</p> </td> <td> <p>Número do Ato Declaratório de Inidoneidade</p> </td> <td> <p>14</p> </td> <td> <p>205 -218</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Observação</p> </td> <td> <p>Descrição das divergências entre a AIDF autorizada e a que apresente diferenças em relação à via cega (paralelas), se for o caso.</p> </td> <td> <p>265</p> </td> <td> <p>219 - 483</p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+| N | Denominação do Campo | Conteúdo | Tamanho | Posição | Formato |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Tipo | "31" | 2 | 1-2 | N |
+| 02 | UF | Unidade Federada | 2 | 3-4 | X |
+| 03 | CNPJ | CNPJ /CPF | 14 | 5-18 | N |
+| 04 | Inscrição Estadual | Inscrição Estadual | 14 | 19-32 | X |
+| 05 | Número da AIDF | Número da AIDF. | 14 | 33-46 | X |
+| 06 | Código | Código do motivo da declaração | 2 | 47-48 | N |
+| 07 | Descrição Código | Descrição do código do motivo da declaração. | 100 | 49-148 | X |
+| 08 | Modelo | Código do modelo do documento fiscal | 2 | 149-150 | N |
+| 09 | Série | Série do documento fiscal | 3 | 151-153 | X |
+| 10 | Subsérie | Subsérie do documento fiscal | 3 | 154-156 | X |
+| 11 | Número<br>inferior do intervalo | Número do primeiro documento fiscal ou formulário do intervalo | 9 | 157-165 | N |
+| 12 | Número<br>superior do intervalo | Número do último documento fiscal ou formulário do intervalo | 9 | 166-174 | N |
+| 13 | Data Início | Data a partir da qual todos os documentos emitidos são considerados inidôneos (AAAAMMDD). | 8 | 175-182 | N |
+| 14 | Data da Publicação | Data da Publicação do Documento Oficial ou data da entrada do registro (AAAAMMDD) | 8 | 183-190 | N |
+| 15 | Diário | Número do Documento Oficial da Publicação e Número de ordem (se existir) | 14 | 191-204 | X |
+| 16 | ATO | Número do Ato Declaratório de Inidoneidade | 14 | 205 -218 | N |
+| 17 | Observação | Descrição das divergências entre a AIDF autorizada e a que apresente diferenças em relação à via cega (paralelas), se for o caso. | 265 | 219 - 483 | X |
 
 **§ 2º** Conteúdo dos campos:
 
@@ -587,7 +644,19 @@ b) caso o n° da AIDF seja superior a 14 dígitos, utilizar os 14 números da di
 
 VI - CAMPO 06 (Código) - Preencher com o código do motivo do documento fiscal ser declarado inidôneo, conforme tabela abaixo:
 
-<table><tbody><tr><td> <p>Código</p> </td> <td> <p>Motivo</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Não utilizado (em branco)</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Extraviado (em branco)</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Documentos roubado/furtados</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Inutilizados por ter sido danificado ou deteriorado</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Documento Paralelo</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Falsificados</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Incinerados</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Desaparecimento do contribuinte</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Uso doloso de Inscrição Estadual</p> <p>(ex.: casos em que o contribuinte utiliza documentos falsos para conseguir a inscrição, consegue a AIDF e desaparece).</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Sem informação</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Outros motivos</p> </td> </tr></tbody></table>
+| Código | Motivo |
+| --- | --- |
+| 01 | Não utilizado (em branco) |
+| 02 | Extraviado (em branco) |
+| 03 | Documentos roubado/furtados |
+| 04 | Inutilizados por ter sido danificado ou deteriorado |
+| 05 | Documento Paralelo |
+| 06 | Falsificados |
+| 07 | Incinerados |
+| 08 | Desaparecimento do contribuinte |
+| 09 | Uso doloso de Inscrição Estadual<br>(ex.: casos em que o contribuinte utiliza documentos falsos para conseguir a inscrição, consegue a AIDF e desaparece). |
+| 10 | Sem informação |
+| 11 | Outros motivos |
 
 VII - CAMPO 07 (Descrição Código) - Preencher com a descrição do código do motivo da declaração quando o campo 06 for preenchido com o código “11” (Outros Motivos), conforme tabela constante no item VI. Preenchimento opcional caso campo 06 for preenchido com os códigos “01” a “10”. Deixar em branco em caso de não preenchimento;
 
@@ -735,13 +804,36 @@ Nova redação dada ao inciso II do art. 3º do Anexo II pelo Ato COTEPE 22/05, 
 
 II - os registros com as informações de cadastro a serem disponibilizados obedecerão ao seguinte leiaute:
 
-<table><tbody><tr><td> <p>CAMPO</p> </td> <td> <p>TAMANHO</p> </td> <td> <p>TIPO</p> </td> <td> <p>OBSERVAÇÃO</p> </td> </tr><tr><td> <p>CNPJ</p> </td> <td> <p>14</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>14</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p>   </p> </td> </tr><tr><td> <p>UF</p> </td> <td> <p>2</p> </td> <td> <p>Alfabético</p> </td> <td> <p>   </p> </td> </tr><tr><td> <p>REGIÃO FISCAL</p> </td> <td> <p>10</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p>   </p> </td> </tr><tr><td> <p>REGIME DE APURAÇÃO</p> </td> <td> <p>1</p> </td> <td> <p>Numérico</p> </td> <td> <p>0 = Documento fiscal emitido por esta inscrição não gera crédito ao destinatário</p> <p>1 = Gera crédito</p> </td> </tr><tr><td> <p>CNAE FISCAL</p> </td> <td> <p>8</p> </td> <td> <p>Numérico</p> </td> <td> <p>Deve ser informada a CNAE Fiscal principal</p> </td> </tr><tr><td> <p>DATA INÍCIO ATIVIDADE</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p>Padrão aaaammdd</p> </td> </tr><tr><td> <p>DATA FIM DE HABILITAÇÃO</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p>Padrão aaaammdd; deve ser preenchidos com zeros quando estiver em atividade (habilitado)</p> </td> </tr><tr><td> <p>DATA INÍCIO DE CONTROLE</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p>Padrão aaaammdd; deve ser preenchidos com zeros quando não estiver obrigado à entrega dos arquivos digitais Sintegra</p> </td> </tr><tr><td> <p>DATA FIM DE CONTROLE</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p>Padrão aaaammdd; a data final deve ser informada somente se o contribuinte obrigado a entregar arquivos for desobrigado posteriormente. Deve ser preenchida com zeros nas hipóteses do contribuinte nunca ter sido obrigado (data início controle zerada) ou encontrar-se com a obrigação em curso”</p> </td> </tr><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>35</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| CAMPO | TAMANHO | TIPO | OBSERVAÇÃO |
+| --- | --- | --- | --- |
+| CNPJ | 14 | Alfanumérico |  |
+| INSCRIÇÃO ESTADUAL | 14 | Alfanumérico |  |
+| UF | 2 | Alfabético |  |
+| REGIÃO FISCAL | 10 | Alfanumérico |  |
+| REGIME DE APURAÇÃO | 1 | Numérico | 0 = Documento fiscal emitido por esta inscrição não gera crédito ao destinatário<br>1 = Gera crédito |
+| CNAE FISCAL | 8 | Numérico | Deve ser informada a CNAE Fiscal principal |
+| DATA INÍCIO ATIVIDADE | 8 | Data | Padrão aaaammdd |
+| DATA FIM DE HABILITAÇÃO | 8 | Data | Padrão aaaammdd; deve ser preenchidos com zeros quando estiver em atividade (habilitado) |
+| DATA INÍCIO DE CONTROLE | 8 | Data | Padrão aaaammdd; deve ser preenchidos com zeros quando não estiver obrigado à entrega dos arquivos digitais Sintegra |
+| DATA FIM DE CONTROLE | 8 | Data | Padrão aaaammdd; a data final deve ser informada somente se o contribuinte obrigado a entregar arquivos for desobrigado posteriormente. Deve ser preenchida com zeros nas hipóteses do contribuinte nunca ter sido obrigado (data início controle zerada) ou encontrar-se com a obrigação em curso” |
+| RAZÃO SOCIAL | 35 | Alfanumérico |  |
 
 Redação original, efeitos até 20.06.05.
 
 II - Os registros com as informações de cadastro a serem disponibilizados obedecerão ao seguinte leiaute:
 
-<table><tbody><tr><td> <p>CAMPO</p> </td> <td> <p>TAMANHO</p> </td> <td> <p>TIPO</p> </td> <td> <p>OBSERVAÇÃO</p> </td> </tr><tr><td> <p>CNPJ</p> </td> <td> <p>14</p> </td> <td> <p>Alfanum</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>14</p> </td> <td> <p>Alfanum</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>UF</p> </td> <td> <p>2</p> </td> <td> <p>Alfabético</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>REGIÃO FISCAL</p> </td> <td> <p>10</p> </td> <td> <p>Alfanum</p> </td> <td> <p>   </p> </td> </tr><tr><td> <p>REGIME DE APURAÇÃO</p> </td> <td> <p>1</p> </td> <td> <p>Numérico</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>CNAE FISCAL</p> </td> <td> <p>8</p> </td> <td> <p>Numérico</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>DATA INÍCIO ATIVIDADE</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>DATA FIM DE HABILITAÇÃO</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>DATA INÍCIO DE CONTROLE</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>DATA FIM DE CONTROLE</p> </td> <td> <p>8</p> </td> <td> <p>Data</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| CAMPO | TAMANHO | TIPO | OBSERVAÇÃO |
+| --- | --- | --- | --- |
+| CNPJ | 14 | Alfanum |  |
+| INSCRIÇÃO ESTADUAL | 14 | Alfanum |  |
+| UF | 2 | Alfabético |  |
+| REGIÃO FISCAL | 10 | Alfanum |  |
+| REGIME DE APURAÇÃO | 1 | Numérico |  |
+| CNAE FISCAL | 8 | Numérico |  |
+| DATA INÍCIO ATIVIDADE | 8 | Data |  |
+| DATA FIM DE HABILITAÇÃO | 8 | Data |  |
+| DATA INÍCIO DE CONTROLE | 8 | Data |  |
+| DATA FIM DE CONTROLE | 8 | Data |  |
 
 **Art. 4º** Das informações de Autuações por omissão de receitas:
 

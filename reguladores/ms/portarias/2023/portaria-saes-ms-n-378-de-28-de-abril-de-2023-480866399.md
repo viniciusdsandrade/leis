@@ -33,13 +33,17 @@ Considerando a Nota Técnica n° 81/2023-CGSNT/DAET/SAES/MS, constante no NUP/SE
 
 1º Fica substituído o responsável técnico da equipe de transplante autorizada pelo art. 9º da Portaria SAES/MS nº 220, de 7 de julho de 2022, publicada no Diário Oficial da União nº 133, de 15 de julho de 2022, seção 1, páginas 110 a 114, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 10 SP 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ana Cristina Aoun Tannuri, cirurgiã pediátrica, CRM 93831 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 10 SP 20
+
+I - responsável técnico: Ana Cristina Aoun Tannuri, cirurgiã pediátrica, CRM 93831 - SP.
 
 **Parágrafo único.** Uenis Tannuri, cirurgião pediátrico, CRM 15772 - SP passa a atuar como membro da referida equipe de transplante.
 
 2º Fica substituído o responsável técnico da equipe de transplante autorizada pelo art. 5º da Portaria SAES/MS nº 147, de 3 de maio de 2022, publicada no Diário Oficial da União nº 84, de 5 de maio de 2022, seção 1, página 99, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 DF 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Laísa Pires de Carvalho, oftalmologista, CRM 18106 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 DF 01
+
+I - responsável técnico: Laísa Pires de Carvalho, oftalmologista, CRM 18106 - DF.
 
 **Parágrafo único.** Nara Lidia Vieira Lopes, oftalmologista, CRM 18918 - DF será excluída da referida equipe de transplante.
 

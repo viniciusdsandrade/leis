@@ -117,14 +117,53 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Laura Cristina da Fonseca Porto.</p></td><td><p>CPF: 321.157.765-34.</p></td></tr><tr><td><p>Representante legal: Mariane Carvalho Medeiros.</p></td><td><p>CPF: 034.248.937-22.</p></td></tr><tr><td><p>Responsável técnico: Laura Cristina da Fonseca Porto.</p></td><td><p>CPF: 321.157.765-34.</p></td></tr><tr><td><p>Contadora: Vivian Paim Lopes.</p></td><td><p>CPF: 096.573.257-65.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>228.816.580,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>37.155.420,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>5.117.250,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>271.089.250,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>207.651.050,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>33.718.540,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>4.643.910,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>246.013.500,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de setembro de 2021 a 1º de setembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Laura Cristina da Fonseca Porto. | CPF: 321.157.765-34. |
+| Representante legal: Mariane Carvalho Medeiros. | CPF: 034.248.937-22. |
+| Responsável técnico: Laura Cristina da Fonseca Porto. | CPF: 321.157.765-34. |
+| Contadora: Vivian Paim Lopes. | CPF: 096.573.257-65. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 228.816.580,00. |
+| Serviços | 37.155.420,00. |
+| Outros | 5.117.250,00. |
+| Total (1) | 271.089.250,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 207.651.050,00. |
+| Serviços | 33.718.540,00. |
+| Outros | 4.643.910,00. |
+| Total (2) | 246.013.500,00. |
+| Período de execução do projeto: De 1º de setembro de 2021 a 1º de setembro de 2022. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Força Eólica do Brasil S.A.</p></td><td><p>CNPJ</p><p>12.227.426/0001-61.</p></td><td><p>Participação</p><p>100 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Força Eólica do Brasil S.A. | CNPJ<br>12.227.426/0001-61. | Participação<br>100 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Canoas 4</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>750290</p></td><td><p>9242981</p></td></tr><tr><td><p>2</p></td><td><p>750114</p></td><td><p>9242751</p></td></tr><tr><td><p>3</p></td><td><p>749940</p></td><td><p>9242516</p></td></tr><tr><td><p>4</p></td><td><p>749563</p></td><td><p>9242049</p></td></tr><tr><td><p>5</p></td><td><p>749390</p></td><td><p>9241814</p></td></tr><tr><td><p>6</p></td><td><p>749235</p></td><td><p>9241567</p></td></tr><tr><td><p>7</p></td><td><p>749092</p></td><td><p>9241301</p></td></tr><tr><td><p>8</p></td><td><p>748964</p></td><td><p>9241045</p></td></tr><tr><td><p>9</p></td><td><p>747834</p></td><td><p>9240221</p></td></tr><tr><td><p>10</p></td><td><p>747666</p></td><td><p>9239913</p></td></tr><tr><td><p>11</p></td><td><p>747515</p></td><td><p>9239634</p></td></tr><tr><td><p>12</p></td><td><p>747294</p></td><td><p>9239422</p></td></tr><tr><td><p>13</p></td><td><p>747082</p></td><td><p>9239195</p></td></tr><tr><td><p>14</p></td><td><p>746606</p></td><td><p>9240061</p></td></tr><tr><td><p>15</p></td><td><p>746525</p></td><td><p>9239773</p></td></tr><tr><td><p>16</p></td><td><p>746418</p></td><td><p>9239501</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Canoas 4 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 750290 | 9242981 |
+| 2 | 750114 | 9242751 |
+| 3 | 749940 | 9242516 |
+| 4 | 749563 | 9242049 |
+| 5 | 749390 | 9241814 |
+| 6 | 749235 | 9241567 |
+| 7 | 749092 | 9241301 |
+| 8 | 748964 | 9241045 |
+| 9 | 747834 | 9240221 |
+| 10 | 747666 | 9239913 |
+| 11 | 747515 | 9239634 |
+| 12 | 747294 | 9239422 |
+| 13 | 747082 | 9239195 |
+| 14 | 746606 | 9240061 |
+| 15 | 746525 | 9239773 |
+| 16 | 746418 | 9239501 |
 
 Fuso/Datum: 24S/SIRGAS2000.

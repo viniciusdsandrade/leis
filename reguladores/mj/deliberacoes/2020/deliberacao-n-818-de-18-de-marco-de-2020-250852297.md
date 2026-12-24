@@ -21,7 +21,16 @@ Os Membros da Comissão Nacional de Segurança Pública nos Portos, Terminais e 
 
 a) Estender o prazo de validade das Declarações de Cumprimento das empresas abaixo assinaladas, enquanto perdurar o processo de auditoria previsto na Deliberação nº 810, de 19 de fevereiro de 2020:
 
-<table><tr></tr><tr><td><p>INSTALAÇÃO PORTUÁRIA</p></td><td><p>CNPJ</p></td><td><p>UF</p></td></tr><tr><td><p>1</p></td><td><p>EMPRESA ALAGOANA DE TERMINAIS LTDA. - EMPAT</p></td><td><p>35.270.750/0001-68</p></td><td><p>AL</p></td></tr><tr><td><p>2</p></td><td><p>PETROBRAS TRANSPORTE S/A - TRANSPETRO - TERMINAL AQUAVIÁRIO DE MACEIÓ</p></td><td><p>02.709.449/0060-09</p></td><td><p>AL</p></td></tr><tr><td><p>3</p></td><td><p>CONSÓRCIO DE ALUMÍNIO DO MARANHÃO - ALUMAR</p></td><td><p>00.655.209/0001-93</p></td><td><p>MA</p></td></tr><tr><td><p>4</p></td><td><p>PORTO ORGANIZADO DO ITAQUI - EMPRESA MARANHENSE DE ADMINISTRAÇÃO PORTUÁRIA - EMAP</p></td><td><p>03.650.060/0001-48</p></td><td><p>MA</p></td></tr><tr><td><p>5</p></td><td><p>VALE S/A - CRVD - TERMINAL MARÍTIMO DE PONTA DA MADEIRA</p></td><td><p>33.592.510/0424-00</p></td><td><p>MA</p></td></tr><tr><td><p>6</p></td><td><p>TERMINAL DE GRÃOS PONTA DA MONTANHA S/A</p></td><td><p>17.441.792/0002-13</p></td><td><p>PA</p></td></tr><tr><td><p>7</p></td><td><p>BRASKEM S/A - UNIDADE TRIUNFO</p></td><td><p>42.150.391/0038-62</p></td><td><p>RS</p></td></tr><tr><td><p>8</p></td><td><p>BIANCHINI S/A - INDÚSTRIA, COMÉRCIO E AGRICULTURA</p></td><td><p>87.548.020/0001-80</p></td><td><p>RS</p></td></tr></table>
+| INSTALAÇÃO PORTUÁRIA | CNPJ | UF |  |
+| --- | --- | --- | --- |
+| 1 | EMPRESA ALAGOANA DE TERMINAIS LTDA. - EMPAT | 35.270.750/0001-68 | AL |
+| 2 | PETROBRAS TRANSPORTE S/A - TRANSPETRO - TERMINAL AQUAVIÁRIO DE MACEIÓ | 02.709.449/0060-09 | AL |
+| 3 | CONSÓRCIO DE ALUMÍNIO DO MARANHÃO - ALUMAR | 00.655.209/0001-93 | MA |
+| 4 | PORTO ORGANIZADO DO ITAQUI - EMPRESA MARANHENSE DE ADMINISTRAÇÃO PORTUÁRIA - EMAP | 03.650.060/0001-48 | MA |
+| 5 | VALE S/A - CRVD - TERMINAL MARÍTIMO DE PONTA DA MADEIRA | 33.592.510/0424-00 | MA |
+| 6 | TERMINAL DE GRÃOS PONTA DA MONTANHA S/A | 17.441.792/0002-13 | PA |
+| 7 | BRASKEM S/A - UNIDADE TRIUNFO | 42.150.391/0038-62 | RS |
+| 8 | BIANCHINI S/A - INDÚSTRIA, COMÉRCIO E AGRICULTURA | 87.548.020/0001-80 | RS |
 
 b) Determinar que a Secretaria-Executiva da Conportos promova a publicação deste ato em Diário Oficial da União e os registros aplicáveis.
 

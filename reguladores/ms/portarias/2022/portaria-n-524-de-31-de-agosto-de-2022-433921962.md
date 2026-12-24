@@ -39,7 +39,9 @@ RIM: 24.08
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 01 ES 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Fabricio Davel Torres, nefrologista, CRM 8767 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 01 ES 02
+
+IV - membro: Fabricio Davel Torres, nefrologista, CRM 8767 - ES.
 
 **Art. 2º** Ficam excluídos da equipe de transplante habilitada pelo art. 3º, da Portaria SAES/MS nº 950, de 29 de setembro de 2020, publicada no Diário Oficial da União nº 192, de 06 de outubro de 2020, Seção 1 , página 51, os membros a seguir:
 
@@ -47,7 +49,13 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 PR 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Hamilton Moreira, oftalmologista, CRM 9388 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Felipe Roberto Exterhotter Branco, oftalmologista, CRM 27827 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Gustavo Yuzo Gapski Yamamoto, oftalmologista, CRM 32213 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 PR 22
+
+III - membro: Hamilton Moreira, oftalmologista, CRM 9388 - PR;
+
+VIII - membro: Felipe Roberto Exterhotter Branco, oftalmologista, CRM 27827 - PR;
+
+XII - membro: Gustavo Yuzo Gapski Yamamoto, oftalmologista, CRM 32213 - PR.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada pelo art. 2º, da Portaria SAES/MS nº 313, de 07 de abril de 2020, publicada no Diário Oficial da União nº 70, de 13 de abril de 2020, Seção 1 , página 112, o membro a seguir:
 
@@ -55,7 +63,9 @@ FÍGADO: 24.09
 
 ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 20 AL 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Fernando Gomes de Barros Costa, gastroenterologista, CRM 5341 - AL.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 20 AL 01
+
+IV - membro: Fernando Gomes de Barros Costa, gastroenterologista, CRM 5341 - AL.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

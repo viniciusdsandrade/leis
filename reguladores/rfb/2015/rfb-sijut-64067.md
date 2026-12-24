@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64067/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64067/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64067"
-sha256_texto: "3e9c72ecb1df696a6361505671c505e8fb9977e3a4512dfdfdf33b8dca7341c9"
+sha256_texto: "17628203e431ef0a08e3278be1f224439ab49dfa06e5eb90a5f989b6bec112c4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 114, de 12 de maio de 2015
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 36.780 (trinta e seis mil, setecentos e oitenta) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>27.138</p>  		</td>  		<td>  			<p>4.523</p>  		</td>  		<td>  			<p>Johnnie  			Walker Black Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 6 garrafas de 1000 ml 40 GL idade acima  			de  12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>9.642</p>  		</td>  		<td>  			<p>1.607</p>  		</td>  		<td>  			<p>Johnnie  			Walker Double Black Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 6 garrafas de 1000 ml 40 GL idade acima  			de  12 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 27.138 | 4.523 | Johnnie Walker Black Label | Uísque escocês em caixas de 6 garrafas de 1000 ml 40 GL idade acima de 12 anos. |
+| 9.642 | 1.607 | Johnnie Walker Double Black Label | Uísque escocês em caixas de 6 garrafas de 1000 ml 40 GL idade acima de 12 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

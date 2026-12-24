@@ -25,7 +25,13 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 461** – **O Secretário Executivo do ConselhoNacional de Política Fazendária** – **CONFAZ,** no uso das atribuições quelhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e emcumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     OLAVIO RIBEIRO CORTES NETO ME    </p>    <p>           </p><p></p>       </td>   <td>    <p>     10.567.290/0001-03    </p>   </td>   <td>    <p>     Rua Bias Forte nº 333 – Centro    </p>    <p>     Frutal - MG    </p>    <p>     CEP: 38.200-000    </p>   </td>  </tr><tr><td>    <p>           </p><p></p>        <p>     JOÃO A. G. LEAL &amp; CIA LTDA    </p>    <p>           </p><p></p>       </td>   <td>    <p>     09.127.095/0001-83    </p>   </td>   <td>    <p>     Av. Presidente Getúlio Vargas, 298 –    </p>    <p>     Loja – Centro    </p>    <p>     Araruama                      -  RJ    </p>    <p>     CEP: 28.970-000    </p>   </td>  </tr><tr><td>    <p>     INFORMATIC CENTER LTDA    </p>    <p>           </p><p></p>       </td>   <td>    <p>     03.197.339/0001-18    </p>   </td>   <td>    <p>     Rua Patos de Minas, 14 – Bairro Jardim    </p>    <p>     Unaí - MG    </p>    <p>     CEP: 38.610-000    </p>   </td>  </tr><tr><td>    <p>     ABRATEL TELECOM E INFORMÁTICA LTDA    </p>    <p>           </p><p></p>       </td>   <td>    <p>     10.304.537/0001-07    </p>   </td>   <td>    <p>     Rua Getúlio Vargas, 117    </p>    <p>     Muriaé - MG    </p>    <p>     CEP: 36.880-000    </p>   </td>  </tr><tr><td>    <p>     GIGAJET INFORMÁTICA LTDA    </p>    <p>           </p><p></p>       </td>   <td>    <p>     07.211.498/0001-80    </p>   </td>   <td>    <p>     Av. Presidente Vargas, 482 Sala 319– Centro    </p>    <p>     Rio de Janeiro - RJ    </p>    <p>     CEP: 20.071-000    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| OLAVIO RIBEIRO CORTES NETO ME | 10.567.290/0001-03 | Rua Bias Forte nº 333 – Centro<br>Frutal - MG<br>CEP: 38.200-000 |
+| JOÃO A. G. LEAL &amp; CIA LTDA | 09.127.095/0001-83 | Av. Presidente Getúlio Vargas, 298 –<br>Loja – Centro<br>Araruama - RJ<br>CEP: 28.970-000 |
+| INFORMATIC CENTER LTDA | 03.197.339/0001-18 | Rua Patos de Minas, 14 – Bairro Jardim<br>Unaí - MG<br>CEP: 38.610-000 |
+| ABRATEL TELECOM E INFORMÁTICA LTDA | 10.304.537/0001-07 | Rua Getúlio Vargas, 117<br>Muriaé - MG<br>CEP: 36.880-000 |
+| GIGAJET INFORMÁTICA LTDA | 07.211.498/0001-80 | Av. Presidente Vargas, 482 Sala 319– Centro<br>Rio de Janeiro - RJ<br>CEP: 20.071-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 
@@ -37,13 +43,15 @@ No Despacho nº 461/10, de 23 de setembro de 2010,publicado no DOU de 24 de sete
 
 “...
 
-<table><tr><td>    <p>     INFORMATICA CENTER LTDA    </p>    <p>           </p><p></p>       </td>   <td>    <p>     03.197.339/0001-18    </p>   </td>   <td>    <p>     Rua Patos de Minas, 14A – Bairro Jardim    </p>    <p>     Unaí - MG    </p>    <p>     CEP: 38.610-000    </p>   </td>  </tr></table>
+| INFORMATICA CENTER LTDA | 03.197.339/0001-18 | Rua Patos de Minas, 14A – Bairro Jardim<br>Unaí - MG<br>CEP: 38.610-000 |
+| --- | --- | --- |
 
 ...”.
 
 leia-se: “...
 
-<table><tr><td>    <p>     INFORMATIC CENTER LTDA    </p>    <p>           </p><p></p>       </td>   <td>    <p>     03.197.339/0001-18    </p>   </td>   <td>    <p>     Rua Patos de Minas, 14– Bairro Jardim    </p>    <p>     Unaí - MG    </p>    <p>     CEP: 38.610-000    </p>   </td>  </tr></table>
+| INFORMATIC CENTER LTDA | 03.197.339/0001-18 | Rua Patos de Minas, 14– Bairro Jardim<br>Unaí - MG<br>CEP: 38.610-000 |
+| --- | --- | --- |
 
 ...”.
 

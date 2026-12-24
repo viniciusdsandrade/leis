@@ -23,7 +23,9 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º.** Não dar provimento, por maioria na votação, ao pedido de revisão do recurso abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>N° CER</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>21066.006088/2020-31</p></td>      <td rowspan="1" colspan="1"><p>Alan Dal Bello</p></td>      <td rowspan="1" colspan="1"><p>20191217680</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | N° CER | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 8 | 21066.006088/2020-31 | Alan Dal Bello | 20191217680 | Mais |
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
 

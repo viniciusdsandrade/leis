@@ -21,7 +21,12 @@ A SECRETÁRIA DE GESTÃO DO TRABALHO E DA EDUCAÇÃO NA SAÚDE, no uso das atrib
 
 **Art. 1º** Fica alterado o Anexo da Portaria SGTES/MS nº 36, de 21 de fevereiro de 2019, publicada no D.O.U nº 38, de 22 de fevereiro de 2019, Seção 1, pág. 55 para excluir os profissionais relacionados abaixo:
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>Ibrahin Montesino Morera</p></td><td><p>2100811</p></td><td><p>25000.135249/2016-31</p></td></tr><tr><td><p>Juan Luiz Perez Jorge</p></td><td><p>2700232</p></td><td><p>25000.132215/2016-95</p></td></tr><tr><td><p>Lisbeth Sanchez Carrera</p></td><td><p>2703231</p></td><td><p>25000.132634/2016-27</p></td></tr><tr><td><p>Mirian Oliveira Sobrinho</p></td><td><p>5100422</p></td><td><p>25000.434548/2017-37</p></td></tr></table>
+| NOME | RMS | PROCESSO/SIPAR |
+| --- | --- | --- |
+| Ibrahin Montesino Morera | 2100811 | 25000.135249/2016-31 |
+| Juan Luiz Perez Jorge | 2700232 | 25000.132215/2016-95 |
+| Lisbeth Sanchez Carrera | 2703231 | 25000.132634/2016-27 |
+| Mirian Oliveira Sobrinho | 5100422 | 25000.434548/2017-37 |
 
 **Art. 2º** Ficam restabelecidos os efeitos da Portaria SGTES/MS nº 17, de 1 de fevereiro de 2019, publicada no DOU nº 24, de 4 de fevereiro de 2019, Seção 1, págs. 55 a 143 quanto aos profissionais IBRAHIM MONTESINO MORERA, JUAN LUIZ PEREZ JORGE e LISBETH SANCHEZ CARRERA.
 

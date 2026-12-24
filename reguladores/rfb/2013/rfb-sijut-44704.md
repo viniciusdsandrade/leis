@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44704/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44704/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44704"
-sha256_texto: "ccabf8f38d7a488a55f27d2121fb3ad0f1280fa34ceccdd5136433e0052b0678"
+sha256_texto: "2f7086faad99d3100bf7aa56748f1dda99fa56900e94d64f67308412823ed35e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 10, de 9 de agosto de 2013
@@ -25,7 +25,9 @@ O Delegado da Receita Federal do Brasil em Natal-RN, no uso da atribuição que 
 
 **Art. 1º** Os produtos relacionados neste Ato Declaratório Executivo (ADE), para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o art. 1º da Lei nº 7.798, de 10 de julho de 1989, passam a serem classificados conforme os seguintes enquadramentos:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>VILA JARDIM ROSE (recipiente não retornável) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.02 </p>    </td>    <td>    <p>J </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- |
+| VILA JARDIM ROSE (recipiente não retornável) | De 671ml até 1000ml | 2204.21.02 | J |
 
 Art.. 2º Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

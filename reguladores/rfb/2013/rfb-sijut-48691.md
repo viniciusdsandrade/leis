@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48691/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48691/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48691"
-sha256_texto: "7ad794e71dd608b77f8dd0b72ff7fca55ad3f1507809b8949dc5e937c964aab7"
+sha256_texto: "a48893168d93426ae10e91130f2a1c2e3973b9888834d2c6eb57456020cba8d6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 54, de 12 de dezembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE VARGINHA, no uso das atribuições qu
 
 **Art. 1º** Incluída no Registro de Ajudante de Despachante Aduaneiro a(s) seguinte(s) pessoa(s):
 
-<table>   <tr>    <td>    <p>Nº REGISTRO (CPF): </p>    </td>    <td>    <p>NOME: </p>    </td>    <td>    <p>Nº PROCESSO: </p>    </td>   </tr>   <tr>    <td>    <p>091.249.176-05 </p>    </td>    <td>    <p>PRISCILA MARTINS BATISTA </p>    </td>    <td>    <p>10660.723318/2013-75 </p>    </td>   </tr>  </table>
+| Nº REGISTRO (CPF): | NOME: | Nº PROCESSO: |
+| --- | --- | --- |
+| 091.249.176-05 | PRISCILA MARTINS BATISTA | 10660.723318/2013-75 |
 
 NEWTON KLEBER DE ABREU JUNIOR
 

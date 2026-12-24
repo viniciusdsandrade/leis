@@ -23,7 +23,13 @@ O CONSELHO FEDERAL DE CONTABILIDADE, no uso de suas atribuições legais e regim
 
 **Art. 1º** Altera os valores do Anexo I da Resolução CFC n.º 1.569, de 16 de maio de 2019, que disciplina a aquisição de passagens, as concessões de diárias e dá outras providências, que passa a ter a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA</strong></p></td>      <td rowspan="1" colspan="1"><p>FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NACIONAIS</p><p>R$</p></td>      <td rowspan="1" colspan="1"><p><strong>INTERNACIONAIS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>US$ / €$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiro do CFC/ Integrantes do Conselho Consultivo</p></td>      <td rowspan="1" colspan="1"><p>Titular e Suplente</p><p>Ex-Presidentes e Detentores da</p><p>Medalha João Lyra</p></td>      <td rowspan="1" colspan="1"><p>840,00</p></td>      <td rowspan="1" colspan="1"><p>696.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Colaboradores</p></td>      <td rowspan="1" colspan="1"><p>Integrantes de Grupos Palestrantes</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>      <td rowspan="1" colspan="1"><p>696.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Colaboradores</p></td>      <td rowspan="1" colspan="1"><p>Conselheiro de CRC</p><p>Diretor de CRC</p><p>Delegado e</p><p>Empregado de CRC</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>      <td rowspan="1" colspan="1"><p>552.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empregados do CFC</p></td>      <td rowspan="1" colspan="1"><p>Empregados do CFC</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>      <td rowspan="1" colspan="1"><p>552.00</p></td>     </tr>    </tbody>   </table>
+| **CATEGORIA** | FUNÇÃO | NACIONAIS<br>R$ | **INTERNACIONAIS** |
+| --- | --- | --- | --- |
+|  |  |  | US$ / €$ |
+| Conselheiro do CFC/ Integrantes do Conselho Consultivo | Titular e Suplente<br>Ex-Presidentes e Detentores da<br>Medalha João Lyra | 840,00 | 696.00 |
+| Colaboradores | Integrantes de Grupos Palestrantes | 600,00 | 696.00 |
+| Colaboradores | Conselheiro de CRC<br>Diretor de CRC<br>Delegado e<br>Empregado de CRC | 600,00 | 552.00 |
+| Empregados do CFC | Empregados do CFC | 600,00 | 552.00 |
 
 **Art. 2º** Esta Resolução entra em vigor entra em vigor em 1º de junho de 2022.
 

@@ -23,7 +23,12 @@ A SECRETÁRIA NACIONAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL, no uso das atribui
 
 **Art. 1º** Ficam autorizados os parceiros mencionados abaixo a operacionalizar OBTV para o Convenente no Portal dos Convênios (SICONV) nos instrumentos de ajuste firmados com a União, por intermédio do Ministério do Desenvolvimento Social (MDS), conforme as condições e valores abaixo descritos:
 
-<table><tr></tr><tr><td><p>Organização da Sociedade Civil Parceira</p></td><td><p>Nº Termo de Colaboração</p></td><td><p>Nº Siconv</p></td><td><p>Processo</p></td><td><p>Valor OBTV para Convenente</p></td></tr><tr><td><p>Associação Humana Povo para Povo Brasil (CNPJ 08.949.168/0001-50)</p></td><td><p>043/2017</p></td><td><p>859840</p></td><td><p>71000.041242/2017-58</p></td><td><p>R$ 226.445,92</p></td></tr><tr><td><p>Associação de Orientação às Cooperativas do Nordeste - ASSOCENE (CNPJ 10.522.050/0001-92)</p></td><td><p>046/2017</p></td><td><p>862649</p></td><td><p>71000.081612/2017-90</p></td><td><p>R$ 243.615,05</p></td></tr><tr><td><p>Associação Programa Um Milhão de Cisternas para o Semiárido - AP1MC (CNPJ 05.080.329/0001-23)</p></td><td><p>047/2017</p></td><td><p>862708</p></td><td><p>71000.081632/2017-61</p></td><td><p>R$ 1.127.925,27</p></td></tr><tr><td><p>Centro de Estudos Avançados de Promoção Social e Ambiental - CEAPS (CNPJ 55.233.555/0001-75)</p></td><td><p>044/2017</p></td><td><p>861469</p></td><td><p>71000.081610/2017-09</p></td><td><p>R$ 182.155,04</p></td></tr></table>
+| Organização da Sociedade Civil Parceira | Nº Termo de Colaboração | Nº Siconv | Processo | Valor OBTV para Convenente |
+| --- | --- | --- | --- | --- |
+| Associação Humana Povo para Povo Brasil (CNPJ 08.949.168/0001-50) | 043/2017 | 859840 | 71000.041242/2017-58 | R$ 226.445,92 |
+| Associação de Orientação às Cooperativas do Nordeste - ASSOCENE (CNPJ 10.522.050/0001-92) | 046/2017 | 862649 | 71000.081612/2017-90 | R$ 243.615,05 |
+| Associação Programa Um Milhão de Cisternas para o Semiárido - AP1MC (CNPJ 05.080.329/0001-23) | 047/2017 | 862708 | 71000.081632/2017-61 | R$ 1.127.925,27 |
+| Centro de Estudos Avançados de Promoção Social e Ambiental - CEAPS (CNPJ 55.233.555/0001-75) | 044/2017 | 861469 | 71000.081610/2017-09 | R$ 182.155,04 |
 
 **Art. 2º** Fica revogada a Portaria nº 27, de 05/04/2018.
 
@@ -33,4 +38,8 @@ Lilian dos santos rahal
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>Município</p></td><td><p>Número da Emenda Parlamentar</p></td><td><p>Código do IBGE</p></td><td><p>METAS DE EXECUÇÃO</p></td><td><p>Valor total da Emenda Parlamentar</p></td><td><p>Limite financeiro de pagamentos a fornecedores pelo Governo Federal (R$)</p></td><td><p>Valor pago ao INSS</p></td><td><p>PARÂMETROS ADICIONAIS DE EXECUÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Número Mínimo de Beneficiários Fornecedores</p></td><td></td><td></td><td></td><td><p>Percentual mínimo de Beneficiários Fornecedores Prioritários</p></td><td><p>Percentual mínimo de Beneficiárias Fornecedoras mulheres</p></td><td><p>Percentual mínimo de Beneficiários Fornecedores de produtos orgânicos ou agroecológicos</p></td></tr><tr><td><p>PA</p></td><td><p>BARCARENA</p></td><td><p>23850001-2018</p></td><td><p>1501303</p></td><td><p>23</p></td><td><p>R$150.000,00</p></td><td><p>R$147.750,00</p></td><td><p>R$2.250,00</p></td><td><p>40%</p></td><td><p>40%</p></td><td><p>5%</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td><td></td><td></td></tr></table>
+| Estado | Município | Número da Emenda Parlamentar | Código do IBGE | METAS DE EXECUÇÃO | Valor total da Emenda Parlamentar | Limite financeiro de pagamentos a fornecedores pelo Governo Federal (R$) | Valor pago ao INSS | PARÂMETROS ADICIONAIS DE EXECUÇÃO |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Número Mínimo de Beneficiários Fornecedores |  |  |  | Percentual mínimo de Beneficiários Fornecedores Prioritários | Percentual mínimo de Beneficiárias Fornecedoras mulheres | Percentual mínimo de Beneficiários Fornecedores de produtos orgânicos ou agroecológicos |
+| PA | BARCARENA | 23850001-2018 | 1501303 | 23 | R$150.000,00 | R$147.750,00 | R$2.250,00 | 40% | 40% | 5% |
+|  | 1 |  |  |  |  |  |  |  |  |  |

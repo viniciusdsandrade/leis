@@ -23,7 +23,20 @@ O SUPERINTENDENTE DE SERVIÇOS DE TRANSPORTE RODOVIÁRIO E MULTIMODAL DE CARGAS 
 
 "Art. 1º Para fins de inscrição e manutenção no Registro Nacional de Transportadores Rodoviários de Cargas - RNTRC, as Empresas de Transporte de Cargas - ETC e as Cooperativas de Transporte de Cargas - CTC, deverão ter um dos códigos CNAE (Classificação Nacional de Atividades Econômicas) abaixo como atividade econômica:"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNAE</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DA ATIVIDADE ECONÔMICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2910-7/01</p></td>      <td rowspan="1" colspan="1"><p>Fabricação de automóveis, camionetas e utilitários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2920-4/01</p></td>      <td rowspan="1" colspan="1"><p>Fabricação de caminhões e ônibus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2930-1/01</p></td>      <td rowspan="1" colspan="1"><p>Fabricação de cabines, carrocerias e reboques para caminhões</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4511-1/04</p></td>      <td rowspan="1" colspan="1"><p>Comércio por atacado de caminhões novos e usados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4930-2/01</p></td>      <td rowspan="1" colspan="1"><p>Transporte rodoviário de carga, exceto produtos perigosos e mudanças, municipal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4930-2/02</p></td>      <td rowspan="1" colspan="1"><p>Transporte rodoviário de carga, exceto produtos perigosos e mudanças, intermunicipal, interestadual e internacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4930-2/03</p></td>      <td rowspan="1" colspan="1"><p>Transporte rodoviário de produtos perigosos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4930-2/04</p></td>      <td rowspan="1" colspan="1"><p>Transporte rodoviário de mudanças</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5229-0/02</p></td>      <td rowspan="1" colspan="1"><p>Serviços de reboque de veículos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5250-8/05</p></td>      <td rowspan="1" colspan="1"><p>Operador de transporte multimodal - OTM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7719-5/99</p></td>      <td rowspan="1" colspan="1"><p>Locação de outros meios de transporte não especificados anteriormente, sem condutor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8012-9/00</p></td>      <td rowspan="1" colspan="1"><p>Atividades de transporte de valores</p></td>     </tr>    </tbody>   </table>
+| CNAE | DESCRIÇÃO DA ATIVIDADE ECONÔMICA |
+| --- | --- |
+| 2910-7/01 | Fabricação de automóveis, camionetas e utilitários |
+| 2920-4/01 | Fabricação de caminhões e ônibus |
+| 2930-1/01 | Fabricação de cabines, carrocerias e reboques para caminhões |
+| 4511-1/04 | Comércio por atacado de caminhões novos e usados |
+| 4930-2/01 | Transporte rodoviário de carga, exceto produtos perigosos e mudanças, municipal |
+| 4930-2/02 | Transporte rodoviário de carga, exceto produtos perigosos e mudanças, intermunicipal, interestadual e internacional |
+| 4930-2/03 | Transporte rodoviário de produtos perigosos |
+| 4930-2/04 | Transporte rodoviário de mudanças |
+| 5229-0/02 | Serviços de reboque de veículos |
+| 5250-8/05 | Operador de transporte multimodal - OTM |
+| 7719-5/99 | Locação de outros meios de transporte não especificados anteriormente, sem condutor |
+| 8012-9/00 | Atividades de transporte de valores |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -27,4 +27,17 @@ PAULO ROBERTO VANDERLEI REBELLO FILHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RELATÓRIO DE ACOMPANHAMENTO DO TELETRABALHO (RA/ANS 68, art. 13, caput)</p></td></tr><tr><td><p>DIRETORIA: Diretoria de Normas e Habilitação das Operadoras (Portaria 04, de 20/05/2019)</p></td></tr><tr><td><p>Período do Teletrabalho:</p></td><td><p>01/12/2019</p></td><td><p>até</p></td><td><p>29/02/2020</p></td></tr><tr><td><p>Nº DO PLANO DE TRABALHO</p></td><td><p>UNIDADE ADMINISTRATIVA (*)</p></td><td><p>Nº DE SERVIDORES PARTICIPANTES</p></td><td><p>RESULTADO ALCANÇADO (**)</p></td></tr><tr><td><p>001/2019/DIOPE</p></td><td><p>ASSNT/DIOPE</p></td><td><p>1</p></td><td><p>100%</p></td></tr><tr><td><p>002/2019/DIOPE</p></td><td><p>COAOP</p></td><td><p>7</p></td><td><p>113%</p></td></tr><tr><td><p>003/2019/DIOPE</p></td><td><p>COAOP Atuarial</p></td><td><p>1</p></td><td><p>137%</p></td></tr><tr><td><p>006/2019/DIOPE</p></td><td><p>COHAB</p><p>(ANALISTAS/ESPECIALISTAS)</p></td><td><p>1</p></td><td><p>105%</p></td></tr><tr><td><p>007/2019/DIOPE</p></td><td><p>COHAB</p><p>(TÉCNICOS)</p></td><td><p>3</p></td><td><p>151%</p></td></tr><tr><td><p>009/2019/DIOPE</p></td><td><p>COPAEF</p></td><td><p>2</p></td><td><p>107%</p></td></tr><tr><td><p>010/2019/DIOPE</p></td><td><p>CODIF</p></td><td><p>1</p></td><td><p>149%</p></td></tr><tr><td><p>(*) As demais Unidades Organizacionais não tiveram servidores em regime de teletrabalho no período.</p></td></tr><tr><td><p>(**) Em relação à meta com o adicional de 30% para os dias em teletrabalho.</p></td></tr></table>
+| RELATÓRIO DE ACOMPANHAMENTO DO TELETRABALHO (RA/ANS 68, art. 13, caput) |  |  |  |
+| --- | --- | --- | --- |
+| DIRETORIA: Diretoria de Normas e Habilitação das Operadoras (Portaria 04, de 20/05/2019) |  |  |  |
+| Período do Teletrabalho: | 01/12/2019 | até | 29/02/2020 |
+| Nº DO PLANO DE TRABALHO | UNIDADE ADMINISTRATIVA (\*) | Nº DE SERVIDORES PARTICIPANTES | RESULTADO ALCANÇADO (\*\*) |
+| 001/2019/DIOPE | ASSNT/DIOPE | 1 | 100% |
+| 002/2019/DIOPE | COAOP | 7 | 113% |
+| 003/2019/DIOPE | COAOP Atuarial | 1 | 137% |
+| 006/2019/DIOPE | COHAB<br>(ANALISTAS/ESPECIALISTAS) | 1 | 105% |
+| 007/2019/DIOPE | COHAB<br>(TÉCNICOS) | 3 | 151% |
+| 009/2019/DIOPE | COPAEF | 2 | 107% |
+| 010/2019/DIOPE | CODIF | 1 | 149% |
+| (\*) As demais Unidades Organizacionais não tiveram servidores em regime de teletrabalho no período. |  |  |  |
+| (\*\*) Em relação à meta com o adicional de 30% para os dias em teletrabalho. |  |  |  |

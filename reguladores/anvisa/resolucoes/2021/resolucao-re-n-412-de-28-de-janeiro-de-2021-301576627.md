@@ -21,7 +21,9 @@ O Gerente de Laboratórios de Saúde Pública, no uso das atribuições que lhe 
 
 **Art. 1º** Indeferir a solicitação de habilitação do laboratório abaixo relacionado na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Laboratório </p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ </p><p></p></td>      <td rowspan="1" colspan="1"><p>Motivação </p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valer Laboratórios Comércio e Serviços Analíticos Eireli</p><p></p></td>      <td rowspan="1" colspan="1"><p>Rua Alberto Magnusson, nº 157 - Comercial Vitória Martini</p><p></p></td>      <td rowspan="1" colspan="1"><p>Indaiatuba/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>27.423.569/0001-16</p></td>      <td rowspan="1" colspan="1"><p>Descumprimento do o inciso II do art. 7º da Resolução de Diretoria Colegiada - RDC nº 390/2020</p></td>     </tr>    </tbody>   </table>
+| Nome do Laboratório | Endereço | Cidade/UF | CNPJ | Motivação |
+| --- | --- | --- | --- | --- |
+| Valer Laboratórios Comércio e Serviços Analíticos Eireli | Rua Alberto Magnusson, nº 157 - Comercial Vitória Martini | Indaiatuba/SP | 27.423.569/0001-16 | Descumprimento do o inciso II do art. 7º da Resolução de Diretoria Colegiada - RDC nº 390/2020 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

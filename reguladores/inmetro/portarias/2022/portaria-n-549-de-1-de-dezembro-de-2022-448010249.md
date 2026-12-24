@@ -23,7 +23,25 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação de bolsas concedidas a pesquisadores e técnicos selecionados no âmbito do Edital 1/2019, listados no quadro abaixo, por um período de até 12 (doze) meses, a contar de 01/11/2022, conforme disponibilidade orçamentária e financeira prevista no Termo de Execução Descentralizada nº 04/2019 e seu aditivos, celebrados entre a Superintendência da Zona Franca de Manaus-Suframa e o Inmetro, objetivando a continuidade das atividades de pesquisa, desenvolvimento e inovação no Centro de Biotecnologia da Amazônia - CBA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antonio Saulo Cunha Machado</p></td>      <td rowspan="1" colspan="1"><p>DCT - 3B</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edson Pablo da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT - 3A</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ester Neta Pinheiro</p></td>      <td rowspan="1" colspan="1"><p>DCT - 4B</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Felipe de Jesus Padilha</p></td>      <td rowspan="1" colspan="1"><p>DCT - 4B</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Flávio Augusto de Freitas</p></td>      <td rowspan="1" colspan="1"><p>DCT - 3A</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ingrid Reis da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT - 3A</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Iracelma Henriques Pereira</p></td>      <td rowspan="1" colspan="1"><p>DCT - 3C</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isaque Ferreira da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT - 5A</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ivanete Ferreira de Souza</p></td>      <td rowspan="1" colspan="1"><p>DCT - 4B</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kaori Katiuska Yamaguchi Isla</p></td>      <td rowspan="1" colspan="1"><p>DCT - 3C</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laís Medeiros de Assunção</p></td>      <td rowspan="1" colspan="1"><p>DCT - 5B</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nilcivane Santos e Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT - 3C</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rosangela Santana Martins de Matos</p></td>      <td rowspan="1" colspan="1"><p>DCT - 4A</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Siglia Maria Braga Neves</p></td>      <td rowspan="1" colspan="1"><p>DCT - 3C</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Simone da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT - 3A</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vanderlei Sabóia dos Santos</p></td>      <td rowspan="1" colspan="1"><p>DCT - 4A</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vanessa Leal de Queiroz Hermino</p></td>      <td rowspan="1" colspan="1"><p>DCT - 4B</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>    </tbody>   </table>
+| Bolsista | Nível da Bolsa | % |
+| --- | --- | --- |
+| Antonio Saulo Cunha Machado | DCT - 3B | 100 |
+| Edson Pablo da Silva | DCT - 3A | 100 |
+| Ester Neta Pinheiro | DCT - 4B | 100 |
+| Felipe de Jesus Padilha | DCT - 4B | 100 |
+| Flávio Augusto de Freitas | DCT - 3A | 100 |
+| Ingrid Reis da Silva | DCT - 3A | 100 |
+| Iracelma Henriques Pereira | DCT - 3C | 100 |
+| Isaque Ferreira da Silva | DCT - 5A | 100 |
+| Ivanete Ferreira de Souza | DCT - 4B | 100 |
+| Kaori Katiuska Yamaguchi Isla | DCT - 3C | 100 |
+| Laís Medeiros de Assunção | DCT - 5B | 100 |
+| Nilcivane Santos e Silva | DCT - 3C | 100 |
+| Rosangela Santana Martins de Matos | DCT - 4A | 100 |
+| Siglia Maria Braga Neves | DCT - 3C | 100 |
+| Simone da Silva | DCT - 3A | 100 |
+| Vanderlei Sabóia dos Santos | DCT - 4A | 100 |
+| Vanessa Leal de Queiroz Hermino | DCT - 4B | 100 |
 
 **Art. 2º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 01 de novembro de 2022.
 

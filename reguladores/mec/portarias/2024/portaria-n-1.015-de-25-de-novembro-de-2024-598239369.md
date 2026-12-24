@@ -25,7 +25,67 @@ A PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO, no uso de suas 
 
 **Art. 2º** As seguintes obras estão invalidadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>0328 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0429 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0532 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1038 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1039 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0323 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0324 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0903 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1117 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0314 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1107 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1108 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0700 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1096 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0316 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0317 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1097 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1098 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0484 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0590 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1094 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1230 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0320 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0321 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0301 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0302 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0339 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0329 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0330 P23 03 02 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1335 P23 03 01 000 000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1082 P23 03 01 000 000</p></td>     </tr>    </tbody>   </table>
+0328 P23 03 02 000 000
+
+0429 P23 03 02 000 000
+
+0532 P23 03 02 000 000
+
+1038 P23 03 01 000 000
+
+1039 P23 03 02 000 000
+
+0323 P23 03 01 000 000
+
+0324 P23 03 02 000 000
+
+0903 P23 03 02 000 000
+
+1117 P23 03 02 000 000
+
+0314 P23 03 01 000 000
+
+1107 P23 03 01 000 000
+
+1108 P23 03 02 000 000
+
+0700 P23 03 02 000 000
+
+1096 P23 03 01 000 000
+
+0316 P23 03 01 000 000
+
+0317 P23 03 02 000 000
+
+1097 P23 03 01 000 000
+
+1098 P23 03 02 000 000
+
+0484 P23 03 01 000 000
+
+0590 P23 03 02 000 000
+
+1094 P23 03 01 000 000
+
+1230 P23 03 02 000 000
+
+0320 P23 03 01 000 000
+
+0321 P23 03 02 000 000
+
+0301 P23 03 01 000 000
+
+0302 P23 03 02 000 000
+
+0339 P23 03 01 000 000
+
+0329 P23 03 01 000 000
+
+0330 P23 03 02 000 000
+
+1335 P23 03 01 000 000
+
+1082 P23 03 01 000 000
 
 **Art. 3º** Os recursos deverão ser apresentados exclusivamente via Protocolo Digital do FNDE, no prazo de 5 dias úteis a contar da divulgação deste ato.
 

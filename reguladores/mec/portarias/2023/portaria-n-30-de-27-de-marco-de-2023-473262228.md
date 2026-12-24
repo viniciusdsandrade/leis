@@ -27,4 +27,6 @@ HELENA MARIA SANTANA SAMPAIO ANDERY
 
 ANEXO (Autorização de Cursos EaD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202122223</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO SOCIAL (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>400 (quatrocentas)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE UNIBF</p></td>      <td rowspan="1" colspan="1"><p>UNIAO BRASILEIRA DE FACULDADES - UNIBF</p></td>     </tr>     <tr></tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 202122223 | SERVIÇO SOCIAL (Bacharelado) | 400 (quatrocentas) | FACULDADE UNIBF | UNIAO BRASILEIRA DE FACULDADES - UNIBF |

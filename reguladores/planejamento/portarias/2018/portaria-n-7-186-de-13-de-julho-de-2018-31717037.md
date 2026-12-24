@@ -25,15 +25,39 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 Art. 1oExcluir, no Anexo da Portaria SOF no45, de 26 de agosto de 2015, as seguintes naturezas de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.2.1.7.06.0.0</p></td><td><p>Contribuição sobre Concursos de Prognóstico - Modalidade Futebol</p></td></tr><tr><td><p>1.2.1.7.06.1.0</p></td><td><p>Contribuição sobre Concursos de Prognóstico - Modalidade Futebol</p></td></tr><tr><td><p>1.2.1.7.06.2.0</p></td><td><p>Contribuição sobre Concursos de Prognóstico - Modalidade Futebol - Parcelamentos</p></td></tr><tr><td><p>1.2.1.9.02.2.0</p></td><td><p>Cota-Parte da Contribuição Sindical</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.2.1.7.06.0.0 | Contribuição sobre Concursos de Prognóstico - Modalidade Futebol |
+| 1.2.1.7.06.1.0 | Contribuição sobre Concursos de Prognóstico - Modalidade Futebol |
+| 1.2.1.7.06.2.0 | Contribuição sobre Concursos de Prognóstico - Modalidade Futebol - Parcelamentos |
+| 1.2.1.9.02.2.0 | Cota-Parte da Contribuição Sindical |
 
 Art. 2oIncluir, no Anexo mencionado no art. 1º, as seguintes naturezas de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.3.9.1.00.0.0</p></td><td><p>Participação da União em Receita de Serviços</p></td></tr><tr><td><p>1.3.9.1.01.0.0</p></td><td><p>Participação da União em Receita de Concursos de Prognósticos e Sorteios</p></td></tr><tr><td><p>1.3.9.1.01.1.0</p></td><td><p>Participação da União em Receita de Loteria Federal</p></td></tr><tr><td><p>1.3.9.1.01.2.0</p></td><td><p>Participação da União em Receita de Loteria Esportiva</p></td></tr><tr><td><p>1.3.9.1.01.3.0</p></td><td><p>Participação da União em Receita de Loterias de Prognósticos Numéricos</p></td></tr><tr><td><p>1.3.9.1.01.4.0</p></td><td><p>Participação da União em Receita de Loteria Instantânea</p></td></tr><tr><td><p>1.3.9.1.01.5.0</p></td><td><p>Participação da União em Receita de Loteria de Prognóstico Específico</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.3.9.1.00.0.0 | Participação da União em Receita de Serviços |
+| 1.3.9.1.01.0.0 | Participação da União em Receita de Concursos de Prognósticos e Sorteios |
+| 1.3.9.1.01.1.0 | Participação da União em Receita de Loteria Federal |
+| 1.3.9.1.01.2.0 | Participação da União em Receita de Loteria Esportiva |
+| 1.3.9.1.01.3.0 | Participação da União em Receita de Loterias de Prognósticos Numéricos |
+| 1.3.9.1.01.4.0 | Participação da União em Receita de Loteria Instantânea |
+| 1.3.9.1.01.5.0 | Participação da União em Receita de Loteria de Prognóstico Específico |
 
 Art. 3oModificar, no Anexo mencionado no art. 1º, a especificação das seguintes naturezas:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.2.1.7.03.0.0</p></td><td><p>Contribuição sobre Loterias de Prognósticos Numéricos</p></td></tr><tr><td><p>1.2.1.7.03.1.0</p></td><td><p>Contribuição sobre Loterias de Prognósticos Numéricos</p></td></tr><tr><td><p>1.2.1.7.03.2.0</p></td><td><p>Contribuição sobre Loterias de Prognósticos Numéricos - Parcelamentos</p></td></tr><tr><td><p>1.2.1.7.04.0.0</p></td><td><p>Contribuição sobre Loteria Instantânea</p></td></tr><tr><td><p>1.2.1.7.04.1.0</p></td><td><p>Contribuição sobre Loteria Instantânea</p></td></tr><tr><td><p>1.2.1.7.04.2.0</p></td><td><p>Contribuição sobre Loteria Instantânea - Parcelamentos</p></td></tr><tr><td><p>1.2.1.7.05.0.0</p></td><td><p>Contribuição sobre Loteria de Prognóstico Específico</p></td></tr><tr><td><p>1.2.1.7.05.1.0</p></td><td><p>Contribuição sobre Loteria de Prognóstico Específico</p></td></tr><tr><td><p>1.2.1.7.05.2.0</p></td><td><p>Contribuição sobre Loteria de Prognóstico Específico - Parcelamentos</p></td></tr><tr><td><p>1.2.1.9.04.2.0</p></td><td><p>Contribuição Social do Salário-Educação - Parcelamentos</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.2.1.7.03.0.0 | Contribuição sobre Loterias de Prognósticos Numéricos |
+| 1.2.1.7.03.1.0 | Contribuição sobre Loterias de Prognósticos Numéricos |
+| 1.2.1.7.03.2.0 | Contribuição sobre Loterias de Prognósticos Numéricos - Parcelamentos |
+| 1.2.1.7.04.0.0 | Contribuição sobre Loteria Instantânea |
+| 1.2.1.7.04.1.0 | Contribuição sobre Loteria Instantânea |
+| 1.2.1.7.04.2.0 | Contribuição sobre Loteria Instantânea - Parcelamentos |
+| 1.2.1.7.05.0.0 | Contribuição sobre Loteria de Prognóstico Específico |
+| 1.2.1.7.05.1.0 | Contribuição sobre Loteria de Prognóstico Específico |
+| 1.2.1.7.05.2.0 | Contribuição sobre Loteria de Prognóstico Específico - Parcelamentos |
+| 1.2.1.9.04.2.0 | Contribuição Social do Salário-Educação - Parcelamentos |
 
 Art. 4oEsta Portaria entra em vigor na data de sua publicação, com efeitos a partir de 11 de junho de 2018.
 

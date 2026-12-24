@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>520140</p></td><td><p>GO</p></td><td><p>Aparecida de Goiânia</p></td><td><p>7777825</p></td><td><p>Municipal</p></td><td><p>115305</p></td><td><p>Opção VIII</p></td><td><p>82.03 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO VIII</p></td><td><p>NÃO</p></td><td><p>3.000.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 520140 | GO | Aparecida de Goiânia | 7777825 | Municipal | 115305 | Opção VIII | 82.03 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO VIII | NÃO | 3.000.000,00 |

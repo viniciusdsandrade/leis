@@ -23,13 +23,19 @@ O SECRETÁRIO DE CIÊNCIA E TECNOLOGIA PARA TRANSFORMAÇÃO DIGITAL DO MINISTÉR
 
 Considerando que a empresa AHGORA SISTEMAS LTDA, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ/MF sob o nº 08.202.415/0001-50, é titular dos direitos e obrigações decorrentes das seguintes Portarias Interministeriais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria Interministerial de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>660</p></td>      <td rowspan="1" colspan="1"><p>19/08/2011</p></td>      <td rowspan="1" colspan="1"><p>23/08/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>638</p></td>      <td rowspan="1" colspan="1"><p>28/07/2015</p></td>      <td rowspan="1" colspan="1"><p>29/07/2015</p></td>     </tr>    </tbody>   </table>
+| Portaria Interministerial de Habilitação | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 660 | 19/08/2011 | 23/08/2011 |
+| 638 | 28/07/2015 | 29/07/2015 |
 
 Considerando que a empresa AHGORA SISTEMAS LTDA alterou sua denominação social para AHGORA SISTEMAS S/A, mantido o CNPJ/MF sob o nº 08.202.415/0001-50, sem que tal alteração tenha acarretado solução de continuidade da sociedade ou das suas atividades, ou qualquer alteração nos seus direitos e obrigações sociais, inclusive os decorrentes das Portarias Interministeriais MCTI/MDIC acima indicadas, conforme consta da documentação juntada ao Processo acima referido, já devidamente registrada nos órgãos próprios, resolve:
 
 **Art. 1º** Fica alterada a denominação social de AHGORA SISTEMAS LTDA para AHGORA SISTEMAS S/A, CNPJ/MF nº 08.202.415/0001-50, a partir da data em que se efetivou a alteração da denominação social da empresa, nas seguintes Portarias Interministeriais MCTI/MDIC:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria Interministerial de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>660</p></td>      <td rowspan="1" colspan="1"><p>19/08/2011</p></td>      <td rowspan="1" colspan="1"><p>23/08/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>638</p></td>      <td rowspan="1" colspan="1"><p>28/07/2015</p></td>      <td rowspan="1" colspan="1"><p>29/07/2015</p></td>     </tr>    </tbody>   </table>
+| Portaria Interministerial de Habilitação | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 660 | 19/08/2011 | 23/08/2011 |
+| 638 | 28/07/2015 | 29/07/2015 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, ficando convalidados todos os atos praticados pela empresa AHGORA SISTEMAS S/A, CNPJ/MF nº 08.202.415/0001-50, em decorrência da alteração da denominação social, desde a data em que esta se operou.
 

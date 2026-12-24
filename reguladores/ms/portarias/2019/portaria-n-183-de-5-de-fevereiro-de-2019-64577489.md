@@ -41,6 +41,49 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>04.16.04.028-4 - IMPLANTAÇÃO ENDOSCÓPICA DE STENT ESOFÁGICO</p></td></tr><tr><td><p>Descrição:</p></td><td><p>Implantação endoscópica de dispositivo metálico autoexpansível para alívio da disfagia decorrente da obstrução por câncer esofágico avançado.</p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>03 - AIH (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>02 - Hospitalar</p><p>03 - Hospital Dia</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>06 - Média e Alta Complexidade (MAC)</p></td></tr><tr><td><p>Subtipo de Financiamento:</p></td><td><p>040024 - Cirurgia do aparelho digestivo, órgãos anexos e parede abdominal (inclui pré e pós-operatório)</p></td></tr><tr><td><p>Média de Permanência:</p></td><td><p>01</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>1</p></td></tr><tr><td><p>Pontos:</p></td><td><p></p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima:</p></td><td><p>18 anos</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 1.500,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 1.388,96</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 2.888,96</p></td></tr><tr><td><p>CID Principal</p></td><td><p>C 15, C151, C152, C153, C154, C155, C158, C160</p></td></tr><tr><td><p>CBO</p></td><td><p>225220 Médico cirurgião do aparelho digestivo</p><p>225225 Médico cirurgião geral</p><p>225290 Médico cancerologista cirúrgico</p></td></tr><tr><td><p>Habilitação:</p></td><td><p>01 - Centro de Alta Complexidade em Oncologia - CACON I</p><p>02 - Centro de Alta Complexidade em Oncologia - CACON II</p><p>03 - Centro de Alta Complexidade em Oncologia - CACON III</p></td></tr><tr><td></td><td><p>06 - UNACON</p><p>07 - UNACON com serviço de radioterapia</p><p>08 - UNACON com serviço de hematologia</p><p>12 - CACON</p></td></tr><tr><td></td><td><p>14 - Hospital Geral com cirurgia oncológica</p><p>17 - Oncologia Cirúrgica Hospital Porte A</p><p>18 - Oncologia Cirúrgica Hospital Porte B</p><p>21 - Hospital geral com cirurgia de câncer de complexo hospitalar</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>001 - Inclui valor de anestesia, 009 - Exige CNS, 017 - Exige Informação da OPM</p></td></tr><tr><td><p>Leito:</p></td><td><p>01 - Cirúrgico</p></td></tr><tr><td><p>Serviço/classificação:</p></td><td><p>132 - Serviço de Oncologia</p><p>005 - Oncologia Cirúrgica</p></td></tr><tr><td><p>Renases</p></td><td><p>142 - Cirurgia em Oncologia</p></td></tr></table>
+| Procedimento: | 04.16.04.028-4 - IMPLANTAÇÃO ENDOSCÓPICA DE STENT ESOFÁGICO |
+| --- | --- |
+| Descrição: | Implantação endoscópica de dispositivo metálico autoexpansível para alívio da disfagia decorrente da obstrução por câncer esofágico avançado. |
+| Instrumento de Registro: | 03 - AIH (Proc. Principal) |
+| Modalidade: | 02 - Hospitalar<br>03 - Hospital Dia |
+| Complexidade: | Alta Complexidade |
+| Tipo de Financiamento: | 06 - Média e Alta Complexidade (MAC) |
+| Subtipo de Financiamento: | 040024 - Cirurgia do aparelho digestivo, órgãos anexos e parede abdominal (inclui pré e pós-operatório) |
+| Média de Permanência: | 01 |
+| Quantidade Máxima: | 1 |
+| Pontos: |  |
+| Sexo: | Ambos |
+| Idade Mínima: | 18 anos |
+| Idade Máxima | 130 anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 1.500,00 |
+| Valor Hospitalar SH: | R$ 1.388,96 |
+| Valor Hospitalar Total: | R$ 2.888,96 |
+| CID Principal | C 15, C151, C152, C153, C154, C155, C158, C160 |
+| CBO | 225220 Médico cirurgião do aparelho digestivo<br>225225 Médico cirurgião geral<br>225290 Médico cancerologista cirúrgico |
+| Habilitação: | 01 - Centro de Alta Complexidade em Oncologia - CACON I<br>02 - Centro de Alta Complexidade em Oncologia - CACON II<br>03 - Centro de Alta Complexidade em Oncologia - CACON III |
+|  | 06 - UNACON<br>07 - UNACON com serviço de radioterapia<br>08 - UNACON com serviço de hematologia<br>12 - CACON |
+|  | 14 - Hospital Geral com cirurgia oncológica<br>17 - Oncologia Cirúrgica Hospital Porte A<br>18 - Oncologia Cirúrgica Hospital Porte B<br>21 - Hospital geral com cirurgia de câncer de complexo hospitalar |
+| Atributo Complementar: | 001 - Inclui valor de anestesia, 009 - Exige CNS, 017 - Exige Informação da OPM |
+| Leito: | 01 - Cirúrgico |
+| Serviço/classificação: | 132 - Serviço de Oncologia<br>005 - Oncologia Cirúrgica |
+| Renases | 142 - Cirurgia em Oncologia |
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>07.02.05.083-0 - STENT ESOFÁGICO</p></td></tr><tr><td><p>Descrição:</p></td><td><p>Dispositivo metálico autoexpansível para alívio da disfagia decorrente dos tumores esofágicos avançados e obstrutivos, em paciente com câncer esofágico avançado.</p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>04 - AIH (Proc. Especial)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>02 - Hospitalar</p><p>03 - Hospital Dia</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>06 - Média e Alta Complexidade (MAC)</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>1</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima:</p></td><td><p>18 anos</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 4.000,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 4.000,00</p></td></tr><tr><td><p>Renases</p></td><td><p>146 - Dispensação de Órteses e Próteses e Materiais Especiais em Caráter Hospitalar</p></td></tr></table>
+| Procedimento: | 07.02.05.083-0 - STENT ESOFÁGICO |
+| --- | --- |
+| Descrição: | Dispositivo metálico autoexpansível para alívio da disfagia decorrente dos tumores esofágicos avançados e obstrutivos, em paciente com câncer esofágico avançado. |
+| Instrumento de Registro: | 04 - AIH (Proc. Especial) |
+| Modalidade: | 02 - Hospitalar<br>03 - Hospital Dia |
+| Complexidade: | Alta Complexidade |
+| Tipo de Financiamento: | 06 - Média e Alta Complexidade (MAC) |
+| Quantidade Máxima: | 1 |
+| Sexo: | Ambos |
+| Idade Mínima: | 18 anos |
+| Idade Máxima | 130 anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 4.000,00 |
+| Valor Hospitalar Total: | R$ 4.000,00 |
+| Renases | 146 - Dispensação de Órteses e Próteses e Materiais Especiais em Caráter Hospitalar |

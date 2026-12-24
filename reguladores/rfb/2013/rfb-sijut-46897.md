@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46897/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46897/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46897"
-sha256_texto: "a601bf5c451986f49ae8782e6d463bfec5b40ab811f48e1eb57a60848b976077"
+sha256_texto: "74be143d37819df9763b6ef68dd41d6c12fbb2e3e1e10094ee75cbb1dd116596"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CVL nº 24, de 14 de outubro de 2013
@@ -25,6 +25,10 @@ O CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DELEGACIA DA RECE
 
 **Art. 1º** - Inaptas as inscrições no Cadastro Nacional das Pessoas Jurídicas (CNPJ) abaixo identificadas, conforme constatado nos respectivos Processos Administrativos Fiscais, caracterizando as empresas como não localizadas.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>PPS COMERCIO DE UTENSILIOS DOMESTICOS    EIRELI - EPP </p>    </td>    <td>    <p>12.696.818/0001-70 </p>    </td>    <td>    <p>10935.723205/2013-01 </p>    </td>   </tr>   <tr>    <td>    <p>ODETE GUIMARAES SCHMIDT </p>    </td>    <td>    <p>03.835.983/0001-74 </p>    </td>    <td>    <p>10935.721338/2012-53 </p>    </td>   </tr>   <tr>    <td>    <p>ATIVA DISTRIBUIDORA LTDA </p>    </td>    <td>    <p>12.446.031/0001-50 </p>    </td>    <td>    <p>10935.723203/2013-11 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| PPS COMERCIO DE UTENSILIOS DOMESTICOS EIRELI - EPP | 12.696.818/0001-70 | 10935.723205/2013-01 |
+| ODETE GUIMARAES SCHMIDT | 03.835.983/0001-74 | 10935.721338/2012-53 |
+| ATIVA DISTRIBUIDORA LTDA | 12.446.031/0001-50 | 10935.723203/2013-11 |
 
 CLAIR MARCOS LARSEN

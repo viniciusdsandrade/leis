@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73892/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73892/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73892"
-sha256_texto: "afc750f96da9c8a5fdf4bd1c8dba963de28d7d69a99bb77da217a053db374b24"
+sha256_texto: "de6c60526030ee7d4a583251aacf4f4e17d73d41bd8ad9f34a3141336d77ed72"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 27, de 12 de maio de 2016
@@ -41,4 +41,8 @@ Relação de NI de contribuintes excluídos do Parcelamento Especial do art. 1~~
 
 A
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF/CNPJ</p>  		</td>  		<td>  			<p>NOME  			/ RAZÃO SOCIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.027.169/0001-06</p>  		</td>  		<td>  			<p>COM.  			DE MADEIRAS MARCO DE PIRACICABA LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.388.449/0001-31</p>  		</td>  		<td>  			<p>VALERIA  			ALVES FEO - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>040.910.868-53</p>  		</td>  		<td>  			<p>THEREZINHA  			DE CASTRO PACHECO SBRAVATTI</p>  		</td>  	</tr>  </table>
+| CPF/CNPJ | NOME / RAZÃO SOCIAL |
+| --- | --- |
+| 01.027.169/0001-06 | COM. DE MADEIRAS MARCO DE PIRACICABA LTDA - ME |
+| 01.388.449/0001-31 | VALERIA ALVES FEO - ME |
+| 040.910.868-53 | THEREZINHA DE CASTRO PACHECO SBRAVATTI |

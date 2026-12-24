@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73841/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73841/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73841"
-sha256_texto: "4160b5a40430df9ca33c4d319b5b043f43408898acb331073e814c048cb627f9"
+sha256_texto: "24a16abd731a6d9505af9023666f0fc9a1132753cea2e3101fcbe8d3d5b3e14d"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 36, de 11 de maio de 2016
@@ -45,10 +45,24 @@ Relação dos CNPJ's das pessoas jurídicas excluídas:
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>  			01.445.354/0001-02</p>  		</td>  		<td>  			<p>  			LAC  			SERVICOS DE ESCRITORIO S/C LTDA   -ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.058.787/0001-78</p>  		</td>  		<td>  			<p>HT-HIDRAUTEC  			PECAS E SERVICOS LTDA   -EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.278.438/0001-61</p>  		</td>  		<td>  			<p>TUIUIU  			COMERCIO DE PECAS E MONT.LTDA    -ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>47.055.421/0001-83</p>  		</td>  		<td>  			<p>BRITTO  			OFICINA MECANICA E PECAS LTDA  -   ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>49.616.238/0001-35</p>  		</td>  		<td>  			<p>CERAMICA  			ARTISTICA DE PAULA  LTDA  -  ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>52.773.033/0001-78</p>  		</td>  		<td>  			<p>GARVIQUIMA  			ARTIGOS P/ LABORAT.LTDA  -  EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.062.733/0001-17</p>  		</td>  		<td>  			<p>JOSE  			LUIZ PAIVA  -  ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.575.353/0001-86</p>  		</td>  		<td>  			<p>MARIA  			APARECIDA DE OLIVEIRA OKA -   ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>55.965.248/0001-89</p>  		</td>  		<td>  			<p>RICARDO  			BARONI -  ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>58.861.899/0001-17</p>  		</td>  		<td>  			<p>ELO  			- PLAS EMBALAGENS PLASTICAS  LTDA-EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.010.393/0001-09</p>  		</td>  		<td>  			<p>TRANSPORTADORA  			SAURIN LTDA -  ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>74.230.343/0001-89</p>  		</td>  		<td>  			<p>ACO  			A BESSA LTDA  -  EPP</p>  		</td>  	</tr>  </table>
+| 01.445.354/0001-02 | LAC SERVICOS DE ESCRITORIO S/C LTDA -ME |
+| --- | --- |
+| 02.058.787/0001-78 | HT-HIDRAUTEC PECAS E SERVICOS LTDA -EPP |
+| 02.278.438/0001-61 | TUIUIU COMERCIO DE PECAS E MONT.LTDA -ME |
+| 47.055.421/0001-83 | BRITTO OFICINA MECANICA E PECAS LTDA - ME |
+| 49.616.238/0001-35 | CERAMICA ARTISTICA DE PAULA LTDA - ME |
+| 52.773.033/0001-78 | GARVIQUIMA ARTIGOS P/ LABORAT.LTDA - EPP |
+| 53.062.733/0001-17 | JOSE LUIZ PAIVA - ME |
+| 53.575.353/0001-86 | MARIA APARECIDA DE OLIVEIRA OKA - ME |
+| 55.965.248/0001-89 | RICARDO BARONI - ME |
+| 58.861.899/0001-17 | ELO - PLAS EMBALAGENS PLASTICAS LTDA-EPP |
+| 61.010.393/0001-09 | TRANSPORTADORA SAURIN LTDA - ME |
+| 74.230.343/0001-89 | ACO A BESSA LTDA - EPP |
 
 Relação dos CPF's das pessoas físicas excluídas:
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>015.287.938-20</p>  		</td>  		<td>  			<p>LUIZ  			CARLOS COSTA  PEREIRA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>127.660.468-87</p>  		</td>  		<td>  			<p>FERMINO  			DOMINGOS DE  PAULA</p>  		</td>  	</tr>  </table>
+| 015.287.938-20 | LUIZ CARLOS COSTA PEREIRA |
+| --- | --- |
+| 127.660.468-87 | FERMINO DOMINGOS DE PAULA |

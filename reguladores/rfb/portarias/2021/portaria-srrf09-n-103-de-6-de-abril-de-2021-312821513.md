@@ -89,4 +89,36 @@ CLÁUDIA REGINA LEÃO DO NASCIMENTO THOMAZ
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>DECLARAÇÃO DE ENDEREÇO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eu, __________________________________________________________________________,</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(nome)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>nascido(a) em _________ de __________________________ de __________,</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(data de nascimento)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>filho de __________________________________________________________________,</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(mãe/pai. Preferencialmente indicar nome da mãe)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DECLARO, nos termos da Lei nº 7.115, de 29 de agosto de 1983, que resido no seguinte endereço:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Logradouro: _______________________________________________________________, nº________,</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(rua/avenida/praça)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complemento: ________________________ Bairro: ______________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(bloco/apto/casa)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município: _____________________________UF: ________ CEP: _____________ - _____</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>_______________________, _______ de __________________de 20______.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(local/município) (data)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>________________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(assinatura conforme documento apresentado, do contribuinte ou responsável)</p></td>     </tr>    </tbody>   </table>
+DECLARAÇÃO DE ENDEREÇO
+
+Eu, \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_,
+
+(nome)
+
+nascido(a) em \_\_\_\_\_\_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_\_\_\_\_\_,
+
+(data de nascimento)
+
+filho de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_,
+
+(mãe/pai. Preferencialmente indicar nome da mãe)
+
+DECLARO, nos termos da Lei nº 7.115, de 29 de agosto de 1983, que resido no seguinte endereço:
+
+Logradouro: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, nº\_\_\_\_\_\_\_\_,
+
+(rua/avenida/praça)
+
+Complemento: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Bairro: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+(bloco/apto/casa)
+
+Município: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_UF: \_\_\_\_\_\_\_\_ CEP: \_\_\_\_\_\_\_\_\_\_\_\_\_ - \_\_\_\_\_
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_de 20\_\_\_\_\_\_.
+
+(local/município) (data)
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+(assinatura conforme documento apresentado, do contribuinte ou responsável)

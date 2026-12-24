@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46713/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46713/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46713"
-sha256_texto: "42b14def758e5cde575de558856b2a3aaaa81f0be33dbd69c96d941a22fc9777"
+sha256_texto: "17e39398787895d02cf91360f64901877b81d6ca6517b489ef4b734e2cdd95c3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 2, de 4 de outubro de 2013
@@ -27,7 +27,9 @@ A Auditora-Fiscal da RFB que exerce a função de Inspetora-Chefe em Curitiba/PR
 
 **Artigo 2º.** Declarar ineficazes, em termos tributários, os documentos emitidos pela pessoa jurídica a partir da data informada.
 
-<table>   <tr>    <td>    <p>INTERESSADO</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DA INAPTIDÃO</p>    </td>   </tr>   <tr>    <td>    <p>RECH &amp; PETRICH IMPORTAÇÃO E EXPORTAÇÃO LTDA – EPP</p>    </td>    <td>    <p>02.993.209/0001-29</p>    </td>    <td>    <p>15165.002956/2010-11</p>    </td>    <td>    <p>14/10/2010</p>    </td>   </tr>  </table>
+| INTERESSADO | CNPJ | PROCESSO | DATA DA INAPTIDÃO |
+| --- | --- | --- | --- |
+| RECH &amp; PETRICH IMPORTAÇÃO E EXPORTAÇÃO LTDA – EPP | 02.993.209/0001-29 | 15165.002956/2010-11 | 14/10/2010 |
 
 CLÁUDIA REGINA LEÃO DO N. THOMAZ
 

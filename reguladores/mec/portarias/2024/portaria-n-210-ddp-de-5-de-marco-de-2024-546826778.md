@@ -27,6 +27,12 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Ana Paula Chagas Monteiro Leite</p></td>      <td rowspan="1" colspan="1"><p>9,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Costa Vianna Mucciolo</p></td>      <td rowspan="1" colspan="1"><p>9,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Anderson Carlos Santos de Abreu</p></td>      <td rowspan="1" colspan="1"><p>8,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Ana Carolina Secco de Andrade Mélou</p></td>      <td rowspan="1" colspan="1"><p>8,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Lima Fonseca</p></td>      <td rowspan="1" colspan="1"><p>7,44</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Ana Paula Chagas Monteiro Leite | 9,48 |
+| 2º | Daniel Costa Vianna Mucciolo | 9,33 |
+| 3º | Anderson Carlos Santos de Abreu | 8,84 |
+| 4º | Ana Carolina Secco de Andrade Mélou | 8,56 |
+| 5º | Fernanda Lima Fonseca | 7,44 |
 
 CARLA CERDOTE DA SILVA

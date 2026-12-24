@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44155/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44155/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44155"
-sha256_texto: "2b29d9a39624ea5c557bb232491e7c5a491c21b480aa5a75c0f5f65c4becfaf9"
+sha256_texto: "a95902561b802d6e68b2d313a11ee1dbf751117a875b749f8d103b369429ca8a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Coana nº 20, de 8 de julho de 2013
@@ -31,4 +31,34 @@ DARIO DA SILVA BRAYNER FILHO
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Nome do veículo: Kombi</p>    </td>   </tr>   <tr>    <td>    <p>Versão: Lotação</p>    </td>   </tr>   <tr>    <td>    <p>Capacidade de transporte: 12    (doze) pessoas sentadas, incluindo o motorista</p>    </td>   </tr>   <tr>    <td>    <p>Tipo de ignição: por centelha    (total flex - gasolina/álcool)</p>    </td>   </tr>   <tr>    <td>    <p>Cilindradas: 1.390cm³</p>    </td>   </tr>   <tr>    <td>    <p>Marca: VW</p>    </td>   </tr>   <tr>    <td>    <p>Fabricante: Volkswagen do Brasil    Indústria de Veículos Automotores Ltda.</p>    </td>   </tr>   <tr>    <td>    <p>Ano/modelo: 2013/2013</p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: Kombi</p>    </td>   </tr>   <tr>    <td>    <p>Versão: Escolar</p>    </td>   </tr>   <tr>    <td>    <p>Capacidade de transporte: 15    (quinze) pessoas sentadas, incluindo o motorista</p>    </td>   </tr>   <tr>    <td>    <p>Tipo de ignição: por centelha    (total flex - gasolina/álcool)</p>    </td>   </tr>   <tr>    <td>    <p>Cilindradas: 1.390cm³</p>    </td>   </tr>   <tr>    <td>    <p>Marca: VW</p>    </td>   </tr>   <tr>    <td>    <p>Fabricante: Volkswagen do Brasil    Indústria de Veículos Automotores Ltda.</p>    </td>   </tr>   <tr>    <td>    <p>Ano/modelo: 2013/2013</p>    </td>   </tr>  </table>
+Nome do veículo: Kombi
+
+Versão: Lotação
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por centelha (total flex - gasolina/álcool)
+
+Cilindradas: 1.390cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Indústria de Veículos Automotores Ltda.
+
+Ano/modelo: 2013/2013
+
+Nome do veículo: Kombi
+
+Versão: Escolar
+
+Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por centelha (total flex - gasolina/álcool)
+
+Cilindradas: 1.390cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Indústria de Veículos Automotores Ltda.
+
+Ano/modelo: 2013/2013

@@ -53,4 +53,28 @@ CARLOS GOULART
 
 Tabela 1. Nomenclatura de ovos em natureza e produtos de ovos não submetidos a tratamento térmico, obtidos de Gallus gallus domesticus.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Ovos (categoria A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1. Ovos, tipo jumbo - (peso mínimo de 68 g por unidade)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2. Ovos, tipo extra - (peso entre 58 g e 67,99 g por unidade)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3. Ovos, tipo grande - (peso entre 48 g e 57,99 g por unidade)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.4. Ovos, tipo pequeno - (peso menor que 47,99 g por unidade)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Ovos (categoria B)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1. Ovos tipo industrial (exclusivo para industrialização)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. ovo liquido resfriado (produto destinado à pasteurização)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. ovo liquido congelado (produto destinado à pasteurização)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. gema de ovo resfriada (produto destinado à pasteurização)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. gema de ovo congelada (produto destinado à pasteurização)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. clara de ovo resfriada (produto destinado à pasteurização)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. clara de ovo congelada (produto destinado à pasteurização)</p></td>     </tr>    </tbody>   </table>
+1. Ovos (categoria A)
+
+1.1. Ovos, tipo jumbo - (peso mínimo de 68 g por unidade)
+
+1.2. Ovos, tipo extra - (peso entre 58 g e 67,99 g por unidade)
+
+1.3. Ovos, tipo grande - (peso entre 48 g e 57,99 g por unidade)
+
+1.4. Ovos, tipo pequeno - (peso menor que 47,99 g por unidade)
+
+2. Ovos (categoria B)
+
+2.1. Ovos tipo industrial (exclusivo para industrialização)
+
+3. ovo liquido resfriado (produto destinado à pasteurização)
+
+4. ovo liquido congelado (produto destinado à pasteurização)
+
+5. gema de ovo resfriada (produto destinado à pasteurização)
+
+6. gema de ovo congelada (produto destinado à pasteurização)
+
+7. clara de ovo resfriada (produto destinado à pasteurização)
+
+8. clara de ovo congelada (produto destinado à pasteurização)

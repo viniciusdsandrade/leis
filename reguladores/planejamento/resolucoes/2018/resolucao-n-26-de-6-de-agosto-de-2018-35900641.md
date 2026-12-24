@@ -173,4 +173,10 @@ CÁTEDRA PESQUISA E INOVAÇÃO
 
 (EM REAIS)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>CÁTEDRA</p> 			</td> 			<td> 			<p>MODALIDADE</p> 			</td> 			<td> 			<p>VALORES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pesquisa Inovação</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>7.000,00</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>5.800,00</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>5.000,00</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>D</p> 			</td> 			<td> 			<p>4.500,00</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>E</p> 			</td> 			<td> 			<p>3.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+| CÁTEDRA | MODALIDADE | VALORES |
+| --- | --- | --- |
+| Pesquisa Inovação | A | 7.000,00 |
+|  | B | 5.800,00 |
+|  | C | 5.000,00 |
+|  | D | 4.500,00 |
+|  | E | 3.000,00 |

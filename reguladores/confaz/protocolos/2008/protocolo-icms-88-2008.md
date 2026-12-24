@@ -29,7 +29,10 @@ baixado_em: 2026-11-23
 
 “
 
-<table><tr><td>     <p>      <strong>       ITEM       </strong></p><p></p>               </td>    <td>     <p>      <strong>       PRODUTO/DESCRIÇÃO       </strong></p><p></p>               </td>    <td>     <p>      <strong>       NCM       </strong></p><p></p>               </td>   </tr><tr><td>     <p>      <strong>       I       </strong></p><p></p>               </td>    <td>     <p>      <strong>       Ventiladores de mesa, de pé,    de parede, de teto ou de janela, com motor elétrico incorporado de potência    não superior a 125W       </strong></p><p></p>               </td>    <td>     <p>      <strong>       8414.5       </strong></p><p></p>               </td>   </tr><tr><td>     <p>      <strong>       III       </strong></p><p></p>               </td>    <td>     <p>      <strong>       Máquinas e aparelhos de    ar-condicionado e depuradores       </strong></p><p></p>               </td>    <td>     <p>      <strong>       8415.10       </strong></p><p></p>                <p>      <strong>       8415.81.10       </strong></p><p></p>                <p>      <strong>       8415.82.10       </strong></p><p></p>                <p>      <strong>       8418.69.40       </strong></p><p></p>               </td>   </tr></table>
+| **ITEM** | **PRODUTO/DESCRIÇÃO** | **NCM** |
+| --- | --- | --- |
+| **I** | **Ventiladores de mesa, de pé, de parede, de teto ou de janela, com motor elétrico incorporado de potência não superior a 125W** | **8414.5** |
+| **III** | **Máquinas e aparelhos de ar-condicionado e depuradores** | **8415.10**<br>**8415.81.10**<br>**8415.82.10**<br>**8418.69.40** |
 
 ”.
 

@@ -41,15 +41,24 @@ Serpram - Serviço de Presta~]ao de Assistência Médico-Hospitalar S.A - ANS n�
 
 SMV Serviços Médicos LTDA - ANS nº 349194
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Debora Aparecida Chiamulera</p></td>      <td rowspan="1" colspan="1"><p>022.336.779-60</p></td>      <td rowspan="1" colspan="1"><p>COREN - RS 000.097.073</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nicole Martins Soares</p></td>      <td rowspan="1" colspan="1"><p>026.023.730-28</p></td>      <td rowspan="1" colspan="1"><p>COREN - RS 000.429.400</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Debora Aparecida Chiamulera | 022.336.779-60 | COREN - RS 000.097.073 |
+| Nicole Martins Soares | 026.023.730-28 | COREN - RS 000.429.400 |
 
 Leve Saúde Operadora de Planos de Saúde S.A. - ANS nº 422339
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Georges Kokkinovrachos</p></td>      <td rowspan="1" colspan="1"><p>363.060.617-20</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-30850-0</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Georges Kokkinovrachos | 363.060.617-20 | CRM - RJ 52-30850-0 |
 
 LIV Linhas Inteligentes de Atenção à Vida S/A - ANS nº 37928-0
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alberto Messias Uba</p></td>      <td rowspan="1" colspan="1"><p>035.122.446-70</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-0082457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Barbara Maria Barreto Teles de Magalhães</p></td>      <td rowspan="1" colspan="1"><p>009.713.453-84</p></td>      <td rowspan="1" colspan="1"><p>CRM - CE 016892</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nathalia Cabó Façanha</p></td>      <td rowspan="1" colspan="1"><p>026.158.313-13</p></td>      <td rowspan="1" colspan="1"><p>CRM - CE 015131</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Alberto Messias Uba | 035.122.446-70 | CRM - RJ 52-0082457 |
+| Barbara Maria Barreto Teles de Magalhães | 009.713.453-84 | CRM - CE 016892 |
+| Nathalia Cabó Façanha | 026.158.313-13 | CRM - CE 015131 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

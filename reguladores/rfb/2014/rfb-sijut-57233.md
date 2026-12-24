@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57233/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57233/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57233"
-sha256_texto: "07645d8dd583d39680d872e4d677bcf6c7114960cc4e00cf6077fc380430ce35"
+sha256_texto: "6e829d8838f046489a944a8869705dbaa8480a5968b7b24cc2ea7ab253e569fe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF09 nº 20, de 30 de setembro de 2014
@@ -27,11 +27,21 @@ O SUPERINTENDENTE DA RECEITA FEDERAL NA 9ª REGIÃO FISCAL, no uso da competênc
 
 **Artigo 2º.** A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>Descrição  				do Produto</p>  			</td>  			<td>  				<p>Código/Tipi</p>  			</td>  			<td>  				<p>Alíquota</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>FILME  				MATE</p>  			</td>  			<td>  				<p>3920.20.19</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>FILME  				METALIZADO</p>  			</td>  			<td>  				<p>3920.20.19</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>FILME  				METALIZADO BRANCO</p>  			</td>  			<td>  				<p>3920.20.19</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>FILME  				OPACO BRANCO</p>  			</td>  			<td>  				<p>3920.20.19</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>FILME  				TRANSPARENTE</p>  			</td>  			<td>  				<p>3920.20.19</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  	</tbody>  </table>
+| Descrição do Produto | Código/Tipi | Alíquota |
+| --- | --- | --- |
+| FILME MATE | 3920.20.19 | 15% |
+| FILME METALIZADO | 3920.20.19 | 15% |
+| FILME METALIZADO BRANCO | 3920.20.19 | 15% |
+| FILME OPACO BRANCO | 3920.20.19 | 15% |
+| FILME TRANSPARENTE | 3920.20.19 | 15% |
 
 **Artigo 3º.** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir relacionados ou, no caso de substituto equiparado a industrial, para revenda:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>Descrição  				do Produto</p>  			</td>  			<td>  				<p>Finalidade</p>  			</td>  			<td>  				<p>Código/Tipi</p>  			</td>  			<td>  				<p>Alíquota</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>FILME  				TEC. IMPRESSO PARA “CERAIS FARINÁCEO”</p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>39.23.29.90</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>FILME  				TEC. IMPRESSO PARA “MASSAS, BISCOITOS E SNACKS”</p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>39.23.29.90</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>FILME  				TEC. IMPRESSO “SUGADOR ODONTOLÓGICO PLUS”</p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>39.23.29.90</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  	</tbody>  </table>
+| Descrição do Produto | Finalidade | Código/Tipi | Alíquota |
+| --- | --- | --- | --- |
+| FILME TEC. IMPRESSO PARA “CERAIS FARINÁCEO” |  | 39.23.29.90 | 15% |
+| FILME TEC. IMPRESSO PARA “MASSAS, BISCOITOS E SNACKS” |  | 39.23.29.90 | 15% |
+| FILME TEC. IMPRESSO “SUGADOR ODONTOLÓGICO PLUS” |  | 39.23.29.90 | 15% |
 
 **Artigo 4º.** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

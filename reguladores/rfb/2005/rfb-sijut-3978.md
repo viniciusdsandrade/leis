@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3978/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3978/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3978"
-sha256_texto: "6746680587caaa72cee2032e466449fd37b6c51786139c828533926b4047d834"
+sha256_texto: "5be3f8fcc2a1f66252b9f3bcd95bc419b8f4aeb5142841593a97590362ff26f4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 20, de 14 de fevereiro de 2005
@@ -33,6 +33,11 @@ II - aos eventos de extinção, incorporação, fusão ou cisão ocorridos em de
 
 Prazos de Entrega Declarações, demonstrativos e documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 28 Dacon - Demonstrativo de Apuração de Contribuições Sociais Outubro Dezembro/2004 a
 
-<table>    <tbody><tr>     <td>       <p>Prazos de Entrega </p>        </td>          <td>     <p>Declarações,     demonstrativos e documentos </p>        </td>          <td colspan="2">     <p>Período de Apuração </p>          </td>         </tr>    <tr>     <td>     <p> </p>        </td>          <td>     <p> </p>        </td>            <td colspan="2">     <p> </p>        </td>         </tr>    <tr>     <td>     <p> </p>        </td>          <td>       <p>De Interesse Principal das     Pessoas Jurídicas </p>        </td>          <td colspan="2">     <p> </p>        </td>         </tr>    <tr>     <td>       <p>28 </p>        </td>          <td>     <p>Dacon - Demonstrativo de     Apuração de Contribuições Sociais </p>        </td>          <td>     <p>Outubro Dezembro/2004 </p>          </td>          <td>     <p>a </p>        </td>         </tr>   </tbody></table>
+<table>
+<tr><td>Prazos de Entrega</td><td>Declarações, demonstrativos e documentos</td><td colspan="2">Período de Apuração</td></tr>
+<tr><td></td><td></td><td colspan="2"></td></tr>
+<tr><td></td><td>De Interesse Principal das Pessoas Jurídicas</td><td colspan="2"></td></tr>
+<tr><td>28</td><td>Dacon - Demonstrativo de Apuração de Contribuições Sociais</td><td>Outubro Dezembro/2004</td><td>a</td></tr>
+</table>
 
 MICHIAKI HASHIMURA

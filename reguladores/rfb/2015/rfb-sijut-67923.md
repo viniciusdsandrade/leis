@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67923/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67923/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67923"
-sha256_texto: "8bbdcabebbca9a035553345c785152dc6aaa2f8a6a27cbbf973ea40d27084a22"
+sha256_texto: "448642be9968665e9927393ed10dcab593183405316ba00cd696cae0bf05f477"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 58, de 17 de setembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 **Art. 1º** Nulidade dos atos de inscrição no CNPJ do estabelecimento abaixo identificado, em razão de vício.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.670.498/0001-50</p>  		</td>  		<td>  			<p>GORDO  			TINTAS COMERCIO VAREJISTA DE TINTAS E ACESSORIOS LTDA-ME</p>  		</td>  		<td>  			<p>10580.729162/2013-26</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 04.670.498/0001-50 | GORDO TINTAS COMERCIO VAREJISTA DE TINTAS E ACESSORIOS LTDA-ME | 10580.729162/2013-26 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

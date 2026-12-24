@@ -133,7 +133,16 @@ XIV - na condição de Núcleo de Inovação Tecnológica (NIT) do Ibama, exerce
 
 **Art. 2º** No Anexo II da Portaria Ibama nº 73, de 26 de maio de 2025, publicada na Seção 1 do Diário Oficial da União em 27 de maio de 2025, o quadro referente à Coordenação-Geral de Projetos de Recuperação Ambiental, no âmbito da Diretoria de Biodiversidade e Florestas, passa a vigorar com as seguintes alterações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Coordenação-Geral de Projetos de Recuperação Ambiental</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador(a)-Geral de Projetos de Recuperação Ambiental</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.07</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador(a) de Recuperação Ambiental</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe do Serviço de Informações sobre Recuperação Ambiental</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.05</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador(a) do Programa de Conversão de Multas Ambientais</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe do Serviço de Informações e Apoio ao Programa de Conversão de Multas Ambientais</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.05</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Coordenação-Geral de Projetos de Recuperação Ambiental</td></tr>
+<tr><td>Coordenador(a)-Geral de Projetos de Recuperação Ambiental</td><td>FCE 1.13</td><td>1</td></tr>
+<tr><td>Assistente</td><td>FCE 2.07</td><td>1</td></tr>
+<tr><td>Coordenador(a) de Recuperação Ambiental</td><td>FCE 1.10</td><td>1</td></tr>
+<tr><td>Chefe do Serviço de Informações sobre Recuperação Ambiental</td><td>FCE 1.05</td><td>1</td></tr>
+<tr><td>Coordenador(a) do Programa de Conversão de Multas Ambientais</td><td>FCE 1.10</td><td>1</td></tr>
+<tr><td>Chefe do Serviço de Informações e Apoio ao Programa de Conversão de Multas Ambientais</td><td>FCE 1.05</td><td>1</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor sete dias úteis após a data de sua publicação, em observância ao § 1º do art. 13 do Decreto nº 10.829, de 5 de outubro de 2021.
 

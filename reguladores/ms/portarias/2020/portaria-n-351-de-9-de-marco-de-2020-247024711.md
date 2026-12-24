@@ -31,7 +31,9 @@ Considerando o Título VIII, Capítulo IV, Seção III da Portaria de Consolida�
 
 **Art. 1º** Fica desabilitada a proposta de construção do Centro Especializado em Reabilitação (CER II), nas modalidades Auditiva e Física, do Município de Maxaranguape/RN em razão do não atendimento de condicionantes ou exigências da Rede de Cuidados à Pessoa com Deficiência, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO IBGE</p></td><td><p>COMPONENTE</p></td><td><p>OBJETO</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA FNS</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>VALOR DA PROPOSTA R$</p></td><td><p>VALOR PAGO R$</p></td></tr><tr><td><p>RN</p></td><td><p>Maxaranguape</p></td><td><p>240750</p></td><td><p>Centro Especializado em Reabilitação</p></td><td><p>Construção</p></td><td><p>Municipal</p></td><td><p>11731856000116001</p></td><td><p>Portaria nº 441/GM/MS de 17 de março de 2016</p></td><td><p>2.500.000,00</p></td><td><p>250.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | CÓDIGO IBGE | COMPONENTE | OBJETO | GESTÃO | Nº PROPOSTA FNS | PORTARIA DE HABILITAÇÃO | VALOR DA PROPOSTA R$ | VALOR PAGO R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | Maxaranguape | 240750 | Centro Especializado em Reabilitação | Construção | Municipal | 11731856000116001 | Portaria nº 441/GM/MS de 17 de março de 2016 | 2.500.000,00 | 250.000,00 |
 
 **Art. 2º** Fica estabelecida a devolução imediata dos recursos financeiros repassados para o respectivo Fundo de Saúde e não executados no âmbito do programa, ou executados parcial ou totalmente em objeto diverso do originalmente pactuado, acrescidos da correção monetária conforme prevê o art. 1066, § 4º, inciso II da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

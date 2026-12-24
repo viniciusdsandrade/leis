@@ -31,4 +31,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 EMPREENDIMENTO SELECIONADO NO PROCESSO SELETIVO - Instrução Normativa nº 30, de 2022, do Ministério do Desenvolvimento Regional
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Carta-consulta</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Caxias do Sul</p></td>      <td rowspan="1" colspan="1"><p>2636.5.1805/2022-R</p></td>      <td rowspan="1" colspan="1"><p>Prefeitura Municipal de Caxias do Sul</p></td>      <td rowspan="1" colspan="1"><p>Manejo de Águas Pluviais</p></td>      <td rowspan="1" colspan="1"><p>Execução de obras de manejo de águas pluviais e elaboração do Plano Diretor de Manejo de Águas Pluviais de Caxias do Sul</p></td>     </tr>    </tbody>   </table>
+| UF | Município Beneficiado | Carta-consulta | Proponente | Modalidade | Empreendimento |
+| --- | --- | --- | --- | --- | --- |
+| RS | Caxias do Sul | 2636.5.1805/2022-R | Prefeitura Municipal de Caxias do Sul | Manejo de Águas Pluviais | Execução de obras de manejo de águas pluviais e elaboração do Plano Diretor de Manejo de Águas Pluviais de Caxias do Sul |

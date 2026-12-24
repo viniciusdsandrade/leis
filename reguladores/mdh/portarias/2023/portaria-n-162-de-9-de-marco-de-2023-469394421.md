@@ -37,12 +37,49 @@ SILVIO LUIZ DE ALMEIDA
 
 ## ANEXO I — Estrutural Atual
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA-EXECUTIVA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário-Executivo</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Coordenação</em></p></td>      <td rowspan="1" colspan="1"><p><em>2</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>CCE 1.10</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Coordenação</em></p></td>      <td rowspan="1" colspan="1"><p><em>4</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>FCE 1.10</em></p></td>     </tr>    </tbody>   </table>
+| SECRETARIA-EXECUTIVA | 1 | Secretário-Executivo | CCE 1.18 |
+| --- | --- | --- | --- |
+| Gabinete | 1 | Chefe de Gabinete | CCE 1.13 |
+| Coordenação-Geral | 1 | Coordenador-Geral | CCE 1.13 |
+| Coordenação-Geral | 2 | Coordenador-Geral | FCE 1.13 |
+| *Coordenação* | *2* | *Coordenador* | *CCE 1.10* |
+| *Coordenação* | *4* | *Coordenador* | *FCE 1.10* |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA NACIONAL DOS DIREITOS DA PESSOA IDOSA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE PROTEÇÃO DA PESSOA IDOSA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Coordenação</em></p></td>      <td rowspan="1" colspan="1"><p><em>2</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>CCE 1.10</em></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SECRETARIA NACIONAL DOS DIREITOS DA PESSOA IDOSA</td><td>1</td><td>Secretário</td><td>CCE 1.17</td></tr>
+<tr><td>Gabinete</td><td>1</td><td>Chefe de Gabinete</td><td>CCE 1.13</td></tr>
+<tr><td>Coordenação-Geral</td><td>2</td><td>Coordenador-Geral</td><td>FCE 1.13</td></tr>
+<tr><td>Coordenação</td><td>1</td><td>Coordenador</td><td>FCE 1.10</td></tr>
+<tr><td>Divisão</td><td>1</td><td>Chefe</td><td>FCE 1.09</td></tr>
+<tr><td>Divisão</td><td>1</td><td>Chefe</td><td>FCE 1.07</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>DIRETORIA DE PROTEÇÃO DA PESSOA IDOSA</td><td>1</td><td>Diretor</td><td>CCE 1.15</td></tr>
+<tr><td>Coordenação-Geral</td><td>2</td><td>Coordenador-Geral</td><td>CCE 1.13</td></tr>
+<tr><td><em>Coordenação</em></td><td><em>2</em></td><td><em>Coordenador</em></td><td><em>CCE 1.10</em></td></tr>
+</table>
 
 ## ANEXO II — Estrutura Proposta
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA-EXECUTIVA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário-Executivo</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Coordenação</em></p></td>      <td rowspan="1" colspan="1"><p><em>3</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>CCE 1.10</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Coordenação</em></p></td>      <td rowspan="1" colspan="1"><p><em>3</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>FCE 1.10</em></p></td>     </tr>    </tbody>   </table>
+| SECRETARIA-EXECUTIVA | 1 | Secretário-Executivo | CCE 1.18 |
+| --- | --- | --- | --- |
+| Gabinete | 1 | Chefe de Gabinete | CCE 1.13 |
+| Coordenação-Geral | 1 | Coordenador-Geral | CCE 1.13 |
+| Coordenação-Geral | 2 | Coordenador-Geral | FCE 1.13 |
+| *Coordenação* | *3* | *Coordenador* | *CCE 1.10* |
+| *Coordenação* | *3* | *Coordenador* | *FCE 1.10* |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA NACIONAL DOS DIREITOS DA PESSOA IDOSA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE PROTEÇÃO DA PESSOA IDOSA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Coordenação</em></p></td>      <td rowspan="1" colspan="1"><p><em>1</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>CCE 1.10</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Coordenação</em></p></td>      <td rowspan="1" colspan="1"><p><em>1</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>FCE 1.10</em></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SECRETARIA NACIONAL DOS DIREITOS DA PESSOA IDOSA</td><td>1</td><td>Secretário</td><td>CCE 1.17</td></tr>
+<tr><td>Gabinete</td><td>1</td><td>Chefe de Gabinete</td><td>CCE 1.13</td></tr>
+<tr><td>Coordenação-Geral</td><td>2</td><td>Coordenador-Geral</td><td>FCE 1.13</td></tr>
+<tr><td>Coordenação</td><td>1</td><td>Coordenador</td><td>FCE 1.10</td></tr>
+<tr><td>Divisão</td><td>1</td><td>Chefe</td><td>FCE 1.09</td></tr>
+<tr><td>Divisão</td><td>1</td><td>Chefe</td><td>FCE 1.07</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>DIRETORIA DE PROTEÇÃO DA PESSOA IDOSA</td><td>1</td><td>Diretor</td><td>CCE 1.15</td></tr>
+<tr><td>Coordenação-Geral</td><td>2</td><td>Coordenador-Geral</td><td>CCE 1.13</td></tr>
+<tr><td><em>Coordenação</em></td><td><em>1</em></td><td><em>Coordenador</em></td><td><em>CCE 1.10</em></td></tr>
+<tr><td><em>Coordenação</em></td><td><em>1</em></td><td><em>Coordenador</em></td><td><em>FCE 1.10</em></td></tr>
+</table>

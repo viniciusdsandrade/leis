@@ -29,4 +29,7 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCESSO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.014030/2019-42</p></td>      <td rowspan="1" colspan="1"><p>JOHN WILSON DE MIRANDA MERCES</p></td>      <td rowspan="1" colspan="1"><p>1600273</p></td>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>MACAPÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.008012/2019-21</p></td>      <td rowspan="1" colspan="1"><p>JULIANA PATRICIA MONTEIRO RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>1600272</p></td>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>MACAPÁ</p></td>     </tr>    </tbody>   </table>
+| **PROCESSO** | **NOME** | **RMS** | **UF** | **MUNICÍPIO** |
+| --- | --- | --- | --- | --- |
+| 25000.014030/2019-42 | JOHN WILSON DE MIRANDA MERCES | 1600273 | AP | MACAPÁ |
+| 25000.008012/2019-21 | JULIANA PATRICIA MONTEIRO RIBEIRO | 1600272 | AP | MACAPÁ |

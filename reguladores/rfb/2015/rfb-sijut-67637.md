@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67637/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67637/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67637"
-sha256_texto: "2209c545beb6b82c2042e295971290fc719676ed813d4ff16c52c2b3d6e2d04e"
+sha256_texto: "728a9a618defecdbba903e2fa8954f5b8482c7df06eaa6774d00d1f89955beb9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 232, de 8 de setembro de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 3.000 (três mil) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Unidade</p>  			</td>  			<td>  				<p>Caixa</p>  			</td>  			<td>  				<p>Marca  				comercial</p>  			</td>  			<td>  				<p>Características  				do produto</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.000</p>  			</td>  			<td>  				<p>250</p>  			</td>  			<td>  				<p>Evan Williams  				Black Label</p>  			</td>  			<td>  				<p>Uísque  				americano em caixas de 12 garrafas de 1 litro, graduação  				alcoólica 43%, sem idade definida até 8 anos..</p>  			</td>  		</tr>  	</table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 3.000 | 250 | Evan Williams Black Label | Uísque americano em caixas de 12 garrafas de 1 litro, graduação alcoólica 43%, sem idade definida até 8 anos.. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

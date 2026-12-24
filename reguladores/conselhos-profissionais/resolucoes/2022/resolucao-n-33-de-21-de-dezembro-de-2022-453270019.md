@@ -29,7 +29,14 @@ CONSIDERANDO a deliberação da Assembleia de Delegados Regionais, em reunião r
 
 **Art. 1º** - Aprovar a Previsão Orçamentária do Conselho Federal de Psicologia, para o ano de 2023 em REAIS (R$), como segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>59.751.800,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>57.740.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>76.600,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>2.088.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Total</p></td>      <td rowspan="1" colspan="1"><p>59.828.400,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Total</p></td>      <td rowspan="1" colspan="1"><p>59.828.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Crédito Adicional por Fonte ( Superávit Financeiro )</p></td>      <td rowspan="1" colspan="1"><p>13.500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Orçamento Bruto</p></td>      <td rowspan="1" colspan="1"><p>73.328.400,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Receita Corrente</td><td>59.751.800,00</td><td>Despesa Corrente</td><td>57.740.400,00</td></tr>
+<tr><td>Receita de Capital</td><td>76.600,00</td><td>Despesa de Capital</td><td>2.088.000,00</td></tr>
+<tr><td>Receita Total</td><td>59.828.400,00</td><td>Despesa Total</td><td>59.828.400,00</td></tr>
+<tr><td colspan="3">Crédito Adicional por Fonte ( Superávit Financeiro )</td><td>13.500.000,00</td></tr>
+<tr><td colspan="3">Orçamento Bruto</td><td>73.328.400,00</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução tem efeitos a partir de 1º de janeiro de 2023.
 

@@ -29,7 +29,10 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARCELO MACHADO DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>9,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDERSON JACÓ DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>7,83</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | MARCELO MACHADO DE FREITAS | 9,36 |
+| 2º | ALESSANDERSON JACÓ DE CARVALHO | 7,83 |
 
 Lista de Pessoas com Deficiência:
 

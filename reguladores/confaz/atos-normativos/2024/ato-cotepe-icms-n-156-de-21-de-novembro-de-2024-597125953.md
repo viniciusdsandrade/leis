@@ -25,7 +25,8 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>34.</p></td>      <td rowspan="1" colspan="1"><p>GT71 - DIFAL</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos, propor normas e trocar experiências relacionadas à diferença entre as alíquotas interna da unidade federada de destino e interestadual nas operações e prestações destinadas a consumidor final contribuinte e não contribuinte do ICMS - DIFAL.</p></td>     </tr>    </tbody>   </table>
+| 34. | GT71 - DIFAL | Debater, promover estudos, propor normas e trocar experiências relacionadas à diferença entre as alíquotas interna da unidade federada de destino e interestadual nas operações e prestações destinadas a consumidor final contribuinte e não contribuinte do ICMS - DIFAL. |
+| --- | --- | --- |
 
 ".
 

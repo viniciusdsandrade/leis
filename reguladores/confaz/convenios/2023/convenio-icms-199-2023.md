@@ -31,7 +31,10 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM/SH</p> </td> </tr><tr><td> <p>14.19</p> </td> <td> <p>Roçadeiras e podadores elétricos ou com motor a combustão incorporado, com potência igual ou superior a 0,5kW</p> </td> <td> <p>8467.89.00 8467.29.99</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Motosserras portáteis de corrente, com motor a combustão, de potência igual ou superior a 1,2kW, e sujeitas ao registro no IBAMA</p> </td> <td> <p>8467.81.00</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 14.19 | Roçadeiras e podadores elétricos ou com motor a combustão incorporado, com potência igual ou superior a 0,5kW | 8467.89.00 8467.29.99 |
+| 17 | Motosserras portáteis de corrente, com motor a combustão, de potência igual ou superior a 1,2kW, e sujeitas ao registro no IBAMA | 8467.81.00 |
 
 ”.
 

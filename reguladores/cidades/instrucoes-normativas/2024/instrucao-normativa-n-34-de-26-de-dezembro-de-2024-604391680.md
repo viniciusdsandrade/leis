@@ -33,7 +33,14 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA SANEAMENTO PARA TODOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO GEOGRÁFICA</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>39.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>2.975.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>558.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>78.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRASIL</p></td>      <td rowspan="1" colspan="1"><p>3.650.000</p></td>     </tr>    </tbody>   </table>
+| REGIÃO GEOGRÁFICA | VALOR (R$ 1.000,00) |
+| --- | --- |
+| NORTE | 39.000 |
+| NORDESTE | 0 |
+| SUDESTE | 2.975.000 |
+| SUL | 558.000 |
+| CENTRO-OESTE | 78.000 |
+| BRASIL | 3.650.000 |
 
 " (NR)
 

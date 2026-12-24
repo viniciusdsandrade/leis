@@ -43,4 +43,18 @@ NILTON PEREIRA JÚNIOR
 
 ANEXO Procedimentos alterados
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código e Nome do procedimento</p></td>      <td rowspan="1" colspan="1"><p>Alterações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.01.01.001-0 - Atividade educativa/ orientação em grupo na atenção primária</p></td>      <td rowspan="1" colspan="1"><p>Inclui CBO:</p><p>3222-55 - Técnico em agente comunitário de saúde.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.01.01.009-5 - Prevenção da covid-19 nas escolas</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.01.02.003-1 - Ação coletiva de escovação dental supervisionada</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.01.03.001-0 - Visita domiciliar por profissional de nível médio</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.01.04.007-5 - Medição de altura</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.01.04.008-3 - Medição de Peso</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.01.04.009-1 - Dispensação de suplemento de micronutrientes em pó - NUTRISUS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.01.04.012-1 - Avaliação do risco de insegurança alimentar</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02.14.01.001-5 - Glicemia capilar</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03.01.05.013-9 - Busca ativa</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03.01.10.003-9 - Aferição de pressão arterial</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03.01.10.025-0 - Aferição de temperatura</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03.01.13.007-8 - Acompanhamento do tratamento para malária não complicada</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Código e Nome do procedimento | Alterações |
+| --- | --- |
+| 01.01.01.001-0 - Atividade educativa/ orientação em grupo na atenção primária | Inclui CBO:<br>3222-55 - Técnico em agente comunitário de saúde. |
+| 01.01.01.009-5 - Prevenção da covid-19 nas escolas |  |
+| 01.01.02.003-1 - Ação coletiva de escovação dental supervisionada |  |
+| 01.01.03.001-0 - Visita domiciliar por profissional de nível médio |  |
+| 01.01.04.007-5 - Medição de altura |  |
+| 01.01.04.008-3 - Medição de Peso |  |
+| 01.01.04.009-1 - Dispensação de suplemento de micronutrientes em pó - NUTRISUS |  |
+| 01.01.04.012-1 - Avaliação do risco de insegurança alimentar |  |
+| 02.14.01.001-5 - Glicemia capilar |  |
+| 03.01.05.013-9 - Busca ativa |  |
+| 03.01.10.003-9 - Aferição de pressão arterial |  |
+| 03.01.10.025-0 - Aferição de temperatura |  |
+| 03.01.13.007-8 - Acompanhamento do tratamento para malária não complicada |  |

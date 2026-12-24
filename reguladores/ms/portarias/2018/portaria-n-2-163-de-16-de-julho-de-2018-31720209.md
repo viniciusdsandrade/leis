@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Nova Iguaçu (RJ) s
 
 **Art. 1º** Fica habilitado o Centro de Atenção Psicossocial a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>Plano Interno</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>RJ</p></td><td><p>Nova Iguaçu</p></td><td><p>330350</p></td><td><p>CAPSi</p></td><td><p>6409792</p></td><td><p>RSM-RSME</p></td><td><p>29.138.278/0001-01</p></td><td><p>Municipal</p></td><td><p>8083</p></td><td><p>R$ 385.560,00</p></td></tr></table>
+| UF | Município | Código do IBGE | Tipo | CNES | Plano Interno | CNPJ | Gestão | Número da Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Nova Iguaçu | 330350 | CAPSi | 6409792 | RSM-RSME | 29.138.278/0001-01 | Municipal | 8083 | R$ 385.560,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de 385.560,00 (trezentos e oitenta e cinco mil e quinhentos e sessenta reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Rio de Janeiro e Município de Nova Iguaçu.
 

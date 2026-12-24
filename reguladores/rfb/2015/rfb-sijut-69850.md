@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69850/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69850/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69850"
-sha256_texto: "80eaa31b1bff7fdeab33e03495cf223b19b420d354089c4b58373033c4292fc1"
+sha256_texto: "14761089f41c9b6a44b48b291ad8bd978d02f9404ec3fbd2df466c1fc4b67594"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 37, de 13 de agosto de 2015
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/A
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>MAILSON  				DE ASSUNÇÃO FABIANO</p>  			</td>  			<td>  				<p>886.411.632-04</p>  			</td>  			<td>  				<p>12266.722451/2015-54</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MAILSON DE ASSUNÇÃO FABIANO | 886.411.632-04 | 12266.722451/2015-54 |
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

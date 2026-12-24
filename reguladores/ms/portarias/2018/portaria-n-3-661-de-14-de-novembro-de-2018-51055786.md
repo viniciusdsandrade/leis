@@ -49,4 +49,10 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICIPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td><td><p>INCENTIVO ADICIONAL (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CUSTEIO MENSAL</p></td></tr><tr><td><p>221100</p></td><td><p>PI</p></td><td><p>TERESINA</p></td><td><p>6215076</p></td><td><p>3</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 3.850,00</p></td></tr><tr><td><p>221130</p></td><td><p>PI</p></td><td><p>VALENÇA DO PIAUÍ</p></td><td><p>3181855</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 1.650,00</p></td></tr><tr><td><p>310350</p></td><td><p>MG</p></td><td><p>ARAGUARI</p></td><td><p>6357199</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 2.200,00</p></td></tr><tr><td><p>316960</p></td><td><p>MG</p></td><td><p>TUPACIGUARA</p></td><td><p>2763060</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 1.650,00</p></td></tr></table>
+| IBGE | UF | MUNICIPIO | CNES | TIPO CEO | GESTÃO | INCENTIVO ADICIONAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CUSTEIO MENSAL |
+| 221100 | PI | TERESINA | 6215076 | 3 | MUNICIPAL | R$ 3.850,00 |
+| 221130 | PI | VALENÇA DO PIAUÍ | 3181855 | 1 | MUNICIPAL | R$ 1.650,00 |
+| 310350 | MG | ARAGUARI | 6357199 | 2 | MUNICIPAL | R$ 2.200,00 |
+| 316960 | MG | TUPACIGUARA | 2763060 | 1 | MUNICIPAL | R$ 1.650,00 |

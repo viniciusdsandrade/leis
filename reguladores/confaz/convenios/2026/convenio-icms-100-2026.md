@@ -8,7 +8,7 @@ revogada: null
 versao_texto: "Texto e notas oficiais do portal CONFAZ conforme a captura; sem certificação de vigência."
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV100_26"
 sha256_html_fonte: "d7ff18bf2fe711473cb5dd57e0eee3b4ffeaf5db03e5276ea0b268bfa67d2505"
-sha256_texto: "e2ce5156d7caf03f30a37bae86c5fe969f7814a6a8ee9aa2eef6aebc8cfef25d"
+sha256_texto: "e78d39c5feb758dc75533dde899dbdf8772b9f5e3f267f276f4bc3440ef957fb"
 baixado_em: "2026-10-27"
 observacao_captura: "timestamp original do cliente com fuso, convertido para America/Recife"
 observacao_efeitos: "Condições de ratificação e produção de efeitos preservadas literalmente. Nenhuma data de vigência calculada."
@@ -40,8 +40,45 @@ II - com redução de alíquotas estabelecidas nos regimes diferenciados da Cont
 
 ## ANEXO I
 
-<table><tbody><tr><td><p><strong>Itens</strong></p></td><td><p><strong>Laboratórios</strong></p></td></tr><tr><td><p>1</p></td><td><p>FUNDAÇÃO OSWALDO CRUZ</p></td></tr><tr><td><p>2</p></td><td><p>FUNDAÇÃO PARA O REMÉDIO POPULAR – FURP</p></td></tr><tr><td><p>3</p></td><td><p>LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO GOVERNADOR MIGUEL ARRAES S/A – LAFEPE</p></td></tr><tr><td><p>4</p></td><td><p>LABORATÓRIO FARMACÊUTICO DA MARINHA</p></td></tr><tr><td><p>5</p></td><td><p>LABORATÓRIO QUÍMICO FARMACÊUTICO DO EXÉRCITO</p></td></tr><tr><td><p>6</p></td><td><p>FUNDAÇÃO EZEQUIEL DIAS – FUNED</p></td></tr></tbody></table>
+| **Itens** | **Laboratórios** |
+| --- | --- |
+| 1 | FUNDAÇÃO OSWALDO CRUZ |
+| 2 | FUNDAÇÃO PARA O REMÉDIO POPULAR – FURP |
+| 3 | LABORATORIO FARMACEUTICO DO ESTADO DE PERNAMBUCO GOVERNADOR MIGUEL ARRAES S/A – LAFEPE |
+| 4 | LABORATÓRIO FARMACÊUTICO DA MARINHA |
+| 5 | LABORATÓRIO QUÍMICO FARMACÊUTICO DO EXÉRCITO |
+| 6 | FUNDAÇÃO EZEQUIEL DIAS – FUNED |
 
 ## ANEXO II
 
-<table><tbody><tr><td><p><strong>Itens</strong></p></td><td><p><strong>NCM</strong></p></td><td><p><strong>Princípio ativo / Medicamento</strong></p></td><td><p><strong>Apresentação</strong></p></td></tr><tr><td rowspan="4"><p>1</p></td><td rowspan="4"><p>3004.60.00</p></td><td rowspan="4"><p>Artesunato + Cloridrato de Mefloquina</p></td><td><p>(100 + 220) mg c/ 3 comprimido</p></td></tr><tr><td><p>(100 + 220) mg c/ 6 comprimido</p></td></tr><tr><td><p>(25 + 55) mg c/ 3 comprimido</p></td></tr><tr><td><p>(25 + 55) mg c/ 6 comprimido</p></td></tr><tr><td><p>2</p></td><td><p>3004.10.13</p></td><td><p>Benzilpenicilina Benzatina</p></td><td><p>1.200.000 UI Frasco-Ampola</p></td></tr><tr><td><p>3</p></td><td><p>3004.90.69</p></td><td><p>Benznidazol</p></td><td><p>100 mg - comprimido</p></td></tr><tr><td><p>4</p></td><td><p>3004.90.69</p></td><td><p>Citrato de Dietilcarbamazina</p></td><td><p>50 mg - comprimido</p></td></tr><tr><td><p>5</p></td><td><p>3004.60.00</p></td><td><p>Difosfato de Cloroquina</p></td><td><p>150 mg - comprimido</p></td></tr><tr><td><p>6</p></td><td><p>3004.90.39</p></td><td><p>Etambutol</p></td><td><p>400 mg - comprimido</p></td></tr><tr><td><p>7</p></td><td><p>3004.90.69</p></td><td><p>Etionamida</p></td><td><p>250mg - Cápsula</p></td></tr><tr><td rowspan="3"><p>8</p></td><td rowspan="3"><p>3004.90.49</p></td><td rowspan="3"><p>Fosfato de oseltamivir</p></td><td><p>30 mg - Cápsula</p></td></tr><tr><td><p>45 mg - Cápsula</p></td></tr><tr><td><p>75 mg - Cápsula</p></td></tr><tr><td rowspan="2"><p>9</p></td><td rowspan="2"><p>3004.90.65</p></td><td rowspan="2"><p>Isoniazida</p></td><td><p>100 mg - comprimido</p></td></tr><tr><td><p>300 mg - comprimido</p></td></tr><tr><td><p>10</p></td><td><p>3004.20.32</p></td><td><p>Isoniazida + Rifampicina + Pirazinamida + Cloridrato de Etambutol</p></td><td><p>(150,0 + 75,0 + 400,0 + 275,0) mg - comprimido</p></td></tr><tr><td><p>11</p></td><td><p>3004.90.79</p></td><td><p>Ofloxacino</p></td><td><p>400 mg - comprimido</p></td></tr><tr><td><p>12</p></td><td><p>3004.90.65</p></td><td><p>Pirazinamida</p></td><td><p>500mg - comprimido</p></td></tr><tr><td><p>13</p></td><td><p>3004.90.63</p></td><td><p>Praziquantel</p></td><td><p>600 mg - comprimido</p></td></tr><tr><td rowspan="2"><p>14</p></td><td rowspan="2"><p>3004.90.69</p></td><td rowspan="2"><p>Difosfato de primaquina</p></td><td><p>15 mg - comprimido</p></td></tr><tr><td><p>5 mg - comprimido</p></td></tr><tr><td rowspan="2"><p>15</p></td><td rowspan="2"><p>3004.20.32</p></td><td rowspan="2"><p>Rifampicina</p></td><td><p>20 mg/ml (2%) - Suspensão Oral Frasco</p></td></tr><tr><td><p>300 mg - Cápsula</p></td></tr><tr><td><p>16</p></td><td><p>3004.20.32</p></td><td><p>Rifampicina + Isoniazida</p></td><td><p>150 mg + 300 mg - comprimido</p></td></tr><tr><td><p>17</p></td><td><p>3004.90.79</p></td><td><p>Sulfadiazina</p></td><td><p>500mg comprimido</p></td></tr><tr><td><p>18</p></td><td><p>3004.10.20</p></td><td><p>Sulfato de Estreptomicina</p></td><td><p>1 g - solução injetável</p></td></tr><tr><td><p>19</p></td><td><p>3004.90.49</p></td><td><p>Talidomida</p></td><td><p>100 mg - comprimido</p></td></tr><tr><td><p>20</p></td><td><p>3004.50.40</p></td><td><p>Vitamina A (Palmitato de Retinol)</p></td><td><p>100.000UI - Cápsula</p></td></tr></tbody></table>
+<table>
+<tr><td><strong>Itens</strong></td><td><strong>NCM</strong></td><td><strong>Princípio ativo / Medicamento</strong></td><td><strong>Apresentação</strong></td></tr>
+<tr><td rowspan="4">1</td><td rowspan="4">3004.60.00</td><td rowspan="4">Artesunato + Cloridrato de Mefloquina</td><td>(100 + 220) mg c/ 3 comprimido</td></tr>
+<tr><td>(100 + 220) mg c/ 6 comprimido</td></tr>
+<tr><td>(25 + 55) mg c/ 3 comprimido</td></tr>
+<tr><td>(25 + 55) mg c/ 6 comprimido</td></tr>
+<tr><td>2</td><td>3004.10.13</td><td>Benzilpenicilina Benzatina</td><td>1.200.000 UI Frasco-Ampola</td></tr>
+<tr><td>3</td><td>3004.90.69</td><td>Benznidazol</td><td>100 mg - comprimido</td></tr>
+<tr><td>4</td><td>3004.90.69</td><td>Citrato de Dietilcarbamazina</td><td>50 mg - comprimido</td></tr>
+<tr><td>5</td><td>3004.60.00</td><td>Difosfato de Cloroquina</td><td>150 mg - comprimido</td></tr>
+<tr><td>6</td><td>3004.90.39</td><td>Etambutol</td><td>400 mg - comprimido</td></tr>
+<tr><td>7</td><td>3004.90.69</td><td>Etionamida</td><td>250mg - Cápsula</td></tr>
+<tr><td rowspan="3">8</td><td rowspan="3">3004.90.49</td><td rowspan="3">Fosfato de oseltamivir</td><td>30 mg - Cápsula</td></tr>
+<tr><td>45 mg - Cápsula</td></tr>
+<tr><td>75 mg - Cápsula</td></tr>
+<tr><td rowspan="2">9</td><td rowspan="2">3004.90.65</td><td rowspan="2">Isoniazida</td><td>100 mg - comprimido</td></tr>
+<tr><td>300 mg - comprimido</td></tr>
+<tr><td>10</td><td>3004.20.32</td><td>Isoniazida + Rifampicina + Pirazinamida + Cloridrato de Etambutol</td><td>(150,0 + 75,0 + 400,0 + 275,0) mg - comprimido</td></tr>
+<tr><td>11</td><td>3004.90.79</td><td>Ofloxacino</td><td>400 mg - comprimido</td></tr>
+<tr><td>12</td><td>3004.90.65</td><td>Pirazinamida</td><td>500mg - comprimido</td></tr>
+<tr><td>13</td><td>3004.90.63</td><td>Praziquantel</td><td>600 mg - comprimido</td></tr>
+<tr><td rowspan="2">14</td><td rowspan="2">3004.90.69</td><td rowspan="2">Difosfato de primaquina</td><td>15 mg - comprimido</td></tr>
+<tr><td>5 mg - comprimido</td></tr>
+<tr><td rowspan="2">15</td><td rowspan="2">3004.20.32</td><td rowspan="2">Rifampicina</td><td>20 mg/ml (2%) - Suspensão Oral Frasco</td></tr>
+<tr><td>300 mg - Cápsula</td></tr>
+<tr><td>16</td><td>3004.20.32</td><td>Rifampicina + Isoniazida</td><td>150 mg + 300 mg - comprimido</td></tr>
+<tr><td>17</td><td>3004.90.79</td><td>Sulfadiazina</td><td>500mg comprimido</td></tr>
+<tr><td>18</td><td>3004.10.20</td><td>Sulfato de Estreptomicina</td><td>1 g - solução injetável</td></tr>
+<tr><td>19</td><td>3004.90.49</td><td>Talidomida</td><td>100 mg - comprimido</td></tr>
+<tr><td>20</td><td>3004.50.40</td><td>Vitamina A (Palmitato de Retinol)</td><td>100.000UI - Cápsula</td></tr>
+</table>

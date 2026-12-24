@@ -41,24 +41,101 @@ PAULO GUEDES
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal</p></td><td><p>Cargos em Comissão das Agências Reguladoras</p></td></tr><tr><td><p>NES</p></td><td><p>-</p></td></tr><tr><td><p>DAS-6</p></td><td><p>CD I e CD II</p></td></tr><tr><td><p>DAS-5</p></td><td><p>CGE I</p></td></tr><tr><td><p>DAS-4</p></td><td><p>CGE II, CGE III, CA I, CA II e CCT V</p></td></tr><tr><td><p>DAS-3</p></td><td><p>CGE IV e CCT IV</p></td></tr><tr><td><p>DAS-2</p></td><td><p>CA III e CCT III</p></td></tr><tr><td><p>DAS-1</p></td><td><p>CAS I, CAS II, CCT II e CCT I</p></td></tr><tr><td><p>FG-1</p></td><td><p>-</p></td></tr><tr><td><p>FG-2</p></td><td><p>-</p></td></tr><tr><td><p>FG-3</p></td><td><p>-</p></td></tr></table>
+| Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal | Cargos em Comissão das Agências Reguladoras |
+| --- | --- |
+| NES | - |
+| DAS-6 | CD I e CD II |
+| DAS-5 | CGE I |
+| DAS-4 | CGE II, CGE III, CA I, CA II e CCT V |
+| DAS-3 | CGE IV e CCT IV |
+| DAS-2 | CA III e CCT III |
+| DAS-1 | CAS I, CAS II, CCT II e CCT I |
+| FG-1 | - |
+| FG-2 | - |
+| FG-3 | - |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal</p></td><td><p>Cargos em Comissão e Funções Comissionadas das Instituições Federais de Ensino</p></td></tr><tr><td><p>NES</p></td><td><p>-</p></td></tr><tr><td><p>DAS-6</p></td><td><p>CD 1</p></td></tr><tr><td><p>DAS-5</p></td><td><p>CD 2</p></td></tr><tr><td><p>DAS-4</p></td><td><p>CD 3</p></td></tr><tr><td><p>DAS-3</p></td><td><p>CD 4</p></td></tr><tr><td><p>DAS-2</p></td><td><p>-</p></td></tr><tr><td><p>DAS-1</p></td><td><p>-</p></td></tr><tr><td><p>FG-1</p></td><td><p>FG-01, FG-02 e FG-03</p></td></tr><tr><td><p>FG-2</p></td><td><p>FG-04, FG-05 e FG-06</p></td></tr><tr><td><p>FG-3</p></td><td><p>FG-07, FG-08 e FG-09</p></td></tr></table>
+| Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal | Cargos em Comissão e Funções Comissionadas das Instituições Federais de Ensino |
+| --- | --- |
+| NES | - |
+| DAS-6 | CD 1 |
+| DAS-5 | CD 2 |
+| DAS-4 | CD 3 |
+| DAS-3 | CD 4 |
+| DAS-2 | - |
+| DAS-1 | - |
+| FG-1 | FG-01, FG-02 e FG-03 |
+| FG-2 | FG-04, FG-05 e FG-06 |
+| FG-3 | FG-07, FG-08 e FG-09 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal</p></td><td><p>Cargos em Comissão e Funções Comissionadas do Senado Federal</p></td></tr><tr><td><p>NES</p></td><td><p>FC-05</p></td></tr><tr><td><p>DAS-6</p></td><td><p>SF-03, SF-02 e FC-04</p></td></tr><tr><td><p>DAS-5</p></td><td><p>SF-01, AP-12 e FC-03</p></td></tr><tr><td><p>DAS-4</p></td><td><p>AP-09, AP-10, AP-11 e FC-02</p></td></tr><tr><td><p>DAS-3</p></td><td><p>AP-07, AP-08, e FC-01</p></td></tr><tr><td><p>DAS-2</p></td><td><p>AP-05 e AP-06</p></td></tr><tr><td><p>DAS-1</p></td><td><p>AP-04</p></td></tr><tr><td><p>FG-1</p></td><td><p>AP-03</p></td></tr><tr><td><p>FG-2</p></td><td><p>AP-02</p></td></tr><tr><td><p>FG-3</p></td><td><p>AP-01</p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p>Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal</p></td><td><p>Cargos em Comissão e Funções Comissionadas da Câmara dos Deputados</p></td></tr><tr><td><p>NES</p></td><td><p>FC-06</p></td></tr><tr><td><p>DAS-6</p></td><td><p>CNE-07 e FC-05</p></td></tr><tr><td><p>DAS-5</p></td><td><p>CNE-09, SP-24 e 25 e FC-04</p></td></tr><tr><td><p>DAS-4</p></td><td><p>CNE-10, SP-19 a 23 e FC-03</p></td></tr><tr><td><p>DAS-3</p></td><td><p>CNE-11 e 12, SP-14 a 18 e FC-02</p></td></tr><tr><td><p>DAS-2</p></td><td><p>CNE-13, SP-10 a 13 e FC-01</p></td></tr><tr><td><p>DAS-1</p></td><td><p>CNE-14, SP-07 a 09</p></td></tr><tr><td><p>FG-1</p></td><td><p>CNE-15, SP-05 e 06</p></td></tr><tr><td><p>FG-2</p></td><td><p>SP-03 e 04</p></td></tr><tr><td><p>FG-3</p></td><td><p>SP-01 e 02</p></td></tr></table>
+| Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal | Cargos em Comissão e Funções Comissionadas do Senado Federal |
+| --- | --- |
+| NES | FC-05 |
+| DAS-6 | SF-03, SF-02 e FC-04 |
+| DAS-5 | SF-01, AP-12 e FC-03 |
+| DAS-4 | AP-09, AP-10, AP-11 e FC-02 |
+| DAS-3 | AP-07, AP-08, e FC-01 |
+| DAS-2 | AP-05 e AP-06 |
+| DAS-1 | AP-04 |
+| FG-1 | AP-03 |
+| FG-2 | AP-02 |
+| FG-3 | AP-01 |
+| Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal | Cargos em Comissão e Funções Comissionadas da Câmara dos Deputados |
+| NES | FC-06 |
+| DAS-6 | CNE-07 e FC-05 |
+| DAS-5 | CNE-09, SP-24 e 25 e FC-04 |
+| DAS-4 | CNE-10, SP-19 a 23 e FC-03 |
+| DAS-3 | CNE-11 e 12, SP-14 a 18 e FC-02 |
+| DAS-2 | CNE-13, SP-10 a 13 e FC-01 |
+| DAS-1 | CNE-14, SP-07 a 09 |
+| FG-1 | CNE-15, SP-05 e 06 |
+| FG-2 | SP-03 e 04 |
+| FG-3 | SP-01 e 02 |
 
 ## ANEXO IV
 
-<table><tr></tr><tr><td><p>Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal</p></td><td><p>Cargos em Comissão e Funções Comissionadas do Poder Judiciário Federal</p></td></tr><tr><td><p>NES</p></td><td><p>CJ-04</p></td></tr><tr><td><p>DAS-6</p></td><td><p>CJ-03</p></td></tr><tr><td><p>DAS-5</p></td><td><p>CJ-02</p></td></tr><tr><td><p>DAS-4</p></td><td><p>CJ-01</p></td></tr><tr><td><p>DAS-3</p></td><td><p>FC-06</p></td></tr><tr><td><p>DAS-2</p></td><td><p>FC-05</p></td></tr><tr><td><p>DAS-1</p></td><td><p>FC-04</p></td></tr><tr><td><p>FG-1</p></td><td><p>FC-03</p></td></tr><tr><td><p>FG-2</p></td><td><p>FC-02</p></td></tr><tr><td><p>FG-3</p></td><td><p>FC-01</p></td></tr></table>
+| Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal | Cargos em Comissão e Funções Comissionadas do Poder Judiciário Federal |
+| --- | --- |
+| NES | CJ-04 |
+| DAS-6 | CJ-03 |
+| DAS-5 | CJ-02 |
+| DAS-4 | CJ-01 |
+| DAS-3 | FC-06 |
+| DAS-2 | FC-05 |
+| DAS-1 | FC-04 |
+| FG-1 | FC-03 |
+| FG-2 | FC-02 |
+| FG-3 | FC-01 |
 
 ## ANEXO V
 
-<table><tr></tr><tr><td><p>Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal</p></td><td><p>Cargos em Comissão e Funções Comissionadas do Ministério Público da União</p></td></tr><tr><td><p>NES</p></td><td><p>Secretário-Geral do MPU, Chefe de Gabinete do PGR e Secretário-Geral do CNMPU</p></td></tr><tr><td><p>DAS-6</p></td><td><p>CC-07</p></td></tr><tr><td><p>DAS-5</p></td><td><p>CC-06</p></td></tr><tr><td><p>DAS-4</p></td><td><p>CC-05</p></td></tr><tr><td><p>DAS-3</p></td><td><p>CC-04</p></td></tr><tr><td><p>DAS-2</p></td><td><p>CC-03</p></td></tr><tr><td><p>DAS-1</p></td><td><p>CC-02</p></td></tr><tr><td><p>FG-1</p></td><td><p>CC-01</p></td></tr><tr><td><p>FG-2</p></td><td><p>FC-03</p></td></tr><tr><td><p>FG-3</p></td><td><p>FC-02 e FC-01</p></td></tr></table>
+| Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal | Cargos em Comissão e Funções Comissionadas do Ministério Público da União |
+| --- | --- |
+| NES | Secretário-Geral do MPU, Chefe de Gabinete do PGR e Secretário-Geral do CNMPU |
+| DAS-6 | CC-07 |
+| DAS-5 | CC-06 |
+| DAS-4 | CC-05 |
+| DAS-3 | CC-04 |
+| DAS-2 | CC-03 |
+| DAS-1 | CC-02 |
+| FG-1 | CC-01 |
+| FG-2 | FC-03 |
+| FG-3 | FC-02 e FC-01 |
 
 ## ANEXO VI
 
-<table><tr></tr><tr><td><p>Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal</p></td><td><p>Demais casos e cargos das Empresas Públicas e das Sociedades de Economia Mista Federais, dos Estados, dos Municípios e do Distrito Federal</p></td></tr><tr><td><p>NES</p></td><td><p>Autoridade máxima da empresa pública federal, estadual ou municipal, sociedade de economia mista federal, estadual ou municipal, ou autoridade máxima subordinada ao Secretário Estadual, Municipal ou Distrital do órgão ou entidade cessionário</p></td></tr><tr><td><p>DAS-6</p></td><td><p>2º Nível hierárquico</p></td></tr><tr><td><p>DAS-5</p></td><td><p>3º Nível hierárquico</p></td></tr><tr><td><p>DAS-4</p></td><td><p>4º Nível hierárquico</p></td></tr><tr><td><p>DAS-3</p></td><td><p>5º Nível hierárquico</p></td></tr><tr><td><p>DAS-2</p></td><td><p>6º Nível hierárquico</p></td></tr><tr><td><p>DAS-1</p></td><td><p>7º Nível hierárquico</p></td></tr><tr><td><p>FG-1</p></td><td><p>8º Nível hierárquico</p></td></tr><tr><td><p>FG-2</p></td><td><p>9 Nível hierárquico</p></td></tr><tr><td><p>FG-3</p></td><td><p>10º Nível hierárquico</p></td></tr></table>
+| Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal | Demais casos e cargos das Empresas Públicas e das Sociedades de Economia Mista Federais, dos Estados, dos Municípios e do Distrito Federal |
+| --- | --- |
+| NES | Autoridade máxima da empresa pública federal, estadual ou municipal, sociedade de economia mista federal, estadual ou municipal, ou autoridade máxima subordinada ao Secretário Estadual, Municipal ou Distrital do órgão ou entidade cessionário |
+| DAS-6 | 2º Nível hierárquico |
+| DAS-5 | 3º Nível hierárquico |
+| DAS-4 | 4º Nível hierárquico |
+| DAS-3 | 5º Nível hierárquico |
+| DAS-2 | 6º Nível hierárquico |
+| DAS-1 | 7º Nível hierárquico |
+| FG-1 | 8º Nível hierárquico |
+| FG-2 | 9 Nível hierárquico |
+| FG-3 | 10º Nível hierárquico |

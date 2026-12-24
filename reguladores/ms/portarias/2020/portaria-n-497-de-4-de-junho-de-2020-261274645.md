@@ -29,7 +29,9 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Ficam desabilitados leitos da Unidade de Terapia Intensiva - UTI Adulto tipo I, do Hospital Estadual Carlos Chagas, localizado no Município do Rio de Janeiro (RJ), conforme especificado a seguir.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td><td><p>TOTAL Nº DE LEITOS</p></td></tr><tr><td><p>RJ</p></td><td><p>330455</p></td><td><p>Rio de Janeiro</p></td><td><p>Hospital Estadual Carlos Chagas</p></td><td><p>2273411</p></td><td><p>Estadual</p></td><td><p>UTI- ADULTO</p></td><td><p>26.96 - UTI ADULTO TIPO I</p></td><td><p>6</p></td><td><p>0</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS | TOTAL Nº DE LEITOS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330455 | Rio de Janeiro | Hospital Estadual Carlos Chagas | 2273411 | Estadual | UTI- ADULTO | 26.96 - UTI ADULTO TIPO I | 6 | 0 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

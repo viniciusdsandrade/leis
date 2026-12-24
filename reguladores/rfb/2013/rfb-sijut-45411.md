@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45411/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45411/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45411"
-sha256_texto: "ae45f1bb4ac206dc3f3b4d9d5ac72782a3ba0be7240eb597509fb3bff9e76b8d"
+sha256_texto: "f8d0dea58d18461ac0b45acaddaa90d6cbda9ca215360b2ff347f3cb997abe94"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF09 nº 25, de 23 de agosto de 2013
@@ -27,11 +27,41 @@ O SUPERINTENDENTE DA RECEITA FEDERAL NA 9ª REGIÃO FISCAL, no uso da competênc
 
 **Artigo 2º.** A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Código/Tipi </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Chapas de ferro ou aço não    ligado </p>    </td>    <td>    <p>7208.38.10 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Chapas de ferro ou aço não    ligado </p>    </td>    <td>    <p>7208.38.90 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Chapas de ferro ou aço não    ligado </p>    </td>    <td>    <p>7208.39.10 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Chapas de ferro ou aço não    ligado </p>    </td>    <td>    <p>7208.52.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Chapas de ferro ou aço não    ligado </p>    </td>    <td>    <p>7208.53.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Chapas de ferro ou aço não    ligado </p>    </td>    <td>    <p>7208.54.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Chapas de ferro ou aço não    ligado </p>    </td>    <td>    <p>7209.16.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Chapas de ferro ou aço não    ligado </p>    </td>    <td>    <p>7210.49.10 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Chapas de ferro ou aço não    ligado </p>    </td>    <td>    <p>7210.61.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Chapas de ferro ou aço não    ligado </p>    </td>    <td>    <p>7211.14.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Barras de ferr ou aço não    ligado </p>    </td>    <td>    <p>7215.10.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Barras de ferr ou aço não    ligado </p>    </td>    <td>    <p>7215.50.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Barras de ferr ou aço não    ligado </p>    </td>    <td>    <p>7215.90.90 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/Tipi | Alíquota |
+| --- | --- | --- |
+| Chapas de ferro ou aço não ligado | 7208.38.10 | 5% |
+| Chapas de ferro ou aço não ligado | 7208.38.90 | 5% |
+| Chapas de ferro ou aço não ligado | 7208.39.10 | 5% |
+| Chapas de ferro ou aço não ligado | 7208.52.00 | 5% |
+| Chapas de ferro ou aço não ligado | 7208.53.00 | 5% |
+| Chapas de ferro ou aço não ligado | 7208.54.00 | 5% |
+| Chapas de ferro ou aço não ligado | 7209.16.00 | 5% |
+| Chapas de ferro ou aço não ligado | 7210.49.10 | 5% |
+| Chapas de ferro ou aço não ligado | 7210.61.00 | 5% |
+| Chapas de ferro ou aço não ligado | 7211.14.00 | 5% |
+| Barras de ferr ou aço não ligado | 7215.10.00 | 5% |
+| Barras de ferr ou aço não ligado | 7215.50.00 | 5% |
+| Barras de ferr ou aço não ligado | 7215.90.90 | 5% |
 
 **Artigo 3º.** Os produtos constantes do artigo segundo serão recebidos pelo contribuinte substituto com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código/Tipi </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Torres Metálicas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7308.20.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Tulhas Metálicas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7309.00.10 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Sistemas de Aeração </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8414.59.90 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Fornalhas automáticas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8416.30.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Fornalhas não-elétricas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8417.80.90 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Secadores </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8419.31.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Captadores de Impurezas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8421.39.90 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Elevadores </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8428.32.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Transportadores de Correia </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8428.33.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Transportadores de Corrente </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8428.39.10 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Transportadores de Rosca </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8428.39.90 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Máquinas de Limpeza </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8437.10.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Moinhos </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8437.80.10 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Misturadores </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8479.82.10 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Silos Metálicos </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8479.89.40 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/Tipi | Alíquota |
+| --- | --- | --- | --- |
+| Torres Metálicas | Industrialização | 7308.20.00 | 0% |
+| Tulhas Metálicas | Industrialização | 7309.00.10 | 0% |
+| Sistemas de Aeração | Industrialização | 8414.59.90 | 0% |
+| Fornalhas automáticas | Industrialização | 8416.30.00 | 0% |
+| Fornalhas não-elétricas | Industrialização | 8417.80.90 | 0% |
+| Secadores | Industrialização | 8419.31.00 | 0% |
+| Captadores de Impurezas | Industrialização | 8421.39.90 | 0% |
+| Elevadores | Industrialização | 8428.32.00 | 0% |
+| Transportadores de Correia | Industrialização | 8428.33.00 | 0% |
+| Transportadores de Corrente | Industrialização | 8428.39.10 | 0% |
+| Transportadores de Rosca | Industrialização | 8428.39.90 | 0% |
+| Máquinas de Limpeza | Industrialização | 8437.10.00 | 0% |
+| Moinhos | Industrialização | 8437.80.10 | 0% |
+| Misturadores | Industrialização | 8479.82.10 | 0% |
+| Silos Metálicos | Industrialização | 8479.89.40 | 0% |
 
 **Artigo 4º.** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

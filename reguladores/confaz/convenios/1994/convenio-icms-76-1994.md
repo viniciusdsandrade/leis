@@ -116,7 +116,36 @@ Cláusula primeira Nas operações com os produtos a seguir indicados, classific
 
 CLASSIFICAÇÃO NBM/SH
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>D e s c r i ç ã o</p> </td> <td> <p>C ó d i g o</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>Soro e vacina</p> </td> <td> <p>3002</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>Medicamentos</p> </td> <td> <p>3003 - 3004</p> </td> </tr><tr><td colspan="3"> <p>Nova redação ao inciso III dada pelo Conv. ICMS 25/96, efeitos a partir de 16.04.96.</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>Algodão; atadura; esparadrapo; haste; flexível ou não, com uma ou ambas extremidades de algodão; gaze e outros</p> <p> </p> </td> <td> <p>3005;</p> <p>5601.21.0000.</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 15.04.96.</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>Algodão, gaze, atadura, esparadrapo e outros</p> </td> <td> <p>3005</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>Mamadeiras e bicos</p> </td> <td> <p>4014.90.0100</p> <p>3923.30.0000</p> <p>7010.90.0400</p> <p>3924.10.9900</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao inciso V pelo Conv. ICMS 99/94, efeitos a partir de 01.10.94.</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>Absorventes higiênicos, de uso interno ou externo</p> <p> </p> </td> <td> <p>4818</p> <p>5601</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 30.09.94.</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>Absorventes higiênicos e fraldas</p> <p>Absorventes higiênicos</p> <p>a) de papel                                         </p> <p>b) de matérias têxteis                       </p> <p>Fraldas</p> <p>a) de papel                                         </p> <p>b) de matéria plástica</p> <p>c) de lã                                 </p> <p>d) de algodão                     </p> <p>e) de fibras sintética</p> <p>f) de outros têxteis                            </p> </td> <td> <p> </p> <p> </p> <p>4818.40.0100</p> <p>5601.10.0100</p> <p>4818.40.0200</p> <p>6209.10.0100</p> <p>6209.20.0100</p> <p>6209.30.0100</p> <p>6209.90.0100</p> <p> </p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>Preservativos</p> </td> <td> <p>4014.10.0000</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>Seringas</p> </td> <td> <p>4014.90.0200</p> <p>9018.31</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>Escovas e pastas dentifrícias</p> </td> <td> <p>3306.10.0000</p> <p>9603.21.0000</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>Provitaminas e vitaminas</p> </td> <td> <p>2936</p> </td> </tr><tr><td> <p>X</p> </td> <td> <p>Contraceptivos</p> </td> <td> <p>9018.90.0901</p> <p>9018.90.0999</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao inciso XI pelo Conv. ICMS 99/94, efeitos a partir de 01.10.94.</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>Agulhas para seringas</p> </td> <td> <p>9018.32.02</p> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 30.09.94</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>Agulhas para seringas</p> </td> <td> <p>9018.39.01</p> </td> </tr><tr><td> <p>XII</p> </td> <td> <p>Fio dental/fita dental</p> </td> <td> <p>5406.10.0100</p> <p>5406.10.9900</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>Bicos para mamadeiras e chupetas</p> </td> <td> <p>4014.90.0100</p> </td> </tr><tr><td> <p>XIV</p> </td> <td> <p>Preparação para higiene bucal e dentária</p> </td> <td> <p>3306.90.0100</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o inciso XV pelo Conv. ICMS 99/94, efeitos a partir de 01.10.94.</p> </td> </tr><tr><td> <p>XV</p> </td> <td> <p>Fraldas descartáveis ou não</p> </td> <td> <p>4818</p> <p>5601</p> <p>6111</p> <p>6209</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o inciso XVI pelo Conv. ICMS 04/95, efeitos a partir de 01.05.95.</p> </td> </tr><tr><td> <p>XVI</p> </td> <td> <p>Preparações químicas contraceptivas à base de hormônios ou de espermicidas.</p> </td> <td> <p>3006.60</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Item</td><td>D e s c r i ç ã o</td><td>C ó d i g o</td></tr>
+<tr><td>I</td><td>Soro e vacina</td><td>3002</td></tr>
+<tr><td>II</td><td>Medicamentos</td><td>3003 - 3004</td></tr>
+<tr><td colspan="3">Nova redação ao inciso III dada pelo Conv. ICMS 25/96, efeitos a partir de 16.04.96.</td></tr>
+<tr><td>III</td><td>Algodão; atadura; esparadrapo; haste; flexível ou não, com uma ou ambas extremidades de algodão; gaze e outros</td><td>3005;<br>5601.21.0000.</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 15.04.96.</td></tr>
+<tr><td>III</td><td>Algodão, gaze, atadura, esparadrapo e outros</td><td>3005</td></tr>
+<tr><td>IV</td><td>Mamadeiras e bicos</td><td>4014.90.0100<br>3923.30.0000<br>7010.90.0400<br>3924.10.9900</td></tr>
+<tr><td colspan="3">Nova redação dada ao inciso V pelo Conv. ICMS 99/94, efeitos a partir de 01.10.94.</td></tr>
+<tr><td>V</td><td>Absorventes higiênicos, de uso interno ou externo</td><td>4818<br>5601</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 30.09.94.</td></tr>
+<tr><td>V</td><td>Absorventes higiênicos e fraldas<br>Absorventes higiênicos<br>a) de papel<br>b) de matérias têxteis<br>Fraldas<br>a) de papel<br>b) de matéria plástica<br>c) de lã<br>d) de algodão<br>e) de fibras sintética<br>f) de outros têxteis</td><td>4818.40.0100<br>5601.10.0100<br>4818.40.0200<br>6209.10.0100<br>6209.20.0100<br>6209.30.0100<br>6209.90.0100</td></tr>
+<tr><td>VI</td><td>Preservativos</td><td>4014.10.0000</td></tr>
+<tr><td>VII</td><td>Seringas</td><td>4014.90.0200<br>9018.31</td></tr>
+<tr><td>VIII</td><td>Escovas e pastas dentifrícias</td><td>3306.10.0000<br>9603.21.0000</td></tr>
+<tr><td>IX</td><td>Provitaminas e vitaminas</td><td>2936</td></tr>
+<tr><td>X</td><td>Contraceptivos</td><td>9018.90.0901<br>9018.90.0999</td></tr>
+<tr><td colspan="3">Nova redação dada ao inciso XI pelo Conv. ICMS 99/94, efeitos a partir de 01.10.94.</td></tr>
+<tr><td>XI</td><td>Agulhas para seringas</td><td>9018.32.02</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 30.09.94</td></tr>
+<tr><td>XI</td><td>Agulhas para seringas</td><td>9018.39.01</td></tr>
+<tr><td>XII</td><td>Fio dental/fita dental</td><td>5406.10.0100<br>5406.10.9900</td></tr>
+<tr><td>XIII</td><td>Bicos para mamadeiras e chupetas</td><td>4014.90.0100</td></tr>
+<tr><td>XIV</td><td>Preparação para higiene bucal e dentária</td><td>3306.90.0100</td></tr>
+<tr><td colspan="3">Acrescido o inciso XV pelo Conv. ICMS 99/94, efeitos a partir de 01.10.94.</td></tr>
+<tr><td>XV</td><td>Fraldas descartáveis ou não</td><td>4818<br>5601<br>6111<br>6209</td></tr>
+<tr><td colspan="3">Acrescido o inciso XVI pelo Conv. ICMS 04/95, efeitos a partir de 01.05.95.</td></tr>
+<tr><td>XVI</td><td>Preparações químicas contraceptivas à base de hormônios ou de espermicidas.</td><td>3006.60</td></tr>
+</table>
 
 Nova redação dada à cláusula segunda pelo Conv. ICMS 37/14, efeitos a partir de 17.04.14.
 
@@ -166,13 +195,31 @@ Redação anterior dada ao § 1º da cláusula segunda pelo Conv. ICMS 04/95, ef
 
 **§ 1º** Inexistindo o valor de que trata o *caput*, a base de cálculo será obtida, tomando-se por base o montante formado pelo preço praticado pelo remetente nas operações com o comércio varejista, neste preço incluídos o valor do Imposto sobre Produtos Industrializados, o frete e/ou carreto até o estabelecimento varejista e demais despesas cobradas ou debitadas ao destinatário, adicionada a parcela resultante da aplicação, sobre o referido montante, do percentual de:
 
-<table><tbody><tr><td rowspan="4"> <p>Estados de origem</p> </td> <td rowspan="4"> <p>Estados Destinatários</p> </td> <td colspan="2"> <p>Percentual de Agregação</p> </td> </tr><tr><td colspan="2"> <p>Alíquota Interna da UF</p> </td> </tr><tr><td colspan="2"> <p>Destino</p> </td> </tr><tr><td> <p>17%</p> </td> <td> <p>18%</p> </td> </tr><tr><td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>51,46%</p> </td> <td> <p>53,30%</p> </td> </tr><tr><td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>60,07%</p> </td> <td> <p>62.02%</p> </td> </tr><tr><td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>51,46%</p> </td> <td> <p>53,30%</p> </td> </tr><tr><td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>51,46%</p> </td> <td> <p>53,30%</p> </td> </tr><tr><td> <p>Operação interna</p> </td> <td> <p> </p> </td> <td> <p>42,85%</p> </td> <td> <p>42,85%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="4">Estados de origem</td><td rowspan="4">Estados Destinatários</td><td colspan="2">Percentual de Agregação</td></tr>
+<tr><td colspan="2">Alíquota Interna da UF</td></tr>
+<tr><td colspan="2">Destino</td></tr>
+<tr><td>17%</td><td>18%</td></tr>
+<tr><td>Sul e Sudeste, exceto Espírito Santo</td><td>Sul e Sudeste, exceto Espírito Santo</td><td>51,46%</td><td>53,30%</td></tr>
+<tr><td>Sul e Sudeste, exceto Espírito Santo</td><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>60,07%</td><td>62.02%</td></tr>
+<tr><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>Sul e Sudeste, exceto Espírito Santo</td><td>51,46%</td><td>53,30%</td></tr>
+<tr><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>51,46%</td><td>53,30%</td></tr>
+<tr><td>Operação interna</td><td></td><td>42,85%</td><td>42,85%</td></tr>
+</table>
 
 Redação original, efeitos até 30.04.95.
 
 **§ 1º** Inexistindo o valor de que trata o *caput*, a base de cálculo será obtida, tomando-se por base o montante formado pelo preço praticado pelo remetente nas operações com o comércio varejista, neste preço incluídos o valor do Imposto sobre Produtos Industrializados, o frete e/ou carreto até o estabelecimento varejista e demais despesas cobradas ou debitadas ao destinatário, adicionada a parcela resultante da aplicação, sobre o referido montante, do percentual de:
 
-<table><tbody><tr><td> <p>Estados de Origem</p> </td> <td> <p>Estados Destinatários</p> </td> <td colspan="2"> <p>Percentual de Agregação</p> <p>Alíquota Interna da UF Destino</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p>17%</p> </td> <td> <p>18%</p> </td> </tr><tr><td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>51,46%</p> </td> <td> <p>53,30%</p> </td> </tr><tr><td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>60,07%</p> </td> <td> <p>62,02%</p> </td> </tr><tr><td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>51,46%</p> </td> <td> <p>53,30%</p> </td> </tr><tr><td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>51,46%</p> </td> <td> <p>53,30%</p> </td> </tr><tr><td> <p>Operação Interna</p> </td> <td> <p> </p> </td> <td> <p>42,85%</p> </td> <td> <p>42,85%</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Estados de Origem</td><td>Estados Destinatários</td><td colspan="2">Percentual de Agregação<br>Alíquota Interna da UF Destino</td></tr>
+<tr><td></td><td></td><td>17%</td><td>18%</td></tr>
+<tr><td>Sul e Sudeste, exceto Espírito Santo</td><td>Sul e Sudeste, exceto Espírito Santo</td><td>51,46%</td><td>53,30%</td></tr>
+<tr><td>Sul e Sudeste, exceto Espírito Santo</td><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>60,07%</td><td>62,02%</td></tr>
+<tr><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>Sul e Sudeste, exceto Espírito Santo</td><td>51,46%</td><td>53,30%</td></tr>
+<tr><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>51,46%</td><td>53,30%</td></tr>
+<tr><td>Operação Interna</td><td></td><td>42,85%</td><td>42,85%</td></tr>
+</table>
 
 Redação anterior dada ao *caput* do item 1 do § 1º da cláusula segunda pelo Conv. ICMS 134/10, efeitos de 01.12.10 até a data da publicação da ratificação nacional do Conv. ICMS 37/14.
 
@@ -180,7 +227,13 @@ Redação anterior dada ao *caput* do item 1 do § 1º da cláusula segunda pelo
 
 Redação anterior dada à lista do item 1 do § 1º da cláusula segunda pelo Conv. ICMS 47/05, efeitos a partir de 01.05.05 até a data da publicação da ratificação nacional do Conv. ICMS 37/14.
 
-<table><tbody><tr><td rowspan="2"> <p>Estados de origem</p> </td> <td> <p>Alíquota interna da</p> </td> <td> <p>Alíquota interna da</p> </td> <td> <p>Alíquota interna da</p> </td> <td> <p>Alíquota interna da</p> </td> </tr><tr><td> <p>UF de destino 12%</p> </td> <td> <p>UF de destino 17%</p> </td> <td> <p>UF de destino 18%</p> </td> <td> <p>UF de destino 19%</p> </td> </tr><tr><td> <p>Operação interna</p> </td> <td> <p>33,35%</p> </td> <td> <p>33,05%</p> </td> <td> <p>33,00%</p> </td> <td> <p>32,93%</p> </td> </tr><tr><td> <p>Aliq interestadual 7%</p> </td> <td> <p>40,93%</p> </td> <td> <p>49,08%</p> </td> <td> <p>50,84%</p> </td> <td> <p>52,62%</p> </td> </tr><tr><td> <p>Aliq interestadual 12%</p> </td> <td> <p>33,35%</p> </td> <td> <p>41,06%</p> </td> <td> <p>42,73%</p> </td> <td> <p>44,41%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Estados de origem</td><td>Alíquota interna da</td><td>Alíquota interna da</td><td>Alíquota interna da</td><td>Alíquota interna da</td></tr>
+<tr><td>UF de destino 12%</td><td>UF de destino 17%</td><td>UF de destino 18%</td><td>UF de destino 19%</td></tr>
+<tr><td>Operação interna</td><td>33,35%</td><td>33,05%</td><td>33,00%</td><td>32,93%</td></tr>
+<tr><td>Aliq interestadual 7%</td><td>40,93%</td><td>49,08%</td><td>50,84%</td><td>52,62%</td></tr>
+<tr><td>Aliq interestadual 12%</td><td>33,35%</td><td>41,06%</td><td>42,73%</td><td>44,41%</td></tr>
+</table>
 
 Redação anterior dada ao *caput* do item 1 do § 1º da cláusula segunda pelo Conv. ICMS 47/05, efeitos de 01.05.05 a 30.11.10.
 
@@ -192,13 +245,30 @@ Redação anterior dada ao item 1 do § 1º da cláusula segunda pelo Conv. ICMS
 
 1\. Produtos classificados nas posições 3002 (soros e vacinas), exceto nos itens 3002.30 e 3002.90, 3003 (medicamentos), exceto no código 3003.90.56, e 3004 (medicamentos), exceto no código 3004.90.46, nos itens 3306.10 (dentifrícios), 3306.20 (fios dentais), 3306.90 (enxaguatórios bucais) e nos códigos 3005.10.10 (ataduras, esparadrapos, gazes, sinapismos, pensos, etc.), 3006.60.00 (preparações químicas contraceptivas à base de hormônios) e 9603.21.00 (escovas dentifrícias), todos da NBM/SH (LISTA NEGATIVA):
 
-<table><tbody><tr><td rowspan="3"> <p>Estados de origem</p> </td> <td colspan="3"> <p>Carga tributária de 12% na UF de origem</p> </td> <td colspan="3"> <p>Carga tributária de 17% na UF de origem</p> </td> <td colspan="3"> <p>Carga tributária de 18% na UF de origem</p> </td> </tr><tr><td colspan="3"> <p>Alíquota interna na UF de destino</p> </td> <td colspan="3"> <p>Alíquota interna na UF de destino</p> </td> <td colspan="3"> <p>Alíquota interna na UF de destino</p> </td> </tr><tr><td> <p>12%</p> </td> <td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>12%</p> </td> <td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>12%</p> </td> <td> <p>17%</p> </td> <td> <p>18%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>40,93%</p> </td> <td> <p>40,61%</p> </td> <td> <p>40,55%</p> </td> <td> <p>49,42%</p> </td> <td> <p>49,08%</p> </td> <td> <p>49,02%</p> </td> <td> <p>51,24%</p> </td> <td> <p>50,90%</p> </td> <td> <p>50,84%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 12%</p> </td> <td> <p>33,35%</p> </td> <td> <p>33,05%</p> </td> <td> <p>33,00%</p> </td> <td> <p>41,38%</p> </td> <td> <p>41,06%</p> </td> <td> <p>41,01%</p> </td> <td> <p>43,11%</p> </td> <td> <p>42,78%</p> </td> <td> <p>42,73%</p> </td> </tr><tr><td> <p>Operação interna</p> </td> <td colspan="3"> <p>33,35%</p> </td> <td colspan="3"> <p>33,05%</p> </td> <td colspan="3"> <p>33,00%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="3">Estados de origem</td><td colspan="3">Carga tributária de 12% na UF de origem</td><td colspan="3">Carga tributária de 17% na UF de origem</td><td colspan="3">Carga tributária de 18% na UF de origem</td></tr>
+<tr><td colspan="3">Alíquota interna na UF de destino</td><td colspan="3">Alíquota interna na UF de destino</td><td colspan="3">Alíquota interna na UF de destino</td></tr>
+<tr><td>12%</td><td>17%</td><td>18%</td><td>12%</td><td>17%</td><td>18%</td><td>12%</td><td>17%</td><td>18%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>40,93%</td><td>40,61%</td><td>40,55%</td><td>49,42%</td><td>49,08%</td><td>49,02%</td><td>51,24%</td><td>50,90%</td><td>50,84%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>33,35%</td><td>33,05%</td><td>33,00%</td><td>41,38%</td><td>41,06%</td><td>41,01%</td><td>43,11%</td><td>42,78%</td><td>42,73%</td></tr>
+<tr><td>Operação interna</td><td colspan="3">33,35%</td><td colspan="3">33,05%</td><td colspan="3">33,00%</td></tr>
+</table>
 
 Acrescido o item 1 ao § 1º da cláusula segunda pelo Convênio ICMS 25/01, efeitos de 01.05.01 a 31.12.02.
 
 1\. Produtos classificados nas posições 3003 e 3004 e nos códigos 3306.10.00, 3306.90.00, 3006.60.00 e 9603.21.00, da NBM/SH
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p>Percentual de Agregação</p> </td> </tr><tr><td> <p>Estados de origem</p> </td> <td> <p>Estados Destinatários</p> </td> <td colspan="2"> <p>Alíquota Interna da UF</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p>Destino</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p>17%</p> </td> <td> <p>18%</p> </td> </tr><tr><td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>43,35%</p> </td> <td> <p>45,33%</p> </td> </tr><tr><td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>52,07%</p> </td> <td> <p>53,75%</p> </td> </tr><tr><td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>43,35%</p> </td> <td> <p>45,33%</p> </td> </tr><tr><td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>43,35%</p> </td> <td> <p>45,33%</p> </td> </tr><tr><td> <p>Operação interna</p> </td> <td> <p> </p> </td> <td> <p>34,59%</p> </td> <td> <p>34,31%</p> </td> </tr></tbody></table>
+<table>
+<tr><td></td><td></td><td colspan="2">Percentual de Agregação</td></tr>
+<tr><td>Estados de origem</td><td>Estados Destinatários</td><td colspan="2">Alíquota Interna da UF</td></tr>
+<tr><td></td><td></td><td colspan="2">Destino</td></tr>
+<tr><td></td><td></td><td>17%</td><td>18%</td></tr>
+<tr><td>Sul e Sudeste, exceto Espírito Santo</td><td>Sul e Sudeste, exceto Espírito Santo</td><td>43,35%</td><td>45,33%</td></tr>
+<tr><td>Sul e Sudeste, exceto Espírito Santo</td><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>52,07%</td><td>53,75%</td></tr>
+<tr><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>Sul e Sudeste, exceto Espírito Santo</td><td>43,35%</td><td>45,33%</td></tr>
+<tr><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>43,35%</td><td>45,33%</td></tr>
+<tr><td>Operação interna</td><td></td><td>34,59%</td><td>34,31%</td></tr>
+</table>
 
 Redação anterior dada ao *caput* do item 2 do § 1º da cláusula segunda pelo Conv. ICMS 134/10, efeitos de 01.12.10 até a data da publicação da ratificação nacional do Conv. ICMS 37/14.
 
@@ -206,7 +276,13 @@ Redação anterior dada ao *caput* do item 2 do § 1º da cláusula segunda pelo
 
 Redação anterior dada à lista do item 2 do § 1º da cláusula segunda pelo Conv. ICMS 47/05, efeitos de 01.05.05 até a data da publicação da ratificação nacional do Conv. ICMS 37/14.
 
-<table><tbody><tr><td rowspan="2"> <p>Estados de origem</p> </td> <td> <p>Alíquota interna da</p> </td> <td> <p>Alíquota interna da</p> </td> <td> <p>Alíquota interna da</p> </td> <td> <p>Alíquota interna da</p> </td> </tr><tr><td> <p>UF de destino 12%</p> </td> <td> <p>UF de destino 17%</p> </td> <td> <p>UF de destino 18%</p> </td> <td> <p>UF de destino 19%</p> </td> </tr><tr><td> <p>Operação interna</p> </td> <td> <p>38,24%</p> </td> <td> <p>38,24%</p> </td> <td> <p>38,24%</p> </td> <td> <p>38,24%</p> </td> </tr><tr><td> <p>Aliq interestadual 7%</p> </td> <td> <p>46,09%</p> </td> <td> <p>54,89%</p> </td> <td> <p>56,78%</p> </td> <td> <p>58,72%</p> </td> </tr><tr><td> <p>Aliq interestadual 12%</p> </td> <td> <p>38,24%</p> </td> <td> <p>46,56%</p> </td> <td> <p>48,35%</p> </td> <td> <p>50,18%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Estados de origem</td><td>Alíquota interna da</td><td>Alíquota interna da</td><td>Alíquota interna da</td><td>Alíquota interna da</td></tr>
+<tr><td>UF de destino 12%</td><td>UF de destino 17%</td><td>UF de destino 18%</td><td>UF de destino 19%</td></tr>
+<tr><td>Operação interna</td><td>38,24%</td><td>38,24%</td><td>38,24%</td><td>38,24%</td></tr>
+<tr><td>Aliq interestadual 7%</td><td>46,09%</td><td>54,89%</td><td>56,78%</td><td>58,72%</td></tr>
+<tr><td>Aliq interestadual 12%</td><td>38,24%</td><td>46,56%</td><td>48,35%</td><td>50,18%</td></tr>
+</table>
 
 Redação anterior dada ao *caput* do item 2 do § 1º da cláusula segunda pelo Conv. ICMS 47/05, efeitos de 01.05.05 a 30.11.10.
 
@@ -218,31 +294,74 @@ Redação anterior dada ao item 2 do § 1º da cláusula segunda pelo Conv. ICMS
 
 2\. Produtos classificados nas posições 3002 (soros e vacinas), exceto nos itens 3002.30 e 3002.90, 3003 (medicamentos), exceto no código 3003.90.56, e 3004 (medicamentos), exceto no código 3004.90.46, e nos códigos 3005.10.10 (ataduras, esparadrapos, gazes, sinapismos, pensos, etc.) e 3006.60.00 (preparações químicas contraceptivas à base de hormônios), todos da NBM/SH, quando beneficiados com a outorga do crédito para o PIS/PASEP e COFINS previsto no art. 3° da Lei Federal 10.147/00 (LISTA POSITIVA):
 
-<table><tbody><tr><td rowspan="3"> <p>Estados de origem</p> </td> <td colspan="3"> <p>Carga tributária de 12% na UF de origem</p> </td> <td colspan="3"> <p>Carga tributária de 17% na UF de origem</p> </td> <td colspan="3"> <p>Carga tributária de 18% na UF de origem</p> </td> </tr><tr><td colspan="3"> <p>Alíquota interna na UF de destino</p> </td> <td colspan="3"> <p>Alíquota interna na UF de destino</p> </td> <td colspan="3"> <p>Alíquota interna na UF de destino</p> </td> </tr><tr><td> <p>12%</p> </td> <td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>12%</p> </td> <td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>12%</p> </td> <td> <p>17%</p> </td> <td> <p>18%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>46,09%</p> </td> <td> <p>46,09%</p> </td> <td> <p>46,09%</p> </td> <td> <p>54,89%</p> </td> <td> <p>54,89%</p> </td> <td> <p>54,89%</p> </td> <td> <p>56,78%</p> </td> <td> <p>56,78%</p> </td> <td> <p>56,78%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 12%</p> </td> <td> <p>38,24%</p> </td> <td> <p>38,24%</p> </td> <td> <p>38,24%</p> </td> <td> <p>46,56%</p> </td> <td> <p>46,56%</p> </td> <td> <p>46,56%</p> </td> <td> <p>48,35%</p> </td> <td> <p>48,35%</p> </td> <td> <p>48,35%</p> </td> </tr><tr><td colspan="10"> <p>Redação anterior dada à operação interna do item 2 do § 1º da cláusula segunda pelo Conv. ICMS 78/03, efeitos de 15.10.03 a 30.04.05.</p> </td> </tr><tr><td> <p>Operação interna</p> </td> <td colspan="3"> <p>38,24%</p> </td> <td colspan="3"> <p>38,24%</p> </td> <td colspan="3"> <p>38,24%</p> </td> </tr><tr><td colspan="10"> <p>Redação anterior dada à operação interna do item 2 do § 1º da cláusula segunda pelo Conv. ICMS 147/02, efeitos de 01.01.03 a 14.10.03.</p> </td> </tr><tr><td> <p>Operação interna</p> </td> <td colspan="3"> <p>38,24%</p> </td> <td colspan="3"> <p>38,24%</p> </td> <td colspan="3"> <p>48,35%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="3">Estados de origem</td><td colspan="3">Carga tributária de 12% na UF de origem</td><td colspan="3">Carga tributária de 17% na UF de origem</td><td colspan="3">Carga tributária de 18% na UF de origem</td></tr>
+<tr><td colspan="3">Alíquota interna na UF de destino</td><td colspan="3">Alíquota interna na UF de destino</td><td colspan="3">Alíquota interna na UF de destino</td></tr>
+<tr><td>12%</td><td>17%</td><td>18%</td><td>12%</td><td>17%</td><td>18%</td><td>12%</td><td>17%</td><td>18%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>46,09%</td><td>46,09%</td><td>46,09%</td><td>54,89%</td><td>54,89%</td><td>54,89%</td><td>56,78%</td><td>56,78%</td><td>56,78%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>38,24%</td><td>38,24%</td><td>38,24%</td><td>46,56%</td><td>46,56%</td><td>46,56%</td><td>48,35%</td><td>48,35%</td><td>48,35%</td></tr>
+<tr><td colspan="10">Redação anterior dada à operação interna do item 2 do § 1º da cláusula segunda pelo Conv. ICMS 78/03, efeitos de 15.10.03 a 30.04.05.</td></tr>
+<tr><td>Operação interna</td><td colspan="3">38,24%</td><td colspan="3">38,24%</td><td colspan="3">38,24%</td></tr>
+<tr><td colspan="10">Redação anterior dada à operação interna do item 2 do § 1º da cláusula segunda pelo Conv. ICMS 147/02, efeitos de 01.01.03 a 14.10.03.</td></tr>
+<tr><td>Operação interna</td><td colspan="3">38,24%</td><td colspan="3">38,24%</td><td colspan="3">48,35%</td></tr>
+</table>
 
 Acrescido o item 2 ao § 1º da cláusula segunda pelo Convênio ICMS 25/01, efeitos de 01.05.01 a 31.12.02.
 
 2\. Produtos classificados nas posições 3003 e 3004 da NBM/SH, quando beneficiados com a outorga do crédito para o PIS/PASEP e COFINS previsto no art 3° da Lei Federal 10.147/00
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p>Percentual de Agregação</p> </td> </tr><tr><td> <p>Estados de origem</p> </td> <td> <p>Estados Destinatários</p> </td> <td colspan="2"> <p>Alíquota Interna da UF</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p>Destino</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p>17%</p> </td> <td> <p>18%</p> </td> </tr><tr><td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>48,19%</p> </td> <td> <p>50,00%</p> </td> </tr><tr><td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>56,59%</p> </td> <td> <p>58,51%</p> </td> </tr><tr><td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>48,19%</p> </td> <td> <p>50,00%</p> </td> </tr><tr><td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>48,19%</p> </td> <td> <p>50,00%</p> </td> </tr><tr><td> <p>Operação interna</p> </td> <td> <p> </p> </td> <td> <p>39,76%</p> </td> <td> <p>39,76%</p> </td> </tr></tbody></table>
+<table>
+<tr><td></td><td></td><td colspan="2">Percentual de Agregação</td></tr>
+<tr><td>Estados de origem</td><td>Estados Destinatários</td><td colspan="2">Alíquota Interna da UF</td></tr>
+<tr><td></td><td></td><td colspan="2">Destino</td></tr>
+<tr><td></td><td></td><td>17%</td><td>18%</td></tr>
+<tr><td>Sul e Sudeste, exceto Espírito Santo</td><td>Sul e Sudeste, exceto Espírito Santo</td><td>48,19%</td><td>50,00%</td></tr>
+<tr><td>Sul e Sudeste, exceto Espírito Santo</td><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>56,59%</td><td>58,51%</td></tr>
+<tr><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>Sul e Sudeste, exceto Espírito Santo</td><td>48,19%</td><td>50,00%</td></tr>
+<tr><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>48,19%</td><td>50,00%</td></tr>
+<tr><td>Operação interna</td><td></td><td>39,76%</td><td>39,76%</td></tr>
+</table>
 
 Redação anterior dada ao item 3 do § 1º da cláusula segunda pelo Conv. ICMS 47/05, efeitos de 01.05.05 até a data da publicação da ratificação nacional do Conv. ICMS 37/14.
 
 3\. Produtos classificados nos códigos e posições relacionados na cláusula primeira, exceto aqueles de que tratam os itens anteriores desde que não tenham sido excluídos da incidência das contribuições previstas no inciso I do “*caput*” do art. 1° da Lei 10.147/2000, na forma do § 2° desse mesmo artigo (LISTA NEUTRA):
 
-<table><tbody><tr><td rowspan="2"> <p>Estados de origem</p> </td> <td> <p>Alíquota interna da</p> </td> <td> <p>Alíquota interna da</p> </td> <td> <p>Alíquota interna da</p> </td> <td> <p>Alíquota interna da</p> </td> </tr><tr><td> <p>UF de destino 12%</p> </td> <td> <p>UF de destino 17%</p> </td> <td> <p>UF de destino 18%</p> </td> <td> <p>UF de destino 19%</p> </td> </tr><tr><td> <p>Operação interna</p> </td> <td> <p>41,16%</p> </td> <td> <p>41,34%</p> </td> <td> <p>41,38%</p> </td> <td> <p>41,42%</p> </td> </tr><tr><td> <p>Aliq interestadual 7%</p> </td> <td> <p>49,18%</p> </td> <td> <p>58,37%</p> </td> <td> <p>60,35%</p> </td> <td> <p>62,37%</p> </td> </tr><tr><td> <p>Aliq interestadual 12%</p> </td> <td> <p>41,16%</p> </td> <td> <p>49,86%</p> </td> <td> <p>51,73%</p> </td> <td> <p>53,64%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Estados de origem</td><td>Alíquota interna da</td><td>Alíquota interna da</td><td>Alíquota interna da</td><td>Alíquota interna da</td></tr>
+<tr><td>UF de destino 12%</td><td>UF de destino 17%</td><td>UF de destino 18%</td><td>UF de destino 19%</td></tr>
+<tr><td>Operação interna</td><td>41,16%</td><td>41,34%</td><td>41,38%</td><td>41,42%</td></tr>
+<tr><td>Aliq interestadual 7%</td><td>49,18%</td><td>58,37%</td><td>60,35%</td><td>62,37%</td></tr>
+<tr><td>Aliq interestadual 12%</td><td>41,16%</td><td>49,86%</td><td>51,73%</td><td>53,64%</td></tr>
+</table>
 
 Redação anterior dada ao item 3 do § 1º da cláusula segunda pelo Conv. ICMS 147/02, efeitos de 01.01.03 a 30.04.05.
 
 3\. Produtos classificados nos códigos e posições relacionados na cláusula primeira, exceto aqueles de que tratam os itens anteriores desde que não tenham sido excluídos da incidência das contribuições previstas no inciso I do “*caput*” do art. 1° da Lei 10.147/2000, na forma do § 2° desse mesmo artigo (LISTA NEUTRA):
 
-<table><tbody><tr><td rowspan="3"> <p>Estados de origem</p> </td> <td colspan="3"> <p>Carga tributária de 12% na UF de origem</p> </td> <td colspan="3"> <p>Carga tributária de 17% na UF de origem</p> </td> <td colspan="3"> <p>Carga tributária de 18% na UF de origem</p> </td> </tr><tr><td colspan="3"> <p>Alíquota interna na UF de destino</p> </td> <td colspan="3"> <p>Alíquota interna na UF de destino</p> </td> <td colspan="3"> <p>Alíquota interna na UF de destino</p> </td> </tr><tr><td> <p>12%</p> </td> <td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>12%</p> </td> <td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>12%</p> </td> <td> <p>17%</p> </td> <td> <p>18%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>49,18%</p> </td> <td> <p>49,37%</p> </td> <td> <p>49,42%</p> </td> <td> <p>58,17%</p> </td> <td> <p>58,37%</p> </td> <td> <p>58,42%</p> </td> <td> <p>60,10%</p> </td> <td> <p>60,30%</p> </td> <td> <p>60,35%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 12%</p> </td> <td> <p>41,16%</p> </td> <td> <p>41,34%</p> </td> <td> <p>41,38%</p> </td> <td> <p>49,67%</p> </td> <td> <p>49,86%</p> </td> <td> <p>49,90%</p> </td> <td> <p>51,49%</p> </td> <td> <p>51,68%</p> </td> <td> <p>51,73%</p> </td> </tr><tr><td> <p>Operação interna</p> </td> <td colspan="3"> <p>41,16%</p> </td> <td colspan="3"> <p>41,34%</p> </td> <td colspan="3"> <p>41,38%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="3">Estados de origem</td><td colspan="3">Carga tributária de 12% na UF de origem</td><td colspan="3">Carga tributária de 17% na UF de origem</td><td colspan="3">Carga tributária de 18% na UF de origem</td></tr>
+<tr><td colspan="3">Alíquota interna na UF de destino</td><td colspan="3">Alíquota interna na UF de destino</td><td colspan="3">Alíquota interna na UF de destino</td></tr>
+<tr><td>12%</td><td>17%</td><td>18%</td><td>12%</td><td>17%</td><td>18%</td><td>12%</td><td>17%</td><td>18%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>49,18%</td><td>49,37%</td><td>49,42%</td><td>58,17%</td><td>58,37%</td><td>58,42%</td><td>60,10%</td><td>60,30%</td><td>60,35%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>41,16%</td><td>41,34%</td><td>41,38%</td><td>49,67%</td><td>49,86%</td><td>49,90%</td><td>51,49%</td><td>51,68%</td><td>51,73%</td></tr>
+<tr><td>Operação interna</td><td colspan="3">41,16%</td><td colspan="3">41,34%</td><td colspan="3">41,38%</td></tr>
+</table>
 
 Acrescido o item 3 ao § 1º da cláusula segunda pelo Convênio ICMS 25/01, efeitos de 01.05.01 a 31.12.02.
 
 3\. Produtos classificados nos códigos e posições relacionados na cláusula primeira, exceto aqueles de que tratam os itens anteriores desde que não tenham sido excluídos da incidência das contribuições previstas no inciso I do “*caput*” do art. 1° da Lei 10.147/2000, na forma do § 2° desse mesmo artigo.
 
-<table><tbody><tr><td rowspan="4"> <p>Estados de origem</p> </td> <td rowspan="4"> <p>Estados Destinatários</p> </td> <td colspan="2"> <p>Percentual de Agregação</p> </td> </tr><tr><td colspan="2"> <p>Alíquota Interna da UF</p> </td> </tr><tr><td colspan="2"> <p>Destino</p> </td> </tr><tr><td> <p>17%</p> </td> <td> <p>18%</p> </td> </tr><tr><td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>51,46%</p> </td> <td> <p>53,30%</p> </td> </tr><tr><td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>60,07%</p> </td> <td> <p>62,02%</p> </td> </tr><tr><td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>Sul e Sudeste, exceto Espírito Santo</p> </td> <td> <p>51,46%</p> </td> <td> <p>53,30%</p> </td> </tr><tr><td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>Norte, Nordeste, Centro-Oeste e Espírito Santo</p> </td> <td> <p>51,46%</p> </td> <td> <p>53,30%</p> </td> </tr><tr><td> <p>Operação interna</p> </td> <td> <p> </p> </td> <td> <p>42,85%</p> </td> <td> <p>42,85%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="4">Estados de origem</td><td rowspan="4">Estados Destinatários</td><td colspan="2">Percentual de Agregação</td></tr>
+<tr><td colspan="2">Alíquota Interna da UF</td></tr>
+<tr><td colspan="2">Destino</td></tr>
+<tr><td>17%</td><td>18%</td></tr>
+<tr><td>Sul e Sudeste, exceto Espírito Santo</td><td>Sul e Sudeste, exceto Espírito Santo</td><td>51,46%</td><td>53,30%</td></tr>
+<tr><td>Sul e Sudeste, exceto Espírito Santo</td><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>60,07%</td><td>62,02%</td></tr>
+<tr><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>Sul e Sudeste, exceto Espírito Santo</td><td>51,46%</td><td>53,30%</td></tr>
+<tr><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>Norte, Nordeste, Centro-Oeste e Espírito Santo</td><td>51,46%</td><td>53,30%</td></tr>
+<tr><td>Operação interna</td><td></td><td>42,85%</td><td>42,85%</td></tr>
+</table>
 
 Nova redação dada ao § 2º da cláusula segunda pelo Conv. ICMS 47/05, efeitos de 01.05.05 até a data da publicação da ratificação nacional do Conv. ICMS 37/14.
 
@@ -336,4 +455,36 @@ Acrescido o Anexo Único pelo Conv. ICMS 147/02, efeitos a partir de 01.01.03.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>CÓDIGO</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>Soros e vacinas, exceto para uso veterinário</p> </td> <td> <p>3002</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>Medicamentos, exceto para uso veterinário</p> </td> <td> <p>3003 e 3004</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao inciso III pelo Conv. ICMS 88/09, efeitos a partir de 01.11.09.</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, bem como para higiene ou limpeza.</p> </td> <td> <p>3005 e 5601</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o inciso III pelo Conv. ICMS 147/02, efeitos de 01.01.03 a 31.10.09.</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários</p> </td> <td> <p>3005</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>Mamadeiras de borracha vulcanizada, vidro e plástico</p> </td> <td> <p>4014.90.90</p> <p>7013.3</p> <p>39.24.10.00</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>Chupetas e bicos para mamadeiras e chupetas</p> </td> <td> <p>4014.90.90</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao inciso VI pelo Conv. ICMS 78/03, efeitos a partir de 15.10.03.</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>Absorventes higiênicos, de uso interno ou externo</p> </td> <td> <p>5601.10.00</p> <p>4818.40.</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o inciso VI pelo Conv. ICMS 147/02, efeitos de 01.01.03 a 14.10.03.</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>Absorventes higiênicos, de uso interno ou externo</p> </td> <td> <p>5601.10.00</p> <p>4018.40</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>Preservativos</p> </td> <td> <p>4014.10.00</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>Seringas</p> </td> <td> <p>9018.31</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>Agulhas para seringas</p> </td> <td> <p>9018.32.1</p> </td> </tr><tr><td> <p>X</p> </td> <td> <p>Pastas dentifrícias</p> </td> <td> <p>3306.10.00</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>Escovas dentifrícias</p> </td> <td> <p>9603.21.00</p> </td> </tr><tr><td> <p>XII</p> </td> <td> <p>Provitaminas e vitaminas</p> </td> <td> <p>2936</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao inciso XIII pelo Conv. ICMS 37/06, efeitos a partir de 12.07.06.</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>Contraceptivos (dispositivos intra-uterinos - DIU)</p> </td> <td> <p>3926.90.90</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao inciso XIII pelo Conv. ICMS 78/03, efeitos de 15.10.03 a 11.07.06.</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>Contraceptivos (dispositivos intra-uterinos - DIU)</p> </td> <td> <p>9018.90.9</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o inciso III pelo Conv. ICMS 147/02, efeitos de 01.01.03 a 14.10.03.</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>Contraceptivos (dispositivos intra-uterinos - DIU)</p> </td> <td> <p>9018.90.99</p> </td> </tr><tr><td> <p>XIV</p> </td> <td> <p>Fio dental / fita dental</p> </td> <td> <p>3306.20.00</p> </td> </tr><tr><td> <p>XV</p> </td> <td> <p>Preparação para higiene bucal e dentária</p> </td> <td> <p>3306.90.00</p> </td> </tr><tr><td> <p>XVI</p> </td> <td> <p>Fraldas descartáveis ou não</p> </td> <td> <p>4818.40.10</p> <p>5601.10.00</p> <p>6111</p> <p>6209</p> </td> </tr><tr><td> <p>XVII</p> </td> <td> <p>Preparações químicas contraceptivas à base de hormônios ou de espermicidas</p> </td> <td> <p>3006.60</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o inciso XVIII pelo Conv. ICMS 134/10, efeitos a partir de 01.12.10.</p> </td> </tr><tr><td> <p>XVIII</p> </td> <td> <p>Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente</p> </td> <td> <p>3006.30</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>DESCRIÇÃO</td><td>CÓDIGO</td></tr>
+<tr><td>I</td><td>Soros e vacinas, exceto para uso veterinário</td><td>3002</td></tr>
+<tr><td>II</td><td>Medicamentos, exceto para uso veterinário</td><td>3003 e 3004</td></tr>
+<tr><td colspan="3">Nova redação dada ao inciso III pelo Conv. ICMS 88/09, efeitos a partir de 01.11.09.</td></tr>
+<tr><td>III</td><td>Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, bem como para higiene ou limpeza.</td><td>3005 e 5601</td></tr>
+<tr><td colspan="3">Acrescido o inciso III pelo Conv. ICMS 147/02, efeitos de 01.01.03 a 31.10.09.</td></tr>
+<tr><td>III</td><td>Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários</td><td>3005</td></tr>
+<tr><td>IV</td><td>Mamadeiras de borracha vulcanizada, vidro e plástico</td><td>4014.90.90<br>7013.3<br>39.24.10.00</td></tr>
+<tr><td>V</td><td>Chupetas e bicos para mamadeiras e chupetas</td><td>4014.90.90</td></tr>
+<tr><td colspan="3">Nova redação dada ao inciso VI pelo Conv. ICMS 78/03, efeitos a partir de 15.10.03.</td></tr>
+<tr><td>VI</td><td>Absorventes higiênicos, de uso interno ou externo</td><td>5601.10.00<br>4818.40.</td></tr>
+<tr><td colspan="3">Acrescido o inciso VI pelo Conv. ICMS 147/02, efeitos de 01.01.03 a 14.10.03.</td></tr>
+<tr><td>VI</td><td>Absorventes higiênicos, de uso interno ou externo</td><td>5601.10.00<br>4018.40</td></tr>
+<tr><td>VII</td><td>Preservativos</td><td>4014.10.00</td></tr>
+<tr><td>VIII</td><td>Seringas</td><td>9018.31</td></tr>
+<tr><td>IX</td><td>Agulhas para seringas</td><td>9018.32.1</td></tr>
+<tr><td>X</td><td>Pastas dentifrícias</td><td>3306.10.00</td></tr>
+<tr><td>XI</td><td>Escovas dentifrícias</td><td>9603.21.00</td></tr>
+<tr><td>XII</td><td>Provitaminas e vitaminas</td><td>2936</td></tr>
+<tr><td colspan="3">Nova redação dada ao inciso XIII pelo Conv. ICMS 37/06, efeitos a partir de 12.07.06.</td></tr>
+<tr><td>XIII</td><td>Contraceptivos (dispositivos intra-uterinos - DIU)</td><td>3926.90.90</td></tr>
+<tr><td colspan="3">Redação anterior dada ao inciso XIII pelo Conv. ICMS 78/03, efeitos de 15.10.03 a 11.07.06.</td></tr>
+<tr><td>XIII</td><td>Contraceptivos (dispositivos intra-uterinos - DIU)</td><td>9018.90.9</td></tr>
+<tr><td colspan="3">Acrescido o inciso III pelo Conv. ICMS 147/02, efeitos de 01.01.03 a 14.10.03.</td></tr>
+<tr><td>XIII</td><td>Contraceptivos (dispositivos intra-uterinos - DIU)</td><td>9018.90.99</td></tr>
+<tr><td>XIV</td><td>Fio dental / fita dental</td><td>3306.20.00</td></tr>
+<tr><td>XV</td><td>Preparação para higiene bucal e dentária</td><td>3306.90.00</td></tr>
+<tr><td>XVI</td><td>Fraldas descartáveis ou não</td><td>4818.40.10<br>5601.10.00<br>6111<br>6209</td></tr>
+<tr><td>XVII</td><td>Preparações químicas contraceptivas à base de hormônios ou de espermicidas</td><td>3006.60</td></tr>
+<tr><td colspan="3">Acrescido o inciso XVIII pelo Conv. ICMS 134/10, efeitos a partir de 01.12.10.</td></tr>
+<tr><td>XVIII</td><td>Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente</td><td>3006.30</td></tr>
+</table>

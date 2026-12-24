@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66444/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66444/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66444"
-sha256_texto: "a06958201b51224e3a18a23bc3b2948db74c27080e49aa0baa1d391387c4c534"
+sha256_texto: "8630618cd2066da58bc275c3dcc8c4422fc9fed79365b1bb28baad0b7e1da901"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 66, de 15 de julho de 2015
@@ -25,7 +25,11 @@ O Inspetor Chefe da Receita Federal do Brasil no Estado do Rio de Janeiro, no us
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARTUR  			DA SILVA BARBOSA</p>  		</td>  		<td>  			<p>125.467.197-85</p>  		</td>  		<td>  			<p>10074.720354/2015-59</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSE  			VILAS BOAS DOS SANTOS GUIMARÃES</p>  		</td>  		<td>  			<p>032.596.717-22</p>  		</td>  		<td>  			<p>10074.720294/2015-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RENATO  			ASSUMPÇÃO DE ASSIS</p>  		</td>  		<td>  			<p>022.043.467-05</p>  		</td>  		<td>  			<p>10074.720277/2015-37</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ARTUR DA SILVA BARBOSA | 125.467.197-85 | 10074.720354/2015-59 |
+| JOSE VILAS BOAS DOS SANTOS GUIMARÃES | 032.596.717-22 | 10074.720294/2015-74 |
+| RENATO ASSUMPÇÃO DE ASSIS | 022.043.467-05 | 10074.720277/2015-37 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

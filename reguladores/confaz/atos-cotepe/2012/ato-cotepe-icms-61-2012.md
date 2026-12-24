@@ -115,31 +115,69 @@ BLOCO 0 - Abertura do arquivo
 
 Abertura do arquivo e identificação do contribuinte
 
-<table><tbody><tr><td> <p>Bloco</p> </td> <td> <p>Descrição</p> </td> <td> <p>Registro</p> </td> <td> <p>Nível</p> </td> <td> <p>Obrigatoriedade</p> </td> <td> <p>Ocorrência</p> </td> </tr><tr><td> <p>0</p> </td> <td> <p>Registro 0000: abertura de arquivo digital e identificação do Contribuinte</p> </td> <td> <p>0000</p> </td> <td> <p>0</p> </td> <td> <p>Sim</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>0</p> </td> <td> <p>Registro 0001: abertura do Bloco 0</p> </td> <td> <p>0001</p> </td> <td> <p>1</p> </td> <td> <p>Sim</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>0</p> </td> <td> <p>Registro 0010: Dados cadastrais do Contribuinte</p> </td> <td> <p>0010</p> </td> <td> <p>2</p> </td> <td> <p>Sim</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>0</p> </td> <td> <p>Registro 0990: encerramento do Bloco 0</p> </td> <td> <p>0990</p> </td> <td> <p>1</p> </td> <td> <p>Sim</p> </td> <td> <p>1</p> </td> </tr></tbody></table>
+| Bloco | Descrição | Registro | Nível | Obrigatoriedade | Ocorrência |
+| --- | --- | --- | --- | --- | --- |
+| 0 | Registro 0000: abertura de arquivo digital e identificação do Contribuinte | 0000 | 0 | Sim | 1 |
+| 0 | Registro 0001: abertura do Bloco 0 | 0001 | 1 | Sim | 1 |
+| 0 | Registro 0010: Dados cadastrais do Contribuinte | 0010 | 2 | Sim | 1 |
+| 0 | Registro 0990: encerramento do Bloco 0 | 0990 | 1 | Sim | 1 |
 
 Registro 0000 - Identificação do contribuinte
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Posição</p> <p>PIPE</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Preenchido<br> pelo usuário/sistema</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>TIPO_REGISTRO</p> </td> <td> <p>Identifica o tipo de registro ‘0000’</p> </td> <td> <p>1</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>CNPJ_CONTRIBUINTE</p> </td> <td> <p>CNPJ do estabelecimento</p> </td> <td> <p>2</p> </td> <td> <p>C</p> </td> <td> <p>14</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>NOME_CONTRIBUINTE</p> </td> <td> <p>Nome (Fantasia) ou Razão Social do Contribuinte</p> </td> <td> <p>3</p> </td> <td> <p>C</p> </td> <td> <p>255</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>VERSAO_LEIAUTE</p> </td> <td> <p>Versão de leiaute do arquivo</p> </td> <td> <p>Pipe4, aplicado somente no retorno“S”</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>HASH_CODE</p> </td> <td> <p>HashCode do arquivo transmitido</p> </td> <td> <p>5</p> </td> <td> <p>C</p> </td> <td> <p>47</p> </td> <td> <p>-</p> </td> <td> <p>S</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>DT_RECEPCAO_ARQUIVO</p> </td> <td> <p>Data em que o arquivo foi aceito</p> </td> <td> <p>6</p> </td> <td> <p>D</p> </td> <td> <p>20</p> </td> <td> <p>-</p> </td> <td> <p>S</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>COD_RECEPCAO_ARQUIVO</p> </td> <td> <p>Código de recepção do arquivo</p> </td> <td> <p>7</p> </td> <td> <p>C</p> </td> <td> <p>36</p> </td> <td> <p>-</p> </td> <td> <p>S</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>DT_VALIDACAO_ARQUIVO</p> </td> <td> <p>Data que o arquivo foi validado</p> </td> <td> <p>8</p> </td> <td> <p>D</p> </td> <td> <p>20</p> </td> <td> <p>-</p> </td> <td> <p>S</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>IN_VALIDACAO_ARQUIVO</p> </td> <td> <p>Indicador de validação do arquivo</p> </td> <td> <p>-</p> </td> <td> <p>C</p> </td> <td> <p>20</p> </td> <td> <p>-</p> </td> <td> <p>S</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Posição<br>PIPE | Tipo | Tam | Dec | Preenchido<br>pelo usuário/sistema |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | TIPO\_REGISTRO | Identifica o tipo de registro ‘0000’ | 1 | C | 4 | - | U |
+| 2 | CNPJ\_CONTRIBUINTE | CNPJ do estabelecimento | 2 | C | 14 | - | U |
+| 3 | NOME\_CONTRIBUINTE | Nome (Fantasia) ou Razão Social do Contribuinte | 3 | C | 255 | - | U |
+| 4 | VERSAO\_LEIAUTE | Versão de leiaute do arquivo | Pipe4, aplicado somente no retorno“S” | C | 4 | - | U |
+| 5 | HASH\_CODE | HashCode do arquivo transmitido | 5 | C | 47 | - | S |
+| 6 | DT\_RECEPCAO\_ARQUIVO | Data em que o arquivo foi aceito | 6 | D | 20 | - | S |
+| 7 | COD\_RECEPCAO\_ARQUIVO | Código de recepção do arquivo | 7 | C | 36 | - | S |
+| 8 | DT\_VALIDACAO\_ARQUIVO | Data que o arquivo foi validado | 8 | D | 20 | - | S |
+| 9 | IN\_VALIDACAO\_ARQUIVO | Indicador de validação do arquivo | - | C | 20 | - | S |
 
 Registro 0001 – Identificação do inicio do Bloco
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Posição</p> <p>PIPE</p> </td> <td> <p>Tipo</p> </td> <td> <p>TAM</p> </td> <td> <p>Dec</p> </td> <td> <p>Preenchido<br> pelo usuário/sistema</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>TIPO_REGISTRO “0001”</p> </td> <td> <p>Identifica o tipo de registro ‘0001’</p> </td> <td> <p>1</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>TEXTO_PADRAO_UTF8</p> </td> <td> <p>Texto padrão em caracteres UTF-8. Ver linha abaixo.</p> </td> <td> <p>-</p> </td> <td> <p>C</p> </td> <td> <p>150</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td colspan="8"> <p>  Texto em caracteres UTF-8: (dígrafo BR)'ção',(dígrafo espanhol-nhe)'ñ',(trema)'Ü',(ordinais)'ªº',(ligamento s+z alemão)'ß'.</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Campo</td><td>Descrição</td><td>Posição<br>PIPE</td><td>Tipo</td><td>TAM</td><td>Dec</td><td>Preenchido<br>pelo usuário/sistema</td></tr>
+<tr><td>1</td><td>TIPO_REGISTRO “0001”</td><td>Identifica o tipo de registro ‘0001’</td><td>1</td><td>C</td><td>4</td><td>-</td><td>U</td></tr>
+<tr><td>2</td><td>TEXTO_PADRAO_UTF8</td><td>Texto padrão em caracteres UTF-8. Ver linha abaixo.</td><td>-</td><td>C</td><td>150</td><td>-</td><td>U</td></tr>
+<tr><td colspan="8">Texto em caracteres UTF-8: (dígrafo BR)'ção',(dígrafo espanhol-nhe)'ñ',(trema)'Ü',(ordinais)'ªº',(ligamento s+z alemão)'ß'.</td></tr>
+</table>
 
 Registro 0010 – Informações do estabelecimento/Contribuinte informante
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Posição</p> <p>PIPE</p> </td> <td> <p>Tipo</p> </td> <td> <p>TAM</p> </td> <td> <p>Dec</p> </td> <td> <p>Preenchido<br> pelo usuário/sistema</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>TIPO_REGISTRO “0010”</p> </td> <td> <p>Identifica o tipo de registro ‘0010’</p> </td> <td> <p>1</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>CNPJ_CONTRIBUINTE</p> </td> <td> <p>CNPJ do contribuinte</p> </td> <td> <p>2</p> </td> <td> <p>C</p> </td> <td> <p>14</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>NOME_RAZAO_SOCIAL</p> </td> <td> <p>Razão Social do Contribuinte</p> </td> <td> <p>3</p> </td> <td> <p>C</p> </td> <td> <p>255</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>INSCRIÇÃO_ESTADUAL</p> </td> <td> <p>Inscrição Estadual</p> </td> <td> <p>4</p> </td> <td> <p>C</p> </td> <td> <p>20</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>ENDEREÇO_ESTABELECIMENTO</p> </td> <td> <p>Endereço do Estabelecimento</p> </td> <td> <p>5</p> </td> <td> <p>C</p> </td> <td> <p>255</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>CEP</p> </td> <td> <p>CEP do Estabelecimento</p> </td> <td> <p>6</p> </td> <td> <p>N</p> </td> <td> <p>8</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>Município do Estabelecimento</p> </td> <td> <p>7</p> </td> <td> <p>C</p> </td> <td> <p>255</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>UF</p> </td> <td> <p>Unidade da Federação</p> </td> <td> <p>-</p> </td> <td> <p>C</p> </td> <td> <p>2</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Posição<br>PIPE | Tipo | TAM | Dec | Preenchido<br>pelo usuário/sistema |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | TIPO\_REGISTRO “0010” | Identifica o tipo de registro ‘0010’ | 1 | C | 4 | - | U |
+| 2 | CNPJ\_CONTRIBUINTE | CNPJ do contribuinte | 2 | C | 14 | - | U |
+| 3 | NOME\_RAZAO\_SOCIAL | Razão Social do Contribuinte | 3 | C | 255 | - | U |
+| 4 | INSCRIÇÃO\_ESTADUAL | Inscrição Estadual | 4 | C | 20 | - | U |
+| 5 | ENDEREÇO\_ESTABELECIMENTO | Endereço do Estabelecimento | 5 | C | 255 | - | U |
+| 6 | CEP | CEP do Estabelecimento | 6 | N | 8 | - | U |
+| 7 | MUNICÍPIO | Município do Estabelecimento | 7 | C | 255 | - | U |
+| 8 | UF | Unidade da Federação | - | C | 2 | - | U |
 
 Registro 0990 – Finalização do Bloco 0
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Posição</p> <p>PIPE</p> </td> <td> <p>Tipo</p> </td> <td> <p>TAM</p> </td> <td> <p>Dec</p> </td> <td> <p>Preenchido<br> pelo usuário/sistema</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>TIPO_REGISTRO “0990”</p> </td> <td> <p>Carrega o campo “0990”</p> </td> <td> <p>1</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>QUANTIDADE_LINHAS</p> </td> <td> <p>Quantidades de linha do bloco 0</p> </td> <td> <p>-</p> </td> <td> <p>N</p> </td> <td> <p>2</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Posição<br>PIPE | Tipo | TAM | Dec | Preenchido<br>pelo usuário/sistema |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | TIPO\_REGISTRO “0990” | Carrega o campo “0990” | 1 | C | 4 | - | U |
+| 2 | QUANTIDADE\_LINHAS | Quantidades de linha do bloco 0 | - | N | 2 | - | U |
 
 BLOCO 5 – Dados da Mercadoria
 
-<table><tbody><tr><td> <p>Bloco</p> </td> <td> <p>Descrição</p> </td> <td> <p>Registro</p> </td> <td> <p>Nível</p> </td> <td> <p>Obrigatoriedade</p> </td> <td> <p>Ocorrência</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Registro 5001: abertura do Bloco 5</p> <p> </p> </td> <td> <p>5001</p> </td> <td> <p>1</p> </td> <td> <p>Sim</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Registros 5010 a 5020: detalhamento das mercadorias</p> </td> <td> <p>5010 a 5020</p> </td> <td> <p>2</p> </td> <td> <p>Sim</p> </td> <td> <p>Vários</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Registro 5990: encerramento do Bloco 5</p> </td> <td> <p>5990</p> </td> <td> <p>1</p> </td> <td> <p>Sim</p> </td> <td> <p>1</p> </td> </tr></tbody></table>
+| Bloco | Descrição | Registro | Nível | Obrigatoriedade | Ocorrência |
+| --- | --- | --- | --- | --- | --- |
+| 5 | Registro 5001: abertura do Bloco 5 | 5001 | 1 | Sim | 1 |
+| 5 | Registros 5010 a 5020: detalhamento das mercadorias | 5010 a 5020 | 2 | Sim | Vários |
+| 5 | Registro 5990: encerramento do Bloco 5 | 5990 | 1 | Sim | 1 |
 
 Registro 5001 – Inicio do bloco de produtos e mercadorias.
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Posição</p> <p>PIPE</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Preenchido<br> pelo usuário/sistema</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>TIPO_REGISTRO “5001”</p> </td> <td> <p>Campo fixo “5001”</p> </td> <td> <p>-</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Posição<br>PIPE | Tipo | Tam | Dec | Preenchido<br>pelo usuário/sistema |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | TIPO\_REGISTRO “5001” | Campo fixo “5001” | - | C | 4 | - | U |
 
 Registro Tipo 5010: registro reservado para utilização futura
 
@@ -147,38 +185,74 @@ Registro Tipo 5020
 
 Informações dos Produtos/Mercadorias
 
-<table><tbody><tr><td> <p>Descrição</p> </td> <td> <p>Registro</p> </td> <td> <p>Nível</p> </td> <td> <p>Obrigatoriedade</p> </td> <td> <p>Ocorrência</p> </td> </tr><tr><td> <p>Registro 5020: abertura dos registros de mercadoria</p> </td> <td> <p>5020</p> </td> <td> <p>2</p> </td> <td> <p>Sim</p> </td> <td> <p>Vários</p> </td> </tr></tbody></table>
+| Descrição | Registro | Nível | Obrigatoriedade | Ocorrência |
+| --- | --- | --- | --- | --- |
+| Registro 5020: abertura dos registros de mercadoria | 5020 | 2 | Sim | Vários |
 
 Dados de Registro
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Posição</p> <p>PIPE</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Preenchido<br> pelo usuário/sistema</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>TIPO_REGISTRO “5020”</p> </td> <td> <p>Registro 5020: abertura dos registros referentes amercadoria</p> </td> <td> <p>1</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>NOME_MERCADORIA</p> </td> <td> <p>Descrição da mercadoria</p> </td> <td> <p>2</p> </td> <td> <p>C</p> </td> <td> <p>255</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>CODIGO_NCM</p> </td> <td> <p>Código baseado na tabela da Nomenclatura Comum do MERCOSUL</p> </td> <td> <p>3</p> </td> <td> <p>N</p> </td> <td> <p>8</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>CODIGO_MERCADORIA</p> </td> <td> <p>Código interno que identifica a mercadoria no estabelecimento</p> </td> <td> <p>4</p> </td> <td> <p>C</p> </td> <td> <p>50</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>CODIGO_GTIN</p> </td> <td> <p>Código Global Trade ItemNumber, sehouver</p> </td> <td> <p>5</p> </td> <td> <p>N</p> </td> <td> <p>14</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>UNIDADE_MERCADORIA</p> </td> <td> <p>Unidade a que se refere o valor de saída da mercadoria</p> </td> <td> <p>6</p> </td> <td> <p>C</p> </td> <td> <p>6</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>VALOR_SAIDA_MERCADORIA_INTERESTADUAL</p> </td> <td> <p>Valor de saída (comercialização) da mercadoria</p> </td> <td> <p>7</p> </td> <td> <p>N</p> </td> <td> <p>15</p> </td> <td> <p>2</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>VALOR_PARCELA_IMPORTADA_EXTERIOR</p> </td> <td> <p>Valor da parcela importada do exterior</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>15</p> </td> <td> <p>2</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>CONTEUDO_IMPORTACAO_CI</p> </td> <td> <p>Coeficiente (percentual) do conteúdo de importação informado pelo contribuinte</p> </td> <td> <p>Pipe9, aplicado somente no retorno“S"</p> </td> <td> <p>N</p> </td> <td> <p>6</p> </td> <td> <p>2</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>CODIGO_FCI</p> </td> <td> <p>Código da Ficha de Conteúdo de Importação – FCI</p> </td> <td> <p>10</p> </td> <td> <p>C</p> </td> <td> <p>36</p> </td> <td> <p>-</p> </td> <td> <p>S</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>IN_VALIDACAO_FICHA</p> </td> <td> <p>Indicador de validação da ficha</p> </td> <td> <p>-</p> </td> <td> <p>C</p> </td> <td> <p>20</p> </td> <td> <p>-</p> </td> <td> <p>S</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Posição<br>PIPE | Tipo | Tam | Dec | Preenchido<br>pelo usuário/sistema |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | TIPO\_REGISTRO “5020” | Registro 5020: abertura dos registros referentes amercadoria | 1 | C | 4 | - | U |
+| 2 | NOME\_MERCADORIA | Descrição da mercadoria | 2 | C | 255 | - | U |
+| 3 | CODIGO\_NCM | Código baseado na tabela da Nomenclatura Comum do MERCOSUL | 3 | N | 8 | - | U |
+| 4 | CODIGO\_MERCADORIA | Código interno que identifica a mercadoria no estabelecimento | 4 | C | 50 | - | U |
+| 5 | CODIGO\_GTIN | Código Global Trade ItemNumber, sehouver | 5 | N | 14 | - | U |
+| 6 | UNIDADE\_MERCADORIA | Unidade a que se refere o valor de saída da mercadoria | 6 | C | 6 | - | U |
+| 7 | VALOR\_SAIDA\_MERCADORIA\_INTERESTADUAL | Valor de saída (comercialização) da mercadoria | 7 | N | 15 | 2 | U |
+| 8 | VALOR\_PARCELA\_IMPORTADA\_EXTERIOR | Valor da parcela importada do exterior | 8 | N | 15 | 2 | U |
+| 9 | CONTEUDO\_IMPORTACAO\_CI | Coeficiente (percentual) do conteúdo de importação informado pelo contribuinte | Pipe9, aplicado somente no retorno“S" | N | 6 | 2 | U |
+| 10 | CODIGO\_FCI | Código da Ficha de Conteúdo de Importação – FCI | 10 | C | 36 | - | S |
+| 11 | IN\_VALIDACAO\_FICHA | Indicador de validação da ficha | - | C | 20 | - | S |
 
 Registro Tipo 5990 – FINALIZAÇÃO DO BLOCO 5
 
-<table><tbody><tr><td> <p>Descrição</p> </td> <td> <p>Registro</p> </td> <td> <p>Nível</p> </td> <td> <p>Obrigatoriedade</p> </td> <td> <p>Ocorrência</p> </td> </tr><tr><td> <p>Registro 5990</p> </td> <td> <p>5990</p> </td> <td> <p>2</p> </td> <td> <p>Sim</p> </td> <td> <p>1</p> </td> </tr></tbody></table>
+| Descrição | Registro | Nível | Obrigatoriedade | Ocorrência |
+| --- | --- | --- | --- | --- |
+| Registro 5990 | 5990 | 2 | Sim | 1 |
 
 Dados de Registro 5990
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Posição</p> <p>PIPE</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Preenchido<br> pelo usuário/sistema</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>TIPO_REGISTRO “5990”</p> </td> <td> <p>Campo fixo “5990”</p> </td> <td> <p>1</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>QUANTIDADE_LINHAS</p> </td> <td> <p>Quantidades de linha do bloco 5</p> </td> <td> <p>-</p> </td> <td> <p>N</p> </td> <td> <p>6</p> </td> <td> <p>-</p> </td> <td> <p>            U</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Posição<br>PIPE | Tipo | Tam | Dec | Preenchido<br>pelo usuário/sistema |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | TIPO\_REGISTRO “5990” | Campo fixo “5990” | 1 | C | 4 | - | U |
+| 2 | QUANTIDADE\_LINHAS | Quantidades de linha do bloco 5 | - | N | 6 | - | U |
 
 *BLOCO 9 – Totalização de Registros*
 
-<table><tbody><tr><td> <p>Bloco</p> </td> <td> <p>Descrição</p> </td> <td> <p>Registro</p> </td> <td> <p>Nível</p> </td> <td> <p>Obrigatoriedade</p> </td> <td> <p>Ocorrência</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Registro 9001: abertura do Bloco 9</p> <p> </p> </td> <td> <p>9001</p> </td> <td> <p>1</p> </td> <td> <p>Sim</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Registros 9900: totalizadores de registros anteriores</p> </td> <td> <p>9900</p> </td> <td> <p>2</p> </td> <td> <p>Sim</p> </td> <td> <p>Vários</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Registro 9990: encerramento do Bloco 9</p> </td> <td> <p>9990</p> </td> <td> <p>1</p> </td> <td> <p>Sim</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Registro 9999: encerramento do arquivo</p> </td> <td> <p>9999</p> </td> <td> <p>0</p> </td> <td> <p>Sim</p> </td> <td> <p>1</p> </td> </tr></tbody></table>
+| Bloco | Descrição | Registro | Nível | Obrigatoriedade | Ocorrência |
+| --- | --- | --- | --- | --- | --- |
+| 9 | Registro 9001: abertura do Bloco 9 | 9001 | 1 | Sim | 1 |
+| 9 | Registros 9900: totalizadores de registros anteriores | 9900 | 2 | Sim | Vários |
+| 9 | Registro 9990: encerramento do Bloco 9 | 9990 | 1 | Sim | 1 |
+| 9 | Registro 9999: encerramento do arquivo | 9999 | 0 | Sim | 1 |
 
 Registro 9001 – Identificação do inicio do Bloco
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Posição</p> <p>PIPE</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Preenchido<br> pelo usuário/sistema</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>TIPO_REGISTRO “9001”</p> </td> <td> <p>Texto fixo contendo “9001”</p> </td> <td> <p>-</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Posição<br>PIPE | Tipo | Tam | Dec | Preenchido<br>pelo usuário/sistema |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | TIPO\_REGISTRO “9001” | Texto fixo contendo “9001” | - | C | 4 | - | U |
 
 Registro Tipo 9900 - Bloco 9
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Posição</p> <p>PIPE</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Preenchido<br> pelo usuário/sistema</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>TIPO_REGISTRO “9900”</p> </td> <td> <p>Texto fixo contendo “9900”</p> </td> <td> <p>1</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>2</p> <p> </p> </td> <td> <p>TIPO_REGISTRO_SER_TOTALIZADO</p> </td> <td> <p>Tipo do registro a ser totalizado</p> </td> <td> <p>2</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>QUANTIDADE_LINHAS_REGISTRO_ANTERIOR</p> </td> <td> <p>Quantidade de registros totalizados do campo anterior</p> </td> <td> <p>-</p> </td> <td> <p>N</p> </td> <td> <p>8</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Posição<br>PIPE | Tipo | Tam | Dec | Preenchido<br>pelo usuário/sistema |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | TIPO\_REGISTRO “9900” | Texto fixo contendo “9900” | 1 | C | 4 | - | U |
+| 2 | TIPO\_REGISTRO\_SER\_TOTALIZADO | Tipo do registro a ser totalizado | 2 | C | 4 | - | U |
+| 3 | QUANTIDADE\_LINHAS\_REGISTRO\_ANTERIOR | Quantidade de registros totalizados do campo anterior | - | N | 8 | - | U |
 
 REGISTRO 9990: ENCERRAMENTO DO BLOCO 9
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Posição</p> <p>PIPE</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Preenchido<br> pelo usuário/sistema</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>TIPO_REGISTRO “9990”</p> </td> <td> <p>Texto fixo contendo “9990”</p> </td> <td> <p>1</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>QUANTIDADE_LINHAS_BLOCO9</p> </td> <td> <p>Quantidade total de linhas do Bloco 9</p> </td> <td> <p>-</p> </td> <td> <p>N</p> </td> <td> <p>2</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Posição<br>PIPE | Tipo | Tam | Dec | Preenchido<br>pelo usuário/sistema |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | TIPO\_REGISTRO “9990” | Texto fixo contendo “9990” | 1 | C | 4 | - | U |
+| 02 | QUANTIDADE\_LINHAS\_BLOCO9 | Quantidade total de linhas do Bloco 9 | - | N | 2 | - | U |
 
 REGISTRO 9999: ENCERRAMENTO DO ARQUIVO DIGITAL
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Posição</p> <p>PIPE</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Preenchido<br> pelo usuário/sistema</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>TIPO_REGISTRO “9999”</p> </td> <td> <p>Texto fixo contendo “9999”</p> </td> <td> <p>1</p> </td> <td> <p>C</p> </td> <td> <p>4</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>QUANTIDADE_LINHAS_ARQUIVO</p> </td> <td> <p>Quantidade total de linhas do arquivo digital</p> </td> <td> <p>-</p> </td> <td> <p>N</p> </td> <td> <p>8</p> </td> <td> <p>-</p> </td> <td> <p>U</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Posição<br>PIPE | Tipo | Tam | Dec | Preenchido<br>pelo usuário/sistema |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | TIPO\_REGISTRO “9999” | Texto fixo contendo “9999” | 1 | C | 4 | - | U |
+| 02 | QUANTIDADE\_LINHAS\_ARQUIVO | Quantidade total de linhas do arquivo digital | - | N | 8 | - | U |
 
 EXEMPLO DE ARQUIVO DIGITAL

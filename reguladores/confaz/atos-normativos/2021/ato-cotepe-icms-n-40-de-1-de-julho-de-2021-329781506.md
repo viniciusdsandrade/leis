@@ -29,7 +29,12 @@ CONSIDERANDO as solicitações encaminhadas pela Secretaria de Fazenda do Estado
 
 **Art. 1º** Os itens 587 e 588 ficam incluídos no Anexo Único do Ato COTEPE/ICMS nº 67, de 03 de dezembro de 2019, no campo referente ao Estado de São Paulo, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>587.</p></td>      <td rowspan="1" colspan="1"><p>ICON G TÁXI AÉREO LTDA.</p><p>CNPJ: 00.278.017/0001-05</p><p>IE: 114.954.313.113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>588.</p></td>      <td rowspan="1" colspan="1"><p>MISTRAL COMÉRCIO E SERVIÇOS AERONÁUTICOS LTDA</p><p>CNPJ: 15.432.410/0001-89</p><p>IE: 600.190.817.119</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>587.</td><td>ICON G TÁXI AÉREO LTDA.<br>CNPJ: 00.278.017/0001-05<br>IE: 114.954.313.113</td></tr>
+<tr><td>588.</td><td>MISTRAL COMÉRCIO E SERVIÇOS AERONÁUTICOS LTDA<br>CNPJ: 15.432.410/0001-89<br>IE: 600.190.817.119</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

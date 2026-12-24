@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Estado do Amazonas na Proposta SA
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Terapia Intensiva - UTI Adulto Tipo II, do estabelecimento de saúde descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>AM</p></td><td><p>130000</p></td><td><p>MANAUS</p></td><td><p>HOSPITAL E PRONTO SOCORRO DELPHINA RINALDI ABDEL AZIZ</p></td><td><p>7564546</p></td><td><p>ESTADUAL</p></td><td><p>100401</p></td><td><p>TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>10</p></td><td><p>30</p></td><td><p>R$ 1.397.862,40</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 130000 | MANAUS | HOSPITAL E PRONTO SOCORRO DELPHINA RINALDI ABDEL AZIZ | 7564546 | ESTADUAL | 100401 | TIPO II | 26.01 - UTI II ADULTO | 10 | 30 | R$ 1.397.862,40 |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação de técnicos da Secretaria de Atenção Especializada à Saúde (SAES/MS), e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

@@ -29,4 +29,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>PROCESSO</p> 			</td> 			<td> 			<p>NOME</p> 			</td> 			<td> 			<p>RMS</p> 			</td> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25000.128304/2016-37</p> 			</td> 			<td> 			<p>HECTOR BELL SANTOS</p> 			</td> 			<td> 			<p>3101263</p> 			</td> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>SÃO JOSÉ DA BARRA/MG</p> 			</td> 		</tr> 	</tbody> </table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.128304/2016-37 | HECTOR BELL SANTOS | 3101263 | MG | SÃO JOSÉ DA BARRA/MG |

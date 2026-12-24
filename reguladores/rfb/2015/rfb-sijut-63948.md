@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63948/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63948/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63948"
-sha256_texto: "bacd723876eaabd993b06aa25f78f72f6b0f2f3a8f17ff710b7810eed24ccdf8"
+sha256_texto: "d1d0da7646c4b65e9cff16346dcb10646f4f7adffa9f92ce6ecd7f57b3cc3f0a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 44, de 8 de maio de 2015
@@ -25,7 +25,17 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA 
 
 Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações posteriores, nos exatos termos da Portaria nº 372, de 24 de outubro de 2014, do Ministério dos Transportes , publicada no D.O.U de 27 de outubro de 2014
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			TUCUMANN ENGENHARIA E EMPREENDIMENTOS LTDA  participante do  			CONSORCIO  CONSTRUTOR NOVA 323, CNPJ 21.212.814/0001-60</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			: 81.750.697/0001-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:   			51.227.34834/74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOME  			DO PROJETO: Projeto área de infraestrutura de transporte  			rodoviário conforme  descrito na Portaria 372, de 24  			de outubro de 2014, de titularidade da empresa CONCESSIONÁRIO  			ROTA DAS FRONTEIRAS S/A.  CNPJ 20.438.642/0001-84,   			habilitada pelo Ato Declaratório Executivo da Delegacia da  			Receita Federal do Brasil em Maringá nº 1, de 14 de  			Jameiro  de 2015,publicado no DOU de 15 de Janeiro de 2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: 26/09/2014 a 26/03/2019   			conforme contrato   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA : Transportes   			</p>  		</td>  	</tr>  </table>
+EMPRESA: TUCUMANN ENGENHARIA E EMPREENDIMENTOS LTDA participante do CONSORCIO CONSTRUTOR NOVA 323, CNPJ 21.212.814/0001-60
+
+CNPJ : 81.750.697/0001-10
+
+CEI: 51.227.34834/74
+
+NOME DO PROJETO: Projeto área de infraestrutura de transporte rodoviário conforme descrito na Portaria 372, de 24 de outubro de 2014, de titularidade da empresa CONCESSIONÁRIO ROTA DAS FRONTEIRAS S/A. CNPJ 20.438.642/0001-84, habilitada pelo Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil em Maringá nº 1, de 14 de Jameiro de 2015,publicado no DOU de 15 de Janeiro de 2015
+
+PRAZO ESTIMADO DE EXECUÇÃO: 26/09/2014 a 26/03/2019 conforme contrato
+
+SETOR DE INFRAESTRUTURA : Transportes
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

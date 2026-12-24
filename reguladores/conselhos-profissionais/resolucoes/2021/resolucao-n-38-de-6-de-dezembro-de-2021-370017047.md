@@ -23,7 +23,12 @@ O CONSELHO FEDERAL DOS TÉCNICOS AGRÍCOLAS (CFTA), no uso das atribuições que
 
 CFTA - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Discriminação</strong></p></td>      <td rowspan="1" colspan="1"><p>Receita</p></td>      <td rowspan="1" colspan="1"><p>Despesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 18.855.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.263.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESERVA DE CONTINGÊNCIA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 1.592.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.055.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.055.000,00</p></td>     </tr>    </tbody>   </table>
+| **Discriminação** | Receita | Despesa |
+| --- | --- | --- |
+| CORRENTE | R$ 18.855.000,00 | R$ 17.263.000,00 |
+| CAPITAL | R$ 10.200.000,00 | R$ 10.200.000,00 |
+| RESERVA DE CONTINGÊNCIA |  | R$ 1.592.000,00 |
+| TOTAL | R$ 29.055.000,00 | R$ 29.055.000,00 |
 
 Mário Limberger
 

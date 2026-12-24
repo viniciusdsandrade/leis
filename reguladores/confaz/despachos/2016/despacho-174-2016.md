@@ -27,10 +27,17 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>JL INFORMÁTICA LTDA</p> </td> <td> <p> </p> <p>71.248.934/0001-95</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1362016, nome: Sistema Frente de Caixa, versão: 6.5, código MD5:</p> <p>019DEA81CE63DC0C38889CE41D047355</p> <p>* PDV</p> </td> </tr><tr><td> <p> </p> <p>LOGUS RETAIL LTDA</p> </td> <td> <p> </p> <p>61.703.104/0001-57</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1722016, nome: Sperto PDV, versão: 4.0.0.30, código MD5:</p> <p>22871243267EADC74DBD5C6F0AAB916D *SPERTOPDV-BIN-PAF</p> </td> </tr><tr><td> <p> </p> <p>LOGUS RETAIL LTDA</p> </td> <td> <p> </p> <p>61.703.104/0001-57</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1732016, nome: SPERTO PDV, versão: 4.0.0.30, código MD5:</p> <p>744096651F5F896E66AB85AE02650B19 *SPERTOPDV-BIN-PAF</p> </td> </tr><tr><td> <p> </p> <p>MORE TECH SISTEMAS LTDA.</p> </td> <td> <p> </p> <p>09.252.226/0001-54</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1662016, nome: HRPDV, versão: 3.5, código MD5:</p> <p>711D5A141E3FBD236211ACA3B3666ADF *HRPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JL INFORMÁTICA LTDA | 71.248.934/0001-95 | Laudo de Análise Funcional PAF-ECF número: POL1362016, nome: Sistema Frente de Caixa, versão: 6.5, código MD5:<br>019DEA81CE63DC0C38889CE41D047355<br>\* PDV |
+| LOGUS RETAIL LTDA | 61.703.104/0001-57 | Laudo de Análise Funcional PAF-ECF número: POL1722016, nome: Sperto PDV, versão: 4.0.0.30, código MD5:<br>22871243267EADC74DBD5C6F0AAB916D \*SPERTOPDV-BIN-PAF |
+| LOGUS RETAIL LTDA | 61.703.104/0001-57 | Laudo de Análise Funcional PAF-ECF número: POL1732016, nome: SPERTO PDV, versão: 4.0.0.30, código MD5:<br>744096651F5F896E66AB85AE02650B19 \*SPERTOPDV-BIN-PAF |
+| MORE TECH SISTEMAS LTDA. | 09.252.226/0001-54 | Laudo de Análise Funcional PAF-ECF número: POL1662016, nome: HRPDV, versão: 3.5, código MD5:<br>711D5A141E3FBD236211ACA3B3666ADF \*HRPDV |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>DIMED S/A DISTRIBUIDORA DE MEDICAMENTOS</p> <p> </p> </td> <td> <p> </p> <p>92.665.611/0001-77</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0232016, nome: PHARMAX, versão: 4.1.16.4, código MD5:</p> <p>d30e854c8eaf8cdba8d47ff3bce4a608</p> <p>*PharmaX</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DIMED S/A DISTRIBUIDORA DE MEDICAMENTOS | 92.665.611/0001-77 | Laudo de Análise Funcional PAF-ECF número: PRS0232016, nome: PHARMAX, versão: 4.1.16.4, código MD5:<br>d30e854c8eaf8cdba8d47ff3bce4a608<br>\*PharmaX |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

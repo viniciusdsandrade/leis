@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70489/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70489/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70489"
-sha256_texto: "919858e7ce6384c37be830c4d0bb2d119746b466d4fba50be5ad998bf56cd58f"
+sha256_texto: "7478c4d145193fb8ddfdfe13380aa1a2a3e853358098e05ee407dbec99d3f620"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 543, de 17 de dezembro de 2015
@@ -27,7 +27,9 @@ Art. 1~~º~~ - PROMOVER A BAIXA DE OFÍCIO da inscrição no Cadastro Nacional d
 
 .
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>PROCESSO  					ADMINISTRATIVO</p>  				</td>  				<td>  					<p>INSCRIÇÃO  					CNPJ</p>  				</td>  				<td>  					<p>NOME  					EMPRESARIAL</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>10010.023452/0715-21</p>  				</td>  				<td>  					<p>04.448.805/0001-53</p>  				</td>  				<td>  					<p>COLCHÕES  					MARCEL LTDA - ME</p>  				</td>  			</tr>  		</table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10010.023452/0715-21 | 04.448.805/0001-53 | COLCHÕES MARCEL LTDA - ME |
 
 A presente baixa de ofício baseia-se em informação do órgão de registro competente, Junta Comercial do Estado do Rio de Janeiro, no qual as sociedades encontram-se inativas, conforme o artigo 60 da Lei 8934/94. As devidas apurações constam do processo administrativo relacionado.
 

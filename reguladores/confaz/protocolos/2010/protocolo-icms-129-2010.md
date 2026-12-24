@@ -126,11 +126,21 @@ Nova redação dada ao § 3º da cláusula segunda pelo Prot. ICMS 88/12, excetu
 
 I - quando a MVA-ST corresponder ao percentual de 33,08% (trinta e três inteiros e oito centésimos por cento):
 
-<table><tbody><tr><td> <p>   </p><p></p>  </td> <td colspan="3"> <p>Alíquota interna da unidade federada de destino  </p><p></p>  </td> </tr><tr><td> <p>   </p><p></p>  </td> <td> <p>17%  </p><p></p>  </td> <td> <p>18%  </p><p></p>  </td> <td> <p>19%  </p><p></p>  </td> </tr><tr><td> <p>Alíquota interestadual de 7%  </p><p></p>  </td> <td> <p>49,11  </p><p></p>  </td> <td> <p>50,93%  </p><p></p>  </td> <td> <p>52,80%  </p><p></p>  </td> </tr><tr><td> <p>Alíquota interestadual de 12%  </p><p></p>  </td> <td> <p>41,10  </p><p></p>  </td> <td> <p>42,82%  </p><p></p>  </td> <td> <p>44,58%  </p><p></p>  </td> </tr></tbody></table>
+<table>
+<tr><td></td><td colspan="3">Alíquota interna da unidade federada de destino</td></tr>
+<tr><td></td><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>49,11</td><td>50,93%</td><td>52,80%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>41,10</td><td>42,82%</td><td>44,58%</td></tr>
+</table>
 
 II - quando a MVA-ST corresponder ao percentual de 59,60% (cinquenta e nove inteiros e sessenta centésimos por cento):
 
-<table><tbody><tr><td> <p>   </p><p></p>  </td> <td colspan="3"> <p>Alíquota interna da unidade federada de destino  </p><p></p>  </td> </tr><tr><td> <p>   </p><p></p>  </td> <td> <p>17%  </p><p></p>  </td> <td> <p>18%  </p><p></p>  </td> <td> <p>19%  </p><p></p>  </td> </tr><tr><td> <p>Alíquota interestadual de 7%  </p><p></p>  </td> <td> <p>78,83%  </p><p></p>  </td> <td> <p>81,01%  </p><p></p>  </td> <td> <p>83,24%  </p><p></p>  </td> </tr><tr><td> <p>Alíquota interestadual de 12%  </p><p></p>  </td> <td> <p>69,21%  </p><p></p>  </td> <td> <p>71,28%  </p><p></p>  </td> <td> <p>73,39%  </p><p></p>  </td> </tr></tbody></table>
+<table>
+<tr><td></td><td colspan="3">Alíquota interna da unidade federada de destino</td></tr>
+<tr><td></td><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>78,83%</td><td>81,01%</td><td>83,24%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>69,21%</td><td>71,28%</td><td>73,39%</td></tr>
+</table>
 
 III - nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do § 1º.
 
@@ -154,11 +164,21 @@ II - 40,00% (quarenta por cento) nos demais casos.
 
 I - quando a MVA-ST corresponder ao percentual de 26,50% (vinte e seis inteiros e cinqüenta centésimos por cento):
 
-<table><tbody><tr><td rowspan="2"> <p> </p> </td> <td colspan="3"> <p>Alíquota interna na unidade federada de destino</p> </td> </tr><tr><td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>19%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>41,7%</p> </td> <td> <p>43,5%</p> </td> <td> <p>45,2%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 12%</p> </td> <td> <p>34,1%</p> </td> <td> <p>35,8%</p> </td> <td> <p>37,4%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>41,7%</td><td>43,5%</td><td>45,2%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>34,1%</td><td>35,8%</td><td>37,4%</td></tr>
+</table>
 
 II - quando a MVA-ST corresponder ao percentual de 40% (quarenta por cento):
 
-<table><tbody><tr><td rowspan="2"> <p> </p> </td> <td colspan="3"> <p>Alíquota interna na unidade federada de destino</p> </td> </tr><tr><td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>19%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>56,9%</p> </td> <td> <p>58,8%</p> </td> <td> <p>60,7%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 12%</p> </td> <td> <p>48,4%</p> </td> <td> <p>50,2%</p> </td> <td> <p>52,1%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>56,9%</td><td>58,8%</td><td>60,7%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>48,4%</td><td>50,2%</td><td>52,1%</td></tr>
+</table>
 
 Nova redação dada ao § 4º pelo Prot. ICMS 60/14, efeitos a partir de 01.11.14.
 
@@ -200,4 +220,131 @@ Revogado o Anexo Único pelo Prot. ICMS 10/14, efeitos a partir de 01.06.24.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM/SH</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Catalizadores em colméia cerâmica ou metálica para conversão catalítica de gases de escape de veículos</p> </td> <td> <p>3815.12.10</p> <p>3815.12.90</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plásticos</p> </td> <td> <p>39.17</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Protetores de caçamba</p> </td> <td> <p>3918.10.00</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Reservatórios de óleo</p> </td> <td> <p>3923.30.00</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Frisos, decalques, molduras e acabamentos</p> </td> <td> <p>3926.30.00</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Correias de transmissão de borracha vulcanizada, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias.</p> </td> <td> <p> 4010.3</p> <p>5910.0000</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Juntas, gaxetas e outros elementos com função semelhante de vedação.</p> </td> <td> <p>4016.93.00</p> <p>4823.90.9</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Partes de veículos automóveis, tratores e máquinas autopropulsadas</p> </td> <td> <p>4016.10.10</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Tapetes e revestimentos, mesmo confeccionados</p> </td> <td> <p>4016.99.90</p> <p>5705.00.00</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Tecidos impregnados, revestidos, recobertos ou estratificados, com plástico</p> </td> <td> <p>5903.90.00</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Mangueiras e tubos semelhantes, de matérias têxteis, mesmo com reforço ou acessórios de outras matérias</p> </td> <td> <p>5909.00.00</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Encerados e toldos</p> </td> <td> <p>6306.1</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Capacetes e artefatos de uso semelhante, de proteção, para uso em motocicletas, incluídos ciclomotores</p> </td> <td> <p>6506.10.00</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Guarnições de fricção (por exemplo, placas, rolos, tiras, segmentos, discos, anéis, pastilhas), não montadas, para freios, embreagens ou qualquer outro mecanismo de fricção, à base de amianto, de outras substâncias minerais ou de celulose, mesmo combinadas com têxteis ou outras matérias</p> </td> <td> <p>68.13</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Vidros de dimensões e formatos que permitam aplicação automotiva</p> </td> <td> <p>7007.11.00</p> <p>7007.21.00</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Espelhos retrovisores</p> </td> <td> <p>7009.10.00</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Lentes de faróis, lanternas e outros utensílios</p> </td> <td> <p>7014.00.00</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Cilindro de aço para GNV (gás natural veicular)</p> </td> <td> <p>7311.00.00</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Molas e folhas de molas, de ferro ou aço</p> </td> <td> <p>73.20</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Obras moldadas, de ferro fundido, ferro ou aço</p> </td> <td> <p>73.25, exceto 7325.91.00</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Peso de chumbo para balanceamento de roda</p> </td> <td> <p>7806.00</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Peso para balanceamento de roda e outros utensílios de estanho</p> </td> <td> <p>8007.00.90</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Fechaduras e partes de fechaduras</p> </td> <td> <p>8301.20</p> <p>8301.60</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Chaves apresentadas isoladamente</p> </td> <td> <p>8301.70</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Dobradiças, guarnições, ferragens e artigos semelhantes de metais comuns</p> </td> <td> <p>8302.10.00</p> <p>8302.30.00</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Triângulo de segurança</p> </td> <td> <p>8310.00</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Motores de pistão alternativo dos tipos utilizados para propulsão de veículos do Capítulo 87</p> </td> <td> <p>8407.3</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Motores dos tipos utilizados para propulsão de veículos automotores</p> </td> <td> <p>8408.20</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Partes reconhecíveis como exclusiva ou principalmente destinadas aos motores das posições 84.07 ou 84.08.</p> </td> <td> <p>84.09.9</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Cilindros hidráulicos</p> </td> <td> <p>8412.21.10</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Bombas para combustíveis, lubrificantes ou líquidos de arrefecimento, próprias para motores de ignição por centelha ou por compressão</p> </td> <td> <p>84.13.30</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Bombas de vácuo</p> </td> <td> <p>8414.10.00</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>Compressores e turbocompressores de ar</p> </td> <td> <p>8414.80.1</p> <p>8414.80.2</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Partes das bombas, compressores e turbocompressores dos itens 31, 32 e 33</p> </td> <td> <p>84.13.91.90</p> <p>84.14.90.10</p> <p>84.14.90.3</p> <p>8414.90.39</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>Máquinas e aparelhos de ar condicionado</p> </td> <td> <p>8415.20</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>Aparelhos para filtrar óleos minerais nos motores de ignição por centelha ou por compressão</p> </td> <td> <p>8421.23.00</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>Filtros a vácuo</p> </td> <td> <p>8421.29.90</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>Partes dos aparelhos para filtrar ou depurar líquidos ou gases</p> </td> <td> <p>8421.9</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>Extintores, mesmo carregados</p> </td> <td> <p>8424.10.00</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>Filtros de entrada de ar para motores de ignição por centelha ou por compressão</p> </td> <td> <p>8421.31.00</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>Depuradores por conversão catalítica de gases de escape</p> </td> <td> <p>8421.39.20</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>Macacos</p> </td> <td> <p>8425.42.00</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>Partes para macacos do item 42</p> </td> <td> <p>8431.1010</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias</p> </td> <td> <p>84.31.49.2</p> <p>84.33.90.90</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>Válvulas redutoras de pressão</p> </td> <td> <p>8481.10.00</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>Válvulas para transmissão óleo-hidráulicas ou pneumáticas</p> </td> <td> <p>8481.20.90</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>Válvulas solenóides</p> </td> <td> <p>8481.80.92</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>Rolamentos</p> </td> <td> <p>84.82</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>Árvores de transmissão (incluídas as árvores de "cames" e virabrequins) e manivelas; mancais e "bronzes"; engrenagens e rodas de fricção; eixos de esferas ou de roletes; redutores, multiplicadores, caixas de transmissão e variadores de velocidade, incluídos os conversores de torque; volantes e polias, incluídas as polias para cadernais; embreagens e dispositivos de acoplamento, incluídas as juntas de articulação</p> </td> <td> <p>84.83</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>Juntas metaloplásticas; jogos ou sortidos de juntas de composições diferentes, apresentados em bolsas, envelopes ou embalagens semelhantes; juntas de vedação mecânicas (selos mecânicos)</p> </td> <td> <p>84.84</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>Acoplamentos, embreagens, variadores de velocidade e freios, eletromagnéticos</p> </td> <td> <p>8505.20</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão</p> </td> <td> <p>8507.10.00</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>Aparelhos e dispositivos elétricos de ignição ou de arranque para motores de ignição por centelha ou por compressão (por exemplo, magnetos, dínamos-magnetos, bobinas de ignição, velas de ignição ou de aquecimento, motores de arranque); geradores (dínamos e alternadores, por exemplo) e conjuntores-disjuntores utilizados com estes motores.</p> </td> <td> <p>85.11</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>Aparelhos elétricos de iluminação ou de sinalização (exceto os da posição 85.39), limpadores de pára-brisas, degeladores e desembaçadores (desembaciadores) elétricos</p> </td> <td> <p>8512.20</p> <p>8512.40</p> <p>8512.90</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>Telefones móveis</p> </td> <td> <p>8517.12.13</p> </td> </tr><tr><td> <p>56</p> </td> <td> <p>Alto-falantes, amplificadores elétricos de audiofreqüência e partes</p> </td> <td> <p>85.18</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>Aparelhos de reprodução de som</p> </td> <td> <p>85.19.81 </p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>Aparelhos transmissores (emissores) de radiotelefonia ou radiotelegrafia (rádio receptor/transmissor)</p> </td> <td> <p>8525.50.1</p> <p>8525.60.10</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>Aparelhos receptores de radiodifusão que só funcionam com fonte externa de energia</p> </td> <td> <p>8527.2</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>Antenas</p> </td> <td> <p>8529.10.90</p> </td> </tr><tr><td> <p>61</p> </td> <td> <p>Circuitos impressos</p> </td> <td> <p>8534.00.00</p> </td> </tr><tr><td> <p>62</p> </td> <td> <p>Selecionadores e interruptores não automáticos</p> </td> <td> <p>8535.30.11</p> </td> </tr><tr><td> <p>63</p> </td> <td> <p>Fusíveis e corta-circuitos de fusíveis</p> </td> <td> <p>8536.10.00</p> </td> </tr><tr><td> <p>64</p> </td> <td> <p>Disjuntores</p> </td> <td> <p>8536.20.00</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>Relés</p> </td> <td> <p>8536.4</p> </td> </tr><tr><td> <p>66</p> </td> <td> <p>Partes reconhecíveis como exclusivas ou principalmente destinados aos aparelhos dos itens 62, 63, 64 e 65</p> </td> <td> <p>8538</p> </td> </tr><tr><td> <p>67</p> </td> <td> <p>Interruptores, seccionadores e comutadores</p> </td> <td> <p>8536.50.90</p> </td> </tr><tr><td> <p>68</p> </td> <td> <p>Faróis e projetores, em unidades seladas</p> </td> <td> <p>8539.10</p> </td> </tr><tr><td> <p>69</p> </td> <td> <p>Lâmpadas e tubos de incandescência, exceto de raios ultravioleta ou infravermelhos</p> </td> <td> <p>8539.2</p> </td> </tr><tr><td> <p>70</p> </td> <td> <p>Cabos coaxiais e outros condutores elétricos coaxiais</p> </td> <td> <p>8544.20.00</p> </td> </tr><tr><td> <p>71</p> </td> <td> <p>Jogos de fios para velas de ignição e outros jogos de fios</p> </td> <td> <p>8544.30.00</p> </td> </tr><tr><td> <p>72</p> </td> <td> <p>Carroçarias para os veículos automóveis das posições 87.01 a 87.05, incluídas as cabinas.</p> </td> <td> <p>87.07</p> </td> </tr><tr><td> <p>73</p> </td> <td> <p>Partes e acessórios dos veículos automóveis das posições 87.01 a 87.05.</p> </td> <td> <p>87.08</p> </td> </tr><tr><td> <p>74</p> </td> <td> <p>Parte e acessórios de motocicletas (incluídos os ciclomotores)</p> </td> <td> <p>8714.1</p> </td> </tr><tr><td> <p>75</p> </td> <td> <p>Engates para reboques e semi-reboques</p> </td> <td> <p>8716.90.90</p> </td> </tr><tr><td> <p>76</p> </td> <td> <p>Medidores de nível</p> </td> <td> <p>9026.10.19</p> </td> </tr><tr><td> <p>77</p> </td> <td> <p>Manômetros</p> </td> <td> <p>9026.20.10</p> </td> </tr><tr><td> <p>78</p> </td> <td> <p>Contadores, indicadores de velocidade e tacômetros, suas partes e acessórios</p> </td> <td> <p>90.29</p> </td> </tr><tr><td> <p>79</p> </td> <td> <p>Amperímetros</p> </td> <td> <p>9030.33.21</p> </td> </tr><tr><td> <p>80</p> </td> <td> <p>Aparelhos digitais, de uso em veículos automóveis, para medida e indicação de múltiplas grandezas tais como: velocidade média, consumos instantâneo e médio e autonomia (computador de bordo)</p> </td> <td> <p>9031.80.40</p> </td> </tr><tr><td> <p>81</p> </td> <td> <p>Controladores eletrônicos</p> </td> <td> <p>9032.89.2</p> </td> </tr><tr><td> <p>82</p> </td> <td> <p>Relógios para painéis de instrumentos e relógios semelhantes</p> </td> <td> <p>9104.00.00</p> </td> </tr><tr><td> <p>83</p> </td> <td> <p>Assentos e partes de assentos</p> </td> <td> <p>9401.20.00</p> <p>9401.90.90</p> </td> </tr><tr><td> <p>84</p> </td> <td> <p>Acendedores</p> </td> <td> <p>9613.80.00</p> </td> </tr><tr><td> <p>85</p> </td> <td> <p>Tubos de borracha vulcanizada não endurecida, mesmo providos de seus acessórios.</p> </td> <td> <p>4009</p> </td> </tr><tr><td> <p>86</p> </td> <td> <p>Juntas de vedação de cortiça natural e de amianto</p> </td> <td> <p>4504.90.00 6812.99.10</p> </td> </tr><tr><td> <p>87</p> </td> <td> <p>Papel-diagrama para tacógrafo, em disco.</p> </td> <td> <p>4823.40.00</p> </td> </tr><tr><td> <p>88</p> </td> <td> <p>Fitas, tiras, adesivos, auto-colantes, de plástico, refletores, mesmo em rolos; placas metálicas com película de plástico refletora, próprias para colocação em carrocerias, pára-choques de veículos de carga, motocicletas, ciclomotores, capacetes, bonés de agentes de trânsito e de condutores de veículos,  atuando como dispositivos refletivos de segurança rodoviários.</p> </td> <td> <p>3919.10.00 3919.90.00 8708.29.99</p> </td> </tr><tr><td> <p>89</p> </td> <td> <p>Cilindros pneumáticos.</p> </td> <td> <p>8412.31.10</p> </td> </tr><tr><td> <p>90</p> </td> <td> <p>Bomba elétrica de lavador de pára-brisa</p> </td> <td> <p>8413.19.00 8413.50.90 8413.81.00</p> </td> </tr><tr><td> <p>91</p> </td> <td> <p>Bomba de assistência de direção hidráulica</p> </td> <td> <p>8413.60.19 8413.70.10</p> </td> </tr><tr><td> <p>92</p> </td> <td> <p>Motoventiladores</p> </td> <td> <p>8414.59.10 8414.59.90</p> </td> </tr><tr><td> <p>93</p> </td> <td> <p>Filtros de pólen do ar-condicionado</p> </td> <td> <p>8421.39.90</p> </td> </tr><tr><td> <p>94</p> </td> <td> <p>"Máquina" de vidro elétrico de porta</p> </td> <td> <p>8501.10.19</p> </td> </tr><tr><td> <p>95</p> </td> <td> <p>Motor de limpador de para-brisa</p> </td> <td> <p>8501.31.10</p> </td> </tr><tr><td> <p>96</p> </td> <td> <p>Bobinas de reatância e de auto-indução.</p> </td> <td> <p>8504.50.00</p> </td> </tr><tr><td> <p>97</p> </td> <td> <p>Baterias de chumbo e de níquel-cádmio.</p> </td> <td> <p>8507.20 8507.30</p> </td> </tr><tr><td> <p>98</p> </td> <td> <p>Aparelhos de sinalização acústica (buzina)</p> </td> <td> <p>8512.30.00</p> </td> </tr><tr><td> <p>99</p> </td> <td> <p>Sensor de temperatura</p> </td> <td> <p>9032.89.82</p> </td> </tr><tr><td> <p>100</p> </td> <td> <p>Analisadores de gases ou de fumaça (sonda lambda)</p> </td> <td> <p>9027.10.00</p> </td> </tr><tr><td colspan="3"> <p>Acrescidos os itens 101 ao 123 pelo Prot. ICMS 60/14, efeitos a partir de 01.02.15.</p> </td> </tr><tr><td> <p>101</p> </td> <td> <p>Perfilados de borracha vulcanizada não endurecida</p> </td> <td> <p>4008.11.00</p> </td> </tr><tr><td> <p>102</p> </td> <td> <p>Catálogos contendo informações relativas a veículos</p> </td> <td> <p>4911.10.10</p> </td> </tr><tr><td> <p>103</p> </td> <td> <p>Artefatos de pasta de fibra p/ uso automotivo</p> </td> <td> <p>5601.22.19</p> </td> </tr><tr><td> <p>104</p> </td> <td> <p>Tapetes/carpetes - naylon</p> </td> <td> <p>5703.20.00</p> </td> </tr><tr><td> <p>105</p> </td> <td> <p>Tapetes mat.têxteis sintéticas</p> </td> <td> <p>5703.30.00</p> </td> </tr><tr><td> <p>106</p> </td> <td> <p>Forração interior capacete</p> </td> <td> <p>5911.90.00</p> </td> </tr><tr><td> <p>107</p> </td> <td> <p>Outros pára-brisas</p> </td> <td> <p>6903.90.99</p> </td> </tr><tr><td> <p>108</p> </td> <td> <p>Moldura com espelho</p> </td> <td> <p>7007.29.00</p> </td> </tr><tr><td> <p>109</p> </td> <td> <p>Corrente de transmissão</p> </td> <td> <p>7314.50.00</p> </td> </tr><tr><td> <p>110</p> </td> <td> <p>Corrente transmissão</p> </td> <td> <p>7315.11.00</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>Condensador tubular metálico</p> </td> <td> <p>8418.99.00</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>Trocadores de calor</p> </td> <td> <p>8419.50</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>Partes de aparelhos mecânicos de pulverizar ou dispersar</p> </td> <td> <p>8424.90.90</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>Macacos hidráulicos para veículos</p> </td> <td> <p>8425.49.10</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>Caçambas, pás, ganchos e tenazes p/máquinas rodoviárias</p> </td> <td> <p>8431.41.00</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>Geradores de corr. Alternada potencia não superior a 75 kva</p> </td> <td> <p>8501.61.00</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>Aparelhos elétricos para alarme de uso automotivo</p> </td> <td> <p>8531.10.90</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>Bússolas</p> </td> <td> <p>9014.10.00</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>Indicadores de temperatura</p> </td> <td> <p>9025.19.90</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>Partes de indicadores de temperatura</p> </td> <td> <p>9025.90.10</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>Partes de aparelhos de medida ou controle</p> </td> <td> <p>9026.90</p> </td> </tr><tr><td> <p>122</p> </td> <td> <p>Termostatos</p> </td> <td> <p>9032.10.10</p> </td> </tr><tr><td> <p>123</p> </td> <td> <p>Instrumentos e aparelhos para regulação</p> </td> <td> <p>9032.10.90</p> </td> </tr><tr><td> <p>124</p> </td> <td> <p>Pressostatos</p> </td> <td> <p>9032.20.00</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>DESCRIÇÃO</td><td>NCM/SH</td></tr>
+<tr><td>1</td><td>Catalizadores em colméia cerâmica ou metálica para conversão catalítica de gases de escape de veículos</td><td>3815.12.10<br>3815.12.90</td></tr>
+<tr><td>2</td><td>Tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plásticos</td><td>39.17</td></tr>
+<tr><td>3</td><td>Protetores de caçamba</td><td>3918.10.00</td></tr>
+<tr><td>4</td><td>Reservatórios de óleo</td><td>3923.30.00</td></tr>
+<tr><td>5</td><td>Frisos, decalques, molduras e acabamentos</td><td>3926.30.00</td></tr>
+<tr><td>6</td><td>Correias de transmissão de borracha vulcanizada, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias.</td><td>4010.3<br>5910.0000</td></tr>
+<tr><td>7</td><td>Juntas, gaxetas e outros elementos com função semelhante de vedação.</td><td>4016.93.00<br>4823.90.9</td></tr>
+<tr><td>8</td><td>Partes de veículos automóveis, tratores e máquinas autopropulsadas</td><td>4016.10.10</td></tr>
+<tr><td>9</td><td>Tapetes e revestimentos, mesmo confeccionados</td><td>4016.99.90<br>5705.00.00</td></tr>
+<tr><td>10</td><td>Tecidos impregnados, revestidos, recobertos ou estratificados, com plástico</td><td>5903.90.00</td></tr>
+<tr><td>11</td><td>Mangueiras e tubos semelhantes, de matérias têxteis, mesmo com reforço ou acessórios de outras matérias</td><td>5909.00.00</td></tr>
+<tr><td>12</td><td>Encerados e toldos</td><td>6306.1</td></tr>
+<tr><td>13</td><td>Capacetes e artefatos de uso semelhante, de proteção, para uso em motocicletas, incluídos ciclomotores</td><td>6506.10.00</td></tr>
+<tr><td>14</td><td>Guarnições de fricção (por exemplo, placas, rolos, tiras, segmentos, discos, anéis, pastilhas), não montadas, para freios, embreagens ou qualquer outro mecanismo de fricção, à base de amianto, de outras substâncias minerais ou de celulose, mesmo combinadas com têxteis ou outras matérias</td><td>68.13</td></tr>
+<tr><td>15</td><td>Vidros de dimensões e formatos que permitam aplicação automotiva</td><td>7007.11.00<br>7007.21.00</td></tr>
+<tr><td>16</td><td>Espelhos retrovisores</td><td>7009.10.00</td></tr>
+<tr><td>17</td><td>Lentes de faróis, lanternas e outros utensílios</td><td>7014.00.00</td></tr>
+<tr><td>18</td><td>Cilindro de aço para GNV (gás natural veicular)</td><td>7311.00.00</td></tr>
+<tr><td>19</td><td>Molas e folhas de molas, de ferro ou aço</td><td>73.20</td></tr>
+<tr><td>20</td><td>Obras moldadas, de ferro fundido, ferro ou aço</td><td>73.25, exceto 7325.91.00</td></tr>
+<tr><td>21</td><td>Peso de chumbo para balanceamento de roda</td><td>7806.00</td></tr>
+<tr><td>22</td><td>Peso para balanceamento de roda e outros utensílios de estanho</td><td>8007.00.90</td></tr>
+<tr><td>23</td><td>Fechaduras e partes de fechaduras</td><td>8301.20<br>8301.60</td></tr>
+<tr><td>24</td><td>Chaves apresentadas isoladamente</td><td>8301.70</td></tr>
+<tr><td>25</td><td>Dobradiças, guarnições, ferragens e artigos semelhantes de metais comuns</td><td>8302.10.00<br>8302.30.00</td></tr>
+<tr><td>26</td><td>Triângulo de segurança</td><td>8310.00</td></tr>
+<tr><td>27</td><td>Motores de pistão alternativo dos tipos utilizados para propulsão de veículos do Capítulo 87</td><td>8407.3</td></tr>
+<tr><td>28</td><td>Motores dos tipos utilizados para propulsão de veículos automotores</td><td>8408.20</td></tr>
+<tr><td>29</td><td>Partes reconhecíveis como exclusiva ou principalmente destinadas aos motores das posições 84.07 ou 84.08.</td><td>84.09.9</td></tr>
+<tr><td>30</td><td>Cilindros hidráulicos</td><td>8412.21.10</td></tr>
+<tr><td>31</td><td>Bombas para combustíveis, lubrificantes ou líquidos de arrefecimento, próprias para motores de ignição por centelha ou por compressão</td><td>84.13.30</td></tr>
+<tr><td>32</td><td>Bombas de vácuo</td><td>8414.10.00</td></tr>
+<tr><td>33</td><td>Compressores e turbocompressores de ar</td><td>8414.80.1<br>8414.80.2</td></tr>
+<tr><td>34</td><td>Partes das bombas, compressores e turbocompressores dos itens 31, 32 e 33</td><td>84.13.91.90<br>84.14.90.10<br>84.14.90.3<br>8414.90.39</td></tr>
+<tr><td>35</td><td>Máquinas e aparelhos de ar condicionado</td><td>8415.20</td></tr>
+<tr><td>36</td><td>Aparelhos para filtrar óleos minerais nos motores de ignição por centelha ou por compressão</td><td>8421.23.00</td></tr>
+<tr><td>37</td><td>Filtros a vácuo</td><td>8421.29.90</td></tr>
+<tr><td>38</td><td>Partes dos aparelhos para filtrar ou depurar líquidos ou gases</td><td>8421.9</td></tr>
+<tr><td>39</td><td>Extintores, mesmo carregados</td><td>8424.10.00</td></tr>
+<tr><td>40</td><td>Filtros de entrada de ar para motores de ignição por centelha ou por compressão</td><td>8421.31.00</td></tr>
+<tr><td>41</td><td>Depuradores por conversão catalítica de gases de escape</td><td>8421.39.20</td></tr>
+<tr><td>42</td><td>Macacos</td><td>8425.42.00</td></tr>
+<tr><td>43</td><td>Partes para macacos do item 42</td><td>8431.1010</td></tr>
+<tr><td>44</td><td>Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias</td><td>84.31.49.2<br>84.33.90.90</td></tr>
+<tr><td>45</td><td>Válvulas redutoras de pressão</td><td>8481.10.00</td></tr>
+<tr><td>46</td><td>Válvulas para transmissão óleo-hidráulicas ou pneumáticas</td><td>8481.20.90</td></tr>
+<tr><td>47</td><td>Válvulas solenóides</td><td>8481.80.92</td></tr>
+<tr><td>48</td><td>Rolamentos</td><td>84.82</td></tr>
+<tr><td>49</td><td>Árvores de transmissão (incluídas as árvores de "cames" e virabrequins) e manivelas; mancais e "bronzes"; engrenagens e rodas de fricção; eixos de esferas ou de roletes; redutores, multiplicadores, caixas de transmissão e variadores de velocidade, incluídos os conversores de torque; volantes e polias, incluídas as polias para cadernais; embreagens e dispositivos de acoplamento, incluídas as juntas de articulação</td><td>84.83</td></tr>
+<tr><td>50</td><td>Juntas metaloplásticas; jogos ou sortidos de juntas de composições diferentes, apresentados em bolsas, envelopes ou embalagens semelhantes; juntas de vedação mecânicas (selos mecânicos)</td><td>84.84</td></tr>
+<tr><td>51</td><td>Acoplamentos, embreagens, variadores de velocidade e freios, eletromagnéticos</td><td>8505.20</td></tr>
+<tr><td>52</td><td>Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão</td><td>8507.10.00</td></tr>
+<tr><td>53</td><td>Aparelhos e dispositivos elétricos de ignição ou de arranque para motores de ignição por centelha ou por compressão (por exemplo, magnetos, dínamos-magnetos, bobinas de ignição, velas de ignição ou de aquecimento, motores de arranque); geradores (dínamos e alternadores, por exemplo) e conjuntores-disjuntores utilizados com estes motores.</td><td>85.11</td></tr>
+<tr><td>54</td><td>Aparelhos elétricos de iluminação ou de sinalização (exceto os da posição 85.39), limpadores de pára-brisas, degeladores e desembaçadores (desembaciadores) elétricos</td><td>8512.20<br>8512.40<br>8512.90</td></tr>
+<tr><td>55</td><td>Telefones móveis</td><td>8517.12.13</td></tr>
+<tr><td>56</td><td>Alto-falantes, amplificadores elétricos de audiofreqüência e partes</td><td>85.18</td></tr>
+<tr><td>57</td><td>Aparelhos de reprodução de som</td><td>85.19.81</td></tr>
+<tr><td>58</td><td>Aparelhos transmissores (emissores) de radiotelefonia ou radiotelegrafia (rádio receptor/transmissor)</td><td>8525.50.1<br>8525.60.10</td></tr>
+<tr><td>59</td><td>Aparelhos receptores de radiodifusão que só funcionam com fonte externa de energia</td><td>8527.2</td></tr>
+<tr><td>60</td><td>Antenas</td><td>8529.10.90</td></tr>
+<tr><td>61</td><td>Circuitos impressos</td><td>8534.00.00</td></tr>
+<tr><td>62</td><td>Selecionadores e interruptores não automáticos</td><td>8535.30.11</td></tr>
+<tr><td>63</td><td>Fusíveis e corta-circuitos de fusíveis</td><td>8536.10.00</td></tr>
+<tr><td>64</td><td>Disjuntores</td><td>8536.20.00</td></tr>
+<tr><td>65</td><td>Relés</td><td>8536.4</td></tr>
+<tr><td>66</td><td>Partes reconhecíveis como exclusivas ou principalmente destinados aos aparelhos dos itens 62, 63, 64 e 65</td><td>8538</td></tr>
+<tr><td>67</td><td>Interruptores, seccionadores e comutadores</td><td>8536.50.90</td></tr>
+<tr><td>68</td><td>Faróis e projetores, em unidades seladas</td><td>8539.10</td></tr>
+<tr><td>69</td><td>Lâmpadas e tubos de incandescência, exceto de raios ultravioleta ou infravermelhos</td><td>8539.2</td></tr>
+<tr><td>70</td><td>Cabos coaxiais e outros condutores elétricos coaxiais</td><td>8544.20.00</td></tr>
+<tr><td>71</td><td>Jogos de fios para velas de ignição e outros jogos de fios</td><td>8544.30.00</td></tr>
+<tr><td>72</td><td>Carroçarias para os veículos automóveis das posições 87.01 a 87.05, incluídas as cabinas.</td><td>87.07</td></tr>
+<tr><td>73</td><td>Partes e acessórios dos veículos automóveis das posições 87.01 a 87.05.</td><td>87.08</td></tr>
+<tr><td>74</td><td>Parte e acessórios de motocicletas (incluídos os ciclomotores)</td><td>8714.1</td></tr>
+<tr><td>75</td><td>Engates para reboques e semi-reboques</td><td>8716.90.90</td></tr>
+<tr><td>76</td><td>Medidores de nível</td><td>9026.10.19</td></tr>
+<tr><td>77</td><td>Manômetros</td><td>9026.20.10</td></tr>
+<tr><td>78</td><td>Contadores, indicadores de velocidade e tacômetros, suas partes e acessórios</td><td>90.29</td></tr>
+<tr><td>79</td><td>Amperímetros</td><td>9030.33.21</td></tr>
+<tr><td>80</td><td>Aparelhos digitais, de uso em veículos automóveis, para medida e indicação de múltiplas grandezas tais como: velocidade média, consumos instantâneo e médio e autonomia (computador de bordo)</td><td>9031.80.40</td></tr>
+<tr><td>81</td><td>Controladores eletrônicos</td><td>9032.89.2</td></tr>
+<tr><td>82</td><td>Relógios para painéis de instrumentos e relógios semelhantes</td><td>9104.00.00</td></tr>
+<tr><td>83</td><td>Assentos e partes de assentos</td><td>9401.20.00<br>9401.90.90</td></tr>
+<tr><td>84</td><td>Acendedores</td><td>9613.80.00</td></tr>
+<tr><td>85</td><td>Tubos de borracha vulcanizada não endurecida, mesmo providos de seus acessórios.</td><td>4009</td></tr>
+<tr><td>86</td><td>Juntas de vedação de cortiça natural e de amianto</td><td>4504.90.00 6812.99.10</td></tr>
+<tr><td>87</td><td>Papel-diagrama para tacógrafo, em disco.</td><td>4823.40.00</td></tr>
+<tr><td>88</td><td>Fitas, tiras, adesivos, auto-colantes, de plástico, refletores, mesmo em rolos; placas metálicas com película de plástico refletora, próprias para colocação em carrocerias, pára-choques de veículos de carga, motocicletas, ciclomotores, capacetes, bonés de agentes de trânsito e de condutores de veículos, atuando como dispositivos refletivos de segurança rodoviários.</td><td>3919.10.00 3919.90.00 8708.29.99</td></tr>
+<tr><td>89</td><td>Cilindros pneumáticos.</td><td>8412.31.10</td></tr>
+<tr><td>90</td><td>Bomba elétrica de lavador de pára-brisa</td><td>8413.19.00 8413.50.90 8413.81.00</td></tr>
+<tr><td>91</td><td>Bomba de assistência de direção hidráulica</td><td>8413.60.19 8413.70.10</td></tr>
+<tr><td>92</td><td>Motoventiladores</td><td>8414.59.10 8414.59.90</td></tr>
+<tr><td>93</td><td>Filtros de pólen do ar-condicionado</td><td>8421.39.90</td></tr>
+<tr><td>94</td><td>"Máquina" de vidro elétrico de porta</td><td>8501.10.19</td></tr>
+<tr><td>95</td><td>Motor de limpador de para-brisa</td><td>8501.31.10</td></tr>
+<tr><td>96</td><td>Bobinas de reatância e de auto-indução.</td><td>8504.50.00</td></tr>
+<tr><td>97</td><td>Baterias de chumbo e de níquel-cádmio.</td><td>8507.20 8507.30</td></tr>
+<tr><td>98</td><td>Aparelhos de sinalização acústica (buzina)</td><td>8512.30.00</td></tr>
+<tr><td>99</td><td>Sensor de temperatura</td><td>9032.89.82</td></tr>
+<tr><td>100</td><td>Analisadores de gases ou de fumaça (sonda lambda)</td><td>9027.10.00</td></tr>
+<tr><td colspan="3">Acrescidos os itens 101 ao 123 pelo Prot. ICMS 60/14, efeitos a partir de 01.02.15.</td></tr>
+<tr><td>101</td><td>Perfilados de borracha vulcanizada não endurecida</td><td>4008.11.00</td></tr>
+<tr><td>102</td><td>Catálogos contendo informações relativas a veículos</td><td>4911.10.10</td></tr>
+<tr><td>103</td><td>Artefatos de pasta de fibra p/ uso automotivo</td><td>5601.22.19</td></tr>
+<tr><td>104</td><td>Tapetes/carpetes - naylon</td><td>5703.20.00</td></tr>
+<tr><td>105</td><td>Tapetes mat.têxteis sintéticas</td><td>5703.30.00</td></tr>
+<tr><td>106</td><td>Forração interior capacete</td><td>5911.90.00</td></tr>
+<tr><td>107</td><td>Outros pára-brisas</td><td>6903.90.99</td></tr>
+<tr><td>108</td><td>Moldura com espelho</td><td>7007.29.00</td></tr>
+<tr><td>109</td><td>Corrente de transmissão</td><td>7314.50.00</td></tr>
+<tr><td>110</td><td>Corrente transmissão</td><td>7315.11.00</td></tr>
+<tr><td>111</td><td>Condensador tubular metálico</td><td>8418.99.00</td></tr>
+<tr><td>112</td><td>Trocadores de calor</td><td>8419.50</td></tr>
+<tr><td>113</td><td>Partes de aparelhos mecânicos de pulverizar ou dispersar</td><td>8424.90.90</td></tr>
+<tr><td>114</td><td>Macacos hidráulicos para veículos</td><td>8425.49.10</td></tr>
+<tr><td>115</td><td>Caçambas, pás, ganchos e tenazes p/máquinas rodoviárias</td><td>8431.41.00</td></tr>
+<tr><td>116</td><td>Geradores de corr. Alternada potencia não superior a 75 kva</td><td>8501.61.00</td></tr>
+<tr><td>117</td><td>Aparelhos elétricos para alarme de uso automotivo</td><td>8531.10.90</td></tr>
+<tr><td>118</td><td>Bússolas</td><td>9014.10.00</td></tr>
+<tr><td>119</td><td>Indicadores de temperatura</td><td>9025.19.90</td></tr>
+<tr><td>120</td><td>Partes de indicadores de temperatura</td><td>9025.90.10</td></tr>
+<tr><td>121</td><td>Partes de aparelhos de medida ou controle</td><td>9026.90</td></tr>
+<tr><td>122</td><td>Termostatos</td><td>9032.10.10</td></tr>
+<tr><td>123</td><td>Instrumentos e aparelhos para regulação</td><td>9032.10.90</td></tr>
+<tr><td>124</td><td>Pressostatos</td><td>9032.20.00</td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47454/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47454/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47454"
-sha256_texto: "572df27c8dde06efa576aeb79d5283147a8d47996d4f03963cbd2756e321f6b5"
+sha256_texto: "16dcd9d537c0fe0492a2bec8c6a78719015d85f3588fb6d3c84ebd5195cd381d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 53, de 2 de outubro de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJs das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>75.278.416/0001-75 </p>    </td>    <td>    <p>MARÍLIA PANCERI WELTER - ME </p>    </td>   </tr>  </table>
+| 75.278.416/0001-75 | MARÍLIA PANCERI WELTER - ME |
+| --- | --- |

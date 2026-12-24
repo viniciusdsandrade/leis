@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56278/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56278/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56278"
-sha256_texto: "5890fafcf559ccc114b1684e289b695802d444cdfbcec6a5e00f7f364227211f"
+sha256_texto: "3fb2289899bf6dab85b51b92b59fd9eb8307f6c8458fdbc5c9a05160ce6d735b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 150, de 16 de setembro de 2014
@@ -23,6 +23,30 @@ Determina o cancelamento de NIRF nos termos da Instrução Normativa n.º 1467, 
 
 A Delegada da Receita Federal do Brasil em Belo Horizonte, no uso das atribuições que lhe são conferidas pelo art. 302 do Regimento Interno da Secretaria da Receita Federal do Brasil, aprovado pela Portaria MF nº 203, de 14 de maio de 2012, publicada no DOU de 17/05/2012, e tendo em vista o disposto no art. 25 da Instrução Normativa SRF n.º 1467, de 22 de maio de 2014, resolve cancelar, de ofício as inscrições no Cadastro de Imóveis Rurais da Receita Federal (NIRF) abaixo relacionadas, todas constando no cadastro como localizadas no município de Belo Horizonte, quando toda a área do município foi declarada como Zona Urbana (Processo n.º 10680.723012/2014-61):
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>NIRF</p>  				</td>  				<td>  					<p>Nome</p>  				</td>  				<td>  					<p>Área  					(ha)</p>  				</td>  			</tr>  			<tr>  				<td>  					<p> </p>  				</td>  				<td>  					<p> </p>  				</td>  				<td>  					<p> </p>  				</td>  			</tr>  			<tr>  				<td>  					<p>4.285.534-9</p>  				</td>  				<td>  					<p>Fazenda  					Tamboril</p>  				</td>  				<td>  					<p>54,5</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>4.329.325-5</p>  				</td>  				<td>  					<p>Sítio  					Bomsucesso</p>  				</td>  				<td>  					<p>3,7</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>4.547.201-7</p>  				</td>  				<td>  					<p>Grota  					Chico de Barro</p>  				</td>  				<td>  					<p>35,5</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>4.598.910-9</p>  				</td>  				<td>  					<p>Recanto  					Nossa Senhora da Boa Viagem</p>  				</td>  				<td>  					<p>17,1</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>4.603.651-2</p>  				</td>  				<td>  					<p>Vargem  					Grande</p>  				</td>  				<td>  					<p>21,8</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>4.868.949-1</p>  				</td>  				<td>  					<p>Fazenda  					Campo Grande ou Virgem Bonita</p>  				</td>  				<td>  					<p>415,8</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.067.200-2</p>  				</td>  				<td>  					<p>Estância  					Jonafla</p>  				</td>  				<td>  					<p>6,1</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.442.086-5</p>  				</td>  				<td>  					<p>Braúnas  					Gleba 5</p>  				</td>  				<td>  					<p>3,4</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.497.652-9</p>  				</td>  				<td>  					<p>Borges</p>  				</td>  				<td>  					<p>0,4</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.664.306-3</p>  				</td>  				<td>  					<p>Chácara  					Gameleira</p>  				</td>  				<td>  					<p>2,0</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.813.223-6</p>  				</td>  				<td>  					<p>Sítio  					do Capão III –H</p>  				</td>  				<td>  					<p>1,7</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.813.227-9</p>  				</td>  				<td>  					<p>Sítio  					do Capão II</p>  				</td>  				<td>  					<p>0,3</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.895.736-7</p>  				</td>  				<td>  					<p>Sítio  					Beija Flor dos Coqueiros</p>  				</td>  				<td>  					<p>3,0</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.942.996-8</p>  				</td>  				<td>  					<p>Sítio  					São José</p>  				</td>  				<td>  					<p>6,8</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.943.002-8</p>  				</td>  				<td>  					<p>Sítio  					Paulo VI</p>  				</td>  				<td>  					<p>1,7</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.943.250-0</p>  				</td>  				<td>  					<p>Sítio  					Nossa Senhora de Fátima</p>  				</td>  				<td>  					<p>11,1</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.943.270-5</p>  				</td>  				<td>  					<p>Sítio  					Natividade</p>  				</td>  				<td>  					<p>10,5</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.943.320-5</p>  				</td>  				<td>  					<p>Sítio  					dos Cristais</p>  				</td>  				<td>  					<p>25,0</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.943.323-0</p>  				</td>  				<td>  					<p>Sítio  					Lagoa Grande</p>  				</td>  				<td>  					<p>3,9</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.943.360-4</p>  				</td>  				<td>  					<p>Sítio  					Volta Grande</p>  				</td>  				<td>  					<p>6,0</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>NIRF</p>  				</td>  				<td>  					<p>Nome</p>  				</td>  				<td>  					<p>Área  					(ha)</p>  				</td>  			</tr>  			<tr>  				<td>  					<p> </p>  				</td>  				<td>  					<p> </p>  				</td>  				<td>  					<p> </p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.943.374-4</p>  				</td>  				<td>  					<p>Sítio  					Espia Trem</p>  				</td>  				<td>  					<p>40,0</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>5.943.397-3</p>  				</td>  				<td>  					<p>Sítio  					da Vitória</p>  				</td>  				<td>  					<p>22,5</p>  				</td>  			</tr>  		</table>
+| NIRF | Nome | Área (ha) |
+| --- | --- | --- |
+| 4.285.534-9 | Fazenda Tamboril | 54,5 |
+| 4.329.325-5 | Sítio Bomsucesso | 3,7 |
+| 4.547.201-7 | Grota Chico de Barro | 35,5 |
+| 4.598.910-9 | Recanto Nossa Senhora da Boa Viagem | 17,1 |
+| 4.603.651-2 | Vargem Grande | 21,8 |
+| 4.868.949-1 | Fazenda Campo Grande ou Virgem Bonita | 415,8 |
+| 5.067.200-2 | Estância Jonafla | 6,1 |
+| 5.442.086-5 | Braúnas Gleba 5 | 3,4 |
+| 5.497.652-9 | Borges | 0,4 |
+| 5.664.306-3 | Chácara Gameleira | 2,0 |
+| 5.813.223-6 | Sítio do Capão III –H | 1,7 |
+| 5.813.227-9 | Sítio do Capão II | 0,3 |
+| 5.895.736-7 | Sítio Beija Flor dos Coqueiros | 3,0 |
+| 5.942.996-8 | Sítio São José | 6,8 |
+| 5.943.002-8 | Sítio Paulo VI | 1,7 |
+| 5.943.250-0 | Sítio Nossa Senhora de Fátima | 11,1 |
+| 5.943.270-5 | Sítio Natividade | 10,5 |
+| 5.943.320-5 | Sítio dos Cristais | 25,0 |
+| 5.943.323-0 | Sítio Lagoa Grande | 3,9 |
+| 5.943.360-4 | Sítio Volta Grande | 6,0 |
+| NIRF | Nome | Área (ha) |
+| 5.943.374-4 | Sítio Espia Trem | 40,0 |
+| 5.943.397-3 | Sítio da Vitória | 22,5 |
 
 CÉLIA BATISTA CORDEIRO

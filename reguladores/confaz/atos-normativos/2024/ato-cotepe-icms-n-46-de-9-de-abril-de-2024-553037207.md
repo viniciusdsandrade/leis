@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>05.635.291/0002-99</p></td>      <td rowspan="1" colspan="1"><p>77.553.240</p></td>      <td rowspan="1" colspan="1"><p>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>37.513.014/0001-19</p></td>      <td rowspan="1" colspan="1"><p>11.733.255</p></td>      <td rowspan="1" colspan="1"><p>SUPERPESA TRANSPORTES, PROJETOS E FABRICAÇÃO S/A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>53</td><td>RJ</td><td>05.635.291/0002-99</td><td>77.553.240</td><td>BAKER HUGHES ENERGY TECHNOLOGY DO BRASIL LTDA</td></tr>
+<tr><td>54</td><td>RJ</td><td>37.513.014/0001-19</td><td>11.733.255</td><td>SUPERPESA TRANSPORTES, PROJETOS E FABRICAÇÃO S/A</td></tr>
+</table>
 
 ".
 

@@ -59,6 +59,10 @@ LUIZ HENRIQUE MANDETTA
 
 Entes Habilitados para Recebimento de recurso do incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>P.O.</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>SE</p></td><td><p>NOSSA SENHORA DA GLORIA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE NOSSA SENHORA DA GLORIA</p></td><td><p>36000269734201900</p></td><td><p>0000</p></td><td><p>200.000,00</p></td><td><p>1030120152E890001</p></td></tr><tr><td><p>SE</p></td><td><p>PORTO DA FOLHA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE PORTO DA FOLHA</p></td><td><p>36000269740201900</p></td><td><p>0000</p></td><td><p>419.567,00</p></td><td><p>1030120152E890001</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>619.567,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | P.O. | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| SE | NOSSA SENHORA DA GLORIA | FUNDO MUNICIPAL DE SAUDE DE NOSSA SENHORA DA GLORIA | 36000269734201900 | 0000 | 200.000,00 | 1030120152E890001 |
+| SE | PORTO DA FOLHA | FUNDO MUNICIPAL DE SAUDE DE PORTO DA FOLHA | 36000269740201900 | 0000 | 419.567,00 | 1030120152E890001 |
+| TOTAL | 2 PROPOSTAS |  | 619.567,00 |  |  |  |
 
 Republicada por ter saído no Diário Oficial da União nº 129-A, de 8 de julho de 2019, Seção 1, Edição Extra, página 35, com incorreções no original

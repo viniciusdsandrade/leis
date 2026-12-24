@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65037/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65037/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65037"
-sha256_texto: "df25a5fd4c1ec55496232326b177bd886961c2f29bb7e1d82f3b184b8ede5134"
+sha256_texto: "d638823cae4c3485c068e9ea7c69162b813980bb55e27e5c35c29d49d903b1b0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 91, de 9 de junho de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>UNITIPO  			EDITORAÇÃO ELETRÔNICA LTDA-ME</p>  		</td>  		<td>  			<p>07.283.814/0001-20</p>  		</td>  		<td>  			<p>19515.721507/2014-32</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| UNITIPO EDITORAÇÃO ELETRÔNICA LTDA-ME | 07.283.814/0001-20 | 19515.721507/2014-32 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 9, de 23 de março de 2015, publicado no DOU nº 62, de 01 de abril de 2015, pág.113, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

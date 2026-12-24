@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42940/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42940/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42940"
-sha256_texto: "a189da8ab0dca6b050e32f6df4b11da1d00b289171495afc3180e7ee9004846f"
+sha256_texto: "0ef9d972e75f7f0b1cb3b034d7eba4cb6c533cc1ccc0652a1acd9368df4abf04"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/STS nº 24, de 13 de junho de 2013
@@ -27,7 +27,10 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 **Art. 2º** São nulas as inscrições no Cadastro de Pessoa Físicas (CPF) abaixo relacionadas, em face da constatação de fraude no ato da inscrição por apresentação de documentos de identidade falsos, conforme apurado nos respectivos processos administrativos:
 
-<table>   <tr>    <td>    <p>Nº DO    PROCESSO </p>    </td>    <td>    <p>INSCRIÇÃO    NO CPF </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>10845.720017/2013-21    </p>    </td>    <td>    <p>701.001.491-46    </p>    </td>    <td>    <p>Ana    Cristina Ferreira Barretos </p>    </td>   </tr>   <tr>    <td>    <p>10845.720018/2013-76    </p>    </td>    <td>    <p>079.505.969-88    </p>    </td>    <td>    <p>Aziz    Hesham Gamal Refaat </p>    </td>   </tr>  </table>
+| Nº DO PROCESSO | INSCRIÇÃO NO CPF | NOME |
+| --- | --- | --- |
+| 10845.720017/2013-21 | 701.001.491-46 | Ana Cristina Ferreira Barretos |
+| 10845.720018/2013-76 | 079.505.969-88 | Aziz Hesham Gamal Refaat |
 
 **Art. 3º** As nulidades declaradas no artigo 2º produzirão efeitos retroativos às datas em que foram concedidas as inscrições.
 

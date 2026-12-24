@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73011/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73011/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73011"
-sha256_texto: "a94283d3c3635c5f9cbf46c28a73b8ab7e741dde945763629ca3f15cd85bfad6"
+sha256_texto: "05a904eea9348d0cfde586d0324a94f07d70a0df7281e401f2fd719cea498021"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/MGA nº 1, de 13 de abril de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal - REFIS, por estar conf
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Razão  			Social</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FARMÁCIA  			HOMEOPÁTICA DO GINO LTDA ME</p>  		</td>  		<td>  			<p>00.192.180/0001-50  			  			</p>  		</td>  		<td>  			<p>10950.721.157/2016-62</p>  		</td>  	</tr>  </table>
+| Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| FARMÁCIA HOMEOPÁTICA DO GINO LTDA ME | 00.192.180/0001-50 | 10950.721.157/2016-62 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

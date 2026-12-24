@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44179/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44179/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44179"
-sha256_texto: "6ad901c145257b5d5a9b3e4e96e32f5329bbd97e13b0cd6073c41e408d391ee7"
+sha256_texto: "fe332b943403aac7118333103d96b1366658e5df39e5ea80163622550b4869a0"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/REC nº 207, de 26 de julho de 2013
@@ -25,7 +25,10 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, tendo em vista a competê
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - falta de auferimento de receita bruta por nove meses consecutivos, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>00.306.629/0001-64 </p>    </td>    <td>    <p>FAZENDA REINALDO LTDA - ME </p>    </td>    <td>    <p>14770.720066/2013-36 </p>    </td>    <td>    <p>01.08.2013 </p>    </td>   </tr>   <tr>    <td>    <p>11.944.774/0001-97 </p>    </td>    <td>    <p>JOCKEY CLUB DE PERNAMBUCO </p>    </td>    <td>    <p>14770.720033/2013-96 </p>    </td>    <td>    <p>01.08.2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 00.306.629/0001-64 | FAZENDA REINALDO LTDA - ME | 14770.720066/2013-36 | 01.08.2013 |
+| 11.944.774/0001-97 | JOCKEY CLUB DE PERNAMBUCO | 14770.720033/2013-96 | 01.08.2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

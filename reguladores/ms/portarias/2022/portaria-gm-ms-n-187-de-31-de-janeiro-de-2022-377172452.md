@@ -45,4 +45,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p><p>ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411150</p></td>      <td rowspan="1" colspan="1"><p>IVAIPORA</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL BOM JESUS</p></td>      <td rowspan="1" colspan="1"><p>2590727</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>2.490.472,28</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR<br>ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | 411150 | IVAIPORA | HOSPITAL BOM JESUS | 2590727 | ESTADUAL | 2.490.472,28 |

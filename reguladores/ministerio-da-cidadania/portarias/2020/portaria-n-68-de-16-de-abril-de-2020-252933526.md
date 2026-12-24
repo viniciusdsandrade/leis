@@ -31,8 +31,14 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>153927</p></td><td><p>Festa Nacional da Música 2015</p></td><td><p>V.F. Promoções e Publicidade LTDA</p></td><td><p>Encontro anual de centenas de músicos, técnicos, produtores, compositores, executivos, parlamentares e profissionais ligados ao meio musical.</p></td><td><p>147.600,00</p></td></tr><tr><td><p>153145</p></td><td><p>10ª MOSCA - Mostra Audiovisual de Cambuquira</p></td><td><p>Assoc. Com. Educacional e Cultural Sinhá Prado Guimarães</p></td><td><p>Mostra de filmes de curta-metragem focada na difusão da produção audiovisual brasileira, a ser realizada em Cambuquira-MG</p></td><td><p>36.500,00</p></td></tr><tr><td><p>171718</p></td><td><p>50º Festival de Brasília do Cinema Brasileiro</p></td><td><p>Inst. Alvorada Brasil de Arte, Cult., Com. e Cid. - Alvorada Cultural</p></td><td><p>O Festival terá em sua programação a tradicional Mostra Competitiva com a exibição de 9 filmes longa e 12 filmes curta metragens.</p></td><td><p>825.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 153927 | Festa Nacional da Música 2015 | V.F. Promoções e Publicidade LTDA | Encontro anual de centenas de músicos, técnicos, produtores, compositores, executivos, parlamentares e profissionais ligados ao meio musical. | 147.600,00 |
+| 153145 | 10ª MOSCA - Mostra Audiovisual de Cambuquira | Assoc. Com. Educacional e Cultural Sinhá Prado Guimarães | Mostra de filmes de curta-metragem focada na difusão da produção audiovisual brasileira, a ser realizada em Cambuquira-MG | 36.500,00 |
+| 171718 | 50º Festival de Brasília do Cinema Brasileiro | Inst. Alvorada Brasil de Arte, Cult., Com. e Cid. - Alvorada Cultural | O Festival terá em sua programação a tradicional Mostra Competitiva com a exibição de 9 filmes longa e 12 filmes curta metragens. | 825.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>153346</p></td><td><p>Festival Internacional de Literatura Infantil de Garanhuns - Filig 2015</p></td><td><p>Proa Cultural LTDA - ME</p></td><td><p>Ações artístico-educativas, com foco em Literatura Infantil, voltada para crianças, jovens e adultos.</p></td><td><p>539.985,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 153346 | Festival Internacional de Literatura Infantil de Garanhuns - Filig 2015 | Proa Cultural LTDA - ME | Ações artístico-educativas, com foco em Literatura Infantil, voltada para crianças, jovens e adultos. | 539.985,00 |

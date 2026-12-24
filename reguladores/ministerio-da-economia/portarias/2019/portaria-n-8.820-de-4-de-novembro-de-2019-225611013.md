@@ -37,7 +37,67 @@ CARLOS ALEXANDRE DA COSTA
 
 Unidade: Serviço Nacional de Aprendizagem Rural / SENAR
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Código</p></td><td><p>Especificação</p></td><td><p>Valor</p></td></tr><tr><td><p>1.0.0.0.00.0.0</p></td><td><p>RECEITAS CORRENTES</p></td><td><p>1.129.551.559</p></td></tr><tr><td><p>1.2.0.0.00.0.0</p></td><td><p>CONTRIBUIÇÕES</p></td><td><p>993.092.107</p></td></tr><tr><td><p>1.2.3.0.00.0.0</p></td><td><p>CONTRIBUIÇÕES PARA ENTIDADES PRIVADAS DE SERVIÇO SOCIAL E DE FORMAÇÃO PROFISSIONAL</p></td><td><p>993.092.107</p></td></tr><tr><td><p>1.2.3.0.01.0.0</p></td><td><p>CONTRIBUIÇÕES PARA ENTIDADES PRIVADAS DE SERVIÇO SOCIAL E DE FORMAÇÃO PROFISSIONAL</p></td><td><p>993.092.107</p></td></tr><tr><td><p>1.2.3.0.01.1.0</p></td><td><p>CONTRIBUIÇÕES PARA ENTIDADES PRIVADAS DE SERVIÇO SOCIAL E DE FORMAÇÃO PROFISSIONAL</p></td><td><p>993.092.107</p></td></tr><tr><td><p>1.3.0.0.00.0.0</p></td><td><p>RECEITA PATRIMONIAL</p></td><td><p>67.608.453</p></td></tr><tr><td><p>1.3.1.0.00.0.0</p></td><td><p>EXPLORAÇÃO DO PATRIMÔNIO IMOBILIÁRIO</p></td><td><p>85.000</p></td></tr><tr><td><p>1.3.1.0.01.0.0</p></td><td><p>ALUGUÉIS, ARRENDAMENTOS, FOROS, LAUDÊMIOS, TARIFAS DE OCUPAÇÃO</p></td><td><p>85.000</p></td></tr><tr><td><p>1.3.1.0.01.1.0</p></td><td><p>ALUGUÉIS E ARRENDAMENTOS</p></td><td><p>85.000</p></td></tr><tr><td><p>1.3.2.0.00.0.0</p></td><td><p>VALORES MOBILIÁRIOS</p></td><td><p>67.523.453</p></td></tr><tr><td><p>1.3.2.1.00.0.0</p></td><td><p>JUROS E CORREÇÕES MONETÁRIAS</p></td><td><p>67.523.453</p></td></tr><tr><td><p>1.3.2.1.00.1.0</p></td><td><p>REMUNERAÇÃO DE DEPÓSITOS BANCÁRIOS</p></td><td><p>67.523.453</p></td></tr><tr><td><p>1.6.0.0.00.0.0</p></td><td><p>RECEITA DE SERVIÇOS</p></td><td><p>12.235.175</p></td></tr><tr><td><p>1.6.1.0.00.0.0</p></td><td><p>SERVIÇOS ADMINISTRATIVOS E COMERCIAIS GERAIS</p></td><td><p>100.000</p></td></tr><tr><td><p>1.6.1.0.02.0.0</p></td><td><p>INSCRIÇÃO EM CONCURSOS E PROCESSOS SELETIVOS</p></td><td><p>100.000</p></td></tr><tr><td><p>1.6.1.0.02.1.0</p></td><td><p>INSCRIÇÃO EM CONCURSOS E PROCESSOS SELETIVOS</p></td><td><p>100.000</p></td></tr><tr><td><p>1.6.9.0.00.0.0</p></td><td><p>OUTROS SERVIÇOS</p></td><td><p>12.135.175</p></td></tr><tr><td><p>1.6.9.0.99.0.0</p></td><td><p>OUTROS SERVIÇOS</p></td><td><p>12.135.175</p></td></tr><tr><td><p>1.6.9.0.99.1.0</p></td><td><p>OUTROS SERVIÇOS</p></td><td><p>12.135.175</p></td></tr><tr><td><p>1.7.0.0.00.0.0</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>50.605.220</p></td></tr><tr><td><p>1.7.1.0.00.0.0</p></td><td><p>TRANSFERÊNCIAS DA UNIÃO E DE SUAS ENTIDADES</p></td><td><p>10.665.795</p></td></tr><tr><td><p>1.7.1.0.00.1.0</p></td><td><p>TRANSFERÊNCIAS DA UNIÃO E DE SUAS ENTIDADES</p></td><td><p>10.665.795</p></td></tr><tr><td><p>1.7.2.0.00.0.0</p></td><td><p>TRANSFERÊNCIAS DOS ESTADOS DO DISTRITO FEDERAL E SUAS ENTIDADES</p></td><td><p>1.908.250</p></td></tr><tr><td><p>1.7.2.0.00.1.0</p></td><td><p>TRANSFERÊNCIAS DOS ESTADOS DO DISTRITO FEDERAL E SUAS ENTIDADES</p></td><td><p>1.908.250</p></td></tr><tr><td><p>1.7.3.0.00.0.0</p></td><td><p>TRANSFERÊNCIAS DOS MUNICÍPIOS E DE SUAS ENTIDADES</p></td><td><p>25.000</p></td></tr><tr><td><p>1.7.3.0.00.1.0</p></td><td><p>TRANSFERÊNCIAS DOS MUNICÍPIOS E DE SUAS ENTIDADES</p></td><td><p>25.000</p></td></tr><tr><td><p>1.7.4.0.00.0.0</p></td><td><p>TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS</p></td><td><p>38.006.175</p></td></tr><tr><td><p>1.7.4.0.00.1.0</p></td><td><p>TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS</p></td><td><p>38.006.175</p></td></tr><tr><td><p>1.9.0.0.00.0.0</p></td><td><p>OUTRAS RECEITAS CORRENTES</p></td><td><p>6.010.604</p></td></tr><tr><td><p>1.9.9.0.99.0.0</p></td><td><p>OUTRAS RECEITAS</p></td><td><p>6.010.604</p></td></tr><tr><td><p>1.9.9.0.99.2.0</p></td><td><p>OUTRAS RECEITAS - FINANCEIRAS</p></td><td><p>6.010.604</p></td></tr><tr><td><p>2.0.0.0.00.0.0</p></td><td><p>RECEITAS DE CAPITAL</p></td><td><p>3.483.455</p></td></tr><tr><td><p>2.1.0.0.00.0.0</p></td><td><p>OPERAÇÕES DE CRÉDITO</p></td><td><p>0</p></td></tr><tr><td><p>2.1.1.2.00.0.0</p></td><td><p>OPERAÇÕES DE CRÉDITO CONTRATUAIS - MERCADO INTERNO</p></td><td><p>0</p></td></tr><tr><td><p>2.1.1.2.00.1.0</p></td><td><p>OPERAÇÕES DE CRÉDITO CONTRATUAIS - MERCADO INTERNO</p></td><td><p>0</p></td></tr><tr><td><p>2.1.2.2.00.0.0</p></td><td><p>OPERAÇÕES DE CRÉDITO CONTRATUAIS - MERCADO EXTERNO</p></td><td><p>0</p></td></tr><tr><td><p>2.1.2.2.00.1.0</p></td><td><p>OPERAÇÕES DE CRÉDITO CONTRATUAIS - MERCADO EXTERNO</p></td><td><p>0</p></td></tr><tr><td><p>2.2.0.0.00.0.0</p></td><td><p>ALIENAÇÃO DE BENS</p></td><td><p>555.397</p></td></tr><tr><td><p>2.2.1.0.00.0.0</p></td><td><p>ALIENAÇÃO DE BENS MÓVEIS</p></td><td><p>464.897</p></td></tr><tr><td><p>2.2.1.2.00.0.0</p></td><td><p>ALIENAÇÃO DE ESTOQUES</p></td><td><p>0</p></td></tr><tr><td><p>2.2.1.3.00.0.0</p></td><td><p>ALIENAÇÃO DE BENS MÓVEIS E SEMOVENTES</p></td><td><p>464.897</p></td></tr><tr><td><p>2.2.1.3.00.1.0</p></td><td><p>ALIENAÇÃO DE BENS MÓVEIS E SEMOVENTES</p></td><td><p>464.897</p></td></tr><tr><td><p>2.2.2.0.00.0.0</p></td><td><p>ALIENAÇÃO DE BENS IMÓVEIS</p></td><td><p>90.500</p></td></tr><tr><td><p>2.2.2.0.00.1.0</p></td><td><p>ALIENAÇÃO DE BENS IMÓVEIS</p></td><td><p>90.500</p></td></tr><tr><td><p>2.4.0.0.00.0.0</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>1.873.207</p></td></tr><tr><td><p>2.4.1.0.00.0.0</p></td><td><p>TRANSFERÊNCIAS DA UNIÃO E DE SUAS ENTIDADES</p></td><td><p>30.000</p></td></tr><tr><td><p>2.4.1.0.00.1.0</p></td><td><p>TRANSFERÊNCIAS DA UNIÃO E DE SUAS ENTIDADES</p></td><td><p>30.000</p></td></tr><tr><td><p>2.4.2.0.00.0.0</p></td><td><p>TRANSFERÊNCIAS DOS ESTADOS DO DISTRITO FEDERAL E SUAS ENTIDADES</p></td><td><p>500.000</p></td></tr><tr><td><p>2.4.2.0.00.1.0</p></td><td><p>TRANSFERÊNCIAS DOS ESTADOS DO DISTRITO FEDERAL E SUAS ENTIDADES</p></td><td><p>500.000</p></td></tr><tr><td><p>2.4.3.0.00.0.0</p></td><td><p>TRANSFERÊNCIAS DOS MUNICÍPIOS E DE SUAS ENTIDADES</p></td><td><p>0</p></td></tr><tr><td><p>2.4.3.0.00.1.0</p></td><td><p>TRANSFERÊNCIAS DOS MUNICÍPIOS E DE SUAS ENTIDADES</p></td><td><p>0</p></td></tr><tr><td><p>2.4.4.0.00.0.0</p></td><td><p>TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS</p></td><td><p>1.343.207</p></td></tr><tr><td><p>2.4.4.0.00.1.0</p></td><td><p>TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS</p></td><td><p>1.343.207</p></td></tr><tr><td><p>2.9.0.0.00.0.0</p></td><td><p>OUTRAS RECEITAS DE CAPITAL</p></td><td><p>1.054.851</p></td></tr><tr><td><p>2.9.9.0.00.0.0</p></td><td><p>DEMAIS RECEITAS DE CAPITAL</p></td><td><p>1.054.851</p></td></tr><tr><td><p>2.9.9.0.00.1.0</p></td><td><p>DEMAIS RECEITAS DE CAPITAL</p></td><td><p>1.054.851</p></td></tr><tr><td><p>9.9.9.0.00.0.0</p></td><td><p>RECURSOS ARRECADADOS EM EXERCÍCIOS ANTERIORES</p></td><td><p>98.334.239</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.231.369.253</p></td></tr></table>
+|  | R$ 1,00 |  |
+| --- | --- | --- |
+| Código | Especificação | Valor |
+| 1.0.0.0.00.0.0 | RECEITAS CORRENTES | 1.129.551.559 |
+| 1.2.0.0.00.0.0 | CONTRIBUIÇÕES | 993.092.107 |
+| 1.2.3.0.00.0.0 | CONTRIBUIÇÕES PARA ENTIDADES PRIVADAS DE SERVIÇO SOCIAL E DE FORMAÇÃO PROFISSIONAL | 993.092.107 |
+| 1.2.3.0.01.0.0 | CONTRIBUIÇÕES PARA ENTIDADES PRIVADAS DE SERVIÇO SOCIAL E DE FORMAÇÃO PROFISSIONAL | 993.092.107 |
+| 1.2.3.0.01.1.0 | CONTRIBUIÇÕES PARA ENTIDADES PRIVADAS DE SERVIÇO SOCIAL E DE FORMAÇÃO PROFISSIONAL | 993.092.107 |
+| 1.3.0.0.00.0.0 | RECEITA PATRIMONIAL | 67.608.453 |
+| 1.3.1.0.00.0.0 | EXPLORAÇÃO DO PATRIMÔNIO IMOBILIÁRIO | 85.000 |
+| 1.3.1.0.01.0.0 | ALUGUÉIS, ARRENDAMENTOS, FOROS, LAUDÊMIOS, TARIFAS DE OCUPAÇÃO | 85.000 |
+| 1.3.1.0.01.1.0 | ALUGUÉIS E ARRENDAMENTOS | 85.000 |
+| 1.3.2.0.00.0.0 | VALORES MOBILIÁRIOS | 67.523.453 |
+| 1.3.2.1.00.0.0 | JUROS E CORREÇÕES MONETÁRIAS | 67.523.453 |
+| 1.3.2.1.00.1.0 | REMUNERAÇÃO DE DEPÓSITOS BANCÁRIOS | 67.523.453 |
+| 1.6.0.0.00.0.0 | RECEITA DE SERVIÇOS | 12.235.175 |
+| 1.6.1.0.00.0.0 | SERVIÇOS ADMINISTRATIVOS E COMERCIAIS GERAIS | 100.000 |
+| 1.6.1.0.02.0.0 | INSCRIÇÃO EM CONCURSOS E PROCESSOS SELETIVOS | 100.000 |
+| 1.6.1.0.02.1.0 | INSCRIÇÃO EM CONCURSOS E PROCESSOS SELETIVOS | 100.000 |
+| 1.6.9.0.00.0.0 | OUTROS SERVIÇOS | 12.135.175 |
+| 1.6.9.0.99.0.0 | OUTROS SERVIÇOS | 12.135.175 |
+| 1.6.9.0.99.1.0 | OUTROS SERVIÇOS | 12.135.175 |
+| 1.7.0.0.00.0.0 | TRANSFERÊNCIAS CORRENTES | 50.605.220 |
+| 1.7.1.0.00.0.0 | TRANSFERÊNCIAS DA UNIÃO E DE SUAS ENTIDADES | 10.665.795 |
+| 1.7.1.0.00.1.0 | TRANSFERÊNCIAS DA UNIÃO E DE SUAS ENTIDADES | 10.665.795 |
+| 1.7.2.0.00.0.0 | TRANSFERÊNCIAS DOS ESTADOS DO DISTRITO FEDERAL E SUAS ENTIDADES | 1.908.250 |
+| 1.7.2.0.00.1.0 | TRANSFERÊNCIAS DOS ESTADOS DO DISTRITO FEDERAL E SUAS ENTIDADES | 1.908.250 |
+| 1.7.3.0.00.0.0 | TRANSFERÊNCIAS DOS MUNICÍPIOS E DE SUAS ENTIDADES | 25.000 |
+| 1.7.3.0.00.1.0 | TRANSFERÊNCIAS DOS MUNICÍPIOS E DE SUAS ENTIDADES | 25.000 |
+| 1.7.4.0.00.0.0 | TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS | 38.006.175 |
+| 1.7.4.0.00.1.0 | TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS | 38.006.175 |
+| 1.9.0.0.00.0.0 | OUTRAS RECEITAS CORRENTES | 6.010.604 |
+| 1.9.9.0.99.0.0 | OUTRAS RECEITAS | 6.010.604 |
+| 1.9.9.0.99.2.0 | OUTRAS RECEITAS - FINANCEIRAS | 6.010.604 |
+| 2.0.0.0.00.0.0 | RECEITAS DE CAPITAL | 3.483.455 |
+| 2.1.0.0.00.0.0 | OPERAÇÕES DE CRÉDITO | 0 |
+| 2.1.1.2.00.0.0 | OPERAÇÕES DE CRÉDITO CONTRATUAIS - MERCADO INTERNO | 0 |
+| 2.1.1.2.00.1.0 | OPERAÇÕES DE CRÉDITO CONTRATUAIS - MERCADO INTERNO | 0 |
+| 2.1.2.2.00.0.0 | OPERAÇÕES DE CRÉDITO CONTRATUAIS - MERCADO EXTERNO | 0 |
+| 2.1.2.2.00.1.0 | OPERAÇÕES DE CRÉDITO CONTRATUAIS - MERCADO EXTERNO | 0 |
+| 2.2.0.0.00.0.0 | ALIENAÇÃO DE BENS | 555.397 |
+| 2.2.1.0.00.0.0 | ALIENAÇÃO DE BENS MÓVEIS | 464.897 |
+| 2.2.1.2.00.0.0 | ALIENAÇÃO DE ESTOQUES | 0 |
+| 2.2.1.3.00.0.0 | ALIENAÇÃO DE BENS MÓVEIS E SEMOVENTES | 464.897 |
+| 2.2.1.3.00.1.0 | ALIENAÇÃO DE BENS MÓVEIS E SEMOVENTES | 464.897 |
+| 2.2.2.0.00.0.0 | ALIENAÇÃO DE BENS IMÓVEIS | 90.500 |
+| 2.2.2.0.00.1.0 | ALIENAÇÃO DE BENS IMÓVEIS | 90.500 |
+| 2.4.0.0.00.0.0 | TRANSFERÊNCIAS DE CAPITAL | 1.873.207 |
+| 2.4.1.0.00.0.0 | TRANSFERÊNCIAS DA UNIÃO E DE SUAS ENTIDADES | 30.000 |
+| 2.4.1.0.00.1.0 | TRANSFERÊNCIAS DA UNIÃO E DE SUAS ENTIDADES | 30.000 |
+| 2.4.2.0.00.0.0 | TRANSFERÊNCIAS DOS ESTADOS DO DISTRITO FEDERAL E SUAS ENTIDADES | 500.000 |
+| 2.4.2.0.00.1.0 | TRANSFERÊNCIAS DOS ESTADOS DO DISTRITO FEDERAL E SUAS ENTIDADES | 500.000 |
+| 2.4.3.0.00.0.0 | TRANSFERÊNCIAS DOS MUNICÍPIOS E DE SUAS ENTIDADES | 0 |
+| 2.4.3.0.00.1.0 | TRANSFERÊNCIAS DOS MUNICÍPIOS E DE SUAS ENTIDADES | 0 |
+| 2.4.4.0.00.0.0 | TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS | 1.343.207 |
+| 2.4.4.0.00.1.0 | TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS | 1.343.207 |
+| 2.9.0.0.00.0.0 | OUTRAS RECEITAS DE CAPITAL | 1.054.851 |
+| 2.9.9.0.00.0.0 | DEMAIS RECEITAS DE CAPITAL | 1.054.851 |
+| 2.9.9.0.00.1.0 | DEMAIS RECEITAS DE CAPITAL | 1.054.851 |
+| 9.9.9.0.00.0.0 | RECURSOS ARRECADADOS EM EXERCÍCIOS ANTERIORES | 98.334.239 |
+| TOTAL | 1.231.369.253 |  |
 
 ## ANEXO II — PROGRAMAS
 
@@ -47,51 +107,121 @@ Unidade: Serviço Nacional de Aprendizagem Rural / SENAR
 
 Programa: 0750 - Apoio Administrativo
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p></p></td></tr><tr><td><p>8701</p></td><td><p>Manutenção de Serviços Administrativos - Atividade Meio</p></td><td><p>Unidade mantida</p></td><td><p>34</p></td><td><p>83.592.248</p></td></tr><tr><td><p>8715</p></td><td><p>Assistência Financeira a Entidades - Atividade Meio</p></td><td><p>Unidades beneficiadas</p></td><td><p>18</p></td><td><p>1.522.542</p></td></tr><tr><td><p>Total:</p></td><td><p>85.114.790</p></td></tr></table>
+|  | R$1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | Indicador | Total |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8701 | Manutenção de Serviços Administrativos - Atividade Meio | Unidade mantida | 34 | 83.592.248 |
+| 8715 | Assistência Financeira a Entidades - Atividade Meio | Unidades beneficiadas | 18 | 1.522.542 |
+| Total: | 85.114.790 |  |  |  |
 
 Programa: 0751 - Pessoal e Encargos
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p></p></td></tr><tr><td><p>8777</p></td><td><p>Pessoal e Encargos Sociais - Atividade Meio</p></td><td><p>Nº de empregados e estagiários</p></td><td><p>689</p></td><td><p>84.092.435</p></td></tr><tr><td><p>8877</p></td><td><p>Pessoal e Encargos Sociais - Atividade Fim</p></td><td><p>Nº de empregados e estagiários</p></td><td><p>1.096</p></td><td><p>132.433.878</p></td></tr><tr><td><p>Total:</p></td><td><p>216.526.313</p></td></tr></table>
+|  | R$1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | Indicador | Total |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8777 | Pessoal e Encargos Sociais - Atividade Meio | Nº de empregados e estagiários | 689 | 84.092.435 |
+| 8877 | Pessoal e Encargos Sociais - Atividade Fim | Nº de empregados e estagiários | 1.096 | 132.433.878 |
+| Total: | 216.526.313 |  |  |  |
 
 Programa: 0752 - Gestão
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p></p></td></tr><tr><td><p>8711</p></td><td><p>Gestão Administrativa - Atividade Meio</p></td><td><p>Nº de Conselheiros</p></td><td><p>287</p></td><td><p>4.333.667</p></td></tr><tr><td><p>8811</p></td><td><p>Gestão Administrativa - Atividade Fim</p></td><td><p>Nº de Conselheiros</p></td><td><p>574</p></td><td><p>9.231.402</p></td></tr><tr><td><p>Total:</p></td><td><p>13.565.069</p></td></tr></table>
+|  | R$1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | Indicador | Total |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8711 | Gestão Administrativa - Atividade Meio | Nº de Conselheiros | 287 | 4.333.667 |
+| 8811 | Gestão Administrativa - Atividade Fim | Nº de Conselheiros | 574 | 9.231.402 |
+| Total: | 13.565.069 |  |  |  |
 
 Programa: 0801 - Formação de Gerentes e Servidores
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p></p></td></tr><tr><td><p>8718</p></td><td><p>Capacitação de Recursos Humanos - Atividade Fim</p></td><td><p>Nº de colaboradores capacitados</p></td><td><p>2.231</p></td><td><p>3.517.591</p></td></tr><tr><td><p>8818</p></td><td><p>Capacitação de Recursos Humanos - Atividade Meio</p></td><td><p>Nº de colaboradores capacitados</p></td><td><p>532</p></td><td><p>1.852.349</p></td></tr><tr><td><p>Total:</p></td><td><p>5.369.940</p></td></tr></table>
+|  | R$1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | Indicador | Total |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8718 | Capacitação de Recursos Humanos - Atividade Fim | Nº de colaboradores capacitados | 2.231 | 3.517.591 |
+| 8818 | Capacitação de Recursos Humanos - Atividade Meio | Nº de colaboradores capacitados | 532 | 1.852.349 |
+| Total: | 5.369.940 |  |  |  |
 
 Programa: 0253 - Serviço de Comunicação de Massa
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p></p></td></tr><tr><td><p>8719</p></td><td><p>Divulgação de Ações Institucionais - Atividade Fim</p></td><td><p>Nº de eventos de divulgação</p></td><td><p>14.899</p></td><td><p>39.932.232</p></td></tr><tr><td><p>Total:</p></td><td><p>39.932.232</p></td></tr></table>
+|  | R$1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | Indicador | Total |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8719 | Divulgação de Ações Institucionais - Atividade Fim | Nº de eventos de divulgação | 14.899 | 39.932.232 |
+| Total: | 39.932.232 |  |  |  |
 
 Programa: 0681 - Gestão de Participação em Organismos Internacionais
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p></p></td></tr><tr><td><p>8753</p></td><td><p>Contribuição a Organismos Internacionais - Atividade Fim</p></td><td><p>Nº de instituições beneficiadas</p></td><td><p>1</p></td><td><p>29.928</p></td></tr><tr><td><p>Total:</p></td><td><p>29.928</p></td></tr></table>
+|  | R$1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | Indicador | Total |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8753 | Contribuição a Organismos Internacionais - Atividade Fim | Nº de instituições beneficiadas | 1 | 29.928 |
+| Total: | 29.928 |  |  |  |
 
 Programa: 0100 - Assistência ao Trabalhador
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p></p></td></tr><tr><td><p>8703</p></td><td><p>Assistência Médica e Odontológica - Atividade Meio</p></td><td><p>Nº de colaboradores beneficiados</p></td><td><p>749</p></td><td><p>4.355.243</p></td></tr><tr><td><p>8803</p></td><td><p>Assistência Médica e Odontológica - Atividade Fim</p></td><td><p>Nº de colaboradores beneficiados</p></td><td><p>1.283</p></td><td><p>9.455.506</p></td></tr><tr><td><p>Total:</p></td><td><p>13.810.749</p></td></tr></table>
+|  | R$1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | Indicador | Total |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8703 | Assistência Médica e Odontológica - Atividade Meio | Nº de colaboradores beneficiados | 749 | 4.355.243 |
+| 8803 | Assistência Médica e Odontológica - Atividade Fim | Nº de colaboradores beneficiados | 1.283 | 9.455.506 |
+| Total: | 13.810.749 |  |  |  |
 
 Programa: 0100 - Assistência ao Trabalhador
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p></p></td></tr><tr><td><p>8705</p></td><td><p>Auxílio-Alimentação a Empregados - Atividade Meio</p></td><td><p>Nº de colaboradores beneficiados</p></td><td><p>641</p></td><td><p>4.521.010</p></td></tr><tr><td><p>8805</p></td><td><p>Auxílio-Alimentação a Empregados - Atividade Fim</p></td><td><p>Nº de colaboradores beneficiados</p></td><td><p>1.006</p></td><td><p>9.584.714</p></td></tr><tr><td><p>Total:</p></td><td><p>14.105.724</p></td></tr></table>
+|  | R$1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | Indicador | Total |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8705 | Auxílio-Alimentação a Empregados - Atividade Meio | Nº de colaboradores beneficiados | 641 | 4.521.010 |
+| 8805 | Auxílio-Alimentação a Empregados - Atividade Fim | Nº de colaboradores beneficiados | 1.006 | 9.584.714 |
+| Total: | 14.105.724 |  |  |  |
 
 Programa: 0100 - Assistência ao Trabalhador
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p></p></td></tr><tr><td><p>8706</p></td><td><p>Auxílio-Transporte a Empregados - Atividade Meio</p></td><td><p>Nº de colaboradores beneficiados</p></td><td><p>209</p></td><td><p>486.273</p></td></tr><tr><td><p>8707</p></td><td><p>Assistência Social a Empregados - Atividade Meio</p></td><td><p>Nº de colaboradores beneficiados</p></td><td><p>409</p></td><td><p>348.073</p></td></tr><tr><td><p>8806</p></td><td><p>Auxílio-Transporte a Empregados - Atividade Fim</p></td><td><p>Nº de colaboradores beneficiados</p></td><td><p>244</p></td><td><p>544.541</p></td></tr><tr><td><p>8807</p></td><td><p>Assistência Social a Empregados - Atividade Fim</p></td><td><p>Nº de colaboradores beneficiados</p></td><td><p>664</p></td><td><p>1.024.174</p></td></tr><tr><td><p>Total:</p></td><td><p>2.403.061</p></td></tr></table>
+|  | R$1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | Indicador | Total |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8706 | Auxílio-Transporte a Empregados - Atividade Meio | Nº de colaboradores beneficiados | 209 | 486.273 |
+| 8707 | Assistência Social a Empregados - Atividade Meio | Nº de colaboradores beneficiados | 409 | 348.073 |
+| 8806 | Auxílio-Transporte a Empregados - Atividade Fim | Nº de colaboradores beneficiados | 244 | 544.541 |
+| 8807 | Assistência Social a Empregados - Atividade Fim | Nº de colaboradores beneficiados | 664 | 1.024.174 |
+| Total: | 2.403.061 |  |  |  |
 
 Programa: 0108 - Melhoria da Qualidade de Vida do Trabalhador
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p></p></td></tr><tr><td><p>8788</p></td><td><p>Promoção Social Rural - Atividade Fim</p></td><td><p>Nº de pessoas capacitadas</p></td><td><p>1.226.320</p></td><td><p>117.519.983</p></td></tr><tr><td><p>Total:</p></td><td><p>117.519.983</p></td></tr></table>
+|  | R$1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | Indicador | Total |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8788 | Promoção Social Rural - Atividade Fim | Nº de pessoas capacitadas | 1.226.320 | 117.519.983 |
+| Total: | 117.519.983 |  |  |  |
 
 Programa: 0101 - Qualificação Profissional do Trabalhador
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p></p></td></tr><tr><td><p>8729</p></td><td><p>Formação Profissional Rural - Atividade Fim</p></td><td><p>Nº de pessoas capacitadas</p></td><td><p>1.206.335</p></td><td><p>558.778.981</p></td></tr><tr><td><p>8730</p></td><td><p>Assistência Técnica e Gerencial - Atividade Fim</p></td><td><p>Nº de propriedades atendidas</p></td><td><p>64.374</p></td><td><p>158.616.341</p></td></tr><tr><td><p>Total:</p></td><td><p>717.395.322</p></td></tr></table>
+|  | R$1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | Indicador | Total |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8729 | Formação Profissional Rural - Atividade Fim | Nº de pessoas capacitadas | 1.206.335 | 558.778.981 |
+| 8730 | Assistência Técnica e Gerencial - Atividade Fim | Nº de propriedades atendidas | 64.374 | 158.616.341 |
+| Total: | 717.395.322 |  |  |  |
 
 Programa: 0108 - Melhoria na Qualidade de Vida do Trabalhador
 
-<table><tr></tr><tr><td><p></p></td><td><p>R$1,00</p></td></tr><tr><td><p>Objetivo</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td><p></p></td></tr><tr><td><p>8772</p></td><td><p>Cursos de Alfabetização - Atividade Fim</p></td><td><p>Nº de pessoas capacitadas</p></td><td><p>3.908</p></td><td><p>5.596.142</p></td></tr><tr><td><p>Total:</p></td><td><p>5.596.142</p></td></tr></table>
+|  | R$1,00 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Objetivo | Indicador | Total |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8772 | Cursos de Alfabetização - Atividade Fim | Nº de pessoas capacitadas | 3.908 | 5.596.142 |
+| Total: | 5.596.142 |  |  |  |
 
 ## ANEXO III — QUADRO SÍNTESE: FUNÇÃO, SUBFUNÇÃO E PROGRAMA
 
@@ -101,7 +231,21 @@ Unidade: Serviço Nacional de Aprendizagem Rural / SENAR
 
 R$1,00
 
-<table><tr></tr><tr><td><p>Total Órgão</p></td><td><p>Total Unidade</p></td><td><p>Função</p></td><td><p>Total</p></td><td><p>Subfunção</p></td><td><p>Total</p></td><td><p>Programa</p></td><td><p>Total</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>11 - Trabalho</p></td><td><p>1.231.369.253</p></td><td><p>122 - Administração Geral</p></td><td><p>85.114.790</p></td><td><p>750 - Apoio Administrativo</p></td><td><p>85.114.790</p></td></tr><tr><td></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>123 - Gestão de Pessoal e Encargos</p></td><td><p>216.526.313</p></td><td><p>751 - Pessoal e Encargos</p></td><td><p>216.526.313</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>124 - Conselhos</p></td><td><p>13.565.069</p></td><td><p>752 - Gestão</p></td><td><p>13.565.069</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>128 - Formação de Recursos Humanos</p></td><td><p>5.369.940</p></td><td><p>801 - Formação de Gerentes e Servidores</p></td><td><p>5.369.940</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>131 - Comunicação Social</p></td><td><p>39.932.232</p></td><td><p>253 - Serviço de Comunicação de Massa</p></td><td><p>39.932.232</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>212 - Cooperação Internacional</p></td><td><p>29.928</p></td><td><p>681 - Gestão de Participação em Organismos Internacionais</p></td><td><p>29.928</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>301 - Atenção Básica</p></td><td><p>13.810.749</p></td><td><p>100 - Assistência ao Trabalhador</p></td><td><p>13.810.749</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>306 - Alimentação e Nutrição</p></td><td><p>14.105.724</p></td><td><p>100 - Assistência ao Trabalhador</p></td><td><p>14.105.724</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>331 - Proteção e Benefícios ao Trabalhador</p></td><td><p>119.923.044</p></td><td><p>100 - Assistência ao Trabalhador</p></td><td><p>2.403.061</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p>108 - Melhoria da Qualidade de Vida do Trabalhador</p></td><td><p>117.519.983</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>333 - Empregabilidade</p></td><td><p>717.395.322</p></td><td><p>101 - Qualificação Profissional do Trabalhador</p></td><td><p>717.395.322</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>366 - Educação de Jovens e Adultos</p></td><td><p>5.596.142</p></td><td><p>108 - Melhoria na Qualidade de Vida do Trabalhador</p></td><td><p>5.596.142</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>999 - - Despesas Extraorçamentárias</p></td><td><p>0</p></td><td><p></p></td><td><p></p></td></tr></table>
+| Total Órgão | Total Unidade | Função | Total | Subfunção | Total | Programa | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 11 - Trabalho | 1.231.369.253 | 122 - Administração Geral | 85.114.790 | 750 - Apoio Administrativo | 85.114.790 |
+|  |  |  |  | 123 - Gestão de Pessoal e Encargos | 216.526.313 | 751 - Pessoal e Encargos | 216.526.313 |
+|  |  |  |  | 124 - Conselhos | 13.565.069 | 752 - Gestão | 13.565.069 |
+|  |  |  |  | 128 - Formação de Recursos Humanos | 5.369.940 | 801 - Formação de Gerentes e Servidores | 5.369.940 |
+|  |  |  |  | 131 - Comunicação Social | 39.932.232 | 253 - Serviço de Comunicação de Massa | 39.932.232 |
+|  |  |  |  | 212 - Cooperação Internacional | 29.928 | 681 - Gestão de Participação em Organismos Internacionais | 29.928 |
+|  |  |  |  | 301 - Atenção Básica | 13.810.749 | 100 - Assistência ao Trabalhador | 13.810.749 |
+|  |  |  |  | 306 - Alimentação e Nutrição | 14.105.724 | 100 - Assistência ao Trabalhador | 14.105.724 |
+|  |  |  |  | 331 - Proteção e Benefícios ao Trabalhador | 119.923.044 | 100 - Assistência ao Trabalhador | 2.403.061 |
+|  |  |  |  |  |  | 108 - Melhoria da Qualidade de Vida do Trabalhador | 117.519.983 |
+|  |  |  |  | 333 - Empregabilidade | 717.395.322 | 101 - Qualificação Profissional do Trabalhador | 717.395.322 |
+|  |  |  |  | 366 - Educação de Jovens e Adultos | 5.596.142 | 108 - Melhoria na Qualidade de Vida do Trabalhador | 5.596.142 |
+|  |  |  |  | 999 - - Despesas Extraorçamentárias | 0 |  |  |
 
 DETALHAMENTO DAS AÇÕES
 
@@ -111,7 +255,64 @@ Unidade: Serviço Nacional de Aprendizagem Rural / SENAR
 
 R$1,00
 
-<table><tr></tr><tr><td><p>Funcional</p></td><td><p>Programática</p></td><td><p>Programa/Ação/Produto</p></td><td><p>Valor</p></td><td><p>Grupo de Despesa</p></td><td><p>Detalhamento do Valor</p></td></tr><tr><td><p>11</p></td><td><p>122</p></td><td><p>750</p></td><td><p>8701</p></td><td><p>Manutenção de Serviços Administrativos - Atividade Meio</p></td><td><p>83.592.248</p></td><td><p>2</p></td><td><p>23.950</p></td></tr><tr><td><p></p></td><td><p>3</p></td><td><p>73.824.775</p></td></tr><tr><td></td><td><p>4</p></td><td><p>8.638.806</p></td></tr><tr><td></td><td><p>5</p></td><td><p>0</p></td></tr><tr><td></td><td><p>6</p></td><td><p>0</p></td></tr><tr><td></td><td><p>9</p></td><td><p>1.104.717</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>11</p></td><td><p>122</p></td><td><p>750</p></td><td><p>8715</p></td><td><p>Assistência Financeira a Entidades - Atividade Meio</p></td><td><p>1.522.542</p></td><td><p>3</p></td><td><p>1.522.542</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>123</p></td><td><p>751</p></td><td><p>8777</p></td><td><p>Pessoal e Encargos Sociais - Atividade Meio</p></td><td><p>84.092.435</p></td><td><p>1</p></td><td><p>78.945.864</p></td></tr><tr><td><p></p></td><td><p>9</p></td><td><p>5.146.571</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>11</p></td><td><p>123</p></td><td><p>751</p></td><td><p>8877</p></td><td><p>Pessoal e Encargos Sociais - Atividade Fim</p></td><td><p>132.433.878</p></td><td><p>1</p></td><td><p>123.658.125</p></td></tr><tr><td><p></p></td><td><p>9</p></td><td><p>8.775.753</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>11</p></td><td><p>124</p></td><td><p>752</p></td><td><p>8711</p></td><td><p>Gestão Administrativa - Atividade Meio</p></td><td><p>4.333.667</p></td><td><p>1</p></td><td><p>2.820.395</p></td></tr><tr><td><p></p></td><td><p>3</p></td><td><p>1.311.236</p></td></tr><tr><td></td><td><p>9</p></td><td><p>202.036</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>11</p></td><td><p>124</p></td><td><p>752</p></td><td><p>8811</p></td><td><p>Gestão Administrativa - Atividade Fim</p></td><td><p>9.231.402</p></td><td><p>1</p></td><td><p>6.633.487</p></td></tr><tr><td><p></p></td><td><p>3</p></td><td><p>2.468.026</p></td></tr><tr><td></td><td><p>9</p></td><td><p>129.889</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>128</p></td><td><p>801</p></td><td><p>8718</p></td><td><p>Capacitação de Recursos Humanos - Atividade Fim</p></td><td><p>3.517.591</p></td><td><p>3</p></td><td><p>3.517.591</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>128</p></td><td><p>801</p></td><td><p>8818</p></td><td><p>Capacitação de Recursos Humanos - Atividade Meio</p></td><td><p>1.852.349</p></td><td><p>3</p></td><td><p>1.852.349</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>131</p></td><td><p>253</p></td><td><p>8719</p></td><td><p>Divulgação de Ações Institucionais - Atividade Fim</p></td><td><p>39.932.232</p></td><td><p>3</p></td><td><p>39.893.532</p></td></tr><tr><td><p></p></td><td><p>4</p></td><td><p>31.500</p></td></tr><tr><td></td><td><p>9</p></td><td><p>7.200</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>11</p></td><td><p>212</p></td><td><p>681</p></td><td><p>8753</p></td><td><p>Contribuição a Organismos Internacionais - Atividade Fim</p></td><td><p>29.928</p></td><td><p>3</p></td><td><p>29.928</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>301</p></td><td><p>100</p></td><td><p>8703</p></td><td><p>Assistência Médica e Odontológica - Atividade Meio</p></td><td><p>4.355.243</p></td><td><p>3</p></td><td><p>4.355.243</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>301</p></td><td><p>100</p></td><td><p>8803</p></td><td><p>Assistência Médica e Odontológica - Atividade Fim</p></td><td><p>9.455.506</p></td><td><p>3</p></td><td><p>9.455.506</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>306</p></td><td><p>100</p></td><td><p>8705</p></td><td><p>Auxílio-Alimentação a Empregados - Atividade Meio</p></td><td><p>4.521.010</p></td><td><p>3</p></td><td><p>4.521.010</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>306</p></td><td><p>100</p></td><td><p>8805</p></td><td><p>Auxílio-Alimentação a Empregados - Atividade Fim</p></td><td><p>9.584.714</p></td><td><p>3</p></td><td><p>9.584.714</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>331</p></td><td><p>100</p></td><td><p>8706</p></td><td><p>Auxílio-Transporte a Empregados - Atividade Meio</p></td><td><p>486.273</p></td><td><p>3</p></td><td><p>486.273</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>331</p></td><td><p>100</p></td><td><p>8707</p></td><td><p>Assistência Social a Empregados - Atividade Meio</p></td><td><p>348.073</p></td><td><p>3</p></td><td><p>348.073</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>331</p></td><td><p>100</p></td><td><p>8806</p></td><td><p>Auxílio-Transporte a Empregados - Atividade Fim</p></td><td><p>544.541</p></td><td><p>3</p></td><td><p>544.541</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>331</p></td><td><p>100</p></td><td><p>8807</p></td><td><p>Assistência Social a Empregados - Atividade Fim</p></td><td><p>1.024.174</p></td><td><p>3</p></td><td><p>1.024.174</p></td></tr><tr><td><p></p></td></tr><tr><td><p>11</p></td><td><p>331</p></td><td><p>108</p></td><td><p>8788</p></td><td><p>Promoção Social Rural - Atividade Fim</p></td><td><p>117.519.983</p></td><td><p>2</p></td><td><p>9.990</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>3</p></td><td><p>115.222.789</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>4</p></td><td><p>1.749.787</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>5</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>6</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>9</p></td><td><p>537.417</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td></tr><tr><td><p>11</p></td><td><p>333</p></td><td><p>101</p></td><td><p>8729</p></td><td><p>Formação Profissional Rural - Atividade Fim</p></td><td><p>558.778.981</p></td><td><p>2</p></td><td><p>1.022.642</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>3</p></td><td><p>527.764.201</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>4</p></td><td><p>25.616.399</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>5</p></td><td><p>1.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>6</p></td><td><p>1.973.856</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>9</p></td><td><p>1.401.883</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td></tr><tr><td><p>11</p></td><td><p>333</p></td><td><p>101</p></td><td><p>8730</p></td><td><p>Assistência Técnica e Gerencial - Atividade Fim</p></td><td><p>158.616.341</p></td><td><p>2</p></td><td><p>0</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>3</p></td><td><p>158.451.979</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>4</p></td><td><p>160.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>5</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>6</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>9</p></td><td><p>4.362</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td></tr><tr><td><p>11</p></td><td><p>366</p></td><td><p>108</p></td><td><p>8772</p></td><td><p>Cursos de Alfabetização - Atividade Fim</p></td><td><p>5.596.142</p></td><td><p>2</p></td><td><p>0</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>3</p></td><td><p>5.596.142</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>4</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>5</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>6</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>9</p></td><td><p>0</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Total</p></td><td><p>1.231.369.253</p></td><td><p></p></td><td><p>1.231.369.253</p></td></tr></table>
+| Funcional | Programática | Programa/Ação/Produto | Valor | Grupo de Despesa | Detalhamento do Valor |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | 122 | 750 | 8701 | Manutenção de Serviços Administrativos - Atividade Meio | 83.592.248 | 2 | 23.950 |
+|  | 3 | 73.824.775 |  |  |  |  |  |
+|  | 4 | 8.638.806 |  |  |  |  |  |
+|  | 5 | 0 |  |  |  |  |  |
+|  | 6 | 0 |  |  |  |  |  |
+|  | 9 | 1.104.717 |  |  |  |  |  |
+| 11 | 122 | 750 | 8715 | Assistência Financeira a Entidades - Atividade Meio | 1.522.542 | 3 | 1.522.542 |
+| 11 | 123 | 751 | 8777 | Pessoal e Encargos Sociais - Atividade Meio | 84.092.435 | 1 | 78.945.864 |
+|  | 9 | 5.146.571 |  |  |  |  |  |
+| 11 | 123 | 751 | 8877 | Pessoal e Encargos Sociais - Atividade Fim | 132.433.878 | 1 | 123.658.125 |
+|  | 9 | 8.775.753 |  |  |  |  |  |
+| 11 | 124 | 752 | 8711 | Gestão Administrativa - Atividade Meio | 4.333.667 | 1 | 2.820.395 |
+|  | 3 | 1.311.236 |  |  |  |  |  |
+|  | 9 | 202.036 |  |  |  |  |  |
+| 11 | 124 | 752 | 8811 | Gestão Administrativa - Atividade Fim | 9.231.402 | 1 | 6.633.487 |
+|  | 3 | 2.468.026 |  |  |  |  |  |
+|  | 9 | 129.889 |  |  |  |  |  |
+| 11 | 128 | 801 | 8718 | Capacitação de Recursos Humanos - Atividade Fim | 3.517.591 | 3 | 3.517.591 |
+| 11 | 128 | 801 | 8818 | Capacitação de Recursos Humanos - Atividade Meio | 1.852.349 | 3 | 1.852.349 |
+| 11 | 131 | 253 | 8719 | Divulgação de Ações Institucionais - Atividade Fim | 39.932.232 | 3 | 39.893.532 |
+|  | 4 | 31.500 |  |  |  |  |  |
+|  | 9 | 7.200 |  |  |  |  |  |
+| 11 | 212 | 681 | 8753 | Contribuição a Organismos Internacionais - Atividade Fim | 29.928 | 3 | 29.928 |
+| 11 | 301 | 100 | 8703 | Assistência Médica e Odontológica - Atividade Meio | 4.355.243 | 3 | 4.355.243 |
+| 11 | 301 | 100 | 8803 | Assistência Médica e Odontológica - Atividade Fim | 9.455.506 | 3 | 9.455.506 |
+| 11 | 306 | 100 | 8705 | Auxílio-Alimentação a Empregados - Atividade Meio | 4.521.010 | 3 | 4.521.010 |
+| 11 | 306 | 100 | 8805 | Auxílio-Alimentação a Empregados - Atividade Fim | 9.584.714 | 3 | 9.584.714 |
+| 11 | 331 | 100 | 8706 | Auxílio-Transporte a Empregados - Atividade Meio | 486.273 | 3 | 486.273 |
+| 11 | 331 | 100 | 8707 | Assistência Social a Empregados - Atividade Meio | 348.073 | 3 | 348.073 |
+| 11 | 331 | 100 | 8806 | Auxílio-Transporte a Empregados - Atividade Fim | 544.541 | 3 | 544.541 |
+| 11 | 331 | 100 | 8807 | Assistência Social a Empregados - Atividade Fim | 1.024.174 | 3 | 1.024.174 |
+| 11 | 331 | 108 | 8788 | Promoção Social Rural - Atividade Fim | 117.519.983 | 2 | 9.990 |
+|  |  |  |  | 3 | 115.222.789 |  |  |
+|  |  |  |  | 4 | 1.749.787 |  |  |
+|  |  |  |  | 5 | 0 |  |  |
+|  |  |  |  | 6 | 0 |  |  |
+|  |  |  |  | 9 | 537.417 |  |  |
+| 11 | 333 | 101 | 8729 | Formação Profissional Rural - Atividade Fim | 558.778.981 | 2 | 1.022.642 |
+|  |  |  |  | 3 | 527.764.201 |  |  |
+|  |  |  |  | 4 | 25.616.399 |  |  |
+|  |  |  |  | 5 | 1.000.000 |  |  |
+|  |  |  |  | 6 | 1.973.856 |  |  |
+|  |  |  |  | 9 | 1.401.883 |  |  |
+| 11 | 333 | 101 | 8730 | Assistência Técnica e Gerencial - Atividade Fim | 158.616.341 | 2 | 0 |
+|  |  |  |  | 3 | 158.451.979 |  |  |
+|  |  |  |  | 4 | 160.000 |  |  |
+|  |  |  |  | 5 | 0 |  |  |
+|  |  |  |  | 6 | 0 |  |  |
+|  |  |  |  | 9 | 4.362 |  |  |
+| 11 | 366 | 108 | 8772 | Cursos de Alfabetização - Atividade Fim | 5.596.142 | 2 | 0 |
+|  |  |  |  | 3 | 5.596.142 |  |  |
+|  |  |  |  | 4 | 0 |  |  |
+|  |  |  |  | 5 | 0 |  |  |
+|  |  |  |  | 6 | 0 |  |  |
+|  |  |  |  | 9 | 0 |  |  |
+|  |  | Total | 1.231.369.253 |  | 1.231.369.253 |  |  |
 
 DETALHAMENTO DAS AÇÕES
 
@@ -119,7 +320,9 @@ DETALHAMENTO DAS AÇÕES
 
 Unidade: Serviço Nacional de Aprendizagem Rural / SENAR
 
-<table><tr></tr><tr><td><p>Total</p></td><td><p>Pessoal e Encargos Sociais (1)</p></td><td><p>Juros e Encargos da Dívida (2)</p></td><td><p>Outras Despesas Correntes (3)</p></td><td><p>Investimentos (4)</p></td><td><p>Inversões Financeiras (5)</p></td><td><p>Amortização da Dívida (6)</p></td><td><p>Reserva de Contingência (9)</p></td></tr><tr><td><p>1.231.369.253</p></td><td><p>212.057.871</p></td><td><p>1.056.582</p></td><td><p>961.774.624</p></td><td><p>36.196.492</p></td><td><p>1.000.000</p></td><td><p>1.973.856</p></td><td><p>17.309.828</p></td></tr></table>
+| Total | Pessoal e Encargos Sociais (1) | Juros e Encargos da Dívida (2) | Outras Despesas Correntes (3) | Investimentos (4) | Inversões Financeiras (5) | Amortização da Dívida (6) | Reserva de Contingência (9) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.231.369.253 | 212.057.871 | 1.056.582 | 961.774.624 | 36.196.492 | 1.000.000 | 1.973.856 | 17.309.828 |
 
 ## ANEXO IV — DEMONSTRATIVO DA RECEITA E DA DESPESA SEGUNDO AS CATEGORIAS ECONÔMICAS
 
@@ -127,4 +330,27 @@ Unidade: Serviço Nacional de Aprendizagem Rural / SENAR
 
 Unidade: Serviço Nacional de Aprendizagem Rural / SENAR
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Despesa</p></td></tr><tr><td><p>Especificação</p></td><td><p>Parcial</p></td><td><p>Total</p></td><td><p>Especificação</p></td><td><p>Parcial</p></td><td><p>Total</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td></td><td><p>1.129.551.559</p></td><td><p>DESPESAS CORRENTES</p></td><td></td><td><p>1.192.198.905</p></td></tr><tr><td><p></p></td><td></td><td><p></p></td><td><p></p></td><td></td><td><p></p></td></tr><tr><td><p>CONTRIBUIÇÕES</p></td><td><p>993.092.107</p></td><td></td><td><p>PESSOAL E ENCARGOS SOCIAIS</p></td><td><p>212.057.871</p></td><td></td></tr><tr><td><p>RECEITA PATRIMONIAL</p></td><td><p>67.608.453</p></td><td></td><td><p>JUROS E ENCARGOS DA DÍVIDA</p></td><td><p>1.056.582</p></td><td></td></tr><tr><td><p>RECEITA DE SERVIÇOS</p></td><td><p>12.235.175</p></td><td></td><td><p>OUTRAS DESPESAS CORRENTES</p></td><td><p>961.774.624</p></td><td></td></tr><tr><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>50.605.220</p></td><td></td><td><p>RESERVA DE CONTINGÊNCIA</p></td><td><p>17.309.828</p></td><td></td></tr><tr><td><p>OUTRAS RECEITAS CORRENTES</p></td><td><p>6.010.604</p></td><td></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>DÉFICIT</p></td><td></td><td><p>62.647.346</p></td><td></td><td></td><td></td></tr><tr><td><p></p></td><td></td><td><p></p></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>1.192.198.905</p></td><td><p>TOTAL</p></td><td><p></p></td><td><p>1.192.198.905</p></td></tr><tr><td><p></p></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td></td><td><p>3.483.455</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p></p></td><td><p>39.170.348</p></td></tr><tr><td><p></p></td><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>OPERAÇÕES DE CRÉDITO</p></td><td><p>0</p></td><td></td><td><p>INVESTIMENTOS</p></td><td><p>36.196.492</p></td><td></td></tr><tr><td><p>ALIENAÇÃO DE BENS</p></td><td><p>555.397</p></td><td></td><td><p>INVERSÕES FINANCEIRAS</p></td><td><p>1.000.000</p></td><td></td></tr><tr><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>1.873.207</p></td><td></td><td><p>AMORTIZAÇÃO DA DÍVIDA</p></td><td><p>1.973.856</p></td><td></td></tr><tr><td><p>OUTRAS RECEITAS DE CAPITAL</p></td><td><p>1.054.851</p></td><td></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>DÉFICIT</p></td><td><p></p></td><td><p>35.686.893</p></td><td></td><td></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>39.170.348</p></td><td><p>TOTAL</p></td><td><p></p></td><td><p>39.170.348</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>RECURSOS ARRECADADOS EM EXERCÍCIOS ANTERIORES</p></td><td><p></p></td><td><p>98.334.239</p></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>Resumo</p></td><td><p></p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>1.129.551.559</p></td><td><p></p></td><td><p>Despesas Correntes</p></td><td><p>1.192.198.905</p></td><td><p></p></td></tr><tr><td><p>Receitas De Capital</p></td><td><p>3.483.455</p></td><td><p></p></td><td><p>Despesas De Capital</p></td><td><p>39.170.348</p></td><td><p></p></td></tr><tr><td><p>Recursos Arrecadados Em Exercícios Anteriores</p></td><td><p>98.334.239</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Total</p></td><td><p>1.231.369.253</p></td><td><p></p></td><td><p>Total</p></td><td><p>1.231.369.253</p></td><td><p></p></td></tr></table>
+| Receita | Despesa |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Especificação | Parcial | Total | Especificação | Parcial | Total |
+| RECEITAS CORRENTES |  | 1.129.551.559 | DESPESAS CORRENTES |  | 1.192.198.905 |
+| CONTRIBUIÇÕES | 993.092.107 |  | PESSOAL E ENCARGOS SOCIAIS | 212.057.871 |  |
+| RECEITA PATRIMONIAL | 67.608.453 |  | JUROS E ENCARGOS DA DÍVIDA | 1.056.582 |  |
+| RECEITA DE SERVIÇOS | 12.235.175 |  | OUTRAS DESPESAS CORRENTES | 961.774.624 |  |
+| TRANSFERÊNCIAS CORRENTES | 50.605.220 |  | RESERVA DE CONTINGÊNCIA | 17.309.828 |  |
+| OUTRAS RECEITAS CORRENTES | 6.010.604 |  |  |  |  |
+| DÉFICIT |  | 62.647.346 |  |  |  |
+| TOTAL |  | 1.192.198.905 | TOTAL |  | 1.192.198.905 |
+| RECEITAS DE CAPITAL |  | 3.483.455 | DESPESAS DE CAPITAL |  | 39.170.348 |
+| OPERAÇÕES DE CRÉDITO | 0 |  | INVESTIMENTOS | 36.196.492 |  |
+| ALIENAÇÃO DE BENS | 555.397 |  | INVERSÕES FINANCEIRAS | 1.000.000 |  |
+| TRANSFERÊNCIAS DE CAPITAL | 1.873.207 |  | AMORTIZAÇÃO DA DÍVIDA | 1.973.856 |  |
+| OUTRAS RECEITAS DE CAPITAL | 1.054.851 |  |  |  |  |
+| DÉFICIT |  | 35.686.893 |  |  |  |
+| TOTAL |  | 39.170.348 | TOTAL |  | 39.170.348 |
+| RECURSOS ARRECADADOS EM EXERCÍCIOS ANTERIORES |  | 98.334.239 |  |  |  |
+| Resumo |  |  |  |  |  |
+| Receitas Correntes | 1.129.551.559 |  | Despesas Correntes | 1.192.198.905 |  |
+| Receitas De Capital | 3.483.455 |  | Despesas De Capital | 39.170.348 |  |
+| Recursos Arrecadados Em Exercícios Anteriores | 98.334.239 |  |  |  |  |
+| Total | 1.231.369.253 |  | Total | 1.231.369.253 |  |

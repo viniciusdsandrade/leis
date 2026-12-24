@@ -27,7 +27,12 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 1.1.1 - Seleção nº 88: Departamento de Letras - Processo nº 23071.940565/2024-79 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA DETONI RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>7,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MAÍRA CANDIAN DE PAULA DUTRA</p></td>      <td rowspan="1" colspan="1"><p>7,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>FERNANDO ADÃO DE SÁ FREITAS</p></td>      <td rowspan="1" colspan="1"><p>7,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>CHRISTIANE DA SILVA DIAS</p></td>      <td rowspan="1" colspan="1"><p>6,62</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | GABRIELA DETONI RODRIGUES | 7,63 |
+| 2º | MAÍRA CANDIAN DE PAULA DUTRA | 7,61 |
+| 3º | FERNANDO ADÃO DE SÁ FREITAS | 7,57 |
+| 4º | CHRISTIANE DA SILVA DIAS | 6,62 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

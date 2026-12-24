@@ -59,4 +59,14 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 Cadastros Nacionais de Estabelecimentos de Saúde (CNES) referentes aos polos do Programa Academia da Saúde, por município, para fins da transferência do incentivo de custeio federal, acompanhamento, monitoramento e avaliação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>291440</p></td>      <td rowspan="1" colspan="1"><p>IRAQUARA</p></td>      <td rowspan="1" colspan="1"><p>7738099</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412080</p></td>      <td rowspan="1" colspan="1"><p>QUATRO BARRAS</p></td>      <td rowspan="1" colspan="1"><p>7241437</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>240520</p></td>      <td rowspan="1" colspan="1"><p>JANDUÍS</p></td>      <td rowspan="1" colspan="1"><p>9840648</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430512</p></td>      <td rowspan="1" colspan="1"><p>CERRITO</p></td>      <td rowspan="1" colspan="1"><p>7928335</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>421230</p></td>      <td rowspan="1" colspan="1"><p>PAULO LOPES</p></td>      <td rowspan="1" colspan="1"><p>9999167</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>171830</p></td>      <td rowspan="1" colspan="1"><p>PRAIA NORTE</p></td>      <td rowspan="1" colspan="1"><p>6878016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>6 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>6 POLOS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td></tr>
+<tr><td>BA</td><td>291440</td><td>IRAQUARA</td><td>7738099</td></tr>
+<tr><td>PR</td><td>412080</td><td>QUATRO BARRAS</td><td>7241437</td></tr>
+<tr><td>RN</td><td>240520</td><td>JANDUÍS</td><td>9840648</td></tr>
+<tr><td>RS</td><td>430512</td><td>CERRITO</td><td>7928335</td></tr>
+<tr><td>SC</td><td>421230</td><td>PAULO LOPES</td><td>9999167</td></tr>
+<tr><td>TO</td><td>171830</td><td>PRAIA NORTE</td><td>6878016</td></tr>
+<tr><td colspan="2">TOTAL</td><td>6 MUNICÍPIOS</td><td>6 POLOS</td></tr>
+</table>

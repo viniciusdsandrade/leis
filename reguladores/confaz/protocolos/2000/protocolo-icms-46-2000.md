@@ -235,11 +235,22 @@ SIGNATÁRIOS: AC, AL, AP, BA, CE, ES, PB, PE, RN e SE.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="5"> <p>RELATÓRIO DE REPASSE DE ICMS - SUBSTITUIÇÃO TRIBUTÁRIA</p> </td> </tr><tr><td colspan="5"> <p> </p> </td> </tr><tr><td colspan="2"> <p>PERÍODO:</p> </td> <td colspan="3"> <p> </p> </td> </tr><tr><td colspan="5"> <p> </p> </td> </tr><tr><td colspan="3"> <p>RAZÃO SOCIAL DO ESTABELECIMENTO MOAGEIRO REMETENTE:</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td> <p>ENDEREÇO:</p> </td> <td colspan="3"> <p> </p> </td> <td> <p>UF:</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">RELATÓRIO DE REPASSE DE ICMS - SUBSTITUIÇÃO TRIBUTÁRIA</td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td colspan="2">PERÍODO:</td><td colspan="3"></td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td colspan="3">RAZÃO SOCIAL DO ESTABELECIMENTO MOAGEIRO REMETENTE:</td><td colspan="2"></td></tr>
+<tr><td>ENDEREÇO:</td><td colspan="3"></td><td>UF:</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table><tbody><tr><td> <p>CNPJ:</p> </td> <td> <p> </p> </td> <td> <p>INSCRIÇÃO ESTADUAL:</p> </td> <td> <p>INSCRIÇÃO SUBSTITUTO:</p> </td> </tr></tbody></table>
+| CNPJ: | INSCRIÇÃO ESTADUAL: | INSCRIÇÃO SUBSTITUTO: |
+| --- | --- | --- |
 
-<table><tbody><tr><td> <p> CNPJ</p> <p>REMETENTE</p> </td> <td> <p>UF</p> <p>REMETENTE</p> </td> <td> <p>CNPJ</p> <p>DESTINATÁRIO</p> </td> <td> <p>RAZÃO</p> <p>SOCIAL</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>NOTA FISCAL</p> <p>NÚMERO</p> </td> <td> <p>EMISSÃO</p> <p>DATA</p> </td> <td> <p>DESC. DO PRODUTO</p> </td> <td> <p>EMBA-LAGEM</p> </td> <td> <p>QUANTI-DADE EM KG</p> </td> <td> <p>VALOR TOTAL DO PRODUTO</p> </td> <td> <p>VALOR DO ICMS POR KG DO PRODUTO (1)</p> </td> <td> <p>TOTAL DO ICMS DO PRODUTO</p> </td> <td> <p>PARCELA ICMS ST</p> <p>UF DESTINO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>TOTAL (R$)</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| CNPJ<br>REMETENTE | UF<br>REMETENTE | CNPJ<br>DESTINATÁRIO | RAZÃO<br>SOCIAL | INSCRIÇÃO ESTADUAL | NOTA FISCAL<br>NÚMERO | EMISSÃO<br>DATA | DESC. DO PRODUTO | EMBA-LAGEM | QUANTI-DADE EM KG | VALOR TOTAL DO PRODUTO | VALOR DO ICMS POR KG DO PRODUTO (1) | TOTAL DO ICMS DO PRODUTO | PARCELA ICMS ST<br>UF DESTINO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TOTAL (R$) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 (1) Este valor será calculado com base na média ponderada do preço das importações ou aquisições ocorridas no mês mais recente em relação às saídas. No caso de farinha de trigo e mistura, deve ser considerada a proporção de trigo para a produção destes produtos.
 

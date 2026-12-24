@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/14143/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14143/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "14143"
-sha256_texto: "94c19bda879c4e081a735fd6c137dc610712954b40ff50da962ec4aef6fa2dd4"
+sha256_texto: "2c30a1e60815f6a1834712322061c5aca685cd407f83390352249a540926ad8c"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa SRF nº 67, de 27 de junho de 2000
@@ -31,4 +31,26 @@ EVERARDO MACIEL
 
 ## ANEXO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td><p>  			<strong>Número  			de Instrução Normativa</strong></p>  		</td>  		<td><p>  			<strong>Ano</strong></p>  		</td>  		<td><p>  			<strong>Número  			de Instrução Normativa</strong></p>  		</td>  		<td><p>  			<strong>Ano</strong></p>  		</td>  		<td><p>  			<strong>Número  			de Instrução Normativa</strong></p>  		</td>  		<td><p>  			<strong>Ano</strong></p>  		</td>  	</tr>  	<tr>  		<td><p>  			004</p>  		</td>  		<td><p>  			1972</p>  		</td>  		<td><p>  			067</p>  		</td>  		<td><p>  			1979</p>  		</td>  		<td><p>  			023</p>  		</td>  		<td><p>  			1984</p>  		</td>  	</tr>  	<tr>  		<td><p>  			033</p>  		</td>  		<td><p>  			1972</p>  		</td>  		<td><p>  			087</p>  		</td>  		<td><p>  			1979</p>  		</td>  		<td><p>  			033</p>  		</td>  		<td><p>  			1984</p>  		</td>  	</tr>  	<tr>  		<td><p>  			037</p>  		</td>  		<td><p>  			1972</p>  		</td>  		<td><p>  			003</p>  		</td>  		<td><p>  			1980</p>  		</td>  		<td><p>  			125</p>  		</td>  		<td><p>  			1986</p>  		</td>  	</tr>  	<tr>  		<td><p>  			002</p>  		</td>  		<td><p>  			1973</p>  		</td>  		<td><p>  			012</p>  		</td>  		<td><p>  			1980</p>  		</td>  		<td><p>  			004</p>  		</td>  		<td><p>  			1987</p>  		</td>  	</tr>  	<tr>  		<td><p>  			015</p>  		</td>  		<td><p>  			1973</p>  		</td>  		<td><p>  			051</p>  		</td>  		<td><p>  			1980</p>  		</td>  		<td><p>  			029</p>  		</td>  		<td><p>  			1988</p>  		</td>  	</tr>  	<tr>  		<td><p>  			033</p>  		</td>  		<td><p>  			1973</p>  		</td>  		<td><p>  			110</p>  		</td>  		<td><p>  			1980</p>  		</td>  		<td><p>  			065</p>  		</td>  		<td><p>  			1988</p>  		</td>  	</tr>  	<tr>  		<td><p>  			011</p>  		</td>  		<td><p>  			1974</p>  		</td>  		<td><p>  			033</p>  		</td>  		<td><p>  			1981</p>  		</td>  		<td><p>  			093</p>  		</td>  		<td><p>  			1990</p>  		</td>  	</tr>  	<tr>  		<td><p>  			012</p>  		</td>  		<td><p>  			1974</p>  		</td>  		<td><p>  			034</p>  		</td>  		<td><p>  			1981</p>  		</td>  		<td><p>  			066</p>  		</td>  		<td><p>  			1991</p>  		</td>  	</tr>  	<tr>  		<td><p>  			013</p>  		</td>  		<td><p>  			1974</p>  		</td>  		<td><p>  			062</p>  		</td>  		<td><p>  			1981</p>  		</td>  		<td><p>  			076</p>  		</td>  		<td><p>  			1992</p>  		</td>  	</tr>  	<tr>  		<td><p>  			025</p>  		</td>  		<td><p>  			1975</p>  		</td>  		<td><p>  			029</p>  		</td>  		<td><p>  			1982</p>  		</td>  		<td><p>  			077</p>  		</td>  		<td><p>  			1992</p>  		</td>  	</tr>  	<tr>  		<td><p>  			029</p>  		</td>  		<td><p>  			1975</p>  		</td>  		<td><p>  			035</p>  		</td>  		<td><p>  			1982</p>  		</td>  		<td><p>  			074</p>  		</td>  		<td><p>  			1993</p>  		</td>  	</tr>  	<tr>  		<td><p>  			034</p>  		</td>  		<td><p>  			1975</p>  		</td>  		<td><p>  			072</p>  		</td>  		<td><p>  			1982</p>  		</td>  		<td><p>  			075</p>  		</td>  		<td><p>  			1993</p>  		</td>  	</tr>  	<tr>  		<td><p>  			028</p>  		</td>  		<td><p>  			1976</p>  		</td>  		<td><p>  			079</p>  		</td>  		<td><p>  			1982</p>  		</td>  		<td><p>  			040</p>  		</td>  		<td><p>  			1994</p>  		</td>  	</tr>  	<tr>  		<td><p>  			036</p>  		</td>  		<td><p>  			1977</p>  		</td>  		<td><p>  			108</p>  		</td>  		<td><p>  			1982</p>  		</td>  		<td><p>  			042</p>  		</td>  		<td><p>  			1994</p>  		</td>  	</tr>  	<tr>  		<td><p>  			027</p>  		</td>  		<td><p>  			1978</p>  		</td>  		<td><p>  			008</p>  		</td>  		<td><p>  			1983</p>  		</td>  		<td><p>  			066</p>  		</td>  		<td><p>  			1994</p>  		</td>  	</tr>  	<tr>  		<td><p>  			057</p>  		</td>  		<td><p>  			1978</p>  		</td>  		<td><p>  			014</p>  		</td>  		<td><p>  			1983</p>  		</td>  		<td><p>  			007</p>  		</td>  		<td><p>  			1995</p>  		</td>  	</tr>  	<tr>  		<td><p>  			062</p>  		</td>  		<td><p>  			1978</p>  		</td>  		<td><p>  			015</p>  		</td>  		<td><p>  			1983</p>  		</td>  		<td><p>  			044</p>  		</td>  		<td><p>  			1995</p>  		</td>  	</tr>  	<tr>  		<td><p>  			024</p>  		</td>  		<td><p>  			1979</p>  		</td>  		<td><p>  			105</p>  		</td>  		<td><p>  			1983</p>  		</td>  		<td><p>  			036</p>  		</td>  		<td><p>  			1998</p>  		</td>  	</tr>  	<tr>  		<td><p>  			029</p>  		</td>  		<td><p>  			1979</p>  		</td>  		<td><p>  			112</p>  		</td>  		<td><p>  			1983</p>  		</td>  		<td><p>  			037</p>  		</td>  		<td><p>  			1998</p>  		</td>  	</tr>  	<tr>  		<td><p>  			033</p>  		</td>  		<td><p>  			1979</p>  		</td>  		<td><p>  			147</p>  		</td>  		<td><p>  			1983</p>  		</td>  		<td><p>  			068</p>  		</td>  		<td><p>  			1999</p>  		</td>  	</tr>  	<tr>  		<td><p>  			063</p>  		</td>  		<td><p>  			1979</p>  		</td>  		<td><p>  			148</p>  		</td>  		<td><p>  			1983</p>  		</td>  		<td><p>  			072</p>  		</td>  		<td><p>  			1999</p>  		</td>  	</tr>  </table>
+| **Número de Instrução Normativa** | **Ano** | **Número de Instrução Normativa** | **Ano** | **Número de Instrução Normativa** | **Ano** |
+| --- | --- | --- | --- | --- | --- |
+| 004 | 1972 | 067 | 1979 | 023 | 1984 |
+| 033 | 1972 | 087 | 1979 | 033 | 1984 |
+| 037 | 1972 | 003 | 1980 | 125 | 1986 |
+| 002 | 1973 | 012 | 1980 | 004 | 1987 |
+| 015 | 1973 | 051 | 1980 | 029 | 1988 |
+| 033 | 1973 | 110 | 1980 | 065 | 1988 |
+| 011 | 1974 | 033 | 1981 | 093 | 1990 |
+| 012 | 1974 | 034 | 1981 | 066 | 1991 |
+| 013 | 1974 | 062 | 1981 | 076 | 1992 |
+| 025 | 1975 | 029 | 1982 | 077 | 1992 |
+| 029 | 1975 | 035 | 1982 | 074 | 1993 |
+| 034 | 1975 | 072 | 1982 | 075 | 1993 |
+| 028 | 1976 | 079 | 1982 | 040 | 1994 |
+| 036 | 1977 | 108 | 1982 | 042 | 1994 |
+| 027 | 1978 | 008 | 1983 | 066 | 1994 |
+| 057 | 1978 | 014 | 1983 | 007 | 1995 |
+| 062 | 1978 | 015 | 1983 | 044 | 1995 |
+| 024 | 1979 | 105 | 1983 | 036 | 1998 |
+| 029 | 1979 | 112 | 1983 | 037 | 1998 |
+| 033 | 1979 | 147 | 1983 | 068 | 1999 |
+| 063 | 1979 | 148 | 1983 | 072 | 1999 |

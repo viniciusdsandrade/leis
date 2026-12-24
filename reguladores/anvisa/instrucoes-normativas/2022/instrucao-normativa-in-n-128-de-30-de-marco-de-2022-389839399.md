@@ -279,6 +279,11 @@ ANTONIO BARRA TORRES
 
 Exigência dos requisitos de boas práticas de fabricação em razão do tipo de fabricação de medicamentos radiofármacos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Tipo de Fabricação</strong></p></td>      <td rowspan="1" colspan="1"><p>Requisitos de BPF não aplicáveis*</p></td>      <td rowspan="1" colspan="4"><p>Diretrizes gerais de boas práticas de fabricação de medicamentos, diretrizes de Boas Práticas de Fabricação de insumos farmacêuticos ativos e diretrizes de boas práticas específicas relevantes.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Radiofármacos</p><p>Radiofármacos PET</p><p>Precursores radioativos</p></td>      <td rowspan="1" colspan="1"><p><em>Produção de Reatores/Ciclotrons</em></p></td>      <td rowspan="1" colspan="1"><p><em>Síntese química</em></p></td>      <td rowspan="1" colspan="1"><p><em>Etapas de purificação</em></p></td>      <td rowspan="1" colspan="1"><p><em>Processamento, formulação e dispensação</em></p></td>      <td rowspan="1" colspan="1"><p><em>Esterilização asséptica ou terminal</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Geradores de radionuclídeos</p></td>      <td rowspan="1" colspan="1"><p><em>Produção de Reatores/Ciclotrons</em></p></td>      <td rowspan="1" colspan="4"><p><em>Processamento</em></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Tipo de Fabricação</strong></td><td>Requisitos de BPF não aplicáveis*</td><td colspan="4">Diretrizes gerais de boas práticas de fabricação de medicamentos, diretrizes de Boas Práticas de Fabricação de insumos farmacêuticos ativos e diretrizes de boas práticas específicas relevantes.</td></tr>
+<tr><td>Radiofármacos<br>Radiofármacos PET<br>Precursores radioativos</td><td><em>Produção de Reatores/Ciclotrons</em></td><td><em>Síntese química</em></td><td><em>Etapas de purificação</em></td><td><em>Processamento, formulação e dispensação</em></td><td><em>Esterilização asséptica ou terminal</em></td></tr>
+<tr><td>Geradores de radionuclídeos</td><td><em>Produção de Reatores/Ciclotrons</em></td><td colspan="4"><em>Processamento</em></td></tr>
+</table>
 
 \* O sistema alvo e de transferência do cíclotron para o módulo de síntese pode ser considerado como o primeiro passo da fabricação da substância ativa.

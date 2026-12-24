@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58001/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58001/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58001"
-sha256_texto: "372ce45ea1b10c9a80f8593e112ebe6b3d1eb4c12466970ffcc2d50ec9c57ec1"
+sha256_texto: "f33dba81e59a55c0664ec1fdf50c76ab4d059aafdbdba7f635f494f2f2c5b713"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 16, de 4 de novembro de 2014
@@ -25,7 +25,12 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 **Art. 1º** Incluído no Registro de Despachantes Aduaneiros, com automática exclusão do Registro de Ajudante de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LARISSA  			CAROLINI COPPI VIGARANI</p>  		</td>  		<td>  			<p>056.626.089-11</p>  		</td>  		<td>  			<p>10909.004810/2007-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUANA  			GARRIDO PANTOJA DE FREITAS</p>  		</td>  		<td>  			<p>046.035.119-22</p>  		</td>  		<td>  			<p>10909.000876/2008-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PEDRO  			CARLOS VIGARANI</p>  		</td>  		<td>  			<p>020.208.539-22</p>  		</td>  		<td>  			<p>10909.000388/2003-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRICILA  			FLORIANO</p>  		</td>  		<td>  			<p>062.744.889-52</p>  		</td>  		<td>  			<p>10909.000468/2007-17</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LARISSA CAROLINI COPPI VIGARANI | 056.626.089-11 | 10909.004810/2007-40 |
+| LUANA GARRIDO PANTOJA DE FREITAS | 046.035.119-22 | 10909.000876/2008-41 |
+| PEDRO CARLOS VIGARANI | 020.208.539-22 | 10909.000388/2003-20 |
+| PRICILA FLORIANO | 062.744.889-52 | 10909.000468/2007-17 |
 
 **Art. 2º** O Despachante Aduaneiro retromencionado, também deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins da sua efetivação no Registro Informatizado de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16, de 08/06/2012, publicado no DOU de 11/06/2012.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73742/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73742/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73742"
-sha256_texto: "6e6f2745b8f02e8c1805aa13624732802871663dfb58d77fcdb1c06510f05b94"
+sha256_texto: "9c077973cad3a102885f8e8b16f594529636d8d511860448bb19f39271a1b3cd"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 23, de 6 de maio de 2016
@@ -33,4 +33,11 @@ ANEXO ÚNICO
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular</p>  		</td>  		<td>  			<p>ENEL  			GREEN POWER CRISTALÂNDIA II EÓLICA SA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>23.049.225/0001-38</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI  			(Cadastro Específico do INSS)</p>  		</td>  		<td>  			<p>51.234.04378/77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Projeto  			  			</p>  		</td>  		<td>  			<p>Projeto  			da Central Geradora Eólica – EOL Cristalândia  			III.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Aprovação</p>  		</td>  		<td>  			<p>Portaria  			Nº 344, de 16 de Novembro de 2015, do Ministério de  			Minas e Energia, publicada no Diário Oficial da União  			em 17 de Novembro de 2015.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			Favorecido</p>  		</td>  		<td>  			<p>Geração  			de Energia Elétrica   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado para Execução da Obra</p>  		</td>  		<td>  			<p>08  			meses</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica Titular | ENEL GREEN POWER CRISTALÂNDIA II EÓLICA SA |
+| --- | --- |
+| CNPJ | 23.049.225/0001-38 |
+| CEI (Cadastro Específico do INSS) | 51.234.04378/77 |
+| Projeto | Projeto da Central Geradora Eólica – EOL Cristalândia III. |
+| Nº da Portaria de Aprovação | Portaria Nº 344, de 16 de Novembro de 2015, do Ministério de Minas e Energia, publicada no Diário Oficial da União em 17 de Novembro de 2015. |
+| Setor Favorecido | Geração de Energia Elétrica |
+| Prazo Estimado para Execução da Obra | 08 meses |

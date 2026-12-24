@@ -37,4 +37,6 @@ ADRIANO MASSUDA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>DESABILITAR TIPO DE HABILITAÇÃO (Descrição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420240</p></td>      <td rowspan="1" colspan="1"><p>BLUMENAU</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SANTA ISABEL</p></td>      <td rowspan="1" colspan="1"><p>2558246</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>1707</p></td>      <td rowspan="1" colspan="1"><p>UNACON com Serviço de Radioterapia</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | DESABILITAR TIPO DE HABILITAÇÃO (Descrição) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | 420240 | BLUMENAU | HOSPITAL SANTA ISABEL | 2558246 | MUNICIPAL | 1707 | UNACON com Serviço de Radioterapia |

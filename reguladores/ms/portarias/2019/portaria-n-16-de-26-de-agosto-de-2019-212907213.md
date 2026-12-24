@@ -35,4 +35,6 @@ ERNO HARZHEIM
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.161640/2014-20</p></td><td><p>ADISMARY CEBALLOS INFANTE</p></td><td><p>2700192</p></td><td><p>AL</p></td><td><p>PENEDO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.161640/2014-20 | ADISMARY CEBALLOS INFANTE | 2700192 | AL | PENEDO |

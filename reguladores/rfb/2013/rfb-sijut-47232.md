@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47232/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47232/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47232"
-sha256_texto: "f3bda5b4bf6ddfb436040aab4cd35c3e064e959cd97558d14b8f03a219a332ed"
+sha256_texto: "13eafbfe09b46eef6c47b5aa32baee66312cc200312a0b2e573c482331ab8632"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 51, de 24 de outubro de 2013
@@ -41,4 +41,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>02.341.494/0001-01</p>    </td>    <td>    <p>35.581.032/0001-02</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 02.341.494/0001-01 | 35.581.032/0001-02 |
+| --- | --- |

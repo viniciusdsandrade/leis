@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art.1º** - Certificar que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme declaração de Autodefinição que instrui o processo administrativo 01420.100264/2019-01:
 
-<table><tr></tr><tr><td><p>COMUNIDADE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTADO</p></td></tr><tr><td><p>BELA VISTA, CÓRREGO DO BONITO E SANTANA</p></td><td><p>VIRGEM DA LAPA</p></td><td><p>MG</p></td></tr></table>
+| COMUNIDADE | MUNICÍPIO | ESTADO |
+| --- | --- | --- |
+| BELA VISTA, CÓRREGO DO BONITO E SANTANA | VIRGEM DA LAPA | MG |
 
 **Art.2º** Autorizar o registro da presente certificação no Livro de Cadastro Geral nº 019, sob o nº 2.736, às fls. 158.
 

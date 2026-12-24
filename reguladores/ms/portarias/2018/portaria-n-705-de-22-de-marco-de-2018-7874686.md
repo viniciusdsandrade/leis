@@ -37,4 +37,7 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>AM</p></td><td><p>130270</p></td><td><p>Manicoré</p></td></tr><tr><td><p>MG</p></td><td><p>315230</p></td><td><p>Porto Firme</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| AM | 130270 | Manicoré |
+| MG | 315230 | Porto Firme |

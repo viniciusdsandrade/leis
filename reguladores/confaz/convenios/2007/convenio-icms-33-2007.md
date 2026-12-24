@@ -33,7 +33,18 @@ O Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vig
 
 "
 
-<table><tr><td>            <p>     Item    </p>   </td>   <td>            <p>     Empresa    </p>   </td>   <td>            <p>     Sede    </p>   </td>   <td>            <p>     Área de Atuação    </p>   </td>  </tr><tr><td>            <p>     34    </p>   </td>   <td>            <p>     Tim Nordeste S.A.    </p>   </td>   <td>            <p>     Teresina - PI    </p>   </td>   <td>            <p>     PI    </p>   </td>  </tr><tr><td>            <p>     35    </p>   </td>   <td>            <p>     Tim Nordeste S.A.    </p>   </td>   <td>            <p>     Fortaleza – CE    </p>   </td>   <td>            <p>     CE    </p>   </td>  </tr><tr><td>            <p>     36    </p>   </td>   <td>            <p>     Tim Nordeste S.A.    </p>   </td>   <td>            <p>     Natal – RN    </p>   </td>   <td>            <p>     RN    </p>   </td>  </tr><tr><td>            <p>     37    </p>   </td>   <td>            <p>     Tim Nordeste S.A.    </p>   </td>   <td>            <p>     João Pessoa – PB    </p>   </td>   <td>            <p>     PB    </p>   </td>  </tr><tr><td>            <p>     38    </p>   </td>   <td>            <p>     Tim Nordeste S.A.    </p>   </td>   <td>            <p>     Recife – PE    </p>   </td>   <td>            <p>     PE    </p>   </td>  </tr><tr><td>            <p>     39    </p>   </td>   <td>            <p>     Tim Nordeste S.A.    </p>   </td>   <td>            <p>     Maceió – AL    </p>   </td>   <td>            <p>     AL    </p>   </td>  </tr><tr><td>            <p>     56    </p>   </td>   <td>            <p>     Tim Celular S.A.    </p>   </td>   <td>            <p>     Curitiba - PR    </p>   </td>   <td>            <p>     PR    </p>   </td>  </tr><tr><td>            <p>     62    </p>   </td>   <td>            <p>     Tim Nordeste S.A.    </p>   </td>   <td>            <p>     Belo Horizonte – MG    </p>   </td>   <td>            <p>     MG, BA e SE    </p>   </td>  </tr><tr><td>            <p>     68    </p>   </td>   <td>            <p>     BCP S.A.    </p>   </td>   <td>            <p>     São Paulo – SP    </p>   </td>   <td>            <p>     RS    </p>   </td>  </tr><tr><td>            <p>     84    </p>   </td>   <td>            <p>     BCP S.A.    </p>   </td>   <td>            <p>     São Paulo – SP    </p>   </td>   <td>            <p>     RS, SC e PR    </p>   </td>  </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 34 | Tim Nordeste S.A. | Teresina - PI | PI |
+| 35 | Tim Nordeste S.A. | Fortaleza – CE | CE |
+| 36 | Tim Nordeste S.A. | Natal – RN | RN |
+| 37 | Tim Nordeste S.A. | João Pessoa – PB | PB |
+| 38 | Tim Nordeste S.A. | Recife – PE | PE |
+| 39 | Tim Nordeste S.A. | Maceió – AL | AL |
+| 56 | Tim Celular S.A. | Curitiba - PR | PR |
+| 62 | Tim Nordeste S.A. | Belo Horizonte – MG | MG, BA e SE |
+| 68 | BCP S.A. | São Paulo – SP | RS |
+| 84 | BCP S.A. | São Paulo – SP | RS, SC e PR |
 
 ".
 
@@ -43,7 +54,12 @@ O Anexo Único do Convênio ICMS 126/98 , passa a vigorar com os acréscimos dos
 
 "
 
-<table><tr><td>            <p>     Item    </p>   </td>   <td>            <p>     Empresa    </p>   </td>   <td>            <p>     Sede    </p>   </td>   <td>            <p>     Área de Atuação    </p>   </td>  </tr><tr><td>            <p>     120    </p>   </td>   <td>            <p>     TELEFREE DO BRASIL COMÉRCIO E IMPORTAÇÃO EXPORTAÇÃO E REPRESENTAÇÃO LTDA    </p>   </td>   <td>            <p>     São Paulo – SP    </p>   </td>   <td>            <p>     SP, RJ, MG, PR e DF (STFC Local, LDN e LDI)    </p>   </td>  </tr><tr><td>            <p>     121    </p>   </td>   <td>            <p>     T-LESTE TELECOMUNICAÇÕES LESTE DE SÃO PAULO LTDA    </p>   </td>   <td>            <p>     São Paulo – SP    </p>   </td>   <td>            <p>     Todo Território Nacional    </p>    <p>     (STFC Local, LDN e LDI)    </p>   </td>  </tr><tr><td>            <p>     122    </p>   </td>   <td>            <p>     GOLDEN LINE TELECOM LTDA    </p>   </td>   <td>            <p>     São Paulo - SP    </p>   </td>   <td>            <p>     RJ e SP (STFC Local, LDN e LDI)    </p>   </td>  </tr><tr><td>            <p>     123    </p>   </td>   <td>            <p>     VIVO S/A.    </p>   </td>   <td>            <p>     Londrina – PR    </p>   </td>   <td>            <p>     PR, SC, SE, BA, MS, MT, GO, TO, DF, RO, AC, RJ, ES, SP, AM, RR, AP, PA, MA e RS.    </p>   </td>  </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 120 | TELEFREE DO BRASIL COMÉRCIO E IMPORTAÇÃO EXPORTAÇÃO E REPRESENTAÇÃO LTDA | São Paulo – SP | SP, RJ, MG, PR e DF (STFC Local, LDN e LDI) |
+| 121 | T-LESTE TELECOMUNICAÇÕES LESTE DE SÃO PAULO LTDA | São Paulo – SP | Todo Território Nacional<br>(STFC Local, LDN e LDI) |
+| 122 | GOLDEN LINE TELECOM LTDA | São Paulo - SP | RJ e SP (STFC Local, LDN e LDI) |
+| 123 | VIVO S/A. | Londrina – PR | PR, SC, SE, BA, MS, MT, GO, TO, DF, RO, AC, RJ, ES, SP, AM, RR, AP, PA, MA e RS. |
 
 ".
 

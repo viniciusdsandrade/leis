@@ -85,7 +85,16 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPECIALISTAS/PESQUISADORES</p></td>      <td rowspan="1" colspan="1"><p>ESPECIALIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guilherme Loureiro Werneck</p></td>      <td rowspan="1" colspan="1"><p>Métodos Epidemiológicos, Epidemiologia de Doenças Infecciosas, Espaço e Saúde; Epidemiologia e Violência, Saúde Materno-Infantil.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amilcar Tanuri</p></td>      <td rowspan="1" colspan="1"><p>Genética molecular e microorganismos, Biologia molecular; Doenças infecciosas e parasitárias.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Armando Henrique Norman</p></td>      <td rowspan="1" colspan="1"><p>Medicina de família e comunidade, Antropologia.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Eduardo Aguilera Campos</p></td>      <td rowspan="1" colspan="1"><p>Saúde da Família; Medicina Preventiva; Políticas e Planejamento em Saúde.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gustavo Diniz Ferreira Gusso</p></td>      <td rowspan="1" colspan="1"><p>Medicina de família e comunidade e Atenção Primária à Saúde.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hercules de Pinho</p></td>      <td rowspan="1" colspan="1"><p>Saúde da Família, saúde coletiva e medicina de grupo/trabalho.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lígia Bahia</p></td>      <td rowspan="1" colspan="1"><p>Políticas de Saúde Planejamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roger Keller Celeste</p></td>      <td rowspan="1" colspan="1"><p>Epidemiologia e Planejamento e Políticas de Saúde e na área de Odontologia; Saúde bucal coletiva.</p></td>     </tr>    </tbody>   </table>
+| ESPECIALISTAS/PESQUISADORES | ESPECIALIDADE |
+| --- | --- |
+| Guilherme Loureiro Werneck | Métodos Epidemiológicos, Epidemiologia de Doenças Infecciosas, Espaço e Saúde; Epidemiologia e Violência, Saúde Materno-Infantil. |
+| Amilcar Tanuri | Genética molecular e microorganismos, Biologia molecular; Doenças infecciosas e parasitárias. |
+| Armando Henrique Norman | Medicina de família e comunidade, Antropologia. |
+| Carlos Eduardo Aguilera Campos | Saúde da Família; Medicina Preventiva; Políticas e Planejamento em Saúde. |
+| Gustavo Diniz Ferreira Gusso | Medicina de família e comunidade e Atenção Primária à Saúde. |
+| Hercules de Pinho | Saúde da Família, saúde coletiva e medicina de grupo/trabalho. |
+| Lígia Bahia | Políticas de Saúde Planejamento |
+| Roger Keller Celeste | Epidemiologia e Planejamento e Políticas de Saúde e na área de Odontologia; Saúde bucal coletiva. |
 
 ## ANEXO II — DECLARAÇÃO DE AUSÊNCIA DE CONFLITO INTERESSES
 

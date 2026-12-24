@@ -37,4 +37,6 @@ SILVANI ALVES PEREIRA
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Colombo/PR</p></td><td><p>1194.245.3011/2017</p></td><td><p>Obras de Qualificação Viária, Elaboração de Estudos e Projetos e Elaboração de Plano de Mobilidade Urbana do Município de Colombo/PR</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 17.188.268,80</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Colombo/PR | 1194.245.3011/2017 | Obras de Qualificação Viária, Elaboração de Estudos e Projetos e Elaboração de Plano de Mobilidade Urbana do Município de Colombo/PR | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 17.188.268,80 |

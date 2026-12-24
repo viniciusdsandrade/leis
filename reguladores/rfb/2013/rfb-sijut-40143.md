@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40143/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40143/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40143"
-sha256_texto: "6017137e1297cf61d2831f1155a06f817b047d8665d175821a574ae3404f1e1f"
+sha256_texto: "536a8a67328388a97cc66235b41df383900e56f40103dadd66a02ba4c710ba5f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 61, de 7 de março de 2013
@@ -25,7 +25,9 @@ A INSPETORA -CHEFE ADJUNTA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no us
 
 **Art. 1º** Cancelar o seguinte registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>ALEX NERY BARBOZA </p>    </td>    <td>    <p>044.611.297-64 </p>    </td>    <td>    <p>10074.720699/2013-41 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ALEX NERY BARBOZA | 044.611.297-64 | 10074.720699/2013-41 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -21,7 +21,17 @@ A PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 **Art. 1º** Aprovar a outorga de 09 (nove) bolsas aos alunos do Colégio Estadual Círculo Operário - CECO, matriculados no 4º ano do curso integrado de nível médio técnico em Biotecnologia, que realizam estágio supervisionado em laboratórios do Inmetro, e que obtiveram média final no terceiro ano igual ou superior a 6,0 (seis), conforme tabela abaixo:
 
-<table><tr></tr><tr><td><p>Alunos Selecionados</p></td><td><p>Modalidade de Bolsa Concedida</p></td></tr><tr><td><p>Gustavo Silva Oliveira</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>João Miguel Grigório da Silva</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>João Pedro Carvalho da Cunha Costa</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Kevin dos Santos Schuab Campos</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Leonardo Farias de Castro</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Marcela Mendes Lima</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Mariana de Souza Teodoro Silva</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Matheus Acácio Rodrigues</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Rafael dos Santos Freitas</p></td><td><p>DCT-10 100%</p></td></tr></table>
+| Alunos Selecionados | Modalidade de Bolsa Concedida |
+| --- | --- |
+| Gustavo Silva Oliveira | DCT-10 100% |
+| João Miguel Grigório da Silva | DCT-10 100% |
+| João Pedro Carvalho da Cunha Costa | DCT-10 100% |
+| Kevin dos Santos Schuab Campos | DCT-10 100% |
+| Leonardo Farias de Castro | DCT-10 100% |
+| Marcela Mendes Lima | DCT-10 100% |
+| Mariana de Souza Teodoro Silva | DCT-10 100% |
+| Matheus Acácio Rodrigues | DCT-10 100% |
+| Rafael dos Santos Freitas | DCT-10 100% |
 
 **Art. 2º** As bolsas serão implementadas de acordo com a disponibilidade orçamentária e financeira, com término previsto para Dezembro/2019, tendo em vista o encerramento do ano letivo.
 

@@ -23,14 +23,195 @@ Homologar o resultado final dos aprovados no XXXVII CURSO DE FORMAÇÃO PROFISSI
 
 Aprovados em situação REGULAR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>ADOLFO HUMBERTO ALVES BARBALHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>ADRIANO ESPINDULA SOARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>ADRIELE MAIORKA SASSI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>ALAIN WUERGES PAGEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDRO SILVEIRA FURTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>ALEXANDRE RODRIGUES BATISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>ALEXSANDRO PEREIRA DE CARVALHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>AMANDA MARUN HOLANDA DE OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>ANA CAROLINA SILVA DOMINGUES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>ANA ESTER FERREIRA DE LIMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>ANDERSON MARTINS DA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>ANDRE JOBERTO TORRES JUNIOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>ANDRESSA KAYTH RIBEIRO SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>ANTONIO FLAVIO ROCHA FREIRE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>ARTUR DE BRITO LEMOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>ARTUR VIEIRA DE MELO NETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>BERNARDO MACHADO PIMENTEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>BRUNO BASSANI REBELO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>BRUNO CAMPOS DONA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>BRUNO HOLANDA DE MELO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>BRUNO MOTA DE LIMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>BRUNO OLIVEIRA PEREIRA BERGAMASCHI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>CELSO ANTONIO VIEIRA DE PAIVA JUNIOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANO RIBEIRO DEL OLMO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>DANIEL DOS ANJOS PEREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>DANIEL PENIDO DE BRITTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>DARLISON SANTIAGO DA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>DAVI MOREIRA SOARES SOBRAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>DIEGO CLAUDINO DOS SANTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>DIEGO GALLO DE SOUZA GAY</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>EDSON PATRICIO DO NASCIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>EDUARDO ANTONIO BADARO JUNIOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>EDUARDO PACHECO DE MELLO LIMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>EDUARDO ZOZIMO DE ANDRADE FIGUEIRA NETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>ELIAS SCHNEIDER DE OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>EZEQUIAS MARTINS DA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>FABIANO AUGUSTO SIGNOR FONTANELLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>FABIO EDUARDO LOPES MONTEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>FELIPE FIGLIOLIA AYRES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>FELIPE MARTINS PEREZ GARCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>FELIPE PERES FACHINELI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA NOBRE DA MATTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>FERNANDO ORBEN BIANCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>FILIPE FREIRE BEZERRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL LOBO DE CASTRO MEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL ROCHA SOARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>GERALDO ALENCAR BARRETO NETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>GIDEAO RIBEIRO DE SOUZA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>GILBERTO WALDYR KIRSCH JUNIOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>GLAUCO LOPES PINHEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>GLEYDSON MACHADO CALHEIROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME DIDOMENICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE OLIVEIRA SANTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>HIROSHI DE ARAUJO SAKAKI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>IGOR CESAR MONTICELLI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>INGARA FONSECA MARIANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>ISIS GUILHERME PEREIRA DA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>JACSAN VASCONCELOS ALMEIDA LIMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>59</p></td>      <td rowspan="1" colspan="1"><p>JAIRO GUEDES DE SOUZA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>JAMES PRINCESS OLIVEIRA MIRANDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>JEAN DA SILVA MOURA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>JEAN KARLO DOS SANTOS LEMOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>JEAN PIERRE LEITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>64</p></td>      <td rowspan="1" colspan="1"><p>JEAN VICTOR NAVARRO DOS SANTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>JENER ALBERTO DA GAMA BARROSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>JOAO ANDRE BEZERRA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>JOAO PAULO BARBOSA LOPES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68</p></td>      <td rowspan="1" colspan="1"><p>JOAO VITOR RESENDE OSINSKI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69</p></td>      <td rowspan="1" colspan="1"><p>JORGE FLORENCIO DE OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>JOSE AUGUSTO DE LIMA NETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>71</p></td>      <td rowspan="1" colspan="1"><p>JOSE FELIX JESUS DA ROCHA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"><p>JOSE ROBERTO PIRES ARAUJO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>73</p></td>      <td rowspan="1" colspan="1"><p>JOYCEMARA CRISTINA SALES DE FREITAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74</p></td>      <td rowspan="1" colspan="1"><p>KABIR VIDAL PIMENTA DA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>LAISE FONTANI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>76</p></td>      <td rowspan="1" colspan="1"><p>LEANDRO ALVES DE ALMEIDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>77</p></td>      <td rowspan="1" colspan="1"><p>LEANDRO FERNANDES DA SILVA OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>78</p></td>      <td rowspan="1" colspan="1"><p>LOURIVAL BEZERRA DA SILVA NETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>LUCAS BARROS LESSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>LUCAS DE WERNECK LUSTOSA CARREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81</p></td>      <td rowspan="1" colspan="1"><p>LUCAS EMANUEL PIRES MONTENEGRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82</p></td>      <td rowspan="1" colspan="1"><p>LUCAS FERREIRA DUTRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83</p></td>      <td rowspan="1" colspan="1"><p>LUIS HENRIQUE ALVES DA COSTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84</p></td>      <td rowspan="1" colspan="1"><p>MANOELINO GERALDO COSTA NETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>85</p></td>      <td rowspan="1" colspan="1"><p>MARCELLO DORIA COSTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>86</p></td>      <td rowspan="1" colspan="1"><p>MARCELO MOLLER FERRAREZE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>87</p></td>      <td rowspan="1" colspan="1"><p>MARCELO PIRES DE OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>88</p></td>      <td rowspan="1" colspan="1"><p>MARCO AURELIO REBES MORINI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>89</p></td>      <td rowspan="1" colspan="1"><p>MARJORIE SANDY CANILE DE CRISTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>MATEUS CALABRESI LIUTTI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>91</p></td>      <td rowspan="1" colspan="1"><p>MATEUS MARINS CORREA DE SA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>92</p></td>      <td rowspan="1" colspan="1"><p>MAYLA AKEMI KAWAZOI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>93</p></td>      <td rowspan="1" colspan="1"><p>MYLENA LECY MARTINS DA COSTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>94</p></td>      <td rowspan="1" colspan="1"><p>NATHALIA RIBEIRO LEITE SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>95</p></td>      <td rowspan="1" colspan="1"><p>NICOLAS SAVERIANO DODI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>96</p></td>      <td rowspan="1" colspan="1"><p>OTAVIO JOSE LIMA DE OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>97</p></td>      <td rowspan="1" colspan="1"><p>PATRICK BUENO GUEDES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>98</p></td>      <td rowspan="1" colspan="1"><p>PAULO SERGIO LOUZADA JAEGER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>99</p></td>      <td rowspan="1" colspan="1"><p>PEDRO HENRIQUE DO MONTE MIRANDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>PEDRO HENRIQUE TURIN DE OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101</p></td>      <td rowspan="1" colspan="1"><p>PEDRO RODRIGUES NETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL BASTOS MARQUES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103</p></td>      <td rowspan="1" colspan="1"><p>RAFAELA PROFIRIO JARDIM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>104</p></td>      <td rowspan="1" colspan="1"><p>RAMON CALDAS FERREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105</p></td>      <td rowspan="1" colspan="1"><p>RAMON SANTOS MORAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>106</p></td>      <td rowspan="1" colspan="1"><p>REBECCA DINIZ ALVES FONSECA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>107</p></td>      <td rowspan="1" colspan="1"><p>RENAN ALBUQUERQUE LIMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>108</p></td>      <td rowspan="1" colspan="1"><p>RENAN DONATO LOPES DE AQUINO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>109</p></td>      <td rowspan="1" colspan="1"><p>RENATO CUPOLILLO GENTILE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>110</p></td>      <td rowspan="1" colspan="1"><p>RENATO MUNIZ DO ROSARIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>111</p></td>      <td rowspan="1" colspan="1"><p>RICARDO CARDOSO DE BARROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>112</p></td>      <td rowspan="1" colspan="1"><p>ROBERTO MOREIRA DA SILVA FILHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>113</p></td>      <td rowspan="1" colspan="1"><p>ROBERTO SANTOS COSTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>114</p></td>      <td rowspan="1" colspan="1"><p>ROBSON PETTER GONÇALVES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>115</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO MALTEZ GONZALEZ DOMINGUES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>116</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO PEREIRA SOUZA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>117</p></td>      <td rowspan="1" colspan="1"><p>RUBIA FONTES MECIANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>118</p></td>      <td rowspan="1" colspan="1"><p>SALOMAO SA MENEZES MORAES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>119</p></td>      <td rowspan="1" colspan="1"><p>SAMUEL ESCOBAR MASSENA FAYAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>120</p></td>      <td rowspan="1" colspan="1"><p>SARA CAMELO OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>121</p></td>      <td rowspan="1" colspan="1"><p>SERGIO COVATTI CRESPI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>122</p></td>      <td rowspan="1" colspan="1"><p>SHERIDA CARLOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>123</p></td>      <td rowspan="1" colspan="1"><p>SINVAL JUNIOR PEREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>124</p></td>      <td rowspan="1" colspan="1"><p>STEPHANIE ANGELI NUNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>125</p></td>      <td rowspan="1" colspan="1"><p>STEPHANO CARVALHO CABRAL TIENGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>126</p></td>      <td rowspan="1" colspan="1"><p>THIAGO BATISTA PEIXE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>127</p></td>      <td rowspan="1" colspan="1"><p>THIAGO DE ARAUJO MARQUES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>128</p></td>      <td rowspan="1" colspan="1"><p>THIAGO LEAO BASTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>129</p></td>      <td rowspan="1" colspan="1"><p>THIAGO WESLEY SCAPIM MACHADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>130</p></td>      <td rowspan="1" colspan="1"><p>THIAGO XAVIER DO SACRAMENTO CAMARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>131</p></td>      <td rowspan="1" colspan="1"><p>TIAGO ADAO CAMBRUZZI COUTINHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>132</p></td>      <td rowspan="1" colspan="1"><p>TIAGO LIMA DA SILVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>133</p></td>      <td rowspan="1" colspan="1"><p>ULISSES ASSIS ULTCHAK ANDRADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>134</p></td>      <td rowspan="1" colspan="1"><p>VAGNER OLIVEIRA DE PAULA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>135</p></td>      <td rowspan="1" colspan="1"><p>VINICIUS ARAUJO LIMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>136</p></td>      <td rowspan="1" colspan="1"><p>VINICIUS SOUSA ANDRADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>137</p></td>      <td rowspan="1" colspan="1"><p>VITOR BEPPU VIVALDI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>138</p></td>      <td rowspan="1" colspan="1"><p>WALBERT GOMES DE SA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>139</p></td>      <td rowspan="1" colspan="1"><p>WANDERSON VIANA DO PRADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>140</p></td>      <td rowspan="1" colspan="1"><p>WENDER AUGUSTO MOREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>141</p></td>      <td rowspan="1" colspan="1"><p>WESLEY APARECIDO BIELANSKI MONTEIRO</p></td>     </tr>    </tbody>   </table>
+| 1 | ADOLFO HUMBERTO ALVES BARBALHO |
+| --- | --- |
+| 2 | ADRIANO ESPINDULA SOARES |
+| 3 | ADRIELE MAIORKA SASSI |
+| 4 | ALAIN WUERGES PAGEL |
+| 5 | ALESSANDRO SILVEIRA FURTADO |
+| 6 | ALEXANDRE RODRIGUES BATISTA |
+| 7 | ALEXSANDRO PEREIRA DE CARVALHO |
+| 8 | AMANDA MARUN HOLANDA DE OLIVEIRA |
+| 9 | ANA CAROLINA SILVA DOMINGUES |
+| 10 | ANA ESTER FERREIRA DE LIMA |
+| 11 | ANDERSON MARTINS DA SILVA |
+| 12 | ANDRE JOBERTO TORRES JUNIOR |
+| 13 | ANDRESSA KAYTH RIBEIRO SILVA |
+| 14 | ANTONIO FLAVIO ROCHA FREIRE |
+| 15 | ARTUR DE BRITO LEMOS |
+| 16 | ARTUR VIEIRA DE MELO NETO |
+| 17 | BERNARDO MACHADO PIMENTEL |
+| 18 | BRUNO BASSANI REBELO |
+| 19 | BRUNO CAMPOS DONA |
+| 20 | BRUNO HOLANDA DE MELO |
+| 21 | BRUNO MOTA DE LIMA |
+| 22 | BRUNO OLIVEIRA PEREIRA BERGAMASCHI |
+| 23 | CELSO ANTONIO VIEIRA DE PAIVA JUNIOR |
+| 24 | CRISTIANO RIBEIRO DEL OLMO |
+| 25 | DANIEL DOS ANJOS PEREIRA |
+| 26 | DANIEL PENIDO DE BRITTO |
+| 27 | DARLISON SANTIAGO DA SILVA |
+| 28 | DAVI MOREIRA SOARES SOBRAL |
+| 29 | DIEGO CLAUDINO DOS SANTOS |
+| 30 | DIEGO GALLO DE SOUZA GAY |
+| 31 | EDSON PATRICIO DO NASCIMENTO |
+| 32 | EDUARDO ANTONIO BADARO JUNIOR |
+| 33 | EDUARDO PACHECO DE MELLO LIMA |
+| 34 | EDUARDO ZOZIMO DE ANDRADE FIGUEIRA NETO |
+| 35 | ELIAS SCHNEIDER DE OLIVEIRA |
+| 36 | EZEQUIAS MARTINS DA SILVA |
+| 37 | FABIANO AUGUSTO SIGNOR FONTANELLA |
+| 38 | FABIO EDUARDO LOPES MONTEIRO |
+| 39 | FELIPE FIGLIOLIA AYRES |
+| 40 | FELIPE MARTINS PEREZ GARCIA |
+| 41 | FELIPE PERES FACHINELI |
+| 42 | FERNANDA NOBRE DA MATTA |
+| 43 | FERNANDO ORBEN BIANCO |
+| 44 | FILIPE FREIRE BEZERRA |
+| 45 | GABRIEL LOBO DE CASTRO MEIRA |
+| 46 | GABRIEL ROCHA SOARES |
+| 47 | GERALDO ALENCAR BARRETO NETO |
+| 48 | GIDEAO RIBEIRO DE SOUZA |
+| 49 | GILBERTO WALDYR KIRSCH JUNIOR |
+| 50 | GLAUCO LOPES PINHEIRO |
+| 51 | GLEYDSON MACHADO CALHEIROS |
+| 52 | GUILHERME DIDOMENICO |
+| 53 | HENRIQUE OLIVEIRA SANTOS |
+| 54 | HIROSHI DE ARAUJO SAKAKI |
+| 55 | IGOR CESAR MONTICELLI |
+| 56 | INGARA FONSECA MARIANO |
+| 57 | ISIS GUILHERME PEREIRA DA SILVA |
+| 58 | JACSAN VASCONCELOS ALMEIDA LIMA |
+| 59 | JAIRO GUEDES DE SOUZA |
+| 60 | JAMES PRINCESS OLIVEIRA MIRANDA |
+| 61 | JEAN DA SILVA MOURA |
+| 62 | JEAN KARLO DOS SANTOS LEMOS |
+| 63 | JEAN PIERRE LEITE |
+| 64 | JEAN VICTOR NAVARRO DOS SANTOS |
+| 65 | JENER ALBERTO DA GAMA BARROSO |
+| 66 | JOAO ANDRE BEZERRA SILVA |
+| 67 | JOAO PAULO BARBOSA LOPES |
+| 68 | JOAO VITOR RESENDE OSINSKI |
+| 69 | JORGE FLORENCIO DE OLIVEIRA |
+| 70 | JOSE AUGUSTO DE LIMA NETO |
+| 71 | JOSE FELIX JESUS DA ROCHA |
+| 72 | JOSE ROBERTO PIRES ARAUJO |
+| 73 | JOYCEMARA CRISTINA SALES DE FREITAS |
+| 74 | KABIR VIDAL PIMENTA DA SILVA |
+| 75 | LAISE FONTANI |
+| 76 | LEANDRO ALVES DE ALMEIDA |
+| 77 | LEANDRO FERNANDES DA SILVA OLIVEIRA |
+| 78 | LOURIVAL BEZERRA DA SILVA NETO |
+| 79 | LUCAS BARROS LESSA |
+| 80 | LUCAS DE WERNECK LUSTOSA CARREIRA |
+| 81 | LUCAS EMANUEL PIRES MONTENEGRO |
+| 82 | LUCAS FERREIRA DUTRA |
+| 83 | LUIS HENRIQUE ALVES DA COSTA |
+| 84 | MANOELINO GERALDO COSTA NETO |
+| 85 | MARCELLO DORIA COSTA |
+| 86 | MARCELO MOLLER FERRAREZE |
+| 87 | MARCELO PIRES DE OLIVEIRA |
+| 88 | MARCO AURELIO REBES MORINI |
+| 89 | MARJORIE SANDY CANILE DE CRISTO |
+| 90 | MATEUS CALABRESI LIUTTI |
+| 91 | MATEUS MARINS CORREA DE SA |
+| 92 | MAYLA AKEMI KAWAZOI |
+| 93 | MYLENA LECY MARTINS DA COSTA |
+| 94 | NATHALIA RIBEIRO LEITE SILVA |
+| 95 | NICOLAS SAVERIANO DODI |
+| 96 | OTAVIO JOSE LIMA DE OLIVEIRA |
+| 97 | PATRICK BUENO GUEDES |
+| 98 | PAULO SERGIO LOUZADA JAEGER |
+| 99 | PEDRO HENRIQUE DO MONTE MIRANDA |
+| 100 | PEDRO HENRIQUE TURIN DE OLIVEIRA |
+| 101 | PEDRO RODRIGUES NETO |
+| 102 | RAFAEL BASTOS MARQUES |
+| 103 | RAFAELA PROFIRIO JARDIM |
+| 104 | RAMON CALDAS FERREIRA |
+| 105 | RAMON SANTOS MORAIS |
+| 106 | REBECCA DINIZ ALVES FONSECA |
+| 107 | RENAN ALBUQUERQUE LIMA |
+| 108 | RENAN DONATO LOPES DE AQUINO |
+| 109 | RENATO CUPOLILLO GENTILE |
+| 110 | RENATO MUNIZ DO ROSARIO |
+| 111 | RICARDO CARDOSO DE BARROS |
+| 112 | ROBERTO MOREIRA DA SILVA FILHO |
+| 113 | ROBERTO SANTOS COSTA |
+| 114 | ROBSON PETTER GONÇALVES |
+| 115 | RODRIGO MALTEZ GONZALEZ DOMINGUES |
+| 116 | RODRIGO PEREIRA SOUZA |
+| 117 | RUBIA FONTES MECIANO |
+| 118 | SALOMAO SA MENEZES MORAES |
+| 119 | SAMUEL ESCOBAR MASSENA FAYAD |
+| 120 | SARA CAMELO OLIVEIRA |
+| 121 | SERGIO COVATTI CRESPI |
+| 122 | SHERIDA CARLOS |
+| 123 | SINVAL JUNIOR PEREIRA |
+| 124 | STEPHANIE ANGELI NUNES |
+| 125 | STEPHANO CARVALHO CABRAL TIENGO |
+| 126 | THIAGO BATISTA PEIXE |
+| 127 | THIAGO DE ARAUJO MARQUES |
+| 128 | THIAGO LEAO BASTOS |
+| 129 | THIAGO WESLEY SCAPIM MACHADO |
+| 130 | THIAGO XAVIER DO SACRAMENTO CAMARA |
+| 131 | TIAGO ADAO CAMBRUZZI COUTINHO |
+| 132 | TIAGO LIMA DA SILVEIRA |
+| 133 | ULISSES ASSIS ULTCHAK ANDRADE |
+| 134 | VAGNER OLIVEIRA DE PAULA |
+| 135 | VINICIUS ARAUJO LIMA |
+| 136 | VINICIUS SOUSA ANDRADE |
+| 137 | VITOR BEPPU VIVALDI |
+| 138 | WALBERT GOMES DE SA |
+| 139 | WANDERSON VIANA DO PRADO |
+| 140 | WENDER AUGUSTO MOREIRA |
+| 141 | WESLEY APARECIDO BIELANSKI MONTEIRO |
 
 Aprovados em situação SUBJUDICE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>ADRIANO FERREIRA FEITOSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>ADRIANO SOMBRA DE PAULA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>ALYNNE DE LIMA GAMA FERNANDES OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>ANDRE VICTOR SOUZA DINIZ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>BRENDA ALBUQUERQUE DE SOUZA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>CARLOS ALBERTO DA SILVA SANTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>CASSIO CAMARA ALBUQUERQUE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>CLAUDINEI MARCELO SANTIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>DANIEL ARAUJO ALVES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>DANIEL CESAR DO VALE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>DANIEL PINHEIRO LEITE PESSOA RAMOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>DIEGO GUIMARAES TELES FRANCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>EDER SPINOLA ROCHA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>FABIO DA COSTA COELHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>FLAVIO MASELLI LEMES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>FREDERICO BOMTEMPO BOTTI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>JOAO BATISTA DA COSTA FILHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>JOAO CESAR BICALHO COSTA ASSIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>JURENI GUALBERTO PEREIRA JUNIOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>LUCAS ANDRADE DOS SANTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>LUIS FERNANDO RIBEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>LUIZ FILIPPE SIMOES MENSORIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>MARCO ANTONIO NUNES ALVES DA SILVA FILHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>MARCOS VINICIUS GAMA PEREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>NIURY RELRY COELHO DO NASCIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>OTAVIO FLORES BUENO DA FONSECA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>PEDRO TAVARES VALE ALENCAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL FERNANDES GUIMARAES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL SILVA ZAIDAN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>TAYLON RUSCHEL CORREIA BEZERRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>THIAGO PEREIRA DA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>WALACE ALIPIO GONCALVES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>WESLEY DE ASSIS URZEDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>YORRAN LIRIO PRATES BARBOSA DE SOUSA</p></td>     </tr>    </tbody>   </table>
+| 1 | ADRIANO FERREIRA FEITOSA |
+| --- | --- |
+| 2 | ADRIANO SOMBRA DE PAULA |
+| 3 | ALYNNE DE LIMA GAMA FERNANDES OLIVEIRA |
+| 4 | ANDRE VICTOR SOUZA DINIZ |
+| 5 | BRENDA ALBUQUERQUE DE SOUZA |
+| 6 | CARLOS ALBERTO DA SILVA SANTOS |
+| 7 | CASSIO CAMARA ALBUQUERQUE |
+| 8 | CLAUDINEI MARCELO SANTIN |
+| 9 | DANIEL ARAUJO ALVES |
+| 10 | DANIEL CESAR DO VALE |
+| 11 | DANIEL PINHEIRO LEITE PESSOA RAMOS |
+| 12 | DIEGO GUIMARAES TELES FRANCO |
+| 13 | EDER SPINOLA ROCHA |
+| 14 | FABIO DA COSTA COELHO |
+| 15 | FLAVIO MASELLI LEMES |
+| 16 | FREDERICO BOMTEMPO BOTTI |
+| 17 | JOAO BATISTA DA COSTA FILHO |
+| 18 | JOAO CESAR BICALHO COSTA ASSIS |
+| 19 | JURENI GUALBERTO PEREIRA JUNIOR |
+| 20 | LUCAS ANDRADE DOS SANTOS |
+| 21 | LUIS FERNANDO RIBEIRO |
+| 22 | LUIZ FILIPPE SIMOES MENSORIO |
+| 23 | MARCO ANTONIO NUNES ALVES DA SILVA FILHO |
+| 24 | MARCOS VINICIUS GAMA PEREIRA |
+| 25 | NIURY RELRY COELHO DO NASCIMENTO |
+| 26 | OTAVIO FLORES BUENO DA FONSECA |
+| 27 | PEDRO TAVARES VALE ALENCAR |
+| 28 | RAFAEL FERNANDES GUIMARAES |
+| 29 | RAFAEL SILVA ZAIDAN |
+| 30 | TAYLON RUSCHEL CORREIA BEZERRA |
+| 31 | THIAGO PEREIRA DA SILVA |
+| 32 | WALACE ALIPIO GONCALVES |
+| 33 | WESLEY DE ASSIS URZEDO |
+| 34 | YORRAN LIRIO PRATES BARBOSA DE SOUSA |
 
 Reprovados que permaneceram no curso de formação por força de decisão judicial:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>ANDERSON RICARDO PEREIRA CAJANGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>DEBORAH BOTTI MIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>JOAO BATISTA XAVIER FILHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>PEDRO HENRIQUE LUTHOLD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>THAIZA FELIPE DOS ANJOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>WALDEMAR FERREIRA DE SOUZA NETTO</p></td>     </tr>    </tbody>   </table>
+| 1 | ANDERSON RICARDO PEREIRA CAJANGO |
+| --- | --- |
+| 2 | DEBORAH BOTTI MIANA |
+| 3 | JOAO BATISTA XAVIER FILHO |
+| 4 | PEDRO HENRIQUE LUTHOLD |
+| 5 | THAIZA FELIPE DOS ANJOS |
+| 6 | WALDEMAR FERREIRA DE SOUZA NETTO |
 
 UMBERTO RAMOS RODRIGUES

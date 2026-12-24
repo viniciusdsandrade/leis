@@ -65,10 +65,28 @@ MARCOS DE CASTRO SIMANOVIC
 
 O Grupo de Assessoramento Técnico - GAT do PAN Insetos Polinizadores será composto pelos seguintes agentes públicos da administração pública federal:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>Onildo João Marini Filho</p></td>      <td rowspan="1" colspan="1"><p>Centro Nacional de Avaliação da Biodiversidade e de Pesquisa e Conservação do Cerrado (ICMBio/CBC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>André Rodrigo Rech</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Favízia Freitas de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal da Bahia (UFBA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Helder Canto Resende</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Viçosa (UFV)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Marlúcia Bonifácio Martins</p></td>      <td rowspan="1" colspan="1"><p>Museu Paraense Emílio Goeldi (MPEG)</p></td>     </tr>    </tbody>   </table>
+| Função | Nome | Instituição |
+| --- | --- | --- |
+| Coordenador | Onildo João Marini Filho | Centro Nacional de Avaliação da Biodiversidade e de Pesquisa e Conservação do Cerrado (ICMBio/CBC) |
+|  | André Rodrigo Rech | Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM) |
+|  | Favízia Freitas de Oliveira | Universidade Federal da Bahia (UFBA) |
+|  | Helder Canto Resende | Universidade Federal de Viçosa (UFV) |
+|  | Marlúcia Bonifácio Martins | Museu Paraense Emílio Goeldi (MPEG) |
 
 ## ANEXO II
 
 O Grupo de Assessoramento Técnico - GAT do PAN Insetos Polinizadores será composto pelos seguintes convidados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aline Candida Ribeiro Andrade e Silva</p></td>      <td rowspan="1" colspan="1"><p>Centro de Conservação e Manejo de Fauna (CEMAFAUNA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Lucia Delgado Assad</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira de Estudo das Abelhas (A.B.E.L.H.A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carolina Roberta Alves de Matos</p></td>      <td rowspan="1" colspan="1"><p>Secretaria de Agricultura e Abastecimento - (SSA/SP)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cynira Any Jovilhana da Silva Gabriel</p></td>      <td rowspan="1" colspan="1"><p>Consultora Independente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fábia de Mello Pereira</p></td>      <td rowspan="1" colspan="1"><p>Empresa Brasileira de Pesquisa Agropecuária Meio-Norte (Embrapa Meio-Norte)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Helena Piccoli Romanowski</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Rio Grande do Sul (UFRGS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Eustáquio dos Santos Júnior</p></td>      <td rowspan="1" colspan="1"><p>Amplo Engenharia e Gestão de Projetos (AMPLO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leandro Freitas</p></td>      <td rowspan="1" colspan="1"><p>Instituto de Pesquisas Jardim Botânico do Rio de Janeiro (JBRJ)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Cristina Weyland Vieira</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional das Reservas Particulares do Patrimônio Natural (CNRPPN)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patrícia Ferreira Tavares</p></td>      <td rowspan="1" colspan="1"><p>Agência Estadual de Meio Ambiente - CPRH/PE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roberta Cornélio Ferreira Nocelli</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de São Carlos (UFSCar)</p></td>     </tr>    </tbody>   </table>
+| Nome | Instituição |
+| --- | --- |
+| Aline Candida Ribeiro Andrade e Silva | Centro de Conservação e Manejo de Fauna (CEMAFAUNA) |
+| Ana Lucia Delgado Assad | Associação Brasileira de Estudo das Abelhas (A.B.E.L.H.A) |
+| Carolina Roberta Alves de Matos | Secretaria de Agricultura e Abastecimento - (SSA/SP) |
+| Cynira Any Jovilhana da Silva Gabriel | Consultora Independente |
+| Fábia de Mello Pereira | Empresa Brasileira de Pesquisa Agropecuária Meio-Norte (Embrapa Meio-Norte) |
+| Helena Piccoli Romanowski | Universidade Federal do Rio Grande do Sul (UFRGS) |
+| José Eustáquio dos Santos Júnior | Amplo Engenharia e Gestão de Projetos (AMPLO) |
+| Leandro Freitas | Instituto de Pesquisas Jardim Botânico do Rio de Janeiro (JBRJ) |
+| Maria Cristina Weyland Vieira | Confederação Nacional das Reservas Particulares do Patrimônio Natural (CNRPPN) |
+| Patrícia Ferreira Tavares | Agência Estadual de Meio Ambiente - CPRH/PE |
+| Roberta Cornélio Ferreira Nocelli | Universidade Federal de São Carlos (UFSCar) |

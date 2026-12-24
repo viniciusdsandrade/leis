@@ -31,7 +31,11 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>EVERTON BOOS</p></td>      <td rowspan="1" colspan="1"><p>7,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>NATÃ MACHADO</p></td>      <td rowspan="1" colspan="1"><p>7,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>LUIS GUSTAVO LONGEN</p></td>      <td rowspan="1" colspan="1"><p>7,51</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | EVERTON BOOS | 7,98 |
+| 2º | NATÃ MACHADO | 7,61 |
+| 3º | LUIS GUSTAVO LONGEN | 7,51 |
 
 Lista de Pessoas com Deficiência:
 

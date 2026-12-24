@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42963/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42963/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42963"
-sha256_texto: "06c70e5159ee9033aaf23f7e99c707845d59d79321e464499555a341906009d7"
+sha256_texto: "b569f924671508aa0600c40b565a56d2c93189c54633ad0390aa81ffef4cdb14"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 16, de 11 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Cancelamento, de ofício, do CPF abaixo relacionado, em razão de multiplicidade de inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>785.110.625-72 </p>    </td>    <td>    <p>ISAAC JOSÉ RIBEIRO </p>    </td>    <td>    <p>10580.725.143/2013-21 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 785.110.625-72 | ISAAC JOSÉ RIBEIRO | 10580.725.143/2013-21 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

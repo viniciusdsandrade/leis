@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Bandeira</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>28/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039015/2024-91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Comercinho</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>11/11/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039167/2024-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Conselheiro Pena</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2.996</p></td>      <td rowspan="1" colspan="1"><p>14/11/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039168/2024-38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Novorizonte</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>386</p></td>      <td rowspan="1" colspan="1"><p>04/11/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039030/2024-39</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Bandeira | Seca - 1.4.1.2.0 | 55 | 28/10/2024 | 59051.039015/2024-91 |
+| MG | Comercinho | Seca - 1.4.1.2.0 | 63 | 11/11/2024 | 59051.039167/2024-93 |
+| MG | Conselheiro Pena | Chuvas Intensas - 1.3.2.1.4 | 2.996 | 14/11/2024 | 59051.039168/2024-38 |
+| MG | Novorizonte | Seca - 1.4.1.2.0 | 386 | 04/11/2024 | 59051.039030/2024-39 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

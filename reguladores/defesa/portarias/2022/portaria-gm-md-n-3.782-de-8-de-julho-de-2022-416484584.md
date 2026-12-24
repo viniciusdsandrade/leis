@@ -501,31 +501,179 @@ PAULO SÉRGIO NOGUEIRA DE OLIVEIRA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual alcançado na Avaliação de Desempenho Institucional</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Institucional/Pontos GDPGPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 20</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 21 e 40</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 41 e 60</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 61 e 80</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 81 e 100</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>    </tbody>   </table>
+| Percentual alcançado na Avaliação de Desempenho Institucional | Pontuação Institucional/Pontos GDPGPE |
+| --- | --- |
+| Até 20 | 24 |
+| Entre 21 e 40 | 38 |
+| Entre 41 e 60 | 52 |
+| Entre 61 e 80 | 66 |
+| Entre 81 e 100 | 80 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota Final %</p></td>      <td rowspan="1" colspan="1"><p>Pontos: GDPGPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 30</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 31 e 40</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 41 e 50</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 51 e 60</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 61 e 70</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 71 e 80</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 81 e 90</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 91 a 100</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+| Nota Final % | Pontos: GDPGPE |
+| --- | --- |
+| Até 30 | 6 |
+| Entre 31 e 40 | 8 |
+| Entre 41 e 50 | 10 |
+| Entre 51 e 60 | 12 |
+| Entre 61 e 70 | 14 |
+| Entre 71 e 80 | 16 |
+| Entre 81 e 90 | 18 |
+| Entre 91 a 100 | 20 |
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>MINISTÉRIO DA DEFESA</p><p>SECRETARIA-GERAL - SG</p><p>SECRETARIA DE ORÇAMENTO E ORGANIZAÇÃO INSTITUCIONAL - SEORI</p><p>DEPARTAMENTO DE ADMINISTRAÇÃO INTERNA</p><p>COORDENAÇÃO-GERAL DE GESTÃO DE PESSOAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>RELATÓRIO DE DESEMPENHO INDIVIDUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>GRATIFICAÇÃO DE DESEMPENHO DO PLANO GERAL DE CARGOS DO PODER EXECUTIVO - GDPGPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PERÍODO DE AVALIAÇÃO: ____/___/___ a ____/___/___</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>UNIDADE DE AVALIAÇÃO:</p></td>      <td rowspan="1" colspan="2"><p>SIGLA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>UNIDADE LOCALIZADORA:</p></td>      <td rowspan="1" colspan="2"><p>SIGLA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>1. IDENTIFICAÇÃO DO SERVIDOR AVALIADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>NOME: _____________________________________________</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO EFETIVO:</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL:</p></td>      <td rowspan="1" colspan="1"><p>CLASSE:</p></td>      <td rowspan="1" colspan="1"><p>PADRÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>2. AVALIADOR - P</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Próprio Servidor</p></td>      <td rowspan="1" colspan="1"><p>( ) Chefe imediato</p></td>      <td rowspan="1" colspan="2"><p>( ) Equipe de Trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>1 Instruções:</p><p>A premissa básica deste Instrumento de Avaliação é a de que o avaliado e o avaliador sejam capazes de realizar um exercício de maturidade profissional e respeito mútuo, cujo resultado seja uma Avaliação Consensual, fruto de um diálogo franco e responsável. Procure desfrutar intensamente este momento, transformando-o em uma demonstração de abertura, aprendizagem e auto desenvolvimento. O servidor será avaliado em cada um dos Fatores indicados no item 3 abaixo, que representam aspectos observáveis do desempenho e referem-se ao trabalho efetivamente realizado pelo servidor, podendo a avaliação variar de 0 a 10, devendo esse número ser multiplicado pelo seu respectivo peso para definição da nota final.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Leia cada quesito antes de fazer a avaliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Após análise criteriosa e imparcial, proceda a avaliação dentre os conceitos mencionados:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>não expressou o fator de desempenho: de 0 a 1 pontos ( o avaliado, não atende, no todo ou em parte, os requisitos de competências mínimos e obrigatórios).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>expressou pouco o fator de desempenho: 2 a 4 pontos ( o avaliado atende muito abaixo do esperado os requisitos de competências. Apresenta lacunas de competências.)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>expressou moderadamente o fator de desempenho: de 5 a 6 pontos ( o avaliado atende pouco abaixo do esperado os requisitos de competências.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>expressou satisfatoriamente o fator de desempenho: de 7 a 8 pontos (( o avaliado atende os requisitos esperados de competências)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>expressou o fator de desempenho de forma exemplar: de 9 a 10 pontos ( o avaliado supera os requisitos de competência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">MINISTÉRIO DA DEFESA<br>SECRETARIA-GERAL - SG<br>SECRETARIA DE ORÇAMENTO E ORGANIZAÇÃO INSTITUCIONAL - SEORI<br>DEPARTAMENTO DE ADMINISTRAÇÃO INTERNA<br>COORDENAÇÃO-GERAL DE GESTÃO DE PESSOAS</td></tr>
+<tr><td colspan="4">RELATÓRIO DE DESEMPENHO INDIVIDUAL</td></tr>
+<tr><td colspan="4">GRATIFICAÇÃO DE DESEMPENHO DO PLANO GERAL DE CARGOS DO PODER EXECUTIVO - GDPGPE</td></tr>
+<tr><td colspan="4">PERÍODO DE AVALIAÇÃO: ____/___/___ a ____/___/___</td></tr>
+<tr><td colspan="2">UNIDADE DE AVALIAÇÃO:</td><td colspan="2">SIGLA:</td></tr>
+<tr><td colspan="2">UNIDADE LOCALIZADORA:</td><td colspan="2">SIGLA:</td></tr>
+<tr><td colspan="4">1. IDENTIFICAÇÃO DO SERVIDOR AVALIADO</td></tr>
+<tr><td colspan="3">NOME: _____________________________________________</td><td>MATRÍCULA SIAPE:</td></tr>
+<tr><td>CARGO EFETIVO:</td><td>NÍVEL:</td><td>CLASSE:</td><td>PADRÃO:</td></tr>
+<tr><td colspan="4">2. AVALIADOR - P</td></tr>
+<tr><td>( ) Próprio Servidor</td><td>( ) Chefe imediato</td><td colspan="2">( ) Equipe de Trabalho</td></tr>
+<tr><td colspan="4">1 Instruções:<br>A premissa básica deste Instrumento de Avaliação é a de que o avaliado e o avaliador sejam capazes de realizar um exercício de maturidade profissional e respeito mútuo, cujo resultado seja uma Avaliação Consensual, fruto de um diálogo franco e responsável. Procure desfrutar intensamente este momento, transformando-o em uma demonstração de abertura, aprendizagem e auto desenvolvimento. O servidor será avaliado em cada um dos Fatores indicados no item 3 abaixo, que representam aspectos observáveis do desempenho e referem-se ao trabalho efetivamente realizado pelo servidor, podendo a avaliação variar de 0 a 10, devendo esse número ser multiplicado pelo seu respectivo peso para definição da nota final.</td></tr>
+<tr><td colspan="4">Leia cada quesito antes de fazer a avaliação</td></tr>
+<tr><td colspan="4">Após análise criteriosa e imparcial, proceda a avaliação dentre os conceitos mencionados:</td></tr>
+<tr><td colspan="4">não expressou o fator de desempenho: de 0 a 1 pontos ( o avaliado, não atende, no todo ou em parte, os requisitos de competências mínimos e obrigatórios).</td></tr>
+<tr><td colspan="4">expressou pouco o fator de desempenho: 2 a 4 pontos ( o avaliado atende muito abaixo do esperado os requisitos de competências. Apresenta lacunas de competências.)</td></tr>
+<tr><td colspan="4">expressou moderadamente o fator de desempenho: de 5 a 6 pontos ( o avaliado atende pouco abaixo do esperado os requisitos de competências.</td></tr>
+<tr><td colspan="4">expressou satisfatoriamente o fator de desempenho: de 7 a 8 pontos (( o avaliado atende os requisitos esperados de competências)</td></tr>
+<tr><td colspan="4">expressou o fator de desempenho de forma exemplar: de 9 a 10 pontos ( o avaliado supera os requisitos de competência)</td></tr>
+<tr><td colspan="4"></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>3. FATORES DE AVALIAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPETÊNCIAS</p></td>      <td rowspan="1" colspan="1"><p>DEFINIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PESO</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO PONDERADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - produtividade no trabalho</p></td>      <td rowspan="1" colspan="1"><p>Executar o trabalho com qualidade e produtividade, considerando a complexidade, a prioridade e os prazos estabelecidos.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - conhecimento de métodos e técnicas:</p></td>      <td rowspan="1" colspan="1"><p>Aplicar os conhecimentos necessários ao desenvolvimento das atividades.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - trabalho em equipe:</p></td>      <td rowspan="1" colspan="1"><p>Desenvolver atividades em equipe, respeitando as diferenças individuais, na busca de objetivos comuns à instituição.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - comprometimento com o trabalho:</p></td>      <td rowspan="1" colspan="1"><p>Executar suas atividades com responsabilidade, demonstrando interesse em contribuir para o alcance dos objetivos institucionais.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - cumprimento das normas de procedimento e de conduta no desempenho das atribuições regimentais:</p></td>      <td rowspan="1" colspan="1"><p>Atuar no exercício de suas atribuições em observância ao código de ética do servidor público e às normas legais e regulamentares.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - qualidade técnica do trabalho:</p></td>      <td rowspan="1" colspan="1"><p>Aplicar o conhecimento adquiridos nas tarefas sob sua responsabilidade, buscando a melhor entrega.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - capacidade de autodesenvolvimento:</p></td>      <td rowspan="1" colspan="1"><p>Ter predisposição para aprender e buscar conhecimento, mantendo-se continuamente atualizado.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - contribuição para o alcance dos compromissos assumidos</p></td>      <td rowspan="1" colspan="1"><p>Contribuir para o alcance das metas pactuadas com a chefia imediata e a equipe de trabalho, de acordo com os compromissos de desempenho individual assumidos no plano de trabalho.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>ESCORE INDIVIDUAL E PARCIAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">3. FATORES DE AVALIAÇÃO</td></tr>
+<tr><td>COMPETÊNCIAS</td><td>DEFINIÇÃO</td><td>PONTUAÇÃO</td><td>PESO</td><td>PONTUAÇÃO PONDERADA</td></tr>
+<tr><td>I - produtividade no trabalho</td><td>Executar o trabalho com qualidade e produtividade, considerando a complexidade, a prioridade e os prazos estabelecidos.</td><td></td><td>2</td><td></td></tr>
+<tr><td>II - conhecimento de métodos e técnicas:</td><td>Aplicar os conhecimentos necessários ao desenvolvimento das atividades.</td><td></td><td>1</td><td></td></tr>
+<tr><td>III - trabalho em equipe:</td><td>Desenvolver atividades em equipe, respeitando as diferenças individuais, na busca de objetivos comuns à instituição.</td><td></td><td>1</td><td></td></tr>
+<tr><td>IV - comprometimento com o trabalho:</td><td>Executar suas atividades com responsabilidade, demonstrando interesse em contribuir para o alcance dos objetivos institucionais.</td><td></td><td>1</td><td></td></tr>
+<tr><td>V - cumprimento das normas de procedimento e de conduta no desempenho das atribuições regimentais:</td><td>Atuar no exercício de suas atribuições em observância ao código de ética do servidor público e às normas legais e regulamentares.</td><td></td><td>1</td><td></td></tr>
+<tr><td>VI - qualidade técnica do trabalho:</td><td>Aplicar o conhecimento adquiridos nas tarefas sob sua responsabilidade, buscando a melhor entrega.</td><td></td><td>1</td><td></td></tr>
+<tr><td>VII - capacidade de autodesenvolvimento:</td><td>Ter predisposição para aprender e buscar conhecimento, mantendo-se continuamente atualizado.</td><td></td><td>1</td><td></td></tr>
+<tr><td>VIII - contribuição para o alcance dos compromissos assumidos</td><td>Contribuir para o alcance das metas pactuadas com a chefia imediata e a equipe de trabalho, de acordo com os compromissos de desempenho individual assumidos no plano de trabalho.</td><td></td><td>2</td><td></td></tr>
+<tr><td colspan="3">ESCORE INDIVIDUAL E PARCIAL</td><td></td><td>10</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>4. IDENTIFICAÇÃO DO AVALIADOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data: ___/___/___</p></td>      <td rowspan="1" colspan="1"><p>Data: ___/___/___</p></td>      <td rowspan="1" colspan="1"><p>CIÊNCIA AO SERVIDOR AVALIADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do avaliador</p></td>      <td rowspan="1" colspan="1"><p>Equipe de trabalho</p></td>      <td rowspan="1" colspan="1"><p>( ) concordo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( ) não concordo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Data: ___/___/___</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinatura do servidor avaliado</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Assinatura da chefia do avaliado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">4. IDENTIFICAÇÃO DO AVALIADOR</td></tr>
+<tr><td>Data: ___/___/___</td><td>Data: ___/___/___</td><td>CIÊNCIA AO SERVIDOR AVALIADO</td></tr>
+<tr><td>Nome do avaliador</td><td>Equipe de trabalho</td><td>( ) concordo</td></tr>
+<tr><td></td><td></td><td>( ) não concordo</td></tr>
+<tr><td></td><td></td><td>Data: ___/___/___</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Assinatura do servidor avaliado</td><td></td><td>Assinatura da chefia do avaliado</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>MINISTÉRIO DA DEFESA</p><p>SECRETARIA-GERAL - SG</p><p>SECRETARIA DE ORÇAMENTO E ORGANIZAÇÃO INSTITUCIONAL - SEORI</p><p>DEPARTAMENTO DE ADMINISTRAÇÃO INTERNA</p><p>COORDENAÇÃO-GERAL DE GESTÃO DE PESSOAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>RELATÓRIO DE CONSOLIDAÇÃO DE DESEMPENHO INDIVIDUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>GRATIFICAÇÃO DE DESEMPENHO DO PLANO GERAL DE CARGOS DO PODER EXECUTIVO - GDPGPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>PERÍODO DE AVALIAÇÃO: ____/___/___ a ____/___/___</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>UNIDADE DE AVALIAÇÃO:</p></td>      <td rowspan="1" colspan="2"><p>SIGLA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>UNIDADE LOCALIZADORA:</p></td>      <td rowspan="1" colspan="2"><p>SIGLA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>1. IDENTIFICAÇÃO DO SERVIDOR AVALIADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>NOME: _____________________________________________</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CARGO EFETIVO:</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL:</p></td>      <td rowspan="1" colspan="1"><p>CLASSE:</p></td>      <td rowspan="1" colspan="1"><p>PADRÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>2. FATORES DE AVALIAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>COMPETÊNCIAS</p></td>      <td rowspan="1" colspan="1"><p>AUTOAVALIAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>AVALIAÇÃO DO CHEFE IMEDIATO</p></td>      <td rowspan="1" colspan="1"><p>AVALIAÇÃO DA EQUIPE DE TRABALHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>I - produtividade no trabalho</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>II -conhecimento de métodos e técnicas:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>III - trabalho em equipe:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>IV - comprometimento com o trabalho:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>V - cumprimento das normas de procedimento e de conduta no desempenho das atribuições regimentais:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>VI - qualidade técnica do trabalho:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>VII - capacidade de autodesenvolvimento:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>VIII - contribuição para o alcance dos compromissos assumidos</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOTA PARCIAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PONDERAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>0,15</p></td>      <td rowspan="1" colspan="1"><p>0,60</p></td>      <td rowspan="1" colspan="1"><p>0,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>RESULTADO DAS AVALIAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>0,15</p></td>      <td rowspan="1" colspan="1"><p>0,60</p></td>      <td rowspan="1" colspan="1"><p>0,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="3"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. RESULTADO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p>ESCALA DE PONTUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CONSOLIDAÇÃO DOS RESULTADOS</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="2"><p>PONTOS GDPGPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>I - Resultado da avaliação de Desempenho Individual</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PONTUAÇÃO GDPGPE FINAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>4. ESCALA DE PONTUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>AVALIAÇÃO DE DESEMPENHO INDIVIDUAL</p></td>      <td rowspan="1" colspan="3"><p>AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="3"><p>NOTA FINAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual Total (%)</p></td>      <td rowspan="1" colspan="1"><p>PONTOS GDPGPE</p></td>      <td rowspan="1" colspan="1"><p>Percentual Total (%)</p></td>      <td rowspan="1" colspan="2"><p>PONTOS GDPGPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 30</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Até 20</p></td>      <td rowspan="1" colspan="2"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 31 e 40</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Entre 21 e 40</p></td>      <td rowspan="1" colspan="2"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 41 e 50</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Entre 41 e 60</p></td>      <td rowspan="1" colspan="2"><p>52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 51 e 60</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Entre 61 e 80</p></td>      <td rowspan="1" colspan="2"><p>66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 61 e 70</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Entre 81 a 100</p></td>      <td rowspan="1" colspan="2"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 71 e 80</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 81 e 90</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 91 e 100</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>4. CIÊNCIA ( ) CONCORDA ( ) NÃO CONCORDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Avaliado (Servidor)</p></td>      <td rowspan="1" colspan="3"><p>Chefia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p></p><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Assinatura</p></td>      <td rowspan="1" colspan="3"><p>Assinatura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>ATRIBUIÇÕES DO SERVIDOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p></p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">MINISTÉRIO DA DEFESA<br>SECRETARIA-GERAL - SG<br>SECRETARIA DE ORÇAMENTO E ORGANIZAÇÃO INSTITUCIONAL - SEORI<br>DEPARTAMENTO DE ADMINISTRAÇÃO INTERNA<br>COORDENAÇÃO-GERAL DE GESTÃO DE PESSOAS</td></tr>
+<tr><td colspan="5">RELATÓRIO DE CONSOLIDAÇÃO DE DESEMPENHO INDIVIDUAL</td></tr>
+<tr><td colspan="5">GRATIFICAÇÃO DE DESEMPENHO DO PLANO GERAL DE CARGOS DO PODER EXECUTIVO - GDPGPE</td></tr>
+<tr><td colspan="5">PERÍODO DE AVALIAÇÃO: ____/___/___ a ____/___/___</td></tr>
+<tr><td colspan="3">UNIDADE DE AVALIAÇÃO:</td><td colspan="2">SIGLA:</td></tr>
+<tr><td colspan="3">UNIDADE LOCALIZADORA:</td><td colspan="2">SIGLA:</td></tr>
+<tr><td colspan="5">1. IDENTIFICAÇÃO DO SERVIDOR AVALIADO</td></tr>
+<tr><td colspan="4">NOME: _____________________________________________</td><td>MATRÍCULA SIAPE:</td></tr>
+<tr><td colspan="2">CARGO EFETIVO:</td><td>NÍVEL:</td><td>CLASSE:</td><td>PADRÃO:</td></tr>
+<tr><td colspan="5">E-MAIL:</td></tr>
+<tr><td colspan="5">2. FATORES DE AVALIAÇÃO</td></tr>
+<tr><td colspan="2">COMPETÊNCIAS</td><td>AUTOAVALIAÇÃO</td><td>AVALIAÇÃO DO CHEFE IMEDIATO</td><td>AVALIAÇÃO DA EQUIPE DE TRABALHO</td></tr>
+<tr><td colspan="2">I - produtividade no trabalho</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">II -conhecimento de métodos e técnicas:</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">III - trabalho em equipe:</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">IV - comprometimento com o trabalho:</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">V - cumprimento das normas de procedimento e de conduta no desempenho das atribuições regimentais:</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">VI - qualidade técnica do trabalho:</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">VII - capacidade de autodesenvolvimento:</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">VIII - contribuição para o alcance dos compromissos assumidos</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">NOTA PARCIAL</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">PONDERAÇÃO</td><td>0,15</td><td>0,60</td><td>0,25</td></tr>
+<tr><td colspan="2">RESULTADO DAS AVALIAÇÕES</td><td>0,15</td><td>0,60</td><td>0,25</td></tr>
+<tr><td colspan="2">NOTA FINAL</td><td colspan="3">1</td></tr>
+<tr><td>3. RESULTADO</td><td></td><td colspan="3">ESCALA DE PONTUAÇÃO</td></tr>
+<tr><td colspan="2">CONSOLIDAÇÃO DOS RESULTADOS</td><td>NOTA FINAL</td><td colspan="2">PONTOS GDPGPE</td></tr>
+<tr><td colspan="2">I - Resultado da avaliação de Desempenho Individual</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">PONTUAÇÃO GDPGPE FINAL</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="5">4. ESCALA DE PONTUAÇÃO</td></tr>
+<tr><td colspan="2">AVALIAÇÃO DE DESEMPENHO INDIVIDUAL</td><td colspan="3">AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL</td></tr>
+<tr><td colspan="2">NOTA FINAL</td><td colspan="3">NOTA FINAL</td></tr>
+<tr><td>Percentual Total (%)</td><td>PONTOS GDPGPE</td><td>Percentual Total (%)</td><td colspan="2">PONTOS GDPGPE</td></tr>
+<tr><td>Até 30</td><td>6</td><td>Até 20</td><td colspan="2">24</td></tr>
+<tr><td>Entre 31 e 40</td><td>8</td><td>Entre 21 e 40</td><td colspan="2">38</td></tr>
+<tr><td>Entre 41 e 50</td><td>10</td><td>Entre 41 e 60</td><td colspan="2">52</td></tr>
+<tr><td>Entre 51 e 60</td><td>12</td><td>Entre 61 e 80</td><td colspan="2">66</td></tr>
+<tr><td>Entre 61 e 70</td><td>14</td><td>Entre 81 a 100</td><td colspan="2">80</td></tr>
+<tr><td>Entre 71 e 80</td><td>16</td><td></td><td colspan="2"></td></tr>
+<tr><td>Entre 81 e 90</td><td>18</td><td></td><td colspan="2"></td></tr>
+<tr><td>Entre 91 e 100</td><td>20</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td colspan="5">4. CIÊNCIA ( ) CONCORDA ( ) NÃO CONCORDA</td></tr>
+<tr><td colspan="2">Avaliado (Servidor)</td><td colspan="3">Chefia</td></tr>
+<tr><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td colspan="2">Assinatura</td><td colspan="3">Assinatura</td></tr>
+<tr><td colspan="5">ATRIBUIÇÕES DO SERVIDOR</td></tr>
+<tr><td colspan="5"></td></tr>
+</table>
 
 ## ANEXO V
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>MINISTÉRIO DA DEFESA</p><p>SECRETARIA-GERAL - SG</p><p>SECRETARIA DE ORÇAMENTO E ORGANIZAÇÃO INSTITUCIONAL - SEORI</p><p>DEPARTAMENTO DE ADMINISTRAÇÃO INTERNA</p><p>COORDENAÇÃO-GERAL DE GESTÃO DE PESSOAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PLANO DE TRABALHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>GRATIFICAÇÃO DE DESEMPENHO DO PLANO GERAL DE CARGOS DO PODER EXECUTIVO - GDPGPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PERÍODO ___/___/____ a ___/___/___</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PLANO DE TRABALHO - METAS INSTITUCIONAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>1. PROCESSO SEI Nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>2. UNIDADE DE AVALIAÇÃO:</p></td>      <td rowspan="1" colspan="1"><p>SIGLA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>3. NOME DO RESPONSÁVEL PELA UNIDADE DE AVALIAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CARGO EFETIVO</p></td>      <td rowspan="1" colspan="2"><p>FUNÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Metas previstas</p></td>      <td rowspan="1" colspan="2"><p>Metas realizadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>1.</p></td>      <td rowspan="1" colspan="2"><p>1.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2.</p></td>      <td rowspan="1" colspan="2"><p>2.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3.</p></td>      <td rowspan="1" colspan="2"><p>3.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PLANO DE TRABALHO - METAS INDIVIDUAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>4. UNIDADE LOCALIZADORA:</p></td>      <td rowspan="1" colspan="1"><p>SIGLA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>5. NOME DO SERVIDOR AVALIADOR</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO EFETIVO:</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL:</p></td>      <td rowspan="1" colspan="1"><p>CLASSE:</p></td>      <td rowspan="1" colspan="1"><p>PADRÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>6. NOME DA CHEFIA IMEDIATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CARGO EFETIVO</p></td>      <td rowspan="1" colspan="1"><p>FUNÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>7. PRINCIPAIS ATRIBUIÇÕES DO SERVIDOR E METAS PACTUADAS</p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">MINISTÉRIO DA DEFESA<br>SECRETARIA-GERAL - SG<br>SECRETARIA DE ORÇAMENTO E ORGANIZAÇÃO INSTITUCIONAL - SEORI<br>DEPARTAMENTO DE ADMINISTRAÇÃO INTERNA<br>COORDENAÇÃO-GERAL DE GESTÃO DE PESSOAS</td></tr>
+<tr><td colspan="4">PLANO DE TRABALHO</td></tr>
+<tr><td colspan="4">GRATIFICAÇÃO DE DESEMPENHO DO PLANO GERAL DE CARGOS DO PODER EXECUTIVO - GDPGPE</td></tr>
+<tr><td colspan="4">PERÍODO ___/___/____ a ___/___/___</td></tr>
+<tr><td colspan="4">PLANO DE TRABALHO - METAS INSTITUCIONAIS</td></tr>
+<tr><td colspan="4">1. PROCESSO SEI Nº:</td></tr>
+<tr><td colspan="3">2. UNIDADE DE AVALIAÇÃO:</td><td>SIGLA:</td></tr>
+<tr><td colspan="4">3. NOME DO RESPONSÁVEL PELA UNIDADE DE AVALIAÇÃO</td></tr>
+<tr><td colspan="2">CARGO EFETIVO</td><td colspan="2">FUNÇÃO:</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="2">Metas previstas</td><td colspan="2">Metas realizadas</td></tr>
+<tr><td colspan="2">1.</td><td colspan="2">1.</td></tr>
+<tr><td colspan="2">2.</td><td colspan="2">2.</td></tr>
+<tr><td colspan="2">3.</td><td colspan="2">3.</td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">PLANO DE TRABALHO - METAS INDIVIDUAIS</td></tr>
+<tr><td colspan="3">4. UNIDADE LOCALIZADORA:</td><td>SIGLA:</td></tr>
+<tr><td colspan="3">5. NOME DO SERVIDOR AVALIADOR</td><td>MATRÍCULA SIAPE:</td></tr>
+<tr><td>CARGO EFETIVO:</td><td>NÍVEL:</td><td>CLASSE:</td><td>PADRÃO</td></tr>
+<tr><td colspan="4">6. NOME DA CHEFIA IMEDIATA</td></tr>
+<tr><td colspan="3">CARGO EFETIVO</td><td>FUNÇÃO:</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">7. PRINCIPAIS ATRIBUIÇÕES DO SERVIDOR E METAS PACTUADAS</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>8. METAS IINSTITUCIONAIS A QUE SE VINCULAM</p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+8. METAS IINSTITUCIONAIS A QUE SE VINCULAM
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>9. EQUIPE DE TRABALHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE</p></td>      <td rowspan="1" colspan="1"><p>Nome do(a) servidor(a)</p></td>      <td rowspan="1" colspan="1"><p>Endereço Eletrônico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Assinatura do Servidor</p></td>      <td rowspan="1" colspan="1"><p>Assinatura da Chefia Imediata</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">9. EQUIPE DE TRABALHO</td></tr>
+<tr><td>Matrícula SIAPE</td><td>Nome do(a) servidor(a)</td><td>Endereço Eletrônico</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td>Data</td><td>Assinatura do Servidor</td><td>Assinatura da Chefia Imediata</td></tr>
+</table>
 
 Encaminhe-se à .........................................................
 
@@ -535,6 +683,41 @@ assinatura do dirigente máximo da Unidade de Avaliação
 
 ## ANEXO VI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>MINISTÉRIO DA DEFESA</p><p>SECRETARIA-GERAL - SG</p><p>SECRETARIA DE ORÇAMENTO E ORGANIZAÇÃO INSTITUCIONAL - SEORI</p><p>DEPARTAMENTO DE ADMINISTRAÇÃO INTERNA</p><p>COORDENAÇÃO-GERAL DE GESTÃO DE PESSOAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>FORMULÁRIO DE SOLICITAÇÃO DE RECONSIDERAÇÃO DA AVALIAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>GRATIFICAÇÃO DE DESEMPENHO DO PLANO GERAL DE CARGOS DO PODER EXECUTIVO - GDPGPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>PERÍODO DE AVALIAÇÃO: ____/___/___ a ____/___/___</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>UNIDADE DE AVALIAÇÃO:</p></td>      <td rowspan="1" colspan="2"><p>SIGLA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>UNIDADE LOCALIZADORA</p></td>      <td rowspan="1" colspan="2"><p>SIGLA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CHEFIA IMEDIATA:</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>1. IDENTIFICAÇÃO DO SERVIDOR AVALIADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>NOME: _____________________________________________</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO EFETIVO:</p></td>      <td rowspan="1" colspan="2"><p>NÍVEL:</p></td>      <td rowspan="1" colspan="1"><p>CLASSE:</p></td>      <td rowspan="1" colspan="1"><p>PADRÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>2. FATORES E AVALIADORES QUESTIONADOS (MARQUE X)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COMPETÊNCIAS</p></td>      <td rowspan="1" colspan="1"><p>CHEFE IMEDIATO</p></td>      <td rowspan="1" colspan="1"><p>EQUIPE DE TRABALHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>I - produtividade no trabalho</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>II -conhecimento de métodos e técnicas:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>III - trabalho em equipe:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>IV - comprometimento com o trabalho:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>V - cumprimento das normas de procedimento e de conduta no desempenho das atribuições regimentais:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>VI - qualidade técnica do trabalho:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>VII - capacidade de autodesenvolvimento:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>VIII - contribuição para o alcance dos compromissos assumidos</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>3. ARGUMENTAÇÃO DO SERVIDOR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p></p><p></p><p></p><p>Data,__/__/__</p><p></p><p>____________________________________</p><p>Encaminhe-se ao Setor de Gestão de Pessoas Assinatura do servidor</p><p>Avaliado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>4. RECEBIMENTO NO SETOR DE GESTÃO DE PESSOAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Data do recebimento:</p></td>      <td rowspan="1" colspan="3"><p>Recebido por:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>5. CONSIDERAÇÃO DA CHEFIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p></p><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Despacho: ( ) Deferido totalmente ( ) Deferido parcialmente ( ) Indeferido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Data, __/__/__</p><p></p><p>Encaminhe-se ao Setor de Gestão de Pessoas _______________________________________</p><p>Assinatura da Chefia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Data do recebimento:</p><p></p></td>      <td rowspan="1" colspan="3"><p>Recebido por:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">MINISTÉRIO DA DEFESA<br>SECRETARIA-GERAL - SG<br>SECRETARIA DE ORÇAMENTO E ORGANIZAÇÃO INSTITUCIONAL - SEORI<br>DEPARTAMENTO DE ADMINISTRAÇÃO INTERNA<br>COORDENAÇÃO-GERAL DE GESTÃO DE PESSOAS</td></tr>
+<tr><td colspan="5">FORMULÁRIO DE SOLICITAÇÃO DE RECONSIDERAÇÃO DA AVALIAÇÃO</td></tr>
+<tr><td colspan="5">GRATIFICAÇÃO DE DESEMPENHO DO PLANO GERAL DE CARGOS DO PODER EXECUTIVO - GDPGPE</td></tr>
+<tr><td colspan="5">PERÍODO DE AVALIAÇÃO: ____/___/___ a ____/___/___</td></tr>
+<tr><td colspan="3">UNIDADE DE AVALIAÇÃO:</td><td colspan="2">SIGLA:</td></tr>
+<tr><td colspan="3">UNIDADE LOCALIZADORA</td><td colspan="2">SIGLA:</td></tr>
+<tr><td colspan="4">CHEFIA IMEDIATA:</td><td>MATRÍCULA SIAPE:</td></tr>
+<tr><td colspan="5">1. IDENTIFICAÇÃO DO SERVIDOR AVALIADO</td></tr>
+<tr><td colspan="4">NOME: _____________________________________________</td><td>MATRÍCULA SIAPE:</td></tr>
+<tr><td>CARGO EFETIVO:</td><td colspan="2">NÍVEL:</td><td>CLASSE:</td><td>PADRÃO:</td></tr>
+<tr><td colspan="5">E-MAIL:</td></tr>
+<tr><td colspan="5">2. FATORES E AVALIADORES QUESTIONADOS (MARQUE X)</td></tr>
+<tr><td colspan="3">COMPETÊNCIAS</td><td>CHEFE IMEDIATO</td><td>EQUIPE DE TRABALHO</td></tr>
+<tr><td colspan="3">I - produtividade no trabalho</td><td></td><td></td></tr>
+<tr><td colspan="3">II -conhecimento de métodos e técnicas:</td><td></td><td></td></tr>
+<tr><td colspan="3">III - trabalho em equipe:</td><td></td><td></td></tr>
+<tr><td colspan="3">IV - comprometimento com o trabalho:</td><td></td><td></td></tr>
+<tr><td colspan="3">V - cumprimento das normas de procedimento e de conduta no desempenho das atribuições regimentais:</td><td></td><td></td></tr>
+<tr><td colspan="3">VI - qualidade técnica do trabalho:</td><td></td><td></td></tr>
+<tr><td colspan="3">VII - capacidade de autodesenvolvimento:</td><td></td><td></td></tr>
+<tr><td colspan="3">VIII - contribuição para o alcance dos compromissos assumidos</td><td></td><td></td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td colspan="5">3. ARGUMENTAÇÃO DO SERVIDOR:</td></tr>
+<tr><td colspan="5">Data,__/__/__<br>____________________________________<br>Encaminhe-se ao Setor de Gestão de Pessoas Assinatura do servidor<br>Avaliado</td></tr>
+<tr><td colspan="5">4. RECEBIMENTO NO SETOR DE GESTÃO DE PESSOAS</td></tr>
+<tr><td colspan="2">Data do recebimento:</td><td colspan="3">Recebido por:</td></tr>
+<tr><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td colspan="5">5. CONSIDERAÇÃO DA CHEFIA:</td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td colspan="5">Despacho: ( ) Deferido totalmente ( ) Deferido parcialmente ( ) Indeferido</td></tr>
+<tr><td colspan="5">Data, __/__/__<br>Encaminhe-se ao Setor de Gestão de Pessoas _______________________________________<br>Assinatura da Chefia</td></tr>
+<tr><td colspan="2">Data do recebimento:</td><td colspan="3">Recebido por:</td></tr>
+<tr><td colspan="2"></td><td colspan="3"></td></tr>
+</table>
 
 Obs: Anexar cópia do Relatório de Consolidação de Desempenho Individual

@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "XXI - Resolução CAMEX nº 75, de 15 de outubro de 2018, publicada no D.O.U. de 16 de outubro de 2018:
 
-<table>       <tbody>             <tr>             </tr>             <tr>                   <td>                   <p>CÓDIGO NCM</p>                   </td>                   <td>                   <p>DESCRIÇÃO</p>                   </td>                   <td>                   <p>ALÍQUOTA DO II</p>                   </td>                   <td>                   <p>QUANTIDADE</p>                   </td>                   <td>                   <p>VIGÊNCIA</p>                   </td>             </tr>             <tr>                   <td>                   <p>2933.71.00</p>                   </td>                   <td>                   <p>-- 6-Hexanolactama (epsilon-caprolactama)</p>                   </td>                   <td>                   <p>2%</p>                   </td>                   <td>                   <p>2.000 toneladas</p>                   </td>                   <td>                   <p>16/10/2018 a 15/10/2019</p>                   </td>             </tr>       </tbody> </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2933.71.00 | -- 6-Hexanolactama (epsilon-caprolactama) | 2% | 2.000 toneladas | 16/10/2018 a 15/10/2019 |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -37,7 +39,12 @@ d) caso seja constatado o esgotamento da cota global, o DECEX não emitirá nova
 
 "CVI - Resolução CAMEX nº 48, de 23 de julho de 2018, publicada no D.O.U. de 24 de julho de 2018, e Resolução CAMEX nº 67, de 21 de setembro de 2018, publicada no D.O.U. de 24 de setembro de 2018:
 
-<table>       <tbody>             <tr>             </tr>             <tr>                   <td>                   <p>CÓDIGO NCM</p>                   </td>                   <td>                   <p>DESCRIÇÃO</p>                   </td>                   <td>                   <p>ALÍQUOTA DO II</p>                   </td>                   <td>                   <p>QUANTIDADE</p>                   </td>                   <td>                   <p>VIGÊNCIA</p>                   </td>             </tr>             <tr>                   <td rowspan="2">                   <p>5402.20.00</p>                   </td>                   <td>                   <p>- Fios de alta tenacidade de poliésteres, mesmo texturizados</p>                   </td>                   <td>                   <p>2%</p>                   </td>                   <td>                   <p>8.400 toneladas</p>                   </td>                   <td>                   <p>24/07/2018 a 23/07/2019</p>                   </td>             </tr>             <tr>                    <td>                   <p>Ex 001 - Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 1.100 e inferior a 2.200 decitex.</p>                   </td>                   <td> </td>                   <td> </td>                   <td> </td>              </tr>       </tbody> </table>
+<table>
+<tr></tr>
+<tr><td>CÓDIGO NCM</td><td>DESCRIÇÃO</td><td>ALÍQUOTA DO II</td><td>QUANTIDADE</td><td>VIGÊNCIA</td></tr>
+<tr><td rowspan="2">5402.20.00</td><td>- Fios de alta tenacidade de poliésteres, mesmo texturizados</td><td>2%</td><td>8.400 toneladas</td><td>24/07/2018 a 23/07/2019</td></tr>
+<tr><td>Ex 001 - Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 1.100 e inferior a 2.200 decitex.</td><td></td><td></td><td></td></tr>
+</table>
 
 .......................................
 
@@ -51,7 +58,9 @@ c) será concedida inicialmente a cada empresa uma cota máxima de 840 toneladas
 
 "CXXX - Resolução CAMEX nº 75, de 15 de outubro de 2018, publicada no D.O.U. de 16 de outubro de 2018:
 
-<table>       <tbody>             <tr>             </tr>             <tr>                   <td>                   <p>CÓDIGO NCM</p>                   </td>                   <td>                   <p>DESCRIÇÃO</p>                   </td>                   <td>                   <p>ALÍQUOTA DO II</p>                   </td>                   <td>                   <p>QUANTIDADE</p>                   </td>                   <td>                   <p>VIGÊNCIA</p>                   </td>             </tr>             <tr>                   <td>                   <p>3002.20.23</p>                   </td>                   <td>                   <p>Contra a hepatite B</p>                   </td>                   <td>                   <p>0%</p>                   </td>                   <td>                   <p>24.000.000 de doses</p>                   </td>                   <td>                   <p>16/10/2018 a 15/10/2019</p>                   </td>             </tr>       </tbody> </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3002.20.23 | Contra a hepatite B | 0% | 24.000.000 de doses | 16/10/2018 a 15/10/2019 |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -61,7 +70,12 @@ c) caso seja constatado o esgotamento da cota global, o DECEX não emitirá nova
 
 CXXXI - Resolução CAMEX nº 75, de 15 de outubro de 2018, publicada no D.O.U. de 16 de outubro de 2018:
 
-<table>       <tbody>             <tr>             </tr>             <tr>                   <td>                   <p>CÓDIGO NCM</p>                   </td>                   <td>                   <p>DESCRIÇÃO</p>                   </td>                   <td>                   <p>ALÍQUOTA DO II</p>                   </td>                   <td>                   <p>QUANTIDADE</p>                   </td>                   <td>                   <p>VIGÊNCIA</p>                   </td>             </tr>             <tr>                   <td rowspan="2">                   <p>3002.20.29</p>                   </td>                   <td>                   <p>Outras</p>                   </td>                   <td>                   <p>0%</p>                   </td>                   <td>                   <p>3.000.000 de doses</p>                   </td>                   <td>                   <p>16/10/2018 a 15/10/2019</p>                   </td>             </tr>             <tr>                    <td>                   <p>Ex 004 - Contra a raiva (inativada)</p>                   </td>                   <td> </td>                   <td> </td>                   <td> </td>              </tr>       </tbody> </table>
+<table>
+<tr></tr>
+<tr><td>CÓDIGO NCM</td><td>DESCRIÇÃO</td><td>ALÍQUOTA DO II</td><td>QUANTIDADE</td><td>VIGÊNCIA</td></tr>
+<tr><td rowspan="2">3002.20.29</td><td>Outras</td><td>0%</td><td>3.000.000 de doses</td><td>16/10/2018 a 15/10/2019</td></tr>
+<tr><td>Ex 004 - Contra a raiva (inativada)</td><td></td><td></td><td></td></tr>
+</table>
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

@@ -27,7 +27,9 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 ## ANEXO II — ESPÍRITO SANTO
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>RAZÃO SOCIAL</strong></p> </td> <td> <p><strong>CNPJ</strong></p> </td> </tr><tr><td> <p><strong>5</strong></p> </td> <td> <p>COOPERATIVA DOS CAFEICULTORES DA REGIÃO DE LAGINHA LTDA.</p> </td> <td> <p>21.025.069/0001-11</p> </td> </tr></tbody></table>
+| **ITEM** | **RAZÃO SOCIAL** | **CNPJ** |
+| --- | --- | --- |
+| **5** | COOPERATIVA DOS CAFEICULTORES DA REGIÃO DE LAGINHA LTDA. | 21.025.069/0001-11 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
 

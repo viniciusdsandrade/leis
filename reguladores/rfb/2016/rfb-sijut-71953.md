@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71953/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71953/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71953"
-sha256_texto: "16facae519405807a9234fce580aef7e40d91b4888cf4ab4792f856c11fd064b"
+sha256_texto: "65ce66d87e88e01d425e30440214e920f5536cb3e58aaef34459ac16f835be19"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 11, de 29 de fevereiro de 2016
@@ -33,4 +33,12 @@ SÍLVIA MARIA PÁDOVA
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda Nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.720305/2015-54</p>  		</td>  		<td>  			<p>0310100/SIANA000144/2015</p>  		</td>  		<td>  			<p>Gilberto  			de Oliveira</p>  		</td>  		<td>  			<p>920.406.671-72</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.000023/2015-37</p>  		</td>  		<td>  			<p>0310100/SIANA000156/2015</p>  		</td>  		<td>  			<p>Claudia  			Chuwckimia</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.000023/2015-37</p>  		</td>  		<td>  			<p>0310100/SIANA000156/2015</p>  		</td>  		<td>  			<p>Maria  			Maytany Soleto</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>13150.720322/2015-91</p>  		</td>  		<td>  			<p>0310100/SIANA000153/2015</p>  		</td>  		<td>  			<p>Adilson  			Aragon</p>  		</td>  		<td>  			<p>383.406.661-34</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05</p>  		</td>  		<td>  			<p>13150.720329/2015-11</p>  		</td>  		<td>  			<p>0310100/SIANA000157/2015</p>  		</td>  		<td>  			<p>Adilson  			Aragon</p>  		</td>  		<td>  			<p>383.406.661-34</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06</p>  		</td>  		<td>  			<p>13150.720329/2015-11</p>  		</td>  		<td>  			<p>0310100/SIANA000157/2015</p>  		</td>  		<td>  			<p>Lourenço  			Viana do Espirito Santo</p>  		</td>  		<td>  			<p>570.351.721-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07</p>  		</td>  		<td>  			<p>13150.720329/2015-11</p>  		</td>  		<td>  			<p>0310100/SIANA000157/2015</p>  		</td>  		<td>  			<p>Nilo  			Batista Algaranaz</p>  		</td>  		<td>  			<p>706.374.961-75</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda Nº | Interessado | CPF/CNPJ Nº |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.720305/2015-54 | 0310100/SIANA000144/2015 | Gilberto de Oliveira | 920.406.671-72 |
+| 02 | 13150.000023/2015-37 | 0310100/SIANA000156/2015 | Claudia Chuwckimia |  |
+| 03 | 13150.000023/2015-37 | 0310100/SIANA000156/2015 | Maria Maytany Soleto |  |
+| 04 | 13150.720322/2015-91 | 0310100/SIANA000153/2015 | Adilson Aragon | 383.406.661-34 |
+| 05 | 13150.720329/2015-11 | 0310100/SIANA000157/2015 | Adilson Aragon | 383.406.661-34 |
+| 06 | 13150.720329/2015-11 | 0310100/SIANA000157/2015 | Lourenço Viana do Espirito Santo | 570.351.721-49 |
+| 07 | 13150.720329/2015-11 | 0310100/SIANA000157/2015 | Nilo Batista Algaranaz | 706.374.961-75 |

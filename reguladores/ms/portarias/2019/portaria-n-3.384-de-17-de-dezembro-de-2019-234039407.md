@@ -29,7 +29,9 @@ Considerando a manifestação da Secretaria de Estado da Saúde de Santa Catarin
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 240.000,00 (duzentos e quarenta mil reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado de Santa Catarina, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>BGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>QUANTITATIVO DE OPO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>20000</p></td><td><p>SC</p></td><td><p>CAÇADOR</p></td><td><p>ESTADUAL</p></td><td><p>1</p></td><td><p>R$ 240.000,00</p></td></tr></table>
+| BGE | UF | MUNICÍPIO | GESTÃO | QUANTITATIVO DE OPO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- |
+| 20000 | SC | CAÇADOR | ESTADUAL | 1 | R$ 240.000,00 |
 
 **Parágrafo único.** O recurso de que trata o Art. 1º se refere ao incentivo de custeio da etapa II, das Organizações de Procura de Órgãos e Tecidos - OPO, previsto na Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

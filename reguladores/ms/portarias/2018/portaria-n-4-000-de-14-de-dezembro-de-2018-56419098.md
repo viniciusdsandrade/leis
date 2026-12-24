@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROPONENTE</p></td><td><p>Nº</p><p>EMAD I</p></td><td><p>Nº</p><p>EMAD II</p></td><td><p>Nº EMAP</p></td><td><p>VALOR ANUAL EMAD I (R$)</p></td><td><p>VALOR ANUAL EMAD II (R$)</p></td><td><p>VALOR ANUAL EMAP (R$)</p></td><td><p>VALOR ANUAL TOTAL (R$)</p></td><td><p>Nº SAIPS EMAD</p></td><td><p>Nº SAIPS EMAP</p></td></tr><tr><td><p>SE</p></td><td><p>Tobias Barreto</p></td><td><p>280740</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>600.000,00</p></td><td><p>0,00</p></td><td><p>72.000,00</p></td><td><p>672.000,00</p></td><td><p>17402</p></td><td><p>17470</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | Nº<br>EMAD I | Nº<br>EMAD II | Nº EMAP | VALOR ANUAL EMAD I (R$) | VALOR ANUAL EMAD II (R$) | VALOR ANUAL EMAP (R$) | VALOR ANUAL TOTAL (R$) | Nº SAIPS EMAD | Nº SAIPS EMAP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | Tobias Barreto | 280740 | Municipal | 1 | 0 | 1 | 600.000,00 | 0,00 | 72.000,00 | 672.000,00 | 17402 | 17470 |

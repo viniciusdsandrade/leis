@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42214/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42214/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42214"
-sha256_texto: "c6ff14d108d1cc43a3949d78f69d8fcb4b7c40f1b5e79b3128f893daf1765002"
+sha256_texto: "698cc1e610d31bc508963d00cd547871ebed6489f807bb7ff1ef805a7a1f104e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 80, de 20 de maio de 2013
@@ -25,6 +25,8 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1 Autorizar o fornecimento de 1.296(um mil, duzentos e noventa e seis) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Quantidade de Unidades</p>    </td>   </tr>   <tr>    <td>    <p>THE GLENLIVET 12 YO</p>    </td>    <td>    <p>Caixas de    12 garrafas de 1 litro, 40 GL, idade 12 anos</p>    </td>    <td>    <p>1296</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| THE GLENLIVET 12 YO | Caixas de 12 garrafas de 1 litro, 40 GL, idade 12 anos | 1296 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

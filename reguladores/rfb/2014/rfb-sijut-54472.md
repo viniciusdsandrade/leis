@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54472/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54472/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54472"
-sha256_texto: "c7ab7786dfcc161b1cacde703435acaf072f9dc1bc2be21c595a0ab4c3d68948"
+sha256_texto: "07784d805b0e6e3035d30e1795e7d6101857d8b1456c5d5d912b31f37201dc68"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 66, de 24 de julho de 2014
@@ -29,7 +29,11 @@ O Delegado da Receita Federal do Brasil em Sorocaba/SP, no uso das atribuições
 
 3\. Este registro abrange os produtos abaixo descritos:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			DO RECIPIENTE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA</p>  		</td>  		<td>  			<p>WIBA  			BRANCA</p>  		</td>  		<td>  			<p>670  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA</p>  		</td>  		<td>  			<p>WIBA  			BLEND CARVALHOS</p>  		</td>  		<td>  			<p>670  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA</p>  		</td>  		<td>  			<p>WIBA  			AMBURANA</p>  		</td>  		<td>  			<p>670  			ml</p>  		</td>  	</tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE |
+| --- | --- | --- |
+| CACHAÇA | WIBA BRANCA | 670 ml |
+| CACHAÇA | WIBA BLEND CARVALHOS | 670 ml |
+| CACHAÇA | WIBA AMBURANA | 670 ml |
 
 4\. O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

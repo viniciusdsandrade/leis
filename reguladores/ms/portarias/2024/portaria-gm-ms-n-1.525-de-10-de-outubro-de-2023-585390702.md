@@ -21,6 +21,13 @@ PORTARIA GM/MS Nº 1.525, DE 10 DE OUTUBRO DE 2023
 
 ANEXO (\*)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>330510</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOÃO DE MERITI</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MATERNIDADE SAO JOAO DE MERITI</p></td>      <td rowspan="1" colspan="1"><p>0726095</p></td>      <td rowspan="1" colspan="1"><p>8.046.370,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL DE SAO JOAO DE MERITI ABDON GONCALVES II</p></td>      <td rowspan="1" colspan="1"><p>4110307</p></td>      <td rowspan="1" colspan="1"><p>5.364.247,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>GESTÃO MUNICIPAL DE SÃO JOAO DE MERITI/RJ</p></td>      <td rowspan="1" colspan="1"><p>5.048.467,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>18.459.085,17</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>VALOR ANUAL</td></tr>
+<tr><td>RJ</td><td>330510</td><td>SÃO JOÃO DE MERITI</td><td>HOSPITAL MATERNIDADE SAO JOAO DE MERITI</td><td>0726095</td><td>8.046.370,80</td></tr>
+<tr><td></td><td></td><td></td><td>HOSPITAL MUNICIPAL DE SAO JOAO DE MERITI ABDON GONCALVES II</td><td>4110307</td><td>5.364.247,20</td></tr>
+<tr><td></td><td></td><td></td><td colspan="2">GESTÃO MUNICIPAL DE SÃO JOAO DE MERITI/RJ</td><td>5.048.467,17</td></tr>
+<tr><td colspan="5">TOTAL</td><td>18.459.085,17</td></tr>
+</table>
 
 Republicado por ter saído, no Diário Oficial da União nº 195, de 11 de outubro de 2023, Seção 1, páginas 126 e 127, com incorreções no original.

@@ -33,7 +33,8 @@ I - o código 26 à TABELA DE MODELOS DE DOCUMENTOS FISCAIS do subitem 3.3.1:
 
 "
 
-<table><tr><td>               <p>      26     </p>    </td>    <td>               <p>      Conhecimento de Transporte Multimodal de Cargas, modelo 26     </p>    </td>   </tr></table>
+| 26 | Conhecimento de Transporte Multimodal de Cargas, modelo 26 |
+| --- | --- |
 
 ";
 
@@ -65,7 +66,14 @@ I - o subitem 13.1.8:
 
 "13.1.8 - CAMPO 15 - Preencher o campo de acordo com a tabela abaixo:
 
-<table><tr><td>                           <p>      Situação     </p>    </td>    <td>                           <p>      Conteúdo do Campo     </p>    </td>   </tr><tr><td>               <p>      Pagamento de substituição efetuada pelo destinatário, quando não efetuada ou efetuada a menor pelo substituto     </p>    </td>    <td>               <p>      1     </p>    </td>   </tr><tr><td>               <p>      Antecipação tributária efetuada pelo destinatário apenas com complementação do diferencial de aliquota     </p>    </td>    <td>               <p>      2     </p>    </td>   </tr><tr><td>               <p>      Antecipação tributária com MVA (Margem de Valor Agregado), efetuada pelo destinatário sem encerrar a fase de tributação     </p>    </td>    <td>               <p>      3     </p>    </td>   </tr><tr><td>               <p>      Antecipação tributária com MVA (Margem de Valor Agregado), efetuada pelo destinatário encerrando a fase de tributação     </p>    </td>    <td>               <p>      4     </p>    </td>   </tr><tr><td>               <p>      Substituição tributária interna motivada por regime especial de tributação     </p>    </td>    <td>               <p>      5     </p>    </td>   </tr><tr><td>               <p>      Substituição Tributária informada pelo substituto ou pelo substituído que não incorra em nenhuma das situações anteriores     </p>    </td>    <td>               <p>      Branco     </p>    </td>   </tr></table>
+| Situação | Conteúdo do Campo |
+| --- | --- |
+| Pagamento de substituição efetuada pelo destinatário, quando não efetuada ou efetuada a menor pelo substituto | 1 |
+| Antecipação tributária efetuada pelo destinatário apenas com complementação do diferencial de aliquota | 2 |
+| Antecipação tributária com MVA (Margem de Valor Agregado), efetuada pelo destinatário sem encerrar a fase de tributação | 3 |
+| Antecipação tributária com MVA (Margem de Valor Agregado), efetuada pelo destinatário encerrando a fase de tributação | 4 |
+| Substituição tributária interna motivada por regime especial de tributação | 5 |
+| Substituição Tributária informada pelo substituto ou pelo substituído que não incorra em nenhuma das situações anteriores | Branco |
 
 ";
 
@@ -73,7 +81,8 @@ II - o campo 10 do item 15A:
 
 "
 
-<table><tr><td>               <p>      10     </p>    </td>    <td>               <p>      Tipo de operação     </p>    </td>    <td>               <p>      Tipo de operação: 1 - venda para concessionária; 2- "Faturamento Direto" - Convênio ICMS 51/00; 3 - Venda direta; 0 - Outras     </p>    </td>    <td>               <p>      1     </p>    </td>    <td>               <p>      52     </p>    </td>    <td>               <p>      52     </p>    </td>    <td>               <p>      N     </p>    </td>   </tr></table>
+| 10 | Tipo de operação | Tipo de operação: 1 - venda para concessionária; 2- "Faturamento Direto" - Convênio ICMS 51/00; 3 - Venda direta; 0 - Outras | 1 | 52 | 52 | N |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ";
 
@@ -81,7 +90,8 @@ III - o campo 13 do subitem 16.5 - Registro Tipo 60 - Item (60I):
 
 "
 
-<table><tr><td>               <p>      13     </p>    </td>    <td>               <p>      Valor do ICMS     </p>    </td>    <td>               <p>      Montante do Imposto (2 decimais)     </p>    </td>    <td>               <p>      12     </p>    </td>    <td>               <p>      99     </p>    </td>    <td>               <p>      110     </p>    </td>    <td>               <p>      N     </p>    </td>   </tr></table>
+| 13 | Valor do ICMS | Montante do Imposto (2 decimais) | 12 | 99 | 110 | N |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ";
 
@@ -89,7 +99,8 @@ IV - o campo 16 do item 18:
 
 "
 
-<table><tr><td>               <p>      16     </p>    </td>    <td>               <p>      CIF/FOB/OUTROS     </p>    </td>    <td>               <p>      Modalidade do frete -      <br>      "1" - CIF,  "2" - FOB  ou "0" - OUTR0S (a opção "0" - OUTROS nos casos em que não se aplica a informação de cláusula CIF ou FOB)     </p>    </td>    <td>               <p>      1     </p>    </td>    <td>               <p>      125     </p>    </td>    <td>               <p>      125     </p>    </td>    <td>               <p>      N     </p>    </td>   </tr></table>
+| 16 | CIF/FOB/OUTROS | Modalidade do frete -<br>"1" - CIF, "2" - FOB ou "0" - OUTR0S (a opção "0" - OUTROS nos casos em que não se aplica a informação de cláusula CIF ou FOB) | 1 | 125 | 125 | N |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ".
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39998/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39998/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39998"
-sha256_texto: "94c987ab5d14c3b4d5bfd7f2ce7ca57eb0f822120ac41de5d368657e64d7a9c0"
+sha256_texto: "5294e45f58769f47af151eefa4f9021330154d2f33eb8f3412244991a5c90949"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/SPO nº 5, de 5 de março de 2013
@@ -25,7 +25,10 @@ MARIA ASCENÇÃO VILELA DIMA, Auditora-Fiscal da Receita Federal do Brasil, matr
 
 **Art. 1º** Fica habilitada, em caráter precário, a utilizar os procedimentos simplificados para aplicação do regime aduaneiro especial de importação temporária a empresa PIRELLI PNEUS LTDA , estabelecida na Av Giovanni Battista Pirelli, 871, Município de Santo André/SP, inscrita no CNPJ sob o nº 59.179.838/0001-37, para as mercadorias abaixo relacionadas:
 
-<table>   <tr>    <td>    <p>DESCRIÇÃO </p>    </td>    <td>    <p>MODELO </p>    </td>    <td>    <p>NCM </p>    </td>    <td>    <p>PESO UNITÁRIO </p>    </td>    <td>    <p>aproximado(kg)</p>    </td>    <td>    <p>SALDO TOTAL </p>    </td>   </tr>   <tr>    <td>    <p>BOBINA TUBULAR DE AÇO </p>    </td>    <td>    <p>KISWIRE A 40 </p>    </td>    <td>    <p>7326.90.90 </p>    </td>    <td>    <p>37 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>5000 </p>    </td>   </tr>   <tr>    <td>    <p>PALLET DE AÇO </p>    </td>    <td>    <p>KISWIRE </p>    </td>    <td>    <p>7326.90.90 </p>    </td>    <td>    <p>78 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>5000 </p>    </td>   </tr>  </table>
+| DESCRIÇÃO | MODELO | NCM | PESO UNITÁRIO | aproximado(kg) | SALDO TOTAL |
+| --- | --- | --- | --- | --- | --- |
+| BOBINA TUBULAR DE AÇO | KISWIRE A 40 | 7326.90.90 | 37 |  | 5000 |
+| PALLET DE AÇO | KISWIRE | 7326.90.90 | 78 |  | 5000 |
 
 **Art. 2º** Este Ato entra em vigor na data da sua publicação.
 

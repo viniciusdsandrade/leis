@@ -55,14 +55,21 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO I — Município credenciado para recebimento do Incentivo a UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UBSF</p></td><td><p>com Consultório Odontológico</p></td></tr><tr><td><p>AM</p></td><td><p>1301209</p></td><td><p>Coari</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | UBSF | com Consultório Odontológico |
+| --- | --- | --- | --- | --- |
+| AM | 1301209 | Coari | 1 | 1 |
+| Total | - | - | 1 | 1 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UBSF</p></td><td><p>INE</p></td><td><p>Quantidade de Unidade de Apoio</p></td><td><p>Quantidade da Embarcação de pequeno porte</p></td></tr><tr><td><p>AM</p></td><td><p>1301209</p></td><td><p>Coari</p></td><td><p>1</p></td><td><p>0000008303</p></td><td><p>3</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | UBSF | INE | Quantidade de Unidade de Apoio | Quantidade da Embarcação de pequeno porte |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301209 | Coari | 1 | 0000008303 | 3 | 1 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da UBSF para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UBSF</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1301209</p></td><td><p>Coari</p></td><td><p>1</p></td><td><p>8303</p></td><td><p>12*</p></td><td><p>1</p></td><td><p>5</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | UBSF | INE | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301209 | Coari | 1 | 8303 | 12\* | 1 | 5 | - | 2 |
 
 \* Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFF já se encontram credenciados para o respectivo município.

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154437
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154437/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154437"
-sha256_texto: "ec92e75525891ee31ba0137334659be5b05258277442c75e60cdf3e04675e888"
+sha256_texto: "ea81aa49c734ab0526492e12234b08489d8b0c077cace74fa51114756867bdab"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/POA nº 33, de 3 de novembro de 2026
@@ -27,7 +27,9 @@ O DELEGADO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no uso da
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>ANDRE    LUIS MACHADO DA ROSA</p>    </td>    <td>    <p>13033.216236/2026-78</p>    </td>   </tr>  </table>
+| NOME | PROCESSO |
+| --- | --- |
+| ANDRE LUIS MACHADO DA ROSA | 13033.216236/2026-78 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro de Intervenientes do Portal Único do Comércio Exterior (Cadint/Pucomex), para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro/Despachante Aduaneiro.
 

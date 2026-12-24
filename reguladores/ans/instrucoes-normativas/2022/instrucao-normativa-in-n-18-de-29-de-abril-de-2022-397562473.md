@@ -275,16 +275,71 @@ PAULO ROBERTO REBELLO FILHO
 
 ANEXO I - TABELA DE PONTUAÇÃO PARA ENQUADRAMENTO DAS MASSAS POR PORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PASSIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>50 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 500.000,01 até R$ 2.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>100 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 2.500.000,01 até R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>150 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 10.000.000,01 até R$ 100.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>200 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de R$ 100.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>250 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>50 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 50.000,01 até R$ 300.000,00</p></td>      <td rowspan="1" colspan="1"><p>100 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 300.000,01 até R$ 2.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>150 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 2.500.000,01 até R$ 20.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>200 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de R$ 20.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>250 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUANTIDADE DE BENEFICIÁRIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 20.000</p></td>      <td rowspan="1" colspan="1"><p>50 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 20.001 até 100.000</p></td>      <td rowspan="1" colspan="1"><p>150 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 100.000</p></td>      <td rowspan="1" colspan="1"><p>250 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>MODALIDADE / SEGMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Odontologia</p></td>      <td rowspan="1" colspan="1"><p>50 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Medicina</p></td>      <td rowspan="1" colspan="1"><p>250 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ABRANGÊNCIA / FILIAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01 Estado</p></td>      <td rowspan="1" colspan="1"><p>50 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02 Estados</p></td>      <td rowspan="1" colspan="1"><p>100 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03 Estados</p></td>      <td rowspan="1" colspan="1"><p>150 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04 Estados</p></td>      <td rowspan="1" colspan="1"><p>200 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05 ou mais Estados</p></td>      <td rowspan="1" colspan="1"><p>250 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NÚMERO DE AÇÕES EM ANDAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 49</p></td>      <td rowspan="1" colspan="1"><p>50 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 50 até 299</p></td>      <td rowspan="1" colspan="1"><p>100 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 300 até 599</p></td>      <td rowspan="1" colspan="1"><p>150 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 600 até 999</p></td>      <td rowspan="1" colspan="1"><p>200 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 1.000</p></td>      <td rowspan="1" colspan="1"><p>250 pontos</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PASSIVO</td></tr>
+<tr><td>Até R$ 500.000,00</td><td>50 pontos</td></tr>
+<tr><td>De R$ 500.000,01 até R$ 2.500.000,00</td><td>100 pontos</td></tr>
+<tr><td>De R$ 2.500.000,01 até R$ 10.000.000,00</td><td>150 pontos</td></tr>
+<tr><td>De R$ 10.000.000,01 até R$ 100.000.000,00</td><td>200 pontos</td></tr>
+<tr><td>Mais de R$ 100.000.000,00</td><td>250 pontos</td></tr>
+<tr><td colspan="2">ATIVO</td></tr>
+<tr><td>Até R$ 50.000,00</td><td>50 pontos</td></tr>
+<tr><td>De R$ 50.000,01 até R$ 300.000,00</td><td>100 pontos</td></tr>
+<tr><td>De R$ 300.000,01 até R$ 2.500.000,00</td><td>150 pontos</td></tr>
+<tr><td>De R$ 2.500.000,01 até R$ 20.000.000,00</td><td>200 pontos</td></tr>
+<tr><td>Mais de R$ 20.000.000,00</td><td>250 pontos</td></tr>
+<tr><td colspan="2">QUANTIDADE DE BENEFICIÁRIOS</td></tr>
+<tr><td>Até 20.000</td><td>50 pontos</td></tr>
+<tr><td>De 20.001 até 100.000</td><td>150 pontos</td></tr>
+<tr><td>Mais de 100.000</td><td>250 pontos</td></tr>
+<tr><td colspan="2">MODALIDADE / SEGMENTAÇÃO</td></tr>
+<tr><td>Odontologia</td><td>50 pontos</td></tr>
+<tr><td>Medicina</td><td>250 pontos</td></tr>
+<tr><td colspan="2">ABRANGÊNCIA / FILIAIS</td></tr>
+<tr><td>01 Estado</td><td>50 pontos</td></tr>
+<tr><td>02 Estados</td><td>100 pontos</td></tr>
+<tr><td>03 Estados</td><td>150 pontos</td></tr>
+<tr><td>04 Estados</td><td>200 pontos</td></tr>
+<tr><td>05 ou mais Estados</td><td>250 pontos</td></tr>
+<tr><td colspan="2">NÚMERO DE AÇÕES EM ANDAMENTO</td></tr>
+<tr><td>Até 49</td><td>50 pontos</td></tr>
+<tr><td>De 50 até 299</td><td>100 pontos</td></tr>
+<tr><td>De 300 até 599</td><td>150 pontos</td></tr>
+<tr><td>De 600 até 999</td><td>200 pontos</td></tr>
+<tr><td>Acima de 1.000</td><td>250 pontos</td></tr>
+</table>
 
 ANEXO II - LIMITES MÁXIMOS MENSAIS PARA A REMUNERAÇÃO DE ASSISTENTES DE LIQUIDAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ASSISTENTE DE LIQUIDAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe A</p></td>      <td rowspan="1" colspan="1"><p>Até 50% dos honorários do liquidante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe B</p></td>      <td rowspan="1" colspan="1"><p>Até 40% dos honorários do liquidante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe C</p></td>      <td rowspan="1" colspan="1"><p>Até 30% dos honorários do liquidante</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ASSISTENTE DE LIQUIDAÇÃO</td></tr>
+<tr><td>Classe A</td><td>Até 50% dos honorários do liquidante</td></tr>
+<tr><td>Classe B</td><td>Até 40% dos honorários do liquidante</td></tr>
+<tr><td>Classe C</td><td>Até 30% dos honorários do liquidante</td></tr>
+</table>
 
 ANEXO III - LIMITES MÁXIMOS MENSAIS PARA A REMUNERAÇÃO DE SERVIÇOS CONTÁBEIS E JURÍDICOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SERVIÇOS CONTÁBEIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe A</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 900,00 mensais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe B</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 700,00 mensais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe C</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 500,00 mensais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>SERVIÇOS JURÍDICOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe A</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 6.500,00 mensais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe B</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 4.000,00 mensais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe C</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 1.500,00 mensais</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SERVIÇOS CONTÁBEIS</td></tr>
+<tr><td>Classe A</td><td>Até R$ 900,00 mensais</td></tr>
+<tr><td>Classe B</td><td>Até R$ 700,00 mensais</td></tr>
+<tr><td>Classe C</td><td>Até R$ 500,00 mensais</td></tr>
+<tr><td colspan="2">SERVIÇOS JURÍDICOS</td></tr>
+<tr><td>Classe A</td><td>Até R$ 6.500,00 mensais</td></tr>
+<tr><td>Classe B</td><td>Até R$ 4.000,00 mensais</td></tr>
+<tr><td>Classe C</td><td>Até R$ 1.500,00 mensais</td></tr>
+</table>
 
 ANEXO IV - LIMITES GLOBAIS MÁXIMOS PARA A REMUNERAÇÃO DE SERVIÇOS JURÍDICOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SERVIÇOS JURÍDICOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe A</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 234.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe B</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 144.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe C</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 54.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SERVIÇOS JURÍDICOS</td></tr>
+<tr><td>Classe A</td><td>Até R$ 234.000,00</td></tr>
+<tr><td>Classe B</td><td>Até R$ 144.000,00</td></tr>
+<tr><td>Classe C</td><td>Até R$ 54.000,00</td></tr>
+</table>

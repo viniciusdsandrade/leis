@@ -23,10 +23,183 @@ Homologar o resultado final de aprovados no XXXVI CURSO DE FORMAÇÃO PROFISSION
 
 Aprovados em situação REGULAR
 
-<table><tr></tr><tr><td></td><td><p>#NOME</p></td></tr><tr><td><p>1</p></td><td><p>ADOLPHO HUGO DE ALBUQUERQUE PEREIRA</p></td></tr><tr><td><p>2</p></td><td><p>ALEX CERQUEIRA ROCHA JUNIOR</p></td></tr><tr><td><p>3</p></td><td><p>ALEXANDRE CAMPELO DE BARROS</p></td></tr><tr><td><p>4</p></td><td><p>ALEXANDRE MONTENEGRO CASTRO DE ALBUQUERQUE</p></td></tr><tr><td><p>5</p></td><td><p>ALINE CARVALHO MIRANDA</p></td></tr><tr><td><p>6</p></td><td><p>ALLAN DE SOUZA FERREIRA MATTOS</p></td></tr><tr><td><p>7</p></td><td><p>AMILCAR SCHULTE MAFRA</p></td></tr><tr><td><p>8</p></td><td><p>ANA LUIZA VELOSO PACHECO</p></td></tr><tr><td><p>9</p></td><td><p>ANA PAULA MEIRELLES DE OLIVEIRA</p></td></tr><tr><td><p>10</p></td><td><p>ANDERSON RODRIGO ANDRADE DE LIMA</p></td></tr><tr><td><p>11</p></td><td><p>ANDRE GUSTAVO VERAS DE OLIVEIRA</p></td></tr><tr><td><p>12</p></td><td><p>ANDRE LUIZ BARBIERI</p></td></tr><tr><td><p>13</p></td><td><p>ANDRE MONTEIRO DA SILVA</p></td></tr><tr><td><p>14</p></td><td><p>ANTONIO FRANCISCO CARLOTA PESSOA</p></td></tr><tr><td><p>15</p></td><td><p>ARTHUR MOREIRA CRISPIM MELO DE MENEZES</p></td></tr><tr><td><p>16</p></td><td><p>BRUCE MILER DA ROCHA GASPAR</p></td></tr><tr><td><p>17</p></td><td><p>BRUNO HUMELINO DE OLIVEIRA</p></td></tr><tr><td><p>18</p></td><td><p>CAIO ARTHUS PEIXOTO OLIVEIRA</p></td></tr><tr><td><p>19</p></td><td><p>CAIO NORMANDE COLOMBO</p></td></tr><tr><td><p>20</p></td><td><p>CARLOS EDUARDO DE RESENDE CHAMBERLINI</p></td></tr><tr><td><p>21</p></td><td><p>CARLOS HENRIQUE PINHEIRO DE MELO</p></td></tr><tr><td><p>22</p></td><td><p>CASSIO GALHARDO DE CASTRO SILVA</p></td></tr><tr><td><p>23</p></td><td><p>CHARLES VINICIUS DE CABRAL MOTTA</p></td></tr><tr><td><p>24</p></td><td><p>CHRISTIAN LUCAS DEL CANTONI</p></td></tr><tr><td><p>25</p></td><td><p>CICERO COSTA AGUIAR</p></td></tr><tr><td><p>26</p></td><td><p>CINTHIA DOMINGUES DA SILVA</p></td></tr><tr><td><p>27</p></td><td><p>DALTON MARINHO VIEIRA JUNIOR</p></td></tr><tr><td><p>28</p></td><td><p>DANIEL OSWALDO SILVA E ROCHA</p></td></tr><tr><td><p>29</p></td><td><p>DANIELLE DE ABREU CANDEZ</p></td></tr><tr><td><p>30</p></td><td><p>DANILO ARAUJO DE MEDEIROS</p></td></tr><tr><td><p>31</p></td><td><p>DAVI SILVA SAMPAIO</p></td></tr><tr><td><p>32</p></td><td><p>DIEGO BRUNO DIAS DO NASCIMENTO</p></td></tr><tr><td><p>33</p></td><td><p>DIOGO NOGUEIRA AMORIM</p></td></tr><tr><td><p>34</p></td><td><p>DIOGO RIBEIRO BORGES</p></td></tr><tr><td><p>35</p></td><td><p>EDUARDO FUHR</p></td></tr><tr><td><p>36</p></td><td><p>ERICO MARQUES DE MELLO</p></td></tr><tr><td><p>37</p></td><td><p>EZEQUIEL VINICIUS CARVALHO</p></td></tr><tr><td><p>38</p></td><td><p>FABIO ALVAREZ SHOR</p></td></tr><tr><td><p>39</p></td><td><p>FABIO FAJNGOLD</p></td></tr><tr><td><p>40</p></td><td><p>FABRICIO ALONSO MARTINEZ DELLA PASCHOA</p></td></tr><tr><td><p>41</p></td><td><p>FELIPE MARQUES ARAUJO</p></td></tr><tr><td><p>42</p></td><td><p>FELIPE MORAIS DO MONTE</p></td></tr><tr><td><p>43</p></td><td><p>FELIPE RODRIGUES LEMOS PINTO</p></td></tr><tr><td><p>44</p></td><td><p>FERNANDA CORREA DE FREITAS</p></td></tr><tr><td><p>45</p></td><td><p>FILIPE AUGUSTO RODRIGUES SIQUEIRA ANDRADE</p></td></tr><tr><td><p>46</p></td><td><p>FRANCISCO PLINIO PEIXOTO GARANI</p></td></tr><tr><td><p>47</p></td><td><p>GABRIELA LOPES MANCANO</p></td></tr><tr><td><p>48</p></td><td><p>GERALDO MAGELA MENDES MENEZES JUNIOR</p></td></tr><tr><td><p>49</p></td><td><p>GERALDO SERGIO SILVA DE ALMEIDA</p></td></tr><tr><td><p>50</p></td><td><p>GILBERTO BATISTA NAVES FILHO</p></td></tr><tr><td><p>51</p></td><td><p>GUILHERME FIGUEIREDO SILVA</p></td></tr><tr><td><p>52</p></td><td><p>GUSTAVO ALMEIDA PAOLINELLI DE CASTRO</p></td></tr><tr><td><p>53</p></td><td><p>GUSTAVO TAVARES BARBOSA DE MATOS</p></td></tr><tr><td><p>54</p></td><td><p>HENRIQUE GRAO VELLOSO DAMATO OLIVEIRA</p></td></tr><tr><td><p>55</p></td><td><p>HENRIQUE LOPES CALLOU VERAS</p></td></tr><tr><td><p>56</p></td><td><p>HEVELIN RODRIGUES CHAVES</p></td></tr><tr><td><p>57</p></td><td><p>HILBERT ETGES ZANDOMENECO</p></td></tr><tr><td><p>58</p></td><td><p>HUGO LEONARDO MARIANO MENDONCA</p></td></tr><tr><td><p>59</p></td><td><p>IAGO FONSECA DE OLIVEIRA</p></td></tr><tr><td><p>60</p></td><td><p>IGOR SPOCK SILVEIRA SANTOS</p></td></tr><tr><td><p>61</p></td><td><p>INGRID FONSECA MARIANO</p></td></tr><tr><td><p>62</p></td><td><p>ISABELA MUNIZ FERREIRA</p></td></tr><tr><td><p>63</p></td><td><p>ISRAEL MINONE CASTILHO</p></td></tr><tr><td><p>64</p></td><td><p>ITAWAN DE OLIVEIRA PEREIRA</p></td></tr><tr><td><p>65</p></td><td><p>JANAINA PEREIRA LIMA PALAZZO</p></td></tr><tr><td><p>66</p></td><td><p>JANINE HENRIQUE BASTOS</p></td></tr><tr><td><p>67</p></td><td><p>JEAN RODRIGO HELFENSTEIN</p></td></tr><tr><td><p>68</p></td><td><p>JOAO GUSTAVO DE FRANCA SCOVINO</p></td></tr><tr><td><p>69</p></td><td><p>JOAO MARCELLO RODRIGUES UCHOA</p></td></tr><tr><td><p>70</p></td><td><p>JOAO MARCELO DE SOUZA PULSIDES</p></td></tr><tr><td><p>71</p></td><td><p>JOAO PAULO CORREIA SILVA</p></td></tr><tr><td><p>72</p></td><td><p>JOAO PAULO LYRA LOBO DE AZEVEDO</p></td></tr><tr><td><p>73</p></td><td><p>JOHN WILLIAN VIEIRA MARTINS</p></td></tr><tr><td><p>74</p></td><td><p>JONAS VILASBOAS CORREA</p></td></tr><tr><td><p>75</p></td><td><p>JOSE ELOISIO DOS SANTOS NETO</p></td></tr><tr><td><p>76</p></td><td><p>JOSE MAGI STUQUI JUNIOR</p></td></tr><tr><td><p>77</p></td><td><p>JOSE MARIA MARTINS SIMAO</p></td></tr><tr><td><p>78</p></td><td><p>JUAN CARLOS SERRAO DE OLIVEIRA</p></td></tr><tr><td><p>79</p></td><td><p>KAROLINE ARAUJO DINIZ</p></td></tr><tr><td><p>80</p></td><td><p>KLINGER DIAS GONCALVES</p></td></tr><tr><td><p>81</p></td><td><p>LARISSA BRENDA DA SILVA MIRANDA</p></td></tr><tr><td><p>82</p></td><td><p>LAURA DE CASTRO MOURAO</p></td></tr><tr><td><p>83</p></td><td><p>LEONARDO ARAUJO CRONEMBERGER</p></td></tr><tr><td><p>84</p></td><td><p>LEONARDO AUGUSTO BONECKER SIQUEIRA</p></td></tr><tr><td><p>85</p></td><td><p>LEONARDO HENRIQUE GOMES RODRIGUES</p></td></tr><tr><td><p>86</p></td><td><p>LEONARDO MARCHETO TORTELLI</p></td></tr><tr><td><p>87</p></td><td><p>LEONARDO MELO DE ARAUJO MENDES</p></td></tr><tr><td><p>88</p></td><td><p>LEONARDO REIS GUIMARAES</p></td></tr><tr><td><p>89</p></td><td><p>LEONARDO SOEIRO DE SOUZA NUNES</p></td></tr><tr><td><p>90</p></td><td><p>LEONIDAS RIBEIRO JUNIOR</p></td></tr><tr><td><p>91</p></td><td><p>LETICIA MENEGHETTI ROLIM</p></td></tr><tr><td><p>92</p></td><td><p>LETICIA SANTIN GARCIA</p></td></tr><tr><td><p>93</p></td><td><p>LUIZ CARLOS DA SILVA JUNIOR</p></td></tr><tr><td><p>94</p></td><td><p>MARCEL FERNANDES BARBARA</p></td></tr><tr><td><p>95</p></td><td><p>MARCELO ARAUJO MORTONI SILVA</p></td></tr><tr><td><p>96</p></td><td><p>MARCELO PESSOA DE AQUINO FRANCA FILHO</p></td></tr><tr><td><p>97</p></td><td><p>MARCELO SOUZA DUTRA</p></td></tr><tr><td><p>98</p></td><td><p>MARCELO TADIELLO MORAES</p></td></tr><tr><td><p>99</p></td><td><p>MARCIO ALVES MATHIAS</p></td></tr><tr><td><p>100</p></td><td><p>MARCIO MENDES DIAS</p></td></tr><tr><td><p>101</p></td><td><p>MARCIO MESSIAS VIEIRA LIMA</p></td></tr><tr><td><p>102</p></td><td><p>MARCIO NASCIMENTO LOPES</p></td></tr><tr><td><p>103</p></td><td><p>MARCIO TEIXEIRA</p></td></tr><tr><td><p>104</p></td><td><p>MARCO GHANDI DE ASSIS OLIVEIRA</p></td></tr><tr><td><p>105</p></td><td><p>MARCOS ROGERIO TAVARES DA COSTA</p></td></tr><tr><td><p>106</p></td><td><p>MARIA CAROLINA PONTINI SIQUEIRA DE MORAIS</p></td></tr><tr><td><p>107</p></td><td><p>MARIO SERGIO RIBEIRO DE OLIVEIRA</p></td></tr><tr><td><p>108</p></td><td><p>MURILO DE OLIVEIRA FREITAS</p></td></tr><tr><td><p>109</p></td><td><p>MURILO MATOS MOURA</p></td></tr><tr><td><p>110</p></td><td><p>OTO ANDRADE TEIXEIRA</p></td></tr><tr><td><p>111</p></td><td><p>OZILDO BORGES DE BRITO</p></td></tr><tr><td><p>112</p></td><td><p>PABLO MICHEL DE MELO SOUZA</p></td></tr><tr><td><p>113</p></td><td><p>PAULA CECILIA DE SANTANA ALVES</p></td></tr><tr><td><p>114</p></td><td><p>PEDRO AUGUSTO GARCIA ALVES</p></td></tr><tr><td><p>115</p></td><td><p>PEDRO IVO MENDES GONZAGA NEIVA</p></td></tr><tr><td><p>116</p></td><td><p>PHILIPE SURIANO DOS SANTOS</p></td></tr><tr><td><p>117</p></td><td><p>RAFAEL AMORIM DOS SANTOS</p></td></tr><tr><td><p>118</p></td><td><p>RAFAEL DE VASCONCELOS SILVA</p></td></tr><tr><td><p>119</p></td><td><p>RAFAEL FAVRETO MACHADO</p></td></tr><tr><td><p>120</p></td><td><p>RAFAEL PEREIRA BELLE</p></td></tr><tr><td><p>121</p></td><td><p>REBECA CALDAS LIRA SALSA</p></td></tr><tr><td><p>122</p></td><td><p>RENATHA ANDRADE BRITO</p></td></tr><tr><td><p>123</p></td><td><p>RODRIGO ROSA BORBA</p></td></tr><tr><td><p>124</p></td><td><p>ROGERIO BRITO CAVALCANTE</p></td></tr><tr><td><p>125</p></td><td><p>ROMULO MARCHETTI AGUIAR</p></td></tr><tr><td><p>126</p></td><td><p>TALLES COSTA DE OLIVEIRA SOUSA</p></td></tr><tr><td><p>127</p></td><td><p>THABATA NOVAES PEREZ</p></td></tr><tr><td><p>128</p></td><td><p>THIAGO CURVELO DE SIQUEIRA NEVES</p></td></tr><tr><td><p>129</p></td><td><p>THIAGO LAMEGO CARDOSO</p></td></tr><tr><td><p>130</p></td><td><p>THIAGO MARRESE SCARPELLINI</p></td></tr><tr><td><p>131</p></td><td><p>THIAGO NAZARIO DOS SANTOS</p></td></tr><tr><td><p>132</p></td><td><p>TIAGO DOS SANTOS SOUZA</p></td></tr><tr><td><p>133</p></td><td><p>TIAGO HENRIQUES COSTA</p></td></tr><tr><td><p>134</p></td><td><p>TIAGO PENTEADO POZZA</p></td></tr><tr><td><p>135</p></td><td><p>VICTOR DE ALENCAR ARAUJO MOTTA</p></td></tr><tr><td><p>136</p></td><td><p>VICTOR DOS SANTOS BAPTISTA</p></td></tr><tr><td><p>137</p></td><td><p>VINICIUS BARANCELLI</p></td></tr><tr><td><p>138</p></td><td><p>VITOR BUENO CARDOSO</p></td></tr><tr><td><p>139</p></td><td><p>VITOR SILVA FAGUNDES</p></td></tr><tr><td><p>140</p></td><td><p>WESLEY AMATO SERVULO</p></td></tr><tr><td><p>141</p></td><td><p>WILIX GABRIEL PASTOR SILVA</p></td></tr><tr><td><p>142</p></td><td><p>WILSON BISPO DOS SANTOS</p></td></tr><tr><td><p>143</p></td><td><p>WILSON KLIPPEL SICHONANY FILHO</p></td></tr></table>
+|  | #NOME |
+| --- | --- |
+| 1 | ADOLPHO HUGO DE ALBUQUERQUE PEREIRA |
+| 2 | ALEX CERQUEIRA ROCHA JUNIOR |
+| 3 | ALEXANDRE CAMPELO DE BARROS |
+| 4 | ALEXANDRE MONTENEGRO CASTRO DE ALBUQUERQUE |
+| 5 | ALINE CARVALHO MIRANDA |
+| 6 | ALLAN DE SOUZA FERREIRA MATTOS |
+| 7 | AMILCAR SCHULTE MAFRA |
+| 8 | ANA LUIZA VELOSO PACHECO |
+| 9 | ANA PAULA MEIRELLES DE OLIVEIRA |
+| 10 | ANDERSON RODRIGO ANDRADE DE LIMA |
+| 11 | ANDRE GUSTAVO VERAS DE OLIVEIRA |
+| 12 | ANDRE LUIZ BARBIERI |
+| 13 | ANDRE MONTEIRO DA SILVA |
+| 14 | ANTONIO FRANCISCO CARLOTA PESSOA |
+| 15 | ARTHUR MOREIRA CRISPIM MELO DE MENEZES |
+| 16 | BRUCE MILER DA ROCHA GASPAR |
+| 17 | BRUNO HUMELINO DE OLIVEIRA |
+| 18 | CAIO ARTHUS PEIXOTO OLIVEIRA |
+| 19 | CAIO NORMANDE COLOMBO |
+| 20 | CARLOS EDUARDO DE RESENDE CHAMBERLINI |
+| 21 | CARLOS HENRIQUE PINHEIRO DE MELO |
+| 22 | CASSIO GALHARDO DE CASTRO SILVA |
+| 23 | CHARLES VINICIUS DE CABRAL MOTTA |
+| 24 | CHRISTIAN LUCAS DEL CANTONI |
+| 25 | CICERO COSTA AGUIAR |
+| 26 | CINTHIA DOMINGUES DA SILVA |
+| 27 | DALTON MARINHO VIEIRA JUNIOR |
+| 28 | DANIEL OSWALDO SILVA E ROCHA |
+| 29 | DANIELLE DE ABREU CANDEZ |
+| 30 | DANILO ARAUJO DE MEDEIROS |
+| 31 | DAVI SILVA SAMPAIO |
+| 32 | DIEGO BRUNO DIAS DO NASCIMENTO |
+| 33 | DIOGO NOGUEIRA AMORIM |
+| 34 | DIOGO RIBEIRO BORGES |
+| 35 | EDUARDO FUHR |
+| 36 | ERICO MARQUES DE MELLO |
+| 37 | EZEQUIEL VINICIUS CARVALHO |
+| 38 | FABIO ALVAREZ SHOR |
+| 39 | FABIO FAJNGOLD |
+| 40 | FABRICIO ALONSO MARTINEZ DELLA PASCHOA |
+| 41 | FELIPE MARQUES ARAUJO |
+| 42 | FELIPE MORAIS DO MONTE |
+| 43 | FELIPE RODRIGUES LEMOS PINTO |
+| 44 | FERNANDA CORREA DE FREITAS |
+| 45 | FILIPE AUGUSTO RODRIGUES SIQUEIRA ANDRADE |
+| 46 | FRANCISCO PLINIO PEIXOTO GARANI |
+| 47 | GABRIELA LOPES MANCANO |
+| 48 | GERALDO MAGELA MENDES MENEZES JUNIOR |
+| 49 | GERALDO SERGIO SILVA DE ALMEIDA |
+| 50 | GILBERTO BATISTA NAVES FILHO |
+| 51 | GUILHERME FIGUEIREDO SILVA |
+| 52 | GUSTAVO ALMEIDA PAOLINELLI DE CASTRO |
+| 53 | GUSTAVO TAVARES BARBOSA DE MATOS |
+| 54 | HENRIQUE GRAO VELLOSO DAMATO OLIVEIRA |
+| 55 | HENRIQUE LOPES CALLOU VERAS |
+| 56 | HEVELIN RODRIGUES CHAVES |
+| 57 | HILBERT ETGES ZANDOMENECO |
+| 58 | HUGO LEONARDO MARIANO MENDONCA |
+| 59 | IAGO FONSECA DE OLIVEIRA |
+| 60 | IGOR SPOCK SILVEIRA SANTOS |
+| 61 | INGRID FONSECA MARIANO |
+| 62 | ISABELA MUNIZ FERREIRA |
+| 63 | ISRAEL MINONE CASTILHO |
+| 64 | ITAWAN DE OLIVEIRA PEREIRA |
+| 65 | JANAINA PEREIRA LIMA PALAZZO |
+| 66 | JANINE HENRIQUE BASTOS |
+| 67 | JEAN RODRIGO HELFENSTEIN |
+| 68 | JOAO GUSTAVO DE FRANCA SCOVINO |
+| 69 | JOAO MARCELLO RODRIGUES UCHOA |
+| 70 | JOAO MARCELO DE SOUZA PULSIDES |
+| 71 | JOAO PAULO CORREIA SILVA |
+| 72 | JOAO PAULO LYRA LOBO DE AZEVEDO |
+| 73 | JOHN WILLIAN VIEIRA MARTINS |
+| 74 | JONAS VILASBOAS CORREA |
+| 75 | JOSE ELOISIO DOS SANTOS NETO |
+| 76 | JOSE MAGI STUQUI JUNIOR |
+| 77 | JOSE MARIA MARTINS SIMAO |
+| 78 | JUAN CARLOS SERRAO DE OLIVEIRA |
+| 79 | KAROLINE ARAUJO DINIZ |
+| 80 | KLINGER DIAS GONCALVES |
+| 81 | LARISSA BRENDA DA SILVA MIRANDA |
+| 82 | LAURA DE CASTRO MOURAO |
+| 83 | LEONARDO ARAUJO CRONEMBERGER |
+| 84 | LEONARDO AUGUSTO BONECKER SIQUEIRA |
+| 85 | LEONARDO HENRIQUE GOMES RODRIGUES |
+| 86 | LEONARDO MARCHETO TORTELLI |
+| 87 | LEONARDO MELO DE ARAUJO MENDES |
+| 88 | LEONARDO REIS GUIMARAES |
+| 89 | LEONARDO SOEIRO DE SOUZA NUNES |
+| 90 | LEONIDAS RIBEIRO JUNIOR |
+| 91 | LETICIA MENEGHETTI ROLIM |
+| 92 | LETICIA SANTIN GARCIA |
+| 93 | LUIZ CARLOS DA SILVA JUNIOR |
+| 94 | MARCEL FERNANDES BARBARA |
+| 95 | MARCELO ARAUJO MORTONI SILVA |
+| 96 | MARCELO PESSOA DE AQUINO FRANCA FILHO |
+| 97 | MARCELO SOUZA DUTRA |
+| 98 | MARCELO TADIELLO MORAES |
+| 99 | MARCIO ALVES MATHIAS |
+| 100 | MARCIO MENDES DIAS |
+| 101 | MARCIO MESSIAS VIEIRA LIMA |
+| 102 | MARCIO NASCIMENTO LOPES |
+| 103 | MARCIO TEIXEIRA |
+| 104 | MARCO GHANDI DE ASSIS OLIVEIRA |
+| 105 | MARCOS ROGERIO TAVARES DA COSTA |
+| 106 | MARIA CAROLINA PONTINI SIQUEIRA DE MORAIS |
+| 107 | MARIO SERGIO RIBEIRO DE OLIVEIRA |
+| 108 | MURILO DE OLIVEIRA FREITAS |
+| 109 | MURILO MATOS MOURA |
+| 110 | OTO ANDRADE TEIXEIRA |
+| 111 | OZILDO BORGES DE BRITO |
+| 112 | PABLO MICHEL DE MELO SOUZA |
+| 113 | PAULA CECILIA DE SANTANA ALVES |
+| 114 | PEDRO AUGUSTO GARCIA ALVES |
+| 115 | PEDRO IVO MENDES GONZAGA NEIVA |
+| 116 | PHILIPE SURIANO DOS SANTOS |
+| 117 | RAFAEL AMORIM DOS SANTOS |
+| 118 | RAFAEL DE VASCONCELOS SILVA |
+| 119 | RAFAEL FAVRETO MACHADO |
+| 120 | RAFAEL PEREIRA BELLE |
+| 121 | REBECA CALDAS LIRA SALSA |
+| 122 | RENATHA ANDRADE BRITO |
+| 123 | RODRIGO ROSA BORBA |
+| 124 | ROGERIO BRITO CAVALCANTE |
+| 125 | ROMULO MARCHETTI AGUIAR |
+| 126 | TALLES COSTA DE OLIVEIRA SOUSA |
+| 127 | THABATA NOVAES PEREZ |
+| 128 | THIAGO CURVELO DE SIQUEIRA NEVES |
+| 129 | THIAGO LAMEGO CARDOSO |
+| 130 | THIAGO MARRESE SCARPELLINI |
+| 131 | THIAGO NAZARIO DOS SANTOS |
+| 132 | TIAGO DOS SANTOS SOUZA |
+| 133 | TIAGO HENRIQUES COSTA |
+| 134 | TIAGO PENTEADO POZZA |
+| 135 | VICTOR DE ALENCAR ARAUJO MOTTA |
+| 136 | VICTOR DOS SANTOS BAPTISTA |
+| 137 | VINICIUS BARANCELLI |
+| 138 | VITOR BUENO CARDOSO |
+| 139 | VITOR SILVA FAGUNDES |
+| 140 | WESLEY AMATO SERVULO |
+| 141 | WILIX GABRIEL PASTOR SILVA |
+| 142 | WILSON BISPO DOS SANTOS |
+| 143 | WILSON KLIPPEL SICHONANY FILHO |
 
 Aprovados em situação SUB JUDICE
 
-<table><tr></tr><tr><td></td><td><p>#NOME</p></td></tr><tr><td><p>1</p></td><td><p>ADRIANO DO NASCIMENTO BORGES</p></td></tr><tr><td><p>2</p></td><td><p>ALEXANDRE ALMEIDA FERREIRA</p></td></tr><tr><td><p>3</p></td><td><p>ALEXANDRE RIBEIRO PEREIRA DA SILVA</p></td></tr><tr><td><p>4</p></td><td><p>CAIO LUCHINI WANDERLICH CORREIA LIMA DE CASTRO</p></td></tr><tr><td><p>5</p></td><td><p>CLAYTON LUCIO SANTOS DE SOUZA</p></td></tr><tr><td><p>6</p></td><td><p>DANIEL NOGUEIRA DA SILVA</p></td></tr><tr><td><p>7</p></td><td><p>DIEGO JOSE SANTANA GORDILHO LEITE</p></td></tr><tr><td><p>8</p></td><td><p>EDIVAIR BRANDAO DE OLIVEIRA</p></td></tr><tr><td><p>9</p></td><td><p>EDUARDO VERZA</p></td></tr><tr><td><p>10</p></td><td><p>FABRICIO CAMPOS BORTOLETTO</p></td></tr><tr><td><p>11</p></td><td><p>GEORGE MIRANDA PESSOA ALVES</p></td></tr><tr><td><p>12</p></td><td><p>GUILHERMO DE PAULA MACHADO CATRAMBY</p></td></tr><tr><td><p>13</p></td><td><p>GUSTAVO COUTINHO VASQUEZ</p></td></tr><tr><td><p>14</p></td><td><p>HONORIO GONÇALVES DOS ANJOS NETO</p></td></tr><tr><td><p>15</p></td><td><p>ICARO RUGINSKI BORGES NASCIMENTO DA SILVA</p></td></tr><tr><td><p>16</p></td><td><p>IVINA OFELIA BELTRAO SILVA</p></td></tr><tr><td><p>17</p></td><td><p>JOSE ALVES NETO</p></td></tr><tr><td><p>18</p></td><td><p>JOSE DE RIBAMAR NUNES JUNIOR</p></td></tr><tr><td><p>19</p></td><td><p>KAMILA MONTEIRO MAESTRI</p></td></tr><tr><td><p>20</p></td><td><p>LEONARDO MENDES FERREIRA</p></td></tr><tr><td><p>21</p></td><td><p>LUCAS PEREIRA BOHRER</p></td></tr><tr><td><p>22</p></td><td><p>LUIZ HENRIQUE CORREA DA SILVEIRA</p></td></tr><tr><td><p>23</p></td><td><p>MATHEUS RIEKES DE REZENDE</p></td></tr><tr><td><p>24</p></td><td><p>OSMAR JOSE GUERRA JUNIOR</p></td></tr><tr><td><p>25</p></td><td><p>RAPHAEL SOARES ASTINI</p></td></tr><tr><td><p>26</p></td><td><p>RENATA LORENE DIAS CORTEZ</p></td></tr><tr><td><p>27</p></td><td><p>THIAGO DE ASSUNÇAO MOREIRA</p></td></tr><tr><td><p>28</p></td><td><p>VINICIUS DE MORAES COELHO</p></td></tr></table>
+|  | #NOME |
+| --- | --- |
+| 1 | ADRIANO DO NASCIMENTO BORGES |
+| 2 | ALEXANDRE ALMEIDA FERREIRA |
+| 3 | ALEXANDRE RIBEIRO PEREIRA DA SILVA |
+| 4 | CAIO LUCHINI WANDERLICH CORREIA LIMA DE CASTRO |
+| 5 | CLAYTON LUCIO SANTOS DE SOUZA |
+| 6 | DANIEL NOGUEIRA DA SILVA |
+| 7 | DIEGO JOSE SANTANA GORDILHO LEITE |
+| 8 | EDIVAIR BRANDAO DE OLIVEIRA |
+| 9 | EDUARDO VERZA |
+| 10 | FABRICIO CAMPOS BORTOLETTO |
+| 11 | GEORGE MIRANDA PESSOA ALVES |
+| 12 | GUILHERMO DE PAULA MACHADO CATRAMBY |
+| 13 | GUSTAVO COUTINHO VASQUEZ |
+| 14 | HONORIO GONÇALVES DOS ANJOS NETO |
+| 15 | ICARO RUGINSKI BORGES NASCIMENTO DA SILVA |
+| 16 | IVINA OFELIA BELTRAO SILVA |
+| 17 | JOSE ALVES NETO |
+| 18 | JOSE DE RIBAMAR NUNES JUNIOR |
+| 19 | KAMILA MONTEIRO MAESTRI |
+| 20 | LEONARDO MENDES FERREIRA |
+| 21 | LUCAS PEREIRA BOHRER |
+| 22 | LUIZ HENRIQUE CORREA DA SILVEIRA |
+| 23 | MATHEUS RIEKES DE REZENDE |
+| 24 | OSMAR JOSE GUERRA JUNIOR |
+| 25 | RAPHAEL SOARES ASTINI |
+| 26 | RENATA LORENE DIAS CORTEZ |
+| 27 | THIAGO DE ASSUNÇAO MOREIRA |
+| 28 | VINICIUS DE MORAES COELHO |
 
 VANESSA GONÇALVES LEITE DE SOUZA

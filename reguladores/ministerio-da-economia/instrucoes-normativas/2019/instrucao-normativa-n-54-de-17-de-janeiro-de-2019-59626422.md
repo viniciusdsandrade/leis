@@ -27,7 +27,8 @@ A DIRETORA SUBSTITUTA DO DEPARTAMENTO NACIONAL DE REGISTRO EMPRESARIAL E INTEGRA
 
 ............................................................................
 
-<table><tr></tr><tr><td><p>c) destituição dos administradores;</p></td><td><p>.........................................................</p><p>Administrador sócio, nomeado no contrato social</p><p>- Mais da metade do capital social, salvo disposição contratual diversa (§ 1º do art. 1.063 do Código Civil, com redação dada pela Lei nº 13.792, de 2019). (NR)</p></td></tr></table>
+| c) destituição dos administradores; | .........................................................<br>Administrador sócio, nomeado no contrato social<br>- Mais da metade do capital social, salvo disposição contratual diversa (§ 1º do art. 1.063 do Código Civil, com redação dada pela Lei nº 13.792, de 2019). (NR) |
+| --- | --- |
 
 .........................................................................................................
 

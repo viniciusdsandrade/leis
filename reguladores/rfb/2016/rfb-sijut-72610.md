@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72610/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72610/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72610"
-sha256_texto: "5057a6469a440b58c32db0e90c459064c39669e4046bdb4aa21aa3f50361bb8d"
+sha256_texto: "d2b59411fe999e255b00a5e1a20cc666893c0370a18b505786b9355d71842d43"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/URA nº 4, de 29 de março de 2016
@@ -25,7 +25,10 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 Art. 1~~º~~. INCLUIR no Registro de Ajudante de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11075.720310/2016-62</p>  		</td>  		<td>  			<p>ANGÉLICA  			SABRINA TRINDADE VIEIRA</p>  		</td>  		<td>  			<p>014.895.150-38</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11075.720309/2016-38</p>  		</td>  		<td>  			<p>ARLEI  			GOMES DE ABREU</p>  		</td>  		<td>  			<p>791.482.710-04</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.720310/2016-62 | ANGÉLICA SABRINA TRINDADE VIEIRA | 014.895.150-38 |
+| 11075.720309/2016-38 | ARLEI GOMES DE ABREU | 791.482.710-04 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

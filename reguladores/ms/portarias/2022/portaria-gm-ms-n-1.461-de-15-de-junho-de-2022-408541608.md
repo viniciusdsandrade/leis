@@ -37,4 +37,7 @@ ARNALDO CORREIA DE MEDEIROS
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>5201306</p></td>      <td rowspan="1" colspan="1"><p>Anicuns</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>5106257</p></td>      <td rowspan="1" colspan="1"><p>Nova Xavantina</p><p></p></td>     </tr>    </tbody>   </table>
+| **UF** | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| GO | 5201306 | Anicuns |
+| MT | 5106257 | Nova Xavantina |

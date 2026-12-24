@@ -39,7 +39,44 @@ INSTRUMENTOS FINANCEIROS: APRESENTAÇÃO
 
 Correlação às Normas Internacionais de Contabilidade - IAS 32
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1 - 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>4 - 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>11 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>15 - 50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo e patrimônio líquido</p></td>      <td rowspan="1" colspan="1"><p>15 - 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumentos com opção de venda</p></td>      <td rowspan="1" colspan="1"><p>16A - 16B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumentos, ou componentes de instrumentos, que impõem à entidade a obrigação de entregar a terceiros uma parte (<em>pro rata</em>) dos ativos líquidos da entidade apenas na liquidação</p></td>      <td rowspan="1" colspan="1"><p>16C - 16D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reclassificação de instrumentos com opção de venda e instrumentos que impõem à entidade a obrigação de entregar a terceiros uma parte da divisão<em>pro rata</em>referente aos ativos líquidos da entidade somente na liquidação</p></td>      <td rowspan="1" colspan="1"><p>16E - 16F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ausência de obrigação contratual de entregar caixa ou outro ativo financeiro</p></td>      <td rowspan="1" colspan="1"><p>17 - 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Liquidação nos instrumentos patrimoniais da entidade</p></td>      <td rowspan="1" colspan="1"><p>21 - 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Provisão de liquidação contingente</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Opção de liquidação</p></td>      <td rowspan="1" colspan="1"><p>26 - 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumentos financeiros compostos</p></td>      <td rowspan="1" colspan="1"><p>28 - 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações em tesouraria</p></td>      <td rowspan="1" colspan="1"><p>33 - 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juros, dividendos, perdas e ganhos</p></td>      <td rowspan="1" colspan="1"><p>35 - 41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Compensação de ativo financeiro e passivo financeiro</p></td>      <td rowspan="1" colspan="1"><p>42 - 50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE - GUIA DE APLICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>AG1 - AG39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>AG3 - AG24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos financeiros e passivos financeiros</p></td>      <td rowspan="1" colspan="1"><p>AG3 - AG12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumentos patrimoniais</p></td>      <td rowspan="1" colspan="1"><p>AG13 - AG14J</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe de instrumentos que é subordinada a todas as outras classes</p></td>      <td rowspan="1" colspan="1"><p>AG14A - AG14D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fluxo de caixa total esperado atribuível ao instrumento ao longo de seu prazo de duração</p></td>      <td rowspan="1" colspan="1"><p>AG14E</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transações nas quais o detentor do instrumento não participa como detentor do instrumento patrimonial</p></td>      <td rowspan="1" colspan="1"><p>AG14F - AG14I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inexistência de outros instrumentos financeiros ou contratos com fluxos de caixa totais que fixam ou restringem substancialmente o retorno residual para o detentor do instrumento (itens 16B e 16D)</p></td>      <td rowspan="1" colspan="1"><p>AG14J</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumentos financeiros derivativos</p></td>      <td rowspan="1" colspan="1"><p>AG15 - AG19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contratos para comprar ou vender itens não financeiros</p></td>      <td rowspan="1" colspan="1"><p>AG20 - AG24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>AG25 - AG39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo e patrimônio líquido</p></td>      <td rowspan="1" colspan="1"><p>AG25 - AG29A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ausência de obrigação contratual de entregar caixa ou outro ativo financeiro</p></td>      <td rowspan="1" colspan="1"><p>AG25 - AG26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Liquidação em ações da própria entidade</p></td>      <td rowspan="1" colspan="1"><p>AG27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Provisão de liquidação contingente</p></td>      <td rowspan="1" colspan="1"><p>AG28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tratamento nas demonstrações contábeis consolidadas</p></td>      <td rowspan="1" colspan="1"><p>AG29 - AG29A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumentos financeiros compostos</p></td>      <td rowspan="1" colspan="1"><p>AG30 - AG35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações em tesouraria</p></td>      <td rowspan="1" colspan="1"><p>AG36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juros, dividendos, perdas e ganhos</p></td>      <td rowspan="1" colspan="1"><p>AG37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Compensando um ativo e um passivo financeiro</p></td>      <td rowspan="1" colspan="1"><p>AG38 - AG39</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 - 3 |
+| ALCANCE | 4 - 10 |
+| DEFINIÇÕES | 11 - 14 |
+| APRESENTAÇÃO | 15 - 50 |
+| Passivo e patrimônio líquido | 15 - 27 |
+| Instrumentos com opção de venda | 16A - 16B |
+| Instrumentos, ou componentes de instrumentos, que impõem à entidade a obrigação de entregar a terceiros uma parte (*pro rata*) dos ativos líquidos da entidade apenas na liquidação | 16C - 16D |
+| Reclassificação de instrumentos com opção de venda e instrumentos que impõem à entidade a obrigação de entregar a terceiros uma parte da divisão*pro rata*referente aos ativos líquidos da entidade somente na liquidação | 16E - 16F |
+| Ausência de obrigação contratual de entregar caixa ou outro ativo financeiro | 17 - 20 |
+| Liquidação nos instrumentos patrimoniais da entidade | 21 - 24 |
+| Provisão de liquidação contingente | 25 |
+| Opção de liquidação | 26 - 27 |
+| Instrumentos financeiros compostos | 28 - 32 |
+| Ações em tesouraria | 33 - 34 |
+| Juros, dividendos, perdas e ganhos | 35 - 41 |
+| Compensação de ativo financeiro e passivo financeiro | 42 - 50 |
+| APÊNDICE - GUIA DE APLICAÇÃO | AG1 - AG39 |
+| DEFINIÇÕES | AG3 - AG24 |
+| Ativos financeiros e passivos financeiros | AG3 - AG12 |
+| Instrumentos patrimoniais | AG13 - AG14J |
+| Classe de instrumentos que é subordinada a todas as outras classes | AG14A - AG14D |
+| Fluxo de caixa total esperado atribuível ao instrumento ao longo de seu prazo de duração | AG14E |
+| Transações nas quais o detentor do instrumento não participa como detentor do instrumento patrimonial | AG14F - AG14I |
+| Inexistência de outros instrumentos financeiros ou contratos com fluxos de caixa totais que fixam ou restringem substancialmente o retorno residual para o detentor do instrumento (itens 16B e 16D) | AG14J |
+| Instrumentos financeiros derivativos | AG15 - AG19 |
+| Contratos para comprar ou vender itens não financeiros | AG20 - AG24 |
+| APRESENTAÇÃO | AG25 - AG39 |
+| Passivo e patrimônio líquido | AG25 - AG29A |
+| Ausência de obrigação contratual de entregar caixa ou outro ativo financeiro | AG25 - AG26 |
+| Liquidação em ações da própria entidade | AG27 |
+| Provisão de liquidação contingente | AG28 |
+| Tratamento nas demonstrações contábeis consolidadas | AG29 - AG29A |
+| Instrumentos financeiros compostos | AG30 - AG35 |
+| Ações em tesouraria | AG36 |
+| Juros, dividendos, perdas e ganhos | AG37 |
+| Compensando um ativo e um passivo financeiro | AG38 - AG39 |
 
 Objetivo
 

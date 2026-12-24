@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Pontifícia Universidade Católica do Rio Grande Sul – PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>CIGAM SOFTWARE CORPORATIVO LTDA</p> <p> </p> </td> <td> <p> </p> <p>93.578.813/0001-44</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0022016, nome: CIGAM, versão: E11, código MD-5:</p> <p>10f227f7c058d1d3c5de394eea3181d2</p> <p>*Cigam</p> </td> </tr><tr><td> <p> </p> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> <p> </p> </td> <td> <p> </p> <p>54.517.628/0001-98</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0222015R3, nome:D-PDV LINUX, versão: 02.0.16, código MD-5:</p> <p>a37c8f3e00426a6069663cde1e3d343f</p> <p>*dpdv</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CIGAM SOFTWARE CORPORATIVO LTDA | 93.578.813/0001-44 | Laudo de Análise Funcional de PAF-ECF número: PRS0022016, nome: CIGAM, versão: E11, código MD-5:<br>10f227f7c058d1d3c5de394eea3181d2<br>\*Cigam |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: PRS0222015R3, nome:D-PDV LINUX, versão: 02.0.16, código MD-5:<br>a37c8f3e00426a6069663cde1e3d343f<br>\*dpdv |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

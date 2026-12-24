@@ -29,7 +29,11 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME WAGNER</p></td>      <td rowspan="1" colspan="1"><p>9,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>WILLIAM CASAGRANDE CANDIOTTO</p></td>      <td rowspan="1" colspan="1"><p>9,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>LAÍS CRISTINA VIEL GERETI</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | GUILHERME WAGNER | 9,77 |
+| 2º | WILLIAM CASAGRANDE CANDIOTTO | 9,07 |
+| 3º | LAÍS CRISTINA VIEL GERETI | 8,33 |
 
 Lista de Pessoas com Deficiência:
 

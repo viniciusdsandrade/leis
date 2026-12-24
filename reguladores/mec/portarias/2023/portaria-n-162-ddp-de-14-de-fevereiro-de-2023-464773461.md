@@ -29,7 +29,14 @@ Nº de Vagas: 02 (duas), sendo uma destas, preferencialmente, reservada para can
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Leandro Espíndola</p></td>      <td rowspan="1" colspan="1"><p>9,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Michele Stefani Peters Enders</p></td>      <td rowspan="1" colspan="1"><p>8,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Laís Truzzi Silva</p></td>      <td rowspan="1" colspan="1"><p>8,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>João Paulo Winiarski</p></td>      <td rowspan="1" colspan="1"><p>7,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Cassius Marcellus Costa Carvalho</p></td>      <td rowspan="1" colspan="1"><p>7,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Guimarães Torres</p></td>      <td rowspan="1" colspan="1"><p>7,34</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Leandro Espíndola | 9,62 |
+| 2º | Michele Stefani Peters Enders | 8,67 |
+| 3º | Laís Truzzi Silva | 8,09 |
+| 4º | João Paulo Winiarski | 7,87 |
+| 5º | Cassius Marcellus Costa Carvalho | 7,67 |
+| 6º | Fernanda Guimarães Torres | 7,34 |
 
 Lista de candidatos PCD
 

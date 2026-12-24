@@ -37,6 +37,34 @@ C O N V Ê N I O
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>UF</strong></p> </td> <td> <p><strong>DIESEL S10</strong></p> <p><strong>(R$/ litro)</strong></p> </td> <td> <p><strong>ÓLEO DIESEL (R$/ litro)</strong></p> </td> <td> <p><strong>GLP (P13)  (R$/kg)</strong></p> </td> <td> <p><strong>GLP</strong></p> <p><strong>(R$/kg)</strong></p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>AC</p> </td> <td> <p>5,3119</p> </td> <td> <p>5,5101</p> </td> <td> <p>7,4393</p> </td> <td> <p>7,4393</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>AL</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>AM</p> </td> <td> <p>6,3125</p> </td> <td> <p>6,2389</p> </td> <td> <p>-</p> </td> <td> <p>6,7785</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>AP</p> </td> <td> <p>4,9854</p> </td> <td> <p>4,6864</p> </td> <td> <p>7,2852</p> </td> <td> <p>7,2852</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>BA</p> </td> <td> <p>5,9841</p> </td> <td> <p>5,8846</p> </td> <td> <p>7,6092</p> </td> <td> <p>7,6092</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>CE</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>DF</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>ES</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>GO</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>MA</p> </td> <td> <p>5,4534</p> </td> <td> <p>5,3672</p> </td> <td> <p>7,5889</p> </td> <td> <p>7,5889</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>MG</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>MS</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>MT</p> </td> <td> <p>5,8722</p> </td> <td> <p>5,8722</p> </td> <td> <p>9,2266</p> </td> <td> <p>9,2266</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>PA</p> </td> <td> <p>6,5769</p> </td> <td> <p>6,6142</p> </td> <td> <p>6,9023</p> </td> <td> <p>6,9023</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>PB</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>PE</p> </td> <td> <p>5,2941</p> </td> <td> <p>5,2941</p> </td> <td> <p>5,9355</p> </td> <td> <p>5,9355</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>PI</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>PR</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> <td> <p>6,4290</p> </td> <td> <p>6,4290</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>RJ</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>RN</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>RO</p> </td> <td> <p>5,7288</p> </td> <td> <p>5,6689</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>RR</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>RS</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>SC</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>SE</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>SP</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> <td> <p>***</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>TO</p> </td> <td> <p>5,7400</p> </td> <td> <p>5,7100</p> </td> <td> <p>8,6285</p> </td> <td> <p>8,6285</p> </td> </tr></tbody></table>
+| **ITEM** | **UF** | **DIESEL S10**<br>**(R$/ litro)** | **ÓLEO DIESEL (R$/ litro)** | **GLP (P13) (R$/kg)** | **GLP**<br>**(R$/kg)** |
+| --- | --- | --- | --- | --- | --- |
+| 1 | AC | 5,3119 | 5,5101 | 7,4393 | 7,4393 |
+| 2 | AL | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 3 | AM | 6,3125 | 6,2389 | - | 6,7785 |
+| 4 | AP | 4,9854 | 4,6864 | 7,2852 | 7,2852 |
+| 5 | BA | 5,9841 | 5,8846 | 7,6092 | 7,6092 |
+| 6 | CE | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 7 | DF | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 8 | ES | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 9 | GO | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 10 | MA | 5,4534 | 5,3672 | 7,5889 | 7,5889 |
+| 11 | MG | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 12 | MS | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 13 | MT | 5,8722 | 5,8722 | 9,2266 | 9,2266 |
+| 14 | PA | 6,5769 | 6,6142 | 6,9023 | 6,9023 |
+| 15 | PB | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 16 | PE | 5,2941 | 5,2941 | 5,9355 | 5,9355 |
+| 17 | PI | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 18 | PR | - | - | 6,4290 | 6,4290 |
+| 19 | RJ | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 20 | RN | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 21 | RO | 5,7288 | 5,6689 | - | - |
+| 22 | RR | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 23 | RS | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 24 | SC | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 25 | SE | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 26 | SP | \*\*\* | \*\*\* | \*\*\* | \*\*\* |
+| 27 | TO | 5,7400 | 5,7100 | 8,6285 | 8,6285 |
 
 \*\*\* valores divulgados em Ato COTEPE/PMPF na forma do Convênio ICMS 110/07.

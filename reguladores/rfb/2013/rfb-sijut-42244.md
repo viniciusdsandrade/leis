@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42244/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42244/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42244"
-sha256_texto: "24edfc9a4a582e7c6f938e7ead45aa7b7258bc70b5cb686e2dbc5bfa6a3779a9"
+sha256_texto: "c15a626b6cf8c30f2f600829fa0c2cebf8be874c4544a08edd1c9a2fcf4c2564"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 61, de 23 de maio de 2013
@@ -25,7 +25,18 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 813.210 (oitocentos e treze mil duzentos e dez) selos para importação, código 9829-14, Tipo Uísque, cor amarelo, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>29.280</p>    </td>    <td>    <p>2.440</p>    </td>    <td>    <p> Uísque J&amp;B Rare</p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>7.320</p>    </td>    <td>    <p>1.220</p>    </td>    <td>    <p> Uísque Dimple</p>    </td>    <td>    <p>Em caixas de 6 garrafas de 1000 ml 40 GL idade acima de12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>5.850</p>    </td>    <td>    <p>975</p>    </td>    <td>    <p> Uísque Johnnie Walker Blue Label</p>    </td>    <td>    <p>Em caixas de 6 garrafas de 750 ml 40 GL idade acima de12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>35.760</p>    </td>    <td>    <p>2980</p>    </td>    <td>    <p> Uísque Johnnie Walker Double Black</p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>445.620</p>    </td>    <td>    <p>37.135</p>    </td>    <td>    <p>Uísque White Horse fine old scotch whisky</p>    </td>    <td>    <p>Em caixas    de 12 garrafas de 1000 ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>55.620</p>    </td>    <td>    <p>9.270</p>    </td>    <td>    <p> Uísque Johnnie Walker Gold Label Reserve</p>    </td>    <td>    <p>Em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos</p>    </td>   </tr>   <tr>    <td>    <p>6.900</p>    </td>    <td>    <p>1.150</p>    </td>    <td>    <p> Uísque Johnnie Walker Platinum</p>    </td>    <td>    <p>Em caixas de 6 garrafas de 750 ml 40 GL idade acima de  12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>52.980</p>    </td>    <td>    <p>8.830</p>    </td>    <td>    <p>Uísque Buchanan´s aged 12 years</p>    </td>    <td>    <p>Em caixas    de 6 garrafas de 1000 ml 40 GL idade até 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>127.320</p>    </td>    <td>    <p>10.610</p>    </td>    <td>    <p>Uísque Grand Old Parr aged 12 years</p>    </td>    <td>    <p>Em caixas    de 12 garrafas de 1000 ml 40 GL idade até 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>46.560</p>    </td>    <td>    <p>7.760</p>    </td>    <td>    <p>Uísque Black &amp; White</p>    </td>    <td>    <p>Em caixas de 6 garrafas de 1000 ml 40 GL idade até 8 anos</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 29.280 | 2.440 | Uísque J&amp;B Rare | Em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 7.320 | 1.220 | Uísque Dimple | Em caixas de 6 garrafas de 1000 ml 40 GL idade acima de12 anos. |
+| 5.850 | 975 | Uísque Johnnie Walker Blue Label | Em caixas de 6 garrafas de 750 ml 40 GL idade acima de12 anos. |
+| 35.760 | 2980 | Uísque Johnnie Walker Double Black | Em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| 445.620 | 37.135 | Uísque White Horse fine old scotch whisky | Em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 55.620 | 9.270 | Uísque Johnnie Walker Gold Label Reserve | Em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos |
+| 6.900 | 1.150 | Uísque Johnnie Walker Platinum | Em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos. |
+| 52.980 | 8.830 | Uísque Buchanan´s aged 12 years | Em caixas de 6 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| 127.320 | 10.610 | Uísque Grand Old Parr aged 12 years | Em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| 46.560 | 7.760 | Uísque Black &amp; White | Em caixas de 6 garrafas de 1000 ml 40 GL idade até 8 anos |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

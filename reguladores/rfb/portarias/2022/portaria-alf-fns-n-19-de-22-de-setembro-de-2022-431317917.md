@@ -295,7 +295,8 @@ Obs.: deverá ser agendado o horário com a IRFB/IMB/SC
 
 9 - Identificação dos tripulantes: (se forem mais tripulantes, apresentar outro requerimento)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Passaporte</p></td>      <td rowspan="1" colspan="1"><p>Carteira Marítima</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Nome | Passaporte | Carteira Marítima |
+| --- | --- | --- |
 
 10 - Fica o representante legal responsável por todo o procedimento envolvendo a troca da tripulação.
 
@@ -369,11 +370,13 @@ Imbituba/SC, \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_\_\_.
 
 As peças/materiais discriminados no item 11 foram descarregados em \_\_\_\_/\_\_\_\_/\_\_\_\_\_ às \_\_\_\_\_\_hs.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTANTE LEGAL - Agência Marítima</p></td>      <td rowspan="1" colspan="1"><p>AUTORIDADE FISCAL</p></td>     </tr>    </tbody>   </table>
+| REPRESENTANTE LEGAL - Agência Marítima | AUTORIDADE FISCAL |
+| --- | --- |
 
 As peças/materiais discriminados no item 11 retornaram a bordo em \_\_\_\_/\_\_\_\_/\_\_\_\_ às \_\_\_\_\_\_\_hs.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTANTE LEGAL - Agência Marítima</p></td>      <td rowspan="1" colspan="1"><p>AUTORIDADE FISCAL</p></td>     </tr>    </tbody>   </table>
+| REPRESENTANTE LEGAL - Agência Marítima | AUTORIDADE FISCAL |
+| --- | --- |
 
 ## ANEXO V — REQUERIMENTO
 

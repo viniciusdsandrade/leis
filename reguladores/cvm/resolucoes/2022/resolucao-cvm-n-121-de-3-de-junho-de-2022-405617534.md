@@ -43,7 +43,44 @@ INSTRUMENTOS FINANCEIROS: EVIDENCIAÇÃO
 
 Correlação às Normas Internacionais de Contabilidade - IFRS 7 (IASB - BV 2012)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INTRODUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>IN1 - IN5B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1 - 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>3 - 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSES DE INSTRUMENTOS FINANCEIROS E NÍVEIS DE DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGNIFICÂNCIA DE INSTRUMENTOS FINANCEIROS PARA A POSIÇÃO PATRIMONIAL E FINANCEIRA E PARA A ANÁLISE DO DESEMPENHO</p></td>      <td rowspan="1" colspan="1"><p>7 - 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balanço patrimonial</p></td>      <td rowspan="1" colspan="1"><p>8 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categorias de ativos financeiros e passivos financeiros</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos financeiros ou passivos financeiros pelo valor justo por meio do resultado</p></td>      <td rowspan="1" colspan="1"><p>9 - 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reclassificação</p></td>      <td rowspan="1" colspan="1"><p>12 - 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Garantia</p></td>      <td rowspan="1" colspan="1"><p>14 - 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Provisão para perda com crédito</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumentos financeiros compostos com múltiplos derivativos embutidos</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descumprimento de compromisso contratual</p></td>      <td rowspan="1" colspan="1"><p>18 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demonstrações do resultado e do resultado abrangente</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itens de receita, despesa, ganho ou perda</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras divulgações</p></td>      <td rowspan="1" colspan="1"><p>21 - 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Políticas contábeis</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contabilidade de<em>hedge</em></p></td>      <td rowspan="1" colspan="1"><p>22 - 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor justo</p></td>      <td rowspan="1" colspan="1"><p>25 - 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NATUREZA E EXTENSÃO DOS RISCOS DECORRENTES DE INSTRUMENTOS FINANCEIROS</p></td>      <td rowspan="1" colspan="1"><p>31 - 42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação qualitativa</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação quantitativa</p></td>      <td rowspan="1" colspan="1"><p>34 - 42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Risco de crédito</p></td>      <td rowspan="1" colspan="1"><p>36 - 38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos financeiros vencidos ou sem perspectivas de recuperação (impaired)</p></td>      <td rowspan="1" colspan="1"><p>37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Garantias e outros instrumentos de melhoria de crédito obtidos</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Risco de liquidez</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Risco de mercado</p></td>      <td rowspan="1" colspan="1"><p>40 - 42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise de sensibilidade</p></td>      <td rowspan="1" colspan="1"><p>40 - 41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras divulgações de risco de mercado</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIA DE ATIVOS FINANCEIROS</p></td>      <td rowspan="1" colspan="1"><p>42A - 42C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos financeiros transferidos que não são desreconhecidos em sua totalidade</p></td>      <td rowspan="1" colspan="1"><p>42D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos financeiros transferidos que são desreconhecidos em sua totalidade</p></td>      <td rowspan="1" colspan="1"><p>42E - 42G</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Informações suplementares</p></td>      <td rowspan="1" colspan="1"><p>42H</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Revogação de outro pronunciamento</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE A - DEFINIÇÃO DE TERMOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE B - GUIA DE APLICAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| INTRODUÇÃO | IN1 - IN5B |
+| OBJETIVO | 1 - 2 |
+| ALCANCE | 3 - 5 |
+| CLASSES DE INSTRUMENTOS FINANCEIROS E NÍVEIS DE DIVULGAÇÃO | 6 |
+| SIGNIFICÂNCIA DE INSTRUMENTOS FINANCEIROS PARA A POSIÇÃO PATRIMONIAL E FINANCEIRA E PARA A ANÁLISE DO DESEMPENHO | 7 - 30 |
+| Balanço patrimonial | 8 - 19 |
+| Categorias de ativos financeiros e passivos financeiros | 8 |
+| Ativos financeiros ou passivos financeiros pelo valor justo por meio do resultado | 9 - 11 |
+| Reclassificação | 12 - 13 |
+| Garantia | 14 - 15 |
+| Provisão para perda com crédito | 16 |
+| Instrumentos financeiros compostos com múltiplos derivativos embutidos | 17 |
+| Descumprimento de compromisso contratual | 18 - 19 |
+| Demonstrações do resultado e do resultado abrangente | 20 |
+| Itens de receita, despesa, ganho ou perda | 20 |
+| Outras divulgações | 21 - 30 |
+| Políticas contábeis | 21 |
+| Contabilidade de*hedge* | 22 - 24 |
+| Valor justo | 25 - 30 |
+| NATUREZA E EXTENSÃO DOS RISCOS DECORRENTES DE INSTRUMENTOS FINANCEIROS | 31 - 42 |
+| Divulgação qualitativa | 33 |
+| Divulgação quantitativa | 34 - 42 |
+| Risco de crédito | 36 - 38 |
+| Ativos financeiros vencidos ou sem perspectivas de recuperação (impaired) | 37 |
+| Garantias e outros instrumentos de melhoria de crédito obtidos | 38 |
+| Risco de liquidez | 39 |
+| Risco de mercado | 40 - 42 |
+| Análise de sensibilidade | 40 - 41 |
+| Outras divulgações de risco de mercado | 42 |
+| TRANSFERÊNCIA DE ATIVOS FINANCEIROS | 42A - 42C |
+| Ativos financeiros transferidos que não são desreconhecidos em sua totalidade | 42D |
+| Ativos financeiros transferidos que são desreconhecidos em sua totalidade | 42E - 42G |
+| Informações suplementares | 42H |
+| Revogação de outro pronunciamento | 43 |
+| APÊNDICE A - DEFINIÇÃO DE TERMOS |  |
+| APÊNDICE B - GUIA DE APLICAÇÃO |  |
 
 Introdução
 

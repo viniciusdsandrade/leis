@@ -26,7 +26,21 @@ A Secretaria de Fazenda doEstado de Sergipe, informa pauta fiscal que estabelece
 
 Em atendimento a solicitação da Secretaria deFazenda do Estado de Sergipe, e conforme disposto no inciso I, da cláusuladécima-quinta do Convênio ICMS 81/93, faço saber que aquele Estado adotou aseguinte pauta fiscal que estabelece os valores a serem utilizados nasoperações com farinha de trigo, indicados abaixo, em obediência ao disposto naPortaria nº 883, de 28 de junho de 1999, publicado no Diário Oficial do Estadode Sergipe nº 23.321 de 07 de agosto de 1999.
 
-<table><tr><td colspan="2">    <p>          </p>   </td>   <td colspan="2">    <p>     VALOR FOB R$    </p>   </td>  </tr><tr><td>    <p>     FARINHA DE TRIGO    </p>   </td>   <td>    <p>     EMBALAGEM    </p>   </td>   <td>    <p>     PREÇO SEM AGREGAÇÃO    </p>    <p>     (A)    </p>   </td>   <td>    <p>     PREÇO COM AGREGAÇÃO    </p>    <p>     (B)    </p>   </td>  </tr><tr><td>    <p>     Comum    </p>   </td>   <td>    <p>     50 kg    </p>   </td>   <td>    <p>     19,32    </p>   </td>   <td>    <p>     40,57    </p>   </td>  </tr><tr><td>    <p>     Comum    </p>   </td>   <td>    <p>     01 kg    </p>   </td>   <td>    <p>     0,39    </p>   </td>   <td>    <p>     0,82    </p>   </td>  </tr><tr><td>    <p>     Especial    </p>   </td>   <td>    <p>     50 kg    </p>   </td>   <td>    <p>     26,16    </p>   </td>   <td>    <p>     54,94    </p>   </td>  </tr><tr><td>    <p>     Especial    </p>   </td>   <td>    <p>     01 kg    </p>   </td>   <td>    <p>     0,52    </p>   </td>   <td>    <p>     1,09    </p>   </td>  </tr><tr><td>    <p>     Pré-mistura    </p>   </td>   <td>    <p>     50 kg    </p>   </td>   <td>    <p>     30,00    </p>   </td>   <td>    <p>     46,80    </p>   </td>  </tr><tr><td>    <p>     Pré-mistura    </p>   </td>   <td>    <p>     25 kg    </p>   </td>   <td>    <p>     15,00    </p>   </td>   <td>    <p>     23,40    </p>   </td>  </tr><tr><td>    <p>     Importada    </p>   </td>   <td>    <p>     Tonelada    </p>   </td>   <td>    <p>     522,72    </p>   </td>   <td>    <p>     l.097,71    </p>   </td>  </tr><tr><td>    <p>     Comum a granel    </p>   </td>   <td>    <p>     Tonelada    </p>   </td>   <td>    <p>     386,36    </p>   </td>   <td>    <p>     811,36    </p>   </td>  </tr><tr><td>    <p>     Especial a granel    </p>   </td>   <td>    <p>     Tonelada    </p>   </td>   <td>    <p>     522,72    </p>   </td>   <td>    <p>     1.097,71    </p>   </td>  </tr><tr><td>    <p>     Pré-mistura a granel    </p>   </td>   <td>    <p>     Tonelada    </p>   </td>   <td>    <p>     600,00    </p>   </td>   <td>    <p>     936,00    </p>   </td>  </tr><tr><td>    <p>     Importada pré-mistura    </p>   </td>   <td>    <p>     Tonelada    </p>   </td>   <td>    <p>     600,00    </p>   </td>   <td>    <p>     936,00    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="2"></td><td colspan="2">VALOR FOB R$</td></tr>
+<tr><td>FARINHA DE TRIGO</td><td>EMBALAGEM</td><td>PREÇO SEM AGREGAÇÃO<br>(A)</td><td>PREÇO COM AGREGAÇÃO<br>(B)</td></tr>
+<tr><td>Comum</td><td>50 kg</td><td>19,32</td><td>40,57</td></tr>
+<tr><td>Comum</td><td>01 kg</td><td>0,39</td><td>0,82</td></tr>
+<tr><td>Especial</td><td>50 kg</td><td>26,16</td><td>54,94</td></tr>
+<tr><td>Especial</td><td>01 kg</td><td>0,52</td><td>1,09</td></tr>
+<tr><td>Pré-mistura</td><td>50 kg</td><td>30,00</td><td>46,80</td></tr>
+<tr><td>Pré-mistura</td><td>25 kg</td><td>15,00</td><td>23,40</td></tr>
+<tr><td>Importada</td><td>Tonelada</td><td>522,72</td><td>l.097,71</td></tr>
+<tr><td>Comum a granel</td><td>Tonelada</td><td>386,36</td><td>811,36</td></tr>
+<tr><td>Especial a granel</td><td>Tonelada</td><td>522,72</td><td>1.097,71</td></tr>
+<tr><td>Pré-mistura a granel</td><td>Tonelada</td><td>600,00</td><td>936,00</td></tr>
+<tr><td>Importada pré-mistura</td><td>Tonelada</td><td>600,00</td><td>936,00</td></tr>
+</table>
 
 Obs.: Quando a mercadoria seencontrar em embalagens distintas das previstas neste anexo, a base de cálculoserá formada com base na proporcionalidade da embalagem apresentada.
 

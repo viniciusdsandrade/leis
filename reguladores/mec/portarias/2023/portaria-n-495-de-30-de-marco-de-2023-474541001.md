@@ -35,7 +35,11 @@ Cargo: 7002 - MÚSICO/OBOÉ
 
 Vagas Ampla Concorrência: 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>898238</p></td>      <td rowspan="1" colspan="1"><p>ALISSON BRAULIO DE AGUIAR AZEVEDO</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>909220</p></td>      <td rowspan="1" colspan="1"><p>HUGO FELIX PRIO</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>927423</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL PAES MARCACCINI</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 898238 | ALISSON BRAULIO DE AGUIAR AZEVEDO | 1º |  |
+| 909220 | HUGO FELIX PRIO | 2º | 1º |
+| 927423 | GABRIEL PAES MARCACCINI | 3º |  |
 
 Campus: SALVADOR
 
@@ -43,7 +47,10 @@ Cargo: 7003 - MÚSICO/HARPA
 
 Vagas Ampla Concorrência: 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>956367</p></td>      <td rowspan="1" colspan="1"><p>ALICE EMERY PEREIRA FRANCO FELICIANO</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>964768</p></td>      <td rowspan="1" colspan="1"><p>CECÍLIA ANDRADE PACHECO</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome do Candidato | Classificação Geral |
+| --- | --- | --- |
+| 956367 | ALICE EMERY PEREIRA FRANCO FELICIANO | 1º |
+| 964768 | CECÍLIA ANDRADE PACHECO | 2º |
 
 Campus: SALVADOR
 
@@ -51,7 +58,12 @@ Cargo: 7004 - MÚSICO/PERCUSSÃO
 
 Vagas Ampla Concorrência: 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>904119</p></td>      <td rowspan="1" colspan="1"><p>ISAAC FALCÃO NOVAIS DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>963504</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PAULO DRUMOND LAGE</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>935121</p></td>      <td rowspan="1" colspan="1"><p>ERICA PEREIRA DE SA</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>968012</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ HENRIQUE SOARES VIANA</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome do Candidato | Classificação Geral |
+| --- | --- | --- |
+| 904119 | ISAAC FALCÃO NOVAIS DE ALMEIDA | 1º |
+| 963504 | JOÃO PAULO DRUMOND LAGE | 2º |
+| 935121 | ERICA PEREIRA DE SA | 3º |
+| 968012 | JOSÉ HENRIQUE SOARES VIANA | 4º |
 
 Campus: SALVADOR
 
@@ -59,7 +71,13 @@ Cargo: 7005 - MÚSICO/VOZ-BAIXO
 
 Vagas Ampla Concorrência: 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>933471</p></td>      <td rowspan="1" colspan="1"><p>VINICIUS PEREIRA DE ABREU</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>954512</p></td>      <td rowspan="1" colspan="1"><p>LESTER AMBRÓSIO BALDINI NETO</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>983414</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ ADRIANO DE SOUSA LIMA JÚNIOR</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>898656</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME OSIRIS HÜBNER</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>930333</p></td>      <td rowspan="1" colspan="1"><p>GILSON SANTANA DOS SANTOS JÚNIOR</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome do Candidato | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 933471 | VINICIUS PEREIRA DE ABREU | 1º |  |
+| 954512 | LESTER AMBRÓSIO BALDINI NETO | 2º |  |
+| 983414 | JOSÉ ADRIANO DE SOUSA LIMA JÚNIOR | 3º |  |
+| 898656 | GUILHERME OSIRIS HÜBNER | 4º |  |
+| 930333 | GILSON SANTANA DOS SANTOS JÚNIOR | 8º | 1º |
 
 Campus: SALVADOR
 
@@ -67,7 +85,10 @@ Cargo: 7006 - MÚSICO/ VOZ-TENOR
 
 Vagas Ampla Concorrência: 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>919719</p></td>      <td rowspan="1" colspan="1"><p>ESTÊVÃO BATISTA DE MORAES</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>906606</p></td>      <td rowspan="1" colspan="1"><p>IGOR JULIANO ALVES GARCIA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome do Candidato | Classificação Geral |
+| --- | --- | --- |
+| 919719 | ESTÊVÃO BATISTA DE MORAES | 1º |
+| 906606 | IGOR JULIANO ALVES GARCIA | 2º |
 
 Campus: SALVADOR
 
@@ -75,7 +96,12 @@ Cargo: 7007 - MÚSICO/ VOZ-SOPRANO
 
 Vagas: 01, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 007/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>965137</p></td>      <td rowspan="1" colspan="1"><p>SAMARA ANDRADE DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>971684</p></td>      <td rowspan="1" colspan="1"><p>JANAÍNA MÉRCIA CARVALHO DE AZEVEDO</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>975594</p></td>      <td rowspan="1" colspan="1"><p>KARLA RAFAELLA LIMA SANTOS SOUZA</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>929833</p></td>      <td rowspan="1" colspan="1"><p>MERLIA HELEN FAUSTINO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 965137 | SAMARA ANDRADE DO NASCIMENTO | 1º |  |
+| 971684 | JANAÍNA MÉRCIA CARVALHO DE AZEVEDO | 2º | 1º |
+| 975594 | KARLA RAFAELLA LIMA SANTOS SOUZA | 3º |  |
+| 929833 | MERLIA HELEN FAUSTINO DA SILVA | 4º |  |
 
 ATENÇÃO:
 

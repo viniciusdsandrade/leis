@@ -37,4 +37,20 @@ MAÍRA BATISTA BOTELHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento</p></td>      <td rowspan="1" colspan="1"><p>06.04.24.011-2 - ALFAVESTRONIDASE 10 MG SOLUÇÃO INJETÁVEL (FRASCO COM 5ML)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06 - APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC - Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02 - Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>0 mês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Ambulatorial (SA)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Hospitalar (SH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Profissional (SP)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Hospitalar (TH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10 Principal</p></td>      <td rowspan="1" colspan="1"><p>E76.2 Outras Mucopolissacaridoses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125 - Serviço de Farmácia/001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009 - Exige CNS; 014 - Admite APAC de Continuidade; 022 - Exige registro na APAC de dados complementares;</p></td>     </tr>    </tbody>   </table>
+| Procedimento | 06.04.24.011-2 - ALFAVESTRONIDASE 10 MG SOLUÇÃO INJETÁVEL (FRASCO COM 5ML) |
+| --- | --- |
+| Instrumento de Registro | 06 - APAC (Proc. Principal) |
+| Modalidade de Atendimento | 01 - Ambulatorial |
+| Complexidade | AC - Alta Complexidade |
+| Tipo de Financiamento | 02 - Assistência Farmacêutica |
+| Quantidade máxima | 120 |
+| Sexo | Ambos |
+| Idade Mínima | 0 mês |
+| Idade Máxima | 130 anos |
+| Valor do Serviço Ambulatorial (SA) | R$ 0,00 |
+| Valor do Serviço Hospitalar (SH) | R$ 0,00 |
+| Valor do Serviço Profissional (SP) | R$ 0,00 |
+| Total Hospitalar (TH) | R$ 0,00 |
+| CID-10 Principal | E76.2 Outras Mucopolissacaridoses |
+| Serviço/classificação | 125 - Serviço de Farmácia/001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
+| Atributo Complementar | 009 - Exige CNS; 014 - Admite APAC de Continuidade; 022 - Exige registro na APAC de dados complementares; |

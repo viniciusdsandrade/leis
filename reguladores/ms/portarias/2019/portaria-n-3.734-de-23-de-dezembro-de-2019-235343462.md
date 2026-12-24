@@ -29,4 +29,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>NO_PROPOSTA</p></td><td><p>VALOR_PROPOSTA</p></td><td><p>CÓDIGO_EMENDA</p></td><td><p>VALOR_PARLAMENTAR</p></td><td><p>FUNCIONAL_PROGRAMÁTICA</p></td></tr><tr><td><p>SP</p></td><td><p>CAIEIRAS</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000281588201900</p></td><td><p>350.000,00</p></td><td><p>37160002</p></td><td><p>250.000,00</p></td><td><p>1030120152E893467</p></td></tr><tr><td><p>SP</p></td><td><p>CAIEIRAS</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000281588201900</p></td><td><p>350.000,00</p></td><td><p>37460002</p></td><td><p>100.000,00</p></td><td><p>1030120152E890035</p></td></tr><tr><td><p>SP</p></td><td><p>CAJAMAR</p></td><td><p>FUNDO MUNICIPAL DA SAÚDE</p></td><td><p>36000275031201900</p></td><td><p>800.000,00</p></td><td><p>25170004</p></td><td><p>800.000,00</p></td><td><p>1030120152E890035</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CÓDIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | CAIEIRAS | FUNDO MUNICIPAL DE SAÚDE | 36000281588201900 | 350.000,00 | 37160002 | 250.000,00 | 1030120152E893467 |
+| SP | CAIEIRAS | FUNDO MUNICIPAL DE SAÚDE | 36000281588201900 | 350.000,00 | 37460002 | 100.000,00 | 1030120152E890035 |
+| SP | CAJAMAR | FUNDO MUNICIPAL DA SAÚDE | 36000275031201900 | 800.000,00 | 25170004 | 800.000,00 | 1030120152E890035 |

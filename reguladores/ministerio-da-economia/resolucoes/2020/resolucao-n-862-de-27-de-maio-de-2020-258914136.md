@@ -33,14 +33,99 @@ Presidente do Conselho
 
 ## ANEXO I
 
-<table><tr><td></td></tr><tr><td><p>PROPOSTA ORÇAMENTÁRIA DO FAT PARA 2021</p></td></tr><tr><td><p>FONTES DE RECUROS</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>Órgão: 25000 - Ministério da Economia</p></td><td><p></p></td><td><p></p></td><td></td><td></td></tr><tr><td><p>Unidade: 25915 - Fundo de Amparo ao Trabalhador - FAT</p></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Fte</p></td><td><p>FONTES DE RECURSOS DO FAT</p></td><td><p>2018</p></td><td><p>2019</p></td><td><p>LOA/2020 Lei n° 13.978/2020</p></td><td><p>2021</p></td></tr><tr><td></td><td></td><td><p>Realizadas (Fonte SIAFI)</p></td><td></td><td><p>Estimativa das Receitas do FAT</p></td></tr><tr><td><p>100</p></td><td><p>Recursos Ordinários</p></td><td><p>28.865.151</p></td><td><p>6.441.852</p></td><td><p>13.000.000</p></td><td><p>-</p></td></tr><tr><td><p>136</p></td><td><p>Rec.Vinc.Aplic.Outros Políticas Públ-ME</p></td><td><p>-</p></td><td><p>257.396</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>140</p></td><td><p>Contribuição PIS/PASEP</p></td><td><p>45.176.901.081</p></td><td><p>47.998.977.296</p></td><td><p>70.506.626.429</p></td><td><p>66.956.324.082</p></td></tr><tr><td><p>144</p></td><td><p>Títulos de Responsabilidade do Tesouro Nacional</p></td><td><p>10.668.671</p></td><td><p>-</p></td><td><p>-</p></td><td></td></tr><tr><td><p>150</p></td><td><p>Restituição de Benef. não Desemb.</p></td><td><p>349.678.539</p></td><td><p>254.743.780</p></td><td><p>391.198.970</p></td><td><p>317.427.518</p></td></tr><tr><td></td><td><p>Outras Receitas</p></td><td><p>596.867</p></td><td><p>227.755</p></td><td><p>15.890</p></td><td><p>593.228</p></td></tr><tr><td></td><td><p>Outras MJ Infração Leg.Trabalhista/Seg.Desemprego-FAT</p></td><td><p>1.542.513</p></td><td><p>75.807.604</p></td><td><p>3.180.360</p></td><td><p>2.500.000</p></td></tr><tr><td></td><td><p>Restituição de Convênios</p></td><td><p>8.121.319</p></td><td><p>58.563.164</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td></td><td><p>Recuperação de Despesas de Exerc. Anteriores</p></td><td><p>55.709</p></td><td><p>79.139</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>174</p></td><td><p>Multas e Juros devidas ao FAT</p></td><td><p>102.953.355</p></td><td><p>3.212.194</p></td><td><p>65.394.811</p></td><td><p>50.098.875</p></td></tr><tr><td><p>176</p></td><td><p>Cota Parte - Contr.Sindical</p></td><td><p>276.615.993</p></td><td><p>29.612.810</p></td><td><p>24.002.910</p></td><td><p>16.802.037</p></td></tr><tr><td><p>180</p></td><td><p>Rem. de Apl. no Extramercado</p></td><td><p>3.523.577.034</p></td><td><p>3.525.780.066</p></td><td><p>3.167.212.178</p></td><td><p>703.840.101</p></td></tr><tr><td></td><td><p>Rem. de Depósitos Especiais</p></td><td><p>970.495.562</p></td><td><p>726.718.963</p></td><td><p>594.592.060</p></td><td><p>615.472.848</p></td></tr><tr><td></td><td><p>Rem. de Saldos não Desemb.</p></td><td><p>57.693.756</p></td><td><p>52.699.466</p></td><td><p>38.338.150</p></td><td><p>31.400.271</p></td></tr><tr><td></td><td><p>Rem.do BNDES (40% Const.)</p></td><td><p>13.915.860.236</p></td><td><p>13.745.253.135</p></td><td><p>9.767.164.843</p></td><td><p>12.202.689.682</p></td></tr><tr><td><p>188</p></td><td><p>Remuneração das Disponib. do Tesouro Nacional</p></td><td><p>2.721.620</p></td><td><p>-</p></td><td><p>11.286.095</p></td><td><p>-</p></td></tr><tr><td><p>300</p></td><td><p>Recursos Ordinários</p></td><td><p>-</p></td><td><p>28.928.456</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>T O T A L</p></td><td><p>64.426.347.406</p></td><td><p>66.507.303.075</p></td><td><p>84.582.012.696</p></td><td><p>80.897.148.642</p></td></tr></table>
+| PROPOSTA ORÇAMENTÁRIA DO FAT PARA 2021 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| FONTES DE RECUROS |  |  |  |  |  |
+| Órgão: 25000 - Ministério da Economia |  |  |  |  |  |
+| Unidade: 25915 - Fundo de Amparo ao Trabalhador - FAT |  |  |  |  |  |
+|  |  |  |  | R$ 1,00 |  |
+| Fte | FONTES DE RECURSOS DO FAT | 2018 | 2019 | LOA/2020 Lei n° 13.978/2020 | 2021 |
+|  |  | Realizadas (Fonte SIAFI) |  | Estimativa das Receitas do FAT |  |
+| 100 | Recursos Ordinários | 28.865.151 | 6.441.852 | 13.000.000 | - |
+| 136 | Rec.Vinc.Aplic.Outros Políticas Públ-ME | - | 257.396 | - | - |
+| 140 | Contribuição PIS/PASEP | 45.176.901.081 | 47.998.977.296 | 70.506.626.429 | 66.956.324.082 |
+| 144 | Títulos de Responsabilidade do Tesouro Nacional | 10.668.671 | - | - |  |
+| 150 | Restituição de Benef. não Desemb. | 349.678.539 | 254.743.780 | 391.198.970 | 317.427.518 |
+|  | Outras Receitas | 596.867 | 227.755 | 15.890 | 593.228 |
+|  | Outras MJ Infração Leg.Trabalhista/Seg.Desemprego-FAT | 1.542.513 | 75.807.604 | 3.180.360 | 2.500.000 |
+|  | Restituição de Convênios | 8.121.319 | 58.563.164 | - | - |
+|  | Recuperação de Despesas de Exerc. Anteriores | 55.709 | 79.139 | - | - |
+| 174 | Multas e Juros devidas ao FAT | 102.953.355 | 3.212.194 | 65.394.811 | 50.098.875 |
+| 176 | Cota Parte - Contr.Sindical | 276.615.993 | 29.612.810 | 24.002.910 | 16.802.037 |
+| 180 | Rem. de Apl. no Extramercado | 3.523.577.034 | 3.525.780.066 | 3.167.212.178 | 703.840.101 |
+|  | Rem. de Depósitos Especiais | 970.495.562 | 726.718.963 | 594.592.060 | 615.472.848 |
+|  | Rem. de Saldos não Desemb. | 57.693.756 | 52.699.466 | 38.338.150 | 31.400.271 |
+|  | Rem.do BNDES (40% Const.) | 13.915.860.236 | 13.745.253.135 | 9.767.164.843 | 12.202.689.682 |
+| 188 | Remuneração das Disponib. do Tesouro Nacional | 2.721.620 | - | 11.286.095 | - |
+| 300 | Recursos Ordinários | - | 28.928.456 | - | - |
+| T O T A L | 64.426.347.406 | 66.507.303.075 | 84.582.012.696 | 80.897.148.642 |  |
 
 ## ANEXO II
 
-<table><tr><td></td></tr><tr><td><p>PROPOSTA ORÇAMENTÁRIA DO FAT PARA 2021</p></td></tr><tr><td><p>Quadro Síntese das Despesas</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Órgão:</p></td><td><p>25000 - Ministério da Economia</p></td><td></td></tr><tr><td><p>Unidade:</p></td><td><p>25915 - Fundo de Amparo ao Trabalhador - FAT</p></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Código / Especificação</p></td><td><p>2018</p></td><td><p>2019</p></td><td><p>LOA/2020 Lei n° 13.978, de 17/01/2020</p></td><td><p>2021</p></td></tr><tr><td></td><td><p>Executado</p></td><td></td><td><p>Proposta de Resolução (A)</p></td></tr><tr><td><p>Programa (*)</p></td><td><p>72.223.981.636</p></td><td><p>74.141.554.835</p></td><td><p>84.582.012.696</p></td><td><p>80.897.148.642</p></td></tr><tr><td><p>0032</p></td><td><p>Programa de Gestão e Manutenção do Poder Executivo</p></td><td><p>277.974.301</p></td><td><p>232.193.807</p></td><td><p>192.602.777</p></td><td><p>166.802.037</p></td></tr><tr><td><p>0902</p></td><td><p>Operações Especiais: Financiamentos com Retorno</p></td><td><p>18.054.988.789</p></td><td><p>18.761.643.057</p></td><td><p>19.731.135.418</p></td><td><p>18.923.665.053</p></td></tr><tr><td><p>0909</p></td><td><p>Operações Especiais: Outros Encargos Especiais</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3.830.965.548</p></td><td><p>-</p></td></tr><tr><td><p>2110</p></td><td><p>Empregabilidade</p></td><td><p></p></td><td><p>40.926.702</p></td><td><p>59.067.582</p></td><td><p>1.619.800.000</p></td></tr><tr><td><p>2213</p></td><td><p>Modernização Trabalhista e Trabalho Digno</p></td><td><p></p></td><td><p>195.235.267</p></td><td><p>148.448.709</p></td><td><p>283.000.000</p></td></tr><tr><td><p>5027</p></td><td><p>Inclusão Produtiva de Pessoas em Situação de Vulnerabilidade Social</p></td><td><p>53.891.018.547</p></td><td><p>54.911.556.002</p></td><td><p>60.619.792.662</p></td><td><p>59.903.881.552</p></td></tr><tr><td><p>Função</p></td><td><p>72.223.981.636</p></td><td><p>74.141.554.835</p></td><td><p>84.582.012.696</p></td><td><p>80.897.148.642</p></td></tr><tr><td><p>11</p></td><td><p>Trabalho</p></td><td><p>72.223.981.636</p></td><td><p>74.141.554.835</p></td><td><p>80.751.047.148</p></td><td><p>80.897.148.642</p></td></tr><tr><td><p>28</p></td><td><p>Encargos Especiais</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3.830.965.548</p></td><td><p>-</p></td></tr><tr><td><p>Subfunção</p></td><td><p>72.223.981.636</p></td><td><p>74.125.554.835</p></td><td><p>84.582.012.696</p></td><td><p>80.897.148.642</p></td></tr><tr><td><p>122</p></td><td><p>Administração Geral</p></td><td><p>277.974.301</p></td><td><p>232.193.807</p></td><td><p>192.602.777</p></td><td><p>166.802.037</p></td></tr><tr><td><p>123</p></td><td><p>Administração Financeira</p></td><td><p>38.398</p></td><td><p>95.002</p></td><td><p>172.658</p></td><td><p>3.100.000</p></td></tr><tr><td><p>125</p></td><td><p>Normatização e Fiscalização</p></td><td><p>2.469.000</p></td><td><p>2.073.617</p></td><td><p>2.319.000</p></td><td><p>3.800.000</p></td></tr><tr><td><p>126</p></td><td><p>Tecnologia da Informação</p></td><td><p>198.468.408</p></td><td><p>163.067.709</p></td><td><p>131.728.765</p></td><td><p>250.000.000</p></td></tr><tr><td><p>331</p></td><td><p>Proteção e Benefícios ao Trabalhador</p></td><td><p>53.626.929.377</p></td><td><p>54.911.556.002</p></td><td><p>60.619.792.662</p></td><td><p>59.903.881.552</p></td></tr><tr><td><p>332</p></td><td><p>Relações de Trabalho</p></td><td><p>12.391.588</p></td><td><p>13.604.955</p></td><td><p>9.435.779</p></td><td><p>19.100.000</p></td></tr><tr><td><p>333</p></td><td><p>Empregabilidade</p></td><td><p>48.168.249</p></td><td><p>40.926.702</p></td><td><p>53.088.252</p></td><td><p>1.611.800.000</p></td></tr><tr><td><p>334</p></td><td><p>Fomento ao Trabalho</p></td><td><p>18.055.266.172</p></td><td><p>18.761.707.012</p></td><td><p>19.738.408.712</p></td><td><p>18.934.465.053</p></td></tr><tr><td><p>571</p></td><td><p>Desenvolvimento Científico</p></td><td><p>2.276.142</p></td><td><p>330.030</p></td><td><p>3.498.543</p></td><td><p>4.200.000</p></td></tr><tr><td><p>846</p></td><td><p>Programações em Despesas de Capital</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3.830.965.548</p></td><td><p>-</p></td></tr><tr><td><p>(*) Em 2018 os valores registrados estão relacionadas às ações dos antigos Programas</p></td></tr></table>
+| PROPOSTA ORÇAMENTÁRIA DO FAT PARA 2021 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Quadro Síntese das Despesas |  |  |  |  |  |
+| Órgão: | 25000 - Ministério da Economia |  |  |  |  |
+| Unidade: | 25915 - Fundo de Amparo ao Trabalhador - FAT |  |  |  |  |
+|  |  |  |  |  | R$ 1,00 |
+| Código / Especificação | 2018 | 2019 | LOA/2020 Lei n° 13.978, de 17/01/2020 | 2021 |  |
+|  | Executado |  | Proposta de Resolução (A) |  |  |
+| Programa (\*) | 72.223.981.636 | 74.141.554.835 | 84.582.012.696 | 80.897.148.642 |  |
+| 0032 | Programa de Gestão e Manutenção do Poder Executivo | 277.974.301 | 232.193.807 | 192.602.777 | 166.802.037 |
+| 0902 | Operações Especiais: Financiamentos com Retorno | 18.054.988.789 | 18.761.643.057 | 19.731.135.418 | 18.923.665.053 |
+| 0909 | Operações Especiais: Outros Encargos Especiais | - | - | 3.830.965.548 | - |
+| 2110 | Empregabilidade |  | 40.926.702 | 59.067.582 | 1.619.800.000 |
+| 2213 | Modernização Trabalhista e Trabalho Digno |  | 195.235.267 | 148.448.709 | 283.000.000 |
+| 5027 | Inclusão Produtiva de Pessoas em Situação de Vulnerabilidade Social | 53.891.018.547 | 54.911.556.002 | 60.619.792.662 | 59.903.881.552 |
+| Função | 72.223.981.636 | 74.141.554.835 | 84.582.012.696 | 80.897.148.642 |  |
+| 11 | Trabalho | 72.223.981.636 | 74.141.554.835 | 80.751.047.148 | 80.897.148.642 |
+| 28 | Encargos Especiais | - | - | 3.830.965.548 | - |
+| Subfunção | 72.223.981.636 | 74.125.554.835 | 84.582.012.696 | 80.897.148.642 |  |
+| 122 | Administração Geral | 277.974.301 | 232.193.807 | 192.602.777 | 166.802.037 |
+| 123 | Administração Financeira | 38.398 | 95.002 | 172.658 | 3.100.000 |
+| 125 | Normatização e Fiscalização | 2.469.000 | 2.073.617 | 2.319.000 | 3.800.000 |
+| 126 | Tecnologia da Informação | 198.468.408 | 163.067.709 | 131.728.765 | 250.000.000 |
+| 331 | Proteção e Benefícios ao Trabalhador | 53.626.929.377 | 54.911.556.002 | 60.619.792.662 | 59.903.881.552 |
+| 332 | Relações de Trabalho | 12.391.588 | 13.604.955 | 9.435.779 | 19.100.000 |
+| 333 | Empregabilidade | 48.168.249 | 40.926.702 | 53.088.252 | 1.611.800.000 |
+| 334 | Fomento ao Trabalho | 18.055.266.172 | 18.761.707.012 | 19.738.408.712 | 18.934.465.053 |
+| 571 | Desenvolvimento Científico | 2.276.142 | 330.030 | 3.498.543 | 4.200.000 |
+| 846 | Programações em Despesas de Capital | - | - | 3.830.965.548 | - |
+| (\*) Em 2018 os valores registrados estão relacionadas às ações dos antigos Programas |  |  |  |  |  |
 
 ## ANEXO III
 
-<table><tr><td></td></tr><tr><td><p>PROPOSTA ORÇAMENTÁRIA DO FAT PARA 2021</p></td></tr><tr><td><p>Quadro de Distribuição das Despesas</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>Órgão: 25000 - Ministério da Economia</p></td><td></td></tr><tr><td><p>Unidade: 25915 - Fundo de Amparo ao Trabalhador - FAT</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Programática</p></td><td><p>Programas e Ações (Unidade 25915 - FAT)</p></td><td><p>Funcional</p></td><td><p>Proposta de Resolução Exercício de 2021</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p><em>0032</em></p></td><td><p>Programa de Gestão e Manutenção do Poder Executivo</p></td><td><p></p></td><td><p>166.802.037</p></td></tr><tr><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>0032 2000</p></td><td><p>Administração da Unidade</p></td><td><p>11 122</p></td><td><p>16.802.037</p></td></tr><tr><td><p>0032 4815</p></td><td><p>Funcionamento das Unidades Descentralizadas</p></td><td><p>11 122</p></td><td><p>150.000.000</p></td></tr><tr><td><p>0902</p></td><td><p>Operações Especiais: Financiamentos com Retorno</p></td><td><p></p></td><td><p>18.923.665.053</p></td></tr><tr><td><p></p></td><td><p>Operações Especiais</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>0902 0158</p></td><td><p>Financiamento de Programas de Desenvolvimento Econômico a Cargo do BNDES</p></td><td><p>11 334</p></td><td><p>18.923.665.053</p></td></tr><tr><td><p>2210</p></td><td><p>Empregabilidade</p></td><td><p></p></td><td><p>1.619.800.000</p></td></tr><tr><td><p></p></td><td><p>Operações Especiais</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2210 20JT</p></td><td><p>Gestão do Sistema Nacional de Emprego - SINE</p></td><td><p>11 333</p></td><td><p>150.000.000</p></td></tr><tr><td><p>2210.20Z1</p></td><td><p>Qualificação Social e Profissional de Trabalhadores</p></td><td><p>11 333</p></td><td><p>1.461.800.000</p></td></tr><tr><td><p>2210 2B12</p></td><td><p>Fomento à Inclusão Produtiva</p></td><td><p>11 334</p></td><td><p>8.000.000</p></td></tr><tr><td><p>2213</p></td><td><p>Modernização Trabalhista e Trabalho Digno</p></td><td><p></p></td><td><p>283.000.000</p></td></tr><tr><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td></tr></table>
+| PROPOSTA ORÇAMENTÁRIA DO FAT PARA 2021 |  |  |  |
+| --- | --- | --- | --- |
+| Quadro de Distribuição das Despesas |  |  |  |
+| Órgão: 25000 - Ministério da Economia |  |  |  |
+| Unidade: 25915 - Fundo de Amparo ao Trabalhador - FAT |  |  |  |
+|  |  |  | R$ 1,00 |
+| Programática | Programas e Ações (Unidade 25915 - FAT) | Funcional | Proposta de Resolução Exercício de 2021 |
+| *0032* | Programa de Gestão e Manutenção do Poder Executivo |  | 166.802.037 |
+|  | Atividades |  |  |
+| 0032 2000 | Administração da Unidade | 11 122 | 16.802.037 |
+| 0032 4815 | Funcionamento das Unidades Descentralizadas | 11 122 | 150.000.000 |
+| 0902 | Operações Especiais: Financiamentos com Retorno |  | 18.923.665.053 |
+|  | Operações Especiais |  |  |
+| 0902 0158 | Financiamento de Programas de Desenvolvimento Econômico a Cargo do BNDES | 11 334 | 18.923.665.053 |
+| 2210 | Empregabilidade |  | 1.619.800.000 |
+|  | Operações Especiais |  |  |
+| 2210 20JT | Gestão do Sistema Nacional de Emprego - SINE | 11 333 | 150.000.000 |
+| 2210.20Z1 | Qualificação Social e Profissional de Trabalhadores | 11 333 | 1.461.800.000 |
+| 2210 2B12 | Fomento à Inclusão Produtiva | 11 334 | 8.000.000 |
+| 2213 | Modernização Trabalhista e Trabalho Digno |  | 283.000.000 |
+|  | Atividades |  |  |
 
-<table><tr><td><p>2213.2C43</p></td><td><p>Gestão Participativa do Fundo de Amparo ao Trabalhador - FAT</p></td><td><p>11 334</p></td><td><p>2.800.000</p></td></tr><tr><td><p>2213.20YY</p></td><td><p>Estudos, Pesquisas e Geração de Informações sobre Trabalho, Emprego e Renda</p></td><td><p>11 571</p></td><td><p>4.200.000</p></td></tr><tr><td><p>2213.20Z3</p></td><td><p>Apoio Operacional ao Pagamento do Seguro-Desemprego e do Abono Salarial</p></td><td><p>11 123</p></td><td><p>3.100.000</p></td></tr><tr><td><p>2213 2553</p></td><td><p>Identificação da População por meio da Carteira de Trabalho e Previdência Social - CTPS</p></td><td><p>11 332</p></td><td><p>19.100.000</p></td></tr><tr><td><p>2213 4245</p></td><td><p>Classificação Brasileira de Ocupações - CBO</p></td><td><p>11 125</p></td><td><p>3.800.000</p></td></tr><tr><td><p>2213 4741</p></td><td><p>Cadastros Públicos e Sistemas de Integração das Ações de Trabalho e Emprego</p></td><td><p>11 126</p></td><td><p>250.000.000</p></td></tr><tr><td><p>5027</p></td><td><p>Inclusão Produtiva de Pessoas em Situação de Vulnerabilidade Social</p></td><td><p></p></td><td><p>59.903.881.552</p></td></tr><tr><td><p></p></td><td><p>Operações Especiais</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5027 0581</p></td><td><p>Abono Salarial</p></td><td><p>11 331</p></td><td><p>19.135.721.102</p></td></tr><tr><td><p>5027 00H4</p></td><td><p>Pagamento do Seguro-Desemprego</p></td><td><p>11 331</p></td><td><p>40.768.160.450</p></td></tr><tr><td><p>Total</p></td><td><p></p></td><td><p>80.897.148.642</p></td></tr></table>
+| 2213.2C43 | Gestão Participativa do Fundo de Amparo ao Trabalhador - FAT | 11 334 | 2.800.000 |
+| --- | --- | --- | --- |
+| 2213.20YY | Estudos, Pesquisas e Geração de Informações sobre Trabalho, Emprego e Renda | 11 571 | 4.200.000 |
+| 2213.20Z3 | Apoio Operacional ao Pagamento do Seguro-Desemprego e do Abono Salarial | 11 123 | 3.100.000 |
+| 2213 2553 | Identificação da População por meio da Carteira de Trabalho e Previdência Social - CTPS | 11 332 | 19.100.000 |
+| 2213 4245 | Classificação Brasileira de Ocupações - CBO | 11 125 | 3.800.000 |
+| 2213 4741 | Cadastros Públicos e Sistemas de Integração das Ações de Trabalho e Emprego | 11 126 | 250.000.000 |
+| 5027 | Inclusão Produtiva de Pessoas em Situação de Vulnerabilidade Social |  | 59.903.881.552 |
+|  | Operações Especiais |  |  |
+| 5027 0581 | Abono Salarial | 11 331 | 19.135.721.102 |
+| 5027 00H4 | Pagamento do Seguro-Desemprego | 11 331 | 40.768.160.450 |
+| Total |  | 80.897.148.642 |  |

@@ -29,8 +29,27 @@ BRUNO MORETTI
 
 ANEXO IREDUÇÃO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO(Anexo I do Decreto nº 12.846, de 12 de fevereiro de 2026)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="2"><p>Limites de movimentação e empenho estabelecidos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>(B) Até novembro</p></td>      <td rowspan="1" colspan="1"><p>(C) Até dezembro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RP 2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>26.660.837</p></td>      <td rowspan="1" colspan="1"><p>30.361.874</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Integração e do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>26.660.837</p></td>      <td rowspan="1" colspan="1"><p>30.361.874</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>RP 3</p></td>      <td rowspan="1" colspan="1"><p>41.889.009</p></td>      <td rowspan="1" colspan="1"><p>45.838.126</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56000</p></td>      <td rowspan="1" colspan="1"><p>Ministério das Cidades</p></td>      <td rowspan="1" colspan="1"><p>4.378.595</p></td>      <td rowspan="1" colspan="1"><p>5.838.126</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68000</p></td>      <td rowspan="1" colspan="1"><p>Ministério de Portos e Aeroportos</p></td>      <td rowspan="1" colspan="1"><p>37.510.414</p></td>      <td rowspan="1" colspan="1"><p>40.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL REDUZIDO</p></td>      <td rowspan="1" colspan="1"><p>68.549.846</p></td>      <td rowspan="1" colspan="1"><p>76.200.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Órgãos/Unidades Orçamentárias</td><td colspan="2">Limites de movimentação e empenho estabelecidos</td></tr>
+<tr><td colspan="2"></td><td>(B) Até novembro</td><td>(C) Até dezembro</td></tr>
+<tr><td>RP 2</td><td></td><td>26.660.837</td><td>30.361.874</td></tr>
+<tr><td>53000</td><td>Ministério da Integração e do Desenvolvimento Regional</td><td>26.660.837</td><td>30.361.874</td></tr>
+<tr><td colspan="2">RP 3</td><td>41.889.009</td><td>45.838.126</td></tr>
+<tr><td>56000</td><td>Ministério das Cidades</td><td>4.378.595</td><td>5.838.126</td></tr>
+<tr><td>68000</td><td>Ministério de Portos e Aeroportos</td><td>37.510.414</td><td>40.000.000</td></tr>
+<tr><td colspan="2">TOTAL REDUZIDO</td><td>68.549.846</td><td>76.200.000</td></tr>
+</table>
 
 ANEXO IIAMPLIAÇÃO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO(Anexo I do Decreto nº 12.846, de 12 de fevereiro de 2026)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="2"><p>Limites de movimentação e empenho estabelecidos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>(B) Até novembro</p></td>      <td rowspan="1" colspan="1"><p>(C) Até dezembro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RP 2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>28.334.137</p></td>      <td rowspan="1" colspan="1"><p>36.200.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51000</p></td>      <td rowspan="1" colspan="1"><p>Ministério do Esporte</p></td>      <td rowspan="1" colspan="1"><p>28.334.137</p></td>      <td rowspan="1" colspan="1"><p>36.200.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>RP 3</p></td>      <td rowspan="1" colspan="1"><p>40.215.709</p></td>      <td rowspan="1" colspan="1"><p>40.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000</p></td>      <td rowspan="1" colspan="1"><p>Ministério dos Transportes</p></td>      <td rowspan="1" colspan="1"><p>40.215.709</p></td>      <td rowspan="1" colspan="1"><p>40.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL AMPLIADO</p></td>      <td rowspan="1" colspan="1"><p>68.549.846</p></td>      <td rowspan="1" colspan="1"><p>76.200.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Órgãos/Unidades Orçamentárias</td><td colspan="2">Limites de movimentação e empenho estabelecidos</td></tr>
+<tr><td colspan="2"></td><td>(B) Até novembro</td><td>(C) Até dezembro</td></tr>
+<tr><td>RP 2</td><td></td><td>28.334.137</td><td>36.200.000</td></tr>
+<tr><td>51000</td><td>Ministério do Esporte</td><td>28.334.137</td><td>36.200.000</td></tr>
+<tr><td colspan="2">RP 3</td><td>40.215.709</td><td>40.000.000</td></tr>
+<tr><td>39000</td><td>Ministério dos Transportes</td><td>40.215.709</td><td>40.000.000</td></tr>
+<tr><td colspan="2">TOTAL AMPLIADO</td><td>68.549.846</td><td>76.200.000</td></tr>
+</table>

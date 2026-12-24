@@ -37,4 +37,7 @@ NÍSIA TRINDADE LIMA
 
 ANEXO'VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão Municipal</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Concórdia</p></td>      <td rowspan="1" colspan="1"><p>420430</p></td>      <td rowspan="1" colspan="1"><p>R$ 138.569,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Descalvado</p></td>      <td rowspan="1" colspan="1"><p>351370</p></td>      <td rowspan="1" colspan="1"><p>R$ 131.238,00</p></td>     </tr>    </tbody>   </table>
+| UF | Gestão Municipal | IBGE | Total |
+| --- | --- | --- | --- |
+| SC | Concórdia | 420430 | R$ 138.569,00 |
+| SP | Descalvado | 351370 | R$ 131.238,00 |

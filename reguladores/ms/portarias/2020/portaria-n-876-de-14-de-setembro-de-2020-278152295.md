@@ -41,7 +41,15 @@ PELE: 24.24
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 13 20 MG 07</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Mater Dei S.A Unidade Contorno</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 16.676.520/0005-82</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 7684878</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Avenida do Contorno, n° 9090, Bairro: Barro Preto, Belo Horizonte/MG, CEP: 30.110-064.</p></td></tr></table>
+Nº do SNT: 2 13 20 MG 07
+
+I - denominação: Hospital Mater Dei S.A Unidade Contorno
+
+II - CNPJ: 16.676.520/0005-82
+
+III - CNES: 7684878
+
+IV - endereço: Avenida do Contorno, n° 9090, Bairro: Barro Preto, Belo Horizonte/MG, CEP: 30.110-064.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de pele à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,13 @@ PELE: 24.24
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 13 20 MG 13</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Andre Villani Correa Mafra, cirurgião plástico, CRM 39920 - MG;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Felipe Dias Sampaio, cirurgião plástico, CRM 40624 - MG;</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - membro: Philipe Eduardo Carvalho Maia, ortopedista e traumatologista, CRM 45800 - MG.</p></td></tr></table>
+Nº do SNT: 1 13 20 MG 13
+
+I - responsável técnico: Andre Villani Correa Mafra, cirurgião plástico, CRM 39920 - MG;
+
+II - membro: Felipe Dias Sampaio, cirurgião plástico, CRM 40624 - MG;
+
+III - membro: Philipe Eduardo Carvalho Maia, ortopedista e traumatologista, CRM 45800 - MG.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

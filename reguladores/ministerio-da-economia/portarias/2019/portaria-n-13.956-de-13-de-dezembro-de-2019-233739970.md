@@ -23,7 +23,11 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Flach Indústria de Carregadores e Equipamentos Elétricos Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 16.695.624/0001-00, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Conversor estático CC/CC com acumulador elétrico de lítio incorporado.</p></td><td><p>APF 12000; APF 24000.</p></td></tr><tr><td><p>Eletrificador de cerca microprocessado.</p></td><td><p>Eletrificador Rural.</p></td></tr><tr><td><p>Conversor estático de corrente contínua para corrente alternada baseado em técnica digital.</p></td><td><p>IF160, IF300, IF400, IF600, IF1000, IF1600, IF2000, IF2400, IF3000, IF4000, IF5000, IF6000, IF8000, IF10000.</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Conversor estático CC/CC com acumulador elétrico de lítio incorporado. | APF 12000; APF 24000. |
+| Eletrificador de cerca microprocessado. | Eletrificador Rural. |
+| Conversor estático de corrente contínua para corrente alternada baseado em técnica digital. | IF160, IF300, IF400, IF600, IF1000, IF1600, IF2000, IF2400, IF3000, IF4000, IF5000, IF6000, IF8000, IF10000. |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

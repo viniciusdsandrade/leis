@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4372/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4372/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4372"
-sha256_texto: "21471d903fbba02edc40545494f26cffb8f4250b4edbf40170ecfcdc462cf3b6"
+sha256_texto: "6425e77ebe3dbdf7bdb0004811208d692441da20c28e236acea1f732081b1f0f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 31, de 30 de junho de 2005
@@ -31,4 +31,66 @@ ANEXO ÚNICO
 
 Nome do veículo: Ducato Combinato Versão: Combinato Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: FIAT Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Ducato Minibus Versão: Minibus Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: FIAT Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2006 Nome do veículo: Ducato Combinato Versão: Combinato Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: FIAT Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2006 Nome do veículo: Iveco City Class 60.13 MO1 Versão: 60.13 MO1 Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: IVECO Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: Ducato    Combinato </p>    </td>    </tr>   <tr>    <td>     <p>Versão:    Combinato </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 10 (dez) pessoas sentadas, incluindo o condutor </p>    </td>    </tr>    <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.800cm³ </p>     </td>    </tr>   <tr>    <td>    <p>Marca:    FIAT </p>    </td>    </tr>   <tr>     <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>    </td>     </tr>   <tr>    <td>    <p>Nome do veículo: Ducato    Minibus </p>    </td>    </tr>   <tr>    <td>     <p>Versão:    Minibus </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor </p>    </td>    </tr>    <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.800cm³ </p>     </td>    </tr>   <tr>    <td>    <p>Marca:    FIAT </p>    </td>    </tr>   <tr>     <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2006 </p>    </td>     </tr>   <tr>    <td>    <p>Nome do    veículo: Ducato Combinato </p>    </td>    </tr>   <tr>    <td>     <p>Versão:    Combinato </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 10 (dez) pessoas sentadas, incluindo o condutor </p>    </td>    </tr>    <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.800cm³ </p>     </td>    </tr>   <tr>    <td>    <p>Marca:    FIAT </p>    </td>    </tr>   <tr>     <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2006 </p>    </td>     </tr>   <tr>    <td>    <p>Nome do veículo: Iveco    City Class 60.13 MO1 </p>    </td>    </tr>   <tr>    <td>     <p>Versão:    60.13 MO1 </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 20 (vinte) pessoas sentadas, incluindo o condutor </p>    </td>    </tr>    <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.800cm³ </p>     </td>    </tr>   <tr>    <td>    <p>Marca:    IVECO </p>    </td>    </tr>   <tr>     <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>    </td>     </tr>  </tbody></table>
+Nome do veículo: Ducato Combinato
+
+Versão: Combinato
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: FIAT
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Ducato Minibus
+
+Versão: Minibus
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: FIAT
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2006
+
+Nome do veículo: Ducato Combinato
+
+Versão: Combinato
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: FIAT
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2006
+
+Nome do veículo: Iveco City Class 60.13 MO1
+
+Versão: 60.13 MO1
+
+Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: IVECO
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005

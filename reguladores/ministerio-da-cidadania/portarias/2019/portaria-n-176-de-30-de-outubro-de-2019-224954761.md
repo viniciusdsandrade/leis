@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art.1º** - Certificar que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo 01420.101383/2019-72:
 
-<table><tr></tr><tr><td><p>COMUNIDADE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTADO</p></td></tr><tr><td><p>ALTA FLORESTA DO POVOADO CAIÇARA</p></td><td><p>FORTUNA</p></td><td><p>MA</p></td></tr></table>
+| COMUNIDADE | MUNICÍPIO | ESTADO |
+| --- | --- | --- |
+| ALTA FLORESTA DO POVOADO CAIÇARA | FORTUNA | MA |
 
 **Art.2º** Autorizar o registro da presente certificação no Livro de Cadastro Geral nº 019, sob o nº 2.774, às fls. 196.
 

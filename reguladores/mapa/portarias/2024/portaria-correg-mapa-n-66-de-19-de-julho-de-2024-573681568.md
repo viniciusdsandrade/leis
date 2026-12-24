@@ -399,8 +399,98 @@ CYRO RODRIGUES DE OLIVEIRA DORNELAS
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MATRIZ DE RESPONSABILIZAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FATO APURADO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AGENTE PÚBLICO INVESTIGADO OU ENTE PRIVADO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EVIDÊNCIAS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO DA CONDUTA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENQUADRAMENTO PRELIMINAR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELEMENTOS FALTANTES:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AÇÕES RECOMENDADAS:</p></td>     </tr>    </tbody>   </table>
+MATRIZ DE RESPONSABILIZAÇÃO
+
+FATO APURADO:
+
+AGENTE PÚBLICO INVESTIGADO OU ENTE PRIVADO:
+
+EVIDÊNCIAS:
+
+VINCULAÇÃO DA CONDUTA:
+
+ENQUADRAMENTO PRELIMINAR:
+
+ELEMENTOS FALTANTES:
+
+AÇÕES RECOMENDADAS:
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RELATÓRIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Indicadores Gerais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Análise por Unidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1. Coordenação de Dados - CODAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.2. Coordenação de Informação - COINFO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3. Chefia de Gabinete - CGIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4. Coordenação de Responsabilização - CORESP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.5. Coordenação de Pareceres Correcionais - COPC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Distribuição Geral dos Processos, contendo o relatório quantitativo e comparativo mensal de fases e respectiva atribuição, no mínimo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a. Juízo de admissibilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triagem inicial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise de TAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Informação preliminar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apto para planejamento de investigação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diligências</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apto para planejamento de admissibilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parecer de admissibilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento de admissibilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fila de instauração/recondução</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b. Fase acusatória</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instalação, Notificação Prévia e Defesa Prévia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Oitivas/Interrogatório</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indiciamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de Relatório Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise de Julgamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Planejamento de Análise de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise de Relatório Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise jurídica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Remetido para julgamento da autoridade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento de agentes em publicação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconsideração/Recurso Hierárquico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo em revisão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sobrestado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c. Encerrados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avocado pela CGU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Providências acessórias pós-julgamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Encerrado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anulado administrativamente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anulado judicialmente</p></td>     </tr>    </tbody>   </table>
+RELATÓRIO DE ATIVIDADES
+
+1. Indicadores Gerais
+
+2. Análise por Unidade
+
+2.1. Coordenação de Dados - CODAD
+
+2.2. Coordenação de Informação - COINFO
+
+2.3. Chefia de Gabinete - CGIN
+
+2.4. Coordenação de Responsabilização - CORESP
+
+2.5. Coordenação de Pareceres Correcionais - COPC
+
+3. Distribuição Geral dos Processos, contendo o relatório quantitativo e comparativo mensal de fases e respectiva atribuição, no mínimo:
+
+a. Juízo de admissibilidade
+
+Triagem inicial
+
+Análise de TAC
+
+Informação preliminar
+
+Apto para planejamento de investigação
+
+Diligências
+
+Apto para planejamento de admissibilidade
+
+Parecer de admissibilidade
+
+Julgamento de admissibilidade
+
+Fila de instauração/recondução
+
+b. Fase acusatória
+
+Instalação, Notificação Prévia e Defesa Prévia
+
+Oitivas/Interrogatório
+
+Indiciamento
+
+Elaboração de Relatório Final
+
+Análise de Julgamento
+
+Planejamento de Análise de
+
+Análise de Relatório Final
+
+Análise jurídica
+
+Remetido para julgamento da autoridade
+
+Julgamento de agentes em publicação
+
+Reconsideração/Recurso Hierárquico
+
+Processo em revisão
+
+Sobrestado
+
+c. Encerrados
+
+Avocado pela CGU
+
+Providências acessórias pós-julgamento
+
+Encerrado
+
+Anulado administrativamente
+
+Anulado judicialmente

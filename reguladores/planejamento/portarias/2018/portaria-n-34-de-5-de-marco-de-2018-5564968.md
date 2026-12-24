@@ -37,7 +37,9 @@ SECRETARIA DO PATRIMÔNIO DA UNIÃO - SPU
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Unidade</p></td><td><p>Valor</p></td></tr><tr><td><p>Secretaria do Patrimônio da União - SPU</p></td><td><p>1.000.000</p></td></tr></table>
+| Unidade | Valor |
+| --- | --- |
+| Secretaria do Patrimônio da União - SPU | 1.000.000 |
 
 Inclui as despesas relativas à subfunção 125, exceto créditos extraordinários e recursos de doações e de convênios.
 
@@ -47,7 +49,25 @@ LIMITES PARA EMPENHO DE DESPESAS COM DIÁRIAS E PASSAGENS EM 2018
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Unidade</p></td><td><p>Valor</p></td></tr><tr><td><p>ADM. DIRETA</p></td><td><p>3.733.091</p></td></tr><tr><td><p>Gabinete do Ministro</p></td><td><p>290.081</p></td></tr><tr><td><p>Secretaria Executiva (Gab/SE, SAA e SPO)</p></td><td><p>305.000</p></td></tr><tr><td><p>Secretaria de Coordenação e Governança das Empresas Estatais - SEST</p></td><td><p>229.926</p></td></tr><tr><td><p>Secretaria de Assuntos Internacionais - SEAIN</p></td><td><p>461.264</p></td></tr><tr><td><p>Secretaria de Gestão - SEGES</p></td><td><p>296.440</p></td></tr><tr><td><p>Secretaria de Tecnologia da Informação e Comunicação - SETIC</p></td><td><p>215.738</p></td></tr><tr><td><p>Secretaria de Orçamento Federal - SOF</p></td><td><p>54.577</p></td></tr><tr><td><p>Secretaria de Planejamento e Assuntos Econômicos - SEPLAN</p></td><td><p>388.645</p></td></tr><tr><td><p>Secretaria do Patrimônio da União - SPU (inclusive SPU Estaduais)</p></td><td><p>1.084.248</p></td></tr><tr><td><p>Secretaria de Gestão de Pessoas - SGP</p></td><td><p>181.872</p></td></tr><tr><td><p>Secretaria de Desenvolvimento e Infraestrutura - SDI</p></td><td><p>225.300</p></td></tr><tr><td><p>ADM. INDIRETA</p></td><td><p>19.692.000</p></td></tr><tr><td><p>Fundação Escola Nacional de Administração Pública - ENAP</p></td><td><p>850.000</p></td></tr><tr><td><p>Fundação Instituto Brasileiro de Geografia e Estatística - IBGE (inclusive IBGE Estaduais)</p></td><td><p>17.433.000</p></td></tr><tr><td><p>Fundação Instituto de Pesquisa Econômica Aplicada - IPEA</p></td><td><p>1.409.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>23.425.091</p></td></tr></table>
+| Unidade | Valor |
+| --- | --- |
+| ADM. DIRETA | 3.733.091 |
+| Gabinete do Ministro | 290.081 |
+| Secretaria Executiva (Gab/SE, SAA e SPO) | 305.000 |
+| Secretaria de Coordenação e Governança das Empresas Estatais - SEST | 229.926 |
+| Secretaria de Assuntos Internacionais - SEAIN | 461.264 |
+| Secretaria de Gestão - SEGES | 296.440 |
+| Secretaria de Tecnologia da Informação e Comunicação - SETIC | 215.738 |
+| Secretaria de Orçamento Federal - SOF | 54.577 |
+| Secretaria de Planejamento e Assuntos Econômicos - SEPLAN | 388.645 |
+| Secretaria do Patrimônio da União - SPU (inclusive SPU Estaduais) | 1.084.248 |
+| Secretaria de Gestão de Pessoas - SGP | 181.872 |
+| Secretaria de Desenvolvimento e Infraestrutura - SDI | 225.300 |
+| ADM. INDIRETA | 19.692.000 |
+| Fundação Escola Nacional de Administração Pública - ENAP | 850.000 |
+| Fundação Instituto Brasileiro de Geografia e Estatística - IBGE (inclusive IBGE Estaduais) | 17.433.000 |
+| Fundação Instituto de Pesquisa Econômica Aplicada - IPEA | 1.409.000 |
+| TOTAL GERAL | 23.425.091 |
 
 Inclui as demais despesas, exceto a subfunção 125, créditos extraordinários e recursos de doações e de convênios.
 
@@ -55,4 +75,8 @@ Inclui as demais despesas, exceto a subfunção 125, créditos extraordinários 
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Unidade Estadual</p></td><td><p>Valor</p></td></tr><tr><td><p>Superintendência de Administração do MP/Amapá</p></td><td><p>360.000</p></td></tr><tr><td><p>Superintendência de Administração do MP/Roraima</p></td><td><p>290.000</p></td></tr><tr><td><p>TOTAL</p></td><td><p>650.000</p></td></tr></table>
+| Unidade Estadual | Valor |
+| --- | --- |
+| Superintendência de Administração do MP/Amapá | 360.000 |
+| Superintendência de Administração do MP/Roraima | 290.000 |
+| TOTAL | 650.000 |

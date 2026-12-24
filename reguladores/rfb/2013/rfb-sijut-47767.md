@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47767/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47767/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47767"
-sha256_texto: "89f6fc38c5c3fe659219917ef2b0ab431d750140dc89a96ec3418fcbf63ab5bd"
+sha256_texto: "ae4c76ee709561f2019a10714caec142a060ea5dcdcab0d2d419ca3d5990d228"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 14, de 11 de novembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 **Art. 1º** Cancelar a inscrição no Registro de Ajudantes de Despachante Aduaneiro, em razão da solicitação do interessado:
 
-<table>   <tr>    <td>    <p>Nº </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>9A.07.219 </p>    </td>    <td>    <p>ROBERTO ROSA MACHADO </p>    </td>    <td>    <p>043.527.139-37 </p>    </td>   </tr>  </table>
+| Nº | NOME | CPF |
+| --- | --- | --- |
+| 9A.07.219 | ROBERTO ROSA MACHADO | 043.527.139-37 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

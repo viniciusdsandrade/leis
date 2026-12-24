@@ -25,6 +25,9 @@ Habilitação para exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 233 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>MHI AUTOMAÇÃO EIRELI ME</p> </td> <td> <p>23.440.557/0001-49</p> </td> <td> <p>SCLRN 708 BLOCO E LOJA 03</p> <p>ASA NORTE - BRASILIA DF-</p> <p>CEP: 70740555</p> </td> </tr><tr><td> <p>C. M. FERREIRA SISTEMAS - ME</p> </td> <td> <p>12.480.589/0001-51</p> </td> <td> <p>RUA AMERICANO DO BRASIL, Nº 139 - QD. 71 - LT. 13 - SALA 02 CENTRO</p> <p>CIDADE: PALMEIRAS DE GOIAS - GO</p> <p>CEP: 76.190-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| MHI AUTOMAÇÃO EIRELI ME | 23.440.557/0001-49 | SCLRN 708 BLOCO E LOJA 03<br>ASA NORTE - BRASILIA DF-<br>CEP: 70740555 |
+| C. M. FERREIRA SISTEMAS - ME | 12.480.589/0001-51 | RUA AMERICANO DO BRASIL, Nº 139 - QD. 71 - LT. 13 - SALA 02 CENTRO<br>CIDADE: PALMEIRAS DE GOIAS - GO<br>CEP: 76.190-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

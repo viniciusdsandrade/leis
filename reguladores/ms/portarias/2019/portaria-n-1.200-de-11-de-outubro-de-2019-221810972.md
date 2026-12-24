@@ -37,7 +37,43 @@ FÍGADO: 24.09
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 09 RS 03</p></td></tr><tr><td><p>II - responsável técnico: Guido Pio Gracco Cantissini, cirurgião geral, CRM 3153;</p></td></tr><tr><td><p>III - membro: Ajacio Bandeira de Mello Brandão, gastroenterologista e hepatologista, CRM 3450;</p></td></tr><tr><td><p>IV - membro: Alfeu de Medeiros Fleck Junior, gastroenterologista, CRM 22460;</p></td></tr><tr><td><p>V - membro: André Prato Schmidt, anestesiologista, CRM 30265;</p></td></tr><tr><td><p>VI - membro: André Schwertner, anestesiologista, CRM 36939;</p></td></tr><tr><td><p>VII - membro: Ane Micheli Costabeber, gastroenterologista, CRM 31777;</p></td></tr><tr><td><p>VIII - membro: Cláudio Augusto Marroni, gastroenterologista e hepatologista, CRM 3478;</p></td></tr><tr><td><p>IX - membro: Eduardo Soares Schlindwein, cirurgião geral, CRM 18036;</p></td></tr><tr><td><p>X - membro: Guillermo Kiss, cirurgião geral, CRM 23546;</p></td></tr><tr><td><p>XI - membro: Ian Leipnitz, cirurgião geral, CRM 21389;</p></td></tr><tr><td><p>XII - membro: Jaqueline Betina Broenstrup Correa, anestesiologista, CRM 23068;</p></td></tr><tr><td><p>XIII - membro: Juliano Martini, cirurgião geral e do aparelho digestivo, CRM 31025;</p></td></tr><tr><td><p>XIV - membro: Luiz Fernando Ribeiro de Menezes, anestesiologista, CRM 18833;</p></td></tr><tr><td><p>XV - membro: Marcos Mucenic, gastroenterologista e hepatologista, CRM 20968;</p></td></tr><tr><td><p>XVI - membro: Maria Lucia Zanotelli, cirurgiã geral, CRM 13752;</p></td></tr><tr><td><p>XVII - membro: Mario Henrique Mendes de Mattos Meine, cirurgião geral, CRM 22253;</p></td></tr><tr><td><p>XVIII - membro: Pedro Henrique Iaione Beltrame, anestesiologista, CRM 34398;</p></td></tr><tr><td><p>XIX - membro: Victor Hugo Bazan da Rocha, anestesiologista, CRM 17005.</p></td></tr></table>
+I - Nº do SNT: 1 02 09 RS 03
+
+II - responsável técnico: Guido Pio Gracco Cantissini, cirurgião geral, CRM 3153;
+
+III - membro: Ajacio Bandeira de Mello Brandão, gastroenterologista e hepatologista, CRM 3450;
+
+IV - membro: Alfeu de Medeiros Fleck Junior, gastroenterologista, CRM 22460;
+
+V - membro: André Prato Schmidt, anestesiologista, CRM 30265;
+
+VI - membro: André Schwertner, anestesiologista, CRM 36939;
+
+VII - membro: Ane Micheli Costabeber, gastroenterologista, CRM 31777;
+
+VIII - membro: Cláudio Augusto Marroni, gastroenterologista e hepatologista, CRM 3478;
+
+IX - membro: Eduardo Soares Schlindwein, cirurgião geral, CRM 18036;
+
+X - membro: Guillermo Kiss, cirurgião geral, CRM 23546;
+
+XI - membro: Ian Leipnitz, cirurgião geral, CRM 21389;
+
+XII - membro: Jaqueline Betina Broenstrup Correa, anestesiologista, CRM 23068;
+
+XIII - membro: Juliano Martini, cirurgião geral e do aparelho digestivo, CRM 31025;
+
+XIV - membro: Luiz Fernando Ribeiro de Menezes, anestesiologista, CRM 18833;
+
+XV - membro: Marcos Mucenic, gastroenterologista e hepatologista, CRM 20968;
+
+XVI - membro: Maria Lucia Zanotelli, cirurgiã geral, CRM 13752;
+
+XVII - membro: Mario Henrique Mendes de Mattos Meine, cirurgião geral, CRM 22253;
+
+XVIII - membro: Pedro Henrique Iaione Beltrame, anestesiologista, CRM 34398;
+
+XIX - membro: Victor Hugo Bazan da Rocha, anestesiologista, CRM 17005.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terá validade de seis meses a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

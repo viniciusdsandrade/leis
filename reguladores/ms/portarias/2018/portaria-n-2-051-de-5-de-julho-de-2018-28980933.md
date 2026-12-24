@@ -35,7 +35,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir descrito, para realização do Componente Atenção Especializada no Processo Transexualizador - modalidade ambulatorial (Código 30.02):
 
-<table><tr></tr><tr><td><p>Nome fantasia/ Razão Social/Município</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Universitário Professor Edgard Santos</p></td><td><p>0003816</p></td><td><p>05.816.630/0001-52</p></td></tr></table>
+| Nome fantasia/ Razão Social/Município | CNES | CNPJ |
+| --- | --- | --- |
+| Hospital Universitário Professor Edgard Santos | 0003816 | 05.816.630/0001-52 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência mensal dos recursos financeiros ao Fundo Estadual de Saúde da Bahia, em conformidade com a produção de serviços aprovada e registrada pelo gestor na Base de Dados Nacional dos Sistemas de Informações do SUS, mediante processo autorizativo encaminhado pela Secretaria de Atenção à Saúde.
 

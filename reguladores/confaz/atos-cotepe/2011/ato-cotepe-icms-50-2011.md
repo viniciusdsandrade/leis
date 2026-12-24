@@ -25,7 +25,15 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária – CONF
 
 **Art. 1º** Aprovar o credenciamento dos convertedores abaixo identificados para fabricação de bobinas de papel térmico para uso em equipamento Emissor de Cupom Fiscal (ECF), tendo em vista a apresentação dos documentos exigidos no Art. 10 do Ato COTEPE 04/10 .
 
-<table><tr><td>      <p>       CONVERTEDOR      </p>     </td>     <td>      <p>              </p>      <p>       CNPJ      </p>      <p>              </p>     </td>    </tr><tr><td>      <p>       ARTPEL ARTEFATOS DE PAPEL LTDA      </p>     </td>     <td>      <p>       10.860.555/0001-67      </p>     </td>    </tr><tr><td>      <p>       AUTOMAÇÃO COMÉRCIO E INDÚSTRIA DE IMPRESSOS LTDA      </p>     </td>     <td>      <p>       03.085.403/0001-79      </p>     </td>    </tr><tr><td>      <p>       CENTAURO GRÁFICA E EDITORA LTDA      </p>     </td>     <td>      <p>       02.111.102/0001-00      </p>     </td>    </tr><tr><td>      <p>       NOBREPAP INDÚSTRIA E COMÉRCIO DE PAPÉIS LTDA      </p>     </td>     <td>      <p>       04.858.891/0001-72      </p>     </td>    </tr><tr><td>      <p>       PAPEL BRASIL EMBALAGENS LTDA      </p>     </td>     <td>      <p>       97.402.176/0001-01      </p>     </td>    </tr><tr><td>      <p>       R L PAVANI - ME      </p>     </td>     <td>      <p>       11.242.629/0001-64      </p>     </td>    </tr><tr><td>      <p>       REAL BOBINAS LTDA – ME      </p>     </td>     <td>      <p>       01.149.562/0001-64      </p>     </td>    </tr></table>
+| CONVERTEDOR | CNPJ |
+| --- | --- |
+| ARTPEL ARTEFATOS DE PAPEL LTDA | 10.860.555/0001-67 |
+| AUTOMAÇÃO COMÉRCIO E INDÚSTRIA DE IMPRESSOS LTDA | 03.085.403/0001-79 |
+| CENTAURO GRÁFICA E EDITORA LTDA | 02.111.102/0001-00 |
+| NOBREPAP INDÚSTRIA E COMÉRCIO DE PAPÉIS LTDA | 04.858.891/0001-72 |
+| PAPEL BRASIL EMBALAGENS LTDA | 97.402.176/0001-01 |
+| R L PAVANI - ME | 11.242.629/0001-64 |
+| REAL BOBINAS LTDA – ME | 01.149.562/0001-64 |
 
 **Art. 2º** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

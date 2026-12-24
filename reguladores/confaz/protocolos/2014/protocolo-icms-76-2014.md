@@ -154,4 +154,13 @@ Redação original, efeito até 27.09.16.
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Descrição</p> </td> <td> <p>Código</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>Soros e vacinas, exceto para uso veterinário</p> </td> <td> <p>3002</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>Medicamentos</p> </td> <td> <p>3003</p> <p>3004</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários</p> </td> <td> <p>3005</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>Seringas</p> </td> <td> <p>9018.31</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>Agulhas para seringas</p> </td> <td> <p>9018.32.1</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>Provitaminas e vitaminas</p> </td> <td> <p>2936</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>Contraceptivos (dispositivos intra-uterinos - DIU)</p> </td> <td> <p>9018.90.99</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>Preparações químicas contraceptivas à base de hormônios ou de espermicidas</p> </td> <td> <p>3006.60</p> </td> </tr></tbody></table>
+| Item | Descrição | Código |
+| --- | --- | --- |
+| I | Soros e vacinas, exceto para uso veterinário | 3002 |
+| II | Medicamentos | 3003<br>3004 |
+| III | Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários | 3005 |
+| IV | Seringas | 9018.31 |
+| V | Agulhas para seringas | 9018.32.1 |
+| VI | Provitaminas e vitaminas | 2936 |
+| VII | Contraceptivos (dispositivos intra-uterinos - DIU) | 9018.90.99 |
+| VIII | Preparações químicas contraceptivas à base de hormônios ou de espermicidas | 3006.60 |

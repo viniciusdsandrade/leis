@@ -53,4 +53,10 @@ Diretora-Presidente Substituta
 
 ALTERAÇÃO DO ANEXO I DA INSTRUÇÃO NORMATIVA - IN Nº 88, DE 2021 - LIMITES MÁXIMOS TOLERADOS DE METAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>1.1 Arsênio total</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alimentos ou categorias de alimentos</p></td>      <td rowspan="1" colspan="1"><p><strong>LMT (mg/kg)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Notas</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arroz integral</p></td>      <td rowspan="1" colspan="1"><p>0,35</p></td>      <td rowspan="1" colspan="1"><p>LMT para arsênio inorgânico.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arroz polido</p></td>      <td rowspan="1" colspan="1"><p>0,20</p></td>      <td rowspan="1" colspan="1"><p>LMT para arsênio inorgânico.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3"><strong>1.1 Arsênio total</strong></td></tr>
+<tr><td>Alimentos ou categorias de alimentos</td><td><strong>LMT (mg/kg)</strong></td><td><strong>Notas</strong></td></tr>
+<tr><td>Arroz integral</td><td>0,35</td><td>LMT para arsênio inorgânico.</td></tr>
+<tr><td>Arroz polido</td><td>0,20</td><td>LMT para arsênio inorgânico.</td></tr>
+</table>

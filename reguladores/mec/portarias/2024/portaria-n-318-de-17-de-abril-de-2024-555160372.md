@@ -21,6 +21,16 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 02/2023, publicado no Diário Oficial da União de 29/09/2023, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Campus:Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola de Teatro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Fundamentos do Teatro</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Pedagogia do Teatro Negrorreferenciada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Adjunto A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.004241/2024-44</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 02/2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tassio Ferreira Santana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Severo Santos</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Campus:Salvador</td><td>Unidade Universitária: Escola de Teatro</td></tr>
+<tr><td colspan="2">Departamento: Fundamentos do Teatro</td><td>Área de Conhecimento: Pedagogia do Teatro Negrorreferenciada</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Adjunto A / A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Processo: 23066.004241/2024-44</td><td>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 02/2023.</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td></td><td>Tassio Ferreira Santana</td></tr>
+<tr><td>2º</td><td>1º</td><td>Rodrigo Severo Santos</td></tr>
+</table>
 
 Jeilson Barreto Andrade

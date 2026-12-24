@@ -41,7 +41,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 15 PA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital HSM - Diagnosis Centro de Diagnósticos LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 63.879.381/0001-40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3472264</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Travessa Humaita, nº 1598, Px Duque, Bairro: Marco, Belém/PA, CEP: 66.085-148.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 15 PA 01
+
+I - denominação: Hospital HSM - Diagnosis Centro de Diagnósticos LTDA
+
+II - CNPJ: 63.879.381/0001-40
+
+III - CNES: 3472264
+
+IV - endereço: Travessa Humaita, nº 1598, Px Duque, Bairro: Marco, Belém/PA, CEP: 66.085-148.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 21 PA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Joao Carlos Pina Saraiva Filho, hematologista e hemoterapeuta, CRM 12305 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ana Luisa Langanke Pedroso Meireles, hematologista e hemoterapeuta, CRM 8628 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Alessandra Quinto Bentes, hematologista e hemoterapeuta, CRM 7045 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Camila Renata Monteiro dos Reis, hematologista e hemoterapeuta, CRM 10140 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 21 PA 02
+
+I - responsável técnico: Joao Carlos Pina Saraiva Filho, hematologista e hemoterapeuta, CRM 12305 - PA;
+
+II - membro: Ana Luisa Langanke Pedroso Meireles, hematologista e hemoterapeuta, CRM 8628 - PA;
+
+III - membro: Alessandra Quinto Bentes, hematologista e hemoterapeuta, CRM 7045 - PA;
+
+IV - membro: Camila Renata Monteiro dos Reis, hematologista e hemoterapeuta, CRM 10140 - PA.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

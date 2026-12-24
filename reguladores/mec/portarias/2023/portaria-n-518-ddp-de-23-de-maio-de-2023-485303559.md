@@ -31,7 +31,11 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL LEONARDO MAGRIN</p></td>      <td rowspan="1" colspan="1"><p>8,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CAROLINA DOS SANTOS SANTINONI</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>BERNARDO BORN PASSONI</p></td>      <td rowspan="1" colspan="1"><p>7,68</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | GABRIEL LEONARDO MAGRIN | 8,86 |
+| 2º | CAROLINA DOS SANTOS SANTINONI | 8,33 |
+| 3º | BERNARDO BORN PASSONI | 7,68 |
 
 Lista de Pessoas com Deficiência:
 

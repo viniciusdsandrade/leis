@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51145/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51145/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51145"
-sha256_texto: "a88eaf2d6c252b67a3708e5b32d2d9aaa79d774dcaf5a76c1e05a639a3f39cbc"
+sha256_texto: "a2ad207400f76acd647b817483a838d0cdab25438fbfd15166a3e3b868baa30e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 85, de 26 de março de 2014
@@ -43,4 +43,6 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>02.965.367/0001-75</p>    </td>   </tr>   <tr>    <td>    <p>69.145.282/0001-11</p>    </td>   </tr>  </table>
+02.965.367/0001-75
+
+69.145.282/0001-11

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50839/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50839/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50839"
-sha256_texto: "d5de1705beb18a38d6df6ad6106a8ed2171767f6d45e7b3d6633c95ce942f495"
+sha256_texto: "c26a17757e5a08e72001a39b393a41d54ec1a66db0c28e0a4417df9e7001cc84"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 3, de 17 de março de 2014
@@ -43,4 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJs das pessoas jurídicas:
 
-<table>   <tr>    <td>    <p>02.374.079/0001-46 </p>    </td>    <td>    <p>CLINILAB-LABORATÓRIO DE    ANÁLISES CLINICAS LTDA-ME </p>    </td>   </tr>   <tr>    <td>    <p>73.471.591/0001-59 </p>    </td>    <td>    <p>MINHA CASA MÓVEIS E    DECORAÇÕES LTDA </p>    </td>   </tr>   <tr>    <td>    <p>88.608.054/0001-85 </p>    </td>    <td>    <p>SOMAQUINAS BRASIL COMÉRCIO E    REPRESENTAÇÕES EIRELI -EPP </p>    </td>   </tr>   <tr>    <td>    <p>90.891.185/0001-64 </p>    </td>    <td>    <p>RESTAURANTE MURALHAS DA    CHINA LTDA </p>    </td>   </tr>   <tr>    <td>    <p>92.291.954/0001-19 </p>    </td>    <td>    <p>SIAL-SISTEMAS DE    INTELIGÊNCIA ARTIFICIAL LTDA </p>    </td>   </tr>  </table>
+| 02.374.079/0001-46 | CLINILAB-LABORATÓRIO DE ANÁLISES CLINICAS LTDA-ME |
+| --- | --- |
+| 73.471.591/0001-59 | MINHA CASA MÓVEIS E DECORAÇÕES LTDA |
+| 88.608.054/0001-85 | SOMAQUINAS BRASIL COMÉRCIO E REPRESENTAÇÕES EIRELI -EPP |
+| 90.891.185/0001-64 | RESTAURANTE MURALHAS DA CHINA LTDA |
+| 92.291.954/0001-19 | SIAL-SISTEMAS DE INTELIGÊNCIA ARTIFICIAL LTDA |

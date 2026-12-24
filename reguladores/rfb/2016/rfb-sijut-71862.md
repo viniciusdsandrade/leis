@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71862/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71862/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71862"
-sha256_texto: "31e720cae77ae9dd7b5f8699f29f609bef69303287cd26c9d98bbe49e8789ac5"
+sha256_texto: "18b3577f445099c177d3659d35b1e96118a867a8c5592b43c33533fc8e7d9493"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 9, de 26 de fevereiro de 2016
@@ -27,9 +27,12 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM NITERÓI NA 7ª REGIÃO 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JEISON  			LUCIO RAMOS DE OLIVEIRA</p>  		</td>  		<td>  			<p>039.967.234-66</p>  		</td>  		<td>  			<p>17284.720638/2015-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PEDRO  			MARCIO FELICIANO DE OLIVEIRA</p>  		</td>  		<td>  			<p>055.483.857-55</p>  		</td>  		<td>  			<p>10074.720642/2015-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PEDRO  			HENRIQUE PENHA MESQUITA</p>  		</td>  		<td>  			<p>130.305.927-40</p>  		</td>  		<td>  			<p>10074.720529/2015-28</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TATIANA  			ALMEIDA DE OLIVEIRA</p>  		</td>  		<td>  			<p>087.067.807-84</p>  		</td>  		<td>  			<p>10074.720530/2015-52</p>  		</td>  	</tr>  </table>
-
-<table>  	<col>  	<tr>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JEISON LUCIO RAMOS DE OLIVEIRA | 039.967.234-66 | 17284.720638/2015-19 |
+| PEDRO MARCIO FELICIANO DE OLIVEIRA | 055.483.857-55 | 10074.720642/2015-11 |
+| PEDRO HENRIQUE PENHA MESQUITA | 130.305.927-40 | 10074.720529/2015-28 |
+| TATIANA ALMEIDA DE OLIVEIRA | 087.067.807-84 | 10074.720530/2015-52 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

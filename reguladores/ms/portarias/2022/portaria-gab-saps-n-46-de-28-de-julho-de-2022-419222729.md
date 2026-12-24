@@ -31,4 +31,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCESSO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>INÍCIO DE ATIVIDADES</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.049841/2022-60</p></td>      <td rowspan="1" colspan="1"><p>DJANE MARIA TORRES CASAS</p></td>      <td rowspan="1" colspan="1"><p>1200384</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>PORTO WALTER</p></td>      <td rowspan="1" colspan="1"><p>26/04/2022</p></td>     </tr>    </tbody>   </table>
+| **PROCESSO** | **NOME** | **RMS** | **UF** | **MUNICÍPIO** | **INÍCIO DE ATIVIDADES** |
+| --- | --- | --- | --- | --- | --- |
+| 25000.049841/2022-60 | DJANE MARIA TORRES CASAS | 1200384 | AC | PORTO WALTER | 26/04/2022 |

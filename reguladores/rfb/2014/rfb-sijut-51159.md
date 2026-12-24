@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51159/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51159/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51159"
-sha256_texto: "62b9e58d0eb005f8273956319dedf9481e4dbc1ff9b38381b8f4b81c4eb6e10a"
+sha256_texto: "10a20cf80cf8ae43f61fdd9c75035cc2c3678e638910502dd9ed94c0ff97541e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CCI nº 11, de 27 de março de 2014
@@ -27,7 +27,13 @@ O Chefe da EAC2 da Delegacia da Receita Federal do Brasil em Camaçari/BA, no us
 
 **Art. 2º** - Vincular o presente ADE ao projeto aprovado pela Portaria do Ministério de Minas e Energia (MME) nº 177, de 22/3/12 (DOU de 26/3/12), e ao Contrato de Engenharia, Aquisição e Construção do Parque Eólico EOL PELADO, celebrado entre o interessado e a empresa Gestamp Eólica Paraíso S/A, CNPJ nº 14.604.100/0001-31, pessoa jurídica habilitada no REIDI, conforme abaixo:
 
-<table>   <tr>    <td>    <p>Identificação do Projeto</p>    </td>    <td>    <p>EOL PELADO</p>    </td>   </tr>   <tr>    <td>    <p>Localização</p>    </td>    <td>    <p>Município de Bodó/RN</p>    </td>   </tr>   <tr>    <td>    <p>Matrícula CEI</p>    </td>    <td>    <p>51.222.44624/76</p>    </td>   </tr>   <tr>    <td>    <p>Setor da infraestrutura favorecido</p>    </td>    <td>    <p>Energia</p>    </td>   </tr>   <tr>    <td>    <p>Tipo</p>    </td>    <td>    <p>Central Geradora Eólica</p>    </td>   </tr>   <tr>    <td>    <p>Prazo estimado para execução</p>    </td>    <td>    <p>Abril/2015</p>    </td>   </tr>  </table>
+| Identificação do Projeto | EOL PELADO |
+| --- | --- |
+| Localização | Município de Bodó/RN |
+| Matrícula CEI | 51.222.44624/76 |
+| Setor da infraestrutura favorecido | Energia |
+| Tipo | Central Geradora Eólica |
+| Prazo estimado para execução | Abril/2015 |
 
 **Art. 3º** - O prazo para fruição do beneficio extingue-se após decorridos 5 (cinco) anos contados da data da HABILITAÇÃO da pessoa jurídica titular do projeto ou enquanto durar a validade da liminar concedida no Mandado de Segurança n° 0006945-41.2014.4.01.3300, o que ocorrer primeiro.
 

@@ -49,4 +49,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Nº Leitos</p></td><td><p>Razão Social</p></td><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Habilitação</p></td><td><p>Número proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>PA</p></td><td><p>Bragança</p></td><td><p>150170</p></td><td><p>14</p></td><td><p>ASSOCIACAO DOUGLAS BRAUN</p></td><td><p>83.369.835/0001-40</p></td><td><p>2678322</p></td><td><p>Estadual</p></td><td><p>636</p></td><td><p>17968</p></td><td><p>942.498,48</p></td></tr></table>
+| UF | Município | Código do IBGE | Nº Leitos | Razão Social | CNPJ | CNES | Gestão | Habilitação | Número proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | Bragança | 150170 | 14 | ASSOCIACAO DOUGLAS BRAUN | 83.369.835/0001-40 | 2678322 | Estadual | 636 | 17968 | 942.498,48 |

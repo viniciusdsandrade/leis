@@ -35,17 +35,36 @@ CONSIDERANDO a deliberação tomada em Reunião Plenária do CREF13/BA realizada
 
 Despesa de Capital:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01.001 - SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESPESA CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.009 - EQUIPAMENTOS DE INFORMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>R$ 200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL: R$ 200.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RECEITA</td><td>6.2.1.4.01.01.001 - SUPERÁVIT FINANCEIRO</td><td>R$ 200.000,00</td></tr>
+<tr><td>DESPESA CAPITAL</td><td>6.2.2.1.01.02.009 - EQUIPAMENTOS DE INFORMÁTICA</td><td>R$ 200.000,00</td></tr>
+<tr><td colspan="3">TOTAL: R$ 200.000,00</td></tr>
+</table>
 
 Despesas Correntes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01.002 - EXCESSO DE ARRECADAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>R$ 587.019,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.053 - SERVIÇO DE LIMPEZA</p></td>      <td rowspan="1" colspan="1"><p>R$ 104.695,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.066 - DEMAIS SERV. ADM. E OPERACIONAIS (RECEPCIONISTA E ARTÍFICE DE SERVIÇOS GERAIS)</p></td>      <td rowspan="1" colspan="1"><p>R$ 232.323,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.050 - SERVIÇOS DE INFORMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>R$ 250.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL: R$ 587.019,70</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RECEITA</td><td>6.2.1.4.01.01.002 - EXCESSO DE ARRECADAÇÃO</td><td>R$ 587.019,70</td></tr>
+<tr><td>DESPESAS CORRENTES</td><td>6.2.2.1.01.01.053 - SERVIÇO DE LIMPEZA</td><td>R$ 104.695,74</td></tr>
+<tr><td></td><td>6.2.2.1.01.01.066 - DEMAIS SERV. ADM. E OPERACIONAIS (RECEPCIONISTA E ARTÍFICE DE SERVIÇOS GERAIS)</td><td>R$ 232.323,96</td></tr>
+<tr><td></td><td>6.2.2.1.01.01.050 - SERVIÇOS DE INFORMÁTICA</td><td>R$ 250.000,00</td></tr>
+<tr><td colspan="3">TOTAL: R$ 587.019,70</td></tr>
+</table>
 
 **Art. 2º** - Os recursos utilizados para a cobertura do crédito Adicional Suplementar serão oriundos da utilização parcial do Superávit Financeiro do Exercício de 2021, R$ 6.945.630,31 e do saldo parcial do Excesso de Arrecadação do Exercício 2022, no valor de R$ 687.541,10.
 
 QUADRO GERAL DA REFORMULAÇÃO ORÇAMENTÁRIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Previsão Inicial</p></td>      <td rowspan="1" colspan="1"><p>Previsão Atualizada</p></td>      <td rowspan="1" colspan="1"><p>Suplementação</p></td>      <td rowspan="1" colspan="1"><p>Saldo Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.016.937,05</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.656.937,05</p></td>      <td rowspan="1" colspan="1"><p>R$ 787.019,70</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.443.956,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.016.937,05</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.656.937,05</p></td>      <td rowspan="1" colspan="1"><p>R$ 787.019,70</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.443.956,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Dotação Inicial</p></td>      <td rowspan="1" colspan="1"><p>Dotação Atualizada</p></td>      <td rowspan="1" colspan="1"><p>Suplementação</p></td>      <td rowspan="1" colspan="1"><p>Saldo Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.991.937,05</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.991.937,05</p></td>      <td rowspan="1" colspan="1"><p>R$ 587.019,70</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.578.956,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 25.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 665.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 865,000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.016.937,05</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.656.937,05</p></td>      <td rowspan="1" colspan="1"><p>R$ 787.019,70</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.443.956,75</p></td>     </tr>    </tbody>   </table>
+| Conta | Previsão Inicial | Previsão Atualizada | Suplementação | Saldo Final |
+| --- | --- | --- | --- | --- |
+| Receita | R$ 4.016.937,05 | R$ 4.656.937,05 | R$ 787.019,70 | R$ 5.443.956,75 |
+| Total | R$ 4.016.937,05 | R$ 4.656.937,05 | R$ 787.019,70 | R$ 5.443.956,75 |
+| Conta | Dotação Inicial | Dotação Atualizada | Suplementação | Saldo Final |
+| Despesa Corrente | R$ 3.991.937,05 | R$ 3.991.937,05 | R$ 587.019,70 | R$ 4.578.956,75 |
+| Despesa de Capital | R$ 25.000,00 | R$ 665.000,00 | R$ 200.000,00 | R$ 865,000,00 |
+| Total | R$ 4.016.937,05 | R$ 4.656.937,05 | R$ 787.019,70 | R$ 5.443.956,75 |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua publicação, retroagindo seus efeitos para o dia 24 de setembro de 2022.
 

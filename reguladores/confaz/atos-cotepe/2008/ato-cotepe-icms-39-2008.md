@@ -27,11 +27,19 @@ Altera o Anexo Único do Ato Cotepe ICMS nº 10/08, que relaciona as empresas pr
 
 “
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      106     </p>    </td>    <td>     <p>      VIPWAY SERVIÇOS DE TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      Santos - SP     </p>    </td>    <td>     <p>      Todo o território nacional (STFC Local, LDN, LDI)             </p><p></p>               </td>   </tr><tr><td>     <p>             107       </p><p></p>               </td>    <td>     <p>      SPIN TELECOMUNICAÇÕES E REPRESENTAÇÕES     </p>    </td>    <td>     <p>      São Paulo -SP     </p>    </td>    <td>     <p>      Todo o território nacional (STFC Local, LDN, LDI)             </p><p></p>               </td>   </tr><tr><td>     <p>      108     </p>    </td>    <td>     <p>             FONET    BRASIL S.A.       </p><p></p>               </td>    <td>     <p>             Porto    Alegre - RS       </p><p></p>               </td>    <td>     <p>      Todo o território nacional (STFC Local)             </p><p></p>               </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 106 | VIPWAY SERVIÇOS DE TELECOMUNICAÇÕES LTDA | Santos - SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 107 | SPIN TELECOMUNICAÇÕES E REPRESENTAÇÕES | São Paulo -SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 108 | FONET BRASIL S.A. | Porto Alegre - RS | Todo o território nacional (STFC Local) |
 
 **Art. 2º** Ficam alterados os itens 04, 74 e 104, com a seguinte redação, do Anexo Único do Ato COTEPE ICMS nº 10 :
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      EMPRESA     </p>    </td>    <td>     <p>      SEDE     </p>    </td>    <td>     <p>      ÁREA DE ATUAÇÃO     </p>    </td>   </tr><tr><td>     <p>      04     </p>    </td>    <td>     <p>      ALPHA NOBILIS CONSULTORIA E SERVIÇOS LTDA     </p>    </td>    <td>     <p>      Santana de Parnaíba - SP     </p>    </td>    <td>     <p>      STFC Local - Todo o território nacional exceto    para Municípios de Bertioga, São Sebastião, Ilha Bela, Ubatuba,    Caraguatatuba, Santa Branca, Serra Negra, Lindóia e Águas de Lindóia     </p>     <p>      STFC LDN e LDI - Todo o território nacional     </p>    </td>   </tr><tr><td>     <p>      74     </p>    </td>    <td>     <p>      GLOBALNOVA COMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      Florianópolis - SC     </p>    </td>    <td>     <p>      Todo o território nacional (STFC Local, LDN, LDI)     </p>    </td>   </tr><tr><td>     <p>      104     </p>    </td>    <td>     <p>      HOJE SISTEMAS DE INFORMÁTICA LTDA.     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      Todo o território nacional (STFC Local, LDN, LDI)             </p><p></p>               </td>   </tr></table>
+| ITEM | EMPRESA | SEDE | ÁREA DE ATUAÇÃO |
+| --- | --- | --- | --- |
+| 04 | ALPHA NOBILIS CONSULTORIA E SERVIÇOS LTDA | Santana de Parnaíba - SP | STFC Local - Todo o território nacional exceto para Municípios de Bertioga, São Sebastião, Ilha Bela, Ubatuba, Caraguatatuba, Santa Branca, Serra Negra, Lindóia e Águas de Lindóia<br>STFC LDN e LDI - Todo o território nacional |
+| 74 | GLOBALNOVA COMUNICAÇÕES LTDA | Florianópolis - SC | Todo o território nacional (STFC Local, LDN, LDI) |
+| 104 | HOJE SISTEMAS DE INFORMÁTICA LTDA. | São Paulo - SP | Todo o território nacional (STFC Local, LDN, LDI) |
 
 **Art. 3º** Os atos praticados pelas empresas citadas nos itens 04 e 104 no artigo 2º deste Ato, ficam convalidados desde 18 de setembro de 2008.
 

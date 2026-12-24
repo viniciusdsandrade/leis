@@ -29,4 +29,6 @@ MAYRA ISABEL CORREIA PINHEIRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.010712/2018-03</p></td><td><p>CLICIA FONTINELE DA SILVA</p></td><td><p>2902271</p></td><td><p>BA</p></td><td><p>ALAGOINHAS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.010712/2018-03 | CLICIA FONTINELE DA SILVA | 2902271 | BA | ALAGOINHAS |

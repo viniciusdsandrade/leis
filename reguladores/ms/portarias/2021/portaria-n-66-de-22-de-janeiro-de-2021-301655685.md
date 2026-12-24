@@ -29,7 +29,10 @@ Considerando a Resolução CIB/TO n° 185/2020, de 19 de novembro de 2020 e a Re
 
 **Art. 1º** Fica remanejado, a pedido, recursos do limite financeiro da média e alta complexidade - Teto MAC - do Estado do Tocantins, para o Teto MAC do Município de Goiânia (GO), correspondente a tratamentos realizados no período de julho de 2020 a junho de 2021, de acordo com o pacto interestadual da Programação Assistencial de Média e Alta Complexidade, no montante anual de R$ 1.200.000,00 (Um milhão e duzentos mil reais), ou 12 parcelas mensais de R$ 100.000,00 (cem mil reais), conforme descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>170000</p></td>      <td rowspan="1" colspan="1"><p>Gestão Estadual do Tocantins - TO</p></td>      <td rowspan="1" colspan="1"><p>-1.200.000,00</p></td>      <td rowspan="1" colspan="1"><p>-100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>520870</p></td>      <td rowspan="1" colspan="1"><p>Gestão Municipal de Goiânia - GO</p></td>      <td rowspan="1" colspan="1"><p>1.200.000,00</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | MUNICÍPIO | VALOR ANUAL (R$) | VALOR MENSAL (R$) |
+| --- | --- | --- | --- |
+| 170000 | Gestão Estadual do Tocantins - TO | -1.200.000,00 | -100.000,00 |
+| 520870 | Gestão Municipal de Goiânia - GO | 1.200.000,00 | 100.000,00 |
 
 **Parágrafo único.** O remanejamento de recursos, objeto desta Portaria, não acarretará impacto financeiro para o Ministério da Saúde.
 

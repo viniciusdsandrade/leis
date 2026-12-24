@@ -31,4 +31,9 @@ Diretor-Presidente
 
 ANEXO I - DENOMINAÇÕES INCLUÍDAS À LISTA DE DCB
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Nº DCB</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO COMUM BRASILEIRA</p></td>      <td rowspan="1" colspan="1"><p>CAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>12715</p></td>      <td rowspan="1" colspan="1"><p>alfaonfiloctocogue</p></td>      <td rowspan="1" colspan="1"><p>2249927-58-8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>12716</p></td>      <td rowspan="1" colspan="1"><p>nirsevimabe</p></td>      <td rowspan="1" colspan="1"><p>1989556-22-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>12717</p></td>      <td rowspan="1" colspan="1"><p>talquetamabe</p></td>      <td rowspan="1" colspan="1"><p>2226212-40-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>12718</p></td>      <td rowspan="1" colspan="1"><p>fluorbutinilmetiltroparil (18 F)</p></td>      <td rowspan="1" colspan="1"><p>1192248-77-3</p></td>     </tr>    </tbody>   </table>
+| Item | Nº DCB | DENOMINAÇÃO COMUM BRASILEIRA | CAS |
+| --- | --- | --- | --- |
+| 1 | 12715 | alfaonfiloctocogue | 2249927-58-8 |
+| 2 | 12716 | nirsevimabe | 1989556-22-0 |
+| 3 | 12717 | talquetamabe | 2226212-40-2 |
+| 4 | 12718 | fluorbutinilmetiltroparil (18 F) | 1192248-77-3 |

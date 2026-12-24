@@ -32,7 +32,8 @@ CONVÊNIO
 
 Fica alterada a quantidade de máquinas usadas do número de ordem 07 do Convênio ICMS 138/94 , de 7 de dezembro de 1994, que passa a ter a seguinte redação:
 
-<table><tr><td>               <p>      "07     </p>    </td>    <td>               <p>      03     </p>    </td>    <td>               <p>      8443.50.0100     </p>    </td>    <td>               <p>      máquina de rotogravura."     </p>    </td>   </tr></table>
+| "07 | 03 | 8443.50.0100 | máquina de rotogravura." |
+| --- | --- | --- | --- |
 
 Cláusula segunda
 

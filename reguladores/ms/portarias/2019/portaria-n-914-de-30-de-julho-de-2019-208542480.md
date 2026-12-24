@@ -35,7 +35,9 @@ CÓRNEA: 24.07
 
 PARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 11 PA 02</p></td></tr><tr><td><p>II - membro: Leonardo Cruz Xavier, oftalmologista, CRM 10911.</p></td></tr></table>
+I - Nº do SNT 1 11 11 PA 02
+
+II - membro: Leonardo Cruz Xavier, oftalmologista, CRM 10911.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.180/SAS/MS, de 31 de julho de 2018, publicada no Diário Oficial da União nº 147, de 1º de agosto de 2018, Seção 1, páginas 62, 63 e 64, o membro a seguir:
 
@@ -43,7 +45,9 @@ CÓRNEA: 24.07
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 10 SC 10</p></td></tr><tr><td><p>II - membro: Gabriela Maria Zambon, oftalmologista, CRM 24359.</p></td></tr></table>
+I - Nº do SNT 1 11 10 SC 10
+
+II - membro: Gabriela Maria Zambon, oftalmologista, CRM 24359.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.736/SAS/MS, de 1º de novembro de 2018, publicada no Diário Oficial da União nº 216, de 9 de novembro de 2018, Seção 1, página 85, o membro a seguir:
 
@@ -51,7 +55,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 12 05 PR 05</p></td></tr><tr><td><p>II - membro: Guilherme Zandavalli Ramos, ortopedista e traumatologista, CRM 31731.</p></td></tr></table>
+I - Nº do SNT 1 12 05 PR 05
+
+II - membro: Guilherme Zandavalli Ramos, ortopedista e traumatologista, CRM 31731.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

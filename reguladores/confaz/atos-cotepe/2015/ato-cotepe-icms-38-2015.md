@@ -25,11 +25,20 @@ Altera o Anexo Único do Ato Cotepe ICMS 13/13, que relaciona as empresas presta
 
 **Art. 1º.** Ficam acrescidos o item 126 a 130 ao Anexo Único do Ato COTEPE ICMS nº 13/13, de 13 de março de 2013, com a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>126</p> </td> <td> <p>MIGTEL  TELECOMUNICAÇÕES</p> </td> <td> <p>18.512.241/0001-85</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>SP</p> </td> </tr><tr><td> <p>127</p> </td> <td> <p>MHNET TELECOMUNICAÇÕES</p> </td> <td> <p>05.245.502/0001-04</p> </td> <td> <p>Maravilha - SC</p> </td> <td> <p>SC, RS</p> </td> </tr><tr><td> <p>128</p> </td> <td> <p>NOVA TECNOLOGIA E TELECOMUNICAÇÕES</p> </td> <td> <p>19.415.974/0001-64</p> </td> <td> <p>Osasco - SP</p> </td> <td> <p>SP</p> </td> </tr><tr><td> <p>129</p> </td> <td> <p>OPTITEL REDES E TELECOMUNICAÇÕES LTDA.</p> </td> <td> <p>01.580.723/0001-70</p> </td> <td> <p>Getúlio Vargas - RS</p> </td> <td> <p>PR, RS, SC e SP</p> </td> </tr><tr><td> <p>130</p> </td> <td> <p>TELBRAX LTDA.</p> </td> <td> <p>04.513.030/0001-52</p> </td> <td> <p>Belo Horizonte - MG</p> </td> <td> <p>MG</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 126 | MIGTEL TELECOMUNICAÇÕES | 18.512.241/0001-85 | São Paulo - SP | SP |
+| 127 | MHNET TELECOMUNICAÇÕES | 05.245.502/0001-04 | Maravilha - SC | SC, RS |
+| 128 | NOVA TECNOLOGIA E TELECOMUNICAÇÕES | 19.415.974/0001-64 | Osasco - SP | SP |
+| 129 | OPTITEL REDES E TELECOMUNICAÇÕES LTDA. | 01.580.723/0001-70 | Getúlio Vargas - RS | PR, RS, SC e SP |
+| 130 | TELBRAX LTDA. | 04.513.030/0001-52 | Belo Horizonte - MG | MG |
 
 **Art. 2º**. Ficam alterados os itens 09 e 11 do Anexo Único do Ato COTEPE ICMS nº 13/13, que passam a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>BRASIL DIGITAL TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>11.966.640/0001-77</p> </td> <td> <p>Porto Alegre – RS</p> </td> <td> <p>AM, AP, BA, CE, DF, MA, MS, MT, PB, PR, RO, RR, RS e SP</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>BRFIBRA TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>73.972.002/0001-16</p> </td> <td> <p>Porto Alegre – RS</p> </td> <td> <p>AM, AP, BA, CE, DF, GO, MG, MS, MT, PB, PE, PR, RJ, RN, RO, RR, RS, SC, SE, SP</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 9 | BRASIL DIGITAL TELECOMUNICAÇÕES LTDA | 11.966.640/0001-77 | Porto Alegre – RS | AM, AP, BA, CE, DF, MA, MS, MT, PB, PR, RO, RR, RS e SP |
+| 11 | BRFIBRA TELECOMUNICAÇÕES LTDA | 73.972.002/0001-16 | Porto Alegre – RS | AM, AP, BA, CE, DF, GO, MG, MS, MT, PB, PE, PR, RJ, RN, RO, RR, RS, SC, SE, SP |
 
 **Art. 3º.** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

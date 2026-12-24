@@ -27,7 +27,9 @@ CONSIDERANDO o constante dos autos do processo nº 52710.008536/2021-01, resolve
 
 **Art. 1º** Incluir o item a seguir descrito, com as respectivas pontuações para as produções nacional e regional, no Anexo III da Portaria Interministerial nº 43 - ME/MCTI, de 29 de julho de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Partes e Peças</p></td>      <td rowspan="1" colspan="1"><p>Produção Nacional</p></td>      <td rowspan="1" colspan="1"><p>Produção Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>251</p></td>      <td rowspan="1" colspan="1"><p>Emblema de plástico</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,50</p></td>     </tr>    </tbody>   </table>
+| Nº | Partes e Peças | Produção Nacional | Produção Regional |
+| --- | --- | --- | --- |
+| 251 | Emblema de plástico | 1,00 | 1,50 |
 
 **Art. 2º** Esta Portaria entra em vigor da data de sua publicação.
 

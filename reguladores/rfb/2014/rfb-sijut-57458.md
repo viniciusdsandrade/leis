@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57458/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57458/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57458"
-sha256_texto: "35bd41b38fc35040933c0c1acc1ba984ed068753343b8dafa0fc54b1a9f48a38"
+sha256_texto: "509f67d1253580cb072f48e7945fd4b9763145fe6976f75ee4a527f4aec3ed30"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 129, de 20 de outubro de 2014
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar as nulidades das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, tendo em vista a constatação de vício no ato de inscrição praticado perante o CNPJ, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DENIS  			MONTEIRO DOS SANTOS 05611933637</p>  		</td>  		<td>  			<p>19.214.802/0001-22</p>  		</td>  		<td>  			<p>13618.720104/2014-31</p>  		</td>  		<td>  			<p>07/11/2013</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>OSVALDO  			APPOLINARIA 08696690877</p>  		</td>  		<td>  			<p>13.081.209/0001-79</p>  		</td>  		<td>  			<p>11539.720058/2014-25</p>  		</td>  		<td>  			<p>07/01/2011</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| DENIS MONTEIRO DOS SANTOS 05611933637 | 19.214.802/0001-22 | 13618.720104/2014-31 | 07/11/2013 |
+| OSVALDO APPOLINARIA 08696690877 | 13.081.209/0001-79 | 11539.720058/2014-25 | 07/01/2011 |
 
 ARTHUR CEZAR ROCHA CAZELLA

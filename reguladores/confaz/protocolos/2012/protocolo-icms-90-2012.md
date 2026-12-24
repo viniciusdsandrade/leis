@@ -47,6 +47,10 @@ III - “ALQ intra” é o coeficiente correspondente à alíquota interna ou pe
 
 ANEXO ÚNICO
 
-<table><tr><td>      <p>       ITEM               </p><p></p>                  </td>     <td>      <p>       CÓDIGO NCM/SH               </p><p></p>                  </td>     <td>      <p>       DESCRIÇÃO               </p><p></p>                  </td>    </tr><tr><td>      <p>       1               </p><p></p>                  </td>     <td>      <p>       9404.10.00               </p><p></p>                  </td>     <td>      <p>       Suportes elásticos para cama               </p><p></p>                  </td>    </tr><tr><td>      <p>       2               </p><p></p>                  </td>     <td>      <p>       9404.2               </p><p></p>                  </td>     <td>      <p>       Colchões, inclusive box               </p><p></p>                  </td>    </tr><tr><td>      <p>       3               </p><p></p>                  </td>     <td>      <p>       9404.90.00               </p><p></p>                  </td>     <td>      <p>       Travesseiros e        <em>        pillow       </em>               </p><p></p>                  </td>    </tr></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 9404.10.00 | Suportes elásticos para cama |
+| 2 | 9404.2 | Colchões, inclusive box |
+| 3 | 9404.90.00 | Travesseiros e *pillow* |
 
 **Cláusula quarta** Este protocolo entra em vigor a partir da data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de julho de 2012.

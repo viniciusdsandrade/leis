@@ -29,6 +29,10 @@ C O N V Ê N I O
 
 **Cláusula primeira** O item 56 do Anexo Único do Convênio ICMS 87/02 , de 28 de junho de 2002, passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>56</p> </td> <td> <p>Infliximabe</p> </td> <td> <p>3504.00.90</p> </td> <td> <p>Infliximabe 10 mg/ml - injetável - por ampola de 10 ml</p> </td> <td> <p>3002.10.29</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>56</td><td>Infliximabe</td><td>3504.00.90</td><td>Infliximabe 10 mg/ml - injetável - por ampola de 10 ml</td><td>3002.10.29</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional.

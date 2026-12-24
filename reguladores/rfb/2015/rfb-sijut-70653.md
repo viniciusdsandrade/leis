@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70653/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70653/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70653"
-sha256_texto: "abbaa13a0d7cca0242bceee276fdafe0acc4e75a062989a15a4c02d5bbfc34f4"
+sha256_texto: "bb5e1570eb170198778ad22c0e632dad9c2cb66edb468774a5e60408de5087eb"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 228, de 22 de dezembro de 2015
@@ -31,4 +31,12 @@ SÍLVIA MARIA PÁDOVA
 
 ## ANEXO I
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.720273/2015-97</p>  		</td>  		<td>  			<p>0130100/SIANA000134/2015</p>  		</td>  		<td>  			<p>Gran  			Express Transportes e Turismo Ltda-ME</p>  		</td>  		<td>  			<p>10.651.870/0001-84</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.720273/2015-97</p>  		</td>  		<td>  			<p>0130100/SIANA000134/2015</p>  		</td>  		<td>  			<p>Jelson  			Gonçalves da Silva</p>  		</td>  		<td>  			<p>049.692.921-67</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.720285/2015-11</p>  		</td>  		<td>  			<p>0130100/SIANA000136/2015</p>  		</td>  		<td>  			<p>José  			Guedes Clemente</p>  		</td>  		<td>  			<p>651.863.896-68</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>13150.720285/2015-11</p>  		</td>  		<td>  			<p>0130100/SIANA000136/2015</p>  		</td>  		<td>  			<p>Marlete  			Clemente</p>  		</td>  		<td>  			<p>029.658.416-95</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05</p>  		</td>  		<td>  			<p>13150.720287/2015-19</p>  		</td>  		<td>  			<p>0130100/SIANA000137/2015</p>  		</td>  		<td>  			<p>Marlete  			Clemente</p>  		</td>  		<td>  			<p>029.658.416-95</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06</p>  		</td>  		<td>  			<p>13150.720283/2015-22</p>  		</td>  		<td>  			<p>0130100/EDTSIANA000010/2015</p>  		</td>  		<td>  			<p>Ministério  			da Fazenda</p>  		</td>  		<td>  			<p>00.394.460/0065-06</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07</p>  		</td>  		<td>  			<p>13150.000003/2015-66</p>  		</td>  		<td>  			<p>0130100/SIANA000137/2015</p>  		</td>  		<td>  			<p>Roy  			Arnez Oresco</p>  		</td>  		<td>  			<p>______________</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda nº | Interessado | CPF/CNPJ |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.720273/2015-97 | 0130100/SIANA000134/2015 | Gran Express Transportes e Turismo Ltda-ME | 10.651.870/0001-84 |
+| 02 | 13150.720273/2015-97 | 0130100/SIANA000134/2015 | Jelson Gonçalves da Silva | 049.692.921-67 |
+| 03 | 13150.720285/2015-11 | 0130100/SIANA000136/2015 | José Guedes Clemente | 651.863.896-68 |
+| 04 | 13150.720285/2015-11 | 0130100/SIANA000136/2015 | Marlete Clemente | 029.658.416-95 |
+| 05 | 13150.720287/2015-19 | 0130100/SIANA000137/2015 | Marlete Clemente | 029.658.416-95 |
+| 06 | 13150.720283/2015-22 | 0130100/EDTSIANA000010/2015 | Ministério da Fazenda | 00.394.460/0065-06 |
+| 07 | 13150.000003/2015-66 | 0130100/SIANA000137/2015 | Roy Arnez Oresco | \_\_\_\_\_\_\_\_\_\_\_\_\_\_ |

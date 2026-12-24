@@ -23,10 +23,12 @@ O REITOR DA UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO, nomeado pelo Decreto de 30
 
 Onde se lê: [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>S/FG</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Sistemas - CS.STD</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Sistemas - CS.STD</p></td>     </tr>    </tbody>   </table>
+| S/FG | Coordenação de Sistemas - CS.STD | FG-04 | Coordenação de Sistemas - CS.STD |
+| --- | --- | --- | --- |
 
 Leia-se: [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>S/FG</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Sistemas - CSIST.STD</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Sistemas - CSIST.STD</p></td>     </tr>    </tbody>   </table>
+| S/FG | Coordenadoria de Sistemas - CSIST.STD | FG-04 | Coordenadoria de Sistemas - CSIST.STD |
+| --- | --- | --- | --- |
 
 MARCELO BRITO CARNEIRO LEÃO

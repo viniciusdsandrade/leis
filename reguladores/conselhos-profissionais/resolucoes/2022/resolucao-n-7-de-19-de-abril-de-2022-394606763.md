@@ -41,4 +41,13 @@ Conselheira-Presidente
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DIÁRIAS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIROS, EMPREGADOS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADOS EM VIAGEM COM DURAÇÃO DE 1 (UM) DIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIROS, EMPREGADOS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADOS EM VIAGEM COM DURAÇÃO DE MAIS DE 1 (UM) DIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 770,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIROS, EMPREGADOS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADOS EM VIAGEM AO EXTERIOR SEM HOSPEDAGEM</p></td>      <td rowspan="1" colspan="1"><p>US$ 820,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIROS, EMPREGADOS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADOS EM VIAGEM AO EXTERIOR COM HOSPEDAGEM</p></td>      <td rowspan="1" colspan="1"><p>US$ 430,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>AJUDA DE CUSTO - Categoria I</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIROS, COLABORADORES E CONVIDADOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 460,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>AJUDA DE CUSTO - Categoria II</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIROS, COLABORADORES E CONVIDADOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 230,00</p></td>     </tr>    </tbody>   </table>
+| **DIÁRIAS** | **VALOR** |
+| --- | --- |
+| CONSELHEIROS, EMPREGADOS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADOS EM VIAGEM COM DURAÇÃO DE 1 (UM) DIA | R$ 900,00 |
+| CONSELHEIROS, EMPREGADOS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADOS EM VIAGEM COM DURAÇÃO DE MAIS DE 1 (UM) DIA | R$ 770,00 |
+| CONSELHEIROS, EMPREGADOS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADOS EM VIAGEM AO EXTERIOR SEM HOSPEDAGEM | US$ 820,00 |
+| CONSELHEIROS, EMPREGADOS, COLABORADORES, PRESTADORES DE SERVIÇO E CONVIDADOS EM VIAGEM AO EXTERIOR COM HOSPEDAGEM | US$ 430,00 |
+| **AJUDA DE CUSTO - Categoria I** | **VALOR** |
+| CONSELHEIROS, COLABORADORES E CONVIDADOS | R$ 460,00 |
+| **AJUDA DE CUSTO - Categoria II** | **VALOR** |
+| CONSELHEIROS, COLABORADORES E CONVIDADOS | R$ 230,00 |

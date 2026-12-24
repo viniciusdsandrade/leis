@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44363/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44363/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44363"
-sha256_texto: "4a44923af39cc8560c7124167f08df3082df98001e06075be97cb71ecba7bf8c"
+sha256_texto: "ffab9a5f0ff3fe93afa9dee719a081503145ecb5ac1b94b3b2fb1bbd553946e8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STM nº 23, de 31 de julho de 2013
@@ -27,6 +27,8 @@ O AUDITOR FISCAL DA RECEITA FEDERAL DO BRASIL abaixo identificado, em exercício
 
 **Art. 2º** - A presente declaração de baixa resulta do fato de que não foram acatadas as contraposições à Representação para Baixa de Ofício do CNPJ, constatando-se a inexistência de fato do contribuinte, de acordo com o art. 27, inciso II, alínea “a”, da Instrução Normativa RFB nº 1.183/2011, conforme consta no Parecer às fls. 478 a 482 do processo administrativo 11060.721154/2013-73 e nos demais documentos constantes do processo.
 
-<table>   <tr>    <td>    <p>NOME DA EMPRESA</p>    </td>    <td>    <p>CNPJ</p>    </td>   </tr>   <tr>    <td>    <p>Ecotires Soluções    Ambientais Ltda.</p>    </td>    <td>    <p>15.560.389/0001-05</p>    </td>   </tr>  </table>
+| NOME DA EMPRESA | CNPJ |
+| --- | --- |
+| Ecotires Soluções Ambientais Ltda. | 15.560.389/0001-05 |
 
 CLAUDIR LUIS RUEDELL

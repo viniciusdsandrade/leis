@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47172/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47172/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47172"
-sha256_texto: "9a5f242b03f8ade3c3977909a9e02ce4799e38b2d6822fc7964b2e28aa9af3e4"
+sha256_texto: "4b696a9286228fb6970e126cab0340f664372eba9bad1ad0a527e3e37241bc07"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 420, de 7 de outubro de 2013
@@ -27,7 +27,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 II – inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DT. EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>55.507.834/0001-80</p>    </td>    <td>    <p>BONUS INDUSTRIA    E COMERCIO DE CONFECCOES LTDA</p>    </td>    <td>    <p>19839.002385/2010-03</p>    </td>    <td>    <p>01/11/2013</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 55.507.834/0001-80 | BONUS INDUSTRIA E COMERCIO DE CONFECCOES LTDA | 19839.002385/2010-03 | 01/11/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -419,14 +419,22 @@ Em caso de transferência, esta foi decorrente de:
 
 Dados do bem ou direito alienado, onerado ou transferido:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Órgão de registro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula/registro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Descrição | Órgão de registro | Matrícula/registro |
+| --- | --- | --- |
 
 Dados do novo proprietário:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>CPF/CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Valor da transação (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Nome | CPF/CNPJ | Valor da transação (R$) |
+| --- | --- | --- |
 
 Termo de Responsabilidade:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>As informações contidas neste documento são a expressão da verdade.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do responsável</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Assinatura</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">As informações contidas neste documento são a expressão da verdade.</td></tr>
+<tr><td>Local</td><td>Data</td></tr>
+<tr><td>Nome do responsável</td><td>CPF</td></tr>
+<tr><td colspan="2">Assinatura</td></tr>
+</table>
 
 (Modelo aprovado pela Instrução Normativa RFB nº 2.091, de 22 de junho de 2022.)

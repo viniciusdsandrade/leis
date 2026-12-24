@@ -29,4 +29,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>CNES</p></td><td><p>VALOR</p></td></tr><tr><td><p>BA</p></td><td><p>IBIASSUCÊ</p></td><td><p>Fundo Municipal de Saúde de Ibiassucê</p></td><td><p>36000213244201800</p></td><td><p>40.000,00</p></td><td><p>81785125</p></td><td><p>40.000,00</p></td><td><p>10122201545250001</p></td><td><p>3912108</p></td><td><p>40.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | IBIASSUCÊ | Fundo Municipal de Saúde de Ibiassucê | 36000213244201800 | 40.000,00 | 81785125 | 40.000,00 | 10122201545250001 | 3912108 | 40.000,00 |

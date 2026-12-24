@@ -39,7 +39,13 @@ NÍVEL C: 24.28
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Beneficente São Camilo / Hospital Cura Dars</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.975.737/0035-09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2611686</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Costa Barros, nº 833, Bairro: Centro, Fortaleza/CE, CEP: 60.160-280.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Sociedade Beneficente São Camilo / Hospital Cura Dars
+
+II - CNPJ: 60.975.737/0035-09
+
+III - CNES: 2611686
+
+IV - endereço: Rua Costa Barros, nº 833, Bairro: Centro, Fortaleza/CE, CEP: 60.160-280.
 
 **Art. 2º** Fica concedida a reclassificação do nível D para o nível C, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL C: 24.28
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Beneficente Santa Casa de Campo Grande / Santa Casa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 03.276.524/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0009717</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Eduardo Santos Pereira, nº 88, Bairro: Centro, Campo Grande/MS, CEP: 79.002-250.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Beneficente Santa Casa de Campo Grande / Santa Casa
+
+II - CNPJ: 03.276.524/0001-06
+
+III - CNES: 0009717
+
+IV - endereço: Rua Eduardo Santos Pereira, nº 88, Bairro: Centro, Campo Grande/MS, CEP: 79.002-250.
 
 **Art. 3º** Fica concedida a reclassificação do nível D para o nível C, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +67,13 @@ NÍVEL C: 24.28
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital e Maternidade Santa Rita / Associação Beneficente Bom Samaritano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 04.792.670/0001-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2743469</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Rio Branco, nº 101, Térreo, Bairro: Zona 04, Maringá/PR, CEP: 87.014-140.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital e Maternidade Santa Rita / Associação Beneficente Bom Samaritano
+
+II - CNPJ: 04.792.670/0001-49
+
+III - CNES: 2743469
+
+IV - endereço: Avenida Rio Branco, nº 101, Térreo, Bairro: Zona 04, Maringá/PR, CEP: 87.014-140.
 
 **Art. 4º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

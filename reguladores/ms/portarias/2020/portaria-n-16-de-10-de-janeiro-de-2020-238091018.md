@@ -29,7 +29,11 @@ Considerando a avaliação da Coordenação Geral do Sistema Nacional de Transpl
 
 **Art. 1º** Fica incluído o código CID-10 na Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS, os procedimentos especificados a seguir:
 
-<table><tr></tr><tr><td><p>PROCEDIMENTOS</p></td><td><p>CID</p></td></tr><tr><td><p>05.05.01.002-0 - TRANSPLANTE ALOGÊNICO DE CÉLULAS-TRONCO HEMATOPOÉTICAS DE MEDULA ÓSSEA - NÃO APARENTADO</p></td><td><p></p><p>Q78.2 OSTEOPETROSE (inclusão)</p><p></p></td></tr><tr><td><p>05.05.01.004-6 - TRANSPLANTE ALOGÊNICO DE CÉLULAS-TRONCO HEMATOPOÉTICAS DE SANGUE DE CORDÃO UMBILICAL DE NÃO APARENTADO</p></td><td></td></tr><tr><td><p>05.05.01.006-2 - TRANSPLANTE ALOGÊNICO DE CÉLULAS-TRONCO HEMATOPOÉTICAS DE SANGUE PERIFÉRICO - NÃO APARENTADO</p></td><td></td></tr></table>
+| PROCEDIMENTOS | CID |
+| --- | --- |
+| 05.05.01.002-0 - TRANSPLANTE ALOGÊNICO DE CÉLULAS-TRONCO HEMATOPOÉTICAS DE MEDULA ÓSSEA - NÃO APARENTADO | Q78.2 OSTEOPETROSE (inclusão) |
+| 05.05.01.004-6 - TRANSPLANTE ALOGÊNICO DE CÉLULAS-TRONCO HEMATOPOÉTICAS DE SANGUE DE CORDÃO UMBILICAL DE NÃO APARENTADO |  |
+| 05.05.01.006-2 - TRANSPLANTE ALOGÊNICO DE CÉLULAS-TRONCO HEMATOPOÉTICAS DE SANGUE PERIFÉRICO - NÃO APARENTADO |  |
 
 **Art. 2º** A Coordenação-Geral de Gestão de Sistemas de Informações em Saúde, do Departamento de Regulação, Avaliação e Controle - CGSI/DRAC/SAES/MS, adotará as providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS (SIGTAP), com vistas a implantar as alterações definidas por esta Portaria.
 

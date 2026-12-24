@@ -53,4 +53,8 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>RJ</p></td><td><p>Paraty</p></td><td><p>330380</p></td><td><p>7428553</p></td><td><p>1 USB</p></td><td><p>25000.032789/2012-31</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>17655</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>RJ</p></td><td><p>Paraty</p></td><td><p>330380</p></td><td><p>7428561</p></td><td><p>1 USB</p></td><td><p>25000.032789/2012-31</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>17988</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>Total/Ano</p></td><td><p></p></td><td><p>R$ 211.056,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Código | Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Paraty | 330380 | 7428553 | 1 USB | 25000.032789/2012-31 | Municipal | 82.51 | 17655 | R$ 105.528,00 |
+| RJ | Paraty | 330380 | 7428561 | 1 USB | 25000.032789/2012-31 | Municipal | 82.51 | 17988 | R$ 105.528,00 |
+| Total/Ano |  | R$ 211.056,00 |  |  |  |  |  |  |  |

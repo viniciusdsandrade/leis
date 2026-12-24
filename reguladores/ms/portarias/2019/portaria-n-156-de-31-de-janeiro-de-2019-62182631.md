@@ -33,7 +33,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada - C
 
 **Art. 1º** Fica habilitado o Hospital Regional de Assis, localizado no Município de Assis (SP), como Unidade de Assistência de Alta Complexidade em Oncologia - UNACON, código de habilitação 17.06, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>HABILITAÇÃO</p></td></tr><tr><td><p>SP</p></td><td><p>Assis</p></td><td><p>Hospital Regional de Assis</p></td><td><p>2083094</p></td><td><p>46374500012362</p></td><td><p>UNACON</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | CNPJ | HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| SP | Assis | Hospital Regional de Assis | 2083094 | 46374500012362 | UNACON |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 5.197.475,64 (cinco milhões, cento e noventa e sete mil e quatrocentos e setenta e cinco reais e sessenta e quatro centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de São Paulo.
 

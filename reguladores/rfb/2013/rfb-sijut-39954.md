@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39954/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39954/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39954"
-sha256_texto: "0369f7bf7440cd1a31581e777cdd0e99cc172b815fadd636ac03cf58ea02fadf"
+sha256_texto: "2dbe35776668e53e1480516e6ee316b8611cd9dae6fd168a689eaaedaf9520e4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 1, de 27 de fevereiro de 2013
@@ -43,4 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>82.611.245/0001-10 </p>    </td>    <td>    <p>95.952.800/0001-19 </p>    </td>    <td>    <p>00.320.205/0001-54</p>    </td>   </tr>   <tr>    <td>    <p>01.051.146/0001-29 </p>    </td>    <td>    <p>01.079.187/0001-23 </p>    </td>    <td>    <p>02.053.172/0001-59</p>    </td>   </tr>   <tr>    <td>    <p>03.452.528/0001-90 </p>    </td>    <td>    <p>75.290.528/0001-41 </p>    </td>    <td>    <p>79.836.896/0001-01</p>    </td>   </tr>   <tr>    <td>    <p>81.027.617/0001-00 </p>    </td>    <td>    <p>82.552.803/0001-13 </p>    </td>    <td>    <p>83.004.465/0001-48</p>    </td>   </tr>   <tr>    <td>    <p>85.263.887/0001-63 </p>    </td>    <td>    <p>97.409.981/0001-67 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 82.611.245/0001-10 | 95.952.800/0001-19 | 00.320.205/0001-54 |
+| --- | --- | --- |
+| 01.051.146/0001-29 | 01.079.187/0001-23 | 02.053.172/0001-59 |
+| 03.452.528/0001-90 | 75.290.528/0001-41 | 79.836.896/0001-01 |
+| 81.027.617/0001-00 | 82.552.803/0001-13 | 83.004.465/0001-48 |
+| 85.263.887/0001-63 | 97.409.981/0001-67 |  |

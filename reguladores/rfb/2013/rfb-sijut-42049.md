@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42049/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42049/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42049"
-sha256_texto: "447f152f1304fb70ae17ef2b56e26aa16425c15ce37d0a1aa1014096e1d8a9bd"
+sha256_texto: "4727b9aa91e95f56e07036045bae2d1813bbdc8b68179cc3425a390a44c8475e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 14, de 17 de maio de 2013
@@ -31,4 +31,7 @@ JOSÉ HONORATO DE SOUZA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Marca    Comercial </p>    </td>    <td>    <p>Capacidade    (mililitros) </p>    </td>    <td>    <p>Código    TIPI </p>    </td>    <td>    <p>Enquadramento    (letra) </p>    </td>   </tr>   <tr>    <td>    <p>05.928.331/0001-00    </p>    </td>    <td>    <p>Serra de    Areia (Recipiente Nao-Retornavel) </p>    </td>    <td>    <p>De 181ml    até 375ml </p>    </td>    <td>    <p>2208.40.00    </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>07.455.008/0001-91    </p>    </td>    <td>    <p>Cachaça    Cobiçada (Recipiente Nao-Retornavel) </p>    </td>    <td>    <p>Até 180ml    </p>    </td>    <td>    <p>2208.40.00    </p>    </td>    <td>    <p>D </p>    </td>   </tr>  </table>
+| CNPJ | Marca Comercial | Capacidade (mililitros) | Código TIPI | Enquadramento (letra) |
+| --- | --- | --- | --- | --- |
+| 05.928.331/0001-00 | Serra de Areia (Recipiente Nao-Retornavel) | De 181ml até 375ml | 2208.40.00 | D |
+| 07.455.008/0001-91 | Cachaça Cobiçada (Recipiente Nao-Retornavel) | Até 180ml | 2208.40.00 | D |

@@ -29,7 +29,20 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0012-25</p> </td> <td> <p>86.910.667</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0013-06</p> </td> <td> <p>86.910.632</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0014-97</p> </td> <td> <p>86.911.914</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0026-15</p> </td> <td> <p>87.271.269</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0027-04</p> </td> <td> <p>87.271.323</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0028-87</p> </td> <td> <p>87.271.277</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0029-68</p> </td> <td> <p>87.271.285</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0030-00</p> </td> <td> <p>87.271.293</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0031-82</p> </td> <td> <p>87.271.340</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0038-59</p> </td> <td> <p>352.038.386.118</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0037-78</p> </td> <td> <p>352.038.377.117</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0036-97</p> </td> <td> <p>352.038.368.116</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0012-25 | 86.910.667 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0013-06 | 86.910.632 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0014-97 | 86.911.914 |
+| SHELL BRASIL PETRÓLEO LTDA | 10.456.016/0026-15 | 87.271.269 |
+| SHELL BRASIL PETRÓLEO LTDA | 10.456.016/0027-04 | 87.271.323 |
+| SHELL BRASIL PETRÓLEO LTDA | 10.456.016/0028-87 | 87.271.277 |
+| SHELL BRASIL PETRÓLEO LTDA | 10.456.016/0029-68 | 87.271.285 |
+| SHELL BRASIL PETRÓLEO LTDA | 10.456.016/0030-00 | 87.271.293 |
+| SHELL BRASIL PETRÓLEO LTDA | 10.456.016/0031-82 | 87.271.340 |
+| SHELL BRASIL PETRÓLEO LTDA | 10.456.016/0038-59 | 352.038.386.118 |
+| SHELL BRASIL PETRÓLEO LTDA | 10.456.016/0037-78 | 352.038.377.117 |
+| SHELL BRASIL PETRÓLEO LTDA | 10.456.016/0036-97 | 352.038.368.116 |
 
 ”.
 

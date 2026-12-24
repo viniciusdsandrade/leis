@@ -27,11 +27,24 @@ O Superintendente de Serviços de Transporte Rodoviário de Passageiros da Agên
 
 **Art. 3º** O Subsistema Não Embarcado é composto pelos seguintes logs:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>LogVendaPassagem</p></td>      <td rowspan="1" colspan="1"><p>Rodoviário Regular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LogRegistroOcorrenciaRodoviario</p></td>      <td rowspan="1" colspan="1"><p>Rodoviário Regular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LogCancelarPassagem</p></td>      <td rowspan="1" colspan="1"><p>Rodoviário Regular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LogCartaoEmitidoRecargaEfetuada</p></td>      <td rowspan="1" colspan="1"><p>Semiurbano Regular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LogRegistroOcorrenciaSemiUrbano</p></td>      <td rowspan="1" colspan="1"><p>Semiurbano Regular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LogReembolsocartao</p></td>      <td rowspan="1" colspan="1"><p>Semiurbano Regular</p></td>     </tr>    </tbody>   </table>
+| LogVendaPassagem | Rodoviário Regular |
+| --- | --- |
+| LogRegistroOcorrenciaRodoviario | Rodoviário Regular |
+| LogCancelarPassagem | Rodoviário Regular |
+| LogCartaoEmitidoRecargaEfetuada | Semiurbano Regular |
+| LogRegistroOcorrenciaSemiUrbano | Semiurbano Regular |
+| LogReembolsocartao | Semiurbano Regular |
 
 **Art. 4º** O Subsistema Embarcado é composto pelos seguintes logs:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>LogVelocidadeTempoLocalizacao</p></td>      <td rowspan="1" colspan="1"><p>Rodoviário Regular, Semiurbano Regular, Rodoviário Fretado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LogJornadaTrabalhoMotorista</p></td>      <td rowspan="1" colspan="1"><p>Rodoviário Regular, Semiurbano Regular, Rodoviário Fretado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LogDetectorParada</p></td>      <td rowspan="1" colspan="1"><p>Rodoviário Regular, Semiurbano Regular, Rodoviário Fretado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LogInicioFimViagemRegular</p></td>      <td rowspan="1" colspan="1"><p>Rodoviário Regular, Semiurbano Regular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LogInicioFimViagemFretado</p></td>      <td rowspan="1" colspan="1"><p>Rodoviário Fretado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LogBilheteEmbarque</p></td>      <td rowspan="1" colspan="1"><p>Rodoviário Regular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LogLeitorCartaoRFID</p></td>      <td rowspan="1" colspan="1"><p>Semiurbano Regular</p></td>     </tr>    </tbody>   </table>
+| LogVelocidadeTempoLocalizacao | Rodoviário Regular, Semiurbano Regular, Rodoviário Fretado |
+| --- | --- |
+| LogJornadaTrabalhoMotorista | Rodoviário Regular, Semiurbano Regular, Rodoviário Fretado |
+| LogDetectorParada | Rodoviário Regular, Semiurbano Regular, Rodoviário Fretado |
+| LogInicioFimViagemRegular | Rodoviário Regular, Semiurbano Regular |
+| LogInicioFimViagemFretado | Rodoviário Fretado |
+| LogBilheteEmbarque | Rodoviário Regular |
+| LogLeitorCartaoRFID | Semiurbano Regular |
 
 **Art. 5º** Todos os dados deverão ser enviados por meio de Webservice disponibilizado pela ANTT, em arquivo no formato XML, de acordo com padrão definido em arquivo XSD, ou através de formato binário compacto, que utilizará o protocolo UDP.
 

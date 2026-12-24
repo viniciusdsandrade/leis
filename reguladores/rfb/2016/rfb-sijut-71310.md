@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71310/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71310/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71310"
-sha256_texto: "b13ccff1250c96d790555afde7cf90ace1b28adce7fb91f8b3a52a23456dc618"
+sha256_texto: "9105cec2905c48e853033d926b5713ea352c8c552c579effa139bfe6383436ac"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 1, de 27 de janeiro de 2016
@@ -27,11 +27,20 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das at
 
 **Art. 2º** Este regime aplica-se, exclusivamente, aos produtos a seguir relacionados, os quais serão remetidos com substituição do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADESIVO  			SOLVENTE</p>  		</td>  		<td>  			<p>3909.50.11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CATALISADOR  			SOLVENTE ALTA PERFORMANCE</p>  		</td>  		<td>  			<p>3909.50.11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VERNIZ  			NITRO</p>  		</td>  		<td>  			<p>3824.90.29</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código TIPI |
+| --- | --- |
+| ADESIVO SOLVENTE | 3909.50.11 |
+| CATALISADOR SOLVENTE ALTA PERFORMANCE | 3909.50.11 |
+| VERNIZ NITRO | 3824.90.29 |
 
 **Art. 3º** Os produtos constantes do artigo 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados na industrialização e/ou comercialização dos produtos abaixo:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BOBINA  			LAMINADA METALIZADA IMPRESSA</p>  		</td>  		<td>  			<p>3921.90.19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BOBINA  			LAMINADA IMPRESSA</p>  		</td>  		<td>  			<p>3921.90.19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BOBINA  			MONO CAMADA</p>  		</td>  		<td>  			<p>3920.20.90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BOBINA  			IMPRESSA COM ALUMINIO</p>  		</td>  		<td>  			<p>7607.11.90</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código TIPI |
+| --- | --- |
+| BOBINA LAMINADA METALIZADA IMPRESSA | 3921.90.19 |
+| BOBINA LAMINADA IMPRESSA | 3921.90.19 |
+| BOBINA MONO CAMADA | 3920.20.90 |
+| BOBINA IMPRESSA COM ALUMINIO | 7607.11.90 |
 
 **Art. 4º** Este Ato Declaratório não convalida a classificação fiscal dos produtos, nem a correspondente alíquota, conforme relacionados pela pleiteante no Termo de Compromisso.
 

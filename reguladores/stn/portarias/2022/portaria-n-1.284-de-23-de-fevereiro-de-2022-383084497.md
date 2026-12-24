@@ -23,7 +23,9 @@ A SUBSECRETÁRIA DE RELAÇÕES FINANCEIRAS INTERGOVERNAMENTAIS DO TESOURO NACION
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campina Grande/PB</p></td>      <td rowspan="1" colspan="1"><p>651.324.451,00</p></td>      <td rowspan="1" colspan="1"><p>54.277.037,58</p></td>     </tr>    </tbody>   </table>
+| MUNICÍPIO | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| --- | --- | --- |
+| Campina Grande/PB | 651.324.451,00 | 54.277.037,58 |
 
 **§ 1º** A apuração da RLR dos Municípios se restringe àqueles que não foram relacionados no Anexo I ou no Anexo II da Portaria STN nº 738, de 23 de outubro de 2018, e que possuem contrato de refinanciamento de dívidas firmado com a União, ao amparo da Medida Provisória nº 2.185-35, de 24 de agosto de 2001, e/ou da Lei nº 8.727, de 5 de novembro de 1993.
 

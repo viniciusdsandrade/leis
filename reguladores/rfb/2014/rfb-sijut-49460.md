@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49460/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49460/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49460"
-sha256_texto: "a752386542a9f7536ce7838f4591ee66b1f7cf802c4400d438c74280d60b59be"
+sha256_texto: "730511429b72178ee0182e7127e7996447aee5c182d15ab67fff5166d8bf3ff0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 6, de 23 de janeiro de 2014
@@ -27,11 +27,15 @@ DECLARA:
 
 **Art. 1º** Incluídas no Registro de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>ANTONIO    CARLOS BOSSA</p>    </td>    <td>    <p>016.326.140-73</p>    </td>    <td>    <p>11065.720315/2014-42</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ANTONIO CARLOS BOSSA | 016.326.140-73 | 11065.720315/2014-42 |
 
 **Art. 2º** Cancelada a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, das seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>ANTONIO    CARLOS BOSSA</p>    </td>    <td>    <p>016.326.140-73</p>    </td>    <td>    <p>11065.720315/2014-42</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ANTONIO CARLOS BOSSA | 016.326.140-73 | 11065.720315/2014-42 |
 
 **Art. 3º** Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

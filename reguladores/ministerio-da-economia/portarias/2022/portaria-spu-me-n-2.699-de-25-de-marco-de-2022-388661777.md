@@ -21,7 +21,9 @@ A SECRETÁRIA DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a alienação onerosa do bem a seguir discriminado, mediante venda, precedida de licitação, na modalidade concorrência pública eletrônica, nos termos das Leis nº 8.666, de 21 de junho de 1993, e nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Tipo de imóvel</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza</p></td>      <td rowspan="1" colspan="1"><p>Rua Dom Pedro I, 461, esquina com a Rua Major Facundo, Centro</p></td>      <td rowspan="1" colspan="1"><p>99.552</p></td>      <td rowspan="1" colspan="1"><p>Registro de Imóveis da 2ª Zona</p></td>      <td rowspan="1" colspan="1"><p>Terreno com benfeitorias</p></td>      <td rowspan="1" colspan="1"><p>Terreno: 845,79 m²</p><p>Construção: 646 m²</p></td>     </tr>    </tbody>   </table>
+| Item | UF | Município | Endereço | Matrícula | Cartório | Tipo de imóvel | Área |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | CE | Fortaleza | Rua Dom Pedro I, 461, esquina com a Rua Major Facundo, Centro | 99.552 | Registro de Imóveis da 2ª Zona | Terreno com benfeitorias | Terreno: 845,79 m²<br>Construção: 646 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4282/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4282/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4282"
-sha256_texto: "0616876e8b4e3cb9f71121b2b9c3403666dd01decd559a656c592092125f87f0"
+sha256_texto: "42f6d982c27e023b3b01c4c997ee12ad2ed4ee15c9f95db492231abeb7765c10"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 28, de 29 de abril de 2009
@@ -27,7 +27,12 @@ O COORDENADOR-GERAL DE ARRECADAÇÃO E COBRANÇA , no uso de suas atribuições,
 
 Data de Vencimento Código Darf Código GPS Período de Apuração do Fato Gerador (FG) 13 Imposto sobre Produtos Industrializados (IPI) Cigarros do código 2402.20.00 da Tipi 1020 1º a 10/maio/2009 25 Imposto sobre Produtos Industrializados (IPI) Cigarros do código 2402.20.00 da Tipi 1020 11 a 20/maio/2009
 
-<table>   <tbody><tr>    <td>    <p>Data de Vencimento</p>       </td>    <td>    <p> </p>      </td>    <td>    <p>Código Darf</p>      </td>    <td>     <p>Código GPS</p>      </td>    <td>    <p>Período de Apuração do Fato Gerador (FG)</p>      </td>    </tr>   <tr>    <td>     <p>13</p>      </td>    <td>    <p>Imposto sobre Produtos Industrializados (IPI) </p>      </td>    <td>    <p> </p>      </td>     <td>    <p> </p>      </td>    <td>    <p> </p>      </td>    </tr>   <tr>    <td>     <p> </p>      </td>    <td>    <p>Cigarros do código 2402.20.00 da Tipi </p>      </td>    <td>    <p>1020</p>      </td>     <td>    <p> </p>      </td>    <td>    <p>1<del>º</del> a 10/maio/2009</p>      </td>    </tr>    <tr>    <td>    <p>25</p>      </td>    <td>    <p>Imposto sobre Produtos Industrializados (IPI) </p>      </td>    <td>     <p> </p>      </td>    <td>    <p> </p>      </td>    <td>    <p> </p>      </td>    </tr>    <tr>    <td>    <p> </p>      </td>    <td>    <p>Cigarros do código 2402.20.00 da Tipi </p>      </td>    <td>     <p>1020</p>      </td>    <td>    <p> </p>      </td>    <td>    <p>11 a 20/maio/2009</p>            </td>    </tr>  </tbody></table>
+| Data de Vencimento |  | Código Darf | Código GPS | Período de Apuração do Fato Gerador (FG) |
+| --- | --- | --- | --- | --- |
+| 13 | Imposto sobre Produtos Industrializados (IPI) |  |  |  |
+|  | Cigarros do código 2402.20.00 da Tipi | 1020 |  | 1~~º~~ a 10/maio/2009 |
+| 25 | Imposto sobre Produtos Industrializados (IPI) |  |  |  |
+|  | Cigarros do código 2402.20.00 da Tipi | 1020 |  | 11 a 20/maio/2009 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

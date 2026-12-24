@@ -37,4 +37,6 @@ GUSTAVO H. RIGODANZO CANUTO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 02) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Santa Maria-RS</p></td><td><p>1464.4.2912/2017</p></td><td><p>Elaboração de projeto de modernização e requalificação urbanística relativa a malha viária de transporte municipal nos setores leste, oeste, norte e sul de Santa Maria</p></td><td><p>Caixa Econômica Federal</p></td><td><p>R$ 1.169.822,77</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Santa Maria-RS | 1464.4.2912/2017 | Elaboração de projeto de modernização e requalificação urbanística relativa a malha viária de transporte municipal nos setores leste, oeste, norte e sul de Santa Maria | Caixa Econômica Federal | R$ 1.169.822,77 |

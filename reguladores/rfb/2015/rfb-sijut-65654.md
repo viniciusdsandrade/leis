@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65654/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65654/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65654"
-sha256_texto: "9bddf3154c399428a0dda4a09ec284431b54564c807d548f4e7a49ff347f4a0b"
+sha256_texto: "daae6fa767355717e8f0be727a42f7d6a44be5827d030369ed305128e458903c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 63, de 26 de junho de 2015
@@ -27,6 +27,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR no uso das
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos por estas empresas, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ZIVER  			COMÉRCIO DE PRODUTOS TEXTEIS LTDA</p>  		</td>  		<td>  			<p>13.790.078/0001-07</p>  		</td>  		<td>  			<p>15165.720662/2015-89</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GLOBAL  			IMPORTADORA E COMERCIO LTDA</p>  		</td>  		<td>  			<p>18.955.309/0001-09</p>  		</td>  		<td>  			<p>10907.720995/2015-63</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| ZIVER COMÉRCIO DE PRODUTOS TEXTEIS LTDA | 13.790.078/0001-07 | 15165.720662/2015-89 |
+| GLOBAL IMPORTADORA E COMERCIO LTDA | 18.955.309/0001-09 | 10907.720995/2015-63 |
 
 EDAIR RIBEIRO DA SILVA

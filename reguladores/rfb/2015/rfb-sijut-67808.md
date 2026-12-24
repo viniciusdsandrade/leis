@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67808/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67808/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67808"
-sha256_texto: "c5b87943fb844b7f81a0fc78b521c28c7345406afc9c9c93a5a25e9c73cd1917"
+sha256_texto: "d9c5ed1e01764d9b35ca07c502a99969973a74803c272e8816d453cba2e991b0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VRA nº 30, de 15 de setembro de 2015
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM VOLTA REDONDA-RJ, no uso das atribui�
 
 **Art. 1º** - Ficam incluídos no REGISTRO ESPECIAL nº 07105/0033 em que se inscreve a empresa FAZENDA DO VALE AGRONEGÓCIOS LTDA - EPP, CNPJ: 18.848.020/0001-82, estabelecida na Rod RJ 117, S/N no Km 25 – bairro Vale das Videiras - Paty do Alferes/RJ, os produtos abaixo discriminados:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Classificação  				na TIPI</p>  			</td>  			<td>  				<p>Produto  				/ Marca Comercial</p>  			</td>  			<td>  				<p>Capacidade</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>CACHAÇA  				AMARZENADA EM TONEL DE CARVALHO/DU VALE</p>  			</td>  			<td>  				<p>700  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>CACHAÇA  				AMARZENADA EM TONEL DE CARVALHO/DU VALE</p>  			</td>  			<td>  				<p>500  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>CACHAÇA  				AMARZENADA EM TONEL DE CARVALHO/DU VALE</p>  			</td>  			<td>  				<p>160  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2208.70.00</p>  			</td>  			<td>  				<p>LICOR   				DE JABUTICABA/DU VALE</p>  			</td>  			<td>  				<p>500  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2208.70.00</p>  			</td>  			<td>  				<p>LICOR   				DE JABUTICABA/DU VALE</p>  			</td>  			<td>  				<p>160  				ml</p>  			</td>  		</tr>  	</table>
+| Classificação na TIPI | Produto / Marca Comercial | Capacidade |
+| --- | --- | --- |
+| 2208.40.00 | CACHAÇA AMARZENADA EM TONEL DE CARVALHO/DU VALE | 700 ml |
+| 2208.40.00 | CACHAÇA AMARZENADA EM TONEL DE CARVALHO/DU VALE | 500 ml |
+| 2208.40.00 | CACHAÇA AMARZENADA EM TONEL DE CARVALHO/DU VALE | 160 ml |
+| 2208.70.00 | LICOR DE JABUTICABA/DU VALE | 500 ml |
+| 2208.70.00 | LICOR DE JABUTICABA/DU VALE | 160 ml |
 
 **Art. 2º** - O estabelecimento acima deverá cumprir as obrigações estabelecidas na RFB nº 1.432, de 26 de dezembro de 2013, sob pena de suspensão ou cancelamento desta inscrição.
 

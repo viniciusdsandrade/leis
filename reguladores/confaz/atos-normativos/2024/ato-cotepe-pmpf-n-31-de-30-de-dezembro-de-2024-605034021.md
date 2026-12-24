@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação da Secretaria de Fazenda do Estado do Maranhão, re
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>QAV</p></td>      <td rowspan="1" colspan="1"><p>AEHC</p></td>      <td rowspan="1" colspan="1"><p>GNV</p></td>      <td rowspan="1" colspan="1"><p>GNI</p></td>      <td rowspan="1" colspan="2"><p>ÓLEO COMBUSTÍVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ m³)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ m³)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ Kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>*4,6300</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ITEM</td><td>UF</td><td>QAV</td><td>AEHC</td><td>GNV</td><td>GNI</td><td colspan="2">ÓLEO COMBUSTÍVEL</td></tr>
+<tr><td></td><td></td><td>(R$/ litro)</td><td>(R$/ litro)</td><td>(R$/ m³)</td><td>(R$/ m³)</td><td>(R$/ litro)</td><td>(R$/ Kg)</td></tr>
+<tr><td>10</td><td>MA</td><td>-</td><td>*4,6300</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+</table>
 
 ".
 

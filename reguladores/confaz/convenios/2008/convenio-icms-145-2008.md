@@ -29,7 +29,13 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td rowspan="5"> <p>11. Cessão de Meios de Rede</p> </td> <td> <p>1101</p> </td> <td> <p>Interconexão: Detraf, SMS, MMS</p> </td> </tr><tr><td> <p>1102</p> </td> <td> <p>Detrat, Transmissão</p> </td> </tr><tr><td> <p>1103</p> </td> <td> <p>Roaming</p> </td> </tr><tr><td> <p>1104</p> </td> <td> <p>Exploração Industrial de Linha Dedicada - EILD</p> </td> </tr><tr><td> <p>1199</p> </td> <td> <p>Outras Cessões de Meios de Rede</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="5">11. Cessão de Meios de Rede</td><td>1101</td><td>Interconexão: Detraf, SMS, MMS</td></tr>
+<tr><td>1102</td><td>Detrat, Transmissão</td></tr>
+<tr><td>1103</td><td>Roaming</td></tr>
+<tr><td>1104</td><td>Exploração Industrial de Linha Dedicada - EILD</td></tr>
+<tr><td>1199</td><td>Outras Cessões de Meios de Rede</td></tr>
+</table>
 
 ”.
 

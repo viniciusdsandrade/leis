@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48742/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48742/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48742"
-sha256_texto: "835610da92be5b645c6e8d6c3f6fdd1ea97049a6f42fdf9f4f477ff5dcfe7dbd"
+sha256_texto: "18ed24bb0c07f4b07660b5125d74ccbea500c12f07eb3d4f08de02ca7193dda1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 2, de 18 de dezembro de 2013
@@ -47,8 +47,13 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>017.635.398-49 </p>    </td>    <td>    <p>562.786.166-53 </p>    </td>    <td>    <p>********************* </p>    </td>    <td>    <p>********************* </p>    </td>   </tr>  </table>
+| CPF | CPF | CPF | CPF |
+| --- | --- | --- | --- |
+| 017.635.398-49 | 562.786.166-53 | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>CNPJ </p>    </td>   </tr>   <tr>    <td>    <p>45.092.632/0001-60    </p>    </td>    <td>    <p>59.713.552/0001-90    </p>    </td>    <td>    <p>65.419.236/0001-02    </p>    </td>    <td>    <p>67.496.539/0001-54</p>    </td>   </tr>   <tr>    <td>    <p>*********************    </p>    </td>    <td>    <p>*********************    </p>    </td>    <td>    <p>*********************    </p>    </td>    <td>    <p>*********************    </p>    </td>   </tr>  </table>
+| CNPJ | CNPJ | CNPJ | CNPJ |
+| --- | --- | --- | --- |
+| 45.092.632/0001-60 | 59.713.552/0001-90 | 65.419.236/0001-02 | 67.496.539/0001-54 |
+| \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |

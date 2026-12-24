@@ -51,7 +51,8 @@ ATOS REENQUADRADOS
 
 UNIDADE FEDERADA:
 
-<table><tbody><tr><td> <p>ITEM (1)</p> </td> <td> <p>LEGISLAÇÃO/</p> <p>ESPÉCIE (2)</p> </td> <td> <p>NÚMERO (3)</p> </td> <td> <p>DATA DA PUBLICAÇÃO NO DOE (4)</p> </td> <td> <p>ENQUADRAMENTO INICIAL</p> <p>(5)</p> </td> <td> <p>REENQUADRAMENTO</p> <p>(6)</p> </td> <td> <p>TERMO FINAL (7)</p> </td> <td> <p>Nº DO CERTIFICADO</p> <p>(8)</p> </td> <td> <p>OBSERVAÇÕES (9)</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| ITEM (1) | LEGISLAÇÃO/<br>ESPÉCIE (2) | NÚMERO (3) | DATA DA PUBLICAÇÃO NO DOE (4) | ENQUADRAMENTO INICIAL<br>(5) | REENQUADRAMENTO<br>(6) | TERMO FINAL (7) | Nº DO CERTIFICADO<br>(8) | OBSERVAÇÕES (9) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ORIENTAÇÕES DE PREEENCHIMENTO:
 
@@ -59,7 +60,19 @@ ORIENTAÇÕES DE PREEENCHIMENTO:
 
 (2) Legislação/Espécie
 
-<table><tbody><tr><td> <p>1</p> </td> <td> <p>LEI COMPLEMENTAR</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>LEI ORDINÁRIA</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>MEDIDA PROVISÓRIA</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>DECRETO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>PORTARIA</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>INSTRUÇÃO NORMATIVA</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>RESOLUÇÃO</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>TERMO DE ACORDO</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>PROTOCOLO DE INTENÇÃO</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>REGIME ESPECIAL</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>DESPACHO</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>AUTORIZAÇÃO ESPECÍFICA (COMPREENDE AS DEMAIS ESPÉCIES)</p> </td> </tr></tbody></table>
+| 1 | LEI COMPLEMENTAR |
+| --- | --- |
+| 2 | LEI ORDINÁRIA |
+| 3 | MEDIDA PROVISÓRIA |
+| 4 | DECRETO |
+| 5 | PORTARIA |
+| 6 | INSTRUÇÃO NORMATIVA |
+| 7 | RESOLUÇÃO |
+| 8 | TERMO DE ACORDO |
+| 9 | PROTOCOLO DE INTENÇÃO |
+| 10 | REGIME ESPECIAL |
+| 11 | DESPACHO |
+| 12 | AUTORIZAÇÃO ESPECÍFICA (COMPREENDE AS DEMAIS ESPÉCIES) |
 
 (3) Número: informar o número do ato e das suas alterações.
 
@@ -67,11 +80,21 @@ ORIENTAÇÕES DE PREEENCHIMENTO:
 
 (5) Enquadramento: indicar o enquadramento de acordo com a legenda (Convênio ICMS 190/17, cláusula décima).
 
-<table><tbody><tr><td> <p>1</p> </td> <td> <p>FOMENTO DAS ATIVIDADES AGROPECUÁRIA E INDUSTRIAL, INCLUSIVE AGROINDUSTRIAL, E AO INVESTIMENTO EM INFRAESTRUTURA RODOVIÁRIA, AQUAVIÁRIA, FERROVIÁRIA, PORTUÁRIA, AEROPORTUÁRIA E DE TRANSPORTE URBANO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>MANUTENÇÃO OU AO INCREMENTO DAS ATIVIDADES PORTUÁRIA E AEROPORTUÁRIA VINCULADAS AO COMÉRCIO INTERNACIONAL, INCLUÍDA A OPERAÇÃO SUBSEQUENTE À DA IMPORTAÇÃO, PRATICADA PELO CONTRIBUINTE IMPORTADOR</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>MANUTENÇÃO OU AO INCREMENTO DAS ATIVIDADES COMERCIAIS, DESDE QUE O BENEFICIÁRIO SEJA O REAL REMETENTE DA MERCADORIA</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>OPERAÇÕES E PRESTAÇÕES INTERESTADUAIS COM PRODUTOS AGROPECUÁRIOS E EXTRATIVOS VEGETAIS IN NATURA</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>DEMAIS CASOS</p> </td> </tr></tbody></table>
+| 1 | FOMENTO DAS ATIVIDADES AGROPECUÁRIA E INDUSTRIAL, INCLUSIVE AGROINDUSTRIAL, E AO INVESTIMENTO EM INFRAESTRUTURA RODOVIÁRIA, AQUAVIÁRIA, FERROVIÁRIA, PORTUÁRIA, AEROPORTUÁRIA E DE TRANSPORTE URBANO |
+| --- | --- |
+| 2 | MANUTENÇÃO OU AO INCREMENTO DAS ATIVIDADES PORTUÁRIA E AEROPORTUÁRIA VINCULADAS AO COMÉRCIO INTERNACIONAL, INCLUÍDA A OPERAÇÃO SUBSEQUENTE À DA IMPORTAÇÃO, PRATICADA PELO CONTRIBUINTE IMPORTADOR |
+| 3 | MANUTENÇÃO OU AO INCREMENTO DAS ATIVIDADES COMERCIAIS, DESDE QUE O BENEFICIÁRIO SEJA O REAL REMETENTE DA MERCADORIA |
+| 4 | OPERAÇÕES E PRESTAÇÕES INTERESTADUAIS COM PRODUTOS AGROPECUÁRIOS E EXTRATIVOS VEGETAIS IN NATURA |
+| 5 | DEMAIS CASOS |
 
 (6) Reenquadramento: indicar o reenquadramento de acordo com a legenda (Convênio ICMS 190/17, cláusula décima).
 
-<table><tbody><tr><td> <p>1</p> </td> <td> <p>FOMENTO DAS ATIVIDADES AGROPECUÁRIA E INDUSTRIAL, INCLUSIVE AGROINDUSTRIAL, E AO INVESTIMENTO EM INFRAESTRUTURA RODOVIÁRIA, AQUAVIÁRIA, FERROVIÁRIA, PORTUÁRIA, AEROPORTUÁRIA E DE TRANSPORTE URBANO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>MANUTENÇÃO OU AO INCREMENTO DAS ATIVIDADES PORTUÁRIA E AEROPORTUÁRIA VINCULADAS AO COMÉRCIO INTERNACIONAL, INCLUÍDA A OPERAÇÃO SUBSEQUENTE À DA IMPORTAÇÃO, PRATICADA PELO CONTRIBUINTE IMPORTADOR</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>MANUTENÇÃO OU AO INCREMENTO DAS ATIVIDADES COMERCIAIS, DESDE QUE O BENEFICIÁRIO SEJA O REAL REMETENTE DA MERCADORIA</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>OPERAÇÕES E PRESTAÇÕES INTERESTADUAIS COM PRODUTOS AGROPECUÁRIOS E EXTRATIVOS VEGETAIS IN NATURA</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>DEMAIS CASOS</p> </td> </tr></tbody></table>
+| 1 | FOMENTO DAS ATIVIDADES AGROPECUÁRIA E INDUSTRIAL, INCLUSIVE AGROINDUSTRIAL, E AO INVESTIMENTO EM INFRAESTRUTURA RODOVIÁRIA, AQUAVIÁRIA, FERROVIÁRIA, PORTUÁRIA, AEROPORTUÁRIA E DE TRANSPORTE URBANO |
+| --- | --- |
+| 2 | MANUTENÇÃO OU AO INCREMENTO DAS ATIVIDADES PORTUÁRIA E AEROPORTUÁRIA VINCULADAS AO COMÉRCIO INTERNACIONAL, INCLUÍDA A OPERAÇÃO SUBSEQUENTE À DA IMPORTAÇÃO, PRATICADA PELO CONTRIBUINTE IMPORTADOR |
+| 3 | MANUTENÇÃO OU AO INCREMENTO DAS ATIVIDADES COMERCIAIS, DESDE QUE O BENEFICIÁRIO SEJA O REAL REMETENTE DA MERCADORIA |
+| 4 | OPERAÇÕES E PRESTAÇÕES INTERESTADUAIS COM PRODUTOS AGROPECUÁRIOS E EXTRATIVOS VEGETAIS IN NATURA |
+| 5 | DEMAIS CASOS |
 
 (7) Termo Final: informar o termo final de produção de efeitos do ato normativo, no formato dd/mm/aaaa.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43441/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43441/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43441"
-sha256_texto: "bd35b6683e8fa36c1ddeb2bb56366cc343a45d90a0d7bed75833fa39926933f5"
+sha256_texto: "f737d7670f780499216b545aa3ed35642b77e85618f4b2b560754909b5afe9ad"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 107, de 28 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 10.800 (dez mil e oitocentos) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>QTDE DE    CAIXAS</p>    </td>    <td>    <p>QTDE DE    UNIDADES</p>    </td>    <td>    <p>CARACTERÍSTICA    DO PRODUTO</p>    </td>   </tr>   <tr>    <td>    <p>CUTTY SARK    </p>    </td>    <td>    <p>900</p>    </td>    <td>    <p>10.800</p>    </td>    <td>    <p>Uísque    escocês de milho, composto destilado alcoólico de malte envelhecido,    graduação alcoólica 40º GL, caixa com 12 garrafas de 1L, cada.</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QTDE DE CAIXAS | QTDE DE UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| CUTTY SARK | 900 | 10.800 | Uísque escocês de milho, composto destilado alcoólico de malte envelhecido, graduação alcoólica 40º GL, caixa com 12 garrafas de 1L, cada. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

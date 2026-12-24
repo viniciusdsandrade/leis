@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62252/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62252/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62252"
-sha256_texto: "a553547c8841edf415cace8a864a81b2a4cc0a898847afe0c934adb034629db6"
+sha256_texto: "bd35d89b728b8cd55badf1cb019df6ccba5d816c68e0f7e277b1e3da06f4d06a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 22, de 17 de março de 2015
@@ -27,11 +27,19 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL - RS, no uso das atribu
 
 Área de Elétrica:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Celso  			Antônio Zugno Filippini</p>  		</td>  		<td>  			<p>248.577.500-15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ricardo  			Souza Hessel</p>  		</td>  		<td>  			<p>395.402.510-87</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| Celso Antônio Zugno Filippini | 248.577.500-15 |
+| Ricardo Souza Hessel | 395.402.510-87 |
 
 Área de Mecânica:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cláudio  			Osny Lindenmeyer</p>  		</td>  		<td>  			<p>407.616.490-34</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sérgio  			Antonini</p>  		</td>  		<td>  			<p>453.107.500-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Luciano  			Valério Lopes Soares</p>  		</td>  		<td>  			<p>644.528.830-87</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Carlos  			Darci da Rocha Freire</p>  		</td>  		<td>  			<p>335.292.720-00</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| Cláudio Osny Lindenmeyer | 407.616.490-34 |
+| Sérgio Antonini | 453.107.500-53 |
+| Luciano Valério Lopes Soares | 644.528.830-87 |
+| Carlos Darci da Rocha Freire | 335.292.720-00 |
 
 Área Química: não houve inscritos
 

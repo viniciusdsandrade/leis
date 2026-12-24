@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de João Pessoa/PB na 
 
 **Art. 1º** Ficam reclassificados, de tipo II para tipo III, os leitos da Unidade de Tratamento Intensivo (UTI) Pediátrico, do estabelecimento descrito a seguir.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ATUAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS RECLASSIFICADOS</p></td><td><p>TOTAL DE Nº DE LEITOS</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>PB</p></td><td><p>250750</p></td><td><p>JOÃO PESSOA</p></td><td><p>HOSPITAL UNIVERSITARIO LAURO WANDERLEY</p></td><td><p>2400243</p></td><td><p>MUNICIPAL</p></td><td><p>99989</p></td><td><p>26.03 - UTI II PEDIATRICO</p></td><td><p>26.06 - UTI III PEDIATRICO</p></td><td><p>4</p></td><td><p>4</p></td><td><p>34.934,88</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ATUAL | CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO | Nº DE LEITOS RECLASSIFICADOS | TOTAL DE Nº DE LEITOS | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | 250750 | JOÃO PESSOA | HOSPITAL UNIVERSITARIO LAURO WANDERLEY | 2400243 | MUNICIPAL | 99989 | 26.03 - UTI II PEDIATRICO | 26.06 - UTI III PEDIATRICO | 4 | 4 | 34.934,88 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 34.934,88 (trinta e quatro mil novecentos e trinta e quatro reais e oitenta e oito centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado da Paraíba e Município de João Pessoa.
 

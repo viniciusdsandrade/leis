@@ -125,7 +125,16 @@ VI - autorização do ordenador de despesas.
 
 **Art.7º** Os valores praticados pelo CREFITO-18 serão os informados abaixo:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="5"><p>CREFITO-18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>PRESIDENTES, CONSELHEIROS E DIRETORES (Regional)</p></td>      <td rowspan="1" colspan="1"><p>PRESIDENTES, CONSELHEIROS E DIRETORES (Fora da Regional)</p></td>      <td rowspan="1" colspan="1"><p>COLABORADOR (Regional)</p></td>      <td rowspan="1" colspan="1"><p>COLABORADOR (Fora Regional)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 840,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 840,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MEIA- DIÁRIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 420,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 420,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>AUXÍLIO DE REPRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CONSELHEIROS e REPRESENTANTES</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>JETON</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="5">CREFITO-18</td></tr>
+<tr><td></td><td>PRESIDENTES, CONSELHEIROS E DIRETORES (Regional)</td><td>PRESIDENTES, CONSELHEIROS E DIRETORES (Fora da Regional)</td><td>COLABORADOR (Regional)</td><td>COLABORADOR (Fora Regional)</td></tr>
+<tr><td>DIÁRIA</td><td>R$ 600,00</td><td>R$ 840,00</td><td>R$ 600,00</td><td>R$ 840,00</td></tr>
+<tr><td>MEIA- DIÁRIA</td><td>R$ 300,00</td><td>R$ 420,00</td><td>R$ 300,00</td><td>R$ 420,00</td></tr>
+<tr><td colspan="4">AUXÍLIO DE REPRESENTAÇÃO</td><td></td></tr>
+<tr><td colspan="4">CONSELHEIROS e REPRESENTANTES</td><td>R$ 300,00</td></tr>
+<tr><td colspan="4">JETON</td><td></td></tr>
+<tr><td colspan="4">CONSELHEIROS</td><td>R$ 400,00</td></tr>
+</table>
 
 ### TÍTULO II - Do Uso de Viatura Oficial
 

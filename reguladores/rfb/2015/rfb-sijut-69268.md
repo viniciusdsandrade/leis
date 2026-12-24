@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69268/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69268/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69268"
-sha256_texto: "25098f05a58f4d0a3e0e6ca2b691ff174fe60598a31dff43d7ca2d457ab288ef"
+sha256_texto: "1ee6fcc6cb8669c3cce68ad1b02a147b85ebf696a90e2bfb2c9b8ab851489d92"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 157, de 9 de novembro de 2015
@@ -25,6 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 1\. Autorizar o fornecimento de 46.080 (quarenta e seis mil e oitenta) selos de controle, tipo Uísque, cor amarela e 600(seiscentos) selos de controle, tipo Bebida Alcoólica, cor vermelha para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>Marca  								Comercial</p>  							</td>  							<td>  								<p>Características  								do Produto</p>  							</td>  							<td>  								<p>Quantidade  								de Unidade</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>BALLANTINES  								FINEST</p>  							</td>  							<td>  								<p>Caixas  								de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos</p>  							</td>  							<td>  								<p>46.080</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>BEEFEATER  								24</p>  							</td>  							<td>  								<p>Caixas  								de 6 garrafas de 750 ml, 45 GL</p>  							</td>  							<td>  								<p>600</p>  							</td>  						</tr>  					</table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BALLANTINES FINEST | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos | 46.080 |
+| BEEFEATER 24 | Caixas de 6 garrafas de 750 ml, 45 GL | 600 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

@@ -27,7 +27,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 59: Departamento de Matemática - Processo nº 23071.940013/2022-07 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>YGOR AMARANTE RODRIGUES GOUVÊA</p></td>      <td rowspan="1" colspan="1"><p>7,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>REGIS VERÍSSIMO LAMAS DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>6,84</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | YGOR AMARANTE RODRIGUES GOUVÊA | 7,03 |
+| 2º | REGIS VERÍSSIMO LAMAS DE OLIVEIRA | 6,84 |
 
 2 - Edital nº 84/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 61: Departamento de Direito - Processo nº 23071.941541/2022-75 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ANA LETICIA DOMINGUES JACINTO</p></td>      <td rowspan="1" colspan="1"><p>7,52</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ANA LETICIA DOMINGUES JACINTO | 7,52 |
 
 3 - Edital nº 89/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +48,12 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 66: Departamento de Projeto, Representação e Tecnologia - Processo nº 23071.913767/2022-67 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CLARA MACHADO MEURER</p></td>      <td rowspan="1" colspan="1"><p>7,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JÚLIA LIMA ADÁRIO</p></td>      <td rowspan="1" colspan="1"><p>7,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>NATÁLIA MARIA GARCIA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>6,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>SILVIA SENRA PAVANELLI BATISTA</p></td>      <td rowspan="1" colspan="1"><p>5,97</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | CLARA MACHADO MEURER | 7,61 |
+| 2º | JÚLIA LIMA ADÁRIO | 7,06 |
+| 3º | NATÁLIA MARIA GARCIA DE OLIVEIRA | 6,63 |
+| 4º | SILVIA SENRA PAVANELLI BATISTA | 5,97 |
 
 4 - Edital nº 91/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +61,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 4.1.1 - Seleção nº 67: Departamento de Engenharia Sanitária e Ambiental - Processo nº 23071.943453/2022-16 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>FELIPE CURY MAZZA</p></td>      <td rowspan="1" colspan="1"><p>8,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ISABEL CHRISTINA DE ALMEIDA FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>6,46</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | FELIPE CURY MAZZA | 8,31 |
+| 2º | ISABEL CHRISTINA DE ALMEIDA FERREIRA | 6,46 |
 
 5 - Edital nº 92/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -59,7 +72,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 5.1.1 - Seleção nº 68: Departamento de Clínica Médica - Processo nº 23071.945231/2022-20 - Nº Vagas: 02 (duas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PAULA MACHADO MEURER</p></td>      <td rowspan="1" colspan="1"><p>7,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LUIZ GUSTAVO GUEDES</p></td>      <td rowspan="1" colspan="1"><p>6,51</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | PAULA MACHADO MEURER | 7,08 |
+| 2º | LUIZ GUSTAVO GUEDES | 6,51 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

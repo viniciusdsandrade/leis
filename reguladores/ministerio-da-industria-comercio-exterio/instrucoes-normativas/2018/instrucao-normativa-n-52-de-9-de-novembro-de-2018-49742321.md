@@ -165,15 +165,24 @@ VIII - sequência alfa numérica e hash.
 
 **Art. 13.** O Anexo I da Instrução Normativa DREI nº 48, de 2018, passa a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DA EXIGÊNCIA</p></td><td><p>FUNDAMENTO LEGAL</p></td></tr><tr><td><p>...</p></td><td></td><td></td></tr><tr><td><p>1. 4</p></td><td><p>No processo digital, os documentos devem ser assinados com certificado digital, de segurança mínima tipo A3, emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileiras (ICP-Brasil). (NR)</p></td><td><p>IN/DREI nº 52/2018, art. 5º, I.</p></td></tr></table>
+| DESCRIÇÃO DA EXIGÊNCIA | FUNDAMENTO LEGAL |  |
+| --- | --- | --- |
+| ... |  |  |
+| 1. 4 | No processo digital, os documentos devem ser assinados com certificado digital, de segurança mínima tipo A3, emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileiras (ICP-Brasil). (NR) | IN/DREI nº 52/2018, art. 5º, I. |
 
 **Art. 14.** O Anexo II da Instrução Normativa DREI nº 48, de 2018, passa a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DA EXIGÊNCIA</p></td><td><p>FUNDAMENTO LEGAL</p></td></tr><tr><td><p>...</p></td><td></td><td></td></tr><tr><td><p>1. 4</p></td><td><p>No processo digital, os documentos devem ser assinados com certificado digital, de segurança mínima tipo A3, emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileiras (ICP-Brasil). (NR)</p></td><td><p>IN/DREI nº 52/2018, art. 5º, I.</p></td></tr></table>
+| DESCRIÇÃO DA EXIGÊNCIA | FUNDAMENTO LEGAL |  |
+| --- | --- | --- |
+| ... |  |  |
+| 1. 4 | No processo digital, os documentos devem ser assinados com certificado digital, de segurança mínima tipo A3, emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileiras (ICP-Brasil). (NR) | IN/DREI nº 52/2018, art. 5º, I. |
 
 **Art. 15.** O Anexo III da Instrução Normativa DREI nº 48, de 2018, passa a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DA EXIGÊNCIA</p></td><td><p>FUNDAMENTO LEGAL</p></td></tr><tr><td><p>...</p></td><td></td><td></td></tr><tr><td><p>1. 4</p></td><td><p>No processo digital, os documentos devem ser assinados com certificado digital, de segurança mínima tipo A3, emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileiras (ICP-Brasil). (NR)</p></td><td><p>IN/DREI nº 52/2018, art. 5º, I.</p></td></tr></table>
+| DESCRIÇÃO DA EXIGÊNCIA | FUNDAMENTO LEGAL |  |
+| --- | --- | --- |
+| ... |  |  |
+| 1. 4 | No processo digital, os documentos devem ser assinados com certificado digital, de segurança mínima tipo A3, emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileiras (ICP-Brasil). (NR) | IN/DREI nº 52/2018, art. 5º, I. |
 
 **Art. 16.** Fica revogada a Instrução Normativa DREI nº 12, de 5 de dezembro de 2013.
 

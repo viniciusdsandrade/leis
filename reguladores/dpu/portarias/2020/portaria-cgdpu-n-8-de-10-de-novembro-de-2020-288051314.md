@@ -21,7 +21,11 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades</p></td>      <td rowspan="1" colspan="1"><p>Datas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria Especial Brasília/DF</p></td>      <td rowspan="1" colspan="1"><p>20 a 22 de janeiro 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Alegre/RS</p></td>      <td rowspan="1" colspan="1"><p>25 a 29 de janeiro 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canoas/RS</p></td>      <td rowspan="1" colspan="1"><p>01 de fevereiro de 2021</p></td>     </tr>    </tbody>   </table>
+| Unidades | Datas |
+| --- | --- |
+| Categoria Especial Brasília/DF | 20 a 22 de janeiro 2021 |
+| Porto Alegre/RS | 25 a 29 de janeiro 2021 |
+| Canoas/RS | 01 de fevereiro de 2021 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

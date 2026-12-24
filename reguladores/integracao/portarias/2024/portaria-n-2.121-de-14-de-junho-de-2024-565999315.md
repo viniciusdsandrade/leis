@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Cubati</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>13/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.034109/2024-73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>São José dos Cordeiros</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>004</p></td>      <td rowspan="1" colspan="1"><p>14/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.034627/2024-97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Massapê do Piauí</p></td>      <td rowspan="1" colspan="1"><p>Rompimento/colapso de barragens - 2.4.2.0.0</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>19/04/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.031667/2024-87</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PB | Cubati | Estiagem - 1.4.1.1.0 | 07 | 13/05/2024 | 59051.034109/2024-73 |
+| PB | São José dos Cordeiros | Estiagem - 1.4.1.1.0 | 004 | 14/05/2024 | 59051.034627/2024-97 |
+| PI | Massapê do Piauí | Rompimento/colapso de barragens - 2.4.2.0.0 | 16 | 19/04/2024 | 59051.031667/2024-87 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

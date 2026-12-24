@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66901/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66901/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66901"
-sha256_texto: "bdf78c6290dd16b04b1829dc5fac794233d9ef6b15baa55faae2d0bdf2b5fdd3"
+sha256_texto: "a818431de5515c5afec8e1cd89772f9b6815b0f9c221b8ec72b5c01455722686"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 19, de 5 de agosto de 2015
@@ -25,7 +25,18 @@ O Delegado da Receita Federal do Brasil em Natal-RN, no uso da atribuição que 
 
 **Art. 1º** Os produtos relacionados neste Ato Declaratório Executivo (ADE), para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o art. 1º da Lei nº 7.798, de 10 de julho de 1989, passam a serem classificados conforme os seguintes enquadramentos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade  			(mililitros)</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  		<td>  			<p>Enquadramento  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.020.166/0001-19</p>  		</td>  		<td>  			<p>MURIM  			MIRIM</p>  		</td>  		<td>  			<p>De  			181 até 375 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.020.166/0001-19</p>  		</td>  		<td>  			<p>MURIM  			MIRIM</p>  		</td>  		<td>  			<p>De  			376 até 670 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.020.166/0001-19</p>  		</td>  		<td>  			<p>MURIM  			100 ANOS</p>  		</td>  		<td>  			<p>De  			181 até 375 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.020.166/0001-19</p>  		</td>  		<td>  			<p>MURIM  			100 ANOS</p>  		</td>  		<td>  			<p>De  			376 até 675 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.020.166/0001-19</p>  		</td>  		<td>  			<p>VODKA  			SAMANAÚ</p>  		</td>  		<td>  			<p>De  			0 até 180 ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.020.166/0001-19</p>  		</td>  		<td>  			<p>VODKA  			SAMANAÚ</p>  		</td>  		<td>  			<p>De  			671 até 1000 ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.677.757/0001-78</p>  		</td>  		<td>  			<p>PAVLOV  			CAIPIROSKA GUARANÁ</p>  		</td>  		<td>  			<p>De  			671 até 1000 ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.677.757/0001-78</p>  		</td>  		<td>  			<p>PAVLOV  			CAIPIROSKA LIMÃO</p>  		</td>  		<td>  			<p>De  			671 até 1000 ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.677.757/0001-78</p>  		</td>  		<td>  			<p>CANINHA  			10</p>  		</td>  		<td>  			<p>De  			671 até 1000 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.677.757/0001-78</p>  		</td>  		<td>  			<p>PAVLOV</p>  		</td>  		<td>  			<p>De  			671 até 1000 ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  </table>
+| CNPJ | Marca Comercial | Capacidade (mililitros) | Código TIPI | Enquadramento (letra) |
+| --- | --- | --- | --- | --- |
+| 07.020.166/0001-19 | MURIM MIRIM | De 181 até 375 ml | 2208.40.00 | C |
+| 07.020.166/0001-19 | MURIM MIRIM | De 376 até 670 ml | 2208.40.00 | G |
+| 07.020.166/0001-19 | MURIM 100 ANOS | De 181 até 375 ml | 2208.40.00 | C |
+| 07.020.166/0001-19 | MURIM 100 ANOS | De 376 até 675 ml | 2208.40.00 | G |
+| 07.020.166/0001-19 | VODKA SAMANAÚ | De 0 até 180 ml | 2208.60.00 | C |
+| 07.020.166/0001-19 | VODKA SAMANAÚ | De 671 até 1000 ml | 2206.00.90 | L |
+| 10.677.757/0001-78 | PAVLOV CAIPIROSKA GUARANÁ | De 671 até 1000 ml | 2206.00.90 | H |
+| 10.677.757/0001-78 | PAVLOV CAIPIROSKA LIMÃO | De 671 até 1000 ml | 2206.00.90 | H |
+| 10.677.757/0001-78 | CANINHA 10 | De 671 até 1000 ml | 2208.40.00 | H |
+| 10.677.757/0001-78 | PAVLOV | De 671 até 1000 ml | 2208.60.00 | L |
 
 **Art. 2º** As classes de enquadramentos previstas neste ADE, salvo nos casos expressamente definidos, referem-se aos produtos comercializados somente em vasilhame do tipo não retornável.
 

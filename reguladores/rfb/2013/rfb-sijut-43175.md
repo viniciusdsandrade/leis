@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43175/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43175/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43175"
-sha256_texto: "c57195ffb0f2612e47e92bfe2dc86e2547925f41762d18bfd5184308aed92a0d"
+sha256_texto: "168f2d2d31644bc8833838f59bff4593493348b505fcdc57bfec70b22ce6df29"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/JAG nº 5, de 19 de junho de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM JAGUARÃO, no uso
 
 **Art. 1°** Incluíir no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nº DO PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11042.720237/2013-63 </p>    </td>    <td>    <p>IGOR DIAS BLANCO </p>    </td>    <td>    <p>020.277.670-02 </p>    </td>   </tr>  </table>
+| Nº DO PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11042.720237/2013-63 | IGOR DIAS BLANCO | 020.277.670-02 |
 
 **Art. 2°** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -61,4 +61,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PI</p></td><td><p>SIGEFREDO PACHECO</p></td><td><p>MUNICIPIO DE SIGEFREDO PACHECO - FUNDO MUNICIPAL DE SAUDE</p></td><td><p>14239717000118004</p></td><td><p>30650001</p></td><td><p>81.000,00</p></td><td><p>81.000,00</p></td><td><p>10301201520YL0022</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>81.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | SIGEFREDO PACHECO | MUNICIPIO DE SIGEFREDO PACHECO - FUNDO MUNICIPAL DE SAUDE | 14239717000118004 | 30650001 | 81.000,00 | 81.000,00 | 10301201520YL0022 |
+| TOTAL | 1 PROPOSTAS |  | 81.000,00 |  |  |  |  |

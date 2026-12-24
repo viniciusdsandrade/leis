@@ -33,4 +33,8 @@ CAMILO SOBREIRA DE SANTANA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO CURSO</p></td>      <td rowspan="1" colspan="1"><p>ATO AUTORIZATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>51111</p></td>      <td rowspan="1" colspan="1"><p>Portaria MEC nº 2509, de 21 de novembro de 2001, DOU 5 de dezembro de 2001.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Educação Física, licenciatura</p></td>      <td rowspan="1" colspan="1"><p>119930</p></td>      <td rowspan="1" colspan="1"><p>Portaria SESu/MEC nº 409, de 24 de março de 2009, DOU 25 de março de 2009.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedagogia, licenciatura</p></td>      <td rowspan="1" colspan="1"><p>104904</p></td>      <td rowspan="1" colspan="1"><p>Portaria MEC nº 2091, de 18 de julho de 2002, DOU 19 de julho de 2002.</p></td>     </tr>    </tbody>   </table>
+| CURSO | CÓDIGO DO CURSO | ATO AUTORIZATIVO |
+| --- | --- | --- |
+| Administração, bacharelado | 51111 | Portaria MEC nº 2509, de 21 de novembro de 2001, DOU 5 de dezembro de 2001. |
+| Educação Física, licenciatura | 119930 | Portaria SESu/MEC nº 409, de 24 de março de 2009, DOU 25 de março de 2009. |
+| Pedagogia, licenciatura | 104904 | Portaria MEC nº 2091, de 18 de julho de 2002, DOU 19 de julho de 2002. |

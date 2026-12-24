@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56013/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56013/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56013"
-sha256_texto: "18555ae254cc23df24bad412dbe8f4f38be59e86f0cafb266eb2ca315a5fe493"
+sha256_texto: "ae3486bf5d7b2c2d024b6149d50251c7683e724cef04c7664ada04e5d0721326"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 119, de 9 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERABA/MG, no uso da atribuição qu
 
 **Art. 1º** - Incluído no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>Nº  				PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ROGÉRIO  				ALVES PRADO</p>  			</td>  			<td>  				<p>095.394.406-96</p>  			</td>  			<td>  				<p>10650.720785/2014-43</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | Nº PROCESSO |
+| --- | --- | --- |
+| ROGÉRIO ALVES PRADO | 095.394.406-96 | 10650.720785/2014-43 |
 
 **Art. 2º** - O interessado relacionado no Artigo 1º deverá se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudante de Despachantes Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do Artigo 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012 e dos artigos 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

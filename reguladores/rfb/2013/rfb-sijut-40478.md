@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40478/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40478/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40478"
-sha256_texto: "9cd7c0a33112c76afac592d3d8b478bed252f8094538258870c741b2cc612eeb"
+sha256_texto: "737b5110fc115df94933a8536e2f5e027878ae9875e82ba757f826fe2a108ca7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/STS nº 18, de 21 de março de 2013
@@ -25,7 +25,9 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 **Art. 1º** - Inapta à inscrição no Cadastro Nacional da Pessoa Jurídica a seguir identificada, nos termos do inciso II, do artigo 37 e inciso II do artigo 39 da Instrução Normativa RFB nº 1.183, de 19 de agosto de 2011, considerada pessoa jurídica não localizada, uma vez que não foi encontrada no endereço constante do CNPJ, conforme relatado em Termo de Diligência incluído no Processo Administrativo nº 15983.720045/2013-88:
 
-<table>   <tr>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>INSCRIÇÃO NO CNPJ</p>    </td>   </tr>   <tr>    <td>    <p>M &amp; S ASSESSORIA EM    RECURSOS HUMANOS LTDA - EPP</p>    </td>    <td>    <p>03.679.581/0001-28</p>    </td>   </tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| M &amp; S ASSESSORIA EM RECURSOS HUMANOS LTDA - EPP | 03.679.581/0001-28 |
 
 **Art. 2º** - São considerados inidôneos, não produzindo efeitos tributários em favor de terceiros, os documentos emitidos pelas pessoas jurídica mencionada no artigo 1º a partir da data da publicação deste Ato Declaratório.
 

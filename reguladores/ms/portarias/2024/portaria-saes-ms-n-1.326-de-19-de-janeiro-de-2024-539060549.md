@@ -41,7 +41,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 22 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto Brasil de Saúde Policlínica LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 12.869.011/0002-72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0422207</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Buenos Aires, nº 480, Av. Gonçalves Maia 704, Bairro: Heliopolis, Garanhuns/PE, CEP: 55.296-390.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 22 PE 01
+
+I - denominação: Instituto Brasil de Saúde Policlínica LTDA
+
+II - CNPJ: 12.869.011/0002-72
+
+III - CNES: 0422207
+
+IV - endereço: Rua Buenos Aires, nº 480, Av. Gonçalves Maia 704, Bairro: Heliopolis, Garanhuns/PE, CEP: 55.296-390.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de coração ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 03 06 MG 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hosp. das Clínicas da Univ. Fed. de Minas Gerais - EBSERH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.126.437/0015-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0027049</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Alfredo Balena, nº 110, Bairro: Sta Efigenia, Belo Horizonte/MG, CEP: 30.130-100.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 03 06 MG 02
+
+I - denominação: Hosp. das Clínicas da Univ. Fed. de Minas Gerais - EBSERH
+
+II - CNPJ: 15.126.437/0015-49
+
+III - CNES: 0027049
+
+IV - endereço: Avenida Alfredo Balena, nº 110, Bairro: Sta Efigenia, Belo Horizonte/MG, CEP: 30.130-100.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -59,7 +75,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável técnico: Marcela Valença de Oliveira Cavalcanti, oftalmologista, CRM 23990 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 PE 01
+
+I - Responsável técnico: Marcela Valença de Oliveira Cavalcanti, oftalmologista, CRM 23990 - PE.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -67,7 +85,67 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 06 MG 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Renato Braulio, cirurgião cardiovascular e angiologista, CRM 35426 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Claudio Leo Gelape, cirurgião cardiovascular, CRM 28122 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Astunaldo Junior de Macedo e Pinho, cirurgião torácico, CRM 30480 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Daniel Nardi, cirurgião geral e cardiovascular, CRM 33177 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Daniel Oliveira Bonomi, cirurgião geral e torácico, CRM 38115 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Eduardo Kei Marquesini Washizu, cardiologista, CRM 37586 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Fabio Morato de Castilho, cardiologista, CRM 46613 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Guilherme Ferraz Messina de Padua Andrade, cardiologista, CRM 43924 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Guilherme Rafael Sant Anna Athayde, cardiologista, CRM 44774 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Igor Ferreira de Sales, cardiologista, CRM 48891 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Juliana Rodrigues Soares Oliveira, cardiologista, CRM 46687 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Lucas Lodi Junqueira, cardiologista, CRM 36986 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Luciano Lombardi de Lucca, cardiologista, CRM 28815 - MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Luiz Otavio Sabino, cirurgião geral e cardiovascular, CRM 27753 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Magda Lourenco Fernandes, intensivista e anestesiologista, CRM 23604 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Marina Ayres Delgado, anestesiologista, CRM 36985 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Matheus Ferber Drumond, cirurgião cardiovascular, CRM 42096 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII - membro: Paulo Henrique Nogueira Costa, cirurgião geral e cardiovascular, CRM 31298 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Ricardo Henrique Silveira de Araújo, cirurgião geral e torácico, CRM 47560 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX - membro: Rodrigo Bernardes de Oliveira, anestesiologista, CRM 40534 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXI - membro: Silvio Amadeu de Andrade, cardiologista, CRM 39041 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXII - membro: Bruno Ramos Nascimento, cardiologista, CRM 41491 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIII - membro: Ricardo Wang, cardiologista, CRM 31887 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIV - membro: Antonio Carlos Mansur Bedeti, cardiologista, CRM 33710 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXV - membro: Jacqueline das Gracas Ferreira de Oliveira, infectologista, CRM 23847 MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVI - membro: Cláudio Almeida Parra, cirurgião cardiovascular, CRM 47646 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVII - membro: Raquel Cristina Villar Barroso, cirurgião cardiovascular, CRM 50738 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIIII - membro: Ana Claudia Mota Bonisson, anestesiologista, CRM 29530 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIX - membro: Armindo Pereira Filho, cirurgião torácico, CRM 21834 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXX - membro: Erlon de Ávila Carvalho, cirurgião geral, oncológico e torácico, CRM 46740 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 06 MG 04
+
+I - responsável técnico: Renato Braulio, cirurgião cardiovascular e angiologista, CRM 35426 - MG;
+
+II - membro: Claudio Leo Gelape, cirurgião cardiovascular, CRM 28122 - MG;
+
+III - membro: Astunaldo Junior de Macedo e Pinho, cirurgião torácico, CRM 30480 - MG;
+
+IV - membro: Daniel Nardi, cirurgião geral e cardiovascular, CRM 33177 - MG;
+
+V - membro: Daniel Oliveira Bonomi, cirurgião geral e torácico, CRM 38115 - MG;
+
+VI - membro: Eduardo Kei Marquesini Washizu, cardiologista, CRM 37586 - MG;
+
+VII - membro: Fabio Morato de Castilho, cardiologista, CRM 46613 - MG;
+
+VIII - membro: Guilherme Ferraz Messina de Padua Andrade, cardiologista, CRM 43924 - MG;
+
+IX - membro: Guilherme Rafael Sant Anna Athayde, cardiologista, CRM 44774 - MG;
+
+X - membro: Igor Ferreira de Sales, cardiologista, CRM 48891 - MG;
+
+XI - membro: Juliana Rodrigues Soares Oliveira, cardiologista, CRM 46687 - MG;
+
+XII - membro: Lucas Lodi Junqueira, cardiologista, CRM 36986 - MG;
+
+XIII - membro: Luciano Lombardi de Lucca, cardiologista, CRM 28815 - MG
+
+XIV - membro: Luiz Otavio Sabino, cirurgião geral e cardiovascular, CRM 27753 - MG;
+
+XV - membro: Magda Lourenco Fernandes, intensivista e anestesiologista, CRM 23604 - MG;
+
+XVI - membro: Marina Ayres Delgado, anestesiologista, CRM 36985 - MG;
+
+XVII - membro: Matheus Ferber Drumond, cirurgião cardiovascular, CRM 42096 - MG;
+
+XVIII - membro: Paulo Henrique Nogueira Costa, cirurgião geral e cardiovascular, CRM 31298 - MG;
+
+XIX - membro: Ricardo Henrique Silveira de Araújo, cirurgião geral e torácico, CRM 47560 - MG;
+
+XX - membro: Rodrigo Bernardes de Oliveira, anestesiologista, CRM 40534 - MG;
+
+XXI - membro: Silvio Amadeu de Andrade, cardiologista, CRM 39041 - MG;
+
+XXII - membro: Bruno Ramos Nascimento, cardiologista, CRM 41491 - MG;
+
+XXIII - membro: Ricardo Wang, cardiologista, CRM 31887 - MG;
+
+XXIV - membro: Antonio Carlos Mansur Bedeti, cardiologista, CRM 33710 - MG;
+
+XXV - membro: Jacqueline das Gracas Ferreira de Oliveira, infectologista, CRM 23847 MG;
+
+XXVI - membro: Cláudio Almeida Parra, cirurgião cardiovascular, CRM 47646 - MG;
+
+XXVII - membro: Raquel Cristina Villar Barroso, cirurgião cardiovascular, CRM 50738 - MG;
+
+XXIIII - membro: Ana Claudia Mota Bonisson, anestesiologista, CRM 29530 - MG;
+
+XXIX - membro: Armindo Pereira Filho, cirurgião torácico, CRM 21834 - MG;
+
+XXX - membro: Erlon de Ávila Carvalho, cirurgião geral, oncológico e torácico, CRM 46740 - MG.
 
 **Art. 5º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

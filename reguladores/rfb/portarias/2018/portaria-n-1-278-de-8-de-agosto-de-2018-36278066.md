@@ -23,13 +23,36 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhe con
 
 **Art. 1º** Divulgar o resultado do 2º trimestre de 2018, a partir dos indicadores definidos na Portaria RFB nº 412, de 19 de março de 2018.
 
-<table><tr></tr><tr><td><p>Indicador</p></td><td><p>Resultado</p></td></tr><tr><td><p>1</p></td><td><p>20,5336%</p></td></tr><tr><td><p>2</p></td><td><p>6,5133%</p></td></tr><tr><td><p>3</p></td><td><p>24,1533%</p></td></tr><tr><td><p>4</p></td><td><p>88,3513%</p></td></tr><tr><td><p>5</p></td><td><p>120,6414 dias</p></td></tr><tr><td><p>6</p></td><td><p>28,5787%</p></td></tr><tr><td><p>7</p></td><td><p>350,0536 dias</p></td></tr><tr><td><p>8</p></td><td><p>97,1109%</p></td></tr><tr><td><p>9</p></td><td><p>91,2946%</p></td></tr><tr><td><p>10</p></td><td><p>39,7460%</p></td></tr><tr><td><p>11</p></td><td><p>29,3881%</p></td></tr><tr><td><p>12</p></td><td><p>R$ 689.309 milhões</p></td></tr></table>
+| Indicador | Resultado |
+| --- | --- |
+| 1 | 20,5336% |
+| 2 | 6,5133% |
+| 3 | 24,1533% |
+| 4 | 88,3513% |
+| 5 | 120,6414 dias |
+| 6 | 28,5787% |
+| 7 | 350,0536 dias |
+| 8 | 97,1109% |
+| 9 | 91,2946% |
+| 10 | 39,7460% |
+| 11 | 29,3881% |
+| 12 | R$ 689.309 milhões |
 
 **Art. 2º** O artigo 1º da Portaria nº 274, de 27 de fevereiro de 2018, passa a vigorar com a seguinte redação:
 
 "Art. 1º Divulgar o resultado do 4º trimestre de 2017, a partir dos indicadores definidos na Portaria RFB nº 31, de 18 de março de 2017.
 
-<table><tr></tr><tr><td><p>Indicador</p></td><td><p>Resultado</p></td></tr><tr><td><p>1</p></td><td><p>23,71%</p></td></tr><tr><td><p>2</p></td><td><p>26,84%</p></td></tr><tr><td><p>3</p></td><td><p>83,84%</p></td></tr><tr><td><p>4</p></td><td><p>91,86%</p></td></tr><tr><td><p>5</p></td><td><p>112,39 dias</p></td></tr><tr><td><p>6</p></td><td><p>328,85 dias</p></td></tr><tr><td><p>7</p></td><td><p>9,09%</p></td></tr><tr><td><p>8</p></td><td><p>92,72%</p></td></tr><tr><td><p>9</p></td><td><p>R$ 1.305.463 milhões</p></td></tr></table>
+| Indicador | Resultado |
+| --- | --- |
+| 1 | 23,71% |
+| 2 | 26,84% |
+| 3 | 83,84% |
+| 4 | 91,86% |
+| 5 | 112,39 dias |
+| 6 | 328,85 dias |
+| 7 | 9,09% |
+| 8 | 92,72% |
+| 9 | R$ 1.305.463 milhões |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

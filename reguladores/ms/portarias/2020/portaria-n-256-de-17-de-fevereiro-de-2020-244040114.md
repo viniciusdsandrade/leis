@@ -43,4 +43,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td><td><p>TOTAL Nº DE LEITOS</p></td><td><p>VALOR A SER DEDUZIDO ( ANO) R$</p></td></tr><tr><td><p>MG</p></td><td><p>312610</p></td><td><p>FORMIGA</p></td><td><p>HOSPITAL SÃO LUIZ DE FORMIGA</p></td><td><p>2142376</p></td><td><p>MUNICIPAL</p></td><td><p>UTIN TIPO II</p></td><td><p>26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II (UTIN II)</p></td><td><p>7</p></td><td><p>10</p></td><td><p>978.503,68</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS | TOTAL Nº DE LEITOS | VALOR A SER DEDUZIDO ( ANO) R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 312610 | FORMIGA | HOSPITAL SÃO LUIZ DE FORMIGA | 2142376 | MUNICIPAL | UTIN TIPO II | 26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II (UTIN II) | 7 | 10 | 978.503,68 |

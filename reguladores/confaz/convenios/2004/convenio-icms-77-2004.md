@@ -143,13 +143,13 @@ Aracaju, SE, 24 de setembro de 2004.
 
 ANEXO I - CONVÊNIO ICMS 77/04
 
-<table><tr><td>            <p>     IDENTIFICAÇÃO DO FISCO    </p>   </td>  </tr></table>
+IDENTIFICAÇÃO DO FISCO
 
-<table><tr><td>            <p>     AUTORIZAÇÃO PARA AQUISIÇÃO DE VEÍCULO COM ISENÇÃO DE ICMS - PORTADOR DE DEFICIÊNCIA FÍSICA.    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr></table>
+AUTORIZAÇÃO PARA AQUISIÇÃO DE VEÍCULO COM ISENÇÃO DE ICMS - PORTADOR DE DEFICIÊNCIA FÍSICA.
 
 Em \_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-<table><tr><td colspan="6">        </td>  </tr><tr><td colspan="4">    <sup>         </sup><p>     NOME  DO(A)  REQUERENTE    </p>    <p>    </p>   </td>   <td colspan="2">    <sup>         </sup><p>     CPF N°    </p>    <p>    </p>   </td>  </tr><tr><td colspan="3">    <sup>         </sup><p>     RUA, AVENIDA, PRAÇA, ETC.    </p>    <p>    </p>   </td>   <td colspan="2">    <sup>         </sup><p>     NÚMERO    </p>    <p>    </p>   </td>   <td>    <sup>         </sup><p>     ANDAR, SALA, ETC.    </p>    <p>    </p>   </td>  </tr><tr><td rowspan="2">    <sup>         </sup><p>     BAIRRO/DISTRITO    </p>    <p>    </p>   </td>   <td rowspan="2">    <sup>         </sup><p>     MUNICÍPIO    </p>    <p>    </p>   </td>   <td rowspan="2">    <sup>         </sup><p>     UF    </p>   </td>   <td colspan="2" rowspan="2">    <sup>         </sup><p>     CEP    </p>   </td>   <td>    <sup>         </sup><p>     TELEFONE    </p>   </td>  </tr><tr><td>    <sup>         </sup><p>     E-MAIL    </p>   </td>  </tr></table>
+<table><tr><td colspan="6"> </td> </tr><tr><td colspan="4"> <sup> </sup><p> NOME DO(A) REQUERENTE </p> <p> </p> </td> <td colspan="2"> <sup> </sup><p> CPF N° </p> <p> </p> </td> </tr><tr><td colspan="3"> <sup> </sup><p> RUA, AVENIDA, PRAÇA, ETC. </p> <p> </p> </td> <td colspan="2"> <sup> </sup><p> NÚMERO </p> <p> </p> </td> <td> <sup> </sup><p> ANDAR, SALA, ETC. </p> <p> </p> </td> </tr><tr><td rowspan="2"> <sup> </sup><p> BAIRRO/DISTRITO </p> <p> </p> </td> <td rowspan="2"> <sup> </sup><p> MUNICÍPIO </p> <p> </p> </td> <td rowspan="2"> <sup> </sup><p> UF </p> </td> <td colspan="2" rowspan="2"> <sup> </sup><p> CEP </p> </td> <td> <sup> </sup><p> TELEFONE </p> </td> </tr><tr><td> <sup> </sup><p> E-MAIL </p> </td> </tr></table>
 
 TENDO EM VISTA O REQUERIMENTO APRESENTADO PELO(A) INTERESSADO(A) ACIMA IDENTIFICADO(A) E DOCUMENTOS ANEXOS
 
@@ -157,7 +157,7 @@ TENDO EM VISTA O REQUERIMENTO APRESENTADO PELO(A) INTERESSADO(A) ACIMA IDENTIFIC
 
 2\. AUTORIZO A AQUISIÇÃO DE VEÍCULO AUTOMOTOR NOVO COM ATÉ 127 HP DE POTÊNCIA BRUTA (SAE), ESPECIALMENTE ADAPTADO PARA SER DIRIGIDO POR MOTORISTA PORTADOR DE DEFICIÊNCIA FÍSICA INCAPACITADO DE DIRIGIR VEÍCULO CONVENCIONAL (NORMAL), DESDE QUE TAL AQUISIÇÃO TAMBÉM SEJA AMPARADA POR ISENÇÃO DO IMPOSTO SOBRE PRODUTOS INDUSTRIALIZADOS - IPI.
 
-<table><tr><td>    <p>    </p>   </td>   <td>    <sub>         </sub><p>          </p>    <p>          </p>    <p>          </p>    <p>          </p>    <p>          </p>    <p>     ASSINATURA / CARIMBO / DATA / MATRÍCULA DA AUTORIDADE COMPETENTE    </p>   </td>   <td>    <p>    </p>   </td>  </tr></table>
+<table><tr><td> <p> </p> </td> <td> <sub> </sub><p> </p> <p> </p> <p> </p> <p> </p> <p> </p> <p> ASSINATURA / CARIMBO / DATA / MATRÍCULA DA AUTORIDADE COMPETENTE </p> </td> <td> <p> </p> </td> </tr></table>
 
 OBS: A TRANSMISSÃO DO VEÍCULO DENTRO DO PRAZO DE TRÊS ANOS DA DATA DE SUA AQUISIÇÃO A PESSOA QUE NÃO FAÇA JUS AO MESMO TRATAMENTO FISCAL; A MODIFICAÇÃO DAS CARACTERÍSTICAS DO VEÍCULO PARA RETIRAR-LHE O CARÁTER DE ESPECIALMENTE ADAPTADO E O SEU EMPREGO EM FINALIDADE QUE NÃO JUSTIFICOU A ISENÇÃO; BEM COMO A NÃO APRESENTAÇÃO DA CÓPIA AUTENTICADA DA CARTEIRA NACIONAL DE HABILITAÇÃO DO ADQUIRENTE, NO PRAZO DE 180 DIAS CONTADOS DA DATA DA AQUISIÇÃO DO VEÍCULO, ACARRETARÁ O RECOLHIMENTO DO IMPOSTO DISPENSADO, COM ATUALIZAÇÃO MONETÁRIA E ACRÉSCIMOS LEGAIS, SEM PREJUÍZO DAS SANÇÕES PENAIS CABÍVEIS.
 

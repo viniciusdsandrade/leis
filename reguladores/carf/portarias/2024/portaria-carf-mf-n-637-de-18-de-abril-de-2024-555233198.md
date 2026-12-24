@@ -37,4 +37,14 @@ Carlos Higino Ribeiro De Alencar
 
 DEFINIÇÃO DE COMPETÊNCIA, DENTRE OS PRESIDENTES DE CÂMARA, PARA ANALISAR A ADMISSIBILIDADE DOS RECURSOS ESPECIAIS EM FACE DE ACÓRDÃOS DE TURMAS EXTRAORDINÁRIAS.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Seção de Julgamento</p></td>      <td rowspan="1" colspan="1"><p>Turma Extraordinária Recorrida</p></td>      <td rowspan="1" colspan="1"><p>Presidente de Câmara competente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Primeira Seção</p></td>      <td rowspan="1" colspan="1"><p>1ª Turma Extraordinária</p></td>      <td rowspan="1" colspan="1"><p>Presidente da 3ª Câmara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2ª Turma Extraordinária</p></td>      <td rowspan="1" colspan="1"><p>Presidente da 4ª Câmara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3ª Turma Extraordinária (extinta)</p></td>      <td rowspan="1" colspan="1"><p>Presidente da 4ª Câmara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4ª Turma Extraordinária (extinta)</p></td>      <td rowspan="1" colspan="1"><p>Presidente da 1ª Câmara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segunda Seção</p></td>      <td rowspan="1" colspan="1"><p>1ª Turma Extraordinária</p></td>      <td rowspan="1" colspan="1"><p>Presidente da 2ª Câmara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2ª Turma Extraordinária</p></td>      <td rowspan="1" colspan="1"><p>Presidente da 4ª Câmara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3ª Turma Extraordinária (extinta)</p></td>      <td rowspan="1" colspan="1"><p>Presidente da 1ª Câmara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terceira Seção</p></td>      <td rowspan="1" colspan="1"><p>1ª Turma Extraordinária</p></td>      <td rowspan="1" colspan="1"><p>Presidente da 1ª Câmara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2ª Turma Extraordinária</p></td>      <td rowspan="1" colspan="1"><p>Presidente da 2ª Câmara</p></td>     </tr>    </tbody>   </table>
+| Seção de Julgamento | Turma Extraordinária Recorrida | Presidente de Câmara competente |
+| --- | --- | --- |
+| Primeira Seção | 1ª Turma Extraordinária | Presidente da 3ª Câmara |
+|  | 2ª Turma Extraordinária | Presidente da 4ª Câmara |
+|  | 3ª Turma Extraordinária (extinta) | Presidente da 4ª Câmara |
+|  | 4ª Turma Extraordinária (extinta) | Presidente da 1ª Câmara |
+| Segunda Seção | 1ª Turma Extraordinária | Presidente da 2ª Câmara |
+|  | 2ª Turma Extraordinária | Presidente da 4ª Câmara |
+|  | 3ª Turma Extraordinária (extinta) | Presidente da 1ª Câmara |
+| Terceira Seção | 1ª Turma Extraordinária | Presidente da 1ª Câmara |
+|  | 2ª Turma Extraordinária | Presidente da 2ª Câmara |

@@ -41,9 +41,19 @@ BANCO DE TECIDO MUSCULOESQUELÉTICO: 24.15
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 52 24 SP 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital das Clínicas da UNICAMP de Campinas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 46.068.425/0001-33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2079798</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Vital Brasil, n° 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 52 24 SP 10
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Gustavo Constantino de Campos, ortopedista e traumatologista, CRM 112058 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: João Batista de Miranda, ortopedista e traumatologista, CRM 21771 - SP;</p></td>     </tr>    </tbody>   </table>
+I - Denominação: Hospital das Clínicas da UNICAMP de Campinas
+
+II - CNPJ: 46.068.425/0001-33
+
+III - CNES: 2079798
+
+IV - Endereço: Rua Vital Brasil, n° 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.
+
+I - Responsável Técnico: Gustavo Constantino de Campos, ortopedista e traumatologista, CRM 112058 - SP;
+
+II - Responsável Técnico Substituto: João Batista de Miranda, ortopedista e traumatologista, CRM 21771 - SP;
 
 **Art. 2º** A autorização concedida por meio desta portaria terá validade de 2 (dois) anos.
 

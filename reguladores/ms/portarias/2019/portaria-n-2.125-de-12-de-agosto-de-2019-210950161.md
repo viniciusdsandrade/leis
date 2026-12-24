@@ -57,8 +57,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à UBSF/ESFF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da UBSF/ESFF</p></td><td><p>Quantidade de Unidade de Apoio</p></td><td><p>Quantidade da Embarcação de pequeno porte</p></td></tr><tr><td><p>AC</p></td><td><p>1200203</p></td><td><p>Cruzeiro do Sul</p></td><td><p>0000004960</p></td><td><p>4</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | INE da UBSF/ESFF | Quantidade de Unidade de Apoio | Quantidade da Embarcação de pequeno porte |
+| --- | --- | --- | --- | --- | --- |
+| AC | 1200203 | Cruzeiro do Sul | 0000004960 | 4 | 4 |
 
 ## ANEXO II — Número de profissionais acrescidos à composição mínima da ESFF/UBSF para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da UBSF/ESFF</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AC</p></td><td><p>1200203</p></td><td><p>Cruzeiro do Sul</p></td><td><p>0000004960</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | INE da UBSF/ESFF | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AC | 1200203 | Cruzeiro do Sul | 0000004960 | - | - | - | 1 | 1 |

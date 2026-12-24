@@ -23,11 +23,17 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 ANIMAIS AQUÁTICOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1233 - SP</p></td>      <td rowspan="1" colspan="1"><p>Ricardo Silvano Rugeri</p></td>      <td rowspan="1" colspan="1"><p>45.709</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1233 - SP | Ricardo Silvano Rugeri | 45.709 |
 
 AVES E OCOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1234 - SP</p></td>      <td rowspan="1" colspan="1"><p>Bruna Milke Chiste</p></td>      <td rowspan="1" colspan="1"><p>54.111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1235 - SP</p></td>      <td rowspan="1" colspan="1"><p>Leticia Saroba Pires Corrêa</p></td>      <td rowspan="1" colspan="1"><p>40.270</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1236 - SP</p></td>      <td rowspan="1" colspan="1"><p>Luís de Macedo Correzola</p></td>      <td rowspan="1" colspan="1"><p>12.928</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1234 - SP | Bruna Milke Chiste | 54.111 |
+| 1235 - SP | Leticia Saroba Pires Corrêa | 40.270 |
+| 1236 - SP | Luís de Macedo Correzola | 12.928 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2023 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

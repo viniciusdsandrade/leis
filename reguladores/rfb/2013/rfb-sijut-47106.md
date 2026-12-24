@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47106/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47106/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47106"
-sha256_texto: "5634bb95a6b882d25799932f0e32e5de867f1c5d8403ba7866ba084bda85b4d2"
+sha256_texto: "2e4ed115792b2ef58a73ae531275040e53a80796ec0b7accd9901d981dfa6fdb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 200, de 16 de outubro de 2013
@@ -25,6 +25,8 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituo da Seção de Programação, Avaliaç
 
 1\. Autorizar o fornecimento de 9.000 (nove mil) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidades </p>    </td>   </tr>   <tr>    <td>    <p>WHISKY BALLANTINES 12YO</p>    </td>    <td>    <p>Caixas de 12 garrafas de    1000 ml, 40 %, idade 12 anos.</p>    </td>    <td>    <p>9000</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| WHISKY BALLANTINES 12YO | Caixas de 12 garrafas de 1000 ml, 40 %, idade 12 anos. | 9000 |
 
 DANIEL DE SOUZA TRIGUEIRO

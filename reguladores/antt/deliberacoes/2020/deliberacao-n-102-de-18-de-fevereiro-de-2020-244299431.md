@@ -41,4 +41,7 @@ Diretor Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>EXPRESSO ITAMARATY TRANSPORTE E TURISMO LTDA</p></td><td><p>35.168.618/0001-40</p></td><td><p>309</p></td></tr><tr><td><p>SANTOS E SILVA TRANSPORTES LTDA</p></td><td><p>28.567.404/0001-80</p></td><td><p>310</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| EXPRESSO ITAMARATY TRANSPORTE E TURISMO LTDA | 35.168.618/0001-40 | 309 |
+| SANTOS E SILVA TRANSPORTES LTDA | 28.567.404/0001-80 | 310 |

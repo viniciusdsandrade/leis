@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71366/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71366/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71366"
-sha256_texto: "af63e4a4c22349dee51ea7827ba62a1c98e77edf4cc1364fdebd3a0cd045415f"
+sha256_texto: "2104c093820239abb87099d5cbad51fe0a236724750907f699a99c18aed9fc1e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STS nº 1, de 3 de fevereiro de 2016
@@ -47,4 +47,6 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>45.039.880/0001-48</p>  		</td>  	</tr>  </table>
+CNPJ
+
+45.039.880/0001-48

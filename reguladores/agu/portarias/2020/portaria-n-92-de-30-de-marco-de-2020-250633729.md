@@ -21,7 +21,10 @@ O ADVOGADO-GERAL DA UNIÃO, no uso das atribuições que lhe confere o art. 4º,
 
 **Art. 1º** Proceder à alocação dos cargos em comissão, códigos DAS 101.3 e 102.3, integrantes da Estrutura Regimental da Advocacia-Geral da União, da seguinte forma:
 
-<table><tr></tr><tr><td><p>CARGO EM COMISSÃO</p></td><td><p>DE</p></td><td><p>PARA</p></td></tr><tr><td><p>DAS 101.3</p><p>Coordenador</p><p>(código 1360029)</p></td><td><p>Gabinete do Advogado-Geral da União (GAB/AGU)</p></td><td><p>Assessoria de Comunicação Social (ASCOM) do Gabinete do Advogado-Geral da União</p></td></tr><tr><td><p>DAS 102.3</p><p>Assessor Técnico</p><p>(código 100064738)</p></td><td><p>Assessoria de Comunicação Social (ASCOM) do Gabinete do Advogado-Geral da União</p></td><td><p>Gabinete do Advogado-Geral da União (GAB/AGU)</p></td></tr></table>
+| CARGO EM COMISSÃO | DE | PARA |
+| --- | --- | --- |
+| DAS 101.3<br>Coordenador<br>(código 1360029) | Gabinete do Advogado-Geral da União (GAB/AGU) | Assessoria de Comunicação Social (ASCOM) do Gabinete do Advogado-Geral da União |
+| DAS 102.3<br>Assessor Técnico<br>(código 100064738) | Assessoria de Comunicação Social (ASCOM) do Gabinete do Advogado-Geral da União | Gabinete do Advogado-Geral da União (GAB/AGU) |
 
 **Art. 2º** Esta Portaria entra em vigor em 2 de maio de 2020.
 

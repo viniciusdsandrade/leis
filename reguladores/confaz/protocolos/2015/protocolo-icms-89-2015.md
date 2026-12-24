@@ -126,7 +126,15 @@ b)Relatório mensal das notas fiscais tanto de retorno simbólico como remessa p
 ANEXO I  
 ESTABELECIMENTOS ENCOMENDANTES (MATO GROSSO)
 
-<table><tbody><tr><td> <p><strong>RAZÃO SOCIAL</strong></p> </td> <td> <p><strong>MUNICÍPIO</strong></p> </td> <td> <p><strong>I.E.</strong></p> </td> <td> <p><strong>C.N.P.J.</strong></p> </td> </tr><tr><td> <p>CARAMURU ALIMENTOS S.A.</p> </td> <td> <p>ÁGUA BOA – MT</p> </td> <td> <p>13.198.491-8</p> </td> <td> <p>00.080.671/0018-58</p> </td> </tr><tr><td> <p>CARAMURU ALIMENTOS S.A.</p> </td> <td> <p>NOVA MUTUM – MT</p> </td> <td> <p>13.344.019-2</p> </td> <td> <p>00.080.671/0025-87</p> </td> </tr><tr><td> <p>CARAMURU ALIMENTOS S.A.</p> </td> <td> <p>SORRISO – MT</p> </td> <td> <p>13.344.020-6</p> </td> <td> <p>00.080.671/0026-68</p> </td> </tr><tr><td> <p>CARAMURU ALIMENTOS S.A.</p> </td> <td> <p>CANARANA – MT</p> </td> <td> <p>13.343.955-0</p> </td> <td> <p>00.080.671/0027-49</p> </td> </tr><tr><td> <p>CARAMURU ALIMENTOS S.A.</p> </td> <td> <p>QUERÊNCIA – MT</p> </td> <td> <p>13.358.305-8</p> </td> <td> <p>00.080.671/0029-00</p> </td> </tr><tr><td> <p>CARAMURU ALIMENTOS S.A.</p> </td> <td> <p>ÁGUA BOA – MT</p> </td> <td> <p>13.360.410-1</p> </td> <td> <p>00.080.671/0030-44</p> </td> </tr><tr><td> <p>CARAMURU ALIMENTOS S.A.</p> </td> <td> <p>ÁGUA BOA – MT</p> </td> <td> <p>13.360.411-0</p> </td> <td> <p>00.080.671/0031-25</p> </td> </tr></tbody></table>
+| **RAZÃO SOCIAL** | **MUNICÍPIO** | **I.E.** | **C.N.P.J.** |
+| --- | --- | --- | --- |
+| CARAMURU ALIMENTOS S.A. | ÁGUA BOA – MT | 13.198.491-8 | 00.080.671/0018-58 |
+| CARAMURU ALIMENTOS S.A. | NOVA MUTUM – MT | 13.344.019-2 | 00.080.671/0025-87 |
+| CARAMURU ALIMENTOS S.A. | SORRISO – MT | 13.344.020-6 | 00.080.671/0026-68 |
+| CARAMURU ALIMENTOS S.A. | CANARANA – MT | 13.343.955-0 | 00.080.671/0027-49 |
+| CARAMURU ALIMENTOS S.A. | QUERÊNCIA – MT | 13.358.305-8 | 00.080.671/0029-00 |
+| CARAMURU ALIMENTOS S.A. | ÁGUA BOA – MT | 13.360.410-1 | 00.080.671/0030-44 |
+| CARAMURU ALIMENTOS S.A. | ÁGUA BOA – MT | 13.360.411-0 | 00.080.671/0031-25 |
 
 Endereço: Rodovia MT 240, Km 45, S/Nº, Sala "B" – Bairro Industrial II. CEP: 78.635-000 – Água Boa/MT.
 
@@ -145,7 +153,11 @@ Endereço: Rodovia MT 240, Km 45, S/Nº - Bairro Industrial II. CEP: 78.635-000 
 ANEXO II  
 ESTABELECIMENTOS INDUSTRIALIZADORES (GOIÁS)
 
-<table><tbody><tr><td> <p><strong>RAZÃO SOCIAL</strong></p> </td> <td> <p><strong>MUNICÍPIO</strong></p> </td> <td> <p><strong>I.E.</strong></p> </td> <td> <p><strong>C.N.P.J.</strong></p> </td> </tr><tr><td> <p>CARAMURU ALIMENTOS S.A.</p> </td> <td> <p>ITUMBIARA – GO</p> </td> <td> <p>10.130.974-0</p> </td> <td> <p>00.080.671/0001-00</p> </td> </tr><tr><td> <p>CARAMURU ALIMENTOS S.A.</p> </td> <td> <p>SÃO SIMÃO – GO</p> </td> <td> <p>10.259.586-0</p> </td> <td> <p>00.080.671/0003-71</p> </td> </tr><tr><td> <p>CARAMURU ALIMENTOS S.A.</p> </td> <td> <p>IPAMERI – GO</p> </td> <td> <p>10.361.132-0</p> </td> <td> <p>00.080.671/0021-53</p> </td> </tr></tbody></table>
+| **RAZÃO SOCIAL** | **MUNICÍPIO** | **I.E.** | **C.N.P.J.** |
+| --- | --- | --- | --- |
+| CARAMURU ALIMENTOS S.A. | ITUMBIARA – GO | 10.130.974-0 | 00.080.671/0001-00 |
+| CARAMURU ALIMENTOS S.A. | SÃO SIMÃO – GO | 10.259.586-0 | 00.080.671/0003-71 |
+| CARAMURU ALIMENTOS S.A. | IPAMERI – GO | 10.361.132-0 | 00.080.671/0021-53 |
 
 Endereço: Via Expressa Júlio Borges de Souza, Nº 4.240, Bairro Nossa Senhora da Saúde. CEP: 75.503-970 – Itumbiara/GO.
 

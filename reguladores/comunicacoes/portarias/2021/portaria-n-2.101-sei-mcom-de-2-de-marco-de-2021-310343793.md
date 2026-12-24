@@ -29,6 +29,8 @@ Encaminhem-se os processos relativos a esta seleção ao Setor de Arquivo.
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AVISO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>LOCALIDADE EXCLUÍDA</p></td>      <td rowspan="1" colspan="1"><p>CANAL</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO PRINCIPAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13/2011, publicado no DOU de 31/10/2011</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Barreiras</p></td>      <td rowspan="1" colspan="1"><p>265E</p></td>      <td rowspan="1" colspan="1"><p>53000.056586/2011-94</p></td>     </tr>    </tbody>   </table>
+| AVISO | UF | LOCALIDADE EXCLUÍDA | CANAL | PROCESSO PRINCIPAL |
+| --- | --- | --- | --- | --- |
+| 13/2011, publicado no DOU de 31/10/2011 | BA | Barreiras | 265E | 53000.056586/2011-94 |
 
 FÁBIO FARIA

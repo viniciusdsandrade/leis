@@ -33,8 +33,103 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 44000 - Ministério do Meio Ambiente</p></td></tr><tr><td><p>UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>1041</p></td><td><p>Conservação e Uso Sustentável da Biodiversidade e dos Recursos Naturais</p></td><td><p>3.495.909</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 541</p></td><td><p>1041 20WM</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.495.909</p></td></tr><tr><td><p>18 541</p></td><td><p>1041 20WM 0001</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.495.909</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>9</p></td><td><p>90</p></td><td><p>0</p></td><td><p>374</p></td><td><p>3.495.909</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>3.495.909</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>3.495.909</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52131 - Comando da Marinha</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>245.746.063</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 152</p></td><td><p>6012 123I</p></td><td><p>Construção de Submarinos Convencionais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>245.746.063</p></td></tr><tr><td><p>05 152</p></td><td><p>6012 123I 0001</p></td><td><p>Construção de Submarinos Convencionais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>245.746.063</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>342</p></td><td><p>245.746.063</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>245.746.063</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>245.746.063</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52931 - Fundo Naval</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>26.646.368</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 128</p></td><td><p>6012 20XR</p></td><td><p>Capacitação Profissional da Marinha</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>11.729.016</p></td></tr><tr><td><p>05 128</p></td><td><p>6012 20XR 0001</p></td><td><p>Capacitação Profissional da Marinha - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>11.729.016</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>9.683.927</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>2.045.089</p></td></tr><tr><td><p>05 152</p></td><td><p>6012 21A0</p></td><td><p>Aprestamento das Forças</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>13.323.184</p></td></tr><tr><td><p>05 152</p></td><td><p>6012 21A0 0001</p></td><td><p>Aprestamento das Forças - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>13.323.184</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>10.718.812</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>280</p></td><td><p>2.604.372</p></td></tr><tr><td><p>05 125</p></td><td><p>6012 21BY</p></td><td><p>Fiscalização da Navegação Aquaviária</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.594.168</p></td></tr><tr><td><p>05 125</p></td><td><p>6012 21BY 0001</p></td><td><p>Fiscalização da Navegação Aquaviária - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.594.168</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.594.168</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>26.646.368</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>26.646.368</p><p></p></td></tr></table>
+| ÓRGÃO: 44000 - Ministério do Meio Ambiente |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 1041 | Conservação e Uso Sustentável da Biodiversidade e dos Recursos Naturais | 3.495.909 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 541 | 1041 20WM | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais |  |  |  |  |  |  | 3.495.909 |
+| 18 541 | 1041 20WM 0001 | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional |  |  |  |  |  |  | 3.495.909 |
+|  |  |  | F | 3 | 9 | 90 | 0 | 374 | 3.495.909 |
+| TOTAL - FISCAL | 3.495.909 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 3.495.909 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52131 - Comando da Marinha |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 245.746.063 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 05 152 | 6012 123I | Construção de Submarinos Convencionais |  |  |  |  |  |  | 245.746.063 |
+| 05 152 | 6012 123I 0001 | Construção de Submarinos Convencionais - Nacional |  |  |  |  |  |  | 245.746.063 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 342 | 245.746.063 |
+| TOTAL - FISCAL | 245.746.063 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 245.746.063 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52931 - Fundo Naval |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 26.646.368 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 128 | 6012 20XR | Capacitação Profissional da Marinha |  |  |  |  |  |  | 11.729.016 |
+| 05 128 | 6012 20XR 0001 | Capacitação Profissional da Marinha - Nacional |  |  |  |  |  |  | 11.729.016 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 9.683.927 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 2.045.089 |
+| 05 152 | 6012 21A0 | Aprestamento das Forças |  |  |  |  |  |  | 13.323.184 |
+| 05 152 | 6012 21A0 0001 | Aprestamento das Forças - Nacional |  |  |  |  |  |  | 13.323.184 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 250 | 10.718.812 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 280 | 2.604.372 |
+| 05 125 | 6012 21BY | Fiscalização da Navegação Aquaviária |  |  |  |  |  |  | 1.594.168 |
+| 05 125 | 6012 21BY 0001 | Fiscalização da Navegação Aquaviária - Nacional |  |  |  |  |  |  | 1.594.168 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 1.594.168 |
+| TOTAL - FISCAL | 26.646.368 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 26.646.368 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 44000 - Ministério do Meio Ambiente</p></td></tr><tr><td><p>UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>1041</p></td><td><p>Conservação e Uso Sustentável da Biodiversidade e dos Recursos Naturais</p></td><td><p>3.495.909</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 541</p></td><td><p>1041 20WM</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.495.909</p></td></tr><tr><td><p>18 541</p></td><td><p>1041 20WM 0001</p></td><td><p>Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.495.909</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>9</p></td><td><p>90</p></td><td><p>0</p></td><td><p>195</p></td><td><p>3.495.909</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>3.495.909</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>3.495.909</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52131 - Comando da Marinha</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>245.746.063</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 152</p></td><td><p>6012 123I</p></td><td><p>Construção de Submarinos Convencionais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>245.746.063</p></td></tr><tr><td><p>05 152</p></td><td><p>6012 123I 0001</p></td><td><p>Construção de Submarinos Convencionais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>245.746.063</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>142</p></td><td><p>245.746.063</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>245.746.063</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>245.746.063</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52931 - Fundo Naval</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>26.646.368</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 128</p></td><td><p>6012 20XR</p></td><td><p>Capacitação Profissional da Marinha</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>11.729.016</p></td></tr><tr><td><p>05 128</p></td><td><p>6012 20XR 0001</p></td><td><p>Capacitação Profissional da Marinha - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>11.729.016</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>8.226.915</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>280</p></td><td><p>1.457.012</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>897.729</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>280</p></td><td><p>1.147.360</p></td></tr><tr><td><p>05 152</p></td><td><p>6012 21A0</p></td><td><p>Aprestamento das Forças</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>13.323.184</p></td></tr><tr><td><p>05 152</p></td><td><p>6012 21A0 0001</p></td><td><p>Aprestamento das Forças - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>13.323.184</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>13.323.184</p></td></tr><tr><td><p>05 125</p></td><td><p>6012 21BY</p></td><td><p>Fiscalização da Navegação Aquaviária</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.594.168</p></td></tr><tr><td><p>05 125</p></td><td><p>6012 21BY 0001</p></td><td><p>Fiscalização da Navegação Aquaviária - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.594.168</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>1.594.168</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>26.646.368</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>26.646.368</p></td></tr></table>
+| ÓRGÃO: 44000 - Ministério do Meio Ambiente |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 44207 - Instituto Chico Mendes de Conservação da Biodiversidade |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 1041 | Conservação e Uso Sustentável da Biodiversidade e dos Recursos Naturais | 3.495.909 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 541 | 1041 20WM | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais |  |  |  |  |  |  | 3.495.909 |
+| 18 541 | 1041 20WM 0001 | Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais - Nacional |  |  |  |  |  |  | 3.495.909 |
+|  |  |  | F | 3 | 9 | 90 | 0 | 195 | 3.495.909 |
+| TOTAL - FISCAL | 3.495.909 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 3.495.909 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52131 - Comando da Marinha |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 245.746.063 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 05 152 | 6012 123I | Construção de Submarinos Convencionais |  |  |  |  |  |  | 245.746.063 |
+| 05 152 | 6012 123I 0001 | Construção de Submarinos Convencionais - Nacional |  |  |  |  |  |  | 245.746.063 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 142 | 245.746.063 |
+| TOTAL - FISCAL | 245.746.063 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 245.746.063 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52931 - Fundo Naval |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 26.646.368 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 128 | 6012 20XR | Capacitação Profissional da Marinha |  |  |  |  |  |  | 11.729.016 |
+| 05 128 | 6012 20XR 0001 | Capacitação Profissional da Marinha - Nacional |  |  |  |  |  |  | 11.729.016 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 250 | 8.226.915 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 280 | 1.457.012 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 250 | 897.729 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 280 | 1.147.360 |
+| 05 152 | 6012 21A0 | Aprestamento das Forças |  |  |  |  |  |  | 13.323.184 |
+| 05 152 | 6012 21A0 0001 | Aprestamento das Forças - Nacional |  |  |  |  |  |  | 13.323.184 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 13.323.184 |
+| 05 125 | 6012 21BY | Fiscalização da Navegação Aquaviária |  |  |  |  |  |  | 1.594.168 |
+| 05 125 | 6012 21BY 0001 | Fiscalização da Navegação Aquaviária - Nacional |  |  |  |  |  |  | 1.594.168 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 250 | 1.594.168 |
+| TOTAL - FISCAL | 26.646.368 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 26.646.368 |  |  |  |  |  |  |  |  |

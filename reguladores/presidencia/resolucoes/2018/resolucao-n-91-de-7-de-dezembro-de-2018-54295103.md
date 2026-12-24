@@ -31,4 +31,13 @@ Presidente do Comitê Executivo de GestãoSubstituta
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>NCM</strong></p></td><td><p><strong>Descrição</strong></p></td><td><p><strong>Alíquota</strong></p></td><td><p><strong>Quota</strong></p></td><td><p><strong>Prazo</strong></p></td><td><p><strong>Início</strong></p></td><td><p><strong>Resolução</strong></p></td></tr><tr><td><p>3707.90.21</p></td><td><p>À base de negro de fumo ou de um corante e resinas termoplásticas, para a reprodução</p></td><td><p>2%</p></td><td><p>1.700 toneladas</p></td><td><p>12 meses</p></td><td><p>07/12/2018</p></td><td><p>91/2018</p></td></tr><tr><td></td><td><p>de documentos por processo eletrostático</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>3906.90.49</p></td><td><p>Ex 003 - Copolímeros acrílicos em forma de microesferas</p></td><td><p>2%</p></td><td><p>800 toneladas</p></td><td><p>12 meses</p></td><td><p>07/12/2018</p></td><td><p>91/2018</p></td></tr><tr><td></td><td><p>termoplásticas encapsulando gás inerte</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>5402.47.10</p></td><td><p>Ex 001 - Filamento elástico bicomponente de poliésteres, não texturizado,</p></td><td><p>2%</p></td><td><p>2.200 toneladas</p></td><td><p>12 meses</p></td><td><p>02/01/2019</p></td><td><p>91/2018</p></td></tr><tr><td></td><td><p>denominado "Elastomultiéster"</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>7607.11.90</p></td><td><p>Ex 001 - Folhas e tiras, folheadas ou chapeadas em uma ou em ambas as faces, obtidas</p></td><td><p>2%</p></td><td><p>2.137 toneladas</p></td><td><p>12 meses</p></td><td><p>01/02/2019</p></td><td><p>91/2018</p></td></tr><tr><td></td><td><p>por laminação de folhas de diferentes ligas de alumínio</p></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| **NCM** | **Descrição** | **Alíquota** | **Quota** | **Prazo** | **Início** | **Resolução** |
+| --- | --- | --- | --- | --- | --- | --- |
+| 3707.90.21 | À base de negro de fumo ou de um corante e resinas termoplásticas, para a reprodução | 2% | 1.700 toneladas | 12 meses | 07/12/2018 | 91/2018 |
+|  | de documentos por processo eletrostático |  |  |  |  |  |
+| 3906.90.49 | Ex 003 - Copolímeros acrílicos em forma de microesferas | 2% | 800 toneladas | 12 meses | 07/12/2018 | 91/2018 |
+|  | termoplásticas encapsulando gás inerte |  |  |  |  |  |
+| 5402.47.10 | Ex 001 - Filamento elástico bicomponente de poliésteres, não texturizado, | 2% | 2.200 toneladas | 12 meses | 02/01/2019 | 91/2018 |
+|  | denominado "Elastomultiéster" |  |  |  |  |  |
+| 7607.11.90 | Ex 001 - Folhas e tiras, folheadas ou chapeadas em uma ou em ambas as faces, obtidas | 2% | 2.137 toneladas | 12 meses | 01/02/2019 | 91/2018 |
+|  | por laminação de folhas de diferentes ligas de alumínio |  |  |  |  |  |

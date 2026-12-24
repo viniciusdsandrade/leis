@@ -51,4 +51,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>170210</p></td>      <td rowspan="1" colspan="1"><p>ARAGUAINA</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL DE ARAGUAINA</p></td>      <td rowspan="1" colspan="1"><p>3663051</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>08.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE CARDIOVASCULAR</p><p></p><p>08.04 - CIRURGIA CARDIOVASCULAR PEDIATRICA</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.388.442,08</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | 170210 | ARAGUAINA | HOSPITAL MUNICIPAL DE ARAGUAINA | 3663051 | MUNICIPAL | 08.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE CARDIOVASCULAR<br>08.04 - CIRURGIA CARDIOVASCULAR PEDIATRICA | R$ 1.388.442,08 |

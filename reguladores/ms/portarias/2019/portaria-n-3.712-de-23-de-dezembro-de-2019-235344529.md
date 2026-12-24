@@ -43,4 +43,10 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO</p></td><td><p>MUNICÍPIO</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>RS</p></td><td><p>430620</p></td><td><p>Cruzeiro do Sul</p></td><td><p>278.790,00</p></td></tr><tr><td><p>RS</p></td><td><p>430910</p></td><td><p>Gramado</p></td><td><p>526.581,00</p></td></tr><tr><td><p>RS</p></td><td><p>431440</p></td><td><p>Pelotas</p></td><td><p>1.193.351,00</p></td></tr><tr><td><p>RS</p></td><td><p>431870</p></td><td><p>São Leopoldo</p></td><td><p>535.416,79</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.534.138,79</p></td></tr></table>
+| UF | CÓDIGO | MUNICÍPIO | VALOR ANUAL R$ |
+| --- | --- | --- | --- |
+| RS | 430620 | Cruzeiro do Sul | 278.790,00 |
+| RS | 430910 | Gramado | 526.581,00 |
+| RS | 431440 | Pelotas | 1.193.351,00 |
+| RS | 431870 | São Leopoldo | 535.416,79 |
+| TOTAL | 2.534.138,79 |  |  |

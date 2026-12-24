@@ -35,14 +35,27 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Alagoas</p><p>Processo nº 50000.032717/2023-93</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Alagoas
+
+Processo nº 50000.032717/2023-93
 
 3ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação do Empreendimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Obras e Serviços de Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>Proposta da 1ª Alteração 2024</p></td>      <td rowspan="1" colspan="1"><p>Proposta Aprovada da 2ª Alteração 2024</p></td>      <td rowspan="1" colspan="1"><p>Proposta Aprovada da 3ª Alteração 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obras e Serviços de Infraestrutura no Sistema de Transportes/AL</p></td>      <td rowspan="1" colspan="1"><p>2.753.811,99</p></td>      <td rowspan="1" colspan="1"><p>2.191.008,42</p></td>      <td rowspan="1" colspan="1"><p>2.168.910,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>2.753.811,99</p></td>      <td rowspan="1" colspan="1"><p>2.191.008,42</p></td>      <td rowspan="1" colspan="1"><p>2.168.910,76</p></td>     </tr>    </tbody>   </table>
+| Programa de Obras e Serviços de Infraestrutura | Proposta da 1ª Alteração 2024 | Proposta Aprovada da 2ª Alteração 2024 | Proposta Aprovada da 3ª Alteração 2024 |
+| --- | --- | --- | --- |
+| Investimento | Valor R$ | Valor R$ | Valor R$ |
+| Obras e Serviços de Infraestrutura no Sistema de Transportes/AL | 2.753.811,99 | 2.191.008,42 | 2.168.910,76 |
+| Total do Programa | 2.753.811,99 | 2.191.008,42 | 2.168.910,76 |
 
 Cronograma Físico Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Programa de Obras e Serviços de Infraestrutura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total Programa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conservação Rotineira Rodoviária - Cajueiro (126,50 Km)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1.084.455,38</p></td>      <td rowspan="1" colspan="1"><p>1.084.455,38</p></td>      <td rowspan="1" colspan="1"><p>2.168.910,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1.084.455,38</p></td>      <td rowspan="1" colspan="1"><p>1.084.455,38</p></td>      <td rowspan="1" colspan="1"><p>2.168.910,76</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Programa de Obras e Serviços de Infraestrutura</td></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestre</td><td>Total Programa</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Conservação Rotineira Rodoviária - Cajueiro (126,50 Km)</td><td>-</td><td>-</td><td>1.084.455,38</td><td>1.084.455,38</td><td>2.168.910,76</td></tr>
+<tr><td>Total do Programa</td><td>-</td><td>-</td><td>1.084.455,38</td><td>1.084.455,38</td><td>2.168.910,76</td></tr>
+</table>

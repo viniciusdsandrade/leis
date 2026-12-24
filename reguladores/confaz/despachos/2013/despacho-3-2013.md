@@ -25,6 +25,9 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 003 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitada a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>Loja do Computador LTDA</p> </td> <td> <p>42.832.915/0001-03</p> </td> <td> <p>Av. Antonio Olimpio de Morais, 545 - Edifício Costa Rangel – Sala 712</p> <p>Centro</p> <p>Divinópolis - MG</p> <p>CEP: 35.500-005</p> </td> </tr><tr><td> <p>SUPORTE INFORMÁTICA LTDA - ME</p> </td> <td> <p>03.069.217/0001-46</p> </td> <td> <p>Rua Major Gama, 380</p> <p>Centro</p> <p>Corumbá – MS</p> <p>CEP: 79.331-010</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| Loja do Computador LTDA | 42.832.915/0001-03 | Av. Antonio Olimpio de Morais, 545 - Edifício Costa Rangel – Sala 712<br>Centro<br>Divinópolis - MG<br>CEP: 35.500-005 |
+| SUPORTE INFORMÁTICA LTDA - ME | 03.069.217/0001-46 | Rua Major Gama, 380<br>Centro<br>Corumbá – MS<br>CEP: 79.331-010 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

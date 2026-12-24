@@ -27,7 +27,11 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 17: Departamento de Física - Processo nº 23071.902778/2023-11 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JHONNY ANDRES AGUDELO RUIZ</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>RAONY ANTONIO DE ALMEIDA AMORIM</p></td>      <td rowspan="1" colspan="1"><p>7,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME HENRIQUE SIQUEIRA CAMARGO</p></td>      <td rowspan="1" colspan="1"><p>7,41</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | JHONNY ANDRES AGUDELO RUIZ | 8,33 |
+| 2º | RAONY ANTONIO DE ALMEIDA AMORIM | 7,61 |
+| 3º | GUILHERME HENRIQUE SIQUEIRA CAMARGO | 7,41 |
 
 2 - Edital nº 27/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +39,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 20: Departamento de Odontologia Restauradora - Processo nº 23071.944683/2022-94 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL DE ALMEIDA SPINELLI PINTO</p></td>      <td rowspan="1" colspan="1"><p>8,67</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | RAFAEL DE ALMEIDA SPINELLI PINTO | 8,67 |
 
 3 - Edital nº 28/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +49,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 21: Departamento de Odontologia Restauradora - Processo nº 23071.944686/2022-28 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>IASMINY SOARES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,28</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | IASMINY SOARES DE OLIVEIRA | 8,28 |
 
 4 - Edital nº 30/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +59,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 4.1.1 - Seleção nº 22: Departamento de Odontologia - Processo nº 23071.937055/2022-52 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RANAM MOREIRA REIS</p></td>      <td rowspan="1" colspan="1"><p>7,80</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | RANAM MOREIRA REIS | 7,80 |
 
 5 - Edital nº 40/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -59,7 +69,7 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 5.1.1 - Seleção nº 31: Departamento de Medicina - Processo nº 23071.907331/2023-39 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATOS INSCRITOS</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATOS INSCRITOS
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

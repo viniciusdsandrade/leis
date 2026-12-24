@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47982/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47982/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47982"
-sha256_texto: "21508c9b09241a112a99dc11be90da287cacd526d43e7f93383fed877074a6ec"
+sha256_texto: "e20b9869930c969283691606e72fe6869c342f6454b6d1b0bc02a2887f502732"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 63, de 20 de novembro de 2013
@@ -35,4 +35,8 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22 </p>    </td>    <td>    <p>CACHAÇA FAMOSINHA DE MINAS    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>14.417.774/0001-27 </p>    </td>    <td>    <p>CACHAÇA BEM ME QUER OURO    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>14.417.774/0001-27 </p>    </td>    <td>    <p>CACHAÇA BEM ME QUER PRATA    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 13.085.837/0001-22 | CACHAÇA FAMOSINHA DE MINAS (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | E |
+| 14.417.774/0001-27 | CACHAÇA BEM ME QUER OURO (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 14.417.774/0001-27 | CACHAÇA BEM ME QUER PRATA (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | L |

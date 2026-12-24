@@ -49,4 +49,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE EMAD II</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL ANUAL EMAD I</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL ANUAL EMAD II</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL A SER DEDUZIDO DO VALOR TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>291160</p></td>      <td rowspan="1" colspan="1"><p>GOVERNADOR MANGABEIRA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 780.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 530.400,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 249.600,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | Nº DE EMAD II | VALOR TOTAL ANUAL EMAD I | VALOR TOTAL ANUAL EMAD II | VALOR ANUAL A SER DEDUZIDO DO VALOR TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 291160 | GOVERNADOR MANGABEIRA | MUNICIPAL | 1 | R$ 780.000,00 | R$ 530.400,00 | R$ 249.600,00 |

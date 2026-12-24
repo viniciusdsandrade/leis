@@ -35,7 +35,9 @@ Considerando a proposta aprovada no SAIPS nº 101541, constante do NUP-SEI nº 2
 
 **Art. 1º** Fica renovada a qualificação da Unidade de Pronto Atendimento (UPA 24h Olímpia), localizada em Olímpia (SP) e mantida a transferência de incentivo financeiro de custeio, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Código de Incentivo</p></td><td><p>SIPAR</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>SP</p></td><td><p>Olímpia</p></td><td><p>3533908</p></td><td><p>7040792</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.172614/2012-65</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td><td><p>101541</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Código de Incentivo | SIPAR | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Olímpia | 3533908 | 7040792 | Opção V | 82.02 | 25000.172614/2012-65 | R$ 1.500.000,00 | Municipal | 101541 |
 
 **§ 1º** A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação pela CGURG/DAHU/SAES/MS, conforme § 1º do inciso V do art. 83 do Capitulo V da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 

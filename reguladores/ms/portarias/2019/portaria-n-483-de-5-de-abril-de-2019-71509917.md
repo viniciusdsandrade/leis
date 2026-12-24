@@ -23,7 +23,17 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica sem efeito a exclusão das propostas a seguir descritas, constantes do Anexo da Portaria nº 328/GM/MS, de 28 de fevereiro de 2019.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>PROPONENTE</p></td><td><p>N. PROPOSTA</p></td><td><p>VALOR</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>SC</p></td><td><p>TIJUCAS</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>11607006000117024</p></td><td><p>190.000,00</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>PB</p></td><td><p>SANTA HELENA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>11245287000117004</p></td><td><p>190.000,00</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>AM</p></td><td><p>BOCA DO ACRE</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>12750099000117036</p></td><td><p>170.000,00</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>PE</p></td><td><p>PETROLINA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>06914894000117726</p></td><td><p>250.000,00</p></td><td><p>10302201585350026</p></td></tr><tr><td><p>GO</p></td><td><p>JUSSARA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>10514375000117004</p></td><td><p>170.000,00</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>SP</p></td><td><p>CHAVANTES</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>13892407000117008</p></td><td><p>170.000,00</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>SP</p></td><td><p>ITÁPOLIS</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>12005366000117030</p></td><td><p>80.000,00</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>PA</p></td><td><p>CAPANEMA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>07313973000117031</p></td><td><p>170.000,00</p></td><td><p>10302201585350015</p></td></tr><tr><td><p>BA</p></td><td><p>IBIRATAIA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>11415500000117004</p></td><td><p>80.000,00</p></td><td><p>10302201585350001</p></td></tr></table>
+| UF | MUNICÍPIO | PROPONENTE | N. PROPOSTA | VALOR | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- |
+| SC | TIJUCAS | FUNDO MUNICIPAL DE SAÚDE | 11607006000117024 | 190.000,00 | 10302201585350001 |
+| PB | SANTA HELENA | FUNDO MUNICIPAL DE SAÚDE | 11245287000117004 | 190.000,00 | 10302201585350001 |
+| AM | BOCA DO ACRE | FUNDO MUNICIPAL DE SAÚDE | 12750099000117036 | 170.000,00 | 10302201585350001 |
+| PE | PETROLINA | FUNDO MUNICIPAL DE SAÚDE | 06914894000117726 | 250.000,00 | 10302201585350026 |
+| GO | JUSSARA | FUNDO MUNICIPAL DE SAÚDE | 10514375000117004 | 170.000,00 | 10302201585350001 |
+| SP | CHAVANTES | FUNDO MUNICIPAL DE SAÚDE | 13892407000117008 | 170.000,00 | 10302201585350001 |
+| SP | ITÁPOLIS | FUNDO MUNICIPAL DE SAÚDE | 12005366000117030 | 80.000,00 | 10302201585350001 |
+| PA | CAPANEMA | FUNDO MUNICIPAL DE SAÚDE | 07313973000117031 | 170.000,00 | 10302201585350015 |
+| BA | IBIRATAIA | FUNDO MUNICIPAL DE SAÚDE | 11415500000117004 | 80.000,00 | 10302201585350001 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

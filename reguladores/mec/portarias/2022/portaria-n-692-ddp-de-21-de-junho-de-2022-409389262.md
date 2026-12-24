@@ -33,7 +33,10 @@ Classe/Denominação/Nível: A/Auxiliar/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>THIAGO MAMORU SAKAE</p></td>      <td rowspan="1" colspan="1"><p>8,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL NOVAIS ROCHA</p></td>      <td rowspan="1" colspan="1"><p>8,09</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | THIAGO MAMORU SAKAE | 8,76 |
+| 2º | GABRIEL NOVAIS ROCHA | 8,09 |
 
 Lista de Pessoas com Deficiência:
 

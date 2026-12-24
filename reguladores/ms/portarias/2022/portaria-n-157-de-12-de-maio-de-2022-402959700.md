@@ -31,11 +31,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica excluído o número de leitos das Unidades de Terapia Intensiva Neonatal - UTIN, do hospital a seguir relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNES: 2295415</p></td>      <td rowspan="1" colspan="1"><p>Hospital</p></td>      <td rowspan="1" colspan="1"><p>Nº leitos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS: 155394</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL UNIVERSITÁRIO GAFFREE E GUINLE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26.02</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>06</p></td>     </tr>    </tbody>   </table>
+| CNES: 2295415 | Hospital | Nº leitos |
+| --- | --- | --- |
+| PROPOSTA SAIPS: 155394 | HOSPITAL UNIVERSITÁRIO GAFFREE E GUINLE |  |
+| 26.02 |  | 06 |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Terapia Intensiva Neonatal - UTIN do hospital a seguir relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNES: 2295415</p></td>      <td rowspan="1" colspan="1"><p>Hospital</p></td>      <td rowspan="1" colspan="1"><p>Nº leitos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS: 155394</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL UNIVERSITÁRIO GAFFREE E GUINLE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26.10</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>06</p></td>     </tr>    </tbody>   </table>
+| CNES: 2295415 | Hospital | Nº leitos |
+| --- | --- | --- |
+| PROPOSTA SAIPS: 155394 | HOSPITAL UNIVERSITÁRIO GAFFREE E GUINLE |  |
+| 26.10 |  | 06 |
 
 **Art. 3º** As referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título IV da Portaria GM/MS nº 03 de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

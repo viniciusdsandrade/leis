@@ -29,7 +29,9 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>8714.9</p> </td> <td> <p>Partes, peças e acessórios das bicicletas e de outros ciclos (incluindo os triciclos) da subposição 8712.00”</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 5 | 8714.9 | Partes, peças e acessórios das bicicletas e de outros ciclos (incluindo os triciclos) da subposição 8712.00” |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 

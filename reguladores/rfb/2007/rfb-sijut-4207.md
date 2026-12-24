@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4207/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4207/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4207"
-sha256_texto: "bb0d4ef4e3f7886c0250db08b13ba5bae54eeede48f78c967b5a66d5a9346b1f"
+sha256_texto: "76c50cef7d8cb4246cd7cf82232abedc989527585ed38a9567546f5ca720fdad"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 26, de 18 de julho de 2007
@@ -27,7 +27,12 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência I Maço L&M Blue Label KS SP 25/6/2007 I Maço L&M Menthol Cool KS SP 25/6/2007 I Maço L&M Red Label KS SP 25/6/2007 I Maço L&M Silver Label KS SP 25/6/2007
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal</p>          <div>          </div>        </td>        <td>          <p>Embalagem</p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial</p>          <div>          </div>        </td>        <td>          <p>Versão</p>          <div>          </div>        </td>        <td>          <p>Vigência</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I</p>          <div>          </div>        </td>        <td>          <p>Maço</p>          <div>          </div>        </td>        <td>          <p>L&amp;M</p>          <div>          </div>        </td>        <td>          <p>Blue           Label KS SP                    </p>          <div>          </div>        </td>        <td>          <p>25/6/2007</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I</p>          <div>          </div>        </td>        <td>          <p>Maço</p>          <div>          </div>        </td>        <td>          <p>L&amp;M</p>          <div>          </div>        </td>        <td>          <p>Menthol           Cool KS SP                    </p>          <div>          </div>        </td>        <td>          <p>25/6/2007</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I</p>          <div>          </div>        </td>        <td>          <p>Maço</p>          <div>          </div>        </td>        <td>          <p>L&amp;M</p>          <div>          </div>        </td>        <td>          <p>Red           Label KS SP                    </p>          <div>          </div>        </td>        <td>          <p>25/6/2007                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I                    </p>          <div>          </div>        </td>        <td>          <p>Maço</p>          <div>          </div>        </td>        <td>          <p>L&amp;M</p>          <div>          </div>        </td>        <td>          <p>Silver           Label KS SP</p>          <div>          </div>        </td>        <td>          <p>25/6/2007</p></td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| I | Maço | L&amp;M | Blue Label KS SP | 25/6/2007 |
+| I | Maço | L&amp;M | Menthol Cool KS SP | 25/6/2007 |
+| I | Maço | L&amp;M | Red Label KS SP | 25/6/2007 |
+| I | Maço | L&amp;M | Silver Label KS SP | 25/6/2007 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

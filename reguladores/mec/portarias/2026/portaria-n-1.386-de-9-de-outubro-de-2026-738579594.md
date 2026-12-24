@@ -23,6 +23,10 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso de suas atribuições previs
 
 Prorrogar por 01 (um) ano, a partir de 06/11/2026, o prazo legal do Concurso Público para Docente da Carreira do Magistério Superior, realizado por esta Universidade, objeto do Edital nº 01/2025, DOU de 06/01/2025, cuja homologação foi publicada, conforme Portaria nº 909, DOU de 06/11/2025.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Geociências</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Geografia</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Geografia Humana e Ensino da Geografia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Instituto de Geociências |
+| --- | --- |
+| Departamento: Geografia | Área de Conhecimento: Geografia Humana e Ensino da Geografia |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente | Regime de Trabalho: Dedicação Exclusiva |
 
 JEILSON BARRETO ANDRADE

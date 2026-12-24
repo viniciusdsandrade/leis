@@ -25,7 +25,14 @@ CONSIDERANDO o decidido na 69ª Reunião Plenária, do XVIII Plenário do Consel
 
 **Art. 1º** - Aprovar a primeira Reformulação Orçamentária do Conselho Regional de Psicologia - 21ª Região, para o exercício de 2022, conforme o que segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.230.472,99</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2.162.672,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>00,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>67.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Total</p></td>      <td rowspan="1" colspan="1"><p>2.230.472,99</p></td>      <td rowspan="1" colspan="1"><p>Despesa Total</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2.230.472,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Crédito Adicional por Fonte ( Superávit Financeiro )</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>558.041,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>Orçamento Bruto</strong></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2.788.514,39</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Receita Corrente</td><td>2.230.472,99</td><td>Despesa Corrente</td><td></td><td>2.162.672,99</td></tr>
+<tr><td>Receita de Capital</td><td>00,00</td><td>Despesa de Capital</td><td></td><td>67.800,00</td></tr>
+<tr><td>Receita Total</td><td>2.230.472,99</td><td>Despesa Total</td><td></td><td>2.230.472,99</td></tr>
+<tr><td colspan="3">Crédito Adicional por Fonte ( Superávit Financeiro )</td><td></td><td>558.041,40</td></tr>
+<tr><td colspan="3"><strong>Orçamento Bruto</strong></td><td></td><td>2.788.514,39</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

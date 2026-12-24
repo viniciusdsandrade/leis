@@ -49,4 +49,9 @@ JOÃO GABBARDO DOS REIS
 
 UNIDADES MÓVEIS (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CAPITAL</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td><td><p>SIPAR</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DE CUSTEIO</p></td><td><p>VALOR ANUAL A SER INCORPORADO R$</p></td></tr><tr><td><p>PI</p></td><td><p>Floriano</p></td><td><p>220390</p></td><td><p>7029810</p></td><td><p>USB</p></td><td><p>25000.408326/2017-69</p></td><td><p>Municipal</p></td><td><p>82.50</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>Floriano</p></td><td><p>220390</p></td><td><p>7828993</p></td><td><p>USB</p></td><td><p>25000.408326/2017-69</p></td><td><p>Municipal</p></td><td><p>82.50</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>Floriano</p></td><td><p>220390</p></td><td><p>6126758</p></td><td><p>USA</p></td><td><p>25000.408326/2017-69</p></td><td><p>Municipal</p></td><td><p>82.49</p></td><td><p>462.000,00</p></td></tr><tr><td><p>TOTAL/ANO</p></td><td><p>777.000,00</p></td></tr></table>
+| UF | CAPITAL | IBGE | CNES | DESCRIÇÃO | SIPAR | GESTÃO | CÓDIGO DE CUSTEIO | VALOR ANUAL A SER INCORPORADO R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | Floriano | 220390 | 7029810 | USB | 25000.408326/2017-69 | Municipal | 82.50 | 157.500,00 |
+| PI | Floriano | 220390 | 7828993 | USB | 25000.408326/2017-69 | Municipal | 82.50 | 157.500,00 |
+| PI | Floriano | 220390 | 6126758 | USA | 25000.408326/2017-69 | Municipal | 82.49 | 462.000,00 |
+| TOTAL/ANO | 777.000,00 |  |  |  |  |  |  |  |

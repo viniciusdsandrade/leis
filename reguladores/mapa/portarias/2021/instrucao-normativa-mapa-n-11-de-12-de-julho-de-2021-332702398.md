@@ -27,13 +27,107 @@ A MINISTRA DE ESTADO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO, no uso da atribu
 
 REQUISITOS FITOSSANITÁRIOS PARA Fragaria ananassa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSE 1: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código: FRAAN 2 10 01 01 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer Permissão Fitossanitária de Importação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R1 - Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde), onde se certificam as Declarações Adicionais solicitadas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R4 - Produto sujeito à Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R8 - Ingressará para Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R9 - Produto sujeito à QPE sob condições pré-estabelecidas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R11 - As plantas devem estar livres de solo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R12 - Deverá dar cumprimento ao disposto na Resolução SAGPyA Nº 292/08.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Para Brasil :</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DA5 - O viveiro foi submetido à inspeção oficial durante o ciclo vegetativo e não foi detectado<em>Aphelenchoides besseyi.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ou</p><p>DA15 - O envio encontra-se livre de<em>Aphelenchoides besseyi</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e</p><p>DA1 - O envio se encontra livre de<em>Phytonemus pallidus</em>.</p><p>Não há Declarações Adicionais para Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+CATEGORIA 4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSE 1: PLANTAS IN VITRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código: FRAAN 2 10 13 01 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer Permissão Fitossanitária de Importação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R1 - Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R4 - Produto sujeito à Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R8 - Ingressará para Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+CLASSE 1: PLANTAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSE 4: FRUTAS e HORTALIÇAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código: FRAAN 1 08 01 04 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer Permissão Fitossanitária de Importação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R1 - Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R4 - Produto sujeito à Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R8 - Ingressará para Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+Código: FRAAN 2 10 01 01 4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSE 10: Outros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código: FRAAN 1 08 02 10 2 (Fruto seco)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer Permissão Fitossanitária de Importação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R1 - Requer Inspeção Fitossanitária no Ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+Requisitos fitossanitários:
+
+R0 - Requer Permissão Fitossanitária de Importação.
+
+R1 - Requer inspeção fitossanitária ao ingresso.
+
+R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde), onde se certificam as Declarações Adicionais solicitadas.
+
+R4 - Produto sujeito à Análise Oficial de Laboratório ao ingresso.
+
+R8 - Ingressará para Depósito Quarentenário sob controle oficial.
+
+R9 - Produto sujeito à QPE sob condições pré-estabelecidas.
+
+R11 - As plantas devem estar livres de solo.
+
+R12 - Deverá dar cumprimento ao disposto na Resolução SAGPyA Nº 292/08.
+
+Declarações Adicionais:
+
+Para Brasil :
+
+DA5 - O viveiro foi submetido à inspeção oficial durante o ciclo vegetativo e não foi detectado*Aphelenchoides besseyi.*
+
+ou
+
+DA15 - O envio encontra-se livre de*Aphelenchoides besseyi*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+e
+
+DA1 - O envio se encontra livre de*Phytonemus pallidus*.
+
+Não há Declarações Adicionais para Paraguai e Uruguai.
+
+CATEGORIA 4
+
+CLASSE 1: PLANTAS IN VITRO
+
+Código: FRAAN 2 10 13 01 4
+
+Requisitos fitossanitários:
+
+R0 - Requer Permissão Fitossanitária de Importação.
+
+R1 - Requer inspeção fitossanitária ao ingresso.
+
+R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde).
+
+R4 - Produto sujeito à Análise Oficial de Laboratório ao ingresso.
+
+R8 - Ingressará para Depósito Quarentenário sob controle oficial.
+
+Declarações Adicionais:
+
+Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.
+
+CATEGORIA 3
+
+CLASSE 4: FRUTAS e HORTALIÇAS
+
+Código: FRAAN 1 08 01 04 3
+
+Requisitos fitossanitários:
+
+R0 - Requer Permissão Fitossanitária de Importação.
+
+R1 - Requer inspeção fitossanitária ao ingresso.
+
+R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde).
+
+R4 - Produto sujeito à Análise Oficial de Laboratório ao ingresso.
+
+R8 - Ingressará para Depósito Quarentenário sob controle oficial.
+
+Declarações Adicionais:
+
+Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.
+
+CATEGORIA 2
+
+CLASSE 10: Outros
+
+Código: FRAAN 1 08 02 10 2 (Fruto seco)
+
+Requisitos fitossanitários:
+
+R0 - Requer Permissão Fitossanitária de Importação.
+
+R1 - Requer Inspeção Fitossanitária no Ingresso.
+
+R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde).
+
+Declarações Adicionais:
+
+Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.
 
 "(NR)
 
@@ -41,13 +135,109 @@ REQUISITOS FITOSSANITÁRIOS PARA Fragaria ananassa
 
 REQUISITOS FITOSSANITÁRIOS PARA Fragaria ananassa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSE 1: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código: FRAAN 2 10 01 01 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer Permissão Fitossanitária de Importação.</p><p>R1 - Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde), onde se certificam as Declarações Adicionais solicitadas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R4 - Produto sujeito à Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R8 - Ingressará para Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R9 - Produto sujeito à QPE sob condições pré-estabelecidas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R11 - As plantas devem estar livres de solo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Para Argentina :</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DA5 - O viveiro foi submetido à inspeção oficial durante o ciclo vegetativo e não foi detectado<em>, Phytophthora fragariae.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ou</p><p>DA15 - O envio encontra-se livre de<em>Phytophthora fragariae</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e</p><p>DA15 - O envio encontra-se livre de<em>Ditylenchus dipsaci e Xiphinema rivesi</em>de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e</p><p>DA5 - O viveiro foi submetido à inspeção oficial durante o ciclo vegetativo e não foi detectado<em>Aegorhinus superciliosus.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>ou</em></p><p>DA1 - O envio se encontra livre de<em>Aegorhinus superciliosus</em>.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+CATEGORIA 4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSE 1: PLANTAS IN VITRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código: FRAAN 2 10 13 01 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R0 - Requer Permissão Fitossanitária de Importação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R1 - Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R4 - Produto sujeito à Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R8 - Ingressará para Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+CLASSE 1: PLANTAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSE 4: FRUTAS E HORTALIÇAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código: FRAAN 1 08 01 04 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R1 - Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R4 - Produto sujeito à Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R8 - Ingressará para Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+Código: FRAAN 2 10 01 01 4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSE 10: Outros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código: FRAAN 1 08 02 10 2 (Fruto seco)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos fitossanitários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R1 - Requer Inspeção Fitossanitária no Ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declarações Adicionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+Requisitos fitossanitários:
+
+R0 - Requer Permissão Fitossanitária de Importação.
+
+R1 - Requer inspeção fitossanitária ao ingresso.
+
+R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde), onde se certificam as Declarações Adicionais solicitadas.
+
+R4 - Produto sujeito à Análise Oficial de Laboratório ao ingresso.
+
+R8 - Ingressará para Depósito Quarentenário sob controle oficial.
+
+R9 - Produto sujeito à QPE sob condições pré-estabelecidas.
+
+R11 - As plantas devem estar livres de solo.
+
+Declarações Adicionais:
+
+Para Argentina :
+
+DA5 - O viveiro foi submetido à inspeção oficial durante o ciclo vegetativo e não foi detectado*, Phytophthora fragariae.*
+
+ou
+
+DA15 - O envio encontra-se livre de*Phytophthora fragariae*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+e
+
+DA15 - O envio encontra-se livre de*Ditylenchus dipsaci e Xiphinema rivesi*de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+e
+
+DA5 - O viveiro foi submetido à inspeção oficial durante o ciclo vegetativo e não foi detectado*Aegorhinus superciliosus.*
+
+*ou*
+
+DA1 - O envio se encontra livre de*Aegorhinus superciliosus*.
+
+Não há Declarações Adicionais para Paraguai e Uruguai.
+
+CATEGORIA 4
+
+CLASSE 1: PLANTAS IN VITRO
+
+Código: FRAAN 2 10 13 01 4
+
+Requisitos fitossanitários:
+
+R0 - Requer Permissão Fitossanitária de Importação.
+
+R1 - Requer inspeção fitossanitária ao ingresso.
+
+R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde).
+
+R4 - Produto sujeito à Análise Oficial de Laboratório ao ingresso.
+
+R8 - Ingressará para Depósito Quarentenário sob controle oficial.
+
+Declarações Adicionais:
+
+Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.
+
+CATEGORIA 3
+
+CLASSE 4: FRUTAS E HORTALIÇAS
+
+Código: FRAAN 1 08 01 04 3
+
+Requisitos fitossanitários:
+
+R1 - Requer inspeção fitossanitária ao ingresso.
+
+R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde).
+
+R4 - Produto sujeito à Análise Oficial de Laboratório ao ingresso.
+
+R8 - Ingressará para Depósito Quarentenário sob controle oficial.
+
+Declarações Adicionais:
+
+Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.
+
+CATEGORIA 2
+
+CLASSE 10: Outros
+
+Código: FRAAN 1 08 02 10 2 (Fruto seco)
+
+Requisitos fitossanitários:
+
+R1 - Requer Inspeção Fitossanitária no Ingresso.
+
+R2 - O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se corresponde).
+
+Declarações Adicionais:
+
+Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.
 
 "(NR)
 

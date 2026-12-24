@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa Recognition Companhia Brasileira de Automação Bancária, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no68.118.462/0002-22, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO<strong>S</strong></p></td></tr><tr><td><p>Terminal de autoatendimento bancário</p></td><td><p>TCR Totem de Captura Remota</p></td></tr><tr><td><p>Mecanismo processador depositário de cheques</p></td><td><p>CheckStorage; CheckOne</p></td></tr></table>
+| PRODUTO | MODELO**S** |
+| --- | --- |
+| Terminal de autoatendimento bancário | TCR Totem de Captura Remota |
+| Mecanismo processador depositário de cheques | CheckStorage; CheckOne |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

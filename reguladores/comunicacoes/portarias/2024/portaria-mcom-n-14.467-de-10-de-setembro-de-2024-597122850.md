@@ -31,8 +31,22 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO EDUCATIVA E CULTURAL AMAZÔNIA VIVA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO ALDO CARVALHO DE COMUNICAÇÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CIDADE MORENA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO GUAJARÁ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>BELÉM RADIODIFUSÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO PROVÍNCIA FM STÉREO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>GC COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º Lugar</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO CULTURAL DE RADIODIFUSÃO EDUCATIVA COSTA DOURADA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º Lugar</p></td>      <td rowspan="1" colspan="1"><p>R C RADIODIFUSÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1º Lugar | FUNDAÇÃO EDUCATIVA E CULTURAL AMAZÔNIA VIVA | HABILITADA |
+| 2º Lugar | FUNDAÇÃO ALDO CARVALHO DE COMUNICAÇÃO SOCIAL | HABILITADA |
+| 3º Lugar<br>(empate) | RÁDIO CIDADE MORENA FM LTDA. | HABILITADA |
+| 3º Lugar<br>(empate) | RÁDIO GUAJARÁ LTDA. | HABILITADA |
+| 3º Lugar<br>(empate) | BELÉM RADIODIFUSÃO LTDA. | HABILITADA |
+| 3º Lugar<br>(empate) | RÁDIO PROVÍNCIA FM STÉREO LTDA. | HABILITADA |
+| 3º Lugar<br>(empate) | GC COMUNICAÇÃO LTDA. | HABILITADA |
+| 8º Lugar | FUNDAÇÃO CULTURAL DE RADIODIFUSÃO EDUCATIVA COSTA DOURADA. | HABILITADA |
+| 9º Lugar | R C RADIODIFUSÃO LTDA. | HABILITADA |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 155/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.013398/2020-75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e BELÉM RÁDIODIFUSÃO LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 155/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.013398/2020-75 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e BELÉM RÁDIODIFUSÃO LTDA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

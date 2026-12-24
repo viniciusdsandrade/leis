@@ -29,7 +29,12 @@ Nº de Vagas: 01 (uma, sendo esta, preferencialmente, reservada para pessoas can
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>João Vitor Sandri Coelho</p></td>      <td rowspan="1" colspan="1"><p>8,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Giselli Ventura de Jesus</p></td>      <td rowspan="1" colspan="1"><p>8,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Yuri Lima Perotto</p></td>      <td rowspan="1" colspan="1"><p>7,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Julia Boelter Nickel</p></td>      <td rowspan="1" colspan="1"><p>7,22</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | João Vitor Sandri Coelho | 8,85 |
+| 2º | Giselli Ventura de Jesus | 8,46 |
+| 3º | Yuri Lima Perotto | 7,79 |
+| 4º | Julia Boelter Nickel | 7,22 |
 
 Lista de pessoas candidatas com deficiência:
 

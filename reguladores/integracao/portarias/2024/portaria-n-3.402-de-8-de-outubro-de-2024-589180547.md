@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Fonte Boa</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>024</p></td>      <td rowspan="1" colspan="1"><p>30/08/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037914/2024-59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Barcelos</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>0125</p></td>      <td rowspan="1" colspan="1"><p>10/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037927/2024-28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Terra Santa</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>180</p></td>      <td rowspan="1" colspan="1"><p>30/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037947/2024-07</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Fonte Boa | Estiagem - 1.4.1.1.0 | 024 | 30/08/2024 | 59051.037914/2024-59 |
+| AM | Barcelos | Estiagem - 1.4.1.1.0 | 0125 | 10/09/2024 | 59051.037927/2024-28 |
+| PA | Terra Santa | Estiagem - 1.4.1.1.0 | 180 | 30/09/2024 | 59051.037947/2024-07 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

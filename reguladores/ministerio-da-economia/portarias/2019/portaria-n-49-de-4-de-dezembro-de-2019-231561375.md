@@ -39,7 +39,22 @@ IV - Após a divisão prevista no inciso III, caso seja necessário, serão prom
 
 **§ 1º** As cotas atribuídas a cada empresa, conforme procedimentos descritos nos incisos II, III e IV, encontram-se consignadas, por VCR, na tabela abaixo.
 
-<table><tr></tr><tr><td><p>Empresas</p></td><td><p>Total Unidades VCR=50%</p></td><td><p>Total Unidades VCR=35%</p></td></tr><tr><td><p>VOLKSWAGEN DO BRASIL INDÚSTRIA DE VEÍCULOS AUTOMOTORES</p></td><td><p>9.378</p></td><td><p>0</p></td></tr><tr><td><p>FORD MOTOR COMPANY BRASIL LTDA</p></td><td><p>5.302</p></td><td><p>0</p></td></tr><tr><td><p>GENERAL MOTORS DO BRASIL LTDA</p></td><td><p>7.598</p></td><td><p>670</p></td></tr><tr><td><p>RENAULT DO BRASIL S.A</p></td><td><p>5.457</p></td><td><p>370</p></td></tr><tr><td><p>FCA FIAT CHRYSLER AUTOMÓVEIS BRASIL LTDA</p></td><td><p>5.256</p></td><td><p>152</p></td></tr><tr><td><p>TOYOTA DO BRASIL LTDA</p></td><td><p>1.534</p></td><td><p>1.689</p></td></tr><tr><td><p>HONDA AUTOMOVEIS DO BRASIL LTDA</p></td><td><p>1.908</p></td><td><p>0</p></td></tr><tr><td><p>CNH INDUSTRIAL BRASIL LTDA</p></td><td><p>643</p></td><td><p>252</p></td></tr><tr><td><p>PEUGEOT-CITROËN DO BRASIL AUTOMÓVEIS LTDA</p></td><td><p>1.249</p></td><td><p>0</p></td></tr><tr><td><p>HYUNDAI MOTOR BRASIL MONTADORA DE AUTOMOVEIS LTDA</p></td><td><p>1.661</p></td><td><p>1.084</p></td></tr><tr><td><p>NISSAN DO BRASIL AUTOMÓVEIS LTDA</p></td><td><p>1.089</p></td><td><p>533</p></td></tr><tr><td><p>HPE AUTOMOTORES DO BRASIL LTDA</p></td><td><p>902</p></td><td><p>0</p></td></tr><tr><td><p>MAN LATIN AMERICA INDUSTRIA E COMERCIO DE VEÍCULOS LTDA</p></td><td><p>773</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL</p></td><td><p>42.750</p></td><td><p>4.750</p></td></tr></table>
+| Empresas | Total Unidades VCR=50% | Total Unidades VCR=35% |
+| --- | --- | --- |
+| VOLKSWAGEN DO BRASIL INDÚSTRIA DE VEÍCULOS AUTOMOTORES | 9.378 | 0 |
+| FORD MOTOR COMPANY BRASIL LTDA | 5.302 | 0 |
+| GENERAL MOTORS DO BRASIL LTDA | 7.598 | 670 |
+| RENAULT DO BRASIL S.A | 5.457 | 370 |
+| FCA FIAT CHRYSLER AUTOMÓVEIS BRASIL LTDA | 5.256 | 152 |
+| TOYOTA DO BRASIL LTDA | 1.534 | 1.689 |
+| HONDA AUTOMOVEIS DO BRASIL LTDA | 1.908 | 0 |
+| CNH INDUSTRIAL BRASIL LTDA | 643 | 252 |
+| PEUGEOT-CITROËN DO BRASIL AUTOMÓVEIS LTDA | 1.249 | 0 |
+| HYUNDAI MOTOR BRASIL MONTADORA DE AUTOMOVEIS LTDA | 1.661 | 1.084 |
+| NISSAN DO BRASIL AUTOMÓVEIS LTDA | 1.089 | 533 |
+| HPE AUTOMOTORES DO BRASIL LTDA | 902 | 0 |
+| MAN LATIN AMERICA INDUSTRIA E COMERCIO DE VEÍCULOS LTDA | 773 | 0 |
+| TOTAL | 42.750 | 4.750 |
 
 **§ 2º** A reserva técnica a que se refere o inciso I será distribuída a novos exportadores não contemplados no §1º ou às empresas contempladas, desde que tenham encerrado a parcela a elas originalmente consignada, e será distribuída por ordem de apresentação dos pedidos, conforme estabelecido no §3º.
 

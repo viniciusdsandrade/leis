@@ -35,7 +35,11 @@ Considerando a inserção de leitos de enfermaria clínica de retaguarda no Cada
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC), do Estado de Minas Gerais e Município de Cataguases, no montante anual de R$ 1.551.250,00 (um milhão, quinhentos e cinquenta e um mil e duzentos e cinquenta reais), conforme abaixo descrito:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>CÓD</p></td><td><p>Leitos de enfermaria clínica de retaguarda</p></td><td><p>Valor anual</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Novos</p></td><td><p>Qualificados</p></td><td></td></tr><tr><td><p>MG</p></td><td><p>311530</p></td><td><p>Cataguases</p></td><td><p>2098911</p></td><td><p>Irmandade da Santa Casa de Misericórdia de Cataguases</p></td><td><p>Municipal</p></td><td><p>82.15</p></td><td><p>10</p></td><td><p>10</p></td><td><p>1.551.250,00</p></td></tr><tr><td><p>Total</p></td><td><p>930.750,00</p></td><td><p>620.500,00</p></td><td></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | CÓD | Leitos de enfermaria clínica de retaguarda | Valor anual |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | Novos | Qualificados |  |
+| MG | 311530 | Cataguases | 2098911 | Irmandade da Santa Casa de Misericórdia de Cataguases | Municipal | 82.15 | 10 | 10 | 1.551.250,00 |
+| Total | 930.750,00 | 620.500,00 |  |  |  |  |  |  |  |
 
 **Art. 2º** Os recursos financeiros estabelecidos no art. 1° desta Portaria, referem-se à habilitação de 10 (dez) leitos novos de enfermaria clínica de retaguarda e qualificação de 10 (dez) leitos existentes, disponíveis ao SUS, da Irmandade da Santa Casa de Misericórdia de Cataguases, CNES 2098911, localizada no Município de Cataguases (MG), previstos no Plano de Ação Regional da Rede de Atenção às Urgências e Emergências do Estado e Municípios de Minas Gerais, conforme Portaria nº 1.790/GM/MS, de 25 de agosto de 2014.
 

@@ -35,7 +35,21 @@ JOÃO BOSCO GOMES SARAIVA
 
 Tipos do produto Padrão COMPOSTO DE RESINA PARA ROTOMOLDAGEM EXTRUDADO (APRESENTADO NA FORMA DE PÓ), cadastrado na Relação Geral de Produtos Padrão SUFRAMA (RGPPS), no código 2267.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>TIPO</p></td>      <td rowspan="1" colspan="2"><p>NCM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>005</p></td>      <td rowspan="1" colspan="1"><p>composto de resina de polietileno (PE) translúcido, de partículas &lt;=800 micra, em pó</p></td>      <td rowspan="1" colspan="1"><p>3901.10.20</p></td>      <td rowspan="1" colspan="1"><p></p><p>polietileno de densidade inferior a 0,94, com carga.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3901.20.11</p></td>      <td rowspan="1" colspan="1"><p>polietileno vulcanizado densidade &gt;= 1,3, com carga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3901.20.19</p></td>      <td rowspan="1" colspan="1"><p>outros polietileno densidade &gt;= 0,94, com carga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>010</p></td>      <td rowspan="1" colspan="1"><p>composto de resina polietileno (PE), exceto transparente e translúcido, em pó</p></td>      <td rowspan="1" colspan="1"><p>3901.10.20</p></td>      <td rowspan="1" colspan="1"><p></p><p>polietileno de densidade inferior a 0,94, com carga.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3901.20.11</p></td>      <td rowspan="1" colspan="1"><p>polietileno vulcanizado densidade &gt;= 1,3, com carga.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3901.20.19</p></td>      <td rowspan="1" colspan="1"><p>outros polietileno densidade &gt;= 0,94, com carga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>015</p></td>      <td rowspan="1" colspan="1"><p>composto de resina de polipropileno (PP) translúcido, de partículas &lt;=800 micra, em pó</p></td>      <td rowspan="1" colspan="1"><p>3902.10.10</p></td>      <td rowspan="1" colspan="1"><p></p><p>polipropileno com carga</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>020</p></td>      <td rowspan="1" colspan="1"><p>composto de resina de polipropileno (PP), exceto transparente e translúcido, em pó</p></td>      <td rowspan="1" colspan="1"><p>3902.10.10</p></td>      <td rowspan="1" colspan="1"><p></p><p>polipropileno com carga</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>025</p></td>      <td rowspan="1" colspan="1"><p>composto de resina de policloreto de vinila (PVC) translúcido, de partículas &lt;=800 micra, em pó</p></td>      <td rowspan="1" colspan="1"><p>3904.10.10</p></td>      <td rowspan="1" colspan="1"><p></p><p>poli(cloreto de vinila), não misturado com outras substâncias, obtido por processo de suspensão.</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>030</p></td>      <td rowspan="1" colspan="1"><p>composto de resina de policloreto de vinila (PVC), exceto transparente e translúcido, em pó</p></td>      <td rowspan="1" colspan="1"><p>3904.10.10</p></td>      <td rowspan="1" colspan="1"><p></p><p>poli(cloreto de vinila), não misturado com outras substâncias, obtido por processo de suspensão.</p><p></p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">TIPO</td><td colspan="2">NCM</td></tr>
+<tr><td>Código</td><td>Descrição</td><td>Código</td><td>Descrição</td></tr>
+<tr><td>005</td><td>composto de resina de polietileno (PE) translúcido, de partículas &lt;=800 micra, em pó</td><td>3901.10.20</td><td>polietileno de densidade inferior a 0,94, com carga.</td></tr>
+<tr><td></td><td></td><td>3901.20.11</td><td>polietileno vulcanizado densidade &gt;= 1,3, com carga</td></tr>
+<tr><td></td><td></td><td>3901.20.19</td><td>outros polietileno densidade &gt;= 0,94, com carga</td></tr>
+<tr><td>010</td><td>composto de resina polietileno (PE), exceto transparente e translúcido, em pó</td><td>3901.10.20</td><td>polietileno de densidade inferior a 0,94, com carga.</td></tr>
+<tr><td></td><td></td><td>3901.20.11</td><td>polietileno vulcanizado densidade &gt;= 1,3, com carga.</td></tr>
+<tr><td></td><td></td><td>3901.20.19</td><td>outros polietileno densidade &gt;= 0,94, com carga</td></tr>
+<tr><td>015</td><td>composto de resina de polipropileno (PP) translúcido, de partículas &lt;=800 micra, em pó</td><td>3902.10.10</td><td>polipropileno com carga</td></tr>
+<tr><td>020</td><td>composto de resina de polipropileno (PP), exceto transparente e translúcido, em pó</td><td>3902.10.10</td><td>polipropileno com carga</td></tr>
+<tr><td>025</td><td>composto de resina de policloreto de vinila (PVC) translúcido, de partículas &lt;=800 micra, em pó</td><td>3904.10.10</td><td>poli(cloreto de vinila), não misturado com outras substâncias, obtido por processo de suspensão.</td></tr>
+<tr><td>030</td><td>composto de resina de policloreto de vinila (PVC), exceto transparente e translúcido, em pó</td><td>3904.10.10</td><td>poli(cloreto de vinila), não misturado com outras substâncias, obtido por processo de suspensão.</td></tr>
+</table>
 
 ## ANEXO II
 
@@ -43,20 +57,30 @@ Empresas com projetos industriais aprovados no produto padrão COMPOSTO DE RESIN
 
 Empresa: AVANPLAS POLIMEROS DA AMAZONIA LTDA - Inscrição SUFRAMA: 20.0135.24-4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Documento</p></td>      <td rowspan="1" colspan="1"><p>Número do Documento</p></td>      <td rowspan="1" colspan="1"><p>Data do Documento</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>0426</p></td>      <td rowspan="1" colspan="1"><p>29/08/2022</p></td>      <td rowspan="1" colspan="1"><p>DIVERSIFICAÇÃO</p></td>     </tr>    </tbody>   </table>
+| Tipo de Documento | Número do Documento | Data do Documento | Tipo de Projeto |
+| --- | --- | --- | --- |
+| PORTARIA | 0426 | 29/08/2022 | DIVERSIFICAÇÃO |
 
 Empresa: CLEAN AMAZONAS LTDA. - Inscrição SUFRAMA: 21.0173.29-7
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Documento</p></td>      <td rowspan="1" colspan="1"><p>Número do Documento</p></td>      <td rowspan="1" colspan="1"><p>Data do Documento</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>0598</p></td>      <td rowspan="1" colspan="1"><p>12/12/2022</p></td>      <td rowspan="1" colspan="1"><p>IMPLANTAÇÃO</p></td>     </tr>    </tbody>   </table>
+| Tipo de Documento | Número do Documento | Data do Documento | Tipo de Projeto |
+| --- | --- | --- | --- |
+| PORTARIA | 0598 | 12/12/2022 | IMPLANTAÇÃO |
 
 Empresa: DUXTENO INDUSTRIA DE PLASTICOS S/A. - Inscrição SUFRAMA: 21.0132.27-2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Documento</p></td>      <td rowspan="1" colspan="1"><p>Número do Documento</p></td>      <td rowspan="1" colspan="1"><p>Data do Documento</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>0580</p></td>      <td rowspan="1" colspan="1"><p>29/05/2023</p></td>      <td rowspan="1" colspan="1"><p>DIVERSIFICAÇÃO</p></td>     </tr>    </tbody>   </table>
+| Tipo de Documento | Número do Documento | Data do Documento | Tipo de Projeto |
+| --- | --- | --- | --- |
+| PORTARIA | 0580 | 29/05/2023 | DIVERSIFICAÇÃO |
 
 Empresa: BKTEC PLÁSTICOS LTDA. - Inscrição SUFRAMA: 21.0160.22-5
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Documento</p></td>      <td rowspan="1" colspan="1"><p>Número do Documento</p></td>      <td rowspan="1" colspan="1"><p>Data do Documento</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>0290</p></td>      <td rowspan="1" colspan="1"><p>10/06/2022</p></td>      <td rowspan="1" colspan="1"><p>IMPLANTAÇÃO</p></td>     </tr>    </tbody>   </table>
+| Tipo de Documento | Número do Documento | Data do Documento | Tipo de Projeto |
+| --- | --- | --- | --- |
+| PORTARIA | 0290 | 10/06/2022 | IMPLANTAÇÃO |
 
 Empresa: COLORTECH DA AMAZONIA LTDA. - Inscrição SUFRAMA: 20.0117.81-5
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Documento</p></td>      <td rowspan="1" colspan="1"><p>Número do Documento</p></td>      <td rowspan="1" colspan="1"><p>Data do Documento</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>1256</p></td>      <td rowspan="1" colspan="1"><p>08/02/2024</p></td>      <td rowspan="1" colspan="1"><p>DIVERSIFICAÇÃO</p></td>     </tr>    </tbody>   </table>
+| Tipo de Documento | Número do Documento | Data do Documento | Tipo de Projeto |
+| --- | --- | --- | --- |
+| PORTARIA | 1256 | 08/02/2024 | DIVERSIFICAÇÃO |

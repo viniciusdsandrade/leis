@@ -25,11 +25,19 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Alterar, no item "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, a denominação das seguintes Fontes/Destinações de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Descrição</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>006</p></td>      <td rowspan="1" colspan="1"><p>Assistência Social e à Saúde do Policial Militar do Distrito Federal e de Seus Dependentes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>035</p></td>      <td rowspan="1" colspan="1"><p>Ações e Serviços Públicos de Saúde - ASPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>055</p></td>      <td rowspan="1" colspan="1"><p>Benefícios do Regime Próprio de Previdência Social do FCDF - Contribuição do Segurado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>116</p></td>      <td rowspan="1" colspan="1"><p>Recursos Próprios Destinados ao Sistema Nacional de Sementes e Mudas - SNSM</p></td>     </tr>    </tbody>   </table>
+| **Código** | **Descrição** |
+| --- | --- |
+| 006 | Assistência Social e à Saúde do Policial Militar do Distrito Federal e de Seus Dependentes |
+| 035 | Ações e Serviços Públicos de Saúde - ASPS |
+| 055 | Benefícios do Regime Próprio de Previdência Social do FCDF - Contribuição do Segurado |
+| 116 | Recursos Próprios Destinados ao Sistema Nacional de Sementes e Mudas - SNSM |
 
 **Art. 2º** Incluir, no item "a" do Anexo II da Portaria SOF/ME nº 14.956, de 2021, as seguintes Fontes/Destinações de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Descrição</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>125</p></td>      <td rowspan="1" colspan="1"><p>Benefícios do Regime Próprio de Previdência Social do FCDF - Contribuição Patronal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>126</p></td>      <td rowspan="1" colspan="1"><p>Assistência Social e à Saúde do Bombeiro Militar do Distrito Federal e de Seus Dependentes</p></td>     </tr>    </tbody>   </table>
+| **Código** | **Descrição** |
+| --- | --- |
+| 125 | Benefícios do Regime Próprio de Previdência Social do FCDF - Contribuição Patronal |
+| 126 | Assistência Social e à Saúde do Bombeiro Militar do Distrito Federal e de Seus Dependentes |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se seus efeitos a partir de 1º de janeiro de 2023, inclusive no que se refere à elaboração do respectivo Projeto de Lei Orçamentária Anual.
 

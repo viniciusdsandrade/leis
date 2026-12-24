@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55068/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55068/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55068"
-sha256_texto: "9f7e5919d675a79909296bbb33c95181f6035c835bc1cd37cbb68194c1f4a239"
+sha256_texto: "4ec1cb5af5dce5d02b6dfa227f376f3dba26325d3e97ee1ca781a1b5f6483091"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 9, de 5 de agosto de 2014
@@ -25,7 +25,13 @@ O Auditor-Fiscal da Receita Federal do Brasil - AFRFB, lotado e em exercício no
 
 **Art. 1º** - Fica excluída do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – SIMPLES NACIONAL – (Lei Complementar 123/2006), a partir de 01/01/2010, a empresa abaixo identificada, pela ocorrência da situação excludente conforme a seguir:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Razão  			Social:</p>  		</td>  		<td>  			<p>ASTAFIX  			COMERCIO E SERVIÇOS DE MAQUINAS - EIRELI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>10.558.133/0001-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Endereço:</p>  		</td>  		<td>  			<p>Avenida  			Arquiteto Clayton Alves Correa, 675 – Vale Verde –  			Valinhos – SP – Cep: 13.279-071.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Descrição  			da situação excludente:</p>  		</td>  		<td>  			<p>Não  			atendimento da condição de enquadramento no Simples  			Nacional por prestar serviços mediante cessão ou  			locação de mão-de-obra, no período de  			01/2010 a 12/2012, conforme o disposto na LC nº 123/2006.   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Período  			Excluído:</p>  		</td>  		<td>  			<p>A  			partir de 01/01/2010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Fundamentação  			legal da exclusão:</p>  		</td>  		<td>  			<p>Inciso  			XII, do art 17, da Lei Complementar nº 123, de 14/12/2006,  			D.O.U. de 31/01/2009.</p>  		</td>  	</tr>  </table>
+| Razão Social: | ASTAFIX COMERCIO E SERVIÇOS DE MAQUINAS - EIRELI |
+| --- | --- |
+| CNPJ: | 10.558.133/0001-31 |
+| Endereço: | Avenida Arquiteto Clayton Alves Correa, 675 – Vale Verde – Valinhos – SP – Cep: 13.279-071. |
+| Descrição da situação excludente: | Não atendimento da condição de enquadramento no Simples Nacional por prestar serviços mediante cessão ou locação de mão-de-obra, no período de 01/2010 a 12/2012, conforme o disposto na LC nº 123/2006. |
+| Período Excluído: | A partir de 01/01/2010 |
+| Fundamentação legal da exclusão: | Inciso XII, do art 17, da Lei Complementar nº 123, de 14/12/2006, D.O.U. de 31/01/2009. |
 
 **Art. 2º** - Poderá o contribuinte, dentro do prazo de trinta dias deste Ato Declaratório Executivo, manifestar sua inconformidade, por escrito, assegurados o contraditório e a ampla defesa, nos termos do Artigo 196, parágrafo único do RIR/99, relativamente ao procedimento acima, à Delegacia da Receita Federal de Julgamento em Campinas.
 

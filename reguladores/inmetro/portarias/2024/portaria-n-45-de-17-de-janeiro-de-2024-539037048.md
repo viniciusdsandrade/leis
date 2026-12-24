@@ -25,7 +25,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 **Art. 2º** A bolsa terá vigência inicial de até 12 (doze) meses, a contar de Janeiro de 2024, admitida 1 (uma) renovação por igual período, não ultrapassando o limite máximo de 24 (vinte e quatro) meses conforme previsto em norma vigente e, condicionada à disponibilidade orçamentária e financeira do Inmetro.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BOLSISTA</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL DA BOLSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renato Hideo Hori</p></td>      <td rowspan="1" colspan="1"><p>DCT- 3 100%</p></td>     </tr>    </tbody>   </table>
+| BOLSISTA | NÍVEL DA BOLSA |
+| --- | --- |
+| Renato Hideo Hori | DCT- 3 100% |
 
 **Art. 3º** - Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 02 de janeiro de 2024.
 

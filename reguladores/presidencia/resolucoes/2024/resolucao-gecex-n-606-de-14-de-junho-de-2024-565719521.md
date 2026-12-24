@@ -37,4 +37,6 @@ Presidente do Comitê
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5503.20.90</p></td>      <td rowspan="1" colspan="1"><p>Outras</p></td>     </tr>    </tbody>   </table>
+| NCM | Descrição |
+| --- | --- |
+| 5503.20.90 | Outras |

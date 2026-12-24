@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69784/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69784/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69784"
-sha256_texto: "f1d6561b2b7be48bff0a1e18c1eb5fdb252a8b129c482ee4973115a7710028a4"
+sha256_texto: "e703cebc72978df9244a8f227b254018d2021ac393f781ffd945ff8ef6eb8959"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 30, de 20 de novembro de 2015
@@ -35,4 +35,6 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTO PARA EFEITO DE CÁLCULO DE PAGAMENTO DO IPI
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				(mililitros)</p>  			</td>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>ENQUADRAMENTO  				(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>18.338.789/0001-50</p>  			</td>  			<td>  				<p>CACHAÇA  				VECCHIO ALBANO</p>  			</td>  			<td>  				<p>De  				376 ml até 670ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>N</p>  			</td>  		</tr>  	</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 18.338.789/0001-50 | CACHAÇA VECCHIO ALBANO | De 376 ml até 670ml | 2208.40.00 | N |

@@ -25,7 +25,11 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "XCVIII - Resolução CAMEX nº 75, de 15 outubro de 2018, publicada no D.O.U. de 16 de outubro de 2018:
 
-<table>       <tbody>             <tr>                   <td>                   <p>CÓDIGO NCM</p>                   </td>                   <td>                   <p>DESCRIÇÃO</p>                   </td>                   <td>                   <p>ALÍQUOTA DO II</p>                   </td>                   <td>                   <p>QUANTIDADE</p>                   </td>                   <td>                   <p>VIGÊNCIA</p>                   </td>             </tr>             <tr>                   <td rowspan="2">                   <p>3907.61.00</p>                   </td>                   <td>                   <p>-- De um índice de viscosidade de 78ml/g ou mais</p>                   </td>                   <td>                   <p>2%</p>                   </td>                   <td>                   <p>10.000 toneladas</p>                   </td>                   <td>                   <p>30/12/2018 a 29/12/2019</p>                   </td>             </tr>             <tr>                    <td>                   <p>Ex 001 - Pós-condensado, com viscosidade intrínseca superior ou igual a 0,98 dl/g e inferior ou igual a 1,10 dl/g</p>                   </td>                   <td> </td>                   <td> </td>                   <td> </td>             </tr>       </tbody> </table>
+<table>
+<tr><td>CÓDIGO NCM</td><td>DESCRIÇÃO</td><td>ALÍQUOTA DO II</td><td>QUANTIDADE</td><td>VIGÊNCIA</td></tr>
+<tr><td rowspan="2">3907.61.00</td><td>-- De um índice de viscosidade de 78ml/g ou mais</td><td>2%</td><td>10.000 toneladas</td><td>30/12/2018 a 29/12/2019</td></tr>
+<tr><td>Ex 001 - Pós-condensado, com viscosidade intrínseca superior ou igual a 0,98 dl/g e inferior ou igual a 1,10 dl/g</td><td></td><td></td><td></td></tr>
+</table>
 
 ................................." (NR)
 

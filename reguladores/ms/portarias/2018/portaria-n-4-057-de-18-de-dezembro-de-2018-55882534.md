@@ -63,4 +63,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RS</p></td><td><p>ALVORADA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE ALVORADA</p></td><td><p>14069503000118013</p></td><td><p>36610001</p></td><td><p>250.000,00</p></td><td><p>250.000,00</p></td><td><p>10301201585814714</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>250.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | ALVORADA | FUNDO MUNICIPAL DE SAUDE DE ALVORADA | 14069503000118013 | 36610001 | 250.000,00 | 250.000,00 | 10301201585814714 |
+| TOTAL | 1 PROPOSTAS |  | 250.000,00 |  |  |  |  |

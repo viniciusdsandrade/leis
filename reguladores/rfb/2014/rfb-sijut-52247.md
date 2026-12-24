@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52247/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52247/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52247"
-sha256_texto: "c68ca57248e4b662862403140b68d200b9c6c099e3101737eb2afdf372d9097c"
+sha256_texto: "1b7cac44e8e27779ae2988643981b72e51fae531da349953b4e16ed2af7cbc8f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 27, de 7 de maio de 2014
@@ -39,4 +39,7 @@ ANEXO ÚNICO
 
 Relação de NI de contribuintes excluídos do Parcelamento Especial do art. 1º da Lei nº 10.684/2003 (Paes):
 
-<table>   <tr>    <td>    <p>03.219.497/0001-21</p>    </td>    <td>    <p>43.248.525/0001-53</p>    </td>   </tr>   <tr>    <td>    <p>49.442.676/0001-24    </p>    </td>    <td>    <p>53.761.995/0001-70</p>    </td>   </tr>   <tr>    <td>    <p>71.769.673/0001-59</p>    </td>    <td>    <p>-</p>    </td>   </tr>  </table>
+| 03.219.497/0001-21 | 43.248.525/0001-53 |
+| --- | --- |
+| 49.442.676/0001-24 | 53.761.995/0001-70 |
+| 71.769.673/0001-59 | - |

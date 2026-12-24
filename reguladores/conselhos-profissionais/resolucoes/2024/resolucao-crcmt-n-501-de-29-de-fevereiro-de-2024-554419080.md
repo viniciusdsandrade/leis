@@ -25,11 +25,28 @@ O Conselho Regional de Contabilidade de Mato Grosso, no exercício de suas atrib
 
 SUPLEMENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>433.900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>433.900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e Materiais Permanentes</p></td>      <td rowspan="1" colspan="1"><p>281.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e Materiais Permanentes</p></td>      <td rowspan="1" colspan="1"><p>281.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002</p></td>      <td rowspan="1" colspan="1"><p>Máquinas e Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>137.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.003</p></td>      <td rowspan="1" colspan="1"><p>Instalações</p></td>      <td rowspan="1" colspan="1"><p>41.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos de Processamento de Dados</p></td>      <td rowspan="1" colspan="1"><p>103.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05</p></td>      <td rowspan="1" colspan="1"><p>Intangível</p></td>      <td rowspan="1" colspan="1"><p>152.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05.01</p></td>      <td rowspan="1" colspan="1"><p>Intangível</p></td>      <td rowspan="1" colspan="1"><p>152.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05.01.002</p></td>      <td rowspan="1" colspan="1"><p>Softwares</p></td>      <td rowspan="1" colspan="1"><p>152.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL DAS SUPLEMENTAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>433.900,00</p></td>     </tr>    </tbody>   </table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3.2 | Despesas de Capital | 433.900,00 |
+| 6.3.2.1 | Investimentos | 433.900,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 281.500,00 |
+| 6.3.2.1.03.01 | Equipamentos e Materiais Permanentes | 281.500,00 |
+| 6.3.2.1.03.01.002 | Máquinas e Equipamentos | 137.000,00 |
+| 6.3.2.1.03.01.003 | Instalações | 41.000,00 |
+| 6.3.2.1.03.01.006 | Equipamentos de Processamento de Dados | 103.500,00 |
+| 6.3.2.1.05 | Intangível | 152.400,00 |
+| 6.3.2.1.05.01 | Intangível | 152.400,00 |
+| 6.3.2.1.05.01.002 | Softwares | 152.400,00 |
+|  | TOTAL DAS SUPLEMENTAÇÕES | 433.900,00 |
 
 **Art. 2º** O recurso utilizado para a cobertura do crédito adicional suplementar será oriundo do superávit financeiro apurado no exercício anterior, em conformidade com o item I, do §1º, artigo 43 da Lei nº 4320/64, conforme evidenciado no quadro a seguir:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>PREVISÃO ADICIONAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1</p></td>      <td rowspan="1" colspan="1"><p>Previsão Adicional</p></td>      <td rowspan="1" colspan="1"><p>433.900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Superávit Financeiro</p></td>      <td rowspan="1" colspan="1"><p>433.900,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">PREVISÃO ADICIONAL</td><td></td></tr>
+<tr><td>CONTA</td><td>DESCRIÇÃO</td><td>VALOR</td></tr>
+<tr><td>6.2.3.1</td><td>Previsão Adicional</td><td>433.900,00</td></tr>
+<tr><td>6.2.3.1.01.01.001</td><td>Superávit Financeiro</td><td>433.900,00</td></tr>
+</table>
 
 **Art. 3º** Esta Resolução entra em vigor na data da sua assinatura.
 

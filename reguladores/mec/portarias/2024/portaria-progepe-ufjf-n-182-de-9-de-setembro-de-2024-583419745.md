@@ -27,7 +27,11 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 59: Departamento de Educação - Processo nº 23071.920184/2024-73 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DANIEL SILVA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARIA ANGÉLICA DE TOLEDO CALDERANO DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>8,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>LIZANDRA REGINA CAMPISSE ROMANO</p></td>      <td rowspan="1" colspan="1"><p>7,58</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | DANIEL SILVA DOS SANTOS | 8,16 |
+| 2º | MARIA ANGÉLICA DE TOLEDO CALDERANO DA COSTA | 8,14 |
+| 3º | LIZANDRA REGINA CAMPISSE ROMANO | 7,58 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

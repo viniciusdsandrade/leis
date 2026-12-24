@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43785/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43785/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43785"
-sha256_texto: "466877bf9e70f87bb47697284d187a8d4b644f84aada4da94f5f3598493da39e"
+sha256_texto: "ef7f2b7d601c12b5d16bb82cdbd765dc88ea7a64dc2d2c9809bd4a08c6b79413"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/STL nº 24, de 11 de julho de 2013
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SETE LAGOAS, no uso das atribuições
 
 **Art. 1º.** CANCELAR de ofício as inscrições, citadas abaixo, relativas as áreas do imóvel rural denominado Fazenda Santo Antônio localizado em Unaí-MG por desapropriação pelo poder público (INCRA), conforme consta do processo nº 13857.000416/2010-89.
 
-<table>   <tr>    <td>    <p>NIRF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>ÁREA</p>    </td>    <td>    <p>Nº DE INSCRIÇÃO NO INCRA</p>    </td>   </tr>   <tr>    <td>    <p>4.895.012-2 </p>    </td>    <td>    <p>Fazenda Santo Antônio do Garapa </p>    </td>    <td>    <p>134,8 ha </p>    </td>    <td>    <p>404101055786-3 </p>    </td>   </tr>   <tr>    <td>    <p>4.895.009-2 </p>    </td>    <td>    <p>Fazenda Santo Antônio do Garapa </p>    </td>    <td>    <p>134,8 ha </p>    </td>    <td>    <p>404101055786-3 </p>    </td>   </tr>   <tr>    <td>    <p>4.895.004-1 </p>    </td>    <td>    <p>Fazenda Santo Antônio do Garapa </p>    </td>    <td>    <p>134,8 há </p>    </td>    <td>    <p>404101055786-3 </p>    </td>   </tr>  </table>
+| NIRF | NOME | ÁREA | Nº DE INSCRIÇÃO NO INCRA |
+| --- | --- | --- | --- |
+| 4.895.012-2 | Fazenda Santo Antônio do Garapa | 134,8 ha | 404101055786-3 |
+| 4.895.009-2 | Fazenda Santo Antônio do Garapa | 134,8 ha | 404101055786-3 |
+| 4.895.004-1 | Fazenda Santo Antônio do Garapa | 134,8 há | 404101055786-3 |
 
 **Art. 2º.** Os efeitos da anulação retroagem a 16/04/2008.
 

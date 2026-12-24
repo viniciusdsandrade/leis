@@ -45,7 +45,9 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA DE INFRAESTRUTURA DE TRANSPORTE E DA MOBILIDADE URBANA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa/Área de aplicação</p></td>      <td rowspan="1" colspan="1"><p>Metas físicas**</p></td>      <td rowspan="1" colspan="1"><p>Empregos Gerados</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Transporte*</p></td>      <td rowspan="1" colspan="1"><p>7.499.520</p></td>      <td rowspan="1" colspan="1"><p>147.840</p></td>      <td rowspan="1" colspan="1"><p>6.400.000</p></td>     </tr>    </tbody>   </table>
+| Programa/Área de aplicação | Metas físicas\*\* | Empregos Gerados | Valor (R$ 1.000,00) |
+| --- | --- | --- | --- |
+| Pró-Transporte\* | 7.499.520 | 147.840 | 6.400.000 |
 
 \* Mutuários Público e Privado
 
@@ -59,4 +61,11 @@ DISTRIBUIÇÃO DE RECURSOS POR REGIÃO
 
 PROGRAMA DE INFRAESTRUTURA DE TRANSPORTE E DA MOBILIDADE URBANA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO GEOGRÁFICA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p><p>(R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>655.475</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>2.147.913</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>2.819.725</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>629.211</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>147.676</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRASIL</p></td>      <td rowspan="1" colspan="1"><p>6.400.000</p></td>     </tr>    </tbody>   </table>
+| REGIÃO GEOGRÁFICA | VALOR<br>(R$ 1.000,00) |
+| --- | --- |
+| NORTE | 655.475 |
+| NORDESTE | 2.147.913 |
+| SUDESTE | 2.819.725 |
+| SUL | 629.211 |
+| CENTRO-OESTE | 147.676 |
+| BRASIL | 6.400.000 |

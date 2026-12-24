@@ -35,7 +35,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 11 PR 04</p></td></tr><tr><td><p>II - denominação: Centro Oftalmológico de Guarapuava</p></td></tr><tr><td><p>III - CNPJ: 04.924.101/0001-00</p></td></tr><tr><td><p>IV - CNES: 3404005</p></td></tr><tr><td><p>V - endereço: Rua Coronel Saldanha, nº 2351, Bairro: Centro, Guarapuava/PR, CEP: 85.010-130.</p></td></tr></table>
+I - Nº do SNT: 2 11 11 PR 04
+
+II - denominação: Centro Oftalmológico de Guarapuava
+
+III - CNPJ: 04.924.101/0001-00
+
+IV - CNES: 3404005
+
+V - endereço: Rua Coronel Saldanha, nº 2351, Bairro: Centro, Guarapuava/PR, CEP: 85.010-130.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético ao estabelecimento de saúde a seguir identificado:
 
@@ -43,7 +51,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 12 07 PR 04</p></td></tr><tr><td><p>II - denominação: Instituto de Neurologia de Curitiba Ltda</p></td></tr><tr><td><p>III - CNPJ: 00.942.063/0001-67</p></td></tr><tr><td><p>IV - CNES: 3160408</p></td></tr><tr><td><p>V - endereço: Rua Jeremias Maciel Perretto, nº 300, Bairro: Campo Comprido, Curitiba/PR, CEP: 81.210-310.</p></td></tr></table>
+I - Nº do SNT: 2 12 07 PR 04
+
+II - denominação: Instituto de Neurologia de Curitiba Ltda
+
+III - CNPJ: 00.942.063/0001-67
+
+IV - CNES: 3160408
+
+V - endereço: Rua Jeremias Maciel Perretto, nº 300, Bairro: Campo Comprido, Curitiba/PR, CEP: 81.210-310.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -51,7 +67,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 11 PR 03</p></td></tr><tr><td><p>II - responsável técnico: Eliana de Fátima Pires, oftalmologista, CRM 13614.</p></td></tr></table>
+I - Nº do SNT 1 11 11 PR 03
+
+II - responsável técnico: Eliana de Fátima Pires, oftalmologista, CRM 13614.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -59,7 +77,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 12 07 PR 09</p></td></tr><tr><td><p>II - responsável técnico: Lucas de Almeida Vieira, ortopedista e traumatologista, CRM 26027.</p></td></tr></table>
+I - Nº do SNT 1 12 07 PR 09
+
+II - responsável técnico: Lucas de Almeida Vieira, ortopedista e traumatologista, CRM 26027.
 
 **Art. 5°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

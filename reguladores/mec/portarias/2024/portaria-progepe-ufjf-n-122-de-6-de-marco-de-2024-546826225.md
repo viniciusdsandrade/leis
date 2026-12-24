@@ -27,7 +27,7 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 03: Departamento de Biologia - Processo nº 23071.901163/2024-59 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATOS APROVADOS</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATOS APROVADOS
 
 2 - Edital nº 005/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +35,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 04: Departamento de Biologia - Processo nº 23071.901987/2024-29 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MONIQUE OLIVEIRA FREITAS</p></td>      <td rowspan="1" colspan="1"><p>6,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>FLÁVIA RANGEL DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>5,95</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MONIQUE OLIVEIRA FREITAS | 6,73 |
+| 2º | FLÁVIA RANGEL DE SOUZA | 5,95 |
 
 3 - Edital nº 008/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +46,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 05: Departamento de Biofísica e Fisiologia - Processo nº 23071.903924/2024-15 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>REBECCA VASCONCELLOS BOTELHO DE MEDEIROS</p></td>      <td rowspan="1" colspan="1"><p>6,57</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | REBECCA VASCONCELLOS BOTELHO DE MEDEIROS | 6,57 |
 
 4 - Edital nº 009/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +56,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 4.1.1 - Seleção nº 06: Departamento de Direito Público Formal e Ética Profissional - Processo nº 23071.903910/2024-93 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUCAS GOULART CONSULMAGNO PRATA</p></td>      <td rowspan="1" colspan="1"><p>6,69</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LUCAS GOULART CONSULMAGNO PRATA | 6,69 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

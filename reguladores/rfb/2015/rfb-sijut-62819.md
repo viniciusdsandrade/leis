@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62819/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62819/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62819"
-sha256_texto: "b16854a56eb13b070b91ebc85e415b814e380428132fdaf46f9c7579b228e657"
+sha256_texto: "6024f236449ff505e197063d54668eaf5f3f2d9be480c7beb458f235211f6986"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 56, de 30 de março de 2015
@@ -25,7 +25,11 @@ A AUDITORA-FISCAL DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhe
 
 **Art. 1º.** Fica excluída do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno porte (Simples Nacional), de que trata o artigo 12 da Lei Complementar nº 123/2006, a pessoa jurídica a seguir identificada, a partir de 01/01/2011, pela ocorrência de situação excludente indicada abaixo:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>BABY  			LIPPY CONFECÇÕES LTDA – EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>07.265.767/0001-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Descrição</p>  		</td>  		<td>  			<p>Capital  			integrado por pessoa física inscrita como empresária  			ou sócia de outra empresa, em que a receita bruta global  			ultrapassa o limite de que trata o inciso II do artigo 3º, da  			Lei Complementar nº 123/2006.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Fundamento  			Legal</p>  		</td>  		<td>  			<p>Artigo  			29, inciso I, artigo 3º, inciso II, e §4º, inciso  			III, artigo da Lei Complementar nº 123/2006 (texto vigente à  			época); artigo 3º, inciso II, alínea c e artigo  			5º, inciso I, da Resolução CGSN nº  			15/2007.</p>  		</td>  	</tr>  </table>
+| Nome | BABY LIPPY CONFECÇÕES LTDA – EPP |
+| --- | --- |
+| CNPJ | 07.265.767/0001-91 |
+| Descrição | Capital integrado por pessoa física inscrita como empresária ou sócia de outra empresa, em que a receita bruta global ultrapassa o limite de que trata o inciso II do artigo 3º, da Lei Complementar nº 123/2006. |
+| Fundamento Legal | Artigo 29, inciso I, artigo 3º, inciso II, e §4º, inciso III, artigo da Lei Complementar nº 123/2006 (texto vigente à época); artigo 3º, inciso II, alínea c e artigo 5º, inciso I, da Resolução CGSN nº 15/2007. |
 
 **Art. 2º.** Os efeitos da exclusão dar-se-ão a partir de 01/01/2011, conforme disposto no art. 6º, inciso IV, da Resolução CGSN nº 15/2007.
 

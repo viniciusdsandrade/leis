@@ -31,4 +31,16 @@ Presidente do Comitê
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº do Ex</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4016.99.90</p></td>      <td rowspan="1" colspan="1"><p>028</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.90.39</p></td>      <td rowspan="1" colspan="1"><p>003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.90.39</p></td>      <td rowspan="1" colspan="1"><p>018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8483.50.10</p></td>      <td rowspan="1" colspan="1"><p>006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8529.10.90</p></td>      <td rowspan="1" colspan="1"><p>023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8537.10.90</p></td>      <td rowspan="1" colspan="1"><p>007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8544.30.00</p></td>      <td rowspan="1" colspan="1"><p>002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.30.90</p></td>      <td rowspan="1" colspan="1"><p>037</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.30.90</p></td>      <td rowspan="1" colspan="1"><p>041</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.30.90</p></td>      <td rowspan="1" colspan="1"><p>032</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.30.90</p></td>      <td rowspan="1" colspan="1"><p>008</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº do Ex |
+| --- | --- |
+| 4016.99.90 | 028 |
+| 8414.90.39 | 003 |
+| 8414.90.39 | 018 |
+| 8483.50.10 | 006 |
+| 8529.10.90 | 023 |
+| 8537.10.90 | 007 |
+| 8544.30.00 | 002 |
+| 8708.30.90 | 037 |
+| 8708.30.90 | 041 |
+| 8708.30.90 | 032 |
+| 8708.30.90 | 008 |

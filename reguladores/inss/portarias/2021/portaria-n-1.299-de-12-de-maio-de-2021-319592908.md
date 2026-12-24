@@ -49,4 +49,12 @@ CRONOGRAMA DE RETOMADA DA ROTINA DE BOQUEIO, SUSPENSÃO E
 
 CESSAÇÃO POR FALTA DA REALIZAÇÃO DE COMPROVAÇÃO DE VIDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Competência de vencimento da comprovação de vida</p></td>      <td rowspan="1" colspan="1"><p>Competência da retomada da rotina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março e abril/2020</p></td>      <td rowspan="1" colspan="1"><p>Junho/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio e junho/2020</p></td>      <td rowspan="1" colspan="1"><p>Julho/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho e agosto/2020</p></td>      <td rowspan="1" colspan="1"><p>Agosto/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro e outubro/2020</p></td>      <td rowspan="1" colspan="1"><p>Setembro/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro e dezembro/2020</p></td>      <td rowspan="1" colspan="1"><p>Outubro/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro e fevereiro/2021</p></td>      <td rowspan="1" colspan="1"><p>Novembro/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março e abril/2021</p></td>      <td rowspan="1" colspan="1"><p>Dezembro/2021</p></td>     </tr>    </tbody>   </table>
+| Competência de vencimento da comprovação de vida | Competência da retomada da rotina |
+| --- | --- |
+| Março e abril/2020 | Junho/2021 |
+| Maio e junho/2020 | Julho/2021 |
+| Julho e agosto/2020 | Agosto/2021 |
+| Setembro e outubro/2020 | Setembro/2021 |
+| Novembro e dezembro/2020 | Outubro/2021 |
+| Janeiro e fevereiro/2021 | Novembro/2021 |
+| Março e abril/2021 | Dezembro/2021 |

@@ -37,4 +37,15 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>5205497</p></td><td><p>GO</p></td><td><p>Cidade Ocidental</p></td></tr><tr><td><p>5211206</p></td><td><p>GO</p></td><td><p>Itapuranga</p></td></tr><tr><td><p>5215231</p></td><td><p>GO</p></td><td><p>Novo Gama</p></td></tr><tr><td><p>3143906</p></td><td><p>MG</p></td><td><p>Muriaé</p></td></tr><tr><td><p>5101803</p></td><td><p>MT</p></td><td><p>Barra do Garças</p></td></tr><tr><td><p>2510808</p></td><td><p>PB</p></td><td><p>Patos</p></td></tr><tr><td><p>3302205</p></td><td><p>RJ</p></td><td><p>Itaperuna</p></td></tr><tr><td><p>1702307</p></td><td><p>TO</p></td><td><p>Arapoema</p></td></tr><tr><td><p>1703206</p></td><td><p>TO</p></td><td><p>Bernardo Sayão</p></td></tr><tr><td><p>1716703</p></td><td><p>TO</p></td><td><p>Colméia</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO |
+| --- | --- | --- |
+| 5205497 | GO | Cidade Ocidental |
+| 5211206 | GO | Itapuranga |
+| 5215231 | GO | Novo Gama |
+| 3143906 | MG | Muriaé |
+| 5101803 | MT | Barra do Garças |
+| 2510808 | PB | Patos |
+| 3302205 | RJ | Itaperuna |
+| 1702307 | TO | Arapoema |
+| 1703206 | TO | Bernardo Sayão |
+| 1716703 | TO | Colméia |

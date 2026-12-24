@@ -28,6 +28,14 @@ SONDA - Identificação eletrônica de arquivos do eECFc.
 
 **Nº 74 - O SecretárioExecutivo do Conselho Nacional de Política Fazendária - CONFAZ,** emconformidade com o disposto no inciso I do art. 3º do Ato COTEPE/ICMS nº 10/09,de 19 de março de 2009, divulga a identificação eletrônica por meio do códigoMD-5 (Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demaisarquivos auxiliares necessários ao funcionamento do programa eECFc com osequipamentos ECF da marca SONDA, fabricados pela Sonda do Brasil S/A, CNPJ nº64.641.327/0001-25:
 
-<table><tr><td>     <p>      NOME     </p>    </td>    <td>     <p>      DATA     </p>    </td>    <td>     <p>      AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)     </p>    </td>   </tr><tr><td>     <p>      NCR.dll     </p>    </td>    <td>     <p>      24/6/2008     </p>    </td>    <td>     <p>      0BF6A868A16682D0393F5D486A6F2D45     </p>    </td>   </tr><tr><td>     <p>      NCRProt.dll     </p>    </td>    <td>     <p>      20/5/2008     </p>    </td>    <td>     <p>      F01F6629D7E63800C49B4950D9E7CA54     </p>    </td>   </tr><tr><td>     <p>      NCR.exe     </p>    </td>    <td>     <p>      26/5/2008     </p>    </td>    <td>     <p>      EC1B3D8A7E1050CD01858F449C2E8E1D     </p>    </td>   </tr><tr><td>     <p>      NCR71X7.exe     </p>    </td>    <td>     <p>      22/5/2008     </p>    </td>    <td>     <p>      7D2C89BDAC0C7A1105D29FC408624D95     </p>    </td>   </tr><tr><td>     <p>      APIFSC.dll     </p>    </td>    <td>     <p>      23/5/2006     </p>    </td>    <td>     <p>      37491A5545F6B99FC7B5CA38B79DBF50     </p>    </td>   </tr><tr><td>     <p>      LocalCOM.dll     </p>    </td>    <td>     <p>      14/10/2005     </p>    </td>    <td>     <p>      16098E6444077E8B5334C226ED43B10C     </p>    </td>   </tr><tr><td>     <p>      BIOSW32.dll     </p>    </td>    <td>     <p>      6/10/2005     </p>    </td>    <td>     <p>      2F074503FEA5288A797D4DC05E8C754E     </p>    </td>   </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
+| NCR.dll | 24/6/2008 | 0BF6A868A16682D0393F5D486A6F2D45 |
+| NCRProt.dll | 20/5/2008 | F01F6629D7E63800C49B4950D9E7CA54 |
+| NCR.exe | 26/5/2008 | EC1B3D8A7E1050CD01858F449C2E8E1D |
+| NCR71X7.exe | 22/5/2008 | 7D2C89BDAC0C7A1105D29FC408624D95 |
+| APIFSC.dll | 23/5/2006 | 37491A5545F6B99FC7B5CA38B79DBF50 |
+| LocalCOM.dll | 14/10/2005 | 16098E6444077E8B5334C226ED43B10C |
+| BIOSW32.dll | 6/10/2005 | 2F074503FEA5288A797D4DC05E8C754E |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

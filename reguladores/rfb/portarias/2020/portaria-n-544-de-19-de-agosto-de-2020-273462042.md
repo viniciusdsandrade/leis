@@ -135,4 +135,17 @@ ANEXO ÚNICO
 
 Supervisor e membros da Equipe Regional de Julgamento de Processos Aduaneiros - Ejulg
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nome:</p></td><td rowspan="1" colspan="1"><p>Cargo:</p></td><td rowspan="1" colspan="1"><p>Lotação:</p></td><td rowspan="1" colspan="1"><p>Regime de dedicação:</p></td></tr><tr><td rowspan="1" colspan="4"><p>Supervisor:</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pedro Henrique Real</p></td><td rowspan="1" colspan="1"><p>Auditor-Fiscal da RFB</p></td><td rowspan="1" colspan="1"><p>ALF/FOZ</p></td><td rowspan="1" colspan="1"><p>Integral</p></td></tr><tr><td rowspan="1" colspan="4"><p>Membros:</p></td></tr><tr><td rowspan="1" colspan="1"><p>Akane Okawa</p></td><td rowspan="1" colspan="1"><p>Auditor-Fiscal da RFB</p></td><td rowspan="1" colspan="1"><p>DRF/CTA</p></td><td rowspan="1" colspan="1"><p>Integral</p></td></tr><tr><td rowspan="1" colspan="1"><p>Antônio Alberto Machado Conte</p></td><td rowspan="1" colspan="1"><p>Auditor-Fiscal da RFB</p></td><td rowspan="1" colspan="1"><p>ALF/FOZ</p></td><td rowspan="1" colspan="1"><p>Integral</p></td></tr><tr><td rowspan="1" colspan="1"><p>Flávio Bernardino de Carvalho</p></td><td rowspan="1" colspan="1"><p>Auditor-Fiscal da RFB</p></td><td rowspan="1" colspan="1"><p>ALF/FOZ</p></td><td rowspan="1" colspan="1"><p>Integral</p></td></tr><tr><td rowspan="1" colspan="1"><p>Gerson Minami</p></td><td rowspan="1" colspan="1"><p>Auditor-Fiscal da RFB</p></td><td rowspan="1" colspan="1"><p>ALF/FOZ</p></td><td rowspan="1" colspan="1"><p>Integral</p></td></tr><tr><td rowspan="1" colspan="1"><p>Marco Antônio Tavares Carbone</p></td><td rowspan="1" colspan="1"><p>Auditor-Fiscal da RFB</p></td><td rowspan="1" colspan="1"><p>ALF/FOZ</p></td><td rowspan="1" colspan="1"><p>Integral</p></td></tr><tr><td rowspan="1" colspan="1"><p>Vagner Diogo de Souza</p></td><td rowspan="1" colspan="1"><p>Auditor-Fiscal da RFB</p></td><td rowspan="1" colspan="1"><p>ALF/FOZ</p></td><td rowspan="1" colspan="1"><p>Integral</p></td></tr><tr><td rowspan="1" colspan="1"><p>Rodrigo Cesar Forte Costa</p></td><td rowspan="1" colspan="1"><p>Analista-Tributário da RFB</p></td><td rowspan="1" colspan="1"><p>ALF/FOZ</p></td><td rowspan="1" colspan="1"><p>Integral</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>Nome:</td><td>Cargo:</td><td>Lotação:</td><td>Regime de dedicação:</td></tr>
+<tr><td colspan="4">Supervisor:</td></tr>
+<tr><td>Pedro Henrique Real</td><td>Auditor-Fiscal da RFB</td><td>ALF/FOZ</td><td>Integral</td></tr>
+<tr><td colspan="4">Membros:</td></tr>
+<tr><td>Akane Okawa</td><td>Auditor-Fiscal da RFB</td><td>DRF/CTA</td><td>Integral</td></tr>
+<tr><td>Antônio Alberto Machado Conte</td><td>Auditor-Fiscal da RFB</td><td>ALF/FOZ</td><td>Integral</td></tr>
+<tr><td>Flávio Bernardino de Carvalho</td><td>Auditor-Fiscal da RFB</td><td>ALF/FOZ</td><td>Integral</td></tr>
+<tr><td>Gerson Minami</td><td>Auditor-Fiscal da RFB</td><td>ALF/FOZ</td><td>Integral</td></tr>
+<tr><td>Marco Antônio Tavares Carbone</td><td>Auditor-Fiscal da RFB</td><td>ALF/FOZ</td><td>Integral</td></tr>
+<tr><td>Vagner Diogo de Souza</td><td>Auditor-Fiscal da RFB</td><td>ALF/FOZ</td><td>Integral</td></tr>
+<tr><td>Rodrigo Cesar Forte Costa</td><td>Analista-Tributário da RFB</td><td>ALF/FOZ</td><td>Integral</td></tr>
+</table>

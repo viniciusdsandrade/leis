@@ -31,8 +31,73 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Fazenda</p></td></tr><tr><td><p>UNIDADE: 25101 - Ministério da Fazenda - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2110</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Fazenda</p></td><td><p>3.667.500</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 122</p></td><td><p>2110 2000</p></td><td><p>Administração da Unidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.667.500</p></td></tr><tr><td><p>04 122</p></td><td><p>2110 2000 0001</p></td><td><p>Administração da Unidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.667.500</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>3.667.500</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>3.667.500</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>3.667.500</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 40000 - Ministério do Trabalho</p></td></tr><tr><td><p>UNIDADE: 40901 - Fundo de Amparo ao Trabalhador</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2131</p></td><td><p>Programa de Gestão e Manutenção do Ministério do Trabalho</p></td><td><p>7.329.352</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11 122</p></td><td><p>2131 2000</p></td><td><p>Administração da Unidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.329.352</p></td></tr><tr><td><p>11 122</p></td><td><p>2131 2000 0001</p></td><td><p>Administração da Unidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.329.352</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>7.329.352</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>7.329.352</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>7.329.352</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 55000 - Ministério do Desenvolvimento Social</p></td></tr><tr><td><p>UNIDADE: 55201 - Instituto Nacional do Seguro Social</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2122</p></td><td><p>Programa de Gestão e Manutenção do Ministério do Desenvolvimento Social</p></td><td><p>5.501.163</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 122</p></td><td><p>2122 2000</p></td><td><p>Administração da Unidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.501.163</p></td></tr><tr><td><p>09 122</p></td><td><p>2122 2000 0001</p></td><td><p>Administração da Unidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.501.163</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>151</p></td><td><p>5.501.163</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>5.501.163</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>5.501.163</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Fazenda |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25101 - Ministério da Fazenda - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2110 | Programa de Gestão e Manutenção do Ministério da Fazenda | 3.667.500 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 122 | 2110 2000 | Administração da Unidade |  |  |  |  |  |  | 3.667.500 |
+| 04 122 | 2110 2000 0001 | Administração da Unidade - Nacional |  |  |  |  |  |  | 3.667.500 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 3.667.500 |
+| TOTAL - FISCAL | 3.667.500 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 3.667.500 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 40000 - Ministério do Trabalho |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 40901 - Fundo de Amparo ao Trabalhador |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2131 | Programa de Gestão e Manutenção do Ministério do Trabalho | 7.329.352 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 11 122 | 2131 2000 | Administração da Unidade |  |  |  |  |  |  | 7.329.352 |
+| 11 122 | 2131 2000 0001 | Administração da Unidade - Nacional |  |  |  |  |  |  | 7.329.352 |
+|  |  |  | S | 3 | 2 | 90 | 0 | 100 | 7.329.352 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 7.329.352 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 7.329.352 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 55000 - Ministério do Desenvolvimento Social |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 55201 - Instituto Nacional do Seguro Social |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2122 | Programa de Gestão e Manutenção do Ministério do Desenvolvimento Social | 5.501.163 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 09 122 | 2122 2000 | Administração da Unidade |  |  |  |  |  |  | 5.501.163 |
+| 09 122 | 2122 2000 0001 | Administração da Unidade - Nacional |  |  |  |  |  |  | 5.501.163 |
+|  |  |  | S | 3 | 2 | 90 | 0 | 151 | 5.501.163 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 5.501.163 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 5.501.163 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 36000 - Ministério da Saúde</p></td></tr><tr><td><p>UNIDADE: 36901 - Fundo Nacional de Saúde</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2115</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Saúde</p></td><td><p>5.501.163</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>10 131</p></td><td><p>2115 4641</p></td><td><p>Publicidade de Utilidade Pública</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.501.163</p></td></tr><tr><td><p>10 131</p></td><td><p>2115 4641 0001</p></td><td><p>Publicidade de Utilidade Pública - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>5.501.163</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>6</p></td><td><p>151</p></td><td><p>5.501.163</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>5.501.163</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>5.501.163</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 51000 - Ministério do Esporte</p></td></tr><tr><td><p>UNIDADE: 51101 - Ministério do Esporte - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2035</p></td><td><p>Esporte, Cidadania e Desenvolvimento</p></td><td><p>10.996.852</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>27 812</p></td><td><p>2035 5450</p></td><td><p>Implantação e Modernização de Infraestrutura para Esporte Educacional, Recreativo e de Lazer</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.996.852</p></td></tr><tr><td><p>27 812</p></td><td><p>2035 5450 0001</p></td><td><p>Implantação e Modernização de Infraestrutura para Esporte Educacional, Recreativo e de Lazer - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.996.852</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>40</p></td><td><p>0</p></td><td><p>100</p></td><td><p>10.996.852</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>10.996.852</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>10.996.852</p></td></tr><tr><td></td><td></td></tr></table>
+| ÓRGÃO: 36000 - Ministério da Saúde |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 36901 - Fundo Nacional de Saúde |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2115 | Programa de Gestão e Manutenção do Ministério da Saúde | 5.501.163 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 10 131 | 2115 4641 | Publicidade de Utilidade Pública |  |  |  |  |  |  | 5.501.163 |
+| 10 131 | 2115 4641 0001 | Publicidade de Utilidade Pública - Nacional |  |  |  |  |  |  | 5.501.163 |
+|  |  |  | S | 3 | 2 | 90 | 6 | 151 | 5.501.163 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 5.501.163 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 5.501.163 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 51000 - Ministério do Esporte |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 51101 - Ministério do Esporte - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2035 | Esporte, Cidadania e Desenvolvimento | 10.996.852 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 27 812 | 2035 5450 | Implantação e Modernização de Infraestrutura para Esporte Educacional, Recreativo e de Lazer |  |  |  |  |  |  | 10.996.852 |
+| 27 812 | 2035 5450 0001 | Implantação e Modernização de Infraestrutura para Esporte Educacional, Recreativo e de Lazer - Nacional |  |  |  |  |  |  | 10.996.852 |
+|  |  |  | F | 4 | 2 | 40 | 0 | 100 | 10.996.852 |
+| TOTAL - FISCAL | 10.996.852 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 10.996.852 |  |  |  |  |  |  |  |  |

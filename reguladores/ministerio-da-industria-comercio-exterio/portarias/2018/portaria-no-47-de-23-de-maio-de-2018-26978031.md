@@ -23,7 +23,9 @@ A SECRETÁRIA DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL - Substituta, no u
 
 Art. 1oHabilitar provisoriamente, nos termos do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa Coontrol Tecnologia em Combustão LTDA - EPP, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no17.286.644/0001-90, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p><strong>PRODUTO</strong></p></td><td><p><strong>MODELO</strong></p></td></tr><tr><td><p>Analisador de gases, baseado em técnica digital</p></td><td><p>COONTROL-50; COONTROL-100; COONTROL-200</p></td></tr></table>
+| **PRODUTO** | **MODELO** |
+| --- | --- |
+| Analisador de gases, baseado em técnica digital | COONTROL-50; COONTROL-100; COONTROL-200 |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

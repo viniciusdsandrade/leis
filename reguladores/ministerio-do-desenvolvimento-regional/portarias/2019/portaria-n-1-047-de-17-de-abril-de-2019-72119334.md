@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>Desastre</p> 			</td> 			<td> 			<p>Decreto</p> 			</td> 			<td> 			<p>Data</p> 			</td> 			<td> 			<p>Processo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Jaguaquara</p> 			</td> 			<td> 			<p>Estiagem - 1.4.1.1.0</p> 			</td> 			<td> 			<p>052</p> 			</td> 			<td> 			<p>18/02/2019</p> 			</td> 			<td> 			<p>59051.006662/2019-59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>Itacarambi</p> 			</td> 			<td> 			<p>Estiagem - 1.4.1.1.0</p> 			</td> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>06/03/2019</p> 			</td> 			<td> 			<p>59051.006783/2019-09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Paragominas</p> 			</td> 			<td> 			<p>Tempestade Local Convectiva/Chuvas intensas - 1.3.2.1.4</p> 			</td> 			<td> 			<p>191</p> 			</td> 			<td> 			<p>23/03/2019</p> 			</td> 			<td> 			<p>59051.006731/2019-24</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Jaguaquara | Estiagem - 1.4.1.1.0 | 052 | 18/02/2019 | 59051.006662/2019-59 |
+| MG | Itacarambi | Estiagem - 1.4.1.1.0 | 19 | 06/03/2019 | 59051.006783/2019-09 |
+| PA | Paragominas | Tempestade Local Convectiva/Chuvas intensas - 1.3.2.1.4 | 191 | 23/03/2019 | 59051.006731/2019-24 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

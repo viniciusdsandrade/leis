@@ -29,7 +29,27 @@ Publicado no DOU de 20.07.16, pelo Despacho 116/16.
 
 “**ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</p> </td> <td> <p>33.000.167/0004-54</p> </td> <td> <p>082.119.36-8</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0183-10</p> </td> <td> <p>78.838.418</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0088-62</p> </td> <td> <p>80.170.270</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/1072-59</p> </td> <td> <p>80.616.635</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000167/1055-58</p> </td> <td> <p>80.933.460</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0792-98</p> </td> <td> <p>81.327.971</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0094-00</p> </td> <td> <p>81.889.414</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0603-50</p> </td> <td> <p>633.030.312.114</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</p> </td> <td> <p>33.000167/0895-01</p> </td> <td> <p>633.123.979.110</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0661-29</p> </td> <td> <p>654.001.349.110</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0003-34</p> </td> <td> <p>79.202.681</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0005-04</p> </td> <td> <p>86.550.881</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0007-68</p> </td> <td> <p>86.689.146</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0009-20</p> </td> <td> <p>86.911.868</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0010-63</p> </td> <td> <p>86.911.949</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0011-44</p> </td> <td> <p>86.911.892</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0004-15</p> </td> <td> <p>352.031.080.115</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0008-49</p> </td> <td> <p>352.026.820.116</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0016-59</p> </td> <td> <p>352.031.070.110</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| PETRÓLEO BRASILEIRO S/A - PETROBRÁS | 33.000.167/0004-54 | 082.119.36-8 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0183-10 | 78.838.418 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0088-62 | 80.170.270 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/1072-59 | 80.616.635 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000167/1055-58 | 80.933.460 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0792-98 | 81.327.971 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0094-00 | 81.889.414 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0603-50 | 633.030.312.114 |
+| PETRÓLEO BRASILEIRO S/A - PETROBRÁS | 33.000167/0895-01 | 633.123.979.110 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0661-29 | 654.001.349.110 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0003-34 | 79.202.681 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0005-04 | 86.550.881 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0007-68 | 86.689.146 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0009-20 | 86.911.868 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0010-63 | 86.911.949 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0011-44 | 86.911.892 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0004-15 | 352.031.080.115 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0008-49 | 352.026.820.116 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0016-59 | 352.031.070.110 |
 
 ”.
 

@@ -23,7 +23,25 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIO**R**,no uso das a
 
 **Art. 1º** Aplica direito antidumping provisório, por um prazo de até 6 (seis) meses, às importações brasileiras de nebulizadores, originárias da China, comumente classificadas no subitem 9019.20.20 da Nomenclatura Comum do Mercosul - NCM, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por unidade, nos montantes abaixo especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping Provisório(em US$/unidade)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Living Science Co., Ltd.</p></td>      <td rowspan="1" colspan="1"><p>2,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Foshan City Shunde TopLife Electronic Technology Co., Ltd.</p></td>      <td rowspan="1" colspan="1"><p>0,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>ShenZhen Acurio Instruments Co.,Ltd</p></td>      <td rowspan="1" colspan="1"><p>2,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Besmed Health Business Corp.</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Bonree Medical Co. Ltd.</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Cofoe Medical Technology Co.,Ltd</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Contec Medical Systems Co., Ltd</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Dongguan Aidisy Machinery&amp;Electronic Equipment Co.,Ltd.</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Feel Life Medical Inc</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Foshan Hongfeng Co.,Ltd</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Gcmedica Enterprise Ltd.,(Wuxi)</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Honsun (Nantong) Co., Ltd.</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Ningbo Jiangbei Ruijing Medical Equipment Co., Ltd.</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Ningbo Mflab Medical Instruments Co., Ltd</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>OMRON Dalian Co.,Ltd</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Shenzhen Homed Medical Device Co., Ltd.</p></td>      <td rowspan="1" colspan="1"><p>1,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>2,62</p></td>     </tr>    </tbody>   </table>
+| Origem | Produtor/Exportador | Direito Antidumping Provisório(em US$/unidade) |
+| --- | --- | --- |
+| China | Living Science Co., Ltd. | 2,62 |
+| China | Foshan City Shunde TopLife Electronic Technology Co., Ltd. | 0,83 |
+| China | ShenZhen Acurio Instruments Co.,Ltd | 2,32 |
+| China | Besmed Health Business Corp. | 1,32 |
+| China | Bonree Medical Co. Ltd. | 1,32 |
+| China | Cofoe Medical Technology Co.,Ltd | 1,32 |
+| China | Contec Medical Systems Co., Ltd | 1,32 |
+| China | Dongguan Aidisy Machinery&amp;Electronic Equipment Co.,Ltd. | 1,32 |
+| China | Feel Life Medical Inc | 1,32 |
+| China | Foshan Hongfeng Co.,Ltd | 1,32 |
+| China | Gcmedica Enterprise Ltd.,(Wuxi) | 1,32 |
+| China | Honsun (Nantong) Co., Ltd. | 1,32 |
+| China | Ningbo Jiangbei Ruijing Medical Equipment Co., Ltd. | 1,32 |
+| China | Ningbo Mflab Medical Instruments Co., Ltd | 1,32 |
+| China | OMRON Dalian Co.,Ltd | 1,32 |
+| China | Shenzhen Homed Medical Device Co., Ltd. | 1,32 |
+| China | Demais | 2,62 |
 
 **Art. 2º** A classificação tarifária a que se refere o art. 1º é meramente indicativa, não possuindo qualquer efeito vinculativo com relação ao escopo da medida antidumping.
 

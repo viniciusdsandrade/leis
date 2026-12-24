@@ -25,7 +25,13 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV -, no uso da atribuição que
 
 I. Conselho Federal de Medicina Veterinária - CFMV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correntes</p></td>      <td rowspan="1" colspan="1"><p>73.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Correntes</p></td>      <td rowspan="1" colspan="1"><p>78.560.853,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De Capital</p></td>      <td rowspan="1" colspan="1"><p>37.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>De Capital</p></td>      <td rowspan="1" colspan="1"><p>31.439.146,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>110.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>110.000.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>Correntes</td><td>73.000.000,00</td><td>Correntes</td><td>78.560.853,40</td></tr>
+<tr><td>De Capital</td><td>37.000.000,00</td><td>De Capital</td><td>31.439.146,60</td></tr>
+<tr><td>TOTAL</td><td>110.000.000,00</td><td>TOTAL</td><td>110.000.000,00</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

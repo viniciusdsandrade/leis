@@ -21,7 +21,16 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>CE</p></td><td><p>Parambu</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>17</p></td><td><p>13/05/2020</p></td><td><p>59051.009093/2020-37</p></td></tr><tr><td><p>RS</p></td><td><p>Bom Princípio</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>055</p></td><td><p>20/04/2020</p></td><td><p>59051.009151/2020-22</p></td></tr><tr><td><p>RS</p></td><td><p>Fazenda Vilanova</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.059</p></td><td><p>26/03/2020</p></td><td><p>59051.009141/2020-97</p></td></tr><tr><td><p>RS</p></td><td><p>Gramado</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>127</p></td><td><p>03/06/2020</p></td><td><p>59051.009131/2020-51</p></td></tr><tr><td><p>SC</p></td><td><p>Aurora</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>12</p></td><td><p>13/03/2020</p></td><td><p>59051.009077/2020-44</p></td></tr><tr><td><p>SC</p></td><td><p>São João do Oeste</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>026</p></td><td><p>13/03/2020</p></td><td><p>59051.009030/2020-81</p></td></tr><tr><td><p>SC</p></td><td><p>São Joaquim</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>172</p></td><td><p>28/04/2020</p></td><td><p>59051.009082/2020-57</p></td></tr><tr><td><p>SC</p></td><td><p>Tunápolis</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2109</p></td><td><p>19/03/2020</p></td><td><p>59051.009031/2020-25</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Parambu | Seca - 1.4.1.2.0 | 17 | 13/05/2020 | 59051.009093/2020-37 |
+| RS | Bom Princípio | Estiagem - 1.4.1.1.0 | 055 | 20/04/2020 | 59051.009151/2020-22 |
+| RS | Fazenda Vilanova | Estiagem - 1.4.1.1.0 | 1.059 | 26/03/2020 | 59051.009141/2020-97 |
+| RS | Gramado | Estiagem - 1.4.1.1.0 | 127 | 03/06/2020 | 59051.009131/2020-51 |
+| SC | Aurora | Seca - 1.4.1.2.0 | 12 | 13/03/2020 | 59051.009077/2020-44 |
+| SC | São João do Oeste | Estiagem - 1.4.1.1.0 | 026 | 13/03/2020 | 59051.009030/2020-81 |
+| SC | São Joaquim | Estiagem - 1.4.1.1.0 | 172 | 28/04/2020 | 59051.009082/2020-57 |
+| SC | Tunápolis | Estiagem - 1.4.1.1.0 | 2109 | 19/03/2020 | 59051.009031/2020-25 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

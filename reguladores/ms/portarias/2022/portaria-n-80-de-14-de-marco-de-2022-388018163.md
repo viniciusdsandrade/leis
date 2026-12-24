@@ -43,4 +43,6 @@ MAIRA BATISTA BOTELHO
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO CIB/SUS-ES</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE CADASTROS DE DVMO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 018/2022</p></td>      <td rowspan="1" colspan="1"><p>VITÓRIA/ES</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>LIG BIOLOGIA MOLECULAR E IMUNOGENETICA CNES: 2709244</p></td>      <td rowspan="1" colspan="1"><p>5.509</p></td>     </tr>    </tbody>   </table>
+| RESOLUÇÃO CIB/SUS-ES | MUNICÍPIO/UF | GESTÃO | LABORATÓRIO | NÚMERO DE CADASTROS DE DVMO/ANO |
+| --- | --- | --- | --- | --- |
+| Nº 018/2022 | VITÓRIA/ES | ESTADUAL | LIG BIOLOGIA MOLECULAR E IMUNOGENETICA CNES: 2709244 | 5.509 |

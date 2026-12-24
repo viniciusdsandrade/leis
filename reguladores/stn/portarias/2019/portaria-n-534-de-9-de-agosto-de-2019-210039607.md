@@ -91,11 +91,22 @@ Fatores de avaliação
 
 I - demais instituições:
 
-<table><tr></tr><tr><td><p>Fator de Avaliação</p></td><td><p>Instituição</p></td></tr><tr><td></td><td><p>Candidata</p></td><td><p>Credenciada</p></td></tr><tr><td><p>a) atuação em sistema eletrônico de negociação</p></td><td><p>Não avaliado</p></td><td><p>20%</p></td></tr><tr><td><p>b) operações definitivas</p></td><td><p>60%</p></td><td><p>10%</p></td></tr><tr><td><p>c) operações definitivas dos objetos de negociação</p></td><td><p>Não avaliado</p></td><td><p>15%</p></td></tr><tr><td><p>d) ofertas públicas</p></td><td><p>40%</p></td><td><p>35%</p></td></tr><tr><td><p>e) relacionamento com a Codip</p></td><td><p>Não avaliado</p></td><td><p>20%</p></td></tr></table>
+| Fator de Avaliação | Instituição |  |
+| --- | --- | --- |
+|  | Candidata | Credenciada |
+| a) atuação em sistema eletrônico de negociação | Não avaliado | 20% |
+| b) operações definitivas | 60% | 10% |
+| c) operações definitivas dos objetos de negociação | Não avaliado | 15% |
+| d) ofertas públicas | 40% | 35% |
+| e) relacionamento com a Codip | Não avaliado | 20% |
 
 II - corretoras ou distribuidoras:
 
-<table><tr></tr><tr><td><p>Fator de Avaliação</p></td><td><p>Instituição</p></td></tr><tr><td></td><td><p>Candidata</p></td><td><p>Credenciada</p></td></tr><tr><td><p>a) operações definitivas</p></td><td><p>100%</p></td><td><p>80%</p></td></tr><tr><td><p>b) relacionamento com a Codip</p></td><td><p>Não avaliado</p></td><td><p>20%</p></td></tr></table>
+| Fator de Avaliação | Instituição |  |
+| --- | --- | --- |
+|  | Candidata | Credenciada |
+| a) operações definitivas | 100% | 80% |
+| b) relacionamento com a Codip | Não avaliado | 20% |
 
 Avaliação das operações
 
@@ -111,7 +122,17 @@ II - Definitivas dos objetos de negociação, somente as referidas no art. 10.
 
 **Art. 9º** De acordo com o título negociado e de seu prazo de vencimento, as operações definitivas e as decorrentes de ofertas públicas serão computadas pelos seguintes preços unitários:
 
-<table><tr></tr><tr><td><p>Título</p></td><td><p>Prazo de Vencimento (em anos)</p></td><td><p>Preço Unitário (multiplicador do preço contratado)</p></td></tr><tr><td><p>LTN ou NTN-F</p></td><td><p>Até 1,5</p></td><td><p>Preço Contratado</p></td></tr><tr><td><p>LTN ou NTN-F</p></td><td><p>Superior a 1,5 e inferior ou igual a 3</p></td><td><p>1,5x Preço Contratado</p></td></tr><tr><td><p>LTN ou NTN-F</p></td><td><p>Superior a 3 e inferior ou igual a 5</p></td><td><p>2x Preço Contratado</p></td></tr><tr><td><p>LTN ou NTN-F</p></td><td><p>Superior a 5</p></td><td><p>4x Preço Contratado</p></td></tr><tr><td><p>NTN-B</p></td><td><p>Inferior ou igual a 4</p></td><td><p>Preço Contratado</p></td></tr><tr><td><p>NTN-B</p></td><td><p>Superior a 4 e inferior ou igual a 8</p></td><td><p>2x Preço Contratado</p></td></tr><tr><td><p>NTN-B</p></td><td><p>Superior a 8 e inferior ou igual a 15</p></td><td><p>3x Preço Contratado</p></td></tr><tr><td><p>NTN-B</p></td><td><p>Superior a 15</p></td><td><p>4x Preço Contratado</p></td></tr><tr><td><p>Demais</p></td><td><p>Todos</p></td><td><p>0,5x Preço Contratado</p></td></tr></table>
+| Título | Prazo de Vencimento (em anos) | Preço Unitário (multiplicador do preço contratado) |
+| --- | --- | --- |
+| LTN ou NTN-F | Até 1,5 | Preço Contratado |
+| LTN ou NTN-F | Superior a 1,5 e inferior ou igual a 3 | 1,5x Preço Contratado |
+| LTN ou NTN-F | Superior a 3 e inferior ou igual a 5 | 2x Preço Contratado |
+| LTN ou NTN-F | Superior a 5 | 4x Preço Contratado |
+| NTN-B | Inferior ou igual a 4 | Preço Contratado |
+| NTN-B | Superior a 4 e inferior ou igual a 8 | 2x Preço Contratado |
+| NTN-B | Superior a 8 e inferior ou igual a 15 | 3x Preço Contratado |
+| NTN-B | Superior a 15 | 4x Preço Contratado |
+| Demais | Todos | 0,5x Preço Contratado |
 
 **§ 1º** Não serão consideradas para fins de avaliação as operações especiais do Tesouro Nacional.
 

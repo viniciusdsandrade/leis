@@ -31,4 +31,8 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>Empresa de Transportes Lider Ltda</p></td><td><p>25.431.024/0001-26</p></td><td><p>114</p></td></tr><tr><td><p>Expresso Transportes Turismo e Eventos Ltda</p></td><td><p>04.768.381/0001--04</p></td><td><p>85</p></td></tr><tr><td><p>M.A.Carvalho Transportes e Turismo Eirelli-EPP</p></td><td><p>03.621.121/0001-49</p></td><td><p>125</p></td></tr></table>
+| Razão Social | CNPJ | TAR |
+| --- | --- | --- |
+| Empresa de Transportes Lider Ltda | 25.431.024/0001-26 | 114 |
+| Expresso Transportes Turismo e Eventos Ltda | 04.768.381/0001--04 | 85 |
+| M.A.Carvalho Transportes e Turismo Eirelli-EPP | 03.621.121/0001-49 | 125 |

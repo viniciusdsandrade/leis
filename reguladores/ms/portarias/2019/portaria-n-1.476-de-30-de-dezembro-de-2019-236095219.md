@@ -37,7 +37,21 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 02 19 RJ 45</p></td></tr><tr><td><p>I - responsável técnico: Rafael Dias Vasconcellos, cirurgião geral, CRM 52817597;</p></td></tr><tr><td><p>II - membro: Gustavo Santos Stoduto de Carvalho, cirurgião geral, CRM 52702196;</p></td></tr><tr><td><p>III - membro: Thomas Henrique Auel, cirurgião geral, CRM 52762482;</p></td></tr><tr><td><p>IV - membro: Bárbara Costa Rodrigues Pottes, gastroenterologista, CRM 52772186;</p></td></tr><tr><td><p>V - membro: Fernanda Couto Ferreira, gastroenterologista, CRM 52769118;</p></td></tr><tr><td><p>VI - membro: José de Figueiredo Freitas Júnior, anestesiologista, CRM 52865141;</p></td></tr><tr><td><p>VII - membro: Altemir de Andrade Galavotti, anestesiologista, CRM 52885398.</p></td></tr></table>
+Nº do SNT: 1 02 19 RJ 45
+
+I - responsável técnico: Rafael Dias Vasconcellos, cirurgião geral, CRM 52817597;
+
+II - membro: Gustavo Santos Stoduto de Carvalho, cirurgião geral, CRM 52702196;
+
+III - membro: Thomas Henrique Auel, cirurgião geral, CRM 52762482;
+
+IV - membro: Bárbara Costa Rodrigues Pottes, gastroenterologista, CRM 52772186;
+
+V - membro: Fernanda Couto Ferreira, gastroenterologista, CRM 52769118;
+
+VI - membro: José de Figueiredo Freitas Júnior, anestesiologista, CRM 52865141;
+
+VII - membro: Altemir de Andrade Galavotti, anestesiologista, CRM 52885398.
 
 **Art. 2°** A autorização por meio desta Portaria - para equipe especializada - terá validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

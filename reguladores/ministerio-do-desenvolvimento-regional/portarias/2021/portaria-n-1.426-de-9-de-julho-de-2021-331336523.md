@@ -45,4 +45,6 @@ PROPOSTA SELECIONADA
 
 MODALIDADE URBANIZAÇÃO E REGULARIZAÇÃO DE ASSENTAMENTOS PRECÁRIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Tipologia</p></td>      <td rowspan="1" colspan="1"><p>Intervenção</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor Financiamento R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município de Camaçari</p></td>      <td rowspan="1" colspan="1"><p>Camaçari-BA</p></td>      <td rowspan="1" colspan="1"><p>000006.1.62/2020-96</p></td>      <td rowspan="1" colspan="1"><p>Melhorias Habitacionais</p></td>      <td rowspan="1" colspan="1"><p>Nova Vitória</p></td>      <td rowspan="1" colspan="1"><p>CAIXA</p></td>      <td rowspan="1" colspan="1"><p>12.300.000,00</p></td>     </tr>    </tbody>   </table>
+| Proponente | Município Beneficiado | Protocolo | Tipologia | Intervenção | Agente Financeiro | Valor Financiamento R$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| Município de Camaçari | Camaçari-BA | 000006.1.62/2020-96 | Melhorias Habitacionais | Nova Vitória | CAIXA | 12.300.000,00 |

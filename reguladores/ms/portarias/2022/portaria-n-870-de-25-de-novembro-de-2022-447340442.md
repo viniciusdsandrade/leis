@@ -33,13 +33,17 @@ Considerando a Nota Técnica n° 127/2022-CGSNT/DAET/SAES/MS, constante no NUP/S
 
 **Art. 1º** Fica substituído o responsável técnico da equipe de transplante autorizada no art. 9º da Portaria SAES/MS nº 196, de 23 de junho de 2022, publicada no Diário Oficial da União nº 121, de 29 de junho de 2022, seção 1, páginas 126 a 128, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 15 ES 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Diogo Oliveira Barreto, cardiologista e intensivista, CRM 10724 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 15 ES 03
+
+I - responsável técnico: Diogo Oliveira Barreto, cardiologista e intensivista, CRM 10724 - ES.
 
 **Parágrafo único.** Luiz Renato Dias Daroz, cirurgião cardiovascular, CRM 6678 - ES, será excluído da referida equipe de transplante.
 
 2º Fica substituído o responsável técnico da equipe de transplante autorizada no art. 2º da Portaria SAES/MS nº 217, de 4 de julho de 2022, publicada no Diário Oficial da União nº 166, de 31 de agosto de 2022, seção 1, página 196, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marcelo Bezerra Diógenes, oftalmologista, CRM 19147 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 CE 01
+
+I - responsável técnico: Marcelo Bezerra Diógenes, oftalmologista, CRM 19147 - CE.
 
 **Parágrafo único.** Pedro Veras Franco, oftalmologista, CRM 14705 - CE, passa a atuar como membro da referida equipe de transplante.
 

@@ -25,6 +25,8 @@ baixado_em: 2026-11-28
 
 **Nº 043 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento das empresas fabricantes - convertedoras a seguir identificada para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>THEGA INDÚSTRIA E COMÉRCIO LTDA</p> </td> <td> <p>Rua João Batista Reis, 150, Bairro Santana, Três Pontas, MG. CEP: 37.190-000</p> </td> <td> <p>07.029.365/0001-98</p> </td> <td> <p>062.355345.00-52</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| THEGA INDÚSTRIA E COMÉRCIO LTDA | Rua João Batista Reis, 150, Bairro Santana, Três Pontas, MG. CEP: 37.190-000 | 07.029.365/0001-98 | 062.355345.00-52 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

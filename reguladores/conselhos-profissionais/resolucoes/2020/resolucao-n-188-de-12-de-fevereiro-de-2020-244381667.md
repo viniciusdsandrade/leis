@@ -25,11 +25,19 @@ O CONSELHO DE ARQUITETURA E URBANISMO DO BRASIL (CAU/BR), no exercício das comp
 
 CAU/MT - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td><p>R$ 1,00</p></td><td><p>DESPESAS</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Receita Corrente</p></td><td><p>3.104.695,00</p></td><td><p>Despesa Corrente</p></td><td><p>3.334.695,00</p></td></tr><tr><td><p>Receita Capital</p></td><td><p>430.000,00</p></td><td><p>Despesa Capital</p></td><td><p>200.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>3.534.695,00</p></td><td><p>Total</p></td><td><p>3.534.695,00</p></td></tr></table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 3.104.695,00 | Despesa Corrente | 3.334.695,00 |
+| Receita Capital | 430.000,00 | Despesa Capital | 200.000,00 |
+| Total | 3.534.695,00 | Total | 3.534.695,00 |
 
 CAU/RS - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td><p>R$ 1,00</p></td><td><p>DESPESAS</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Receita Corrente</p></td><td><p>16.863.120,00</p></td><td><p>Despesa Corrente</p></td><td><p>17.663.120,00</p></td></tr><tr><td><p>Receita Capital</p></td><td><p>3.752.865,00</p></td><td><p>Despesa Capital</p></td><td><p>2.952.865,00</p></td></tr><tr><td><p>Total</p></td><td><p>20.615.985,00</p></td><td><p>Total</p></td><td><p>20.615.985,00</p></td></tr></table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 16.863.120,00 | Despesa Corrente | 17.663.120,00 |
+| Receita Capital | 3.752.865,00 | Despesa Capital | 2.952.865,00 |
+| Total | 20.615.985,00 | Total | 20.615.985,00 |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação, contados seus efeitos a partir de 27 de junho de 2019.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2189/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2189/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2189"
-sha256_texto: "d4b6038de30ae2ee104db4de8cc9d801789083a631520488853e9e263da75bad"
+sha256_texto: "507cef318cd18442dd75d34dba1fb3a584b7f7273646cd484f5c5135260edf88"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 65, de 30 de agosto de 2000
@@ -33,4 +33,4 @@ EVERARDO MACIEL
 
 TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS ---------------------------------------------------------- CLASSE EMPRESA MARCA VIGÊNCIA FISCAL FABRICANTE COMERCIAL I FENTON IND. COLT Suave 7/04/2000 COM. DE COLT King Size CIGARROS IMP. WL Special EXP. LTDA WL King Size 777 Special 777 King Size I CIAMÉRICA HOBBY 1o/06/2000 AMERICANA LTDA III SUDAN-IND. SAMPOERNA A 17/04/2000 BOX COM. DE International CIGARROS LTDA SAMPOERNA A International Menthol
 
-<table>    <tbody>      <tr>        <td>          <div>                   TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS  ----------------------------------------------------------  CLASSE    EMPRESA          MARCA                  VIGÊNCIA  FISCAL    FABRICANTE       COMERCIAL    I       FENTON IND.      COLT Suave            7/04/2000            COM. DE          COLT King Size            CIGARROS IMP.    WL Special            EXP. LTDA        WL King Size                             777 Special                             777 King Size    I       CIAMÉRICA        HOBBY                1o/06/2000            AMERICANA LTDA   III      SUDAN-IND.       SAMPOERNA A          17/04/2000   BOX      COM. DE          International            CIGARROS LTDA                              SAMPOERNA A                              International                              Menthol          </div>        </td>      </tr>    </tbody>  </table>
+TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS ---------------------------------------------------------- CLASSE EMPRESA MARCA VIGÊNCIA FISCAL FABRICANTE COMERCIAL I FENTON IND. COLT Suave 7/04/2000 COM. DE COLT King Size CIGARROS IMP. WL Special EXP. LTDA WL King Size 777 Special 777 King Size I CIAMÉRICA HOBBY 1o/06/2000 AMERICANA LTDA III SUDAN-IND. SAMPOERNA A 17/04/2000 BOX COM. DE International CIGARROS LTDA SAMPOERNA A International Menthol

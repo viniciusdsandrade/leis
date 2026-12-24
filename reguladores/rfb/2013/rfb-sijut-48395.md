@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48395/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48395/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48395"
-sha256_texto: "26e75cb340d69792c44785f8ee2017222b8a51769ca823ccb5e1bccce5f64aec"
+sha256_texto: "08e5cc2aaf666566747235257d8db7136e97448abaa8788ed10d2f5f12439214"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 310, de 4 de dezembro de 2013
@@ -27,6 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso da atribuiç�
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos por estas pessoas jurídicas, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>TOOLING . ORG LTDA - ME</p>    </td>    <td>    <p>04.559.091/0001-50</p>    </td>    <td>    <p>10980.723345/2013-25</p>    </td>   </tr>   <tr>    <td>    <p>TOPOROWICZ &amp; CIA LTDA</p>    </td>    <td>    <p>02.713.619/0001-79</p>    </td>    <td>    <p>10980.727178/2013-91</p>    </td>   </tr>   <tr>    <td>    <p>SONG PEI LI - PORCELANAS - ME</p>    </td>    <td>    <p>18.155.620/0001-65</p>    </td>    <td>    <p>10907.722622/2013-65</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| TOOLING . ORG LTDA - ME | 04.559.091/0001-50 | 10980.723345/2013-25 |
+| TOPOROWICZ &amp; CIA LTDA | 02.713.619/0001-79 | 10980.727178/2013-91 |
+| SONG PEI LI - PORCELANAS - ME | 18.155.620/0001-65 | 10907.722622/2013-65 |
 
 ARTHUR CEZAR ROCHA CAZELLA

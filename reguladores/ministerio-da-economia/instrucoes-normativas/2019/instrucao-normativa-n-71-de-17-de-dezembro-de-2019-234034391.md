@@ -27,7 +27,11 @@ O DIRETOR DO DEPARTAMENTO NACIONAL DE REGISTRO EMPRESARIAL E INTEGRAÇÃO, no us
 
 ............................................................................................................
 
-<table><tr></tr><tr><td><p>............................................................................................................</p></td></tr><tr><td><p>Folhas do Diário Oficial e do jornal de grande circulação que publicaram o anúncio convocatório da assembleia de constituição e das assembleias preliminares, se for o caso. (3)</p></td></tr><tr><td><p>............................................................................................................</p></td></tr></table>
+............................................................................................................
+
+Folhas do Diário Oficial e do jornal de grande circulação que publicaram o anúncio convocatório da assembleia de constituição e das assembleias preliminares, se for o caso. (3)
+
+............................................................................................................
 
 ............................................................................................................
 
@@ -57,7 +61,15 @@ Para a publicação no veículo oficial, a sociedade poderá, de forma discricio
 
 ............................................................................................................
 
-<table><tr></tr><tr><td><p>............................................................................................................</p></td></tr><tr><td><p>Folhas do Diário Oficial e do jornal de grande circulação que publicaram o aviso de que o relatório da administração, cópia das demonstrações financeiras e, se houver, parecer dos auditores independentes, se acham à disposição dos acionistas. (4) (5)</p></td></tr><tr><td><p>Folhas do Diário Oficial e do jornal de grande circulação que publicaram o edital de convocação da AGO. (5) (6)</p></td></tr><tr><td><p>Folhas do Diário Oficial e do jornal de grande circulação que publicaram o relatório da administração, cópia das demonstrações financeiras e o parecer dos auditores independentes, se houver. (5)</p></td></tr><tr><td><p>............................................................................................................</p></td></tr></table>
+............................................................................................................
+
+Folhas do Diário Oficial e do jornal de grande circulação que publicaram o aviso de que o relatório da administração, cópia das demonstrações financeiras e, se houver, parecer dos auditores independentes, se acham à disposição dos acionistas. (4) (5)
+
+Folhas do Diário Oficial e do jornal de grande circulação que publicaram o edital de convocação da AGO. (5) (6)
+
+Folhas do Diário Oficial e do jornal de grande circulação que publicaram o relatório da administração, cópia das demonstrações financeiras e o parecer dos auditores independentes, se houver. (5)
+
+............................................................................................................
 
 ............................................................................................................
 
@@ -115,7 +127,11 @@ A companhia fechada, que tiver menos de 20 (vinte) acionistas e cujo patrimônio
 
 .............................................................................................................
 
-<table><tr></tr><tr><td><p>............................................................................................................</p></td></tr><tr><td><p>Folhas do Diário Oficial e do jornal de grande circulação que publicaram o edital de convocação da AGE. (3) (4)</p></td></tr><tr><td><p>............................................................................................................</p></td></tr></table>
+............................................................................................................
+
+Folhas do Diário Oficial e do jornal de grande circulação que publicaram o edital de convocação da AGE. (3) (4)
+
+............................................................................................................
 
 ............................................................................................................
 
@@ -149,7 +165,11 @@ b) Instruído o processo com as folhas do Diário Oficial e do jornal de grande 
 
 ............................................................................................................
 
-<table><tr></tr><tr><td><p>............................................................................................................</p></td></tr><tr><td><p>Folhas do Diário Oficial e do jornal de grande circulação que publicaram o edital de convocação da assembleia. (3) (4)</p></td></tr><tr><td><p>............................................................................................................</p></td></tr></table>
+............................................................................................................
+
+Folhas do Diário Oficial e do jornal de grande circulação que publicaram o edital de convocação da assembleia. (3) (4)
+
+............................................................................................................
 
 ............................................................................................................
 
@@ -179,7 +199,11 @@ A menção, ainda, das datas e dos números das folhas das publicações dispens
 
 15.1.1 .................................................................................................
 
-<table><tr></tr><tr><td><p>............................................................................................................</p></td></tr><tr><td><p>Folha(s) dos jornais contendo a publicação a ser arquivada ou exemplar para anotação. (1)</p></td></tr><tr><td><p>............................................................................................................</p></td></tr></table>
+............................................................................................................
+
+Folha(s) dos jornais contendo a publicação a ser arquivada ou exemplar para anotação. (1)
+
+............................................................................................................
 
 ............................................................................................................
 
@@ -191,7 +215,11 @@ A menção, ainda, das datas e dos números das folhas das publicações dispens
 
 15.2.1 .................................................................................................
 
-<table><tr></tr><tr><td><p>............................................................................................................</p></td></tr><tr><td><p>Folha(s) dos jornais contendo a publicação a ser anotada. (1)</p></td></tr><tr><td><p>............................................................................................................</p></td></tr></table>
+............................................................................................................
+
+Folha(s) dos jornais contendo a publicação a ser anotada. (1)
+
+............................................................................................................
 
 ............................................................................................................
 

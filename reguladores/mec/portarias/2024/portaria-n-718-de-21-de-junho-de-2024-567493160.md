@@ -21,6 +21,11 @@ A REITORA DA UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO, nomeada pelo Decreto de 1
 
 **Art. 1º** ALTERAR a Estrutura Organizacional do(a) Secretaria de Tecnologias Digitais - STD, remanejando as funções gratificadas alocadas na Coordenadoria de Sistemas e na Coordenadoria de Conectividade, a partir de 16/05/2024, de acordo com Despacho Nº 31839/2024-DAP-PROGEPE, de 19/06/2024, conforme segue (Processo UFRPE nº 23082.004588/2020-51):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ESTRUTURA ANTERIOR</p></td>      <td rowspan="1" colspan="2"><p>ESTRUTURA ATUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-04</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Sistemas - CSIST.DSC</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Sistemas - CSIST.DSC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Conectividade - CCONECT.DSC</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Conectividade - CCONECT.DSC</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ESTRUTURA ANTERIOR</td><td colspan="2">ESTRUTURA ATUAL</td></tr>
+<tr><td>FG-04</td><td>Coordenadoria de Sistemas - CSIST.DSC</td><td>FG-01</td><td>Coordenadoria de Sistemas - CSIST.DSC</td></tr>
+<tr><td>FG-01</td><td>Coordenadoria de Conectividade - CCONECT.DSC</td><td>FG-04</td><td>Coordenadoria de Conectividade - CCONECT.DSC</td></tr>
+</table>
 
 MARIA JOSÉ DE SENA

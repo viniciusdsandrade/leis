@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60279/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60279/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60279"
-sha256_texto: "75aa30f6d5140e09c118e7e50c30fc1f096e76688f16e64e5b85572cd91cdf9e"
+sha256_texto: "348ef191197da86fc50e9d82964486486bb754001f3d65f70ee7d5496b5b9bf6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 7, de 15 de janeiro de 2015
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ), abaixo identificadas, com efeito a partir da data de suas inscrições, tendo em vista que as mesmas não se constituem unidades gestoras de orçamento nos termos do artigo 4º da IN RFB nº 1.470/2014, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ESTADO  			DO PARANÁ COLÉGIO RIO BRANCO ENSINO DE I E II GRAU</p>  		</td>  		<td>  			<p>77.162.113/0001-18</p>  		</td>  		<td>  			<p>11089.720005/2015-31</p>  		</td>  		<td>  			<p>14/05/1976</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ESCOLA  			ESTADUAL SERTÃOZINHO ENSINO DE 1 GRAU</p>  		</td>  		<td>  			<p>80.295.603/0001-05</p>  		</td>  		<td>  			<p>11089.720005/2015-31</p>  		</td>  		<td>  			<p>05/03/1990</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA EFEITO |
+| --- | --- | --- | --- |
+| ESTADO DO PARANÁ COLÉGIO RIO BRANCO ENSINO DE I E II GRAU | 77.162.113/0001-18 | 11089.720005/2015-31 | 14/05/1976 |
+| ESCOLA ESTADUAL SERTÃOZINHO ENSINO DE 1 GRAU | 80.295.603/0001-05 | 11089.720005/2015-31 | 05/03/1990 |
 
 ARTHUR CEZAR ROCHA CAZELLA

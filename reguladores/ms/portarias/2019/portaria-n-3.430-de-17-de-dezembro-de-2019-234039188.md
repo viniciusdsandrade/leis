@@ -35,7 +35,10 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica habilitado, como Unidade de Atenção Especializada em DRC, o estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>BA</p></td><td><p>290570</p></td><td><p>CAMAÇARI</p></td><td><p>NEFROVIDA</p></td><td><p>2802147</p></td><td><p>MUNICIPAL</p></td><td><p>15.04 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.06 - UNIDADE ESPECIALIZADA EM DRC</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | 290570 | CAMAÇARI | NEFROVIDA | 2802147 | MUNICIPAL | 15.04 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE |
+|  |  |  |  |  |  | 15.06 - UNIDADE ESPECIALIZADA EM DRC |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência dos recursos financeiros ao Fundo Municipal de Saúde de Camaçari, IBGE 290570, após a apuração da produção na Base de Dados dos Sistemas de Informações do SUS, mediante processo autorizativo encaminhado pela Secretaria de Atenção Especializada à Saúde.
 

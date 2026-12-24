@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53601/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53601/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53601"
-sha256_texto: "20bc07b56eb5c05163d34d4c04db0da7b4c4ad3fdf4adfeed83bdc7b2b8914af"
+sha256_texto: "aeb8913bc54eedd9c4d7546de3202df165f1514e947cb4ae21333a4dab405dbb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 12, de 24 de junho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das atribuições
 
 **Art. 1º** Declarar NULO o CPF abaixo relacionado com fulcro em sentença judicial acostada aos autos:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROC.ADMINISTRATIVO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>027.685.541.89</p>  		</td>  		<td>  			<p>IZIDRO  			LEAO IRALA</p>  		</td>  		<td>  			<p>13161.720592/2014-92</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROC.ADMINISTRATIVO |
+| --- | --- | --- |
+| 027.685.541.89 | IZIDRO LEAO IRALA | 13161.720592/2014-92 |
 
 ELVIS CAIÇARA DA SILVA
 

@@ -39,7 +39,209 @@ C O N V Ê N I O
 
 “ANEXO I
 
-<table><tbody><tr><td rowspan="126"> <p> Piauí </p><p></p>  <p> -  Decreto nº 15.180, de 15 de maio de 2013.</p> </td> <td> <p>MUNICÍPIOS</p> </td> </tr><tr><td> <p>1. Alagoinha do Piauí</p> </td> </tr><tr><td> <p>2. Alegrete do Piauí</p> </td> </tr><tr><td> <p>3. Anísio de Abreu</p> </td> </tr><tr><td> <p>4. Aroazes</p> </td> </tr><tr><td> <p>5. Aroeiras do Itaim</p> </td> </tr><tr><td> <p>6. Arraial do Piauí</p> </td> </tr><tr><td> <p>7. Assunção do Piauí</p> </td> </tr><tr><td> <p>8. Avelino Lopes</p> </td> </tr><tr><td> <p>9. Barro duro</p> </td> </tr><tr><td> <p>10. Bela vista do Piauí</p> </td> </tr><tr><td> <p>11. Belém do Piauí</p> </td> </tr><tr><td> <p>12. Beneditinos</p> </td> </tr><tr><td> <p>13. Betania do Piauí</p> </td> </tr><tr><td> <p>14. Bocaina</p> </td> </tr><tr><td> <p>15. Bonfim do Piauí</p> </td> </tr><tr><td> <p>16. Brejo do Piauí</p> </td> </tr><tr><td> <p>17. Buriti dos Montes</p> </td> </tr><tr><td> <p>18. Cajazeiras do Piauí</p> </td> </tr><tr><td> <p>19. Caldeirão Grande do Piauí</p> </td> </tr><tr><td> <p>20. Campinas do Piauí</p> </td> </tr><tr><td> <p>21. Campo Alegre do Fidalgo</p> </td> </tr><tr><td> <p>22. Campo Grande do Piauí</p> </td> </tr><tr><td> <p>23. Capitão Gervasio Oliveira</p> </td> </tr><tr><td> <p>24. Caracol</p> </td> </tr><tr><td> <p>25. Caridade do Piauí</p> </td> </tr><tr><td> <p>26. Cocal</p> </td> </tr><tr><td> <p>27. Colônia do Piauí</p> </td> </tr><tr><td> <p>28. Conceição do Canindé</p> </td> </tr><tr><td> <p>29. Coronel Jose Dias</p> </td> </tr><tr><td> <p>30. Cristalandia do Piauí</p> </td> </tr><tr><td> <p>31. Curimata</p> </td> </tr><tr><td> <p>32. Currais</p> </td> </tr><tr><td> <p>33. Curral novo do Piauí</p> </td> </tr><tr><td> <p>34. Curralinhos</p> </td> </tr><tr><td> <p>35. Dirceu Arcoverde</p> </td> </tr><tr><td> <p>36. Dom Expedito Lopes</p> </td> </tr><tr><td> <p>37. Dom Inocêncio</p> </td> </tr><tr><td> <p>38. Domingos mourão</p> </td> </tr><tr><td> <p>39. Elesbão Veloso</p> </td> </tr><tr><td> <p>40. Eliseu Martins</p> </td> </tr><tr><td> <p>41. Fartura do Piauí</p> </td> </tr><tr><td> <p>42. Flores do Piauí</p> </td> </tr><tr><td> <p>43. Floresta do Piauí</p> </td> </tr><tr><td> <p>44. Francinopolis</p> </td> </tr><tr><td> <p>45. Francisco Macedo</p> </td> </tr><tr><td> <p>46. Francisco Santos</p> </td> </tr><tr><td> <p>47. Fronteiras</p> </td> </tr><tr><td> <p>48. Geminiano</p> </td> </tr><tr><td> <p>49. Inhuma</p> </td> </tr><tr><td> <p>50. Ipiranga do Piauí</p> </td> </tr><tr><td> <p>51. Isaias Coelho</p> </td> </tr><tr><td> <p>52. Itainopolis</p> </td> </tr><tr><td> <p>53. Itaueira</p> </td> </tr><tr><td> <p>54. Jacobina do Piauí</p> </td> </tr><tr><td> <p>55. Jaicos</p> </td> </tr><tr><td> <p>56. João Costa</p> </td> </tr><tr><td> <p>57. Julio Borges</p> </td> </tr><tr><td> <p>58. Jurema</p> </td> </tr><tr><td> <p>59. Lagoa do Barro do Piauí</p> </td> </tr><tr><td> <p>60. Lagoa do Sitio</p> </td> </tr><tr><td> <p>61. Madeiro</p> </td> </tr><tr><td> <p>62. Manoel Emidio</p> </td> </tr><tr><td> <p>63. Massape do Piauí</p> </td> </tr><tr><td> <p>64. Miguel Leão</p> </td> </tr><tr><td> <p>65. Milton Brandão</p> </td> </tr><tr><td> <p>66. Monsenhor Hipólito</p> </td> </tr><tr><td> <p>67. Morro Cabeca no Tempo</p> </td> </tr><tr><td> <p>68. Murici dos Portelas</p> </td> </tr><tr><td> <p>69. Nossa Senhora dos Remédios</p> </td> </tr><tr><td> <p>70. Nova Anta Rita</p> </td> </tr><tr><td> <p>71. Novo Oriente do Piauí</p> </td> </tr><tr><td> <p>72. Novo Santo Antonio</p> </td> </tr><tr><td> <p>73. Oeiras</p> </td> </tr><tr><td> <p>74. Padre Marcos</p> </td> </tr><tr><td> <p>75. Paes Landim</p> </td> </tr><tr><td> <p>76. Pajeu do Piauí</p> </td> </tr><tr><td> <p>77. Palmeirais</p> </td> </tr><tr><td> <p>78. Paqueta</p> </td> </tr><tr><td> <p>79. Patos do Piauí</p> </td> </tr><tr><td> <p>80. Paulistana</p> </td> </tr><tr><td> <p>81. Pavussu</p> </td> </tr><tr><td> <p>82. Pau D’arco</p> </td> </tr><tr><td> <p>83. Pedro II</p> </td> </tr><tr><td> <p>84. Pedro Laurentino</p> </td> </tr><tr><td> <p>85. Picos</p> </td> </tr><tr><td> <p>86. Pimenteiras</p> </td> </tr><tr><td> <p>87. Pio IX</p> </td> </tr><tr><td> <p>88. Porto</p> </td> </tr><tr><td> <p>89. Prata do Piauí</p> </td> </tr><tr><td> <p>90. Queimada Nova</p> </td> </tr><tr><td> <p>91. Regeneração</p> </td> </tr><tr><td> <p>92. Ribeira do Piauí</p> </td> </tr><tr><td> <p>93. Rio grande do Piauí</p> </td> </tr><tr><td> <p>94. Santa cruz do Piauí</p> </td> </tr><tr><td> <p>95. Santa Cruz dos Milagres</p> </td> </tr><tr><td> <p>96. Santa Luz</p> </td> </tr><tr><td> <p>97. Santa Rosa do Piauí</p> </td> </tr><tr><td> <p>98. Santana do Piauí</p> </td> </tr><tr><td> <p>99. Santo Antonio de Lisboa</p> </td> </tr><tr><td> <p>100. Santo Inácio do Piauí</p> </td> </tr><tr><td> <p>101. São Braz do Piauí</p> </td> </tr><tr><td> <p>102. São Francisco de Assis do Piauí</p> </td> </tr><tr><td> <p>103. São Francisco do Piauí</p> </td> </tr><tr><td> <p>104. São João da Canabrava</p> </td> </tr><tr><td> <p>105. São João da Serra</p> </td> </tr><tr><td> <p>106. São João da Varjota</p> </td> </tr><tr><td> <p>107. São João do Piauí</p> </td> </tr><tr><td> <p>108. São Jose do Peixe</p> </td> </tr><tr><td> <p>109. São Jose do Piauí</p> </td> </tr><tr><td> <p>110. São Julião</p> </td> </tr><tr><td> <p>111. São Lourenço do Piauí</p> </td> </tr><tr><td> <p>112. São Luis do Piauí</p> </td> </tr><tr><td> <p>113. São Miguel do FIdalgo</p> </td> </tr><tr><td> <p>114. São Raimundo Nonato</p> </td> </tr><tr><td> <p>115. Sigefredo Pacheco</p> </td> </tr><tr><td> <p>116. Simões</p> </td> </tr><tr><td> <p>117. Simplício Mendes</p> </td> </tr><tr><td> <p>118. Socorro do Piauí</p> </td> </tr><tr><td> <p>119. Sussuapara</p> </td> </tr><tr><td> <p>120. Tamboril do Piauí</p> </td> </tr><tr><td> <p>121. Valenca do Piauí</p> </td> </tr><tr><td> <p>122. Várzea Branca</p> </td> </tr><tr><td> <p>123. Vera Mendes</p> </td> </tr><tr><td> <p>124. Vila nova do Piauí</p> </td> </tr><tr><td> <p>125. Wall Ferraz</p> </td> </tr><tr><td rowspan="75"> <p>Piauí</p> <p>- Decreto nº 15.203, de 6 de junho de 2013.</p> </td> <td> <p>MUNICÍPIOS</p> </td> </tr><tr><td> <p>1. Acaua</p> </td> </tr><tr><td> <p>2. Agricolandia</p> </td> </tr><tr><td> <p>3. Água Branca</p> </td> </tr><tr><td> <p>4. Alto Longa</p> </td> </tr><tr><td> <p>5. Altos</p> </td> </tr><tr><td> <p>6. Alvorada do Gurgueia</p> </td> </tr><tr><td> <p>7. Amarante</p> </td> </tr><tr><td> <p>8. Angical do Piauí</p> </td> </tr><tr><td> <p>9. Barra D'alcantara</p> </td> </tr><tr><td> <p>10. Barras</p> </td> </tr><tr><td> <p>11. Batalha</p> </td> </tr><tr><td> <p>12. Boa Hora</p> </td> </tr><tr><td> <p>13. Bom Jesus</p> </td> </tr><tr><td> <p>14. Bom Principio</p> </td> </tr><tr><td> <p>15. Boqueirão do Piauí</p> </td> </tr><tr><td> <p>16. Buriti dos Lopes</p> </td> </tr><tr><td> <p>17. Cabeceiras do Piauí</p> </td> </tr><tr><td> <p>18. Cajueiro da Praia</p> </td> </tr><tr><td> <p>19. Campo Largo do Piauí</p> </td> </tr><tr><td> <p>20. Campo Maior</p> </td> </tr><tr><td> <p>21. Canavieira</p> </td> </tr><tr><td> <p>22. Canto do Buriti</p> </td> </tr><tr><td> <p>23. Capitão de Campos</p> </td> </tr><tr><td> <p>24. Caraubas do Piauí</p> </td> </tr><tr><td> <p>25. Castelo do Piauí</p> </td> </tr><tr><td> <p>26. Caxingo</p> </td> </tr><tr><td> <p>27. Cocal de Telha</p> </td> </tr><tr><td> <p>28. Cocal dos Alves</p> </td> </tr><tr><td> <p>29. Coivaras</p> </td> </tr><tr><td> <p>30. Colonia do Gurgueia</p> </td> </tr><tr><td> <p>31. Corrente</p> </td> </tr><tr><td> <p>32. Demerval Lobão</p> </td> </tr><tr><td> <p>33. Esperantina</p> </td> </tr><tr><td> <p>34. Floriano</p> </td> </tr><tr><td> <p>35. Francisco Ayres</p> </td> </tr><tr><td> <p>36. Guaribas</p> </td> </tr><tr><td> <p>37. Hugo Napoleão</p> </td> </tr><tr><td> <p>38. Ilha Grande</p> </td> </tr><tr><td> <p>39. Jardim do Mulato</p> </td> </tr><tr><td> <p>40. Jerumenha</p> </td> </tr><tr><td> <p>41. Joaquim Pires</p> </td> </tr><tr><td> <p>42. Joca Marques</p> </td> </tr><tr><td> <p>43. Jose de Freitas</p> </td> </tr><tr><td> <p>44. Juazeiro do Piauí</p> </td> </tr><tr><td> <p>45. Luis Correia</p> </td> </tr><tr><td> <p>46. Luzilandia</p> </td> </tr><tr><td> <p>47. Marcolandia</p> </td> </tr><tr><td> <p>48. Marcos Parente</p> </td> </tr><tr><td> <p>49. Miguel Alves</p> </td> </tr><tr><td> <p>50. Monsenhor Gil</p> </td> </tr><tr><td> <p>51. Morro do Chapéu do Piauí</p> </td> </tr><tr><td> <p>52. Nazaré do Piauí</p> </td> </tr><tr><td> <p>53. Nazaria</p> </td> </tr><tr><td> <p>54. Nossa Senhora de Nazaré</p> </td> </tr><tr><td> <p>55. Olho D'agua do Piauí</p> </td> </tr><tr><td> <p>56. Palmeira do Piauí</p> </td> </tr><tr><td> <p>57. Parnagua</p> </td> </tr><tr><td> <p>58. Passagem Franca do Piauí</p> </td> </tr><tr><td> <p>59. Piracuruca</p> </td> </tr><tr><td> <p>60. Piripiri</p> </td> </tr><tr><td> <p>61. Redenção do Gurgueia</p> </td> </tr><tr><td> <p>62. Riacho Frio</p> </td> </tr><tr><td> <p>63. São Felix do Piauí</p> </td> </tr><tr><td> <p>64. São Gonçalo do Piauí</p> </td> </tr><tr><td> <p>65. São João da Fronteira</p> </td> </tr><tr><td> <p>66. São João do Arraial</p> </td> </tr><tr><td> <p>67. São Jose do Divino</p> </td> </tr><tr><td> <p>68. São Miguel da Baixa Grande</p> </td> </tr><tr><td> <p>69. São Miguel do Tapuio</p> </td> </tr><tr><td> <p>70. São Pedro do Piauí</p> </td> </tr><tr><td> <p>71. Sebastião Barros</p> </td> </tr><tr><td> <p>72. Tanque do Piauí</p> </td> </tr><tr><td> <p>73. União</p> </td> </tr><tr><td> <p>74. Várzea Grande</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="126">Piauí<br>- Decreto nº 15.180, de 15 de maio de 2013.</td><td>MUNICÍPIOS</td></tr>
+<tr><td>1. Alagoinha do Piauí</td></tr>
+<tr><td>2. Alegrete do Piauí</td></tr>
+<tr><td>3. Anísio de Abreu</td></tr>
+<tr><td>4. Aroazes</td></tr>
+<tr><td>5. Aroeiras do Itaim</td></tr>
+<tr><td>6. Arraial do Piauí</td></tr>
+<tr><td>7. Assunção do Piauí</td></tr>
+<tr><td>8. Avelino Lopes</td></tr>
+<tr><td>9. Barro duro</td></tr>
+<tr><td>10. Bela vista do Piauí</td></tr>
+<tr><td>11. Belém do Piauí</td></tr>
+<tr><td>12. Beneditinos</td></tr>
+<tr><td>13. Betania do Piauí</td></tr>
+<tr><td>14. Bocaina</td></tr>
+<tr><td>15. Bonfim do Piauí</td></tr>
+<tr><td>16. Brejo do Piauí</td></tr>
+<tr><td>17. Buriti dos Montes</td></tr>
+<tr><td>18. Cajazeiras do Piauí</td></tr>
+<tr><td>19. Caldeirão Grande do Piauí</td></tr>
+<tr><td>20. Campinas do Piauí</td></tr>
+<tr><td>21. Campo Alegre do Fidalgo</td></tr>
+<tr><td>22. Campo Grande do Piauí</td></tr>
+<tr><td>23. Capitão Gervasio Oliveira</td></tr>
+<tr><td>24. Caracol</td></tr>
+<tr><td>25. Caridade do Piauí</td></tr>
+<tr><td>26. Cocal</td></tr>
+<tr><td>27. Colônia do Piauí</td></tr>
+<tr><td>28. Conceição do Canindé</td></tr>
+<tr><td>29. Coronel Jose Dias</td></tr>
+<tr><td>30. Cristalandia do Piauí</td></tr>
+<tr><td>31. Curimata</td></tr>
+<tr><td>32. Currais</td></tr>
+<tr><td>33. Curral novo do Piauí</td></tr>
+<tr><td>34. Curralinhos</td></tr>
+<tr><td>35. Dirceu Arcoverde</td></tr>
+<tr><td>36. Dom Expedito Lopes</td></tr>
+<tr><td>37. Dom Inocêncio</td></tr>
+<tr><td>38. Domingos mourão</td></tr>
+<tr><td>39. Elesbão Veloso</td></tr>
+<tr><td>40. Eliseu Martins</td></tr>
+<tr><td>41. Fartura do Piauí</td></tr>
+<tr><td>42. Flores do Piauí</td></tr>
+<tr><td>43. Floresta do Piauí</td></tr>
+<tr><td>44. Francinopolis</td></tr>
+<tr><td>45. Francisco Macedo</td></tr>
+<tr><td>46. Francisco Santos</td></tr>
+<tr><td>47. Fronteiras</td></tr>
+<tr><td>48. Geminiano</td></tr>
+<tr><td>49. Inhuma</td></tr>
+<tr><td>50. Ipiranga do Piauí</td></tr>
+<tr><td>51. Isaias Coelho</td></tr>
+<tr><td>52. Itainopolis</td></tr>
+<tr><td>53. Itaueira</td></tr>
+<tr><td>54. Jacobina do Piauí</td></tr>
+<tr><td>55. Jaicos</td></tr>
+<tr><td>56. João Costa</td></tr>
+<tr><td>57. Julio Borges</td></tr>
+<tr><td>58. Jurema</td></tr>
+<tr><td>59. Lagoa do Barro do Piauí</td></tr>
+<tr><td>60. Lagoa do Sitio</td></tr>
+<tr><td>61. Madeiro</td></tr>
+<tr><td>62. Manoel Emidio</td></tr>
+<tr><td>63. Massape do Piauí</td></tr>
+<tr><td>64. Miguel Leão</td></tr>
+<tr><td>65. Milton Brandão</td></tr>
+<tr><td>66. Monsenhor Hipólito</td></tr>
+<tr><td>67. Morro Cabeca no Tempo</td></tr>
+<tr><td>68. Murici dos Portelas</td></tr>
+<tr><td>69. Nossa Senhora dos Remédios</td></tr>
+<tr><td>70. Nova Anta Rita</td></tr>
+<tr><td>71. Novo Oriente do Piauí</td></tr>
+<tr><td>72. Novo Santo Antonio</td></tr>
+<tr><td>73. Oeiras</td></tr>
+<tr><td>74. Padre Marcos</td></tr>
+<tr><td>75. Paes Landim</td></tr>
+<tr><td>76. Pajeu do Piauí</td></tr>
+<tr><td>77. Palmeirais</td></tr>
+<tr><td>78. Paqueta</td></tr>
+<tr><td>79. Patos do Piauí</td></tr>
+<tr><td>80. Paulistana</td></tr>
+<tr><td>81. Pavussu</td></tr>
+<tr><td>82. Pau D’arco</td></tr>
+<tr><td>83. Pedro II</td></tr>
+<tr><td>84. Pedro Laurentino</td></tr>
+<tr><td>85. Picos</td></tr>
+<tr><td>86. Pimenteiras</td></tr>
+<tr><td>87. Pio IX</td></tr>
+<tr><td>88. Porto</td></tr>
+<tr><td>89. Prata do Piauí</td></tr>
+<tr><td>90. Queimada Nova</td></tr>
+<tr><td>91. Regeneração</td></tr>
+<tr><td>92. Ribeira do Piauí</td></tr>
+<tr><td>93. Rio grande do Piauí</td></tr>
+<tr><td>94. Santa cruz do Piauí</td></tr>
+<tr><td>95. Santa Cruz dos Milagres</td></tr>
+<tr><td>96. Santa Luz</td></tr>
+<tr><td>97. Santa Rosa do Piauí</td></tr>
+<tr><td>98. Santana do Piauí</td></tr>
+<tr><td>99. Santo Antonio de Lisboa</td></tr>
+<tr><td>100. Santo Inácio do Piauí</td></tr>
+<tr><td>101. São Braz do Piauí</td></tr>
+<tr><td>102. São Francisco de Assis do Piauí</td></tr>
+<tr><td>103. São Francisco do Piauí</td></tr>
+<tr><td>104. São João da Canabrava</td></tr>
+<tr><td>105. São João da Serra</td></tr>
+<tr><td>106. São João da Varjota</td></tr>
+<tr><td>107. São João do Piauí</td></tr>
+<tr><td>108. São Jose do Peixe</td></tr>
+<tr><td>109. São Jose do Piauí</td></tr>
+<tr><td>110. São Julião</td></tr>
+<tr><td>111. São Lourenço do Piauí</td></tr>
+<tr><td>112. São Luis do Piauí</td></tr>
+<tr><td>113. São Miguel do FIdalgo</td></tr>
+<tr><td>114. São Raimundo Nonato</td></tr>
+<tr><td>115. Sigefredo Pacheco</td></tr>
+<tr><td>116. Simões</td></tr>
+<tr><td>117. Simplício Mendes</td></tr>
+<tr><td>118. Socorro do Piauí</td></tr>
+<tr><td>119. Sussuapara</td></tr>
+<tr><td>120. Tamboril do Piauí</td></tr>
+<tr><td>121. Valenca do Piauí</td></tr>
+<tr><td>122. Várzea Branca</td></tr>
+<tr><td>123. Vera Mendes</td></tr>
+<tr><td>124. Vila nova do Piauí</td></tr>
+<tr><td>125. Wall Ferraz</td></tr>
+<tr><td rowspan="75">Piauí<br>- Decreto nº 15.203, de 6 de junho de 2013.</td><td>MUNICÍPIOS</td></tr>
+<tr><td>1. Acaua</td></tr>
+<tr><td>2. Agricolandia</td></tr>
+<tr><td>3. Água Branca</td></tr>
+<tr><td>4. Alto Longa</td></tr>
+<tr><td>5. Altos</td></tr>
+<tr><td>6. Alvorada do Gurgueia</td></tr>
+<tr><td>7. Amarante</td></tr>
+<tr><td>8. Angical do Piauí</td></tr>
+<tr><td>9. Barra D'alcantara</td></tr>
+<tr><td>10. Barras</td></tr>
+<tr><td>11. Batalha</td></tr>
+<tr><td>12. Boa Hora</td></tr>
+<tr><td>13. Bom Jesus</td></tr>
+<tr><td>14. Bom Principio</td></tr>
+<tr><td>15. Boqueirão do Piauí</td></tr>
+<tr><td>16. Buriti dos Lopes</td></tr>
+<tr><td>17. Cabeceiras do Piauí</td></tr>
+<tr><td>18. Cajueiro da Praia</td></tr>
+<tr><td>19. Campo Largo do Piauí</td></tr>
+<tr><td>20. Campo Maior</td></tr>
+<tr><td>21. Canavieira</td></tr>
+<tr><td>22. Canto do Buriti</td></tr>
+<tr><td>23. Capitão de Campos</td></tr>
+<tr><td>24. Caraubas do Piauí</td></tr>
+<tr><td>25. Castelo do Piauí</td></tr>
+<tr><td>26. Caxingo</td></tr>
+<tr><td>27. Cocal de Telha</td></tr>
+<tr><td>28. Cocal dos Alves</td></tr>
+<tr><td>29. Coivaras</td></tr>
+<tr><td>30. Colonia do Gurgueia</td></tr>
+<tr><td>31. Corrente</td></tr>
+<tr><td>32. Demerval Lobão</td></tr>
+<tr><td>33. Esperantina</td></tr>
+<tr><td>34. Floriano</td></tr>
+<tr><td>35. Francisco Ayres</td></tr>
+<tr><td>36. Guaribas</td></tr>
+<tr><td>37. Hugo Napoleão</td></tr>
+<tr><td>38. Ilha Grande</td></tr>
+<tr><td>39. Jardim do Mulato</td></tr>
+<tr><td>40. Jerumenha</td></tr>
+<tr><td>41. Joaquim Pires</td></tr>
+<tr><td>42. Joca Marques</td></tr>
+<tr><td>43. Jose de Freitas</td></tr>
+<tr><td>44. Juazeiro do Piauí</td></tr>
+<tr><td>45. Luis Correia</td></tr>
+<tr><td>46. Luzilandia</td></tr>
+<tr><td>47. Marcolandia</td></tr>
+<tr><td>48. Marcos Parente</td></tr>
+<tr><td>49. Miguel Alves</td></tr>
+<tr><td>50. Monsenhor Gil</td></tr>
+<tr><td>51. Morro do Chapéu do Piauí</td></tr>
+<tr><td>52. Nazaré do Piauí</td></tr>
+<tr><td>53. Nazaria</td></tr>
+<tr><td>54. Nossa Senhora de Nazaré</td></tr>
+<tr><td>55. Olho D'agua do Piauí</td></tr>
+<tr><td>56. Palmeira do Piauí</td></tr>
+<tr><td>57. Parnagua</td></tr>
+<tr><td>58. Passagem Franca do Piauí</td></tr>
+<tr><td>59. Piracuruca</td></tr>
+<tr><td>60. Piripiri</td></tr>
+<tr><td>61. Redenção do Gurgueia</td></tr>
+<tr><td>62. Riacho Frio</td></tr>
+<tr><td>63. São Felix do Piauí</td></tr>
+<tr><td>64. São Gonçalo do Piauí</td></tr>
+<tr><td>65. São João da Fronteira</td></tr>
+<tr><td>66. São João do Arraial</td></tr>
+<tr><td>67. São Jose do Divino</td></tr>
+<tr><td>68. São Miguel da Baixa Grande</td></tr>
+<tr><td>69. São Miguel do Tapuio</td></tr>
+<tr><td>70. São Pedro do Piauí</td></tr>
+<tr><td>71. Sebastião Barros</td></tr>
+<tr><td>72. Tanque do Piauí</td></tr>
+<tr><td>73. União</td></tr>
+<tr><td>74. Várzea Grande</td></tr>
+</table>
 
 “
 

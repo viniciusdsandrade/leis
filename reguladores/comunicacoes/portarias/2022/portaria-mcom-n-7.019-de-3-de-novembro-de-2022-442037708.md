@@ -31,4 +31,7 @@ Maximiliano Salvadori Martinhão
 
 ANEXO I - RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>PARAUAPEBAS</p></td>      <td rowspan="1" colspan="1"><p>42 (quarenta e dois)</p></td>      <td rowspan="1" colspan="1"><p>Secundário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R10216</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>ARAGUAÍNA</p></td>      <td rowspan="1" colspan="1"><p>28 (vinte e oito)</p></td>      <td rowspan="1" colspan="1"><p>Secundário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R10218</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| PA | PARAUAPEBAS | 42 (quarenta e dois) | Secundário | SEQ-R10216 |
+| TO | ARAGUAÍNA | 28 (vinte e oito) | Secundário | SEQ-R10218 |

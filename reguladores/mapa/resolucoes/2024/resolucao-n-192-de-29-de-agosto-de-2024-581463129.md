@@ -23,7 +23,11 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Acatar, por unanimidade na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref. Bac.</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.033804/2024-86</p></td>      <td rowspan="1" colspan="1"><p>Marcelo Luis Jardinello</p></td>      <td rowspan="1" colspan="1"><p>20231047540</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.033804/2024-87</p></td>      <td rowspan="1" colspan="1"><p>Olir Fedrigo</p></td>      <td rowspan="1" colspan="1"><p>20231251223</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.035068/2024-09</p></td>      <td rowspan="1" colspan="1"><p>Odete Baronio</p></td>      <td rowspan="1" colspan="1"><p>20240000079</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref. Bac. | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.033804/2024-86 | Marcelo Luis Jardinello | 20231047540 | Tradicional |
+| 2 | 21066.033804/2024-87 | Olir Fedrigo | 20231251223 | Tradicional |
+| 3 | 21066.035068/2024-09 | Odete Baronio | 20240000079 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

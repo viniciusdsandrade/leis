@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52135/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52135/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52135"
-sha256_texto: "71e800fe5939a423d7b42ad488c3dc5438df2433992887838411c6e851732572"
+sha256_texto: "cc124240b1e279bf949cf1e2f962ad792cc5c5defa7c922b3102337ec01f1ce5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 6, de 2 de maio de 2014
@@ -25,11 +25,17 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 1\. INCLUIR no Registro de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>Paulo Renato Gomes Silveira</p>    </td>    <td>    <p>212.092.780-49</p>    </td>    <td>    <p>11050.720704/2014-37</p>    </td>   </tr>   <tr>    <td>    <p>Thiago Moita Silveira</p>    </td>    <td>    <p>008.613.650-03</p>    </td>    <td>    <p>11050.720579/2014-65</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| Paulo Renato Gomes Silveira | 212.092.780-49 | 11050.720704/2014-37 |
+| Thiago Moita Silveira | 008.613.650-03 | 11050.720579/2014-65 |
 
 2\. CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, das seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>10A.02.907</p>    </td>    <td>    <p>Paulo Renato Gomes Silveira</p>    </td>    <td>    <p>212.092.780-49</p>    </td>   </tr>   <tr>    <td>    <p>10A.03.271</p>    </td>    <td>    <p>Thiago Moita Silveira</p>    </td>    <td>    <p>008.613.650-03</p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.02.907 | Paulo Renato Gomes Silveira | 212.092.780-49 |
+| 10A.03.271 | Thiago Moita Silveira | 008.613.650-03 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

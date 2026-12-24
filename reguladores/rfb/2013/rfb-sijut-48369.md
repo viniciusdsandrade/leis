@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48369/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48369/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48369"
-sha256_texto: "450ca6345b11639a37d8dc05817c363e9fe2a74493d8648a937a3a3b415ac65c"
+sha256_texto: "7e1fc34067b276c338ba68efa2d5b906c07f258c38daa436e854ef84d87188ad"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/GRU nº 41, de 4 de dezembro de 2013
@@ -25,7 +25,189 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO AEROPORTO INTERNA
 
 **Art. 1º** Fica OUTORGADO O CREDENCIAMENTO, a título precário, no período de 1º/1/2014 a 31/12/2015, para o exercício das atividades de assistência técnica para identificação e quantificação de mercadorias importadas ou a exportar, aos seguintes peritos, nas respectivas áreas de especialidade:
 
-<table>   <tr>    <td>    <p>AGRONOMIA</p>    </td>   </tr>   <tr>    <td>    <p>Elisa Lúcia Chaves</p>    </td>   </tr>   <tr>    <td>    <p>Eoroclito Antonio Tesseroli Neto</p>    </td>   </tr>   <tr>    <td>    <p>Fabio Cantoia</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>ENGENHARIA DE ALIMENTOS</p>    </td>   </tr>   <tr>    <td>    <p>Valéria Barbosa Borges</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>ELETRÔNICA E TELECOMUNICAÇÃO</p>    </td>   </tr>   <tr>    <td>    <p>Adeilson Souza Santos</p>    </td>   </tr>   <tr>    <td>    <p>Boris Largman</p>    </td>   </tr>   <tr>    <td>    <p>Celso Antônio Zugno Filippini</p>    </td>   </tr>   <tr>    <td>    <p>Clóvis Aparecido Paulino</p>    </td>   </tr>   <tr>    <td>    <p>Edson Antonio de Oliveira</p>    </td>   </tr>   <tr>    <td>    <p>Helio Yuji Sakaguti</p>    </td>   </tr>   <tr>    <td>    <p>Humberto Francisco Rodrigues</p>    </td>   </tr>   <tr>    <td>    <p>Israel Geraldi</p>    </td>   </tr>   <tr>    <td>    <p>Jorge Roberto Netto Batalha</p>    </td>   </tr>   <tr>    <td>    <p>José Eduardo Magalhães do Valle</p>    </td>   </tr>   <tr>    <td>    <p>Marco Martins Poli</p>    </td>   </tr>   <tr>    <td>    <p>Miguel Molina Junior</p>    </td>   </tr>   <tr>    <td>    <p>Roberto Raya da Silva</p>    </td>   </tr>   <tr>    <td>    <p>Rogério Nascimento de Almeida</p>    </td>   </tr>   <tr>    <td>    <p>Sergio de Campos Gomes</p>    </td>   </tr>   <tr>    <td>    <p>Sergio Luiz do Sacramento</p>    </td>   </tr>   <tr>    <td>    <p>Takeichito Kimura</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>ELÉTRICA</p>    </td>   </tr>   <tr>    <td>    <p>José Eduardo Cunha</p>    </td>   </tr>   <tr>    <td>    <p>José Leme de Magalhães Filho</p>    </td>   </tr>   <tr>    <td>    <p>José Ricardo Guedes Frei</p>    </td>   </tr>   <tr>    <td>    <p>Walter José Gonçalves de Almeida</p>    </td>   </tr>   <tr>    <td>    <p>Wolney José Pinto</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>ENGENHARIA MECÂNICA</p>    </td>   </tr>   <tr>    <td>    <p>Amilcar da Gama Neves</p>    </td>   </tr>   <tr>    <td>    <p>Carlos Darci da Rocha Freire</p>    </td>   </tr>   <tr>    <td>    <p>Cláudio Osny Lindenmeyer</p>    </td>   </tr>   <tr>    <td>    <p>Daniel Alves Zacarias</p>    </td>   </tr>   <tr>    <td>    <p>Edilson Camargo de Jesus</p>    </td>   </tr>   <tr>    <td>    <p>Hugo Vicente da Silva</p>    </td>   </tr>   <tr>    <td>    <p>João Augusto Silva Gomes</p>    </td>   </tr>   <tr>    <td>    <p>José Luiz Marques</p>    </td>   </tr>   <tr>    <td>    <p>José Renato Garzillo</p>    </td>   </tr>   <tr>    <td>    <p>José Roberto de Carvalho</p>    </td>   </tr>   <tr>    <td>    <p>Luiz Claudio de Araujo</p>    </td>   </tr>   <tr>    <td>    <p>Márcio Tilly Moutinho da Silva</p>    </td>   </tr>   <tr>    <td>    <p>Mauricio Uehara</p>    </td>   </tr>   <tr>    <td>    <p>Sergio José Costa</p>    </td>   </tr>   <tr>    <td>    <p>Silvio Marcos Braz</p>    </td>   </tr>   <tr>    <td>    <p>Thyago de Lellys Faria Monção</p>    </td>   </tr>   <tr>    <td>    <p>Walter Pereira de Carvalho</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>ENGENHARIA METALÚRGICA</p>    </td>   </tr>   <tr>    <td>    <p>Antonio Barbará de Jesus</p>    </td>   </tr>   <tr>    <td>    <p>José Moutinho Moreira da Silva</p>    </td>   </tr>   <tr>    <td>    <p>Luiz Carlos Matte</p>    </td>   </tr>   <tr>    <td>    <p>Marcos Bezerra da Silva</p>    </td>   </tr>   <tr>    <td>    <p>Roberto Hid Bukalil</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>QUÍMICA</p>    </td>   </tr>   <tr>    <td>    <p>Carlos Takao Oshima</p>    </td>   </tr>   <tr>    <td>    <p>Cid Lourenço Reimão</p>    </td>   </tr>   <tr>    <td>    <p>José Carlos Sperandéo</p>    </td>   </tr>   <tr>    <td>    <p>Luiz Aurélio Alonso</p>    </td>   </tr>   <tr>    <td>    <p>Maria Cristina Helene Tcharbadjian</p>    </td>   </tr>   <tr>    <td>    <p>Maria Lúcia Perez Gomes da Silva</p>    </td>   </tr>   <tr>    <td>    <p>Patricia Eloin Moreira</p>    </td>   </tr>   <tr>    <td>    <p>Ricardo Cesar Pimentel Chaim</p>    </td>   </tr>   <tr>    <td>    <p>Soelly Magalhães do Valle</p>    </td>   </tr>   <tr>    <td>    <p>Sonia Regina Lirani</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>ENGENHARIA TÊXTIL</p>    </td>   </tr>   <tr>    <td>    <p>Débora Aparecida Mayer</p>    </td>   </tr>   <tr>    <td>    <p>Fábio Campos Fatalla</p>    </td>   </tr>   <tr>    <td>    <p>José Antonio Bauab Filho</p>    </td>   </tr>   <tr>    <td>    <p>Luiz Augusto de Figueiredo Maragliano</p>    </td>   </tr>   <tr>    <td>    <p>Roberto Luiz de Souza Forte Filgueiras</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>FARMÁCIA</p>    </td>   </tr>   <tr>    <td>    <p>Anna Maria Masiero</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>GEMOLOGIA</p>    </td>   </tr>   <tr>    <td>    <p>André Pereira Antico</p>    </td>   </tr>   <tr>    <td>    <p>Fabio Rodrigues Perali</p>    </td>   </tr>   <tr>    <td>    <p>Jardel de Melo Rocha Filho</p>    </td>   </tr>   <tr>    <td>    <p>José de Arimatéa da Câmara Castro</p>    </td>   </tr>   <tr>    <td>    <p>Mário Gonçalves Lima</p>    </td>   </tr>   <tr>    <td>    <p>Ricardo Neves Cardoso</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>IDENTIFICAÇÃO DE OBRAS DE ARTE</p>    </td>   </tr>   <tr>    <td>    <p>Maria Cecilia do Amaral Campos de Barros Santiago</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>MEDICINA</p>    </td>   </tr>   <tr>    <td>    <p>Gustavo Romão de Almeida Prado</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>VETERINÁRIA</p>    </td>   </tr>   <tr>    <td>    <p>Andréa Barbosa Boanova</p>    </td>   </tr>   <tr>    <td>    <p>João Francisco de Azevedo Mattos</p>    </td>   </tr>   <tr>    <td>    <p>Silke Verena Schwarzbach</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>ODONTOLOGIA</p>    </td>   </tr>   <tr>    <td>    <p>Alberto Saba</p>    </td>   </tr>   <tr>    <td>    <p>Marcelo Fristachi</p>    </td>   </tr>   <tr>    <td>    <p>Tânia Regina Tura Mendonça</p>    </td>   </tr>  </table>
+AGRONOMIA
+
+Elisa Lúcia Chaves
+
+Eoroclito Antonio Tesseroli Neto
+
+Fabio Cantoia
+
+ENGENHARIA DE ALIMENTOS
+
+Valéria Barbosa Borges
+
+ELETRÔNICA E TELECOMUNICAÇÃO
+
+Adeilson Souza Santos
+
+Boris Largman
+
+Celso Antônio Zugno Filippini
+
+Clóvis Aparecido Paulino
+
+Edson Antonio de Oliveira
+
+Helio Yuji Sakaguti
+
+Humberto Francisco Rodrigues
+
+Israel Geraldi
+
+Jorge Roberto Netto Batalha
+
+José Eduardo Magalhães do Valle
+
+Marco Martins Poli
+
+Miguel Molina Junior
+
+Roberto Raya da Silva
+
+Rogério Nascimento de Almeida
+
+Sergio de Campos Gomes
+
+Sergio Luiz do Sacramento
+
+Takeichito Kimura
+
+ELÉTRICA
+
+José Eduardo Cunha
+
+José Leme de Magalhães Filho
+
+José Ricardo Guedes Frei
+
+Walter José Gonçalves de Almeida
+
+Wolney José Pinto
+
+ENGENHARIA MECÂNICA
+
+Amilcar da Gama Neves
+
+Carlos Darci da Rocha Freire
+
+Cláudio Osny Lindenmeyer
+
+Daniel Alves Zacarias
+
+Edilson Camargo de Jesus
+
+Hugo Vicente da Silva
+
+João Augusto Silva Gomes
+
+José Luiz Marques
+
+José Renato Garzillo
+
+José Roberto de Carvalho
+
+Luiz Claudio de Araujo
+
+Márcio Tilly Moutinho da Silva
+
+Mauricio Uehara
+
+Sergio José Costa
+
+Silvio Marcos Braz
+
+Thyago de Lellys Faria Monção
+
+Walter Pereira de Carvalho
+
+ENGENHARIA METALÚRGICA
+
+Antonio Barbará de Jesus
+
+José Moutinho Moreira da Silva
+
+Luiz Carlos Matte
+
+Marcos Bezerra da Silva
+
+Roberto Hid Bukalil
+
+QUÍMICA
+
+Carlos Takao Oshima
+
+Cid Lourenço Reimão
+
+José Carlos Sperandéo
+
+Luiz Aurélio Alonso
+
+Maria Cristina Helene Tcharbadjian
+
+Maria Lúcia Perez Gomes da Silva
+
+Patricia Eloin Moreira
+
+Ricardo Cesar Pimentel Chaim
+
+Soelly Magalhães do Valle
+
+Sonia Regina Lirani
+
+ENGENHARIA TÊXTIL
+
+Débora Aparecida Mayer
+
+Fábio Campos Fatalla
+
+José Antonio Bauab Filho
+
+Luiz Augusto de Figueiredo Maragliano
+
+Roberto Luiz de Souza Forte Filgueiras
+
+FARMÁCIA
+
+Anna Maria Masiero
+
+GEMOLOGIA
+
+André Pereira Antico
+
+Fabio Rodrigues Perali
+
+Jardel de Melo Rocha Filho
+
+José de Arimatéa da Câmara Castro
+
+Mário Gonçalves Lima
+
+Ricardo Neves Cardoso
+
+IDENTIFICAÇÃO DE OBRAS DE ARTE
+
+Maria Cecilia do Amaral Campos de Barros Santiago
+
+MEDICINA
+
+Gustavo Romão de Almeida Prado
+
+VETERINÁRIA
+
+Andréa Barbosa Boanova
+
+João Francisco de Azevedo Mattos
+
+Silke Verena Schwarzbach
+
+ODONTOLOGIA
+
+Alberto Saba
+
+Marcelo Fristachi
+
+Tânia Regina Tura Mendonça
 
 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

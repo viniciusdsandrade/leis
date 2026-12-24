@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58508/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58508/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58508"
-sha256_texto: "7d8e6769dab6cae387dc895b04cf20d601e9283328343dc82a31ee53a68eb195"
+sha256_texto: "8cec2b40a2249dea3350216f3506103351620a0fa54a6f5f07d963f156e196ed"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 39, de 20 de novembro de 2014
@@ -39,4 +39,15 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.060.394/0001-73</p>  		</td>  		<td>  			<p>COMPANHEIRA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.060.394/0001-73</p>  		</td>  		<td>  			<p>COMPANHEIRA  			TONEL DE IMBURANA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.060.394/0001-73</p>  		</td>  		<td>  			<p>COMPANHEIRA  			ENVELHECIDA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.060.394/0001-73</p>  		</td>  		<td>  			<p>COMPANHEIRA  			CACHAÇA EXTRA PREMIUM</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.745.811/0002-53</p>  		</td>  		<td>  			<p>ALJOFAR</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.745.811/0002-53</p>  		</td>  		<td>  			<p>ALJOFAR  			LIFE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.878.717/0001-70</p>  		</td>  		<td>  			<p>MATRIOVA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.878.717/0001-70</p>  		</td>  		<td>  			<p>MATRIOVA  			MIX MARACUJÁ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.878.717/0001-70</p>  		</td>  		<td>  			<p>MATRIOVA  			MIX CITRUS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.878.717/0001-70</p>  		</td>  		<td>  			<p>MATRIOVA  			MIX FRUTAS VERMELHAS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 00.060.394/0001-73 | COMPANHEIRA | De 376ml até 670ml | 2208.40.00 | M |
+| 00.060.394/0001-73 | COMPANHEIRA TONEL DE IMBURANA | De 376ml até 670ml | 2208.40.00 | N |
+| 00.060.394/0001-73 | COMPANHEIRA ENVELHECIDA | De 376ml até 670ml | 2208.40.00 | N |
+| 00.060.394/0001-73 | COMPANHEIRA CACHAÇA EXTRA PREMIUM | De 376ml até 670ml | 2208.40.00 | N |
+| 04.745.811/0002-53 | ALJOFAR | De 671ml até 1000ml | 2204.21.00 | I |
+| 04.745.811/0002-53 | ALJOFAR LIFE | De 671ml até 1000ml | 2204.21.00 | I |
+| 16.878.717/0001-70 | MATRIOVA | De 671ml até 1000ml | 2208.60.00 | M |
+| 16.878.717/0001-70 | MATRIOVA MIX MARACUJÁ | De 671ml até 1000ml | 2208.90.00 | M |
+| 16.878.717/0001-70 | MATRIOVA MIX CITRUS | De 671ml até 1000ml | 2208.90.00 | M |
+| 16.878.717/0001-70 | MATRIOVA MIX FRUTAS VERMELHAS | De 671ml até 1000ml | 2208.90.00 | M |

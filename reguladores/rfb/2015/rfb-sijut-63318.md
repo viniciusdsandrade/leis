@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63318/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63318/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63318"
-sha256_texto: "35d0b37280db7e59c70dd7701f117d2b94dcd9cc80f721697f97a90b2a42b7cf"
+sha256_texto: "8ec413b4ee8b78f8323f968642870580563aadf0eb309bb25263a4ec2459c6f0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 3, de 16 de abril de 2015
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ(s) das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>09.091.943/0001-41</p>  		</td>  		<td>  			<p>35.651.439/0001-69</p>  		</td>  		<td>  			<p>71.676.845/0001-40</p>  		</td>  	</tr>  </table>
+| 09.091.943/0001-41 | 35.651.439/0001-69 | 71.676.845/0001-40 |
+| --- | --- | --- |

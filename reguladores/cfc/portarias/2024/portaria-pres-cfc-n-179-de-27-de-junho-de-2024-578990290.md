@@ -23,11 +23,47 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no uso de suas atribuições 
 
 **Art. 1º** Fica aprovado crédito adicional suplementar no orçamento do CFC para o exercício financeiro de 2024, no valor de R$ 620.000,00 (seiscentos e vinte mil reais), para as seguintes rubricas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>620.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.032</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.06</p></td>      <td rowspan="1" colspan="1"><p>Despesas com Locomoção</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.06.001</p></td>      <td rowspan="1" colspan="1"><p>Auxílio Deslocamento</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6</p></td>      <td rowspan="1" colspan="1"><p>Tributárias e Contributivas</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01</p></td>      <td rowspan="1" colspan="1"><p>Tributárias e Contributivas</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01</p></td>      <td rowspan="1" colspan="1"><p>Tributos</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>Impostos e Taxas</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Capital</p></td>      <td rowspan="1" colspan="1"><p>320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4.01</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Capital</p></td>      <td rowspan="1" colspan="1"><p>320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4.01.01</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Capital</p></td>      <td rowspan="1" colspan="1"><p>320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Auxílios</p></td>      <td rowspan="1" colspan="1"><p>320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>620.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor (R$)</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>620.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas Correntes</td><td>300.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>250.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>250.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>100.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.032</td><td>Serviços de Energia Elétrica</td><td>100.000,00</td></tr>
+<tr><td>6.3.1.3.02.06</td><td>Despesas com Locomoção</td><td>150.000,00</td></tr>
+<tr><td>6.3.1.3.02.06.001</td><td>Auxílio Deslocamento</td><td>150.000,00</td></tr>
+<tr><td>6.3.1.6</td><td>Tributárias e Contributivas</td><td>50.000,00</td></tr>
+<tr><td>6.3.1.6.01</td><td>Tributárias e Contributivas</td><td>50.000,00</td></tr>
+<tr><td>6.3.1.6.01.01</td><td>Tributos</td><td>50.000,00</td></tr>
+<tr><td>6.3.1.6.01.01.002</td><td>Impostos e Taxas</td><td>50.000,00</td></tr>
+<tr><td>6.3.2</td><td>Despesas de Capital</td><td>320.000,00</td></tr>
+<tr><td>6.3.2.4</td><td>Transferências de Capital</td><td>320.000,00</td></tr>
+<tr><td>6.3.2.4.01</td><td>Transferências de Capital</td><td>320.000,00</td></tr>
+<tr><td>6.3.2.4.01.01</td><td>Transferências de Capital</td><td>320.000,00</td></tr>
+<tr><td>6.3.2.4.01.01.001</td><td>Auxílios</td><td>320.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>620.000,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos oriundos da Anulação Parcial de Dotações Orçamentárias:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>620.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.048</p></td>      <td rowspan="1" colspan="1"><p>Serviços Decorrentes de Contratos de Terceirização</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.2</p></td>      <td rowspan="1" colspan="1"><p>Empréstimos Concedidos</p></td>      <td rowspan="1" colspan="1"><p>320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.2.01</p></td>      <td rowspan="1" colspan="1"><p>Empréstimos Concedidos</p></td>      <td rowspan="1" colspan="1"><p>320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.2.01.01</p></td>      <td rowspan="1" colspan="1"><p>Empréstimos Concedidos</p></td>      <td rowspan="1" colspan="1"><p>320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.2.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>Emprést. p/ Aquis, Constr. E Ref. de Sede</p></td>      <td rowspan="1" colspan="1"><p>320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>620.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor (R$)</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>620.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>300.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de Bens e Serviços</td><td>300.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>300.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>300.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.048</td><td>Serviços Decorrentes de Contratos de Terceirização</td><td>300.000,00</td></tr>
+<tr><td>6.3.2</td><td>Despesas de Capital</td><td>320.000,00</td></tr>
+<tr><td>6.3.2.2</td><td>Empréstimos Concedidos</td><td>320.000,00</td></tr>
+<tr><td>6.3.2.2.01</td><td>Empréstimos Concedidos</td><td>320.000,00</td></tr>
+<tr><td>6.3.2.2.01.01</td><td>Empréstimos Concedidos</td><td>320.000,00</td></tr>
+<tr><td>6.3.2.2.01.01.002</td><td>Emprést. p/ Aquis, Constr. E Ref. de Sede</td><td>320.000,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>620.000,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor em 27 de junho de 2024.
 

@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>120040</p></td>      <td rowspan="1" colspan="1"><p>RIO BRANCO</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DO RIM ACRE</p></td>      <td rowspan="1" colspan="1"><p>9246010</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>199316</p></td>      <td rowspan="1" colspan="1"><p>15.05- ATENÇÃO ESPECIALIZADA EM DRC COM DIÁLISE PERITONEAL</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AC | 120040 | RIO BRANCO | HOSPITAL DO RIM ACRE | 9246010 | ESTADUAL | 199316 | 15.05- ATENÇÃO ESPECIALIZADA EM DRC COM DIÁLISE PERITONEAL |

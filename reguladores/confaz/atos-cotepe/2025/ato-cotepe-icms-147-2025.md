@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Serg
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SERGIPE</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>SE</p> </td> <td> <p>07.035.044/0001-04</p> </td> <td> <p>27.147.988-4</p> </td> <td> <p>LEVARE DO BRASIL SERVIÇOS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SERGIPE</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>5</td><td>SE</td><td>07.035.044/0001-04</td><td>27.147.988-4</td><td>LEVARE DO BRASIL SERVIÇOS LTDA</td></tr>
+</table>
 
 ”.
 

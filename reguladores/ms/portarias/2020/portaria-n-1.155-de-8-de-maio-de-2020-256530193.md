@@ -59,4 +59,7 @@ NELSON TEICH
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RS</p></td><td><p>CHARQUEADAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE CHARQUEADAS</p></td><td><p>12717209000120014</p></td><td><p>19830015</p></td><td><p>444.908,00</p></td><td><p>444.908,00</p></td><td><p>10301501985810043</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>444.908,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | CHARQUEADAS | FUNDO MUNICIPAL DE SAUDE CHARQUEADAS | 12717209000120014 | 19830015 | 444.908,00 | 444.908,00 | 10301501985810043 |
+| TOTAL | 1 PROPOSTAS |  | 444.908,00 |  |  |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48854/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48854/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48854"
-sha256_texto: "f15061c6515e2bad0cf4eba0158390fe1869940112018b4591f74c9c080393c0"
+sha256_texto: "41705e4045c74d3219333566ee440142c0d550584f5ed27c967bf8fcf060454e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 85, de 23 de dezembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço informado no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>04.787.163/0001-17</p>    </td>    <td>    <p>RIO NOVO INSTALACOES E    CONSTRUCOES LTDA - ME</p>    </td>    <td>    <p>10580.730.773/2013-17</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 04.787.163/0001-17 | RIO NOVO INSTALACOES E CONSTRUCOES LTDA - ME | 10580.730.773/2013-17 |
 
 CRISTIANO RIBEIRO SAMPAIO
 

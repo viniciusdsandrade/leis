@@ -27,7 +27,14 @@ Art. Os itens 25, 26 e 27 ficam acrescidos ao campo referente ao Estado do Rio d
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.031.413/0001-69</p></td>      <td rowspan="1" colspan="1"><p>78.254.84-0</p></td>      <td rowspan="1" colspan="1"><p>PETRO RIO JAGUAR PETRÓLEO S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.031.413/0005-92</p></td>      <td rowspan="1" colspan="1"><p>12.604.13-0</p></td>      <td rowspan="1" colspan="1"><p>PETRO RIO JAGUAR PETRÓLEO S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.031.413/0009-16</p></td>      <td rowspan="1" colspan="1"><p>78.756.80-2</p></td>      <td rowspan="1" colspan="1"><p>PETRO RIO JAGUAR PETRÓLEO S/A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>25</td><td>RJ</td><td>02.031.413/0001-69</td><td>78.254.84-0</td><td>PETRO RIO JAGUAR PETRÓLEO S/A</td></tr>
+<tr><td>26</td><td>RJ</td><td>02.031.413/0005-92</td><td>12.604.13-0</td><td>PETRO RIO JAGUAR PETRÓLEO S/A</td></tr>
+<tr><td>27</td><td>RJ</td><td>02.031.413/0009-16</td><td>78.756.80-2</td><td>PETRO RIO JAGUAR PETRÓLEO S/A</td></tr>
+</table>
 
 ".
 

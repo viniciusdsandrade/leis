@@ -29,7 +29,9 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>% MVA-ST</strong></p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Pós, incluídos os compactos</p> </td> <td> <p>3304.91.00</p> </td> <td> <p>63,64%</p> </td> </tr></tbody></table>
+| **ITEM** | **DESCRIÇÃO** | **NCM/SH** | **% MVA-ST** |
+| --- | --- | --- | --- |
+| 14 | Pós, incluídos os compactos | 3304.91.00 | 63,64% |
 
 “.
 

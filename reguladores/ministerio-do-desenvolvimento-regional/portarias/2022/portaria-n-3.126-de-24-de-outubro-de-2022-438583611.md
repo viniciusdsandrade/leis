@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Alfenas</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>3.287</p></td>      <td rowspan="1" colspan="1"><p>23/09/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017776/2022-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>São João del-Rei</p></td>      <td rowspan="1" colspan="1"><p>Granizo - 1.3.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>10.118</p></td>      <td rowspan="1" colspan="1"><p>06/10/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017819/2022-77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Galvão</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>247</p></td>      <td rowspan="1" colspan="1"><p>11/10/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017838/2022-01</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Alfenas | Chuvas Intensas - 1.3.2.1.4 | 3.287 | 23/09/2022 | 59051.017776/2022-20 |
+| MG | São João del-Rei | Granizo - 1.3.2.1.3 | 10.118 | 06/10/2022 | 59051.017819/2022-77 |
+| SC | Galvão | Chuvas Intensas - 1.3.2.1.4 | 247 | 11/10/2022 | 59051.017838/2022-01 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

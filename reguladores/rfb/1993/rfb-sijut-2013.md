@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2013/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2013/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2013"
-sha256_texto: "eaeeab64eaeda6c715870ba78865a24af8b9538d3b495a7edfcf7001e600f955"
+sha256_texto: "98ccebe1af2ce2f64c746f3e8534c0c4a452228e2aa122ac498640b66b23781a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 52, de 7 de maio de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 10 e 11 de maio de 
 
 DIAS Cr$ 10/05/93 20.687,40 11/05/93 20.932,02
 
-<table>          <tbody>            <tr>              <td>                              DIAS                Cr$                            10/05/93            20.687,40                            11/05/93            20.932,02              </td>            </tr>          </tbody>        </table>
+DIAS Cr$ 10/05/93 20.687,40 11/05/93 20.932,02
 
 ANTÔNIO CARLOS MONTEIRO

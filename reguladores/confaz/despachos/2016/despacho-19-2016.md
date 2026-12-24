@@ -27,14 +27,21 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>B. M. INFORMÁTICA LTDA</p> <p> </p> </td> <td> <p>02.779.012/0001-91</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0122016, nome: Super PDV, versão: 6.001, código MD5: AD49B819C9040FAD72ED3E8215FF7517 *PDV</p> </td> </tr><tr><td> <p>WEBSOFTWARE LTDA - EPP</p> </td> <td> <p>04.210.657/0001-34</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2452015, nome: Solutto PDV, versão: 5.0, código MD5: D17B6E6FAEECF22B08AF75D62A3C991C</p> <p>* SOLUTTOPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| B. M. INFORMÁTICA LTDA | 02.779.012/0001-91 | Laudo de Análise Funcional PAF-ECF número: POL0122016, nome: Super PDV, versão: 6.001, código MD5: AD49B819C9040FAD72ED3E8215FF7517 \*PDV |
+| WEBSOFTWARE LTDA - EPP | 04.210.657/0001-34 | Laudo de Análise Funcional PAF-ECF número: POL2452015, nome: Solutto PDV, versão: 5.0, código MD5: D17B6E6FAEECF22B08AF75D62A3C991C<br>\* SOLUTTOPDV |
 
 2\. FUNDAÇÃO VISCONDE DE CAIRU –FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RODRIGO SANTANA MACHADO 01295327465</p> </td> <td> <p>12.439.637/0001-68</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0902014, nome: ePAF, versão: 7.5.0.0, código MD5: 87AB9125B81CFB90D12BF02C09F4F252 ePDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RODRIGO SANTANA MACHADO 01295327465 | 12.439.637/0001-68 | Laudo de Análise Funcional PAF-ECF número: FVC0902014, nome: ePAF, versão: 7.5.0.0, código MD5: 87AB9125B81CFB90D12BF02C09F4F252 ePDV |
 
 3\. Universidade Federal do Ceará – UFC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>FIUZA &amp; MACIEL SOLUTIONS LTDA - ME</p> </td> <td> <p>19.888.162/0001-36</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFC0092016, nome: MULTPAF, versão: 1.0, código MD5: 3584AA5CA31A5A127196F9D854D9B45E Multpaf</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| FIUZA &amp; MACIEL SOLUTIONS LTDA - ME | 19.888.162/0001-36 | Laudo de Análise Funcional PAF-ECF número: UFC0092016, nome: MULTPAF, versão: 1.0, código MD5: 3584AA5CA31A5A127196F9D854D9B45E Multpaf |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

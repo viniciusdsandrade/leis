@@ -55,15 +55,38 @@ III - Adotando os intervalos de nota de risco, conforme a tabela abaixo (impleme
 
 IA = Intervalo de nota de risco
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Intervalo</p></td>      <td rowspan="1" colspan="1"><p>Início</p></td>      <td rowspan="1" colspan="1"><p>Fim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA3</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt; 0,4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA4</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt; 0,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA5</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt; 0,6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA6</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt; 0,7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA7</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt; 0,8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA8</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt; 0,9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA9</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt;= 1,0</p></td>     </tr>    </tbody>   </table>
+| Intervalo | Início | Fim |
+| --- | --- | --- |
+| IA3 | &gt;= 0,0 | &lt; 0,4 |
+| IA4 | &gt;= 0,0 | &lt; 0,5 |
+| IA5 | &gt;= 0,0 | &lt; 0,6 |
+| IA6 | &gt;= 0,0 | &lt; 0,7 |
+| IA7 | &gt;= 0,0 | &lt; 0,8 |
+| IA8 | &gt;= 0,0 | &lt; 0,9 |
+| IA9 | &gt;= 0,0 | &lt;= 1,0 |
 
 Tab. 1 - Intervalos de nota de risco
 
 IV - Inserimos a amostra dos convênios elegíveis na faixa "A" para calcularmos o limite de tolerância ao risco, conforme planilha documentadora abaixo, desenvolvida pela CGU, na qual colocamos apenas os nossos dados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS DE ENTRADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N =</p></td>      <td rowspan="1" colspan="1"><p>85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C =</p></td>      <td rowspan="1" colspan="1"><p>3.716,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ȳ =</p></td>      <td rowspan="1" colspan="1"><p>233.609,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CO =</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DADOS DE ENTRADA</td></tr>
+<tr><td>N =</td><td>85</td></tr>
+<tr><td>C =</td><td>3.716,32</td></tr>
+<tr><td>Ȳ =</td><td>233.609,41</td></tr>
+<tr><td>CO =</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RISCO</p></td>      <td rowspan="1" colspan="1"><p>FALSOS POSITIVOS ESPERADOS</p></td>      <td rowspan="1" colspan="1"><p>N</p></td>      <td rowspan="1" colspan="1"><p>Nº DE INSTRUMENTOS HABILITADOS</p></td>      <td rowspan="1" colspan="1"><p>BENEFÍCIO</p></td>      <td rowspan="1" colspan="1"><p>LIMITE DE FALSOS POSITIVOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA3</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>10,10%</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>32.542,11</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA4</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>21,50%</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>69.828,25</p></td>      <td rowspan="1" colspan="1"><p>1,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA5</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>33,40%</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>116.343,82</p></td>      <td rowspan="1" colspan="1"><p>2,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA6</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>46,40%</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>174.621,66</p></td>      <td rowspan="1" colspan="1"><p>3,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA7</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>60,80%</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>      <td rowspan="1" colspan="1"><p>256.446,92</p></td>      <td rowspan="1" colspan="1"><p>5,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA8</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>78,40%</p></td>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>536.443,06</p></td>      <td rowspan="1" colspan="1"><p>11,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA9</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>100,0%</p></td>      <td rowspan="1" colspan="1"><p>85</p></td>      <td rowspan="1" colspan="1"><p>1.346.724,70</p></td>      <td rowspan="1" colspan="1"><p>28,82</p></td>     </tr>    </tbody>   </table>
+| RISCO | FALSOS POSITIVOS ESPERADOS | N | Nº DE INSTRUMENTOS HABILITADOS | BENEFÍCIO | LIMITE DE FALSOS POSITIVOS |
+| --- | --- | --- | --- | --- | --- |
+| IA3 | 0 | 10,10% | 9 | 32.542,11 | 0,70 |
+| IA4 | 0 | 21,50% | 18 | 69.828,25 | 1,49 |
+| IA5 | 0 | 33,40% | 28 | 116.343,82 | 2,49 |
+| IA6 | 0 | 46,40% | 39 | 174.621,66 | 3,74 |
+| IA7 | 1 | 60,80% | 52 | 256.446,92 | 5,49 |
+| IA8 | 4 | 78,40% | 67 | 536.443,06 | 11,48 |
+| IA9 | 14 | 100,0% | 85 | 1.346.724,70 | 28,82 |
 
 Tab. 2 - Modelo de predição dos limites de tolerância ao risco (faixa A)
 
@@ -95,7 +118,15 @@ CO = custo de oportunidade, neste caso, entendemos ser nulo.
 
 V - Portanto, inseridos os dados acima, o número de prestação de contas na faixa "A" que poderia ser adotado pelo procedimento informatizado é descrito na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite de tolerância ao risco que poderá ser adotado pela Suframa, neste caso hipotético</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de prestações de contas da faixa "A" que poderiam ser enquadradas na prestação de contas informatizada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 a 0,39 (IA3)</p></td>      <td rowspan="1" colspan="1"><p>10,10% - 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 a 0,49 (IA4)</p></td>      <td rowspan="1" colspan="1"><p>21,50% - 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 a 0,59 (IA5)</p></td>      <td rowspan="1" colspan="1"><p>33,40% - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 a 0,69 (IA6)</p></td>      <td rowspan="1" colspan="1"><p>46,40% - 39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 a 0,79 (IA7)</p></td>      <td rowspan="1" colspan="1"><p>60,80% - 52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 a 0,89 (IA8)</p></td>      <td rowspan="1" colspan="1"><p>78,40% - 67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 a 1 (IA9)</p></td>      <td rowspan="1" colspan="1"><p>100% - 85</p></td>     </tr>    </tbody>   </table>
+| Limite de tolerância ao risco que poderá ser adotado pela Suframa, neste caso hipotético | Quantidade de prestações de contas da faixa "A" que poderiam ser enquadradas na prestação de contas informatizada |
+| --- | --- |
+| 0 a 0,39 (IA3) | 10,10% - 9 |
+| 0 a 0,49 (IA4) | 21,50% - 18 |
+| 0 a 0,59 (IA5) | 33,40% - 28 |
+| 0 a 0,69 (IA6) | 46,40% - 39 |
+| 0 a 0,79 (IA7) | 60,80% - 52 |
+| 0 a 0,89 (IA8) | 78,40% - 67 |
+| 0 a 1 (IA9) | 100% - 85 |
 
 Tab. 3 - Limites de tolerância ao risco na faixa de valor "A"
 
@@ -103,9 +134,24 @@ VI - Desta feita, o LR (limite de tolerância ao risco) adotado seria igual ao I
 
 VII - Em seguida, Inserimos a amostra dos convênios elegíveis na faixa "B" para calcularmos o limite de tolerância ao risco, conforme planilha documentadora abaixo, na qual colocamos apenas os nossos dados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS DE ENTRADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N =</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C =</p></td>      <td rowspan="1" colspan="1"><p>3.716,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ȳ =</p></td>      <td rowspan="1" colspan="1"><p>2.665.863,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CO =</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DADOS DE ENTRADA</td></tr>
+<tr><td>N =</td><td>20</td></tr>
+<tr><td>C =</td><td>3.716,32</td></tr>
+<tr><td>Ȳ =</td><td>2.665.863,99</td></tr>
+<tr><td>CO =</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RISCO</p></td>      <td rowspan="1" colspan="1"><p>FALSOS POSITIVOS ESPERADOS</p></td>      <td rowspan="1" colspan="1"><p>N</p></td>      <td rowspan="1" colspan="1"><p>Nº DE INSTRUMENTOS HABILITADOS</p></td>      <td rowspan="1" colspan="1"><p>BENEFÍCIO</p></td>      <td rowspan="1" colspan="1"><p>LIMITE DE FALSOS POSITIVOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA3</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>10,10%</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7.656,97</p></td>      <td rowspan="1" colspan="1"><p>0,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA4</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>21,50%</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>16.430,18</p></td>      <td rowspan="1" colspan="1"><p>0,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA5</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>33,40%</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>27.375,02</p></td>      <td rowspan="1" colspan="1"><p>0,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA6</p></td>      <td rowspan="1" colspan="1"><p>0,1</p></td>      <td rowspan="1" colspan="1"><p>46,40%</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>41.087,45</p></td>      <td rowspan="1" colspan="1"><p>0,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA7</p></td>      <td rowspan="1" colspan="1"><p>0,2</p></td>      <td rowspan="1" colspan="1"><p>60,80%</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>60.340,45</p></td>      <td rowspan="1" colspan="1"><p>0,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA8</p></td>      <td rowspan="1" colspan="1"><p>0,9</p></td>      <td rowspan="1" colspan="1"><p>78,40%</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>126.221,90</p></td>      <td rowspan="1" colspan="1"><p>0,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IA9</p></td>      <td rowspan="1" colspan="1"><p>3,2</p></td>      <td rowspan="1" colspan="1"><p>100,0%</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>316.876,40</p></td>      <td rowspan="1" colspan="1"><p>0,59</p></td>     </tr>    </tbody>   </table>
+| RISCO | FALSOS POSITIVOS ESPERADOS | N | Nº DE INSTRUMENTOS HABILITADOS | BENEFÍCIO | LIMITE DE FALSOS POSITIVOS |
+| --- | --- | --- | --- | --- | --- |
+| IA3 | 0 | 10,10% | 2 | 7.656,97 | 0,01 |
+| IA4 | 0 | 21,50% | 4 | 16.430,18 | 0,03 |
+| IA5 | 0 | 33,40% | 7 | 27.375,02 | 0,05 |
+| IA6 | 0,1 | 46,40% | 9 | 41.087,45 | 0,08 |
+| IA7 | 0,2 | 60,80% | 12 | 60.340,45 | 0,11 |
+| IA8 | 0,9 | 78,40% | 16 | 126.221,90 | 0,24 |
+| IA9 | 3,2 | 100,0% | 20 | 316.876,40 | 0,59 |
 
 Tab. 4 - Modelo de predição dos limites de tolerância ao risco (faixa B)
 
@@ -117,7 +163,11 @@ O IA8 e o IA9, nesta metodologia, para os convênios de faixa "B", são proibido
 
 VIII - Portanto, inseridos os dados acima, o número de prestação de contas na faixa "B" que poderia ser adotado pelo procedimento informatizado é descrito na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite de tolerância ao risco que poderá ser adotado pela Suframa, neste caso hipotético</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de prestações de contas da faixa "A" que poderiam ser enquadradas na prestação de contas informatizada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 a 0,39 (IA3)</p></td>      <td rowspan="1" colspan="1"><p>10,10% - 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 a 0,49 (IA4)</p></td>      <td rowspan="1" colspan="1"><p>21,50% - 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 a 0,59 (IA5)</p></td>      <td rowspan="1" colspan="1"><p>33,40% - 7</p></td>     </tr>    </tbody>   </table>
+| Limite de tolerância ao risco que poderá ser adotado pela Suframa, neste caso hipotético | Quantidade de prestações de contas da faixa "A" que poderiam ser enquadradas na prestação de contas informatizada |
+| --- | --- |
+| 0 a 0,39 (IA3) | 10,10% - 2 |
+| 0 a 0,49 (IA4) | 21,50% - 4 |
+| 0 a 0,59 (IA5) | 33,40% - 7 |
 
 Tab. 5 - Limites de tolerância ao risco na faixa de valor "B"
 

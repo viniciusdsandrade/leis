@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56461/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56461/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56461"
-sha256_texto: "1372ea055370d71c062954b6b5916c41ae5121015d17b9fef1d0611736e1138b"
+sha256_texto: "a4d7ebb6b7b05813865e02a84a9bc4e375eaa0069b2afacb450b87ee0838266d"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/FOR nº 196, de 22 de setembro de 2014
@@ -25,6 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FORTALEZA - CE, tendo em vista a comp
 
 Artigo único. Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5°, inciso II (inadimplência por três meses consecutivos ou seis alternados relativamente a tributo ou contribuição abrangidos pelo REFIS, inclusive os com vencimento após 29/02/2000) da Lei n° 9.964, de 10 de abril de 2000, as pessoas jurídicas abaixo relacionadas, com efeitos a partir de 01 de outubro de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.571.906/0001-66</p>  		</td>  		<td>  			<p>Conquista  			Participações LTDA</p>  		</td>  		<td>  			<p>10380.726482/2014-61</p>  		</td>  		<td>  			<p>01/10/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.472.780/0001-11</p>  		</td>  		<td>  			<p>PPRP  			Prop Prom e Relações Públicas LTDA</p>  		</td>  		<td>  			<p>10380.726216/2014-39</p>  		</td>  		<td>  			<p>01/10/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.720.063/0001-61</p>  		</td>  		<td>  			<p>Raimundo  			Anailson Marinho ME</p>  		</td>  		<td>  			<p>10380.726481/2014-17</p>  		</td>  		<td>  			<p>01/10/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.530.072/0001-15</p>  		</td>  		<td>  			<p>Agrimaq  			Comércio e Representações</p>  		</td>  		<td>  			<p>10380.726076/2014-07</p>  		</td>  		<td>  			<p>01/10/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>34.999.169/0001-19</p>  		</td>  		<td>  			<p>Petrônio  			de Sousa Tavares EPP</p>  		</td>  		<td>  			<p>10380.726214/2014-40</p>  		</td>  		<td>  			<p>01/10/2014</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA EFEITO |
+| --- | --- | --- | --- |
+| 00.571.906/0001-66 | Conquista Participações LTDA | 10380.726482/2014-61 | 01/10/2014 |
+| 07.472.780/0001-11 | PPRP Prop Prom e Relações Públicas LTDA | 10380.726216/2014-39 | 01/10/2014 |
+| 07.720.063/0001-61 | Raimundo Anailson Marinho ME | 10380.726481/2014-17 | 01/10/2014 |
+| 09.530.072/0001-15 | Agrimaq Comércio e Representações | 10380.726076/2014-07 | 01/10/2014 |
+| 34.999.169/0001-19 | Petrônio de Sousa Tavares EPP | 10380.726214/2014-40 | 01/10/2014 |
 
 JOAO BATISTA BARROS DA SILVA FILHO

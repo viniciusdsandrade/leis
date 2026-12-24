@@ -37,4 +37,6 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO DO GESTOR</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO GESTOR</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO DO RECURSO</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>170000</p></td>      <td rowspan="1" colspan="1"><p>TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>4.521.041,04</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO DO GESTOR | DESCRIÇÃO DO GESTOR | GESTÃO DO RECURSO | VALOR R$ |
+| --- | --- | --- | --- |
+| 170000 | TOCANTINS | ESTADUAL | 4.521.041,04 |

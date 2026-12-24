@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ADILSON PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>8,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JOÃO MARCOS BOSI MENDONÇA DE MOURA</p></td>      <td rowspan="1" colspan="1"><p>8,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>CAROLINE RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>CAROLINE KOZAK</p></td>      <td rowspan="1" colspan="1"><p>7,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>TOMAS CARLOTTO</p></td>      <td rowspan="1" colspan="1"><p>7,32</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | ADILSON PINHEIRO | 8,72 |
+| 2º | JOÃO MARCOS BOSI MENDONÇA DE MOURA | 8,50 |
+| 3º | CAROLINE RODRIGUES | 8,03 |
+| 4º | CAROLINE KOZAK | 7,96 |
+| 5º | TOMAS CARLOTTO | 7,32 |
 
 Lista de Pessoas com Deficiência:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46152/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46152/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46152"
-sha256_texto: "9a2fb44a60537770d160577b4f41499524727fd16a0139a6a5413bdb71c3e21a"
+sha256_texto: "77c62ec34008f46e28821421062296cbe7923ec1d7754755ff5b533dfc93f7cf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 46, de 10 de setembro de 2013
@@ -29,6 +29,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA - SANTA CATARINA, no uso das
 
 **Art. 3º** Este ato entra em vigor na data de sua publicação.
 
-<table>   <tr>    <td>    <p>Pessoa Jurídica </p>    </td>    <td>    <p>CNPJ N.º </p>    </td>   </tr>   <tr>    <td>    <p>ASSOCIACAO ATLETICA MARCOS    OLSEN </p>    </td>    <td>    <p>18.056.783/0001-90 </p>    </td>   </tr>  </table>
+| Pessoa Jurídica | CNPJ N.º |
+| --- | --- |
+| ASSOCIACAO ATLETICA MARCOS OLSEN | 18.056.783/0001-90 |
 
 OTTO MARESCH

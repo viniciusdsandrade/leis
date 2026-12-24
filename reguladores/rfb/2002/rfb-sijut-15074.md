@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/15074/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/15074/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "15074"
-sha256_texto: "8e4fa4391c1ed0b7eaba7b13860345c3385b6568c6296bc3eb4bb12fadab3479"
+sha256_texto: "3e5293392a5b63733961d98f50a184138eaf60d5b6bc616fcd71fc1c92410f79"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa SRF nº 205, de 25 de setembro de 2002
@@ -126,4 +126,20 @@ TABELA DE AMOSTRAGEM
 
 Anexo Único
 
-<table>  	<col>  	<col>  	<tr>  		<td><p>  			TAMANHO  			DO LOTE <br> (Nº DE VOLUMES OU EMBALAGENS COM CARACTERÍSTICAS  			FÍSICAS SEMELHANTES)</p>  		</td>  		<td><p>  			TAMANHO  			DA AMOSTRA <br> (Nº MÍNIMO DE VOLUMES OU DE EMBALAGENS A  			VERIFICAR)</p>  		</td>  	</tr>  	<tr>  		<td><p>  			2  			a 8</p>  		</td>  		<td><p>  			2</p>  		</td>  	</tr>  	<tr>  		<td><p>  			9  			a 15</p>  		</td>  		<td><p>  			2</p>  		</td>  	</tr>  	<tr>  		<td><p>  			16  			a 25</p>  		</td>  		<td><p>  			3</p>  		</td>  	</tr>  	<tr>  		<td><p>  			26  			a 50</p>  		</td>  		<td><p>  			3</p>  		</td>  	</tr>  	<tr>  		<td><p>  			51  			a 90</p>  		</td>  		<td><p>  			5</p>  		</td>  	</tr>  	<tr>  		<td><p>  			91  			a 150</p>  		</td>  		<td><p>  			5</p>  		</td>  	</tr>  	<tr>  		<td><p>  			151  			a 280</p>  		</td>  		<td><p>  			8</p>  		</td>  	</tr>  	<tr>  		<td><p>  			281  			a 500</p>  		</td>  		<td><p>  			8</p>  		</td>  	</tr>  	<tr>  		<td><p>  			501  			a 1200</p>  		</td>  		<td><p>  			13</p>  		</td>  	</tr>  	<tr>  		<td><p>  			1201  			a 3200</p>  		</td>  		<td><p>  			13</p>  		</td>  	</tr>  	<tr>  		<td><p>  			3201  			a 10000</p>  		</td>  		<td><p>  			20</p>  		</td>  	</tr>  	<tr>  		<td><p>  			10001  			a 35000</p>  		</td>  		<td><p>  			20</p>  		</td>  	</tr>  	<tr>  		<td><p>  			35001  			a 150000</p>  		</td>  		<td><p>  			32</p>  		</td>  	</tr>  	<tr>  		<td><p>  			150001  			a 500000</p>  		</td>  		<td><p>  			32</p>  		</td>  	</tr>  	<tr>  		<td><p>  			Acima  			de 500001</p>  		</td>  		<td><p>  			50</p>  		</td>  	</tr>  </table>
+| TAMANHO DO LOTE<br>(Nº DE VOLUMES OU EMBALAGENS COM CARACTERÍSTICAS FÍSICAS SEMELHANTES) | TAMANHO DA AMOSTRA<br>(Nº MÍNIMO DE VOLUMES OU DE EMBALAGENS A VERIFICAR) |
+| --- | --- |
+| 2 a 8 | 2 |
+| 9 a 15 | 2 |
+| 16 a 25 | 3 |
+| 26 a 50 | 3 |
+| 51 a 90 | 5 |
+| 91 a 150 | 5 |
+| 151 a 280 | 8 |
+| 281 a 500 | 8 |
+| 501 a 1200 | 13 |
+| 1201 a 3200 | 13 |
+| 3201 a 10000 | 20 |
+| 10001 a 35000 | 20 |
+| 35001 a 150000 | 32 |
+| 150001 a 500000 | 32 |
+| Acima de 500001 | 50 |

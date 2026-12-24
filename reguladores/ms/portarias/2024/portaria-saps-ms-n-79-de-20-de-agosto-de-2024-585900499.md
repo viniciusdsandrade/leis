@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.124648/2019-10</p></td>      <td rowspan="1" colspan="1"><p>XXX.656.812-XX</p></td>      <td rowspan="1" colspan="1"><p>ADRIANA DE SOUZA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>2500395</p></td>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>CUITÉ</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000.124648/2019-10 | XXX.656.812-XX | ADRIANA DE SOUZA PEREIRA | 2500395 | PB | CUITÉ |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.124648/2019-10</p></td>      <td rowspan="1" colspan="1"><p>XXX.656.812-XX</p></td>      <td rowspan="1" colspan="1"><p>ADRIANA DE SOUZA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>2500395</p></td>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>BAYEUX</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000.124648/2019-10 | XXX.656.812-XX | ADRIANA DE SOUZA PEREIRA | 2500395 | PB | BAYEUX |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -33,11 +33,15 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica aprovada a seguinte Linha de Cuidado do Sobrepeso e da Obesidade:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Rede Regional de Atenção à Saúde (RRAS) Linha de Cuidado do Sobrepeso e da Obesidade</p></td></tr><tr><td><p>BA</p></td><td><p>Macrorregião Extremo Sul e Região de Saúde de Ilhéus.</p></td></tr></table>
+| UF | Rede Regional de Atenção à Saúde (RRAS) Linha de Cuidado do Sobrepeso e da Obesidade |
+| --- | --- |
+| BA | Macrorregião Extremo Sul e Região de Saúde de Ilhéus. |
 
 **Art. 2º** Fica habilitado o estabelecimento de saúde a seguir, na Assistência de Alta Complexidade ao Indivíduo com Obesidade (código 02.03):
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Razão Social/Nome fantasia/Município/UF</p></td></tr><tr><td><p>07.947.5870/0019-0</p></td><td><p>3906787</p></td><td><p>HOSPITAL DE ILHEUS / HOSPITAL DE ILHEUS LTDA / ILHEUS/BA</p></td></tr></table>
+| CNPJ | CNES | Razão Social/Nome fantasia/Município/UF |
+| --- | --- | --- |
+| 07.947.5870/0019-0 | 3906787 | HOSPITAL DE ILHEUS / HOSPITAL DE ILHEUS LTDA / ILHEUS/BA |
 
 **Art. 3º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência dos recursos financeiros ao Fundo Estadual de Saúde da Bahia, após a apuração da produção na Base de Dados dos Sistemas de Informações do SUS, mediante processo autorizativo encaminhado pela Secretaria de Atenção à Saúde.
 

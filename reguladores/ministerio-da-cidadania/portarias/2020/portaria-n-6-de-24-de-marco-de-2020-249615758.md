@@ -37,4 +37,36 @@ ELY HARASAWA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>DATA PREENCHIMENTO GESTÃO</p></td><td><p>QUANTIDADE MENSAL DE METAS ACEITAS</p></td></tr><tr><td><p>1</p></td><td><p>BA</p></td><td><p>Lagoa Real</p></td><td><p>27/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>2</p></td><td><p>BA</p></td><td><p>Várzea do Poço</p></td><td><p>05/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>3</p></td><td><p>GO</p></td><td><p>Chapadão do Céu</p></td><td><p>08/01/2020</p></td><td><p>100</p></td></tr><tr><td><p>4</p></td><td><p>GO</p></td><td><p>Cristalina</p></td><td><p>17/01/2020</p></td><td><p>150</p></td></tr><tr><td><p>5</p></td><td><p>GO</p></td><td><p>Heitoraí</p></td><td><p>13/01/2020</p></td><td><p>100</p></td></tr><tr><td><p>6</p></td><td><p>GO</p></td><td><p>Itauçu</p></td><td><p>15/01/2020</p></td><td><p>100</p></td></tr><tr><td><p>7</p></td><td><p>GO</p></td><td><p>Montividiu</p></td><td><p>21/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>8</p></td><td><p>GO</p></td><td><p>Planaltina</p></td><td><p>16/01/2020</p></td><td><p>200</p></td></tr><tr><td><p>9</p></td><td><p>MG</p></td><td><p>São Tomás de Aquino</p></td><td><p>14/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>10</p></td><td><p>MS</p></td><td><p>Douradina</p></td><td><p>12/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>11</p></td><td><p>MT</p></td><td><p>General Carneiro</p></td><td><p>24/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>12</p></td><td><p>MT</p></td><td><p>Nossa Senhora do Livramento</p></td><td><p>21/01/2020</p></td><td><p>100</p></td></tr><tr><td><p>13</p></td><td><p>MT</p></td><td><p>Sorriso</p></td><td><p>16/01/2020</p></td><td><p>300</p></td></tr><tr><td><p>14</p></td><td><p>MT</p></td><td><p>Terra Nova do Norte</p></td><td><p>06/01/2020</p></td><td><p>100</p></td></tr><tr><td><p>15</p></td><td><p>MT</p></td><td><p>Vila Rica</p></td><td><p>10/01/2020</p></td><td><p>150</p></td></tr><tr><td><p>16</p></td><td><p>PA</p></td><td><p>Igarapé-miri</p></td><td><p>13/02/2020</p></td><td><p>200</p></td></tr><tr><td><p>17</p></td><td><p>PA</p></td><td><p>Salinópolis</p></td><td><p>15/01/2020</p></td><td><p>150</p></td></tr><tr><td><p>18</p></td><td><p>PA</p></td><td><p>São João da Ponta</p></td><td><p>19/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>19</p></td><td><p>PB</p></td><td><p>Gado Bravo</p></td><td><p>21/01/2020</p></td><td><p>100</p></td></tr><tr><td><p>20</p></td><td><p>PE</p></td><td><p>Itaíba</p></td><td><p>04/02/2020</p></td><td><p>200</p></td></tr><tr><td><p>21</p></td><td><p>PE</p></td><td><p>Santa Cruz</p></td><td><p>16/01/2020</p></td><td><p>100</p></td></tr><tr><td><p>22</p></td><td><p>PI</p></td><td><p>Marcolândia</p></td><td><p>20/01/2020</p></td><td><p>100</p></td></tr><tr><td><p>23</p></td><td><p>PR</p></td><td><p>Campina da Lagoa</p></td><td><p>30/01/2020</p></td><td><p>100</p></td></tr><tr><td><p>24</p></td><td><p>PR</p></td><td><p>Cidade Gaúcha</p></td><td><p>20/02/2020</p></td><td><p>100</p></td></tr><tr><td><p>25</p></td><td><p>RJ</p></td><td><p>Araruama</p></td><td><p>18/02/2020</p></td><td><p>450</p></td></tr><tr><td><p>26</p></td><td><p>RJ</p></td><td><p>Itaguaí</p></td><td><p>08/01/2020</p></td><td><p>700</p></td></tr><tr><td><p>27</p></td><td><p>RO</p></td><td><p>Ouro Preto do Oeste</p></td><td><p>26/02/2020</p></td><td><p>150</p></td></tr><tr><td><p>28</p></td><td><p>RO</p></td><td><p>Urupá</p></td><td><p>20/01/2020</p></td><td><p>100</p></td></tr><tr><td><p>29</p></td><td><p>SP</p></td><td><p>Itaquaquecetuba</p></td><td><p>26/02/2020</p></td><td><p>500</p></td></tr><tr><td><p>30</p></td><td><p>SP</p></td><td><p>Paulo de Faria</p></td><td><p>08/01/2020</p></td><td><p>100</p></td></tr><tr><td><p>31</p></td><td><p>SP</p></td><td><p>Salto Grande</p></td><td><p>14/01/2020</p></td><td><p>100</p></td></tr></table>
+| Nº | UF | MUNICÍPIO | DATA PREENCHIMENTO GESTÃO | QUANTIDADE MENSAL DE METAS ACEITAS |
+| --- | --- | --- | --- | --- |
+| 1 | BA | Lagoa Real | 27/02/2020 | 100 |
+| 2 | BA | Várzea do Poço | 05/02/2020 | 100 |
+| 3 | GO | Chapadão do Céu | 08/01/2020 | 100 |
+| 4 | GO | Cristalina | 17/01/2020 | 150 |
+| 5 | GO | Heitoraí | 13/01/2020 | 100 |
+| 6 | GO | Itauçu | 15/01/2020 | 100 |
+| 7 | GO | Montividiu | 21/02/2020 | 100 |
+| 8 | GO | Planaltina | 16/01/2020 | 200 |
+| 9 | MG | São Tomás de Aquino | 14/02/2020 | 100 |
+| 10 | MS | Douradina | 12/02/2020 | 100 |
+| 11 | MT | General Carneiro | 24/02/2020 | 100 |
+| 12 | MT | Nossa Senhora do Livramento | 21/01/2020 | 100 |
+| 13 | MT | Sorriso | 16/01/2020 | 300 |
+| 14 | MT | Terra Nova do Norte | 06/01/2020 | 100 |
+| 15 | MT | Vila Rica | 10/01/2020 | 150 |
+| 16 | PA | Igarapé-miri | 13/02/2020 | 200 |
+| 17 | PA | Salinópolis | 15/01/2020 | 150 |
+| 18 | PA | São João da Ponta | 19/02/2020 | 100 |
+| 19 | PB | Gado Bravo | 21/01/2020 | 100 |
+| 20 | PE | Itaíba | 04/02/2020 | 200 |
+| 21 | PE | Santa Cruz | 16/01/2020 | 100 |
+| 22 | PI | Marcolândia | 20/01/2020 | 100 |
+| 23 | PR | Campina da Lagoa | 30/01/2020 | 100 |
+| 24 | PR | Cidade Gaúcha | 20/02/2020 | 100 |
+| 25 | RJ | Araruama | 18/02/2020 | 450 |
+| 26 | RJ | Itaguaí | 08/01/2020 | 700 |
+| 27 | RO | Ouro Preto do Oeste | 26/02/2020 | 150 |
+| 28 | RO | Urupá | 20/01/2020 | 100 |
+| 29 | SP | Itaquaquecetuba | 26/02/2020 | 500 |
+| 30 | SP | Paulo de Faria | 08/01/2020 | 100 |
+| 31 | SP | Salto Grande | 14/01/2020 | 100 |

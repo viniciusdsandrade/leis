@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50829/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50829/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50829"
-sha256_texto: "ff384cf7e9aba3b7e6e9b88055a66215e992ca10f11f09b35b09305d6e6bfa32"
+sha256_texto: "20401b66699c8d5e6374fd8da370261f3a5d289347f5b4ae5d4f160e7d789f95"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 45, de 18 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por incidência na hipótese prevista no inciso III do art.3 e nos incisos I e II do art. 5º da Lei 9.964/2000, combinados com o art. 15, incisos I e II do Decreto nº 3.431, de 24 de abril de 2000, a pessoa jurídica relacionadas no quadro abaixo.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DATA DE EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>49.151.327/0001-53 </p>    </td>    <td>    <p>TVA TRANSPORTES GERAIS LTDA </p>    </td>    <td>    <p>19651.720.010/2014-32 </p>    </td>    <td>    <p>Parágrafo Único </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 49.151.327/0001-53 | TVA TRANSPORTES GERAIS LTDA | 19651.720.010/2014-32 | Parágrafo Único |
 
 Parágrafo Único - A exclusão de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com § 2º, art. 5º da Lei 9964/2000.
 

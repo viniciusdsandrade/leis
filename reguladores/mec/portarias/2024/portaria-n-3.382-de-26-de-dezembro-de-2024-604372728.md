@@ -27,115 +27,373 @@ JADIR JOSE PELA
 
 ## ANEXO I — MODALIDADE - AMPLA CONCORRÊNCIA - LISTA GERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Administração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0052060</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL BARBOSA MARIANO</p></td>      <td rowspan="1" colspan="1"><p>80,30</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0036020</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO ALEXANDRINO DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>79,80</p></td>      <td rowspan="1" colspan="1"><p>2º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0093880</p></td>      <td rowspan="1" colspan="1"><p>MARCOS ALOIZIO FRANÇA DA FONSECA</p></td>      <td rowspan="1" colspan="1"><p>77,70</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0053580</p></td>      <td rowspan="1" colspan="1"><p>MURILO ZAMBONI ALVARENGA</p></td>      <td rowspan="1" colspan="1"><p>77,43</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0051420</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ ROBERTO ABREU DE CARVALHO JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>77,34</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0054030</p></td>      <td rowspan="1" colspan="1"><p>WASHINGTON MOREIRA CAVALCANTI</p></td>      <td rowspan="1" colspan="1"><p>73,80</p></td>      <td rowspan="1" colspan="1"><p>6º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0092410</p></td>      <td rowspan="1" colspan="1"><p>FABRICIO MORAES CUNHA</p></td>      <td rowspan="1" colspan="1"><p>73,80</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0093930</p></td>      <td rowspan="1" colspan="1"><p>ALEXSANDRO STEIN FERNANDES</p></td>      <td rowspan="1" colspan="1"><p>73,07</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Administração |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0052060 | RAFAEL BARBOSA MARIANO | 80,30 | 1º |
+| 0036020 | LEONARDO ALEXANDRINO DE ALMEIDA | 79,80 | 2º\* |
+| 0093880 | MARCOS ALOIZIO FRANÇA DA FONSECA | 77,70 | 3º |
+| 0053580 | MURILO ZAMBONI ALVARENGA | 77,43 | 4º |
+| 0051420 | JOSÉ ROBERTO ABREU DE CARVALHO JUNIOR | 77,34 | 5º |
+| 0054030 | WASHINGTON MOREIRA CAVALCANTI | 73,80 | 6º\* |
+| 0092410 | FABRICIO MORAES CUNHA | 73,80 | 7º |
+| 0093930 | ALEXSANDRO STEIN FERNANDES | 73,07 | 8º |
 
 \*Candidatos(as) inscritos(as) na modalidade Pretos ou Pardos com nota suficiente para figurarem na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Agronomia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0064220</p></td>      <td rowspan="1" colspan="1"><p>IZAIAS DA SILVA LIMA NETO</p></td>      <td rowspan="1" colspan="1"><p>85,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0069270</p></td>      <td rowspan="1" colspan="1"><p>TÚLIO LUÍS BORGES DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>83,20</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0067670</p></td>      <td rowspan="1" colspan="1"><p>ALAN DE LIMA NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>76,80</p></td>      <td rowspan="1" colspan="1"><p>3º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0058800</p></td>      <td rowspan="1" colspan="1"><p>ERINALDO GOMES PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>76,33</p></td>      <td rowspan="1" colspan="1"><p>4º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0006550</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL MAURI</p></td>      <td rowspan="1" colspan="1"><p>75,52</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0089870</p></td>      <td rowspan="1" colspan="1"><p>VINÍCIO OLIOSI FAVERO</p></td>      <td rowspan="1" colspan="1"><p>74,28</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0070290</p></td>      <td rowspan="1" colspan="1"><p>VIRGILIO CESAR DE MELLO LIBARDI</p></td>      <td rowspan="1" colspan="1"><p>74,10</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0053330</p></td>      <td rowspan="1" colspan="1"><p>JAIR LUCAS OLIVEIRA JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>74,02</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Agronomia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0064220 | IZAIAS DA SILVA LIMA NETO | 85,00 | 1º |
+| 0069270 | TÚLIO LUÍS BORGES DE LIMA | 83,20 | 2º |
+| 0067670 | ALAN DE LIMA NASCIMENTO | 76,80 | 3º\* |
+| 0058800 | ERINALDO GOMES PEREIRA | 76,33 | 4º\* |
+| 0006550 | RAFAEL MAURI | 75,52 | 5º |
+| 0089870 | VINÍCIO OLIOSI FAVERO | 74,28 | 6º |
+| 0070290 | VIRGILIO CESAR DE MELLO LIBARDI | 74,10 | 7º |
+| 0053330 | JAIR LUCAS OLIVEIRA JUNIOR | 74,02 | 8º |
 
 \*Candidatos(as) inscritos(as) na modalidade Pretos ou Pardos com nota suficiente para figurarem na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Ambiental*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0061590</p></td>      <td rowspan="1" colspan="1"><p>YSA HELENA DINIZ MORAIS DE LUNA</p></td>      <td rowspan="1" colspan="1"><p>85,76</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0067000</p></td>      <td rowspan="1" colspan="1"><p>EDNILSON GOMES DE SOUZA JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>83,67</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0025040</p></td>      <td rowspan="1" colspan="1"><p>JULIANA SANTOS ALVES DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>79,00</p></td>      <td rowspan="1" colspan="1"><p>3º**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0016770</p></td>      <td rowspan="1" colspan="1"><p>GEMAEL BARBOSA LIMA</p></td>      <td rowspan="1" colspan="1"><p>77,80</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0061620</p></td>      <td rowspan="1" colspan="1"><p>MARIANA MOREIRA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>73,78</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Ambiental\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0061590 | YSA HELENA DINIZ MORAIS DE LUNA | 85,76 | 1º |
+| 0067000 | EDNILSON GOMES DE SOUZA JUNIOR | 83,67 | 2º |
+| 0025040 | JULIANA SANTOS ALVES DE SOUZA | 79,00 | 3º\*\* |
+| 0016770 | GEMAEL BARBOSA LIMA | 77,80 | 4º |
+| 0061620 | MARIANA MOREIRA DE OLIVEIRA | 73,78 | 5º |
 
 \*Não houve inscritos na modalidade PcD. Vagas revertidas para Ampla Concorrência (Lista Geral), nos termos do item 15.15 do Edital 01/2024.
 
 \*\*Candidatos(as) inscritos(as) na modalidade Pretos ou Pardos com nota suficiente para figurarem na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Atendimento Educacional Especializado (AEE)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0035310</p></td>      <td rowspan="1" colspan="1"><p>KARIELE COUTINHO MELADO</p></td>      <td rowspan="1" colspan="1"><p>81,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0030200</p></td>      <td rowspan="1" colspan="1"><p>LAÍS PERPETUO COLOMBO</p></td>      <td rowspan="1" colspan="1"><p>80,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0031230</p></td>      <td rowspan="1" colspan="1"><p>LARISSA ITAMI OHARA SALIM</p></td>      <td rowspan="1" colspan="1"><p>78,40</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0030840</p></td>      <td rowspan="1" colspan="1"><p>LARISSA MILANEZI FABRIZ CAPRARA</p></td>      <td rowspan="1" colspan="1"><p>78,10</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0001760</p></td>      <td rowspan="1" colspan="1"><p>SHEILA FAÚLA MUNIZ</p></td>      <td rowspan="1" colspan="1"><p>77,74</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0068020</p></td>      <td rowspan="1" colspan="1"><p>LUCAS VICTOR FEITOSA GOMES</p></td>      <td rowspan="1" colspan="1"><p>72,63</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0038600</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA BRASIL</p></td>      <td rowspan="1" colspan="1"><p>72,22</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0063570</p></td>      <td rowspan="1" colspan="1"><p>FABIANNA SANTANA MOÇO</p></td>      <td rowspan="1" colspan="1"><p>71,55</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0086910</p></td>      <td rowspan="1" colspan="1"><p>HELLEN JULIANA NUNES RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>70,84</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0016330</p></td>      <td rowspan="1" colspan="1"><p>ANGELA HESE RODRIGUES DE AMORIM</p></td>      <td rowspan="1" colspan="1"><p>70,00</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0076010</p></td>      <td rowspan="1" colspan="1"><p>ILZANI VALERIA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>69,30</p></td>      <td rowspan="1" colspan="1"><p>11º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0090740</p></td>      <td rowspan="1" colspan="1"><p>SIDNEY RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>69,08</p></td>      <td rowspan="1" colspan="1"><p>12º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0077240</p></td>      <td rowspan="1" colspan="1"><p>AMANDA DE ALMEIDA SOARES</p></td>      <td rowspan="1" colspan="1"><p>69,06</p></td>      <td rowspan="1" colspan="1"><p>13º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0011970</p></td>      <td rowspan="1" colspan="1"><p>KAREN MATA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>68,76</p></td>      <td rowspan="1" colspan="1"><p>14º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0031580</p></td>      <td rowspan="1" colspan="1"><p>THAÍS ALDRED IASBIK DE AQUINO</p></td>      <td rowspan="1" colspan="1"><p>68,50</p></td>      <td rowspan="1" colspan="1"><p>15º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0020360</p></td>      <td rowspan="1" colspan="1"><p>VANESSA GOMES FERREIRA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>67,67</p></td>      <td rowspan="1" colspan="1"><p>16º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0011940</p></td>      <td rowspan="1" colspan="1"><p>IRIS MARIA NEGRINI FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>67,20</p></td>      <td rowspan="1" colspan="1"><p>17º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0027460</p></td>      <td rowspan="1" colspan="1"><p>LIDIANY MIRANDA FERRAZ NUNES</p></td>      <td rowspan="1" colspan="1"><p>66,96</p></td>      <td rowspan="1" colspan="1"><p>18º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0033700</p></td>      <td rowspan="1" colspan="1"><p>CLEIBSON FREITAS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>65,45</p></td>      <td rowspan="1" colspan="1"><p>19º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0061670</p></td>      <td rowspan="1" colspan="1"><p>JULIANA APARECIDA CANTARINO TOLEDO</p></td>      <td rowspan="1" colspan="1"><p>65,20</p></td>      <td rowspan="1" colspan="1"><p>20º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Atendimento Educacional Especializado (AEE) |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0035310 | KARIELE COUTINHO MELADO | 81,40 | 1º |
+| 0030200 | LAÍS PERPETUO COLOMBO | 80,60 | 2º |
+| 0031230 | LARISSA ITAMI OHARA SALIM | 78,40 | 3º |
+| 0030840 | LARISSA MILANEZI FABRIZ CAPRARA | 78,10 | 4º |
+| 0001760 | SHEILA FAÚLA MUNIZ | 77,74 | 5º |
+| 0068020 | LUCAS VICTOR FEITOSA GOMES | 72,63 | 6º |
+| 0038600 | ANA PAULA BRASIL | 72,22 | 7º |
+| 0063570 | FABIANNA SANTANA MOÇO | 71,55 | 8º |
+| 0086910 | HELLEN JULIANA NUNES RODRIGUES | 70,84 | 9º |
+| 0016330 | ANGELA HESE RODRIGUES DE AMORIM | 70,00 | 10º |
+| 0076010 | ILZANI VALERIA DOS SANTOS | 69,30 | 11º\* |
+| 0090740 | SIDNEY RODRIGUES | 69,08 | 12º\* |
+| 0077240 | AMANDA DE ALMEIDA SOARES | 69,06 | 13º |
+| 0011970 | KAREN MATA SANTOS | 68,76 | 14º |
+| 0031580 | THAÍS ALDRED IASBIK DE AQUINO | 68,50 | 15º |
+| 0020360 | VANESSA GOMES FERREIRA DOS SANTOS | 67,67 | 16º |
+| 0011940 | IRIS MARIA NEGRINI FERREIRA | 67,20 | 17º |
+| 0027460 | LIDIANY MIRANDA FERRAZ NUNES | 66,96 | 18º |
+| 0033700 | CLEIBSON FREITAS DA SILVA | 65,45 | 19º |
+| 0061670 | JULIANA APARECIDA CANTARINO TOLEDO | 65,20 | 20º |
 
 \*Candidatos(as) inscritos(as) na modalidade Pretos ou Pardos com nota suficiente para figurarem na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Biologia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0069290</p></td>      <td rowspan="1" colspan="1"><p>RAFAELA DUDA CARDOSO</p></td>      <td rowspan="1" colspan="1"><p>83,22</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0049340</p></td>      <td rowspan="1" colspan="1"><p>JEAN CARLOS VENCIONECK DUTRA</p></td>      <td rowspan="1" colspan="1"><p>83,20</p></td>      <td rowspan="1" colspan="1"><p>2º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0088250</p></td>      <td rowspan="1" colspan="1"><p>FELIPE RICARDO MARCONDES DO BOMFIM</p></td>      <td rowspan="1" colspan="1"><p>82,30</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0000480</p></td>      <td rowspan="1" colspan="1"><p>PAULO HENRIQUE RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>81,62</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0057810</p></td>      <td rowspan="1" colspan="1"><p>FILIPPE GADIOLLI PIMENTEL</p></td>      <td rowspan="1" colspan="1"><p>81,13</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0050810</p></td>      <td rowspan="1" colspan="1"><p>CÁSSIA DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>80,62</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0091730</p></td>      <td rowspan="1" colspan="1"><p>RODOLPHO HENRIQUE WAICHERT DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>80,50</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0032710</p></td>      <td rowspan="1" colspan="1"><p>DIOGO MAGALHÃES DA VEIGA MOREIRA</p></td>      <td rowspan="1" colspan="1"><p>78,08</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Biologia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0069290 | RAFAELA DUDA CARDOSO | 83,22 | 1º |
+| 0049340 | JEAN CARLOS VENCIONECK DUTRA | 83,20 | 2º\* |
+| 0088250 | FELIPE RICARDO MARCONDES DO BOMFIM | 82,30 | 3º |
+| 0000480 | PAULO HENRIQUE RODRIGUES | 81,62 | 4º |
+| 0057810 | FILIPPE GADIOLLI PIMENTEL | 81,13 | 5º |
+| 0050810 | CÁSSIA DE CARVALHO | 80,62 | 6º |
+| 0091730 | RODOLPHO HENRIQUE WAICHERT DA SILVA | 80,50 | 7º |
+| 0032710 | DIOGO MAGALHÃES DA VEIGA MOREIRA | 78,08 | 8º |
 
 \*Candidatos(as) inscritos(as) na modalidade Pretos ou Pardos com nota suficiente para figurarem na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Computação*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0037000</p></td>      <td rowspan="1" colspan="1"><p>JAIMEL DE OLIVEIRA LIMA</p></td>      <td rowspan="1" colspan="1"><p>71,07</p></td>      <td rowspan="1" colspan="1"><p>1º**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0062590</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO FIÓRIO SOARES</p></td>      <td rowspan="1" colspan="1"><p>70,48</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0011800</p></td>      <td rowspan="1" colspan="1"><p>RENAN FREITAS DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>68,66</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0081470</p></td>      <td rowspan="1" colspan="1"><p>GUSTAVO NUNES ROCHA</p></td>      <td rowspan="1" colspan="1"><p>67,16</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0037720</p></td>      <td rowspan="1" colspan="1"><p>IGOR DE MORAES SAMPAIO</p></td>      <td rowspan="1" colspan="1"><p>67,16</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0063590</p></td>      <td rowspan="1" colspan="1"><p>JARDEL TERCI FLORES</p></td>      <td rowspan="1" colspan="1"><p>65,20</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0015000</p></td>      <td rowspan="1" colspan="1"><p>BRUNO DE LIMA PALHARES</p></td>      <td rowspan="1" colspan="1"><p>63,00</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0043070</p></td>      <td rowspan="1" colspan="1"><p>LUCAS DA SILVA OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>59,90</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0059440</p></td>      <td rowspan="1" colspan="1"><p>ALEKSANDER YACOVENCO</p></td>      <td rowspan="1" colspan="1"><p>56,80</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0088090</p></td>      <td rowspan="1" colspan="1"><p>TIAGO DE MEDEIROS DANTAS</p></td>      <td rowspan="1" colspan="1"><p>47,78</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Computação\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0037000 | JAIMEL DE OLIVEIRA LIMA | 71,07 | 1º\*\* |
+| 0062590 | LEONARDO FIÓRIO SOARES | 70,48 | 2º |
+| 0011800 | RENAN FREITAS DE ALMEIDA | 68,66 | 3º |
+| 0081470 | GUSTAVO NUNES ROCHA | 67,16 | 4º |
+| 0037720 | IGOR DE MORAES SAMPAIO | 67,16 | 5º |
+| 0063590 | JARDEL TERCI FLORES | 65,20 | 6º |
+| 0015000 | BRUNO DE LIMA PALHARES | 63,00 | 7º |
+| 0043070 | LUCAS DA SILVA OLIVEIRA | 59,90 | 8º |
+| 0059440 | ALEKSANDER YACOVENCO | 56,80 | 9º |
+| 0088090 | TIAGO DE MEDEIROS DANTAS | 47,78 | 10º |
 
 \* Não houve inscritos na modalidade PcD. Vagas revertidas para Ampla Concorrência (Lista Geral), nos termos do item 15.15 do Edital 01/2024. Não houve mais classificados na modalidade pretos ou pardos. Vagas revertidas para Ampla Concorrência (Lista Geral), nos termos do item 15.13 do Edital 01/2024.
 
 \*\*Candidatos(as) inscritos(as) na modalidade Pretos ou Pardos com nota suficiente para figurarem na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Ciências Contábeis*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0003560</p></td>      <td rowspan="1" colspan="1"><p>CASSIANA BORTOLI</p></td>      <td rowspan="1" colspan="1"><p>87,00</p></td>      <td rowspan="1" colspan="1"><p>1º**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0051020</p></td>      <td rowspan="1" colspan="1"><p>VALQUIRIA APARECIDA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>84,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0052470</p></td>      <td rowspan="1" colspan="1"><p>HALISSON GOLFFETTO DA VEIGA</p></td>      <td rowspan="1" colspan="1"><p>83,86</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0041390</p></td>      <td rowspan="1" colspan="1"><p>BRÍSCIA OLIVEIRA PRATES RIGONI</p></td>      <td rowspan="1" colspan="1"><p>83,60</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0047760</p></td>      <td rowspan="1" colspan="1"><p>SAMUEL POTIN</p></td>      <td rowspan="1" colspan="1"><p>81,42</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Ciências Contábeis\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0003560 | CASSIANA BORTOLI | 87,00 | 1º\*\* |
+| 0051020 | VALQUIRIA APARECIDA DOS SANTOS | 84,80 | 2º |
+| 0052470 | HALISSON GOLFFETTO DA VEIGA | 83,86 | 3º |
+| 0041390 | BRÍSCIA OLIVEIRA PRATES RIGONI | 83,60 | 4º |
+| 0047760 | SAMUEL POTIN | 81,42 | 5º |
 
 \* Não houve classificados na modalidade PcD. Vagas revertidas para Ampla Concorrência (Lista Geral), nos termos do item 15.15 do Edital 01/2024.
 
 \*\*Candidato(a) inscrito(a) na modalidade Pessoa com Deficiência com nota suficiente para figurar na 1ª colocação na modalidade Ampla Concorrência - Lista Geral, nos termos do 15.16 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia Agrícola*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0003050</p></td>      <td rowspan="1" colspan="1"><p>POLIANA MARIA DA COSTA BANDEIRA</p></td>      <td rowspan="1" colspan="1"><p>73,66</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0018500</p></td>      <td rowspan="1" colspan="1"><p>WARLEY TEIXEIRA GUIMARAES</p></td>      <td rowspan="1" colspan="1"><p>71,22</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Engenharia Agrícola\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0003050 | POLIANA MARIA DA COSTA BANDEIRA | 73,66 | 1º |
+| 0018500 | WARLEY TEIXEIRA GUIMARAES | 71,22 | 2º |
 
 \* Não houve inscritos na modalidade PcD. Vagas revertidas para Ampla Concorrência (Lista Geral), nos termos do item 15.15 do Edital 01/2024. Não houve classificados na modalidade pretos ou pardos. Vagas revertidas para Ampla Concorrência (Lista Geral), nos termos do item 15.13 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia de Pesca*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0031040</p></td>      <td rowspan="1" colspan="1"><p>LUIZA MORAIS DE MEDEIROS</p></td>      <td rowspan="1" colspan="1"><p>73,96</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0043280</p></td>      <td rowspan="1" colspan="1"><p>SARA MONALIZA SOUSA NOGUEIRA</p></td>      <td rowspan="1" colspan="1"><p>70,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0058670</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ VICTOR CALENZANI DE OLIVEIRA MOREIRA</p></td>      <td rowspan="1" colspan="1"><p>56,34</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Engenharia de Pesca\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0031040 | LUIZA MORAIS DE MEDEIROS | 73,96 | 1º |
+| 0043280 | SARA MONALIZA SOUSA NOGUEIRA | 70,60 | 2º |
+| 0058670 | JOSÉ VICTOR CALENZANI DE OLIVEIRA MOREIRA | 56,34 | 3º |
 
 \* Não houve classificados na modalidade PcD. Vagas revertidas para Ampla Concorrência (Lista Geral), nos termos do item 15.15 do Edital 01/2024. Não houve classificados na modalidade pretos ou pardos. Vagas revertidas para Ampla Concorrência (Lista Geral), nos termos do item 15.13 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia de Produção*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0020530</p></td>      <td rowspan="1" colspan="1"><p>VALQUIRIA CONSTANCIO BATISTA</p></td>      <td rowspan="1" colspan="1"><p>80,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0082200</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ AMERICO FERNANDES DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>77,90</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0040010</p></td>      <td rowspan="1" colspan="1"><p>MATHEUS GRAGE TARDIN</p></td>      <td rowspan="1" colspan="1"><p>75,13</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0038140</p></td>      <td rowspan="1" colspan="1"><p>BRUNA CAMPANHARO BATISTA</p></td>      <td rowspan="1" colspan="1"><p>73,52</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0062550</p></td>      <td rowspan="1" colspan="1"><p>MARIA CLARA LIPPI</p></td>      <td rowspan="1" colspan="1"><p>72,50</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Engenharia de Produção\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0020530 | VALQUIRIA CONSTANCIO BATISTA | 80,60 | 1º |
+| 0082200 | JOSÉ AMERICO FERNANDES DE SOUZA | 77,90 | 2º |
+| 0040010 | MATHEUS GRAGE TARDIN | 75,13 | 3º |
+| 0038140 | BRUNA CAMPANHARO BATISTA | 73,52 | 4º |
+| 0062550 | MARIA CLARA LIPPI | 72,50 | 5º |
 
 \* Não houve inscritos na modalidade PcD. Vagas revertidas para Ampla Concorrência (Lista Geral), nos termos do item 15.15 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia Ambiental e Sanitária*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0047780</p></td>      <td rowspan="1" colspan="1"><p>ZUDIVAN PETERLI</p></td>      <td rowspan="1" colspan="1"><p>83,70</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0013370</p></td>      <td rowspan="1" colspan="1"><p>LAYS CARVALHO DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>82,30</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0044720</p></td>      <td rowspan="1" colspan="1"><p>DIMAGHI SCHWAMBACK</p></td>      <td rowspan="1" colspan="1"><p>82,09</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0017410</p></td>      <td rowspan="1" colspan="1"><p>CAMILA APARECIDA DE MENEZES</p></td>      <td rowspan="1" colspan="1"><p>78,85</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0038820</p></td>      <td rowspan="1" colspan="1"><p>INGRID MORENO MAMEDES</p></td>      <td rowspan="1" colspan="1"><p>78,70</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Engenharia Ambiental e Sanitária\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0047780 | ZUDIVAN PETERLI | 83,70 | 1º |
+| 0013370 | LAYS CARVALHO DE ALMEIDA | 82,30 | 2º |
+| 0044720 | DIMAGHI SCHWAMBACK | 82,09 | 3º |
+| 0017410 | CAMILA APARECIDA DE MENEZES | 78,85 | 4º |
+| 0038820 | INGRID MORENO MAMEDES | 78,70 | 5º |
 
 \* Não houve classificados na modalidade PcD. Vaga revertida para Ampla Concorrência (Lista Geral), nos termos do item 15.15 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Filosofia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0083380</p></td>      <td rowspan="1" colspan="1"><p>BRUNO RODRIGUES CORREIA</p></td>      <td rowspan="1" colspan="1"><p>81,37</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0036660</p></td>      <td rowspan="1" colspan="1"><p>VIVIANE ZAREMBSKI BRAGA</p></td>      <td rowspan="1" colspan="1"><p>80,70</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0034520</p></td>      <td rowspan="1" colspan="1"><p>SILOE CRISTINA DO NASCIMENTO ERCULINO</p></td>      <td rowspan="1" colspan="1"><p>79,68</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0062430</p></td>      <td rowspan="1" colspan="1"><p>LUCIANA MOLINA QUEIROZ</p></td>      <td rowspan="1" colspan="1"><p>79,50</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0038740</p></td>      <td rowspan="1" colspan="1"><p>PAULO FERREIRA JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>79,21</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0034430</p></td>      <td rowspan="1" colspan="1"><p>LUIZ FELIPE MARTINS CANDIDO</p></td>      <td rowspan="1" colspan="1"><p>77,62</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0039390</p></td>      <td rowspan="1" colspan="1"><p>FULVIO BARREIRA VICENTE SANTOS</p></td>      <td rowspan="1" colspan="1"><p>74,59</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0038160</p></td>      <td rowspan="1" colspan="1"><p>MIRIAM COSTA CORDEIRO</p></td>      <td rowspan="1" colspan="1"><p>72,34</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Filosofia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0083380 | BRUNO RODRIGUES CORREIA | 81,37 | 1º |
+| 0036660 | VIVIANE ZAREMBSKI BRAGA | 80,70 | 2º |
+| 0034520 | SILOE CRISTINA DO NASCIMENTO ERCULINO | 79,68 | 3º |
+| 0062430 | LUCIANA MOLINA QUEIROZ | 79,50 | 4º |
+| 0038740 | PAULO FERREIRA JUNIOR | 79,21 | 5º |
+| 0034430 | LUIZ FELIPE MARTINS CANDIDO | 77,62 | 6º |
+| 0039390 | FULVIO BARREIRA VICENTE SANTOS | 74,59 | 7º |
+| 0038160 | MIRIAM COSTA CORDEIRO | 72,34 | 8º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Física*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0080460</p></td>      <td rowspan="1" colspan="1"><p>CARLOS IVAN FALCAO FEHLBERG</p></td>      <td rowspan="1" colspan="1"><p>69,46</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0021190</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ MONSAIR DE ALMEIDA MARTUCHELI JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>68,50</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0031620</p></td>      <td rowspan="1" colspan="1"><p>MATEUS RODRIGUES LEAL</p></td>      <td rowspan="1" colspan="1"><p>65,61</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0087600</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO GENTIL MENEZES RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>65,40</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0055500</p></td>      <td rowspan="1" colspan="1"><p>MARCELA MEDEIROS RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>59,49</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0065830</p></td>      <td rowspan="1" colspan="1"><p>HAMILTON DIAS LEITE</p></td>      <td rowspan="1" colspan="1"><p>58,20</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0043610</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL PACHECO RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>55,97</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0048710</p></td>      <td rowspan="1" colspan="1"><p>ANDERSON ALVES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>54,42</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Física\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0080460 | CARLOS IVAN FALCAO FEHLBERG | 69,46 | 1º |
+| 0021190 | JOSÉ MONSAIR DE ALMEIDA MARTUCHELI JUNIOR | 68,50 | 2º |
+| 0031620 | MATEUS RODRIGUES LEAL | 65,61 | 3º |
+| 0087600 | LEONARDO GENTIL MENEZES RIBEIRO | 65,40 | 4º |
+| 0055500 | MARCELA MEDEIROS RODRIGUES | 59,49 | 5º |
+| 0065830 | HAMILTON DIAS LEITE | 58,20 | 6º |
+| 0043610 | GABRIEL PACHECO RIBEIRO | 55,97 | 7º |
+| 0048710 | ANDERSON ALVES DA SILVA | 54,42 | 8º |
 
 \* Não houve classificados na modalidade pretos ou pardos. Vaga revertida para Ampla Concorrência (Lista Geral), nos termos do item 15.13 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Gestão</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0071340</p></td>      <td rowspan="1" colspan="1"><p>VITOR DAHER COELHO</p></td>      <td rowspan="1" colspan="1"><p>82,56</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0059550</p></td>      <td rowspan="1" colspan="1"><p>ALEX GOLFFETTO DA VEIGA</p></td>      <td rowspan="1" colspan="1"><p>78,83</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0029630</p></td>      <td rowspan="1" colspan="1"><p>MONICA MARIA LIBERATO</p></td>      <td rowspan="1" colspan="1"><p>78,00</p></td>      <td rowspan="1" colspan="1"><p>3º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0042950</p></td>      <td rowspan="1" colspan="1"><p>KATIA CRISTINA CABRAL MONTEIRO GALVAO</p></td>      <td rowspan="1" colspan="1"><p>77,84</p></td>      <td rowspan="1" colspan="1"><p>4º**</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Gestão |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0071340 | VITOR DAHER COELHO | 82,56 | 1º |
+| 0059550 | ALEX GOLFFETTO DA VEIGA | 78,83 | 2º |
+| 0029630 | MONICA MARIA LIBERATO | 78,00 | 3º\* |
+| 0042950 | KATIA CRISTINA CABRAL MONTEIRO GALVAO | 77,84 | 4º\*\* |
 
 \* Candidato(a) inscrito(a) na modalidade Pessoa com Deficiência com nota suficiente para figurar na modalidade Ampla Concorrência - Lista Geral, nos termos do 15.16 do Edital 01/2024.
 
 \*\* Candidato(a) inscrito(a) na modalidade Pretos ou Pardos com nota suficiente para figurar na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Geografia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0063440</p></td>      <td rowspan="1" colspan="1"><p>MARIANA SOARES DOMINGUES</p></td>      <td rowspan="1" colspan="1"><p>85,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0066710</p></td>      <td rowspan="1" colspan="1"><p>JULIO CESAR DEMARCHI</p></td>      <td rowspan="1" colspan="1"><p>85,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0000330</p></td>      <td rowspan="1" colspan="1"><p>JÉSSICA MONTEIRO DA SILVA TAVARES</p></td>      <td rowspan="1" colspan="1"><p>84,50</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0072670</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDRO DONAIRE DE SANTANA</p></td>      <td rowspan="1" colspan="1"><p>83,10</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0034680</p></td>      <td rowspan="1" colspan="1"><p>WESLEY DE SOUZA CAMPOS CORREA</p></td>      <td rowspan="1" colspan="1"><p>82,87</p></td>      <td rowspan="1" colspan="1"><p>5º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0001250</p></td>      <td rowspan="1" colspan="1"><p>ISRAEL DAVID DE OLIVEIRA FROIS</p></td>      <td rowspan="1" colspan="1"><p>81,90</p></td>      <td rowspan="1" colspan="1"><p>6º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0035520</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO JOSE MACIEL DE MOURA</p></td>      <td rowspan="1" colspan="1"><p>80,10</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0051740</p></td>      <td rowspan="1" colspan="1"><p>SUELEN ROSA PELISSARO</p></td>      <td rowspan="1" colspan="1"><p>77,23</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0089390</p></td>      <td rowspan="1" colspan="1"><p>FABIANO AMARANTE DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>76,40</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0008240</p></td>      <td rowspan="1" colspan="1"><p>RAIANE TOTOLA</p></td>      <td rowspan="1" colspan="1"><p>75,56</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0036360</p></td>      <td rowspan="1" colspan="1"><p>THIAGO TEIXEIRA DA CUNHA COELHO</p></td>      <td rowspan="1" colspan="1"><p>74,80</p></td>      <td rowspan="1" colspan="1"><p>11º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0070240</p></td>      <td rowspan="1" colspan="1"><p>SERGIO MAJESKI</p></td>      <td rowspan="1" colspan="1"><p>72,41</p></td>      <td rowspan="1" colspan="1"><p>12º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0002770</p></td>      <td rowspan="1" colspan="1"><p>MANUEL HENRIQUE CARREIRA MORAIS</p></td>      <td rowspan="1" colspan="1"><p>71,70</p></td>      <td rowspan="1" colspan="1"><p>13º*</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Geografia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0063440 | MARIANA SOARES DOMINGUES | 85,60 | 1º |
+| 0066710 | JULIO CESAR DEMARCHI | 85,00 | 2º |
+| 0000330 | JÉSSICA MONTEIRO DA SILVA TAVARES | 84,50 | 3º |
+| 0072670 | ALESSANDRO DONAIRE DE SANTANA | 83,10 | 4º |
+| 0034680 | WESLEY DE SOUZA CAMPOS CORREA | 82,87 | 5º\* |
+| 0001250 | ISRAEL DAVID DE OLIVEIRA FROIS | 81,90 | 6º\* |
+| 0035520 | FRANCISCO JOSE MACIEL DE MOURA | 80,10 | 7º |
+| 0051740 | SUELEN ROSA PELISSARO | 77,23 | 8º |
+| 0089390 | FABIANO AMARANTE DE FREITAS | 76,40 | 9º |
+| 0008240 | RAIANE TOTOLA | 75,56 | 10º |
+| 0036360 | THIAGO TEIXEIRA DA CUNHA COELHO | 74,80 | 11º |
+| 0070240 | SERGIO MAJESKI | 72,41 | 12º |
+| 0002770 | MANUEL HENRIQUE CARREIRA MORAIS | 71,70 | 13º\* |
 
 \* Candidatos(as) inscritos(as) na modalidade Pretos ou Pardos com nota suficiente para figurarem na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - História*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0038170</p></td>      <td rowspan="1" colspan="1"><p>RUSLEY BREDER BIASUTTI</p></td>      <td rowspan="1" colspan="1"><p>81,90</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0052430</p></td>      <td rowspan="1" colspan="1"><p>NATAN HENRIQUE TAVEIRA BAPTISTA</p></td>      <td rowspan="1" colspan="1"><p>81,45</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0003010</p></td>      <td rowspan="1" colspan="1"><p>JULIA FREIRE PERINI</p></td>      <td rowspan="1" colspan="1"><p>80,90</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0010770</p></td>      <td rowspan="1" colspan="1"><p>GIULIANA MONTEIRO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>80,60</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0046660</p></td>      <td rowspan="1" colspan="1"><p>DOUGLAS EDWARD FURNESS GRANDSON</p></td>      <td rowspan="1" colspan="1"><p>79,05</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0044550</p></td>      <td rowspan="1" colspan="1"><p>PABLO DE OLIVEIRA ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>78,28</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - História\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0038170 | RUSLEY BREDER BIASUTTI | 81,90 | 1º |
+| 0052430 | NATAN HENRIQUE TAVEIRA BAPTISTA | 81,45 | 2º |
+| 0003010 | JULIA FREIRE PERINI | 80,90 | 3º |
+| 0010770 | GIULIANA MONTEIRO DA SILVA | 80,60 | 4º |
+| 0046660 | DOUGLAS EDWARD FURNESS GRANDSON | 79,05 | 5º |
+| 0044550 | PABLO DE OLIVEIRA ANDRADE | 78,28 | 6º |
 
 \* Não houve classificados na modalidade PcD. Vagas revertidas para Ampla Concorrência (Lista Geral), nos termos do item 15.15 do Edital 01/2024. Não houve classificados na modalidade pretos ou pardos. Vagas revertidas para Ampla Concorrência (Lista Geral), nos termos do item 15.13 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Logística*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0057380</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL CAVALCANTI BIZERRA</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0008140</p></td>      <td rowspan="1" colspan="1"><p>THIAGO DE ANDRADE GUEDES</p></td>      <td rowspan="1" colspan="1"><p>74,96</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0066350</p></td>      <td rowspan="1" colspan="1"><p>BRUNO MIGUEL DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>74,68</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0056200</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME MARQUES FIOROT</p></td>      <td rowspan="1" colspan="1"><p>74,43</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0051050</p></td>      <td rowspan="1" colspan="1"><p>GRACELAINE RESENDE DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>71,83</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Logística\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0057380 | RAFAEL CAVALCANTI BIZERRA | 82,00 | 1º |
+| 0008140 | THIAGO DE ANDRADE GUEDES | 74,96 | 2º |
+| 0066350 | BRUNO MIGUEL DA SILVA | 74,68 | 3º |
+| 0056200 | GUILHERME MARQUES FIOROT | 74,43 | 4º |
+| 0051050 | GRACELAINE RESENDE DE OLIVEIRA | 71,83 | 5º |
 
 \* Não houve classificados na modalidade pretos ou pardos. Vagas revertidas para Ampla Concorrência (Lista Geral), nos termos do item 15.13 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Matemática</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0046250</p></td>      <td rowspan="1" colspan="1"><p>MARCELO CARGNELUTTI ROSSATO</p></td>      <td rowspan="1" colspan="1"><p>85,01</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0028830</p></td>      <td rowspan="1" colspan="1"><p>ELCIO PASOLINI MILLI</p></td>      <td rowspan="1" colspan="1"><p>85,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0047000</p></td>      <td rowspan="1" colspan="1"><p>RICARDO APARECIDO DE MORAES</p></td>      <td rowspan="1" colspan="1"><p>80,88</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0078440</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE MAIA PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>78,51</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0049550</p></td>      <td rowspan="1" colspan="1"><p>ALINE FUZARO LOPES MEZADRI</p></td>      <td rowspan="1" colspan="1"><p>78,25</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0022100</p></td>      <td rowspan="1" colspan="1"><p>NATHÁLIA NOGUEIRA GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>76,91</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0036550</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANE TEIXEIRA CORDEIRO FONSECA</p></td>      <td rowspan="1" colspan="1"><p>76,62</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0089350</p></td>      <td rowspan="1" colspan="1"><p>MAURÍCIO SILVA LACERDA</p></td>      <td rowspan="1" colspan="1"><p>76,31</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0082470</p></td>      <td rowspan="1" colspan="1"><p>ARTHUR BATISTA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>75,16</p></td>      <td rowspan="1" colspan="1"><p>9º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0073950</p></td>      <td rowspan="1" colspan="1"><p>RENATA CARDOSO BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>73,71</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0022220</p></td>      <td rowspan="1" colspan="1"><p>MAIKON LUIZ MIRKOSKI</p></td>      <td rowspan="1" colspan="1"><p>73,09</p></td>      <td rowspan="1" colspan="1"><p>11º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0027120</p></td>      <td rowspan="1" colspan="1"><p>ISADORA MARIA MIRANDA GUEDES</p></td>      <td rowspan="1" colspan="1"><p>72,69</p></td>      <td rowspan="1" colspan="1"><p>12º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0064020</p></td>      <td rowspan="1" colspan="1"><p>MAURÍCIO DE OLIVEIRA CELERI</p></td>      <td rowspan="1" colspan="1"><p>72,54</p></td>      <td rowspan="1" colspan="1"><p>13º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0009920</p></td>      <td rowspan="1" colspan="1"><p>CIRO PYLRO GOUVEA</p></td>      <td rowspan="1" colspan="1"><p>71,64</p></td>      <td rowspan="1" colspan="1"><p>14º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0048640</p></td>      <td rowspan="1" colspan="1"><p>TALITA RETZLAFF LOPES</p></td>      <td rowspan="1" colspan="1"><p>71,61</p></td>      <td rowspan="1" colspan="1"><p>15º**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0055640</p></td>      <td rowspan="1" colspan="1"><p>ARILSON MONTEIRO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>71,53</p></td>      <td rowspan="1" colspan="1"><p>16º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0090790</p></td>      <td rowspan="1" colspan="1"><p>PAULO CESAR SILVA DE ARAÚJO</p></td>      <td rowspan="1" colspan="1"><p>71,19</p></td>      <td rowspan="1" colspan="1"><p>17º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>008810</p></td>      <td rowspan="1" colspan="1"><p>JOMAR FERREIRA RAMOS JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>70,98</p></td>      <td rowspan="1" colspan="1"><p>18º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0054930</p></td>      <td rowspan="1" colspan="1"><p>JUNIOR LAMAS FARIA</p></td>      <td rowspan="1" colspan="1"><p>70,64</p></td>      <td rowspan="1" colspan="1"><p>19º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0062160</p></td>      <td rowspan="1" colspan="1"><p>LAÍS SPADA DA FONSECA</p></td>      <td rowspan="1" colspan="1"><p>70,16</p></td>      <td rowspan="1" colspan="1"><p>20º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0055770</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PAULO MARTINS CAMPELO</p></td>      <td rowspan="1" colspan="1"><p>69,46</p></td>      <td rowspan="1" colspan="1"><p>21º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0065510</p></td>      <td rowspan="1" colspan="1"><p>VICTOR RIGONI DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>69,28</p></td>      <td rowspan="1" colspan="1"><p>22º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0077910</p></td>      <td rowspan="1" colspan="1"><p>ARTHUR WILLIAN MATIAS GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>68,26</p></td>      <td rowspan="1" colspan="1"><p>23º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0068390</p></td>      <td rowspan="1" colspan="1"><p>RAMON CHAGAS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>67,53</p></td>      <td rowspan="1" colspan="1"><p>24º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0057190</p></td>      <td rowspan="1" colspan="1"><p>DENER RIBEIRO MAURÍCIO</p></td>      <td rowspan="1" colspan="1"><p>67,42</p></td>      <td rowspan="1" colspan="1"><p>25º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0053290</p></td>      <td rowspan="1" colspan="1"><p>RICHARDSON LUCAS CARDOSO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>66,14</p></td>      <td rowspan="1" colspan="1"><p>16º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0013980</p></td>      <td rowspan="1" colspan="1"><p>FABRÍCIO OLIVEIRA SOUZA</p></td>      <td rowspan="1" colspan="1"><p>66,00</p></td>      <td rowspan="1" colspan="1"><p>27º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0059300</p></td>      <td rowspan="1" colspan="1"><p>FREDERICO PENNA NADER</p></td>      <td rowspan="1" colspan="1"><p>65,48</p></td>      <td rowspan="1" colspan="1"><p>28º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0030660</p></td>      <td rowspan="1" colspan="1"><p>JÚLIO CÉSAR WERNERSBACH</p></td>      <td rowspan="1" colspan="1"><p>64,90</p></td>      <td rowspan="1" colspan="1"><p>29º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0054130</p></td>      <td rowspan="1" colspan="1"><p>RODOLFO AREIAS DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>64,90</p></td>      <td rowspan="1" colspan="1"><p>30º**</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Matemática |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0046250 | MARCELO CARGNELUTTI ROSSATO | 85,01 | 1º |
+| 0028830 | ELCIO PASOLINI MILLI | 85,00 | 2º |
+| 0047000 | RICARDO APARECIDO DE MORAES | 80,88 | 3º |
+| 0078440 | HENRIQUE MAIA PINHEIRO | 78,51 | 4º |
+| 0049550 | ALINE FUZARO LOPES MEZADRI | 78,25 | 5º |
+| 0022100 | NATHÁLIA NOGUEIRA GONÇALVES | 76,91 | 6º |
+| 0036550 | CRISTIANE TEIXEIRA CORDEIRO FONSECA | 76,62 | 7º |
+| 0089350 | MAURÍCIO SILVA LACERDA | 76,31 | 8º |
+| 0082470 | ARTHUR BATISTA DE SOUZA | 75,16 | 9º\* |
+| 0073950 | RENATA CARDOSO BARBOSA | 73,71 | 10º |
+| 0022220 | MAIKON LUIZ MIRKOSKI | 73,09 | 11º |
+| 0027120 | ISADORA MARIA MIRANDA GUEDES | 72,69 | 12º |
+| 0064020 | MAURÍCIO DE OLIVEIRA CELERI | 72,54 | 13º |
+| 0009920 | CIRO PYLRO GOUVEA | 71,64 | 14º |
+| 0048640 | TALITA RETZLAFF LOPES | 71,61 | 15º\*\* |
+| 0055640 | ARILSON MONTEIRO DOS SANTOS | 71,53 | 16º |
+| 0090790 | PAULO CESAR SILVA DE ARAÚJO | 71,19 | 17º |
+| 008810 | JOMAR FERREIRA RAMOS JUNIOR | 70,98 | 18º |
+| 0054930 | JUNIOR LAMAS FARIA | 70,64 | 19º |
+| 0062160 | LAÍS SPADA DA FONSECA | 70,16 | 20º |
+| 0055770 | JOÃO PAULO MARTINS CAMPELO | 69,46 | 21º |
+| 0065510 | VICTOR RIGONI DE LIMA | 69,28 | 22º |
+| 0077910 | ARTHUR WILLIAN MATIAS GONÇALVES | 68,26 | 23º\* |
+| 0068390 | RAMON CHAGAS SANTOS | 67,53 | 24º\* |
+| 0057190 | DENER RIBEIRO MAURÍCIO | 67,42 | 25º |
+| 0053290 | RICHARDSON LUCAS CARDOSO DOS SANTOS | 66,14 | 16º |
+| 0013980 | FABRÍCIO OLIVEIRA SOUZA | 66,00 | 27º |
+| 0059300 | FREDERICO PENNA NADER | 65,48 | 28º |
+| 0030660 | JÚLIO CÉSAR WERNERSBACH | 64,90 | 29º |
+| 0054130 | RODOLFO AREIAS DE OLIVEIRA | 64,90 | 30º\*\* |
 
 \* Candidatos(as) inscritos(as) na modalidade Pretos ou Pardos com nota suficiente para figurarem na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
 \*\* Candidatos(as) inscritos(as) na modalidade Pessoa com Deficiência com nota suficiente para figurar na 20ª e 40ª colocação na modalidade Ampla Concorrência - Lista Geral, nos termos do 15.16 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Medicina Veterinária*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0035010</p></td>      <td rowspan="1" colspan="1"><p>LORRAINE ROSSI SIGNORELLI MACHADO DORNELAS</p></td>      <td rowspan="1" colspan="1"><p>82,80</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0089210</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO DEMIER CARDOSO</p></td>      <td rowspan="1" colspan="1"><p>80,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0024490</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE JORDEM VENIAL</p></td>      <td rowspan="1" colspan="1"><p>80,08</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0073330</p></td>      <td rowspan="1" colspan="1"><p>ISIS DE FREITAS ESPESCHIT BRAGA</p></td>      <td rowspan="1" colspan="1"><p>79,60</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0031940</p></td>      <td rowspan="1" colspan="1"><p>MAYARA CRISTINI FERREIRA DE AGUIAR</p></td>      <td rowspan="1" colspan="1"><p>79,60</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0052660</p></td>      <td rowspan="1" colspan="1"><p>CLAIRTON MARCOLONGO PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>78,80</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0088740</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO CAMPOS ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>78,60</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0060430</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL JOSÉ SILVA UZAI</p></td>      <td rowspan="1" colspan="1"><p>78,32</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0016610</p></td>      <td rowspan="1" colspan="1"><p>GRAZIELA BARONI DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>77,40</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0073560</p></td>      <td rowspan="1" colspan="1"><p>VINICIUS HEROLD DORNELAS E SILVA</p></td>      <td rowspan="1" colspan="1"><p>74,61</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0032570</p></td>      <td rowspan="1" colspan="1"><p>BRUNO RAFAEL FERMINO</p></td>      <td rowspan="1" colspan="1"><p>74,41</p></td>      <td rowspan="1" colspan="1"><p>11º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0024980</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL ASSIS TORRES DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>71,22</p></td>      <td rowspan="1" colspan="1"><p>12º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0023030</p></td>      <td rowspan="1" colspan="1"><p>AMANDA PEREIRA DOS ANJOS</p></td>      <td rowspan="1" colspan="1"><p>70,11</p></td>      <td rowspan="1" colspan="1"><p>13º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0012040</p></td>      <td rowspan="1" colspan="1"><p>FÁBIO JOSÉ TARGINO MOREIRA DA SILVA JÚNIOR</p></td>      <td rowspan="1" colspan="1"><p>70,09</p></td>      <td rowspan="1" colspan="1"><p>14º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Medicina Veterinária\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0035010 | LORRAINE ROSSI SIGNORELLI MACHADO DORNELAS | 82,80 | 1º |
+| 0089210 | LEONARDO DEMIER CARDOSO | 80,80 | 2º |
+| 0024490 | HENRIQUE JORDEM VENIAL | 80,08 | 3º |
+| 0073330 | ISIS DE FREITAS ESPESCHIT BRAGA | 79,60 | 4º |
+| 0031940 | MAYARA CRISTINI FERREIRA DE AGUIAR | 79,60 | 5º |
+| 0052660 | CLAIRTON MARCOLONGO PEREIRA | 78,80 | 6º |
+| 0088740 | LEONARDO CAMPOS ALMEIDA | 78,60 | 7º |
+| 0060430 | GABRIEL JOSÉ SILVA UZAI | 78,32 | 8º |
+| 0016610 | GRAZIELA BARONI DE SOUZA | 77,40 | 9º |
+| 0073560 | VINICIUS HEROLD DORNELAS E SILVA | 74,61 | 10º |
+| 0032570 | BRUNO RAFAEL FERMINO | 74,41 | 11º |
+| 0024980 | RAFAEL ASSIS TORRES DE ALMEIDA | 71,22 | 12º |
+| 0023030 | AMANDA PEREIRA DOS ANJOS | 70,11 | 13º |
+| 0012040 | FÁBIO JOSÉ TARGINO MOREIRA DA SILVA JÚNIOR | 70,09 | 14º |
 
 \* Não houve inscritos na modalidade PcD. Vaga revertida para Ampla Concorrência (Lista Geral), nos termos do item 15.15 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Pastagem e Forragicultura*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0014120</p></td>      <td rowspan="1" colspan="1"><p>MÉRCIA REGINA PEREIRA DE FIGUEIREDO</p></td>      <td rowspan="1" colspan="1"><p>88,00</p></td>      <td rowspan="1" colspan="1"><p>1º**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0019320</p></td>      <td rowspan="1" colspan="1"><p>IGOR LIMA BRETAS</p></td>      <td rowspan="1" colspan="1"><p>84,85</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0031510</p></td>      <td rowspan="1" colspan="1"><p>DANIEL SCHMITT</p></td>      <td rowspan="1" colspan="1"><p>79,64</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0036050</p></td>      <td rowspan="1" colspan="1"><p>WAGNER SOUSA ALVES</p></td>      <td rowspan="1" colspan="1"><p>79,47</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0055380</p></td>      <td rowspan="1" colspan="1"><p>FLEMING SENA CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>78,92</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Pastagem e Forragicultura\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0014120 | MÉRCIA REGINA PEREIRA DE FIGUEIREDO | 88,00 | 1º\*\* |
+| 0019320 | IGOR LIMA BRETAS | 84,85 | 2º |
+| 0031510 | DANIEL SCHMITT | 79,64 | 3º |
+| 0036050 | WAGNER SOUSA ALVES | 79,47 | 4º |
+| 0055380 | FLEMING SENA CAMPOS | 78,92 | 5º |
 
 \* Não houve mais classificados na modalidade pretos ou pardos. Vaga revertida para Ampla Concorrência (Lista Geral), nos termos do item 15.13 do Edital 01/2024.
 
 \*\* Candidatos(as) inscritos(as) na modalidade Pretos ou Pardos com nota suficiente para figurarem na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Pedagogia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0076580</p></td>      <td rowspan="1" colspan="1"><p>SUZANY GOULART LOURENÇO</p></td>      <td rowspan="1" colspan="1"><p>88,90</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0024690</p></td>      <td rowspan="1" colspan="1"><p>TONY CHARLES LABANCA CORREIA</p></td>      <td rowspan="1" colspan="1"><p>88,30</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0019740</p></td>      <td rowspan="1" colspan="1"><p>GISÉLY DE ABRÊU CORRÊA</p></td>      <td rowspan="1" colspan="1"><p>83,49</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0020800</p></td>      <td rowspan="1" colspan="1"><p>JOELMA DOS SANTOS ROCHA TRANCOSO</p></td>      <td rowspan="1" colspan="1"><p>81,50</p></td>      <td rowspan="1" colspan="1"><p>4º*</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Pedagogia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0076580 | SUZANY GOULART LOURENÇO | 88,90 | 1º |
+| 0024690 | TONY CHARLES LABANCA CORREIA | 88,30 | 2º |
+| 0019740 | GISÉLY DE ABRÊU CORRÊA | 83,49 | 3º |
+| 0020800 | JOELMA DOS SANTOS ROCHA TRANCOSO | 81,50 | 4º\* |
 
 \* Candidato(a) inscrito(a) na modalidade Pretos ou Pardos com nota suficiente para figurar na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Sociologia*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0068510</p></td>      <td rowspan="1" colspan="1"><p>IANN ENDO LOBO</p></td>      <td rowspan="1" colspan="1"><p>81,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0084180</p></td>      <td rowspan="1" colspan="1"><p>JORDANA DE MORAES NEVES</p></td>      <td rowspan="1" colspan="1"><p>79,32</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0025390</p></td>      <td rowspan="1" colspan="1"><p>EDUARDO LUCINDO RODRIGUES DA CUNHA</p></td>      <td rowspan="1" colspan="1"><p>76,70</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0080590</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA DE LIMA CUERVO</p></td>      <td rowspan="1" colspan="1"><p>76,08</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0044970</p></td>      <td rowspan="1" colspan="1"><p>MAGDA GISELA CRUZ DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>68,17</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Sociologia\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0068510 | IANN ENDO LOBO | 81,20 | 1º |
+| 0084180 | JORDANA DE MORAES NEVES | 79,32 | 2º |
+| 0025390 | EDUARDO LUCINDO RODRIGUES DA CUNHA | 76,70 | 3º |
+| 0080590 | GABRIELA DE LIMA CUERVO | 76,08 | 4º |
+| 0044970 | MAGDA GISELA CRUZ DOS SANTOS | 68,17 | 5º |
 
 \* Não houve classificados na modalidade PcD. Vaga revertida para Ampla Concorrência (Lista Geral), nos termos do item 15.15 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Zootecnia*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0006100</p></td>      <td rowspan="1" colspan="1"><p>RAPHAEL PIRES BOLZAN</p></td>      <td rowspan="1" colspan="1"><p>78,80</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0079650</p></td>      <td rowspan="1" colspan="1"><p>JONAS HENRIQUE DE SOUZA MOTTA</p></td>      <td rowspan="1" colspan="1"><p>77,90</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0000820</p></td>      <td rowspan="1" colspan="1"><p>FLÁVIA ADRIANE DE SALES SILVA</p></td>      <td rowspan="1" colspan="1"><p>74,70</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0007110</p></td>      <td rowspan="1" colspan="1"><p>SAMUEL OLIVEIRA BORGES</p></td>      <td rowspan="1" colspan="1"><p>72,28</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0040900</p></td>      <td rowspan="1" colspan="1"><p>MATHEUS LIMA CORRÊA ABREU</p></td>      <td rowspan="1" colspan="1"><p>71,85</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0065060</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA SOARES CARVALHO PAMPLONA CORTE REAL</p></td>      <td rowspan="1" colspan="1"><p>71,65</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0063790</p></td>      <td rowspan="1" colspan="1"><p>JESSICA MANSUR SIQUEIRA CRUSOÉ</p></td>      <td rowspan="1" colspan="1"><p>71,19</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0073420</p></td>      <td rowspan="1" colspan="1"><p>VERÔNICA APARECIDA COSTA MOTA</p></td>      <td rowspan="1" colspan="1"><p>70,74</p></td>      <td rowspan="1" colspan="1"><p>8º**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0055790</p></td>      <td rowspan="1" colspan="1"><p>MARIANA FERNANDES RIBAS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>69,19</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Zootecnia\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0006100 | RAPHAEL PIRES BOLZAN | 78,80 | 1º |
+| 0079650 | JONAS HENRIQUE DE SOUZA MOTTA | 77,90 | 2º |
+| 0000820 | FLÁVIA ADRIANE DE SALES SILVA | 74,70 | 3º |
+| 0007110 | SAMUEL OLIVEIRA BORGES | 72,28 | 4º |
+| 0040900 | MATHEUS LIMA CORRÊA ABREU | 71,85 | 5º |
+| 0065060 | GABRIELA SOARES CARVALHO PAMPLONA CORTE REAL | 71,65 | 6º |
+| 0063790 | JESSICA MANSUR SIQUEIRA CRUSOÉ | 71,19 | 7º |
+| 0073420 | VERÔNICA APARECIDA COSTA MOTA | 70,74 | 8º\*\* |
+| 0055790 | MARIANA FERNANDES RIBAS DA SILVA | 69,19 | 9º |
 
 \* Não houve classificados na modalidade PcD. Vaga revertida para Ampla Concorrência (Lista Geral), nos termos do item 15.15 do Edital 01/2024.
 
 \*\* Candidato(a) inscrito(a) na modalidade Pretos ou Pardos com nota suficiente para figurar na 10ª colocação na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Química*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0065430</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL CESAR GONÇALVES PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>85,96</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0003460</p></td>      <td rowspan="1" colspan="1"><p>JADSON ZENI DOS REIS</p></td>      <td rowspan="1" colspan="1"><p>83,29</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0080120</p></td>      <td rowspan="1" colspan="1"><p>LARISSA SENS</p></td>      <td rowspan="1" colspan="1"><p>81,70</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0047120</p></td>      <td rowspan="1" colspan="1"><p>BRYAN NICKSON SANTANA PINTO</p></td>      <td rowspan="1" colspan="1"><p>79,16</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0048390</p></td>      <td rowspan="1" colspan="1"><p>FERNANDO FONTES BARCELOS</p></td>      <td rowspan="1" colspan="1"><p>77,62</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Química\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0065430 | RAFAEL CESAR GONÇALVES PEREIRA | 85,96 | 1º |
+| 0003460 | JADSON ZENI DOS REIS | 83,29 | 2º |
+| 0080120 | LARISSA SENS | 81,70 | 3º |
+| 0047120 | BRYAN NICKSON SANTANA PINTO | 79,16 | 4º |
+| 0048390 | FERNANDO FONTES BARCELOS | 77,62 | 5º |
 
 \* Não houve classificados na modalidade pretos ou pardos. Vaga revertida para Ampla Concorrência (Lista Geral), nos termos do item 15.13 do Edital 01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Tecnologias Educacionais e Educação a Distância</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0000950</p></td>      <td rowspan="1" colspan="1"><p>CAMILA REIS DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>83,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0053120</p></td>      <td rowspan="1" colspan="1"><p>TELMA CAROLINA SMITH</p></td>      <td rowspan="1" colspan="1"><p>82,88</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0067490</p></td>      <td rowspan="1" colspan="1"><p>LUCIANA DO AMARAL TEIXEIRA</p></td>      <td rowspan="1" colspan="1"><p>81,88</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0032400</p></td>      <td rowspan="1" colspan="1"><p>DIEGO DO PRADO VENTORIM</p></td>      <td rowspan="1" colspan="1"><p>81,02</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0036320</p></td>      <td rowspan="1" colspan="1"><p>GILSON CRUZ JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>79,02</p></td>      <td rowspan="1" colspan="1"><p>5º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0091090</p></td>      <td rowspan="1" colspan="1"><p>ÂNGELA ALMEIDA NASCIMENTO ENTRINGER</p></td>      <td rowspan="1" colspan="1"><p>76,50</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0080990</p></td>      <td rowspan="1" colspan="1"><p>LETICIA MATTOS DOS ANJOS</p></td>      <td rowspan="1" colspan="1"><p>74,10</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0038880</p></td>      <td rowspan="1" colspan="1"><p>ROSANA DE CASTRO JANUÁRIO MURAYAMA</p></td>      <td rowspan="1" colspan="1"><p>74,00</p></td>      <td rowspan="1" colspan="1"><p>8º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0067160</p></td>      <td rowspan="1" colspan="1"><p>LAYS DE OLIVEIRA JOEL LOPES</p></td>      <td rowspan="1" colspan="1"><p>73,93</p></td>      <td rowspan="1" colspan="1"><p>9º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0077340</p></td>      <td rowspan="1" colspan="1"><p>PAULO RICARDO FRAGA FONSECA</p></td>      <td rowspan="1" colspan="1"><p>67,00</p></td>      <td rowspan="1" colspan="1"><p>10º**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0049090</p></td>      <td rowspan="1" colspan="1"><p>DÉBORA ALICE AGUIAR CARVALHO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>66,77</p></td>      <td rowspan="1" colspan="1"><p>11º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0057320</p></td>      <td rowspan="1" colspan="1"><p>CAMILA TENÓRIO FREITAS DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>66,66</p></td>      <td rowspan="1" colspan="1"><p>12º*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0032720</p></td>      <td rowspan="1" colspan="1"><p>FELIPPE BRANDAO BARROS</p></td>      <td rowspan="1" colspan="1"><p>65,75</p></td>      <td rowspan="1" colspan="1"><p>13º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Tecnologias Educacionais e Educação a Distância |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0000950 | CAMILA REIS DOS SANTOS | 83,60 | 1º |
+| 0053120 | TELMA CAROLINA SMITH | 82,88 | 2º |
+| 0067490 | LUCIANA DO AMARAL TEIXEIRA | 81,88 | 3º |
+| 0032400 | DIEGO DO PRADO VENTORIM | 81,02 | 4º |
+| 0036320 | GILSON CRUZ JUNIOR | 79,02 | 5º\* |
+| 0091090 | ÂNGELA ALMEIDA NASCIMENTO ENTRINGER | 76,50 | 6º |
+| 0080990 | LETICIA MATTOS DOS ANJOS | 74,10 | 7º |
+| 0038880 | ROSANA DE CASTRO JANUÁRIO MURAYAMA | 74,00 | 8º\* |
+| 0067160 | LAYS DE OLIVEIRA JOEL LOPES | 73,93 | 9º\* |
+| 0077340 | PAULO RICARDO FRAGA FONSECA | 67,00 | 10º\*\* |
+| 0049090 | DÉBORA ALICE AGUIAR CARVALHO DA SILVA | 66,77 | 11º\* |
+| 0057320 | CAMILA TENÓRIO FREITAS DE OLIVEIRA | 66,66 | 12º\* |
+| 0032720 | FELIPPE BRANDAO BARROS | 65,75 | 13º |
 
 \* Candidatos(as) inscritos(as) na modalidade Pretos ou Pardos com nota suficiente para figurarem na modalidade Ampla Concorrência - Lista Geral, nos termos dos itens 5.6 e 15.14 do Edital 01/2024.
 
@@ -143,104 +401,224 @@ JADIR JOSE PELA
 
 ## ANEXO II — MODALIDADE - PRETOS OU PARDOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Administração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0060940</p></td>      <td rowspan="1" colspan="1"><p>LARISSA ALVES SINCORÁ</p></td>      <td rowspan="1" colspan="1"><p>84,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0060510</p></td>      <td rowspan="1" colspan="1"><p>BRUNO RICARDO PEIXOTO DE REZENDE</p></td>      <td rowspan="1" colspan="1"><p>74,59</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Administração |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0060940 | LARISSA ALVES SINCORÁ | 84,40 | 1º |
+| 0060510 | BRUNO RICARDO PEIXOTO DE REZENDE | 74,59 | 2º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Agronomia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0071240</p></td>      <td rowspan="1" colspan="1"><p>ERIFRANKLIN NASCIMENTO SANTOS</p></td>      <td rowspan="1" colspan="1"><p>79,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0089260</p></td>      <td rowspan="1" colspan="1"><p>JOSEANI SANTOS ÁVILA</p></td>      <td rowspan="1" colspan="1"><p>71,69</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Agronomia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0071240 | ERIFRANKLIN NASCIMENTO SANTOS | 79,20 | 1º |
+| 0089260 | JOSEANI SANTOS ÁVILA | 71,69 | 2º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Ambiental</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0080300</p></td>      <td rowspan="1" colspan="1"><p>YASMIN KAORE LAGO KITAGAWA</p></td>      <td rowspan="1" colspan="1"><p>79,71</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Ambiental |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0080300 | YASMIN KAORE LAGO KITAGAWA | 79,71 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Atendimento Educacional Especializado (AEE)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0054240</p></td>      <td rowspan="1" colspan="1"><p>BEATRIZ RODRIGUES PLOTEGHER</p></td>      <td rowspan="1" colspan="1"><p>75,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0067940</p></td>      <td rowspan="1" colspan="1"><p>KARINNE DE PÁDUA GONÇALVES MARTINS</p></td>      <td rowspan="1" colspan="1"><p>71,92</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0053750</p></td>      <td rowspan="1" colspan="1"><p>MICHELLE FERNANDES VIANA</p></td>      <td rowspan="1" colspan="1"><p>70,09</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0022540</p></td>      <td rowspan="1" colspan="1"><p>SILVANA DE OLIVEIRA MENDONÇA DOMINICINI</p></td>      <td rowspan="1" colspan="1"><p>66,44</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0037630</p></td>      <td rowspan="1" colspan="1"><p>DAYANA DE FÁTIMA RAMOS CAROLINO</p></td>      <td rowspan="1" colspan="1"><p>59,53</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Atendimento Educacional Especializado (AEE) |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0054240 | BEATRIZ RODRIGUES PLOTEGHER | 75,40 | 1º |
+| 0067940 | KARINNE DE PÁDUA GONÇALVES MARTINS | 71,92 | 2º |
+| 0053750 | MICHELLE FERNANDES VIANA | 70,09 | 3º |
+| 0022540 | SILVANA DE OLIVEIRA MENDONÇA DOMINICINI | 66,44 | 4º |
+| 0037630 | DAYANA DE FÁTIMA RAMOS CAROLINO | 59,53 | 5º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Biologia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0034170</p></td>      <td rowspan="1" colspan="1"><p>KÁTIA APARECIDA KERN CARDOSO</p></td>      <td rowspan="1" colspan="1"><p>83,50</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0033070</p></td>      <td rowspan="1" colspan="1"><p>JOILSON RAMOS DE JESUS</p></td>      <td rowspan="1" colspan="1"><p>79,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Biologia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0034170 | KÁTIA APARECIDA KERN CARDOSO | 83,50 | 1º |
+| 0033070 | JOILSON RAMOS DE JESUS | 79,60 | 2º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Computação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0005910</p></td>      <td rowspan="1" colspan="1"><p>VINÍCIUS DA ROCHA MOTTA</p></td>      <td rowspan="1" colspan="1"><p>72,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Computação |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0005910 | VINÍCIUS DA ROCHA MOTTA | 72,00 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Ciências Contábeis</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0025290</p></td>      <td rowspan="1" colspan="1"><p>VENÍCIOS OLIVEIRA ALVES</p></td>      <td rowspan="1" colspan="1"><p>75,80</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Ciências Contábeis |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0025290 | VENÍCIOS OLIVEIRA ALVES | 75,80 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia Agrícola - não houve classificados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Engenharia Agrícola - não houve classificados
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia de Pesca - não houve classificados.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Engenharia de Pesca - não houve classificados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia de Produção</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0047200</p></td>      <td rowspan="1" colspan="1"><p>MAGNUM MOREIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>66,39</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Engenharia de Produção |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0047200 | MAGNUM MOREIRA DA SILVA | 66,39 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia Ambiental e Sanitária</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0088380</p></td>      <td rowspan="1" colspan="1"><p>WHELTON BRITO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>80,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Engenharia Ambiental e Sanitária |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0088380 | WHELTON BRITO DOS SANTOS | 80,40 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Filosofia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0090640</p></td>      <td rowspan="1" colspan="1"><p>NATHÁLIA FERREIRA DE SOUSA MARTINS</p></td>      <td rowspan="1" colspan="1"><p>78,30</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0025900</p></td>      <td rowspan="1" colspan="1"><p>ALINE MATOS DA ROCHA</p></td>      <td rowspan="1" colspan="1"><p>74,57</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Filosofia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0090640 | NATHÁLIA FERREIRA DE SOUSA MARTINS | 78,30 | 1º |
+| 0025900 | ALINE MATOS DA ROCHA | 74,57 | 2º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Física - não houve classificados.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Física - não houve classificados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Gestão</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0020150</p></td>      <td rowspan="1" colspan="1"><p>JHONATHAN CAVALCANTE DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>78,72</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Gestão |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0020150 | JHONATHAN CAVALCANTE DA COSTA | 78,72 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Geografia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0001200</p></td>      <td rowspan="1" colspan="1"><p>LUIZA SANTOS ALVES</p></td>      <td rowspan="1" colspan="1"><p>83,42</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0087040</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL SANTOS DA LUZ MONTEIRO</p></td>      <td rowspan="1" colspan="1"><p>82,50</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0036220</p></td>      <td rowspan="1" colspan="1"><p>MAGNO MIRANDA GOMES</p></td>      <td rowspan="1" colspan="1"><p>71,89</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Geografia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0001200 | LUIZA SANTOS ALVES | 83,42 | 1º |
+| 0087040 | RAFAEL SANTOS DA LUZ MONTEIRO | 82,50 | 2º |
+| 0036220 | MAGNO MIRANDA GOMES | 71,89 | 3º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - História - não houve classificados.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - História - não houve classificados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Logística - não houve classificados.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Logística - não houve classificados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Matemática</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0023290</p></td>      <td rowspan="1" colspan="1"><p>PAMMELA RAMOS DA CONCEIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>75,52</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0063530</p></td>      <td rowspan="1" colspan="1"><p>WESLEY DE JESUS LOURENCO</p></td>      <td rowspan="1" colspan="1"><p>75,41</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0054110</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL SILVA DELGADO</p></td>      <td rowspan="1" colspan="1"><p>70,82</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0094200</p></td>      <td rowspan="1" colspan="1"><p>PRISCILA MARTINS BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>70,10</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0064380</p></td>      <td rowspan="1" colspan="1"><p>AUGUSTO VENÂNCIO MIRANDA SILVA</p></td>      <td rowspan="1" colspan="1"><p>70,04</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0062860</p></td>      <td rowspan="1" colspan="1"><p>JOÃO VICTOR RODRIGUES DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>69,63</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0025430</p></td>      <td rowspan="1" colspan="1"><p>ERICK DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>67,22</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0050340</p></td>      <td rowspan="1" colspan="1"><p>LARISSA SANTOS COUTINHO JORGE BELTRAME</p></td>      <td rowspan="1" colspan="1"><p>65,04</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Matemática |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0023290 | PAMMELA RAMOS DA CONCEIÇÃO | 75,52 | 1º |
+| 0063530 | WESLEY DE JESUS LOURENCO | 75,41 | 2º |
+| 0054110 | GABRIEL SILVA DELGADO | 70,82 | 3º |
+| 0094200 | PRISCILA MARTINS BARBOSA | 70,10 | 4º |
+| 0064380 | AUGUSTO VENÂNCIO MIRANDA SILVA | 70,04 | 5º |
+| 0062860 | JOÃO VICTOR RODRIGUES DA COSTA | 69,63 | 6º |
+| 0025430 | ERICK DOS SANTOS | 67,22 | 7º |
+| 0050340 | LARISSA SANTOS COUTINHO JORGE BELTRAME | 65,04 | 8º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Medicina Veterinária</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0018120</p></td>      <td rowspan="1" colspan="1"><p>ADLILTON PACHECO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>80,80</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0083670</p></td>      <td rowspan="1" colspan="1"><p>HAIKA VICTÓRIA SALES MOREIRA</p></td>      <td rowspan="1" colspan="1"><p>73,73</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0063850</p></td>      <td rowspan="1" colspan="1"><p>LUCAS DRUMOND BENTO</p></td>      <td rowspan="1" colspan="1"><p>70,84</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Medicina Veterinária |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0018120 | ADLILTON PACHECO DE OLIVEIRA | 80,80 | 1º |
+| 0083670 | HAIKA VICTÓRIA SALES MOREIRA | 73,73 | 2º |
+| 0063850 | LUCAS DRUMOND BENTO | 70,84 | 3º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Pastagem e Forragicultura - não houve classificados.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Pastagem e Forragicultura - não houve classificados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Pedagogia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0036170</p></td>      <td rowspan="1" colspan="1"><p>ODACYR ROBERTH MOURA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>87,90</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Pedagogia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0036170 | ODACYR ROBERTH MOURA DA SILVA | 87,90 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Sociologia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0064040</p></td>      <td rowspan="1" colspan="1"><p>RÉIA SÍLVIA GONÇALVES PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>78,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Sociologia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0064040 | RÉIA SÍLVIA GONÇALVES PEREIRA | 78,20 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Zootecnia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0068660</p></td>      <td rowspan="1" colspan="1"><p>ALINE SILVA DE SANTANA</p></td>      <td rowspan="1" colspan="1"><p>71,62</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0036850</p></td>      <td rowspan="1" colspan="1"><p>JONE RODRIGUES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>70,83</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Zootecnia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0068660 | ALINE SILVA DE SANTANA | 71,62 | 1º |
+| 0036850 | JONE RODRIGUES DA SILVA | 70,83 | 2º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Química - não houve classificados.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Química - não houve classificados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Tecnologias Educacionais e Educação a Distância</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0007640</p></td>      <td rowspan="1" colspan="1"><p>BRUNO PORTO</p></td>      <td rowspan="1" colspan="1"><p>82,80</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0028670</p></td>      <td rowspan="1" colspan="1"><p>HEYDER VÁGNER RAMOS</p></td>      <td rowspan="1" colspan="1"><p>76,82</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0030890</p></td>      <td rowspan="1" colspan="1"><p>LORENA ANDRADE COSTA</p></td>      <td rowspan="1" colspan="1"><p>73,48</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Tecnologias Educacionais e Educação a Distância |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0007640 | BRUNO PORTO | 82,80 | 1º |
+| 0028670 | HEYDER VÁGNER RAMOS | 76,82 | 2º |
+| 0030890 | LORENA ANDRADE COSTA | 73,48 | 3º |
 
 ## ANEXO III — MODALIDADE - PcD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Administração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0002390</p></td>      <td rowspan="1" colspan="1"><p>PAULO BORGES MATHIAS COSTA</p></td>      <td rowspan="1" colspan="1"><p>61,37</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Administração |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0002390 | PAULO BORGES MATHIAS COSTA | 61,37 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Agronomia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0023210</p></td>      <td rowspan="1" colspan="1"><p>GUSTAVO FEITOSA DE MATOS</p></td>      <td rowspan="1" colspan="1"><p>66,59</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Agronomia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0023210 | GUSTAVO FEITOSA DE MATOS | 66,59 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Ambiental - não houve inscritos.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Ambiental - não houve inscritos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Atendimento Educacional Especializado (AEE)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0050420</p></td>      <td rowspan="1" colspan="1"><p>MERISLANDIA PAULO DA SILVA CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>68,57</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0058610</p></td>      <td rowspan="1" colspan="1"><p>ELAINE FERREIRA WETLER PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>63,12</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Atendimento Educacional Especializado (AEE) |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0050420 | MERISLANDIA PAULO DA SILVA CARVALHO | 68,57 | 1º |
+| 0058610 | ELAINE FERREIRA WETLER PEREIRA | 63,12 | 2º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Biologia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0058790</p></td>      <td rowspan="1" colspan="1"><p>ELAINE SANTANA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>71,34</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Biologia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0058790 | ELAINE SANTANA DE SOUZA | 71,34 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Computação - não houve inscritos.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Computação - não houve inscritos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Ciências Contábeis - não houve classificados.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Ciências Contábeis - não houve classificados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia Agrícola - não houve inscritos.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Engenharia Agrícola - não houve inscritos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia de Pesca - não houve classificados.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Engenharia de Pesca - não houve classificados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia de Produção - não houve inscritos.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Engenharia de Produção - não houve inscritos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Engenharia Ambiental e Sanitária - não houve classificados.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Engenharia Ambiental e Sanitária - não houve classificados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Filosofia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0030930</p></td>      <td rowspan="1" colspan="1"><p>IAN SALLES BOTTI</p></td>      <td rowspan="1" colspan="1"><p>62,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Filosofia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0030930 | IAN SALLES BOTTI | 62,60 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Física</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0002810</p></td>      <td rowspan="1" colspan="1"><p>VINÍCIO MERÇON POLTRONIERI</p></td>      <td rowspan="1" colspan="1"><p>62,83</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Física |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0002810 | VINÍCIO MERÇON POLTRONIERI | 62,83 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Gestão</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0046730</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO DA SILVA TRINDADE MATOS</p></td>      <td rowspan="1" colspan="1"><p>62,50</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Gestão |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0046730 | LEONARDO DA SILVA TRINDADE MATOS | 62,50 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Geografia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0085490</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA COYADO REVERTE UCHOA</p></td>      <td rowspan="1" colspan="1"><p>64,93</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Geografia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0085490 | FERNANDA COYADO REVERTE UCHOA | 64,93 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - História - não houve classificados.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - História - não houve classificados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Logística</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0036740</p></td>      <td rowspan="1" colspan="1"><p>LUCAS AUGUSTO COITINHO</p></td>      <td rowspan="1" colspan="1"><p>50,03</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Logística |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0036740 | LUCAS AUGUSTO COITINHO | 50,03 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Matemática</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0090670</p></td>      <td rowspan="1" colspan="1"><p>FELIPE RAMOS COSTA</p></td>      <td rowspan="1" colspan="1"><p>82,04</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0038360</p></td>      <td rowspan="1" colspan="1"><p>RUBENS MARINHO MONTEIRO</p></td>      <td rowspan="1" colspan="1"><p>65,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Matemática |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0090670 | FELIPE RAMOS COSTA | 82,04 | 1º |
+| 0038360 | RUBENS MARINHO MONTEIRO | 65,80 | 2º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Medicina Veterinária - não houve inscritos.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Medicina Veterinária - não houve inscritos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Pastagem e Forragicultura</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0092160</p></td>      <td rowspan="1" colspan="1"><p>ISMAEL NACARATI DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>69,44</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Pastagem e Forragicultura |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0092160 | ISMAEL NACARATI DA SILVA | 69,44 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Pedagogia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0050830</p></td>      <td rowspan="1" colspan="1"><p>VERONICA BELFI RONCETTI PAULINO</p></td>      <td rowspan="1" colspan="1"><p>72,93</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Pedagogia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0050830 | VERONICA BELFI RONCETTI PAULINO | 72,93 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Sociologia - não houve classificados.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Sociologia - não houve classificados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Zootecnia - não houve inscritos.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Perfil - Zootecnia - não houve inscritos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Química</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0076840</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME AUGUSTO BATISTA SOARES</p></td>      <td rowspan="1" colspan="1"><p>61,92</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Química |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0076840 | GUILHERME AUGUSTO BATISTA SOARES | 61,92 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Perfil - Tecnologias Educacionais e Educação a Distância</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0027500</p></td>      <td rowspan="1" colspan="1"><p>HELEMARE DO AMARAL MOTTA BUELONI</p></td>      <td rowspan="1" colspan="1"><p>73,09</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Perfil - Tecnologias Educacionais e Educação a Distância |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 0027500 | HELEMARE DO AMARAL MOTTA BUELONI | 73,09 | 1º |

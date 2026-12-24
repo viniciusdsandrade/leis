@@ -26,6 +26,11 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 283 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     DRAGONTEC ASSISTÊNCIA TÉCNICA DE MAQUINAS  REGISTRADORAS LTDA.    </p>   </td>   <td>    <p>     04.995.188/0001-06    </p>   </td>   <td>    <p>     Rua dos Rubis, 144 sala 406 - Rocha Miranda    </p>    <p>     Rio de Janeiro - RJ.                        </p>    <p>     CEP: 21510-013    </p>   </td>  </tr><tr><td>    <p>     M M &amp; SILVA LTDA.    </p>   </td>   <td>    <p>     03.577.164/0001-74    </p>   </td>   <td>    <p>     Rua Matilde Rocha Balbi n°578 SB SL A    </p>    <p>     Ubá - MG.    </p>    <p>     CEP: 36.500-000    </p>   </td>  </tr><tr><td>    <p>     ANATECH SISTEMAS E EQUIPAMENTOS    </p>    <p>     DE INFORMATICA LTDA.    </p>   </td>   <td>    <p>     00.857.092/0001-20    </p>   </td>   <td>    <p>     Rua Dr. Walmir Peçanha, 64 lj 17 e 19 - Centro    </p>    <p>     Três Rios - RJ.    </p>    <p>     CEP: 25.802-180    </p>   </td>  </tr><tr><td>    <p>     ALIBER MAQUINAS LTDA.    </p>   </td>   <td>    <p>     25.940.685/0001-87    </p>   </td>   <td>    <p>     Rua Matilde Rocha Balbi n°586 lj 4 e 5    </p>    <p>     Ubá - MG.    </p>    <p>     CEP: 36.500-000    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| DRAGONTEC ASSISTÊNCIA TÉCNICA DE MAQUINAS REGISTRADORAS LTDA. | 04.995.188/0001-06 | Rua dos Rubis, 144 sala 406 - Rocha Miranda<br>Rio de Janeiro - RJ.<br>CEP: 21510-013 |
+| M M &amp; SILVA LTDA. | 03.577.164/0001-74 | Rua Matilde Rocha Balbi n°578 SB SL A<br>Ubá - MG.<br>CEP: 36.500-000 |
+| ANATECH SISTEMAS E EQUIPAMENTOS<br>DE INFORMATICA LTDA. | 00.857.092/0001-20 | Rua Dr. Walmir Peçanha, 64 lj 17 e 19 - Centro<br>Três Rios - RJ.<br>CEP: 25.802-180 |
+| ALIBER MAQUINAS LTDA. | 25.940.685/0001-87 | Rua Matilde Rocha Balbi n°586 lj 4 e 5<br>Ubá - MG.<br>CEP: 36.500-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

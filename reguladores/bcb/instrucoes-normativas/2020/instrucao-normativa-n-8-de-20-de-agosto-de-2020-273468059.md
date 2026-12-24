@@ -85,7 +85,16 @@ ANGELO JOSÉ MONT ALVERNE DUARTE
 
 ANEXO I Formulário de cadastro para início de processo de adesão ao Pix na modalidade de liquidante especial
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p><em>I</em></p></td><td rowspan="1" colspan="1"><p><em>Inscrição no CNPJ</em></p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p><em>II</em></p></td><td rowspan="1" colspan="1"><p><em>Razão Social da Instituição</em></p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p><em>III</em></p></td><td rowspan="1" colspan="1"><p><em>Código Sisbacen</em></p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p><em>IV</em></p></td><td rowspan="1" colspan="1"><p><em>Identificação de diretor responsável pelo atendimento às demandas do Banco Central do Brasil relacionadas a questões concernentes à participação no Pix</em></p></td><td rowspan="1" colspan="1"><p><em>Nome:</em></p><p><em>CPF:</em></p><p></p></td></tr><tr><td rowspan="1" colspan="1"><p><em>V</em></p></td><td rowspan="1" colspan="1"><p><em>Telefone da instituição para assuntos relacionados à participação no Pix</em></p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p><em>VI</em></p></td><td rowspan="1" colspan="1"><p><em>Endereço eletrônico (e-mail) da instituição para assuntos relacionados à participação no Pix</em></p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p><em>VII</em></p></td><td rowspan="1" colspan="1"><p><em>Telefones da instituição para assuntos técnicos relacionados ao DICT</em></p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p><em>VIII</em></p></td><td rowspan="1" colspan="1"><p><em>Endereços eletrônicos (e-mails) da instituição para assuntos técnicos relacionados ao DICT</em></p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>IX</p></td><td rowspan="1" colspan="1"><p><em>Forma de conexão à Rede do Sistema Financeiro Nacional (RSFN)*</em></p><p><em>*Se por meio de prestador de serviço de tecnologia da informação - PSTI, indicar o nome e CNPJ do PSTI.</em></p><p>[Nome ]</p><p>[<em>CNPJ</em>]</p></td><td rowspan="1" colspan="1"><p>Escolher um item:<em>Direta ou Por meio de prestador de serviço de tecnologia da informação - PSTI</em></p></td></tr></table>
+| *I* | *Inscrição no CNPJ* |  |
+| --- | --- | --- |
+| *II* | *Razão Social da Instituição* |  |
+| *III* | *Código Sisbacen* |  |
+| *IV* | *Identificação de diretor responsável pelo atendimento às demandas do Banco Central do Brasil relacionadas a questões concernentes à participação no Pix* | *Nome:*<br>*CPF:* |
+| *V* | *Telefone da instituição para assuntos relacionados à participação no Pix* |  |
+| *VI* | *Endereço eletrônico (e-mail) da instituição para assuntos relacionados à participação no Pix* |  |
+| *VII* | *Telefones da instituição para assuntos técnicos relacionados ao DICT* |  |
+| *VIII* | *Endereços eletrônicos (e-mails) da instituição para assuntos técnicos relacionados ao DICT* |  |
+| IX | *Forma de conexão à Rede do Sistema Financeiro Nacional (RSFN)\**<br>*\*Se por meio de prestador de serviço de tecnologia da informação - PSTI, indicar o nome e CNPJ do PSTI.*<br>[Nome ]<br>[*CNPJ*] | Escolher um item:*Direta ou Por meio de prestador de serviço de tecnologia da informação - PSTI* |
 
 Declaramos ciência de que:
 

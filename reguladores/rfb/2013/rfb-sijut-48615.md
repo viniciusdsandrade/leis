@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48615/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48615/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48615"
-sha256_texto: "90f78470b2147525df56778145f30dd3f0f673287877d5c168bb1e1dec219c1f"
+sha256_texto: "a679e6304672b0751926a29e121325f7c1c35acfecea2af53cefadafe2a68e94"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 285, de 6 de dezembro de 2013
@@ -25,7 +25,9 @@ A DELEGADA ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>POSTO DAMASCENO VIEIRA LTDA.    </p>    </td>    <td>    <p>11.220.417/0001-86 </p>    </td>    <td>    <p>19515.721486/2012-93 </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| POSTO DAMASCENO VIEIRA LTDA. | 11.220.417/0001-86 | 19515.721486/2012-93 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme intimação enviada via postal, recebida na data de 31/10/2013, sem qualquer manifestação por parte da interessada, tudo conforme consta no processo administrativo acima citado, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, com base no artigo 27, II, “a” da aludida Instrução Normativa RFB nº 1.183, de 2011.
 

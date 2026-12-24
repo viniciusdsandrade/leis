@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Alessio Sistemas Eireli</p> <p>Av. Rio Branco, Sala 1201, 104, Centro</p> <p>Joaçaba/SC</p> <p>CEP: 89.600-000</p> </td> <td> <p>02.929.715/0001-59</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3742021</p> <p>Nome: CHERP</p> <p>Versão: 3.10.32</p> <p>Código MD5: 48CC4AB1E9B9BB90CAB7C74346DA630D</p> <p>Data do término da análise: 27/04/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Alessio Sistemas Eireli<br>Av. Rio Branco, Sala 1201, 104, Centro<br>Joaçaba/SC<br>CEP: 89.600-000 | 02.929.715/0001-59 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3742021<br>Nome: CHERP<br>Versão: 3.10.32<br>Código MD5: 48CC4AB1E9B9BB90CAB7C74346DA630D<br>Data do término da análise: 27/04/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

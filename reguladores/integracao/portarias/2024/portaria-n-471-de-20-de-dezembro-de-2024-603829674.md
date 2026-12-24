@@ -33,7 +33,13 @@ Departamento Nacional de Obras Contra as Secas
 
 Plano Operativo Anual 2024/2025.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p><p>CEST/CE</p></td>      <td rowspan="1" colspan="1"><p>Perímetro Irrigado</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K2.1 (R$/1000m3)</p></td>      <td rowspan="1" colspan="1"><p>K2.2 (R$/ha/mês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Baixo Acaraú (Pequenos Produtores e Técnicos)</p></td>      <td rowspan="1" colspan="1"><p>71.00</p><p>71.00</p></td>      <td rowspan="1" colspan="1"><p>44.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Baixo Acaraú (Empresas e Adjacentes)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>50.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria<br>CEST/CE</td><td>Perímetro Irrigado</td><td colspan="2">Tarifa d'água K2</td></tr>
+<tr><td></td><td></td><td>K2.1 (R$/1000m3)</td><td>K2.2 (R$/ha/mês)</td></tr>
+<tr><td></td><td>Baixo Acaraú (Pequenos Produtores e Técnicos)</td><td>71.00<br>71.00</td><td>44.00</td></tr>
+<tr><td></td><td>Baixo Acaraú (Empresas e Adjacentes)</td><td></td><td>50.00</td></tr>
+</table>
 
 ## Anexo II — Previsão de Arrecadação da Tarifa k2 do Projeto Público de Irrigação do DNOCS
 
@@ -41,6 +47,10 @@ DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS
 
 Plano Operativo Anual 2024/2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Perímetro Irrigado</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Baixo Acaraú</p></td>      <td rowspan="1" colspan="1"><p>4.159.890,00</p></td>      <td rowspan="1" colspan="1"><p>3.937.320,00</p></td>      <td rowspan="1" colspan="1"><p>8.097.210,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Perímetro Irrigado</td><td colspan="3">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-CE</td><td>Baixo Acaraú</td><td>4.159.890,00</td><td>3.937.320,00</td><td>8.097.210,00</td></tr>
+</table>
 
 .

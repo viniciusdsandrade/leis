@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71679/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71679/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71679"
-sha256_texto: "b445ef1f89d60e0ff16c568691747d39ca68a0e084f64f164c4c68f596cd1540"
+sha256_texto: "34e92b3f442be7eea29dfd4afe34fb108f2119e31f1e559692d01be4bea8502d"
 baixado_em: "2026-10-16"
 ---
 # Instrução Normativa RFB nº 1620, de 19 de fevereiro de 2016
@@ -37,7 +37,13 @@ Art. 2~~º~~ O Anexo Único da Instrução Normativa RFB n~~º~~ 1.531, de 19 de
 
 “ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Código</p>  		</td>  		<td>  			<p>Ocupação  			Principal do Contribuinte</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>225</p>  		</td>  		<td>  			<p>Médico</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>226</p>  		</td>  		<td>  			<p>Odontólogo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>229</p>  		</td>  		<td>  			<p>Fonoaudiólogo,  			fisioterapeuta e terapeuta ocupacional</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>241</p>  		</td>  		<td>  			<p>Advogado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>255</p>  		</td>  		<td>  			<p>Psicólogo</p>  		</td>  	</tr>  </table>
+| Código | Ocupação Principal do Contribuinte |
+| --- | --- |
+| 225 | Médico |
+| 226 | Odontólogo |
+| 229 | Fonoaudiólogo, fisioterapeuta e terapeuta ocupacional |
+| 241 | Advogado |
+| 255 | Psicólogo |
 
 " (NR)
 

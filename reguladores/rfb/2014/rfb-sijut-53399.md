@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53399/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53399/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53399"
-sha256_texto: "8ed52dffbd154f94acebca5875b371cfc100c2810920b4a6e308f5b860b7054d"
+sha256_texto: "b74a5559eacf24e6c2fad2375e93d787e2d006eb46d69010403a2878371a6e99"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 27, de 11 de junho de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão das empresas abaixo relacionadas, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.574.004/0001-08</p>  		</td>  		<td>  			<p>FRANCISCO  			JUNIOR BENTO DA SILVA - ME</p>  		</td>  		<td>  			<p>10580.724819/2014-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.629.396/0001-01</p>  		</td>  		<td>  			<p>ZILA  			TRANSPORTES E COMÉRCIO LTDA</p>  		</td>  		<td>  			<p>10580.720676/2014-05</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 11.574.004/0001-08 | FRANCISCO JUNIOR BENTO DA SILVA - ME | 10580.724819/2014-40 |
+| 01.629.396/0001-01 | ZILA TRANSPORTES E COMÉRCIO LTDA | 10580.720676/2014-05 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

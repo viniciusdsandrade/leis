@@ -41,7 +41,15 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 21 RJ 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Rede Dor São Luiz S A / Hospital Copa Dor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 06.047.087/0009-96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3005992</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Figueiredo de Magalhães, nº 875, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22.031-011.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 21 RJ 10
+
+I - denominação: Rede Dor São Luiz S A / Hospital Copa Dor
+
+II - CNPJ: 06.047.087/0009-96
+
+III - CNES: 3005992
+
+IV - endereço: Rua Figueiredo de Magalhães, nº 875, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22.031-011.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,21 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 21 RJ 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Maria Izabel Neves de Holanda Barbosa, nefrologista, CRM 751189 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Patricia Elizabeth de Sa Finni, nefrologista, CRM 679798 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Cláudia Gonçalves Fagundes Pereira, nefrologista, CRM 750433 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Felippe Luiz Guimarães Fonseca, cirurgião geral e cardiovascular, CRM 885410 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Leandro Tavares Barbosa de Matos, cirurgião geral, CRM 883271 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Ricardo Ribas de Almeida Leite, cirurgião geral e urologista, CRM 871850 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Rivaldo Jose Melo Tavares, cirurgião geral e cardiovascular, CRM 872652 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 21 RJ 12
+
+I - responsável técnico: Maria Izabel Neves de Holanda Barbosa, nefrologista, CRM 751189 - RJ;
+
+II - membro: Patricia Elizabeth de Sa Finni, nefrologista, CRM 679798 - RJ;
+
+III - membro: Cláudia Gonçalves Fagundes Pereira, nefrologista, CRM 750433 - RJ;
+
+IV - membro: Felippe Luiz Guimarães Fonseca, cirurgião geral e cardiovascular, CRM 885410 - RJ;
+
+V - membro: Leandro Tavares Barbosa de Matos, cirurgião geral, CRM 883271 - RJ;
+
+VI - membro: Ricardo Ribas de Almeida Leite, cirurgião geral e urologista, CRM 871850 - RJ;
+
+VII - membro: Rivaldo Jose Melo Tavares, cirurgião geral e cardiovascular, CRM 872652 - RJ.
 
 **Art. 3°** As autorizações concedidas por meio desta Portaria - para estabelecimento de saúde e equipe especializada - terão validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

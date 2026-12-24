@@ -23,7 +23,9 @@ A SECRETÁRIA DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União em Minas Gerais a realizar os procedimentos para Regularização Fundiária de Interesse Específico, mediante venda direta, do bem a seguir discriminado, na forma do artigo 8º da Lei no 13.240, de 30 de dezembro de 2015, observando-se, no que couber, o disposto na Lei nº 13.465, de 11 de julho de 2017, na Lei nº 9.636, de 15 de maio de 1998, e nas demais normas aplicáveis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Inconfidentes</p></td>      <td rowspan="1" colspan="1"><p>Rua Sargento Mor Toledo Piza, 568, Lote 22 Quadra 01, Centro.</p></td>      <td rowspan="1" colspan="1"><p>24.651</p></td>      <td rowspan="1" colspan="1"><p>Cartório de Registro de Imóveis de Ouro Fino</p></td>      <td rowspan="1" colspan="1"><p>Casa</p></td>      <td rowspan="1" colspan="1"><p>574,53 m²</p></td>     </tr>    </tbody>   </table>
+| Item | UF | Município | Logradouro | Matrícula | Cartório | Descrição | Área |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | MG | Inconfidentes | Rua Sargento Mor Toledo Piza, 568, Lote 22 Quadra 01, Centro. | 24.651 | Cartório de Registro de Imóveis de Ouro Fino | Casa | 574,53 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

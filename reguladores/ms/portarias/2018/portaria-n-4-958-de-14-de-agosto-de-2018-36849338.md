@@ -51,4 +51,28 @@ Rodrigo Sergio Dias
 
 ## ANEXO I
 
-<table><tr><td><p>MUNICÍPIOS SELECIONADOS NO ESTADO DE TOCANTINS</p></td></tr><tr><td><p>Ordem</p></td><td><p>Município</p></td><td><p>Nota</p></td></tr><tr><td><p>1º</p></td><td><p>Figueirópolis</p></td><td><p>5,72</p></td></tr><tr><td><p>2º</p></td><td><p>São Sebastião do Tocantins</p></td><td><p>5,26</p></td></tr><tr><td><p>3º</p></td><td><p>Araguatins</p></td><td><p>4,93</p></td></tr><tr><td><p>4º</p></td><td><p>Campos Lindos</p></td><td><p>4,88</p></td></tr><tr><td><p>5º</p></td><td><p>Goiatins</p></td><td><p>4,84</p></td></tr><tr><td><p>6º</p></td><td><p>Pedro Afonso</p></td><td><p>4,81</p></td></tr><tr><td><p>7º</p></td><td><p>Conceição do Tocantins</p></td><td><p>4,76</p></td></tr><tr><td><p>8º</p></td><td><p>Sítio Novo do Tocantins</p></td><td><p>4,75</p></td></tr><tr><td><p>9º</p></td><td><p>São Miguel do Tocantins</p></td><td><p>4,74</p></td></tr><tr><td><p>10º</p></td><td><p>Almas</p></td><td><p>4,73</p></td></tr><tr><td><p>11</p></td><td><p>Darcinópolis</p></td><td><p>4,69</p></td></tr><tr><td><p>12</p></td><td><p>Filadélfia</p></td><td><p>4,68</p></td></tr><tr><td><p>13</p></td><td><p>Itacajá</p></td><td><p>4,64</p></td></tr><tr><td><p>14</p></td><td><p>Lavanderia</p></td><td><p>4,61</p></td></tr><tr><td><p>15</p></td><td><p>Augustinópolis</p></td><td><p>4,57</p></td></tr><tr><td><p>16</p></td><td><p>Cachoeirinha</p></td><td><p>4,50</p></td></tr><tr><td><p>17</p></td><td><p>Palmeiras do Tocantins</p></td><td><p>4,37</p></td></tr><tr><td><p>18</p></td><td><p>Carrasco Bonito</p></td><td><p>4,27</p></td></tr><tr><td><p>19</p></td><td><p>Rio Sono</p></td><td><p>4,23</p></td></tr><tr><td><p>20</p></td><td><p>Nazaré</p></td><td><p>4,17</p></td></tr><tr><td><p>21</p></td><td><p>Chapada de Areia</p></td><td><p>3,88</p></td></tr><tr><td><p>22</p></td><td><p>Colméia</p></td><td><p>3,73</p></td></tr></table>
+| MUNICÍPIOS SELECIONADOS NO ESTADO DE TOCANTINS |  |  |
+| --- | --- | --- |
+| Ordem | Município | Nota |
+| 1º | Figueirópolis | 5,72 |
+| 2º | São Sebastião do Tocantins | 5,26 |
+| 3º | Araguatins | 4,93 |
+| 4º | Campos Lindos | 4,88 |
+| 5º | Goiatins | 4,84 |
+| 6º | Pedro Afonso | 4,81 |
+| 7º | Conceição do Tocantins | 4,76 |
+| 8º | Sítio Novo do Tocantins | 4,75 |
+| 9º | São Miguel do Tocantins | 4,74 |
+| 10º | Almas | 4,73 |
+| 11 | Darcinópolis | 4,69 |
+| 12 | Filadélfia | 4,68 |
+| 13 | Itacajá | 4,64 |
+| 14 | Lavanderia | 4,61 |
+| 15 | Augustinópolis | 4,57 |
+| 16 | Cachoeirinha | 4,50 |
+| 17 | Palmeiras do Tocantins | 4,37 |
+| 18 | Carrasco Bonito | 4,27 |
+| 19 | Rio Sono | 4,23 |
+| 20 | Nazaré | 4,17 |
+| 21 | Chapada de Areia | 3,88 |
+| 22 | Colméia | 3,73 |

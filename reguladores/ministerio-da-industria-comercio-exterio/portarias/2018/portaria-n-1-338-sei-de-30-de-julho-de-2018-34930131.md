@@ -133,7 +133,9 @@ Nos processos em que houver depósito judicial, deverá requerer, juntamente com
 
 Tabela 1 - Relação dos débitos que serão objeto de reinvestimento
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Ano-base</p> 			</td> 			<td> 			<p>Nº do processo do relatório demonstrativo a que se refere o débito</p> 			</td> 			<td> 			<p>Valor do saldo devedor no ano-base (R$)</p> 			</td> 			<td> 			<p>Atualização do saldo devedor TJLP + 12% (R$)</p> 			</td> 			<td> 			<p>Valor global a ser reinvestido (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Global do Débito (R$)</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Ano-base | Nº do processo do relatório demonstrativo a que se refere o débito | Valor do saldo devedor no ano-base (R$) | Atualização do saldo devedor TJLP + 12% (R$) | Valor global a ser reinvestido (R$) |
+| --- | --- | --- | --- | --- |
+| Valor Global do Débito (R$) |  |  |  |  |
 
 Local e data \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -23,7 +23,10 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 **Art. 1º** - Homologar a 1ª Reformulação Orçamentária, exercício 2021, do CRMV-RO em conformidade com a seguinte planilha demonstrativa:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.840.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.041.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p></p><p>R$ 550.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 348.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.390.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.390.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | R$ 1.840.000,00 | Despesas Corrente | R$ 2.041.500,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | R$ 550.000,00 | Despesas de Capital | R$ 348.500,00 |
+| TOTAL | R$ 2.390.000,00 | TOTAL | R$ 2.390.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

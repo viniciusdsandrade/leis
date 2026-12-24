@@ -37,4 +37,75 @@ FERNANDO DE HOLANDA BARBOSA FILHO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Distribuição dos recursos orçamentários da ação orçamentária 20JT, exercício de 2019</p></td></tr><tr><td><p>Ord.</p></td><td><p>Ente com convênio plurianual do SINE vigente na data de publicação da Lei nº 13.667/2018</p></td><td><p>Valor</p></td></tr><tr><td><p>1</p></td><td><p>Estado do Acre - AC</p></td><td><p>R$ 90.354,62</p></td></tr><tr><td><p>2</p></td><td><p>Estado de Alagoas - AL</p></td><td><p>R$ 288.876,38</p></td></tr><tr><td><p>3</p></td><td><p>Estado do Amapá - AP</p></td><td><p>R$ 85.652,08</p></td></tr><tr><td><p>4</p></td><td><p>Estado do Amazonas - AM</p></td><td><p>R$ 249.482,97</p></td></tr><tr><td><p>5</p></td><td><p>Estado da Bahia - BA</p></td><td><p>R$ 1.753.370,40</p></td></tr><tr><td><p>6</p></td><td><p>Estado do Ceará - CE</p></td><td><p>R$ 1.651.449,64</p></td></tr><tr><td><p>7</p></td><td><p>Distrito Federal - DF</p></td><td><p>R$ 459.366,24</p></td></tr><tr><td><p>8</p></td><td><p>Estado do Espírito Santo - ES</p></td><td><p>R$ 345.966,73</p></td></tr><tr><td><p>9</p></td><td><p>Estado de Goiás - GO</p></td><td><p>R$ 1.496.852,15</p></td></tr><tr><td><p>10</p></td><td><p>Estado do Maranhão - MA</p></td><td><p>R$ 312.365,96</p></td></tr><tr><td><p>11</p></td><td><p>Estado do Mato Grosso - MT</p></td><td><p>R$ 827.866,96</p></td></tr><tr><td><p>12</p></td><td><p>Estado de Mato Grosso do Sul - MS</p></td><td><p>R$ 579.588,98</p></td></tr><tr><td><p>13</p></td><td><p>Estado de Minas Gerais - MG</p></td><td><p>R$ 3.436.556,29</p></td></tr><tr><td><p>14</p></td><td><p>Estado do Pará - PA</p></td><td><p>R$ 586.680,33</p></td></tr><tr><td><p>15</p></td><td><p>Estado da Paraíba - PB</p></td><td><p>R$ 293.015,22</p></td></tr><tr><td><p>16</p></td><td><p>Estado do Paraná - PR</p></td><td><p>R$ 3.477.437,42</p></td></tr><tr><td><p>17</p></td><td><p>Estado do Pernambuco - PE</p></td><td><p>R$ 906.068,36</p></td></tr><tr><td><p>18</p></td><td><p>Estado do Piauí - PI</p></td><td><p>R$ 151.497,73</p></td></tr><tr><td><p>19</p></td><td><p>Estado do Rio de Janeiro - RJ</p></td><td><p>R$ 1.233.813,67</p></td></tr><tr><td><p>20</p></td><td><p>Estado do Rio Grande do Norte - RN</p></td><td><p>R$ 245.666,28</p></td></tr><tr><td><p>21</p></td><td><p>Estado do Rio Grande do Sul - RS</p></td><td><p>R$ 2.535.078,97</p></td></tr><tr><td><p>22</p></td><td><p>Estado de Rondônia - RO</p></td><td><p>R$ 150.560,10</p></td></tr><tr><td><p>23</p></td><td><p>Estado de Roraima - RR</p></td><td><p>R$ 40.843,68</p></td></tr><tr><td><p>24</p></td><td><p>Estado de Santa Catarina - SC</p></td><td><p>R$ 1.569.856,87</p></td></tr><tr><td><p>25</p></td><td><p>Estado de São Paulo - SP</p></td><td><p>R$ 9.122.347,33</p></td></tr><tr><td><p>26</p></td><td><p>Estado de Sergipe - SE</p></td><td><p>R$ 127.114,64</p></td></tr><tr><td><p>27</p></td><td><p>Estado do Tocantins - TO</p></td><td><p>R$ 381.603,69</p></td></tr><tr><td><p>28</p></td><td><p>Município de Belém/PA</p></td><td><p>R$ 23.515,12</p></td></tr><tr><td><p>29</p></td><td><p>Município de Belford Roxo/RJ</p></td><td><p>R$ 37.544,34</p></td></tr><tr><td><p>30</p></td><td><p>Município de Belo Horizonte/MG</p></td><td><p>R$ 219.695,15</p></td></tr><tr><td><p>31</p></td><td><p>Município de Camaçari/BA</p></td><td><p>R$ 137.187,79</p></td></tr><tr><td><p>32</p></td><td><p>Município de Campina Grande/PB</p></td><td><p>R$ 45.338,12</p></td></tr><tr><td><p>33</p></td><td><p>Município de Campinas/SP</p></td><td><p>R$ 151.926,68</p></td></tr><tr><td><p>34</p></td><td><p>Município de Campo Grande/MS</p></td><td><p>R$ 149.720,23</p></td></tr><tr><td><p>35</p></td><td><p>Município de Caucaia/CE</p></td><td><p>R$ 30.809,35</p></td></tr><tr><td><p>36</p></td><td><p>Município de Cuiabá/MT</p></td><td><p>R$ 78.404,04</p></td></tr><tr><td><p>37</p></td><td><p>Município de Curitiba/PR</p></td><td><p>R$ 310.970,32</p></td></tr><tr><td><p>38</p></td><td><p>Município de Feira de Santana/BA</p></td><td><p>R$ 69.392,86</p></td></tr><tr><td><p>39</p></td><td><p>Município de Fortaleza/CE</p></td><td><p>R$ 84.915,73</p></td></tr><tr><td><p>40</p></td><td><p>Município de Goiânia/GO</p></td><td><p>R$ 103.562,75</p></td></tr><tr><td><p>41</p></td><td><p>Município de Imperatriz/MA</p></td><td><p>R$ 32.612,52</p></td></tr><tr><td><p>42</p></td><td><p>Município de Itaboraí/RJ</p></td><td><p>R$ 56.425,04</p></td></tr><tr><td><p>43</p></td><td><p>Município de Jaboatão dos Guararapes/PE</p></td><td><p>R$ 238.040,69</p></td></tr><tr><td><p>44</p></td><td><p>Município de João Pessoa/PB</p></td><td><p>R$ 55.051,40</p></td></tr><tr><td><p>45</p></td><td><p>Município de Londrina/PR</p></td><td><p>R$ 144.412,12</p></td></tr><tr><td><p>46</p></td><td><p>Município de Maceió/AL</p></td><td><p>R$ 38.012,18</p></td></tr><tr><td><p>47</p></td><td><p>Município de Manaus/AM</p></td><td><p>R$ 142.971,18</p></td></tr><tr><td><p>48</p></td><td><p>Município de Maringá/PR</p></td><td><p>R$ 162.543,03</p></td></tr><tr><td><p>49</p></td><td><p>Município de Mauá/SP</p></td><td><p>R$ 113.994,71</p></td></tr><tr><td><p>50</p></td><td><p>Município de Natal/RN</p></td><td><p>R$ 56.317,62</p></td></tr><tr><td><p>51</p></td><td><p>Município de Osasco/SP</p></td><td><p>R$ 344.478,16</p></td></tr><tr><td><p>52</p></td><td><p>Município de Piracicaba/SP</p></td><td><p>R$ 63.907,53</p></td></tr><tr><td><p>53</p></td><td><p>Município de Ponta Grossa/PR</p></td><td><p>R$ 172.462,87</p></td></tr><tr><td><p>54</p></td><td><p>Município de Porto Alegre/RS</p></td><td><p>R$ 171.414,34</p></td></tr><tr><td><p>55</p></td><td><p>Município de Porto Velho/RO</p></td><td><p>R$ 37.974,50</p></td></tr><tr><td><p>56</p></td><td><p>Município de Recife/PE</p></td><td><p>R$ 191.131,82</p></td></tr><tr><td><p>57</p></td><td><p>Município do Rio de Janeiro/RJ</p></td><td><p>R$ 264.814,19</p></td></tr><tr><td><p>58</p></td><td><p>Município de Salvador/BA</p></td><td><p>R$ 250.569,23</p></td></tr><tr><td><p>59</p></td><td><p>Município de Santo André/SP</p></td><td><p>R$ 55.826,73</p></td></tr><tr><td><p>60</p></td><td><p>Município de Santos/SP</p></td><td><p>R$ 74.644,34</p></td></tr><tr><td><p>61</p></td><td><p>Município de São Bernardo do Campo/SP</p></td><td><p>R$ 170.188,85</p></td></tr><tr><td><p>62</p></td><td><p>Município de São Carlos/SP</p></td><td><p>R$ 69.239,71</p></td></tr><tr><td><p>63</p></td><td><p>Município de São João de Meriti/RJ</p></td><td><p>R$ 33.502,81</p></td></tr><tr><td><p>64</p></td><td><p>Município de São Paulo/SP</p></td><td><p>R$ 1.614.435,04</p></td></tr><tr><td><p>65</p></td><td><p>Município de Serra/ES</p></td><td><p>R$ 95.688,96</p></td></tr><tr><td><p>66</p></td><td><p>Município de Uberaba/MG</p></td><td><p>R$ 71.251,02</p></td></tr><tr><td><p>67</p></td><td><p>Município de Vila Velha/ES</p></td><td><p>R$ 63.020,45</p></td></tr><tr><td><p>68</p></td><td><p>Município de Vitória/ES</p></td><td><p>R$ 54.287,75</p></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>R$ 38.681.535,00</p></td></tr></table>
+| Distribuição dos recursos orçamentários da ação orçamentária 20JT, exercício de 2019 |  |  |
+| --- | --- | --- |
+| Ord. | Ente com convênio plurianual do SINE vigente na data de publicação da Lei nº 13.667/2018 | Valor |
+| 1 | Estado do Acre - AC | R$ 90.354,62 |
+| 2 | Estado de Alagoas - AL | R$ 288.876,38 |
+| 3 | Estado do Amapá - AP | R$ 85.652,08 |
+| 4 | Estado do Amazonas - AM | R$ 249.482,97 |
+| 5 | Estado da Bahia - BA | R$ 1.753.370,40 |
+| 6 | Estado do Ceará - CE | R$ 1.651.449,64 |
+| 7 | Distrito Federal - DF | R$ 459.366,24 |
+| 8 | Estado do Espírito Santo - ES | R$ 345.966,73 |
+| 9 | Estado de Goiás - GO | R$ 1.496.852,15 |
+| 10 | Estado do Maranhão - MA | R$ 312.365,96 |
+| 11 | Estado do Mato Grosso - MT | R$ 827.866,96 |
+| 12 | Estado de Mato Grosso do Sul - MS | R$ 579.588,98 |
+| 13 | Estado de Minas Gerais - MG | R$ 3.436.556,29 |
+| 14 | Estado do Pará - PA | R$ 586.680,33 |
+| 15 | Estado da Paraíba - PB | R$ 293.015,22 |
+| 16 | Estado do Paraná - PR | R$ 3.477.437,42 |
+| 17 | Estado do Pernambuco - PE | R$ 906.068,36 |
+| 18 | Estado do Piauí - PI | R$ 151.497,73 |
+| 19 | Estado do Rio de Janeiro - RJ | R$ 1.233.813,67 |
+| 20 | Estado do Rio Grande do Norte - RN | R$ 245.666,28 |
+| 21 | Estado do Rio Grande do Sul - RS | R$ 2.535.078,97 |
+| 22 | Estado de Rondônia - RO | R$ 150.560,10 |
+| 23 | Estado de Roraima - RR | R$ 40.843,68 |
+| 24 | Estado de Santa Catarina - SC | R$ 1.569.856,87 |
+| 25 | Estado de São Paulo - SP | R$ 9.122.347,33 |
+| 26 | Estado de Sergipe - SE | R$ 127.114,64 |
+| 27 | Estado do Tocantins - TO | R$ 381.603,69 |
+| 28 | Município de Belém/PA | R$ 23.515,12 |
+| 29 | Município de Belford Roxo/RJ | R$ 37.544,34 |
+| 30 | Município de Belo Horizonte/MG | R$ 219.695,15 |
+| 31 | Município de Camaçari/BA | R$ 137.187,79 |
+| 32 | Município de Campina Grande/PB | R$ 45.338,12 |
+| 33 | Município de Campinas/SP | R$ 151.926,68 |
+| 34 | Município de Campo Grande/MS | R$ 149.720,23 |
+| 35 | Município de Caucaia/CE | R$ 30.809,35 |
+| 36 | Município de Cuiabá/MT | R$ 78.404,04 |
+| 37 | Município de Curitiba/PR | R$ 310.970,32 |
+| 38 | Município de Feira de Santana/BA | R$ 69.392,86 |
+| 39 | Município de Fortaleza/CE | R$ 84.915,73 |
+| 40 | Município de Goiânia/GO | R$ 103.562,75 |
+| 41 | Município de Imperatriz/MA | R$ 32.612,52 |
+| 42 | Município de Itaboraí/RJ | R$ 56.425,04 |
+| 43 | Município de Jaboatão dos Guararapes/PE | R$ 238.040,69 |
+| 44 | Município de João Pessoa/PB | R$ 55.051,40 |
+| 45 | Município de Londrina/PR | R$ 144.412,12 |
+| 46 | Município de Maceió/AL | R$ 38.012,18 |
+| 47 | Município de Manaus/AM | R$ 142.971,18 |
+| 48 | Município de Maringá/PR | R$ 162.543,03 |
+| 49 | Município de Mauá/SP | R$ 113.994,71 |
+| 50 | Município de Natal/RN | R$ 56.317,62 |
+| 51 | Município de Osasco/SP | R$ 344.478,16 |
+| 52 | Município de Piracicaba/SP | R$ 63.907,53 |
+| 53 | Município de Ponta Grossa/PR | R$ 172.462,87 |
+| 54 | Município de Porto Alegre/RS | R$ 171.414,34 |
+| 55 | Município de Porto Velho/RO | R$ 37.974,50 |
+| 56 | Município de Recife/PE | R$ 191.131,82 |
+| 57 | Município do Rio de Janeiro/RJ | R$ 264.814,19 |
+| 58 | Município de Salvador/BA | R$ 250.569,23 |
+| 59 | Município de Santo André/SP | R$ 55.826,73 |
+| 60 | Município de Santos/SP | R$ 74.644,34 |
+| 61 | Município de São Bernardo do Campo/SP | R$ 170.188,85 |
+| 62 | Município de São Carlos/SP | R$ 69.239,71 |
+| 63 | Município de São João de Meriti/RJ | R$ 33.502,81 |
+| 64 | Município de São Paulo/SP | R$ 1.614.435,04 |
+| 65 | Município de Serra/ES | R$ 95.688,96 |
+| 66 | Município de Uberaba/MG | R$ 71.251,02 |
+| 67 | Município de Vila Velha/ES | R$ 63.020,45 |
+| 68 | Município de Vitória/ES | R$ 54.287,75 |
+| TOTAL |  | R$ 38.681.535,00 |

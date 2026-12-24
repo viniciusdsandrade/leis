@@ -31,16 +31,51 @@ LEANDRO CRUZ FRÓES DA SILVA
 
 TABELA 1 - Atividades de instrutoria em curso de formação, ou em cursos de desenvolvimento ou de treinamento para servidores públicos federais.
 
-<table><tr></tr><tr><td><p>ATIVIDADE DESENVOLVIDA</p></td><td><p>PERCENTUAIS POR HORA TRABALHADA</p></td></tr><tr><td></td><td><p>Nível Superior completo</p></td><td><p>Pós Graduação Lato Sensu completa</p></td><td><p>Mestrado completo</p></td><td><p>Doutorado completo ou Pós Doutorado completo</p></td></tr><tr><td><p>Instrutoria em curso de formação das carreiras</p></td><td><p>1,17</p></td><td><p>1,26</p></td><td><p>1,36</p></td><td><p>1,47</p></td></tr><tr><td><p>Instrutoria em curso de desenvolvimento e aperfeiçoamento</p></td><td><p>1,17</p></td><td><p>1,26</p></td><td><p>1,36</p></td><td><p>1,47</p></td></tr><tr><td><p>Instrutoria em curso de treinamento</p></td><td><p>0,77</p></td><td><p>0,83</p></td><td><p>0,90</p></td><td><p>0,97</p></td></tr><tr><td><p>Tutoria em curso a distância</p></td><td><p>0,77</p></td><td><p>0,83</p></td><td><p>0,90</p></td><td><p>0,97</p></td></tr><tr><td><p>Instrutoria em curso gerencial</p></td><td><p>1,17</p></td><td><p>1,26</p></td><td><p>1,36</p></td><td><p>1,47</p></td></tr><tr><td><p>Instrutoria em curso de pós-graduação</p></td><td><p>----</p></td><td><p>----</p></td><td><p>1,36</p></td><td><p>1,47</p></td></tr><tr><td><p>Orientação em Monografia</p></td><td><p>----</p></td><td><p>----</p></td><td><p>1,36</p></td><td><p>1,47</p></td></tr><tr><td><p>Instrutoria em curso de educação de jovens e adultos</p></td><td><p>0,20</p></td><td><p>0,30</p></td><td><p>0,41</p></td><td><p>0,50</p></td></tr><tr><td><p>Coordenação técnica e pedagógica</p></td><td><p>0,77</p></td><td><p>0,83</p></td><td><p>0,90</p></td><td><p>0,97</p></td></tr><tr><td><p>Elaboração de material didático</p></td><td><p>0,77</p></td><td><p>0,83</p></td><td><p>0,90</p></td><td><p>0,97</p></td></tr><tr><td><p>Elaboração de material multimídia para curso à distância</p></td><td><p>1,17</p></td><td><p>1,26</p></td><td><p>1,36</p></td><td><p>1,47</p></td></tr><tr><td><p>Atividade de conferencista e de palestrante em eventos de capacitação</p></td><td><p>1,17</p></td><td><p>1,26</p></td><td><p>1,36</p></td><td><p>1,47</p></td></tr></table>
+| ATIVIDADE DESENVOLVIDA | PERCENTUAIS POR HORA TRABALHADA |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Nível Superior completo | Pós Graduação Lato Sensu completa | Mestrado completo | Doutorado completo ou Pós Doutorado completo |
+| Instrutoria em curso de formação das carreiras | 1,17 | 1,26 | 1,36 | 1,47 |
+| Instrutoria em curso de desenvolvimento e aperfeiçoamento | 1,17 | 1,26 | 1,36 | 1,47 |
+| Instrutoria em curso de treinamento | 0,77 | 0,83 | 0,90 | 0,97 |
+| Tutoria em curso a distância | 0,77 | 0,83 | 0,90 | 0,97 |
+| Instrutoria em curso gerencial | 1,17 | 1,26 | 1,36 | 1,47 |
+| Instrutoria em curso de pós-graduação | ---- | ---- | 1,36 | 1,47 |
+| Orientação em Monografia | ---- | ---- | 1,36 | 1,47 |
+| Instrutoria em curso de educação de jovens e adultos | 0,20 | 0,30 | 0,41 | 0,50 |
+| Coordenação técnica e pedagógica | 0,77 | 0,83 | 0,90 | 0,97 |
+| Elaboração de material didático | 0,77 | 0,83 | 0,90 | 0,97 |
+| Elaboração de material multimídia para curso à distância | 1,17 | 1,26 | 1,36 | 1,47 |
+| Atividade de conferencista e de palestrante em eventos de capacitação | 1,17 | 1,26 | 1,36 | 1,47 |
 
 TABELA 2 - Atividades relativas a banca examinadora ou de comissão para exames orais, análise curricular, correção de provas discursivas, elaboração de questão de provas ou para julgamento de recursos intentados por candidatos.
 
-<table><tr></tr><tr><td><p>ATIVIDADE DESENVOLVIDA</p></td><td><p>PERCENTUAIS POR HORA TRABALHADA</p></td></tr><tr><td></td><td><p>Nível Superior completo</p></td><td><p>Pós Graduação Lato Sensu completa</p></td><td><p>Mestrado completo</p></td><td><p>Doutorado completo ou Pós Doutorado completo</p></td></tr><tr><td><p>Exame oral</p></td><td><p>1,09</p></td><td><p>1,18</p></td><td><p>1,27</p></td><td><p>1,37</p></td></tr><tr><td><p>Análise curricular</p></td><td><p>0,51</p></td><td><p>0,60</p></td><td><p>0,70</p></td><td><p>0,80</p></td></tr><tr><td><p>Correção de prova discursiva</p></td><td><p>1,17</p></td><td><p>1,26</p></td><td><p>1,36</p></td><td><p>1,47</p></td></tr><tr><td><p>Elaboração de questão de prova</p></td><td><p>1,17</p></td><td><p>1,26</p></td><td><p>1,36</p></td><td><p>1,47</p></td></tr><tr><td><p>Julgamento de recurso</p></td><td><p>1,17</p></td><td><p>1,26</p></td><td><p>1,36</p></td><td><p>1,47</p></td></tr><tr><td><p>Prova prática</p></td><td><p>0,90</p></td><td><p>0,97</p></td><td><p>1,07</p></td><td><p>1,17</p></td></tr><tr><td><p>Análise crítica de questão de prova</p></td><td><p>1,17</p></td><td><p>1,26</p></td><td><p>1,36</p></td><td><p>1,47</p></td></tr><tr><td><p>Julgamento de concurso de monografia</p></td><td><p>----</p></td><td><p>----</p></td><td><p>1,36</p></td><td><p>1,47</p></td></tr></table>
+| ATIVIDADE DESENVOLVIDA | PERCENTUAIS POR HORA TRABALHADA |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Nível Superior completo | Pós Graduação Lato Sensu completa | Mestrado completo | Doutorado completo ou Pós Doutorado completo |
+| Exame oral | 1,09 | 1,18 | 1,27 | 1,37 |
+| Análise curricular | 0,51 | 0,60 | 0,70 | 0,80 |
+| Correção de prova discursiva | 1,17 | 1,26 | 1,36 | 1,47 |
+| Elaboração de questão de prova | 1,17 | 1,26 | 1,36 | 1,47 |
+| Julgamento de recurso | 1,17 | 1,26 | 1,36 | 1,47 |
+| Prova prática | 0,90 | 0,97 | 1,07 | 1,17 |
+| Análise crítica de questão de prova | 1,17 | 1,26 | 1,36 | 1,47 |
+| Julgamento de concurso de monografia | ---- | ---- | 1,36 | 1,47 |
 
 TABELA 3 - Atividades de logística de preparação e de realização de curso, concurso público - planejamento, coordenação, supervisão e execução.
 
-<table><tr></tr><tr><td><p></p><p></p><p>ATIVIDADE DESENVOLVIDA</p></td><td><p>PERCENTUAIS POR HORA TRABALHADA</p></td></tr><tr><td></td><td><p>Nível Superior completo</p></td><td><p>Pós Graduação Lato Sensu completa</p></td><td><p>Mestrado completo</p></td><td><p>Doutorado completo ou Pós Doutorado completo</p></td></tr><tr><td><p>Planejamento</p></td><td><p>0,51</p></td><td><p>0,60</p></td><td><p>0,70</p></td><td><p>0,80</p></td></tr><tr><td><p>Coordenação</p></td><td><p>0,51</p></td><td><p>0,60</p></td><td><p>0,70</p></td><td><p>0,80</p></td></tr><tr><td><p>Supervisão</p></td><td><p>0,31</p></td><td><p>0,40</p></td><td><p>0,50</p></td><td><p>0,60</p></td></tr><tr><td><p>Execução</p></td><td><p>0,22</p></td><td><p>0,31</p></td><td><p>0,41</p></td><td><p>0,50</p></td></tr></table>
+| ATIVIDADE DESENVOLVIDA | PERCENTUAIS POR HORA TRABALHADA |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Nível Superior completo | Pós Graduação Lato Sensu completa | Mestrado completo | Doutorado completo ou Pós Doutorado completo |
+| Planejamento | 0,51 | 0,60 | 0,70 | 0,80 |
+| Coordenação | 0,51 | 0,60 | 0,70 | 0,80 |
+| Supervisão | 0,31 | 0,40 | 0,50 | 0,60 |
+| Execução | 0,22 | 0,31 | 0,41 | 0,50 |
 
 TABELA 4 - Atividades de aplicação, fiscalização, ou supervisão de provas de concurso público.
 
-<table><tr></tr><tr><td><p></p><p>ATIVIDADE DESENVOLVIDA</p></td><td><p>PERCENTUAIS POR HORA TRABALHADA</p></td></tr><tr><td></td><td><p>Nível Superior completo, ou Pós Graduação lato sensu completa.</p></td><td><p>Mestrado completo, Doutorado completo ou Pós Doutorado completo</p></td></tr><tr><td><p>Aplicação</p></td><td><p>0,21</p></td><td><p>0,30</p></td></tr><tr><td><p>Fiscalização</p></td><td><p>050</p></td><td><p>0,60</p></td></tr><tr><td><p>Supervisão</p></td><td><p>0,70</p></td><td><p>0,80</p></td></tr></table>
+| ATIVIDADE DESENVOLVIDA | PERCENTUAIS POR HORA TRABALHADA |  |
+| --- | --- | --- |
+|  | Nível Superior completo, ou Pós Graduação lato sensu completa. | Mestrado completo, Doutorado completo ou Pós Doutorado completo |
+| Aplicação | 0,21 | 0,30 |
+| Fiscalização | 050 | 0,60 |
+| Supervisão | 0,70 | 0,80 |

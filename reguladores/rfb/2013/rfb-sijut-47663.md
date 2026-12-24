@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47663/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47663/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47663"
-sha256_texto: "aa531d56a9ef2a93e52e72bc55244543449fdf5a7648dd3ea50d9347f6af39ce"
+sha256_texto: "bd43902a97c54e73e2216d6d6e0e31a92c98dfaf712f6e2269c8be1677dd77df"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 48, de 7 de novembro de 2013
@@ -25,11 +25,15 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º.** INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11075.721524/2013-11</p>    </td>    <td>    <p>EDERSON CONCEIÇÃO RUIZ</p>    </td>    <td>    <p>745.886.130-49</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.721524/2013-11 | EDERSON CONCEIÇÃO RUIZ | 745.886.130-49 |
 
 **Art.2.** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, a seguinte pessoa.
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11075.000150/99-15</p>    </td>    <td>    <p>EDERSON CONCEIÇÃO RUIZ</p>    </td>    <td>    <p>745.886.130-49</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.000150/99-15 | EDERSON CONCEIÇÃO RUIZ | 745.886.130-49 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

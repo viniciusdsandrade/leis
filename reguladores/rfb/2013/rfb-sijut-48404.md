@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48404/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48404/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48404"
-sha256_texto: "c25c0d3f92b35db196e4c997588e730d0a455a0ed4a95a9e2c0b9d313d4618e6"
+sha256_texto: "7673339226cf45578f2303704dba81c6b767d6aa51f6016736ddeaa74bc7a1ad"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 65, de 5 de dezembro de 2013
@@ -31,4 +31,6 @@ MARA RUBIA ALVES CORREIA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE </p>    <p>(mililitros) </p>    </td>    <td>    <p>CÓDIGO </p>    <p>TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO </p>    <p>(letra) </p>    </td>   </tr>   <tr>    <td>    <p>07.455.008/0001-91 </p>    </td>    <td>    <p>CACHAÇA COBIÇADA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até </p>    <p>1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE<br>(mililitros) | CÓDIGO<br>TIPI | ENQUADRAMENTO<br>(letra) |
+| --- | --- | --- | --- | --- |
+| 07.455.008/0001-91 | CACHAÇA COBIÇADA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até<br>1000ml | 2208.40.00 | J |

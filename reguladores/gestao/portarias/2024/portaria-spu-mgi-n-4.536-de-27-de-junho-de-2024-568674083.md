@@ -21,7 +21,9 @@ O SECRETÁRIO DO PATRIMÔNIO DA UNIÃO, DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃ
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União em São Paulo a realizar os procedimentos para alienação onerosa ao Município de Sertãozinho/SP, mediante venda com dispensa de licitação, do imóvel de gestão do Fundo do Regime Geral da Previdência Social - FRGPS, registrado em nome do Instituto Nacional de Seguridade Social - INSS, a seguir discriminado, nos termos das Leis nº 14.133, de 01 de abril de 2021, e nº 9.636, de 15 de maio de 1998 e da Portaria Conjunta SEPRT/SPU/ME/INSS nº 18, de 18 de fevereiro de 2021, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Sertãozinho</p></td>      <td rowspan="1" colspan="1"><p>Rua Silo Simões, nº 373, Vila Industrial</p></td>      <td rowspan="1" colspan="1"><p>33.557</p></td>      <td rowspan="1" colspan="1"><p>Registro de Imóveis e Anexos de Sertãozinho - SP</p></td>      <td rowspan="1" colspan="1"><p>Terreno com benfeitoria (ruínas)</p></td>      <td rowspan="1" colspan="1"><p>Terreno: 6.665,99 m²</p><p>Benfeitoria (ruínas): 1.101,99 m²</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Área |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | Sertãozinho | Rua Silo Simões, nº 373, Vila Industrial | 33.557 | Registro de Imóveis e Anexos de Sertãozinho - SP | Terreno com benfeitoria (ruínas) | Terreno: 6.665,99 m²<br>Benfeitoria (ruínas): 1.101,99 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

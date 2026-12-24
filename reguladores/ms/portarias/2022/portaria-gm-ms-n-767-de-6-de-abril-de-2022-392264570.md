@@ -49,4 +49,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430800</p></td>      <td rowspan="1" colspan="1"><p>FAXINAL DO SOTURNO</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DE CARIDADE SAO ROQUE</p></td>      <td rowspan="1" colspan="1"><p>2244101</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>2.914.692,36</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | 430800 | FAXINAL DO SOTURNO | HOSPITAL DE CARIDADE SAO ROQUE | 2244101 | ESTADUAL | 2.914.692,36 |

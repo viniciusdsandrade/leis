@@ -139,12 +139,44 @@ BRUNO FUNCHAL
 
 CRITÉRIOS DE SELEÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>1. Cargo Comissionado (DAS) - pontuação máxima: 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>DAS 1</em></p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DAS 2</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DAS 3</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DAS 4</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>2. Tempo Exercício na STN - pontuação máxima: 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Será concedido 1 ponto por ano de exercício na STN, que acumulam até o máximo de 10 pontos.</p><p>Os anos em exercício fora da STN serão deduzidos dos anos em exercício na STN, limitado a uma redução de 3 anos.</p><p>Após as deduções dos anos em exercício fora da STN, se o resultado for negativo, o item será considerado como zerado, não sendo admitida a pontuação negativa.</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3. Formação Profissional - pontuação máxima: 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3.1 Formação Acadêmica - pontuação máxima: 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Uma pós-graduação lato sensu</em></p></td>      <td rowspan="1" colspan="1"><p><em>6</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Duas ou mais pós-graduações lato sensu</em></p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Stricto sensu</p></td>      <td rowspan="1" colspan="1"><p>Mestrado</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Doutorado</p></td>      <td rowspan="1" colspan="1"><p><em>12</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3.2 Cursos nas áreas abaixo ou Certificação - pontuação máxima: 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>I - legislação societária e normas aplicadas às empresas estatais</em></p></td>      <td rowspan="1" colspan="1"><p>2 pontos a cada 5 horas de curso, limitado a 28 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>II - contabilidade societária/empresarial</em></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>III - governança corporativa de empresas</em></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>IV - gestão de riscos e conformidade de empresas</em></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><em>V - certificação válida de programa de certificação de conselheiro fiscal</em></p></td>      <td rowspan="1" colspan="1"><p><em>14</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>4. AFFC/TFFC - pontuação máxima: 10</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">1. Cargo Comissionado (DAS) - pontuação máxima: 40</td></tr>
+<tr><td colspan="2"><em>DAS 1</em></td><td>10</td></tr>
+<tr><td colspan="2">DAS 2</td><td>20</td></tr>
+<tr><td colspan="2">DAS 3</td><td>30</td></tr>
+<tr><td colspan="2">DAS 4</td><td>40</td></tr>
+<tr><td colspan="3">2. Tempo Exercício na STN - pontuação máxima: 10</td></tr>
+<tr><td colspan="2">Será concedido 1 ponto por ano de exercício na STN, que acumulam até o máximo de 10 pontos.<br>Os anos em exercício fora da STN serão deduzidos dos anos em exercício na STN, limitado a uma redução de 3 anos.<br>Após as deduções dos anos em exercício fora da STN, se o resultado for negativo, o item será considerado como zerado, não sendo admitida a pontuação negativa.</td><td>10</td></tr>
+<tr><td colspan="3">3. Formação Profissional - pontuação máxima: 40</td></tr>
+<tr><td colspan="3">3.1 Formação Acadêmica - pontuação máxima: 12</td></tr>
+<tr><td colspan="2"><em>Uma pós-graduação lato sensu</em></td><td><em>6</em></td></tr>
+<tr><td colspan="2"><em>Duas ou mais pós-graduações lato sensu</em></td><td>9</td></tr>
+<tr><td>Stricto sensu</td><td>Mestrado</td><td>11</td></tr>
+<tr><td></td><td>Doutorado</td><td><em>12</em></td></tr>
+<tr><td colspan="3">3.2 Cursos nas áreas abaixo ou Certificação - pontuação máxima: 28</td></tr>
+<tr><td colspan="2"><em>I - legislação societária e normas aplicadas às empresas estatais</em></td><td>2 pontos a cada 5 horas de curso, limitado a 28 pontos</td></tr>
+<tr><td colspan="2"><em>II - contabilidade societária/empresarial</em></td><td></td></tr>
+<tr><td colspan="2"><em>III - governança corporativa de empresas</em></td><td></td></tr>
+<tr><td colspan="2"><em>IV - gestão de riscos e conformidade de empresas</em></td><td></td></tr>
+<tr><td colspan="2"><em>V - certificação válida de programa de certificação de conselheiro fiscal</em></td><td><em>14</em></td></tr>
+<tr><td colspan="3">4. AFFC/TFFC - pontuação máxima: 10</td></tr>
+</table>
 
 Bonificações
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Bonificações</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação em colegiados não remunerados - Titular</p></td>      <td rowspan="1" colspan="1"><p>+2 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação em colegiados não remunerados - Suplente</p></td>      <td rowspan="1" colspan="1"><p>+1 ponto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Núcleo</p></td>      <td rowspan="1" colspan="1"><p>+5 pontos</p></td>     </tr>    </tbody>   </table>
+| Bonificações | Pontuação |
+| --- | --- |
+| Participação em colegiados não remunerados - Titular | +2 pontos |
+| Participação em colegiados não remunerados - Suplente | +1 ponto |
+| Chefe de Núcleo | +5 pontos |
 
 Ex ocupante de DAS nos últimos 3 anos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ex ocupante</p></td>      <td rowspan="1" colspan="3"><p>Ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DAS 4, 5 ou 6 na STN</p></td>      <td rowspan="1" colspan="1"><p>30 pontos</p></td>      <td rowspan="1" colspan="1"><p>20 pontos</p></td>      <td rowspan="1" colspan="1"><p>0 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DAS 5, 6 ou equivalente, de servidor que retorne à STN</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Ex ocupante</td><td colspan="3">Ano</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td></tr>
+<tr><td>DAS 4, 5 ou 6 na STN</td><td>30 pontos</td><td>20 pontos</td><td>0 pontos</td></tr>
+<tr><td>DAS 5, 6 ou equivalente, de servidor que retorne à STN</td><td></td><td></td><td></td></tr>
+</table>

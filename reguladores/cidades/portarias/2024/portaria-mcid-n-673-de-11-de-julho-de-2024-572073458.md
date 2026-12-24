@@ -117,4 +117,37 @@ b.2) durante o processo seletivo, caso a meta física de uma Unidade da Federaç
 
 2\. QUADRO DE DISTRIBUIÇÃO DA META FÍSICA DO MCMV FNHIS SUB 50
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE DA FEDERAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>META EM QUANTIDADE DE UNIDADES HABITACIONAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>217</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>873</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>1.890</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>341</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>124</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>233</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO NORTE</p></td>      <td rowspan="1" colspan="1"><p>3.797</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>770</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>2.534</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>1.386</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>2.202</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>854</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>1.399</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>786</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>636</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>544</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>11.111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>310</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>2.199</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>1.564</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>2.870</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>6.943</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>713</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>712</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>207</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO SUL</p></td>      <td rowspan="1" colspan="1"><p>1.632</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>934</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>346</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso do Sul</p></td>      <td rowspan="1" colspan="1"><p>237</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>1.517</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRASIL</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>     </tr>    </tbody>   </table>
+| UNIDADE DA FEDERAÇÃO | META EM QUANTIDADE DE UNIDADES HABITACIONAIS |
+| --- | --- |
+| Acre | 119 |
+| Amapá | 217 |
+| Amazonas | 873 |
+| Pará | 1.890 |
+| Rondônia | 341 |
+| Roraima | 124 |
+| Tocantins | 233 |
+| REGIÃO NORTE | 3.797 |
+| Alagoas | 770 |
+| Bahia | 2.534 |
+| Ceará | 1.386 |
+| Maranhão | 2.202 |
+| Paraíba | 854 |
+| Pernambuco | 1.399 |
+| Piauí | 786 |
+| Rio Grande do Norte | 636 |
+| Sergipe | 544 |
+| REGIÃO NORDESTE | 11.111 |
+| Espírito Santo | 310 |
+| Minas Gerais | 2.199 |
+| Rio de Janeiro | 1.564 |
+| São Paulo | 2.870 |
+| REGIÃO SUDESTE | 6.943 |
+| Paraná | 713 |
+| Rio Grande do Sul | 712 |
+| Santa Catarina | 207 |
+| REGIÃO SUL | 1.632 |
+| Goiás | 934 |
+| Mato Grosso | 346 |
+| Mato Grosso do Sul | 237 |
+| REGIÃO CENTRO-OESTE | 1.517 |
+| BRASIL | 25.000 |

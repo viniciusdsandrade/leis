@@ -29,4 +29,7 @@ ANEXO I À PORTARIA Nº 110, DE 25 DE MAIO DE 2021
 
 MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLAUDIA CELINA BERNARDES DE AZEVEDO</p></td>      <td rowspan="1" colspan="1"><p>9634</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FREDERICO GONÇALVES ROTT</p></td>      <td rowspan="1" colspan="1"><p>17049</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| CLAUDIA CELINA BERNARDES DE AZEVEDO | 9634 | RS |
+| FREDERICO GONÇALVES ROTT | 17049 | RS |

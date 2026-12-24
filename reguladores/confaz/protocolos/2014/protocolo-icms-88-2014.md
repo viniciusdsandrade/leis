@@ -33,7 +33,11 @@ baixado_em: 2026-11-23
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>8421.21.00</p> </td> <td> <p>Aparelhos para filtrar ou depurar água, exceto os elétricos e os filtros de barro</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>8424.30.10<br> 8424.30.90<br> 8424.90.90</p> </td> <td> <p>Máquinas e aparelhos de jato de água e vapor e aparelhos de jato semelhantes e suas partes, exceto lavadoras de alta pressão</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>84.67</p> </td> <td> <p>Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto as furadeiras elétricas classificadas na NCM/SH 8467.21.00”</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 8421.21.00 | Aparelhos para filtrar ou depurar água, exceto os elétricos e os filtros de barro |
+| 6 | 8424.30.10<br>8424.30.90<br>8424.90.90 | Máquinas e aparelhos de jato de água e vapor e aparelhos de jato semelhantes e suas partes, exceto lavadoras de alta pressão |
+| 8 | 84.67 | Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto as furadeiras elétricas classificadas na NCM/SH 8467.21.00” |
 
 ”.
 

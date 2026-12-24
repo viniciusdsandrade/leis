@@ -29,7 +29,9 @@ P R O T O C O L O
 
 **“ANEXO ÚNICO**
 
-<table><tr><td>      <p>       ENCOMENDANTE      </p>     </td>     <td>      <p>       INDUSTRIALIZADOR      </p>     </td>    </tr><tr><td>      <p>       J. MACEDO S.A.      </p>      <p>       IE: 001037974.04.43      </p>      <p>       ENDEREÇO: Rua Antonio Scodeler nº 387, Pouso    Alegre, MG      </p>     </td>     <td>      <p>       BUNGE ALIMENTOS S.A.      </p>      <p>       IE: 20106602-65      </p>      <p>       ENDEREÇO: Rod. BR-376 SN – KM 507,7 Ponta    Grossa, PR      </p>      <p>               </p><p></p>            <p>       J. MACEDO S.A.      </p>      <p>       IE: 90290722-02      </p>      <p>       ENDEREÇO: Av. Tiradentes, 3.200      </p>      <p>       Prédio I – Jockey Club      </p>      <p>       Londrina, PR      </p>      <p>               </p><p></p>            <p>       COOPAVEL COOPERATIVA AGROINDUSTRIAL      </p>      <p>       IE: 90464764-06      </p>      <p>       ENDEREÇO: Rodovia PR 182 KM 13, S/N      </p>      <p>       Distrito Industrial      </p>      <p>       Cascavel, PR      </p>      <p>               </p><p></p>            <p>       INFASA INDUSTRIAL DE FARI NHAS S.A.      </p>      <p>       IE: 90380296-03      </p>      <p>       ENDEREÇO: Rodovia PR 182 KM 13, S/N      </p>      <p>       Santa Maria      </p>      <p>       Santa Tereza do Oeste, PR      </p>     </td>    </tr></table>
+| ENCOMENDANTE | INDUSTRIALIZADOR |
+| --- | --- |
+| J. MACEDO S.A.<br>IE: 001037974.04.43<br>ENDEREÇO: Rua Antonio Scodeler nº 387, Pouso Alegre, MG | BUNGE ALIMENTOS S.A.<br>IE: 20106602-65<br>ENDEREÇO: Rod. BR-376 SN – KM 507,7 Ponta Grossa, PR<br>J. MACEDO S.A.<br>IE: 90290722-02<br>ENDEREÇO: Av. Tiradentes, 3.200<br>Prédio I – Jockey Club<br>Londrina, PR<br>COOPAVEL COOPERATIVA AGROINDUSTRIAL<br>IE: 90464764-06<br>ENDEREÇO: Rodovia PR 182 KM 13, S/N<br>Distrito Industrial<br>Cascavel, PR<br>INFASA INDUSTRIAL DE FARI NHAS S.A.<br>IE: 90380296-03<br>ENDEREÇO: Rodovia PR 182 KM 13, S/N<br>Santa Maria<br>Santa Tereza do Oeste, PR |
 
 ”.
 

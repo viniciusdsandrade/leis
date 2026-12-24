@@ -39,7 +39,9 @@ TRANSPLANTE DE MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 BA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Laine Santos Fiscina Alvarenga, hematologista e hemoterapeuta, CRM 24981 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 BA 02
+
+I - responsável técnico: Laine Santos Fiscina Alvarenga, hematologista e hemoterapeuta, CRM 24981 - BA.
 
 **Art. 2º** Ficam excluídos da equipe de transplante habilitada pelo art. 9º, da Portaria SAES/MS nº 524, de 31 de agosto de 2022, publicada no Diário Oficial da União nº 190, de 5 de outubro de 2022, seção 1, páginas 156 a 157, os membros a seguir:
 
@@ -47,7 +49,11 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 18 PA 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Renan Ribeiro de Arede, oftalmologista, CRM11422 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Alan Souza da Costa, oftalmologista, CRM 8620 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 18 PA 15
+
+II - membro: Renan Ribeiro de Arede, oftalmologista, CRM11422 - PA;
+
+III - membro: Alan Souza da Costa, oftalmologista, CRM 8620 - PA.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

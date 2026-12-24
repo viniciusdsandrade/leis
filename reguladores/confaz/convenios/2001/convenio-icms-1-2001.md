@@ -35,15 +35,30 @@ I - relativamente à gasolina automotiva, álcool anidro e álcool hidratado:
 
 ## ANEXO I — OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="3">                  <p>       UF      </p>     </td>     <td colspan="2">                  <p>       Gasolina Automotiva e Álcool Anidro      </p>     </td>    </tr><tr><td rowspan="2">                  <p>       Internas      </p>     </td>     <td rowspan="2">                  <p>       Interestaduais      </p>     </td>    </tr><tr></tr><tr><td>                  <p>       GO      </p>     </td>     <td>                  <p>       18,55%      </p>     </td>     <td>                  <p>       64,11%      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Gasolina Automotiva e Álcool Anidro</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td></tr>
+<tr></tr>
+<tr><td>GO</td><td>18,55%</td><td>64,11%</td></tr>
+</table>
 
-<table><tr><td rowspan="3">                  <p>       UF      </p>     </td>     <td colspan="3">                  <p>       Álcool Hidratado      </p>     </td>    </tr><tr><td rowspan="2">                  <p>       Internas      </p>     </td>     <td colspan="2">                  <p>       Interestaduais      </p>     </td>    </tr><tr><td>                  <p>       Alíquota 7%      </p>     </td>     <td>                  <p>       Alíquota 12%      </p>     </td>    </tr><tr><td>                  <p>       PA      </p>     </td>     <td>                  <p>       29,26%      </p>     </td>     <td>                  <p>       71,73%      </p>     </td>     <td>                  <p>       62,50%      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="3">Álcool Hidratado</td></tr>
+<tr><td rowspan="2">Internas</td><td colspan="2">Interestaduais</td></tr>
+<tr><td>Alíquota 7%</td><td>Alíquota 12%</td></tr>
+<tr><td>PA</td><td>29,26%</td><td>71,73%</td><td>62,50%</td></tr>
+</table>
 
 II - relativamente à gasolina automotiva:
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">                  <p>       UF      </p>     </td>     <td colspan="2">                  <p>       Gasolina Automotiva      </p>     </td>    </tr><tr><td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interestaduais      </p>     </td>    </tr><tr><td>                  <p>       GO      </p>     </td>     <td>                  <p>       90,24%      </p>     </td>     <td>                  <p>       157,09%      </p>     </td>    </tr><tr><td>                  <p>       PA      </p>     </td>     <td>                  <p>       81,36%      </p>     </td>     <td>                  <p>       159,09%      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>GO</td><td>90,24%</td><td>157,09%</td></tr>
+<tr><td>PA</td><td>81,36%</td><td>159,09%</td></tr>
+</table>
 
 **Cláusula segunda**
 
@@ -53,13 +68,26 @@ I - relativamente à gasolina automotiva, álcool anidro e álcool hidratado:
 
 ## ANEXO I — OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="2">                  <p>       UF      </p>     </td>     <td colspan="3">                  <p>       Gasolina Automotiva e Álcool Anidro      </p>     </td>    </tr><tr><td>                  <p>       Internas      </p>     </td>     <td colspan="2">                  <p>       Interestaduais      </p>     </td>    </tr><tr><td>                  <p>       GO      </p>     </td>     <td>                  <p>       16,37%      </p>     </td>     <td colspan="2">                  <p>       61,75%      </p>     </td>    </tr><tr><td rowspan="3">                  <p>       UF      </p>     </td>     <td colspan="3">                  <p>       Álcool Hidratado      </p>     </td>    </tr><tr><td rowspan="2">                  <p>       Internas      </p>     </td>     <td colspan="2">                  <p>       Interestaduais      </p>     </td>    </tr><tr><td>                  <p>       Alíquota 7%      </p>     </td>     <td>                  <p>       Alíquota 12%      </p>     </td>    </tr><tr><td>                  <p>       PA      </p>     </td>     <td>                  <p>       19,46%      </p>     </td>     <td>                  <p>       58,72%      </p>     </td>     <td>                  <p>       50,18%      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="3">Gasolina Automotiva e Álcool Anidro</td></tr>
+<tr><td>Internas</td><td colspan="2">Interestaduais</td></tr>
+<tr><td>GO</td><td>16,37%</td><td colspan="2">61,75%</td></tr>
+<tr><td rowspan="3">UF</td><td colspan="3">Álcool Hidratado</td></tr>
+<tr><td rowspan="2">Internas</td><td colspan="2">Interestaduais</td></tr>
+<tr><td>Alíquota 7%</td><td>Alíquota 12%</td></tr>
+<tr><td>PA</td><td>19,46%</td><td>58,72%</td><td>50,18%</td></tr>
+</table>
 
 II - relativamente à gasolina automotiva:
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">                  <p>       UF      </p>     </td>     <td colspan="2">                  <p>       Gasolina Automotiva      </p>     </td>    </tr><tr><td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interestaduais      </p>     </td>    </tr><tr><td>                  <p>       GO      </p>     </td>     <td>                  <p>       61,08%      </p>     </td>     <td>                  <p>       117,67%      </p>     </td>    </tr><tr><td>                  <p>       PA      </p>     </td>     <td>                  <p>       57,50%      </p>     </td>     <td>                  <p>       125,00%      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>GO</td><td>61,08%</td><td>117,67%</td></tr>
+<tr><td>PA</td><td>57,50%</td><td>125,00%</td></tr>
+</table>
 
 **Cláusula terceira**
 

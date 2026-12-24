@@ -21,7 +21,12 @@ O SUPERINTENDENTE DE PADRÕES OPERACIONAIS, no uso da atribuição que lhe confe
 
 **Art. 1º** Credenciar, por prazo indeterminado, o examinador Luiz Claudio Fonseca de Moura, CANAC 780247, para realização de exames de proficiência técnica previstos no RBAC 61, de acordo com os critérios da IS nº 00-002, conforme estabelecido abaixo:
 
-<table><tr></tr><tr><td><p>Área</p></td><td><p>Aeródromos abrangidos</p></td><td><p>Prerrogativas e limitações</p></td></tr><tr><td><p>Belém</p></td><td><p>SBBE</p></td><td><p>Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe</p></td></tr><tr><td><p>Fortaleza</p></td><td><p>SBFZ</p></td><td><p>Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe</p></td></tr><tr><td><p>Manaus</p></td><td><p>SBEG</p></td><td><p>Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe</p></td></tr><tr><td><p>Belo Horizonte</p></td><td><p>SBBH</p></td><td><p>Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe</p></td></tr></table>
+| Área | Aeródromos abrangidos | Prerrogativas e limitações |
+| --- | --- | --- |
+| Belém | SBBE | Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe |
+| Fortaleza | SBFZ | Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe |
+| Manaus | SBEG | Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe |
+| Belo Horizonte | SBBH | Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe |
 
 **Art. 2º** A ANAC designará previamente, por intermédio de comunicação eletrônica, os exames de proficiência técnica que deverão ser aplicados pelo examinador credenciado.
 

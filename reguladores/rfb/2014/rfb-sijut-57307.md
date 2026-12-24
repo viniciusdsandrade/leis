@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57307/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57307/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57307"
-sha256_texto: "11ddf234a19d618bcad57aac17bb5eb584173595caf2e9d36ca812625d8761e1"
+sha256_texto: "afa54843e7b2b28abf9b2dd3572aff5c13fc43e63bda98aa28bce3b67f0a63c6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 287, de 15 de outubro de 2014
@@ -25,7 +25,9 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 **Artigo 1º** – Autorizar o fornecimento de 10.800 (dez mil e oitocentos) selos de controle de IPI, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa AURORA BEBIDAS E ALIMENTOS FINOS LTDA, CNPJ 61.296.646/0001-52, para os produtos e quantidades abaixo informados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial   			</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Total  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THE  			FAMOUS GROUSE</p>  		</td>  		<td>  			<p>900  			cx(s) com 12 garrafas de 1.000 ml</p>  		</td>  		<td>  			<p>10.800</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| THE FAMOUS GROUSE | 900 cx(s) com 12 garrafas de 1.000 ml | 10.800 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

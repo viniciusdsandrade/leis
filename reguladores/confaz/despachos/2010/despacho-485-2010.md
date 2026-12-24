@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional – PAF – ECF Nºs.
 
 1\. Fundação Educacional Serra dos Órgãos - FESO
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     MSL Comércio de Sistemas e Equipamentos de  Informática Ltda    </p>   </td>   <td>    <p>     07.802.727/0001-31    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  FSO0612010, nome: TI-PDV, versão: 2.08, código MD-5: 2dacadc819cfbc29debdd35cba790409    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MSL Comércio de Sistemas e Equipamentos de Informática Ltda | 07.802.727/0001-31 | Laudo de Análise Funcional de PAF-ECF número FSO0612010, nome: TI-PDV, versão: 2.08, código MD-5: 2dacadc819cfbc29debdd35cba790409 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

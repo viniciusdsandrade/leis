@@ -124,10 +124,17 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 158/10, efeitos, em relaçã
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Código NCM/SH</p> </td> <td> <p>Descrição</p> </td> <td> <p>MVA-ST Original (%)</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>9503.00</p> </td> <td> <p>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças (“puzzles”) de qualquer tipo.</p> </td> <td> <p>57</p> </td> </tr></tbody></table>
+| Item | Código NCM/SH | Descrição | MVA-ST Original (%) |
+| --- | --- | --- | --- |
+| 1 | 9503.00 | Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças (“puzzles”) de qualquer tipo. | 57 |
 
 Redação original, efeitos conforme previsto em decreto do Poder Executivo.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td rowspan="2"> <p>Código NCM/SH</p> </td> <td rowspan="2"> <p>Descrição</p> </td> <td rowspan="2"> <p>MVA Original</p> <p>(%)</p> </td> <td rowspan="2"> <p>Alíquota Interestadual</p> </td> <td colspan="2"> <p>MVA Ajustada Conforme Alíquota Interna do Estado de Destino</p> </td> </tr><tr><td> <p>17%</p> </td> <td> <p>18%</p> </td> </tr><tr><td rowspan="2"> <p>9503.00</p> </td> <td rowspan="2"> <p>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas, carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças ("puzzles") de qualquer tipo</p> </td> <td rowspan="2"> <p>57</p> <p> </p> </td> <td> <p>7%</p> </td> <td> <p>75,92%</p> </td> <td> <p>78,06%</p> </td> </tr><tr><td> <p> 12%</p> </td> <td> <p>66,46%</p> </td> <td> <p>68,49%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Código NCM/SH</td><td rowspan="2">Descrição</td><td rowspan="2">MVA Original<br>(%)</td><td rowspan="2">Alíquota Interestadual</td><td colspan="2">MVA Ajustada Conforme Alíquota Interna do Estado de Destino</td></tr>
+<tr><td>17%</td><td>18%</td></tr>
+<tr><td rowspan="2">9503.00</td><td rowspan="2">Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas, carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças ("puzzles") de qualquer tipo</td><td rowspan="2">57</td><td>7%</td><td>75,92%</td><td>78,06%</td></tr>
+<tr><td>12%</td><td>66,46%</td><td>68,49%</td></tr>
+</table>

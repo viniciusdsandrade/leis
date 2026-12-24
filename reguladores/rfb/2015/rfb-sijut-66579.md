@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66579/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66579/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66579"
-sha256_texto: "78e583699c15d3489143111d654b8d8d79fdb565f705bc81658d821e17e8865b"
+sha256_texto: "c8e534eece5fa6e0b2fabb9058ffba8c5e8044a7816c38a001524b8bbbeaff82"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 15, de 24 de julho de 2015
@@ -25,7 +25,17 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM UBERABA (MG), no uso de suas 
 
 1\. BAIXADA de ofício, por constatação de vício no ato cadastral, a pessoa jurídica abaixo identificada, com base no art. 33, inciso II, da IN RFB nº 1.470, de 30/05/2014, publicada no Diário Oficial da União em 03/06/2014, conforme apurado no processo administrativo mencionado.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica: LUIZ FERNANDO BARBOSA   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			17.859.688/0001-62</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Endereço:  			Rua Alem-Mar Paranhos nº 102   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEP:  			38037-730 – Uberaba/MG</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Efeitos  			a partir de 03/04/2013</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo  			administrativo nº 10650.720659/2015-70</p>  		</td>  	</tr>  </table>
+Pessoa Jurídica: LUIZ FERNANDO BARBOSA
+
+CNPJ: 17.859.688/0001-62
+
+Endereço: Rua Alem-Mar Paranhos nº 102
+
+CEP: 38037-730 – Uberaba/MG
+
+Efeitos a partir de 03/04/2013
+
+Processo administrativo nº 10650.720659/2015-70
 
 2\. O contribuinte será considerado cientificado da baixa aqui referida na data da publicação deste Ato no Diário Oficial da União.
 

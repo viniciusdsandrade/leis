@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2384/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2384/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2384"
-sha256_texto: "82c92d973dbdd3aed06fa396d258a04d3435c541b63bbfe7914e1f5f0bbfcb5d"
+sha256_texto: "2413ceb8a955469d58a99eaedf75759ba4677b85e4348d942677a7ea62f878db"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 81, de 13 de junho de 1994
@@ -27,6 +27,6 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 Empresa Classe Valor Vigência A CR$ 63.428,00 B CR$ 71.508,00 C CR$ 80.800,00 Souza Cruz S.A. D CR$ 90.900,00 11 de junho de 1994 E CR$ 105.040,00 F CR$ 118.372,00 G CR$ 133.320,00 A CR$ 63.428,00 B CR$ 71.508,00 C CR$ 80.800,00 Philip Morris Marketing S.A. D CR$ 90.900,00 12 de junho de 1994 E CR$ 105.040,00 F CR$ 119.180,00 G CR$ 137.360,00 SUDAN - Indústria e Comércio de Cigarros Ltda A CR$ 60.600,00 14 de junho de 1994 CIAMÉRICA-Cigarros Americana Ltda A CR$ 56.560,00 14 de junho de 1994
 
-<table>  <tr>  <td>         Empresa                Classe     Valor         Vigência                               A       CR$  63.428,00                               B       CR$  71.508,00                               C       CR$  80.800,00  Souza Cruz S.A.              D       CR$  90.900,00  11 de junho                                                          de 1994                               E       CR$ 105.040,00                               F       CR$ 118.372,00                               G       CR$ 133.320,00                               A       CR$  63.428,00                               B       CR$  71.508,00                               C       CR$  80.800,00  Philip Morris  Marketing S.A.               D       CR$  90.900,00  12 de junho                                                          de 1994                               E       CR$ 105.040,00                               F       CR$ 119.180,00                               G       CR$ 137.360,00  SUDAN - Indústria e Comércio  de Cigarros Ltda             A       CR$ 60.600,00   14 de junho                                                          de 1994  CIAMÉRICA-Cigarros Americana  Ltda                         A       CR$ 56.560,00   14 de junho                                                          de 1994    </td>  </tr>  </table>
+Empresa Classe Valor Vigência A CR$ 63.428,00 B CR$ 71.508,00 C CR$ 80.800,00 Souza Cruz S.A. D CR$ 90.900,00 11 de junho de 1994 E CR$ 105.040,00 F CR$ 118.372,00 G CR$ 133.320,00 A CR$ 63.428,00 B CR$ 71.508,00 C CR$ 80.800,00 Philip Morris Marketing S.A. D CR$ 90.900,00 12 de junho de 1994 E CR$ 105.040,00 F CR$ 119.180,00 G CR$ 137.360,00 SUDAN - Indústria e Comércio de Cigarros Ltda A CR$ 60.600,00 14 de junho de 1994 CIAMÉRICA-Cigarros Americana Ltda A CR$ 56.560,00 14 de junho de 1994
 
 OSIRIS DE AZEVEDO LOPES FILHO

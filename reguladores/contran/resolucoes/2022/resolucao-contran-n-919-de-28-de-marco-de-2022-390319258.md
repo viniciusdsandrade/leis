@@ -135,4 +135,8 @@ Pelo Ministério da Agricultura, Pecuária e Abastecimento
 
 Tabela - Tipo e Capacidade Extintora dos Extintores com carga de pó ABC
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Item</p><p></p></td>      <td rowspan="1" colspan="1"><p>Aplicação</p></td>      <td rowspan="1" colspan="1"><p>Capacidade extintora mínima</p></td>      <td rowspan="1" colspan="1"><p>Durabilidade mínima e validade do teste hidrostático</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Automóveis, utilitários, camionetas, caminhonetes, caminhão, caminhão trator e triciclo automotor de cabine fechada</p></td>      <td rowspan="1" colspan="1"><p>1-A :5-B:C</p></td>      <td rowspan="1" colspan="1"><p>5 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Micro-ônibus</p></td>      <td rowspan="1" colspan="1"><p>2-A :10-B:C</p></td>      <td rowspan="1" colspan="1"><p>3 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Ônibus</p></td>      <td rowspan="1" colspan="1"><p>2-A : 20-B:C</p></td>      <td rowspan="1" colspan="1"><p>3 anos</p></td>     </tr>    </tbody>   </table>
+| Item | Aplicação | Capacidade extintora mínima | Durabilidade mínima e validade do teste hidrostático |
+| --- | --- | --- | --- |
+| 1 | Automóveis, utilitários, camionetas, caminhonetes, caminhão, caminhão trator e triciclo automotor de cabine fechada | 1-A :5-B:C | 5 anos |
+| 2 | Micro-ônibus | 2-A :10-B:C | 3 anos |
+| 3 | Ônibus | 2-A : 20-B:C | 3 anos |

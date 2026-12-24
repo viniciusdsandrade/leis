@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49698/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49698/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49698"
-sha256_texto: "add6a1a0969a40a4a214281b003f1b8300c818a80be38ca08f777e10f140a08a"
+sha256_texto: "0fd2673c9cd1dbf989e7e4f7003b4c4140887efc41928664de4a310e1715d5b0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 11, de 3 de fevereiro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>ROGER RIBEIRO DE QUEIROZ </p>    </td>    <td>    <p>140.129.047-79 </p>    </td>    <td>    <p>10074.720253/2014-05 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ROGER RIBEIRO DE QUEIROZ | 140.129.047-79 | 10074.720253/2014-05 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

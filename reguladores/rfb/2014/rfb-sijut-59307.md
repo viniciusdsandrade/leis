@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59307/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59307/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59307"
-sha256_texto: "bfa3bcbaea82948879ab78247cd9636049f837fceb78bb105d12c7f811ada216"
+sha256_texto: "12569319e6e7414c1d2742b1253f9d8adbbd83c54938bd0983d02c003ad94888"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 70, de 10 de dezembro de 2014
@@ -25,7 +25,14 @@ O CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DRF/SJC/SP, no u
 
 **Art.1º** Declarar o CANCELAMENTO de ofício das inscrições abaixo relacionadas no Cadastro de Pessoas Físicas, por haver sido atribuído mais de um número de inscrição para a mesma pessoa física:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>TITULAR</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>081.858.469-60  			  			</p>  		</td>  		<td>  			<p>RODRIGO  			ALVES DA SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>217.109.938-04  			  			</p>  		</td>  		<td>  			<p>RODRIGO  			ALVES DA SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>225.625.488-76  			  			</p>  		</td>  		<td>  			<p>RODRIGO  			ALVES DA SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>227.083.548-41  			  			</p>  		</td>  		<td>  			<p>RODRIGO  			ALVES DA SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>230.355.098-08  			  			</p>  		</td>  		<td>  			<p>RODRIGO  			ALVES DA SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>398.794.508-76</p>  		</td>  		<td>  			<p>RODRIGO  			ALVES DA SILVA</p>  		</td>  	</tr>  </table>
+| CPF | TITULAR |
+| --- | --- |
+| 081.858.469-60 | RODRIGO ALVES DA SILVA |
+| 217.109.938-04 | RODRIGO ALVES DA SILVA |
+| 225.625.488-76 | RODRIGO ALVES DA SILVA |
+| 227.083.548-41 | RODRIGO ALVES DA SILVA |
+| 230.355.098-08 | RODRIGO ALVES DA SILVA |
+| 398.794.508-76 | RODRIGO ALVES DA SILVA |
 
 **Art.2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

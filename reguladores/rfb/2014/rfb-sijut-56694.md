@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56694/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56694/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56694"
-sha256_texto: "e2e6626115ff97fafcff9d300eacbe22ae0f71c36d51ed5293a3da08af3ae105"
+sha256_texto: "96f326178e0fde63cdcd8f3d6eefcc05fb385427ba6cb8f96c8e0be2a59bc1c5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 29, de 30 de setembro de 2014
@@ -25,7 +25,10 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 Art.1º.- Inscrita no Registro Especial sob o nº 06104/184, a empresa NELSON MARTINS FONTANA CPF – 763.715.148-49- ME , CNPJ 17.086.905/0001-29, situada na Fazenda Candeeiro, s/nº, Área Rural, Ibertioga - MG, não alcançando este registro qualquer outro estabelecimento da mesma empresa, que exerce a atividade de engarrafador de aguardente de cana das marcas comerciais e em recipientes abaixo discriminados:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			DO RECIPIENTE (ml)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CANDEEIRO</p>  		</td>  		<td>  			<p>670   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CANDEEIRO  			OURO (Armazenada em tonel de Carvalho)</p>  		</td>  		<td>  			<p>670</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE (ml) |
+| --- | --- |
+| CANDEEIRO | 670 |
+| CANDEEIRO OURO (Armazenada em tonel de Carvalho) | 670 |
 
 **Art. 2º** - O estabelecimento acima deverá cumprir as obrigações citadas na IN/RFB nº 1.432/2013, sob pena de suspensão ou cancelamento da inscrição.
 

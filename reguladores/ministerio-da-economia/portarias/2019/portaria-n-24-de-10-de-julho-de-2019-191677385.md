@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "CXXVII - Portaria SECINT nº 468, de 27 de junho de 2019, publicada no D.O.U. de 2 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5501.30.00</p></td><td><p>- Acrílicos ou modacrílicos</p></td><td><p>2%</p></td><td><p>6.240 toneladas</p></td><td><p>23/08/2019 a 22/08/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5501.30.00 | - Acrílicos ou modacrílicos | 2% | 6.240 toneladas | 23/08/2019 a 22/08/2020 |
 
 ...............................................................................
 

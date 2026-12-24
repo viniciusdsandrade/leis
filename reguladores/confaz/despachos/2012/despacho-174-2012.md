@@ -27,18 +27,29 @@ baixado_em: 2026-11-28
 
 **1. Escola Politécnica de Minas Gerais– POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Littus  Sistemas Integrados Ltda      </p><p></p>            </td>   <td>    <p>           10.782.812/0001-37      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL3572012, nome: Sistema Integrados  de Madereira, versão: 2012.1, código MD-5: 8945D8850D4D6EAC818FBDB1FD0FEACC  *simm      </p><p></p>            </td>  </tr><tr><td>    <p>           Progitar  Informática Ltda – ME      </p><p></p>            </td>   <td>    <p>           32.336.224/0001-65      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL3262012, nome: WINGESTO, versão:  2.0, código MD-5: 5e334b89784dd10ebcd25991d30c7471 *WINGESTO      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Littus Sistemas Integrados Ltda | 10.782.812/0001-37 | Laudo de Análise Funcional de PAF-ECF número POL3572012, nome: Sistema Integrados de Madereira, versão: 2012.1, código MD-5: 8945D8850D4D6EAC818FBDB1FD0FEACC \*simm |
+| Progitar Informática Ltda – ME | 32.336.224/0001-65 | Laudo de Análise Funcional de PAF-ECF número POL3262012, nome: WINGESTO, versão: 2.0, código MD-5: 5e334b89784dd10ebcd25991d30c7471 \*WINGESTO |
 
 2.Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>                  </p><p></p>             <p>           Consuldata Sistemas  Ltda      </p><p></p>            </td>   <td>    <p>           36.423.135/0001-07      </p><p></p>            </td>   <td>    <p>           Laudo de Análise Funcional de PAF-ECF número  FAE0332012, nome: EASYMASTER, versão: 1.26.01, código MD-5:  0CDC89013AEE922E24128DC05453C26E      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Consuldata Sistemas Ltda | 36.423.135/0001-07 | Laudo de Análise Funcional de PAF-ECF número FAE0332012, nome: EASYMASTER, versão: 1.26.01, código MD-5: 0CDC89013AEE922E24128DC05453C26E |
 
 **3.** Fundação Universidade Regional de Blumenau – FURB
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Singular Sistemas Ltda      </p><p></p>            </td>   <td>    <p>           04.641.614/0001-03      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0692012, nome: SINGULAR LITE,  versão: 3.4, código MD-5: 3bd9b66262ecb3b708cdb71bd3aacc80      </p><p></p>            </td>  </tr><tr><td>    <p>           Bmsoft Serviços de  Informática Ltda      </p><p></p>            </td>   <td>    <p>           08.511.951/0001-37      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0712012, nome: BMsoft –  Gerenciamento Empresarial, versão: 2.5.0.1, código MD-5:  5131e747494ef049ba126b6ce2d5cc26      </p><p></p>            </td>  </tr><tr><td>    <p>           Método Comércio de  Sistemas de Informação Ltda      </p><p></p>            </td>   <td>    <p>           07.494.171/0001-63      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número URB0702012, nome: Cash – Sistema de  Frente de Caixa, versão: 1.2, código MD-5: a9e2a454371801c22acef869c46df82f      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Singular Sistemas Ltda | 04.641.614/0001-03 | Laudo de Análise Funcional de PAF-ECF número URB0692012, nome: SINGULAR LITE, versão: 3.4, código MD-5: 3bd9b66262ecb3b708cdb71bd3aacc80 |
+| Bmsoft Serviços de Informática Ltda | 08.511.951/0001-37 | Laudo de Análise Funcional de PAF-ECF número URB0712012, nome: BMsoft – Gerenciamento Empresarial, versão: 2.5.0.1, código MD-5: 5131e747494ef049ba126b6ce2d5cc26 |
+| Método Comércio de Sistemas de Informação Ltda | 07.494.171/0001-63 | Laudo de Análise Funcional de PAF-ECF número URB0702012, nome: Cash – Sistema de Frente de Caixa, versão: 1.2, código MD-5: a9e2a454371801c22acef869c46df82f |
 
 **4. Fundação São Paulo - PSP**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Leo Sistemas de Gestão Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      69.263.697/0001-90      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número PSP0452012, nome: SGLEO, versão: 3.1,  código MD-5:      </strong></p><p></p>             <p>     <strong>      52f313f5126b4c6c89d2e25555f80e36      </strong></p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Leo Sistemas de Gestão Ltda** | **69.263.697/0001-90** | **Laudo de Análise Funcional de PAF-ECF número PSP0452012, nome: SGLEO, versão: 3.1, código MD-5:**<br>**52f313f5126b4c6c89d2e25555f80e36** |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47368/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47368/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47368"
-sha256_texto: "74f59caba7ebe9686d46337fe7a9c177e2689070644a3128b5e3417527038dc5"
+sha256_texto: "56e3614d46a04527c004e09c46fcdd256fa5f42f32e4f180a6eb5211a314490f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 94, de 25 de outubro de 2013
@@ -25,6 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MANAUS-AM, em exercício, no uso das 
 
 Artigo único. Fica autorizado o fornecimento de 8.592 (oito mil, quinhentos e noventa e dois) selos de controle, para produto estrangeiro a ser selado no exterior, Código TIPI 9829-14, tipo Uísque, Cor Amarela, para os produtos e quantidades abaixo identificadas, a saber:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Característica </p>    </td>    <td>    <p>Quantidade de Caixas </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>BLENDED SCOTCH WHISKY LABEL 5 </p>    </td>    <td>    <p>Uísque 8 anos; 12x1000ML </p>    </td>    <td>    <p>631 </p>    </td>    <td>    <p>7.572 </p>    </td>   </tr>   <tr>    <td>    <p>BLENDED SCOTCH WHISKY LABEL 5 </p>    </td>    <td>    <p>Uísque 8 anos; 6x2000ML </p>    </td>    <td>    <p>20 </p>    </td>    <td>    <p>120 </p>    </td>   </tr>   <tr>    <td>    <p>BLENDED SCOTCH WHISKY LABEL 5 </p>    </td>    <td>    <p>Uísque 8 anos; 6x1,500ML </p>    </td>    <td>    <p>20 </p>    </td>    <td>    <p>120 </p>    </td>   </tr>   <tr>    <td>    <p>BLENDED SCOTCH WHISKY LABEL 5 </p>    </td>    <td>    <p>Uísque 8 anos; 12x350ML </p>    </td>    <td>    <p>25 </p>    </td>    <td>    <p>300 </p>    </td>   </tr>   <tr>    <td>    <p>BLENDED SCOTCH WHISKY LABEL 5 </p>    </td>    <td>    <p>Uísque 18 anos; 6x700ML </p>    </td>    <td>    <p>40 </p>    </td>    <td>    <p>240 </p>    </td>   </tr>   <tr>    <td>    <p>SINGLE MALT SCOTH WHISKY GLEN MORAY CLASSIC </p>    </td>    <td>    <p>Uísque 12 anos; 6x700ML </p>    </td>    <td>    <p>20 </p>    </td>    <td>    <p>120 </p>    </td>   </tr>   <tr>    <td>    <p>SINGLE MALT SCOTH WHISKY GLEN MORAY CLASSIC </p>    </td>    <td>    <p>Uísque 16 anos; 6x700ML </p>    </td>    <td>    <p>20 </p>    </td>    <td>    <p>120 </p>    </td>   </tr>   <tr>    <td>    <p>TOTAL </p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>8.592 </p>    </td>   </tr>  </table>
+| Marca Comercial | Característica | Quantidade de Caixas | Quantidade de Unidade |
+| --- | --- | --- | --- |
+| BLENDED SCOTCH WHISKY LABEL 5 | Uísque 8 anos; 12x1000ML | 631 | 7.572 |
+| BLENDED SCOTCH WHISKY LABEL 5 | Uísque 8 anos; 6x2000ML | 20 | 120 |
+| BLENDED SCOTCH WHISKY LABEL 5 | Uísque 8 anos; 6x1,500ML | 20 | 120 |
+| BLENDED SCOTCH WHISKY LABEL 5 | Uísque 8 anos; 12x350ML | 25 | 300 |
+| BLENDED SCOTCH WHISKY LABEL 5 | Uísque 18 anos; 6x700ML | 40 | 240 |
+| SINGLE MALT SCOTH WHISKY GLEN MORAY CLASSIC | Uísque 12 anos; 6x700ML | 20 | 120 |
+| SINGLE MALT SCOTH WHISKY GLEN MORAY CLASSIC | Uísque 16 anos; 6x700ML | 20 | 120 |
+| TOTAL | - | - | 8.592 |
 
 LEONARDO BARBOSA FROTA

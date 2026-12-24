@@ -57,8 +57,47 @@ MARCUS VINICIUS SILVA DE ALMEIDA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OPERAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>DIA</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO DA RESTRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARNAVAL</p></td>      <td rowspan="1" colspan="1"><p>09/02/2024</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>10/02/2024</p></td>      <td rowspan="1" colspan="1"><p>sábado</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>13/02/2024</p></td>      <td rowspan="1" colspan="1"><p>terça-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>14/02/2024</p></td>      <td rowspan="1" colspan="1"><p>quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEMANA SANTA</p></td>      <td rowspan="1" colspan="1"><p>28/03/2024</p></td>      <td rowspan="1" colspan="1"><p>quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>29/03/2024</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>31/03/2024</p></td>      <td rowspan="1" colspan="1"><p>domingo</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORPUS CHRISTI</p></td>      <td rowspan="1" colspan="1"><p>29/05/2024</p></td>      <td rowspan="1" colspan="1"><p>quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>30/05/2024</p></td>      <td rowspan="1" colspan="1"><p>quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>02/06/2024</p></td>      <td rowspan="1" colspan="1"><p>domingo</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCLAMAÇÃO DA REPÚBLICA</p></td>      <td rowspan="1" colspan="1"><p>14/11/2024</p></td>      <td rowspan="1" colspan="1"><p>quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>15/11/2024</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>17/11/2024</p></td>      <td rowspan="1" colspan="1"><p>domingo</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FIM DE ANO</p></td>      <td rowspan="1" colspan="1"><p>24/12/2024</p></td>      <td rowspan="1" colspan="1"><p>terça-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>25/12/2024</p></td>      <td rowspan="1" colspan="1"><p>quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>31/12/2024</p></td>      <td rowspan="1" colspan="1"><p>terça-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>01/01/2025</p></td>      <td rowspan="1" colspan="1"><p>quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>OPERAÇÃO</td><td>DATA</td><td>DIA</td><td>HORÁRIO DA RESTRIÇÃO</td></tr>
+<tr><td>CARNAVAL</td><td>09/02/2024</td><td>sexta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>10/02/2024</td><td>sábado</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>13/02/2024</td><td>terça-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>14/02/2024</td><td>quarta-feira</td><td>06:00 às 12:00</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>SEMANA SANTA</td><td>28/03/2024</td><td>quinta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>29/03/2024</td><td>sexta-feira</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>31/03/2024</td><td>domingo</td><td>16:00 às 22:00</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>CORPUS CHRISTI</td><td>29/05/2024</td><td>quarta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>30/05/2024</td><td>quinta-feira</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>02/06/2024</td><td>domingo</td><td>16:00 às 22:00</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>PROCLAMAÇÃO DA REPÚBLICA</td><td>14/11/2024</td><td>quinta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>15/11/2024</td><td>sexta-feira</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>17/11/2024</td><td>domingo</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>FIM DE ANO</td><td>24/12/2024</td><td>terça-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>25/12/2024</td><td>quarta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>31/12/2024</td><td>terça-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>01/01/2025</td><td>quarta-feira</td><td>16:00 às 22:00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>RESTRIÇÃO APLICÁVEL APENAS AOS ESTADOS DA BAHIA, CEARÁ, PARAÍBA, PERNAMBUCO E RIO GRANDE DO NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FESTEJOS JUNINOS</p></td>      <td rowspan="1" colspan="1"><p>21/06/2024</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>22/06/2024</p></td>      <td rowspan="1" colspan="1"><p>sábado</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>24/06/2024</p></td>      <td rowspan="1" colspan="1"><p>segunda-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">RESTRIÇÃO APLICÁVEL APENAS AOS ESTADOS DA BAHIA, CEARÁ, PARAÍBA, PERNAMBUCO E RIO GRANDE DO NORTE</td></tr>
+<tr><td>FESTEJOS JUNINOS</td><td>21/06/2024</td><td>sexta-feira</td><td>16:00 às 22:00</td></tr>
+<tr><td></td><td>22/06/2024</td><td>sábado</td><td>06:00 às 12:00</td></tr>
+<tr><td></td><td>24/06/2024</td><td>segunda-feira</td><td>16:00 às 22:00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>RESTRIÇÃO APLICÁVEL APENAS AO ESTADO DE SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOSSA SENHORA APARECIDA</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>BR</p></td>      <td rowspan="1" colspan="1"><p>KM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>04/10/2024 a 13/10/2024</p></td>      <td rowspan="1" colspan="1"><p>116</p></td>      <td rowspan="1" colspan="1"><p>0 a 195</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>07/10/2024 a 10/10/2024</p></td>      <td rowspan="1" colspan="1"><p>116</p></td>      <td rowspan="1" colspan="1"><p>195 a 231</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>04/10/2024 a 13/10/2024</p></td>      <td rowspan="1" colspan="1"><p>459</p></td>      <td rowspan="1" colspan="1"><p>0 a 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>04/10/2024 a 13/10/2024</p></td>      <td rowspan="1" colspan="1"><p>488</p></td>      <td rowspan="1" colspan="1"><p>0 a 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>A restrição para o feriado de Nossa Senhora de Aparecida se aplica apenas ao trânsito de veículos que possuam Autorização Especial de Trânsito (AET) ou Autorização Específica (AE).</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">RESTRIÇÃO APLICÁVEL APENAS AO ESTADO DE SÃO PAULO</td></tr>
+<tr><td>NOSSA SENHORA APARECIDA</td><td>DATA</td><td>BR</td><td>KM</td></tr>
+<tr><td></td><td>04/10/2024 a 13/10/2024</td><td>116</td><td>0 a 195</td></tr>
+<tr><td></td><td>07/10/2024 a 10/10/2024</td><td>116</td><td>195 a 231</td></tr>
+<tr><td></td><td>04/10/2024 a 13/10/2024</td><td>459</td><td>0 a 32</td></tr>
+<tr><td></td><td>04/10/2024 a 13/10/2024</td><td>488</td><td>0 a 5</td></tr>
+<tr><td colspan="4">A restrição para o feriado de Nossa Senhora de Aparecida se aplica apenas ao trânsito de veículos que possuam Autorização Especial de Trânsito (AET) ou Autorização Específica (AE).</td></tr>
+</table>

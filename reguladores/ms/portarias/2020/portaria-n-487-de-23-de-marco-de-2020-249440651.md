@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor a ser repassado mensalmente</p></td></tr><tr><td><p>RS</p></td><td><p>Santo Ângelo</p></td><td><p>CASE-SA</p></td><td><p>Municipal</p></td><td><p>53</p></td><td><p>R$ 8.556,00</p></td><td><p>R$ 8.556,00</p></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | Santo Ângelo | CASE-SA | Municipal | 53 | R$ 8.556,00 | R$ 8.556,00 |

@@ -59,4 +59,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>NOME DO ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>313930</p></td>      <td rowspan="1" colspan="1"><p>MANGA</p></td>      <td rowspan="1" colspan="1"><p>2205998</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO HOSPITALAR DE AMPARO AO HOMEM DO CAMPO - FHAHC</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>81.04 - IAE-PI</p></td>      <td rowspan="1" colspan="1"><p>R$ 954.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | NOME DO ESTABELECIMENTO | GESTÃO | CÓDIGO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 313930 | MANGA | 2205998 | FUNDAÇÃO HOSPITALAR DE AMPARO AO HOMEM DO CAMPO - FHAHC | MUNICIPAL | 81.04 - IAE-PI | R$ 954.000,00 |

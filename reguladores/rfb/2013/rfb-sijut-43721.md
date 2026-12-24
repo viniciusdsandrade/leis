@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43721/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43721/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43721"
-sha256_texto: "87c29ec8a9b5a1233eb76598e87944ca51061bbfcc8f95f4404fec6298bdc940"
+sha256_texto: "116dbd070b87c23cfeb196dc30fe4652f17e5e099eeade137114ed971e48dfe5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 25, de 8 de julho de 2013
@@ -25,11 +25,21 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM NOVA IGUAÇU, no uso das atri
 
 **Art. 1º** Incluir no Registro de Despachante Aduaneiro, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>ANTONIO LAURINDO DOS SANTOS FILHO </p>    </td>    <td>    <p>299.933.528-88 </p>    </td>    <td>    <p>12749.720148/2012-41 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ANTONIO LAURINDO DOS SANTOS FILHO | 299.933.528-88 | 12749.720148/2012-41 |
 
 **Art. 2º** Incluir no Registro de Ajudante de Despachante Aduaneiro, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>BRUNO DA SILVA SANTOS </p>    </td>    <td>    <p>095.115.237-83 </p>    </td>    <td>    <p>10735.720191/2013-11 </p>    </td>   </tr>   <tr>    <td>    <p>CRISTINA DOS SANTOS    NASCIMENTO </p>    </td>    <td>    <p>106.106.647-94 </p>    </td>    <td>    <p>12749.720249/2012-12 </p>    </td>   </tr>   <tr>    <td>    <p>FELIPE BATISTA BARBOSA DA    SILVA </p>    </td>    <td>    <p>131.102.727-09 </p>    </td>    <td>    <p>12749.720183/2012-61 </p>    </td>   </tr>   <tr>    <td>    <p>GESSIANE DE SOUZA DO    NASCIMENTO BARBOSA </p>    </td>    <td>    <p>096.774.197-14 </p>    </td>    <td>    <p>10768.003369/2010-36 </p>    </td>   </tr>   <tr>    <td>    <p>LARISSA LARANJEIRA VIEIRA </p>    </td>    <td>    <p>124.039.697-02 </p>    </td>    <td>    <p>12749.720145/2012-16 </p>    </td>   </tr>   <tr>    <td>    <p>WENDEL DUARTE CHAVES </p>    </td>    <td>    <p>051.848.777-62 </p>    </td>    <td>    <p>12749.720248/2012-78 </p>    </td>   </tr>   <tr>    <td>    <p>WESLEY SILVA DE OLIVEIRA </p>    </td>    <td>    <p>130.476.387-05 </p>    </td>    <td>    <p>10735.720350/2013-88 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| BRUNO DA SILVA SANTOS | 095.115.237-83 | 10735.720191/2013-11 |
+| CRISTINA DOS SANTOS NASCIMENTO | 106.106.647-94 | 12749.720249/2012-12 |
+| FELIPE BATISTA BARBOSA DA SILVA | 131.102.727-09 | 12749.720183/2012-61 |
+| GESSIANE DE SOUZA DO NASCIMENTO BARBOSA | 096.774.197-14 | 10768.003369/2010-36 |
+| LARISSA LARANJEIRA VIEIRA | 124.039.697-02 | 12749.720145/2012-16 |
+| WENDEL DUARTE CHAVES | 051.848.777-62 | 12749.720248/2012-78 |
+| WESLEY SILVA DE OLIVEIRA | 130.476.387-05 | 10735.720350/2013-88 |
 
 **Art. 3º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

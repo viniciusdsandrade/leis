@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4436/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4436/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4436"
-sha256_texto: "747b8d57f76a629101cd8626736534aa16d78cabd240b7c6b4a24a825486fe96"
+sha256_texto: "338d2d2a9358cf9e7cd7f81509a8f0c56a4a10382963266054ac4bfbb8b4c592"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 33, de 20 de junho de 2003
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome dos veículos: 311 CDI Sprinter e 313 CDI Sprinter Versão: Microônibus (transporte de passageiros), com entre eixos de 3000 mm Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2.151cm³ Marca: Mercedes-Benz Fabricante: DAIMLERCHRYSLER Argentina SAFICIM Ano/modelo: 2003/2003
 
-<table>   <tbody><tr>    <td>     <p>Nome dos veículos: 311    CDI Sprinter e 313 CDI Sprinter</p>    <p>Versão: Microônibus    (transporte de passageiros), com entre eixos de 3000 mm</p>    <p>Capacidade de transporte:    10 (dez) pessoas sentadas, incluindo o condutor</p>    <p>Tipo de Ignição: por    compressão a diesel</p>    <p>Cilindradas: 2.151cm³</p>    <p>Marca: Mercedes-Benz</p>     <p>Fabricante:    DAIMLERCHRYSLER Argentina SAFICIM</p>    <p>Ano/modelo: 2003/2003</p>    </td>    </tr>  </tbody></table>
+Nome dos veículos: 311 CDI Sprinter e 313 CDI Sprinter
+
+Versão: Microônibus (transporte de passageiros), com entre eixos de 3000 mm
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.151cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: DAIMLERCHRYSLER Argentina SAFICIM
+
+Ano/modelo: 2003/2003

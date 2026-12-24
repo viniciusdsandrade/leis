@@ -33,4 +33,50 @@ WALDERY RODRIGUES JÚNIOR
 
 ## ANEXOS
 
-<table><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52101 - Ministério da Defesa - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6011</p></td><td><p>Cooperação com o Desenvolvimento Nacional</p></td><td><p>159.146.458</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 153</p></td><td><p>6011 219C</p></td><td><p>Acolhimento humanitário e interiorização de migrantes em situação de vulnerabilidade e fortalecimento do controle de fronteiras</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>159.146.458</p></td></tr><tr><td><p>05 153</p></td><td><p>6011 219C 0001</p></td><td><p>Acolhimento humanitário e interiorização de migrantes em situação de vulnerabilidade e fortalecimento do controle de fronteiras - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>159.146.458</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>154.801.400</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>4.345.058</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>18.321.371</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 153</p></td><td><p>6012 218X</p></td><td><p>Operações de Garantia da Lei e da Ordem</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>18.321.371</p></td></tr><tr><td><p>05 153</p></td><td><p>6012 218X 0001</p></td><td><p>Operações de Garantia da Lei e da Ordem - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>18.321.371</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>17.975.985</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>345.386</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>177.467.829</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>177.467.829</p></td></tr><tr><td><p></p><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 90000 - Reserva de Contingência</p></td></tr><tr><td><p>UNIDADE: 90000 - Reserva de Contingência</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0999</p></td><td><p>Reserva de Contingência</p></td><td><p>177.467.829</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>99 999</p></td><td><p>0999 0Z00</p></td><td><p>Reserva de Contingência - Financeira</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>177.467.829</p></td></tr><tr><td><p>99 999</p></td><td><p>0999 0Z00 6498</p></td><td><p>Reserva de Contingência - Financeira - Reserva de Contingência - Fiscal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>177.467.829</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>9</p></td><td><p>0</p></td><td><p>99</p></td><td><p>0</p></td><td><p>188</p></td><td><p>177.467.829</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>177.467.829</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>177.467.829</p></td></tr><tr><td><p></p><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25915 - Fundo de Amparo ao Trabalhador</p></td><td></td></tr><tr><td><p>ANEXO III</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( A nulação de dotação orçamentária em cumprimento à EC 95, de 2016 )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>5027</p></td><td><p>Inclusão Produtiva de Pessoas em Situação de Vulnerabilidade Social</p></td><td><p>177.467.829</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11 331</p></td><td><p>5027 0581</p></td><td><p>Abono Salarial</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>177.467.829</p></td></tr><tr><td><p>11 331</p></td><td><p>5027 0581 0001</p></td><td><p>Abono Salarial - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>177.467.829</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>140</p></td><td><p>177.467.829</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>177.467.829</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>177.467.829</p></td></tr></table>
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 52101 - Ministério da Defesa - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 6011 | Cooperação com o Desenvolvimento Nacional | 159.146.458 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 153 | 6011 219C | Acolhimento humanitário e interiorização de migrantes em situação de vulnerabilidade e fortalecimento do controle de fronteiras |  |  |  |  |  |  | 159.146.458 |
+| 05 153 | 6011 219C 0001 | Acolhimento humanitário e interiorização de migrantes em situação de vulnerabilidade e fortalecimento do controle de fronteiras - Nacional |  |  |  |  |  |  | 159.146.458 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 188 | 154.801.400 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 188 | 4.345.058 |
+| 6012 | Defesa Nacional | 18.321.371 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 153 | 6012 218X | Operações de Garantia da Lei e da Ordem |  |  |  |  |  |  | 18.321.371 |
+| 05 153 | 6012 218X 0001 | Operações de Garantia da Lei e da Ordem - Nacional |  |  |  |  |  |  | 18.321.371 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 188 | 17.975.985 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 188 | 345.386 |
+| TOTAL - FISCAL | 177.467.829 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 177.467.829 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 90000 - Reserva de Contingência |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 90000 - Reserva de Contingência |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0999 | Reserva de Contingência | 177.467.829 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 99 999 | 0999 0Z00 | Reserva de Contingência - Financeira |  |  |  |  |  |  | 177.467.829 |
+| 99 999 | 0999 0Z00 6498 | Reserva de Contingência - Financeira - Reserva de Contingência - Fiscal |  |  |  |  |  |  | 177.467.829 |
+|  |  |  | F | 9 | 0 | 99 | 0 | 188 | 177.467.829 |
+| TOTAL - FISCAL | 177.467.829 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 177.467.829 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25915 - Fundo de Amparo ao Trabalhador |  |  |  |  |  |  |  |  |  |
+| ANEXO III | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( A nulação de dotação orçamentária em cumprimento à EC 95, de 2016 ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 5027 | Inclusão Produtiva de Pessoas em Situação de Vulnerabilidade Social | 177.467.829 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 11 331 | 5027 0581 | Abono Salarial |  |  |  |  |  |  | 177.467.829 |
+| 11 331 | 5027 0581 0001 | Abono Salarial - Nacional |  |  |  |  |  |  | 177.467.829 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 140 | 177.467.829 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 177.467.829 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 177.467.829 |  |  |  |  |  |  |  |  |

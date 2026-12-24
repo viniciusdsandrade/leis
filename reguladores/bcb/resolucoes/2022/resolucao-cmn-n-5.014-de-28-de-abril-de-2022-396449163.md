@@ -23,7 +23,13 @@ O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezem
 
 **Art. 1º** O valor por ano agrícola referente ao item 2 - Cooperativas de produção do Crédito de Custeio (MCR 9-2) da Tabela 2 (Limites de Crédito para Financiamentos com Recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), da Seção 5 (Fundo de Defesa da Economia Cafeeira - Funcafé) do Capítulo 7 (Encargos Financeiros e Limites de Crédito) do Manual de Crédito Rural (MCR) passa a vigorar com a seguinte alteração, mantidas as demais finalidades, itens e condições constantes da referida Tabela 2:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="3"><p>Tabela 2: Limites de Crédito para Financiamentos com Recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), a partir de 1º/7/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Finalidade / Beneficiário</p></td>      <td rowspan="1" colspan="1"><p>Valor</p><p>por ano agrícola</p></td>      <td rowspan="1" colspan="1"><p>Condições Adicionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Crédito de Custeio (MCR 9-2)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 - Cafeicultor</p></td>      <td rowspan="1" colspan="1"><p>R$3.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>a) o limite considera todos os valores tomados para custeio com Recursos Controlados (MCR 6-1) em todo o Sistema Nacional de Crédito Rural (SNCR).</p><p>b) observado o limite individual de R$500.000,00 por associado ativo da cooperativa de produção.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 - Cooperativa de produção</p></td>      <td rowspan="1" colspan="1"><p>R$50.000.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="3">Tabela 2: Limites de Crédito para Financiamentos com Recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), a partir de 1º/7/2020</td></tr>
+<tr><td>Finalidade / Beneficiário</td><td>Valor<br>por ano agrícola</td><td>Condições Adicionais</td></tr>
+<tr><td colspan="3">Crédito de Custeio (MCR 9-2)</td></tr>
+<tr><td>1 - Cafeicultor</td><td>R$3.000.000,00</td><td>a) o limite considera todos os valores tomados para custeio com Recursos Controlados (MCR 6-1) em todo o Sistema Nacional de Crédito Rural (SNCR).<br>b) observado o limite individual de R$500.000,00 por associado ativo da cooperativa de produção.</td></tr>
+<tr><td>2 - Cooperativa de produção</td><td>R$50.000.000,00</td><td></td></tr>
+</table>
 
 **Art. 2º** A Seção 8 (Direcionamento de Recursos) do Capítulo 9 (Funcafé) do MCR passa a vigorar com a seguinte alteração:
 

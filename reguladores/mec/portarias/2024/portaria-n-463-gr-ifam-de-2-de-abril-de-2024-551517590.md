@@ -21,7 +21,9 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMAZONAS -
 
 **Art. 1º** CRIAR, na Estrutura Organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Manaus Centro, a Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação do Curso de Mestrado Profissional em Química em Rede Nacional - PROFQUI</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de Pesquisa e Pós-Graduação</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação do Curso de Mestrado Profissional em Química em Rede Nacional - PROFQUI | Diretoria de Pesquisa e Pós-Graduação | FCC |
 
 **Art. 2º** Esta Portaria entra em vigor a partir da data de sua publicação.
 

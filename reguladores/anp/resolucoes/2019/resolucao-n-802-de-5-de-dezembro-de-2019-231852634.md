@@ -233,14 +233,23 @@ PCI é o poder calorífico inferior do biocombustível, em MJ/kg.
 
 Tabela 1 - Operações de comercialização de etanol geradoras de lastro para emissão de CBIO
 
-<table><tr></tr><tr><td><p>Emitente da Nota Fiscal</p></td><td><p>Destinatário da Nota Fiscal</p></td><td><p>CFOP</p></td><td><p>CST1</p></td><td><p>Informações adicionais</p></td></tr><tr><td><p>Unidade produtora de etanol detentora de Certificado de Produção Eficiente de Biocombustíveis</p></td><td><p>· Distribuidor de combustíveis</p><p>·Empresa Comercializadora de Etanol</p><p>·Produtor de etanol</p></td><td><p>· 5652</p><p>· 6652</p><p>· 5653</p><p>· 6653</p></td><td><p>0</p></td><td><p>O CBIO levará em conta a Nota de Eficiência Energético-Ambiental (NEEA) da unidade produtora emitente da NF.</p></td></tr><tr><td><p>Importador de etanol detentor de Certificado de Produção Eficiente de Biocombustíveis</p></td><td><p>· Distribuidor de combustíveis</p><p>·Empresa Comercializadora de Etanol</p></td><td><p>· 5655</p><p>· 6655</p></td><td><p>1</p></td><td><p>Identificação de origem</p></td></tr><tr><td><p>Cooperativa de produtores de etanol</p></td><td><p>· Distribuidor de combustíveis</p><p>·Empresa Comercializadora de Etanol</p></td><td><p>· 5655</p><p>·6655</p></td><td><p>0</p></td><td><p>CNPJ de unidade produtora de biocombustível detentora de Certificado de Produção Eficiente de Biocombustíveis, cooperada do emitente da nota fiscal, conforme artigo 4º, § 2º</p></td></tr></table>
+| Emitente da Nota Fiscal | Destinatário da Nota Fiscal | CFOP | CST1 | Informações adicionais |
+| --- | --- | --- | --- | --- |
+| Unidade produtora de etanol detentora de Certificado de Produção Eficiente de Biocombustíveis | · Distribuidor de combustíveis<br>·Empresa Comercializadora de Etanol<br>·Produtor de etanol | · 5652<br>· 6652<br>· 5653<br>· 6653 | 0 | O CBIO levará em conta a Nota de Eficiência Energético-Ambiental (NEEA) da unidade produtora emitente da NF. |
+| Importador de etanol detentor de Certificado de Produção Eficiente de Biocombustíveis | · Distribuidor de combustíveis<br>·Empresa Comercializadora de Etanol | · 5655<br>· 6655 | 1 | Identificação de origem |
+| Cooperativa de produtores de etanol | · Distribuidor de combustíveis<br>·Empresa Comercializadora de Etanol | · 5655<br>·6655 | 0 | CNPJ de unidade produtora de biocombustível detentora de Certificado de Produção Eficiente de Biocombustíveis, cooperada do emitente da nota fiscal, conforme artigo 4º, § 2º |
 
 1Código de Situação Tributária
 
 Tabela 2 - Operações de comercialização de biodiesel geradoras de lastro para emissão de CBIO
 
-<table><tr></tr><tr><td><p>Emitente da Nota Fiscal</p></td><td><p>Destinatário da Nota Fiscal</p></td><td><p>CFOP</p></td><td><p>CST</p></td><td><p>Informações adicionais</p></td></tr><tr><td><p>Unidade produtora de biodiesel detentora de Certificado de Produção Eficiente de Biocombustíveis</p></td><td><p>Adquirente do leilão de biodiesel</p></td><td><p>· 5118</p><p>·6118</p></td><td><p>0</p></td><td><p>-</p></td></tr><tr><td><p>Unidade produtora de biodiesel detentora de Certificado de Produção Eficiente de Biocombustíveis</p></td><td><p>Distribuidor de combustíveis - Usuário final</p></td><td><p>· 5652</p><p>·6652</p><p>·5653</p><p>·6653</p></td><td><p>0</p></td><td><p>-</p></td></tr></table>
+| Emitente da Nota Fiscal | Destinatário da Nota Fiscal | CFOP | CST | Informações adicionais |
+| --- | --- | --- | --- | --- |
+| Unidade produtora de biodiesel detentora de Certificado de Produção Eficiente de Biocombustíveis | Adquirente do leilão de biodiesel | · 5118<br>·6118 | 0 | - |
+| Unidade produtora de biodiesel detentora de Certificado de Produção Eficiente de Biocombustíveis | Distribuidor de combustíveis - Usuário final | · 5652<br>·6652<br>·5653<br>·6653 | 0 | - |
 
 Tabela 3 - Operações de comercialização de biometano geradoras de lastro para emissão de CBIO
 
-<table><tr></tr><tr><td><p>Emitente da Nota Fiscal</p></td><td><p>Destinatário da Nota Fiscal</p></td><td><p>CFOP</p></td><td><p>CST</p></td><td><p>Informações adicionais</p></td></tr><tr><td><p>Unidade produtora de biometano detentora de Certificado de Produção Eficiente de Biocombustíveis</p></td><td></td><td><p>· 5652</p><p>·6652</p><p>·5653</p><p>·6653</p></td><td><p>0</p></td><td><p>-</p></td></tr></table>
+| Emitente da Nota Fiscal | Destinatário da Nota Fiscal | CFOP | CST | Informações adicionais |
+| --- | --- | --- | --- | --- |
+| Unidade produtora de biometano detentora de Certificado de Produção Eficiente de Biocombustíveis |  | · 5652<br>·6652<br>·5653<br>·6653 | 0 | - |

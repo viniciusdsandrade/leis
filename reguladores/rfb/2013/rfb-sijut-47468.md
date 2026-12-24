@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47468/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47468/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47468"
-sha256_texto: "89fb532ca43f8d651b9c7782e22f4fde55c82dbd0e1a19e7bfbff1c7506e852f"
+sha256_texto: "6ab0b4cc3337f7db58105f2f30a1f4fcdfef279eef595d29ac2f705e6687e626"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MCE nº 9, de 31 de outubro de 2013
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM MACAÉ - RJ, no uso das atribuições
 
 **Art. 1º** - Declarar Inapta a inscrição no CNPJ - Cadastro Nacional da Pessoa Jurídica, da empresa discriminada abaixo:
 
-<table>   <tr>    <td>    <p>Inscrição </p>    </td>    <td>    <p>Pessoa Jurídica </p>    </td>   </tr>   <tr>    <td>    <p>28.006.401/0001-78 </p>    </td>    <td>    <p>CONSTRUTORA MELLO JUNIOR    LTDA - ME </p>    </td>   </tr>  </table>
+| Inscrição | Pessoa Jurídica |
+| --- | --- |
+| 28.006.401/0001-78 | CONSTRUTORA MELLO JUNIOR LTDA - ME |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -14,16 +14,33 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30882/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30882/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30882"
-sha256_texto: "d1ddb22fc0bbc957deeaeb206fb01547dbc0728c6459e2c0358d28d2507c647c"
+sha256_texto: "3603d396654a2948922ffaf5c2f5dba098209bb383314a514faa9add6c45e4ed"
 baixado_em: "2026-10-21"
 ---
 # Parecer Normativo Cosit nº 2, de 24 de março de 1994
 
 Imposto sobre Produtos Industrializados 4.13.00.00 - Classificação dos Produtos 4.13.02.00 - Casos Específicos Imposto sobre a Importação 5.01.04.01 - Classificação de Mercadorias
 
-<table>   <tr>    <td>CÓDIGO DA TAB</td>    <td>MERCADORIA</td>   </tr>   <tr>    <td> </td>    <td>Veículos de passageiros que atendam simultaneamente às especificações de Jipes e de Veículos de Uso Misto. </td>   </tr>   <tr>    <td> </td>    <td>- com motor de pistão alternativo, de ignição por centelha:</td>   </tr>   <tr>    <td> </td>    <td>- de cilindrada superior a 1000 cm3, mas não superior a 1500 cm3:</td>   </tr>   <tr>    <td>8703.22.0501</td>    <td>- com motor à alcool</td>   </tr>   <tr>    <td>8703.22.0599 </td>    <td>- com motor à outros combustíveis, exceto diesel</td>   </tr>   <tr>    <td> </td>    <td>- de cilindrada superior a 1500 cm3, mas não superior a 3000 cm3:</td>   </tr>   <tr>    <td>8703.23.1001 </td>    <td>- com motor à gasolina, de mais de 100 HP de potência bruta (SAE)</td>   </tr>   <tr>    <td>8703.23.1002 </td>    <td>- com motor à álcool, de até 100 HP de potência bruta (SAE)</td>   </tr>   <tr>    <td>8703.23.1099 </td>    <td>- com motor à álcool, de mais de 100 HP de potência bruta (SAE), à gasolina de até 100 HP de potência bruta (SAE) e à outros combustíveis, exceto diesel</td>   </tr>   <tr>    <td> </td>    <td>- de cilindrada superior a 3000 cm3:</td>   </tr>   <tr>    <td>8703.24.0801 </td>    <td>- com motor à gasolina</td>   </tr>   <tr>    <td>8703.24.0899 </td>    <td>- com motor à álcool e à outros combustíveis, execto diesel</td>   </tr>   <tr>    <td> </td>    <td>- com motor de pistão, de ignição por compressão (diesel ou semidiesel):</td>   </tr>   <tr>    <td>8703.31.0400 </td>    <td>- de cilindrada não superior a 1500 cm3</td>   </tr>   <tr>    <td>8703.32.0600 </td>    <td>- de cilindrada superior a 1500 cm3, mas não superior a 2500 cm3</td>   </tr>   <tr>    <td>8703.33.0600 </td>    <td>- de cilindrada superior a 2500 cm3</td>   </tr>  </table>
+| CÓDIGO DA TAB | MERCADORIA |
+| --- | --- |
+|  | Veículos de passageiros que atendam simultaneamente às especificações de Jipes e de Veículos de Uso Misto. |
+|  | - com motor de pistão alternativo, de ignição por centelha: |
+|  | - de cilindrada superior a 1000 cm3, mas não superior a 1500 cm3: |
+| 8703.22.0501 | - com motor à alcool |
+| 8703.22.0599 | - com motor à outros combustíveis, exceto diesel |
+|  | - de cilindrada superior a 1500 cm3, mas não superior a 3000 cm3: |
+| 8703.23.1001 | - com motor à gasolina, de mais de 100 HP de potência bruta (SAE) |
+| 8703.23.1002 | - com motor à álcool, de até 100 HP de potência bruta (SAE) |
+| 8703.23.1099 | - com motor à álcool, de mais de 100 HP de potência bruta (SAE), à gasolina de até 100 HP de potência bruta (SAE) e à outros combustíveis, exceto diesel |
+|  | - de cilindrada superior a 3000 cm3: |
+| 8703.24.0801 | - com motor à gasolina |
+| 8703.24.0899 | - com motor à álcool e à outros combustíveis, execto diesel |
+|  | - com motor de pistão, de ignição por compressão (diesel ou semidiesel): |
+| 8703.31.0400 | - de cilindrada não superior a 1500 cm3 |
+| 8703.32.0600 | - de cilindrada superior a 1500 cm3, mas não superior a 2500 cm3 |
+| 8703.33.0600 | - de cilindrada superior a 2500 cm3 |
 
-<table>   <tr>    <td>Dúvidas têm surgido quanto à expressão "Guincho ou local apropriado para recebê-lo", constante do Item 1 "b" do Ato Declaratório (Normativo) nº 32, de 28 de setembro de 1993 (DOU de 29.09.93), do Coordenador-Geral do Sistema de Tributação, que estabelece os requisitos  necessários para a classificação fiscal dos veículos denominados "Jipes" na NBM/SH (TIPI/TAB).</td>   </tr>  </table>
+Dúvidas têm surgido quanto à expressão "Guincho ou local apropriado para recebê-lo", constante do Item 1 "b" do Ato Declaratório (Normativo) nº 32, de 28 de setembro de 1993 (DOU de 29.09.93), do Coordenador-Geral do Sistema de Tributação, que estabelece os requisitos necessários para a classificação fiscal dos veículos denominados "Jipes" na NBM/SH (TIPI/TAB).
 
 2\. Os Guinchos, de acordo com as Notas Explicativas do Sistema Harmonizado (versão luso-brasileira), "compõem-se de um tambor horizontal denteado, acionado manualmente ou por meio de um motor, em torno do qual se enrola um cabo ou correia". Para atender ao Ato Declaratório em referência é necessário que esteje montado no veículo e funcione perfeitamente.
 

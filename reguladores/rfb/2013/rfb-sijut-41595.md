@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41595/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41595/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41595"
-sha256_texto: "0a2ee3e93fa53fdd3eaf42562cf9424501c61897ace26f166a916cc8166944f4"
+sha256_texto: "fa88dd858b3a34f86618eb715b20ea18289edf4a3c0bd43a04277c64d973cddf"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 113, de 16 de abril de 2013
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>WON TELECON COMÉRCIO DE EQUIPAMENTOS E CELULARES    LTDA. EPP </p>    </td>    <td>    <p>07.693.657/0001-20 </p>    </td>    <td>    <p>19515.722718/2012-21 </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| WON TELECON COMÉRCIO DE EQUIPAMENTOS E CELULARES LTDA. EPP | 07.693.657/0001-20 | 19515.722718/2012-21 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 4, de 18 de janeiro de 2013, publicado no DOU nº 16, de 23 de janeiro de 2013, pág. 97, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

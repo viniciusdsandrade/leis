@@ -55,8 +55,19 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Número de Unidades de Apoio</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>0000031356</p></td><td><p>4</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>0000031259</p></td><td><p>4</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>0000031313</p></td><td><p>4</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>0001629794</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Número de Unidades de Apoio |
+| --- | --- | --- | --- | --- |
+| PA | 1507201 | São Domingos do Capim | 0000031356 | 4 |
+| PA | 1507201 | São Domingos do Capim | 0000031259 | 4 |
+| PA | 1507201 | São Domingos do Capim | 0000031313 | 4 |
+| PA | 1507201 | São Domingos do Capim | 0001629794 | 4 |
 
 ## ANEXO II — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1300144</p></td><td><p>Apuí</p></td><td><p>0000007048</p></td><td><p>-</p></td><td><p>-</p></td><td><p>7</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>0000031356</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>0000031259</p></td><td><p>-</p></td><td><p>-</p></td><td><p>5</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>0000031313</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>0001629794</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1300144 | Apuí | 0000007048 | - | - | 7 | - | - |
+| PA | 1507201 | São Domingos do Capim | 0000031356 | - | - | 4 | - | 2 |
+| PA | 1507201 | São Domingos do Capim | 0000031259 | - | - | 5 | - | 2 |
+| PA | 1507201 | São Domingos do Capim | 0000031313 | - | - | 4 | - | 2 |
+| PA | 1507201 | São Domingos do Capim | 0001629794 | - | - | 4 | - | 2 |

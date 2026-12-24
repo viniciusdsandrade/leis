@@ -23,13 +23,124 @@ O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezem
 
 **Art. 1º** A Seção 3 (Atividade Pesqueira e Aquícola) do Capítulo 4 (Finalidades Especiais) do Manual de Crédito Rural (MCR) passa a vigorar com as seguintes alterações:
 
-<table><tr><td rowspan="1" colspan="3"><p>"18 - Preços de referência para as operações de comercialização:</p></td></tr><tr><td rowspan="1" colspan="3"><p>a) Aquicultura</p></td></tr><tr><td rowspan="1" colspan="1"><p>Produto</p></td><td rowspan="1" colspan="1"><p>Regiões amparadas</p></td><td rowspan="1" colspan="1"><p>Preços de referência (R$/kg)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Camarão-branco-do-pacífico<em>Litopenaeus vannamei</em></p></td><td rowspan="1" colspan="1"><p>Nordeste</p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>- 5 a 10 g</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p>15,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>- 11 a 15 g</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p>20,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>- 16 a 20 g</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p>25,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Carpa</p></td><td rowspan="1" colspan="1"><p>Centro-Oeste e Norte</p></td><td rowspan="1" colspan="1"><p>11,10</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Nordeste e Sudeste</p></td><td rowspan="1" colspan="1"><p>7,50</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Sul</p></td><td rowspan="1" colspan="1"><p>7,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Curimatã, curimbatá</p></td><td rowspan="1" colspan="1"><p>Norte, Nordeste e Sudeste</p></td><td rowspan="1" colspan="1"><p>8,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Lambari</p></td><td rowspan="1" colspan="1"><p>Centro-Oeste e Sudeste</p></td><td rowspan="1" colspan="1"><p>8,50</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Norte e Sul</p></td><td rowspan="1" colspan="1"><p>7,30</p></td></tr><tr><td rowspan="1" colspan="1"><p>Matrinxã</p></td><td rowspan="1" colspan="1"><p>Centro-Oeste e Sul</p></td><td rowspan="1" colspan="1"><p>6,00</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Norte, Nordeste e Sudeste</p></td><td rowspan="1" colspan="1"><p>7,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Mexilhão (c/Casca)</p></td><td rowspan="1" colspan="1"><p>Sul</p></td><td rowspan="1" colspan="1"><p>5,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Mexilhão (s/Casca)</p></td><td rowspan="1" colspan="1"><p>Sul</p></td><td rowspan="1" colspan="1"><p>17,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ostra</p></td><td rowspan="1" colspan="1"><p>Sul</p></td><td rowspan="1" colspan="1"><p>7,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pacu e patinga</p></td><td rowspan="1" colspan="1"><p>Nordeste, Norte e Sul</p></td><td rowspan="1" colspan="1"><p>6,50</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Centro-Oeste e Sul</p></td><td rowspan="1" colspan="1"><p>6,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Panga</p></td><td rowspan="1" colspan="1"><p>Sudeste e Nordeste</p></td><td rowspan="1" colspan="1"><p>5,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pintado, cachara, cachapira, pintachara, surubim</p></td><td rowspan="1" colspan="1"><p>Sudeste</p></td><td rowspan="1" colspan="1"><p>8,50</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Norte e Sul</p></td><td rowspan="1" colspan="1"><p>9,00</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Centro-Oeste e Nordeste</p></td><td rowspan="1" colspan="1"><p>8,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pirapitinga</p></td><td rowspan="1" colspan="1"><p>Centro-Oeste</p></td><td rowspan="1" colspan="1"><p>6,00</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Norte, Nordeste e Sudeste</p></td><td rowspan="1" colspan="1"><p>6,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pirarucu</p></td><td rowspan="1" colspan="1"><p>Centro-Oeste e Nordeste</p></td><td rowspan="1" colspan="1"><p>12,00</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Norte</p></td><td rowspan="1" colspan="1"><p>10,70</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tambacu, tambatinga</p></td><td rowspan="1" colspan="1"><p>Norte e Sudeste</p></td><td rowspan="1" colspan="1"><p>6,50</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Centro-Oeste, Nordeste e Sul</p></td><td rowspan="1" colspan="1"><p>6,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tambaqui</p></td><td rowspan="1" colspan="1"><p>Sul</p></td><td rowspan="1" colspan="1"><p>6,00</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Centro-Oeste, Nordeste, Norte e Sudeste</p></td><td rowspan="1" colspan="1"><p>6,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tilápia</p></td><td rowspan="1" colspan="1"><p>Norte</p></td><td rowspan="1" colspan="1"><p>6,00</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Nordeste</p></td><td rowspan="1" colspan="1"><p>7,20</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Centro-Oeste e Sudeste</p></td><td rowspan="1" colspan="1"><p>5,40</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Sul</p></td><td rowspan="1" colspan="1"><p>5,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Truta</p></td><td rowspan="1" colspan="1"><p>Sudeste</p></td><td rowspan="1" colspan="1"><p>17,30</p></td></tr><tr><td rowspan="1" colspan="3"><p>b) Pesca continental</p></td></tr><tr><td rowspan="1" colspan="1"><p>Produto</p></td><td rowspan="1" colspan="1"><p>Regiões amparadas</p></td><td rowspan="1" colspan="1"><p>Preços de referência (R$/kg)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Corvina</p></td><td rowspan="1" colspan="1"><p>Sudeste</p></td><td rowspan="1" colspan="1"><p>5,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Curimatã, curimbatá</p></td><td rowspan="1" colspan="1"><p>Norte</p></td><td rowspan="1" colspan="1"><p>4,00</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Sudeste</p></td><td rowspan="1" colspan="1"><p>3,20</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dourada</p></td><td rowspan="1" colspan="1"><p>Norte</p></td><td rowspan="1" colspan="1"><p>16,80</p></td></tr><tr><td rowspan="1" colspan="1"><p>Filhote (Piraíba)</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>16,20</p></td></tr><tr><td rowspan="1" colspan="1"><p>Jaraqui</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>5,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Matrinxã, Pirapitinga e Sardinha comprida</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>7,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pacu</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>6,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Piramutaba</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>3,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pirarucu</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>8,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Surubim pintado</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>6,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Surubim caparari</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>12,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tambaqui</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>7,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Traíra</p></td><td rowspan="1" colspan="1"><p>Sudeste</p></td><td rowspan="1" colspan="1"><p>5,81</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tucunaré</p></td><td rowspan="1" colspan="1"><p>Norte</p></td><td rowspan="1" colspan="1"><p>5,50</p></td></tr><tr><td rowspan="1" colspan="3"><p>c) Pesca marinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>Produto</p></td><td rowspan="1" colspan="1"><p>Regiões amparadas</p></td><td rowspan="1" colspan="1"><p>Preços de referência (R$/kg)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Abrótea</p></td><td rowspan="1" colspan="1"><p>Todas</p></td><td rowspan="1" colspan="1"><p>9,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Albacora</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>9,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Anchova</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>11,99</p></td></tr><tr><td rowspan="1" colspan="1"><p>Arraia</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>5,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Atum</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>19,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Badejo</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>27,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Bagre</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>5,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Batata</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>20,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Betarra</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>2,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Bonito</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>3,20</p></td></tr><tr><td rowspan="1" colspan="1"><p>Cação</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>18,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Camarão sete barbas</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>27,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Castanha</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>7,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Cavala</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>11,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Cavalinha</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>6,98</p></td></tr><tr><td rowspan="1" colspan="1"><p>Cherne</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>35,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Cioba</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>16,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Congro Rosa</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>20,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Corvina</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>10,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dourada</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>14,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dourado</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>14,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Espada</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>5,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Garoupa</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>19,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Guaivira</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>1,80</p></td></tr><tr><td rowspan="1" colspan="1"><p>Lagosta</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>60,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Linguado</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>35,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Lula</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>15,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Manjuba</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>9,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Maria Mole</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>8,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Merluza</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>8,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Namorado</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>30,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pargo</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>19,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Peroá</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>8,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pescada</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>8,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pescada amarela</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>19,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pescada cambuçu</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>35,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pescadinha</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>12,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Polvo</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>20,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Robalo</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>35,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sarda</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>10,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sardinha</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>6,98</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sardinha boca torta</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>2,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sardinha lage</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>3,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sardinha verdadeira</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>4,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tainha</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>8,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Trilha</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>7,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Viola</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>10,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Xaréu</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>7,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Xerelete</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>6,00</p></td></tr></table>
+<table>
+<tr><td colspan="3">"18 - Preços de referência para as operações de comercialização:</td></tr>
+<tr><td colspan="3">a) Aquicultura</td></tr>
+<tr><td>Produto</td><td>Regiões amparadas</td><td>Preços de referência (R$/kg)</td></tr>
+<tr><td>Camarão-branco-do-pacífico<em>Litopenaeus vannamei</em></td><td>Nordeste</td><td></td></tr>
+<tr><td>- 5 a 10 g</td><td></td><td>15,00</td></tr>
+<tr><td>- 11 a 15 g</td><td></td><td>20,00</td></tr>
+<tr><td>- 16 a 20 g</td><td></td><td>25,00</td></tr>
+<tr><td>Carpa</td><td>Centro-Oeste e Norte</td><td>11,10</td></tr>
+<tr><td></td><td>Nordeste e Sudeste</td><td>7,50</td></tr>
+<tr><td></td><td>Sul</td><td>7,00</td></tr>
+<tr><td>Curimatã, curimbatá</td><td>Norte, Nordeste e Sudeste</td><td>8,00</td></tr>
+<tr><td>Lambari</td><td>Centro-Oeste e Sudeste</td><td>8,50</td></tr>
+<tr><td></td><td>Norte e Sul</td><td>7,30</td></tr>
+<tr><td>Matrinxã</td><td>Centro-Oeste e Sul</td><td>6,00</td></tr>
+<tr><td></td><td>Norte, Nordeste e Sudeste</td><td>7,00</td></tr>
+<tr><td>Mexilhão (c/Casca)</td><td>Sul</td><td>5,00</td></tr>
+<tr><td>Mexilhão (s/Casca)</td><td>Sul</td><td>17,00</td></tr>
+<tr><td>Ostra</td><td>Sul</td><td>7,00</td></tr>
+<tr><td>Pacu e patinga</td><td>Nordeste, Norte e Sul</td><td>6,50</td></tr>
+<tr><td></td><td>Centro-Oeste e Sul</td><td>6,00</td></tr>
+<tr><td>Panga</td><td>Sudeste e Nordeste</td><td>5,50</td></tr>
+<tr><td>Pintado, cachara, cachapira, pintachara, surubim</td><td>Sudeste</td><td>8,50</td></tr>
+<tr><td></td><td>Norte e Sul</td><td>9,00</td></tr>
+<tr><td></td><td>Centro-Oeste e Nordeste</td><td>8,00</td></tr>
+<tr><td>Pirapitinga</td><td>Centro-Oeste</td><td>6,00</td></tr>
+<tr><td></td><td>Norte, Nordeste e Sudeste</td><td>6,50</td></tr>
+<tr><td>Pirarucu</td><td>Centro-Oeste e Nordeste</td><td>12,00</td></tr>
+<tr><td></td><td>Norte</td><td>10,70</td></tr>
+<tr><td>Tambacu, tambatinga</td><td>Norte e Sudeste</td><td>6,50</td></tr>
+<tr><td></td><td>Centro-Oeste, Nordeste e Sul</td><td>6,00</td></tr>
+<tr><td>Tambaqui</td><td>Sul</td><td>6,00</td></tr>
+<tr><td></td><td>Centro-Oeste, Nordeste, Norte e Sudeste</td><td>6,50</td></tr>
+<tr><td>Tilápia</td><td>Norte</td><td>6,00</td></tr>
+<tr><td></td><td>Nordeste</td><td>7,20</td></tr>
+<tr><td></td><td>Centro-Oeste e Sudeste</td><td>5,40</td></tr>
+<tr><td></td><td>Sul</td><td>5,00</td></tr>
+<tr><td>Truta</td><td>Sudeste</td><td>17,30</td></tr>
+<tr><td colspan="3">b) Pesca continental</td></tr>
+<tr><td>Produto</td><td>Regiões amparadas</td><td>Preços de referência (R$/kg)</td></tr>
+<tr><td>Corvina</td><td>Sudeste</td><td>5,50</td></tr>
+<tr><td>Curimatã, curimbatá</td><td>Norte</td><td>4,00</td></tr>
+<tr><td></td><td>Sudeste</td><td>3,20</td></tr>
+<tr><td>Dourada</td><td>Norte</td><td>16,80</td></tr>
+<tr><td>Filhote (Piraíba)</td><td></td><td>16,20</td></tr>
+<tr><td>Jaraqui</td><td></td><td>5,00</td></tr>
+<tr><td>Matrinxã, Pirapitinga e Sardinha comprida</td><td></td><td>7,00</td></tr>
+<tr><td>Pacu</td><td></td><td>6,50</td></tr>
+<tr><td>Piramutaba</td><td></td><td>3,50</td></tr>
+<tr><td>Pirarucu</td><td></td><td>8,00</td></tr>
+<tr><td>Surubim pintado</td><td></td><td>6,50</td></tr>
+<tr><td>Surubim caparari</td><td></td><td>12,00</td></tr>
+<tr><td>Tambaqui</td><td></td><td>7,00</td></tr>
+<tr><td>Traíra</td><td>Sudeste</td><td>5,81</td></tr>
+<tr><td>Tucunaré</td><td>Norte</td><td>5,50</td></tr>
+<tr><td colspan="3">c) Pesca marinha</td></tr>
+<tr><td>Produto</td><td>Regiões amparadas</td><td>Preços de referência (R$/kg)</td></tr>
+<tr><td>Abrótea</td><td>Todas</td><td>9,00</td></tr>
+<tr><td>Albacora</td><td></td><td>9,50</td></tr>
+<tr><td>Anchova</td><td></td><td>11,99</td></tr>
+<tr><td>Arraia</td><td></td><td>5,00</td></tr>
+<tr><td>Atum</td><td></td><td>19,00</td></tr>
+<tr><td>Badejo</td><td></td><td>27,00</td></tr>
+<tr><td>Bagre</td><td></td><td>5,00</td></tr>
+<tr><td>Batata</td><td></td><td>20,00</td></tr>
+<tr><td>Betarra</td><td></td><td>2,50</td></tr>
+<tr><td>Bonito</td><td></td><td>3,20</td></tr>
+<tr><td>Cação</td><td></td><td>18,00</td></tr>
+<tr><td>Camarão sete barbas</td><td></td><td>27,50</td></tr>
+<tr><td>Castanha</td><td></td><td>7,00</td></tr>
+<tr><td>Cavala</td><td></td><td>11,00</td></tr>
+<tr><td>Cavalinha</td><td></td><td>6,98</td></tr>
+<tr><td>Cherne</td><td></td><td>35,00</td></tr>
+<tr><td>Cioba</td><td></td><td>16,00</td></tr>
+<tr><td>Congro Rosa</td><td></td><td>20,00</td></tr>
+<tr><td>Corvina</td><td></td><td>10,50</td></tr>
+<tr><td>Dourada</td><td></td><td>14,00</td></tr>
+<tr><td>Dourado</td><td></td><td>14,00</td></tr>
+<tr><td>Espada</td><td></td><td>5,50</td></tr>
+<tr><td>Garoupa</td><td></td><td>19,00</td></tr>
+<tr><td>Guaivira</td><td></td><td>1,80</td></tr>
+<tr><td>Lagosta</td><td></td><td>60,00</td></tr>
+<tr><td>Linguado</td><td></td><td>35,00</td></tr>
+<tr><td>Lula</td><td></td><td>15,00</td></tr>
+<tr><td>Manjuba</td><td></td><td>9,00</td></tr>
+<tr><td>Maria Mole</td><td></td><td>8,00</td></tr>
+<tr><td>Merluza</td><td></td><td>8,00</td></tr>
+<tr><td>Namorado</td><td></td><td>30,00</td></tr>
+<tr><td>Pargo</td><td></td><td>19,00</td></tr>
+<tr><td>Peroá</td><td></td><td>8,00</td></tr>
+<tr><td>Pescada</td><td></td><td>8,00</td></tr>
+<tr><td>Pescada amarela</td><td></td><td>19,00</td></tr>
+<tr><td>Pescada cambuçu</td><td></td><td>35,00</td></tr>
+<tr><td>Pescadinha</td><td></td><td>12,00</td></tr>
+<tr><td>Polvo</td><td></td><td>20,00</td></tr>
+<tr><td>Robalo</td><td></td><td>35,00</td></tr>
+<tr><td>Sarda</td><td></td><td>10,00</td></tr>
+<tr><td>Sardinha</td><td></td><td>6,98</td></tr>
+<tr><td>Sardinha boca torta</td><td></td><td>2,00</td></tr>
+<tr><td>Sardinha lage</td><td></td><td>3,00</td></tr>
+<tr><td>Sardinha verdadeira</td><td></td><td>4,00</td></tr>
+<tr><td>Tainha</td><td></td><td>8,50</td></tr>
+<tr><td>Trilha</td><td></td><td>7,00</td></tr>
+<tr><td>Viola</td><td></td><td>10,00</td></tr>
+<tr><td>Xaréu</td><td></td><td>7,00</td></tr>
+<tr><td>Xerelete</td><td></td><td>6,00</td></tr>
+</table>
 
 "(NR)
 
 **Art. 2º** A tabela 3 do Anexo I - Tabelas de preços de garantia para produtos amparados pelo PGPAF da Seção 15 (Programa de Garantia de Preços para a Agricultura Familiar - PGPAF) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do MCR passa a vigorar com as seguintes alterações:
 
-<table><tr><td rowspan="1" colspan="4"><p>"Tabela 3 - Preços de garantia vigentes sobre as operações de custeio e investimento com vencimento de 10/7/2020 a 9/1/2021.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Produto</p></td><td rowspan="1" colspan="1"><p>Região e Estado</p></td><td rowspan="1" colspan="1"><p>Unidade</p></td><td rowspan="1" colspan="1"><p>Preço Garantidor (R$/un)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Milho</p></td><td rowspan="1" colspan="1"><p>Norte (exceto RO e TO)</p></td><td rowspan="1" colspan="1"><p>60 kg</p></td><td rowspan="1" colspan="1"><p>24,27</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sorgo</p></td><td rowspan="1" colspan="1"><p>Norte (exceto RO)</p></td><td rowspan="1" colspan="1"><p>60 kg</p></td><td rowspan="1" colspan="1"><p>19,07</p></td></tr></table>
+<table>
+<tr><td colspan="4">"Tabela 3 - Preços de garantia vigentes sobre as operações de custeio e investimento com vencimento de 10/7/2020 a 9/1/2021.</td></tr>
+<tr><td>Produto</td><td>Região e Estado</td><td>Unidade</td><td>Preço Garantidor (R$/un)</td></tr>
+<tr><td>Milho</td><td>Norte (exceto RO e TO)</td><td>60 kg</td><td>24,27</td></tr>
+<tr><td>Sorgo</td><td>Norte (exceto RO)</td><td>60 kg</td><td>19,07</td></tr>
+</table>
 
 " (NR)
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58724/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58724/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58724"
-sha256_texto: "6d70dc072b422a0bf88fce61d474ad8bf208a1be4555e2a307f412c70c0d0b26"
+sha256_texto: "658c8635b5407e25741753c0c99a8a3b0372851149fa069da97a626e25ab0ccf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 69, de 27 de novembro de 2014
@@ -25,7 +25,12 @@ O CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DRF/SJC/SP, no u
 
 **Art.1º** Declarar o CANCELAMENTO de ofício das inscrições abaixo relacionadas no Cadastro de Pessoas Físicas, por haver sido atribuído mais de um número de inscrição para a mesma pessoa física:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>TITULAR</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>024.639.231-21  			  			</p>  		</td>  		<td>  			<p>WAGNER  			FLORENCO PIMENTEL   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>233.874.428-40  			  			</p>  		</td>  		<td>  			<p>WAGNER  			FLORENCIO PIMENTEL   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>432.516.298-40  			  			</p>  		</td>  		<td>  			<p>WAGNER  			FLORENCIO PIMENTEL   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>432.752.098-50  			  			</p>  		</td>  		<td>  			<p>WAGNER  			FLORENCIO PIMENTEL   			</p>  		</td>  	</tr>  </table>
+| CPF | TITULAR |
+| --- | --- |
+| 024.639.231-21 | WAGNER FLORENCO PIMENTEL |
+| 233.874.428-40 | WAGNER FLORENCIO PIMENTEL |
+| 432.516.298-40 | WAGNER FLORENCIO PIMENTEL |
+| 432.752.098-50 | WAGNER FLORENCIO PIMENTEL |
 
 **Art.2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

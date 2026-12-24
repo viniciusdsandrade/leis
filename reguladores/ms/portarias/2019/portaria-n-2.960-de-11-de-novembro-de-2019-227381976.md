@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Arapiraca/AL na Pro
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade Coronariana - UCO, Tipo III, do estabelecimento descrito a seguir.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>CHAMA</p></td><td><p>2005417</p></td><td><p>MUNICIPAL</p></td><td><p>102221</p></td><td><p>CORONARIANA TIPO III</p></td><td><p>26.09 - UTI CORONARIANA TIPO III</p></td><td><p>10</p></td><td><p>10</p></td><td><p>2.628.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270030 | ARAPIRACA | CHAMA | 2005417 | MUNICIPAL | 102221 | CORONARIANA TIPO III | 26.09 - UTI CORONARIANA TIPO III | 10 | 10 | 2.628.000,00 |
 
 **Parágrafo único.** Fica determinado que a referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título IX, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, ter suspenso os efeitos de sua habilitação.
 

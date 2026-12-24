@@ -95,7 +95,15 @@ II - juros de 1% (um por cento) ao mês, calculados de acordo com a regra pro ra
 
 **Art. 11** A anuidade de pessoa jurídica para o exercício de 2019, seja matriz ou filial, dentro ou fora do Estado, com vencimento até o dia 31 de janeiro de 2019, será cobrada de acordo com as seguintes classes de capital social:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Faixas</p> 			</td> 			<td> 			<p>Capital social</p> 			</td> 			<td> 			<p>Valor da anuidade</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1ª</p> 			</td> 			<td> 			<p>Até R$ 50.000,00</p> 			</td> 			<td> 			<p>R$ 750,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2ª</p> 			</td> 			<td> 			<p>Acima de R$ 50.000,00 até R$ 200.000,00</p> 			</td> 			<td> 			<p>R$ 1.500,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3ª</p> 			</td> 			<td> 			<p>Acima de R$ 200.000,00 até R$ 500.000,00</p> 			</td> 			<td> 			<p>R$ 2.250,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4ª</p> 			</td> 			<td> 			<p>Acima de R$ 500.000,00 até R$ 1.000.000,00</p> 			</td> 			<td> 			<p>R$ 3.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5ª</p> 			</td> 			<td> 			<p>Acima de R$ 1.000.000,00 até R$ 2.000.000,00</p> 			</td> 			<td> 			<p>R$ 3.750,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6ª</p> 			</td> 			<td> 			<p>Acima de R$ 2.000.000,00 até R$ 10.000.000,00</p> 			</td> 			<td> 			<p>R$ 4.500,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7ª</p> 			</td> 			<td> 			<p>Acima de R$ 10.000.000,00</p> 			</td> 			<td> 			<p>R$ 6.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+| Faixas | Capital social | Valor da anuidade |
+| --- | --- | --- |
+| 1ª | Até R$ 50.000,00 | R$ 750,00 |
+| 2ª | Acima de R$ 50.000,00 até R$ 200.000,00 | R$ 1.500,00 |
+| 3ª | Acima de R$ 200.000,00 até R$ 500.000,00 | R$ 2.250,00 |
+| 4ª | Acima de R$ 500.000,00 até R$ 1.000.000,00 | R$ 3.000,00 |
+| 5ª | Acima de R$ 1.000.000,00 até R$ 2.000.000,00 | R$ 3.750,00 |
+| 6ª | Acima de R$ 2.000.000,00 até R$ 10.000.000,00 | R$ 4.500,00 |
+| 7ª | Acima de R$ 10.000.000,00 | R$ 6.000,00 |
 
 **§ 1º** O pagamento integral da anuidade poderá ser efetuado em até cinco parcelas mensais, sem desconto, com vencimento no último dia dos meses de janeiro a maio de 2019, desde que o interessado faça a opção até 20 de janeiro de 2019 junto ao Conselho Regional de Medicina a que está vinculado.
 
@@ -123,7 +131,15 @@ II) juros de 1% (um por cento) ao mês, calculados de acordo com a regra pro rat
 
 **Art. 15** Os valores das taxas de serviços a serem cobrados às pessoas físicas para o exercício de 2019, que deverão ser quitados integralmente, ficam fixados da seguinte forma:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Incisos</p> 			</td> 			<td> 			<p>Taxa de pessoa física</p> 			</td> 			<td> 			<p>Valor</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>I</p> 			</td> 			<td> 			<p>Taxa de inscrição ou reinscrição</p> 			</td> 			<td> 			<p>R$ 106,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II</p> 			</td> 			<td> 			<p>Expedição de carteira</p> 			</td> 			<td> 			<p>R$ 106,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III</p> 			</td> 			<td> 			<p>Expedição de cédula de identidade</p> 			</td> 			<td> 			<p>R$ 106,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV</p> 			</td> 			<td> 			<p>Análise do requerimento de inscrição no quadro de especialista ou área de atuação</p> 			</td> 			<td> 			<p>R$ 106,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V</p> 			</td> 			<td> 			<p>2ª via de certificado de registro de especialista</p> 			</td> 			<td> 			<p>R$ 106,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VI</p> 			</td> 			<td> 			<p>2ª via de carteira</p> 			</td> 			<td> 			<p>R$ 106,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VII</p> 			</td> 			<td> 			<p>2ª via de cédula de identidade</p> 			</td> 			<td> 			<p>R$ 106,00</p> 			</td> 		</tr> 	</tbody> </table>
+| Incisos | Taxa de pessoa física | Valor |
+| --- | --- | --- |
+| I | Taxa de inscrição ou reinscrição | R$ 106,00 |
+| II | Expedição de carteira | R$ 106,00 |
+| III | Expedição de cédula de identidade | R$ 106,00 |
+| IV | Análise do requerimento de inscrição no quadro de especialista ou área de atuação | R$ 106,00 |
+| V | 2ª via de certificado de registro de especialista | R$ 106,00 |
+| VI | 2ª via de carteira | R$ 106,00 |
+| VII | 2ª via de cédula de identidade | R$ 106,00 |
 
 **Parágrafo único.** O registro das especialidades do médico oriundo de outro Conselho Regional de Medicina ocorrerá após a conclusão de sua inscrição, em procedimento simplificado e sem cobrança de taxa.
 
@@ -131,7 +147,15 @@ II) juros de 1% (um por cento) ao mês, calculados de acordo com a regra pro rat
 
 **Art. 16** Os valores das taxas de serviços a serem cobrados às pessoas jurídicas para o exercício de 2019, que deverão ser quitados integralmente, ficam fixados da seguinte forma:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Incisos</p> 			</td> 			<td> 			<p>Taxa de pessoa jurídica</p> 			</td> 			<td> 			<p>Valor</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>I</p> 			</td> 			<td> 			<p>Taxa de inscrição ou reinscrição</p> 			</td> 			<td> 			<p>R$ 973,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II</p> 			</td> 			<td> 			<p>Certificado</p> 			</td> 			<td> 			<p>R$ 135,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III</p> 			</td> 			<td> 			<p>2ª via de certificado</p> 			</td> 			<td> 			<p>R$ 135,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV</p> 			</td> 			<td> 			<p>Alteração contratual</p> 			</td> 			<td> 			<p>R$ 135,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V</p> 			</td> 			<td> 			<p>Taxa de cancelamento ou suspensão de inscrição</p> 			</td> 			<td> 			<p>R$ 135,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VI</p> 			</td> 			<td> 			<p>Alteração de responsabilidade técnica</p> 			</td> 			<td> 			<p>R$ 135,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VII</p> 			</td> 			<td> 			<p>Renovação de certificado</p> 			</td> 			<td> 			<p>R$ 135,00</p> 			</td> 		</tr> 	</tbody> </table>
+| Incisos | Taxa de pessoa jurídica | Valor |
+| --- | --- | --- |
+| I | Taxa de inscrição ou reinscrição | R$ 973,00 |
+| II | Certificado | R$ 135,00 |
+| III | 2ª via de certificado | R$ 135,00 |
+| IV | Alteração contratual | R$ 135,00 |
+| V | Taxa de cancelamento ou suspensão de inscrição | R$ 135,00 |
+| VI | Alteração de responsabilidade técnica | R$ 135,00 |
+| VII | Renovação de certificado | R$ 135,00 |
 
 **§ 1º** O valor referente à taxa de Renovação de Certificado, conforme inciso VII do caput deste artigo, será lançado juntamente com a anuidade devida pela pessoa jurídica estabelecida no artigo 11 desta Resolução.
 
@@ -163,7 +187,11 @@ II - A título de racionalização e economicidade na ação administrativa, com
 
 **§ 6º** Os débitos existentes em nome do optante serão consolidados na data da concessão do parcelamento e aplicado a tabela de redução progressiva dos encargos moratórios de acordo com o número de parcelas:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Alínea</p> 			</td> 			<td> 			<p>Quantidade de Parcelas</p> 			</td> 			<td> 			<p>Desconto da Multa</p> 			</td> 			<td> 			<p>Desconto dos Juros</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>ÚNICA</p> 			</td> 			<td> 			<p>100,00%</p> 			</td> 			<td> 			<p>50,00%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>2 a 6</p> 			</td> 			<td> 			<p>80,00%</p> 			</td> 			<td> 			<p>40,00%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>7 a 12</p> 			</td> 			<td> 			<p>60,00%</p> 			</td> 			<td> 			<p>30,00%</p> 			</td> 		</tr> 	</tbody> </table>
+| Alínea | Quantidade de Parcelas | Desconto da Multa | Desconto dos Juros |
+| --- | --- | --- | --- |
+| A | ÚNICA | 100,00% | 50,00% |
+| B | 2 a 6 | 80,00% | 40,00% |
+| C | 7 a 12 | 60,00% | 30,00% |
 
 ##### Seção III — Protesto extrajudicial
 
@@ -241,7 +269,12 @@ Cláusula Terceira: Para pagamento à vista e com vencimento imediato, será cob
 
 Cláusula Quarta: Para pagamento parcelado, fica estabelecido que o valor da cláusula segunda será dividido em \_\_\_\_\_\_ parcelas, com redução progressiva dos encargos moratórios, na seguinte proporção:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Tabela de descontos, conforme número de parcelas.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Alínea</p> 			</td> 			<td> 			<p>Nº DE PARCELAS</p> 			</td> 			<td> 			<p>DESCONTO NA MULTA</p> 			</td> 			<td> 			<p>DESCONTO NOS JUROS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>I</p> 			</td> 			<td> 			<p>ÚNICA</p> 			</td> 			<td> 			<p>100%</p> 			</td> 			<td> 			<p>50%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II</p> 			</td> 			<td> 			<p>2 A 6</p> 			</td> 			<td> 			<p>80%</p> 			</td> 			<td> 			<p>40%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III</p> 			</td> 			<td> 			<p>7 A 12</p> 			</td> 			<td> 			<p>60%</p> 			</td> 			<td> 			<p>30%</p> 			</td> 		</tr> 	</tbody> </table>
+| Tabela de descontos, conforme número de parcelas. |  |  |  |
+| --- | --- | --- | --- |
+| Alínea | Nº DE PARCELAS | DESCONTO NA MULTA | DESCONTO NOS JUROS |
+| I | ÚNICA | 100% | 50% |
+| II | 2 A 6 | 80% | 40% |
+| III | 7 A 12 | 60% | 30% |
 
 Cláusula Quinta: Fica convencionado entre as partes que o não pagamento pelo DEVEDOR de qualquer das parcelas nos vencimentos estipulados, implicará na imediata rescisão deste Termo, com vencimento total do saldo remanescente com os acréscimos legais. (Seguir texto da Resolução Aprovada).
 

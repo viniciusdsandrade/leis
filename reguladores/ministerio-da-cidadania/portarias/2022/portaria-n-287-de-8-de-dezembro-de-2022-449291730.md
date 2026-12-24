@@ -55,4 +55,7 @@ Delcimar de Oliveira Silva
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade Federativa</p></td>      <td rowspan="1" colspan="1"><p>METAS DE EXECUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Limite financeiro de pagamentos a fornecedores pelo Governo Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Número Minimo de Beneficiários Fornecedores</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>334</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.000.000,00</p></td>     </tr>    </tbody>   </table>
+| Unidade Federativa | METAS DE EXECUÇÃO | Limite financeiro de pagamentos a fornecedores pelo Governo Federal |
+| --- | --- | --- |
+|  | Número Minimo de Beneficiários Fornecedores |  |
+| DF | 334 | R$ 4.000.000,00 |

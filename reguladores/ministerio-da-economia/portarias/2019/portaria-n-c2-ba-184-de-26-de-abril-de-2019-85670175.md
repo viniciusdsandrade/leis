@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria nº 137-SEI, de 15 de março de 2019, o respectivo modelo de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Interface homem-máquina para prover comunicação entre central de monitoramento e condutores dos veículos automotores</p></td><td><p>TSC800</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Interface homem-máquina para prover comunicação entre central de monitoramento e condutores dos veículos automotores | TSC800 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -23,7 +23,11 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Não tomar conhecimento dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.013626/2021-24</p></td>      <td rowspan="1" colspan="1"><p>Erlan Willian Tartas</p></td>      <td rowspan="1" colspan="1"><p>20201408842</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.012920/2021-19</p></td>      <td rowspan="1" colspan="1"><p>Ivar Antonio Peron</p></td>      <td rowspan="1" colspan="1"><p>20201108613</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.013760/2021-25</p></td>      <td rowspan="1" colspan="1"><p>Nilton Vicente Konzen</p></td>      <td rowspan="1" colspan="1"><p>20200984526</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.013626/2021-24 | Erlan Willian Tartas | 20201408842 | Mais |
+| 2 | 21066.012920/2021-19 | Ivar Antonio Peron | 20201108613 | Tradicional |
+| 3 | 21066.013760/2021-25 | Nilton Vicente Konzen | 20200984526 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

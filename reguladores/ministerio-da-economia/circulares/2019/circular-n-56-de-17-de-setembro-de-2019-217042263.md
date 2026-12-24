@@ -73,7 +73,10 @@ Assim, com base no Parecer DECOM no8, de 16 de abril de 2001, por meio da Circul
 
 Tendo sido verificada a existência de dumping nas exportações de fenol dos Estados Unidos e da União Europeia para o Brasil, e de dano à indústria doméstica decorrente de tal prática, nos termos do disposto no art. 42 do Decreto no1.602, de 23 de agosto de 1995, a investigação foi encerrada, por meio da Resolução CAMEX no24, de 15 de outubro de 2002, publicada no D.O.U. de 16 de outubro de 2002, com a aplicação do direito antidumping definitivo sobre as importações de fenol, de grau industrial, quando originárias dos Estados Unidos e da União Europeia, na forma de alíquota ad valorem, conforme segue:
 
-<table><tr></tr><tr><td><p>ORIGEM/FABRICANTE</p></td><td><p>DIREITO ANTIDUMPING DEFINITIVO</p></td></tr><tr><td><p>ESTADOS UNIDOS DA AMÉRICA</p><p>- Ineos Phenol Inc.</p><p>- Shell Chemical LP</p><p>- Demais Fabricantes dos Estados Unidos da América</p></td><td><p>54,9%</p><p>41,4%</p><p>68,2%</p></td></tr><tr><td><p>UNIÃO EUROPEIA</p><p>- Ineos Phenol GmbH</p><p>- Demais Fabricantes da União Europeia</p></td><td><p>92,3%</p><p>103,5%</p></td></tr></table>
+| ORIGEM/FABRICANTE | DIREITO ANTIDUMPING DEFINITIVO |
+| --- | --- |
+| ESTADOS UNIDOS DA AMÉRICA<br>- Ineos Phenol Inc.<br>- Shell Chemical LP<br>- Demais Fabricantes dos Estados Unidos da América | 54,9%<br>41,4%<br>68,2% |
+| UNIÃO EUROPEIA<br>- Ineos Phenol GmbH<br>- Demais Fabricantes da União Europeia | 92,3%<br>103,5% |
 
 Os direitos antidumping tiveram vigência por 5 (cinco) anos, contados da data da publicação da Resolução CAMEX no D.O.U. A resolução excluiu da cobrança as importações de fenol designado como de grau "puro de análise" ou "extra puro", acondicionado em embalagem não superior a vinte e sete quilos.
 
@@ -85,7 +88,15 @@ Desta forma, por meio da Circular SECEX no57, de 1ode outubro de 2007, publicada
 
 Ao final do processo de revisão, com base no Parecer DECOM no24, de 29 de agosto de 2008, e considerando as conclusões alcançadas naquela ocasião de que a retirada do direito levaria muito provavelmente à retomada do dano decorrente da continuação do dumping, o direito antidumping foi prorrogado, por meio da Resolução CAMEX no59, de 16 de setembro de 2008, na forma de alíquota ad valorem, nos percentuais explicitados a seguir:
 
-<table><tr></tr><tr><td><p>ORIGEM/FABRICANTE</p></td><td><p>DIREITO ANTIDUMPING DEFINITIVO</p></td></tr><tr><td><p>UNIÃO EUROPEIA</p></td><td></td></tr><tr><td><p>- Ineos Phenol GmbH Co. KG</p></td><td><p>92,3%</p></td></tr><tr><td><p>- Ineos Phenol Belgium BV</p></td><td><p>92,3%</p></td></tr><tr><td><p>- Demais Fabricantes da União Europeia</p></td><td><p>103,5%</p></td></tr><tr><td><p>ESTADOS UNIDOS DA AMÉRICA</p></td><td></td></tr><tr><td><p>- Ineos Phenol</p></td><td><p>54,9%</p></td></tr><tr><td><p>- Demais Fabricantes dos Estados Unidos da América</p></td><td><p>68,2%</p></td></tr></table>
+| ORIGEM/FABRICANTE | DIREITO ANTIDUMPING DEFINITIVO |
+| --- | --- |
+| UNIÃO EUROPEIA |  |
+| - Ineos Phenol GmbH Co. KG | 92,3% |
+| - Ineos Phenol Belgium BV | 92,3% |
+| - Demais Fabricantes da União Europeia | 103,5% |
+| ESTADOS UNIDOS DA AMÉRICA |  |
+| - Ineos Phenol | 54,9% |
+| - Demais Fabricantes dos Estados Unidos da América | 68,2% |
 
 1.3. Da segunda revisão
 
@@ -97,7 +108,12 @@ Após análise das informações prestadas e presentes os elementos de prova que
 
 Ao final do processo de revisão, com base no Parecer DECOM no42, de 2 de setembro de 2014, e considerando as conclusões alcançadas naquela ocasião de que havia a probabilidade de retomada da prática de dumping nas exportações de fenol dos EUA e da União Europeia para o Brasil e de probabilidade de retomada do dano à indústria doméstica em decorrência de tal prática no caso de extinção dos direitos, os direitos antidumping foram prorrogados, por meio da Resolução CAMEX no82, de 18 de setembro de 2014, na forma de alíquota ad valorem, nos percentuais explicitados a seguir:
 
-<table><tr></tr><tr><td><p>ORIGEM/FABRICANTE</p></td><td><p>DIREITO ANTIDUMPING DEFINITIVO</p></td></tr><tr><td><p>UNIÃO EUROPEIA</p><p>- Todas as empresas</p></td><td><p>103,5%</p></td></tr><tr><td><p>ESTADOS UNIDOS DA AMÉRICA</p></td><td></td></tr><tr><td><p>- Ineos Phenol</p></td><td><p>54,9%</p></td></tr><tr><td><p>- Demais Fabricantes dos Estados Unidos da América</p></td><td><p>68,2%</p></td></tr></table>
+| ORIGEM/FABRICANTE | DIREITO ANTIDUMPING DEFINITIVO |
+| --- | --- |
+| UNIÃO EUROPEIA<br>- Todas as empresas | 103,5% |
+| ESTADOS UNIDOS DA AMÉRICA |  |
+| - Ineos Phenol | 54,9% |
+| - Demais Fabricantes dos Estados Unidos da América | 68,2% |
 
 2\. DA REVISÃO
 
@@ -137,7 +153,13 @@ Mundialmente, o processo de fabricação do fenol a partir do cumeno é o mais d
 
 O quadro abaixo apresenta a distribuição das rotas tecnológicas alternativas para a fabricação do fenol nas principais regiões mundiais:
 
-<table><tr></tr><tr><td><p>Rotas Tecnológicas</p></td><td><p>Regiões Produtoras</p></td></tr><tr><td></td><td><p>Estados Unidos</p></td><td><p>Europa Ocidental</p></td><td><p>Ásia</p></td><td><p>Brasil</p></td></tr><tr><td><p>Cumeno</p></td><td><p>98%</p></td><td><p>99%</p></td><td><p>100%</p></td><td><p>100%</p></td></tr><tr><td><p>Tolueno</p></td><td><p>1%</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Alcatrões</p></td><td><p>1%</p></td><td><p>1%</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td></tr></table>
+| Rotas Tecnológicas | Regiões Produtoras |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Estados Unidos | Europa Ocidental | Ásia | Brasil |
+| Cumeno | 98% | 99% | 100% | 100% |
+| Tolueno | 1% | - | - | - |
+| Alcatrões | 1% | 1% | - | - |
+| Total | 100% | 100% | 100% | 100% |
 
 Segundo a peticionária, as especificações técnicas do fenol são: Sinonímia: ácido fênico, ácido carbólico; Fórmula estrutural; Fórmula molecular: C6H5OH; Peso molecular: 94,11; Propriedades físicas: Ponto de ebulição, 760 mmHg: 182ºC; Ponto de cristalização: 40,9ºC; Densidade do líquido (50/4ºC): 1,049; Densidade do sólido (25/4ºC): 1,071; Pressão do vapor: 1mmHg (40,1ºC); Solubilidade (20ºC), g/100g; Sol. produto na água: 8,36; Sol. no produto: 27,84; Viscosidade (centistokes), 45ºC: 4,0 e Ponto de fulgor: 79ºC vaso fechado (TAG)
 
@@ -161,13 +183,28 @@ No que concerne às aplicações de cada um desses produtos, os quais fazem part
 
 O produto objeto da medida antidumping é comumente classificado no item 2907.11.00 da NCM. A descrição desse item é apresentada na tabela a seguir:
 
-<table><tr></tr><tr><td><p>Subitem da NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>2907.11.00</p></td><td><p>Fenol (hidroxibenzeno) e seus sais</p></td></tr></table>
+| Subitem da NCM | Descrição |
+| --- | --- |
+| 2907.11.00 | Fenol (hidroxibenzeno) e seus sais |
 
 No tocante à alíquota do Imposto de Importação, o produto objeto tem alíquota aplicável de 8% nas importações classificadas nessa NCM e não sofreu alterações durante o período sob análise.
 
 Além disso, os produtos classificados nas citadas NCMs apresentam as seguintes preferências tarifárias negociadas pelo Brasil com parceiros comerciais:
 
-<table><tr><td><p>Preferências Tarifárias</p></td></tr><tr><td><p>Acordo</p></td><td><p>País Beneficiado</p></td><td><p>Preferência Tarifária (%)</p></td></tr><tr><td><p>APTR04 - Brasil-Mexico</p></td><td><p>México</p></td><td><p>20%</p></td></tr><tr><td><p>Mercosul-Israel</p></td><td><p>Israel</p></td><td><p>25%</p></td></tr><tr><td><p>ACE59 - Mercosul-Venezuela</p></td><td><p>Venezuela</p></td><td><p>100%</p></td></tr><tr><td><p>ACE59 - Mercosul-Equador</p></td><td><p>Equador</p></td><td><p>100%</p></td></tr><tr><td><p>ACE59 - Mercosul-Colombia</p></td><td><p>Colombia</p></td><td><p>100%</p></td></tr><tr><td><p>ACE58 - Mercosul-Peru</p></td><td><p>Peru</p></td><td><p>100%</p></td></tr><tr><td><p>ACE36 - Mercosul-Bolívia</p></td><td><p>Bolívia</p></td><td><p>100%</p></td></tr><tr><td><p>ACE35 - Mercosul-Chile</p></td><td><p>Chile</p></td><td><p>100%</p></td></tr><tr><td><p>ACE18 - Mercosul</p></td><td><p>Argentina</p></td><td><p>100%</p></td></tr><tr><td><p>ACE18 - Mercosul</p></td><td><p>Paraguai</p></td><td><p>100%</p></td></tr><tr><td><p>ACE18 - Mercosul</p></td><td><p>Uruguai</p></td><td><p>100%</p></td></tr></table>
+| Preferências Tarifárias |  |  |
+| --- | --- | --- |
+| Acordo | País Beneficiado | Preferência Tarifária (%) |
+| APTR04 - Brasil-Mexico | México | 20% |
+| Mercosul-Israel | Israel | 25% |
+| ACE59 - Mercosul-Venezuela | Venezuela | 100% |
+| ACE59 - Mercosul-Equador | Equador | 100% |
+| ACE59 - Mercosul-Colombia | Colombia | 100% |
+| ACE58 - Mercosul-Peru | Peru | 100% |
+| ACE36 - Mercosul-Bolívia | Bolívia | 100% |
+| ACE35 - Mercosul-Chile | Chile | 100% |
+| ACE18 - Mercosul | Argentina | 100% |
+| ACE18 - Mercosul | Paraguai | 100% |
+| ACE18 - Mercosul | Uruguai | 100% |
 
 As importações de fenol da União Europeia e dos Estados Unidos não recebem - e não receberam durante o período de revisão - qualquer preferência tarifária, de forma que a alíquota do imposto de importação incidente foi 8%.
 
@@ -223,7 +260,22 @@ Assim, a média dos preços mensais na condição Bulk, apresentada pela peticio
 
 Todavia, a autoridade investigadora, para fins de início da revisão, considerou que não foram apresentados indícios suficientes de que o preço mais elevado seria devido a aquisições de menor porte, que seriam mais comparáveis às exportações para o Brasil. Deste modo, por cautela, a SDCOM optou por utilizar a média simples dos dois preços (máximos e mínimos da linha Bulk Contract) fornecidos, constantes na publicação Tecnon OrbiChem.
 
-<table><tr></tr><tr><td><p>Preços Mensais de Fenol no Mercado Estadunidense [CONFIDENCIAL]</p></td></tr><tr><td><p>Mês</p></td><td><p>Máx.</p></td><td><p>Mín.</p></td></tr><tr><td><p>abr/18</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr><tr><td><p>mai/18</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr><tr><td><p>jun/18</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr><tr><td><p>jul/18</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr><tr><td><p>ago/18</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr><tr><td><p>set/18</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr><tr><td><p>out/18</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr><tr><td><p>nov/18</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr><tr><td><p>dez/18</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr><tr><td><p>jan/19</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr><tr><td><p>fev/19</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr><tr><td><p>mar/19</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr><tr><td><p>Média</p></td><td><p>CONF</p></td><td><p>CONF</p></td></tr></table>
+| Preços Mensais de Fenol no Mercado Estadunidense [CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+| Mês | Máx. | Mín. |
+| abr/18 | CONF | CONF |
+| mai/18 | CONF | CONF |
+| jun/18 | CONF | CONF |
+| jul/18 | CONF | CONF |
+| ago/18 | CONF | CONF |
+| set/18 | CONF | CONF |
+| out/18 | CONF | CONF |
+| nov/18 | CONF | CONF |
+| dez/18 | CONF | CONF |
+| jan/19 | CONF | CONF |
+| fev/19 | CONF | CONF |
+| mar/19 | CONF | CONF |
+| Média | CONF | CONF |
 
 Desse modo, o valor normal apurado para os Estados Unidos da América alcançou US$ 1.318,29/t (mil trezentos e dezoito dólares estadunidenses e vinte e nove centavos por tonelada) na condição posto cliente.
 
@@ -233,7 +285,12 @@ Para apuração do frete internacional, a peticionária sugeriu a utilização d
 
 A partir dessas informações e do valor normal construído já apresentado, apurou-se o valor normal na condição CIF:
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal construído (condição posto no cliente) FOB</p></td><td><p>1.318,29</p></td></tr><tr><td><p>Frete internacional</p></td><td><p>65,67</p></td></tr><tr><td><p>Seguro internacional</p></td><td><p>3,00</p></td></tr><tr><td><p>Valor normal construído CIF</p></td><td><p>1.386,96</p></td></tr></table>
+| Rubrica | US$/t |
+| --- | --- |
+| Valor normal construído (condição posto no cliente) FOB | 1.318,29 |
+| Frete internacional | 65,67 |
+| Seguro internacional | 3,00 |
+| Valor normal construído CIF | 1.386,96 |
 
 Uma vez apurado o valor normal na condição CIF, calculou-se o imposto de importação incidente sobre as operações, com alíquota aplicada de 8%.
 
@@ -243,7 +300,14 @@ A título de despesas de internação, a peticionária também utilizou informa�
 
 A tabela a seguir apresenta o cálculo do imposto de importação, do AFRMM, das despesas de internação, do valor normal CIF internado.
 
-<table><tr><td><p>Valor Normal Construído - CIF</p><p>Em US$/t</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal CIF (US$/t) [a]</p></td><td><p>1,386,96</p></td></tr><tr><td><p>Imposto de importação (US$/t) [b] = [a] x 8%</p></td><td><p>110,96</p></td></tr><tr><td><p>AFRMM (US$/t) [c] = frete internacional x 25%</p></td><td><p>16,42</p></td></tr><tr><td><p>Despesas de internação (US$/t) [d]</p></td><td><p>27,74</p></td></tr><tr><td><p>Valor normal CIF internado (US$/t) [e] = [a] + [b] + [c] + [d] (US$/t)</p></td><td><p>1,542,88</p></td></tr></table>
+| Valor Normal Construído - CIF<br>Em US$/t |  |
+| --- | --- |
+| Rubrica | US$/t |
+| Valor normal CIF (US$/t) [a] | 1,386,96 |
+| Imposto de importação (US$/t) [b] = [a] x 8% | 110,96 |
+| AFRMM (US$/t) [c] = frete internacional x 25% | 16,42 |
+| Despesas de internação (US$/t) [d] | 27,74 |
+| Valor normal CIF internado (US$/t) [e] = [a] + [b] + [c] + [d] (US$/t) | 1,542,88 |
 
 Dessa forma, para fins de abertura da revisão, o valor normal CIF internado no Brasil alcançou US$ 1.542,88/t (mil e quinhentos e quarenta e dois dólares estadunidenses e oitenta e oito centavos por tonelada).
 
@@ -253,7 +317,10 @@ O preço de venda da indústria doméstica no mercado interno foi obtido a parti
 
 Assim, para o cálculo do preço de venda da indústria doméstica no mercado interno, deduziram-se do faturamento bruto auferido as seguintes rubricas: descontos e abatimentos, devoluções, frete interno, IPI, ICMS, PIS e COFINS. O faturamento líquido assim obtido foi dividido pelo volume de vendas líquido de devoluções.
 
-<table><tr><td><p>Preço de venda do produto similar no mercado brasileiro</p></td></tr><tr><td><p>Faturamento líquido</p><p>(em mil R$)</p></td><td><p>Volume (t)</p></td><td><p>Preço médio</p><p>(R$/t)</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Preço de venda do produto similar no mercado brasileiro |  |  |
+| --- | --- | --- |
+| Faturamento líquido<br>(em mil R$) | Volume (t) | Preço médio<br>(R$/t) |
+| [CONF.] | [CONF.] | [CONF.] |
 
 Assim, apurou-se o preço médio de venda do produto similar no mercado brasileiro de R$ [CONF.]/t , na condição ex fabrica.
 
@@ -265,7 +332,9 @@ Para fins de início da revisão, considerou-se que o preço da indústria domé
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(US$/t)</p><p>[a]</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t)</p><p>[b]</p></td><td><p>Diferença Absoluta</p><p>(R$/t)</p><p>[c] = [a] - [b]</p></td><td><p>Diferença Relativa</p><p>(%)</p><p>[d] = [c] / [b]</p></td></tr><tr><td><p>1.542,08</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Valor Normal CIF Internado<br>(US$/t)<br>[a] | Preço da Indústria Doméstica<br>(R$/t)<br>[b] | Diferença Absoluta<br>(R$/t)<br>[c] = [a] - [b] | Diferença Relativa<br>(%)<br>[d] = [c] / [b] |
+| --- | --- | --- | --- |
+| 1.542,08 | [CONF.] | [CONF.] | [CONF.] |
 
 Uma vez que o valor normal na condição CIF internado do produto originário dos Estados Unidos da América superou o preço de venda da indústria doméstica, conclui-se, para fins de início de revisão, que os produtores/exportadores daquela origem necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -281,7 +350,22 @@ Assim, a média dos preços mensais na condição Bulk, apresentada pela peticio
 
 Todavia, a autoridade investigadora, para fins de início da revisão, considerou que não foram apresentados indícios suficientes de que o preço mais elevado seria devido a aquisições de menor porte, que seriam mais comparáveis às exportações para o Brasil. Deste modo, por cautela, a SDCOM optou por utilizar a média simples dos dois preços (máximos e mínimos da linha Bulk Contract) fornecidos, constantes na publicação Tecnon OrbiChem.
 
-<table><tr><td><p>Preços Mensais de Fenol no Mercado Europeu [CONFIDENCIAL]</p></td></tr><tr><td><p>Mês</p></td><td><p>Máx.</p></td><td><p>Mín.</p></td></tr><tr><td><p>abr/18</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr><tr><td><p>mai/18</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr><tr><td><p>jun/18</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr><tr><td><p>jul/18</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr><tr><td><p>ago/18</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr><tr><td><p>set/18</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr><tr><td><p>out/18</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr><tr><td><p>nov/18</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr><tr><td><p>dez/18</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr><tr><td><p>jan/19</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr><tr><td><p>fev/19</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr><tr><td><p>mar/19</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr><tr><td><p>Média</p></td><td><p>CONF.</p></td><td><p>CONF.</p></td></tr></table>
+| Preços Mensais de Fenol no Mercado Europeu [CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+| Mês | Máx. | Mín. |
+| abr/18 | CONF. | CONF. |
+| mai/18 | CONF. | CONF. |
+| jun/18 | CONF. | CONF. |
+| jul/18 | CONF. | CONF. |
+| ago/18 | CONF. | CONF. |
+| set/18 | CONF. | CONF. |
+| out/18 | CONF. | CONF. |
+| nov/18 | CONF. | CONF. |
+| dez/18 | CONF. | CONF. |
+| jan/19 | CONF. | CONF. |
+| fev/19 | CONF. | CONF. |
+| mar/19 | CONF. | CONF. |
+| Média | CONF. | CONF. |
 
 Desse modo, o valor normal apurado para a União Europeia alcançou US$ 1.339,17/t (mil trezentos e trinta e nove dólares estadunidenses e dezessete centavos por tonelada) na condição posto cliente.
 
@@ -291,7 +375,12 @@ A apuração do frete e do seguro internacional sugerida pela peticionária foi 
 
 A partir dessas informações e do valor normal construído já apresentado, apurou-se o valor normal na condição CIF:
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal construído DDP</p></td><td><p>1.339,17</p></td></tr><tr><td><p>Frete internacional</p></td><td><p>86,11</p></td></tr><tr><td><p>Seguro internacional</p></td><td><p>2,90</p></td></tr><tr><td><p>Valor normal construído CIF</p></td><td><p>1.428,18</p></td></tr></table>
+| Rubrica | US$/t |
+| --- | --- |
+| Valor normal construído DDP | 1.339,17 |
+| Frete internacional | 86,11 |
+| Seguro internacional | 2,90 |
+| Valor normal construído CIF | 1.428,18 |
 
 Uma vez apurado o valor normal na condição CIF, calculou-se o imposto de importação incidente sobre as operações, com alíquota aplicada de 8%.
 
@@ -301,7 +390,14 @@ A título de despesas de internação, a peticionária também utilizou informa�
 
 A tabela a seguir apresenta o cálculo do imposto de importação, do AFRMM, das despesas de internação, do valor normal CIF internado.
 
-<table><tr><td><p>Valor Normal Construído - CIF</p><p>Em US$/t</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal CIF (US$/t) [a]</p></td><td><p>1,428,18</p></td></tr><tr><td><p>Imposto de importação (US$/t) [b] = [a] x 8%</p></td><td><p>114,25</p></td></tr><tr><td><p>AFRMM (US$/t) [c] = frete internacional x 25%</p></td><td><p>21,53</p></td></tr><tr><td><p>Despesas de internação (US$/t) [d]</p></td><td><p>28,56</p></td></tr><tr><td><p>Valor normal CIF internado (US$/t) [e] = [a] + [b] + [c] + [d] (US$/t)</p></td><td><p>1,592,52</p></td></tr></table>
+| Valor Normal Construído - CIF<br>Em US$/t |  |
+| --- | --- |
+| Rubrica | US$/t |
+| Valor normal CIF (US$/t) [a] | 1,428,18 |
+| Imposto de importação (US$/t) [b] = [a] x 8% | 114,25 |
+| AFRMM (US$/t) [c] = frete internacional x 25% | 21,53 |
+| Despesas de internação (US$/t) [d] | 28,56 |
+| Valor normal CIF internado (US$/t) [e] = [a] + [b] + [c] + [d] (US$/t) | 1,592,52 |
 
 Dessa forma, para fins de abertura da revisão, o valor normal CIF internado no Brasil alcançou US$ 1.592,58/t (mil e quinhentos e noventa e dois dólares estadunidenses e cinquenta e oito centavos por tonelada).
 
@@ -311,7 +407,10 @@ O preço de venda da indústria doméstica no mercado interno foi obtido a parti
 
 Assim, para o cálculo do preço de venda da indústria doméstica no mercado interno, deduziram-se do faturamento bruto auferido as seguintes rubricas: descontos e abatimentos, devoluções, frete interno, IPI, ICMS, PIS e COFINS. O faturamento líquido assim obtido foi dividido pelo volume de vendas líquido de devoluções.
 
-<table><tr><td><p>Preço de venda do produto similar no mercado brasileiro</p></td></tr><tr><td><p>Faturamento líquido</p><p>(em mil R$)</p></td><td><p>Volume (t)</p></td><td><p>Preço médio</p><p>(R$/t)</p></td></tr><tr><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Preço de venda do produto similar no mercado brasileiro |  |  |
+| --- | --- | --- |
+| Faturamento líquido<br>(em mil R$) | Volume (t) | Preço médio<br>(R$/t) |
+| [CONF.] | [CONF.] | [CONF.] |
 
 Assim, apurou-se o preço médio de venda do produto similar no mercado brasileiro de [CONFIDENCIAL], na condição ex fabrica.
 
@@ -323,7 +422,9 @@ Para fins de início da revisão, considerou-se que o preço da indústria domé
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(US$/t)</p><p>[a]</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t)</p><p>[b]</p></td><td><p>Diferença Absoluta</p><p>(R$/t)</p><p>[c] = [a] - [b]</p></td><td><p>Diferença Relativa</p><p>(%)</p><p>[d] = [c] / [b]</p></td></tr><tr><td><p>1.592,58</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Valor Normal CIF Internado<br>(US$/t)<br>[a] | Preço da Indústria Doméstica<br>(R$/t)<br>[b] | Diferença Absoluta<br>(R$/t)<br>[c] = [a] - [b] | Diferença Relativa<br>(%)<br>[d] = [c] / [b] |
+| --- | --- | --- | --- |
+| 1.592,58 | [CONF.] | [CONF.] | [CONF.] |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da União Europeia superou o preço de venda da indústria doméstica, conclui-se, para fins de início de revisão, que os produtores/exportadores daquela origem necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -341,9 +442,22 @@ Segundo dados da publicação Tecnon Orbichem apresentados pela peticionária, a
 
 Com efeito, segundo a peticionária, o grau de ocupação da produção mundial oscilou em torno de 80% no período de P1 a P5, o que estaria abaixo do ideal para o setor químico - que seria acima de 90% - e, diante dos aumentos de capacidade previstos, que não estariam totalmente em sintonia com a demanda existente, o quadro de ocupação não deverá sofrer alterações significativas, o que indica que continuará a existir capacidade ociosa no mercado mundial de fenol.
 
-<table><tr><td><p>Capacidade Ociosa Mundial [RESTRITO]</p></td></tr><tr><td><p></p></td><td><p>Dados Reais (Mil toneladas)</p></td></tr><tr><td><p>Período</p></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td><td><p>2018</p></td></tr><tr><td><p>Produção Mundial</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Demanda Mundial</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Capacidade Mundial</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Ocupação (%)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Capacidade Ociosa Mundial [RESTRITO] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Dados Reais (Mil toneladas) |  |  |  |  |
+| Período | 2014 | 2015 | 2016 | 2017 | 2018 |
+| Produção Mundial | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Demanda Mundial | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Capacidade Mundial | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Ocupação (%) | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
 
-<table><tr><td><p></p></td><td><p>Projeção (Mil toneladas)</p></td></tr><tr><td><p>Período</p></td><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td><td><p>2023</p></td></tr><tr><td><p>Produção Mundial</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Demanda Mundial</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Capacidade Mundial</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Ocupação (%)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+|  | Projeção (Mil toneladas) |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Período | 2019 | 2020 | 2021 | 2022 | 2023 |
+| Produção Mundial | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Demanda Mundial | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Capacidade Mundial | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Ocupação (%) | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
 
 Avaliando o período de revisão, observa-se, segundo a peticionária, que a demanda mundial apresentou crescimento expressivo da ordem de 15% entre 2014 e 2018 e que esta tendência deve se manter para os próximos anos, com crescimento esperado de mais 11% entre 2018 e 2023. A principal razão do aumento na demanda seria devida ao consumo asiático estar em plena expansão. Em 2018, o consumo do continente Asiático representava 55,4% do consumo mundial de fenol, e essa participação deve aumentar para 58,1% até 2023.
 
@@ -365,9 +479,24 @@ A SDCOM, como base no Trademap, agregou informações relativas às exportaçõe
 
 Os dados apreciados estão resumidos a seguir:
 
-<table><tr><td><p>Potencial Exportador EUA [RESTRITO]</p></td></tr><tr><td><p></p></td><td><p>Dados Reais (Mil toneladas)</p></td></tr><tr><td><p>Período</p></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td><td><p>2018</p></td></tr><tr><td><p>Capacidade EUA</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Produção EUA</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Ocupação (%)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Consumo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Exportação</p></td><td><p>373,40</p></td><td><p>420,7</p></td><td><p>395,3</p></td><td><p>346,2</p></td><td><p>311,7</p></td></tr><tr><td><p>Importação</p></td><td><p>0,5</p></td><td><p>0,4</p></td><td><p>0,2</p></td><td><p>0,5</p></td><td><p>0,5</p></td></tr></table>
+| Potencial Exportador EUA [RESTRITO] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Dados Reais (Mil toneladas) |  |  |  |  |
+| Período | 2014 | 2015 | 2016 | 2017 | 2018 |
+| Capacidade EUA | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Produção EUA | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Ocupação (%) | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Consumo | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Exportação | 373,40 | 420,7 | 395,3 | 346,2 | 311,7 |
+| Importação | 0,5 | 0,4 | 0,2 | 0,5 | 0,5 |
 
-<table><tr><td><p></p></td><td><p>Projeção (mil Toneladas)</p></td></tr><tr><td><p>Período</p></td><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td><td><p>2023</p></td></tr><tr><td><p>Capacidade EUA</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Produção EUA</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Ocupação (%)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Consumo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+|  | Projeção (mil Toneladas) |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Período | 2019 | 2020 | 2021 | 2022 | 2023 |
+| Capacidade EUA | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Produção EUA | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Ocupação (%) | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Consumo | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
 
 Observa-se, inicialmente redução da capacidade de produção (-16,1%) e da produção (-3%) de Fenol nos EUA entre 2015 a 2018; contudo, considerando que a redução da capacidade foi superior à redução na produção, observou-se paralelamente aumento na ocupação, que aumentou 7,5 p.p. no período considerado.
 
@@ -389,9 +518,24 @@ A SDCOM, como base no Trademap, analisou ainda as exportações e importações 
 
 Os dados apreciados estão resumidos a seguir:
 
-<table><tr><td><p>Potencial Exportador UE [RESTRITO]</p></td></tr><tr><td><p></p></td><td><p>Dados Reais (mil toneladas)</p></td></tr><tr><td><p>Período</p></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td><td><p>2018</p></td></tr><tr><td><p>Capacidade UE</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Produção UE</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Ocupação (%)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Consumo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Exportação</p></td><td><p>819,1</p></td><td><p>785,1</p></td><td><p>880,6</p></td><td><p>342,9</p></td><td><p>303,5</p></td></tr><tr><td><p>Importação</p></td><td><p>831,3</p></td><td><p>885,2</p></td><td><p>994,5</p></td><td><p>698,1</p></td><td><p>631,6</p></td></tr></table>
+| Potencial Exportador UE [RESTRITO] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Dados Reais (mil toneladas) |  |  |  |  |
+| Período | 2014 | 2015 | 2016 | 2017 | 2018 |
+| Capacidade UE | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Produção UE | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Ocupação (%) | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Consumo | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Exportação | 819,1 | 785,1 | 880,6 | 342,9 | 303,5 |
+| Importação | 831,3 | 885,2 | 994,5 | 698,1 | 631,6 |
 
-<table><tr><td><p></p></td><td><p>Projeção (mil toneladas)</p></td></tr><tr><td><p>Período</p></td><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td><td><p>2023</p></td></tr><tr><td><p>Capacidade UE</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Produção UE</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Ocupação (%)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Consumo</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+|  | Projeção (mil toneladas) |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Período | 2019 | 2020 | 2021 | 2022 | 2023 |
+| Capacidade UE | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Produção UE | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Ocupação (%) | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
+| Consumo | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
 
 Observa-se, inicialmente, manutenção da capacidade de produção, tanto no período compreendido entre 2014 e 2018, como em relação à projeção para o período compreendido entre 2019 e 2023. Ademais, observou-se aumento de 10,6% na produção entre 2015 e 2018 e projeção de aumento de 2,4% na produção para o período compreendido entre 2019 e 2023. Já o grau de ocupação aumentou 8 p.p. entre 2014 e 2018 e aumentaria ainda outros 2,1 p.p. no período entre 2019 e 2023 como consequência do aumento da produção, de modo que deverá atingir 87,7%.
 
@@ -439,7 +583,20 @@ Para fins de apuração dos valores e das quantidades de Fenol de grau industria
 
 A tabela seguinte apresenta os volumes de importações totais de Fenol no período de análise de continuação ou retomada do dano à indústria doméstica:
 
-<table><tr><td><p>Importações de Fenol (em número índice) [Em Número Índice]</p></td></tr><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Estados Unidos</p></td><td><p>100,0</p></td><td><p>289,5</p></td><td><p>41,3</p></td><td><p>86,8</p></td><td><p>233,0</p></td></tr><tr><td><p>União Europeia</p></td><td><p>100,0</p></td><td><p>391,9</p></td><td><p>36,2</p></td><td><p>1.625,9</p></td><td><p>95,8</p></td></tr><tr><td><p>Total Investigadas</p></td><td><p>100,0</p></td><td><p>327,7</p></td><td><p>39,0</p></td><td><p>723,4</p></td><td><p>105,4</p></td></tr><tr><td><p>África do Sul</p></td><td><p>100,0</p></td><td><p>115,0</p></td><td><p>81,6</p></td><td><p>183,9</p></td><td><p>65,8</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>39,6</p></td><td><p>532,1</p></td><td><p>0,0</p></td></tr><tr><td><p>Coréia do Sul</p></td><td><p>100,0</p></td><td><p>0,0</p></td><td><p>83.092.000,0</p></td><td><p>153,8</p></td><td><p>-</p></td></tr><tr><td><p>Taiwan (Formosa)</p></td><td><p>100,0</p></td><td><p>1.096,4</p></td><td><p>59,9</p></td><td><p>99,1</p></td><td><p>-</p></td></tr><tr><td><p>Demais</p></td><td><p>100,0</p></td><td><p>232.073,7</p></td><td><p>0,0</p></td><td><p>1.921,0</p></td><td><p>3.554.974,9</p></td></tr><tr><td><p>Total não investigadas</p></td><td><p>100,0</p></td><td><p>112,6</p></td><td><p>89,5</p></td><td><p>179,1</p></td><td><p>61,9</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>112,6</p></td><td><p>89,4</p></td><td><p>179,1</p></td><td><p>61,9</p></td></tr><tr><td><p>*Demais Países: Rússia, Canadá, África do Sul, China, Japão, México e Suíça</p></td></tr></table>
+| Importações de Fenol (em número índice) [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Estados Unidos | 100,0 | 289,5 | 41,3 | 86,8 | 233,0 |
+| União Europeia | 100,0 | 391,9 | 36,2 | 1.625,9 | 95,8 |
+| Total Investigadas | 100,0 | 327,7 | 39,0 | 723,4 | 105,4 |
+| África do Sul | 100,0 | 115,0 | 81,6 | 183,9 | 65,8 |
+| China | 100,0 | - | 39,6 | 532,1 | 0,0 |
+| Coréia do Sul | 100,0 | 0,0 | 83.092.000,0 | 153,8 | - |
+| Taiwan (Formosa) | 100,0 | 1.096,4 | 59,9 | 99,1 | - |
+| Demais | 100,0 | 232.073,7 | 0,0 | 1.921,0 | 3.554.974,9 |
+| Total não investigadas | 100,0 | 112,6 | 89,5 | 179,1 | 61,9 |
+| Total Geral | 100,0 | 112,6 | 89,4 | 179,1 | 61,9 |
+| \*Demais Países: Rússia, Canadá, África do Sul, China, Japão, México e Suíça |  |  |  |  |  |
 
 O volume das importações de fenol das origens investigadas, em toneladas, diminuiu apenas em P3 (-61,0%) e aumentou nos demais períodos: 227,7% (P2), 623,4% (P4) e 5,4% (P5), sempre em relação ao período anterior. Ao longo dos cinco períodos (P1 a P5), observou-se aumento acumulado no volume importado da origem sob análise de 875,4%. Todavia, convém ressaltar que essa variação se dá em volumes irrisórios.
 
@@ -453,13 +610,37 @@ Visando a tornar a análise do valor das importações mais uniforme, consideran
 
 As tabelas a seguir apresentam a evolução do valor total e do preço CIF/t das importações totais de Fenol no período de análise de continuação ou retomada do dano à indústria doméstica. O valor total, bem como os preços praticados na condição FOB/t encontram-se disponíveis no Anexo II deste Parecer.
 
-<table><tr><td><p>Valor das Importações Totais de Fenol (em mil US$ CIF) [Em Número Índice]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Estados Unidos</p></td><td><p>100,0</p></td><td><p>239,5</p></td><td><p>48,8</p></td><td><p>135,3</p></td><td><p>206,8</p></td></tr><tr><td><p>União Europeia</p></td><td><p>100,0</p></td><td><p>163,0</p></td><td><p>20,2</p></td><td><p>1.126,4</p></td><td><p>115,4</p></td></tr><tr><td><p>Total Investigadas</p></td><td><p>100,0</p></td><td><p>206,4</p></td><td><p>39,0</p></td><td><p>310,1</p></td><td><p>148,2</p></td></tr><tr><td><p>África do Sul</p></td><td><p>100,0</p></td><td><p>74,3</p></td><td><p>65,4</p></td><td><p>197,0</p></td><td><p>91,5</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>36,7</p></td><td><p>595,6</p></td><td><p>0,2</p></td></tr><tr><td><p>Coréia do Sul</p></td><td><p>100,0</p></td><td><p>0,0</p></td><td><p>956.300,0</p></td><td><p>171,1</p></td><td><p>-</p></td></tr><tr><td><p>Taiwan (Formosa)</p></td><td><p>100,0</p></td><td><p>691,9</p></td><td><p>57,8</p></td><td><p>104,5</p></td><td><p>-</p></td></tr><tr><td><p>Demais</p></td><td><p>100,0</p></td><td><p>1.835,8</p></td><td><p>0,0</p></td><td><p>1.433,3</p></td><td><p>110.827,9</p></td></tr><tr><td><p>Total não investigadas</p></td><td><p>100,0</p></td><td><p>72,4</p></td><td><p>75,8</p></td><td><p>191,1</p></td><td><p>81,0</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>72,8</p></td><td><p>75,5</p></td><td><p>191,6</p></td><td><p>81,5</p></td></tr></table>
+| Valor das Importações Totais de Fenol (em mil US$ CIF) [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Estados Unidos | 100,0 | 239,5 | 48,8 | 135,3 | 206,8 |
+| União Europeia | 100,0 | 163,0 | 20,2 | 1.126,4 | 115,4 |
+| Total Investigadas | 100,0 | 206,4 | 39,0 | 310,1 | 148,2 |
+| África do Sul | 100,0 | 74,3 | 65,4 | 197,0 | 91,5 |
+| China | 100,0 | - | 36,7 | 595,6 | 0,2 |
+| Coréia do Sul | 100,0 | 0,0 | 956.300,0 | 171,1 | - |
+| Taiwan (Formosa) | 100,0 | 691,9 | 57,8 | 104,5 | - |
+| Demais | 100,0 | 1.835,8 | 0,0 | 1.433,3 | 110.827,9 |
+| Total não investigadas | 100,0 | 72,4 | 75,8 | 191,1 | 81,0 |
+| Total Geral | 100,0 | 72,8 | 75,5 | 191,6 | 81,5 |
 
 O valor, em mil US$ CIF, de fenol importados das origens investigadas diminuiu somente no período P3 (-61,0%), nos demais períodos foram registrados crescimentos (+106,4% em P2, +210,1% em P4 e +48,2% em P5), sempre em relação ao período anterior. De P1 a P5, houve aumento acumulada no valor de 270,6%.
 
 O valor total das importações brasileiras (mil US$ CIF), consideradas as demais origens (exceto as investigadas), registrou crescimento apenas em P4 (+91,1%). Nos demais períodos, houve redução (-27,2% em P2, -24,5% em P3 e -18,5% em P5, sempre em relação ao período anterior. Ao se observar os extremos da série (P1 a P5), houve diminuição de 14,1% no valor total das importações.
 
-<table><tr><td><p>Preço das Importações brasileiras de Fenol (em US$ CIF/t) [Em Número Índice]</p></td></tr><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Estados Unidos</p></td><td><p>100,0</p></td><td><p>82,7</p></td><td><p>118,1</p></td><td><p>155,9</p></td><td><p>88,7</p></td></tr><tr><td><p>União Europeia</p></td><td><p>100,0</p></td><td><p>41,6</p></td><td><p>55,9</p></td><td><p>69,3</p></td><td><p>120,5</p></td></tr><tr><td><p>Total Investigadas</p></td><td><p>100,0</p></td><td><p>63,0</p></td><td><p>100,0</p></td><td><p>42,9</p></td><td><p>140,6</p></td></tr><tr><td><p>África do Sul</p></td><td><p>100,0</p></td><td><p>64,6</p></td><td><p>80,1</p></td><td><p>107,1</p></td><td><p>139,0</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>92,7</p></td><td><p>111,9</p></td><td><p>34.043,4</p></td></tr><tr><td><p>Coréia do Sul</p></td><td><p>100,0</p></td><td><p>5.261,5</p></td><td><p>1,2</p></td><td><p>111,2</p></td><td><p>-</p></td></tr><tr><td><p>Taiwan (Formosa)</p></td><td><p>100,0</p></td><td><p>63,1</p></td><td><p>96,5</p></td><td><p>105,5</p></td><td><p>-</p></td></tr><tr><td><p>Demais</p></td><td><p>100,0</p></td><td><p>0,8</p></td><td><p>4.812,9</p></td><td><p>74,6</p></td><td><p>3,1</p></td></tr><tr><td><p>Total não investigadas</p></td><td><p>100,0</p></td><td><p>64,3</p></td><td><p>84,8</p></td><td><p>106,7</p></td><td><p>130,9</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>64,7</p></td><td><p>84,4</p></td><td><p>107,0</p></td><td><p>131,7</p></td></tr></table>
+| Preço das Importações brasileiras de Fenol (em US$ CIF/t) [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Estados Unidos | 100,0 | 82,7 | 118,1 | 155,9 | 88,7 |
+| União Europeia | 100,0 | 41,6 | 55,9 | 69,3 | 120,5 |
+| Total Investigadas | 100,0 | 63,0 | 100,0 | 42,9 | 140,6 |
+| África do Sul | 100,0 | 64,6 | 80,1 | 107,1 | 139,0 |
+| China | 100,0 | - | 92,7 | 111,9 | 34.043,4 |
+| Coréia do Sul | 100,0 | 5.261,5 | 1,2 | 111,2 | - |
+| Taiwan (Formosa) | 100,0 | 63,1 | 96,5 | 105,5 | - |
+| Demais | 100,0 | 0,8 | 4.812,9 | 74,6 | 3,1 |
+| Total não investigadas | 100,0 | 64,3 | 84,8 | 106,7 | 130,9 |
+| Total Geral | 100,0 | 64,7 | 84,4 | 107,0 | 131,7 |
 
 Observou-se que o preço CIF médio por tonelada das importações brasileiras de fenol, das origens investigadas, aumentou apenas em P5 (+40,6%). Nos demais períodos, houve diminuição (-37,0% em P2, -0,05% em P3, e -57,1% em P4), sempre em relação ao período anterior. Quando considerado todo o período de análise (P1 a P5), o preço médio do total das importações reduziu em -62,0%. Convém ressaltar que os preços dessas operações se referem a volumes muito baixos de importação, ou seja, não são representativos. Por essa razão, é possível que os preços unitários das origens investigadas sejam muito diferentes dos preços unitários das outras origens, razão pela qual se espera manifestações das partes interessadas.
 
@@ -469,7 +650,14 @@ O preço CIF médio ponderado por tonelada de outros fornecedores estrangeiros d
 
 Com vistas a se dimensionar o mercado brasileiro de Fenol, foram consideradas as quantidades fabricadas e vendidas no mercado interno, líquidas de devoluções da indústria doméstica e as quantidades totais importadas apuradas com base nos dados oficiais da RFB, apresentadas no item 4.1.
 
-<table><tr><td><p>Mercado Brasileiro [Em Número Índice]</p></td></tr><tr><td></td><td><p>Vendas Indústria Doméstica</p></td><td><p>Importações Origem Investigada</p></td><td><p>Importações Outras Origens</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>87,4</p></td><td><p>327,7</p></td><td><p>112,6</p></td><td><p>88,3</p></td></tr><tr><td><p>P3</p></td><td><p>94,0</p></td><td><p>127,9</p></td><td><p>100,8</p></td><td><p>94,2</p></td></tr><tr><td><p>P4</p></td><td><p>96,2</p></td><td><p>925,1</p></td><td><p>180,5</p></td><td><p>99,4</p></td></tr><tr><td><p>P5</p></td><td><p>106,7</p></td><td><p>975,4</p></td><td><p>111,7</p></td><td><p>106,8</p></td></tr></table>
+| Mercado Brasileiro [Em Número Índice] |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Vendas Indústria Doméstica | Importações Origem Investigada | Importações Outras Origens | Mercado Brasileiro |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 87,4 | 327,7 | 112,6 | 88,3 |
+| P3 | 94,0 | 127,9 | 100,8 | 94,2 |
+| P4 | 96,2 | 925,1 | 180,5 | 99,4 |
+| P5 | 106,7 | 975,4 | 111,7 | 106,8 |
 
 Observou-se que o mercado brasileiro de fenol recuou 11,7%, de P1 para P2. Nos períodos seguintes apresentou crescimentos sucessivos de 6,7%, em P3, 5,5%, em P4, e 7,5%, em P5, sempre em relação ao período anterior. Considerando os extremos da série, houve aumento de 6,8% no mercado brasileiro.
 
@@ -479,7 +667,14 @@ Observou-se que o mercado brasileiro de fenol recuou 11,7%, de P1 para P2. Nos p
 
 A tabela a seguir apresenta a participação das importações no mercado brasileiro de Fenol.
 
-<table><tr><td><p>Participação das Importações no Mercado Brasileiro [Em Número Índice]</p></td></tr><tr><td></td><td><p>Mercado Brasileiro (t)</p></td><td><p>Importações Origens Investigadas (t)</p></td><td><p>Participação Origens Investigadas (%)</p></td><td><p>Importações Outras Origens (t)</p></td><td><p>Participação Outras Origens (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>88,3</p></td><td><p>327,7</p></td><td><p>371,0</p></td><td><p>112,6</p></td><td><p>127,5</p></td></tr><tr><td><p>P3</p></td><td><p>94,2</p></td><td><p>127,9</p></td><td><p>135,7</p></td><td><p>100,8</p></td><td><p>106,9</p></td></tr><tr><td><p>P4</p></td><td><p>99,4</p></td><td><p>925,1</p></td><td><p>930,6</p></td><td><p>180,5</p></td><td><p>181,6</p></td></tr><tr><td><p>P5</p></td><td><p>106,8</p></td><td><p>975,4</p></td><td><p>912,9</p></td><td><p>111,7</p></td><td><p>104,5</p></td></tr></table>
+| Participação das Importações no Mercado Brasileiro [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Mercado Brasileiro (t) | Importações Origens Investigadas (t) | Participação Origens Investigadas (%) | Importações Outras Origens (t) | Participação Outras Origens (%) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 88,3 | 327,7 | 371,0 | 112,6 | 127,5 |
+| P3 | 94,2 | 127,9 | 135,7 | 100,8 | 106,9 |
+| P4 | 99,4 | 925,1 | 930,6 | 180,5 | 181,6 |
+| P5 | 106,8 | 975,4 | 912,9 | 111,7 | 104,5 |
 
 Observou-se que a participação das importações das origens investigadas no mercado brasileiro foram insignificantes não alcançando sequer 0,1% em qualquer período de análise.
 
@@ -489,7 +684,14 @@ Já a participação das importações das outras origens aumentou [RESTRITO] p.
 
 A tabela a seguir apresenta a relação entre as importações investigadas e a produção nacional de Fenol. Registre-se que os dados de produção nacional incluem apenas os dados da peticionária, única produtora nacional identificada.
 
-<table><tr><td><p>Importações Investigadas e Produção Nacional [Em Número Índice]</p></td></tr><tr><td></td><td><p>Produção Nacional (t)</p><p>(A)</p></td><td><p>Importações investigadas (t)</p><p>(B)</p></td><td><p>[(B) / (A)]</p><p>%</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>103,4</p></td><td><p>327,7</p></td><td><p>317,0</p></td></tr><tr><td><p>P3</p></td><td><p>91,9</p></td><td><p>127,9</p></td><td><p>139,2</p></td></tr><tr><td><p>P4</p></td><td><p>108,3</p></td><td><p>925,1</p></td><td><p>854,1</p></td></tr><tr><td><p>P5</p></td><td><p>118,1</p></td><td><p>975,4</p></td><td><p>826,2</p></td></tr></table>
+| Importações Investigadas e Produção Nacional [Em Número Índice] |  |  |  |
+| --- | --- | --- | --- |
+|  | Produção Nacional (t)<br>(A) | Importações investigadas (t)<br>(B) | [(B) / (A)]<br>% |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 103,4 | 327,7 | 317,0 |
+| P3 | 91,9 | 127,9 | 139,2 |
+| P4 | 108,3 | 925,1 | 854,1 |
+| P5 | 118,1 | 975,4 | 826,2 |
 
 Observou-se que a relação entre as importações investigadas e a produção nacional de fenol foi insignificante, não chegando a alcançar sequer ponto percentual algum em relação a produção nacional em nenhum dos períodos analisados.
 
@@ -529,7 +731,14 @@ De acordo com a metodologia aplicada, os valores em reais correntes de cada per�
 
 A tabela a seguir apresenta as vendas da indústria doméstica de fenol destinados ao mercado interno e ao mercado externo, conforme informado na petição e nas informações adicionais. As vendas apresentadas estão líquidas de devoluções.
 
-<table><tr><td><p>Vendas da Indústria Doméstica (em toneladas) [Em Número Índice]</p></td></tr><tr><td></td><td><p>Totais</p></td><td><p>Vendas no Mercado Interno</p></td><td><p>%</p></td><td><p>Vendas no Mercado Externo</p></td><td><p>%</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>100,8</p></td><td><p>87,4</p></td><td><p>86,7</p></td><td><p>141,2</p></td><td><p>140,1</p></td></tr><tr><td><p>P3</p></td><td><p>94,2</p></td><td><p>94,0</p></td><td><p>99,8</p></td><td><p>94,9</p></td><td><p>100,7</p></td></tr><tr><td><p>P4</p></td><td><p>94,3</p></td><td><p>96,2</p></td><td><p>102,0</p></td><td><p>88,7</p></td><td><p>94,1</p></td></tr><tr><td><p>P5</p></td><td><p>113,8</p></td><td><p>106,7</p></td><td><p>93,7</p></td><td><p>135,4</p></td><td><p>119,0</p></td></tr></table>
+| Vendas da Indústria Doméstica (em toneladas) [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Totais | Vendas no Mercado Interno | % | Vendas no Mercado Externo | % |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 100,8 | 87,4 | 86,7 | 141,2 | 140,1 |
+| P3 | 94,2 | 94,0 | 99,8 | 94,9 | 100,7 |
+| P4 | 94,3 | 96,2 | 102,0 | 88,7 | 94,1 |
+| P5 | 113,8 | 106,7 | 93,7 | 135,4 | 119,0 |
 
 O volume de vendas do produto similar no mercado interno registrou diminuição apenas de P1 a P2, de 12,6%; e aumento contínuo nos demais períodos. De P2 a P3, de P3 a P4 e de P4 a P5 houve aumento de 7,5%; 2,4% e 10,8%, respectivamente. Ao se considerar todo o período de análise, o volume de vendas da indústria doméstica para o mercado interno apresentou aumento de 6,7%.
 
@@ -543,7 +752,14 @@ Com relação às vendas totais da indústria doméstica, observou-se aumento de
 
 A tabela a seguir apresenta a participação das vendas da indústria doméstica destinadas ao mercado interno no mercado brasileiro.
 
-<table><tr><td><p>Participação das Vendas da Indústria Doméstica no Mercado Brasileiro</p><p>[Em Número Índice]</p></td></tr><tr><td></td><td><p>Vendas no Mercado Interno (t)</p></td><td><p>Mercado Brasileiro (t)</p></td><td><p>Participação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>87,4</p></td><td><p>88,3</p></td><td><p>98,9</p></td></tr><tr><td><p>P3</p></td><td><p>94,0</p></td><td><p>94,2</p></td><td><p>99,7</p></td></tr><tr><td><p>P4</p></td><td><p>96,2</p></td><td><p>99,4</p></td><td><p>96,8</p></td></tr><tr><td><p>P5</p></td><td><p>106,7</p></td><td><p>106,8</p></td><td><p>99,8</p></td></tr></table>
+| Participação das Vendas da Indústria Doméstica no Mercado Brasileiro<br>[Em Número Índice] |  |  |  |
+| --- | --- | --- | --- |
+|  | Vendas no Mercado Interno (t) | Mercado Brasileiro (t) | Participação (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 87,4 | 88,3 | 98,9 |
+| P3 | 94,0 | 94,2 | 99,7 |
+| P4 | 96,2 | 99,4 | 96,8 |
+| P5 | 106,7 | 106,8 | 99,8 |
 
 A participação das vendas da indústria doméstica no mercado brasileiro de fenol registrou redução de [RESTRITO] p.p. de P1 a P2 e de [RESTRITO] p.p. de P3 a P4. E aumento nos demais períodos: [RESTRITO] p.p. de P2 a P3 e [RESTRITO] p.p. de P4 a P5. Assim, ao se analisar o período de P1 a P5, verificou-se redução nessa participação de [RESTRITO] p.p..
 
@@ -555,7 +771,14 @@ A capacidade máxima para a Rhodia calculada por meio de análise técnica, real
 
 A tabela a seguir apresenta a capacidade instalada efetiva da indústria doméstica, sua produção e o grau de ocupação dessa capacidade:
 
-<table><tr><td><p>Capacidade Instalada e Produção [Em Número Índice]</p></td></tr><tr><td></td><td><p>Capacidade Instalada Efetiva (t)</p></td><td><p>Produção (Produto Similar) (t)</p></td><td><p>Produção (Outros Produtos) (t)</p></td><td><p>Grau de ocupação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>99,2</p></td><td><p>103,4</p></td><td><p>-</p></td><td><p>104,2</p></td></tr><tr><td><p>P3</p></td><td><p>89,6</p></td><td><p>91,9</p></td><td><p>-</p></td><td><p>102,6</p></td></tr><tr><td><p>P4</p></td><td><p>100,0</p></td><td><p>108,3</p></td><td><p>-</p></td><td><p>108,3</p></td></tr><tr><td><p>P5</p></td><td><p>100,0</p></td><td><p>118,1</p></td><td><p>-</p></td><td><p>118,1</p></td></tr></table>
+| Capacidade Instalada e Produção [Em Número Índice] |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Capacidade Instalada Efetiva (t) | Produção (Produto Similar) (t) | Produção (Outros Produtos) (t) | Grau de ocupação (%) |
+| P1 | 100,0 | 100,0 | - | 100,0 |
+| P2 | 99,2 | 103,4 | - | 104,2 |
+| P3 | 89,6 | 91,9 | - | 102,6 |
+| P4 | 100,0 | 108,3 | - | 108,3 |
+| P5 | 100,0 | 118,1 | - | 118,1 |
 
 O volume de produção do produto similar da indústria doméstica aumentou 3,3%; 17,8% e 8,9% de P1 a P2, de P3 a P4 e de P4 a P5, respectivamente. Apresentou diminuição de 11,1% de P2 a P3. Quando considerados os extremos da série (P1 a P5), houve aumento de 18,1%.
 
@@ -565,13 +788,27 @@ O grau de ocupação da capacidade instalada apresentou a seguinte evolução: h
 
 A tabela a seguir indica o estoque acumulado no final de cada período analisado, considerando um estoque inicial, em P1, de [RESTRITO] toneladas.
 
-<table><tr><td><p>Estoque final (t) [Em Número Índice]</p></td></tr><tr><td></td><td><p>Produção</p></td><td><p>Vendas no Mercado Interno</p></td><td><p>Vendas no Mercado Externo</p></td><td><p>Importações</p><p>(-) Revendas</p></td><td><p>Consumo Cativo</p></td><td><p>Outras Entradas/ Saídas e Devoluções</p></td><td><p>Estoque Final</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>103,4</p></td><td><p>87,4</p></td><td><p>141,2</p></td><td><p>-</p></td><td><p>81,1</p></td><td><p>444,3</p></td><td><p>638,1</p></td></tr><tr><td><p>P3</p></td><td><p>91,9</p></td><td><p>94,0</p></td><td><p>94,9</p></td><td><p>-</p></td><td><p>90,4</p></td><td><p>371,5</p></td><td><p>253,5</p></td></tr><tr><td><p>P4</p></td><td><p>108,3</p></td><td><p>96,2</p></td><td><p>88,7</p></td><td><p>-</p></td><td><p>125,0</p></td><td><p>26,2</p></td><td><p>214,6</p></td></tr><tr><td><p>P5</p></td><td><p>118,1</p></td><td><p>106,7</p></td><td><p>135,4</p></td><td><p>-</p></td><td><p>109,4</p></td><td><p>(43,3)</p></td><td><p>305,7</p></td></tr></table>
+| Estoque final (t) [Em Número Índice] |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Produção | Vendas no Mercado Interno | Vendas no Mercado Externo | Importações<br>(-) Revendas | Consumo Cativo | Outras Entradas/ Saídas e Devoluções | Estoque Final |
+| P1 | 100,0 | 100,0 | 100,0 | - | 100,0 | 100,0 | 100,0 |
+| P2 | 103,4 | 87,4 | 141,2 | - | 81,1 | 444,3 | 638,1 |
+| P3 | 91,9 | 94,0 | 94,9 | - | 90,4 | 371,5 | 253,5 |
+| P4 | 108,3 | 96,2 | 88,7 | - | 125,0 | 26,2 | 214,6 |
+| P5 | 118,1 | 106,7 | 135,4 | - | 109,4 | (43,3) | 305,7 |
 
 O volume de estoque final de fenol da indústria doméstica apresentou aumentos de 538,1%, de P1 a P2, e de 42,4%, de P4 a P5. Redução nos demais períodos: 60,2% de P2 a P3 e 15,3% de P3 a P4. Ao se avaliar todo o período de análise de continuação ou retomada do dano, observou-se aumento de 205,7 %.
 
 A tabela a seguir, por sua vez, apresenta a relação entre o estoque acumulado e a produção da indústria doméstica em cada período de análise.
 
-<table><tr><td><p>Relação Estoque Final/Produção [Em Número Índice]</p></td></tr><tr><td></td><td><p>Estoque Final (t)</p></td><td><p>Produção (t)</p></td><td><p>Relação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>638,1</p></td><td><p>103,4</p></td><td><p>617,3</p></td></tr><tr><td><p>P3</p></td><td><p>253,5</p></td><td><p>91,9</p></td><td><p>275,9</p></td></tr><tr><td><p>P4</p></td><td><p>214,6</p></td><td><p>108,3</p></td><td><p>198,1</p></td></tr><tr><td><p>P5</p></td><td><p>305,7</p></td><td><p>118,1</p></td><td><p>258,9</p></td></tr></table>
+| Relação Estoque Final/Produção [Em Número Índice] |  |  |  |
+| --- | --- | --- | --- |
+|  | Estoque Final (t) | Produção (t) | Relação (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 638,1 | 103,4 | 617,3 |
+| P3 | 253,5 | 91,9 | 275,9 |
+| P4 | 214,6 | 108,3 | 198,1 |
+| P5 | 305,7 | 118,1 | 258,9 |
 
 A relação estoque final/produção apresentou aumento de [RESTRITO] p.p. de P1 a P2 e de [RESTRITO] p.p. de P4 a P5. De P2 a P3 e P3 a P4, foram percebidas reduções de [RESTRITO] p.p. e [RESTRITO] p.p, respectivamente. Ao analisar os extremos do período, de P1 a P5, a relação estoque final/produção aumento de [RESTRITO] p.p.
 
@@ -581,7 +818,13 @@ As tabelas a seguir apresentam o número de empregados, a produtividade e a mass
 
 Com relação à metodologia aplicada, ressalta-se que a Rhodia calculou o número de empregado e a massa salarial relativos à produção direta e indireta do produto similar com base na proporção no faturamento líquido do produto similar em relação ao faturamento líquido total da empresa.
 
-<table><tr><td><p>Número de Empregados [Em Número Índice]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>93,8</p></td><td><p>96,1</p></td><td><p>100,0</p></td><td><p>108,2</p></td></tr><tr><td><p>Demais Linhas</p></td><td><p>100,0</p></td><td><p>89,4</p></td><td><p>95,0</p></td><td><p>88,9</p></td><td><p>89,2</p></td></tr><tr><td><p>Administração e Vendas</p></td><td><p>100,0</p></td><td><p>106,8</p></td><td><p>92,3</p></td><td><p>77,6</p></td><td><p>125,3</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>94,5</p></td><td><p>94,1</p></td><td><p>85,3</p></td><td><p>99,7</p></td></tr></table>
+| Número de Empregados [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de Produção | 100,0 | 93,8 | 96,1 | 100,0 | 108,2 |
+| Demais Linhas | 100,0 | 89,4 | 95,0 | 88,9 | 89,2 |
+| Administração e Vendas | 100,0 | 106,8 | 92,3 | 77,6 | 125,3 |
+| Total | 100,0 | 94,5 | 94,1 | 85,3 | 99,7 |
 
 Verificou-se que o número de empregados que atuam na linha de produção de fenol diminuiu de 6,2%, de P1 a P2; e 3,9%, de P2 a P3; se manteve estável de P3 a P4 e aumentou 10,7%, de P4 a P5. Considerando de P1 a P5, verificou-se redução de 2,5%.
 
@@ -591,11 +834,23 @@ No que diz respeito ao número de empregados ligados aos setores de administraç
 
 O número total de empregados diminuiu de 5,5%, de P1 a P2; 5,9%, de P2 a P3; 14,7%, de P3 a P4 e 0,3%, de P4 a P5. Nos extremos do período analisado, houve redução de 24,4% (queda de 655 postos de trabalho).
 
-<table><tr><td><p>Produtividade por empregado [Em Número Índice]</p></td></tr><tr><td><p>Período</p></td><td><p>Empregados ligados à linha de produção</p></td><td><p>Produção (t)</p></td><td><p>Produção por empregado envolvido na linha da produção (t)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>93,8</p></td><td><p>103,4</p></td><td><p>110,2</p></td></tr><tr><td><p>P3</p></td><td><p>90,1</p></td><td><p>91,9</p></td><td><p>102,0</p></td></tr><tr><td><p>P4</p></td><td><p>90,1</p></td><td><p>108,3</p></td><td><p>120,2</p></td></tr><tr><td><p>P5</p></td><td><p>97,5</p></td><td><p>118,1</p></td><td><p>121,0</p></td></tr></table>
+| Produtividade por empregado [Em Número Índice] |  |  |  |
+| --- | --- | --- | --- |
+| Período | Empregados ligados à linha de produção | Produção (t) | Produção por empregado envolvido na linha da produção (t) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 93,8 | 103,4 | 110,2 |
+| P3 | 90,1 | 91,9 | 102,0 |
+| P4 | 90,1 | 108,3 | 120,2 |
+| P5 | 97,5 | 118,1 | 121,0 |
 
 A produtividade por empregado envolvido na produção de fenol reduziu-se apenas de P2 a P3 (7,5%). Nos demais períodos houve aumento de 10,2%, 17,9% e 0,7% de P1 a P2, de P3 a P4 e de P4 a P5, respectivamente. A produtividade aumentou também de P1 a P5, 21,0%.
 
-<table><tr><td><p>Massa Salarial (mil R$ atualizados) [Em Número Índice]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>98,1</p></td><td><p>92,5</p></td><td><p>91,3</p></td><td><p>103,3</p></td></tr><tr><td><p>Administração e Vendas</p></td><td><p>100,0</p></td><td><p>111,5</p></td><td><p>116,5</p></td><td><p>96,6</p></td><td><p>88,5</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>104,2</p></td><td><p>103,4</p></td><td><p>93,7</p></td><td><p>96,6</p></td></tr></table>
+| Massa Salarial (mil R$ atualizados) [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de Produção | 100,0 | 98,1 | 92,5 | 91,3 | 103,3 |
+| Administração e Vendas | 100,0 | 111,5 | 116,5 | 96,6 | 88,5 |
+| Total | 100,0 | 104,2 | 103,4 | 93,7 | 96,6 |
 
 A massa salarial dos empregados da linha de produção apresentou aumento somente de P4 a P5 13,0%. No restante do período (de P1a P2, P2 a P3 e P3 a P4) houve diminuições de 1,9%, 5,6% e 1,3%, respectivamente. Foi percebido aumento nos extremos da série analisada, de P1 a P5, 3,3%.
 
@@ -607,7 +862,15 @@ Por sua vez, a massa salarial total aumentou 4,2% de P1 a P2, tendo tido reduç�
 
 A tabela a seguir apresenta a evolução da receita líquida de vendas do produto similar da indústria doméstica. Ressalte-se que os valores das receitas líquidas obtidas pela indústria doméstica no mercado interno estão.
 
-<table><tr><td><p>Receita Líquida das Vendas da Indústria Doméstica[ Em Número Índice][</p></td></tr><tr><td></td><td><p>Receita Total</p></td><td><p>Mercado Interno</p></td><td><p>Mercado Externo</p></td></tr><tr><td></td><td></td><td><p>Valor</p></td><td><p>% total</p></td><td><p>Valor</p></td><td><p>% total</p></td></tr><tr><td><p>P1</p></td><td><p>Confidencial</p></td><td><p>100,0</p></td><td><p>Confidencial</p></td><td><p>100,0</p></td><td><p>Confidencial</p></td></tr><tr><td><p>P2</p></td><td><p>Confidencial</p></td><td><p>81,8</p></td><td><p>Confidencial</p></td><td><p>126,1</p></td><td><p>Confidencial</p></td></tr><tr><td><p>P3</p></td><td><p>Confidencial</p></td><td><p>72,7</p></td><td><p>Confidencial</p></td><td><p>72,9</p></td><td><p>Confidencial</p></td></tr><tr><td><p>P4</p></td><td><p>Confidencial</p></td><td><p>79,0</p></td><td><p>Confidencial</p></td><td><p>82,4</p></td><td><p>Confidencial</p></td></tr><tr><td><p>P5</p></td><td><p>Confidencial</p></td><td><p>92,2</p></td><td><p>Confidencial</p></td><td><p>151,1</p></td><td><p>Confidencial</p></td></tr></table>
+| Receita Líquida das Vendas da Indústria Doméstica[ Em Número Índice][ |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Receita Total | Mercado Interno | Mercado Externo |  |  |
+|  |  | Valor | % total | Valor | % total |
+| P1 | Confidencial | 100,0 | Confidencial | 100,0 | Confidencial |
+| P2 | Confidencial | 81,8 | Confidencial | 126,1 | Confidencial |
+| P3 | Confidencial | 72,7 | Confidencial | 72,9 | Confidencial |
+| P4 | Confidencial | 79,0 | Confidencial | 82,4 | Confidencial |
+| P5 | Confidencial | 92,2 | Confidencial | 151,1 | Confidencial |
 
 A receita líquida referente às vendas destinadas ao mercado interno registrou aumento de P3 a P4, 8,7% e de P4 a P5, 16,8 %. Reduções para os outros períodos: 18,2%, de P1 a P2 e de 11,1%, de P2 a P3. Em relação ao período analisado, de P1 a P5, houve redução de 7,8%.
 
@@ -619,7 +882,14 @@ Por fim, a receita líquida total registrou redução de 9,3% em P2 e de 19,8% e
 
 Os preços médios ponderados de venda, apresentados na tabela a seguir, foram obtidos pela razão entre as receitas líquidas e as respectivas quantidades vendidas apresentadas, respectivamente, nos itens 5.6.1 e 5.1 deste documento.
 
-<table><tr><td><p>Preço Médio da Indústria Doméstica [Em Número Índice]</p></td></tr><tr><td><p>Período</p></td><td><p>Venda no Mercado Interno</p></td><td><p>Venda no Mercado Externo</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>93,6</p></td><td><p>89,3</p></td></tr><tr><td><p>P3</p></td><td><p>77,3</p></td><td><p>76,8</p></td></tr><tr><td><p>P4</p></td><td><p>82,1</p></td><td><p>92,8</p></td></tr><tr><td><p>P5</p></td><td><p>86,5</p></td><td><p>111,6</p></td></tr></table>
+| Preço Médio da Indústria Doméstica [Em Número Índice] |  |  |
+| --- | --- | --- |
+| Período | Venda no Mercado Interno | Venda no Mercado Externo |
+| P1 | 100,0 | 100,0 |
+| P2 | 93,6 | 89,3 |
+| P3 | 77,3 | 76,8 |
+| P4 | 82,1 | 92,8 |
+| P5 | 86,5 | 111,6 |
 
 Observou-se que o preço médio do produto similar doméstico diminuiu nos períodos de P1 a P2 (6,4%) e de P2 a P3 (17,4%). Houve aumento de P3 a P4, 6,1% e de P4 a P5, 5,3%. Ao se analisar os extremos do período, houve queda de 13,5%.
 
@@ -631,9 +901,28 @@ As tabelas a seguir apresentam a demonstração de resultados e as margens de lu
 
 Com o propósito de identificar os valores referentes à venda do produto similar, as despesas operacionais foram rateadas de acordo com a participação da receita líquida do produto similar na receita líquida total da empresa.
 
-<table><tr><td><p>Demonstração de Resultados [Em Número Índice]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>81,8</p></td><td><p>72,7</p></td><td><p>79,0</p></td><td><p>92,2</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>75,9</p></td><td><p>70,3</p></td><td><p>70,1</p></td><td><p>89,9</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>100,1</p></td><td><p>80,1</p></td><td><p>106,8</p></td><td><p>99,5</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>100,2</p></td><td><p>88,6</p></td><td><p>72,2</p></td><td><p>77,8</p></td></tr><tr><td><p>Despesas gerais e administrativas</p></td><td><p>100,0</p></td><td><p>111,2</p></td><td><p>96,7</p></td><td><p>64,9</p></td><td><p>48,6</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>98,3</p></td><td><p>76,3</p></td><td><p>80,1</p></td><td><p>124,0</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>129,7</p></td><td><p>97,0</p></td><td><p>48,6</p></td><td><p>45,0</p></td></tr><tr><td><p>Outras despesas (receitas) operacionais (OD)</p></td><td><p>100,0</p></td><td><p>84,7</p></td><td><p>87,6</p></td><td><p>79,4</p></td><td><p>81,0</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>100,0</p></td><td><p>99,8</p></td><td><p>69,4</p></td><td><p>150,0</p></td><td><p>126,5</p></td></tr><tr><td><p>Resultado Operacional (exceto RF)</p></td><td><p>100,0</p></td><td><p>103,1</p></td><td><p>72,4</p></td><td><p>139,0</p></td><td><p>117,7</p></td></tr><tr><td><p>Resultado Operacional (exceto RF e OD)</p></td><td><p>100,0</p></td><td><p>97,7</p></td><td><p>76,8</p></td><td><p>121,8</p></td><td><p>107,1</p></td></tr></table>
+| Demonstração de Resultados [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita Líquida | 100,0 | 81,8 | 72,7 | 79,0 | 92,2 |
+| CPV | 100,0 | 75,9 | 70,3 | 70,1 | 89,9 |
+| Resultado Bruto | 100,0 | 100,1 | 80,1 | 106,8 | 99,5 |
+| Despesas Operacionais | 100,0 | 100,2 | 88,6 | 72,2 | 77,8 |
+| Despesas gerais e administrativas | 100,0 | 111,2 | 96,7 | 64,9 | 48,6 |
+| Despesas com vendas | 100,0 | 98,3 | 76,3 | 80,1 | 124,0 |
+| Resultado financeiro (RF) | 100,0 | 129,7 | 97,0 | 48,6 | 45,0 |
+| Outras despesas (receitas) operacionais (OD) | 100,0 | 84,7 | 87,6 | 79,4 | 81,0 |
+| Resultado Operacional | 100,0 | 99,8 | 69,4 | 150,0 | 126,5 |
+| Resultado Operacional (exceto RF) | 100,0 | 103,1 | 72,4 | 139,0 | 117,7 |
+| Resultado Operacional (exceto RF e OD) | 100,0 | 97,7 | 76,8 | 121,8 | 107,1 |
 
-<table><tr><td><p>Margens de Lucro (%) [CONFIDENCIAL]</p><p>Em Número Índice</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Margem Bruta</p></td><td><p>100,0</p></td><td><p>122,4</p></td><td><p>110,2</p></td><td><p>135,2</p></td><td><p>107,9</p></td></tr><tr><td><p>Margem Operacional</p></td><td><p>100,0</p></td><td><p>122,1</p></td><td><p>95,4</p></td><td><p>189,9</p></td><td><p>137,2</p></td></tr><tr><td><p>Margem Operacional (exceto RF)</p></td><td><p>100,0</p></td><td><p>126,0</p></td><td><p>99,5</p></td><td><p>176,0</p></td><td><p>127,6</p></td></tr><tr><td><p>Margem Operacional (exceto RF e OD)</p></td><td><p>100,0</p></td><td><p>119,5</p></td><td><p>105,6</p></td><td><p>154,2</p></td><td><p>116,1</p></td></tr></table>
+| Margens de Lucro (%) [CONFIDENCIAL]<br>Em Número Índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Margem Bruta | 100,0 | 122,4 | 110,2 | 135,2 | 107,9 |
+| Margem Operacional | 100,0 | 122,1 | 95,4 | 189,9 | 137,2 |
+| Margem Operacional (exceto RF) | 100,0 | 126,0 | 99,5 | 176,0 | 127,6 |
+| Margem Operacional (exceto RF e OD) | 100,0 | 119,5 | 105,6 | 154,2 | 116,1 |
 
 O resultado bruto das peticionárias auferido com a venda de fenol no mercado interno aumentou de 0,1% de P1 a P2 e de 33,4% de P3 a P4. Mas caiu 20% e 6,9% de P2 a P3 e de P4 a P5, respectivamente. o período de P1 a P5 apresentou queda de 0,5% no resultado bruto.
 
@@ -653,7 +942,20 @@ A margem operacional sem o resultado financeiro e outras despesas apresentou cre
 
 A tabela a seguir, por sua vez, apresenta a demonstração de resultados por tonelada vendida.
 
-<table><tr><td><p>Demonstração de Resultados Unitária [Em Número Índice]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>93,6</p></td><td><p>77,3</p></td><td><p>82,1</p></td><td><p>86,5</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>86,9</p></td><td><p>74,8</p></td><td><p>72,9</p></td><td><p>84,3</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>114,5</p></td><td><p>85,2</p></td><td><p>111,0</p></td><td><p>93,3</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>114,7</p></td><td><p>94,3</p></td><td><p>75,1</p></td><td><p>73,0</p></td></tr><tr><td><p>Despesas gerais e administrativas</p></td><td><p>100,0</p></td><td><p>127,2</p></td><td><p>103,0</p></td><td><p>67,4</p></td><td><p>45,6</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>112,5</p></td><td><p>81,2</p></td><td><p>83,3</p></td><td><p>116,3</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>148,4</p></td><td><p>103,2</p></td><td><p>50,6</p></td><td><p>42,2</p></td></tr><tr><td><p>Outras despesas (receitas) operacionais (OD)</p></td><td><p>100,0</p></td><td><p>96,9</p></td><td><p>93,3</p></td><td><p>82,6</p></td><td><p>75,9</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>100,0</p></td><td><p>114,2</p></td><td><p>73,8</p></td><td><p>155,9</p></td><td><p>118,6</p></td></tr><tr><td><p>Resultado Operacional (exceto RF)</p></td><td><p>100,0</p></td><td><p>117,9</p></td><td><p>77,0</p></td><td><p>144,5</p></td><td><p>110,4</p></td></tr><tr><td><p>Resultado Operacional (exceto RF e OD)</p></td><td><p>100,0</p></td><td><p>111,9</p></td><td><p>81,7</p></td><td><p>126,6</p></td><td><p>100,4</p></td></tr></table>
+| Demonstração de Resultados Unitária [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita Líquida | 100,0 | 93,6 | 77,3 | 82,1 | 86,5 |
+| CPV | 100,0 | 86,9 | 74,8 | 72,9 | 84,3 |
+| Resultado Bruto | 100,0 | 114,5 | 85,2 | 111,0 | 93,3 |
+| Despesas Operacionais | 100,0 | 114,7 | 94,3 | 75,1 | 73,0 |
+| Despesas gerais e administrativas | 100,0 | 127,2 | 103,0 | 67,4 | 45,6 |
+| Despesas com vendas | 100,0 | 112,5 | 81,2 | 83,3 | 116,3 |
+| Resultado financeiro (RF) | 100,0 | 148,4 | 103,2 | 50,6 | 42,2 |
+| Outras despesas (receitas) operacionais (OD) | 100,0 | 96,9 | 93,3 | 82,6 | 75,9 |
+| Resultado Operacional | 100,0 | 114,2 | 73,8 | 155,9 | 118,6 |
+| Resultado Operacional (exceto RF) | 100,0 | 117,9 | 77,0 | 144,5 | 110,4 |
+| Resultado Operacional (exceto RF e OD) | 100,0 | 111,9 | 81,7 | 126,6 | 100,4 |
 
 O resultado bruto unitário auferido com a venda do produto similar doméstico no mercado brasileiro caiu de 25,6% de P2 a P3 e de 16,0% de P4 a P5. Mas subiu 14,5% e 30,3% de P1 a P2 e de P3 a P4, respectivamente. Apesar desse aumento, o período de P1 a P5 apresentou queda de 6,7% no resultado bruto.
 
@@ -669,7 +971,25 @@ Por sua vez, o resultado operacional sem resultado financeiro e outras despesas 
 
 A tabela a seguir apresenta a evolução dos custos de produção associados à fabricação de fenol pela indústria doméstica.
 
-<table><tr><td><p>Evolução dos Custos [Em Número Índice]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>1. Custos Variáveis</p></td><td><p>100,0</p></td><td><p>85,4</p></td><td><p>68,8</p></td><td><p>71,9</p></td><td><p>84,0</p></td></tr><tr><td><p>1.1 Matéria-prima</p></td><td><p>100,0</p></td><td><p>80,6</p></td><td><p>65,8</p></td><td><p>71,0</p></td><td><p>84,9</p></td></tr><tr><td><p>a) Cumeno</p></td><td><p>100,0</p></td><td><p>75,9</p></td><td><p>64,6</p></td><td><p>76,5</p></td><td><p>87,4</p></td></tr><tr><td><p>b) Coproduto Acetona Gerada</p></td><td><p>(100,0)</p></td><td><p>(69,7)</p></td><td><p>(62,9)</p></td><td><p>(83,8)</p></td><td><p>(90,8)</p></td></tr><tr><td><p>1.2 Outros insumos</p></td><td><p>100,0</p></td><td><p>113,8</p></td><td><p>110,8</p></td><td><p>139,4</p></td><td><p>140,0</p></td></tr><tr><td><p>a) Outros insumos</p></td><td><p>100,0</p></td><td><p>113,8</p></td><td><p>110,8</p></td><td><p>139,4</p></td><td><p>140,0</p></td></tr><tr><td><p>1.3 Utilidades</p></td><td><p>100,0</p></td><td><p>110,7</p></td><td><p>85,1</p></td><td><p>83,0</p></td><td><p>90,0</p></td></tr><tr><td><p>a) Vapor</p></td><td><p>100,0</p></td><td><p>103,5</p></td><td><p>78,8</p></td><td><p>79,1</p></td><td><p>89,5</p></td></tr><tr><td><p>b) Energia elétrica</p></td><td><p>100,0</p></td><td><p>158,0</p></td><td><p>126,4</p></td><td><p>108,1</p></td><td><p>92,8</p></td></tr><tr><td><p>1.3 Outros custos variáveis</p></td><td><p>100,0</p></td><td><p>88,4</p></td><td><p>67,0</p></td><td><p>46,3</p></td><td><p>44,0</p></td></tr><tr><td><p>a) Outros custos variáveis</p></td><td><p>(100,0)</p></td><td><p>165,5</p></td><td><p>(8,9)</p></td><td><p>(3,8)</p></td><td><p>142,3</p></td></tr><tr><td><p>b) Mão de Obra Direta</p></td><td><p>100,0</p></td><td><p>86,7</p></td><td><p>101,9</p></td><td><p>87,8</p></td><td><p>76,5</p></td></tr><tr><td><p>c) Depreciação</p></td><td><p>100,0</p></td><td><p>61,8</p></td><td><p>53,2</p></td><td><p>32,7</p></td><td><p>17,1</p></td></tr><tr><td><p>2. Custos fixos</p></td><td><p>100,0</p></td><td><p>94,4</p></td><td><p>100,8</p></td><td><p>93,4</p></td><td><p>85,8</p></td></tr><tr><td><p>a) Outros custos fixos</p></td><td><p>100,0</p></td><td><p>94,4</p></td><td><p>100,8</p></td><td><p>93,4</p></td><td><p>85,8</p></td></tr><tr><td><p>3. Custo de Produção (1+2)</p></td><td><p>100,0</p></td><td><p>85,8</p></td><td><p>70,5</p></td><td><p>73,0</p></td><td><p>84,1</p></td></tr></table>
+| Evolução dos Custos [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| 1. Custos Variáveis | 100,0 | 85,4 | 68,8 | 71,9 | 84,0 |
+| 1.1 Matéria-prima | 100,0 | 80,6 | 65,8 | 71,0 | 84,9 |
+| a) Cumeno | 100,0 | 75,9 | 64,6 | 76,5 | 87,4 |
+| b) Coproduto Acetona Gerada | (100,0) | (69,7) | (62,9) | (83,8) | (90,8) |
+| 1.2 Outros insumos | 100,0 | 113,8 | 110,8 | 139,4 | 140,0 |
+| a) Outros insumos | 100,0 | 113,8 | 110,8 | 139,4 | 140,0 |
+| 1.3 Utilidades | 100,0 | 110,7 | 85,1 | 83,0 | 90,0 |
+| a) Vapor | 100,0 | 103,5 | 78,8 | 79,1 | 89,5 |
+| b) Energia elétrica | 100,0 | 158,0 | 126,4 | 108,1 | 92,8 |
+| 1.3 Outros custos variáveis | 100,0 | 88,4 | 67,0 | 46,3 | 44,0 |
+| a) Outros custos variáveis | (100,0) | 165,5 | (8,9) | (3,8) | 142,3 |
+| b) Mão de Obra Direta | 100,0 | 86,7 | 101,9 | 87,8 | 76,5 |
+| c) Depreciação | 100,0 | 61,8 | 53,2 | 32,7 | 17,1 |
+| 2. Custos fixos | 100,0 | 94,4 | 100,8 | 93,4 | 85,8 |
+| a) Outros custos fixos | 100,0 | 94,4 | 100,8 | 93,4 | 85,8 |
+| 3. Custo de Produção (1+2) | 100,0 | 85,8 | 70,5 | 73,0 | 84,1 |
 
 O custo de produção por tonelada de fenol diminuiu 14,2% e 17,9% em P2 e P3, mas teve aumento de 3,6% e 15,1% em P4 e P5, respectivamente, sempre levando em consideração período imediatamente anterior. Ao se considerar o período como um todo, o custo de produção total diminuiu 15,9%.
 
@@ -679,7 +999,14 @@ A peticionária esclareceu que a queda no custo do benzeno, apontada na apuraç�
 
 A relação entre o custo de produção e o preço indica a participação desse custo no preço de venda da indústria doméstica, no mercado interno, ao longo do período de análise.
 
-<table><tr><td><p>Participação do Custo de Produção no Preço de Venda [Em Número Índice]</p></td></tr><tr><td></td><td><p>Custo de Produção - R$ atualizados/(t)</p></td><td><p>Preço de Venda no Mercado Interno - R$ atualizados/(t)</p></td><td><p>Relação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>85,8</p></td><td><p>93,6</p></td><td><p>91,7</p></td></tr><tr><td><p>P3</p></td><td><p>70,5</p></td><td><p>77,3</p></td><td><p>91,1</p></td></tr><tr><td><p>P4</p></td><td><p>73,0</p></td><td><p>82,1</p></td><td><p>88,9</p></td></tr><tr><td><p>P5</p></td><td><p>84,1</p></td><td><p>86,5</p></td><td><p>97,2</p></td></tr></table>
+| Participação do Custo de Produção no Preço de Venda [Em Número Índice] |  |  |  |
+| --- | --- | --- | --- |
+|  | Custo de Produção - R$ atualizados/(t) | Preço de Venda no Mercado Interno - R$ atualizados/(t) | Relação (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 85,8 | 93,6 | 91,7 |
+| P3 | 70,5 | 77,3 | 91,1 |
+| P4 | 73,0 | 82,1 | 88,9 |
+| P5 | 84,1 | 86,5 | 97,2 |
 
 Observou-se que a relação entre o custo de produção e o preço de venda da indústria doméstica pouco oscilou no período analisado. De P1 a P2, P2 a P3 e de P3 a P4 houve queda de [CONFIDENCIAL] p.p., [CONFIDENCIAL] p.p. e [CONFIDENCIAL] p.p. respectivamente. Crescimento de [CONFIDENCIAL] p.p. de P4 a P5. Analisando os extremos da série, a relação custo/preço caiu [CONFIDENCIAL] p.p.
 
@@ -687,7 +1014,13 @@ Observou-se que a relação entre o custo de produção e o preço de venda da i
 
 A tabela a seguir mostra o fluxo de caixa da peticionária.
 
-<table><tr><td><p>Fluxo de Caixa (mil R$ atualizados) [Em Número Índice]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Caixa Líquido Gerado pelas Atividades Operacionais</p></td><td><p>100,0</p></td><td><p>16,4</p></td><td><p>121,3</p></td><td><p>250,8</p></td><td><p>212,2</p></td></tr><tr><td><p>Caixa Líquido das Atividades de Investimentos</p></td><td><p>(100,0)</p></td><td><p>(113,8)</p></td><td><p>(255,4)</p></td><td><p>(141,1)</p></td><td><p>(63,6)</p></td></tr><tr><td><p>Caixa Líquido das Atividades de Financiamento</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Aumento (Redução) Líquido (a) nas Disponibilidades</p></td><td><p>100,0</p></td><td><p>(21,4)</p></td><td><p>69,3</p></td><td><p>293,3</p></td><td><p>269,9</p></td></tr></table>
+| Fluxo de Caixa (mil R$ atualizados) [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Caixa Líquido Gerado pelas Atividades Operacionais | 100,0 | 16,4 | 121,3 | 250,8 | 212,2 |
+| Caixa Líquido das Atividades de Investimentos | (100,0) | (113,8) | (255,4) | (141,1) | (63,6) |
+| Caixa Líquido das Atividades de Financiamento | - | - | - | - | - |
+| Aumento (Redução) Líquido (a) nas Disponibilidades | 100,0 | (21,4) | 69,3 | 293,3 | 269,9 |
 
 Observou-se que o caixa líquido total gerado nas atividades da empresa oscilou negativamente em P2, P3 e P5 de 121,4%, 424,3% e 8,0% respectivamente, sempre em relação ao período anterior. De P3 a P4, subiu 323,4%. Tendo como referência os extremos de período, houve aumento de 169,9%.
 
@@ -695,7 +1028,12 @@ Observou-se que o caixa líquido total gerado nas atividades da empresa oscilou 
 
 A tabela a seguir apresenta o retorno sobre investimentos considerando a divisão dos valores dos lucros líquidos das peticionárias pelos ativos totais no último dia de cada período, constantes das demonstrações financeiras. Ou seja, o cálculo se refere aos lucros e ativos das empresas como um todo, e não somente aos relacionados ao produto similar doméstico.
 
-<table><tr><td><p>Retorno sobre investimentos (em mil R$) [Em Número Índice]</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Lucro Líquido (A)</p></td><td><p>(100,0)</p></td><td><p>(225,4)</p></td><td><p>(48,0)</p></td><td><p>784,2</p></td><td><p>1.360,0</p></td></tr><tr><td><p>Ativo Total (B)</p></td><td><p>100,0</p></td><td><p>125,8</p></td><td><p>122,2</p></td><td><p>125,5</p></td><td><p>124,1</p></td></tr><tr><td><p>Retorno sobre o Investimento Total (A/B) (%)</p></td><td><p>(100,0)</p></td><td><p>(179,2)</p></td><td><p>(39,3)</p></td><td><p>624,9</p></td><td><p>1.095,9</p></td></tr></table>
+| Retorno sobre investimentos (em mil R$) [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Lucro Líquido (A) | (100,0) | (225,4) | (48,0) | 784,2 | 1.360,0 |
+| Ativo Total (B) | 100,0 | 125,8 | 122,2 | 125,5 | 124,1 |
+| Retorno sobre o Investimento Total (A/B) (%) | (100,0) | (179,2) | (39,3) | 624,9 | 1.095,9 |
 
 Observou-se que a taxa de retorno sobre investimentos foi negativa em P1, P2 e P3. De P1 para P2 este indicador apresentou redução de ([CONFIDENCIAL] p.p.). Aumentos de P2 a P3 de [CONFIDENCIAL] p.p., de P3 a P4 de [CONFIDENCIAL] p.p. e em P5 com relação à P4 ([CONFIDENCIAL] p.p.). Considerando os extremos da série, tem-se aumento de [CONFIDENCIAL] p.p.
 
@@ -705,7 +1043,11 @@ Para avaliar a capacidade de captar recursos, o Departamento calculou os índice
 
 O índice de liquidez geral indica a capacidade de pagamento das obrigações de curto e de longo prazo e o índice de liquidez corrente, a capacidade de pagamento das obrigações de curto prazo.
 
-<table><tr><td><p>Capacidade de captar recursos ou investimentos [Em Número Índice]</p></td></tr><tr><td></td><td><p>2013</p></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td></tr><tr><td><p>Índice de Liquidez Geral</p></td><td><p>100,0</p></td><td><p>74,4</p></td><td><p>92,4</p></td><td><p>44,8</p></td><td><p>109,2</p></td></tr><tr><td><p>Índice de Liquidez Corrente</p></td><td><p>100,0</p></td><td><p>105,8</p></td><td><p>158,6</p></td><td><p>41,7</p></td><td><p>155,2</p></td></tr></table>
+| Capacidade de captar recursos ou investimentos [Em Número Índice] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 2013 | 2014 | 2015 | 2016 | 2017 |
+| Índice de Liquidez Geral | 100,0 | 74,4 | 92,4 | 44,8 | 109,2 |
+| Índice de Liquidez Corrente | 100,0 | 105,8 | 158,6 | 41,7 | 155,2 |
 
 O índice de liquidez geral manteve-se caiu sucessivamente de P1 a P4 (-25,7%, em P2, -7,6%, em P3, e -55,3%, em P4) e recuperou em P5 (+10,2%), sempre em relação ao período anterior. Ao se considerar todo o período de análise, de P1 para P5, esse indicador decresceu recuou 66,2%.
 
@@ -799,7 +1141,22 @@ Teria sido então adicionado o frete internacional, obtido dos dados de contrato
 
 A tabela a seguir demonstra o cálculo efetuado pela peticionária e o valor de subcotação obtido em P5:
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações dos EUA para a Itália</p><p>[RESTRITO]</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>903,09</p></td></tr><tr><td><p>Preço FOB (R$/t)</p></td><td><p>3.417,20</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>65,67</p></td></tr><tr><td><p>Frete internacional (R$/t)</p></td><td><p>248,48</p></td></tr><tr><td><p>Seguro internacional (R$/t)</p></td><td><p>7,33</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>3.673,00</p></td></tr><tr><td><p>Imposto de Importação (R$/t)</p></td><td><p>293,84</p></td></tr><tr><td><p>AFRMM (R$/t)</p></td><td><p>62,12</p></td></tr><tr><td><p>Despesas de internação (R$/t)</p></td><td><p>65,01</p></td></tr><tr><td><p>CIF Internado (R$/t)</p></td><td><p>4.093,98</p></td></tr><tr><td><p>Preço da ID (R$/t)</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Subcotação absoluta (R$/t)</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Subcotação relativa 9%)</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Fonte: Petição</p><p>Elaboração: SDCOM</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações dos EUA para a Itália<br>[RESTRITO] |  |
+| --- | --- |
+| Preço FOB (US$/t) | 903,09 |
+| Preço FOB (R$/t) | 3.417,20 |
+| Frete internacional (US$/t) | 65,67 |
+| Frete internacional (R$/t) | 248,48 |
+| Seguro internacional (R$/t) | 7,33 |
+| Preço CIF (R$/t) | 3.673,00 |
+| Imposto de Importação (R$/t) | 293,84 |
+| AFRMM (R$/t) | 62,12 |
+| Despesas de internação (R$/t) | 65,01 |
+| CIF Internado (R$/t) | 4.093,98 |
+| Preço da ID (R$/t) | [CONF.] |
+| Subcotação absoluta (R$/t) | [CONF.] |
+| Subcotação relativa 9%) | [CONF.] |
+| Fonte: Petição<br>Elaboração: SDCOM |  |
 
 Observou-se, nos cálculos da peticionária, que, na hipótese de os EUA voltar a exportar Fenol em volumes significantes para o Brasil, sem aplicação do direito antidumping, a preços semelhantes aos praticados para a Itália, seus preços de exportação estariam muito provavelmente subcotados em relação ao preço da indústria doméstica em P5. Dessa forma, ter-se-ia, por efeito provável da retirada da medida protetiva para os EUA, um aumento da pressão sobre o preço do produto similar fabricado pela indústria doméstica.
 
@@ -831,7 +1188,22 @@ O preço médio de exportação dos UE para Israel foi levantado pela peticioná
 
 A tabela a seguir demonstra o cálculo efetuado pela peticionária e o valor de subcotação obtido em P5:
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações da União Europeia para Israel</p><p>[RESTRITO]</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>1.043,82</p></td></tr><tr><td><p>Preço FOB (R$/t)</p></td><td><p>3.949,71</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>86,11</p></td></tr><tr><td><p>Frete internacional (R$/t)</p></td><td><p>325,82</p></td></tr><tr><td><p>Seguro internacional (R$/t)</p></td><td><p>8,55</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>4.284,08</p></td></tr><tr><td><p>Imposto de Importação (R$/t)</p></td><td><p>342,73</p></td></tr><tr><td><p>AFRMM (R$/t)</p></td><td><p>81,45</p></td></tr><tr><td><p>Despesas de internação (R$/t)</p></td><td><p>65,01</p></td></tr><tr><td><p>CIF Internado (R$/t)</p></td><td><p>4.773,28</p></td></tr><tr><td><p>Preço da ID (R$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação absoluta (R$/t)</p></td><td><p>CONF]</p></td></tr><tr><td><p>Subcotação relativa (%)</p></td><td><p>CONF]</p></td></tr><tr><td><p>Fonte: Petição</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações da União Europeia para Israel<br>[RESTRITO] |  |
+| --- | --- |
+| Preço FOB (US$/t) | 1.043,82 |
+| Preço FOB (R$/t) | 3.949,71 |
+| Frete internacional (US$/t) | 86,11 |
+| Frete internacional (R$/t) | 325,82 |
+| Seguro internacional (R$/t) | 8,55 |
+| Preço CIF (R$/t) | 4.284,08 |
+| Imposto de Importação (R$/t) | 342,73 |
+| AFRMM (R$/t) | 81,45 |
+| Despesas de internação (R$/t) | 65,01 |
+| CIF Internado (R$/t) | 4.773,28 |
+| Preço da ID (R$/t) | [CONF] |
+| Subcotação absoluta (R$/t) | CONF] |
+| Subcotação relativa (%) | CONF] |
+| Fonte: Petição |  |
 
 Observou-se, nos cálculos da peticionária, que, na hipótese de a UE voltar a exportar Fenol em volumes significantes para o Brasil, sem aplicação do direito antidumping, a preços semelhantes aos praticados para a Israel, seus preços de exportação estariam muito provavelmente subcotados em relação ao preço da indústria doméstica em P5. Dessa forma, ter-se-ia, por efeito provável da retirada da medida protetiva para a UE, um aumento da pressão sobre o preço do produto similar fabricado pela indústria doméstica.
 
@@ -857,21 +1229,86 @@ Em seguida, de modo a estimar qual seria o preço provável das importações do
 
 O primeiro exercício considerou os dois primeiros destinos das exportações estado-unidenses de fenol em P5, quais sejam, em termos de volume: Canadá (21,4%) e Índia (18,0%). Em terceiro lugar está a Itália (15,7%), destino sugerido pela peticionária e para a qual a subcotação foi calculada no item 8.3.1.1 supra. Apesar dos apontamentos feitos pela peticionária sobre a inadequação desses países para fins de cálculo de preço provável, no contexto de início de investigação, esta Subsecretaria optou por incluí-los entre os cenários possíveis, ao tempo que espera obter mais dados e informações ao longo da investigação para, em definitivo, acolher ou não a sugestão da peticionária. A estimativas das respectivas subcotações se resumem na tabela abaixo.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações da EUA para Canadá e Índia</p><p>[RESTRITO]</p></td></tr><tr><td></td><td><p>Canadá</p></td><td><p>Índia</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>1.125,52</p></td><td><p>1.204,43</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>65,67</p></td><td><p>65,67</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>1,77</p></td><td><p>1,77</p></td></tr><tr><td><p>Preço CIF (U$$/t)</p></td><td><p>1.192,97</p></td><td><p>1.271,88</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>95,44</p></td><td><p>101,75</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>16,42</p></td><td><p>16,42</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>24,44</p></td><td><p>24,44</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.328,68</p></td><td><p>1.415,48</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação absoluta (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação relativa (%)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações da EUA para Canadá e Índia<br>[RESTRITO] |  |  |
+| --- | --- | --- |
+|  | Canadá | Índia |
+| Preço FOB (US$/t) | 1.125,52 | 1.204,43 |
+| Frete internacional (US$/t) | 65,67 | 65,67 |
+| Seguro internacional (US$/t) | 1,77 | 1,77 |
+| Preço CIF (U$$/t) | 1.192,97 | 1.271,88 |
+| Imposto de Importação (US$/t) | 95,44 | 101,75 |
+| AFRMM (US$/t) | 16,42 | 16,42 |
+| Despesas de internação (US$/t) | 24,44 | 24,44 |
+| CIF Internado (US$/t) | 1.328,68 | 1.415,48 |
+| Preço da ID (US$/t) | [CONF] | [CONF] |
+| Subcotação absoluta (US$/t) | [CONF] | [CONF] |
+| Subcotação relativa (%) | [CONF] | [CONF] |
 
 Verifica-se que a maior subcotação seria a verificada quando se considera o preço médio de exportação dos Estados Unidos para a Itália em P5 (item 8.3.1.1 supra), sendo observada uma subcotação menor para o caso do Canadá e uma sobrecotação para o caso da Índia.
 
 Em um segundo exercício, a subcotação de P5 foi analisada considerando como base o preço médio efetivamente praticado pelos Estados Unidos em suas exportações de Fenol, de grau industrial, para o mundo, utilizando as mesmas premissas aplicadas na tabela anterior.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações da EUA para o Mundo</p><p>[RESTRITO]</p></td></tr><tr><td></td><td><p>Mundo</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>1.077,86</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>65,67</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>1,77</p></td></tr><tr><td><p>Preço CIF (U$$/t)</p></td><td><p>1.145,31</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>91,62</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>16,42</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>22,91</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.276,25</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação absoluta (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação relativa (%)</p></td><td><p>[CONF]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações da EUA para o Mundo<br>[RESTRITO] |  |
+| --- | --- |
+|  | Mundo |
+| Preço FOB (US$/t) | 1.077,86 |
+| Frete internacional (US$/t) | 65,67 |
+| Seguro internacional (US$/t) | 1,77 |
+| Preço CIF (U$$/t) | 1.145,31 |
+| Imposto de Importação (US$/t) | 91,62 |
+| AFRMM (US$/t) | 16,42 |
+| Despesas de internação (US$/t) | 22,91 |
+| CIF Internado (US$/t) | 1.276,25 |
+| Preço da ID (US$/t) | [CONF] |
+| Subcotação absoluta (US$/t) | [CONF] |
+| Subcotação relativa (%) | [CONF] |
 
 Foram realizados ainda três exercícios suplementares. O primeiro considerou o preço praticado nas exportações dos EUA para seus 5 maiores destinos em volume; o segundo para os 10 maiores destinos; e o terceiro para os países da América do Sul conforme a seguir:
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações da EUA para os 5 maiores destinos</p><p>[RESTRITO]</p></td></tr><tr><td></td><td><p>Top 5</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>1.068,60</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>65,67</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>1,77</p></td></tr><tr><td><p>Preço CIF (U$$/t)</p></td><td><p>1.136,05</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>90,88</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>16,42</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>22,72</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.266,07</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação absoluta (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação relativa (%)</p></td><td><p>[CONF]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações da EUA para os 5 maiores destinos<br>[RESTRITO] |  |
+| --- | --- |
+|  | Top 5 |
+| Preço FOB (US$/t) | 1.068,60 |
+| Frete internacional (US$/t) | 65,67 |
+| Seguro internacional (US$/t) | 1,77 |
+| Preço CIF (U$$/t) | 1.136,05 |
+| Imposto de Importação (US$/t) | 90,88 |
+| AFRMM (US$/t) | 16,42 |
+| Despesas de internação (US$/t) | 22,72 |
+| CIF Internado (US$/t) | 1.266,07 |
+| Preço da ID (US$/t) | [CONF] |
+| Subcotação absoluta (US$/t) | [CONF] |
+| Subcotação relativa (%) | [CONF] |
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações da EUA para os 10 maiores destinos</p><p>[RESTRITO]</p></td></tr><tr><td></td><td><p>Top 10</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>1.076,19</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>65,67</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>1,77</p></td></tr><tr><td><p>Preço CIF (U$$/t)</p></td><td><p>1.143,64</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>91,49</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>16,42</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>22,87</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.274,42</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação absoluta (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação relativa (%)</p></td><td><p>[CONF]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações da EUA para os 10 maiores destinos<br>[RESTRITO] |  |
+| --- | --- |
+|  | Top 10 |
+| Preço FOB (US$/t) | 1.076,19 |
+| Frete internacional (US$/t) | 65,67 |
+| Seguro internacional (US$/t) | 1,77 |
+| Preço CIF (U$$/t) | 1.143,64 |
+| Imposto de Importação (US$/t) | 91,49 |
+| AFRMM (US$/t) | 16,42 |
+| Despesas de internação (US$/t) | 22,87 |
+| CIF Internado (US$/t) | 1.274,42 |
+| Preço da ID (US$/t) | [CONF] |
+| Subcotação absoluta (US$/t) | [CONF] |
+| Subcotação relativa (%) | [CONF] |
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações da EUA para América do Sul</p><p>[RESTRITO]</p></td></tr><tr><td></td><td><p>América do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>983,61</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>65,67</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>1,77</p></td></tr><tr><td><p>Preço CIF (U$$/t)</p></td><td><p>1.051,05</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>84,08</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>16,42</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>21,02</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.172,58</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação absoluta (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação relativa (%)</p></td><td><p>[CONF]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações da EUA para América do Sul<br>[RESTRITO] |  |
+| --- | --- |
+|  | América do Sul |
+| Preço FOB (US$/t) | 983,61 |
+| Frete internacional (US$/t) | 65,67 |
+| Seguro internacional (US$/t) | 1,77 |
+| Preço CIF (U$$/t) | 1.051,05 |
+| Imposto de Importação (US$/t) | 84,08 |
+| AFRMM (US$/t) | 16,42 |
+| Despesas de internação (US$/t) | 21,02 |
+| CIF Internado (US$/t) | 1.172,58 |
+| Preço da ID (US$/t) | [CONF] |
+| Subcotação absoluta (US$/t) | [CONF] |
+| Subcotação relativa (%) | [CONF] |
 
 A partir dos resultados dos exercícios suplementares, verifica-se subcotação em todos três cenários anteriores, embora em patamares menores que a do calculado pela peticionária.
 
@@ -885,23 +1322,85 @@ Em busca de cenários alternativos para a estimação do preço provável das ex
 
 O primeiro exercício considerou os quatro países para os quais a União Europeia mais exportou em P5. Rússia, Turquia e Índia, que representaram, respectivamente, 32,5%, 21,3% e 21,0% do volume exportado pela União Europeia, e aplicada a mesma metodologia anterior, tomando-se como base os preços CIF por tonelada das exportações da origem investigada aos destinos citados. Em quarto lugar está Israel, com participação de 6,2% das exportações, destino sugerido pela peticionária e cujos cálculos de subcotação se encontram no item 8.3.1.2 supra. Apesar dos apontamentos feitos pela peticionária sobre a inadequação desses países para fins de cálculo de preço provável, no contexto de início de investigação, esta Subsecretaria optou por incluí-los entre os cenários possíveis, ao tempo que espera obter mais dados e informações ao longo da investigação para, em definitivo, acolher ou não a sugestão da peticionária. A estimativas das respectivas subcotações se resumem na tabela abaixo.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações da União Europeia para a Rússia, Turquia e Índia [RESTRITO]</p></td></tr><tr><td></td><td><p>Rússia</p></td><td><p>Turquia</p></td><td><p>Índia</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>955,49</p></td><td><p>1.034,75</p></td><td><p>969,34</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>86,11</p></td><td><p>86,11</p></td><td><p>86,11</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>3,00</p></td><td><p>3,00</p></td><td><p>3,00</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>1.044,60</p></td><td><p>1.123,86</p></td><td><p>1.058,45</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>86,83</p></td><td><p>86,83</p></td><td><p>86,83</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>13,79</p></td><td><p>13,79</p></td><td><p>13,79</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>21,71</p></td><td><p>21,71</p></td><td><p>21,71</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.166,92</p></td><td><p>1.246,18</p></td><td><p>1.180,77</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação absoluta (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação relativa (%)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Fonte: Petição, Bacen e Trade Map</p><p>Elaboração: SDCOM</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações da União Europeia para a Rússia, Turquia e Índia [RESTRITO] |  |  |  |
+| --- | --- | --- | --- |
+|  | Rússia | Turquia | Índia |
+| Preço FOB (US$/t) | 955,49 | 1.034,75 | 969,34 |
+| Frete internacional (US$/t) | 86,11 | 86,11 | 86,11 |
+| Seguro internacional (US$/t) | 3,00 | 3,00 | 3,00 |
+| Preço CIF (US$/t) | 1.044,60 | 1.123,86 | 1.058,45 |
+| Imposto de Importação (US$/t) | 86,83 | 86,83 | 86,83 |
+| AFRMM (US$/t) | 13,79 | 13,79 | 13,79 |
+| Despesas de internação (US$/t) | 21,71 | 21,71 | 21,71 |
+| CIF Internado (US$/t) | 1.166,92 | 1.246,18 | 1.180,77 |
+| Preço da ID (US$/t) | [CONF] | [CONF] | [CONF] |
+| Subcotação absoluta (US$/t) | [CONF] | [CONF] | [CONF] |
+| Subcotação relativa (%) | [CONF] | [CONF] | [CONF] |
+| Fonte: Petição, Bacen e Trade Map<br>Elaboração: SDCOM |  |  |  |
 
 Verifica-se que a maior subcotação seria a verificada quando se considera o preço médio de exportação da União Europeia para a Rússia em P5, sendo observadas subcotações menores para os casos da Índia e da Turquia.
 
 Em um segundo exercício, a subcotação de P5 foi analisada considerando como base o preço médio efetivamente praticado pela União Europeia em suas exportações de Fenol, de grau industrial, para o mundo, utilizando as mesmas premissas aplicadas na tabela anterior.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações da União Europeia para o Mundo</p><p>[RESTRITO]</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>1.001,09</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>86,11</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>3,00</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>1.090,20</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>86,83</p></td></tr><tr><td><p>ARRMM (US$/t)</p></td><td><p>13,79</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>21,71</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.212,52</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação absoluta (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação relativa (%)</p></td><td><p>[CONF]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações da União Europeia para o Mundo<br>[RESTRITO] |  |
+| --- | --- |
+| Preço FOB (US$/t) | 1.001,09 |
+| Frete internacional (US$/t) | 86,11 |
+| Seguro internacional (US$/t) | 3,00 |
+| Preço CIF (US$/t) | 1.090,20 |
+| Imposto de Importação (US$/t) | 86,83 |
+| ARRMM (US$/t) | 13,79 |
+| Despesas de internação (US$/t) | 21,71 |
+| CIF Internado (US$/t) | 1.212,52 |
+| Preço da ID (US$/t) | [CONF] |
+| Subcotação absoluta (US$/t) | [CONF] |
+| Subcotação relativa (%) | [CONF] |
 
 Verificou-se que, caso a União Europeia praticassem para o Brasil os preços de exportação médios observados de suas exportações para o mundo, haveria subcotação em relação ao preço da indústria doméstica.
 
 Foram realizados ainda três exercícios suplementares. O primeiro considerou o preço praticado nas exportações das origens objeto de análise para seus 5 maiores destinos em volume; o segundo para os 10 maiores destinos; e o terceiro para os países da América do Sul conforme a seguir:
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações da União Europeia para os 5 maiores destinos em volume</p><p>[RESTRITO]</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>979,47</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>86,11</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>3,00</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>1.068,58</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>86,83</p></td></tr><tr><td><p>ARRMM (US$/t)</p></td><td><p>13,79</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>21,71</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.190,90</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação absoluta (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação relativa (%)</p></td><td><p>[CONF]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações da União Europeia para os 5 maiores destinos em volume<br>[RESTRITO] |  |
+| --- | --- |
+| Preço FOB (US$/t) | 979,47 |
+| Frete internacional (US$/t) | 86,11 |
+| Seguro internacional (US$/t) | 3,00 |
+| Preço CIF (US$/t) | 1.068,58 |
+| Imposto de Importação (US$/t) | 86,83 |
+| ARRMM (US$/t) | 13,79 |
+| Despesas de internação (US$/t) | 21,71 |
+| CIF Internado (US$/t) | 1.190,90 |
+| Preço da ID (US$/t) | [CONF] |
+| Subcotação absoluta (US$/t) | [CONF] |
+| Subcotação relativa (%) | [CONF] |
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações da União Europeia para os 10 maiores destinos em volume</p><p>[RESTRITO]</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>1.010,07</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>86,11</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>3,00</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>1.099,18</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>86,83</p></td></tr><tr><td><p>ARRMM (US$/t)</p></td><td><p>13,79</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>21,71</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.221,50</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação absoluta (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação relativa (%)</p></td><td><p>[CONF]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações da União Europeia para os 10 maiores destinos em volume<br>[RESTRITO] |  |
+| --- | --- |
+| Preço FOB (US$/t) | 1.010,07 |
+| Frete internacional (US$/t) | 86,11 |
+| Seguro internacional (US$/t) | 3,00 |
+| Preço CIF (US$/t) | 1.099,18 |
+| Imposto de Importação (US$/t) | 86,83 |
+| ARRMM (US$/t) | 13,79 |
+| Despesas de internação (US$/t) | 21,71 |
+| CIF Internado (US$/t) | 1.221,50 |
+| Preço da ID (US$/t) | [CONF] |
+| Subcotação absoluta (US$/t) | [CONF] |
+| Subcotação relativa (%) | [CONF] |
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações da União Europeia para destinos na América do Sul</p><p>[RESTRITO]</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>2.279,72</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>86,11</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>3,00</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>2.368,83</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>86,83</p></td></tr><tr><td><p>ARRMM (US$/t)</p></td><td><p>13,79</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>21,71</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>2.491,15</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação absoluta (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Subcotação relativa (%)</p></td><td><p>[CONF]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações da União Europeia para destinos na América do Sul<br>[RESTRITO] |  |
+| --- | --- |
+| Preço FOB (US$/t) | 2.279,72 |
+| Frete internacional (US$/t) | 86,11 |
+| Seguro internacional (US$/t) | 3,00 |
+| Preço CIF (US$/t) | 2.368,83 |
+| Imposto de Importação (US$/t) | 86,83 |
+| ARRMM (US$/t) | 13,79 |
+| Despesas de internação (US$/t) | 21,71 |
+| CIF Internado (US$/t) | 2.491,15 |
+| Preço da ID (US$/t) | [CONF] |
+| Subcotação absoluta (US$/t) | [CONF] |
+| Subcotação relativa (%) | [CONF] |
 
 Verificou-se que, caso a União Europeia praticasse para o Brasil os preços exibidos nos primeiros cenários anteriores, ainda assim haveria subcotação. Contudo, caso tais exportações ocorressem ao nível de preços verificado nas exportações desta origem para demais destinos sul-americanos (notadamente Uruguai, Chile e Argentina), não seria observada subcotação.
 
@@ -947,7 +1446,19 @@ Adicionalmente, a autoridade investigadora optou por comparar o preço de export
 
 Além disso, o preço da indústria doméstica foi convertido, de reais para dólares por tonelada, pela taxa de câmbio diária fornecida pelo BACEN, respeitadas as condições estabelecidas no art. 23 do Decreto no8.058, de 2013, a partir dos dados constantes no Apêndice VIII (vendas no mercado interno) da petição.
 
-<table><tr><td><p>reço Médio CIF Internado e Subcotação</p><p>Exportações da África do Sul para o Brasil</p><p>[RESTRITO]</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>1.117,73</p></td></tr><tr><td><p>Frete internacional (US$/t)</p></td><td><p>30,71</p></td></tr><tr><td><p>Seguro internacional (US$/t)</p></td><td><p>0,00</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>1.428,18</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>114,25</p></td></tr><tr><td><p>ARRMM (US$/t)</p></td><td><p>7,68</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>28,56</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.578,67</p></td></tr><tr><td><p>Preço da ID (US$/t)</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Subcotação absoluta (US$/t)</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Subcotação relativa (%)</p></td><td><p>[CONF.]</p></td></tr></table>
+| reço Médio CIF Internado e Subcotação<br>Exportações da África do Sul para o Brasil<br>[RESTRITO] |  |
+| --- | --- |
+| Preço FOB (US$/t) | 1.117,73 |
+| Frete internacional (US$/t) | 30,71 |
+| Seguro internacional (US$/t) | 0,00 |
+| Preço CIF (US$/t) | 1.428,18 |
+| Imposto de Importação (US$/t) | 114,25 |
+| ARRMM (US$/t) | 7,68 |
+| Despesas de internação (US$/t) | 28,56 |
+| CIF Internado (US$/t) | 1.578,67 |
+| Preço da ID (US$/t) | [CONF.] |
+| Subcotação absoluta (US$/t) | [CONF.] |
+| Subcotação relativa (%) | [CONF.] |
 
 Verificou-se que os preços de exportação da África do Sul para o Brasil estão sobrecotados em relação ao preço da indústria doméstica. Assim, as importações de Fenol originárias da África do Sul não possuem tendência de aumento que possa oferecer risco de dano à indústria doméstica.
 

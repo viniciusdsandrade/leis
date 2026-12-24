@@ -41,7 +41,15 @@ TRANSPLANTE DE RIM: 24.08
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 17 CE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Beneficente São Camilo - Hospital Cura Dars</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.975.737/0035-09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2611686</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Costa Barros, nº 833, Bairro: Centro, Fortaleza/CE, CEP: 60.160-280.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 17 CE 02
+
+I - denominação: Sociedade Beneficente São Camilo - Hospital Cura Dars
+
+II - CNPJ: 60.975.737/0035-09
+
+III - CNES: 2611686
+
+IV - endereço: Rua Costa Barros, nº 833, Bairro: Centro, Fortaleza/CE, CEP: 60.160-280.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim às equipes de saúde a seguir identificada:
 
@@ -49,9 +57,41 @@ TRANSPLANTE DE RIM: 24.08
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 17 CE 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ronaldo de Matos Esmeraldo, cirurgião geral, CRM 4102 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ivelise Regina Canito Brasil, cirurgiã geral, CRM 6205 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Romero de Matos Esmeraldo, cirurgião geral, CRM 1178 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Maria Luiza de Mattos Brito Oliveira Sales, nefrologista, CRM 4182 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Fernando José Villar Nogueira Paes, nefrologista, CRM 6410 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: José Anastácio Dias Neto, urologista, CRM 6926 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 17 CE 03
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 17 CE 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Cláudia Maria Costa de Oliveira, nefrologista, CRM 4172 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Paula Frassinetti Castelo Branco Camurça Fernandes, nefrologista, CRM 4566 -CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Priscilla Nogueira Gomes Hissa, nefrologista, CRM 13342 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: João Batista Gadelha de Cerqueira, cirurgião geral, CRM 4924 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Ulisses Medeiros de Albuquerque, cirurgião geral e urologista, CRM 12962 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Ivelise Regina Canito Brasil, cirurgiã geral, CRM 6205 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Raphael Farias de Carvalho, cirurgião geral e urologista, CRM 10893 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Thiago Luis da Paz Santos, cirurgião geral e urologista, CRM 11106 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Vanessa Gurgel Adeodato, nefrologista, CRM 10097 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Kátia Fernandes de Vasconcelos Campos, nefrologista, CRM 11733 - CE.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Ronaldo de Matos Esmeraldo, cirurgião geral, CRM 4102 - CE;
+
+II - membro: Ivelise Regina Canito Brasil, cirurgiã geral, CRM 6205 - CE;
+
+III - membro: Romero de Matos Esmeraldo, cirurgião geral, CRM 1178 - CE;
+
+IV - membro: Maria Luiza de Mattos Brito Oliveira Sales, nefrologista, CRM 4182 - CE;
+
+V - membro: Fernando José Villar Nogueira Paes, nefrologista, CRM 6410 - CE;
+
+VI - membro: José Anastácio Dias Neto, urologista, CRM 6926 - CE.
+
+Nº do SNT: 1 01 17 CE 04
+
+I - responsável técnico: Cláudia Maria Costa de Oliveira, nefrologista, CRM 4172 - CE;
+
+II - membro: Paula Frassinetti Castelo Branco Camurça Fernandes, nefrologista, CRM 4566 -CE;
+
+III - membro: Priscilla Nogueira Gomes Hissa, nefrologista, CRM 13342 - CE;
+
+IV - membro: João Batista Gadelha de Cerqueira, cirurgião geral, CRM 4924 - CE;
+
+V - membro: Ulisses Medeiros de Albuquerque, cirurgião geral e urologista, CRM 12962 - CE;
+
+VI - membro: Ivelise Regina Canito Brasil, cirurgiã geral, CRM 6205 - CE;
+
+VII - membro: Raphael Farias de Carvalho, cirurgião geral e urologista, CRM 10893 - CE;
+
+VIII - membro: Thiago Luis da Paz Santos, cirurgião geral e urologista, CRM 11106 - CE;
+
+IX - membro: Vanessa Gurgel Adeodato, nefrologista, CRM 10097 - CE;
+
+X - membro: Kátia Fernandes de Vasconcelos Campos, nefrologista, CRM 11733 - CE.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria para equipes especializadas e estabelecimentos de saúde terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

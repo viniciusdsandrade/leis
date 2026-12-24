@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55650/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55650/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55650"
-sha256_texto: "f67e6d47507631e476d517d3e37529e1d3186627ad656a1328ad9feaf53b3bad"
+sha256_texto: "2e9150e6776d96437bf02805853e0e2821b8aed17d793fcb5b9c3dae5dd97494"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 140, de 27 de agosto de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso da compet�
 
 **Art. 1º** O cancelamento do Registro Especial, instituído pelo art. 1º da Lei nº 11.945, de 4 de junho de 2009, na categoria de Usuário de Papel Imune, sob o nº GP-10106/97, da pessoa jurídica abaixo identificada, estabelecida na Av. Itália, nº 460, 1º andar, São Pelegrino, na cidade de Caxias do Sul, RS, CEP 95010-040, a pedido do interessado.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: EDITORA PLENUM LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			00.188.874/0001-14</p>  		</td>  	</tr>  </table>
+Nome Empresarial: EDITORA PLENUM LTDA
+
+CNPJ: 00.188.874/0001-14
 
 **Art. 2º** Fica o contribuinte obrigado a apresentar a DIF-Papel Imune relativa ao segundo semestre de 2014, mesmo que não haja movimentação de estoques e/ou produção, conforme determina o art. 10 da Instrução Normativa RFB nº 976, de 07 de dezembro de 2009.
 

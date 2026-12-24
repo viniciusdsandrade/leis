@@ -25,7 +25,11 @@ A Presidenta do Conselho Federal de Nutrição (CFN), no exercício das competê
 
 CRN-5 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 7.042.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 7.042.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 7.142.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 7.142.000,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 7.042.000,00 | Despesa Corrente: 7.042.000,00 |
+| Receita Capital: 100.000,00 | Despesa Capital: 100.000,00 |
+| TOTAL: 7.142.000,00 | TOTAL: 7.142.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação
 

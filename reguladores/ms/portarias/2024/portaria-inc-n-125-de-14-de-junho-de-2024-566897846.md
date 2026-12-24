@@ -21,7 +21,14 @@ A Diretora do Instituto Nacional de Cardiologia do Ministério da Saúde, no uso
 
 **Art. 1º** Tornar pública a listagem dos alunos concluintes dos cursos de pós-graduação para o prosseguimento das atividades de validação de registros acadêmicos e certificação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ALUNO</p></td>      <td rowspan="1" colspan="1"><p>CRM</p></td>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>ANO DE CONCLUSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antonio Maria Zacarias Araújo Monteiro</p></td>      <td rowspan="1" colspan="1"><p>14057-PA</p></td>      <td rowspan="1" colspan="1"><p>Pós Graduação em Insuficiência Cardíaca</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcus Vinicius Nunes Batista</p></td>      <td rowspan="1" colspan="1"><p>3211-RO</p></td>      <td rowspan="1" colspan="1"><p>Pós Graduação em Insuficiência Cardíaca</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mariane Higa Shinzato</p></td>      <td rowspan="1" colspan="1"><p>194302-SP</p></td>      <td rowspan="1" colspan="1"><p>Pós Graduação em Insuficiência Cardíaca</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paula de Araújo Pereira Monteiro</p></td>      <td rowspan="1" colspan="1"><p>22763-BA</p></td>      <td rowspan="1" colspan="1"><p>Pós Graduação em Insuficiência Cardíaca</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paulo Yuri Santos de Andrade</p></td>      <td rowspan="1" colspan="1"><p>25472-BA</p></td>      <td rowspan="1" colspan="1"><p>Pós Graduação em Insuficiência Cardíaca</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Victor Rodrigues Ribeiro Ferreira</p></td>      <td rowspan="1" colspan="1"><p>126584-SP</p></td>      <td rowspan="1" colspan="1"><p>Pós Graduação em Insuficiência Cardíaca</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>    </tbody>   </table>
+| ALUNO | CRM | CURSO | ANO DE CONCLUSÃO |
+| --- | --- | --- | --- |
+| Antonio Maria Zacarias Araújo Monteiro | 14057-PA | Pós Graduação em Insuficiência Cardíaca | 2024 |
+| Marcus Vinicius Nunes Batista | 3211-RO | Pós Graduação em Insuficiência Cardíaca | 2024 |
+| Mariane Higa Shinzato | 194302-SP | Pós Graduação em Insuficiência Cardíaca | 2024 |
+| Paula de Araújo Pereira Monteiro | 22763-BA | Pós Graduação em Insuficiência Cardíaca | 2023 |
+| Paulo Yuri Santos de Andrade | 25472-BA | Pós Graduação em Insuficiência Cardíaca | 2023 |
+| Victor Rodrigues Ribeiro Ferreira | 126584-SP | Pós Graduação em Insuficiência Cardíaca | 2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de publicação.
 

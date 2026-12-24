@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS QUALIFICADOS</p></td><td><p>TOTAL DE Nº LEITOS QUALIFICADOS</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>NOVA LIMA</p></td><td><p>HOSPITAL NOSSA SENHORA DE LOURDES</p></td><td><p>2117037</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO TIPO II</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>4</p></td><td><p>4</p></td><td><p>R$ 492.055,04</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS QUALIFICADOS | TOTAL DE Nº LEITOS QUALIFICADOS | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 310000 | NOVA LIMA | HOSPITAL NOSSA SENHORA DE LOURDES | 2117037 | ESTADUAL | UTI ADULTO TIPO II | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 4 | 4 | R$ 492.055,04 |

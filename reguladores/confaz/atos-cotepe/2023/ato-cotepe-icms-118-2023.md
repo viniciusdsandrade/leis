@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Mara
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>MARANHÃO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVE<br>  (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>MA</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO</p> </td> <td> <p>33.453.598/0240-65</p> </td> <td> <p>12.052.668-9</p> </td> <td> <p>RAÍZEN S/A</p> </td> <td> <p>23.08.2023</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>MA</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO</p> </td> <td> <p>33.453.598/0326-70</p> </td> <td> <p>12.799.644-3</p> </td> <td> <p>RAÍZEN S/A</p> </td> <td> <p>23.08.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MARANHÃO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVE<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>3</td><td>MA</td><td>EAC</td><td>IMPORTAÇÃO</td><td>33.453.598/0240-65</td><td>12.052.668-9</td><td>RAÍZEN S/A</td><td>23.08.2023</td></tr>
+<tr><td>4</td><td>MA</td><td>EAC</td><td>IMPORTAÇÃO</td><td>33.453.598/0326-70</td><td>12.799.644-3</td><td>RAÍZEN S/A</td><td>23.08.2023</td></tr>
+</table>
 
 ”.
 

@@ -33,7 +33,10 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 XCIV - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 86, de 9 de setembro de 2020, publicada no D.O.U. de 10 de setembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.20.29</p></td>      <td rowspan="1" colspan="1"><p>Outras</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>10.000.000 de doses</p></td>      <td rowspan="1" colspan="1"><p>24/10/2020 a 23/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 002 - Vacina contra a Hepatite A, apresentada em doses ou acondicionada para venda a retalho</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3002.20.29 | Outras | 0% | 10.000.000 de doses | 24/10/2020 a 23/10/2021 |
+|  | Ex 002 - Vacina contra a Hepatite A, apresentada em doses ou acondicionada para venda a retalho |  |  |  |
 
 ..................................................................." (NR)
 

@@ -37,10 +37,16 @@ FRANCISCO ROGERIO LIMA DA SILVA
 
 Metas Globais da área técnica para Avaliação de Desempenho - 4º Ciclo.
 
-<table><tr></tr><tr><td><p>Descrição das Metas Globais</p></td><td><p>Valor Numérico a ser Atingido no Final do Período de Avaliação</p></td><td><p>Unidade de Medida</p></td></tr><tr><td><p>Alcançar 1,5 milhão de pessoas por meio de ações de educação e de difusão de conhecimentos técnicos e científicos para o desenvolvimento da cultura de prevenção em segurança e saúde no trabalho</p></td><td><p>1.500.000</p></td><td><p>Pessoas alcançadas</p></td></tr><tr><td><p>Desenvolver e publicar 40 estudos e pesquisas visando à melhoria das condições de trabalho e proposição de políticas públicas de prevenção em segurança e saúde no trabalho</p></td><td><p>40</p></td><td><p>Estudos e pesquisas publicados</p></td></tr></table>
+| Descrição das Metas Globais | Valor Numérico a ser Atingido no Final do Período de Avaliação | Unidade de Medida |
+| --- | --- | --- |
+| Alcançar 1,5 milhão de pessoas por meio de ações de educação e de difusão de conhecimentos técnicos e científicos para o desenvolvimento da cultura de prevenção em segurança e saúde no trabalho | 1.500.000 | Pessoas alcançadas |
+| Desenvolver e publicar 40 estudos e pesquisas visando à melhoria das condições de trabalho e proposição de políticas públicas de prevenção em segurança e saúde no trabalho | 40 | Estudos e pesquisas publicados |
 
 Metas Globais da Área de Gestão para Avaliação de Desempenho - 4º Ciclo.
 
-<table><tr></tr><tr><td><p>Descrição das Metas Globais</p></td><td><p>Valor Numérico a ser Atingido no Final do Período de Avaliação</p></td><td><p>Unidade de Medida</p></td></tr><tr><td><p>Implantar o Sistema Eletrônico de Informações - SEI em todos os processos de todas as áreas da Fundacentro</p></td><td><p>100%</p></td><td><p>Proporção das áreas/processos alcançados pela implantação</p></td></tr><tr><td><p>Elaborar o Planejamento Estratégico Institucional da Fundacentro</p></td><td><p>100%</p></td><td><p>Proporção de cumprimento das fases de elaboração</p></td></tr></table>
+| Descrição das Metas Globais | Valor Numérico a ser Atingido no Final do Período de Avaliação | Unidade de Medida |
+| --- | --- | --- |
+| Implantar o Sistema Eletrônico de Informações - SEI em todos os processos de todas as áreas da Fundacentro | 100% | Proporção das áreas/processos alcançados pela implantação |
+| Elaborar o Planejamento Estratégico Institucional da Fundacentro | 100% | Proporção de cumprimento das fases de elaboração |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.

@@ -41,4 +41,7 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de Habilitação em custeio</p></td><td><p>Portaria de Qualificação</p></td><td><p>Valor custeio anual</p></td><td><p>Valor de qualificação anual</p></td><td><p>Valor anual a ser restabelecido</p></td><td><p>Gestão do recurso</p></td></tr><tr><td><p>BA</p></td><td><p>Prado</p></td><td><p>292550</p></td><td><p>7126816</p></td><td><p>Portaria Nº 2.735, de 9 de dezembro de 2014</p></td><td><p>Portaria Nº 1.639/GM/MS, de 1º de outubro de 2015</p></td><td><p>1.200.000,00</p></td><td><p>840.000,00</p></td><td><p>2.040.000,00</p></td><td><p>Municipal</p></td></tr><tr><td><p>RS</p></td><td><p>Gravataí</p></td><td><p>430920</p></td><td><p>9162267</p></td><td><p>Portaria Nº 2.612 de 05/10/2017</p></td><td><p>-</p></td><td><p>1.200.000,00</p></td><td><p>0</p></td><td><p>1.200.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | Portaria de Habilitação em custeio | Portaria de Qualificação | Valor custeio anual | Valor de qualificação anual | Valor anual a ser restabelecido | Gestão do recurso |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Prado | 292550 | 7126816 | Portaria Nº 2.735, de 9 de dezembro de 2014 | Portaria Nº 1.639/GM/MS, de 1º de outubro de 2015 | 1.200.000,00 | 840.000,00 | 2.040.000,00 | Municipal |
+| RS | Gravataí | 430920 | 9162267 | Portaria Nº 2.612 de 05/10/2017 | - | 1.200.000,00 | 0 | 1.200.000,00 | Municipal |

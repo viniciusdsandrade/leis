@@ -31,7 +31,11 @@ A - CAMPUS JUIZ DE FORA
 
 Classe A, Professor Auxiliar, Nível 1 - Regime de Trabalho: 40 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>NATHÁLIA CHEBLI DE ABREU</p></td>      <td rowspan="1" colspan="1"><p>8,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARCELA MENDES VILLELA JUNQUEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MÔNICA DE ALBUQUERQUE COSTA</p></td>      <td rowspan="1" colspan="1"><p>7,01</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | NATHÁLIA CHEBLI DE ABREU | 8,42 |
+| 2º | MARCELA MENDES VILLELA JUNQUEIRA | 7,22 |
+| 3º | MÔNICA DE ALBUQUERQUE COSTA | 7,01 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

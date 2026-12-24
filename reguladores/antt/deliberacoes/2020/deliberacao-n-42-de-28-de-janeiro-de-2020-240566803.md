@@ -35,10 +35,120 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>2019</p></td></tr><tr><td><p>Trecho</p></td><td><p>Extensão (km)</p></td><td><p>TKU</p></td></tr><tr><td><p>Apucarana (LAP) - Ortigueira (LOR)</p></td><td><p>118,039</p></td><td><p>1.702.158.812</p></td></tr><tr><td><p>Araucária Terminal (LAW) - Iguaçu (UC)</p></td><td><p>13,240</p></td><td><p>152.680.415</p></td></tr><tr><td><p>Desvio Ribas (LDV) - Guarapuava (LGP)</p></td><td><p>256,557</p></td><td><p>151.619.036</p></td></tr><tr><td><p>Eng. Bley (LEB) - Rio Negro (LRO)</p></td><td><p>61,350</p></td><td><p>240.062.917</p></td></tr><tr><td><p>Corupa (LHS) - São Francisco do Sul (LFC)</p></td><td><p>95,787</p></td><td><p>282.231.443</p></td></tr><tr><td><p>Iguaçu (LIC) - Morretes (LMR)</p></td><td><p>73,302</p></td><td><p>778.658.438</p></td></tr><tr><td><p>Londrina (LLD) - Maringá (LMG)</p></td><td><p>123,841</p></td><td><p>862.563.132</p></td></tr><tr><td><p>Morretes (LMR) - D Pedro II (LDP)</p></td><td><p>38,446</p></td><td><p>401.674.328</p></td></tr><tr><td><p>Pinhais (LNH) - Rio Branco do Sul (LBR)</p></td><td><p>50,627</p></td><td><p>53.188.388</p></td></tr><tr><td><p>Ortigueira (LOR) - Uvaranas (LUS)</p></td><td><p>213,686</p></td><td><p>3.323.737.997</p></td></tr><tr><td><p>Mafra (LRI) - Roca Sales (NRO)</p></td><td><p>588,03</p></td><td><p>632.571.635</p></td></tr><tr><td><p>Rio Negro (LRO) - Corupa (LHS)</p></td><td><p>117,591</p></td><td><p>347.587.343</p></td></tr><tr><td><p>Uvaranas (LUS) - Araucária Terminal (LAW)</p></td><td><p>122,749</p></td><td><p>1.835.949.126</p></td></tr><tr><td><p>Uvaranas (LUS) - Iperó (ZIE)</p></td><td><p>409,828</p></td><td><p>85.123.079</p></td></tr><tr><td><p>Cacequi (NCY) - Rio Grande (NRG)</p></td><td><p>482,188</p></td><td><p>1.286.694.783</p></td></tr><tr><td><p>Cruz Alta (NCZ) - Santa Rosa (NSR)</p></td><td><p>173,509</p></td><td><p>26.294.272</p></td></tr><tr><td><p>Cruz Alta (NCZ) - Triângulo (NTM)</p></td><td><p>142,731</p></td><td><p>355.127.284</p></td></tr><tr><td><p>General Luz (NGL) - Santa Maria (NSM)</p></td><td><p>284,621</p></td><td><p>200.722.342</p></td></tr><tr><td><p>Pátio Industrial (NPY) - Passo Fundo (NPF)</p></td><td><p>278,586</p></td><td><p>310.790.014</p></td></tr><tr><td><p>Santa Maria (NSM) - Uruguaiana (NUG)</p></td><td><p>368,667</p></td><td><p>279.919.934</p></td></tr><tr><td><p>Triangulo Industrial (NTI) - Diretor Pestana (NDP)</p></td><td><p>14,368</p></td><td><p>183.968</p></td></tr><tr><td><p>Ourinhos (ZOU) - Londrina (LLD)</p></td><td><p>217,035</p></td><td><p>61.924.166</p></td></tr><tr><td><p>Itaboa (ZXZ) - Apiai (ZZA)</p></td><td><p>30,193</p></td><td><p>15.640.095</p></td></tr></table>
+| 2019 |  |  |
+| --- | --- | --- |
+| Trecho | Extensão (km) | TKU |
+| Apucarana (LAP) - Ortigueira (LOR) | 118,039 | 1.702.158.812 |
+| Araucária Terminal (LAW) - Iguaçu (UC) | 13,240 | 152.680.415 |
+| Desvio Ribas (LDV) - Guarapuava (LGP) | 256,557 | 151.619.036 |
+| Eng. Bley (LEB) - Rio Negro (LRO) | 61,350 | 240.062.917 |
+| Corupa (LHS) - São Francisco do Sul (LFC) | 95,787 | 282.231.443 |
+| Iguaçu (LIC) - Morretes (LMR) | 73,302 | 778.658.438 |
+| Londrina (LLD) - Maringá (LMG) | 123,841 | 862.563.132 |
+| Morretes (LMR) - D Pedro II (LDP) | 38,446 | 401.674.328 |
+| Pinhais (LNH) - Rio Branco do Sul (LBR) | 50,627 | 53.188.388 |
+| Ortigueira (LOR) - Uvaranas (LUS) | 213,686 | 3.323.737.997 |
+| Mafra (LRI) - Roca Sales (NRO) | 588,03 | 632.571.635 |
+| Rio Negro (LRO) - Corupa (LHS) | 117,591 | 347.587.343 |
+| Uvaranas (LUS) - Araucária Terminal (LAW) | 122,749 | 1.835.949.126 |
+| Uvaranas (LUS) - Iperó (ZIE) | 409,828 | 85.123.079 |
+| Cacequi (NCY) - Rio Grande (NRG) | 482,188 | 1.286.694.783 |
+| Cruz Alta (NCZ) - Santa Rosa (NSR) | 173,509 | 26.294.272 |
+| Cruz Alta (NCZ) - Triângulo (NTM) | 142,731 | 355.127.284 |
+| General Luz (NGL) - Santa Maria (NSM) | 284,621 | 200.722.342 |
+| Pátio Industrial (NPY) - Passo Fundo (NPF) | 278,586 | 310.790.014 |
+| Santa Maria (NSM) - Uruguaiana (NUG) | 368,667 | 279.919.934 |
+| Triangulo Industrial (NTI) - Diretor Pestana (NDP) | 14,368 | 183.968 |
+| Ourinhos (ZOU) - Londrina (LLD) | 217,035 | 61.924.166 |
+| Itaboa (ZXZ) - Apiai (ZZA) | 30,193 | 15.640.095 |
 
-<table><tr></tr><tr><td><p>2020</p></td></tr><tr><td><p>Trecho</p></td><td><p>Extensão (km)</p></td><td><p>TKU</p></td></tr><tr><td><p>Apucarana (LAP) - Ortigueira (LOR)</p></td><td><p>118,039</p></td><td><p>1.703.186.029</p></td></tr><tr><td><p>Araucária Terminal (LAW) - Iguaçu (LIC)</p></td><td><p>13,240</p></td><td><p>140.557.667</p></td></tr><tr><td><p>Desvio Ribas (LDV) - Guarapuava (LGP)</p></td><td><p>256,557</p></td><td><p>122.354.421</p></td></tr><tr><td><p>Eng. Bley (LEB) - Rio Negro (LRO)</p></td><td><p>61,350</p></td><td><p>326.468.810</p></td></tr><tr><td><p>Corupa (LHS) - São Francisco do Sul (LFC)</p></td><td><p>95,787</p></td><td><p>393.790.127</p></td></tr><tr><td><p>Iguaçu (LIC) - Morretes (LMR)</p></td><td><p>73,302</p></td><td><p>732.551.344</p></td></tr><tr><td><p>Londrina (LLD) - Maringa (LMG)</p></td><td><p>123,841</p></td><td><p>853.342.755</p></td></tr><tr><td><p>Morretes (LMR) - D Pedro II (LDP)</p></td><td><p>38.446</p></td><td><p>379.571.943</p></td></tr><tr><td><p>Pinhais (LNH) - Rio Branco do Sul (LBR)</p></td><td><p>50,627</p></td><td><p>37.947.727</p></td></tr><tr><td><p>Ortigueira (LOR) - Uvaranas (LUS)</p></td><td><p>213,686</p></td><td><p>3.325.597.569</p></td></tr><tr><td><p>Mafra (LRI) - Roca Sales (NRO)</p></td><td><p>588,030</p></td><td><p>734.585.048</p></td></tr><tr><td><p>Rio Negro (LRO) - Corupa (LHS)</p></td><td><p>117,591</p></td><td><p>484.817.896</p></td></tr><tr><td><p>Uvaranas (LUS) - Araucária Terminal (LAW)</p></td><td><p>122,749</p></td><td><p>1.837.384.579</p></td></tr><tr><td><p>Uvaranas (LUS) - Iperó (ZIE)</p></td><td><p>409,828</p></td><td><p>95.928.149</p></td></tr><tr><td><p>Cacequi (NCY) - Rio Grande (NRG)</p></td><td><p>482,188</p></td><td><p>1.337.598.621</p></td></tr><tr><td><p>Cruz Alta (NCZ) - Santa Rosa (NSR)</p></td><td><p>173,509</p></td><td><p>28.444.872</p></td></tr><tr><td><p>Cruz Alta (NCZ) - Triângulo (NTM)</p></td><td><p>142,731</p></td><td><p>369.722.713</p></td></tr><tr><td><p>General Luz (NGL) - Santa Maria (NSM)</p></td><td><p>284,621</p></td><td><p>210.364.368</p></td></tr><tr><td><p>Passo Fundo (NPF) - Cruz Alta (NCZ)</p></td><td><p>193,46</p></td><td><p>1.424.346</p></td></tr><tr><td><p>Pátio Industrial (NPY) - Passo Fundo (NPF)</p></td><td><p>278,586</p></td><td><p>388.663.859</p></td></tr><tr><td><p>Santa Maria (NSM) - Uruguaiana (NUG)</p></td><td><p>368,667</p></td><td><p>326.817.690</p></td></tr><tr><td><p>Triangulo Industrial (NTI) - Diretor Pestana (NDP)</p></td><td><p>14,368</p></td><td><p>138.263</p></td></tr><tr><td><p>Ourinhos (ZOU) - Londrina (LLD)</p></td><td><p>217,035</p></td><td><p>155.051.540</p></td></tr><tr><td><p>Ourinhos (ZOU) - Rubião Júnior (ZRJ)</p></td><td><p>174,521</p></td><td><p>1.794.938</p></td></tr><tr><td><p>Itaboa (ZXZ) - Aplai (ZZA)</p></td><td><p>30,193</p></td><td><p>11.375.666</p></td></tr></table>
+| 2020 |  |  |
+| --- | --- | --- |
+| Trecho | Extensão (km) | TKU |
+| Apucarana (LAP) - Ortigueira (LOR) | 118,039 | 1.703.186.029 |
+| Araucária Terminal (LAW) - Iguaçu (LIC) | 13,240 | 140.557.667 |
+| Desvio Ribas (LDV) - Guarapuava (LGP) | 256,557 | 122.354.421 |
+| Eng. Bley (LEB) - Rio Negro (LRO) | 61,350 | 326.468.810 |
+| Corupa (LHS) - São Francisco do Sul (LFC) | 95,787 | 393.790.127 |
+| Iguaçu (LIC) - Morretes (LMR) | 73,302 | 732.551.344 |
+| Londrina (LLD) - Maringa (LMG) | 123,841 | 853.342.755 |
+| Morretes (LMR) - D Pedro II (LDP) | 38.446 | 379.571.943 |
+| Pinhais (LNH) - Rio Branco do Sul (LBR) | 50,627 | 37.947.727 |
+| Ortigueira (LOR) - Uvaranas (LUS) | 213,686 | 3.325.597.569 |
+| Mafra (LRI) - Roca Sales (NRO) | 588,030 | 734.585.048 |
+| Rio Negro (LRO) - Corupa (LHS) | 117,591 | 484.817.896 |
+| Uvaranas (LUS) - Araucária Terminal (LAW) | 122,749 | 1.837.384.579 |
+| Uvaranas (LUS) - Iperó (ZIE) | 409,828 | 95.928.149 |
+| Cacequi (NCY) - Rio Grande (NRG) | 482,188 | 1.337.598.621 |
+| Cruz Alta (NCZ) - Santa Rosa (NSR) | 173,509 | 28.444.872 |
+| Cruz Alta (NCZ) - Triângulo (NTM) | 142,731 | 369.722.713 |
+| General Luz (NGL) - Santa Maria (NSM) | 284,621 | 210.364.368 |
+| Passo Fundo (NPF) - Cruz Alta (NCZ) | 193,46 | 1.424.346 |
+| Pátio Industrial (NPY) - Passo Fundo (NPF) | 278,586 | 388.663.859 |
+| Santa Maria (NSM) - Uruguaiana (NUG) | 368,667 | 326.817.690 |
+| Triangulo Industrial (NTI) - Diretor Pestana (NDP) | 14,368 | 138.263 |
+| Ourinhos (ZOU) - Londrina (LLD) | 217,035 | 155.051.540 |
+| Ourinhos (ZOU) - Rubião Júnior (ZRJ) | 174,521 | 1.794.938 |
+| Itaboa (ZXZ) - Aplai (ZZA) | 30,193 | 11.375.666 |
 
-<table><tr></tr><tr><td><p>2021</p></td></tr><tr><td><p>Trecho</p></td><td><p>Extensão (km)</p></td><td><p>TKU</p></td></tr><tr><td><p>Apucarana (LAP) - Ortigueira (LOR)</p></td><td><p>118,039</p></td><td><p>1.693.117.303</p></td></tr><tr><td><p>Araucária Terminal (LAW) - Iguaçu (LIC)</p></td><td><p>13,240</p></td><td><p>150.110.089</p></td></tr><tr><td><p>Desvio Ribas (LDV) - Guarapuava (LGP)</p></td><td><p>256,557</p></td><td><p>130.089.353</p></td></tr><tr><td><p>Eng. Bley (LEB) - Rio Negro (LRO)</p></td><td><p>61,350</p></td><td><p>302.443.414</p></td></tr><tr><td><p>Corupa (LHS) - São Francisco do Sul (LFC)</p></td><td><p>95,787</p></td><td><p>322.752.093</p></td></tr><tr><td><p>Iguaçu (LIC) - Morretes (LMR)</p></td><td><p>73,302</p></td><td><p>769.258.665</p></td></tr><tr><td><p>Londrina (LLD) - Maringa (IMG)</p></td><td><p>123,841</p></td><td><p>865.407.820</p></td></tr><tr><td><p>Morretes (LMR) - D Pedro II (LDP)</p></td><td><p>38,446</p></td><td><p>397.188.751</p></td></tr><tr><td><p>Pinhais (LNH) - Rio Branco do Sul (LBR)</p></td><td><p>50,627</p></td><td><p>48.573.133</p></td></tr><tr><td><p>Ortigueira (LOR) - Uvaranas (LUS)</p></td><td><p>213,686</p></td><td><p>3.307.370.153</p></td></tr><tr><td><p>Mafra (LRI) - Roca Sales (NRO)</p></td><td><p>588,030</p></td><td><p>924.528.031</p></td></tr><tr><td><p>Rio Negro (LRO) - Corupa (LHS)</p></td><td><p>117,591</p></td><td><p>398.014.545</p></td></tr><tr><td><p>Uvaranas (LUS) - Araucária Terminal (IAW)</p></td><td><p>122,749</p></td><td><p>1.881.995.406</p></td></tr><tr><td><p>Uvaranas (LUS) - Iperó (ZIE)</p></td><td><p>409,828</p></td><td><p>121.873.781</p></td></tr><tr><td><p>Cacequi (NCY) - Rio Grande (NRG)</p></td><td><p>482,188</p></td><td><p>1.303.189.628</p></td></tr><tr><td><p>Cruz Alta (NCZ) - Santa Rosa (NSR)</p></td><td><p>173,509</p></td><td><p>31.371.330</p></td></tr><tr><td><p>Cruz Alta (NCZ) - Triângulo (NTM)</p></td><td><p>142,731</p></td><td><p>370.773.708</p></td></tr><tr><td><p>General Luz (NGL) - Santa Maria (NSM)</p></td><td><p>284,621</p></td><td><p>286.484.570</p></td></tr><tr><td><p>Corvo (NOR) - Estrela (NES)</p></td><td><p>13,805</p></td><td><p>661.260</p></td></tr><tr><td><p>Passo Fundo (NPF) - Cruz Alta (NCZ)</p></td><td><p>193,460</p></td><td><p>22.240.939</p></td></tr><tr><td><p>Pátio Industrial (NPY) - Passo Fundo (NPF)</p></td><td><p>278,586</p></td><td><p>422.528.880</p></td></tr><tr><td><p>Santa Maria (NSM) - Uruguaiana (NUG)</p></td><td><p>368,667</p></td><td><p>342.367.450</p></td></tr><tr><td><p>Triangulo Industrial (NTI) - Diretor Pestana (NDP)</p></td><td><p>14,368</p></td><td><p>370.169</p></td></tr><tr><td><p>Ourinhos (ZOU) - Londrina (LLD)</p></td><td><p>217,035</p></td><td><p>158.688.613</p></td></tr><tr><td><p>Ourinhos (ZOU) - Rubião Júnior (ZRJ)</p></td><td><p>174,521</p></td><td><p>2.857.597</p></td></tr><tr><td><p>Presidente Epitácio (ZPE) - Ourinhos (ZOU)</p></td><td><p>388,032</p></td><td><p>122.703</p></td></tr><tr><td><p>Itaboa (ZXZ) - Apiai (ZZA)</p></td><td><p>30,193</p></td><td><p>14.217.552</p></td></tr></table>
+| 2021 |  |  |
+| --- | --- | --- |
+| Trecho | Extensão (km) | TKU |
+| Apucarana (LAP) - Ortigueira (LOR) | 118,039 | 1.693.117.303 |
+| Araucária Terminal (LAW) - Iguaçu (LIC) | 13,240 | 150.110.089 |
+| Desvio Ribas (LDV) - Guarapuava (LGP) | 256,557 | 130.089.353 |
+| Eng. Bley (LEB) - Rio Negro (LRO) | 61,350 | 302.443.414 |
+| Corupa (LHS) - São Francisco do Sul (LFC) | 95,787 | 322.752.093 |
+| Iguaçu (LIC) - Morretes (LMR) | 73,302 | 769.258.665 |
+| Londrina (LLD) - Maringa (IMG) | 123,841 | 865.407.820 |
+| Morretes (LMR) - D Pedro II (LDP) | 38,446 | 397.188.751 |
+| Pinhais (LNH) - Rio Branco do Sul (LBR) | 50,627 | 48.573.133 |
+| Ortigueira (LOR) - Uvaranas (LUS) | 213,686 | 3.307.370.153 |
+| Mafra (LRI) - Roca Sales (NRO) | 588,030 | 924.528.031 |
+| Rio Negro (LRO) - Corupa (LHS) | 117,591 | 398.014.545 |
+| Uvaranas (LUS) - Araucária Terminal (IAW) | 122,749 | 1.881.995.406 |
+| Uvaranas (LUS) - Iperó (ZIE) | 409,828 | 121.873.781 |
+| Cacequi (NCY) - Rio Grande (NRG) | 482,188 | 1.303.189.628 |
+| Cruz Alta (NCZ) - Santa Rosa (NSR) | 173,509 | 31.371.330 |
+| Cruz Alta (NCZ) - Triângulo (NTM) | 142,731 | 370.773.708 |
+| General Luz (NGL) - Santa Maria (NSM) | 284,621 | 286.484.570 |
+| Corvo (NOR) - Estrela (NES) | 13,805 | 661.260 |
+| Passo Fundo (NPF) - Cruz Alta (NCZ) | 193,460 | 22.240.939 |
+| Pátio Industrial (NPY) - Passo Fundo (NPF) | 278,586 | 422.528.880 |
+| Santa Maria (NSM) - Uruguaiana (NUG) | 368,667 | 342.367.450 |
+| Triangulo Industrial (NTI) - Diretor Pestana (NDP) | 14,368 | 370.169 |
+| Ourinhos (ZOU) - Londrina (LLD) | 217,035 | 158.688.613 |
+| Ourinhos (ZOU) - Rubião Júnior (ZRJ) | 174,521 | 2.857.597 |
+| Presidente Epitácio (ZPE) - Ourinhos (ZOU) | 388,032 | 122.703 |
+| Itaboa (ZXZ) - Apiai (ZZA) | 30,193 | 14.217.552 |
 
-<table><tr></tr><tr><td><p>2022</p></td></tr><tr><td><p>Trecho</p></td><td><p>Extensão (km)</p></td><td><p>TKU</p></td></tr><tr><td><p>Apucarana (LAP) - Ortigueira (LOR)</p></td><td><p>118,039</p></td><td><p>1.768.676.191</p></td></tr><tr><td><p>Araucária Terminal (LAW) - lguaçu (LIC)</p></td><td><p>13,240</p></td><td><p>150.122.548</p></td></tr><tr><td><p>Desvio Ribas (LDV) - Guarapuava(LGP)</p></td><td><p>256,557</p></td><td><p>124.701.525</p></td></tr><tr><td><p>Eng. Bley (LEB) - Rio Negro (LRO)</p></td><td><p>61,350</p></td><td><p>359.958.548</p></td></tr><tr><td><p>Corupa (LHS) - São Francisco do Sul (LFC)</p></td><td><p>95,787</p></td><td><p>396.100.701</p></td></tr><tr><td><p>Iguaçu (LIC) - Morretes (LMR)</p></td><td><p>73,302</p></td><td><p>777.963.624</p></td></tr><tr><td><p>Londrina (LLD) - Maringa (LMG)</p></td><td><p>123,841</p></td><td><p>907.964.194</p></td></tr><tr><td><p>Morretes (LMR) - D Pedro II (LDP)</p></td><td><p>38,446</p></td><td><p>402.391.407</p></td></tr><tr><td><p>Pinhais (LNH) - Rio Branco do Sul (LBR)</p></td><td><p>50,627</p></td><td><p>44.445.306</p></td></tr><tr><td><p>Ortigueira (LOR) Uvaranas (LUS)</p></td><td><p>213,686</p></td><td><p>3.444.154.408</p></td></tr><tr><td><p>Mafra (LRI) - Roca Sales (NRO)</p></td><td><p>588,030</p></td><td><p>1.024.825.642</p></td></tr><tr><td><p>Rio Negro (LRO) - Corupa (LHS)</p></td><td><p>117,591</p></td><td><p>488.257.007</p></td></tr><tr><td><p>Uvaranas (LUS) - Araucária Terminal (LAW)</p></td><td><p>122,749</p></td><td><p>1.954.085.415</p></td></tr><tr><td><p>Uvaranas (LUS) - Iperó (ZIE)</p></td><td><p>409,828</p></td><td><p>163.659.606</p></td></tr><tr><td><p>Cacequi (NCY) - Rio Grande (NGR)</p></td><td><p>482,188</p></td><td><p>1.358.209.783</p></td></tr><tr><td><p>Cruz Alta (NCZ) - Santa Rosa (NSR)</p></td><td><p>173,509</p></td><td><p>38.951.403</p></td></tr><tr><td><p>Cruz Alta (NCZ) - Triângulo (NTM)</p></td><td><p>142,731</p></td><td><p>347.507.677</p></td></tr><tr><td><p>General Luz (NGL) - Santa Maria (NSM)</p></td><td><p>284,621</p></td><td><p>308.127.836</p></td></tr><tr><td><p>Corvo (NOR) - Estrela (NES)</p></td><td><p>13,805</p></td><td><p>561.008</p></td></tr><tr><td><p>Passo Fundo (NPF) - Cruz Alta (NCZ)</p></td><td><p>193,460</p></td><td><p>29.759.705</p></td></tr><tr><td><p>Pátio Industrial (NPY) - Passo Fundo (NPF)</p></td><td><p>278,586</p></td><td><p>454.344.974</p></td></tr><tr><td><p>Santa Maria (NSM) - Uruguaiana (NUG)</p></td><td><p>368,667</p></td><td><p>353.853.166</p></td></tr><tr><td><p>Triangulo Industrial (NTI) - Diretor Pestana (NDP)</p></td><td><p>14,368</p></td><td><p>457.563</p></td></tr><tr><td><p>Ourinhos (ZOU) - Londrina (LLD)</p></td><td><p>217,035</p></td><td><p>210.871.423</p></td></tr><tr><td><p>Ourinhos (ZOU) - Rubião Júnior (ZRJ)</p></td><td><p>174,521</p></td><td><p>3.618.235</p></td></tr><tr><td><p>Presidente Epitácio (ZPE) - Ourinhos (ZOU)</p></td><td><p>388,032</p></td><td><p>3.422.894</p></td></tr><tr><td><p>Itaboa (ZXZ) - Aplai (ZZA)</p></td><td><p>30,193</p></td><td><p>17.244.551</p></td></tr></table>
+| 2022 |  |  |
+| --- | --- | --- |
+| Trecho | Extensão (km) | TKU |
+| Apucarana (LAP) - Ortigueira (LOR) | 118,039 | 1.768.676.191 |
+| Araucária Terminal (LAW) - lguaçu (LIC) | 13,240 | 150.122.548 |
+| Desvio Ribas (LDV) - Guarapuava(LGP) | 256,557 | 124.701.525 |
+| Eng. Bley (LEB) - Rio Negro (LRO) | 61,350 | 359.958.548 |
+| Corupa (LHS) - São Francisco do Sul (LFC) | 95,787 | 396.100.701 |
+| Iguaçu (LIC) - Morretes (LMR) | 73,302 | 777.963.624 |
+| Londrina (LLD) - Maringa (LMG) | 123,841 | 907.964.194 |
+| Morretes (LMR) - D Pedro II (LDP) | 38,446 | 402.391.407 |
+| Pinhais (LNH) - Rio Branco do Sul (LBR) | 50,627 | 44.445.306 |
+| Ortigueira (LOR) Uvaranas (LUS) | 213,686 | 3.444.154.408 |
+| Mafra (LRI) - Roca Sales (NRO) | 588,030 | 1.024.825.642 |
+| Rio Negro (LRO) - Corupa (LHS) | 117,591 | 488.257.007 |
+| Uvaranas (LUS) - Araucária Terminal (LAW) | 122,749 | 1.954.085.415 |
+| Uvaranas (LUS) - Iperó (ZIE) | 409,828 | 163.659.606 |
+| Cacequi (NCY) - Rio Grande (NGR) | 482,188 | 1.358.209.783 |
+| Cruz Alta (NCZ) - Santa Rosa (NSR) | 173,509 | 38.951.403 |
+| Cruz Alta (NCZ) - Triângulo (NTM) | 142,731 | 347.507.677 |
+| General Luz (NGL) - Santa Maria (NSM) | 284,621 | 308.127.836 |
+| Corvo (NOR) - Estrela (NES) | 13,805 | 561.008 |
+| Passo Fundo (NPF) - Cruz Alta (NCZ) | 193,460 | 29.759.705 |
+| Pátio Industrial (NPY) - Passo Fundo (NPF) | 278,586 | 454.344.974 |
+| Santa Maria (NSM) - Uruguaiana (NUG) | 368,667 | 353.853.166 |
+| Triangulo Industrial (NTI) - Diretor Pestana (NDP) | 14,368 | 457.563 |
+| Ourinhos (ZOU) - Londrina (LLD) | 217,035 | 210.871.423 |
+| Ourinhos (ZOU) - Rubião Júnior (ZRJ) | 174,521 | 3.618.235 |
+| Presidente Epitácio (ZPE) - Ourinhos (ZOU) | 388,032 | 3.422.894 |
+| Itaboa (ZXZ) - Aplai (ZZA) | 30,193 | 17.244.551 |

@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>AMMO VAREJO LTDA</p> </td> <td> <p>03.494.776/0001-01</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2012015, nome: SGV Sistema Gerenciador de Vendas, versão: 3.10, código MD-5:</p> <p>F1AA4C932A8A82940C9DA254E826A3C0 *SGV_CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| AMMO VAREJO LTDA | 03.494.776/0001-01 | Laudo de Análise Funcional de PAF-ECF número: POL2012015, nome: SGV Sistema Gerenciador de Vendas, versão: 3.10, código MD-5:<br>F1AA4C932A8A82940C9DA254E826A3C0 \*SGV\_CAIXA |
 
 2\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DATABELLI DESENVOLVIMENTO DE SISTEMAS EIRELI - ME</p> <p> </p> </td> <td> <p>10.741.121/0001-48</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:FAE0012016, nome: PAC-PDV, versão: 6.0 , código MD-5:</p> <p>75A74540C781BAA6F4DD08350D9BC4DE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DATABELLI DESENVOLVIMENTO DE SISTEMAS EIRELI - ME | 10.741.121/0001-48 | Laudo de Análise Funcional de PAF-ECF número:FAE0012016, nome: PAC-PDV, versão: 6.0 , código MD-5:<br>75A74540C781BAA6F4DD08350D9BC4DE |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

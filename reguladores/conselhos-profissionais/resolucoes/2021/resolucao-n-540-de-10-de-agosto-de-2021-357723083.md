@@ -45,7 +45,14 @@ Presidente do Conselho
 
 A) DIÁRIAS (Valores em Reais)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Presidentes, Diretores, Conselheiros</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Colaboradores (empregados e colaboradores eventuais)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>COM PERNOITE</strong></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADO-SEDE DO CONSELHO</p><p>(outro município)</p></td>      <td rowspan="1" colspan="1"><p>R$665,00</p></td>      <td rowspan="1" colspan="1"><p>R$551,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUTRAS UNIDADES FEDERATIVAS</p><p>(outro estado)</p></td>      <td rowspan="1" colspan="1"><p>R$950,00</p></td>      <td rowspan="1" colspan="1"><p>R$788,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>SEM PERNOITE</strong></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADO-SEDE DO CONSELHO</p><p>(outro município)</p></td>      <td rowspan="1" colspan="1"><p>R$608,00</p></td>      <td rowspan="1" colspan="1"><p>R$504,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUTRAS UNIDADES FEDERATIVAS</p><p>(outro estado)</p></td>      <td rowspan="1" colspan="1"><p>R$800,00</p></td>      <td rowspan="1" colspan="1"><p>R$664,00</p></td>     </tr>    </tbody>   </table>
+|  | **Presidentes, Diretores, Conselheiros** | **Colaboradores (empregados e colaboradores eventuais)** |
+| --- | --- | --- |
+| **COM PERNOITE** |  |  |
+| ESTADO-SEDE DO CONSELHO<br>(outro município) | R$665,00 | R$551,95 |
+| OUTRAS UNIDADES FEDERATIVAS<br>(outro estado) | R$950,00 | R$788,50 |
+| **SEM PERNOITE** |  |  |
+| ESTADO-SEDE DO CONSELHO<br>(outro município) | R$608,00 | R$504,64 |
+| OUTRAS UNIDADES FEDERATIVAS<br>(outro estado) | R$800,00 | R$664,00 |
 
 B) AUXÍLIO DE REPRESENTAÇÃO (valor em Real) - Valor R$690,00.
 

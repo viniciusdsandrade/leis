@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58630/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58630/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58630"
-sha256_texto: "a626932269b308c57475d354da5162745b68473764f7b65bad5d483c1de6ddb7"
+sha256_texto: "678eeb53a04e3e5eb868202e67845d368fe84e1a614b27a5a46e86cc9fa6a9dc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 304, de 24 de novembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA-SUBSTITUTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AAMIS  			– ASSOCIAÇÃO DOS AMIGOS DO MUSEU IMAGEM E SOM</p>  		</td>  		<td>  			<p>01.578.411/0001-21</p>  		</td>  		<td>  			<p>10880.723281/2013-91</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| AAMIS – ASSOCIAÇÃO DOS AMIGOS DO MUSEU IMAGEM E SOM | 01.578.411/0001-21 | 10880.723281/2013-91 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 40, de 17 de setembro de 2014, publicado no DOU nº 183, de 23 de setembro de 2014, pág. 89, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

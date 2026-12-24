@@ -37,11 +37,27 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 AMAZONAS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 11 AM 01</p></td></tr><tr><td><p>II - Denominação: Fundação Hospital Adriano Jorge</p></td></tr><tr><td><p>III - CNPJ: 06.168.092/0001-08</p><p>IV - CNES: 2012685</p><p>V - Endereço: Avenida Carvalho Leal, n° 1.778, Bairro: Cachoeirinha, Manaus/AM, CEP: 69.065-000.</p></td></tr></table>
+I - Nº do SNT 3 51 11 AM 01
+
+II - Denominação: Fundação Hospital Adriano Jorge
+
+III - CNPJ: 06.168.092/0001-08
+
+IV - CNES: 2012685
+
+V - Endereço: Avenida Carvalho Leal, n° 1.778, Bairro: Cachoeirinha, Manaus/AM, CEP: 69.065-000.
 
 TOCANTINS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 16 TO 04</p></td></tr><tr><td><p>II - Denominação: Hospital Geral de Palmas Dr. Francisco Ayres</p></td></tr><tr><td><p>III - CNPJ: 25.053.117/0024-50</p><p>IV - CNES: 2786117</p><p>V - Endereço: 201 Sul NS 01 Conjunto 02 Lote, n° 01, Bairro: Centro, Palmas/TO, CEP: 77.015-202.</p></td></tr></table>
+I - Nº do SNT 3 51 16 TO 04
+
+II - Denominação: Hospital Geral de Palmas Dr. Francisco Ayres
+
+III - CNPJ: 25.053.117/0024-50
+
+IV - CNES: 2786117
+
+V - Endereço: 201 Sul NS 01 Conjunto 02 Lote, n° 01, Bairro: Centro, Palmas/TO, CEP: 77.015-202.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

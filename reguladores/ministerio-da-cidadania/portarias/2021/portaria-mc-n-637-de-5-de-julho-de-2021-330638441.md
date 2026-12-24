@@ -37,4 +37,6 @@ ESPORTES OLÍMPICOS E PARALÍMPICOS
 
 CATEGORIA ATLETA INTERNACIONAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome do Atleta</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Coletividade</p></td>      <td rowspan="1" colspan="1"><p>Categoria de Idade</p></td>      <td rowspan="1" colspan="1"><p>Estado de Endereço</p></td>      <td rowspan="1" colspan="1"><p>Cidade do Endereço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO ARTHUR ZUFFO</p></td>      <td rowspan="1" colspan="1"><p>*** ***.569-43</p></td>      <td rowspan="1" colspan="1"><p>PARABADMINTON</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>INDIVIDUAL</p></td>      <td rowspan="1" colspan="1"><p>PRINCIPAL</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>TOLEDO</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Nome do Atleta | CPF | Modalidade | Classificação | Coletividade | Categoria de Idade | Estado de Endereço | Cidade do Endereço |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | LEONARDO ARTHUR ZUFFO | \*\*\* \*\*\*.569-43 | PARABADMINTON | 2 | INDIVIDUAL | PRINCIPAL | PR | TOLEDO |

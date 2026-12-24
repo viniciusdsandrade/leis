@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/20395/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20395/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "20395"
-sha256_texto: "f5328edbdf04517726ff70d2e696fb7c2b36558fd720507a80aea8241bf9fe19"
+sha256_texto: "7691bfae48f238fe9e0f10ee867fb29af13b319435162d1638f51d98d98c8179"
 baixado_em: "2026-10-21"
 ---
 # Portaria Conjunta PGFN / RFB nº 2, de 23 de março de 2009
@@ -181,7 +181,8 @@ ANEXO II PEDIDO DE PARCELAMENTO EM ATÉ 240 PRESTAÇÕES
 
 PEDIDO DE PARCELAMENTO - PP (Modalidade 240 prestações) Nº DO PROTOCOLO: \_\_\_\_\_\_\_\_\_\_ DATA: \_\_\_/\_\_\_/\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Carimbo/Assinatura do servidor À Secretaria da Receita Federal do Brasil O Município\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, inscrito no CNPJ sob o nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, na pessoa de seu representante legal, requer, com base nos arts. 96 a 103 da Lei nº 11.196, de 21 de novembro de 2005, com redação dada pela Medida Provisória nº 457, de 10 de fevereiro de 2009, o parcelamento de seus débitos relativos às contribuições sociais de que trata a alínea "a" do parágrafo único do art. 11 da Lei nº 8.212, de 24 de julho de 1991, conforme discriminativo de débitos anexo, em \_\_\_\_\_\_ (\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_) prestações mensais. Declara estar ciente de que o presente pedido importa em confissão extrajudicial irretratável da dívida, nos termos dos arts. 348, 353 e 354 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil (CPC) e que o não-pagamento das prestações nas respectivas datas de vencimento implicará a retenção dos valores não pagos diretamente no Fundo de Participação dos Municípios (FPM). Declara, ainda, estar ciente de que o não-cumprimento do disposto nos incisos I e II do art. 102 da Lei nº 11.196, de 2005, ocasionará o indeferimento do pedido de parcelamento, o qual ocorrerá independentemente de qualquer comunicação, ocasionando o prosseguimento da cobrança judicial da dívida. Nome do Representante Legal \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Telefone: Fax: E-mail: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Local. Data do Pedido \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Assinatura do Representante Legal DEFERIMENTO Defiro o presente pedido de parcelamento nos termos dos arts. 96 a 103 da Lei nº 11.196, de 2005. \_\_\_\_\_\_\_\_\_\_\_,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Local e data \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Assinatura e Carimbo do Delegado/Inspetor da Receita Federal do Brasil (Modelo aprovado pela Portaria Conjunta PGFN/RFB nº 2, de 23 de março de 2009.)
 
-<table>   <tbody><tr>    <td>    <p>PEDIDO DE PARCELAMENTO -    PP (Modalidade 240 prestações) </p>    </td>    <td>     <p>N<del>º</del> DO PROTOCOLO:    __________ </p>    <p>DATA: ___/___/___ </p>    <p>____________________________    </p>    <p>Carimbo/Assinatura    do servidor</p>    </td>     </tr>  </tbody></table>
+| PEDIDO DE PARCELAMENTO - PP (Modalidade 240 prestações) | N~~º~~ DO PROTOCOLO: \_\_\_\_\_\_\_\_\_\_<br>DATA: \_\_\_/\_\_\_/\_\_\_<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Carimbo/Assinatura do servidor |
+| --- | --- |
 
 À Secretaria da Receita Federal do Brasil
 
@@ -191,7 +192,8 @@ Declara estar ciente de que o presente pedido importa em confissão extrajudicia
 
 Declara, ainda, estar ciente de que o não-cumprimento do disposto nos incisos I e II do art. 102 da Lei n~~º~~ 11.196, de 2005, ocasionará o indeferimento do pedido de parcelamento, o qual ocorrerá independentemente de qualquer comunicação, ocasionando o prosseguimento da cobrança judicial da dívida.
 
-<table>   <tbody><tr>    <td>    <p>Nome do Representante Legal</p>    <p>______________________________________    Telefone: Fax: </p>    <p>E-mail: </p>     <p>____________________,__________________</p>    <p>Local. Data do Pedido</p>    <p>____________________________________</p>    <p>Assinatura    do Representante Legal</p>    </td>    <td>    <p>DEFERIMENTO</p>     <p>Defiro o presente pedido    de parcelamento nos termos dos arts. 96 a 103 da Lei n<del>º</del> 11.196, de    2005. </p>    <p>___________,________________</p>    <p>Local e data </p>    <p>______________________________________</p>    <p>Assinatura    e Carimbo do Delegado/Inspetor da Receita Federal do Brasil</p>     </td>    </tr>  </tbody></table>
+| Nome do Representante Legal<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Telefone: Fax:<br>E-mail:<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Local. Data do Pedido<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura do Representante Legal | DEFERIMENTO<br>Defiro o presente pedido de parcelamento nos termos dos arts. 96 a 103 da Lei n~~º~~ 11.196, de 2005.<br>\_\_\_\_\_\_\_\_\_\_\_,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Local e data<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura e Carimbo do Delegado/Inspetor da Receita Federal do Brasil |
+| --- | --- |
 
 (Modelo aprovado pela Portaria Conjunta PGFN/RFB n~~º~~ 2, de 23 de março de 2009.)
 
@@ -199,7 +201,8 @@ ANEXO III PEDIDO DE PARCELAMENTO EM 60 PRESTAÇÕES
 
 PEDIDO DE PARCELAMENTO - PP (Modalidade 60 prestações) Nº DO PROTOCOLO: \_\_\_\_\_\_\_\_\_\_\_\_ DATA: \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Carimbo/Assinatura do servidor À Secretaria da Receita Federal do Brasil O Município\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ inscrito no CNPJ sob o nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, na pessoa de seu representante legal, requer, com base nos arts. 96 a 103 da Lei nº 11.196, de 21 de novembro de 2005, com redação dada pela Medida Provisória nº 457, de 10 de fevereiro de 2009, o parcelamento de seus débitos relativos às contribuições sociais de que trata a alínea "c" do parágrafo único do art. 11 da Lei nº 8.212, de 24 de julho de 1991, e às passiveis de retenção na fonte, de desconto de terceiros ou de sub-rogação, conforme discriminativo de débitos anexo, em \_\_\_\_\_\_ (\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_) prestações mensais. Declara estar ciente de que o presente pedido importa em confissão extrajudicial irretratável da dívida, nos termos dos arts. 348, 353 e 354 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil (CPC) e que o não-pagamento das prestações nas respectivas datas de vencimento implicará a retenção dos valores não pagos diretamente no Fundo de Participação dos Municípios (FPM). Declara, ainda, estar ciente de que o não-cumprimento do disposto nos incisos I e II do art. 102 da Lei nº 11.196, de 2005, ocasionará o indeferimento do pedido de parcelamento, o qual ocorrerá independentemente de qualquer comunicação, ocasionando o prosseguimento da cobrança judicial da dívida. Nome do Representante Legal \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Telefone: Fax: E-mail: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Local. Data do Pedido \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Assinatura do Representante Legal DEFERIMENTO Defiro o presente pedido de parcelamento nos termos dos arts. 96 a 103 da Lei nº 11.196, de 2005. \_\_\_\_\_\_\_\_\_\_\_,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Local e data \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Assinatura e Carimbo do Delegado/Inspetor da Receita Federal do Brasil (Modelo aprovado pela Portaria Conjunta PGFN/RFB nº 2, de 23 de março de 2009.)
 
-<table>   <tbody><tr>    <td>    <p>PEDIDO DE PARCELAMENTO - PP    (Modalidade 60 prestações) </p>    </td>    <td>    <p>N<del>º</del> DO PROTOCOLO:    ____________ </p>     <p>DATA: _____/_____/_____ </p>    <p>___________________________________    Carimbo/Assinatura do servidor</p>    </td>    </tr>  </tbody></table>
+| PEDIDO DE PARCELAMENTO - PP (Modalidade 60 prestações) | N~~º~~ DO PROTOCOLO: \_\_\_\_\_\_\_\_\_\_\_\_<br>DATA: \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Carimbo/Assinatura do servidor |
+| --- | --- |
 
 À Secretaria da Receita Federal do Brasil
 
@@ -209,7 +212,8 @@ Declara estar ciente de que o presente pedido importa em confissão extrajudicia
 
 Declara, ainda, estar ciente de que o não-cumprimento do disposto nos incisos I e II do art. 102 da Lei n~~º~~ 11.196, de 2005, ocasionará o indeferimento do pedido de parcelamento, o qual ocorrerá independentemente de qualquer comunicação, ocasionando o prosseguimento da cobrança judicial da dívida.
 
-<table>   <tbody><tr>    <td>    <p>Nome do Representante Legal</p>    <p>______________________________________    Telefone: Fax: </p>    <p>E-mail: </p>     <p>____________________,__________________</p>    <p>Local. Data do Pedido </p>    <p>_______________________________________</p>    <p>Assinatura    do Representante Legal</p>    </td>    <td>    <p>DEFERIMENTO </p>     <p>Defiro o presente pedido de    parcelamento nos termos dos arts. 96 a 103 da Lei n<del>º</del> 11.196, de 2005. </p>    <p>___________,________________</p>    <p>Local e data </p>    <p>______________________________________</p>    <p>Assinatura    e Carimbo do Delegado/Inspetor da Receita Federal do Brasil</p>     </td>    </tr>  </tbody></table>
+| Nome do Representante Legal<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Telefone: Fax:<br>E-mail:<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Local. Data do Pedido<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura do Representante Legal | DEFERIMENTO<br>Defiro o presente pedido de parcelamento nos termos dos arts. 96 a 103 da Lei n~~º~~ 11.196, de 2005.<br>\_\_\_\_\_\_\_\_\_\_\_,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Local e data<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura e Carimbo do Delegado/Inspetor da Receita Federal do Brasil |
+| --- | --- |
 
 (Modelo aprovado pela Portaria Conjunta PGFN/RFB n~~º~~ 2, de 23 de março de 2009.)
 
@@ -221,9 +225,37 @@ Município:
 
 CNPJ:
 
-<table>   <tbody><tr>    <td colspan="4">    <p>DÉBITOS DO MUNICÍPIO</p>    </td>    </tr>   <tr>     <td colspan="2">    <p>INCLUÍDOS EM PROCESSO (Debcad)</p>    </td>    <td colspan="2">    <p>DECLARADOS PELOS MUNICÍPIOS</p>    </td>    </tr>   <tr>     <td>    <p>CNPJ</p>    </td>    <td>    <p>N<del>º</del>    PROCESSO (Debcad)</p>    </td>     <td>    <p>CNPJ</p>    </td>    <td>    <p>PERÍODO</p>    </td>    </tr>   <tr>     <td>    <p>1 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>1 </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>2 </p>     </td>    <td>    <p> </p>    </td>    <td>    <p>2 </p>    </td>    <td>     <p> </p>    </td>    </tr>   <tr>    <td>    <p>3 </p>    </td>    <td>     <p> </p>    </td>    <td>    <p>3 </p>    </td>    <td>    <p> </p>    </td>     </tr>   <tr>    <td>    <p>4 </p>    </td>    <td>    <p> </p>    </td>     <td>    <p>4 </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>     <td>    <p>5 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>5 </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>6 </p>     </td>    <td>    <p> </p>    </td>    <td>    <p>6 </p>    </td>    <td>     <p> </p>    </td>    </tr>   <tr>    <td>    <p>7 </p>    </td>    <td>     <p> </p>    </td>    <td>    <p>7 </p>    </td>    <td>    <p> </p>    </td>     </tr>   <tr>    <td>    <p>8 </p>    </td>    <td>    <p> </p>    </td>     <td>    <p>8 </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>     <td>    <p>9 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>9 </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td colspan="4">    <p> </p>    </td>     </tr>  </tbody></table>
+<table>
+<tr><td colspan="4">DÉBITOS DO MUNICÍPIO</td></tr>
+<tr><td colspan="2">INCLUÍDOS EM PROCESSO (Debcad)</td><td colspan="2">DECLARADOS PELOS MUNICÍPIOS</td></tr>
+<tr><td>CNPJ</td><td>N<del>º</del> PROCESSO (Debcad)</td><td>CNPJ</td><td>PERÍODO</td></tr>
+<tr><td>1</td><td></td><td>1</td><td></td></tr>
+<tr><td>2</td><td></td><td>2</td><td></td></tr>
+<tr><td>3</td><td></td><td>3</td><td></td></tr>
+<tr><td>4</td><td></td><td>4</td><td></td></tr>
+<tr><td>5</td><td></td><td>5</td><td></td></tr>
+<tr><td>6</td><td></td><td>6</td><td></td></tr>
+<tr><td>7</td><td></td><td>7</td><td></td></tr>
+<tr><td>8</td><td></td><td>8</td><td></td></tr>
+<tr><td>9</td><td></td><td>9</td><td></td></tr>
+<tr><td colspan="4"></td></tr>
+</table>
 
-<table>   <tbody><tr>    <td colspan="4">    <p>DÉBITOS DE AUTARQUIAS E FUNDAÇÕES</p>    </td>     </tr>   <tr>    <td colspan="2">    <p>INCLUÍDOS EM PROCESSO (Debcad)</p>    </td>    <td colspan="2">    <p>DECLARADOS PELO SUJEITO PASSIVO</p>    </td>     </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>N<del>º</del>     PROCESSO (Debcad)</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PERÍODO</p>     </td>    </tr>   <tr>    <td>    <p>1 </p>    </td>    <td>    <p> </p>     </td>    <td>    <p>1 </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p>2 </p>    </td>    <td>    <p> </p>    </td>    <td>     <p>2 </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p>3 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>3 </p>    </td>     <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>4 </p>    </td>     <td>    <p> </p>    </td>    <td>    <p>4 </p>    </td>    <td>    <p> </p>     </td>    </tr>   <tr>    <td>    <p>5 </p>    </td>    <td>    <p> </p>     </td>    <td>    <p>5 </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p>6 </p>    </td>    <td>    <p> </p>    </td>    <td>     <p>6 </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p>7 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>7 </p>    </td>     <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>8 </p>    </td>     <td>    <p> </p>    </td>    <td>    <p>8 </p>    </td>    <td>    <p> </p>     </td>    </tr>   <tr>    <td>    <p>9 </p>    </td>    <td>    <p> </p>     </td>    <td>    <p>9 </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td colspan="2">    <p>___________________</p>    <p>Local e    Data</p>    </td>    <td colspan="2">    <p>________________________________</p>     <p>Assinatura    Representante Legal</p>    </td>    </tr>  </tbody></table>
+<table>
+<tr><td colspan="4">DÉBITOS DE AUTARQUIAS E FUNDAÇÕES</td></tr>
+<tr><td colspan="2">INCLUÍDOS EM PROCESSO (Debcad)</td><td colspan="2">DECLARADOS PELO SUJEITO PASSIVO</td></tr>
+<tr><td>CNPJ</td><td>N<del>º</del> PROCESSO (Debcad)</td><td>CNPJ</td><td>PERÍODO</td></tr>
+<tr><td>1</td><td></td><td>1</td><td></td></tr>
+<tr><td>2</td><td></td><td>2</td><td></td></tr>
+<tr><td>3</td><td></td><td>3</td><td></td></tr>
+<tr><td>4</td><td></td><td>4</td><td></td></tr>
+<tr><td>5</td><td></td><td>5</td><td></td></tr>
+<tr><td>6</td><td></td><td>6</td><td></td></tr>
+<tr><td>7</td><td></td><td>7</td><td></td></tr>
+<tr><td>8</td><td></td><td>8</td><td></td></tr>
+<tr><td>9</td><td></td><td>9</td><td></td></tr>
+<tr><td colspan="2">___________________<br>Local e Data</td><td colspan="2">________________________________<br>Assinatura Representante Legal</td></tr>
+</table>
 
 (Modelo aprovado pela Portaria Conjunta PGFN/RFB n~~º~~ 2, de 23 de março de 2009.)
 
@@ -235,6 +267,33 @@ Município:
 
 CNPJ:
 
-<table>   <tbody><tr>    <td colspan="4">    <p>DÉBITOS DO MUNICÍPIO</p>    </td>    </tr>    <tr>    <td colspan="2">    <p>INCLUÍDOS    EM PROCESSO (Debcad)</p>    </td>    <td colspan="2">    <p>DECLARADOS    PELOS MUNICÍPIOS</p>    </td>    </tr>    <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>N<del>º</del>    PROCESSO (Debcad)</p>     </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PERÍODO</p>    </td>    </tr>    <tr>    <td>    <p>1    </p>    </td>    <td>    <p> </p>    </td>    <td>     <p>1    </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p>2    </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>2    </p>    </td>     <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>3    </p>    </td>     <td>    <p> </p>    </td>    <td>    <p>3    </p>    </td>    <td>    <p> </p>     </td>    </tr>   <tr>    <td>    <p>4    </p>    </td>    <td>    <p> </p>     </td>    <td>    <p>4    </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p>5 </p>    </td>    <td>    <p> </p>    </td>    <td>     <p>5 </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p>6    </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>6    </p>    </td>     <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>7    </p>    </td>     <td>    <p> </p>    </td>    <td>    <p>7    </p>    </td>    <td>    <p> </p>     </td>    </tr>   <tr>    <td>    <p>8    </p>    </td>    <td>    <p> </p>     </td>    <td>    <p>8    </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p>9    </p>    </td>    <td>    <p> </p>    </td>    <td>     <p>9    </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td colspan="4">     <p> </p>    </td>    </tr>   <tr>    <td colspan="4">    <p>DÉBITOS    DE AUTARQUIAS E FUNDAÇÕES</p>    </td>    </tr>    <tr>    <td colspan="2">    <p>INCLUÍDOS    EM PROCESSO (Debcad)</p>    </td>    <td colspan="2">    <p>DECLARADOS    PELO SUJEITO PASSIVO</p>    </td>    </tr>    <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>N<del>º</del>    PROCESSO (Debcad)</p>     </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PERÍODO</p>    </td>    </tr>    <tr>    <td>    <p>1    </p>    </td>    <td>    <p> </p>    </td>    <td>     <p>1    </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p>2    </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>2    </p>    </td>     <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>3    </p>    </td>     <td>    <p> </p>    </td>    <td>    <p>3    </p>    </td>    <td>    <p> </p>     </td>    </tr>   <tr>    <td>    <p>4    </p>    </td>    <td>    <p> </p>     </td>    <td>    <p>4    </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p>5 </p>    </td>    <td>    <p> </p>    </td>    <td>     <p>5 </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p>6    </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>6    </p>    </td>     <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>7    </p>    </td>     <td>    <p> </p>    </td>    <td>    <p>7    </p>    </td>    <td>    <p> </p>     </td>    </tr>   <tr>    <td>    <p>8    </p>    </td>    <td>    <p> </p>     </td>    <td>    <p>8    </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p>9    </p>    </td>    <td>    <p> </p>    </td>    <td>     <p>9    </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td colspan="2">     <p>___________________</p>    <p>Local e    Data</p>    </td>    <td colspan="2">    <p>________________________________</p>    <p>Assinatura    Representante Legal</p>    </td>     </tr>  </tbody></table>
+<table>
+<tr><td colspan="4">DÉBITOS DO MUNICÍPIO</td></tr>
+<tr><td colspan="2">INCLUÍDOS EM PROCESSO (Debcad)</td><td colspan="2">DECLARADOS PELOS MUNICÍPIOS</td></tr>
+<tr><td>CNPJ</td><td>N<del>º</del> PROCESSO (Debcad)</td><td>CNPJ</td><td>PERÍODO</td></tr>
+<tr><td>1</td><td></td><td>1</td><td></td></tr>
+<tr><td>2</td><td></td><td>2</td><td></td></tr>
+<tr><td>3</td><td></td><td>3</td><td></td></tr>
+<tr><td>4</td><td></td><td>4</td><td></td></tr>
+<tr><td>5</td><td></td><td>5</td><td></td></tr>
+<tr><td>6</td><td></td><td>6</td><td></td></tr>
+<tr><td>7</td><td></td><td>7</td><td></td></tr>
+<tr><td>8</td><td></td><td>8</td><td></td></tr>
+<tr><td>9</td><td></td><td>9</td><td></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">DÉBITOS DE AUTARQUIAS E FUNDAÇÕES</td></tr>
+<tr><td colspan="2">INCLUÍDOS EM PROCESSO (Debcad)</td><td colspan="2">DECLARADOS PELO SUJEITO PASSIVO</td></tr>
+<tr><td>CNPJ</td><td>N<del>º</del> PROCESSO (Debcad)</td><td>CNPJ</td><td>PERÍODO</td></tr>
+<tr><td>1</td><td></td><td>1</td><td></td></tr>
+<tr><td>2</td><td></td><td>2</td><td></td></tr>
+<tr><td>3</td><td></td><td>3</td><td></td></tr>
+<tr><td>4</td><td></td><td>4</td><td></td></tr>
+<tr><td>5</td><td></td><td>5</td><td></td></tr>
+<tr><td>6</td><td></td><td>6</td><td></td></tr>
+<tr><td>7</td><td></td><td>7</td><td></td></tr>
+<tr><td>8</td><td></td><td>8</td><td></td></tr>
+<tr><td>9</td><td></td><td>9</td><td></td></tr>
+<tr><td colspan="2">___________________<br>Local e Data</td><td colspan="2">________________________________<br>Assinatura Representante Legal</td></tr>
+</table>
 
 (Modelo aprovado pela Portaria Conjunta PGFN/RFB n~~º~~ 2, de 23 de março de 2009.)

@@ -51,4 +51,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO DIARIA COVID-19 (MES)</p></td><td><p>VALOR</p></td></tr><tr><td><p>BA</p></td><td><p>290570</p></td><td><p>Camaçari</p></td><td><p>Centro Intensivo de Combate ao Coronavírus - CICC</p></td><td><p>102652</p></td><td><p>Municipal</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>16</p></td><td><p>16</p></td><td><p>R$ 768.000,00</p></td><td><p>R$ 2.304.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>293330</p></td><td><p>Vitória da Conquista</p></td><td><p>Hospital São Vicente de Paulo</p></td><td><p>2487756</p></td><td><p>Municipal</p></td><td></td><td></td><td><p>10</p></td><td><p>10</p></td><td><p>R$ 480.000,00</p></td><td><p>R$ 1.440.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>26</p></td><td><p>26</p></td><td><p>R$ 1.248.000,00</p></td><td><p>R$ 3.744.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO DIARIA COVID-19 (MES) | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 290570 | Camaçari | Centro Intensivo de Combate ao Coronavírus - CICC | 102652 | Municipal | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 16 | 16 | R$ 768.000,00 | R$ 2.304.000,00 |
+| BA | 293330 | Vitória da Conquista | Hospital São Vicente de Paulo | 2487756 | Municipal |  |  | 10 | 10 | R$ 480.000,00 | R$ 1.440.000,00 |
+| TOTAL | 26 | 26 | R$ 1.248.000,00 | R$ 3.744.000,00 |  |  |  |  |  |  |  |

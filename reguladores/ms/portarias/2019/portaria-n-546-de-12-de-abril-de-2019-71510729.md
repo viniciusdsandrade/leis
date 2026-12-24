@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Código</p></td><td><p>Número Proposta</p></td><td><p>Valor anual a ser incorporado R$</p></td></tr><tr><td><p>GO</p></td><td><p>Águas Lindas de Goiás</p></td><td><p>520025</p></td><td><p>Municipal</p></td><td><p>9114246</p></td><td><p>Motolância</p></td><td><p>82.48</p></td><td><p>13529</p></td><td><p>84.000,00</p></td></tr></table>
+| UF | Município | IBGE | Gestão | CNES | Descrição | Código | Número Proposta | Valor anual a ser incorporado R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Águas Lindas de Goiás | 520025 | Municipal | 9114246 | Motolância | 82.48 | 13529 | 84.000,00 |

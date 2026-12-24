@@ -31,4 +31,14 @@ REINALDO CESAR MOSCATO
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Nº PER/DCOMP com demonstrativo de crédito</p></td><td><p>CNPJ básico do declarante/sucessor</p></td><td><p>Delegacia de competência originária</p></td><td><p>Delegacia destino da transferência de competência</p></td></tr><tr><td><p>37849.03443.220114.1.3.02-3336</p></td><td><p>84.684.497</p></td><td><p>DRF/Curitiba-PR</p></td><td><p>DRF/Lages-SC</p></td></tr><tr><td><p>39627.64029.211015.1.7.03-7251</p></td><td><p>78.559.440</p></td><td></td><td></td></tr><tr><td><p>02609.96196.230715.1.3.02-7172</p></td><td><p>02.358.947</p></td><td></td><td></td></tr><tr><td><p>19259.43333.050516.1.3.03-8508</p></td><td><p>01.382.022</p></td><td></td><td></td></tr><tr><td><p>35065.95914.281016.1.3.02-9435</p></td><td><p>10.749.260</p></td><td></td><td></td></tr><tr><td><p>30465.85473.281016.1.3.02-4090</p></td><td><p>10.749.260</p></td><td></td><td></td></tr><tr><td><p>22729.60383.290817.1.3.03-8100</p></td><td><p>01.382.022</p></td><td></td><td></td></tr><tr><td><p>19752.62540.290817.1.3.02-0050</p></td><td><p>01.382.022</p></td><td></td><td></td></tr><tr><td><p>27828.39304.101117.1.3.02-2320</p></td><td><p>11.024.286</p></td><td></td><td></td></tr></table>
+| Nº PER/DCOMP com demonstrativo de crédito | CNPJ básico do declarante/sucessor | Delegacia de competência originária | Delegacia destino da transferência de competência |
+| --- | --- | --- | --- |
+| 37849.03443.220114.1.3.02-3336 | 84.684.497 | DRF/Curitiba-PR | DRF/Lages-SC |
+| 39627.64029.211015.1.7.03-7251 | 78.559.440 |  |  |
+| 02609.96196.230715.1.3.02-7172 | 02.358.947 |  |  |
+| 19259.43333.050516.1.3.03-8508 | 01.382.022 |  |  |
+| 35065.95914.281016.1.3.02-9435 | 10.749.260 |  |  |
+| 30465.85473.281016.1.3.02-4090 | 10.749.260 |  |  |
+| 22729.60383.290817.1.3.03-8100 | 01.382.022 |  |  |
+| 19752.62540.290817.1.3.02-0050 | 01.382.022 |  |  |
+| 27828.39304.101117.1.3.02-2320 | 11.024.286 |  |  |

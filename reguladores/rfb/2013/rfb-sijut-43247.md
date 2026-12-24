@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43247/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43247/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43247"
-sha256_texto: "f4fce223c48a46c7b1594a09b6bbac825a617267335706d1bfed40d04446211b"
+sha256_texto: "58693a192b07e517335d95b9a4477010cec9286861734d60b1d273370368b084"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/PPE nº 25, de 25 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PRESIDENTE PRUDENTE/SP, tendo em vist
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do artigo 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência por três meses consecutivos ou seis alternados, relativamente aos pagamentos das prestações do refis, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 1º de julho de 2013, conforme despacho decisório exarado no processo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>55.249.270/0001-22 </p>    </td>    <td>    <p>BREMER E CIA LTDA. </p>    </td>    <td>    <p>14135.000802/2011-60 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 55.249.270/0001-22 | BREMER E CIA LTDA. | 14135.000802/2011-60 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

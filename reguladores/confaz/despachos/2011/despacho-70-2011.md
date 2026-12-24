@@ -23,6 +23,10 @@ Informa sobre aplicação, no Estado da Bahia, da Margem de ValorAgregado para p
 
 **Nº 70 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso de suas atribuições que lhe sãoconferidas pelo inciso IX, do art. 5º do Regimento desse Conselho econsiderando o disposto na cláusula quarta, § 2º, do Protocolo ICMS 26, de 13 deabril de 2011 , torna pública, conforme tabela abaixo, a Margem de ValorAgregado prevista na legislação do Estado da Bahia, para as operações comprodutos de colchoaria sujeitas à substituição tributária, aplicada a partir de1º de junho de 2011:
 
-<table><tr><td>     <p>      CÓDIGO NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>    <td>     <p>      MVA ORIGINAL %     </p>    </td>   </tr><tr><td>     <p>      9404.10.00     </p>    </td>    <td>     <p>      Suportes elásticos para cama     </p>    </td>    <td>     <p>      143,06     </p>    </td>   </tr><tr><td>     <p>      9404.2     </p>    </td>    <td>     <p>      Colchões, inclusive box     </p>    </td>    <td>     <p>      76,87     </p>    </td>   </tr><tr><td>     <p>      9404.90.00     </p>    </td>    <td>     <p>      Travesseiros e pillow     </p>    </td>    <td>     <p>      83,54     </p>    </td>   </tr></table>
+| CÓDIGO NCM/SH | DESCRIÇÃO | MVA ORIGINAL % |
+| --- | --- | --- |
+| 9404.10.00 | Suportes elásticos para cama | 143,06 |
+| 9404.2 | Colchões, inclusive box | 76,87 |
+| 9404.90.00 | Travesseiros e pillow | 83,54 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

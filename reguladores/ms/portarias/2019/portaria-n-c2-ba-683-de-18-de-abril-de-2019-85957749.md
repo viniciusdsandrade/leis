@@ -31,7 +31,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitado o Centro Especializado em Reabilitação Antônio de Oliveira, como Centro Especializado em Reabilitação (CER IV) conforme descrito a seguir.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Código e Descrição das Habilitações</p></td><td><p>Código e Descrição dos Incentivos</p></td><td><p>Custeio anual</p></td><td><p>Custeio mensal</p></td><td><p>CNPJ do Fundo de Saúde</p></td></tr><tr><td><p>MG</p></td><td><p>Contagem</p></td><td><p>16139</p></td><td><p>Centro Especializado em Reabilitação Antônio de Oliveira</p></td><td><p>9256628</p></td><td><p>Municipal</p></td><td><p>22.08 - Física</p><p>22.09 - Intelectual</p><p>22.10 - Auditiva</p><p>2.11 - Visual</p></td><td><p>82.25 CER IV</p></td><td><p>R$ 4.140.000,00</p></td><td><p>R$ 345.000,00</p></td><td><p>14.237.130/0001-57</p></td></tr></table>
+| UF | Município | Número da Proposta SAIPS | Estabelecimento | CNES | Gestão | Código e Descrição das Habilitações | Código e Descrição dos Incentivos | Custeio anual | Custeio mensal | CNPJ do Fundo de Saúde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Contagem | 16139 | Centro Especializado em Reabilitação Antônio de Oliveira | 9256628 | Municipal | 22.08 - Física<br>22.09 - Intelectual<br>22.10 - Auditiva<br>2.11 - Visual | 82.25 CER IV | R$ 4.140.000,00 | R$ 345.000,00 | 14.237.130/0001-57 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 4.140.000,00 (quatro milhões e cento e quarenta mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC, de Minas Gerais e Município de Contagem.
 

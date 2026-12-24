@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64595/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64595/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64595"
-sha256_texto: "f3e87b0f91b44300d8becfc0167ce2910cc14e2de30fb2e596dd77d20d28ffa0"
+sha256_texto: "8e2ee05cbf59f3f2eb1ea9f31e5563648da806bdc8a93ef6abe1682aca3198ea"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 89, de 25 de maio de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ZATZ  			CONTABILIDADE EMPRESARIAL S/S LTDA – ME</p>  		</td>  		<td>  			<p>10.729.406/0001-63</p>  		</td>  		<td>  			<p>19515.720028/2015-80</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| ZATZ CONTABILIDADE EMPRESARIAL S/S LTDA – ME | 10.729.406/0001-63 | 19515.720028/2015-80 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 8, de 16 de março de 2015, publicado no DOU nº 52, de 18 de março de 2015, pág.96, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

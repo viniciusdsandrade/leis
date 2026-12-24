@@ -59,6 +59,9 @@ LUIZ HENRIQUE MANDETTA
 
 Entes Habilitados para Recebimento de recurso do incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>P.O.</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AL</p></td><td><p>MACEIO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE MACEIO</p></td><td><p>36000271122201900</p></td><td><p>0000</p></td><td><p>7.136.599,00</p></td><td><p>1030120152E890001</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>7.136.599,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | P.O. | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| AL | MACEIO | FUNDO MUNICIPAL DE SAUDE DE MACEIO | 36000271122201900 | 0000 | 7.136.599,00 | 1030120152E890001 |
+| TOTAL | 1 PROPOSTAS |  | 7.136.599,00 |  |  |  |
 
 Republicada por ter saído, no Diário Oficial da União nº 133-C de 12 de julho de 2019, Seção 1, Edição Extra, página 1, com incorreções no original.

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72188/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72188/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72188"
-sha256_texto: "ef072660734e65902be8a08726081cc6d62900adc524978777d50392d81c9c36"
+sha256_texto: "b72b85d96eed06e77befc019c687b1fd9609d27be8bb4cf9a8fdf93bb399589e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 16, de 1º de março de 2016
@@ -29,7 +29,10 @@ Art.1º: O cancelamento das inscrições do Cadastro da Pessoa Física, abaixo r
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF  			Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>000.795.348-80</p>  		</td>  		<td>  			<p>JESUS  			FERREIRA DE PAULA</p>  		</td>  		<td>  			<p>10840.720325/2014-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>863.555.898-72</p>  		</td>  		<td>  			<p> JESUS  			FERREIRA DE PAULA</p>  		</td>  		<td>  			<p>10840.720325/2014-88</p>  		</td>  	</tr>  </table>
+| CPF Nº | CONTRIBUINTE | PROCESSO Nº |
+| --- | --- | --- |
+| 000.795.348-80 | JESUS FERREIRA DE PAULA | 10840.720325/2014-88 |
+| 863.555.898-72 | JESUS FERREIRA DE PAULA | 10840.720325/2014-88 |
 
 Art. 2º: Este Ato Declaratório entra em vigor na data de sua publicação.
 

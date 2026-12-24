@@ -23,7 +23,25 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 2ª REGIÃO FISCAL, no uso das
 
 ANEXO II da Portaria SRRF02 nº 60, de 28 de junho de 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RELAÇÃO DE SERVIÇOS COM ATENDIMENTO EXCLUSIVAMENTE POR E-MAIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Consultar, Inscrever, Alterar e Regularizar CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protocolar pedido de Alteração, Consulta e Cancelamento de matrícula CEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protocolar pedido de Alteração, Consulta e Inscrição de CAEPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protocolar pedido de Alteração, Consulta e Inscrição de CNO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protocolar pedido de retificação de DARF e de GPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protocolar pedido de emissão de Certidão de Regularidade Fiscal (Certidão Negativa) de Pessoa Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protocolar pedido de regularização de obra de construção civil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protocolar pedido de retificação de DARF e de GPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Consultar situação de Processos Digitais protocolados por contribuintes de protocolo facultativo pelo e-CAC, relacionados no § 1°, Art. 2° da IN RFB 2.022/2021</p></td>     </tr>    </tbody>   </table>
+RELAÇÃO DE SERVIÇOS COM ATENDIMENTO EXCLUSIVAMENTE POR E-MAIL
+
+Consultar, Inscrever, Alterar e Regularizar CPF
+
+Protocolar pedido de Alteração, Consulta e Cancelamento de matrícula CEI
+
+Protocolar pedido de Alteração, Consulta e Inscrição de CAEPF
+
+Protocolar pedido de Alteração, Consulta e Inscrição de CNO
+
+Protocolar pedido de retificação de DARF e de GPS
+
+Protocolar pedido de emissão de Certidão de Regularidade Fiscal (Certidão Negativa) de Pessoa Física
+
+Protocolar pedido de regularização de obra de construção civil
+
+Protocolar pedido de retificação de DARF e de GPS
+
+Consultar situação de Processos Digitais protocolados por contribuintes de protocolo facultativo pelo e-CAC, relacionados no § 1°, Art. 2° da IN RFB 2.022/2021
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

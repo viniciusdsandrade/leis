@@ -37,13 +37,40 @@ Considerando a avaliação do Departamento de Assistência Farmacêutica e Insum
 
 **Art. 2º** Fica incluído, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o seguinte medicamento:
 
-<table><tr></tr><tr><td><p>Procedimento</p></td><td><p>06.04.79.001-9 NUSINERSENA 2,4 ML SOLUÇÂO INJETÁVEL (POR FRASCO AMPOLA)</p></td></tr><tr><td><p>Origem</p></td><td><p></p></td></tr><tr><td><p>Instrumento de Registro</p></td><td><p>06 - APAC (Proc. principal)</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Tipo de financiamento</p></td><td><p>02 - Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade máxima</p></td><td><p>3</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 ano</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 anos</p></td></tr><tr><td><p>Valor Ambulatorial SA</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SP</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SH</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar Total</p></td><td><p>0,00</p></td></tr><tr><td><p>CID-10</p></td><td><p>G12.0</p></td></tr><tr><td><p>CBO</p></td><td><p>225112, 225124, 225175.</p></td></tr><tr><td><p>Serviço/Classificação</p></td><td><p>125 - Serviço de Farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento | 06.04.79.001-9 NUSINERSENA 2,4 ML SOLUÇÂO INJETÁVEL (POR FRASCO AMPOLA) |
+| --- | --- |
+| Origem |  |
+| Instrumento de Registro | 06 - APAC (Proc. principal) |
+| Modalidade | 01 - Ambulatorial |
+| Complexidade | AC - Alta Complexidade |
+| Tipo de financiamento | 02 - Assistência Farmacêutica |
+| Quantidade máxima | 3 |
+| Sexo | Ambos |
+| Idade Mínima | 0 ano |
+| Idade Máxima | 130 anos |
+| Valor Ambulatorial SA | 0,00 |
+| Valor Ambulatorial Total | 0,00 |
+| Valor Hospitalar SP | 0,00 |
+| Valor Hospitalar SH | 0,00 |
+| Valor Hospitalar Total | 0,00 |
+| CID-10 | G12.0 |
+| CBO | 225112, 225124, 225175. |
+| Serviço/Classificação | 125 - Serviço de Farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
+| Atributo Complementar | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
 **Parágrafo único.** A dispensação do medicamento ora incluído para o tratamento de outras atrofias musculares espinhais hereditárias (código da CID G12.1) será feita no âmbito do projeto piloto de acordo de compartilhamento de risco para oferecer acesso ao medicamento nusinersena para o tratamento da Atrofia Muscular Espinhal (AME 5q) tipos II e III no âmbito do SUS, estabelecido pela Portaria nº 1.297/GM/MS, de 11 de junho de 2019.
 
 **Art. 3º** Ficam alterados, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, os seguintes atributos do procedimento 03.03.04.020-3 - TRATAMENTO DE DOENÇAS NEURO-DEGENERATIVAS:
 
-<table><tr></tr><tr><td><p>ATRIBUTOS</p></td><td><p>ALTERAÇÕES</p></td></tr><tr><td><p>Descrição</p></td><td><p> INCLUI : Tratamento clínico de doenças degenerativas do sistema nervoso. Em caso de internação para administração do medicamento nusinersena (código 06.04.79.001-9), dispensado</p></td></tr><tr><td></td><td><p>no âmbito do Componente Especializado da Assistência Farmacêutica (CEAF) para paciente com diagnóstico confirmado de atrofia muscular espinal (AME) 5q Tipo I e que</p></td></tr><tr><td></td><td><p>se enquadre nos critérios de inclusão estabelecidos no Protocolo Clínico e Diretrizes Terapêuticas (PCDT) da Atrofia Muscular Espinhal (AME) 5q tipo I ou no projeto piloto de acordo de</p></td></tr><tr><td></td><td><p>compartilhamento de risco para acesso a medicamento para o tratamento de AME dos tipos II e III, a modalidade de atendimento dar-se-á em hospital-dia.</p></td></tr><tr><td><p>Modalidade de atendimento</p></td><td><p> INCLUI : 03 - Hospital dia</p></td></tr><tr><td><p>CID-10</p></td><td><p> INCLUI : G12.0 e G12.1.</p></td></tr><tr><td><p>CBO</p></td><td><p> INCLUI: 225151, 225175.</p></td></tr></table>
+| ATRIBUTOS | ALTERAÇÕES |
+| --- | --- |
+| Descrição | INCLUI : Tratamento clínico de doenças degenerativas do sistema nervoso. Em caso de internação para administração do medicamento nusinersena (código 06.04.79.001-9), dispensado |
+|  | no âmbito do Componente Especializado da Assistência Farmacêutica (CEAF) para paciente com diagnóstico confirmado de atrofia muscular espinal (AME) 5q Tipo I e que |
+|  | se enquadre nos critérios de inclusão estabelecidos no Protocolo Clínico e Diretrizes Terapêuticas (PCDT) da Atrofia Muscular Espinhal (AME) 5q tipo I ou no projeto piloto de acordo de |
+|  | compartilhamento de risco para acesso a medicamento para o tratamento de AME dos tipos II e III, a modalidade de atendimento dar-se-á em hospital-dia. |
+| Modalidade de atendimento | INCLUI : 03 - Hospital dia |
+| CID-10 | INCLUI : G12.0 e G12.1. |
+| CBO | INCLUI: 225151, 225175. |
 
 **Art. 4º** Caberá à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle de Sistemas (CGSI/DRAC/SAES) a adoção das providências necessárias para adequar os sistemas de informações do SUS com vistas a implantar as alterações definidas por esta Portaria.
 

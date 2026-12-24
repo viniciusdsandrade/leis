@@ -135,8 +135,28 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Aires Watzko</p></td><td><p>CPF: 249.039.739-72</p></td></tr><tr><td><p>Representante legal: Nelson Dornelas</p></td><td><p>CPF: 401.974.419-04</p></td></tr><tr><td><p>Responsável técnico: Nelson Dornelas</p></td><td><p>CPF: 401.974.419-04</p></td></tr><tr><td><p>Contador: Cleonice Maria Kuhn Mohr</p></td><td><p>CPF: 915.954.529-15</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>20.748.900,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>20.613.490,00</p></td></tr><tr><td><p>Outros</p></td><td><p>6.630.750,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>47.993.140,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>19.815.200,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>19.861.100,00</p></td></tr><tr><td><p>Outros</p></td><td><p>6.388.730,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>46.065.030,00</p></td></tr><tr><td><p>Período de execução do projeto: De 28 de janeiro de 2022 a 28 de junho de 2023.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Aires Watzko | CPF: 249.039.739-72 |
+| Representante legal: Nelson Dornelas | CPF: 401.974.419-04 |
+| Responsável técnico: Nelson Dornelas | CPF: 401.974.419-04 |
+| Contador: Cleonice Maria Kuhn Mohr | CPF: 915.954.529-15 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 20.748.900,00 |
+| Serviços | 20.613.490,00 |
+| Outros | 6.630.750,00 |
+| Total (1) | 47.993.140,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 19.815.200,00 |
+| Serviços | 19.861.100,00 |
+| Outros | 6.388.730,00 |
+| Total (2) | 46.065.030,00 |
+| Período de execução do projeto: De 28 de janeiro de 2022 a 28 de junho de 2023. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social ou Nome de Pessoa Física</p><p>Samuca Participações Ltda.</p><p>Múltipla Participações Ltda.</p><p>João Carlos Floss</p></td><td><p>CNPJ ou CPF</p><p>23.947.569/0001-64</p><p>11.649.715/0001-96</p><p>446.844.520-34</p></td><td><p>Participação</p><p>91 %</p><p>6 %</p><p>3 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social ou Nome de Pessoa Física<br>Samuca Participações Ltda.<br>Múltipla Participações Ltda.<br>João Carlos Floss | CNPJ ou CPF<br>23.947.569/0001-64<br>11.649.715/0001-96<br>446.844.520-34 | Participação<br>91 %<br>6 %<br>3 % |

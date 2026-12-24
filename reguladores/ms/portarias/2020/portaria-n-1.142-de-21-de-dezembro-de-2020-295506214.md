@@ -37,7 +37,9 @@ PULMÃO: 24.10
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 99 SP 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marcos Naoyuki Samano, cirurgião torácico, CRM 90833- SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 99 SP 20
+
+III - membro: Marcos Naoyuki Samano, cirurgião torácico, CRM 90833- SP.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

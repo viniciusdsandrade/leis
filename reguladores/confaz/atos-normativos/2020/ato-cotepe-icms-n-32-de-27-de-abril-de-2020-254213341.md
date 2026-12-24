@@ -25,7 +25,9 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado do
 
 **Art. 1º** Fica excluído do Anexo Único do Ato COTEPE/ICMS 67/19, de 3 de dezembro de 2019, o item 19 no campo referente ao Estado do Amazonas.
 
-<table><tr></tr><tr><td><p>AMAZONAS</p></td></tr><tr><td><p>19.</p></td><td><p>A.R.T. TÁXI AÉREO LTDA - EPP - CNPJ: 10.441.464/0002-78 - IE: 53798279</p></td></tr></table>
+| AMAZONAS |  |
+| --- | --- |
+| 19. | A.R.T. TÁXI AÉREO LTDA - EPP - CNPJ: 10.441.464/0002-78 - IE: 53798279 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

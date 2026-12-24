@@ -25,13 +25,21 @@ A Diretoria do Conselho Federal de Nutricionistas (CFN), no exercício das compe
 
 CRN-1 - 2ª REFORMULAÇÃO ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RECEITAS - R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESPESAS - R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 4.490.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 4.435.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 260.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 315.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 4.750.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 4.750.000,00</p></td>     </tr>    </tbody>   </table>
+| **RECEITAS - R$** | **DESPESAS - R$** |
+| --- | --- |
+| Receita Corrente: 4.490.000,00 | Despesa Corrente: 4.435.000,00 |
+| Receita Capital: 260.000,00 | Despesa Capital: 315.000,00 |
+| TOTAL: 4.750.000,00 | TOTAL: 4.750.000,00 |
 
 **Art. 2º** Homologar a 2ª REFORMULAÇÃO ORÇAMENTÁRIA do Conselho Regional de Nutricionistas da 6ª Região (CRN-6), para o exercício de 2022, na forma do resumo abaixo:
 
 CRN-6 - 2ª REFORMULAÇÃO ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RECEITAS - R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESPESAS - R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 10.425.398,39</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 10.425.398,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 3.078.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 3.078.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 13.503.398,39</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 13.503.398,39</p></td>     </tr>    </tbody>   </table>
+| **RECEITAS - R$** | **DESPESAS - R$** |
+| --- | --- |
+| Receita Corrente: 10.425.398,39 | Despesa Corrente: 10.425.398,39 |
+| Receita Capital: 3.078.000,00 | Despesa Capital: 3.078.000,00 |
+| TOTAL: 13.503.398,39 | TOTAL: 13.503.398,39 |
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
 

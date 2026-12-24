@@ -343,11 +343,84 @@ II - realizar a análise dos indicadores de desempenho institucionais e metas pr
 
 TARCISIO GOMES DE FREITAS
 
-<table><tr></tr><tr><td><p>ANEXO I</p><p>PLANO DE TRABALHO</p></td></tr><tr><td><p>UNIDADE:</p></td><td><p>NÚMERO TOTAL DE SERVIDORES DA UNIDADE:</p></td></tr><tr><td><p>SUBUNIDADE:</p></td><td><p>NÚMERO TOTAL DE SERVIDORES DA SUBUNIDADE:</p></td></tr><tr><td><p>QUADRO GERAL</p></td></tr><tr><td><p>A. ATIVIDADE</p></td><td><p>B. MODALIDADE</p></td><td><p>C.</p><p>NÚMERO DE VAGAS</p></td><td><p>D.</p><p>PRAZO PARA EXECUÇÃO</p><p>(por tarefa)</p></td><td><p>E.</p><p>UNIDADE DE TEMPO EM QUE O SERVIDOR IRÁ EXERCER</p><p>SUAS ATIVIDADES NAS DEPENDÊNCIAS DO MINISTÉRIO</p><p>(semipresencial)</p></td><td><p>F.</p><p>PERFIL DO SERVIDOR PÚBLICO</p></td><td><p>G.</p><p>INDICADOR DE DESEMPENHO</p></td><td><p>H. META</p></td><td><p>I. REFERENCIAL DE META</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DETALHAMENTOS DE ATIVIDADES</p></td></tr><tr><td><p>ATIVIDADE 1</p></td></tr><tr><td><p>DESCRIÇÃO DA ATIVIDADE</p></td></tr><tr><td><p></p></td></tr><tr><td><p>JUSTIFICATIVA PARA A ESCOLHA DA MODALIDADE PROPOSTA</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO NÚMERO DE VAGAS DISPONIBILIZADAS</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO PERFIL DO SERVIDOR PÚBLICO PARTICIPANTE</p></td></tr><tr><td><p></p></td></tr><tr><td><p>FORMA DE ELABORAÇÃO E MEMÓRIA DE CÁLCULO DO INDICADOR DE DESEMPENHO</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DA META</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA DEFINIÇÃO DO REFERENCIAL DA META</p></td></tr><tr><td><p></p></td></tr></table>
+| ANEXO I<br>PLANO DE TRABALHO |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: | NÚMERO TOTAL DE SERVIDORES DA UNIDADE: |  |  |  |  |  |  |  |
+| SUBUNIDADE: | NÚMERO TOTAL DE SERVIDORES DA SUBUNIDADE: |  |  |  |  |  |  |  |
+| QUADRO GERAL |  |  |  |  |  |  |  |  |
+| A. ATIVIDADE | B. MODALIDADE | C.<br>NÚMERO DE VAGAS | D.<br>PRAZO PARA EXECUÇÃO<br>(por tarefa) | E.<br>UNIDADE DE TEMPO EM QUE O SERVIDOR IRÁ EXERCER<br>SUAS ATIVIDADES NAS DEPENDÊNCIAS DO MINISTÉRIO<br>(semipresencial) | F.<br>PERFIL DO SERVIDOR PÚBLICO | G.<br>INDICADOR DE DESEMPENHO | H. META | I. REFERENCIAL DE META |
+| 1 |  |  |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |  |  |
+| 3 |  |  |  |  |  |  |  |  |
+| DETALHAMENTOS DE ATIVIDADES |  |  |  |  |  |  |  |  |
+| ATIVIDADE 1 |  |  |  |  |  |  |  |  |
+| DESCRIÇÃO DA ATIVIDADE |  |  |  |  |  |  |  |  |
+| JUSTIFICATIVA PARA A ESCOLHA DA MODALIDADE PROPOSTA |  |  |  |  |  |  |  |  |
+| CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO NÚMERO DE VAGAS DISPONIBILIZADAS |  |  |  |  |  |  |  |  |
+| CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO PERFIL DO SERVIDOR PÚBLICO PARTICIPANTE |  |  |  |  |  |  |  |  |
+| FORMA DE ELABORAÇÃO E MEMÓRIA DE CÁLCULO DO INDICADOR DE DESEMPENHO |  |  |  |  |  |  |  |  |
+| CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DA META |  |  |  |  |  |  |  |  |
+| CRITÉRIO UTILIZADO PARA DEFINIÇÃO DO REFERENCIAL DA META |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>ATIVIDADE 2</p></td></tr><tr><td><p>DESCRIÇÃO DA ATIVIDADE</p></td></tr><tr><td><p></p></td></tr><tr><td><p>JUSTIFICATIVA PARA A ESCOLHA DA MODALIDADE PROPOSTA</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO NÚMERO DE VAGAS DISPONIBILIZADAS</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO PERFIL DO SERVIDOR PÚBLICO PARTICIPANTE</p></td></tr><tr><td><p></p></td></tr><tr><td><p>FORMA DE ELABORAÇÃO E MEMÓRIA DE CÁLCULO DO INDICADOR DE DESEMPENHO</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DA META</p></td></tr><tr><td><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO REFERENCIAL DA META</p></td></tr><tr><td><p></p></td></tr><tr><td><p>ATIVIDADE 3</p></td></tr><tr><td><p>DESCRIÇÃO DA ATIVIDADE</p></td></tr><tr><td><p></p></td></tr><tr><td><p>JUSTIFICATIVA PARA A ESCOLHA DA MODALIDADE PROPOSTA</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO NÚMERO DE VAGAS DISPONIBILIZADAS</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO PERFIL DO SERVIDOR PÚBLICO PARTICIPANTE</p></td></tr><tr><td><p></p></td></tr><tr><td><p>FORMA DE ELABORAÇÃO E MEMÓRIA DE CÁLCULO DO INDICADOR DE DESEMPENHO</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DA META</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA DEFINIÇÃO DO REFERENCIAL DA META</p></td></tr><tr><td><p></p></td></tr><tr><td><p>DETALHAMENTOS DE PROJETOS E ESTUDOS</p></td></tr><tr><td><p>ATIVIDADE 1</p></td></tr><tr><td><p>NOME DO PROJETO/ESTUDO</p></td></tr><tr><td><p></p></td></tr><tr><td><p>OBJETIVOS DO PROJETO/ESTUDO</p></td></tr><tr><td><p></p></td></tr><tr><td><p>RESULTADOS ESPERADOS</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRONOGRAMA DE EXECUÇÃO/ETAPAS</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO NÚMERO DE VAGAS DISPONIBILIZADAS</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO PERFIL DO SERVIDOR PÚBLICO PARTICIPANTE</p></td></tr><tr><td><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p>FORMA DE ELABORAÇÃO E MEMÓRIA DE CÁLCULO DO INDICADOR DE DESEMPENHO</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DA META</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO REFERENCIAL DA META</p></td></tr><tr><td><p></p></td></tr></table>
+ATIVIDADE 2
 
-<table><tr></tr><tr><td><p>ANEXO II</p><p>LISTA DE SERVIDORES INTERESSADOS EM PARTICIPAR DO PROGRAMA DE GESTÃO</p></td></tr><tr><td><p>UNIDADE:</p></td><td><p>NÚMERO TOTAL DE SERVIDORES DA UNIDADE:</p><p></p></td></tr><tr><td><p>SUBUNIDADE:</p></td><td><p>NÚMERO TOTAL DE SERVIDORES DA SUBUNIDADE:</p></td></tr><tr><td><p>NOME DO SERVIDOR</p></td><td><p>MATRÍCULA</p></td><td><p>ATIVIDADE PRETENDIDA</p></td><td><p>Nº SEI DO PLANO DE TRABALHO</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+DESCRIÇÃO DA ATIVIDADE
+
+JUSTIFICATIVA PARA A ESCOLHA DA MODALIDADE PROPOSTA
+
+CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO NÚMERO DE VAGAS DISPONIBILIZADAS
+
+CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO PERFIL DO SERVIDOR PÚBLICO PARTICIPANTE
+
+FORMA DE ELABORAÇÃO E MEMÓRIA DE CÁLCULO DO INDICADOR DE DESEMPENHO
+
+CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DA META
+
+CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO REFERENCIAL DA META
+
+ATIVIDADE 3
+
+DESCRIÇÃO DA ATIVIDADE
+
+JUSTIFICATIVA PARA A ESCOLHA DA MODALIDADE PROPOSTA
+
+CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO NÚMERO DE VAGAS DISPONIBILIZADAS
+
+CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO PERFIL DO SERVIDOR PÚBLICO PARTICIPANTE
+
+FORMA DE ELABORAÇÃO E MEMÓRIA DE CÁLCULO DO INDICADOR DE DESEMPENHO
+
+CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DA META
+
+CRITÉRIO UTILIZADO PARA DEFINIÇÃO DO REFERENCIAL DA META
+
+DETALHAMENTOS DE PROJETOS E ESTUDOS
+
+ATIVIDADE 1
+
+NOME DO PROJETO/ESTUDO
+
+OBJETIVOS DO PROJETO/ESTUDO
+
+RESULTADOS ESPERADOS
+
+CRONOGRAMA DE EXECUÇÃO/ETAPAS
+
+CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO NÚMERO DE VAGAS DISPONIBILIZADAS
+
+CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO PERFIL DO SERVIDOR PÚBLICO PARTICIPANTE
+
+FORMA DE ELABORAÇÃO E MEMÓRIA DE CÁLCULO DO INDICADOR DE DESEMPENHO
+
+CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DA META
+
+CRITÉRIO UTILIZADO PARA A DEFINIÇÃO DO REFERENCIAL DA META
+
+| ANEXO II<br>LISTA DE SERVIDORES INTERESSADOS EM PARTICIPAR DO PROGRAMA DE GESTÃO |  |  |  |
+| --- | --- | --- | --- |
+| UNIDADE: | NÚMERO TOTAL DE SERVIDORES DA UNIDADE: |  |  |
+| SUBUNIDADE: | NÚMERO TOTAL DE SERVIDORES DA SUBUNIDADE: |  |  |
+| NOME DO SERVIDOR | MATRÍCULA | ATIVIDADE PRETENDIDA | Nº SEI DO PLANO DE TRABALHO |
 
 ## ANEXO III — TERMO DE CIÊNCIA E RESPONSABILIDADE
 
@@ -393,4 +466,20 @@ Local e data
 
 Assinatura do servidor
 
-<table><tr></tr><tr><td><p>ANEXO IV</p><p>FORMULÁRIO DE SOLICITAÇÃO DE ALTERAÇÃO DO PLANO DE TRABALHO</p></td></tr><tr><td><p>UNIDADE:</p></td><td><p>NÚMERO TOTAL DE SERVIDORES DA UNIDADE:</p></td></tr><tr><td><p>SUBUNIDADE:</p></td><td><p>NÚMERO TOTAL DE SERVIDORES DA SUBUNIDADE:</p></td></tr><tr><td><p>QUADRO GERAL ATUAL</p></td></tr><tr><td><p>A. ATIVIDADE</p></td><td><p>B. MODALIDADE</p></td><td><p>C.</p><p>NÚMERO DE VAGAS</p></td><td><p>D.</p><p>PRAZO PARA EXECUÇÃO</p><p>(por tarefa)</p></td><td><p>E.</p><p>UNIDADE DE TEMPO EM QUE O SERVIDOR IRÁ EXERCER</p><p>SUAS ATIVIDADES NAS DEPENDÊNCIAS DO MINISTÉRIO</p><p>(semipresencial)</p></td><td><p>F.</p><p>PERFIL DO SERVIDOR PÚBLICO</p></td><td><p>G.</p><p>INDICADOR DE DESEMPENHO</p></td><td><p>H. META</p></td><td><p>I. REFERENCIAL DE META</p></td></tr><tr><td><p>1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>QUADRO GERAL PROPOSTO</p></td></tr><tr><td><p>A. ATIVIDADE</p></td><td><p>B. MODALIDADE</p></td><td><p>C.</p><p>NÚMERO DE VAGAS</p></td><td><p>D.</p><p>PRAZO PARA EXECUÇÃO</p><p>(por tarefa)</p></td><td><p>E.</p><p>UNIDADE DE TEMPO EM QUE O SERVIDOR IRÁ EXERCER</p><p>SUAS ATIVIDADES NAS DEPENDÊNCIAS DO MINISTÉRIO</p><p>(semipresencial)</p></td><td><p>F.</p><p>PERFIL DO SERVIDOR PÚBLICO</p></td><td><p>G.</p><p>INDICADOR DE DESEMPENHO</p></td><td><p>H. META</p></td><td><p>I. REFERENCIAL DE META</p></td></tr><tr><td><p>1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ALTERAÇÃO DE SERVIDOR</p></td></tr><tr><td><p>ATIVIDADE</p></td><td><p>SERVIDOR ATUAL</p></td><td><p>SERVIDOR PROPOSTO</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>JUSTIFICATIVA PARA A(S) ALTERAÇÃO(ÕES)</p></td></tr><tr><td><p></p></td></tr></table>
+| ANEXO IV<br>FORMULÁRIO DE SOLICITAÇÃO DE ALTERAÇÃO DO PLANO DE TRABALHO |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: | NÚMERO TOTAL DE SERVIDORES DA UNIDADE: |  |  |  |  |  |  |  |
+| SUBUNIDADE: | NÚMERO TOTAL DE SERVIDORES DA SUBUNIDADE: |  |  |  |  |  |  |  |
+| QUADRO GERAL ATUAL |  |  |  |  |  |  |  |  |
+| A. ATIVIDADE | B. MODALIDADE | C.<br>NÚMERO DE VAGAS | D.<br>PRAZO PARA EXECUÇÃO<br>(por tarefa) | E.<br>UNIDADE DE TEMPO EM QUE O SERVIDOR IRÁ EXERCER<br>SUAS ATIVIDADES NAS DEPENDÊNCIAS DO MINISTÉRIO<br>(semipresencial) | F.<br>PERFIL DO SERVIDOR PÚBLICO | G.<br>INDICADOR DE DESEMPENHO | H. META | I. REFERENCIAL DE META |
+| 1 |  |  |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |  |  |
+| 3 |  |  |  |  |  |  |  |  |
+| QUADRO GERAL PROPOSTO |  |  |  |  |  |  |  |  |
+| A. ATIVIDADE | B. MODALIDADE | C.<br>NÚMERO DE VAGAS | D.<br>PRAZO PARA EXECUÇÃO<br>(por tarefa) | E.<br>UNIDADE DE TEMPO EM QUE O SERVIDOR IRÁ EXERCER<br>SUAS ATIVIDADES NAS DEPENDÊNCIAS DO MINISTÉRIO<br>(semipresencial) | F.<br>PERFIL DO SERVIDOR PÚBLICO | G.<br>INDICADOR DE DESEMPENHO | H. META | I. REFERENCIAL DE META |
+| 1 |  |  |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |  |  |
+| 3 |  |  |  |  |  |  |  |  |
+| ALTERAÇÃO DE SERVIDOR |  |  |  |  |  |  |  |  |
+| ATIVIDADE | SERVIDOR ATUAL | SERVIDOR PROPOSTO |  |  |  |  |  |  |
+| JUSTIFICATIVA PARA A(S) ALTERAÇÃO(ÕES) |  |  |  |  |  |  |  |  |

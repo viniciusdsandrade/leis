@@ -33,7 +33,13 @@ SETEMBRO/2023 A AGOSTO/2024
 
 RGF - ANEXO 1 (LRF, art. 55, inciso I, alínea "a")
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>% SOBRE A RCL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA CORRENTE LÍQUIDA - RCL (IV)</p></td>      <td rowspan="1" colspan="1"><p>1.342.418.403.457,81</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESPESA TOTAL COM PESSOAL - DTP (VIII) =(IIIa)+(IIIb)</p></td>      <td rowspan="1" colspan="1"><p>1.535.736.532,75</p></td>      <td rowspan="1" colspan="1"><p>0,114401%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LIMITE MÁXIMO (IX) (incisos I, II e III, art. 20 da LRF)</p></td>      <td rowspan="1" colspan="1"><p>2.967.617.243,60</p></td>      <td rowspan="1" colspan="1"><p>0,221065%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LIMITE PRUDENCIAL (X) = (0,95 x IX) (parágrafo único do art. 22 da LRF)</p></td>      <td rowspan="1" colspan="1"><p>2.819.236.381,42</p></td>      <td rowspan="1" colspan="1"><p>0,210012%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LIMITE DE ALERTA (XI) = (0,90 x IX) (inciso II do §1º do art. 59 da LRF)</p></td>      <td rowspan="1" colspan="1"><p>2.670.855.519,24</p></td>      <td rowspan="1" colspan="1"><p>0,198959%</p></td>     </tr>    </tbody>   </table>
+| APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL | VALOR | % SOBRE A RCL |
+| --- | --- | --- |
+| RECEITA CORRENTE LÍQUIDA - RCL (IV) | 1.342.418.403.457,81 |  |
+| DESPESA TOTAL COM PESSOAL - DTP (VIII) =(IIIa)+(IIIb) | 1.535.736.532,75 | 0,114401% |
+| LIMITE MÁXIMO (IX) (incisos I, II e III, art. 20 da LRF) | 2.967.617.243,60 | 0,221065% |
+| LIMITE PRUDENCIAL (X) = (0,95 x IX) (parágrafo único do art. 22 da LRF) | 2.819.236.381,42 | 0,210012% |
+| LIMITE DE ALERTA (XI) = (0,90 x IX) (inciso II do §1º do art. 59 da LRF) | 2.670.855.519,24 | 0,198959% |
 
 FONTE: SIAFI, SECOF/CCon/TRT 4ª Região, 19/09/2024 9h.
 

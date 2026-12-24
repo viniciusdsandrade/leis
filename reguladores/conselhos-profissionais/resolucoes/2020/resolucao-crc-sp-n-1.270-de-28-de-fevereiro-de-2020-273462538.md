@@ -41,7 +41,23 @@ CONSIDERANDO a Deliberação do Conselho Diretor n.º 57/2019 que aprovou a aber
 
 SUPLEMENTA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>6.3 - EXECUÇÃO DA DESPESA</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1 - DESPESAS CORRENTES</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3 - USO DE BENS E SERVIÇOS</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.01 - MATERIAL DE CONSUMO</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.01.01 - MATERIAL DE CONSUMO</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.01.01.010 - Material Elétrico e de Telefonia</p></td><td rowspan="1" colspan="1"><p>R$ 276.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.01.01.012 - Material para Manutenção de Bens Imóveis</p></td><td rowspan="1" colspan="1"><p>R$ 1.760.000.00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02 - SERVIÇOS</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02.01 - SERVIÇÕS</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030 - Manutenção e Conservação de Bens Imóveis</p></td><td rowspan="1" colspan="1"><p>R$ 4.110.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2 - DESPESAS DE CAPITAL</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1 - INVESTIMENTOS</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1.03 - EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1.03.01 - EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002 - Máquinas e Equipamentos</p></td><td rowspan="1" colspan="1"><p>R$ 1.634.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>TOTAL</p></td><td rowspan="1" colspan="1"><p>R$ 7.780.000,00</p></td></tr></table>
+| 6.3 - EXECUÇÃO DA DESPESA |  |
+| --- | --- |
+| 6.3.1 - DESPESAS CORRENTES |  |
+| 6.3.1.3 - USO DE BENS E SERVIÇOS |  |
+| 6.3.1.3.01 - MATERIAL DE CONSUMO |  |
+| 6.3.1.3.01.01 - MATERIAL DE CONSUMO |  |
+| 6.3.1.3.01.01.010 - Material Elétrico e de Telefonia | R$ 276.000,00 |
+| 6.3.1.3.01.01.012 - Material para Manutenção de Bens Imóveis | R$ 1.760.000.00 |
+| 6.3.1.3.02 - SERVIÇOS |  |
+| 6.3.1.3.02.01 - SERVIÇÕS |  |
+| 6.3.1.3.02.01.030 - Manutenção e Conservação de Bens Imóveis | R$ 4.110.000,00 |
+| 6.3.2 - DESPESAS DE CAPITAL |  |
+| 6.3.2.1 - INVESTIMENTOS |  |
+| 6.3.2.1.03 - EQUIPAMENTOS E MATERIAIS PERMANENTES |  |
+| 6.3.2.1.03.01 - EQUIPAMENTOS E MATERIAIS PERMANENTES |  |
+| 6.3.2.1.03.01.002 - Máquinas e Equipamentos | R$ 1.634.000,00 |
+| TOTAL | R$ 7.780.000,00 |
 
 **Parágrafo único** - O valor do presente crédito será coberto com recursos provenientes do superávit financeiro apurado no balanço patrimonial do exercício de 2019.
 

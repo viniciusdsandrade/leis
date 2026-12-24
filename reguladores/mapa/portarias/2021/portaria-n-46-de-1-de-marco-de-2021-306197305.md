@@ -25,6 +25,17 @@ Esta Portaria entra em vigor na data de sua publicação.
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARTHUR RODRIGUES MARTINS</p></td>      <td rowspan="1" colspan="1"><p>17065</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DANIEL FERABOLI</p></td>      <td rowspan="1" colspan="1"><p>18098</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELOISA BORTOLANZA</p></td>      <td rowspan="1" colspan="1"><p>18746</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FRANCINE SIEGERT</p></td>      <td rowspan="1" colspan="1"><p>18199</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JAIME PERIS LOPES JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>17354</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LARISSA ANELO DUTRA BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>17958</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAFAELA ROSALINA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>18593</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENAN LAZZARETTI</p></td>      <td rowspan="1" colspan="1"><p>18655</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TAMIRYS ROSA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>18171</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VICTOR VIANA MOSCATO</p></td>      <td rowspan="1" colspan="1"><p>18839</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **NOME** | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ARTHUR RODRIGUES MARTINS | 17065 | RS |
+| DANIEL FERABOLI | 18098 | RS |
+| ELOISA BORTOLANZA | 18746 | RS |
+| FRANCINE SIEGERT | 18199 | RS |
+| JAIME PERIS LOPES JUNIOR | 17354 | RS |
+| LARISSA ANELO DUTRA BARBOSA | 17958 | RS |
+| RAFAELA ROSALINA DOS SANTOS | 18593 | RS |
+| RENAN LAZZARETTI | 18655 | RS |
+| TAMIRYS ROSA DOS SANTOS | 18171 | RS |
+| VICTOR VIANA MOSCATO | 18839 | RS |
 
 Helena Pan Rugeri

@@ -25,7 +25,43 @@ Considerando a incompatibilidade da utilização da fonte 18 - Contribuições s
 
 ## ANEXO
 
-<table><tr><td><p>ÓRGÃO: 51000 - Ministério do Esporte</p></td></tr><tr><td><p>UNIDADE: 51101 - Ministério do Esporte - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2035</p></td><td><p>Esporte, Cidadania e Desenvolvimento</p></td><td><p>642.432</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>27 812</p></td><td><p>2035 5450</p></td><td><p>Implantação e Modernização de Infraestrutura para Esporte Educacional, Recreativo e de Lazer</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>642.432</p></td></tr><tr><td><p>27 812</p></td><td><p>2035 5450 0001</p></td><td><p>Implantação e Modernização de Infraestrutura para Esporte Educacional, Recreativo e de Lazer - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>642.432</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>40</p></td><td><p>0</p></td><td><p>118</p></td><td><p>642.432</p></td></tr><tr><td><p>2123</p></td><td><p>Programa de Gestão e Manutenção do Ministério do Esporte</p></td><td><p>642.432</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>27 122</p></td><td><p>2123 216H</p></td><td><p>Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>642.432</p></td></tr><tr><td><p>27 122</p></td><td><p>2123 216H 0001</p></td><td><p>Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>642.432</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>642.432</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.284.864</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.284.864</p></td></tr><tr><td><p> </p></td><td></td></tr><tr><td><p>ÓRGÃO: 51000 - Ministério do Esporte</p></td></tr><tr><td><p>UNIDADE: 51101 - Ministério do Esporte - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2035</p></td><td><p>Esporte, Cidadania e Desenvolvimento</p></td><td><p>642.432</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>27 812</p></td><td><p>2035 5450</p></td><td><p>Implantação e Modernização de Infraestrutura para Esporte Educacional, Recreativo e de Lazer</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>642.432</p></td></tr><tr><td><p>27 812</p></td><td><p>2035 5450 0001</p></td><td><p>Implantação e Modernização de Infraestrutura para Esporte Educacional, Recreativo e de Lazer - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>642.432</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>40</p></td><td><p>0</p></td><td><p>100</p></td><td><p>642.432</p></td></tr><tr><td><p>2123</p></td><td><p>Programa de Gestão e Manutenção do Ministério do Esporte</p></td><td><p>642.432</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>27 122</p></td><td><p>2123 216H</p></td><td><p>Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>642.432</p></td></tr><tr><td><p>27 122</p></td><td><p>2123 216H 0001</p></td><td><p>Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>642.432</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>118</p></td><td><p>642.432</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.284.864</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.284.864</p></td></tr><tr><td><p> </p></td><td></td></tr></table>
+| ÓRGÃO: 51000 - Ministério do Esporte |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 51101 - Ministério do Esporte - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2035 | Esporte, Cidadania e Desenvolvimento | 642.432 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 27 812 | 2035 5450 | Implantação e Modernização de Infraestrutura para Esporte Educacional, Recreativo e de Lazer |  |  |  |  |  |  | 642.432 |
+| 27 812 | 2035 5450 0001 | Implantação e Modernização de Infraestrutura para Esporte Educacional, Recreativo e de Lazer - Nacional |  |  |  |  |  |  | 642.432 |
+|  |  |  | F | 4 | 2 | 40 | 0 | 118 | 642.432 |
+| 2123 | Programa de Gestão e Manutenção do Ministério do Esporte | 642.432 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 27 122 | 2123 216H | Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos |  |  |  |  |  |  | 642.432 |
+| 27 122 | 2123 216H 0001 | Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Nacional |  |  |  |  |  |  | 642.432 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 642.432 |
+| TOTAL - FISCAL | 1.284.864 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.284.864 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 51000 - Ministério do Esporte |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 51101 - Ministério do Esporte - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2035 | Esporte, Cidadania e Desenvolvimento | 642.432 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 27 812 | 2035 5450 | Implantação e Modernização de Infraestrutura para Esporte Educacional, Recreativo e de Lazer |  |  |  |  |  |  | 642.432 |
+| 27 812 | 2035 5450 0001 | Implantação e Modernização de Infraestrutura para Esporte Educacional, Recreativo e de Lazer - Nacional |  |  |  |  |  |  | 642.432 |
+|  |  |  | F | 4 | 2 | 40 | 0 | 100 | 642.432 |
+| 2123 | Programa de Gestão e Manutenção do Ministério do Esporte | 642.432 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 27 122 | 2123 216H | Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos |  |  |  |  |  |  | 642.432 |
+| 27 122 | 2123 216H 0001 | Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Nacional |  |  |  |  |  |  | 642.432 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 118 | 642.432 |
+| TOTAL - FISCAL | 1.284.864 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.284.864 |  |  |  |  |  |  |  |  |
 
 GERALDO JULIÃO JÚNIOR
 

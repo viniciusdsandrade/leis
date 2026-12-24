@@ -53,8 +53,12 @@ EDUARDO PAZUELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>CRU</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>PORTARIA DE QUALIFICAÇÃO</p></td><td rowspan="1" colspan="1"><p>VALOR ANUAL A SER DEDUZIDO</p></td></tr><tr><td rowspan="1" colspan="1"><p>BA</p></td><td rowspan="1" colspan="1"><p>NOVA VIÇOSA</p></td><td rowspan="1" colspan="1"><p>292300</p></td><td rowspan="1" colspan="1"><p>7024207</p></td><td rowspan="1" colspan="1"><p>USB</p></td><td rowspan="1" colspan="1"><p>TEIXEIRA DE FREITAS (EXTREMO SUL)</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>PORTARIA Nº 2.179/GM/MS, DE 3 DE OUTUBRO DE 2014</p></td><td rowspan="1" colspan="1"><p>R$ 105.528,00</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | DESCRIÇÃO | CRU | GESTÃO | PORTARIA DE QUALIFICAÇÃO | VALOR ANUAL A SER DEDUZIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | NOVA VIÇOSA | 292300 | 7024207 | USB | TEIXEIRA DE FREITAS (EXTREMO SUL) | MUNICIPAL | PORTARIA Nº 2.179/GM/MS, DE 3 DE OUTUBRO DE 2014 | R$ 105.528,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>VALOR MENSAL DE QUALIFICAÇÃO (R$)</p></td><td rowspan="1" colspan="1"><p>PARCELAS PARA DEVOLUÇÃO DA QUALIFICAÇÃO</p></td><td rowspan="1" colspan="1"><p>VALOR A SER DEVOLVIDO</p></td></tr><tr><td rowspan="1" colspan="1"><p>BA</p></td><td rowspan="1" colspan="1"><p>NOVA VIÇOSA</p></td><td rowspan="1" colspan="1"><p>292300</p></td><td rowspan="1" colspan="1"><p>7024207</p></td><td rowspan="1" colspan="1"><p>USB</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>8.794,00</p></td><td rowspan="1" colspan="1"><p>DA 10ª PARCELA DE 2019 ATÉ À 9ª PARCELA DE 2020</p></td><td rowspan="1" colspan="1"><p>R$ 105.528,00</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | DESCRIÇÃO | GESTÃO | VALOR MENSAL DE QUALIFICAÇÃO (R$) | PARCELAS PARA DEVOLUÇÃO DA QUALIFICAÇÃO | VALOR A SER DEVOLVIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | NOVA VIÇOSA | 292300 | 7024207 | USB | MUNICIPAL | 8.794,00 | DA 10ª PARCELA DE 2019 ATÉ À 9ª PARCELA DE 2020 | R$ 105.528,00 |

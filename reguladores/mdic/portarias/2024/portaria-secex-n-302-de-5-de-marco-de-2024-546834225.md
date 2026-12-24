@@ -29,7 +29,8 @@ LISTA DE BENS DE CAPITAL E SUAS PARTES, PEÇAS E ACESSÓRIOS USADOS
 
 ...................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>8710.00.00</p></td>      <td rowspan="1" colspan="1"><p>Tanques e outros veículos blindados de combate, armados ou não, e suas partes.</p></td>      <td rowspan="1" colspan="1"><p>Bens não especificados anteriormente</p></td>      <td rowspan="1" colspan="1"><p>Considerando as características específicas do produto contido na NCM, é possível classificá-lo como bem de capital ou partes de bem de capital.</p></td>     </tr>    </tbody>   </table>
+| 8710.00.00 | Tanques e outros veículos blindados de combate, armados ou não, e suas partes. | Bens não especificados anteriormente | Considerando as características específicas do produto contido na NCM, é possível classificá-lo como bem de capital ou partes de bem de capital. |
+| --- | --- | --- | --- |
 
 ........................................................................................................................." (NR)
 

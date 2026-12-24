@@ -45,4 +45,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>310620</p></td>      <td rowspan="1" colspan="1"><p>BELO HORIZONTE</p></td>      <td rowspan="1" colspan="1"><p>COMPLEXO HOSPITALAR SÃO FRANCISCO - FUNDAÇÃO HOSPITALAR SÃO FRANCISCO DE ASSIS - FHSFA</p></td>      <td rowspan="1" colspan="1"><p>0026840</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>15.06 - UNIDADE ESPECIALIZADA EM DOENÇA RENAL CRÔNICA/DRC - ESTÁGIOS 3, 4 e 5, PRÉ-DIALÍTICO</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | 310620 | BELO HORIZONTE | COMPLEXO HOSPITALAR SÃO FRANCISCO - FUNDAÇÃO HOSPITALAR SÃO FRANCISCO DE ASSIS - FHSFA | 0026840 | MUNICIPAL | 15.06 - UNIDADE ESPECIALIZADA EM DOENÇA RENAL CRÔNICA/DRC - ESTÁGIOS 3, 4 e 5, PRÉ-DIALÍTICO |

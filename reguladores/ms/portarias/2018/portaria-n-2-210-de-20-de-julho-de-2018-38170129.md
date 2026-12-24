@@ -51,4 +51,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>CE</p></td><td><p>Aracati</p></td><td><p>230110</p></td><td><p>9361359</p></td><td><p>19348</p></td><td><p>Opção III</p></td><td><p>4 (quatro)</p></td><td><p>82.01</p></td><td><p>25000.047652/2018-76</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | Nº de Profissionais Médicos 24h | CÓD | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Aracati | 230110 | 9361359 | 19348 | Opção III | 4 (quatro) | 82.01 | 25000.047652/2018-76 | R$ 840.000,00 | Municipal |

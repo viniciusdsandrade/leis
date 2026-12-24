@@ -31,4 +31,14 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAF</p></td></tr><tr><td><p>ALEXANDRE DE BORBA EIRELI - ME</p></td><td><p>04.346.873/0001-01</p></td><td><p>43.8325</p></td></tr><tr><td><p>FREDERES, RODEL WEIMER S/A TRANSPORTES COLETIVOS</p></td><td><p>87.525.341/0001-69</p></td><td><p>43.5868</p></td></tr><tr><td><p>KAYRAN TURISMO LTDA</p></td><td><p>04.869.661/0001-09</p></td><td><p>31.0834</p></td></tr><tr><td><p>MICHELON TRANSPORTADORA TURÍSTICA LTDA</p></td><td><p>03.250.640/0001-48</p></td><td><p>53.3320</p></td></tr><tr><td><p>PIVA TRANSPORTES E TURISMO LTDA-ME</p></td><td><p>04.442.609/0001-71</p></td><td><p>31.1064</p></td></tr><tr><td><p>REUNIDAS TRANSPORTES S/A</p></td><td><p>04.176.082/0001-80</p></td><td><p>42.6569</p></td></tr><tr><td><p>TRANSTURISMO TRANSPORTADORA ORIENTAL LTDA</p></td><td><p>31.918.535/0001-70</p></td><td><p>33.1006</p></td></tr><tr><td><p>VCB TRANSPORTES LTDA</p></td><td><p>19.125.863/0001-13</p></td><td><p>31.0170</p></td></tr><tr><td><p>ZANELATUR TURISMO LTDA - ME</p></td><td><p>10.199.749/0001-63</p></td><td><p>42.6733</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAF |
+| --- | --- | --- |
+| ALEXANDRE DE BORBA EIRELI - ME | 04.346.873/0001-01 | 43.8325 |
+| FREDERES, RODEL WEIMER S/A TRANSPORTES COLETIVOS | 87.525.341/0001-69 | 43.5868 |
+| KAYRAN TURISMO LTDA | 04.869.661/0001-09 | 31.0834 |
+| MICHELON TRANSPORTADORA TURÍSTICA LTDA | 03.250.640/0001-48 | 53.3320 |
+| PIVA TRANSPORTES E TURISMO LTDA-ME | 04.442.609/0001-71 | 31.1064 |
+| REUNIDAS TRANSPORTES S/A | 04.176.082/0001-80 | 42.6569 |
+| TRANSTURISMO TRANSPORTADORA ORIENTAL LTDA | 31.918.535/0001-70 | 33.1006 |
+| VCB TRANSPORTES LTDA | 19.125.863/0001-13 | 31.0170 |
+| ZANELATUR TURISMO LTDA - ME | 10.199.749/0001-63 | 42.6733 |

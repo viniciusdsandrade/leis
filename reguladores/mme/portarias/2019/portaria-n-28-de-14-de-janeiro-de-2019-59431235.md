@@ -115,4 +115,21 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Leonardo de Oliveira Gomes</p></td><td><p>CPF: 365.040.091-04</p></td></tr><tr><td><p>Representante legal: Mario Roriz Soares de Carvalho Filho</p></td><td><p>CPF: 469.885.801-15</p></td></tr><tr><td><p>Responsável técnico: Thiago Alkmin Simões</p></td><td><p>CPF: 950.653.691-00</p></td></tr><tr><td><p>Contador: Eliana Maria do Nascimento</p></td><td><p>CPF: 816.656.791-15</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>13.946.150,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>2.034.650,00</p></td></tr><tr><td><p>Outros</p></td><td><p>752.910,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>16.733.710,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>12.656.130,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>1.960.390,00</p></td></tr><tr><td><p>Outros</p></td><td><p>725.430,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>15.341.950,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de março de 2023 a 1º de janeiro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Leonardo de Oliveira Gomes | CPF: 365.040.091-04 |
+| Representante legal: Mario Roriz Soares de Carvalho Filho | CPF: 469.885.801-15 |
+| Responsável técnico: Thiago Alkmin Simões | CPF: 950.653.691-00 |
+| Contador: Eliana Maria do Nascimento | CPF: 816.656.791-15 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 13.946.150,00 |
+| Serviços | 2.034.650,00 |
+| Outros | 752.910,00 |
+| Total (1) | 16.733.710,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 12.656.130,00 |
+| Serviços | 1.960.390,00 |
+| Outros | 725.430,00 |
+| Total (2) | 15.341.950,00 |
+| Período de execução do projeto: De 1º de março de 2023 a 1º de janeiro de 2024. |  |

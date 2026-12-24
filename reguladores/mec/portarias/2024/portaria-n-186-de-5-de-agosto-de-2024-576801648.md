@@ -31,6 +31,11 @@ RESULTADO FINAL
 
 CURSO/DISCIPLINA: Filosofia - 40H
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PROVA DE TÍTULOS (PESO 4)</p></td>      <td rowspan="1" colspan="1"><p>PROVA DE DESEMPENHO DIDÁTICO (PESO 6)</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO TOTAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07/2024</p></td>      <td rowspan="1" colspan="1"><p>ITALO DO NASCIMENTO OLIVEIRA BORBA</p></td>      <td rowspan="1" colspan="1"><p>56,25</p></td>      <td rowspan="1" colspan="1"><p>96,00</p></td>      <td rowspan="1" colspan="1"><p>80,10</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02/2024</p></td>      <td rowspan="1" colspan="1"><p>ELIAS HENRIQUE MADEIRI RUSSINI</p></td>      <td rowspan="1" colspan="1"><p>44,50</p></td>      <td rowspan="1" colspan="1"><p>94,67</p></td>      <td rowspan="1" colspan="1"><p>74,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03/2024</p></td>      <td rowspan="1" colspan="1"><p>AROLDO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>52,00</p></td>      <td rowspan="1" colspan="1"><p>83,33</p></td>      <td rowspan="1" colspan="1"><p>70,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06/2024</p></td>      <td rowspan="1" colspan="1"><p>LUIS FILIPE DE LIMA ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>48,00</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>68,40</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | CANDIDATO | PROVA DE TÍTULOS (PESO 4) | PROVA DE DESEMPENHO DIDÁTICO (PESO 6) | PONTUAÇÃO TOTAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| 07/2024 | ITALO DO NASCIMENTO OLIVEIRA BORBA | 56,25 | 96,00 | 80,10 | 1º |
+| 02/2024 | ELIAS HENRIQUE MADEIRI RUSSINI | 44,50 | 94,67 | 74,60 | 2º |
+| 03/2024 | AROLDO DA SILVA | 52,00 | 83,33 | 70,80 | 3º |
+| 06/2024 | LUIS FILIPE DE LIMA ANDRADE | 48,00 | 82,00 | 68,40 | 4º |
 
 RENATO CHAVES OLIVEIRA

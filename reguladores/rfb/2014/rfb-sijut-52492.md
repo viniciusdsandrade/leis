@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52492/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52492/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52492"
-sha256_texto: "95609a8d049680303c51fa2d9b13fb3c4070f20ed80df499015bf124207486cc"
+sha256_texto: "9f32b9a05be82587ce39f2c367fc72d817e1cef396594b757a26fca7bd668551"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 28, de 15 de abril de 2014
@@ -27,7 +27,43 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM PIRACICABA – S.P., no us
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União e cancela o ADE nº 08125/019, de 04 de março de 2013.
 
-<table>   <tr>    <td>    <p>PRODUTO</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>TIPO DE RECIPIENTE</p>    </td>    <td>    <p>CAPACIDADE</p>    </td>   </tr>   <tr>    <td>    <p>Aguardente composta com gengibre adoçada</p>    </td>    <td>    <p>Cosmos</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Amargo Fernet</p>    </td>    <td>    <p>Cosmos</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Bebida Alcoólica Mista </p>    </td>    <td>    <p>Draft</p>    </td>    <td>    <p>Lata</p>    </td>    <td>    <p>350 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel</p>    </td>    <td>    <p>Cosmos</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco composto com Vermute Doce</p>    </td>    <td>    <p>Cosmos</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto composto com Vermute Doce</p>    </td>    <td>    <p>Cosmos</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de mesa suave</p>    </td>    <td>    <p>Cosmos</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vodca</p>    </td>    <td>    <p>Cosmos</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Bebida Alcoólica Mista</p>    </td>    <td>    <p>Draft    Winner</p>    </td>    <td>    <p>Lata</p>    </td>    <td>    <p>350 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Boite Show    Coco</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Boite Show    Amendoim</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Boite Show    Chocolate</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Boite Show Fogo Brasil</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Boite Show    Peppermint</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Boite Show    Menta</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Boite Show    Limão</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Boite Show    Canela</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Fornov    Citrus</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Fornov    Blueberry</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Fornov Maracujá</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Fornov Red Fruits</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Fiorello</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Fiorello Red</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Casarão</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Chupa Cabra</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Juravida Show do Norte</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Fernet</p>    </td>    <td>    <p>Boite Show</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vodca</p>    </td>    <td>    <p>Cosmos</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vodca</p>    </td>    <td>    <p>Fornov</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>870 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vodca</p>    </td>    <td>    <p>Fornov</p>    </td>    <td>    <p>Vidro não retornável</p>    </td>    <td>    <p>700 ml</p>    </td>   </tr>   <tr>    <td>    <p>Bebida Alc. Mista Gaseifica</p>    </td>    <td>    <p>Fornov Ice</p>    </td>    <td>    <p>Pet</p>    </td>    <td>    <p>300 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Fornov Red    Fruits</p>    </td>    <td>    <p>Vidro não retornável</p>    </td>    <td>    <p>700 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Fornov Big    Apple</p>    </td>    <td>    <p>Vidro não retornável</p>    </td>    <td>    <p>700 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Fornov Citrus</p>    </td>    <td>    <p>Vidro não retornável</p>    </td>    <td>    <p>700 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico</p>    </td>    <td>    <p>Fornov Maracujá</p>    </td>    <td>    <p>Vidro não retornável</p>    </td>    <td>    <p>700 ml</p>    </td>   </tr>  </table>
+| PRODUTO | MARCA COMERCIAL | TIPO DE RECIPIENTE | CAPACIDADE |
+| --- | --- | --- | --- |
+| Aguardente composta com gengibre adoçada | Cosmos | Pet | 870 ml |
+| Amargo Fernet | Cosmos | Pet | 870 ml |
+| Bebida Alcoólica Mista | Draft | Lata | 350 ml |
+| Coquetel | Cosmos | Pet | 870 ml |
+| Vinho Branco composto com Vermute Doce | Cosmos | Pet | 870 ml |
+| Vinho Tinto composto com Vermute Doce | Cosmos | Pet | 870 ml |
+| Vinho Tinto de mesa suave | Cosmos | Pet | 870 ml |
+| Vodca | Cosmos | Pet | 870 ml |
+| Bebida Alcoólica Mista | Draft Winner | Lata | 350 ml |
+| Coquetel Alcoólico | Boite Show Coco | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Amendoim | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Chocolate | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Fogo Brasil | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Peppermint | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Menta | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Limão | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Canela | Pet | 870 ml |
+| Coquetel Alcoólico | Fornov Citrus | Pet | 870 ml |
+| Coquetel Alcoólico | Fornov Blueberry | Pet | 870 ml |
+| Coquetel Alcoólico | Fornov Maracujá | Pet | 870 ml |
+| Coquetel Alcoólico | Fornov Red Fruits | Pet | 870 ml |
+| Coquetel Alcoólico | Fiorello | Pet | 870 ml |
+| Coquetel Alcoólico | Fiorello Red | Pet | 870 ml |
+| Coquetel Alcoólico | Casarão | Pet | 870 ml |
+| Coquetel Alcoólico | Chupa Cabra | Pet | 870 ml |
+| Coquetel Alcoólico | Juravida Show do Norte | Pet | 870 ml |
+| Fernet | Boite Show | Pet | 870 ml |
+| Vodca | Cosmos | Pet | 870 ml |
+| Vodca | Fornov | Pet | 870 ml |
+| Vodca | Fornov | Vidro não retornável | 700 ml |
+| Bebida Alc. Mista Gaseifica | Fornov Ice | Pet | 300 ml |
+| Coquetel Alcoólico | Fornov Red Fruits | Vidro não retornável | 700 ml |
+| Coquetel Alcoólico | Fornov Big Apple | Vidro não retornável | 700 ml |
+| Coquetel Alcoólico | Fornov Citrus | Vidro não retornável | 700 ml |
+| Coquetel Alcoólico | Fornov Maracujá | Vidro não retornável | 700 ml |
 
 BENEDITO PEREIRA DA SILVA JÚNIOR
 

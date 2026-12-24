@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46048/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46048/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46048"
-sha256_texto: "e2fc4d3d342287501992f9e88a46aae3efc561e44448512018086af184a2eec3"
+sha256_texto: "52e7bcd2ae4bb0540ee7dee73b88a7a9187f0f869b87029851082b1044087d0f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 324, de 13 de setembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR -CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atr
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>HUGO DE VASCONCELOS </p>    </td>    <td>    <p>102.363.307-80 </p>    </td>    <td>    <p>10074.722215/2013-06 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| HUGO DE VASCONCELOS | 102.363.307-80 | 10074.722215/2013-06 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

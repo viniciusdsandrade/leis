@@ -29,7 +29,9 @@ Considerando a avaliação da Coordenação-Geral do Sistema Nacional de Transpl
 
 **Art. 1º** Fica alterado, para o procedimento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS a seguir especificado, o seguinte atributo::
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Nome do procedimento</p></td>      <td rowspan="1" colspan="1"><p>Alteração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05.01.01.001-7</p></td>      <td rowspan="1" colspan="1"><p>COLETA DE SANGUE EM HEMOCENTRO P/ EXAMES DE HISTOCOMPATIBILIDADE (CADASTRO DE DOADOR NO REDOME)</p></td>      <td rowspan="1" colspan="1"><p></p><p>Idade máxima: 35anos</p><p></p></td>     </tr>    </tbody>   </table>
+| Código | Nome do procedimento | Alteração |
+| --- | --- | --- |
+| 05.01.01.001-7 | COLETA DE SANGUE EM HEMOCENTRO P/ EXAMES DE HISTOCOMPATIBILIDADE (CADASTRO DE DOADOR NO REDOME) | Idade máxima: 35anos |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (CGSI/DRAC/SAES/MS) a adoção de providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e Órteses, Próteses e Materiais Especiais do SUS - SIGTAP e o Repositório de Terminologias em Saúde - RTS, com vistas a implantar a alteração definida por esta Portaria.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51651/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51651/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51651"
-sha256_texto: "6a40ad85432edae537ebb0c57810243ba9b88af5ddac04dc3e04c8029590479f"
+sha256_texto: "f35e0fa990a074c26392bf75213dc3b74e401a6648316619667f0cd41d486036"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 8, de 10 de abril de 2014
@@ -27,11 +27,15 @@ DECLARA:
 
 **Art. 1º** Cancelar no Registro de Ajudantes de Despachantes Aduaneiros, EM RAZÃO DE INCLUIR NO REGISTRO DE DESPACHANTES ADUANEIROS, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>7A/04.040</p>    </td>    <td>    <p>JOSUÉ MENDES DE MELO JUNIOR</p>    </td>    <td>    <p>119.732.667-76</p>    </td>    <td>    <p>12466.003600/2007-16</p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7A/04.040 | JOSUÉ MENDES DE MELO JUNIOR | 119.732.667-76 | 12466.003600/2007-16 |
 
 **Art. 2º** Incluir no registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>JOSUÉ MENDES DE MELO JUNIOR</p>    </td>    <td>    <p>119.732.667-76</p>    </td>    <td>    <p>12466.720350/2014-10</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JOSUÉ MENDES DE MELO JUNIOR | 119.732.667-76 | 12466.720350/2014-10 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

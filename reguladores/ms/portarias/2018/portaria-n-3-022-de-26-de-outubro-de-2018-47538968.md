@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROPONENTE</p></td><td><p>Nº EMAD I</p></td><td><p>VALOR ANUAL EMAD I</p></td><td><p>VALOR ANUAL TOTAL</p></td><td><p>Nº SAIPS EMAD</p></td></tr><tr><td><p>RS</p></td><td><p>SÃO BORJA</p></td><td><p>431800</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>R$ 600.000,00</p></td><td><p>R$ 600.000,00</p></td><td><p>18522</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | Nº EMAD I | VALOR ANUAL EMAD I | VALOR ANUAL TOTAL | Nº SAIPS EMAD |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | SÃO BORJA | 431800 | MUNICIPAL | 1 | R$ 600.000,00 | R$ 600.000,00 | 18522 |

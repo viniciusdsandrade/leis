@@ -183,13 +183,29 @@ JORGE ANTONIO DE OLIVEIRA FRANCISCO
 
 NO ÂMBITO DE SUAS COMPETÊNCIAS E NÃO REVOGADOS EXPRESSAMENTE
 
-<table><tr></tr><tr><td rowspan="1" colspan="5"><p>Revisão e consolidação de atos normativos inferiores a decreto</p><p>(Decreto nº 10.139, de 28 de novembro de 2019)</p></td></tr><tr><td rowspan="1" colspan="5"><p>Fase de triagem</p><p>(Listagem dos atos normativos inferiores a decreto não revogados expressamente)</p></td></tr><tr><td rowspan="1" colspan="5"><p>Unidade da SG:</p></td></tr><tr><td rowspan="1" colspan="1"><p>Espécie de ato (1)</p></td><td rowspan="1" colspan="1"><p>Número</p></td><td rowspan="1" colspan="1"><p>Data</p></td><td rowspan="1" colspan="1"><p>Matéria</p></td><td rowspan="1" colspan="1"><p>Ementa (se houver)</p></td></tr><tr><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Revisão e consolidação de atos normativos inferiores a decreto<br>(Decreto nº 10.139, de 28 de novembro de 2019)</td></tr>
+<tr><td colspan="5">Fase de triagem<br>(Listagem dos atos normativos inferiores a decreto não revogados expressamente)</td></tr>
+<tr><td colspan="5">Unidade da SG:</td></tr>
+<tr><td>Espécie de ato (1)</td><td>Número</td><td>Data</td><td>Matéria</td><td>Ementa (se houver)</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 (1) - Portaria / Resolução / Instrução Normativa / Ofícios / Avisos / Ofícios-Circulares / Avisos-Circulares / Orientações Normativas / Diretrizes / Recomendações / Outros
 
 ## ANEXO II — MODELO DE RELATÓRIO DA FASE DE EXAME
 
-<table><tr></tr><tr><td rowspan="1" colspan="5"><p>Revisão e consolidação de atos normativos inferiores a decreto</p><p>(Decreto nº 10.139, de 28 de novembro de 2019)</p></td></tr><tr><td rowspan="1" colspan="5"><p>Fase de exame</p><p>(Os atos normativos listados na fase de triagem deverão ser separados por pertinência</p><p>temática e analisados pelas unidades competentes quanto aos aspectos de vigência</p><p>e da necessidade de revogação, de revisão ou de consolidação)</p></td></tr><tr><td rowspan="1" colspan="5"><p>Unidade da SG:</p></td></tr><tr><td rowspan="1" colspan="1"><p>Identificação do ato (1)</p></td><td rowspan="1" colspan="1"><p>Revisão (2)</p></td><td rowspan="1" colspan="1"><p>Revogação (2)</p></td><td rowspan="1" colspan="1"><p>Consolidação (2)</p></td><td rowspan="1" colspan="1"><p>Eixo Temático</p></td></tr><tr><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Revisão e consolidação de atos normativos inferiores a decreto<br>(Decreto nº 10.139, de 28 de novembro de 2019)</td></tr>
+<tr><td colspan="5">Fase de exame<br>(Os atos normativos listados na fase de triagem deverão ser separados por pertinência<br>temática e analisados pelas unidades competentes quanto aos aspectos de vigência<br>e da necessidade de revogação, de revisão ou de consolidação)</td></tr>
+<tr><td colspan="5">Unidade da SG:</td></tr>
+<tr><td>Identificação do ato (1)</td><td>Revisão (2)</td><td>Revogação (2)</td><td>Consolidação (2)</td><td>Eixo Temático</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 (1) - Ato normativo vigente já identificado na fase de triagem.
 

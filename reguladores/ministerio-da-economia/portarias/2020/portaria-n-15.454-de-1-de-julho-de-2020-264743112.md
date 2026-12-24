@@ -33,7 +33,12 @@ REDUÇÃO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>32000 Ministério de Minas e Energia</p></td><td><p>80.000</p></td><td><p>80.000</p></td><td><p>80.000</p></td><td><p>80.000</p></td><td><p>80.000</p></td><td><p>80.000</p></td><td><p>80.000</p></td></tr><tr><td><p>39000 Ministério da Infraestrutura</p></td><td><p>15.000</p></td><td><p>22.500</p></td><td><p>30.000</p></td><td><p>37.500</p></td><td><p>45.000</p></td><td><p>52.500</p></td><td><p>60.000</p></td></tr><tr><td><p>55000 Ministério da Cidadania</p></td><td><p>139.788</p></td><td><p>163.086</p></td><td><p>186.384</p></td><td><p>209.682</p></td><td><p>232.980</p></td><td><p>256.278</p></td><td><p>279.576</p></td></tr><tr><td><p>Total</p></td><td><p>234.788</p></td><td><p>265.586</p></td><td><p>296.384</p></td><td><p>327.182</p></td><td><p>357.980</p></td><td><p>388.778</p></td><td><p>419.576</p></td></tr></table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 32000 Ministério de Minas e Energia | 80.000 | 80.000 | 80.000 | 80.000 | 80.000 | 80.000 | 80.000 |
+| 39000 Ministério da Infraestrutura | 15.000 | 22.500 | 30.000 | 37.500 | 45.000 | 52.500 | 60.000 |
+| 55000 Ministério da Cidadania | 139.788 | 163.086 | 186.384 | 209.682 | 232.980 | 256.278 | 279.576 |
+| Total | 234.788 | 265.586 | 296.384 | 327.182 | 357.980 | 388.778 | 419.576 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +50,9 @@ Redução no CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>55000 Ministério da Cidadania</p></td><td><p>1.277</p></td><td><p>1.277</p></td><td><p>1.277</p></td><td><p>1.277</p></td><td><p>1.277</p></td><td><p>1.277</p></td><td><p>1.277</p></td></tr></table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 55000 Ministério da Cidadania | 1.277 | 1.277 | 1.277 | 1.277 | 1.277 | 1.277 | 1.277 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -57,7 +64,9 @@ Redução no CRONOGRAMA DE PAGAMENTO RELATIVO A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>55000 Ministério da Cidadania</p></td><td><p>4.650</p></td><td><p>5.425</p></td><td><p>6.200</p></td><td><p>6.975</p></td><td><p>7.750</p></td><td><p>8.525</p></td><td><p>9.300</p></td></tr></table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 55000 Ministério da Cidadania | 4.650 | 5.425 | 6.200 | 6.975 | 7.750 | 8.525 | 9.300 |
 
 ## ANEXO IV
 
@@ -65,7 +74,9 @@ Redução no CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>55000 Ministério da Cidadania</p></td><td><p>122.223</p></td><td><p>142.593</p></td><td><p>162.963</p></td><td><p>183.333</p></td><td><p>203.703</p></td><td><p>224.073</p></td><td><p>244.443</p></td></tr></table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 55000 Ministério da Cidadania | 122.223 | 142.593 | 162.963 | 183.333 | 203.703 | 224.073 | 244.443 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -75,7 +86,9 @@ Redução no CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>55000 Ministério da Cidadania</p></td><td><p>2.666</p></td><td><p>3.110</p></td><td><p>3.554</p></td><td><p>3.998</p></td><td><p>4.442</p></td><td><p>4.886</p></td><td><p>5.330</p></td></tr></table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 55000 Ministério da Cidadania | 2.666 | 3.110 | 3.554 | 3.998 | 4.442 | 4.886 | 5.330 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -85,7 +98,9 @@ Acréscimo no CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>54000 Ministério do Turismo</p></td><td><p>139.788</p></td><td><p>163.086</p></td><td><p>186.384</p></td><td><p>209.682</p></td><td><p>232.980</p></td><td><p>256.278</p></td><td><p>279.576</p></td></tr></table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 54000 Ministério do Turismo | 139.788 | 163.086 | 186.384 | 209.682 | 232.980 | 256.278 | 279.576 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -97,7 +112,12 @@ Acréscimo no CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>32000 Ministério de Minas e Energia</p></td><td><p>80.000</p></td><td><p>80.000</p></td><td><p>80.000</p></td><td><p>80.000</p></td><td><p>80.000</p></td><td><p>80.000</p></td><td><p>80.000</p></td></tr><tr><td><p>39000 Ministério da Infraestrutura</p></td><td><p>15.000</p></td><td><p>22.500</p></td><td><p>30.000</p></td><td><p>37.500</p></td><td><p>45.000</p></td><td><p>52.500</p></td><td><p>60.000</p></td></tr><tr><td><p>54000 Ministério do Turismo</p></td><td><p>1.277</p></td><td><p>1.277</p></td><td><p>1.277</p></td><td><p>1.277</p></td><td><p>1.277</p></td><td><p>1.277</p></td><td><p>1.277</p></td></tr><tr><td><p>Total</p></td><td><p>96.277</p></td><td><p>103.777</p></td><td><p>111.277</p></td><td><p>118.777</p></td><td><p>126.277</p></td><td><p>133.777</p></td><td><p>141.277</p></td></tr></table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 32000 Ministério de Minas e Energia | 80.000 | 80.000 | 80.000 | 80.000 | 80.000 | 80.000 | 80.000 |
+| 39000 Ministério da Infraestrutura | 15.000 | 22.500 | 30.000 | 37.500 | 45.000 | 52.500 | 60.000 |
+| 54000 Ministério do Turismo | 1.277 | 1.277 | 1.277 | 1.277 | 1.277 | 1.277 | 1.277 |
+| Total | 96.277 | 103.777 | 111.277 | 118.777 | 126.277 | 133.777 | 141.277 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -109,7 +129,9 @@ Acréscimo no CRONOGRAMA DE PAGAMENTO RELATIVO A DOTAÇÕES CONSTANTES DA LEI OR
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>54000 Ministério do Turismo</p></td><td><p>4.650</p></td><td><p>5.425</p></td><td><p>6.200</p></td><td><p>6.975</p></td><td><p>7.750</p></td><td><p>8.525</p></td><td><p>9.300</p></td></tr></table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 54000 Ministério do Turismo | 4.650 | 5.425 | 6.200 | 6.975 | 7.750 | 8.525 | 9.300 |
 
 ## ANEXO IX
 
@@ -117,7 +139,9 @@ Acréscimo no CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>54000 Ministério do Turismo</p></td><td><p>122.223</p></td><td><p>142.593</p></td><td><p>162.963</p></td><td><p>183.333</p></td><td><p>203.703</p></td><td><p>224.073</p></td><td><p>244.443</p></td></tr></table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 54000 Ministério do Turismo | 122.223 | 142.593 | 162.963 | 183.333 | 203.703 | 224.073 | 244.443 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -127,6 +151,8 @@ Acréscimo no CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>54000 Ministério do Turismo</p></td><td><p>2.666</p></td><td><p>3.110</p></td><td><p>3.554</p></td><td><p>3.998</p></td><td><p>4.442</p></td><td><p>4.886</p></td><td><p>5.330</p></td></tr></table>
+| Órgãos | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 54000 Ministério do Turismo | 2.666 | 3.110 | 3.554 | 3.998 | 4.442 | 4.886 | 5.330 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

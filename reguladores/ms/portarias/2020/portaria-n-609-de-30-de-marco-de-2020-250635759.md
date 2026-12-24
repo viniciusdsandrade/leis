@@ -49,4 +49,9 @@ LUIZ HENRIQUE MANDETTa
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MA</p></td><td><p>210005</p></td><td><p>AÇAILÂNDIA</p></td><td><p>6931758</p></td><td><p>MUNICIPAL</p></td><td><p>115136</p></td><td><p>USA</p></td><td><p>SIM</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA</p></td><td><p>151.647,60</p></td></tr><tr><td><p>MA</p></td><td><p>210005</p></td><td><p>AÇAILÂNDIA</p></td><td><p>7006829</p></td><td><p>MUNICIPAL</p></td><td><p>115136</p></td><td><p>USB</p></td><td><p>SIM</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA</p></td><td><p>137.186,40</p></td></tr><tr><td><p>MA</p></td><td><p>210005</p></td><td><p>AÇAILÂNDIA</p></td><td><p>7006926</p></td><td><p>MUNICIPAL</p></td><td><p>115136</p></td><td><p>USB</p></td><td><p>SIM</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA</p></td><td><p>137.186,40</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 426.020,40</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | 210005 | AÇAILÂNDIA | 6931758 | MUNICIPAL | 115136 | USA | SIM | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA | 151.647,60 |
+| MA | 210005 | AÇAILÂNDIA | 7006829 | MUNICIPAL | 115136 | USB | SIM | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA | 137.186,40 |
+| MA | 210005 | AÇAILÂNDIA | 7006926 | MUNICIPAL | 115136 | USB | SIM | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA | 137.186,40 |
+| TOTAL | R$ 426.020,40 |  |  |  |  |  |  |  |  |

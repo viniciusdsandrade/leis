@@ -27,7 +27,9 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 31 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>JOSMARA BARBARA RODRIGUES DE OLIVEIRA MOURA - ME</p> </td> <td> <p>13.941.278/0001-05</p> </td> <td> <p>R. Otávio Amaral, 188/Sala c - Centro</p> <p>Mutum - MG</p> <p>CEP: 36.955-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| JOSMARA BARBARA RODRIGUES DE OLIVEIRA MOURA - ME | 13.941.278/0001-05 | R. Otávio Amaral, 188/Sala c - Centro<br>Mutum - MG<br>CEP: 36.955-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 
@@ -41,7 +43,9 @@ No Despacho 31/13, de 21 de fevereiro de 2013, publicado no DOU de 22 de feverei
 
 “
 
-<table><tbody><tr><td> <p> DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>JOSÉ MARIA REPARAÇÃO LTDA-ME</p> </td> <td> <p>13.941.278/0001-05</p> </td> <td> <p>R. Otávio Amaral, 188/Sala c - Centro</p> <p>Mutum - MG</p> <p>CEP: 36.955-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| JOSÉ MARIA REPARAÇÃO LTDA-ME | 13.941.278/0001-05 | R. Otávio Amaral, 188/Sala c - Centro<br>Mutum - MG<br>CEP: 36.955-000 |
 
 ”;
 
@@ -49,7 +53,9 @@ l**eia-se:**
 
 “
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>JOSMARA BARBARA RODRIGUES DE OLIVEIRA MOURA - ME</p> </td> <td> <p>13.941.278/0001-05</p> </td> <td> <p>R. Otávio Amaral, 188/Sala c -  Centro</p> <p>Mutum - MG</p> <p>CEP: 36.955-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| JOSMARA BARBARA RODRIGUES DE OLIVEIRA MOURA - ME | 13.941.278/0001-05 | R. Otávio Amaral, 188/Sala c - Centro<br>Mutum - MG<br>CEP: 36.955-000 |
 
 ”.
 

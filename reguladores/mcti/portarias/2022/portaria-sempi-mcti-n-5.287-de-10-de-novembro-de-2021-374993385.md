@@ -23,13 +23,45 @@ O SECRETÁRIO DE EMPREENDEDORISMO E INOVAÇÃO DO MINISTÉRIO DA CIÊNCIA, TECNO
 
 Considerando que a empresa Serdia Eletrônica Industrial Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Economia - CNPJ/ME sob o nº 80.787.443/0001-03, é titular dos direitos e obrigações decorrentes das seguintes Portarias Interministeriais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria Interministerial MCTI/MDIC nº</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.355</p></td>      <td rowspan="1" colspan="1"><p>15/12/2014</p></td>      <td rowspan="1" colspan="1"><p>16/12/2014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>625</p></td>      <td rowspan="1" colspan="1"><p>28/07/2015</p></td>      <td rowspan="1" colspan="1"><p>29/07/2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>289</p></td>      <td rowspan="1" colspan="1"><p>30/04/2015</p></td>      <td rowspan="1" colspan="1"><p>05/05/2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>972</p></td>      <td rowspan="1" colspan="1"><p>25/11/2015</p></td>      <td rowspan="1" colspan="1"><p>25/11/2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.165</p></td>      <td rowspan="1" colspan="1"><p>18/12/2015</p></td>      <td rowspan="1" colspan="1"><p>21/12/2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.392</p></td>      <td rowspan="1" colspan="1"><p>19/08/2016</p></td>      <td rowspan="1" colspan="1"><p>22/08/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>121</p></td>      <td rowspan="1" colspan="1"><p>11/02/2021</p></td>      <td rowspan="1" colspan="1"><p>12/02/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>237</p></td>      <td rowspan="1" colspan="1"><p>17/03/2021</p></td>      <td rowspan="1" colspan="1"><p>18/03/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.691</p></td>      <td rowspan="1" colspan="1"><p>05/07/2017</p></td>      <td rowspan="1" colspan="1"><p>06/07/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.221</p></td>      <td rowspan="1" colspan="1"><p>28/07/2017</p></td>      <td rowspan="1" colspan="1"><p>31/07/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.240</p></td>      <td rowspan="1" colspan="1"><p>09/06/2017</p></td>      <td rowspan="1" colspan="1"><p>12/06/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.023</p></td>      <td rowspan="1" colspan="1"><p>29/05/2017</p></td>      <td rowspan="1" colspan="1"><p>30/05/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.445</p></td>      <td rowspan="1" colspan="1"><p>25/07/2019</p></td>      <td rowspan="1" colspan="1"><p>08/11/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.411</p></td>      <td rowspan="1" colspan="1"><p>07/11/2019</p></td>      <td rowspan="1" colspan="1"><p>09/12/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.234</p></td>      <td rowspan="1" colspan="1"><p>28/12/2020</p></td>      <td rowspan="1" colspan="1"><p>31/12/2020</p></td>     </tr>    </tbody>   </table>
+| Portaria Interministerial MCTI/MDIC nº | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 1.355 | 15/12/2014 | 16/12/2014 |
+| 625 | 28/07/2015 | 29/07/2015 |
+| 289 | 30/04/2015 | 05/05/2015 |
+| 972 | 25/11/2015 | 25/11/2015 |
+| 1.165 | 18/12/2015 | 21/12/2015 |
+| 3.392 | 19/08/2016 | 22/08/2016 |
+| 121 | 11/02/2021 | 12/02/2016 |
+| 237 | 17/03/2021 | 18/03/2016 |
+| 3.691 | 05/07/2017 | 06/07/2017 |
+| 4.221 | 28/07/2017 | 31/07/2017 |
+| 3.240 | 09/06/2017 | 12/06/2017 |
+| 3.023 | 29/05/2017 | 30/05/2017 |
+| 3.445 | 25/07/2019 | 08/11/2019 |
+| 5.411 | 07/11/2019 | 09/12/2019 |
+| 4.234 | 28/12/2020 | 31/12/2020 |
 
 Considerando que a empresa Serdia Eletrônica Industrial Ltda. alterou sua denominação social para Serdia Eletrônica Industrial S.A., mantido o CNPJ/ME sob o nº 80.787.443/0001-03, sem que tal alteração tenha acarretado solução de continuidade da sociedade ou das suas atividades, ou qualquer alteração nos seus direitos e obrigações sociais, inclusive os decorrentes das Portarias Interministeriais MCTI/MDIC acima indicadas, conforme consta da documentação juntada ao Processo acima referido, já devidamente registrada nos órgãos próprios, resolve:
 
 **Art. 1º** Fica alterada a denominação social de Serdia Eletrônica Industrial Ltda. para Serdia Eletrônica Industrial S.A., CNPJ/ME nº 80.787.443/0001-03, a partir da data em que se efetivou a alteração da denominação social da empresa, nas seguintes Portarias Interministeriais MCTI/MDIC:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria Interministerial MCTI/MDIC nº</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.355</p></td>      <td rowspan="1" colspan="1"><p>15/12/2014</p></td>      <td rowspan="1" colspan="1"><p>16/12/2014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>625</p></td>      <td rowspan="1" colspan="1"><p>28/07/2015</p></td>      <td rowspan="1" colspan="1"><p>29/07/2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>289</p></td>      <td rowspan="1" colspan="1"><p>30/04/2015</p></td>      <td rowspan="1" colspan="1"><p>05/05/2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>972</p></td>      <td rowspan="1" colspan="1"><p>25/11/2015</p></td>      <td rowspan="1" colspan="1"><p>25/11/2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.165</p></td>      <td rowspan="1" colspan="1"><p>18/12/2015</p></td>      <td rowspan="1" colspan="1"><p>21/12/2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.392</p></td>      <td rowspan="1" colspan="1"><p>19/08/2016</p></td>      <td rowspan="1" colspan="1"><p>22/08/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>121</p></td>      <td rowspan="1" colspan="1"><p>11/02/2021</p></td>      <td rowspan="1" colspan="1"><p>12/02/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>237</p></td>      <td rowspan="1" colspan="1"><p>17/03/2021</p></td>      <td rowspan="1" colspan="1"><p>18/03/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.691</p></td>      <td rowspan="1" colspan="1"><p>05/07/2017</p></td>      <td rowspan="1" colspan="1"><p>06/07/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.221</p></td>      <td rowspan="1" colspan="1"><p>28/07/2017</p></td>      <td rowspan="1" colspan="1"><p>31/07/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.240</p></td>      <td rowspan="1" colspan="1"><p>09/06/2017</p></td>      <td rowspan="1" colspan="1"><p>12/06/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.023</p></td>      <td rowspan="1" colspan="1"><p>29/05/2017</p></td>      <td rowspan="1" colspan="1"><p>30/05/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.445</p></td>      <td rowspan="1" colspan="1"><p>25/07/2019</p></td>      <td rowspan="1" colspan="1"><p>08/11/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.411</p></td>      <td rowspan="1" colspan="1"><p>07/11/2019</p></td>      <td rowspan="1" colspan="1"><p>09/12/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.234</p></td>      <td rowspan="1" colspan="1"><p>28/12/2020</p></td>      <td rowspan="1" colspan="1"><p>31/12/2020</p></td>     </tr>    </tbody>   </table>
+| Portaria Interministerial MCTI/MDIC nº | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 1.355 | 15/12/2014 | 16/12/2014 |
+| 625 | 28/07/2015 | 29/07/2015 |
+| 289 | 30/04/2015 | 05/05/2015 |
+| 972 | 25/11/2015 | 25/11/2015 |
+| 1.165 | 18/12/2015 | 21/12/2015 |
+| 3.392 | 19/08/2016 | 22/08/2016 |
+| 121 | 11/02/2021 | 12/02/2016 |
+| 237 | 17/03/2021 | 18/03/2016 |
+| 3.691 | 05/07/2017 | 06/07/2017 |
+| 4.221 | 28/07/2017 | 31/07/2017 |
+| 3.240 | 09/06/2017 | 12/06/2017 |
+| 3.023 | 29/05/2017 | 30/05/2017 |
+| 3.445 | 25/07/2019 | 08/11/2019 |
+| 5.411 | 07/11/2019 | 09/12/2019 |
+| 4.234 | 28/12/2020 | 31/12/2020 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, ficando convalidados todos os atos praticados pela empresa Serdia Eletrônica Industrial S.A., CNPJ/ME nº 80.787.443/0001-03, em decorrência da alteração da denominação social, desde a data em que esta se operou.
 

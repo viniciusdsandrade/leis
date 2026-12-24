@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64843/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64843/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64843"
-sha256_texto: "5ea2b888db70867549053d05c8349e362f224900a94828bfca038304a9d90c15"
+sha256_texto: "9f614af7335621611282ff34743e7d075005b911252ef649d68caa5bdebd2f6f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 45, de 2 de junho de 2015
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso 
 
 **Art. 1º** Excluída a seguinte inscrição do registro de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCOS  			PONTES GOUVEIA</p>  		</td>  		<td>  			<p>635.882.507-00</p>  		</td>  		<td>  			<p>10074.720238/2015-30</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| MARCOS PONTES GOUVEIA | 635.882.507-00 | 10074.720238/2015-30 |
 
 **Art. 2º** Incluída a seguinte inscrição no registro de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCOS  			PONTES GOUVEIA</p>  		</td>  		<td>  			<p>635.882.507-00</p>  		</td>  		<td>  			<p>10074.720238/2015-30</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| MARCOS PONTES GOUVEIA | 635.882.507-00 | 10074.720238/2015-30 |
 
 Art 3º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

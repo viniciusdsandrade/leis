@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47396/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47396/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47396"
-sha256_texto: "e9b715f530e83f08fcbdbda351f870a7f0618fbb668584b6b1c4658e259e7824"
+sha256_texto: "e5f7b7e52001a17d5477b4894922b847e7143c76ae2f12639414cc85f4529158"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 12, de 29 de outubro de 2013
@@ -43,8 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ da pessoa jurídica excluída:
 
-<table>   <tr>    <td>    <p>88.490.347/0001-00 </p>    </td>   </tr>  </table>
+88.490.347/0001-00
 
 Relação de Matrículas CEI das pessoas físicas excluídas:
 
-<table>   <tr>    <td>    <p>36.220.00618/07 </p>    </td>    <td>    <p>36.310.02365/09 </p>    </td>    <td>    <p>44.290.00696/05 </p>    </td>    <td>    <p>44.290.00755/09 </p>    </td>   </tr>  </table>
+| 36.220.00618/07 | 36.310.02365/09 | 44.290.00696/05 | 44.290.00755/09 |
+| --- | --- | --- | --- |

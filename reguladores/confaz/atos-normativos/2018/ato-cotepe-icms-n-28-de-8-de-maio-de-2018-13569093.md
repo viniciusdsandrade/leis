@@ -29,7 +29,9 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td></tr><tr><td><p>26</p></td><td><p>FRANCA CAFE EIRELI</p></td><td><p>19.813.454/0001-00</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 26 | FRANCA CAFE EIRELI | 19.813.454/0001-00 |
 
 "
 

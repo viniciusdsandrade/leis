@@ -33,7 +33,13 @@ Departamento Nacional de Obras Contra as Secas
 
 Plano Operativo Anual 2024/2025.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p><p>CEST/CE</p></td>      <td rowspan="1" colspan="1"><p>Perímetro Irrigado</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K2.1 (R$/1000m3)</p></td>      <td rowspan="1" colspan="1"><p>K2.2 (R$/ha/mês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tabuleiros de Russas (Peq.Prod e Técnicos)</p></td>      <td rowspan="1" colspan="1"><p>29,47</p><p>46,49</p></td>      <td rowspan="1" colspan="1"><p>21,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tabuleiros de Russas (empresários e Adjacentes)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>25,68</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria<br>CEST/CE</td><td>Perímetro Irrigado</td><td colspan="2">Tarifa d'água K2</td></tr>
+<tr><td></td><td></td><td>K2.1 (R$/1000m3)</td><td>K2.2 (R$/ha/mês)</td></tr>
+<tr><td></td><td>Tabuleiros de Russas (Peq.Prod e Técnicos)</td><td>29,47<br>46,49</td><td>21,39</td></tr>
+<tr><td></td><td>Tabuleiros de Russas (empresários e Adjacentes)</td><td></td><td>25,68</td></tr>
+</table>
 
 ## Anexo II — Previsão de Arrecadação da Tarifa k2 do Projeto Público de Irrigação do DNOCS
 
@@ -41,4 +47,8 @@ DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS
 
 Plano Operativo Anual 2024/2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Perímetro Irrigado</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Tabuleiros de Russas</p></td>      <td rowspan="1" colspan="1"><p>2.759.836,01</p></td>      <td rowspan="1" colspan="1"><p>2.356.703,06</p></td>      <td rowspan="1" colspan="1"><p>5.116.539,07</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Perímetro Irrigado</td><td colspan="3">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-CE</td><td>Tabuleiros de Russas</td><td>2.759.836,01</td><td>2.356.703,06</td><td>5.116.539,07</td></tr>
+</table>

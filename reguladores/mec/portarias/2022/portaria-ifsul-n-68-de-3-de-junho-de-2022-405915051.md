@@ -23,7 +23,12 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA SUL-RIO-GRAND
 
 **Art. 1º** Emitir ato de reconhecimento de curso exclusivamente para fins de expedição e registro de diplomas para os/as estudantes concluintes relacionados/as a seguir do Curso Superior de Engenharia de Controle e Automação, câmpus Charqueadas, Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da/o Estudante Concluinte</p></td>      <td rowspan="1" colspan="1"><p>Título do Diploma de Graduação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Beatriz Luiz da Silva</p></td>      <td rowspan="1" colspan="1"><p>Engenheira de Controle e Automação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabriel Azevedo Pires</p></td>      <td rowspan="1" colspan="1"><p>Engenheiro de Controle e Automação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>César Rafael Rezende</p></td>      <td rowspan="1" colspan="1"><p>Engenheiro de Controle e Automação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Wellington dos Santos Leote</p></td>      <td rowspan="1" colspan="1"><p>Engenheiro de Controle e Automação</p></td>     </tr>    </tbody>   </table>
+| Nome da/o Estudante Concluinte | Título do Diploma de Graduação |
+| --- | --- |
+| Ana Beatriz Luiz da Silva | Engenheira de Controle e Automação |
+| Gabriel Azevedo Pires | Engenheiro de Controle e Automação |
+| César Rafael Rezende | Engenheiro de Controle e Automação |
+| Wellington dos Santos Leote | Engenheiro de Controle e Automação |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

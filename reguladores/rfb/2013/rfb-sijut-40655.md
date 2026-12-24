@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40655/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40655/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40655"
-sha256_texto: "6c7e43d69341192cdc9cb5de19770bd3080bc631fac434399765f8780bffe3de"
+sha256_texto: "d35ac5a4833f42ece1eb32ae0ff8a3e4bc62e63332a923cfe54bfbcb83df0e42"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 98, de 19 de março de 2013
@@ -27,7 +27,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011 .
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>XAVIER &amp; BRITO EMPREITEIRA DE    MÃO DE OBRA S/C LTDA...</p>    </td>    <td>    <p>04.554.379/0001-32</p>    </td>    <td>    <p>19515.720366/2013-50</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº | Processo: |
+| --- | --- | --- |
+| XAVIER &amp; BRITO EMPREITEIRA DE MÃO DE OBRA S/C LTDA... | 04.554.379/0001-32 | 19515.720366/2013-50 |
 
 **Art. 3º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: A C Camargo Cancer Center / Fundação Antonio Prudente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.961.968/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2077531</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Professor Antonio Prudente, nº 211, Bairro: Liberdade, São Paulo/SP, CEP: 01.509-900.</p></td>     </tr>    </tbody>   </table>
+I - denominação: A C Camargo Cancer Center / Fundação Antonio Prudente
+
+II - CNPJ: 60.961.968/0001-06
+
+III - CNES: 2077531
+
+IV - endereço: Rua Professor Antonio Prudente, nº 211, Bairro: Liberdade, São Paulo/SP, CEP: 01.509-900.
 
 **Art. 2º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL C: 24.28
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Monte Sinai / Instituto de Clínicas e Cirurgia de Juiz de Fora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 25.415.993/0001-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3013588</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Vicente Beghelli, nº 315, Bairro: Dom Bosco, Juiz de Fora/MG, CEP: 36.025-550.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Monte Sinai / Instituto de Clínicas e Cirurgia de Juiz de Fora
+
+II - CNPJ: 25.415.993/0001-93
+
+III - CNES: 3013588
+
+IV - endereço: Rua Vicente Beghelli, nº 315, Bairro: Dom Bosco, Juiz de Fora/MG, CEP: 36.025-550.
 
 **Art. 3º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +67,13 @@ NÍVEL D: 24.29
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Imperial Hospital de Caridade / Irmandade do Sr Jesus dos Passos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 83.884.999/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0019402</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Menino Deus, nº 376, Bairro: Centro, Florianopolis/SC, CEP: 88.020-210.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Imperial Hospital de Caridade / Irmandade do Sr Jesus dos Passos
+
+II - CNPJ: 83.884.999/0001-06
+
+III - CNES: 0019402
+
+IV - endereço: Rua Menino Deus, nº 376, Bairro: Centro, Florianopolis/SC, CEP: 88.020-210.
 
 **Art. 4º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -63,7 +81,13 @@ NÍVEL B: 24.27
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Evangélico Mackenzie / Instituto Presbiteriano Mackenzie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.967.551/0021-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Alameda Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Universitário Evangélico Mackenzie / Instituto Presbiteriano Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - endereço: Alameda Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.
 
 **Art. 5º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

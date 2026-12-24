@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41354/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41354/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41354"
-sha256_texto: "1160a36e5bb713ab1d7dd2325e06da52c480d53562599cfb576d3cc5d2ff97d6"
+sha256_texto: "064931f7bbf40cdb24e9450af4e32c1ec60008949fe5755e5939cb822cc3d969"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 114, de 18 de abril de 2013
@@ -27,7 +27,9 @@ O DELEGADO-ADJUNTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011.
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>FUTURE WINE COMERCIAL LTDA. </p>    </td>    <td>    <p>05.573.083/0001-21</p>    </td>    <td>    <p>19515.720298/2013-29    </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| FUTURE WINE COMERCIAL LTDA. | 05.573.083/0001-21 | 19515.720298/2013-29 |
 
 **Art. 3º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

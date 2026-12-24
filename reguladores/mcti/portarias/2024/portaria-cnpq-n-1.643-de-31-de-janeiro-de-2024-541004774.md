@@ -23,7 +23,12 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO 
 
 **Art. 2º** As atividades de coleta e remessa de material científico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jason Tyler Weir</p></td>      <td rowspan="1" colspan="1"><p>Canadá</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Toronto, Scarborough Campus - UTSC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ellen Glyn Marshall Nikelski</p></td>      <td rowspan="1" colspan="1"><p>Canadá</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Toronto, Scarborough Campus - UTSC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Else Kristina Mikkelsen</p></td>      <td rowspan="1" colspan="1"><p>Canadá</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Toronto, Scarborough Campus - UTSC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gihyun Yoo</p></td>      <td rowspan="1" colspan="1"><p>Canadá</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Toronto, Scarborough Campus - UTSC</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Jason Tyler Weir | Canadá | Universidade de Toronto, Scarborough Campus - UTSC |
+| Ellen Glyn Marshall Nikelski | Canadá | Universidade de Toronto, Scarborough Campus - UTSC |
+| Else Kristina Mikkelsen | Canadá | Universidade de Toronto, Scarborough Campus - UTSC |
+| Gihyun Yoo | Canadá | Universidade de Toronto, Scarborough Campus - UTSC |
 
 **Art. 3º** As atividades de coleta e remessa com finalidade científica são autorizadas para localidades dos seguintes municípios dos estados do:
 

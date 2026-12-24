@@ -43,4 +43,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>CIDADE / ESTADO</p></td><td><p>GESTÃO</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL</p></td><td><p>VALOR MENSAL</p></td></tr><tr><td><p>TO</p></td><td><p>170000</p></td><td><p>Palmas / Tocantins</p></td><td><p>Estadual</p></td><td><p>Macro Centro Norte</p></td><td><p>Ambulatorial</p></td><td><p>II</p></td><td><p>Portaria nº 97/GM/MS, de 21/01/2016</p><p>(DOU de 22/01/2016)</p><p></p></td><td><p>6468764</p></td><td><p>R$ 216.000,00</p></td><td><p>R$ 18.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170000</p></td><td><p>Palmas / Tocantins</p></td><td><p>Estadual</p></td><td><p>Macro Centro Sul</p></td><td><p>Ambulatorial</p></td><td><p>II</p></td><td></td><td><p>3053237</p></td><td><p>R$ 216.000,00</p></td><td><p>R$ 18.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 432.000,00</p></td><td><p>R$ 36.000,00</p></td></tr></table>
+| UF | IBGE | CIDADE / ESTADO | GESTÃO | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL | PORTE | PORTARIA DE HABILITAÇÃO | CNES | VALOR ANUAL | VALOR MENSAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | 170000 | Palmas / Tocantins | Estadual | Macro Centro Norte | Ambulatorial | II | Portaria nº 97/GM/MS, de 21/01/2016<br>(DOU de 22/01/2016) | 6468764 | R$ 216.000,00 | R$ 18.000,00 |
+| TO | 170000 | Palmas / Tocantins | Estadual | Macro Centro Sul | Ambulatorial | II |  | 3053237 | R$ 216.000,00 | R$ 18.000,00 |
+| TOTAL | R$ 432.000,00 | R$ 36.000,00 |  |  |  |  |  |  |  |  |

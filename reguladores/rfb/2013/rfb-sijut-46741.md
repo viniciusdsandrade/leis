@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46741/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46741/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46741"
-sha256_texto: "1c2433096770d7cc98d9cafa67cfd9beac603919b20ab6f68b83fec812341c97"
+sha256_texto: "7ae867a07cfde6a44a9d58f6194ccc943159a6553fbd534dfabc0d7ffa4f825e"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/PPE nº 41, de 7 de outubro de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PRESIDENTE PRUDENTE/SP, tendo em vist
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do artigo 5º da Lei nº 9.964, de 10 de abril de 2000 – suspensão de suas atividade relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME    EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DO    EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>55.096.960/0001-99</p>    </td>    <td>    <p>A C RIOS    &amp; CIA LTDA. - ME</p>    </td>    <td>    <p>13846.720199/2013-19</p>    </td>    <td>    <p>01/01/2012</p>    </td>   </tr>   <tr>    <td>    <p>64.066.301/0001-09</p>    </td>    <td>    <p>COMERCIAL    SÃO JORGE DE ADAMANTINA LTDA. - EPP</p>    </td>    <td>    <p>13846.720197/2013-20</p>    </td>    <td>    <p>01/01/2013</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DO EFEITO |
+| --- | --- | --- | --- |
+| 55.096.960/0001-99 | A C RIOS &amp; CIA LTDA. - ME | 13846.720199/2013-19 | 01/01/2012 |
+| 64.066.301/0001-09 | COMERCIAL SÃO JORGE DE ADAMANTINA LTDA. - EPP | 13846.720197/2013-20 | 01/01/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

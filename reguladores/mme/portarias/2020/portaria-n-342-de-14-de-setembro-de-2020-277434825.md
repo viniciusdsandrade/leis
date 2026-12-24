@@ -31,4 +31,19 @@ PROGRAMAS "MAIS LUZ PARA A AMAZÔNIA" e "LUZ PARA TODOS"
 
 ORÇAMENTO DA CDE - ANO DE 2021
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>META</p></td><td rowspan="1" colspan="1"><p>VALOR EM R$</p></td></tr><tr><td rowspan="1" colspan="1"><p>Acre</p></td><td rowspan="1" colspan="1"><p>2.659</p></td><td rowspan="1" colspan="1"><p>67.458.565,47</p></td></tr><tr><td rowspan="1" colspan="1"><p>Amazonas</p></td><td rowspan="1" colspan="1"><p>6.349</p></td><td rowspan="1" colspan="1"><p>110.824.842,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Amapá</p></td><td rowspan="1" colspan="1"><p>2.050</p></td><td rowspan="1" colspan="1"><p>56.753.168,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Bahia</p></td><td rowspan="1" colspan="1"><p>24.332</p></td><td rowspan="1" colspan="1"><p>154.717.302,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Goiás</p></td><td rowspan="1" colspan="1"><p>4.714</p></td><td rowspan="1" colspan="1"><p>20.868.546,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Maranhão</p></td><td rowspan="1" colspan="1"><p>9.241</p></td><td rowspan="1" colspan="1"><p>73.606.412,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Mato Grosso do Sul</p></td><td rowspan="1" colspan="1"><p>209</p></td><td rowspan="1" colspan="1"><p>31.053.993,30</p></td></tr><tr><td rowspan="1" colspan="1"><p>Mato Grosso</p></td><td rowspan="1" colspan="1"><p>2.823</p></td><td rowspan="1" colspan="1"><p>5.166.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pará</p></td><td rowspan="1" colspan="1"><p>21.040</p></td><td rowspan="1" colspan="1"><p>273.128.625,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Piauí</p></td><td rowspan="1" colspan="1"><p>7.208</p></td><td rowspan="1" colspan="1"><p>57.051.478,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Rondônia</p></td><td rowspan="1" colspan="1"><p>6.393</p></td><td rowspan="1" colspan="1"><p>112.457.652,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Roraima</p></td><td rowspan="1" colspan="1"><p>10.175</p></td><td rowspan="1" colspan="1"><p>159.353.156,58</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tocantins</p></td><td rowspan="1" colspan="1"><p>561</p></td><td rowspan="1" colspan="1"><p>11.251.800,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>VALOR TOTAL</p></td><td rowspan="1" colspan="1"><p>97.754</p></td><td rowspan="1" colspan="1"><p>1.133.691.540,35</p></td></tr></table>
+| UF | META | VALOR EM R$ |
+| --- | --- | --- |
+| Acre | 2.659 | 67.458.565,47 |
+| Amazonas | 6.349 | 110.824.842,00 |
+| Amapá | 2.050 | 56.753.168,00 |
+| Bahia | 24.332 | 154.717.302,00 |
+| Goiás | 4.714 | 20.868.546,00 |
+| Maranhão | 9.241 | 73.606.412,00 |
+| Mato Grosso do Sul | 209 | 31.053.993,30 |
+| Mato Grosso | 2.823 | 5.166.000,00 |
+| Pará | 21.040 | 273.128.625,00 |
+| Piauí | 7.208 | 57.051.478,00 |
+| Rondônia | 6.393 | 112.457.652,00 |
+| Roraima | 10.175 | 159.353.156,58 |
+| Tocantins | 561 | 11.251.800,00 |
+| VALOR TOTAL | 97.754 | 1.133.691.540,35 |

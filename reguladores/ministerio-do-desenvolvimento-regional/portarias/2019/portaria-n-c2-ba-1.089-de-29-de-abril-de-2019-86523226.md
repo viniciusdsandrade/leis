@@ -23,7 +23,16 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de Enxurradas, COBRADE: 1.2.2.0.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>N°</p> 			</td> 			<td> 			<p>MUNICÍPIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Campo Largo do Piauí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Capitão de Campos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Ilha Grande</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>José de Freitas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Lagoa Alegre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Luís Correia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Parnaíba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>São João do Arraial</p> 			</td> 		</tr> 	</tbody> </table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Campo Largo do Piauí |
+| 2 | Capitão de Campos |
+| 3 | Ilha Grande |
+| 4 | José de Freitas |
+| 5 | Lagoa Alegre |
+| 6 | Luís Correia |
+| 7 | Parnaíba |
+| 8 | São João do Arraial |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

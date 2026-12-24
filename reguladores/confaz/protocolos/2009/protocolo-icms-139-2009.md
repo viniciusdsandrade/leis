@@ -53,23 +53,29 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 “(...)
 
-<table><tr><td>      <p>               35.06        </p><p></p>                  </td>     <td>      <p>               Colas e outros adesivos    preparados, não especificados nem compreendidos em outras posições, produtos    de qualquer espécie utilizados como colas ou adesivos, acondicionados para venda    a retalho como colas ou adesivos, com peso líquido não superior a 1 kilo,    exceto cola bastão, cola instantânea e cola branca escolar        </p><p></p>                  </td>     <td>      <p>               48,02        </p><p></p>                  </td>    </tr></table>
+| 35.06 | Colas e outros adesivos preparados, não especificados nem compreendidos em outras posições, produtos de qualquer espécie utilizados como colas ou adesivos, acondicionados para venda a retalho como colas ou adesivos, com peso líquido não superior a 1 kilo, exceto cola bastão, cola instantânea e cola branca escolar | 48,02 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>               3824.40.00        </p><p></p>                  </td>     <td>      <p>               Aditivos preparados para cimentos,    argamassas ou concretos        </p><p></p>                  </td>     <td>      <p>               33,53        </p><p></p>                  </td>    </tr></table>
+| 3824.40.00 | Aditivos preparados para cimentos, argamassas ou concretos | 33,53 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>               7214.20.00        <br>        7308.90.10        </p><p></p>                  </td>     <td>      <p>               Barras próprias para construções,    exceto os vergalhões de ferro        </p><p></p>                  </td>     <td>      <p>               40,36        </p><p></p>                  </td>    </tr><tr><td>      <p>               7214.20.00        <br>        7308.90.10        </p><p></p>                  </td>     <td>      <p>               Vergalhões de ferro        </p><p></p>                  </td>     <td>      <p>               27,74        </p><p></p>                  </td>    </tr></table>
+| 7214.20.00<br>7308.90.10 | Barras próprias para construções, exceto os vergalhões de ferro | 40,36 |
+| --- | --- | --- |
+| 7214.20.00<br>7308.90.10 | Vergalhões de ferro | 27,74 |
 
 (...)
 
-<table><tr><td>      <p>               70.08        </p><p></p>                   <p>                       </p><p></p>                  </td>     <td>      <p>               Vidros    isolantes de paredes múltiplas        </p><p></p>                  </td>     <td>      <p>               49,98        </p><p></p>                  </td>    </tr></table>
+| 70.08 | Vidros isolantes de paredes múltiplas | 49,98 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>               8515.1        <br>        8515.2        </p><p></p>                   <p>                                </p><p></p>                          </td>     <td>      <p>               Partes de máquinas e aparelhos para soldadura forte ou    fraca e de máquinas e aparelhos para soldar metais por resistência        </p><p></p>                  </td>     <td>      <p>               39,14        </p><p></p>                  </td>    </tr></table>
+| 8515.1<br>8515.2 | Partes de máquinas e aparelhos para soldadura forte ou fraca e de máquinas e aparelhos para soldar metais por resistência | 39,14 |
+| --- | --- | --- |
 
 (...)”
 
@@ -77,39 +83,51 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 “(...)
 
-<table><tr><td>      <p>               35.06        </p><p></p>                  </td>     <td>      <p>                        Produtos de qualquer espécie    utilizados como colas ou adesivos, acondicionados para venda a retalho como    colas ou adesivos, com peso líquido não superior a 1 kilo, exceto cola    bastão, cola instantânea e cola branca escolar                              </p><p></p>                  </td>     <td>      <p>                        48,02                              </p><p></p>                  </td>    </tr></table>
+| 35.06 | Produtos de qualquer espécie utilizados como colas ou adesivos, acondicionados para venda a retalho como colas ou adesivos, com peso líquido não superior a 1 kilo, exceto cola bastão, cola instantânea e cola branca escolar | 48,02 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>                        3214.90.00,         <br>         3816.00.1,         <br>         3824.40.00,         <br>         3824.50.00                              </p><p></p>                  </td>     <td>      <p>                        Argamassas,                   seladoras, massas para revestimento, aditivos para argamassas e afins                                       </p><p></p>                   <p>                        </p><p></p>                   <p>                       </p><p></p>                  </td>     <td>      <p>                        33,53                              </p><p></p>                  </td>    </tr></table>
+| 3214.90.00,<br>3816.00.1,<br>3824.40.00,<br>3824.50.00 | Argamassas, seladoras, massas para revestimento, aditivos para argamassas e afins | 33,53 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>                        57.04                              </p><p></p>                  </td>     <td>      <p>                        Tapetes e    outros revestimentos para pavimentos (pisos), de feltro, exceto os tufados e    os flocados, mesmo confeccionados                              </p><p></p>                  </td>     <td>      <p>                        36,83                              </p><p></p>                  </td>    </tr></table>
+| 57.04 | Tapetes e outros revestimentos para pavimentos (pisos), de feltro, exceto os tufados e os flocados, mesmo confeccionados | 36,83 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>                        6912.00.00                              </p><p></p>                  </td>     <td>      <p>                        Artefatos de higiene/toucador, de    cerâmica                              </p><p></p>                  </td>     <td>      <p>                        57,10                              </p><p></p>                   <p>                        </p><p></p>                   <p>                       </p><p></p>                  </td>    </tr></table>
+| 6912.00.00 | Artefatos de higiene/toucador, de cerâmica | 57,10 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>                        7214.20.00         <br>         7308.90.10                              </p><p></p>                  </td>     <td>      <p>                        Barras    próprias para construções, inclusive vergalhões de aço                              </p><p></p>                  </td>     <td>      <p>                        40,36                              </p><p></p>                  </td>    </tr><tr><td>      <p>               72.13 7214.20.00             </p>     </td>     <td>      <p>               Vergalhões de    ferro             </p>     </td>     <td>      <p>                        27,74                              </p><p></p>                  </td>    </tr><tr><td>      <p>               70.16             </p>     </td>     <td>      <p>               Blocos, placas, tijolos, ladrilhos, telhas, e outros    artefatos, de vidro prensado ou moldado, mesmo armado, para a construção,    inclusive tijolos de vidro; cubos, pastilhas e outros artigos semelhantes             </p>     </td>     <td>      <p>                        61,20                              </p><p></p>                   <p>                        </p><p></p>                   <p>                        </p><p></p>                   <p>                       </p><p></p>                  </td>    </tr></table>
+| 7214.20.00<br>7308.90.10 | Barras próprias para construções, inclusive vergalhões de aço | 40,36 |
+| --- | --- | --- |
+| 72.13 7214.20.00 | Vergalhões de ferro | 27,74 |
+| 70.16 | Blocos, placas, tijolos, ladrilhos, telhas, e outros artefatos, de vidro prensado ou moldado, mesmo armado, para a construção, inclusive tijolos de vidro; cubos, pastilhas e outros artigos semelhantes | 61,20 |
 
 (...)
 
-<table><tr><td>      <p>                        7008.00.00                              </p><p></p>                  </td>     <td>      <p>                        Vidros isolantes de paredes múltiplas                              </p><p></p>                  </td>     <td>      <p>                        49,98                              </p><p></p>                  </td>    </tr></table>
+| 7008.00.00 | Vidros isolantes de paredes múltiplas | 49,98 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>                        73.10                              </p><p></p>                  </td>     <td>      <p>                        Caixas diversas (tais como                                      caixa de correio, de entrada de água, de    energia, de instalação) de ferro ou aço próprias para construção civil; pias,    banheiras, lavatórios, cubas, mictórios, tanques e afins de ferro fundido,    ferro ou aço                              </p><p></p>                  </td>     <td>      <p>                        58,53                              </p><p></p>                   <p>                        </p><p></p>                   <p>                       </p><p></p>                  </td>    </tr></table>
+| 73.10 | Caixas diversas (tais como caixa de correio, de entrada de água, de energia, de instalação) de ferro ou aço próprias para construção civil; pias, banheiras, lavatórios, cubas, mictórios, tanques e afins de ferro fundido, ferro ou aço | 58,53 |
+| --- | --- | --- |
 
 (...)
 
-<table><tr><td>      <p>                        73.24                              </p><p></p>                  </td>     <td>      <p>                        Artefatos    de higiene ou de toucador, e suas partes, de ferro fundido, ferro ou aço                              </p><p></p>                  </td>     <td>      <p>                        56,93                              </p><p></p>                   <p>                        </p><p></p>                   <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>               73.25        </p><p></p>                  </td>     <td>      <p>                        Outras    obras moldadas, de ferro fundido, ferro ou aço                              </p><p></p>                  </td>     <td>      <p>                        56,93                              </p><p></p>                   <p>                        </p><p></p>                   <p>                       </p><p></p>                  </td>    </tr></table>
+| 73.24 | Artefatos de higiene ou de toucador, e suas partes, de ferro fundido, ferro ou aço | 56,93 |
+| --- | --- | --- |
+| 73.25 | Outras obras moldadas, de ferro fundido, ferro ou aço | 56,93 |
 
 (...)
 
-<table><tr><td>      <p>                        8515.90.90                              <br><br></p><p></p>                   <p>                                </p><p></p>                          </td>     <td>      <p>                        Partes de máquinas e aparelhos    para soldadura forte ou fraca e de máquinas e aparelhos para soldar metais    por resistência                              </p><p></p>                  </td>     <td>      <p>                        39,14                              </p><p></p>                  </td>    </tr></table>
+| 8515.90.90 | Partes de máquinas e aparelhos para soldadura forte ou fraca e de máquinas e aparelhos para soldar metais por resistência | 39,14 |
+| --- | --- | --- |
 
 (...)”
 
@@ -117,7 +135,8 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 “(...)
 
-<table><tr><td>      <p>                        4016.93.00                              </p><p></p>                  </td>     <td>      <p>                        Juntas,    gaxetas e semelhantes, de borracha vulcanizada não endurecida, para uso não automotivo                              </p><p></p>                  </td>     <td>      <p>               47,38        </p><p></p>                  </td>    </tr></table>
+| 4016.93.00 | Juntas, gaxetas e semelhantes, de borracha vulcanizada não endurecida, para uso não automotivo | 47,38 |
+| --- | --- | --- |
 
 (...)”
 

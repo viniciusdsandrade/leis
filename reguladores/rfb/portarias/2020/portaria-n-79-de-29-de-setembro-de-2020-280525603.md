@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BLUMENAU/SC, no uso da atribuição q
 
 **Art. 2º** Para os serviços não disponíveis nos canais elencados no art. 1º, bem como outras situações extraordinárias ou dúvidas urgentes, os contribuintes poderão encaminhar as suas solicitações pelo seguinte endereço eletrônico:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Unidade RFB</p></td><td rowspan="1" colspan="1"><p>Endereço de e-mail</p></td></tr><tr><td rowspan="1" colspan="1"><p>Superintendência</p></td><td rowspan="1" colspan="1"><p>atendimentorfb.09@rfb.gov.br</p></td></tr></table>
+| Unidade RFB | Endereço de e-mail |
+| --- | --- |
+| Superintendência | atendimentorfb.09@rfb.gov.br |
 
 **§1º** As mensagens encaminhadas ao endereço eletrônico, quando for o caso de solicitação de serviços, devem estar acompanhadas da documentação, digitalizada, que fundamente o solicitado, de acordo com as instruções e formulários específicos disponíveis na Lista de Serviços RFB no endereço http://receita.economia.gov.br/interface/lista-de-servicos e somente serão verificados, nos dias úteis, das 13h30 às 17h30.
 
@@ -37,7 +39,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BLUMENAU/SC, no uso da atribuição q
 
 **§5º** As caixas postais eletrônicas locais relacionadas abaixo serão desativadas:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Unidade RFB</p></td><td rowspan="1" colspan="1"><p>Endereço de e-mail</p></td></tr><tr><td rowspan="1" colspan="1"><p>DRF Blumenau</p></td><td rowspan="1" colspan="1"><p>cac.drfblu.sc@rfb.gov.br</p></td></tr><tr><td rowspan="1" colspan="1"><p>Agência Brusque</p></td><td rowspan="1" colspan="1"><p>arfbru.sc@rfb.gov.br</p></td></tr><tr><td rowspan="1" colspan="1"><p>Agência Rio do Sul</p></td><td rowspan="1" colspan="1"><p>arfrsl.sc@rfb.gov.br</p></td></tr><tr><td rowspan="1" colspan="1"><p>Agência Timbó</p></td><td rowspan="1" colspan="1"><p>arftbo.sc@rfb.gov.br</p></td></tr></table>
+| Unidade RFB | Endereço de e-mail |
+| --- | --- |
+| DRF Blumenau | cac.drfblu.sc@rfb.gov.br |
+| Agência Brusque | arfbru.sc@rfb.gov.br |
+| Agência Rio do Sul | arfrsl.sc@rfb.gov.br |
+| Agência Timbó | arftbo.sc@rfb.gov.br |
 
 **Art. 3º** O atendimento presencial nas unidades de atendimento será realizado mediante agendamento prévio obrigatório disponível no sítio da RFB (https://receita.economia.gov.br/interface/agendamento) e ficará restrito aos seguintes serviços:
 
@@ -59,7 +66,12 @@ VI - consulta de débitos e pendências fiscais de pessoa física e do Microempr
 
 **§3º** O horário de atendimento presencial da DRF-Blumenau e Agências subordinadas é fixado conforme quadro abaixo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Unidade RFB</p></td><td rowspan="1" colspan="1"><p>Atendimento presencial</p></td></tr><tr><td rowspan="1" colspan="1"><p>DRF Blumenau</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Agência Brusque</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Agência Rio do Sul</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Agência Timbó</p></td><td rowspan="1" colspan="1"><p>08h00 às 12h00</p></td></tr></table>
+| Unidade RFB | Atendimento presencial |
+| --- | --- |
+| DRF Blumenau | 08h00 às 12h00 |
+| Agência Brusque | 08h00 às 12h00 |
+| Agência Rio do Sul | 08h00 às 12h00 |
+| Agência Timbó | 08h00 às 12h00 |
 
 **§4º** Os Chefes do CAC da DRF-Blumenau e das Agências subordinadas adotarão rodízio entre servidores para compor a equipe mínima presencial de atendimento, excetuados aqueles que se enquadrem nos arts. 4º, 4º-A e 4º-B da Instrução Normativa SGDP/ME nº 19, de 12 de março de 2020.
 

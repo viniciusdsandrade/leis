@@ -27,7 +27,10 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 1.1.1 - Seleção nº 100: Departamento de Física - Processo nº 23071.949975/2023-02 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DENILSON CARVALHO RESENDE</p></td>      <td rowspan="1" colspan="1"><p>7,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>DANIEL OLIVEIRA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>6,44</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | DENILSON CARVALHO RESENDE | 7,99 |
+| 2º | DANIEL OLIVEIRA DE SOUZA | 6,44 |
 
 2 - Edital nº 002/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,12 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 2.1.1 - Seleção nº 01: Departamento de Fundamentos, Teorias e Contextos - Processo nº 23071.952322/2023-01 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PEDRO ATA RIBEIRO PINTO</p></td>      <td rowspan="1" colspan="1"><p>8,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MAURÍCIO JOÃO VIEIRA FILHO</p></td>      <td rowspan="1" colspan="1"><p>7,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA VITORIO DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>7,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>SUSANA AZEVEDO REIS</p></td>      <td rowspan="1" colspan="1"><p>6,84</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | PEDRO ATA RIBEIRO PINTO | 8,23 |
+| 2º | MAURÍCIO JOÃO VIEIRA FILHO | 7,66 |
+| 3º | ANA PAULA VITORIO DA COSTA | 7,28 |
+| 4º | SUSANA AZEVEDO REIS | 6,84 |
 
 3 - Edital nº 003/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +51,11 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 3.1.1 - Seleção nº 02: Departamento de Clínica Odontológica - Processo nº 23071.953474/2023-12 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARCOS PAULO MAIA DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>7,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>VINICIUS FRANKLIN DE CARVALHO RAMOS</p></td>      <td rowspan="1" colspan="1"><p>7,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ALINE DA SILVA RUFFO</p></td>      <td rowspan="1" colspan="1"><p>6,75</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MARCOS PAULO MAIA DE LIMA | 7,69 |
+| 2º | VINICIUS FRANKLIN DE CARVALHO RAMOS | 7,40 |
+| 3º | ALINE DA SILVA RUFFO | 6,75 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

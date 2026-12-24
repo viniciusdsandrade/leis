@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3740/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3740/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3740"
-sha256_texto: "7d7d5801b527af3f63c5b9bcba037b170b9cdaf117f7ac90a44367926919eee3"
+sha256_texto: "47759595d03d57a41f0da220796c31b8cbc037bfd391b072c453bbbdf8b9a2a4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 13, de 9 de maio de 2011
@@ -29,6 +29,12 @@ A COORDENADORA DE TRIBUTOS SOBRE A RENDA, PATRIMÔNIO E OPERAÇÕES FINANCEIRAS,
 
 Código Moeda Cotação Compra R$ Cotação Venda R$ 220 Dólar dos Estados Unidos 1,5725 1,5733 978 Euro 2,3312 2,3326 425 Franco Suíço 1,8181 1,8195 470 Iene Japonês 0,0194 0,01941 540 Libra Esterlina 2,6264 2,6279
 
-<table>    <tbody><tr>     <td>     <p>Código </p>          </td>          <td>     <p>Moeda </p>        </td>          <td>     <p>Cotação     Compra R$ </p>        </td>          <td>       <p>Cotação     Venda R$ </p>        </td>         </tr>    <tr>     <td>     <p>220 </p>        </td>          <td>       <p>Dólar dos     Estados Unidos </p>        </td>          <td>     <p>1,5725 </p>        </td>          <td>     <p>1,5733 </p>          </td>         </tr>    <tr>     <td>     <p>978 </p>        </td>          <td>     <p>Euro </p>          </td>          <td>     <p>2,3312 </p>        </td>          <td>     <p>2,3326 </p>        </td>         </tr>      <tr>     <td>     <p>425 </p>        </td>          <td>     <p>Franco     Suíço </p>        </td>          <td>       <p>1,8181 </p>        </td>          <td>     <p>1,8195 </p>        </td>         </tr>    <tr>     <td>       <p>470 </p>        </td>          <td>     <p>Iene     Japonês </p>        </td>          <td>     <p>0,0194 </p>          </td>          <td>     <p>0,01941 </p>        </td>         </tr>    <tr>     <td>     <p>540 </p>          </td>          <td>     <p>Libra     Esterlina </p>        </td>          <td>     <p>2,6264 </p>        </td>          <td>       <p>2,6279 </p>        </td>         </tr>   </tbody></table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 1,5725 | 1,5733 |
+| 978 | Euro | 2,3312 | 2,3326 |
+| 425 | Franco Suíço | 1,8181 | 1,8195 |
+| 470 | Iene Japonês | 0,0194 | 0,01941 |
+| 540 | Libra Esterlina | 2,6264 | 2,6279 |
 
 CLAUDIA LUCIA PIMENTEL MARTINS DA SILVA

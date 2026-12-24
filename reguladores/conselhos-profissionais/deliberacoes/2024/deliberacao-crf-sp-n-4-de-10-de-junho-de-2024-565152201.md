@@ -51,6 +51,15 @@ Presidente do Conselho
 
 ## ANEXO I — VALORES MÍNIMOS PARA REALIZAÇÃO DOS SERVIÇOS E PROCEDIMENTOS FARMACÊUTICOS EM FARMÁCIAS E DROGARIAS PRIVADAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de serviço *:</p></td>      <td rowspan="1" colspan="1"><p>Valores mínimos:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Consulta farmacêutica (por sessão), incluindo consulta realizada por telefarmácia</p></td>      <td rowspan="1" colspan="1"><p>R$ 50,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Aferição de pressão arterial (quando não realizada na consulta farmacêutica)</p></td>      <td rowspan="1" colspan="1"><p>R$ 10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Aplicação de injetáveis (medicamentos adquiridos dentro do estabelecimento)</p></td>      <td rowspan="1" colspan="1"><p>R$ 20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Aplicação de injetáveis (medicamentos adquiridos fora do estabelecimento)</p></td>      <td rowspan="1" colspan="1"><p>R$ 30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Aplicação de vacinas</p></td>      <td rowspan="1" colspan="1"><p>R$ 20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Atenção farmacêutica domiciliar</p></td>      <td rowspan="1" colspan="1"><p>R$ 50,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Perfuração de lóbulo auricular</p></td>      <td rowspan="1" colspan="1"><p>R$ 20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Exames de Análises Clínicas</p></td>      <td rowspan="1" colspan="1"><p>R$ 20,00</p></td>     </tr>    </tbody>   </table>
+| Tipo de serviço \*: | Valores mínimos: |
+| --- | --- |
+| 1. Consulta farmacêutica (por sessão), incluindo consulta realizada por telefarmácia | R$ 50,00 |
+| 2. Aferição de pressão arterial (quando não realizada na consulta farmacêutica) | R$ 10,00 |
+| 3. Aplicação de injetáveis (medicamentos adquiridos dentro do estabelecimento) | R$ 20,00 |
+| 4. Aplicação de injetáveis (medicamentos adquiridos fora do estabelecimento) | R$ 30,00 |
+| 5. Aplicação de vacinas | R$ 20,00 |
+| 6. Atenção farmacêutica domiciliar | R$ 50,00 |
+| 7. Perfuração de lóbulo auricular | R$ 20,00 |
+| 8. Exames de Análises Clínicas | R$ 20,00 |
 
 \* Os valores acima especificados não incluem os produtos utilizados, como os medicamentos, brincos e kits de exames, nem o deslocamento do profissional, quando necessário.

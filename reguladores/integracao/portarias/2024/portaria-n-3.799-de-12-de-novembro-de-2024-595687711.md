@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Galiléia</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>10/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038849/2024-89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Mendes Pimentel</p></td>      <td rowspan="1" colspan="1"><p>Granizo - 1.3.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>1.173</p></td>      <td rowspan="1" colspan="1"><p>18/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038867/2024-61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Uberaba</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>6693</p></td>      <td rowspan="1" colspan="1"><p>28/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038850/2024-11</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Galiléia | Chuvas Intensas - 1.3.2.1.4 | 26 | 10/10/2024 | 59051.038849/2024-89 |
+| MG | Mendes Pimentel | Granizo - 1.3.2.1.3 | 1.173 | 18/10/2024 | 59051.038867/2024-61 |
+| MG | Uberaba | Chuvas Intensas - 1.3.2.1.4 | 6693 | 28/10/2024 | 59051.038850/2024-11 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

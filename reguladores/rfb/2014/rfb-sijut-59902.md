@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59902/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59902/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59902"
-sha256_texto: "a98d70849be6cbfe6e4c599d5da24b9a7cfd59c56598e4e4656b923dbfc6e514"
+sha256_texto: "ffe057c958dcbecf99f4cba91a5b0b2306ba90b0653444b4903438793664ea1b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 35, de 30 de dezembro de 2014
@@ -27,11 +27,15 @@ DECLARA:
 
 **Art. 1º** Cancelar no Registro de Ajudantes de Despachantes Aduaneiros, EM RAZÃO DE INCLUIR NO REGISTRO DE DESPACHANTES ADUANEIROS, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7A/01.687</p>  		</td>  		<td>  			<p>FLÁVIA  			FAÉ NOGUEIRA THOMAZ</p>  		</td>  		<td>  			<p>085.694.807-17</p>  		</td>  		<td>  			<p>12466.003202/00-99</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7A/01.687 | FLÁVIA FAÉ NOGUEIRA THOMAZ | 085.694.807-17 | 12466.003202/00-99 |
 
 **Art. 2º** Incluir no registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FLÁVIA  			FAÉ NOGUEIRA THOMAZ</p>  		</td>  		<td>  			<p>085.694.807-17</p>  		</td>  		<td>  			<p>12466.721849/2014-36</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| FLÁVIA FAÉ NOGUEIRA THOMAZ | 085.694.807-17 | 12466.721849/2014-36 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

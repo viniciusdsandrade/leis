@@ -37,7 +37,11 @@ Considerando a deliberação do Conselho Pleno, e reunião ordinária, datada de
 
 **Art. 2º.** O ingresso no REFIS Serviço Social 2019 dar-se-á por opção escrita do profissional de serviço social que se encontrar em situação regular com o pagamento de sua anuidade de 2019, que fará jus a regime especial de consolidação e parcelamento dos débitos fiscais a que se refere o art. 1º desta resolução. §1º. A opção poderá ser formalizada até o dia 30 de junho de 2019. §2º. Os débitos existentes em nome do optante serão consolidados tendo por base a data da formalização do pedido de ingresso no REFIS Serviço Social 2019 e poderão ser reduzidos progressivamente os encargos moratórios, de acordo com o número de parcelas na seguinte proporção:
 
-<table><tr></tr><tr><td><p>Quantidade de Parcelas</p></td><td><p>Desconto Multa</p></td><td><p>Desconto Juros</p></td></tr><tr><td><p>ÚNICA - paga em até 30 dias da adesão ao REFIS</p></td><td><p>100%</p></td><td><p>100%</p></td></tr><tr><td><p>DUAS - 30/60 dias da adesão ao REFIS</p></td><td><p>70%</p></td><td><p>70%</p></td></tr><tr><td><p>TRÊS - 30/60/90 dias da adesão ao REFIS</p></td><td><p>50%</p></td><td><p>50%</p></td></tr></table>
+| Quantidade de Parcelas | Desconto Multa | Desconto Juros |
+| --- | --- | --- |
+| ÚNICA - paga em até 30 dias da adesão ao REFIS | 100% | 100% |
+| DUAS - 30/60 dias da adesão ao REFIS | 70% | 70% |
+| TRÊS - 30/60/90 dias da adesão ao REFIS | 50% | 50% |
 
 **§3º.** Após o vencimento incidirá sobre o valor da parcela não adimplida, multa de 2%, além do juro de mora de 1% (um por cento) ao mês e correção monetária pelo IPCA-E.
 

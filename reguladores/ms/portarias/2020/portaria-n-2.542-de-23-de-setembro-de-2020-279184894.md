@@ -31,4 +31,9 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>TIPO DE OBRA</p></td><td rowspan="1" colspan="1"><p>NÚMERO DA PROPOSTA</p></td><td rowspan="1" colspan="1"><p>PORTARIA DE CANCELAMENTO</p></td><td rowspan="1" colspan="1"><p>DATA DO CANCELAMENTO</p></td></tr><tr><td rowspan="1" colspan="1"><p>MG</p></td><td rowspan="1" colspan="1"><p>Dom Bosco</p></td><td rowspan="1" colspan="1"><p>Academia da Saúde</p></td><td rowspan="1" colspan="1"><p>13317364000111001</p></td><td rowspan="1" colspan="1"><p>68</p></td><td rowspan="1" colspan="1"><p>10/01/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>PB</p></td><td rowspan="1" colspan="1"><p>Mogeiro</p></td><td rowspan="1" colspan="1"><p>Academia da Saúde</p></td><td rowspan="1" colspan="1"><p>10664047000111001</p></td><td rowspan="1" colspan="1"><p>68</p></td><td rowspan="1" colspan="1"><p>10/01/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>MA</p></td><td rowspan="1" colspan="1"><p>Magalhães de Almeida</p></td><td rowspan="1" colspan="1"><p>Academia da Saúde</p></td><td rowspan="1" colspan="1"><p>06988976000111001</p></td><td rowspan="1" colspan="1"><p>68</p></td><td rowspan="1" colspan="1"><p>10/01/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>RN</p></td><td rowspan="1" colspan="1"><p>São Tomé</p></td><td rowspan="1" colspan="1"><p>Construção de UBS</p></td><td rowspan="1" colspan="1"><p>12008003000111003</p></td><td rowspan="1" colspan="1"><p>68</p></td><td rowspan="1" colspan="1"><p>10/01/2020</p><p></p></td></tr></table>
+| UF | MUNICÍPIO | TIPO DE OBRA | NÚMERO DA PROPOSTA | PORTARIA DE CANCELAMENTO | DATA DO CANCELAMENTO |
+| --- | --- | --- | --- | --- | --- |
+| MG | Dom Bosco | Academia da Saúde | 13317364000111001 | 68 | 10/01/2020 |
+| PB | Mogeiro | Academia da Saúde | 10664047000111001 | 68 | 10/01/2020 |
+| MA | Magalhães de Almeida | Academia da Saúde | 06988976000111001 | 68 | 10/01/2020 |
+| RN | São Tomé | Construção de UBS | 12008003000111003 | 68 | 10/01/2020 |

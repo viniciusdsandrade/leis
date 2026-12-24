@@ -27,7 +27,10 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 1.1.1 - Seleção nº 39: Departamento de Fisioterapia - Processo nº 23071.908982/2023-46 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MATHEUS LIMA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>IGOR SÉRGIO OLIVEIRA SOUZA</p></td>      <td rowspan="1" colspan="1"><p>6,88</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MATHEUS LIMA DE OLIVEIRA | 7,04 |
+| 2º | IGOR SÉRGIO OLIVEIRA SOUZA | 6,88 |
 
 2 - Edital nº 54/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,11 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 2.1.1 - Seleção nº 42: Departamento de Ciências Sociais - Processo nº 23071.909096/2023-30 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUCAS PARREIRA ÁLVARES</p></td>      <td rowspan="1" colspan="1"><p>7,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL SIQUEIRA MACHADO</p></td>      <td rowspan="1" colspan="1"><p>7,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ADRIELLE LUCHI COUTINHO BOVE</p></td>      <td rowspan="1" colspan="1"><p>6,93</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LUCAS PARREIRA ÁLVARES | 7,69 |
+| 2º | RAFAEL SIQUEIRA MACHADO | 7,14 |
+| 3º | ADRIELLE LUCHI COUTINHO BOVE | 6,93 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

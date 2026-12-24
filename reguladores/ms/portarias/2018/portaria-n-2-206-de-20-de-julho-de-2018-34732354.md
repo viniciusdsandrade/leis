@@ -23,33 +23,47 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** O Anexo da Portaria n º 706/GM/MS, de 31 de março de 2010, passa a vigorar da seguinte forma:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>CGC/CNPJ</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>RR</p></td><td><p>CAPS I</p></td><td><p>6116183</p></td><td><p>13.939.816/0001-27</p></td><td><p>Caracaraí</p></td><td><p>Municipal</p></td><td><p>261.648,00</p></td></tr></table>
+| UF | Tipo | CNES | CGC/CNPJ | Município | Gestão | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- |
+| RR | CAPS I | 6116183 | 13.939.816/0001-27 | Caracaraí | Municipal | 261.648,00 |
 
 **Art. 2º** O Anexo da Portaria nº 2.431/GM/MS, de 24 de outubro de 2012, passa a vigorar da seguinte forma:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Cód. IBGE</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Tipo</p></td><td><p>Valor anual</p></td></tr><tr><td><p>RR</p></td><td><p>140047</p></td><td><p>Rorainópolis</p></td><td><p>Municipal</p></td><td><p>CAPS I</p></td><td><p>339.660,00</p></td></tr></table>
+| UF | Cód. IBGE | Município | Gestão | Tipo | Valor anual |
+| --- | --- | --- | --- | --- | --- |
+| RR | 140047 | Rorainópolis | Municipal | CAPS I | 339.660,00 |
 
 **Art. 3º** O Anexo da Portaria nº 3.003/GM/MS, de 26 de dezembro de 2012, passa a vigorar da seguinte forma:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD IBGE</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Tipo</p></td><td><p>Plano Interno</p></td><td><p>Valor anual</p></td></tr><tr><td><p>RR</p></td><td><p>140015</p></td><td><p>Bomfim</p></td><td><p>Municipal</p></td><td><p>CAPS I</p></td><td><p>RSM-RSME</p></td><td><p>339.660,00</p></td></tr></table>
+| UF | CÓD IBGE | Município | Gestão | Tipo | Plano Interno | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- |
+| RR | 140015 | Bomfim | Municipal | CAPS I | RSM-RSME | 339.660,00 |
 
 **Art. 4º** O Anexo da Portaria nº 295/GM/MS, de 28 de fevereiro de 2013, passa a vigorar da seguinte forma:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD IBGE</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Tipo</p></td><td><p>Plano Interno</p></td><td><p>Valor anual</p></td></tr><tr><td><p>RR</p></td><td><p>140005</p></td><td><p>Alto Alegre</p></td><td><p>Municipal</p></td><td><p>CAPS I</p></td><td><p>RSM-RSME</p></td><td><p>339.660,00</p></td></tr></table>
+| UF | CÓD IBGE | Município | Gestão | Tipo | Plano Interno | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- |
+| RR | 140005 | Alto Alegre | Municipal | CAPS I | RSM-RSME | 339.660,00 |
 
 **Art. 5º** O Anexo da Portaria nº 373/GM/MS, de 08 de março de 2013, passa a vigorar da seguinte forma:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>PI</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>RR</p></td><td><p>140045</p></td><td><p>Pacaraima</p></td><td><p>Municipal</p></td><td><p>CAPS I</p></td><td><p>RSM-RSME</p></td><td><p>339.660,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | TIPO | PI | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| RR | 140045 | Pacaraima | Municipal | CAPS I | RSM-RSME | 339.660,00 |
 
 **Art. 6º** O Anexo Portaria nº 526/GM/MS, de 15 de fevereiro de 2017, passa a vigorar da seguinte forma:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Tipo</p></td><td><p>Plano interno</p></td><td><p>CNES</p></td><td><p>CGC/CNPJ</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>RR</p></td><td><p>CAPS I</p></td><td><p>RSM-RSME</p></td><td><p>7916930</p></td><td><p>11.856.913/0001-20</p></td><td><p>Cantá</p></td><td><p>140017</p></td><td><p>Municipal</p></td><td><p>R$ 339.660,00</p></td></tr></table>
+| UF | Tipo | Plano interno | CNES | CGC/CNPJ | Município | IBGE | Gestão | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RR | CAPS I | RSM-RSME | 7916930 | 11.856.913/0001-20 | Cantá | 140017 | Municipal | R$ 339.660,00 |
 
 **Art. 7º** O art. 1º da Portaria nº 3.718/GM/MS, de 22 de dezembro de 2017, passa a vigorar da seguinte forma:
 
 **Art. 1º** ............................................................................
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>Plano Interno</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>RR</p></td><td><p>Mucajaí</p></td><td><p>140030</p></td><td><p>CAPS I</p></td><td><p>9122435</p></td><td><p>RSM-RSME</p></td><td><p>09.344.140/0001-51</p></td><td><p>Municipal</p></td><td><p>12966</p></td><td><p>R$ 339.660,00</p></td></tr></table>
+| UF | Município | Código IBGE | Tipo | CNES | Plano Interno | CNPJ | Gestão | Número da Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RR | Mucajaí | 140030 | CAPS I | 9122435 | RSM-RSME | 09.344.140/0001-51 | Municipal | 12966 | R$ 339.660,00 |
 
 **Art. 8º** Esta Portaria entra em vigor na data da sua publicação.
 

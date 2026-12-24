@@ -27,15 +27,23 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PRESTSERV SOLUÇÕES EM INFORMÁTICA LTDA - ME</p> </td> <td> <p>02.143.500/0001-08</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0042017, nome:</p> <p>Ecletica Food, versão: 9.0.0, código MD5: DD61767955E48C36D9CD4E4366041DD9 *CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PRESTSERV SOLUÇÕES EM INFORMÁTICA LTDA - ME | 02.143.500/0001-08 | Laudo de Análise Funcional PAF-ECF número: POL0042017, nome:<br>Ecletica Food, versão: 9.0.0, código MD5: DD61767955E48C36D9CD4E4366041DD9 \*CAIXA |
 
 2\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>K9 TECNOLOGIA LTDA </p> </td> <td> <p>05.011.433/0001-66</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0012017, nome:</p> <p>Riser Frente de Caixa, versão: 2.30, código MD5: 822BCD47523D61EF02A0A380A25FC6F5</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| K9 TECNOLOGIA LTDA | 05.011.433/0001-66 | Laudo de Análise Funcional PAF-ECF número: INA0012017, nome:<br>Riser Frente de Caixa, versão: 2.30, código MD5: 822BCD47523D61EF02A0A380A25FC6F5 |
 
 3\. Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DARE GIMENEZ E CIA LTDA ME</p> </td> <td> <p>68.399.468/0001-34</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0032017, nome: SIGMA Checkout, versão: 2.7.0.0, código MD5:</p> <p>D4E92FF3C2725A36D94EA7584ED0AF4E</p> </td> </tr><tr><td> <p>ADDMARK COMÉRCIO E SERVIÇOS DE TECNOLOGIA LTDA</p> </td> <td> <p>50.600.071/0001-01</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0012017, nome: LINX BIG, versão:2.5.0.0, código MD5: 1586FC35A0C088CDB79DB24687F6D420</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0012017, nome: LINX BIG, versão:2.5.0.0, código MD5: 1586FC35A0C088CDB79DB24687F6D420</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DARE GIMENEZ E CIA LTDA ME | 68.399.468/0001-34 | Laudo de Análise Funcional PAF-ECF número: PSP0032017, nome: SIGMA Checkout, versão: 2.7.0.0, código MD5:<br>D4E92FF3C2725A36D94EA7584ED0AF4E |
+| ADDMARK COMÉRCIO E SERVIÇOS DE TECNOLOGIA LTDA | 50.600.071/0001-01 | Laudo de Análise Funcional PAF-ECF número: PSP0012017, nome: LINX BIG, versão:2.5.0.0, código MD5: 1586FC35A0C088CDB79DB24687F6D420 |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número: PSP0012017, nome: LINX BIG, versão:2.5.0.0, código MD5: 1586FC35A0C088CDB79DB24687F6D420 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

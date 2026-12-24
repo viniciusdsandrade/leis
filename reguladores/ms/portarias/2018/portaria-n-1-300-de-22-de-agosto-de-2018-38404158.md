@@ -27,11 +27,17 @@ Considerando a avaliação técnica da Coordenação Geral de Atenção Hospital
 
 **Art. 1º** Fica excluído o número de leitos da Unidade de Terapia Intensiva Neonatal (UTIN), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES: 2453665</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>PROPOSTA SAIPS: 31.444</p></td><td><p>Maternidade Carmosina Coutinho - Caxias/MA</p></td><td><p>11</p></td></tr><tr><td><p>CÓD. 26.02</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| CNES: 2453665 | Hospital | Nº leitos |
+| --- | --- | --- |
+| PROPOSTA SAIPS: 31.444 | Maternidade Carmosina Coutinho - Caxias/MA | 11 |
+| CÓD. 26.02 | - | - |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Terapia Intensiva Neonatal (UTIN), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES: 2453665</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>PROPOSTA SAIPS: 31.444</p></td><td><p>Maternidade Carmosina Coutinho - Caxias/MA</p></td><td><p>11</p></td></tr><tr><td><p>CÓD. 26.10</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| CNES: 2453665 | Hospital | Nº leitos |
+| --- | --- | --- |
+| PROPOSTA SAIPS: 31.444 | Maternidade Carmosina Coutinho - Caxias/MA | 11 |
+| CÓD. 26.10 | - | - |
 
 **Art. 3º** Fica determinada que a referida unidade poderá ser submetida à avaliação, por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título IV da Portaria de Consolidação nº 03/GM/MS de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

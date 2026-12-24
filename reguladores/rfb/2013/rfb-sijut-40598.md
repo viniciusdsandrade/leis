@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40598/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40598/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40598"
-sha256_texto: "f96b4b756126e1e3b4f9fdf158f6dd94af7893ecf5a36ee15e76043a8de7515d"
+sha256_texto: "0dec655d7e3c4c09354431d1d07c4785658de8852f33254fa5b0ca10bd43e95a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 11, de 27 de março de 2013
@@ -25,7 +25,13 @@ O CHEFE DO SERVIÇO DE DESPACHO ADUANEIRO DA INSPETORIA DA RECEITA FEDERAL DO BR
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <thead>    <tr>     <td>     <p>Nome</p>     </td>     <td>     <p>CPF</p>     </td>     <td>     <p>Nº processo</p>     </td>    </tr>   </thead>   <tr>    <td>    <p>ALLAN    PAOLO MIOTO</p>    </td>    <td>    <p>087.764.569-86</p>    </td>    <td>    <p>15165.720545/2013-53</p>    </td>   </tr>   <tr>    <td>    <p>HAIRTON    SOLEY MEDEROS NETO</p>    </td>    <td>    <p>064.919.699-67</p>    </td>    <td>    <p>15165.720546/2013-06</p>    </td>   </tr>   <tr>    <td>    <p>ELIZABETE CRISTIANE    PORFIRIO SILVA DOS SANTOS</p>    </td>    <td>    <p>060.458.649-30</p>    </td>    <td>    <p>15165.720547/2013-42</p>    </td>   </tr>   <tr>    <td>    <p>LEONARDO JOSE BASTOS    FERREIRA DE SOUZA</p>    </td>    <td>    <p>059.375.169-82</p>    </td>    <td>    <p>15165.720548/2013-97</p>    </td>   </tr>   <tr>    <td>    <p>JULIA    CRISTINE LUCAS</p>    </td>    <td>    <p>079.399.099/83</p>    </td>    <td>    <p>15165.720549/2013-31</p>    </td>   </tr>  </table>
+| Nome | CPF | Nº processo |
+| --- | --- | --- |
+| ALLAN PAOLO MIOTO | 087.764.569-86 | 15165.720545/2013-53 |
+| HAIRTON SOLEY MEDEROS NETO | 064.919.699-67 | 15165.720546/2013-06 |
+| ELIZABETE CRISTIANE PORFIRIO SILVA DOS SANTOS | 060.458.649-30 | 15165.720547/2013-42 |
+| LEONARDO JOSE BASTOS FERREIRA DE SOUZA | 059.375.169-82 | 15165.720548/2013-97 |
+| JULIA CRISTINE LUCAS | 079.399.099/83 | 15165.720549/2013-31 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

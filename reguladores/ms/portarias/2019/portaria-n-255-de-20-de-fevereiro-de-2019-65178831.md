@@ -33,7 +33,13 @@ NÍVEL C: 24.27
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - denominação: Maternidade e Cirurgia Nossa Senhora do Rocio S.A.</p></td></tr><tr><td><p>II - CNPJ: 75.802.348/0001-00</p></td></tr><tr><td><p>III - CNES: 0013846</p></td></tr><tr><td><p>IV - endereço: Rua Maria Aparecida de Oliveira, n° 599, andar 15, Bairro: Loteamento São Jerônimo, Campo Largo/PR, CEP: 83.606-177.</p></td></tr></table>
+I - denominação: Maternidade e Cirurgia Nossa Senhora do Rocio S.A.
+
+II - CNPJ: 75.802.348/0001-00
+
+III - CNES: 0013846
+
+IV - endereço: Rua Maria Aparecida de Oliveira, n° 599, andar 15, Bairro: Loteamento São Jerônimo, Campo Largo/PR, CEP: 83.606-177.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

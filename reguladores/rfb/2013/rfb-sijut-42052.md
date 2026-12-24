@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42052/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42052/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42052"
-sha256_texto: "da32aa1010dab7b9b33a4e9520e21b3048a8e1857fc406f02b8f8eb87487acfb"
+sha256_texto: "802773e1da0a5a4bd3fe281c36aa08daf092e41dfcbcb78334f6fe3e3c152071"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 21, de 17 de maio de 2013
@@ -25,7 +25,10 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 Art.1º.- Inscrita no Registro Especial sob o nº 06104/171, a empresa INDÚSTRIA COMÉRCIO BEBIDAS JS EXPORTAÇÃO E IMPORTAÇÃO LTDA - ME, CNPJ 09.815.653/0001-01, situada na Fazenda Providência, s/nº, Zona Rural, Eugenópolis - MG, não alcançando este registro qualquer outro estabelecimento da mesma empresa, que exerce a atividade de engarrafador de aguardente de cana das marcas comerciais e em recipientes abaixo discriminado:
 
-<table>   <tr>    <td>    <p>MARCAS COMERCIAIS </p>    </td>    <td>    <p>CAPACIDADE DOS RECIPIENTES (ml) </p>    </td>   </tr>   <tr>    <td>    <p>ÁGUA DA MATA OURO (Carvalho) </p>    </td>    <td>    <p>700 </p>    </td>   </tr>   <tr>    <td>    <p>ÁGUA DA MATA PRATA </p>    </td>    <td>    <p>700 </p>    </td>   </tr>  </table>
+| MARCAS COMERCIAIS | CAPACIDADE DOS RECIPIENTES (ml) |
+| --- | --- |
+| ÁGUA DA MATA OURO (Carvalho) | 700 |
+| ÁGUA DA MATA PRATA | 700 |
 
 **Art. 2º** - O estabelecimento acima deverá cumprir as obrigações citadas na IN/SRF nº 504/2005, sob pena de suspensão ou cancelamento da inscrição.
 

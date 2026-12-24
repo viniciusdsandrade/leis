@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52645/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52645/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52645"
-sha256_texto: "4203da3533331f042786690e1f24ea07a438c403b8770d7e843ef20201db88b6"
+sha256_texto: "00b91b9295b0d04939f5519ea238fd3530e0049c933f292a587ad8e34adcb550"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CTA nº 52, de 19 de maio de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA, usando da competência que 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplência, por três meses consecutivos ou seis meses alternados em relação aos tributos e contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, as pessoas jurídicas abaixo listadas, com efeitos a partir de 1º de junho de 2014, conforme os fatos relatados e propostas exaradas nos respectivos processos administrativos.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>Nº DO PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>81.106.692/0001-59</p>    </td>    <td>    <p>VILLA RICCA LTDA - ME</p>    </td>    <td>    <p>18042-721272/2013-49</p>    </td>   </tr>   <tr>    <td>    <p>78.230.000/0001-75</p>    </td>    <td>    <p>PANIFICADORA E MERCEARIA    MERCEJANA LTDA - ME</p>    </td>    <td>    <p>18042-721287/2013-15</p>    </td>   </tr>  </table>
+| CNPJ | NOME | Nº DO PROCESSO |
+| --- | --- | --- |
+| 81.106.692/0001-59 | VILLA RICCA LTDA - ME | 18042-721272/2013-49 |
+| 78.230.000/0001-75 | PANIFICADORA E MERCEARIA MERCEJANA LTDA - ME | 18042-721287/2013-15 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

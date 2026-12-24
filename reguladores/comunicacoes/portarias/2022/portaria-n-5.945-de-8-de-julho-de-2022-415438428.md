@@ -23,6 +23,8 @@ O DIRETOR DO DEPARTAMENTO DE INOVAÇÃO, REGULAMENTAÇÃO E FISCALIZAÇÃO, no u
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Sanção</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53900.043924/2016</p></td>      <td rowspan="1" colspan="1"><p>Comunidade Baependiana de Serviços e Comunicações Ltda.</p></td>      <td rowspan="1" colspan="1"><p>FM</p></td>      <td rowspan="1" colspan="1"><p>Cruzília</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Arquivamento</p></td>      <td rowspan="1" colspan="1"><p>Portaria DEIRF n° 5945 de 08/07/2022</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | Sanção | Portaria |
+| --- | --- | --- | --- | --- | --- | --- |
+| 53900.043924/2016 | Comunidade Baependiana de Serviços e Comunicações Ltda. | FM | Cruzília | MG | Arquivamento | Portaria DEIRF n° 5945 de 08/07/2022 |
 
 OTAVIO VIEGAS CAIXETA

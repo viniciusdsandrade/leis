@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa MAXTRACK INDUSTRIAL LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no04.188.944/0001-95, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Rastreador para veículos automotores comunicação radio frequência</p></td><td><p>MXT-RF LoRa;MXT-RF LoRa Wi-fi;MXT-RFG SIGFOX;MXT-RFG DUAL;MXT-RFG DUAL WI-FI</p></td></tr><tr><td><p>Rastreador portátil com comunicação via radio frequência</p></td><td><p>MXT-RF ASSET;MXT-RFG ASSET</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Rastreador para veículos automotores comunicação radio frequência | MXT-RF LoRa;MXT-RF LoRa Wi-fi;MXT-RFG SIGFOX;MXT-RFG DUAL;MXT-RFG DUAL WI-FI |
+| Rastreador portátil com comunicação via radio frequência | MXT-RF ASSET;MXT-RFG ASSET |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

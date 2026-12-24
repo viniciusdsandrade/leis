@@ -29,7 +29,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 09: Departamento de Engenharia de Produção e Mecânica - Processo nº 23071.906165/2022-69 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>EVANDRO DIAS GAIO</p></td>      <td rowspan="1" colspan="1"><p>7,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JANDERSON HONÓRIO MAZZINE AFONSO</p></td>      <td rowspan="1" colspan="1"><p>5,87</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | EVANDRO DIAS GAIO | 7,19 |
+| 2º | JANDERSON HONÓRIO MAZZINE AFONSO | 5,87 |
 
 **Art. 3º** Esta Portaria Administrativa entra em vigor na data de sua publicação.
 

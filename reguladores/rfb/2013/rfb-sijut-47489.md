@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47489/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47489/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47489"
-sha256_texto: "15b5ac5e85126b1a92173ab0d82e2003cfc9eb310e211469017fff89ebfdcceb"
+sha256_texto: "0e93005b7d1b0e4e0b3f5e84b108047884a6b6c9f83c98550242206c1613558e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 69, de 31 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>33.799.180/0001-72 </p>    </td>    <td>    <p>BOMTOUR SERVIÇOS LTDA </p>    </td>    <td>    <p>10580.725.122/2013-13    </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 33.799.180/0001-72 | BOMTOUR SERVIÇOS LTDA | 10580.725.122/2013-13 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

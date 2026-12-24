@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41705/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41705/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41705"
-sha256_texto: "8ea60e70fc3fb315980971f6a0e3aef2a8ebc7788b8ba73c28bd53d5cc30108a"
+sha256_texto: "5d8337ca40e9261c2d1f88ef58225fe65cbe54fd8a268c011d0921673beb9d1a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 14, de 26 de abril de 2013
@@ -29,7 +29,20 @@ DECLARA:
 
 **Art. 2º** O estabelecimento supra identificado está autorizado a engarrafar os produtos discriminados a seguir:
 
-<table>   <tr>    <td>    <p>PRODUTO</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    DO RECIPIENTE</p>    </td>   </tr>   <tr>    <td>    Aguardente de cana adoçada    (cachaça)    </td>    <td>    Carinhoza    </td>    <td>    <p>475, 580,    600 e 790 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel    alcoólico de gengibre</p>    </td>    <td>    <p>Monte    Castelo</p>    </td>    <td>    <p>880 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel    alcoólico de bitter</p>    </td>    <td>    <p>Índia</p>    </td>    <td>    <p>880 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel    alcoólico de Côco</p>    </td>    <td>    Carinhoza    </td>    <td>    <p>880 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel    alcoólico de Amendoim</p>    </td>    <td>    <p>Carinhoza</p>    </td>    <td>    <p>880 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel    alcoólico de Limão</p>    </td>    <td>    <p>Karraska</p>    </td>    <td>    <p>880 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel    de vinho branco/tinto, fermentado de maçã e ervas aromáticas</p>    </td>    <td>    Monte Castelo    </td>    <td>    <p>880 ml</p>    </td>   </tr>   <tr>    <td>    Coquetel    de vinho tinto com suco de maça, xarope de maça e catuaba    </td>    <td>    Carinhoza    </td>    <td>    <p>880 ml</p>    </td>   </tr>   <tr>    <td>    Coquetel    de fermentado de maçã com suco de abacaxi    </td>    <td>    Carinhoza    </td>    <td>    <p>475 e 880    ml</p>    </td>   </tr>   <tr>    <td>    Coquetel    de aguardente de cana, fermentado de maça e suco de limão     </td>    <td>    Carinhoza    </td>    <td>    <p>475 e 880    ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel    de aguardente de cana com suco de fermentado de maçã</p>    </td>    <td>    Peleia    </td>    <td>    <p>790 ml</p>    </td>   </tr>   <tr>    <td>    <p>Coquetel    de fermentado de maçã com gengibre</p>    </td>    <td>    Draskster    </td>    <td>    <p>475 e 880    ml</p>    </td>   </tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE |
+| --- | --- | --- |
+| Aguardente de cana adoçada (cachaça) | Carinhoza | 475, 580, 600 e 790 ml |
+| Coquetel alcoólico de gengibre | Monte Castelo | 880 ml |
+| Coquetel alcoólico de bitter | Índia | 880 ml |
+| Coquetel alcoólico de Côco | Carinhoza | 880 ml |
+| Coquetel alcoólico de Amendoim | Carinhoza | 880 ml |
+| Coquetel alcoólico de Limão | Karraska | 880 ml |
+| Coquetel de vinho branco/tinto, fermentado de maçã e ervas aromáticas | Monte Castelo | 880 ml |
+| Coquetel de vinho tinto com suco de maça, xarope de maça e catuaba | Carinhoza | 880 ml |
+| Coquetel de fermentado de maçã com suco de abacaxi | Carinhoza | 475 e 880 ml |
+| Coquetel de aguardente de cana, fermentado de maça e suco de limão | Carinhoza | 475 e 880 ml |
+| Coquetel de aguardente de cana com suco de fermentado de maçã | Peleia | 790 ml |
+| Coquetel de fermentado de maçã com gengibre | Draskster | 475 e 880 ml |
 
 **Art. 3º** O presente registro poderá ser cancelado a qualquer tempo em caso de desatendimento ou inobservância, pelo estabelecimento, dos requisitos que condicionaram sua concessão.
 

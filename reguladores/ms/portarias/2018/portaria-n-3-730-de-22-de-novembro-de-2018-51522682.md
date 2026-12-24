@@ -45,4 +45,9 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Unidade Móvel
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município para o repasse</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>RJ</p></td><td><p>Três Rios</p></td><td><p>330600</p></td><td><p>7031920</p></td><td><p>CRU</p></td><td><p>25000.094294/2016-29</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>64094</p></td><td><p>R$ 127.260,00</p></td></tr><tr><td><p>RJ</p></td><td><p>Três Rios</p></td><td><p>330600</p></td><td><p>7039743</p></td><td><p>USA</p></td><td><p>25000.094294/2016-29</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>64114</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p>RJ</p></td><td><p>Três Rios</p></td><td><p>330600</p></td><td><p>7039751</p></td><td><p>USB</p></td><td><p>25000.094294/2016-29</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>81834</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p></p></td><td><p>TOTAL ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 349.440,00</p></td></tr></table>
+| UF | Município para o repasse | IBGE | CNES | Descrição | SIPAR | Gestão | Código | Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Três Rios | 330600 | 7031920 | CRU | 25000.094294/2016-29 | Municipal | 82.51 | 64094 | R$ 127.260,00 |
+| RJ | Três Rios | 330600 | 7039743 | USA | 25000.094294/2016-29 | Municipal | 82.51 | 64114 | R$ 116.652,00 |
+| RJ | Três Rios | 330600 | 7039751 | USB | 25000.094294/2016-29 | Municipal | 82.51 | 81834 | R$ 105.528,00 |
+|  | TOTAL ANUAL |  |  |  |  |  |  |  | R$ 349.440,00 |

@@ -33,7 +33,21 @@ Considerando a necessidade de suplementar a despesa estimada anteriormente, para
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>468.250,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>468.250,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>468.250,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>468.250,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>DIÁRIAS</p></td><td><p>204.250,00</p></td></tr><tr><td><p>6.3.1.3.02.03.001</p></td><td><p>FUNCIONÁRIOS - DIÁRIAS</p></td><td><p>38.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03.002</p></td><td><p>CONSELHEIROS - DIÁRIAS</p></td><td><p>25.250,00</p></td></tr><tr><td><p>6.3.1.3.02.03.003</p></td><td><p>COLABORADORES - DIÁRIAS</p></td><td><p>141.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>PASSAGENS</p></td><td><p>264.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04.001</p></td><td><p>FUNCIONÁRIOS - PASSAGENS</p></td><td><p>42.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04.002</p></td><td><p>CONSELHEIROS - PASSAGENS</p></td><td><p>41.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04.003</p></td><td><p>COLABORADORES - PASSAGENS</p></td><td><p>181.000,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>468.250,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 468.250,00 |
+| 6.3.1 | DESPESAS CORRENTES | 468.250,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 468.250,00 |
+| 6.3.1.3.02 | SERVIÇOS | 468.250,00 |
+| 6.3.1.3.02.03 | DIÁRIAS | 204.250,00 |
+| 6.3.1.3.02.03.001 | FUNCIONÁRIOS - DIÁRIAS | 38.000,00 |
+| 6.3.1.3.02.03.002 | CONSELHEIROS - DIÁRIAS | 25.250,00 |
+| 6.3.1.3.02.03.003 | COLABORADORES - DIÁRIAS | 141.000,00 |
+| 6.3.1.3.02.04 | PASSAGENS | 264.000,00 |
+| 6.3.1.3.02.04.001 | FUNCIONÁRIOS - PASSAGENS | 42.000,00 |
+| 6.3.1.3.02.04.002 | CONSELHEIROS - PASSAGENS | 41.000,00 |
+| 6.3.1.3.02.04.003 | COLABORADORES - PASSAGENS | 181.000,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 468.250,00 |  |
 
 Fl. 2 - Portaria CFC N.º 331, de 18/09/2018
 
@@ -41,7 +55,21 @@ Fl. 2 - Portaria CFC N.º 331, de 18/09/2018
 
 ANULAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>468.250,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>468.250,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>468.250,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>70.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>70.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01.008</p></td><td><p>MATERIAIS DE INFORMÁTICA</p></td><td><p>70.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>398.250,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>398.250,00</p></td></tr><tr><td><p>6.3.1.3.02.01.016</p></td><td><p>SERVIÇOS DE TRADUÇÃO</p></td><td><p>87.800,00</p></td></tr><tr><td><p>6.3.1.3.02.01.023</p></td><td><p>SEGURO DE BENS MÓVEIS</p></td><td><p>150.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.028</p></td><td><p>CONDOMÍNIOS</p></td><td><p>9.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.030</p></td><td><p>MANUTENÇÃO E CONSERV. DOS BENS IMÓVEIS</p></td><td><p>151.450,00</p></td></tr><tr><td><p>TOTAL DAS ANULAÇÕES</p></td><td><p>468.250,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 468.250,00 |
+| 6.3.1 | DESPESAS CORRENTES | 468.250,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 468.250,00 |
+| 6.3.1.3.01 | MATERIAL DE CONSUMO | 70.000,00 |
+| 6.3.1.3.01.01 | MATERIAL DE CONSUMO | 70.000,00 |
+| 6.3.1.3.01.01.008 | MATERIAIS DE INFORMÁTICA | 70.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 398.250,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 398.250,00 |
+| 6.3.1.3.02.01.016 | SERVIÇOS DE TRADUÇÃO | 87.800,00 |
+| 6.3.1.3.02.01.023 | SEGURO DE BENS MÓVEIS | 150.000,00 |
+| 6.3.1.3.02.01.028 | CONDOMÍNIOS | 9.000,00 |
+| 6.3.1.3.02.01.030 | MANUTENÇÃO E CONSERV. DOS BENS IMÓVEIS | 151.450,00 |
+| TOTAL DAS ANULAÇÕES | 468.250,00 |  |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

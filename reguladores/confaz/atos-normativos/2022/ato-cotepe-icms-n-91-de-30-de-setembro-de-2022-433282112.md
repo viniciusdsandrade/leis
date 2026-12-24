@@ -23,7 +23,10 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 **Art. 1º** Os itens 67 e 68 do Anexo Único do Ato COTEPE ICMS nº 13, de 13 de março de 2013, passam a vigorar com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UFs onde as empresas usufruir do Regime Especial</p><p>- Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>OI MÓVEL S/A</p></td>      <td rowspan="1" colspan="1"><p>05.423.963/0001-11</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO - RJ</p></td>      <td rowspan="1" colspan="1"><p>AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RN, RO, RJ, RR, RS, SC, SE, SP e TO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68</p></td>      <td rowspan="1" colspan="1"><p>OI S/A</p></td>      <td rowspan="1" colspan="1"><p>76.535.764/0001-43</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO - RJ</p></td>      <td rowspan="1" colspan="1"><p>AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas usufruir do Regime Especial<br>- Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 67 | OI MÓVEL S/A | 05.423.963/0001-11 | RIO DE JANEIRO - RJ | AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RN, RO, RJ, RR, RS, SC, SE, SP e TO |
+| 68 | OI S/A | 76.535.764/0001-43 | RIO DE JANEIRO - RJ | AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União, retroagindo seus efeitos a 1º de maio de 2022.
 

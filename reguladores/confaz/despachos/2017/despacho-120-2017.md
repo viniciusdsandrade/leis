@@ -27,6 +27,10 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>MV Tecnologia Ltda</p> </td> <td> <p> </p> <p>70.970.504/0001-10</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL2202016R1,nome: MVLojaECF, versão: 2.3, código MD-5:</p> <p>41C916E6C47A0A93AA4393FCC7D8AA9E</p> <p>* MVLOJAECF</p> </td> </tr><tr><td> <p> </p> <p>Nextt Serviços em Informática Ltda</p> </td> <td> <p> </p> <p>09.604.965/0001-68</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0902017,nome: Nextt Loja, versão1.16, código MD-5:</p> <p>8240C1902070D69F677645BDC437C0D0 *CAIXA</p> </td> </tr><tr><td> <p> </p> <p>APP Sistemas Comércio Serviços Informática Rio Preto Ltda</p> </td> <td> <p> </p> <p>53.216.453/0001-16</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0932017,nome: APP Ceasa, versão: 17.02, código MD-5:</p> <p>AC6501C4ED83F3B8B49606C70F080EBD *WINCEASAPLUS</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MV Tecnologia Ltda | 70.970.504/0001-10 | Laudo de Análise Funcional de PAF-ECF número:POL2202016R1,nome: MVLojaECF, versão: 2.3, código MD-5:<br>41C916E6C47A0A93AA4393FCC7D8AA9E<br>\* MVLOJAECF |
+| Nextt Serviços em Informática Ltda | 09.604.965/0001-68 | Laudo de Análise Funcional de PAF-ECF número:POL0902017,nome: Nextt Loja, versão1.16, código MD-5:<br>8240C1902070D69F677645BDC437C0D0 \*CAIXA |
+| APP Sistemas Comércio Serviços Informática Rio Preto Ltda | 53.216.453/0001-16 | Laudo de Análise Funcional de PAF-ECF número:POL0932017,nome: APP Ceasa, versão: 17.02, código MD-5:<br>AC6501C4ED83F3B8B49606C70F080EBD \*WINCEASAPLUS |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73873/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73873/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73873"
-sha256_texto: "80b1643d2292c8d6dcd9dd06343c64fdb2511d7c5598c282b51f5305fa86e50b"
+sha256_texto: "4d9ab268f3294da735fb44190f221e981a164e040bb34618a8814d71003d98bc"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 60, de 13 de maio de 2016
@@ -27,6 +27,8 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			  			Marca  			Comercial  		</td>  		<td>  			  			Características  			do Produto  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			  			VODKA  			ABSOLUT   			  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 750 ml, 40 GL  		</td>  		<td>  			<p>38.520</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| VODKA ABSOLUT | Caixas de 12 garrafas de 750 ml, 40 GL | 38.520 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

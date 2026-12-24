@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1290/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1290/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1290"
-sha256_texto: "271d6fb99fdc4b0eeb37999cb7361506bd350e316c88b36164a78f15604d5e86"
+sha256_texto: "da28d15e57feb00a287c457c6b56f20f5ccfac1b7e25fa399752192f210337f0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 23, de 24 de agosto de 1995
@@ -27,6 +27,6 @@ Declara que, a partir da publicação deste Ato, os produtos adiante especificad
 
 -------------------------------------------------------------- CÓDIGO TIPI DESCRIÇÃO DO PRODUTO/RECIPIENTE IPI-R$ UNIDADE -------------------------------------------------------------- 2202.10 Refrigerantes e Refrescos VI-Latas 30a. de 361 a 660 ml 1,00 24 -----------------------------------------------------------------
 
-<table>    <tbody>      <tr>        <td>          <div>            --------------------------------------------------------------   CÓDIGO TIPI  DESCRIÇÃO DO PRODUTO/RECIPIENTE IPI-R$  UNIDADE  --------------------------------------------------------------     2202.10    Refrigerantes e Refrescos                VI-Latas                   30a. de 361 a 660 ml          1,00      24  -----------------------------------------------------------------          </div>        </td>      </tr>    </tbody>  </table>
+-------------------------------------------------------------- CÓDIGO TIPI DESCRIÇÃO DO PRODUTO/RECIPIENTE IPI-R$ UNIDADE -------------------------------------------------------------- 2202.10 Refrigerantes e Refrescos VI-Latas 30a. de 361 a 660 ml 1,00 24 -----------------------------------------------------------------
 
 EVERARDO MACIEL

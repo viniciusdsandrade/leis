@@ -23,7 +23,9 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, tendo em vista 
 
 Art. 1oFica alterada para dois por cento a alíquota ad valorem do Imposto de Importação da mercadoria classificada no código 5303.10.10 da Nomenclatura Comum do Mercosul - NCM, pelo prazo de 12 meses, a partir de 28 de dezembro de 2019, conforme quota discriminada na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>5303.10.10</p></td><td><p>Juta</p></td><td><p>7.000 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 5303.10.10 | Juta | 7.000 toneladas |
 
 Art. 2oA alíquota correspondente ao código acima, da Nomenclatura Comum do Mercosul - NCM, fica assinalado com o sinal gráfico \*\*, enquanto vigorar a referida redução tarifária.
 

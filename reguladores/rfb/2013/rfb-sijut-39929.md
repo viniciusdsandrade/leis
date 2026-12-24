@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39929/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39929/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39929"
-sha256_texto: "8b6390901fca6cf7cda7117f6bb750a4f61a5b0da244ab01ba7bcc930415a74d"
+sha256_texto: "8300351f475b4b584ce80cc2de4e1028c8f54ce8e130c3be6348d360ddc3a03c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 35, de 4 de março de 2013
@@ -25,6 +25,14 @@ MARTA AQUINO DE OLIVEIRA REGO, Chefe da Seção de Programação, Avaliação e 
 
 1\. Autorizar o fornecimento de 494.862 (quatrocentos e noventa e quatro mil, oitocentos e sessenta e dois) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidades </p>    </td>   </tr>   <tr>    <td>    <p>UÍSQUE JOHNNIE WALKER RED LABEL </p>    </td>    <td>    <p>Caixas de 12 garrafas de    1000 ml, 40 GL, idade até 8 anos. </p>    </td>    <td>    <p>148572 </p>    </td>   </tr>   <tr>    <td>    <p>UÍSQUE JOHNNIE WALKER BLACK LABEL </p>    </td>    <td>    <p>Caixas de 12 garrafas de    1000 ml, 40 GL, idade até 12 anos. </p>    </td>    <td>    <p>26532 </p>    </td>   </tr>   <tr>    <td>    <p>UÍSQUE BLACK &amp; WHITE </p>    </td>    <td>    <p>Caixas de 6 garrafas de    1000 ml, 40 GL, idade até 12 anos. </p>    </td>    <td>    <p>175110 </p>    </td>   </tr>   <tr>    <td>    <p>UÍSQUE WHITE HORSE FINE OLD SCOTCH WHIS-KY </p>    </td>    <td>    <p>Caixas de 12 garrafas de    1000 ml, 40 GL, idade até 8 anos. </p>    </td>    <td>    <p>57888 </p>    </td>   </tr>   <tr>    <td>    <p>UÍSQUE BUCHANAN'S AGED 12 YEARS </p>    </td>    <td>    <p>Caixas de 6 garrafas de    1000 ml, 40 GL, idade entre 8 e 12 anos. </p>    </td>    <td>    <p>10608 </p>    </td>   </tr>   <tr>    <td>    <p>UÍSQUE GRAND OLD PARR AGED 12 YEARS </p>    </td>    <td>    <p>Caixas de 12 garrafas de    1000 ml, 40 GL, idade entre 8 e 12 anos. </p>    </td>    <td>    <p>63672 </p>    </td>   </tr>   <tr>    <td>    <p>UÍSQUE LOGAN DE LUXE SOTCH WHISKY AGED 12 YEARS </p>    </td>    <td>    <p>Caixas de 12 garrafas de    1000 ml, 40 GL, idade até 12 anos. </p>    </td>    <td>    <p>12480 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| UÍSQUE JOHNNIE WALKER RED LABEL | Caixas de 12 garrafas de 1000 ml, 40 GL, idade até 8 anos. | 148572 |
+| UÍSQUE JOHNNIE WALKER BLACK LABEL | Caixas de 12 garrafas de 1000 ml, 40 GL, idade até 12 anos. | 26532 |
+| UÍSQUE BLACK &amp; WHITE | Caixas de 6 garrafas de 1000 ml, 40 GL, idade até 12 anos. | 175110 |
+| UÍSQUE WHITE HORSE FINE OLD SCOTCH WHIS-KY | Caixas de 12 garrafas de 1000 ml, 40 GL, idade até 8 anos. | 57888 |
+| UÍSQUE BUCHANAN'S AGED 12 YEARS | Caixas de 6 garrafas de 1000 ml, 40 GL, idade entre 8 e 12 anos. | 10608 |
+| UÍSQUE GRAND OLD PARR AGED 12 YEARS | Caixas de 12 garrafas de 1000 ml, 40 GL, idade entre 8 e 12 anos. | 63672 |
+| UÍSQUE LOGAN DE LUXE SOTCH WHISKY AGED 12 YEARS | Caixas de 12 garrafas de 1000 ml, 40 GL, idade até 12 anos. | 12480 |
 
 MARTA AQUINO DE OLIVEIRA REGO

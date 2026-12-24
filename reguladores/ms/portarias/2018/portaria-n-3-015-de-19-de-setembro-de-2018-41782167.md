@@ -53,4 +53,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Descrição</p></td><td><p>CNES</p></td><td><p>Portaria de habilitação</p><p>em custeio</p></td><td><p>Período referenciado para a devolução</p></td><td><p>Valor mensal a ser devolvido</p></td><td><p>Gestão</p></td></tr><tr><td><p>MT</p></td><td><p>Nova Olímpia</p></td><td><p></p><p>01 USB</p><p></p></td><td><p>7461909</p></td><td><p>Portaria nº 341/GM/MS, de 28 de fevereiro de 2012</p></td><td><p>de fevereiro de 2018 (até a publicação da Portaria de desabilitação)</p></td><td><p>R$ 17.062,50</p></td><td><p>Municipal</p></td></tr><tr><td><p></p></td><td><p>Total/ mês</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 17.062,50</p></td><td><p></p></td></tr></table>
+| UF | Município | Descrição | CNES | Portaria de habilitação<br>em custeio | Período referenciado para a devolução | Valor mensal a ser devolvido | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | Nova Olímpia | 01 USB | 7461909 | Portaria nº 341/GM/MS, de 28 de fevereiro de 2012 | de fevereiro de 2018 (até a publicação da Portaria de desabilitação) | R$ 17.062,50 | Municipal |
+|  | Total/ mês |  |  |  |  | R$ 17.062,50 |  |

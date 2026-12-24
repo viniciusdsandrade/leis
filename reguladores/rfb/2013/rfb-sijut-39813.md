@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39813/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39813/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39813"
-sha256_texto: "d744e884cd2a8633fed9c5f58cf4e97d079507f3cc4f3a815a62f7cb69def6a9"
+sha256_texto: "aed392cf87581bb86949e32c5fce13b8d50a1588159a902e12258cf05ffe2dac"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 7, de 28 de fevereiro de 2013
@@ -25,7 +25,12 @@ O CHEFE DO SERVIÇO DE DESPACHO ADUANEIRO DA INSPETORIA DA RECEITA FEDERAL DO BR
 
 **Art. 1º** Habilitar a empresa BROSE DO BRASIL LTDA., estabelecida na Av. Sul 151 BR 376, KM 628/629, Campo da Roseira, São José dos Pinhais - Paraná, inscrita no CNPJ sob nº 02.258.243/0001-50, a utilizar o procedimento simplificado de concessão e de controle do regime aduaneiro especial de importação temporária, previsto na IN RFB nº 747, de 14 de junho de 2.007, no despacho aduaneiro de embalagens retornáveis para transporte de mercadorias, sendo caixas plásticas com separadores plásticos, NCM 3923.10.90, conforme descrição abaixo:
 
-<table>   <tr>    <td>    <p>Produto/Código</p>    </td>    <td>    <p>Dimensões (LxCxA) cm</p>    </td>    <td>    <p>Peso (Kg)</p>    </td>   </tr>   <tr>    <td>    <p>- Caixa plástica KLT-R com    separador/SRO4A</p>    </td>    <td>    <p>6,00x4,00x2,80 </p>    </td>    <td>    <p>3,324 </p>    </td>   </tr>   <tr>    <td>    <p>- Caixa plástica KLT-R com    separador/SRO4B</p>    </td>    <td>    <p>6,00x4,00x2,80 </p>    </td>    <td>    <p>3,360</p>    </td>   </tr>   <tr>    <td>    <p>- Caixa plástica KLT-R com    separador/SRO4C</p>    </td>    <td>    <p>6,00x4,00x2,80 </p>    </td>    <td>    <p>3,360</p>    </td>   </tr>   <tr>    <td>    <p>- Caixa plástica KLT-R com    separador/SRO4D</p>    </td>    <td>    <p>6,00x4,00x2,80 </p>    </td>    <td>    <p>3,360</p>    </td>   </tr>  </table>
+| Produto/Código | Dimensões (LxCxA) cm | Peso (Kg) |
+| --- | --- | --- |
+| - Caixa plástica KLT-R com separador/SRO4A | 6,00x4,00x2,80 | 3,324 |
+| - Caixa plástica KLT-R com separador/SRO4B | 6,00x4,00x2,80 | 3,360 |
+| - Caixa plástica KLT-R com separador/SRO4C | 6,00x4,00x2,80 | 3,360 |
+| - Caixa plástica KLT-R com separador/SRO4D | 6,00x4,00x2,80 | 3,360 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

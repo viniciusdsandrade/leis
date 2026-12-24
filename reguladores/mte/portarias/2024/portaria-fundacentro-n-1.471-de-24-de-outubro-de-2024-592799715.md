@@ -565,7 +565,16 @@ JOSÉ CLOVES DA SILVA
 
 MODALIDADE PRESENCIAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Função:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone para contato:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade:</p></td>      <td rowspan="1" colspan="1"><p>Presencial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canais de comunicação usados pela equipe além dos previstos na portaria:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo máximo para retorno aos contatos recebidos no horário de 9h às 18h:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Critérios que serão utilizados para avaliação da execução do meu plano de trabalho:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Nome: |  |
+| --- | --- |
+| Matrícula: |  |
+| Cargo/Função: |  |
+| Telefone para contato: |  |
+| Unidade: |  |
+| Modalidade: | Presencial |
+| Canais de comunicação usados pela equipe além dos previstos na portaria: |  |
+| Prazo máximo para retorno aos contatos recebidos no horário de 9h às 18h: |  |
+| Critérios que serão utilizados para avaliação da execução do meu plano de trabalho: |  |
 
 1\. Declaro estar ciente das minhas responsabilidades enquanto participante do Programa de Gestão e Desempenho (PGD) na modalidade presencial, quais sejam:
 
@@ -589,7 +598,18 @@ a) a participação no PGD não constitui direito adquirido.
 
 MODALIDADE TELETRABALHO, REGIME DE EXECUÇÃO PARCIAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Função:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone para contato:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade/Regime de execução:</p></td>      <td rowspan="1" colspan="1"><p>Teletrabalho - Parcial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canais de comunicação usados pela equipe além dos previstos na portaria:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo de antecedência para convocação presencial:</p></td>      <td rowspan="1" colspan="1"><p>48 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo máximo para retorno aos contatos recebidos no horário de 9h às 18h:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Periodicidade de comparecimento presencial:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Critérios que serão utilizados para avaliação da execução do meu plano de trabalho:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Nome: |  |
+| --- | --- |
+| Matrícula: |  |
+| Cargo/Função: |  |
+| Telefone para contato: |  |
+| Unidade: |  |
+| Modalidade/Regime de execução: | Teletrabalho - Parcial |
+| Canais de comunicação usados pela equipe além dos previstos na portaria: |  |
+| Prazo de antecedência para convocação presencial: | 48 horas |
+| Prazo máximo para retorno aos contatos recebidos no horário de 9h às 18h: |  |
+| Periodicidade de comparecimento presencial: |  |
+| Critérios que serão utilizados para avaliação da execução do meu plano de trabalho: |  |
 
 1\. Declaro estar ciente das minhas responsabilidades enquanto participante do Programa de Gestão e Desempenho (PGD) na modalidade teletrabalho, regime parcial, quais sejam:
 
@@ -625,7 +645,16 @@ e) Devo cumprir a jornada de trabalho presencial em minha unidade de lotação o
 
 MODALIDADE TELETRABALHO, REGIME DE EXECUÇÃO INTEGRAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Função:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone para contato:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade/Regime de execução:</p></td>      <td rowspan="1" colspan="1"><p>Teletrabalho - Integral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canais de comunicação usados pela equipe além dos previstos na portaria:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo de antecedência para convocação presencial:</p></td>      <td rowspan="1" colspan="1"><p>72 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo máximo para retorno aos contatos recebidos no horário de 9h às 18h:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Nome: |  |
+| --- | --- |
+| Matrícula: |  |
+| Cargo/Função: |  |
+| Telefone para contato: |  |
+| Unidade: |  |
+| Modalidade/Regime de execução: | Teletrabalho - Integral |
+| Canais de comunicação usados pela equipe além dos previstos na portaria: |  |
+| Prazo de antecedência para convocação presencial: | 72 horas |
+| Prazo máximo para retorno aos contatos recebidos no horário de 9h às 18h: |  |
 
 1\. Declaro estar ciente das minhas responsabilidades enquanto participante do Programa de Gestão e Desempenho (PGD) na modalidade teletrabalho, regime integral, quais sejam:
 
@@ -659,7 +688,15 @@ d) devo informar e manter atualizado número de telefone, fixo ou móvel, de mod
 
 MODALIDADE TELETRABALHO, REGIME DE EXECUÇÃO INTEGRAL COM RESIDÊNCIA NO EXTERIOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Função:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone para contato:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade/Regime de execução:</p></td>      <td rowspan="1" colspan="1"><p>Teletrabalho integral no exterior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canais de comunicação usados pela equipe:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo máximo para retorno aos contatos recebidos no horário de 9h às 18h:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nome: |  |
+| --- | --- |
+| Matrícula: |  |
+| Cargo/Função: |  |
+| Telefone para contato: |  |
+| Unidade: |  |
+| Modalidade/Regime de execução: | Teletrabalho integral no exterior |
+| Canais de comunicação usados pela equipe: |  |
+| Prazo máximo para retorno aos contatos recebidos no horário de 9h às 18h: |  |
 
 1\. Declaro estar ciente das minhas responsabilidades enquanto participante do Programa de Gestão e Desempenho (PGD) na modalidade teletrabalho, regime integral no exterior, quais sejam:
 

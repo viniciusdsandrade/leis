@@ -27,4 +27,7 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ÁLEA SANTOS DE ALMEIDA</p></td><td><p>99209047168</p></td><td><p>Música</p></td><td><p>Música Popular - Música Erudita - Música Instrumental - Doações de Acervos Musicais</p></td><td><p>Nível II</p></td></tr><tr><td><p>CLAUDIA ARAUJO ORTIZ</p></td><td><p>05752161827</p></td><td><p>Humanidades</p></td><td><p>Obras de Referência - Acervo Bibliográfico - Evento Literário - Ações de formação e capacitação - Eventos e ações de incentivo à leitura - Livros de valor Artístico - Livros de valor Literário - Livros de valor Humanístico - Periódicos e outras publicações.</p></td><td><p>Nível III</p></td></tr><tr><td><p>KARINA PEREIRA DE FIGUEIREDO SOUZA</p></td><td><p>09112143723</p></td><td><p>Artes Cênicas</p></td><td><p>Teatro - Dança</p></td><td><p>Nível I</p></td></tr></table>
+| ÁLEA SANTOS DE ALMEIDA | 99209047168 | Música | Música Popular - Música Erudita - Música Instrumental - Doações de Acervos Musicais | Nível II |
+| --- | --- | --- | --- | --- |
+| CLAUDIA ARAUJO ORTIZ | 05752161827 | Humanidades | Obras de Referência - Acervo Bibliográfico - Evento Literário - Ações de formação e capacitação - Eventos e ações de incentivo à leitura - Livros de valor Artístico - Livros de valor Literário - Livros de valor Humanístico - Periódicos e outras publicações. | Nível III |
+| KARINA PEREIRA DE FIGUEIREDO SOUZA | 09112143723 | Artes Cênicas | Teatro - Dança | Nível I |

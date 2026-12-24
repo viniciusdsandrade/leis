@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66732/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66732/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66732"
-sha256_texto: "2e05622d8cebd207702bbff74834c58e0cca1a88e4195352e73344f60f008d1c"
+sha256_texto: "99e6c79163915c5b92469533582ca6bef20f7bce431ccd6c19286f4d579c3397"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 206, de 31 de julho de 2015
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 387 (trezentos e oitenta e sete) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Unidade</p>  			</td>  			<td>  				<p>Caixa</p>  			</td>  			<td>  				<p>Marca  				comercial</p>  			</td>  			<td>  				<p>Características  				do produto</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>258</p>  			</td>  			<td>  				<p>43</p>  			</td>  			<td>  				<p>Balvenie  				17</p>  			</td>  			<td>  				<p>Uísque  				escocês em caixas de 6 garrafas de 700 ml, puro malte, 17   				anos. Graduação alcoólica 43gl.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>129</p>  			</td>  			<td>  				<p>43</p>  			</td>  			<td>  				<p>Glenfiddich  				26</p>  			</td>  			<td>  				<p>Uísque  				escocês em caixas de 3 garrafas de 700 ml, puro malte, 26  				anos. Graduação alcoólica 43gl.</p>  			</td>  		</tr>  	</table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 258 | 43 | Balvenie 17 | Uísque escocês em caixas de 6 garrafas de 700 ml, puro malte, 17 anos. Graduação alcoólica 43gl. |
+| 129 | 43 | Glenfiddich 26 | Uísque escocês em caixas de 3 garrafas de 700 ml, puro malte, 26 anos. Graduação alcoólica 43gl. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

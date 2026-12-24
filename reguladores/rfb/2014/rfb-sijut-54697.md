@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54697/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54697/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54697"
-sha256_texto: "40ecabfc5601fc939d3f90bd814348309537498cffce28e2242fe4fd5bbfe231"
+sha256_texto: "6a68f4597857e8942fd2f9ee766cd6d9bc6feac486a08bb9200dc351e08384c4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 15, de 29 de julho de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 **Art. 1º** Cancelar o Registro de Despachante Aduaneiro, em razão de decisão judicial, processo nº 5019623-27.2012.404.7200, do interessado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>e-PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>000.063.389-50</p>  		</td>  		<td>  			<p>Cleuza  			Lucia da Cunha</p>  		</td>  		<td>  			<p>12719-720.462/2014-43</p>  		</td>  	</tr>  </table>
+| CPF | NOME | e-PROCESSO |
+| --- | --- | --- |
+| 000.063.389-50 | Cleuza Lucia da Cunha | 12719-720.462/2014-43 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

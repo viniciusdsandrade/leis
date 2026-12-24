@@ -29,4 +29,15 @@ JOSÉ DE CASTRO BARRETO JUNIOR
 
 ## ANEXO I — A) Órgão 530001 - Ministério do Desenvolvimento Regional
 
-<table><tr></tr><tr><td><p>LIMITES DE GASTOS COM DIÁRIAS E PASSAGENS - 2019</p></td></tr><tr><td><p></p></td><td><p>TOTAL POR UNIDADE</p></td></tr><tr><td><p>GM</p></td><td><p>R$ 1.488.386,09</p></td></tr><tr><td><p>SECEX</p></td><td><p>R$ 511.446,74</p></td></tr><tr><td><p>SNSH</p></td><td><p>R$ 784.781,51</p></td></tr><tr><td><p>SEDEC</p></td><td><p>R$ 417.003,21</p></td></tr><tr><td><p>SDRU</p></td><td><p>R$ 360.311,64</p></td></tr><tr><td><p>SNH</p></td><td><p>R$ 230.311,64</p></td></tr><tr><td><p>SEMOB</p></td><td><p>R$ 230.311,64</p></td></tr><tr><td><p>SNS</p></td><td><p>R$ 230.311,64</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 4.252.864,11</p></td></tr></table>
+| LIMITES DE GASTOS COM DIÁRIAS E PASSAGENS - 2019 |  |
+| --- | --- |
+|  | TOTAL POR UNIDADE |
+| GM | R$ 1.488.386,09 |
+| SECEX | R$ 511.446,74 |
+| SNSH | R$ 784.781,51 |
+| SEDEC | R$ 417.003,21 |
+| SDRU | R$ 360.311,64 |
+| SNH | R$ 230.311,64 |
+| SEMOB | R$ 230.311,64 |
+| SNS | R$ 230.311,64 |
+| TOTAL | R$ 4.252.864,11 |

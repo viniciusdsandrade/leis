@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39792/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39792/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39792"
-sha256_texto: "8aa2f06cf3240c1467b8a3a4ff652c74839512461350645f0efb813ef951cf10"
+sha256_texto: "97d7f376d2e8069aced118e04ae6553f06204edc1506b4caa58d6a5e726e17b7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 43, de 22 de fevereiro de 2013
@@ -35,20 +35,58 @@ INGRID FRANKLIN ARAUJO
 
 ## ANEXO
 
-<table>   <tr>    <td colspan="2">    <p>Processo nº 10768.018229/00-83</p>    </td>    <td>    <p>[1] Processo nº 10768.006213/2009-73</p>    </td>    <td colspan="2">    <p>[2] Processo nº 10768.006214/2009-18</p>    </td>   </tr>   <tr>    <td>    <p>Nº DO CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº DO CONTRATO</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td rowspan="2">    <p> </p>    </td>    <td rowspan="2">    <p>Petróleo</p>    </td>    <td>    <p>Campo em Produção: Bacia Sed. de Campos: ALBACORA</p>    </td>    <td>    <p>[1] </p>    <p>101.2.010.98-0101.2.011.98-3 Ocean Yatzy</p>    </td>    <td>    <p>03.10.2014</p>    </td>   </tr>   <tr>    <td>    <p>Campo em Produção: Bacia Sed. de Campos: BARRACUDA</p>    </td>    <td>    <p>[2] </p>    <p>101.2.023.00-1101.2.024.00-4 Ocean Alliance</p>    </td>    <td>    <p>01.09.2015</p>    </td>   </tr>   <tr>    <td>    <p>42.101.311/0001-97</p>    </td>    <td>    <p>Brasileiro S.A.</p>    </td>    <td>    <p>Campos em Produção: </p>    <p>Albacora, Albacora Leste, Anequim, Badejo, Bagre, Barracuda, Bicudo,    Bonito, Carapeba, Carapicu, Carata Caratinga, Caravela, Catu Caxar Cherne,    Congro, Corvina, Enchova, Enchova Oeste, Espadarte, Garoupa, Garoupinha,    Linguado, Malhado, Mangang Marimba, Marlim, Marlim Leste, Marlim Sul,    Maromba, Morça, Namorado, Nordeste de Namorado, Pampo, Papa -Terra, Parati,    Pargo, Piramb Piraça, Roncador, Trilha, Vermelho, Viola, Voador e Xerelete.</p>    </td>    <td>    <p>2050.0039685.08-2 2050.0039687.08-2 Ocean Worker</p>    </td>    <td>    <p>26.02.2014</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="2">Processo nº 10768.018229/00-83</td><td>[1] Processo nº 10768.006213/2009-73</td><td colspan="2">[2] Processo nº 10768.006214/2009-18</td></tr>
+<tr><td>Nº DO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº DO CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td rowspan="2"></td><td rowspan="2">Petróleo</td><td>Campo em Produção: Bacia Sed. de Campos: ALBACORA</td><td>[1]<br>101.2.010.98-0101.2.011.98-3 Ocean Yatzy</td><td>03.10.2014</td></tr>
+<tr><td>Campo em Produção: Bacia Sed. de Campos: BARRACUDA</td><td>[2]<br>101.2.023.00-1101.2.024.00-4 Ocean Alliance</td><td>01.09.2015</td></tr>
+<tr><td>42.101.311/0001-97</td><td>Brasileiro S.A.</td><td>Campos em Produção:<br>Albacora, Albacora Leste, Anequim, Badejo, Bagre, Barracuda, Bicudo, Bonito, Carapeba, Carapicu, Carata Caratinga, Caravela, Catu Caxar Cherne, Congro, Corvina, Enchova, Enchova Oeste, Espadarte, Garoupa, Garoupinha, Linguado, Malhado, Mangang Marimba, Marlim, Marlim Leste, Marlim Sul, Maromba, Morça, Namorado, Nordeste de Namorado, Pampo, Papa -Terra, Parati, Pargo, Piramb Piraça, Roncador, Trilha, Vermelho, Viola, Voador e Xerelete.</td><td>2050.0039685.08-2 2050.0039687.08-2 Ocean Worker</td><td>26.02.2014</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>Processo nº 10768.000501/2010-58</p>    </td>   </tr>   <tr>    <td>    <p>Nº DO CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº DO CONTRATO</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td>    <p>42.101.311/0001-97</p>    </td>    <td>    <p>Petróleo Brasileiro S.A.</p>    </td>    <td>    <p>Campo em Produção: Bacia Sed. de Campos: PAMPO e BICUDO</p>    </td>    <td>    <p>186.2.004.04-2 4600004205 Ocean Winner</p>    </td>    <td>    <p>17.03.2015</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">Processo nº 10768.000501/2010-58</td></tr>
+<tr><td>Nº DO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº DO CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>42.101.311/0001-97</td><td>Petróleo Brasileiro S.A.</td><td>Campo em Produção: Bacia Sed. de Campos: PAMPO e BICUDO</td><td>186.2.004.04-2 4600004205 Ocean Winner</td><td>17.03.2015</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>Processo nº 10768.001243/2010-27</p>    </td>   </tr>   <tr>    <td>    <p>Nº DO CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº DO CONTRATO</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td>    <p>42.101.311/0001-97</p>    <p>42.101.311/0002-78</p>    </td>    <td>    <p>Petróleo Brasileiro S.A.</p>    </td>    <td>    <p>Todas as áreas em águas brasileiras nas quais a Petrobras for    concessionária nos termos da Lei nº 9.478/97, de acordo com o ADE nº 178, de    12 de novembro de 2009.</p>    </td>    <td>    <p>2050.0053426.09.2 2050.0053425-09.2 Ocean Courage</p>    </td>    <td>    <p>27.02.2015</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">Processo nº 10768.001243/2010-27</td></tr>
+<tr><td>Nº DO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº DO CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>42.101.311/0001-97<br>42.101.311/0002-78</td><td>Petróleo Brasileiro S.A.</td><td>Todas as áreas em águas brasileiras nas quais a Petrobras for concessionária nos termos da Lei nº 9.478/97, de acordo com o ADE nº 178, de 12 de novembro de 2009.</td><td>2050.0053426.09.2 2050.0053425-09.2 Ocean Courage</td><td>27.02.2015</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>Processo nº 10768.002153/2010-53</p>    </td>   </tr>   <tr>    <td>    <p>Nº DO CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº DO CONTRATO</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td>    <p>42.101.311/0001-97</p>    <p>42.101.311/0002-78</p>    </td>    <td>    <p>Petróleo Brasileiro S.A.</p>    </td>    <td>    <p>Todas as áreas em águas brasileiras nas quais a Petrobras for    concessionária nos termos da Lei nº 9.478/97, de acordo com o ADE nº 178, de    12 de novembro de 2009.</p>    </td>    <td>    <p>2050.0057235.10.2 2050.0057236.10.2 Ocean Valor</p>    </td>    <td>    <p>06.06.2013</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">Processo nº 10768.002153/2010-53</td></tr>
+<tr><td>Nº DO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº DO CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>42.101.311/0001-97<br>42.101.311/0002-78</td><td>Petróleo Brasileiro S.A.</td><td>Todas as áreas em águas brasileiras nas quais a Petrobras for concessionária nos termos da Lei nº 9.478/97, de acordo com o ADE nº 178, de 12 de novembro de 2009.</td><td>2050.0057235.10.2 2050.0057236.10.2 Ocean Valor</td><td>06.06.2013</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>Processo nº 10768.002198/2010-28</p>    </td>   </tr>   <tr>    <td>    <p>Nº DO CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº DO CONTRATO</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td>    <p>42.101.311/0001-97</p>    <p>42.101.311/0002-78</p>    </td>    <td>    <p>Petróleo Brasileiro S.A.</p>    </td>    <td>    <p>Todas as áreas em águas brasileiras nas quais a Petrobras for    concessionária nos termos da Lei nº 9.478/97, de acordo com o ADE nº 178, de    12 de novembro de 2009.</p>    </td>    <td>    <p>2050.0057771.10.2 2050.0057226.10.2 Ocean Baroness</p>    </td>    <td>    <p>06.06.2013</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">Processo nº 10768.002198/2010-28</td></tr>
+<tr><td>Nº DO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº DO CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>42.101.311/0001-97<br>42.101.311/0002-78</td><td>Petróleo Brasileiro S.A.</td><td>Todas as áreas em águas brasileiras nas quais a Petrobras for concessionária nos termos da Lei nº 9.478/97, de acordo com o ADE nº 178, de 12 de novembro de 2009.</td><td>2050.0057771.10.2 2050.0057226.10.2 Ocean Baroness</td><td>06.06.2013</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>Processo nº 10768.006593/2010-80</p>    </td>   </tr>   <tr>    <td>    <p>Nº DO CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº DO CONTRATO</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td>    <p>42.101.311/0001-97</p>    </td>    <td>    <p>Petróleo Brasileiro S.A.</p>    </td>    <td>    <p>Todas as áreas em águas brasileiras nas quais a Petrobras for    concessionária nos termos da Lei nº 9.478/97, de acordo com o ADE nº 178, de    12 de novembro de 2009.</p>    </td>    <td>    <p>101.2.037.99-9 (Afretamento) 101.2.038.99-1 (Serviço) Ocean Clipper    (NS-21)</p>    </td>    <td>    <p>10.12.2015</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">Processo nº 10768.006593/2010-80</td></tr>
+<tr><td>Nº DO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº DO CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>42.101.311/0001-97</td><td>Petróleo Brasileiro S.A.</td><td>Todas as áreas em águas brasileiras nas quais a Petrobras for concessionária nos termos da Lei nº 9.478/97, de acordo com o ADE nº 178, de 12 de novembro de 2009.</td><td>101.2.037.99-9 (Afretamento) 101.2.038.99-1 (Serviço) Ocean Clipper (NS-21)</td><td>10.12.2015</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>Processo nº 10768.001725/2010-87- 10074.722168/2012-10 - Retificação</p>    </td>   </tr>   <tr>    <td>    <p>Nº DO CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº DO CONTRATO</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td>    <p>42.101.311/0001-97</p>    <p>42.101.311/0002-78</p>    <p>42.101.311/0003-59</p>    </td>    <td>    <p>OGX Petróleo e Gás Ltda.</p>    </td>    <td>    <p>Todas as áreas em águas brasileiras nas quais a OGX for    concessionária, nos termos da Lei nº 9.478/97. Obs.: Concessão do regime    condicionada ao atendimento do § 10, do Art. 17, da IN RFB nº 844/2008,    introduzido pela IN RFB nº 1.089/2010.</p>    </td>    <td>    <p>Termo de cessão dos contratos O G X LT / 2008/063OG X LT/2008/056    Ocean Quest</p>    </td>    <td>    <p>24.12.2013</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">Processo nº 10768.001725/2010-87- 10074.722168/2012-10 - Retificação</td></tr>
+<tr><td>Nº DO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº DO CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>42.101.311/0001-97<br>42.101.311/0002-78<br>42.101.311/0003-59</td><td>OGX Petróleo e Gás Ltda.</td><td>Todas as áreas em águas brasileiras nas quais a OGX for concessionária, nos termos da Lei nº 9.478/97. Obs.: Concessão do regime condicionada ao atendimento do § 10, do Art. 17, da IN RFB nº 844/2008, introduzido pela IN RFB nº 1.089/2010.</td><td>Termo de cessão dos contratos O G X LT / 2008/063OG X LT/2008/056 Ocean Quest</td><td>24.12.2013</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>Processo nº 10074.722552/2012-12 - Cessão de direitos</p>    </td>   </tr>   <tr>    <td>    <p>Nº DO CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº DO CONTRATO</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td>    <p>42.101.311/0001-97</p>    <p>42.101.311/0002-78 </p>    <p>42.101.311/0003-59</p>    </td>    <td>    <p>Perenco Petróleo e Gás do Brasil Ltda.</p>    </td>    <td>    <p>ES-M-472 (BM-ES-39) e ES-M-529 (BM-ES-40)</p>    </td>    <td>    <p>OGXLT/2009/134 (contrato de afretamento) OGXLT/2009/135 (contrato de    prestação de serviço) Unidade de Perfuração: Ocean Star Período de 1º de março    de 2013 a 16 de setembro de 2013.</p>    </td>    <td>    <p>16.09.2013</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">Processo nº 10074.722552/2012-12 - Cessão de direitos</td></tr>
+<tr><td>Nº DO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº DO CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>42.101.311/0001-97<br>42.101.311/0002-78<br>42.101.311/0003-59</td><td>Perenco Petróleo e Gás do Brasil Ltda.</td><td>ES-M-472 (BM-ES-39) e ES-M-529 (BM-ES-40)</td><td>OGXLT/2009/134 (contrato de afretamento) OGXLT/2009/135 (contrato de prestação de serviço) Unidade de Perfuração: Ocean Star Período de 1º de março de 2013 a 16 de setembro de 2013.</td><td>16.09.2013</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>[1] Processo nº 10074.722550/2012-15 - Prorrogação e [2] Processo nº    10074.722552/2012-12 - Cessão de direitos</p>    </td>   </tr>   <tr>    <td>    <p>Nº DO CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº DO CONTRATO</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td>    <p>[1] </p>    <p>42.101.3 11/0001-9 7 </p>    <p>42.101.311/0002-78</p>    <p> 42.101.311/0003-59</p>    </td>    <td>    <p>[1] </p>    <p>OGX Petróleo e Gás Ltda.</p>    </td>    <td>    <p>[1] </p>    <p>Todas as áreas em águas brasileiras nas quais a OGX for    concessionária, nos termos da Lei nº 9.478/97.</p>    </td>    <td>    <p>[1] </p>    <p>OGXLT/2009/134 (contrato de afretamento) OGXLT/2009/135 (contrato de    prestação de serviço) Unidade de Perfuração: Ocean Star </p>    <p>[2] </p>    <p>Os contratos sobreditos estão com a validade suspensa até 16.09. 2013,    haja vista a cessão de direitos da OGX à Perenco, no período de 1º de março    de 2013 a 16 de setembro de 2013.</p>    </td>    <td>    <p>[1]    08.02.2014</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">[1] Processo nº 10074.722550/2012-15 - Prorrogação e [2] Processo nº 10074.722552/2012-12 - Cessão de direitos</td></tr>
+<tr><td>Nº DO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº DO CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>[1]<br>42.101.3 11/0001-9 7<br>42.101.311/0002-78<br>42.101.311/0003-59</td><td>[1]<br>OGX Petróleo e Gás Ltda.</td><td>[1]<br>Todas as áreas em águas brasileiras nas quais a OGX for concessionária, nos termos da Lei nº 9.478/97.</td><td>[1]<br>OGXLT/2009/134 (contrato de afretamento) OGXLT/2009/135 (contrato de prestação de serviço) Unidade de Perfuração: Ocean Star<br>[2]<br>Os contratos sobreditos estão com a validade suspensa até 16.09. 2013, haja vista a cessão de direitos da OGX à Perenco, no período de 1º de março de 2013 a 16 de setembro de 2013.</td><td>[1] 08.02.2014</td></tr>
+</table>

@@ -63,4 +63,5 @@ Presidente Conselho
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Conselheiro que indicou</p></td><td><p>Nome do indicado</p></td><td><p>Contatos (telefone e e-mail)</p></td><td><p>Qualificações (formação, atuação ou notório saber)</p></td><td><p>Informações adicionais</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr></table>
+| Conselheiro que indicou | Nome do indicado | Contatos (telefone e e-mail) | Qualificações (formação, atuação ou notório saber) | Informações adicionais |
+| --- | --- | --- | --- | --- |

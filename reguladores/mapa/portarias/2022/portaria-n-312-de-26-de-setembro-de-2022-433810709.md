@@ -27,4 +27,19 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALESSANDRA DA SILVA CAETANO</p></td>      <td rowspan="1" colspan="1"><p>20816</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BIANCA SCHMITT RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>18971</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARLA IMLAU</p></td>      <td rowspan="1" colspan="1"><p>16543</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CRISTIAN VIECELI</p></td>      <td rowspan="1" colspan="1"><p>20748</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDUARDA SELAU MONTEIRO</p></td>      <td rowspan="1" colspan="1"><p>20289</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDUARDA ZORZI TREVISAN</p></td>      <td rowspan="1" colspan="1"><p>20764</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EIDER BORGES SOUZA</p></td>      <td rowspan="1" colspan="1"><p>19776</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUILHERME PINZON DUARTE</p></td>      <td rowspan="1" colspan="1"><p>20780</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOSI DAIANE FEIJÓ RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>19669</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LAUREN HOPPE</p></td>      <td rowspan="1" colspan="1"><p>9982</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCAS FELIPE GERVASONI</p></td>      <td rowspan="1" colspan="1"><p>18095</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATHEUS SOUTO DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>20702</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAURA DE OLIVEIRA FRANDALOZO</p></td>      <td rowspan="1" colspan="1"><p>15957</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENAN NUNES SILVINO</p></td>      <td rowspan="1" colspan="1"><p>20470</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ALESSANDRA DA SILVA CAETANO | 20816 | RS |
+| BIANCA SCHMITT RODRIGUES | 18971 | RS |
+| CARLA IMLAU | 16543 | RS |
+| CRISTIAN VIECELI | 20748 | RS |
+| EDUARDA SELAU MONTEIRO | 20289 | RS |
+| EDUARDA ZORZI TREVISAN | 20764 | RS |
+| EIDER BORGES SOUZA | 19776 | RS |
+| GUILHERME PINZON DUARTE | 20780 | RS |
+| JOSI DAIANE FEIJÓ RODRIGUES | 19669 | RS |
+| LAUREN HOPPE | 9982 | RS |
+| LUCAS FELIPE GERVASONI | 18095 | RS |
+| MATHEUS SOUTO DE FREITAS | 20702 | RS |
+| MAURA DE OLIVEIRA FRANDALOZO | 15957 | RS |
+| RENAN NUNES SILVINO | 20470 | RS |

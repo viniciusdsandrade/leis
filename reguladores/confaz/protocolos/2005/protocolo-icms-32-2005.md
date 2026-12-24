@@ -541,7 +541,39 @@ Este Ato entra em vigor na data de sua publicação, retroagindo seus efeitos a 
 
 DECLARAÇÃO DO FABRICANTE OU IMPORTADOR
 
-<table><tr><td colspan="7">            <p>     Identificação do fabricante ou importador    </p>   </td>  </tr><tr><td colspan="7">    <p>     Razão social:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CNPJ:    </p>   </td>   <td colspan="4">    <p>     Inscrição Estadual:    </p>   </td>  </tr><tr><td colspan="4">    <p>     Endereço:    </p>   </td>   <td colspan="3">    <p>     Nº:    </p>   </td>  </tr><tr><td colspan="2">    <p>     Bairro:    </p>   </td>   <td colspan="4">    <p>     Município:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do representante legal do fabricante ou importador    </p>   </td>  </tr><tr><td colspan="7">    <p>     Nome:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CPF:    </p>   </td>   <td colspan="4">    <p>     Cargo:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do equipamento analisado    </p>   </td>  </tr><tr><td>    <p>     Tipo:    </p>   </td>   <td colspan="2">    <p>     Marca:    </p>   </td>   <td colspan="2">    <p>     Modelo:    </p>   </td>   <td colspan="2">    <p>     Versão:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do equipamento de mesmo     <em>      software     </em>     e     <em>      hardware     </em>     (OEM)    </p>   </td>  </tr><tr><td>    <p>     Tipo:    </p>   </td>   <td colspan="2">    <p>     Marca:    </p>   </td>   <td colspan="2">    <p>     Modelo:    </p>   </td>   <td colspan="2">    <p>     Versão:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do órgão técnico credenciado    </p>   </td>  </tr><tr><td colspan="7">    <p>     Razão social:    </p>   </td>  </tr><tr><td colspan="7">    <p>     CNPJ:    </p>   </td>  </tr><tr><td colspan="4">    <p>     Endereço:    </p>   </td>   <td colspan="3">    <p>     Nº:    </p>   </td>  </tr><tr><td colspan="2">    <p>     Bairro:    </p>   </td>   <td colspan="4">    <p>     Município:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="7">    <p>     O fabricante ou importador acima identificado declara, nos termos do § 3º da cláusula sexta do Ato Normativo do Protocolo ICMS 16/04, que durante os procedimentos da verificação funcional foi solicitado ajuste que implicará em modificação em dispositivo de     <em>      hardware     </em>     .    </p>   </td>  </tr><tr><td colspan="7">    <p>    </p>    <p>     Assinatura:    </p>    <p>    </p>   </td>  </tr><tr><td colspan="7">            <p>     Representantes do Protocolo ICMS  16/04 na verificação funcional    </p>   </td>  </tr><tr><td colspan="7">            <p>     Coordenador Operacional    </p>   </td>  </tr><tr><td colspan="6">    <p>     Nome:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Analisadores    </p>   </td>  </tr><tr><td colspan="6">    <p>     Nome:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="6">    <p>     Nome:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="6">    <p>     Nome:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="6">    <p>     Nome:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="6">    <p>     Nome:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Ajuste solicitado pelos representantes    </p>   </td>  </tr><tr><td colspan="7">            <p>    </p>    <p>          </p>    <p>          </p>    <p>          </p>   </td>  </tr><tr><td colspan="7">    <p>     Local e data da verificação:    </p>    <p>     Assinatura do Coordenador Operacional:    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="7">Identificação do fabricante ou importador</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="3">CNPJ:</td><td colspan="4">Inscrição Estadual:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do representante legal do fabricante ou importador</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Identificação do equipamento analisado</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do equipamento de mesmo <em>software</em> e <em>hardware</em> (OEM)</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do órgão técnico credenciado</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="7">CNPJ:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">O fabricante ou importador acima identificado declara, nos termos do § 3º da cláusula sexta do Ato Normativo do Protocolo ICMS 16/04, que durante os procedimentos da verificação funcional foi solicitado ajuste que implicará em modificação em dispositivo de <em>hardware</em> .</td></tr>
+<tr><td colspan="7">Assinatura:</td></tr>
+<tr><td colspan="7">Representantes do Protocolo ICMS 16/04 na verificação funcional</td></tr>
+<tr><td colspan="7">Coordenador Operacional</td></tr>
+<tr><td colspan="6">Nome:</td><td>UF:</td></tr>
+<tr><td colspan="7">Analisadores</td></tr>
+<tr><td colspan="6">Nome:</td><td>UF:</td></tr>
+<tr><td colspan="6">Nome:</td><td>UF:</td></tr>
+<tr><td colspan="6">Nome:</td><td>UF:</td></tr>
+<tr><td colspan="6">Nome:</td><td>UF:</td></tr>
+<tr><td colspan="6">Nome:</td><td>UF:</td></tr>
+<tr><td colspan="7">Ajuste solicitado pelos representantes</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7">Local e data da verificação:<br>Assinatura do Coordenador Operacional:</td></tr>
+</table>
 
 ## ANEXO II
 
@@ -551,7 +583,28 @@ DECLARAÇÃO DO FABRICANTE OU IMPORTADOR
 
 DECLARAÇÃO DO FABRICANTE OU IMPORTADOR
 
-<table><tr><td colspan="7">            <p>     Identificação do fabricante ou importador    </p>   </td>  </tr><tr><td colspan="7">    <p>     Razão social:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CNPJ:    </p>   </td>   <td colspan="4">    <p>     Inscrição Estadual:    </p>   </td>  </tr><tr><td colspan="4">    <p>     Endereço:    </p>   </td>   <td colspan="3">    <p>     Nº:    </p>   </td>  </tr><tr><td colspan="2">    <p>     Bairro:    </p>   </td>   <td colspan="4">    <p>     Município:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do representante legal do fabricante ou importador    </p>   </td>  </tr><tr><td colspan="7">    <p>     Nome:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CPF:    </p>   </td>   <td colspan="4">    <p>     Cargo:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do equipamento verificado    </p>   </td>  </tr><tr><td>    <p>     Tipo:    </p>   </td>   <td colspan="2">    <p>     Marca:    </p>   </td>   <td colspan="2">    <p>     Modelo:    </p>   </td>   <td colspan="2">    <p>     Versão:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do equipamento de mesmo     <em>      software     </em>     e     <em>      hardware     </em>     (OEM)    </p>   </td>  </tr><tr><td>    <p>     Tipo:    </p>   </td>   <td colspan="2">    <p>     Marca:    </p>   </td>   <td colspan="2">    <p>     Modelo:    </p>   </td>   <td colspan="2">    <p>     Versão:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do órgão técnico credenciado que emitiu o certificado de conformidade de     <em>      hardware     </em>     , quando for o caso    </p>   </td>  </tr><tr><td colspan="7">    <p>     Razão social:    </p>   </td>  </tr><tr><td colspan="7">    <p>     CNPJ:    </p>   </td>  </tr><tr><td colspan="4">    <p>     Endereço:    </p>   </td>   <td colspan="3">    <p>     Nº:    </p>   </td>  </tr><tr><td colspan="2">    <p>     Bairro:    </p>   </td>   <td colspan="4">    <p>     Município:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="7">    <p>     O fabricante ou importador declara, para todos os fins de direito e sob as penas da lei:      a) que o equipamento acima identificado foi construído observando as regras previstas na legislação pertinente, especialmente no Convênio ICMS 85/01, e, se for o caso, no Convênio ICMS 156/94; b) que o ECF não possui recursos ou funções que possibilitem seu funcionamento em desacordo com a legislação tributária; c) que as rotinas e o programa previstos respectivamente nas alíneas "a" e "n", do inciso I da cláusula sétima do Ato Normativo do Protocolo ICMS 16/04 correspondem com fidelidade ao     <em>      software     </em>     básico do ECF apresentado para verificação; d) que as informações prestadas são a expressão da verdade, que dispõe dos elementos comprobatórios, e que assume o compromisso de mantê-los à disposição das autoridades competentes enquanto houver equipamento em uso no mercado. 	    </p>   </td>  </tr><tr><td colspan="7">    <p>     Local e data:    </p>    <p>     Assinatura:    </p>   </td>  </tr><tr><td colspan="7">    <p>     Reconhecimento da firma.    </p>    <p>          </p>    <p>          </p>    <p>          </p>    <p>          </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="7">Identificação do fabricante ou importador</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="3">CNPJ:</td><td colspan="4">Inscrição Estadual:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do representante legal do fabricante ou importador</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Identificação do equipamento verificado</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do equipamento de mesmo <em>software</em> e <em>hardware</em> (OEM)</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do órgão técnico credenciado que emitiu o certificado de conformidade de <em>hardware</em> , quando for o caso</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="7">CNPJ:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">O fabricante ou importador declara, para todos os fins de direito e sob as penas da lei: a) que o equipamento acima identificado foi construído observando as regras previstas na legislação pertinente, especialmente no Convênio ICMS 85/01, e, se for o caso, no Convênio ICMS 156/94; b) que o ECF não possui recursos ou funções que possibilitem seu funcionamento em desacordo com a legislação tributária; c) que as rotinas e o programa previstos respectivamente nas alíneas "a" e "n", do inciso I da cláusula sétima do Ato Normativo do Protocolo ICMS 16/04 correspondem com fidelidade ao <em>software</em> básico do ECF apresentado para verificação; d) que as informações prestadas são a expressão da verdade, que dispõe dos elementos comprobatórios, e que assume o compromisso de mantê-los à disposição das autoridades competentes enquanto houver equipamento em uso no mercado.</td></tr>
+<tr><td colspan="7">Local e data:<br>Assinatura:</td></tr>
+<tr><td colspan="7">Reconhecimento da firma.</td></tr>
+</table>
 
 ## ANEXO III
 
@@ -559,7 +612,37 @@ DECLARAÇÃO DO FABRICANTE OU IMPORTADOR
 
 TERMO DE ENTREGA DE ECF PELO ÓRGÃO CREDENCIADO
 
-<table><tr><td colspan="7">            <p>     Identificação do fabricante ou importador    </p>   </td>  </tr><tr><td colspan="7">    <p>     Razão social:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CNPJ:    </p>   </td>   <td colspan="4">    <p>     Inscrição Estadual:    </p>   </td>  </tr><tr><td colspan="4">    <p>     Endereço:    </p>   </td>   <td colspan="3">    <p>     Nº:    </p>   </td>  </tr><tr><td colspan="2">    <p>     Bairro:    </p>   </td>   <td colspan="4">    <p>     Município:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do representante legal do fabricante ou importador    </p>   </td>  </tr><tr><td colspan="7">    <p>     Nome:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CPF:    </p>   </td>   <td colspan="4">    <p>     Cargo:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do equipamento analisado    </p>   </td>  </tr><tr><td>    <p>     Tipo:    </p>   </td>   <td colspan="2">    <p>     Marca:    </p>   </td>   <td colspan="2">    <p>     Modelo:    </p>   </td>   <td colspan="2">    <p>     Versão:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do equipamento de mesmo     <em>      software     </em>     e     <em>      hardware     </em>     (OEM)    </p>   </td>  </tr><tr><td>    <p>     Tipo:    </p>   </td>   <td colspan="2">    <p>     Marca:    </p>   </td>   <td colspan="2">    <p>     Modelo:    </p>   </td>   <td colspan="2">    <p>     Versão:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do órgão técnico credenciado    </p>   </td>  </tr><tr><td colspan="7">    <p>     Razão social:    </p>   </td>  </tr><tr><td colspan="7">    <p>     CNPJ:    </p>   </td>  </tr><tr><td colspan="4">    <p>     Endereço:    </p>   </td>   <td colspan="3">    <p>     Nº:    </p>   </td>  </tr><tr><td colspan="2">    <p>     Bairro:    </p>   </td>   <td colspan="4">    <p>     Município:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do (s) representante (s) legal (is) do órgão técnico    </p>   </td>  </tr><tr><td colspan="7">    <p>     Nome:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CPF:    </p>   </td>   <td colspan="4">    <p>     Cargo:    </p>   </td>  </tr><tr><td colspan="7">    <p>     Nome:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CPF:    </p>   </td>   <td colspan="4">    <p>     Cargo    </p>   </td>  </tr><tr><td colspan="7">    <p>     O órgão técnico credenciado, de acordo com o § 16, da cláusula sétima do Ato Normativo do Protocolo ICMS 16/04, entrega ao fabricante ou importador acima identificado os equipamentos abaixo relacionados.    </p>   </td>  </tr><tr><td colspan="7">    <p>    </p>    <p>     </p><p>     Assinaturas:    </p>    <p>     </p><p>    </p>   </td>  </tr><tr><td colspan="7">            <p>     Descrição dos equipamentos entregues ao fabricante ou importador    </p>   </td>  </tr><tr><td colspan="7">    <p>     Marca:                     Modelo:                  Versão:            nº de fabricação:    </p>    <p>     Lacres nº:    </p>   </td>  </tr><tr><td colspan="7">    <p>     Marca:                     Modelo:                  Versão:            nº de fabricação:    </p>    <p>     Lacres nº:    </p>   </td>  </tr><tr><td colspan="7">    <p>     O fabricante ou importador recebe do órgão técnico os equipamentos acima identificados e declara, nos termos da Lei, que os destinarão de acordo com o § 2° da cláusula terceira do Ato Normativo do Protocolo ICMS 16/04, devidamente lacrado com lacre do fabricante que atende as disposições do Convênio ICMS 85/01, de número(s):    </p>    <p>    </p>   </td>  </tr><tr><td colspan="7">    <p>     Local e data:    </p>    <p>    </p>    <p>     Assinatura:    </p>    <p>    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="7">Identificação do fabricante ou importador</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="3">CNPJ:</td><td colspan="4">Inscrição Estadual:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do representante legal do fabricante ou importador</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Identificação do equipamento analisado</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do equipamento de mesmo <em>software</em> e <em>hardware</em> (OEM)</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do órgão técnico credenciado</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="7">CNPJ:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do (s) representante (s) legal (is) do órgão técnico</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo</td></tr>
+<tr><td colspan="7">O órgão técnico credenciado, de acordo com o § 16, da cláusula sétima do Ato Normativo do Protocolo ICMS 16/04, entrega ao fabricante ou importador acima identificado os equipamentos abaixo relacionados.</td></tr>
+<tr><td colspan="7">Assinaturas:</td></tr>
+<tr><td colspan="7">Descrição dos equipamentos entregues ao fabricante ou importador</td></tr>
+<tr><td colspan="7">Marca: Modelo: Versão: nº de fabricação:<br>Lacres nº:</td></tr>
+<tr><td colspan="7">Marca: Modelo: Versão: nº de fabricação:<br>Lacres nº:</td></tr>
+<tr><td colspan="7">O fabricante ou importador recebe do órgão técnico os equipamentos acima identificados e declara, nos termos da Lei, que os destinarão de acordo com o § 2° da cláusula terceira do Ato Normativo do Protocolo ICMS 16/04, devidamente lacrado com lacre do fabricante que atende as disposições do Convênio ICMS 85/01, de número(s):</td></tr>
+<tr><td colspan="7">Local e data:<br>Assinatura:</td></tr>
+</table>
 
 ## ANEXO IV
 
@@ -567,7 +650,37 @@ TERMO DE ENTREGA DE ECF PELO ÓRGÃO CREDENCIADO
 
 TERMO DE ENTREGA DE DOCUMENTOS
 
-<table><tr><td colspan="7">            <p>     Identificação do fabricante ou importador    </p>   </td>  </tr><tr><td colspan="7">    <p>     Razão social:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CNPJ:    </p>   </td>   <td colspan="4">    <p>     Inscrição Estadual:    </p>   </td>  </tr><tr><td colspan="4">    <p>     Endereço:    </p>   </td>   <td colspan="3">    <p>     Nº:    </p>   </td>  </tr><tr><td colspan="2">    <p>     Bairro:    </p>   </td>   <td colspan="4">    <p>     Município:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do representante legal do fabricante ou importador    </p>   </td>  </tr><tr><td colspan="7">    <p>     Nome:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CPF:    </p>   </td>   <td colspan="4">    <p>     Cargo:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do equipamento verificado    </p>   </td>  </tr><tr><td>    <p>     Tipo:    </p>   </td>   <td colspan="2">    <p>     Marca:    </p>   </td>   <td colspan="2">    <p>     Modelo:    </p>   </td>   <td colspan="2">    <p>     Versão:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do equipamento de mesmo     <em>      software     </em>     e     <em>      hardware     </em>     (OEM)    </p>   </td>  </tr><tr><td>    <p>     Tipo:    </p>   </td>   <td colspan="2">    <p>     Marca:    </p>   </td>   <td colspan="2">    <p>     Modelo:    </p>   </td>   <td colspan="2">    <p>     Versão:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do órgão técnico credenciado    </p>   </td>  </tr><tr><td colspan="7">    <p>     Razão social:    </p>   </td>  </tr><tr><td colspan="7">    <p>     CNPJ:    </p>   </td>  </tr><tr><td colspan="4">    <p>     Endereço:    </p>   </td>   <td colspan="3">    <p>     Nº:    </p>   </td>  </tr><tr><td colspan="2">    <p>     Bairro:    </p>   </td>   <td colspan="4">    <p>     Município:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do (s) representante (s) legal (is) do órgão técnico    </p>   </td>  </tr><tr><td colspan="7">    <p>     Nome:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CPF:    </p>   </td>   <td colspan="4">    <p>     Cargo:    </p>   </td>  </tr><tr><td colspan="7">    <p>     Nome:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CPF:    </p>   </td>   <td colspan="4">    <p>     Cargo    </p>   </td>  </tr><tr><td colspan="7">    <p>     O órgão técnico credenciado, de acordo com o § 3º da cláusula sétima do Ato Normativo do Protocolo ICMS 16/04, entrega ao fabricante ou importador acima identificado os envelopes abaixo relacionados.    </p>   </td>  </tr><tr><td colspan="7">    <p>    </p>    <p>     </p><p>     Assinaturas:    </p>    <p>     </p><p>    </p>   </td>  </tr><tr><td colspan="7">            <p>     Descrição do conteúdo dos envelopes entregues ao fabricante ou importador    </p>   </td>  </tr><tr><td colspan="7">    <p>     Envelope contendo TODA a documentação indicada no inciso I do § 3º da cláusula sétima do Ato Normativo do Protocolo ICMS 16/04, e fechado com o Lacre nº:    </p>   </td>  </tr><tr><td colspan="7">    <p>     Envelope contendo TODA a documentação indicada no inciso II do § 3º da cláusula sétima do Ato Normativo do Protocolo ICMS 16/04, e fechado com o Lacre nº:    </p>   </td>  </tr><tr><td colspan="7">    <p>     O fabricante ou importador recebe do órgão técnico os envelopes acima identificados e declara, nos termos da Lei, que os destinarão de acordo com o § 3º da cláusula sétima do Ato Normativo do Protocolo ICMS 16/04.    </p>   </td>  </tr><tr><td colspan="7">    <p>     Local e data:    </p>    <p>    </p>    <p>     Assinatura:    </p>    <p>    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="7">Identificação do fabricante ou importador</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="3">CNPJ:</td><td colspan="4">Inscrição Estadual:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do representante legal do fabricante ou importador</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Identificação do equipamento verificado</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do equipamento de mesmo <em>software</em> e <em>hardware</em> (OEM)</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do órgão técnico credenciado</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="7">CNPJ:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do (s) representante (s) legal (is) do órgão técnico</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo</td></tr>
+<tr><td colspan="7">O órgão técnico credenciado, de acordo com o § 3º da cláusula sétima do Ato Normativo do Protocolo ICMS 16/04, entrega ao fabricante ou importador acima identificado os envelopes abaixo relacionados.</td></tr>
+<tr><td colspan="7">Assinaturas:</td></tr>
+<tr><td colspan="7">Descrição do conteúdo dos envelopes entregues ao fabricante ou importador</td></tr>
+<tr><td colspan="7">Envelope contendo TODA a documentação indicada no inciso I do § 3º da cláusula sétima do Ato Normativo do Protocolo ICMS 16/04, e fechado com o Lacre nº:</td></tr>
+<tr><td colspan="7">Envelope contendo TODA a documentação indicada no inciso II do § 3º da cláusula sétima do Ato Normativo do Protocolo ICMS 16/04, e fechado com o Lacre nº:</td></tr>
+<tr><td colspan="7">O fabricante ou importador recebe do órgão técnico os envelopes acima identificados e declara, nos termos da Lei, que os destinarão de acordo com o § 3º da cláusula sétima do Ato Normativo do Protocolo ICMS 16/04.</td></tr>
+<tr><td colspan="7">Local e data:<br>Assinatura:</td></tr>
+</table>
 
 ## ANEXO V
 
@@ -623,25 +736,41 @@ Os representantes do Protocolo ICMS 16/04 na análise funcional do equipamento a
 
 1\. TERMO DESCRITIVO FUNCIONAL:
 
-<table><tr><td>            <p>     NÚMERO    </p>   </td>   <td>            <p>     DATA DA EMISSÃO    </p>   </td>   <td>            <p>     FINALIDADE           (homologação ou revisão)         </p>   </td>   <td>            <p>     LEGISLAÇÃO APLICÁVEL    </p>   </td>   <td>            <p>     LAUDO DE HARWRE, SE FOR O CASO (órgão técnico e número)    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr></table>
+| NÚMERO | DATA DA EMISSÃO | FINALIDADE (homologação ou revisão) | LEGISLAÇÃO APLICÁVEL | LAUDO DE HARWRE, SE FOR O CASO (órgão técnico e número) |
+| --- | --- | --- | --- | --- |
 
 **2. IDENTIFICAÇÃO DO EQUIPAMENTO E DO *SOFTWARE* BÁSICO:**
 
-<table><tr><td colspan="3">            <p>     EQUIPAMENTO    </p>   </td>   <td colspan="3">                      <p>     SOFTWARE     BÁSICO    </p>   </td>  </tr><tr><td>            <p>     TIPO    </p>   </td>   <td>            <p>     MARCA    </p>   </td>   <td>            <p>     MODELO    </p>   </td>   <td>            <p>     VERSÃO    </p>   </td>   <td>            <p>     CHECKSUM    </p>   </td>   <td>            <p>     DISPOSITIVO    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>TIPO</td><td>MARCA</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>DISPOSITIVO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **2.1. IDENTIFICAÇAÕ E CODIFICAÇÃO DO NÚMERO DE FABRICAÇÃO DO EQUIPAMENTO:**
 
-<table><tr><td>                      <p>     FORMATAÇAO GERAL:    </p>    <p>     FFMMAALLLLLLLLLLLL    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     FF (COD. FABRICANTE):    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     MM (MODELO):    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     AA    </p>   </td>   <td>            <p>     ANO DE FABRICAÇÃO DO EQUIPAMENTO    </p>   </td>  </tr><tr><td>            <p>     LLLLLLLLLLLLLL    </p>   </td>   <td>            <p>     Caracteres seqüenciais livres atribuídos pelo fabricante    </p>   </td>  </tr></table>
+| FORMATAÇAO GERAL:<br>FFMMAALLLLLLLLLLLL |  |
+| --- | --- |
+| FF (COD. FABRICANTE): |  |
+| MM (MODELO): |  |
+| AA | ANO DE FABRICAÇÃO DO EQUIPAMENTO |
+| LLLLLLLLLLLLLL | Caracteres seqüenciais livres atribuídos pelo fabricante |
 
 **3. IDENTIFICAÇÃO DO FABRICANTE:**
 
-<table><tr><td>                      <p>     RAZÃO SOCIAL    </p>   </td>   <td>                      <p>     CNPJ    </p>   </td>   <td>                      <p>     INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO)    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>  </tr></table>
+| RAZÃO SOCIAL | CNPJ | INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO) |
+| --- | --- | --- |
 
 **4.OPERAÇÕES DE CANCELAMENTOS**
 
 :
 
-<table><tr><td colspan="14">            <p>     CANCELAMENTOS    </p>   </td>  </tr><tr><td colspan="2">            <p>     ITEM    </p>   </td>   <td colspan="2">            <p>     CUPOM EMITIDO    </p>   </td>   <td colspan="2">            <p>     CUPOM EM EMISSÃO    </p>   </td>   <td colspan="2">            <p>     OPERAÇÃO ACRESC. ITEM    </p>   </td>   <td colspan="2">            <p>     OPERAÇAO DESCONTO ITEM    </p>   </td>   <td colspan="2">            <p>     OPERAÇÃO ACRESC. SUBTOTAL    </p>   </td>   <td colspan="2">            <p>     OPERAÇÃO DESCONTO SUBTOTAL    </p>   </td>  </tr><tr><td>            <p>     ICMS    </p>   </td>   <td>            <p>     ISSQN    </p>   </td>   <td>            <p>     ICMS    </p>   </td>   <td>            <p>     ISSQN    </p>   </td>   <td>            <p>     ICMS    </p>   </td>   <td>            <p>     ISSQN    </p>   </td>   <td>            <p>     ICMS    </p>   </td>   <td>            <p>     ISSQN    </p>   </td>   <td>            <p>     ISSQN    </p>   </td>   <td>            <p>     ICMS    </p>   </td>   <td>            <p>     ISSQN    </p>   </td>   <td>            <p>     ICMS    </p>   </td>   <td>            <p>     ICMS    </p>   </td>   <td>            <p>     ISSQN    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr></table>
+<table>
+<tr><td colspan="14">CANCELAMENTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">CUPOM EMITIDO</td><td colspan="2">CUPOM EM EMISSÃO</td><td colspan="2">OPERAÇÃO ACRESC. ITEM</td><td colspan="2">OPERAÇAO DESCONTO ITEM</td><td colspan="2">OPERAÇÃO ACRESC. SUBTOTAL</td><td colspan="2">OPERAÇÃO DESCONTO SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO VI — TERMO DESCRITIVO FUNCIONAL
 
@@ -649,23 +778,72 @@ Os representantes do Protocolo ICMS 16/04 na análise funcional do equipamento a
 
 5\. OPERAÇÕES DE ACRÉSCIMOS E DESCONTOS
 
-<table><tr><td colspan="4">            <p>     ACRÉSCIMOS    </p>   </td>   <td colspan="4">            <p>     DESCONTOS    </p>   </td>  </tr><tr><td colspan="2">            <p>     ITEM    </p>   </td>   <td colspan="2">            <p>     SUBTOTAL    </p>   </td>   <td colspan="2">            <p>     ITEM    </p>   </td>   <td colspan="2">            <p>     SUBTOTAL    </p>   </td>  </tr><tr><td>            <p>     ICMS    </p>   </td>   <td>            <p>     ISSQN    </p>   </td>   <td>            <p>     ICMS    </p>   </td>   <td>            <p>     ISSQN    </p>   </td>   <td>            <p>     ICMS    </p>   </td>   <td>            <p>     ISSQN    </p>   </td>   <td>            <p>     ICMS    </p>   </td>   <td>            <p>     ISSQN    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr></table>
+<table>
+<tr><td colspan="4">ACRÉSCIMOS</td><td colspan="4">DESCONTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **6. TOTALIZADORES:**
 
-<table><tr><td>                      <p>     DENOMINAÇÃO TOTALIZADOR    </p>   </td>   <td>                      <p>     QTDE    </p>   </td>   <td>                      <p>     IDENTIFICAÇÃO TEXTUAL    </p>   </td>  </tr><tr><td>    <p>     Totalizador Geral    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Venda Bruta Diária    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Cancelamento de ICMS    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Cancelamento de ISSQN    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Desconto de ICMS    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Desconto de ISSQN    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Geral de ISSQN    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Venda Líquida Diária    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Acréscimo de ICMS    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Acréscimo de ISSQN    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Isento do ICMS    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Substituição Tributária do ICMS    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Não Tributado pelo ICMS    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Tributados, programáveis  para o ICMS ou para o ISSQN    </p>   </td>   <td>        </td>   <td>        </td>  </tr></table>
+| DENOMINAÇÃO TOTALIZADOR | QTDE | IDENTIFICAÇÃO TEXTUAL |
+| --- | --- | --- |
+| Totalizador Geral |  |  |
+| Venda Bruta Diária |  |  |
+| Cancelamento de ICMS |  |  |
+| Cancelamento de ISSQN |  |  |
+| Desconto de ICMS |  |  |
+| Desconto de ISSQN |  |  |
+| Geral de ISSQN |  |  |
+| Venda Líquida Diária |  |  |
+| Acréscimo de ICMS |  |  |
+| Acréscimo de ISSQN |  |  |
+| Isento do ICMS |  |  |
+| Substituição Tributária do ICMS |  |  |
+| Não Tributado pelo ICMS |  |  |
+| Tributados, programáveis para o ICMS ou para o ISSQN |  |  |
 
 ## ANEXO VI — TERMO DESCRITIVO FUNCIONAL
 
 (cláusula oitava)
 
-<table><tr><td>    <p>     Meios de pagamento    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Comprovante Não Fiscal Não-Vinculado    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Relatório Gerencial    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Isento do ISSQN    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Substituição Tributária do ISSQN    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Não Tributado pelo ISSQN    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Cancelamento Não Fiscal    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Acréscimo Não Fiscal    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Desconto Não Fiscal    </p>   </td>   <td>        </td>   <td>        </td>  </tr></table>
+Meios de pagamento
+
+Comprovante Não Fiscal Não-Vinculado
+
+Relatório Gerencial
+
+Isento do ISSQN
+
+Substituição Tributária do ISSQN
+
+Não Tributado pelo ISSQN
+
+Cancelamento Não Fiscal
+
+Acréscimo Não Fiscal
+
+Desconto Não Fiscal
 
 **7. CONTADORES**
 
 :
 
-<table><tr><td>            <p>     DENOMINAÇÃO DO CONTADOR    </p>   </td>   <td>            <p>     SIGLA    </p>   </td>   <td>            <p>     IDENTIFICAÇÃO TEXTUAL    </p>   </td>  </tr><tr><td>    <p>     Contador de Reinício de Operação    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Contador de Reduções Z    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Contador de Ordem de Operação    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Contador Geral de Operação Não-Fiscal    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Contador de Cupom Fiscal    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Contador Geral de Relatório Gerencial    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Contador Geral de Operação Não-Fiscal Cancelada    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Contador de Cupom Fiscal Cancelado    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Contadores Específicos de Operações Não-Fiscais    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Contadores Específicos de Relatórios Gerenciais    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Contador de Comprovante de Crédito ou Débito    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Contador de Fita-detalhe    </p>   </td>   <td>        </td>   <td>        </td>  </tr></table>
+| DENOMINAÇÃO DO CONTADOR | SIGLA | IDENTIFICAÇÃO TEXTUAL |
+| --- | --- | --- |
+| Contador de Reinício de Operação |  |  |
+| Contador de Reduções Z |  |  |
+| Contador de Ordem de Operação |  |  |
+| Contador Geral de Operação Não-Fiscal |  |  |
+| Contador de Cupom Fiscal |  |  |
+| Contador Geral de Relatório Gerencial |  |  |
+| Contador Geral de Operação Não-Fiscal Cancelada |  |  |
+| Contador de Cupom Fiscal Cancelado |  |  |
+| Contadores Específicos de Operações Não-Fiscais |  |  |
+| Contadores Específicos de Relatórios Gerenciais |  |  |
+| Contador de Comprovante de Crédito ou Débito |  |  |
+| Contador de Fita-detalhe |  |  |
 
 ## ANEXO VI — TERMO DESCRITIVO FUNCIONAL
 
@@ -673,13 +851,21 @@ Os representantes do Protocolo ICMS 16/04 na análise funcional do equipamento a
 
 8\. INDICADORES:
 
-<table><tr><td>            <p>     DENOMINAÇÃO DO INDICADOR    </p>   </td>   <td>            <p>     SIGLA    </p>   </td>   <td>            <p>     IDENTIFICAÇÃO TEXTUAL    </p>   </td>  </tr><tr><td>    <p>     Número de Ordem Seqüencial do ECF    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Número de Comprovantes de Crédito ou Débito Não Emitidos    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Tempo Emitindo Documento Fiscal    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Tempo Operacional    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Operador    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>    <p>     Loja    </p>   </td>   <td>        </td>   <td>        </td>  </tr></table>
+| DENOMINAÇÃO DO INDICADOR | SIGLA | IDENTIFICAÇÃO TEXTUAL |
+| --- | --- | --- |
+| Número de Ordem Seqüencial do ECF |  |  |
+| Número de Comprovantes de Crédito ou Débito Não Emitidos |  |  |
+| Tempo Emitindo Documento Fiscal |  |  |
+| Tempo Operacional |  |  |
+| Operador |  |  |
+| Loja |  |  |
 
 **9.**
 
 SIMBOLO INDICADOR DE ACUMULAÇÃO DE VALOR NO TOTALIZADOR GERAL (GT) :
 
-<table><tr><td>            <p>     SIMBOLO:    </p>   </td>   <td>    <p>    </p>   </td>   <td>            <p>     LOCAL DE IMPRESSÃO NO CUPOM FISCAL:    </p>   </td>   <td>    <p>    </p>   </td>  </tr></table>
+| SIMBOLO: | LOCAL DE IMPRESSÃO NO CUPOM FISCAL: |
+| --- | --- |
 
 **10. CARACTERÍSTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:**
 
@@ -687,19 +873,27 @@ SIMBOLO INDICADOR DE ACUMULAÇÃO DE VALOR NO TOTALIZADOR GERAL (GT) :
 
 SISTEMA DE LACRAÇÃO:
 
-<table><tr><td>            <p>     QTDE DE LACRES    </p>   </td>   <td>            <p>     LOCAL DE INSTALAÇÃO    </p>   </td>  </tr><tr><td>            <p>     EXTERNO    </p>    <p>     ________    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     INTERNO    </p>    <p>     ________    </p>   </td>   <td>        </td>  </tr></table>
+| QTDE DE LACRES | LOCAL DE INSTALAÇÃO |
+| --- | --- |
+| EXTERNO<br>\_\_\_\_\_\_\_\_ |  |
+| INTERNO<br>\_\_\_\_\_\_\_\_ |  |
 
 **10.2.**
 
 PLAQUETA DE IDENTIFICAÇÃO:
 
-<table><tr><td>            <p>     MATERIAL    </p>   </td>   <td>            <p>     FIXAÇÃO    </p>   </td>   <td>            <p>     LOCALIZAÇÃO    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>  </tr></table>
+| MATERIAL | FIXAÇÃO | LOCALIZAÇÃO |
+| --- | --- | --- |
 
 **10.3.**
 
 MECANISMO IMPRESSOR:
 
-<table><tr><td>            <p>     MARCA    </p>   </td>   <td>            <p>     MODELO    </p>   </td>   <td>            <p>     TIPO    </p>   </td>   <td>            <p>     COLUNAS    </p>   </td>   <td>            <p>     ALIMENTAÇÃO DE PAPEL    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td colspan="5">    <p>     Observação:    </p>   </td>  </tr></table>
+<table>
+<tr><td>MARCA</td><td>MODELO</td><td>TIPO</td><td>COLUNAS</td><td>ALIMENTAÇÃO DE PAPEL</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">Observação:</td></tr>
+</table>
 
 ## ANEXO VI — TERMO DESCRITIVO FUNCIONAL
 
@@ -709,7 +903,8 @@ MECANISMO IMPRESSOR:
 
 MEMÓRIA FISCAL:
 
-<table><tr><td>            <p>     TIPO    </p>   </td>   <td>            <p>     IDENTIFICAÇÃO    </p>   </td>   <td>            <p>     CAPACIDADE    </p>   </td>   <td>            <p>     RECEPTÁCULO ADICIONAL    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr></table>
+| TIPO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
 
 **10.5.**
 
@@ -719,7 +914,64 @@ PORTAS:
 
 PLACA CONTROLADORA FISCAL:
 
-<table><tr><td>            <p>     LOCAL    </p>   </td>   <td>            <p>     IDENT.    </p>   </td>   <td colspan="3">            <p>     FUNÇÃO    </p>   </td>  </tr><tr><td>            <p>     CN1    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN2    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN3    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN4    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN5    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN6    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN7    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN8    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN9    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN10    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN11    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN12    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN13    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN14    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN15    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN16    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN17    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN18    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN19    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN20    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN21    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     CN22    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J1    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J2    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J3    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J4    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J5    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J6    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J7    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J8    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J9    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J10    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J11    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J12    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J13    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J14    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J15    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J16    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J17    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J18    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J24    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J55    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J58    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J59    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td>            <p>     J60    </p>   </td>   <td>        </td>   <td colspan="3">        </td>  </tr><tr><td colspan="5">                      <p>     11. DISPOSIÇÕES GERAIS:    </p>    <p>    </p>   </td>  </tr><tr><td colspan="5">                      <p>     REPRESENTANTES DO PROTOCOLO ICMS 16/04 NA ANÁLISE FUNCIONAL    </p>   </td>  </tr><tr><td colspan="5">                      <p>     COORDENADOR OPERACIONAL    </p>   </td>  </tr><tr><td colspan="3">            <p>     NOME:    </p>   </td>   <td colspan="2">            <p>     UF:    </p>   </td>  </tr><tr><td colspan="5">                      <p>     ANALISADORES    </p>   </td>  </tr><tr><td colspan="4">            <p>     NOME:    </p>   </td>   <td>            <p>     UF:    </p>   </td>  </tr><tr><td colspan="4">            <p>     NOME:    </p>   </td>   <td>            <p>     UF:    </p>   </td>  </tr><tr><td colspan="4">            <p>     NOME:    </p>   </td>   <td>            <p>     UF:    </p>   </td>  </tr><tr><td colspan="4">            <p>     NOME:    </p>   </td>   <td>            <p>     UF:    </p>   </td>  </tr><tr><td colspan="5">                      <p>     REPRESENTANTES DO FABRICANTE NA ANÁLISE FUNCIONAL    </p>            <p>     NOME:    </p>    <p>     CPF:    </p>    <p>     CARGO OU FUNÇÃO:    </p>    <p>     Local e data da análise:    </p>    <p>          </p>    <p>     Assinatura do Coordenador Operacional:    </p>   </td>  </tr></table>
+<table>
+<tr><td>LOCAL</td><td>IDENT.</td><td colspan="3">FUNÇÃO</td></tr>
+<tr><td>CN1</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN2</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN3</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN4</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN5</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN6</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN7</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN8</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN9</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN10</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN11</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN12</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN13</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN14</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN15</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN16</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN17</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN18</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN19</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN20</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN21</td><td></td><td colspan="3"></td></tr>
+<tr><td>CN22</td><td></td><td colspan="3"></td></tr>
+<tr><td>J1</td><td></td><td colspan="3"></td></tr>
+<tr><td>J2</td><td></td><td colspan="3"></td></tr>
+<tr><td>J3</td><td></td><td colspan="3"></td></tr>
+<tr><td>J4</td><td></td><td colspan="3"></td></tr>
+<tr><td>J5</td><td></td><td colspan="3"></td></tr>
+<tr><td>J6</td><td></td><td colspan="3"></td></tr>
+<tr><td>J7</td><td></td><td colspan="3"></td></tr>
+<tr><td>J8</td><td></td><td colspan="3"></td></tr>
+<tr><td>J9</td><td></td><td colspan="3"></td></tr>
+<tr><td>J10</td><td></td><td colspan="3"></td></tr>
+<tr><td>J11</td><td></td><td colspan="3"></td></tr>
+<tr><td>J12</td><td></td><td colspan="3"></td></tr>
+<tr><td>J13</td><td></td><td colspan="3"></td></tr>
+<tr><td>J14</td><td></td><td colspan="3"></td></tr>
+<tr><td>J15</td><td></td><td colspan="3"></td></tr>
+<tr><td>J16</td><td></td><td colspan="3"></td></tr>
+<tr><td>J17</td><td></td><td colspan="3"></td></tr>
+<tr><td>J18</td><td></td><td colspan="3"></td></tr>
+<tr><td>J24</td><td></td><td colspan="3"></td></tr>
+<tr><td>J55</td><td></td><td colspan="3"></td></tr>
+<tr><td>J58</td><td></td><td colspan="3"></td></tr>
+<tr><td>J59</td><td></td><td colspan="3"></td></tr>
+<tr><td>J60</td><td></td><td colspan="3"></td></tr>
+<tr><td colspan="5">11. DISPOSIÇÕES GERAIS:</td></tr>
+<tr><td colspan="5">REPRESENTANTES DO PROTOCOLO ICMS 16/04 NA ANÁLISE FUNCIONAL</td></tr>
+<tr><td colspan="5">COORDENADOR OPERACIONAL</td></tr>
+<tr><td colspan="3">NOME:</td><td colspan="2">UF:</td></tr>
+<tr><td colspan="5">ANALISADORES</td></tr>
+<tr><td colspan="4">NOME:</td><td>UF:</td></tr>
+<tr><td colspan="4">NOME:</td><td>UF:</td></tr>
+<tr><td colspan="4">NOME:</td><td>UF:</td></tr>
+<tr><td colspan="4">NOME:</td><td>UF:</td></tr>
+<tr><td colspan="5">REPRESENTANTES DO FABRICANTE NA ANÁLISE FUNCIONAL<br>NOME:<br>CPF:<br>CARGO OU FUNÇÃO:<br>Local e data da análise:<br>Assinatura do Coordenador Operacional:</td></tr>
+</table>
 
 ## ANEXO VII
 
@@ -729,7 +981,30 @@ PLACA CONTROLADORA FISCAL:
 
 VALE-EQUIPAMENTO EMISSOR DE CUPOM FISCAL
 
-<table><tr><td colspan="7">            <p>     Identificação do fabricante ou importador    </p>   </td>  </tr><tr><td colspan="7">    <p>     Razão social:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CNPJ:    </p>   </td>   <td colspan="4">    <p>     Inscrição Estadual:    </p>   </td>  </tr><tr><td colspan="4">    <p>     Endereço:    </p>   </td>   <td colspan="3">    <p>     Nº:    </p>   </td>  </tr><tr><td colspan="2">    <p>     Bairro:    </p>   </td>   <td colspan="4">    <p>     Município:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do representante legal do fabricante ou importador    </p>   </td>  </tr><tr><td colspan="7">    <p>     Nome:    </p>   </td>  </tr><tr><td colspan="3">    <p>     CPF:    </p>   </td>   <td colspan="4">    <p>     Cargo:    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do equipamento    </p>   </td>  </tr><tr><td>    <p>     Tipo:    </p>   </td>   <td colspan="2">    <p>     Marca:    </p>   </td>   <td colspan="2">    <p>     Modelo:    </p>   </td>   <td colspan="2">    <p>     Versão:    </p>   </td>  </tr><tr><td colspan="7">    <p>     O fabricante ou importador autoriza a Secretaria de Estado da Fazenda dos Estados signatários do Protocolo ICMS 16/04, a fazer uso deste Vale-Equipamento e obriga-se a entregar outro ECF novo, ou a ressarcir financeiramente ao revendedor fornecedor abaixo identificado, em razão da troca deste Vale-Equipamento por um ECF, nos termos do disposto na cláusula nona do Ato Normativo do Protocolo ICMS 16/04.    </p>   </td>  </tr><tr><td colspan="7">    <p>    </p>    <p>     Local e data:    </p>    <p>    </p>    <p>     Assinatura:    </p>    <p>    </p>   </td>  </tr><tr><td colspan="7">            <p>     Identificação do revendedor    </p>   </td>  </tr><tr><td colspan="7">    <p>     Razão social:    </p>   </td>  </tr><tr><td colspan="2">    <p>     CNPJ:    </p>   </td>   <td colspan="5">    <p>     Inscrição Estadual:    </p>   </td>  </tr><tr><td colspan="4">    <p>     Endereço:    </p>   </td>   <td colspan="3">    <p>     Nº:    </p>   </td>  </tr><tr><td colspan="2">    <p>     Bairro:    </p>   </td>   <td colspan="4">    <p>     Município:    </p>   </td>   <td>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="7">    <p>     A autoridade fiscal abaixo identificada declara que recebeu o equipamento de mesmo tipo, marca, modelo e versão a que se refere este Vale-Equipamento, com o seguinte número de fabricação:    </p>   </td>  </tr><tr><td colspan="7">    <p>     Nome:    </p>   </td>  </tr><tr><td colspan="3">    <p>     Matrícula:    </p>   </td>   <td colspan="4">    <p>     CPF:    </p>   </td>  </tr><tr><td colspan="7">    <p>     Cargo:    </p>   </td>  </tr><tr><td colspan="7">    <p>     Local e data:    </p>    <p>     Assinatura:    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="7">Identificação do fabricante ou importador</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="3">CNPJ:</td><td colspan="4">Inscrição Estadual:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do representante legal do fabricante ou importador</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Identificação do equipamento</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">O fabricante ou importador autoriza a Secretaria de Estado da Fazenda dos Estados signatários do Protocolo ICMS 16/04, a fazer uso deste Vale-Equipamento e obriga-se a entregar outro ECF novo, ou a ressarcir financeiramente ao revendedor fornecedor abaixo identificado, em razão da troca deste Vale-Equipamento por um ECF, nos termos do disposto na cláusula nona do Ato Normativo do Protocolo ICMS 16/04.</td></tr>
+<tr><td colspan="7">Local e data:<br>Assinatura:</td></tr>
+<tr><td colspan="7">Identificação do revendedor</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="2">CNPJ:</td><td colspan="5">Inscrição Estadual:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">A autoridade fiscal abaixo identificada declara que recebeu o equipamento de mesmo tipo, marca, modelo e versão a que se refere este Vale-Equipamento, com o seguinte número de fabricação:</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">Matrícula:</td><td colspan="4">CPF:</td></tr>
+<tr><td colspan="7">Cargo:</td></tr>
+<tr><td colspan="7">Local e data:<br>Assinatura:</td></tr>
+</table>
 
 ## ANEXO VIII
 
@@ -743,29 +1018,41 @@ O Coordenador Geral, com fulcro na deliberação dos representantes do Protocolo
 
 **1. PARECER TÉCNICO DE SUSPENSÃO:**
 
-<table><tr><td>            <p>     NÚMERO    </p>   </td>   <td>            <p>     DATA DA EMISSÃO    </p>   </td>   <td colspan="2">             <p>     TERMO DESCRITIVO FUNCIONAL SUSPENSO    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>            <p>     NÚMERO:    </p>   </td>   <td>            <p>     DATA:    </p>   </td>  </tr></table>
+<table>
+<tr><td>NÚMERO</td><td>DATA DA EMISSÃO</td><td colspan="2">TERMO DESCRITIVO FUNCIONAL SUSPENSO</td></tr>
+<tr><td></td><td></td><td>NÚMERO:</td><td>DATA:</td></tr>
+</table>
 
 **2. IDENTIFICAÇÃO DO FABRICANTE:**
 
-<table><tr><td>                      <p>     RAZÃO SOCIAL    </p>   </td>   <td>                      <p>     CNPJ    </p>   </td>   <td>                      <p>     INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO)    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>  </tr></table>
+| RAZÃO SOCIAL | CNPJ | INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO) |
+| --- | --- | --- |
 
 **3. IDENTIFICAÇÃO DO EQUIPAMENTO E DO *SOFTWARE* BÁSICO:**
 
-<table><tr><td colspan="3">            <p>     EQUIPAMENTO    </p>   </td>   <td colspan="3">                      <p>     SOFTWARE     BÁSICO    </p>   </td>  </tr><tr><td>            <p>     TIPO    </p>   </td>   <td>            <p>     MARCA    </p>   </td>   <td>            <p>     MODELO    </p>   </td>   <td>            <p>     VERSÃO    </p>   </td>   <td>            <p>     CHECKSUM    </p>   </td>   <td>            <p>     DISPOSITIVO    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>TIPO</td><td>MARCA</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>DISPOSITIVO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **4. MOTIVO (S) DA SUSPENSÃO:**
 
-<table><tr><td>    <p>    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr></table>
-
 **5. COORDENADOR GERAL**
 
-<table><tr><td>    <p>     NOME:    </p>   </td>   <td>    <p>          </p>    <p>     UF:    </p>   </td>  </tr><tr><td colspan="2">    <p>     ASSINATURA:    </p>    <p>          </p>   </td>  </tr></table>
+<table>
+<tr><td>NOME:</td><td>UF:</td></tr>
+<tr><td colspan="2">ASSINATURA:</td></tr>
+</table>
 
 **6.**
 
 **REPRESENTANTE DO FABRICANTE**
 
-<table><tr><td>    <p>     NOME:    </p>   </td>   <td>    <p>          </p>    <p>     CPF:    </p>   </td>  </tr><tr><td colspan="2">    <p>     ASSINATURA:    </p>    <p>          </p>   </td>  </tr></table>
+<table>
+<tr><td>NOME:</td><td>CPF:</td></tr>
+<tr><td colspan="2">ASSINATURA:</td></tr>
+</table>
 
 ## ANEXO IX
 
@@ -779,23 +1066,32 @@ Os representantes do Protocolo ICMS 16/04 com fundamento no inciso II, da cláus
 
 **1. PARECER TÉCNICO DE REVOGAÇÃO:**
 
-<table><tr><td>            <p>     NÚMERO    </p>   </td>   <td>            <p>     DATA DA EMISSÃO    </p>   </td>   <td colspan="2">             <p>     TERMO DESCRITIVO FUNCIONAL REVOGADO    </p>   </td>  </tr><tr><td rowspan="2">    <p>    </p>   </td>   <td rowspan="2">    <p>    </p>   </td>   <td>            <p>     Nº:    </p>   </td>   <td>            <p>     DATA:    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>  </tr></table>
+<table>
+<tr><td>NÚMERO</td><td>DATA DA EMISSÃO</td><td colspan="2">TERMO DESCRITIVO FUNCIONAL REVOGADO</td></tr>
+<tr><td rowspan="2"></td><td rowspan="2"></td><td>Nº:</td><td>DATA:</td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 **2. IDENTIFICAÇÃO DO FABRICANTE:**
 
-<table><tr><td>                      <p>     RAZÃO SOCIAL    </p>   </td>   <td>                      <p>     CNPJ    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>  </tr></table>
+| RAZÃO SOCIAL | CNPJ |
+| --- | --- |
 
 **3. IDENTIFICAÇÃO DO EQUIPAMENTO E DO *SOFTWARE* BÁSICO:**
 
-<table><tr><td colspan="3">            <p>     EQUIPAMENTO    </p>   </td>   <td colspan="3">                      <p>     SOFTWARE     BÁSICO    </p>   </td>  </tr><tr><td>            <p>     TIPO    </p>   </td>   <td>            <p>     MARCA    </p>   </td>   <td>            <p>     MODELO    </p>   </td>   <td>            <p>     VERSÃO    </p>   </td>   <td>            <p>     CHECKSUM    </p>   </td>   <td>            <p>     DISPOSITIVO    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>TIPO</td><td>MARCA</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>DISPOSITIVO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **3. MOTIVO(S) DA REVOGAÇÃO, LEGISLAÇÃO APLICÁVEL (RESUMO DO RELATÓRIO) E PROVIDÊNCIAS A SEREM ADOTADAS PELO FABRICANTE OU IMPORTADOR DO ECF:**
 
-<table><tr><td>    <p>    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>  </tr></table>
-
 **4. AUTORIDADE RESPONSÁVEL**
 
-<table><tr><td>    <p>     NOME:    </p>    <p>     CARGO:    </p>   </td>  </tr></table>
+NOME:
+
+CARGO:
 
 ## ANEXO X
 
@@ -893,7 +1189,26 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 6.1 – Observado o disposto no item 5, o conjunto de registros que compõem o arquivo obedecerá a ordem indicada no campo "Tipo de Registro" da tabela abaixo, e serão classificados de acordo com o campo "Classificação" da referida tabela.
 
-<table><tr><td rowspan="2">    <p>     Tipo de Registro    </p>   </td>   <td rowspan="2">    <p>     Nome do Registro    </p>   </td>   <td colspan="2">    <p>     Classificação    </p>   </td>  </tr><tr><td>    <p>     Denominação dos Campos de Classificação    </p>   </td>   <td>    <p>     A/D *    </p>   </td>  </tr><tr><td>    <p>     E01    </p>   </td>   <td>    <p>     Identificação do ECF    </p>   </td>   <td>    <p>     1º registro (único)    </p>   </td>   <td>    <p>     ----------    </p>   </td>  </tr><tr><td>    <p>     E02    </p>   </td>   <td>    <p>     Identificação do atual contribuinte usuário do ECF    </p>   </td>   <td>    <p>     2º registro (único)    </p>   </td>   <td>    <p>     ----------    </p>   </td>  </tr><tr><td>    <p>     E03    </p>   </td>   <td>    <p>     Identificação dos prestadores de serviço cadastrados no ECF    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     Nº do prestador    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr><tr><td>    <p>     E04    </p>   </td>   <td>    <p>     Relação dos usuários anteriores do ECF    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     Nº do usuário    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr><tr><td>    <p>     E05    </p>   </td>   <td>    <p>     Relação das codificações de GT    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     CNPJ    </p>    <p>     Data de gravação    </p>    <p>     Hora de gravação    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr><tr><td>    <p>     E06    </p>   </td>   <td>    <p>     Relação dos símbolos da moeda    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     CNPJ    </p>    <p>     Data de gravação    </p>    <p>     Hora de gravação    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr><tr><td>    <p>     E07    </p>   </td>   <td>    <p>     Relação das alterações de versão do Software Básico do ECF    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     Versão do SB    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr><tr><td>    <p>     E08    </p>   </td>   <td>    <p>     Relação dos dispositivos de MFD utilizados    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     Nº de série da MFD    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr><tr><td>    <p>     E09    </p>   </td>   <td>    <p>     Relação de intervenções técnicas    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     CRO    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr><tr><td>    <p>     E10    </p>   </td>   <td>    <p>     Relação de Fitas-detalhe emitidas    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     CFD    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr><tr><td>    <p>     E11    </p>   </td>   <td>    <p>     Posição atual dos contadores e totalizadores    </p>   </td>   <td>    <p>     (registro único)    </p>   </td>   <td>    <p>     ----------    </p>   </td>  </tr><tr><td>    <p>     E12    </p>   </td>   <td>    <p>     Relação de Reduções Z    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     Nº do usuário    </p>    <p>     CRZ    </p>    <p>     CRO    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr><tr><td>    <p>     E13    </p>   </td>   <td>    <p>     Detalhe da Redução Z    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     Nº do usuário    </p>    <p>     CRZ    </p>    <p>     Totalizador    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr><tr><td>    <p>     E14    </p>   </td>   <td>    <p>     Cupom Fiscal, Nota Fiscal de Venda a Consumidor ou Bilhete de Passagem    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     Nº do usuário    </p>    <p>     CCF, CVC ou CBP    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr><tr><td>    <p>     E15    </p>   </td>   <td>    <p>     Detalhe do Cupom Fiscal, Nota Fiscal de Venda a Consumidor ou Bilhete de Passagem    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     Nº do usuário    </p>    <p>     CCF, CVC ou CBP    </p>    <p>     Nº do item    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr><tr><td>    <p>     E16    </p>   </td>   <td>    <p>     Demais documentos emitidos pelo ECF    </p>   </td>   <td>    <p>     Nº de fabricação    </p>    <p>     Modelo    </p>    <p>     Nº do usuário    </p>    <p>     COO    </p>   </td>   <td>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="2">Tipo de Registro</td><td rowspan="2">Nome do Registro</td><td colspan="2">Classificação</td></tr>
+<tr><td>Denominação dos Campos de Classificação</td><td>A/D *</td></tr>
+<tr><td>E01</td><td>Identificação do ECF</td><td>1º registro (único)</td><td>----------</td></tr>
+<tr><td>E02</td><td>Identificação do atual contribuinte usuário do ECF</td><td>2º registro (único)</td><td>----------</td></tr>
+<tr><td>E03</td><td>Identificação dos prestadores de serviço cadastrados no ECF</td><td>Nº de fabricação<br>Modelo<br>Nº do prestador</td><td>A<br>A<br>A</td></tr>
+<tr><td>E04</td><td>Relação dos usuários anteriores do ECF</td><td>Nº de fabricação<br>Modelo<br>Nº do usuário</td><td>A<br>A<br>A</td></tr>
+<tr><td>E05</td><td>Relação das codificações de GT</td><td>Nº de fabricação<br>Modelo<br>CNPJ<br>Data de gravação<br>Hora de gravação</td><td>A<br>A<br>A<br>A<br>A</td></tr>
+<tr><td>E06</td><td>Relação dos símbolos da moeda</td><td>Nº de fabricação<br>Modelo<br>CNPJ<br>Data de gravação<br>Hora de gravação</td><td>A<br>A<br>A<br>A<br>A</td></tr>
+<tr><td>E07</td><td>Relação das alterações de versão do Software Básico do ECF</td><td>Nº de fabricação<br>Modelo<br>Versão do SB</td><td>A<br>A<br>A</td></tr>
+<tr><td>E08</td><td>Relação dos dispositivos de MFD utilizados</td><td>Nº de fabricação<br>Modelo<br>Nº de série da MFD</td><td>A<br>A<br>A</td></tr>
+<tr><td>E09</td><td>Relação de intervenções técnicas</td><td>Nº de fabricação<br>Modelo<br>CRO</td><td>A<br>A<br>A</td></tr>
+<tr><td>E10</td><td>Relação de Fitas-detalhe emitidas</td><td>Nº de fabricação<br>Modelo<br>CFD</td><td>A<br>A<br>A</td></tr>
+<tr><td>E11</td><td>Posição atual dos contadores e totalizadores</td><td>(registro único)</td><td>----------</td></tr>
+<tr><td>E12</td><td>Relação de Reduções Z</td><td>Nº de fabricação<br>Modelo<br>Nº do usuário<br>CRZ<br>CRO</td><td>A<br>A<br>A<br>A<br>A</td></tr>
+<tr><td>E13</td><td>Detalhe da Redução Z</td><td>Nº de fabricação<br>Modelo<br>Nº do usuário<br>CRZ<br>Totalizador</td><td>A<br>A<br>A<br>A<br>A</td></tr>
+<tr><td>E14</td><td>Cupom Fiscal, Nota Fiscal de Venda a Consumidor ou Bilhete de Passagem</td><td>Nº de fabricação<br>Modelo<br>Nº do usuário<br>CCF, CVC ou CBP</td><td>A<br>A<br>A<br>A</td></tr>
+<tr><td>E15</td><td>Detalhe do Cupom Fiscal, Nota Fiscal de Venda a Consumidor ou Bilhete de Passagem</td><td>Nº de fabricação<br>Modelo<br>Nº do usuário<br>CCF, CVC ou CBP<br>Nº do item</td><td>A<br>A<br>A<br>A<br>A</td></tr>
+<tr><td>E16</td><td>Demais documentos emitidos pelo ECF</td><td>Nº de fabricação<br>Modelo<br>Nº do usuário<br>COO</td><td>A<br>A<br>A<br>A</td></tr>
+</table>
 
 \* A indicação "A/D" significa ascendente/descendente
 
@@ -901,7 +1216,23 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.1 - REGISTRO TIPO E01 – IDENTIFICAÇÃO DO ECF
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo do registro    </p>   </td>   <td>    <p>     "E01"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>    <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     04    </p>   </td>   <td>    <p>     Tipo do ECF    </p>   </td>   <td>    <p>     Tipo do ECF    </p>   </td>   <td>    <p>     07    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     31    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     05    </p>   </td>   <td>    <p>     Marca    </p>   </td>   <td>    <p>     Marca do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     32    </p>   </td>   <td>    <p>     51    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     06    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     52    </p>   </td>   <td>    <p>     71    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     07    </p>   </td>   <td>    <p>     Versão do SB    </p>   </td>   <td>    <p>     Versão atual do Software Básico do ECF gravada na MF    </p>   </td>   <td>    <p>     10    </p>   </td>   <td>    <p>     72    </p>   </td>   <td>    <p>     81    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     08    </p>   </td>   <td>    <p>     Data da gravação do SB    </p>   </td>   <td>    <p>     Data da gravação na MF da versão do SB a que se refere o campo 06    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     82    </p>   </td>   <td>    <p>     89    </p>   </td>   <td>    <p>     D    </p>   </td>  </tr><tr><td>    <p>     09    </p>   </td>   <td>    <p>     Hora da gravação do SB    </p>   </td>   <td>    <p>     Hora da gravação na MF da versão do SB a que se refere o campo 06    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     90    </p>   </td>   <td>    <p>     95    </p>   </td>   <td>    <p>     H    </p>   </td>  </tr><tr><td>    <p>     10    </p>   </td>   <td>    <p>     Número Seqüencial do ECF    </p>   </td>   <td>    <p>     Nº de ordem seqüencial do ECF no estabelecimento usuário    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     96    </p>   </td>   <td>    <p>     98    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>    <p>     11    </p>   </td>   <td>    <p>     CNPJ do usuário    </p>   </td>   <td>    <p>     CNPJ do estabelecimento usuário do ECF    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     99    </p>   </td>   <td>    <p>     112    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>    <p>     12    </p>   </td>   <td>    <p>     Casas decimais da quantidade    </p>   </td>   <td>    <p>     Parâmetro de número de casas decimais da quantidade    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     113    </p>   </td>   <td>    <p>     113    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>    <p>     13    </p>   </td>   <td>    <p>     Casas decimais de valor unitário    </p>   </td>   <td>    <p>     Parâmetro de número de casas decimais de valor unitário    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     114    </p>   </td>   <td>    <p>     114    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>    <p>     14    </p>   </td>   <td>    <p>     Comando de geração    </p>   </td>   <td>    <p>     Código do comando utilizado para gerar o arquivo, conforme tabela abaixo    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     115    </p>   </td>   <td>    <p>     117    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo do registro</td><td>"E01"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Tipo do ECF</td><td>Tipo do ECF</td><td>07</td><td>25</td><td>31</td><td>X</td></tr>
+<tr><td>05</td><td>Marca</td><td>Marca do ECF</td><td>20</td><td>32</td><td>51</td><td>X</td></tr>
+<tr><td>06</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>52</td><td>71</td><td>X</td></tr>
+<tr><td>07</td><td>Versão do SB</td><td>Versão atual do Software Básico do ECF gravada na MF</td><td>10</td><td>72</td><td>81</td><td>X</td></tr>
+<tr><td>08</td><td>Data da gravação do SB</td><td>Data da gravação na MF da versão do SB a que se refere o campo 06</td><td>08</td><td>82</td><td>89</td><td>D</td></tr>
+<tr><td>09</td><td>Hora da gravação do SB</td><td>Hora da gravação na MF da versão do SB a que se refere o campo 06</td><td>06</td><td>90</td><td>95</td><td>H</td></tr>
+<tr><td>10</td><td>Número Seqüencial do ECF</td><td>Nº de ordem seqüencial do ECF no estabelecimento usuário</td><td>03</td><td>96</td><td>98</td><td>N</td></tr>
+<tr><td>11</td><td>CNPJ do usuário</td><td>CNPJ do estabelecimento usuário do ECF</td><td>14</td><td>99</td><td>112</td><td>N</td></tr>
+<tr><td>12</td><td>Casas decimais da quantidade</td><td>Parâmetro de número de casas decimais da quantidade</td><td>01</td><td>113</td><td>113</td><td>N</td></tr>
+<tr><td>13</td><td>Casas decimais de valor unitário</td><td>Parâmetro de número de casas decimais de valor unitário</td><td>01</td><td>114</td><td>114</td><td>N</td></tr>
+<tr><td>14</td><td>Comando de geração</td><td>Código do comando utilizado para gerar o arquivo, conforme tabela abaixo</td><td>03</td><td>115</td><td>117</td><td>X</td></tr>
+</table>
 
 7.1.1 – OBSERVAÇÕES:
 
@@ -915,11 +1246,31 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.1.1.5 – Campo 14: Informar o código do comando a partir do qual o programa aplicativo gerou o arquivo, conforme a tabela abaixo:
 
-<table><tr><td>    <p>     Função/Comando    </p>   </td>   <td>    <p>     Código    </p>   </td>  </tr><tr><td>    <p>     Leitura dos dados gravados na Memória Fiscal  (correspondente ao item 5.1.1 deste ato)    </p>   </td>   <td>    <p>     MF    </p>   </td>  </tr><tr><td>    <p>     Leitura dos dados gravados na Memória de Fita Detalhe (correspondente ao item 5.1.2 deste ato)    </p>   </td>   <td>    <p>     MFD    </p>   </td>  </tr><tr><td>    <p>     Leitura de qualquer dado gravado nos dispositivos de memória do ECF (correspondente ao item 5.1.3 deste ato)    </p>   </td>   <td>    <p>     TDM    </p>   </td>  </tr><tr><td>    <p>     Recuperação dos dados impressos na Redução Z (correspondente ao item 5.1.4 deste ato)    </p>   </td>   <td>    <p>     RZ    </p>   </td>  </tr></table>
+| Função/Comando | Código |
+| --- | --- |
+| Leitura dos dados gravados na Memória Fiscal (correspondente ao item 5.1.1 deste ato) | MF |
+| Leitura dos dados gravados na Memória de Fita Detalhe (correspondente ao item 5.1.2 deste ato) | MFD |
+| Leitura de qualquer dado gravado nos dispositivos de memória do ECF (correspondente ao item 5.1.3 deste ato) | TDM |
+| Recuperação dos dados impressos na Redução Z (correspondente ao item 5.1.4 deste ato) | RZ |
 
 7.2 - REGISTRO TIPO E02 – IDENTIFICAÇÃO DO ATUAL CONTRIBUINTE USUÁRIO DO ECF
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E02"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     05    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     CNPJ do estabelecimento usuário do ECF    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     58    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>    <p>     06    </p>   </td>   <td>    <p>     Inscrição Estadual    </p>   </td>   <td>    <p>     Inscrição Estadual do estabelecimento usuário    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     59    </p>   </td>   <td>    <p>     72    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     07    </p>   </td>   <td>    <p>     Nome do Contribuinte    </p>   </td>   <td>    <p>     Nome comercial (razão social / denominação) do contribuinte usuário do ECF    </p>   </td>   <td>    <p>     40    </p>   </td>   <td>    <p>     73    </p>   </td>   <td>    <p>     112    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     Endereço    </p>   </td>   <td>    <p>     Endereço do estabelecimento usuário do ECF    </p>   </td>   <td>    <p>     120    </p>   </td>   <td>    <p>     113    </p>   </td>   <td>    <p>     232    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>    <p>     Data do cadastro    </p>   </td>   <td>    <p>     Data do cadastro do usuário no ECF    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     233    </p>   </td>   <td>    <p>     240    </p>   </td>   <td>    <p>     D    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>    <p>     Hora do cadastro    </p>   </td>   <td>    <p>     Hora do cadastro do usuário no ECF    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     241    </p>   </td>   <td>    <p>     246    </p>   </td>   <td>    <p>     H    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>    <p>     CRO (Contador de Reinício de Operação)    </p>   </td>   <td>    <p>     Valor do CRO relativo ao cadastro do usuário no ECF    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     247    </p>   </td>   <td>    <p>     249    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     12    </p>   </td>   <td>    <p>     GT (Totalizador Geral)    </p>   </td>   <td>    <p>     Valor acumulado no GT, com duas casas decimais.    </p>   </td>   <td>    <p>     18    </p>   </td>   <td>    <p>     250    </p>   </td>   <td>    <p>     267    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     13    </p>   </td>   <td>    <p>     Número do usuário    </p>   </td>   <td>    <p>     Nº de ordem do usuário do ECF    </p>   </td>   <td>    <p>     02    </p>   </td>   <td>    <p>     268    </p>   </td>   <td>    <p>     269    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E02"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>CNPJ</td><td>CNPJ do estabelecimento usuário do ECF</td><td>14</td><td>45</td><td>58</td><td>N</td></tr>
+<tr><td>06</td><td>Inscrição Estadual</td><td>Inscrição Estadual do estabelecimento usuário</td><td>14</td><td>59</td><td>72</td><td>X</td></tr>
+<tr><td>07</td><td>Nome do Contribuinte</td><td>Nome comercial (razão social / denominação) do contribuinte usuário do ECF</td><td>40</td><td>73</td><td>112</td><td>X</td></tr>
+<tr><td>08</td><td>Endereço</td><td>Endereço do estabelecimento usuário do ECF</td><td>120</td><td>113</td><td>232</td><td>X</td></tr>
+<tr><td>09</td><td>Data do cadastro</td><td>Data do cadastro do usuário no ECF</td><td>08</td><td>233</td><td>240</td><td>D</td></tr>
+<tr><td>10</td><td>Hora do cadastro</td><td>Hora do cadastro do usuário no ECF</td><td>06</td><td>241</td><td>246</td><td>H</td></tr>
+<tr><td>11</td><td>CRO (Contador de Reinício de Operação)</td><td>Valor do CRO relativo ao cadastro do usuário no ECF</td><td>03</td><td>247</td><td>249</td><td>N</td></tr>
+<tr><td>12</td><td>GT (Totalizador Geral)</td><td>Valor acumulado no GT, com duas casas decimais.</td><td>18</td><td>250</td><td>267</td><td>N</td></tr>
+<tr><td>13</td><td>Número do usuário</td><td>Nº de ordem do usuário do ECF</td><td>02</td><td>268</td><td>269</td><td>N</td></tr>
+</table>
 
 7.2.1 – OBSERVAÇÕES:
 
@@ -935,7 +1286,19 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.3 - REGISTRO TIPO E03 – IDENTIFICAÇÃO DOS PRESTADORES DE SERVIÇO CADASTRADOS NO ECF
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E03"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     Número do prestador    </p>   </td>   <td>    <p>     Nº de ordem do prestador de serviço    </p>   </td>   <td>    <p>     02    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     46    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>    <p>     Data do cadastro    </p>   </td>   <td>    <p>     Data do cadastro do prestador no ECF    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     47    </p>   </td>   <td>    <p>     54    </p>   </td>   <td>    <p>     D    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>    <p>     Hora do cadastro    </p>   </td>   <td>    <p>     Hora do cadastro do prestador no ECF    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     55    </p>   </td>   <td>    <p>     60    </p>   </td>   <td>    <p>     H    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     CNPJ do prestador de serviço    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     61    </p>   </td>   <td>    <p>     74    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>    <p>     09    </p>   </td>   <td>    <p>     Inscrição Estadual    </p>   </td>   <td>    <p>     Inscrição Estadual do prestador de serviço    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     75    </p>   </td>   <td>    <p>     88    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     10    </p>   </td>   <td>    <p>     Somatório de Venda Bruta Diária    </p>   </td>   <td>    <p>     Soma dos valores gravados na MF a título de Venda Bruta Diária referentes ao respectivo prestador de serviço de transporte, com duas casas decimais.    </p>   </td>   <td>    <p>     18    </p>   </td>   <td>    <p>     89    </p>   </td>   <td>    <p>     106    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E03"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do prestador</td><td>Nº de ordem do prestador de serviço</td><td>02</td><td>45</td><td>46</td><td>N</td></tr>
+<tr><td>06</td><td>Data do cadastro</td><td>Data do cadastro do prestador no ECF</td><td>08</td><td>47</td><td>54</td><td>D</td></tr>
+<tr><td>07</td><td>Hora do cadastro</td><td>Hora do cadastro do prestador no ECF</td><td>06</td><td>55</td><td>60</td><td>H</td></tr>
+<tr><td>08</td><td>CNPJ</td><td>CNPJ do prestador de serviço</td><td>14</td><td>61</td><td>74</td><td>N</td></tr>
+<tr><td>09</td><td>Inscrição Estadual</td><td>Inscrição Estadual do prestador de serviço</td><td>14</td><td>75</td><td>88</td><td>X</td></tr>
+<tr><td>10</td><td>Somatório de Venda Bruta Diária</td><td>Soma dos valores gravados na MF a título de Venda Bruta Diária referentes ao respectivo prestador de serviço de transporte, com duas casas decimais.</td><td>18</td><td>89</td><td>106</td><td>N</td></tr>
+</table>
 
 7.3.1 – OBSERVAÇÕES:
 
@@ -949,7 +1312,20 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.4 - REGISTRO TIPO E04 – RELAÇÃO DOS USUÁRIOS ANTERIORES DO ECF
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E04"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     Número do usuário    </p>   </td>   <td>    <p>     Nº de ordem do usuário do ECF    </p>   </td>   <td>    <p>     02    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     46    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>    <p>     Data do cadastro    </p>   </td>   <td>    <p>     Data do cadastro do usuário no ECF    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     47    </p>   </td>   <td>    <p>     54    </p>   </td>   <td>    <p>     D    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>    <p>     Hora do cadastro    </p>   </td>   <td>    <p>     Hora do cadastro do usuário no ECF    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     55    </p>   </td>   <td>    <p>     60    </p>   </td>   <td>    <p>     H    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     CNPJ do usuário do ECF    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     61    </p>   </td>   <td>    <p>     74    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>    <p>     09    </p>   </td>   <td>    <p>     Inscrição Estadual    </p>   </td>   <td>    <p>     Inscrição Estadual do usuário do ECF    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     75    </p>   </td>   <td>    <p>     88    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>    <p>     CRO (Contador de Reinício de Operação)    </p>   </td>   <td>    <p>     Valor do CRO relativo ao cadastro do usuário no ECF    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     89    </p>   </td>   <td>    <p>     91    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>    <p>     GT (Totalizador Geral)    </p>   </td>   <td>    <p>     Valor do GT relativo aos registros realizados pelo respectivo usuário do ECF, com duas casas decimais.    </p>   </td>   <td>    <p>     18    </p>   </td>   <td>    <p>     92    </p>   </td>   <td>    <p>     109    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E04"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Nº de ordem do usuário do ECF</td><td>02</td><td>45</td><td>46</td><td>N</td></tr>
+<tr><td>06</td><td>Data do cadastro</td><td>Data do cadastro do usuário no ECF</td><td>08</td><td>47</td><td>54</td><td>D</td></tr>
+<tr><td>07</td><td>Hora do cadastro</td><td>Hora do cadastro do usuário no ECF</td><td>06</td><td>55</td><td>60</td><td>H</td></tr>
+<tr><td>08</td><td>CNPJ</td><td>CNPJ do usuário do ECF</td><td>14</td><td>61</td><td>74</td><td>N</td></tr>
+<tr><td>09</td><td>Inscrição Estadual</td><td>Inscrição Estadual do usuário do ECF</td><td>14</td><td>75</td><td>88</td><td>X</td></tr>
+<tr><td>10</td><td>CRO (Contador de Reinício de Operação)</td><td>Valor do CRO relativo ao cadastro do usuário no ECF</td><td>03</td><td>89</td><td>91</td><td>N</td></tr>
+<tr><td>11</td><td>GT (Totalizador Geral)</td><td>Valor do GT relativo aos registros realizados pelo respectivo usuário do ECF, com duas casas decimais.</td><td>18</td><td>92</td><td>109</td><td>N</td></tr>
+</table>
 
 7.4.1 – OBSERVAÇÕES:
 
@@ -961,7 +1337,26 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.5 - REGISTRO TIPO E05 – RELAÇÃO DAS CODIFICAÇÕES DE GT
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E05"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     CNPJ do usuário do ECF    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     58    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>    <p>     Data de gravação    </p>   </td>   <td>    <p>     Data de gravação da codificação do GT    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     59    </p>   </td>   <td>    <p>     66    </p>   </td>   <td>    <p>     D    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>    <p>     Hora de gravação    </p>   </td>   <td>    <p>     Hora de gravação da codificação do GT    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     67    </p>   </td>   <td>    <p>     72    </p>   </td>   <td>    <p>     H    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     C0    </p>   </td>   <td>    <p>     codificador para o dígito 0 (zero)    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     73    </p>   </td>   <td>    <p>     73    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>    <p>     C1    </p>   </td>   <td>    <p>     codificador para o dígito 1 (um)    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     74    </p>   </td>   <td>    <p>     74    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>    <p>     C2    </p>   </td>   <td>    <p>     codificador para o dígito 2 (dois)    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     75    </p>   </td>   <td>    <p>     75    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>    <p>     C3    </p>   </td>   <td>    <p>     codificador para o dígito 3 (três)    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     76    </p>   </td>   <td>    <p>     76    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     12    </p>   </td>   <td>    <p>     C4    </p>   </td>   <td>    <p>     codificador para o dígito 4 (quatro)    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     77    </p>   </td>   <td>    <p>     77    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     13    </p>   </td>   <td>    <p>     C5    </p>   </td>   <td>    <p>     codificador para o dígito 5 (cinco)    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     78    </p>   </td>   <td>    <p>     78    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     14    </p>   </td>   <td>    <p>     C6    </p>   </td>   <td>    <p>     codificador para o dígito 6 (seis)    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     79    </p>   </td>   <td>    <p>     79    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     15    </p>   </td>   <td>    <p>     C7    </p>   </td>   <td>    <p>     codificador para o dígito 7 (sete)    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     80    </p>   </td>   <td>    <p>     80    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     16    </p>   </td>   <td>    <p>     C8    </p>   </td>   <td>    <p>     codificador para o dígito 8 (oito)    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     81    </p>   </td>   <td>    <p>     81    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     17    </p>   </td>   <td>    <p>     C9    </p>   </td>   <td>    <p>     codificador para o dígito 9 (nove)    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     82    </p>   </td>   <td>    <p>     82    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E05"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>CNPJ</td><td>CNPJ do usuário do ECF</td><td>14</td><td>45</td><td>58</td><td>N</td></tr>
+<tr><td>06</td><td>Data de gravação</td><td>Data de gravação da codificação do GT</td><td>08</td><td>59</td><td>66</td><td>D</td></tr>
+<tr><td>07</td><td>Hora de gravação</td><td>Hora de gravação da codificação do GT</td><td>06</td><td>67</td><td>72</td><td>H</td></tr>
+<tr><td>08</td><td>C0</td><td>codificador para o dígito 0 (zero)</td><td>01</td><td>73</td><td>73</td><td>X</td></tr>
+<tr><td>09</td><td>C1</td><td>codificador para o dígito 1 (um)</td><td>01</td><td>74</td><td>74</td><td>X</td></tr>
+<tr><td>10</td><td>C2</td><td>codificador para o dígito 2 (dois)</td><td>01</td><td>75</td><td>75</td><td>X</td></tr>
+<tr><td>11</td><td>C3</td><td>codificador para o dígito 3 (três)</td><td>01</td><td>76</td><td>76</td><td>X</td></tr>
+<tr><td>12</td><td>C4</td><td>codificador para o dígito 4 (quatro)</td><td>01</td><td>77</td><td>77</td><td>X</td></tr>
+<tr><td>13</td><td>C5</td><td>codificador para o dígito 5 (cinco)</td><td>01</td><td>78</td><td>78</td><td>X</td></tr>
+<tr><td>14</td><td>C6</td><td>codificador para o dígito 6 (seis)</td><td>01</td><td>79</td><td>79</td><td>X</td></tr>
+<tr><td>15</td><td>C7</td><td>codificador para o dígito 7 (sete)</td><td>01</td><td>80</td><td>80</td><td>X</td></tr>
+<tr><td>16</td><td>C8</td><td>codificador para o dígito 8 (oito)</td><td>01</td><td>81</td><td>81</td><td>X</td></tr>
+<tr><td>17</td><td>C9</td><td>codificador para o dígito 9 (nove)</td><td>01</td><td>82</td><td>82</td><td>X</td></tr>
+</table>
 
 7.5.1 – OBSERVAÇÕES:
 
@@ -973,7 +1368,17 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.6 - REGISTRO TIPO E06 – RELAÇÃO DOS SÍMBOLOS DA MOEDA
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E06"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     CNPJ do usuário do ECF    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     58    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>    <p>     Data de gravação    </p>   </td>   <td>    <p>     Data de gravação do símbolo da moeda    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     59    </p>   </td>   <td>    <p>     66    </p>   </td>   <td>    <p>     D    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>    <p>     Hora de gravação    </p>   </td>   <td>    <p>     Hora de gravação do símbolo da moeda    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     67    </p>   </td>   <td>    <p>     72    </p>   </td>   <td>    <p>     H    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     Símbolo da moeda    </p>   </td>   <td>    <p>     Símbolo da moeda impresso nos documentos emitidos pelo ECF    </p>   </td>   <td>    <p>     04    </p>   </td>   <td>    <p>     73    </p>   </td>   <td>    <p>     76    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E06"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>CNPJ</td><td>CNPJ do usuário do ECF</td><td>14</td><td>45</td><td>58</td><td>N</td></tr>
+<tr><td>06</td><td>Data de gravação</td><td>Data de gravação do símbolo da moeda</td><td>08</td><td>59</td><td>66</td><td>D</td></tr>
+<tr><td>07</td><td>Hora de gravação</td><td>Hora de gravação do símbolo da moeda</td><td>06</td><td>67</td><td>72</td><td>H</td></tr>
+<tr><td>08</td><td>Símbolo da moeda</td><td>Símbolo da moeda impresso nos documentos emitidos pelo ECF</td><td>04</td><td>73</td><td>76</td><td>X</td></tr>
+</table>
 
 7.6.1 – OBSERVAÇÕES:
 
@@ -985,7 +1390,15 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.7 - REGISTRO TIPO E07 – RELAÇÃO DAS ALTERAÇÕES DE VERSÃO DO SOFTWARE BÁSICO DO ECF
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E07"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     05    </p>   </td>   <td>    <p>     Versão do SB    </p>   </td>   <td>    <p>     Identificação da versão do     <em>      Software     </em>     Básico, gravada na MF no momento de sua primeira execução.    </p>   </td>   <td>    <p>     10    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     54    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     06    </p>   </td>   <td>    <p>     Data da gravação    </p>   </td>   <td>    <p>     Data da gravação a que se refere o campo 04    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     55    </p>   </td>   <td>    <p>     62    </p>   </td>   <td>    <p>     D    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E07"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Versão do SB</td><td>Identificação da versão do <em>Software</em> Básico, gravada na MF no momento de sua primeira execução.</td><td>10</td><td>45</td><td>54</td><td>X</td></tr>
+<tr><td>06</td><td>Data da gravação</td><td>Data da gravação a que se refere o campo 04</td><td>08</td><td>55</td><td>62</td><td>D</td></tr>
+</table>
 
 7.7.1 – OBSERVAÇÕES:
 
@@ -997,7 +1410,15 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.8 - REGISTRO TIPO E08 – RELAÇÃO DOS DISPOSITIVOS DE MFD UTILIZADOS
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E08"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Número de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     CNPJ do usuário    </p>   </td>   <td>    <p>     Número do CNPJ do usuário    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     58    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>    <p>     06    </p>   </td>   <td>    <p>     Número de série da MFD    </p>   </td>   <td>    <p>     Número de série do dispositivo de armazenamento da Memória de Fita-detalhe utilizado no ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     59    </p>   </td>   <td>    <p>     78    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E08"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Número de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>CNPJ do usuário</td><td>Número do CNPJ do usuário</td><td>14</td><td>45</td><td>58</td><td>N</td></tr>
+<tr><td>06</td><td>Número de série da MFD</td><td>Número de série do dispositivo de armazenamento da Memória de Fita-detalhe utilizado no ECF</td><td>20</td><td>59</td><td>78</td><td>X</td></tr>
+</table>
 
 7.8.1 – OBSERVAÇÕES:
 
@@ -1009,7 +1430,17 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.9 - REGISTRO TIPO E09 – RELAÇÃO DE INTERVENÇÕES TÉCNICAS
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E09"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     CRO (Contador de Reinício de Operação)    </p>   </td>   <td>    <p>     Valor do CRO relativo à intervenção técnica respectiva    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     47    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>    <p>     Data da gravação    </p>   </td>   <td>    <p>     Data da gravação na MF do CRO a que se refere o campo 04    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     48    </p>   </td>   <td>    <p>     55    </p>   </td>   <td>    <p>     D    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>    <p>     Hora da gravação    </p>   </td>   <td>    <p>     Hora da gravação na MF do CRO a que se refere o campo 04    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     56    </p>   </td>   <td>    <p>     61    </p>   </td>   <td>    <p>     H    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     Indicador de Perda de Dados da MT    </p>   </td>   <td>    <p>     Informar S ou N, conforme tenha ocorrido ou não, perda de dados gravados na Memória de Trabalho durante a intervenção técnica.    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     62    </p>   </td>   <td>    <p>     62    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E09"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>CRO (Contador de Reinício de Operação)</td><td>Valor do CRO relativo à intervenção técnica respectiva</td><td>03</td><td>45</td><td>47</td><td>N</td></tr>
+<tr><td>06</td><td>Data da gravação</td><td>Data da gravação na MF do CRO a que se refere o campo 04</td><td>08</td><td>48</td><td>55</td><td>D</td></tr>
+<tr><td>07</td><td>Hora da gravação</td><td>Hora da gravação na MF do CRO a que se refere o campo 04</td><td>06</td><td>56</td><td>61</td><td>H</td></tr>
+<tr><td>08</td><td>Indicador de Perda de Dados da MT</td><td>Informar S ou N, conforme tenha ocorrido ou não, perda de dados gravados na Memória de Trabalho durante a intervenção técnica.</td><td>01</td><td>62</td><td>62</td><td>X</td></tr>
+</table>
 
 7.9.1 – OBSERVAÇÕES:
 
@@ -1019,7 +1450,18 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.10 - REGISTRO TIPO E10 – RELAÇÃO DE FITAS-DETALHE EMITIDAS
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E10"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     CFD (Contador de Fita Detalhe)    </p>   </td>   <td>    <p>     Valor do CFD relativo à emissão da Fita-detalhe    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     50    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>    <p>     Data da emissão    </p>   </td>   <td>    <p>     Data da emissão da Fita-detalhe    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     51    </p>   </td>   <td>    <p>     58    </p>   </td>   <td>    <p>     D    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>    <p>     COO inicial    </p>   </td>   <td>    <p>     Valor do Contador de Ordem de Operação relativo ao primeiro documento impresso na Fita-detalhe    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     59    </p>   </td>   <td>    <p>     64    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     COO final    </p>   </td>   <td>    <p>     Valor do Contador de Ordem de Operação relativo ao último documento impresso na Fita-detalhe    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     65    </p>   </td>   <td>    <p>     70    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>    <p>     CNPJ do usuário    </p>   </td>   <td>    <p>     Número do CNPJ do usuário    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     71    </p>   </td>   <td>    <p>     84    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E10"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>CFD (Contador de Fita Detalhe)</td><td>Valor do CFD relativo à emissão da Fita-detalhe</td><td>06</td><td>45</td><td>50</td><td>N</td></tr>
+<tr><td>06</td><td>Data da emissão</td><td>Data da emissão da Fita-detalhe</td><td>08</td><td>51</td><td>58</td><td>D</td></tr>
+<tr><td>07</td><td>COO inicial</td><td>Valor do Contador de Ordem de Operação relativo ao primeiro documento impresso na Fita-detalhe</td><td>06</td><td>59</td><td>64</td><td>N</td></tr>
+<tr><td>08</td><td>COO final</td><td>Valor do Contador de Ordem de Operação relativo ao último documento impresso na Fita-detalhe</td><td>06</td><td>65</td><td>70</td><td>N</td></tr>
+<tr><td>09</td><td>CNPJ do usuário</td><td>Número do CNPJ do usuário</td><td>14</td><td>71</td><td>84</td><td>N</td></tr>
+</table>
 
 7.10.1 – OBSERVAÇÕES:
 
@@ -1031,7 +1473,24 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.11 - REGISTRO TIPO E11 – POSIÇÃO ATUAL DOS CONTADORES E TOTALIZADORES
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E11"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     CRZ    </p>   </td>   <td>    <p>     Valor acumulado no Contador de Redução Z    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     50    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>    <p>     CRO    </p>   </td>   <td>    <p>     Valor acumulado no Contador de Reinício de Operação    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     51    </p>   </td>   <td>    <p>     53    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>    <p>     COO    </p>   </td>   <td>    <p>     Valor acumulado no Contador de Ordem de Operação    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     54    </p>   </td>   <td>    <p>     59    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     GNF    </p>   </td>   <td>    <p>     Valor acumulado no Contador Geral de Operação Não Fiscal    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     60    </p>   </td>   <td>    <p>     65    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>    <p>     CCF    </p>   </td>   <td>    <p>     Valor acumulado no Contador de Cupom Fiscal    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     66    </p>   </td>   <td>    <p>     71    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>    <p>     CVC    </p>   </td>   <td>    <p>     Valor acumulado no Contador de Nota Fiscal de Venda a Consumidor    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     72    </p>   </td>   <td>    <p>     77    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>    <p>     CBP    </p>   </td>   <td>    <p>     Valor acumulado no Contador de Bilhete de Passagem    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     78    </p>   </td>   <td>    <p>     83    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     12    </p>   </td>   <td>    <p>     GRG    </p>   </td>   <td>    <p>     Valor acumulado no Contador Geral de Relatório Gerencial    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     84    </p>   </td>   <td>    <p>     89    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     13    </p>   </td>   <td>    <p>     CMV    </p>   </td>   <td>    <p>     Valor acumulado no Contador de Mapa Resumo de Viagem    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     90    </p>   </td>   <td>    <p>     95    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     14    </p>   </td>   <td>    <p>     CFD    </p>   </td>   <td>    <p>     Valor acumulado no Contador de Fita-detalhe    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     96    </p>   </td>   <td>    <p>     101    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     15    </p>   </td>   <td>    <p>     GT    </p>   </td>   <td>    <p>     Valor acumulado no Totalizador Geral, com duas casas decimais.    </p>   </td>   <td>    <p>     18    </p>   </td>   <td>    <p>     102    </p>   </td>   <td>    <p>     119    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E11"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>CRZ</td><td>Valor acumulado no Contador de Redução Z</td><td>06</td><td>45</td><td>50</td><td>N</td></tr>
+<tr><td>06</td><td>CRO</td><td>Valor acumulado no Contador de Reinício de Operação</td><td>03</td><td>51</td><td>53</td><td>N</td></tr>
+<tr><td>07</td><td>COO</td><td>Valor acumulado no Contador de Ordem de Operação</td><td>06</td><td>54</td><td>59</td><td>N</td></tr>
+<tr><td>08</td><td>GNF</td><td>Valor acumulado no Contador Geral de Operação Não Fiscal</td><td>06</td><td>60</td><td>65</td><td>N</td></tr>
+<tr><td>09</td><td>CCF</td><td>Valor acumulado no Contador de Cupom Fiscal</td><td>06</td><td>66</td><td>71</td><td>N</td></tr>
+<tr><td>10</td><td>CVC</td><td>Valor acumulado no Contador de Nota Fiscal de Venda a Consumidor</td><td>06</td><td>72</td><td>77</td><td>N</td></tr>
+<tr><td>11</td><td>CBP</td><td>Valor acumulado no Contador de Bilhete de Passagem</td><td>06</td><td>78</td><td>83</td><td>N</td></tr>
+<tr><td>12</td><td>GRG</td><td>Valor acumulado no Contador Geral de Relatório Gerencial</td><td>06</td><td>84</td><td>89</td><td>N</td></tr>
+<tr><td>13</td><td>CMV</td><td>Valor acumulado no Contador de Mapa Resumo de Viagem</td><td>06</td><td>90</td><td>95</td><td>N</td></tr>
+<tr><td>14</td><td>CFD</td><td>Valor acumulado no Contador de Fita-detalhe</td><td>06</td><td>96</td><td>101</td><td>N</td></tr>
+<tr><td>15</td><td>GT</td><td>Valor acumulado no Totalizador Geral, com duas casas decimais.</td><td>18</td><td>102</td><td>119</td><td>N</td></tr>
+</table>
 
 7.11.1 – OBSERVAÇÕES:
 
@@ -1043,7 +1502,21 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.12 - REGISTRO TIPO E12 – RELAÇÃO DE REDUÇÕES Z
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E12"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     Número do usuário    </p>   </td>   <td>    <p>     Nº de ordem do usuário do ECF relativo à respectiva Redução Z    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     47    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>    <p>     CRZ    </p>   </td>   <td>    <p>     Nº do Contador de Redução Z relativo à respectiva redução    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     48    </p>   </td>   <td>    <p>     53    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>    <p>     COO    </p>   </td>   <td>    <p>     Nº do Contador de Ordem de Operação relativo à respectiva Redução Z    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     54    </p>   </td>   <td>    <p>     59    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     CRO    </p>   </td>   <td>    <p>     Nº do Contador de Reinício de Operação relativo à respectiva Redução Z    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     60    </p>   </td>   <td>    <p>     62    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>    <p>     Data do movimento    </p>   </td>   <td>    <p>     Data das operações relativas à respectiva Redução Z    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     63    </p>   </td>   <td>    <p>     70    </p>   </td>   <td>    <p>     D    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>    <p>     Data de emissão    </p>   </td>   <td>    <p>     Data de emissão da Redução Z    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     71    </p>   </td>   <td>    <p>     78    </p>   </td>   <td>    <p>     D    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>    <p>     Hora de emissão    </p>   </td>   <td>    <p>     Hora de emissão da Redução Z    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     79    </p>   </td>   <td>    <p>     84    </p>   </td>   <td>    <p>     H    </p>   </td>  </tr><tr><td>            <p>     12    </p>   </td>   <td>    <p>     Venda Bruta Diária    </p>   </td>   <td>    <p>     Valor acumulado neste totalizador relativo à respectiva Redução Z, com duas casas decimais.    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     85    </p>   </td>   <td>    <p>     98    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E12"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Nº de ordem do usuário do ECF relativo à respectiva Redução Z</td><td>03</td><td>45</td><td>47</td><td>N</td></tr>
+<tr><td>06</td><td>CRZ</td><td>Nº do Contador de Redução Z relativo à respectiva redução</td><td>06</td><td>48</td><td>53</td><td>N</td></tr>
+<tr><td>07</td><td>COO</td><td>Nº do Contador de Ordem de Operação relativo à respectiva Redução Z</td><td>06</td><td>54</td><td>59</td><td>N</td></tr>
+<tr><td>08</td><td>CRO</td><td>Nº do Contador de Reinício de Operação relativo à respectiva Redução Z</td><td>03</td><td>60</td><td>62</td><td>N</td></tr>
+<tr><td>09</td><td>Data do movimento</td><td>Data das operações relativas à respectiva Redução Z</td><td>08</td><td>63</td><td>70</td><td>D</td></tr>
+<tr><td>10</td><td>Data de emissão</td><td>Data de emissão da Redução Z</td><td>08</td><td>71</td><td>78</td><td>D</td></tr>
+<tr><td>11</td><td>Hora de emissão</td><td>Hora de emissão da Redução Z</td><td>06</td><td>79</td><td>84</td><td>H</td></tr>
+<tr><td>12</td><td>Venda Bruta Diária</td><td>Valor acumulado neste totalizador relativo à respectiva Redução Z, com duas casas decimais.</td><td>14</td><td>85</td><td>98</td><td>N</td></tr>
+</table>
 
 7.12.1 – OBSERVAÇÕES:
 
@@ -1057,7 +1530,17 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.13 - REGISTRO TIPO E13 – DETALHE DA REDUÇÃO Z
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E13"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     Número do usuário    </p>   </td>   <td>    <p>     Nº de ordem do usuário do ECF    </p>   </td>   <td>    <p>     02    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     46    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>    <p>     CRZ    </p>   </td>   <td>    <p>     Nº do Contador de Redução Z relativo à respectiva redução    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     47    </p>   </td>   <td>    <p>     52    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>    <p>     Totalizador Parcial    </p>   </td>   <td>    <p>     Código do totalizador conforme tabela abaixo    </p>   </td>   <td>    <p>     05    </p>   </td>   <td>    <p>     53    </p>   </td>   <td>    <p>     57    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     Valor acumulado    </p>   </td>   <td>    <p>     Valor acumulado no totalizador, relativo à respectiva Redução Z, com duas casas decimais.    </p>   </td>   <td>    <p>     13    </p>   </td>   <td>    <p>     58    </p>   </td>   <td>    <p>     70    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E13"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Nº de ordem do usuário do ECF</td><td>02</td><td>45</td><td>46</td><td>N</td></tr>
+<tr><td>06</td><td>CRZ</td><td>Nº do Contador de Redução Z relativo à respectiva redução</td><td>06</td><td>47</td><td>52</td><td>N</td></tr>
+<tr><td>07</td><td>Totalizador Parcial</td><td>Código do totalizador conforme tabela abaixo</td><td>05</td><td>53</td><td>57</td><td>X</td></tr>
+<tr><td>08</td><td>Valor acumulado</td><td>Valor acumulado no totalizador, relativo à respectiva Redução Z, com duas casas decimais.</td><td>13</td><td>58</td><td>70</td><td>N</td></tr>
+</table>
 
 7.13.1 – OBSERVAÇÕES:
 
@@ -1067,11 +1550,46 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.13.1.3 – Campo 07: Tabela de Códigos dos Totalizadores Parciais:
 
-<table><tr><td>    <p>     Código    </p>   </td>   <td>    <p>     Nome do Totalizador    </p>   </td>   <td>    <p>     Conteúdo do Totalizador    </p>   </td>  </tr><tr><td>    <p>     T     <em>      nnnn     </em>    </p>   </td>   <td>    <p>     Tributado ICMS    </p>   </td>   <td>    <p>     Valores de operações tributadas pelo ICMS, onde "     <em>      nnnn"     </em>     representa a alíquota efetiva do imposto com duas casas decimais. Exemplo: T1800 (alíquota = 18,00%)    </p>   </td>  </tr><tr><td>    <p>     S     <em>      nnnn     </em>    </p>   </td>   <td>    <p>     Tributado ISSQN    </p>   </td>   <td>    <p>     Valores de operações tributadas pelo ISSQN, onde "     <em>      nnnn"     </em>     representa a alíquota efetiva do imposto com duas casas decimais. Exemplo: T0500 (alíquota = 5,00%)    </p>   </td>  </tr><tr><td>    <p>     F     <em>      n     </em>    </p>   </td>   <td>    <p>     Substituição Tributária – ICMS    </p>   </td>   <td>    <p>     Valores de operações sujeitas ao ICMS, tributadas por Substituição Tributária, onde "     <em>      n"     </em>     representa o número do totalizador.    </p>   </td>  </tr><tr><td>    <p>     I     <em>      n     </em>    </p>   </td>   <td>    <p>     Isento – ICMS    </p>   </td>   <td>    <p>     Valores de operações Isentas do ICMS, onde "     <em>      n"     </em>     representa o número do totalizador.    </p>   </td>  </tr><tr><td>    <p>     N     <em>      n     </em>    </p>   </td>   <td>    <p>     Não-incidência – ICMS    </p>   </td>   <td>    <p>     Valores de operações com Não Incidência do ICMS, onde "     <em>      n"     </em>     representa o número do totalizador.    </p>   </td>  </tr><tr><td>    <p>     FS     <em>      n     </em>    </p>   </td>   <td>    <p>     Substituição Tributária – ISSQN    </p>   </td>   <td>    <p>     Valores de operações sujeitas ao ISSQN, tributadas por Substituição Tributária, onde "     <em>      n"     </em>     representa o número do totalizador.    </p>   </td>  </tr><tr><td>    <p>     Is     <em>      n     </em>    </p>   </td>   <td>    <p>     Isento – ISSQN    </p>   </td>   <td>    <p>     Valores de operações Isentas do ISSQN, onde "     <em>      n"     </em>     representa o número do totalizador.    </p>   </td>  </tr><tr><td>    <p>     NS     <em>      n     </em>    </p>   </td>   <td>    <p>     Não-incidência – ISSQN    </p>   </td>   <td>    <p>     Valores de operações com Não Incidência do ISSQN, onde "     <em>      n"     </em>     representa o número do totalizador.    </p>   </td>  </tr><tr><td>    <p>     OPNF    </p>   </td>   <td>    <p>     Operações Não Fiscais    </p>   </td>   <td>    <p>     Somatório dos valores acumulados nos totalizadores relativos às Operações Não Fiscais registradas no ECF.    </p>   </td>  </tr><tr><td>    <p>     DT    </p>   </td>   <td>    <p>     Desconto – ICMS    </p>   </td>   <td>    <p>     Valores relativos a descontos incidentes sobre operações sujeitas ao ICMS    </p>   </td>  </tr><tr><td>    <p>     DS    </p>   </td>   <td>    <p>     Desconto – ISSQN    </p>   </td>   <td>    <p>     Valores relativos a descontos incidentes sobre operações sujeitas ao ISSQN    </p>   </td>  </tr><tr><td>    <p>     DO    </p>   </td>   <td>    <p>     Desconto – Operações Não Fiscais    </p>   </td>   <td>    <p>     Valores relativos a descontos incidentes sobre Operações Não Fiscais    </p>   </td>  </tr><tr><td>    <p>     AT    </p>   </td>   <td>    <p>     Acréscimo – ICMS    </p>   </td>   <td>    <p>     Valores relativos a acréscimos incidentes sobre operações sujeitas ao ICMS    </p>   </td>  </tr><tr><td>    <p>     AS    </p>   </td>   <td>    <p>     Acréscimo – ISSQN    </p>   </td>   <td>    <p>     Valores relativos a acréscimos incidentes sobre operações sujeitas ao ISSQN    </p>   </td>  </tr><tr><td>    <p>     AO    </p>   </td>   <td>    <p>     Acréscimo – Operações Não Fiscais    </p>   </td>   <td>    <p>     Valores relativos a acréscimos incidentes sobre Operações Não Fiscais    </p>   </td>  </tr><tr><td>    <p>     Can-T    </p>   </td>   <td>    <p>     Cancelamento – ICMS    </p>   </td>   <td>    <p>     Valores das operações sujeitas ao ICMS, canceladas.    </p>   </td>  </tr><tr><td>    <p>     Can-S    </p>   </td>   <td>    <p>     Cancelamento – ISSQN    </p>   </td>   <td>    <p>     Valores das operações sujeitas ao ISSQN, canceladas.    </p>   </td>  </tr><tr><td>    <p>     Can-O    </p>   </td>   <td>    <p>     Cancelamento – Operações Não Fiscais    </p>   </td>   <td>    <p>     Valores relativos a Operações Não Fiscais, canceladas.    </p>   </td>  </tr><tr><td>    <p>     IOF    </p>   </td>   <td>    <p>     Imposto sobre Operações Financeiras    </p>   </td>   <td>    <p>     Valores relativos ao Imposto sobre Operações Financeiras, acrescido ao valor das operações.    </p>   </td>  </tr></table>
+| Código | Nome do Totalizador | Conteúdo do Totalizador |
+| --- | --- | --- |
+| T *nnnn* | Tributado ICMS | Valores de operações tributadas pelo ICMS, onde " *nnnn"* representa a alíquota efetiva do imposto com duas casas decimais. Exemplo: T1800 (alíquota = 18,00%) |
+| S *nnnn* | Tributado ISSQN | Valores de operações tributadas pelo ISSQN, onde " *nnnn"* representa a alíquota efetiva do imposto com duas casas decimais. Exemplo: T0500 (alíquota = 5,00%) |
+| F *n* | Substituição Tributária – ICMS | Valores de operações sujeitas ao ICMS, tributadas por Substituição Tributária, onde " *n"* representa o número do totalizador. |
+| I *n* | Isento – ICMS | Valores de operações Isentas do ICMS, onde " *n"* representa o número do totalizador. |
+| N *n* | Não-incidência – ICMS | Valores de operações com Não Incidência do ICMS, onde " *n"* representa o número do totalizador. |
+| FS *n* | Substituição Tributária – ISSQN | Valores de operações sujeitas ao ISSQN, tributadas por Substituição Tributária, onde " *n"* representa o número do totalizador. |
+| Is *n* | Isento – ISSQN | Valores de operações Isentas do ISSQN, onde " *n"* representa o número do totalizador. |
+| NS *n* | Não-incidência – ISSQN | Valores de operações com Não Incidência do ISSQN, onde " *n"* representa o número do totalizador. |
+| OPNF | Operações Não Fiscais | Somatório dos valores acumulados nos totalizadores relativos às Operações Não Fiscais registradas no ECF. |
+| DT | Desconto – ICMS | Valores relativos a descontos incidentes sobre operações sujeitas ao ICMS |
+| DS | Desconto – ISSQN | Valores relativos a descontos incidentes sobre operações sujeitas ao ISSQN |
+| DO | Desconto – Operações Não Fiscais | Valores relativos a descontos incidentes sobre Operações Não Fiscais |
+| AT | Acréscimo – ICMS | Valores relativos a acréscimos incidentes sobre operações sujeitas ao ICMS |
+| AS | Acréscimo – ISSQN | Valores relativos a acréscimos incidentes sobre operações sujeitas ao ISSQN |
+| AO | Acréscimo – Operações Não Fiscais | Valores relativos a acréscimos incidentes sobre Operações Não Fiscais |
+| Can-T | Cancelamento – ICMS | Valores das operações sujeitas ao ICMS, canceladas. |
+| Can-S | Cancelamento – ISSQN | Valores das operações sujeitas ao ISSQN, canceladas. |
+| Can-O | Cancelamento – Operações Não Fiscais | Valores relativos a Operações Não Fiscais, canceladas. |
+| IOF | Imposto sobre Operações Financeiras | Valores relativos ao Imposto sobre Operações Financeiras, acrescido ao valor das operações. |
 
 7.14 - REGISTRO TIPO E14 – CUPOM FISCAL, NOTA FISCAL DE VENDA A CONSUMIDOR E BILHETE DE PASSAGEM
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E14"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Nº de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     Número do usuário    </p>   </td>   <td>    <p>     Nº de ordem do usuário do ECF    </p>   </td>   <td>    <p>     02    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     46    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>    <p>     CCF, CVC ou CBP, conforme o documento emitido    </p>   </td>   <td>    <p>     Nº do contador do respectivo documento emitido    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     47    </p>   </td>   <td>    <p>     52    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>    <p>     COO (Contador de Ordem de Operação)    </p>   </td>   <td>    <p>     Nº do COO relativo ao respectivo documento    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     53    </p>   </td>   <td>    <p>     58    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     Data de início da emissão    </p>   </td>   <td>    <p>     Data de início da emissão do documento    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     59    </p>   </td>   <td>    <p>     66    </p>   </td>   <td>    <p>     D    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>    <p>     Valor Total Bruto    </p>   </td>   <td>    <p>     Valor total do documento, com duas casas decimais.    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     67    </p>   </td>   <td>    <p>     80    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>    <p>     Desconto sobre subtotal    </p>   </td>   <td>    <p>     Valor do desconto aplicado sobre o valor do subtotal do documento, com duas casas decimais    </p>   </td>   <td>    <p>     13    </p>   </td>   <td>    <p>     81    </p>   </td>   <td>    <p>     93    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>    <p>     Acréscimo sobre subtotal    </p>   </td>   <td>    <p>     Valor do acréscimo aplicado sobre o valor do subtotal do documento, com duas casas decimais    </p>   </td>   <td>    <p>     13    </p>   </td>   <td>    <p>     94    </p>   </td>   <td>    <p>     106    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     12    </p>   </td>   <td>    <p>     Valor Total Líquido    </p>   </td>   <td>    <p>     Valor total do Cupom Fiscal após desconto/acréscimo, com duas casas decimais.    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     107    </p>   </td>   <td>    <p>     120    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     13    </p>   </td>   <td>    <p>     Indicador de Cancelamento    </p>   </td>   <td>    <p>     Informar "S" ou "N", conforme tenha ocorrido ou não, o cancelamento do documento.    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     121    </p>   </td>   <td>    <p>     121    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E14"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Nº de ordem do usuário do ECF</td><td>02</td><td>45</td><td>46</td><td>N</td></tr>
+<tr><td>06</td><td>CCF, CVC ou CBP, conforme o documento emitido</td><td>Nº do contador do respectivo documento emitido</td><td>06</td><td>47</td><td>52</td><td>N</td></tr>
+<tr><td>07</td><td>COO (Contador de Ordem de Operação)</td><td>Nº do COO relativo ao respectivo documento</td><td>06</td><td>53</td><td>58</td><td>N</td></tr>
+<tr><td>08</td><td>Data de início da emissão</td><td>Data de início da emissão do documento</td><td>08</td><td>59</td><td>66</td><td>D</td></tr>
+<tr><td>09</td><td>Valor Total Bruto</td><td>Valor total do documento, com duas casas decimais.</td><td>14</td><td>67</td><td>80</td><td>N</td></tr>
+<tr><td>10</td><td>Desconto sobre subtotal</td><td>Valor do desconto aplicado sobre o valor do subtotal do documento, com duas casas decimais</td><td>13</td><td>81</td><td>93</td><td>N</td></tr>
+<tr><td>11</td><td>Acréscimo sobre subtotal</td><td>Valor do acréscimo aplicado sobre o valor do subtotal do documento, com duas casas decimais</td><td>13</td><td>94</td><td>106</td><td>N</td></tr>
+<tr><td>12</td><td>Valor Total Líquido</td><td>Valor total do Cupom Fiscal após desconto/acréscimo, com duas casas decimais.</td><td>14</td><td>107</td><td>120</td><td>N</td></tr>
+<tr><td>13</td><td>Indicador de Cancelamento</td><td>Informar "S" ou "N", conforme tenha ocorrido ou não, o cancelamento do documento.</td><td>01</td><td>121</td><td>121</td><td>X</td></tr>
+</table>
 
 7.14.1 – OBSERVAÇÕES:
 
@@ -1085,7 +1603,29 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.15 - REGISTRO TIPO E15 – DETALHE DO CUPOM FISCAL, DA NOTA FISCAL DE VENDA A CONSUMIDOR OU DO BILHETE DE PASSAGEM
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E15"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Número de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     Número do usuário    </p>   </td>   <td>    <p>     Número de ordem do usuário do ECF    </p>   </td>   <td>    <p>     02    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     46    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>    <p>     COO (Contador de Ordem de Operação)    </p>   </td>   <td>    <p>     Número do COO relativo ao respectivo documento    </p>   </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>    <p>     CCF, CVC ou CBP, conforme o documento emitido    </p>   </td>   <td>    <p>     Número do contador do respectivo documento emitido    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     47    </p>   </td>   <td>    <p>     52    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     Número do item    </p>   </td>   <td>    <p>     Número do item registrado no documento    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     53    </p>   </td>   <td>    <p>     55    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>    <p>     Código do Produto ou Serviço    </p>   </td>   <td>    <p>     Código do produto ou serviço registrado no documento.    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     56    </p>   </td>   <td>    <p>     69    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>    <p>     Descrição    </p>   </td>   <td>    <p>     Descrição do produto ou serviço constante no Cupom Fiscal    </p>   </td>   <td>    <p>     100    </p>   </td>   <td>    <p>     70    </p>   </td>   <td>    <p>     169    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>    <p>     Quantidade    </p>   </td>   <td>    <p>     Quantidade comercializada, sem a separação das casas decimais.    </p>   </td>   <td>    <p>     07    </p>   </td>   <td>    <p>     170    </p>   </td>   <td>    <p>     176    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     12    </p>   </td>   <td>    <p>     Unidade    </p>   </td>   <td>    <p>     Unidade de medida    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     177    </p>   </td>   <td>    <p>     179    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     13    </p>   </td>   <td>    <p>     Valor unitário    </p>   </td>   <td>    <p>     Valor unitário do produto ou serviço, sem a separação das casas decimais.    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     180    </p>   </td>   <td>    <p>     187    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     14    </p>   </td>   <td>    <p>     Desconto sobre item    </p>   </td>   <td>    <p>     Valor do desconto incidente sobre o valor do item, com duas casas decimais.    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     188    </p>   </td>   <td>    <p>     195    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     15    </p>   </td>   <td>    <p>     Acréscimo sobre item    </p>   </td>   <td>    <p>     Valor do acréscimo incidente sobre o valor do item, com duas casas decimais.    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     196    </p>   </td>   <td>    <p>     203    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     16    </p>   </td>   <td>    <p>     Valor total líquido    </p>   </td>   <td>    <p>     Valor total líquido do item, com duas casas decimais.    </p>   </td>   <td>    <p>     14    </p>   </td>   <td>    <p>     204    </p>   </td>   <td>    <p>     217    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     17    </p>   </td>   <td>    <p>     Totalizador parcial    </p>   </td>   <td>    <p>     Código do Totalizador relativo ao produto ou serviço conforme tabela abaixo.    </p>   </td>   <td>    <p>     05    </p>   </td>   <td>    <p>     218    </p>   </td>   <td>    <p>     223    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     18    </p>   </td>   <td>    <p>     Indicador de Cancelamento    </p>   </td>   <td>    <p>     Informar "S" ou "N", conforme tenha ocorrido ou não, o cancelamento total do item no documento. Informar "P" quando ocorrer o cancelamento parcial do item.    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     224    </p>   </td>   <td>    <p>     224    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     19    </p>   </td>   <td>    <p>     Quantidade cancelada    </p>   </td>   <td>    <p>     Quantidade cancelada, no caso de cancelamento parcial de item, sem a separação das casas decimais.    </p>   </td>   <td>    <p>     07    </p>   </td>   <td>    <p>     225    </p>   </td>   <td>    <p>     231    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     20    </p>   </td>   <td>    <p>     Valor cancelado    </p>   </td>   <td>    <p>     Valor cancelado, no caso de cancelamento parcial de item.    </p>   </td>   <td>    <p>     13    </p>   </td>   <td>    <p>     232    </p>   </td>   <td>    <p>     244    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E15"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Número de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Número de ordem do usuário do ECF</td><td>02</td><td>45</td><td>46</td><td>N</td></tr>
+<tr><td>06</td><td>COO (Contador de Ordem de Operação)</td><td>Número do COO relativo ao respectivo documento</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>07</td><td>CCF, CVC ou CBP, conforme o documento emitido</td><td>Número do contador do respectivo documento emitido</td><td>06</td><td>47</td><td>52</td><td>N</td></tr>
+<tr><td>08</td><td>Número do item</td><td>Número do item registrado no documento</td><td>03</td><td>53</td><td>55</td><td>N</td></tr>
+<tr><td>09</td><td>Código do Produto ou Serviço</td><td>Código do produto ou serviço registrado no documento.</td><td>14</td><td>56</td><td>69</td><td>X</td></tr>
+<tr><td>10</td><td>Descrição</td><td>Descrição do produto ou serviço constante no Cupom Fiscal</td><td>100</td><td>70</td><td>169</td><td>X</td></tr>
+<tr><td>11</td><td>Quantidade</td><td>Quantidade comercializada, sem a separação das casas decimais.</td><td>07</td><td>170</td><td>176</td><td>N</td></tr>
+<tr><td>12</td><td>Unidade</td><td>Unidade de medida</td><td>03</td><td>177</td><td>179</td><td>X</td></tr>
+<tr><td>13</td><td>Valor unitário</td><td>Valor unitário do produto ou serviço, sem a separação das casas decimais.</td><td>08</td><td>180</td><td>187</td><td>N</td></tr>
+<tr><td>14</td><td>Desconto sobre item</td><td>Valor do desconto incidente sobre o valor do item, com duas casas decimais.</td><td>08</td><td>188</td><td>195</td><td>N</td></tr>
+<tr><td>15</td><td>Acréscimo sobre item</td><td>Valor do acréscimo incidente sobre o valor do item, com duas casas decimais.</td><td>08</td><td>196</td><td>203</td><td>N</td></tr>
+<tr><td>16</td><td>Valor total líquido</td><td>Valor total líquido do item, com duas casas decimais.</td><td>14</td><td>204</td><td>217</td><td>N</td></tr>
+<tr><td>17</td><td>Totalizador parcial</td><td>Código do Totalizador relativo ao produto ou serviço conforme tabela abaixo.</td><td>05</td><td>218</td><td>223</td><td>X</td></tr>
+<tr><td>18</td><td>Indicador de Cancelamento</td><td>Informar "S" ou "N", conforme tenha ocorrido ou não, o cancelamento total do item no documento. Informar "P" quando ocorrer o cancelamento parcial do item.</td><td>01</td><td>224</td><td>224</td><td>X</td></tr>
+<tr><td>19</td><td>Quantidade cancelada</td><td>Quantidade cancelada, no caso de cancelamento parcial de item, sem a separação das casas decimais.</td><td>07</td><td>225</td><td>231</td><td>N</td></tr>
+<tr><td>20</td><td>Valor cancelado</td><td>Valor cancelado, no caso de cancelamento parcial de item.</td><td>13</td><td>232</td><td>244</td><td>N</td></tr>
+</table>
 
 7.15.1 – OBSERVAÇÕES:
 
@@ -1105,7 +1645,22 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.16 – REGISTRO TIPO E16 – DEMAIS DOCUMENTOS EMITIDOS PELO ECF
 
-<table><tr><td>    <p>     Nº    </p>   </td>   <td>    <p>     Denominação do Campo    </p>   </td>   <td>    <p>     Conteúdo    </p>   </td>   <td>    <p>     Tamanho    </p>   </td>   <td colspan="2">    <p>     Posição    </p>   </td>   <td>    <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>    <p>     Tipo    </p>   </td>   <td>    <p>     "E16"    </p>   </td>   <td>    <p>     03    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>    <p>     Número de fabricação    </p>   </td>   <td>    <p>     Número de fabricação do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     4    </p>   </td>   <td>    <p>     23    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>    <p>     03    </p>   </td>   <td>    <p>     MF Adicional    </p>   </td>   <td>    <p>     Letra indicativa de MF adicional    </p>   </td>   <td>    <p>     01    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     24    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>    <p>     Modelo    </p>   </td>   <td>    <p>     Modelo do ECF    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     25    </p>   </td>   <td>    <p>     44    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>    <p>     Número do usuário    </p>   </td>   <td>    <p>     Número de ordem do usuário do ECF    </p>   </td>   <td>    <p>     02    </p>   </td>   <td>    <p>     45    </p>   </td>   <td>    <p>     46    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>    <p>     COO (Contador de Ordem de Operação)    </p>   </td>   <td>    <p>     Número do COO relativo ao respectivo documento    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     47    </p>   </td>   <td>    <p>     52    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>    <p>     GNF (Contador Geral de Operação Não Fiscal)    </p>   </td>   <td>    <p>     Número do GNF relativo ao respectivo documento, quando houver    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     53    </p>   </td>   <td>    <p>     58    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>    <p>     GRG (Contador Geral de Relatório Gerencial)    </p>   </td>   <td>    <p>     Número do GRG relativo ao respectivo documento (vide item 7.16.1.4)    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     59    </p>   </td>   <td>    <p>     64    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>    <p>     CDC (Contador de Comprovante de Crédito ou Débito)    </p>   </td>   <td>    <p>     Número do CDC relativo ao respectivo documento (vide item 7.16.1.5)    </p>   </td>   <td>    <p>     04    </p>   </td>   <td>    <p>     65    </p>   </td>   <td>    <p>     68    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>            <p>     CRZ (Contador de Redução Z)    </p>   </td>   <td>    <p>     Número do CRZ relativo ao respectivo documento (vide item 7.16.1.6)    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     69    </p>   </td>   <td>    <p>     74    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>    <p>     Denominação    </p>   </td>   <td>    <p>     Símbolo referente à denominação do documento fiscal, conforme tabela abaixo    </p>   </td>   <td>    <p>     02    </p>   </td>   <td>    <p>     75    </p>   </td>   <td>    <p>     76    </p>   </td>   <td>    <p>     X    </p>   </td>  </tr><tr><td>            <p>     12    </p>   </td>   <td>    <p>     Data final de emissão    </p>   </td>   <td>    <p>     Data final de emissão    </p>   </td>   <td>    <p>     08    </p>   </td>   <td>    <p>     77    </p>   </td>   <td>    <p>     84    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr><tr><td>            <p>     13    </p>   </td>   <td>    <p>     Hora final de emissão    </p>   </td>   <td>    <p>     Hora final de emissão, no formato hh:mm:ss    </p>   </td>   <td>    <p>     06    </p>   </td>   <td>    <p>     85    </p>   </td>   <td>    <p>     90    </p>   </td>   <td>    <p>     N    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"E16"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Número de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF Adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Número de ordem do usuário do ECF</td><td>02</td><td>45</td><td>46</td><td>N</td></tr>
+<tr><td>06</td><td>COO (Contador de Ordem de Operação)</td><td>Número do COO relativo ao respectivo documento</td><td>06</td><td>47</td><td>52</td><td>N</td></tr>
+<tr><td>07</td><td>GNF (Contador Geral de Operação Não Fiscal)</td><td>Número do GNF relativo ao respectivo documento, quando houver</td><td>06</td><td>53</td><td>58</td><td>N</td></tr>
+<tr><td>08</td><td>GRG (Contador Geral de Relatório Gerencial)</td><td>Número do GRG relativo ao respectivo documento (vide item 7.16.1.4)</td><td>06</td><td>59</td><td>64</td><td>N</td></tr>
+<tr><td>09</td><td>CDC (Contador de Comprovante de Crédito ou Débito)</td><td>Número do CDC relativo ao respectivo documento (vide item 7.16.1.5)</td><td>04</td><td>65</td><td>68</td><td>N</td></tr>
+<tr><td>10</td><td>CRZ (Contador de Redução Z)</td><td>Número do CRZ relativo ao respectivo documento (vide item 7.16.1.6)</td><td>06</td><td>69</td><td>74</td><td>N</td></tr>
+<tr><td>11</td><td>Denominação</td><td>Símbolo referente à denominação do documento fiscal, conforme tabela abaixo</td><td>02</td><td>75</td><td>76</td><td>X</td></tr>
+<tr><td>12</td><td>Data final de emissão</td><td>Data final de emissão</td><td>08</td><td>77</td><td>84</td><td>N</td></tr>
+<tr><td>13</td><td>Hora final de emissão</td><td>Hora final de emissão, no formato hh:mm:ss</td><td>06</td><td>85</td><td>90</td><td>N</td></tr>
+</table>
 
 7.16.1 – OBSERVAÇÕES:
 
@@ -1123,6 +1678,16 @@ Dispõe sobre as especificações técnicas para geração do arquivo eletrônic
 
 7.16.1.7 – Campo 11 - Tabela de símbolos dos demais documentos emitidos pelo ECF:
 
-<table><tr><td>    <p>     Documento    </p>   </td>   <td>    <p>     Símbolo    </p>   </td>  </tr><tr><td>    <p>     Leitura da Memória Fiscal    </p>   </td>   <td>    <p>     MF    </p>   </td>  </tr><tr><td>    <p>     Redução Z    </p>   </td>   <td>    <p>     RZ    </p>   </td>  </tr><tr><td>    <p>     Leitura X    </p>   </td>   <td>    <p>     LX    </p>   </td>  </tr><tr><td>    <p>     Conferência de Mesa    </p>   </td>   <td>    <p>     CM    </p>   </td>  </tr><tr><td>    <p>     Registro de Venda    </p>   </td>   <td>    <p>     RV    </p>   </td>  </tr><tr><td>    <p>     Comprovante de Crédito ou Débito    </p>   </td>   <td>    <p>     CC    </p>   </td>  </tr><tr><td>    <p>     Comprovante Não-Fiscal    </p>   </td>   <td>    <p>     CN    </p>   </td>  </tr><tr><td>    <p>     Comprovante Não-Fiscal Cancelamento    </p>   </td>   <td>    <p>     NC    </p>   </td>  </tr><tr><td>    <p>     Relatório Gerencial    </p>   </td>   <td>    <p>     RG    </p>   </td>  </tr></table>
+| Documento | Símbolo |
+| --- | --- |
+| Leitura da Memória Fiscal | MF |
+| Redução Z | RZ |
+| Leitura X | LX |
+| Conferência de Mesa | CM |
+| Registro de Venda | RV |
+| Comprovante de Crédito ou Débito | CC |
+| Comprovante Não-Fiscal | CN |
+| Comprovante Não-Fiscal Cancelamento | NC |
+| Relatório Gerencial | RG |
 
 7.16.1.8 – Campos 12 e 13: Informar apenas no caso dos seguintes documentos: Leitura da Memória Fiscal, Redução Z, Conferência de Mesa, Leitura X e Registro de Venda.

@@ -491,7 +491,8 @@ O SUPERINTENDENTE DO PATRIMÔNIO DA UNIÃO NO [ESTADO], DA SECRETARIA DO PATRIM�
 
 **Art. 1º.** Declarar que os rios a seguir relacionados, por serem federais e navegáveis em conformidade com o art. 20 da CF/88, e ainda, considerando as análises técnicas consubstanciadas no processo nº (número do processo que contém as fichas de declaração de navegabilidade), possuem terrenos marginais de domínio da União.
 
-<table><tr></tr><tr><td><p>Nome do curso d'água</p></td><td><p>Município</p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td></tr></table>
+| Nome do curso d'água | Município |
+| --- | --- |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação.
 
@@ -523,11 +524,18 @@ Fundamento Legal da Dominialidade (Art 20º da CFB)
 
 Sobre o curso d'água - Curso Total
 
-<table><tr></tr><tr><td><p>Nome do curso d´água</p></td><td><p></p></td></tr><tr><td><p>Outros nomes/grafias do curso d'água</p></td><td><p></p></td></tr><tr><td><p>Foz</p></td><td><p></p></td><td><p>Nascente</p></td><td><p></p></td></tr><tr><td><p>Principais Afluentes</p></td><td><p></p></td></tr></table>
+| Nome do curso d´água |  |
+| --- | --- |
+| Outros nomes/grafias do curso d'água |  |
+| Foz | Nascente |
+| Principais Afluentes |  |
 
 Sobre o curso d'água na UF - Trecho de Interesse
 
-<table><tr></tr><tr><td><p>Limite Jusante</p></td><td><p></p></td><td><p>Limite Montante</p></td><td><p></p></td></tr><tr><td><p>Municípios banhados na UF (limites territoriais)</p></td><td><p></p></td></tr><tr><td><p>Áreas urbanas às margens do curso d'água</p></td><td><p></p></td></tr></table>
+| Limite Jusante | Limite Montante |
+| --- | --- |
+| Municípios banhados na UF (limites territoriais) |  |
+| Áreas urbanas às margens do curso d'água |  |
 
 2\. Características do curso d'água
 
@@ -569,9 +577,16 @@ Outras características do curso d'água
 
 3\. Evidências de Navegação
 
-<table><tr></tr><tr><td><p>Principais Portos/Orlas</p></td><td><p></p></td></tr><tr><td><p>Tipos de Embarcações Observadas</p></td></tr><tr><td><p>Navios/cargueiros/passageiros</p></td><td><p></p></td><td><p>Balsas</p></td><td><p></p></td><td><p>Barcas/barcaças</p></td><td><p></p></td><td><p>Pesqueiras</p></td><td><p></p></td></tr><tr><td><p>Escunas/Iates</p></td><td><p></p></td><td><p>Militares</p></td><td><p></p></td><td><p>Dragas</p></td><td><p></p></td><td><p>Canoas/lanchas</p></td><td><p></p></td></tr></table>
+| Principais Portos/Orlas |  |  |  |
+| --- | --- | --- | --- |
+| Tipos de Embarcações Observadas |  |  |  |
+| Navios/cargueiros/passageiros | Balsas | Barcas/barcaças | Pesqueiras |
+| Escunas/Iates | Militares | Dragas | Canoas/lanchas |
 
-<table><tr></tr><tr><td><p>Estruturas de Apoio à Navegação</p></td></tr><tr><td><p>Porto Organizado</p></td><td><p></p></td><td><p>Porto Natural</p></td><td><p></p></td><td><p>Orla Aterrada</p></td><td><p></p></td><td><p>Flutuantes</p></td><td><p></p></td></tr><tr><td><p>Piers e Decks</p></td><td><p></p></td><td><p>Travessia de Balsa</p></td><td><p></p></td><td><p>Marinas</p></td><td><p></p></td><td><p>Balneários</p></td><td><p></p></td></tr></table>
+| Estruturas de Apoio à Navegação |  |  |  |
+| --- | --- | --- | --- |
+| Porto Organizado | Porto Natural | Orla Aterrada | Flutuantes |
+| Piers e Decks | Travessia de Balsa | Marinas | Balneários |
 
 4\. Evidências oficiais e acadêmicas
 
@@ -587,7 +602,9 @@ Ex. Mapas antigos, cartas náuticas e políticas governamentais
 
 5\. Registro Fotográfico
 
-<table><tr></tr><tr><td><p>FOTO</p></td></tr><tr><td><p>Foto 01:<em>Foto com evidências da navegação - Local - Município/data</em></p></td></tr></table>
+FOTO
+
+Foto 01:*Foto com evidências da navegação - Local - Município/data*
 
 Obs.: Inserir quantas fotos forem necessárias.
 

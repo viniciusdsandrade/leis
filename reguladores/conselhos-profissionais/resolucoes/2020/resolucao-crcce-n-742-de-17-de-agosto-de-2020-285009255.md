@@ -23,11 +23,19 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional especial com recursos provenientes da anulação/suplementação ao Orçamento do Conselho Regional de Contabilidade do Ceará para o exercício financeiro de 2020 no valor de R$ 9.110,00 (nove mil cento e dez reais) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>IMPOSTOS E TAXAS</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>MANUT. E CONSERV. BENS IMOVEIS</p></td>      <td rowspan="1" colspan="1"><p>7.110,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.039</p></td>      <td rowspan="1" colspan="1"><p>ASSINATURAS</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>9.110,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.6.01.01.002 | IMPOSTOS E TAXAS | 1.000,00 |
+| 6.3.1.3.02.01.030 | MANUT. E CONSERV. BENS IMOVEIS | 7.110,00 |
+| 6.3.1.3.02.01.039 | ASSINATURAS | 1.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 9.110,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito especial serão provenientes da anulação da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC. DE BENS MÓVEIS, MAQ E EQUIP.</p></td>      <td rowspan="1" colspan="1"><p>9.110,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>9.110,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.026 | LOC. DE BENS MÓVEIS, MAQ E EQUIP. | 9.110,00 |
+|  | TOTAL ANULAÇÃO | 9.110,00 |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

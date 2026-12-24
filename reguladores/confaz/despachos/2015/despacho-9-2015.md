@@ -27,7 +27,9 @@ Retificação no DOU de 22.04.15.
 
 **Nº 9 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p> </p> <p>J E HOLANDA INFORMATICA EPP</p> </td> <td> <p>044.253.970/0001-14</p> </td> <td> <p>RUA SANTA LUZIA, 272.</p> <p>JUAZEIRO DO NORTE-CE</p> <p>CEP: 63.010-227</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| J E HOLANDA INFORMATICA EPP | 044.253.970/0001-14 | RUA SANTA LUZIA, 272.<br>JUAZEIRO DO NORTE-CE<br>CEP: 63.010-227 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

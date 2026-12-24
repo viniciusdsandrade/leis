@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51203/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51203/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51203"
-sha256_texto: "f2840ccb7e186f8bf33d06050044001cf82670280ad51b1efcc1f7fe53c2fac2"
+sha256_texto: "d99c957f2abb72973eb4dfe08268d39b10bb263603574ee29fd6a760a8cce408"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 9, de 28 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>RAZÃO SOCIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>00.491.542/0001-04</p>    </td>    <td>    <p>WORLD SERVICE TERCEIRIZAÇÃO LTDA</p>    </td>    <td>    <p>10580.721.987/2014-83</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 00.491.542/0001-04 | WORLD SERVICE TERCEIRIZAÇÃO LTDA | 10580.721.987/2014-83 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55196/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55196/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55196"
-sha256_texto: "232f32016b98af2f94cac991b150fd3a435dc49932c1211209e28df6b7a53221"
+sha256_texto: "916707e8235115062a1f84e9dded7301e5ac434ca08035854ef4a46f5ce46684"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SLS nº 9, de 13 de agosto de 2014
@@ -43,6 +43,11 @@ IPI Solicitação de Enquadramento de Bebida Data: 14/08/2014
 
 03201 – DRF-SÃO LUÍS
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Número  			ADE:   			</p>  		</td>  		<td>  			<p>000007</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ano:  			  			</p>  		</td>  		<td>  			<p>2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Data  			de Criação do ADE:   			</p>  		</td>  		<td>  			<p>05/08/2014</p>  		</td>  	</tr>  </table>
+| Número ADE: | 000007 |
+| --- | --- |
+| Ano: | 2014 |
+| Data de Criação do ADE: | 05/08/2014 |
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE   			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  		<td>  			<p>MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.693.538/0001-69</p>  		</td>  		<td>  			<p>TIQUIRA  			TIMBOTIBA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  		<td>  			<p>03.2.01.00-2014-00109-0</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) | MPF |
+| --- | --- | --- | --- | --- | --- |
+| 16.693.538/0001-69 | TIQUIRA TIMBOTIBA | De 181ml até 375ml | 2208.90.00 | K | 03.2.01.00-2014-00109-0 |

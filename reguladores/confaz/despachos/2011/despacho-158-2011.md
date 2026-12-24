@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 PontifíciaUniversidade Católica de São Paulo – PSP
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             TIM  Celular S.A       </p><p></p>               </td>    <td>     <p>             04.206.050/0001-80       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número PSP0352011, nome: CASHTIM, versão:  2.3, código MD-5: 0694d4951ee9e862f7c92e457274d53a       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TIM Celular S.A | 04.206.050/0001-80 | Laudo de Análise Funcional de PAF-ECF número PSP0352011, nome: CASHTIM, versão: 2.3, código MD-5: 0694d4951ee9e862f7c92e457274d53a |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

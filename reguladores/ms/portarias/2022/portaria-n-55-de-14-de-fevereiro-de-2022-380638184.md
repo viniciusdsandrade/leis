@@ -39,7 +39,9 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 GO 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Gustavo Fernandes Silva, hematologista e hemoterapeuta, CRM 18412 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 GO 02
+
+II - responsável técnico: Gustavo Fernandes Silva, hematologista e hemoterapeuta, CRM 18412 - GO.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

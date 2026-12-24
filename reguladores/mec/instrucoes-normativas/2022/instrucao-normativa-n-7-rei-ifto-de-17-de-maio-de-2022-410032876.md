@@ -39,7 +39,14 @@ Valores
 
 **Art. 3º** As diárias concedidas aos motoristas terceirizados observarão os correspondentes valores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PRESTAÇÃO DE SERVIÇOS DE MOTORISTAS TERCEIRIZADOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOCALIDADE</p></td>      <td rowspan="1" colspan="1"><p>VALOR/DIÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palmas, interior do Tocantins e demais capitais e deslocamentos</p></td>      <td rowspan="1" colspan="1"><p>R$ 190,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belo Horizonte/MG, Fortaleza/CE, Belém/PA, Recife/PE, Salvador/BA e São Paulo/SP</p></td>      <td rowspan="1" colspan="1"><p>R$ 210,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasília/DF, Manaus/AM e Rio de Janeiro/RJ</p></td>      <td rowspan="1" colspan="1"><p>R$ 228,40</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PRESTAÇÃO DE SERVIÇOS DE MOTORISTAS TERCEIRIZADOS</td></tr>
+<tr><td>LOCALIDADE</td><td>VALOR/DIÁRIA</td></tr>
+<tr><td>Palmas, interior do Tocantins e demais capitais e deslocamentos</td><td>R$ 190,62</td></tr>
+<tr><td>Belo Horizonte/MG, Fortaleza/CE, Belém/PA, Recife/PE, Salvador/BA e São Paulo/SP</td><td>R$ 210,42</td></tr>
+<tr><td>Brasília/DF, Manaus/AM e Rio de Janeiro/RJ</td><td>R$ 228,40</td></tr>
+</table>
 
 Disposições finais
 

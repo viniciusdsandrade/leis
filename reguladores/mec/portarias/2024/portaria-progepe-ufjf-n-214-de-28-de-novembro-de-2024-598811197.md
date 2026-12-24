@@ -27,7 +27,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 80: Departamento de Finanças e Controladoria - Processo nº 23071.934434/2024-52 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PAULO DIAS DA SILVA MUNCK</p></td>      <td rowspan="1" colspan="1"><p>6,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARIANA MALTA DE FARIAS</p></td>      <td rowspan="1" colspan="1"><p>6,43</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | JOÃO PAULO DIAS DA SILVA MUNCK | 6,72 |
+| 2º | MARIANA MALTA DE FARIAS | 6,43 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -35,7 +35,9 @@ PÉRICLES TADEU DA COSTA BEZERRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Roraima</p><p>Processo nº 50000.031843/2020-88</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Roraima
+
+Processo nº 50000.031843/2020-88
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2021
 
@@ -43,8 +45,21 @@ Relação de Empreendimentos
 
 Programa de Pavimentação, Recuperação e Manutenção de Rodovias
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RODOVIA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DETALHAMENTO DO TRECHO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CUSTO (R$)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR-203</p></td>      <td rowspan="1" colspan="1"><p>Entroncamento BR-174 (km 0,00) - Tepequém (km105,44)</p></td>      <td rowspan="1" colspan="1"><p>10.214.857,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR-342</p></td>      <td rowspan="1" colspan="1"><p>Entroncamento BR-174 (KM 0,00) - km 28,00</p></td>      <td rowspan="1" colspan="1"><p>21.819.124,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>TOTAL do Programa</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>32.033.982,49</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>RODOVIA</strong></td><td><strong>DETALHAMENTO DO TRECHO</strong></td><td><strong>CUSTO (R$)</strong></td></tr>
+<tr><td>RR-203</td><td>Entroncamento BR-174 (km 0,00) - Tepequém (km105,44)</td><td>10.214.857,87</td></tr>
+<tr><td>RR-342</td><td>Entroncamento BR-174 (KM 0,00) - km 28,00</td><td>21.819.124,62</td></tr>
+<tr><td colspan="2"><strong>TOTAL do Programa</strong></td><td><strong>32.033.982,49</strong></td></tr>
+</table>
 
 Cronograma Financeiro Trimestral
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Item</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Discriminação</strong></p></td>      <td rowspan="1" colspan="5"><p><strong>Trimestre</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>RR-203</p></td>      <td rowspan="1" colspan="1"><p>1.863.198,67</p></td>      <td rowspan="1" colspan="1"><p>1.757.177,17</p></td>      <td rowspan="1" colspan="1"><p>822.135,98</p></td>      <td rowspan="1" colspan="1"><p>5.772.346,05</p></td>      <td rowspan="1" colspan="1"><p>10.214.857,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>RR-342</p></td>      <td rowspan="1" colspan="1"><p>863.254,58</p></td>      <td rowspan="1" colspan="1"><p>5.205.983,36</p></td>      <td rowspan="1" colspan="1"><p>1.272.073,93</p></td>      <td rowspan="1" colspan="1"><p>14.477.812,75</p></td>      <td rowspan="1" colspan="1"><p>21.819.124,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Total</strong></p></td>      <td rowspan="1" colspan="1"><p>2.726.453,25</p></td>      <td rowspan="1" colspan="1"><p>6.963.160,53</p></td>      <td rowspan="1" colspan="1"><p>2.094.209,91</p></td>      <td rowspan="1" colspan="1"><p>20.250.158,80</p></td>      <td rowspan="1" colspan="1"><p><strong>32.033.982,49</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Item</strong></td><td><strong>Discriminação</strong></td><td colspan="5"><strong>Trimestre</strong></td></tr>
+<tr><td colspan="2"></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td>Total (R$)</td></tr>
+<tr><td>01</td><td>RR-203</td><td>1.863.198,67</td><td>1.757.177,17</td><td>822.135,98</td><td>5.772.346,05</td><td>10.214.857,87</td></tr>
+<tr><td>02</td><td>RR-342</td><td>863.254,58</td><td>5.205.983,36</td><td>1.272.073,93</td><td>14.477.812,75</td><td>21.819.124,62</td></tr>
+<tr><td colspan="2"><strong>Total</strong></td><td>2.726.453,25</td><td>6.963.160,53</td><td>2.094.209,91</td><td>20.250.158,80</td><td><strong>32.033.982,49</strong></td></tr>
+</table>

@@ -27,7 +27,9 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>151</p> </td> <td> <p>VERO S/A</p> </td> <td> <p>31.748.174/0001-60</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>BA, DF, GO, MG, MT, PR, RJ, RS e SC</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 151 | VERO S/A | 31.748.174/0001-60 | São Paulo - SP | BA, DF, GO, MG, MT, PR, RJ, RS e SC |
 
 ”.
 

@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Aiuaba</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>16/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028547/2024-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Itatira</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>003</p></td>      <td rowspan="1" colspan="1"><p>15/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028648/2024-73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Quixeramobim</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>5.254</p></td>      <td rowspan="1" colspan="1"><p>15/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028630/2024-71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Salitre</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>221201</p></td>      <td rowspan="1" colspan="1"><p>22/12/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.028054/2024-62</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Aiuaba | Seca - 1.4.1.2.0 | 02 | 16/01/2024 | 59051.028547/2024-01 |
+| CE | Itatira | Estiagem - 1.4.1.1.0 | 003 | 15/01/2024 | 59051.028648/2024-73 |
+| CE | Quixeramobim | Estiagem - 1.4.1.1.0 | 5.254 | 15/01/2024 | 59051.028630/2024-71 |
+| CE | Salitre | Seca - 1.4.1.2.0 | 221201 | 22/12/2023 | 59051.028054/2024-62 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

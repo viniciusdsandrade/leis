@@ -25,11 +25,28 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 2º** A Diretoria de Avaliação da Educação Superior (Daes) prevê a realização dos exames e avaliações em 2022 conforme as datas a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>EXAME/AVALIAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DATA PREVISTA PARA REALIZAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Revalida 1ª Etapa - 1ª Edição</p></td>      <td rowspan="1" colspan="1"><p>6 de março de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Revalida 2ª Etapa - 1ª Edição</p></td>      <td rowspan="1" colspan="1"><p>25 e 26 de junho de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Revalida 1ª Etapa - 2ª Edição</p></td>      <td rowspan="1" colspan="1"><p>7 de agosto de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enade</p></td>      <td rowspan="1" colspan="1"><p>27 de novembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Revalida 2ª Etapa - 2ª Edição</p></td>      <td rowspan="1" colspan="1"><p>3 e 4 de dezembro de 2022</p></td>     </tr>    </tbody>   </table>
+| **EXAME/AVALIAÇÃO** | **DATA PREVISTA PARA REALIZAÇÃO** |
+| --- | --- |
+| Revalida 1ª Etapa - 1ª Edição | 6 de março de 2022 |
+| Revalida 2ª Etapa - 1ª Edição | 25 e 26 de junho de 2022 |
+| Revalida 1ª Etapa - 2ª Edição | 7 de agosto de 2022 |
+| Enade | 27 de novembro de 2022 |
+| Revalida 2ª Etapa - 2ª Edição | 3 e 4 de dezembro de 2022 |
 
 **Art. 3º** A Diretoria de Avaliação da Educação Básica (Daeb) prevê a realização, em 2022, dos exames e avaliações, nacionais e internacionais, conforme as datas a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>EXAME/AVALIAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DATA PREVISTA PARA REALIZAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pisa</p></td>      <td rowspan="1" colspan="1"><p>11 de abril a 31 de maio de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Celpe-Bras - 1ª Edição</p></td>      <td rowspan="1" colspan="1"><p>23 a 26 de maio de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICCS - Teste</p></td>      <td rowspan="1" colspan="1"><p>17 a 30 de maio de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Encceja</p></td>      <td rowspan="1" colspan="1"><p>28 de agosto de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Encceja Exterior</p></td>      <td rowspan="1" colspan="1"><p>18 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Encceja Exterior PPL</p></td>      <td rowspan="1" colspan="1"><p>19 a 30 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Encceja PPL</p></td>      <td rowspan="1" colspan="1"><p>11 e 12 de outubro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICCS - Avaliação Principal</p></td>      <td rowspan="1" colspan="1"><p>12 a 30 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enem</p></td>      <td rowspan="1" colspan="1"><p>13 e 20 de novembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enem PPL</p></td>      <td rowspan="1" colspan="1"><p>13 e 14 de dezembro de 2022</p></td>     </tr>    </tbody>   </table>
+| **EXAME/AVALIAÇÃO** | **DATA PREVISTA PARA REALIZAÇÃO** |
+| --- | --- |
+| Pisa | 11 de abril a 31 de maio de 2022 |
+| Celpe-Bras - 1ª Edição | 23 a 26 de maio de 2022 |
+| ICCS - Teste | 17 a 30 de maio de 2022 |
+| Encceja | 28 de agosto de 2022 |
+| Encceja Exterior | 18 de setembro de 2022 |
+| Encceja Exterior PPL | 19 a 30 de setembro de 2022 |
+| Encceja PPL | 11 e 12 de outubro de 2022 |
+| ICCS - Avaliação Principal | 12 a 30 de setembro de 2022 |
+| Enem | 13 e 20 de novembro de 2022 |
+| Enem PPL | 13 e 14 de dezembro de 2022 |
 
 **Art. 4º** Os exames e avaliações poderão ser cancelados ou ter suas datas de realização alteradas a critério do Inep, em decorrência da necessidade de ajuste das etapas inerentes à sua realização ou inviabilidade de alguma delas.
 

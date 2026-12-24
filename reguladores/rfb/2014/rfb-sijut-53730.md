@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53730/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53730/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53730"
-sha256_texto: "11a109140335e4a88ef1e9a0cc60c97fcc3a1a978a44af59895814991a708587"
+sha256_texto: "4bb7d9221e76ae7acabf58141d3248e4e8bb0808dd6296b21abc4219bae7af40"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 89, de 30 de junho de 2014
@@ -27,7 +27,12 @@ DECLARA:
 
 **Art. 1º** Fica autorizado o fornecimento de 4.800 (quatro mil e oitocentos) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Cacique Maravilla SPA, localizado em Fundo El Almendro kl 2, Camino Erere Yumbel , Chile.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Cabernet Sauvignon</p>  		</td>  		<td>  			<p>Cacique  			Maravilla   			</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>13,8%</p>  		</td>  		<td>  			<p>1.200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Burdeo</p>  		</td>  		<td>  			<p>Cacique  			Maravilla Pipeño</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>14%</p>  		</td>  		<td>  			<p>1.200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Cabernet 50/50</p>  		</td>  		<td>  			<p>Cacique  			Maravilla Pipeño</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>14,4%</p>  		</td>  		<td>  			<p>1.200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Pais   			</p>  		</td>  		<td>  			<p>Cacique  			Maravilla Pipeño</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>12%</p>  		</td>  		<td>  			<p>1.200</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Tinto Seco Fino Cabernet Sauvignon | Cacique Maravilla | 750 ml | 2013 | 13,8% | 1.200 |
+| Vinho Tinto Seco Fino Burdeo | Cacique Maravilla Pipeño | 750 ml | 2013 | 14% | 1.200 |
+| Vinho Tinto Seco Fino Cabernet 50/50 | Cacique Maravilla Pipeño | 750 ml | 2013 | 14,4% | 1.200 |
+| Vinho Tinto Seco Fino Pais | Cacique Maravilla Pipeño | 750 ml | 2014 | 12% | 1.200 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

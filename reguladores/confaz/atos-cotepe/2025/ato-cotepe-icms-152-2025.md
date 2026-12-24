@@ -33,12 +33,42 @@ ANEXO ÚNICO
 
 Nova redação dada ao anexo único, referente ao mês de junho de 2026, pelo Ato COTEPE/ICMS 70/26, efeitos a partir de 24.06.26.
 
-<table><tbody><tr><td colspan="7"> <p><strong>CALENDÁRIO 2026</strong></p> </td> </tr><tr><td> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS 110/07;</p> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 199/22;</p> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 15/23</p> </td> <td colspan="6"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td></td> <td> <p>JAN</p> </td> <td> <p>FEV</p> </td> <td> <p>MAR</p> </td> <td> <p>ABR</p> </td> <td> <p>MAI</p> </td> <td> <p>JUN</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>2</p> </td> <td> <p>2</p> </td> <td> <p>2</p> </td> <td> <p>1</p> </td> <td> <p>4</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>5</p> </td> <td> <p>3 e 4</p> </td> <td> <p>3 e 4</p> </td> <td> <p>2</p> </td> <td> <p>5</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>6</p> </td> <td> <p>5</p> </td> <td> <p>5</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>3 e 4</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>2,5,6</p> </td> <td> <p>2,3,4,5</p> </td> <td> <p>2,3,4,5</p> </td> <td> <p>1,2,6</p> </td> <td> <p>4,5,6</p> </td> <td> <p>1, 2, 3 e 4</p> </td> </tr><tr><td> <p>V - a</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> </tr><tr><td> <p>V - b</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="7"><strong>CALENDÁRIO 2026</strong></td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS 110/07;<br>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 199/22;<br>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 15/23</td><td colspan="6">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JAN</td><td>FEV</td><td>MAR</td><td>ABR</td><td>MAI</td><td>JUN</td></tr>
+<tr><td>I</td><td>2</td><td>2</td><td>2</td><td>1</td><td>4</td><td>1</td></tr>
+<tr><td>II</td><td>5</td><td>3 e 4</td><td>3 e 4</td><td>2</td><td>5</td><td>2</td></tr>
+<tr><td>III</td><td>6</td><td>5</td><td>5</td><td>6</td><td>6</td><td>3 e 4</td></tr>
+<tr><td>IV</td><td>2,5,6</td><td>2,3,4,5</td><td>2,3,4,5</td><td>1,2,6</td><td>4,5,6</td><td>1, 2, 3 e 4</td></tr>
+<tr><td>V - a</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td></tr>
+<tr><td>V - b</td><td>Até dia 23</td><td>Até dia 23</td><td>Até dia 23</td><td>Até dia 23</td><td>Até dia 23</td><td>Até dia 23</td></tr>
+</table>
 
 Redação original do anexo único, efeitos de 1º.01.26 a 23.06.26.
 
-<table><tbody><tr><td colspan="7"> <p>CALENDÁRIO 2026</p> </td> </tr><tr><td> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS 110/07;</p> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 199/22;</p> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 15/23</p> </td> <td colspan="6"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td></td> <td> <p>JAN</p> </td> <td> <p>FEV</p> </td> <td> <p>MAR</p> </td> <td> <p>ABR</p> </td> <td> <p>MAI</p> </td> <td> <p>JUN</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>2</p> </td> <td> <p>2</p> </td> <td> <p>2</p> </td> <td> <p>1</p> </td> <td> <p>4</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>5</p> </td> <td> <p>3 e 4</p> </td> <td> <p>3 e 4</p> </td> <td> <p>2</p> </td> <td> <p>5</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>6</p> </td> <td> <p>5</p> </td> <td> <p>5</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>3</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>2,5,6</p> </td> <td> <p>2,3,4,5</p> </td> <td> <p>2,3,4,5</p> </td> <td> <p>1,2,6</p> </td> <td> <p>4,5,6</p> </td> <td> <p>1,2,3</p> </td> </tr><tr><td> <p>V - a</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> </tr><tr><td> <p>V - b</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="7">CALENDÁRIO 2026</td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS 110/07;<br>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 199/22;<br>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 15/23</td><td colspan="6">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JAN</td><td>FEV</td><td>MAR</td><td>ABR</td><td>MAI</td><td>JUN</td></tr>
+<tr><td>I</td><td>2</td><td>2</td><td>2</td><td>1</td><td>4</td><td>1</td></tr>
+<tr><td>II</td><td>5</td><td>3 e 4</td><td>3 e 4</td><td>2</td><td>5</td><td>2</td></tr>
+<tr><td>III</td><td>6</td><td>5</td><td>5</td><td>6</td><td>6</td><td>3</td></tr>
+<tr><td>IV</td><td>2,5,6</td><td>2,3,4,5</td><td>2,3,4,5</td><td>1,2,6</td><td>4,5,6</td><td>1,2,3</td></tr>
+<tr><td>V - a</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td></tr>
+<tr><td>V - b</td><td>Até dia 23</td><td>Até dia 23</td><td>Até dia 23</td><td>Até dia 23</td><td>Até dia 23</td><td>Até dia 23</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="7"> <p><strong>CALENDÁRIO 2026</strong></p> </td> </tr><tr><td> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</p> </td> <td colspan="6"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td></td> <td> <p>JUL</p> </td> <td> <p>AGO</p> </td> <td> <p>SET</p> </td> <td> <p>OUT</p> </td> <td> <p>NOV</p> </td> <td> <p>DEZ</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>1</p> </td> <td> <p>3</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> <td> <p>3</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>2 e 3</p> </td> <td> <p>4</p> </td> <td> <p>2 e 3</p> </td> <td> <p>2 e 5</p> </td> <td> <p>4</p> </td> <td> <p>2 e 3</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>6</p> </td> <td> <p>5</p> </td> <td> <p>4</p> </td> <td> <p>6</p> </td> <td> <p>5</p> </td> <td> <p>4</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>1,2,3,6</p> </td> <td> <p>3,4,5</p> </td> <td> <p>1,2,3,4</p> </td> <td> <p>1,2,5,6</p> </td> <td> <p>3,4,5</p> </td> <td> <p>1,2,3,4</p> </td> </tr><tr><td> <p>V – a</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> </tr><tr><td> <p>V – b</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> <td> <p>Até dia 23</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="7"><strong>CALENDÁRIO 2026</strong></td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</td><td colspan="6">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JUL</td><td>AGO</td><td>SET</td><td>OUT</td><td>NOV</td><td>DEZ</td></tr>
+<tr><td>I</td><td>1</td><td>3</td><td>1</td><td>1</td><td>3</td><td>1</td></tr>
+<tr><td>II</td><td>2 e 3</td><td>4</td><td>2 e 3</td><td>2 e 5</td><td>4</td><td>2 e 3</td></tr>
+<tr><td>III</td><td>6</td><td>5</td><td>4</td><td>6</td><td>5</td><td>4</td></tr>
+<tr><td>IV</td><td>1,2,3,6</td><td>3,4,5</td><td>1,2,3,4</td><td>1,2,5,6</td><td>3,4,5</td><td>1,2,3,4</td></tr>
+<tr><td>V – a</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td></tr>
+<tr><td>V – b</td><td>Até dia 23</td><td>Até dia 23</td><td>Até dia 23</td><td>Até dia 23</td><td>Até dia 23</td><td>Até dia 23</td></tr>
+</table>
 
 Presidente da COTEPE/ICMS, Carlos Henrique de Azevedo Oliveira; Secretaria Especial da Receita Federal do Brasil - Rafael Caetano Cardoso; Acre - Breno Geovane Azevedo Caetano; Alagoas - Marcelo da Rocha Sampaio, Amapá - Robledo Gregório Trindade; Amazonas - Jonas Chaves Boaventura; Bahia - Ely Dantas de Souza Cruz; Ceará - Fernando Antônio Damasceno Lima; Distrito Federal - Leonardo Sá dos Santos; Espírito Santo - Rômulo Eugênio de Siqueira Chaves; Goiás - Elder Souto Silva Pinto; Maranhão - Luís Henrique Vigário Loureiro; Mato Grosso - Patrícia Bento Gonçalves Vilela; Mato Grosso do Sul - Miguel Antônio Marcon; Minas Gerais - Fausto Santana da Silva; Pará - Rafael Carlos Camera; Paraíba - Fernando Pires Marinho Júnior; Paraná - Juarez Andrade Moraes; Pernambuco - Artur Delgado de Souza; Piauí - Jaqueline Rodrigues de Oliveira; Rio de Janeiro – Guilherme Alcantara Buarque de Holanda; Rio Grande do Norte: Luiz Augusto Dutra da Silva; Rio Grande do Sul - Leonardo Gaffrée Dias; Rondônia - Emerson Boritza; Roraima - Larissa Góes de Souza; Santa Catarina - Ramon Santos de Medeiros; São Paulo - Luis Fernando dos Santos Martinelli; Tocantins - Jorge Antônio da Silva Couto.

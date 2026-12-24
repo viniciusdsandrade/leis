@@ -183,31 +183,91 @@ CARLOS ROBERTO LUPI
 
 CERTIDÃO DE TEMPO DE CONTRIBUIÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p>Nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÓRGÃO EXPEDIDOR:</p><p></p></td>      <td rowspan="1" colspan="2"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME DO SERVIDOR:</p><p></p></td>      <td rowspan="1" colspan="1"><p>SEXO:</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RG/ÓRGÃO EXPEDIDOR:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="2"><p>PIS/PASEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>FILIAÇÃO:</p></td>      <td rowspan="1" colspan="2"><p>DATA DE NASCIMENTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CARGO EFETIVO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO DE LOTAÇÃO:</p></td>      <td rowspan="1" colspan="2"><p>DATA DE ADMISSÃO:</p></td>      <td rowspan="1" colspan="1"><p>DATA DE EXONERAÇÃO/DEMISSÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA CERTIDÃO:</p><p>DE ____/____/_______ A ____/____/_______</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>DESTINAÇÃO DO TEMPO DE CONTRIBUIÇÃO:</p><p>PERÍODO DE ___/___/____ A ___/___/____ PARA APROVEITAMENTO NO _____(ÓRGÃO A QUE SE DESTINA)______________CNPJ DO ENTE DESTINATÁRIO____________________</p><p>PERÍODO DE ___/___/____ A ___/___/____ PARA APROVEITAMENTO NO _____(ÓRGÃO A QUE SE DESTINA)________________CNPJ DO ENTE DESTINATÁRIO____________________</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"></td><td colspan="2">Nº</td></tr>
+<tr><td colspan="2">ÓRGÃO EXPEDIDOR:</td><td colspan="2">CNPJ:</td></tr>
+<tr><td colspan="2">NOME DO SERVIDOR:</td><td>SEXO:</td><td>MATRÍCULA:</td></tr>
+<tr><td>RG/ÓRGÃO EXPEDIDOR:</td><td>CPF:</td><td colspan="2">PIS/PASEP:</td></tr>
+<tr><td colspan="2">FILIAÇÃO:</td><td colspan="2">DATA DE NASCIMENTO:</td></tr>
+<tr><td colspan="4">CARGO EFETIVO:</td></tr>
+<tr><td>ÓRGÃO DE LOTAÇÃO:</td><td colspan="2">DATA DE ADMISSÃO:</td><td>DATA DE EXONERAÇÃO/DEMISSÃO:</td></tr>
+<tr><td colspan="4">PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA CERTIDÃO:<br>DE ____/____/_______ A ____/____/_______</td></tr>
+<tr><td colspan="4">DESTINAÇÃO DO TEMPO DE CONTRIBUIÇÃO:<br>PERÍODO DE ___/___/____ A ___/___/____ PARA APROVEITAMENTO NO _____(ÓRGÃO A QUE SE DESTINA)______________CNPJ DO ENTE DESTINATÁRIO____________________<br>PERÍODO DE ___/___/____ A ___/___/____ PARA APROVEITAMENTO NO _____(ÓRGÃO A QUE SE DESTINA)________________CNPJ DO ENTE DESTINATÁRIO____________________</td></tr>
+</table>
 
 FREQUÊNCIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ANO</p></td>      <td rowspan="1" colspan="1"><p>TEMPO BRUTO</p></td>      <td rowspan="1" colspan="6"><p>DEDUÇÕES</p></td>      <td rowspan="1" colspan="1"><p>TEMPO LÍQUIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FALTAS(*)</p></td>      <td rowspan="1" colspan="1"><p>LICENÇAS(*)</p></td>      <td rowspan="1" colspan="1"><p>LICENÇA SEM CONTRIBUIÇÃO(*)</p></td>      <td rowspan="1" colspan="1"><p>SUSPENSÕES(*)</p></td>      <td rowspan="1" colspan="1"><p>DISPONIBI-</p><p>LIDADE(*)</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS(*)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>TOTAL (em dias) =</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ANO</td><td>TEMPO BRUTO</td><td colspan="6">DEDUÇÕES</td><td>TEMPO LÍQUIDO</td></tr>
+<tr><td></td><td></td><td>FALTAS(*)</td><td>LICENÇAS(*)</td><td>LICENÇA SEM CONTRIBUIÇÃO(*)</td><td>SUSPENSÕES(*)</td><td>DISPONIBI-<br>LIDADE(*)</td><td>OUTRAS(*)</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="8">TOTAL (em dias) =</td><td></td></tr>
+</table>
 
 (\*) Vide períodos discriminados no verso
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CERTIFICO, em face do apurado, que o interessado conta, de efetivo exercício prestado neste Órgão, o tempo de contribuição de ____ dias, correspondente a ____ anos, ____ meses e ____ dias.</p><p>CERTIFICO que a Lei nº ___, de ___/___/___, assegura aos servidores do Estado/Município de __________ aposentadorias voluntárias, por incapacidade permanente e compulsória, e pensão por morte, com aproveitamento de tempo de contribuição para o Regime Geral de Previdência Social ou para outro Regime Próprio de Previdência Social.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lavrei a Certidão, que não contém emendas nem rasuras.</p><p>Local e data: __________________________</p><p>Assinatura do servidor</p><p>Nome/Cargo/Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Visto do Dirigente do Órgão</p><p>Data: ____/____/_______</p><p>Assinatura do servidor</p><p>Nome/Cargo/Matrícula</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CERTIFICO, em face do apurado, que o interessado conta, de efetivo exercício prestado neste Órgão, o tempo de contribuição de ____ dias, correspondente a ____ anos, ____ meses e ____ dias.<br>CERTIFICO que a Lei nº ___, de ___/___/___, assegura aos servidores do Estado/Município de __________ aposentadorias voluntárias, por incapacidade permanente e compulsória, e pensão por morte, com aproveitamento de tempo de contribuição para o Regime Geral de Previdência Social ou para outro Regime Próprio de Previdência Social.</td></tr>
+<tr><td>Lavrei a Certidão, que não contém emendas nem rasuras.<br>Local e data: __________________________<br>Assinatura do servidor<br>Nome/Cargo/Matrícula</td><td>Visto do Dirigente do Órgão<br>Data: ____/____/_______<br>Assinatura do servidor<br>Nome/Cargo/Matrícula</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>HOMOLOGO a presente Certidão de Tempo de Contribuição e declaro que as informações nela constantes correspondem à verdade.</p><p>Local e data: ____________________________________ _______________________________________________</p><p>Assinatura e carimbo do Dirigente da UG</p></td>     </tr>    </tbody>   </table>
+HOMOLOGO a presente Certidão de Tempo de Contribuição e declaro que as informações nela constantes correspondem à verdade.
+
+Local e data: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Assinatura e carimbo do Dirigente da UG
 
 Endereço eletrônico para confirmação desta Certidão: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 [Verso da Certidão de Tempo de Contribuição nº \_\_\_\_\_\_\_\_\_\_\_\_\_]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>FREQUÊNCIA - DISCRIMINAÇÃO DAS DEDUÇÕES DO TEMPO BRUTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos</p></td>      <td rowspan="1" colspan="1"><p>Tempo em dias</p></td>      <td rowspan="1" colspan="1"><p>Identificação da ocorrência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/____ A ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/____ A ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/____ A ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/____ A ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/____ A ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/____ A ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/____ A ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">FREQUÊNCIA - DISCRIMINAÇÃO DAS DEDUÇÕES DO TEMPO BRUTO</td></tr>
+<tr><td>Períodos</td><td>Tempo em dias</td><td>Identificação da ocorrência</td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>TEMPO ESPECIAL INCLUÍDO, SEM CONVERSÃO, NO PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA CERTIDÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especificação do exercício do tempo especial</p></td>      <td rowspan="1" colspan="1"><p>Período</p></td>      <td rowspan="1" colspan="1"><p>Tempo em dias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>I - Na condição de segurado com deficiência:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a. grave</p></td>      <td rowspan="1" colspan="1"><p>DE ___/___/_____ A ___/___/_____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b. moderada</p></td>      <td rowspan="1" colspan="1"><p>DE ___/___/_____ A ___/___/_____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c. leve</p></td>      <td rowspan="1" colspan="1"><p>DE ___/___/_____ A ___/___/_____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - No cargo de policial, agente penitenciário ou de agente socioeducativo.</p></td>      <td rowspan="1" colspan="1"><p>DE ___/___/_____ A ___/___/_____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>III - Em atividades sob condições especiais que prejudiquem a saúde ou a integridade física ou com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde.</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a. com redução do tempo para 25 anos</p></td>      <td rowspan="1" colspan="1"><p>DE ___/___/_____ A ___/___/_____</p><p>DE ___/___/_____ A ___/___/_____</p><p>DE ___/___/_____ A ___/___/_____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b. com redução do tempo para 20 anos</p></td>      <td rowspan="1" colspan="1"><p>DE ___/___/_____ A ___/___/_____</p><p>DE ___/___/_____ A ___/___/_____</p><p>DE ___/___/_____ A ___/___/_____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c. com redução do tempo para 15 anos</p></td>      <td rowspan="1" colspan="1"><p>DE ___/___/_____ A ___/___/_____</p><p>DE ___/___/_____ A ___/___/_____</p><p>DE ___/___/_____ A ___/___/_____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">TEMPO ESPECIAL INCLUÍDO, SEM CONVERSÃO, NO PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA CERTIDÃO</td></tr>
+<tr><td>Especificação do exercício do tempo especial</td><td>Período</td><td>Tempo em dias</td></tr>
+<tr><td colspan="3">I - Na condição de segurado com deficiência:</td></tr>
+<tr><td>a. grave</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>b. moderada</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>c. leve</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>II - No cargo de policial, agente penitenciário ou de agente socioeducativo.</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td colspan="2">III - Em atividades sob condições especiais que prejudiquem a saúde ou a integridade física ou com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde.</td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td>a. com redução do tempo para 25 anos</td><td>DE ___/___/_____ A ___/___/_____<br>DE ___/___/_____ A ___/___/_____<br>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>b. com redução do tempo para 20 anos</td><td>DE ___/___/_____ A ___/___/_____<br>DE ___/___/_____ A ___/___/_____<br>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>c. com redução do tempo para 15 anos</td><td>DE ___/___/_____ A ___/___/_____<br>DE ___/___/_____ A ___/___/_____<br>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>TEMPO DE EFETIVO EXERCÍCIO DAS FUNÇÕES DE MAGISTÉRIO NA EDUCAÇÃO INFANTIL E NO ENSINO</p><p>FUNDAMENTAL E MÉDIO NO PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA CERTIDÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos</p></td>      <td rowspan="1" colspan="1"><p>Tempo em dias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/________ A ___/___/________</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/________ A ___/___/_____ ___</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE ___/___/________ A ___/___/________</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">TEMPO DE EFETIVO EXERCÍCIO DAS FUNÇÕES DE MAGISTÉRIO NA EDUCAÇÃO INFANTIL E NO ENSINO<br>FUNDAMENTAL E MÉDIO NO PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA CERTIDÃO</td></tr>
+<tr><td>Períodos</td><td>Tempo em dias</td></tr>
+<tr><td>DE ___/___/________ A ___/___/________</td><td></td></tr>
+<tr><td>DE ___/___/________ A ___/___/_____ ___</td><td></td></tr>
+<tr><td>DE ___/___/________ A ___/___/________</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OBSERVAÇÕES:</p></td>     </tr>    </tbody>   </table>
+OBSERVAÇÕES:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>____________________________________</p><p>Assinatura do servidor que lavrou a certidão</p><p>Nome/Cargo/Matrícula</p></td>      <td rowspan="1" colspan="1"><p></p><p>____________________________________</p><p>Assinatura do Dirigente do Órgão</p><p>Nome/Cargo/Matrícula</p></td>     </tr>    </tbody>   </table>
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura do servidor que lavrou a certidão<br>Nome/Cargo/Matrícula | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura do Dirigente do Órgão<br>Nome/Cargo/Matrícula |
+| --- | --- |
 
 " (NR)
 
@@ -221,6 +281,22 @@ Endereço eletrônico para confirmação desta Certidão: \_\_\_\_\_\_\_\_\_\_\_
 
 TERMO DE SOLICITAÇÃO DE CESSÃO DE SERVIDOR PÚBLICO EFETIVO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão ou entidade cedente:</p><p>CNPJ:</p></td>      <td rowspan="1" colspan="2"><p>Ente Federativo de origem:</p><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão ou entidade cessionária:</p><p>CNPJ:</p></td>      <td rowspan="1" colspan="2"><p>Ente Federativo de destino:</p><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor (a):</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundamento Legal da Cessão:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/função a ser ocupada:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reembolso:</p></td>      <td rowspan="1" colspan="1"><p>( ) Sim</p><p>Órgão ou entidade responsável pelo ônus do ressarcimento:</p></td>      <td rowspan="1" colspan="1"><p>( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ônus da remuneração a cargo:</p></td>      <td rowspan="1" colspan="2"><p>( ) do órgão ou entidade de origem ( ) do órgão ou entidade de destino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Retenção e recolhimento da contribuição do servidor cedido, juntamente com o valor da contribuição patronal para o custeio da previdência social, e o repasse dessas contribuições à unidade gestora do RPPS a que está filiado o segurado, a cargo:</p></td>      <td rowspan="1" colspan="2"><p>( ) do órgão ou entidade de origem ( ) do órgão ou entidade de destino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade onde serão desempenhadas as atividades:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Localidade onde serão desempenhadas as atividades:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Competências institucionais da unidade:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo da cessão:</p></td>      <td rowspan="1" colspan="2"><p>( ) Determinado: dia/mês/ano a dia/mês/ano</p><p>( ) Indeterminado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Órgão ou entidade cedente:<br>CNPJ:</td><td colspan="2">Ente Federativo de origem:<br>CNPJ:</td></tr>
+<tr><td>Órgão ou entidade cessionária:<br>CNPJ:</td><td colspan="2">Ente Federativo de destino:<br>CNPJ:</td></tr>
+<tr><td>Servidor (a):</td><td colspan="2"></td></tr>
+<tr><td>Matrícula:</td><td colspan="2"></td></tr>
+<tr><td>Cargo:</td><td colspan="2"></td></tr>
+<tr><td>Fundamento Legal da Cessão:</td><td colspan="2"></td></tr>
+<tr><td>Cargo/função a ser ocupada:</td><td colspan="2"></td></tr>
+<tr><td>Reembolso:</td><td>( ) Sim<br>Órgão ou entidade responsável pelo ônus do ressarcimento:</td><td>( ) Não</td></tr>
+<tr><td>Ônus da remuneração a cargo:</td><td colspan="2">( ) do órgão ou entidade de origem ( ) do órgão ou entidade de destino</td></tr>
+<tr><td>Retenção e recolhimento da contribuição do servidor cedido, juntamente com o valor da contribuição patronal para o custeio da previdência social, e o repasse dessas contribuições à unidade gestora do RPPS a que está filiado o segurado, a cargo:</td><td colspan="2">( ) do órgão ou entidade de origem ( ) do órgão ou entidade de destino</td></tr>
+<tr><td>Unidade onde serão desempenhadas as atividades:</td><td colspan="2"></td></tr>
+<tr><td>Localidade onde serão desempenhadas as atividades:</td><td colspan="2"></td></tr>
+<tr><td>Competências institucionais da unidade:</td><td colspan="2"></td></tr>
+<tr><td>Prazo da cessão:</td><td colspan="2">( ) Determinado: dia/mês/ano a dia/mês/ano<br>( ) Indeterminado</td></tr>
+</table>
 
 " (NR)

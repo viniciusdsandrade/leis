@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47996/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47996/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47996"
-sha256_texto: "453b92058d474ff65a6c6e2bf8ca3907a608003a803f4833c2db2dbb8016fc28"
+sha256_texto: "8c377bfa456bec1ae551cba965daec8b09afea309c9c8ee328dc9631f6c53482"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 60, de 20 de novembro de 2013
@@ -27,7 +27,14 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Vincular a concessão aos projetos descritos abaixo:
 
-<table>   <tr>    <td>    <p><em>Projetos</em></p>    </td>    <td>    <p><em>I    – Linha de Transmissão Igaporã III – Pindaí II, em 230 kV, Circuito Simples,    com aproximadamente quarenta e seis quilômetros de extensão, com origem na    Igaporã III e término na Subestação Pindaí II;</em></p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p><em>II    – Linhas de Transmissão Igaporã III – Igaporã II C1 e C2, em 230 kV, Circuito    Simples, com aproximadamente dois quilômetros de extensão, com origem na    Igaporã III e término na Subestação Igaporã II;</em></p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p><em>VI    – dois Trechos de Linha de Transmissão, em 500 kV, Circuito Simples, com    aproximadamente trinta e nove quilômetros de extensão cada, compreendidos    entre o Ponto de Seccionamento da Linha de Transmissão, em 500</em></p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p><em>kV,    Bom Jesus da Lapa II – Ibicoara e a Subestação Igaporã III.</em></p>    </td>   </tr>   <tr>    <td>    <p><em>Nº    da Portaria de aprovação</em></p>    </td>    <td>    <p><em>126,    de oito de outubro de 2012</em></p>    </td>   </tr>   <tr>    <td>    <p><em>Setor    de infraestrutura favorecido</em></p>    </td>    <td>    <p><em>Energia    elétrica</em></p>    </td>   </tr>   <tr>    <td>    <p><em>Prazo    estimado para execução da obra</em></p>    </td>    <td>    <p><em>23    meses</em></p>    </td>   </tr>  </table>
+| *Projetos* | *I – Linha de Transmissão Igaporã III – Pindaí II, em 230 kV, Circuito Simples, com aproximadamente quarenta e seis quilômetros de extensão, com origem na Igaporã III e término na Subestação Pindaí II;* |
+| --- | --- |
+|  | *II – Linhas de Transmissão Igaporã III – Igaporã II C1 e C2, em 230 kV, Circuito Simples, com aproximadamente dois quilômetros de extensão, com origem na Igaporã III e término na Subestação Igaporã II;* |
+|  | *VI – dois Trechos de Linha de Transmissão, em 500 kV, Circuito Simples, com aproximadamente trinta e nove quilômetros de extensão cada, compreendidos entre o Ponto de Seccionamento da Linha de Transmissão, em 500* |
+|  | *kV, Bom Jesus da Lapa II – Ibicoara e a Subestação Igaporã III.* |
+| *Nº da Portaria de aprovação* | *126, de oito de outubro de 2012* |
+| *Setor de infraestrutura favorecido* | *Energia elétrica* |
+| *Prazo estimado para execução da obra* | *23 meses* |
 
 **Art. 3º** Em atendimento ao artigo 11, parágrafo 5º, da Instrução Normativa RFB nº 758/2007, alterada pela IN RFB nº 955/2009, cabe destacar que a requerente forma consórcio com as empresas PROCABLE ENERGIA E TELECOMUNICAÇÕES S.A., CNPJ nº 02.513.112/0001-71 e nº 02.513.112/0004-14, MAPASGEO – TOPOGRAFIA E PROJETOS LTDA, CNPJ nº 26.816.777/0001-12, e MULTIEMPREENDIMENTOS ENGENHARIA CONSULTIVA LTDA, CNPJ nº 09.265.110/0001-50.
 

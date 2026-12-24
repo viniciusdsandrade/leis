@@ -31,7 +31,19 @@ EDSON GONÇALVES DUARTE
 
 Período: De 1º de junho de 2017 a 31 de dezembro de 2017.
 
-<table><tr></tr><tr><td><p>NOME DO INDICADOR</p></td><td><p>UNIDADE DE MEDIDA</p></td><td><p>META PARA O PERÍODO</p></td><td><p>ALCANÇADO</p><p>31/12/2016</p></td></tr><tr><td><p>01</p></td><td><p>Redução do consumo de substâncias que destroem a camada de ozônio</p></td><td><p>Percentual</p></td><td><p>10</p></td><td><p>34,05</p></td></tr><tr><td><p>02</p></td><td><p>Número de municípios com vulnerabilidade à mudança do clima identificada</p></td><td><p>Unidade</p></td><td><p>400</p></td><td><p>1020</p></td></tr><tr><td><p>03</p></td><td><p>Número de adesões à A3P pelas instituições públicas</p></td><td><p>Unidade</p></td><td><p>25</p></td><td><p>26</p></td></tr><tr><td><p>04</p></td><td><p>Número de educadores e gestores formados</p></td><td><p>Unidade</p></td><td><p>10.000</p></td><td><p>14.838</p></td></tr><tr><td><p>05</p></td><td><p>Instrumentos de planejamento, monitoramento e gestão ambiental e territorial para conservação dos recursos naturais em: (a) Territórios de povos e comunidades tradicionais e (b) Mitigação dos efeitos da seca nas áreas suscetíveis à desertificação</p></td><td><p>Unidade</p></td><td><p>68</p></td><td><p>44</p></td></tr><tr><td><p>06</p></td><td><p>Manutenção de famílias beneficiárias no programa Bolsa Verde</p></td><td><p>Unidade</p></td><td><p>48.000</p></td><td><p>48.133</p></td></tr><tr><td><p>07</p></td><td><p>Espécies ameaçadas de extinção com planos de ação ou outros instrumentos para a recuperação e conservação</p></td><td><p>Percentual</p></td><td><p>77,6</p></td><td><p>77,3</p></td></tr><tr><td><p>08</p></td><td><p>Instrumentos de gestão para conservação e uso sustentável da biodiversidade</p></td><td><p>Unidade</p></td><td><p>18</p></td><td><p>21</p></td></tr><tr><td><p>09</p></td><td><p>Sistemas de dessalinização implantados e/ou recuperados</p></td><td><p>Unidade</p></td><td><p>60</p></td><td><p>22</p></td></tr><tr><td><p>10</p></td><td><p>Cobertura do Território nacional com diretrizes de uso e ocupação em bases sustentáveis definidas por meio de iniciativas de zoneamento ecológico-econômico, ZEE, (federais e estaduais) concluídas</p></td><td><p>Percentual</p></td><td><p>80</p></td><td><p>84,89</p></td></tr><tr><td><p>11</p></td><td><p>Inventário Florestal Nacional</p></td><td><p>Hectare</p></td><td><p>60.000.000</p></td><td><p>43.000.000</p></td></tr></table>
+| NOME DO INDICADOR | UNIDADE DE MEDIDA | META PARA O PERÍODO | ALCANÇADO<br>31/12/2016 |  |
+| --- | --- | --- | --- | --- |
+| 01 | Redução do consumo de substâncias que destroem a camada de ozônio | Percentual | 10 | 34,05 |
+| 02 | Número de municípios com vulnerabilidade à mudança do clima identificada | Unidade | 400 | 1020 |
+| 03 | Número de adesões à A3P pelas instituições públicas | Unidade | 25 | 26 |
+| 04 | Número de educadores e gestores formados | Unidade | 10.000 | 14.838 |
+| 05 | Instrumentos de planejamento, monitoramento e gestão ambiental e territorial para conservação dos recursos naturais em: (a) Territórios de povos e comunidades tradicionais e (b) Mitigação dos efeitos da seca nas áreas suscetíveis à desertificação | Unidade | 68 | 44 |
+| 06 | Manutenção de famílias beneficiárias no programa Bolsa Verde | Unidade | 48.000 | 48.133 |
+| 07 | Espécies ameaçadas de extinção com planos de ação ou outros instrumentos para a recuperação e conservação | Percentual | 77,6 | 77,3 |
+| 08 | Instrumentos de gestão para conservação e uso sustentável da biodiversidade | Unidade | 18 | 21 |
+| 09 | Sistemas de dessalinização implantados e/ou recuperados | Unidade | 60 | 22 |
+| 10 | Cobertura do Território nacional com diretrizes de uso e ocupação em bases sustentáveis definidas por meio de iniciativas de zoneamento ecológico-econômico, ZEE, (federais e estaduais) concluídas | Percentual | 80 | 84,89 |
+| 11 | Inventário Florestal Nacional | Hectare | 60.000.000 | 43.000.000 |
 
 \*Fonte: MMA
 
@@ -39,6 +51,18 @@ Período: De 1º de junho de 2017 a 31 de dezembro de 2017.
 
 Período: De 1º de junho de 2017 a 31 de maio de 2018.
 
-<table><tr></tr><tr><td><p>NOME DO INDICADOR</p></td><td><p>UNIDADE DE MEDIDA</p></td><td><p>META PARA O PERÍODO</p></td></tr><tr><td><p>01</p></td><td><p>...</p></td><td></td><td></td></tr><tr><td><p>02</p></td><td><p>Número de municípios com vulnerabilidade à mudança do clima identificada</p></td><td><p>Unidade</p></td><td><p>1020</p></td></tr><tr><td><p>03</p></td><td><p>Número de adesões à A3P pelas instituições públicas</p></td><td><p>Unidade</p></td><td><p>35</p></td></tr><tr><td><p>04</p><p></p></td><td><p>...</p></td><td></td><td></td></tr><tr><td><p>05</p></td><td><p>Instrumentos de planejamento, monitoramento e gestão ambiental e territorial para conservação dos recursos naturais em: (a) Territórios de povos e comunidades tradicionais e (b) Mitigação dos efeitos da seca nas áreas suscetíveis à desertificação</p></td><td><p>Unidade</p></td><td><p>44</p></td></tr><tr><td><p>06</p></td><td><p>...</p></td><td></td><td></td></tr><tr><td><p>07</p></td><td><p>Espécies ameaçadas de extinção com planos de ação ou outros instrumentos para a recuperação e conservação</p></td><td><p>Percentual</p></td><td><p>77,3</p></td></tr><tr><td><p>08</p></td><td><p>...</p></td><td></td><td></td></tr><tr><td><p>09</p></td><td><p>...</p></td><td></td><td></td></tr><tr><td><p>10</p></td><td><p>...</p></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>...</p></td><td><p></p></td><td><p></p></td></tr></table>
+| NOME DO INDICADOR | UNIDADE DE MEDIDA | META PARA O PERÍODO |  |
+| --- | --- | --- | --- |
+| 01 | ... |  |  |
+| 02 | Número de municípios com vulnerabilidade à mudança do clima identificada | Unidade | 1020 |
+| 03 | Número de adesões à A3P pelas instituições públicas | Unidade | 35 |
+| 04 | ... |  |  |
+| 05 | Instrumentos de planejamento, monitoramento e gestão ambiental e territorial para conservação dos recursos naturais em: (a) Territórios de povos e comunidades tradicionais e (b) Mitigação dos efeitos da seca nas áreas suscetíveis à desertificação | Unidade | 44 |
+| 06 | ... |  |  |
+| 07 | Espécies ameaçadas de extinção com planos de ação ou outros instrumentos para a recuperação e conservação | Percentual | 77,3 |
+| 08 | ... |  |  |
+| 09 | ... |  |  |
+| 10 | ... |  |  |
+| 11 | ... |  |  |
 
 \*Fonte: MMA

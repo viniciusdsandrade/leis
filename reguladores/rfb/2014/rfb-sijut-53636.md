@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53636/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53636/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53636"
-sha256_texto: "b723bf3f2fc91236df81054d4922a85faa1b712f990a766041340708a39cf43f"
+sha256_texto: "2783dd9f7b10c0f8bde2b279eb2ca9e7883373d8356900560c48cb902b6f92a4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 3, de 24 de junho de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>51.980.019/0001-82</p>  		</td>  		<td>  			<p>68.875.053/0001-90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.470.872/0001-86</p>  		</td>  		<td>  			<p>53.859.526/0001-98</p>  		</td>  	</tr>  </table>
+| 51.980.019/0001-82 | 68.875.053/0001-90 |
+| --- | --- |
+| 01.470.872/0001-86 | 53.859.526/0001-98 |

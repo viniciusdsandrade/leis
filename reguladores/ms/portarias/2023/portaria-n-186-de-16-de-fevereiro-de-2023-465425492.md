@@ -39,7 +39,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 16 SP 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Rafael Carboni de Souza, ortopedista, CRM 141111 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 16 SP 30
+
+VIII - membro: Rafael Carboni de Souza, ortopedista, CRM 141111 - SP.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada pelo art. 9º da Portaria SAES/MS nº 736, de 12 de julho de 2021, publicada no Diário Oficial da União nº 133, de 16 de julho de 2021, seção 1, página 67, os membros a seguir:
 
@@ -47,7 +49,15 @@ PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 21 RJ 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Luiz Paulo Pinheiro Loivos, pneumologista, CRM 52551520 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Mauro Paes Leme de Sá, cirurgião cardiovascular, CRM 52495847;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Pedro Túlio Monteiro de Castro e Abreu Rocha, intensivista e nefrologista, CRM 52721646 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Viviana Ugenti, anestesiologista, CRM 52677582 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 21 RJ 17
+
+VII - membro: Luiz Paulo Pinheiro Loivos, pneumologista, CRM 52551520 - RJ;
+
+VIII - membro: Mauro Paes Leme de Sá, cirurgião cardiovascular, CRM 52495847;
+
+IX - membro: Pedro Túlio Monteiro de Castro e Abreu Rocha, intensivista e nefrologista, CRM 52721646 - RJ;
+
+X - membro: Viviana Ugenti, anestesiologista, CRM 52677582 - RJ.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 6º da Portaria SAES/MS nº 681, de 06 de junho de 2019, publicada no Diário Oficial da União nº 111, de 11 de junho de 2019, seção 1, página 61, o membro a seguir:
 
@@ -55,13 +65,19 @@ RIM: 24.08
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 00 ES 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Túlio Azevedo Wenzel, nefrologista, CRM 14812 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 00 ES 02
+
+XIII - membro: Túlio Azevedo Wenzel, nefrologista, CRM 14812 - ES.
 
 **Art. 4º** Ficam incluídos na equipe de transplante habilitada pelo art. 2º da Portaria SAES/MS nº 104, de 2 de fevereiro de 2021, publicada no Diário Oficial da União nº 25, de 5 de fevereiro de 2021, seção 1, página 192, os membros a seguir:
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 72 14 SP 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Alexandre Pereira de Oliveira, anestesiologista, CRM 100645 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Andre Ibrahim David, cirurgião do aparelho digestivo, CRM 79868 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 72 14 SP 05
+
+XV - membro: Alexandre Pereira de Oliveira, anestesiologista, CRM 100645 - SP;
+
+XVI - membro: Andre Ibrahim David, cirurgião do aparelho digestivo, CRM 79868 - SP.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pelo art. 3º da Portaria SAES/MS nº 1.457, de 23 de dezembro de 2019, publicada no Diário Oficial da União nº 251, de 30 de dezembro de 2019, seção 1, página 1.469, o membro a seguir:
 
@@ -69,7 +85,9 @@ RIM: 24.08
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 19 MS 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Gustavo Vieira Dutra, cirurgião geral e urologista, CRM 6750 - MS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 19 MS 07
+
+VIII - membro: Gustavo Vieira Dutra, cirurgião geral e urologista, CRM 6750 - MS.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada pelo art. 1º da Portaria SAES/MS nº 1.284, de 5 de novembro de 2019, publicada no Diário Oficial da União nº 217, de 8 de novembro de 2019, seção 1, páginas 215 e 216, o membro a seguir:
 
@@ -77,7 +95,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 13 PB 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Laura Portela Rabello, oftalmologista, CRM 9084 - PB.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 13 PB 04
+
+IV - membro: Laura Portela Rabello, oftalmologista, CRM 9084 - PB.
 
 **Art. 7º** Fica incluído na equipe de transplante habilitada pelo art. 9º da Portaria SAES/MS nº 788, de 1º de novembro de 2022, publicada no Diário Oficial da União nº 216, de 17 de novembro de 2022, seção 1, páginas 185 e 186, o membro a seguir:
 
@@ -85,7 +105,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 RS 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Roberto Freda, oftalmologista, CRM 20410 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 RS 27
+
+XIV - membro: Roberto Freda, oftalmologista, CRM 20410 - RS.
 
 **Art. 8º** Esta Portaria entra em vigor na data de sua publicação.
 

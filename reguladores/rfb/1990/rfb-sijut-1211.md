@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1211/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1211/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1211"
-sha256_texto: "744135d6c862230f15886cf8a792dee208bd24bfd5f9fb5b7cee56c4bd6214af"
+sha256_texto: "895d8e21384d128e2d7448854d6118734669c3dd7ab9b401cfa0a3c55539f8f9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 21, de 26 de janeiro de 1990
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 23 a 29 de janeiro de 1990, é o seguinte:
 
-<table>  	<col>  	<col>  	<tr>  		<td><p>  			DIA</p>  		</td>  		<td><p>  			VALOR  			( NCz$ )</p>  		</td>  	</tr>  	<tr>  		<td><p>  			23.01.90</p>  		</td>  		<td><p>  			14,5854</p>  		</td>  	</tr>  	<tr>  		<td><p>  			24.01.90</p>  		</td>  		<td><p>  			14,9051</p>  		</td>  	</tr>  	<tr>  		<td><p>  			25.01.90</p>  		</td>  		<td><p>  			15,2317</p>  		</td>  	</tr>  	<tr>  		<td><p>  			26.01.90</p>  		</td>  		<td><p>  			15,5654</p>  		</td>  	</tr>  	<tr>  		<td><p>  			27.01.90</p>  		</td>  		<td><p>  			15,9193</p>  		</td>  	</tr>  	<tr>  		<td><p>  			28.01.90</p>  		</td>  		<td><p>  			15,9193</p>  		</td>  	</tr>  	<tr>  		<td><p>  			29.01.90</p>  		</td>  		<td><p>  			15,9193</p>  		</td>  	</tr>  </table>
+| DIA | VALOR ( NCz$ ) |
+| --- | --- |
+| 23.01.90 | 14,5854 |
+| 24.01.90 | 14,9051 |
+| 25.01.90 | 15,2317 |
+| 26.01.90 | 15,5654 |
+| 27.01.90 | 15,9193 |
+| 28.01.90 | 15,9193 |
+| 29.01.90 | 15,9193 |
 
 SANDRO MARTINS SILVA
 

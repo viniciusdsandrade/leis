@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73843/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73843/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73843"
-sha256_texto: "63c6a195297abaee4ace9ec2a8c9360b84c28626abf39305d2c1d44abd9e5d49"
+sha256_texto: "a380dee4cb5ac0a153134675c33a3dba5d9dc69d2038e0ded2386b5d17f2326c"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 15, de 22 de abril de 2016
@@ -29,7 +29,14 @@ Art. 2~~º~~ Este regime aplica-se, exclusivamente, aos produtos abaixo relacion
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do produto</p>  		</td>  		<td>  			<p>  			Código  			TIPI</p>  		</td>  		<td>  			<p>  			Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Polímeros  			de propileno ou de outras olefinas, em formas primárias</p>  		</td>  		<td>  			<p>  			39.02</p>  		</td>  		<td>  			<p><br>   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Polipropileno</p>  		</td>  		<td>  			<p>  			3902.10</p>  		</td>  		<td>  			<p><br>   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Com  			carga</p>  		</td>  		<td>  			<p>  			3902.10.10</p>  		</td>  		<td>  			<p>  			5%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sem  			carga</p>  		</td>  		<td>  			<p>  			3902.10.20</p>  		</td>  		<td>  			<p>  			5%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Copolímeros de  propileno</p>  		</td>  		<td>  			<p>  			3902.30.00</p>  		</td>  		<td>  			<p>  			5%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Outros</p>  		</td>  		<td>  			<p>  			3902.90.00</p>  		</td>  		<td>  			<p>  			5%</p>  		</td>  	</tr>  </table>
+| Descrição do produto | Código TIPI | Alíquota |
+| --- | --- | --- |
+| Polímeros de propileno ou de outras olefinas, em formas primárias | 39.02 |  |
+| - Polipropileno | 3902.10 |  |
+| Com carga | 3902.10.10 | 5% |
+| Sem carga | 3902.10.20 | 5% |
+| - Copolímeros de propileno | 3902.30.00 | 5% |
+| - Outros | 3902.90.00 | 5% |
 
 § 1~~º~~ Os produtos recebidos pelo substituto com suspensão de IPI não poderão ter outra destinação que não seja a prevista no presente regime.
 

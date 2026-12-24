@@ -21,7 +21,24 @@ O Conselho Universitário da Universidade Federal de Ouro Preto, em sua Reunião
 
 **Art. 1º** Homologar o resultado final do Concurso Público para o provimento de cargos da carreira Técnico-Administrativa em Educação, objeto do EDITAL PROGEP Nº 87, de 21 de dezembro de 2023, conforme disposto:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="4"><p>Cargo: 208 - Médico/Clínica Médica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CAMPUS: OURO PRETO/MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101483</p></td>      <td rowspan="1" colspan="1"><p>PEDRO AUDEBERT MARQUES DELAGE</p></td>      <td rowspan="1" colspan="1"><p>86,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102681</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE PEREIRA FARIA</p></td>      <td rowspan="1" colspan="1"><p>77,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102926</p></td>      <td rowspan="1" colspan="1"><p>ADEMAR GONCALVES CAIXETA NETO</p></td>      <td rowspan="1" colspan="1"><p>76,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101881</p></td>      <td rowspan="1" colspan="1"><p>NATHANE TAYNA DIAS MACHADO SOMMERFELD</p></td>      <td rowspan="1" colspan="1"><p>70,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101744</p></td>      <td rowspan="1" colspan="1"><p>LIVIA DO O SOUZA</p></td>      <td rowspan="1" colspan="1"><p>64,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101286</p></td>      <td rowspan="1" colspan="1"><p>FELIPE CESAR SOARES</p></td>      <td rowspan="1" colspan="1"><p>64,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="4">Cargo: 208 - Médico/Clínica Médica</td></tr>
+<tr><td colspan="4">CAMPUS: OURO PRETO/MARIANA</td></tr>
+<tr><td colspan="4">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>101483</td><td>PEDRO AUDEBERT MARQUES DELAGE</td><td>86,00</td><td>1º</td></tr>
+<tr><td>102681</td><td>HENRIQUE PEREIRA FARIA</td><td>77,00</td><td>2º</td></tr>
+<tr><td>102926</td><td>ADEMAR GONCALVES CAIXETA NETO</td><td>76,00</td><td>3º</td></tr>
+<tr><td>101881</td><td>NATHANE TAYNA DIAS MACHADO SOMMERFELD</td><td>70,00</td><td>4º</td></tr>
+<tr><td>101744</td><td>LIVIA DO O SOUZA</td><td>64,00</td><td>5º</td></tr>
+<tr><td>101286</td><td>FELIPE CESAR SOARES</td><td>64,00</td><td>6º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td colspan="4">Não houve candidato aprovado</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: PcD (Pessoa com Deficiência)</td></tr>
+<tr><td colspan="4">Não houve candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos, tratado nesta Resolução, será de dois anos, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União, conforme o disposto no item 1.5 do Edital PROGEP 87/2023.
 

@@ -31,7 +31,9 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda do Estado do Esp�
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>OURO VERDE COMÉRCIO DE CAFÉ LTDA</p></td>      <td rowspan="1" colspan="1"><p>39.392.543/0001-37</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 40 | OURO VERDE COMÉRCIO DE CAFÉ LTDA | 39.392.543/0001-37 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

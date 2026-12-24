@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67522/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67522/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67522"
-sha256_texto: "3b1a2cac64951242b2bf9df490685139bcf18b67502d450ab3fe679717eea5a2"
+sha256_texto: "f4213dd52d8cd566d8d6cce1a6a1df20435fbaf59a5df126a91d01c9d440554c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 87, de 1º de setembro de 2015
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL, EM FORTALEZA-CE, no uso das atribuiçõ
 
 NULA a inscrição no Cadastro Nacional de Pessoas Jurídicas do Ministério da Fazenda CNPJ, conforme relação abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME  			DO MEI</p>  		</td>  		<td>  			<p>Nº  			CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10380.720842/2015-01</p>  		</td>  		<td>  			<p>JOÃO  			PHILIPE MACEDO BRAGA</p>  		</td>  		<td>  			<p>20.877.717/0001-23</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10384.720345/2015-64</p>  		</td>  		<td>  			<p>ANTONIO  			CARLOS BARROS</p>  		</td>  		<td>  			<p>15.875.187/0001-44</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13310.720017/2015-10</p>  		</td>  		<td>  			<p>ANTONIO  			VITAL NETO</p>  		</td>  		<td>  			<p>20.425.497/0001-05</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13131.720014/2015-94</p>  		</td>  		<td>  			<p>EDNA  			CAROLINA BORGES</p>  		</td>  		<td>  			<p>15.593.779/0001-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10384.720375/2015-71</p>  		</td>  		<td>  			<p>MARIA  			ELI DE BARROS MOREIRA HERNANDEZ COLLAZO</p>  		</td>  		<td>  			<p>15.230.685/0001-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10384.720396/2015-96</p>  		</td>  		<td>  			<p>TEREZINHA  			DE JESUS BORGES</p>  		</td>  		<td>  			<p>15.231.104/0001-84</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10380.721047/2015-21</p>  		</td>  		<td>  			<p>JORGE  			WELLYNGTON REIS PEREIRA</p>  		</td>  		<td>  			<p>13.088.354/0001-81</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME DO MEI | Nº CNPJ |
+| --- | --- | --- |
+| 10380.720842/2015-01 | JOÃO PHILIPE MACEDO BRAGA | 20.877.717/0001-23 |
+| 10384.720345/2015-64 | ANTONIO CARLOS BARROS | 15.875.187/0001-44 |
+| 13310.720017/2015-10 | ANTONIO VITAL NETO | 20.425.497/0001-05 |
+| 13131.720014/2015-94 | EDNA CAROLINA BORGES | 15.593.779/0001-73 |
+| 10384.720375/2015-71 | MARIA ELI DE BARROS MOREIRA HERNANDEZ COLLAZO | 15.230.685/0001-30 |
+| 10384.720396/2015-96 | TEREZINHA DE JESUS BORGES | 15.231.104/0001-84 |
+| 10380.721047/2015-21 | JORGE WELLYNGTON REIS PEREIRA | 13.088.354/0001-81 |
 
 Haja vista ter sido constatado vício no ato cadastral das supracitadas pessoas jurídicas.
 

@@ -33,4 +33,21 @@ FERNANDO AZEVEDO E SILVA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano ou Período</p></td>      <td rowspan="1" colspan="1"><p>Tempo de atividade de natureza militar a ser cumprido pelos militares a que se refere o inciso I do caput do art. 97 da Lei nº 6.880, de 1980 </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 31 de dezembro de 2020</p></td>      <td rowspan="1" colspan="1"><p>25 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>25 anos e 4 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2022</p></td>      <td rowspan="1" colspan="1"><p>25 anos e 8 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2023</p></td>      <td rowspan="1" colspan="1"><p>26 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2024</p></td>      <td rowspan="1" colspan="1"><p>26 anos e 4 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2025</p></td>      <td rowspan="1" colspan="1"><p>26 anos e 8 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2026</p></td>      <td rowspan="1" colspan="1"><p>27 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2027</p></td>      <td rowspan="1" colspan="1"><p>27 anos e 4 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2028</p></td>      <td rowspan="1" colspan="1"><p>27 anos e 8 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2029</p></td>      <td rowspan="1" colspan="1"><p>28 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2030</p></td>      <td rowspan="1" colspan="1"><p>28 anos e 4 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2031</p></td>      <td rowspan="1" colspan="1"><p>28 anos e 8 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2032</p></td>      <td rowspan="1" colspan="1"><p>29 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2033</p></td>      <td rowspan="1" colspan="1"><p>29 anos e 4 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro a 31 de dezembro de 2034</p></td>      <td rowspan="1" colspan="1"><p>29 anos e 8 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A partir de 1º de janeiro de 2035</p></td>      <td rowspan="1" colspan="1"><p>30 anos</p></td>     </tr>    </tbody>   </table>
+| Ano ou Período | Tempo de atividade de natureza militar a ser cumprido pelos militares a que se refere o inciso I do caput do art. 97 da Lei nº 6.880, de 1980 |
+| --- | --- |
+| Até 31 de dezembro de 2020 | 25 anos |
+| 1º de janeiro a 31 de dezembro de 2021 | 25 anos e 4 meses |
+| 1º de janeiro a 31 de dezembro de 2022 | 25 anos e 8 meses |
+| 1º de janeiro a 31 de dezembro de 2023 | 26 anos |
+| 1º de janeiro a 31 de dezembro de 2024 | 26 anos e 4 meses |
+| 1º de janeiro a 31 de dezembro de 2025 | 26 anos e 8 meses |
+| 1º de janeiro a 31 de dezembro de 2026 | 27 anos |
+| 1º de janeiro a 31 de dezembro de 2027 | 27 anos e 4 meses |
+| 1º de janeiro a 31 de dezembro de 2028 | 27 anos e 8 meses |
+| 1º de janeiro a 31 de dezembro de 2029 | 28 anos |
+| 1º de janeiro a 31 de dezembro de 2030 | 28 anos e 4 meses |
+| 1º de janeiro a 31 de dezembro de 2031 | 28 anos e 8 meses |
+| 1º de janeiro a 31 de dezembro de 2032 | 29 anos |
+| 1º de janeiro a 31 de dezembro de 2033 | 29 anos e 4 meses |
+| 1º de janeiro a 31 de dezembro de 2034 | 29 anos e 8 meses |
+| A partir de 1º de janeiro de 2035 | 30 anos |

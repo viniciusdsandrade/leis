@@ -31,4 +31,14 @@ Diretor-Geral Em Exercício
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Meta (TKU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Araguari - Pedreira Rio das Velhas</p></td>      <td rowspan="1" colspan="1"><p>5.922.585.878</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Araguari - Roncador Novo</p></td>      <td rowspan="1" colspan="1"><p>420.904.832</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Boa Vista Nova - Uberaba</p></td>      <td rowspan="1" colspan="1"><p>6.349.144.520</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro Oeste</p></td>      <td rowspan="1" colspan="1"><p>361.702.025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ibia - Uberaba</p></td>      <td rowspan="1" colspan="1"><p>577.855.488</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas - Bahia</p></td>      <td rowspan="1" colspan="1"><p>1.223.503.520</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas - Rio</p></td>      <td rowspan="1" colspan="1"><p>1.071.580.474</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uberaba - Araguari</p></td>      <td rowspan="1" colspan="1"><p>1.049.268.484</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>16.976.545.222</p></td>     </tr>    </tbody>   </table>
+| Trecho | Meta (TKU) |
+| --- | --- |
+| Araguari - Pedreira Rio das Velhas | 5.922.585.878 |
+| Araguari - Roncador Novo | 420.904.832 |
+| Boa Vista Nova - Uberaba | 6.349.144.520 |
+| Centro Oeste | 361.702.025 |
+| Ibia - Uberaba | 577.855.488 |
+| Minas - Bahia | 1.223.503.520 |
+| Minas - Rio | 1.071.580.474 |
+| Uberaba - Araguari | 1.049.268.484 |
+| Total | 16.976.545.222 |

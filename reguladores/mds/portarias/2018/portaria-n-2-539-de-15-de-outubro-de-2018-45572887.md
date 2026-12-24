@@ -35,7 +35,47 @@ ANEXO - IDETALHAMENTO DA RECEITA ORÇAMENTÁRIA
 
 Unidade: Serviço Social do Comércio - Sesc - Retificativo Orçamentário 2018
 
-<table><tr><td><p></p></td><td><p></p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Código</p></td><td><p>Especificação</p></td><td><p>Valor Final</p></td></tr><tr><td><p>6.1</p></td><td><p>RECEITAS CORRENTES</p></td><td><p>6.623.420.154</p></td></tr><tr><td><p>6.1.1</p></td><td><p>Receitas de Contribuições Sociais</p></td><td><p>5.250.062.988</p></td></tr><tr><td><p>6.1.1.1</p></td><td><p>Contribuição para o SESC</p></td><td><p>5.538.539.788</p></td></tr><tr><td><p>6.1.1.2</p></td><td><p>Adicional à Contribuição para o SESC</p></td><td><p>- 288.476.800</p></td></tr><tr><td><p>6.1.2</p></td><td><p>Receitas de Prestação de Serviços</p></td><td><p>897.020.382</p></td></tr><tr><td><p>6.1.2.1</p></td><td><p>Serviços Educacionais</p></td><td><p>118.874.046</p></td></tr><tr><td><p>6.1.2.2</p></td><td><p>Serviços de Saúde</p></td><td><p>337.966.093</p></td></tr><tr><td><p>6.1.2.3</p></td><td><p>Serviços Culturais</p></td><td><p>41.557.252</p></td></tr><tr><td><p>6.1.2.4</p></td><td><p>Serviços de Lazer</p></td><td><p>383.384.725</p></td></tr><tr><td><p>6.1.2.5</p></td><td><p>Outros Serviços</p></td><td><p>15.238.266</p></td></tr><tr><td><p>6.1.3</p></td><td><p>Receitas de Outros Serviços</p></td><td><p>14.917.684</p></td></tr><tr><td><p>6.1.3.1</p></td><td><p>Receitas de Outros Serviços</p></td><td><p>14.917.684</p></td></tr><tr><td><p>6.1.4</p></td><td><p>Receitas Financeiras</p></td><td><p>414.645.744</p></td></tr><tr><td><p>6.1.4.1</p></td><td><p>Remuneração de Depósitos Bancários e Aplicações Financeiras</p></td><td><p>411.823.275</p></td></tr><tr><td><p>6.1.4.9</p></td><td><p>Outras Receitas Financeiras</p></td><td><p>2.822.469</p></td></tr><tr><td><p>6.1.5</p></td><td><p>Transferências das Instituições Privadas s/Fins Lucrativos - Contribuições</p></td><td><p>-</p></td></tr><tr><td><p>6.1.5.1</p></td><td><p>Subvenções Ordinárias</p></td><td><p>-</p></td></tr><tr><td><p>6.1.5.2</p></td><td><p>Subvenções Extraordinárias</p></td><td><p>-</p></td></tr><tr><td><p>6.1.5.4</p></td><td><p>Outras Contribuições</p></td><td><p>-</p></td></tr><tr><td><p>6.1.6</p></td><td><p>Outras Transferências das Instituições Privadas s/ Fins Lucrativos</p></td><td><p>-</p></td></tr><tr><td><p>6.1.6.1</p></td><td><p>Outras Transferências das Instituições Privadas s/ Fins Lucrativos</p></td><td><p>-</p></td></tr><tr><td><p>6.1.7</p></td><td><p>Transferências de Outras Fontes</p></td><td><p>33.441.431</p></td></tr><tr><td><p>6.1.7.1</p></td><td><p>Transferências de Outras Fontes</p></td><td><p>33.441.431</p></td></tr><tr><td><p>6.1.9</p></td><td><p>Outras Receitas Correntes</p></td><td><p>13.331.925</p></td></tr><tr><td><p>6.1.9.1</p></td><td><p>Outras Receitas Correntes</p></td><td><p>13.331.925</p></td></tr><tr><td><p>6.2</p></td><td><p>RECEITAS DE CAPITAL</p></td><td><p>5.262.553</p></td></tr><tr><td><p>6.2.2</p></td><td><p>Operações de Crédito</p></td><td><p>-</p></td></tr><tr><td><p>6.2.2.1</p></td><td><p>Empréstimos Interdepartamentais</p></td><td><p>-</p></td></tr><tr><td><p>6.2.2.9</p></td><td><p>Outras Operações de Crédito</p></td><td><p>-</p></td></tr><tr><td><p>6.2.3</p></td><td><p>Transferências das Instituições Privadas s/Fins Lucrativos - Investimentos</p></td><td><p>-</p></td></tr><tr><td><p>6.2.3.1</p></td><td><p>Subvenções Extraordinárias</p></td><td><p>-</p></td></tr><tr><td><p>6.2.3.2</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>-</p></td></tr><tr><td><p>6.2.3.3</p></td><td><p>Aquisição de Imóveis</p></td><td><p>-</p></td></tr><tr><td><p>6.2.3.4</p></td><td><p>Obras e Instalações</p></td><td><p>-</p></td></tr><tr><td><p>6.2.9</p></td><td><p>Outras Receitas de Capital</p></td><td><p>5.262.553</p></td></tr><tr><td><p>6.2.9.1</p></td><td><p>Outras Receitas de Capital</p></td><td><p>5.262.553</p></td></tr><tr><td></td><td></td></tr><tr><td><p>MOBILIZAÇÃO DE RECURSOS FINANCEIROS</p></td><td><p>949.886.867</p></td></tr><tr><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>7.578.569.574</p></td></tr></table>
+|  |  | R$ 1,00 |
+| --- | --- | --- |
+| Código | Especificação | Valor Final |
+| 6.1 | RECEITAS CORRENTES | 6.623.420.154 |
+| 6.1.1 | Receitas de Contribuições Sociais | 5.250.062.988 |
+| 6.1.1.1 | Contribuição para o SESC | 5.538.539.788 |
+| 6.1.1.2 | Adicional à Contribuição para o SESC | - 288.476.800 |
+| 6.1.2 | Receitas de Prestação de Serviços | 897.020.382 |
+| 6.1.2.1 | Serviços Educacionais | 118.874.046 |
+| 6.1.2.2 | Serviços de Saúde | 337.966.093 |
+| 6.1.2.3 | Serviços Culturais | 41.557.252 |
+| 6.1.2.4 | Serviços de Lazer | 383.384.725 |
+| 6.1.2.5 | Outros Serviços | 15.238.266 |
+| 6.1.3 | Receitas de Outros Serviços | 14.917.684 |
+| 6.1.3.1 | Receitas de Outros Serviços | 14.917.684 |
+| 6.1.4 | Receitas Financeiras | 414.645.744 |
+| 6.1.4.1 | Remuneração de Depósitos Bancários e Aplicações Financeiras | 411.823.275 |
+| 6.1.4.9 | Outras Receitas Financeiras | 2.822.469 |
+| 6.1.5 | Transferências das Instituições Privadas s/Fins Lucrativos - Contribuições | - |
+| 6.1.5.1 | Subvenções Ordinárias | - |
+| 6.1.5.2 | Subvenções Extraordinárias | - |
+| 6.1.5.4 | Outras Contribuições | - |
+| 6.1.6 | Outras Transferências das Instituições Privadas s/ Fins Lucrativos | - |
+| 6.1.6.1 | Outras Transferências das Instituições Privadas s/ Fins Lucrativos | - |
+| 6.1.7 | Transferências de Outras Fontes | 33.441.431 |
+| 6.1.7.1 | Transferências de Outras Fontes | 33.441.431 |
+| 6.1.9 | Outras Receitas Correntes | 13.331.925 |
+| 6.1.9.1 | Outras Receitas Correntes | 13.331.925 |
+| 6.2 | RECEITAS DE CAPITAL | 5.262.553 |
+| 6.2.2 | Operações de Crédito | - |
+| 6.2.2.1 | Empréstimos Interdepartamentais | - |
+| 6.2.2.9 | Outras Operações de Crédito | - |
+| 6.2.3 | Transferências das Instituições Privadas s/Fins Lucrativos - Investimentos | - |
+| 6.2.3.1 | Subvenções Extraordinárias | - |
+| 6.2.3.2 | Equipamentos e Materiais Permanentes | - |
+| 6.2.3.3 | Aquisição de Imóveis | - |
+| 6.2.3.4 | Obras e Instalações | - |
+| 6.2.9 | Outras Receitas de Capital | 5.262.553 |
+| 6.2.9.1 | Outras Receitas de Capital | 5.262.553 |
+| MOBILIZAÇÃO DE RECURSOS FINANCEIROS | 949.886.867 |  |
+| TOTAL | 7.578.569.574 |  |
 
 ANEXO - IIDETALHAMENTO DA DESPESA ORÇAMENTÁRIA
 
@@ -49,7 +89,85 @@ Objetivo do Programa: Assegurar ao trabalhador do comércio de bens, serviços, 
 
 Indicadores do Programa: Alcance da meta estabelecida ou custo médio das ações.
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Função</p></td><td><p>Subfunção</p></td><td><p>Ação</p></td><td><p>Meta de Desempenho</p></td><td><p>Grupo de Despesa</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td><td><p>Realização</p></td><td><p>Meta</p></td><td></td><td></td></tr><tr><td><p>08 Assistência Social</p></td><td><p>365 - Educação Infantil</p></td><td><p>Atividade Educação Infantil</p></td><td><p>Creche</p></td><td><p>3.392.945</p></td><td><p>Pessoal e Encargos</p></td><td><p>64.960.733</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Pré-escola</p></td><td><p>13.820.213</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>19.957.933</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>45.687</p></td></tr><tr><td><p></p></td><td><p>361 - Educação Fundamental</p></td><td><p>Atividade Educação Fundamental</p></td><td><p>Anos iniciais</p></td><td><p>20.690.732</p></td><td><p>Pessoal e Encargos</p></td><td><p>79.045.973</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Anos finais</p></td><td><p>7.427.006</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>15.877.116</p></td></tr><tr><td></td><td></td><td></td><td><p>Progressão Parcial</p></td><td><p>23</p></td><td><p>Despesas Financeiras</p></td><td><p>91.889</p></td></tr><tr><td><p></p></td><td><p>362 - Ensino Médio</p></td><td><p>Atividade Ensino Médio</p></td><td><p>Anos letivos</p></td><td><p>3.561.072</p></td><td><p>Pessoal e Encargos</p></td><td><p>37.545.554</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Progressão Parcial</p></td><td><p>16</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>13.151.951</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p>Despesas Financeiras</p></td><td><p>1.405</p></td></tr><tr><td><p></p></td><td><p>366 - Educação de Jovens e Adultos</p></td><td><p>Atividade Educação de Jovens e Adultos</p></td><td><p>Alfabetização</p></td><td><p>1.614.473</p></td><td><p>Pessoal e Encargos</p></td><td><p>21.225.198</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Anos iniciais do ens. fund.</p></td><td><p>2.288.548</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>7.985.999</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Anos finais do ens. fund.</p></td><td><p>794.092</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Ensino médio</p></td><td><p>2.005.135</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td></td><td><p>Atividade Educação Complementar</p></td><td><p>Cursos</p></td><td><p>14.695.444</p></td><td><p>Pessoal e Encargos</p></td><td><p>84.892.334</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Oficinas</p></td><td><p>370.279</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>24.651.433</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Palestras</p></td><td><p>54.376</p></td><td><p>Despesas Financeiras</p></td><td><p>1.975</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Congressos</p></td><td><p>16.800</p></td><td><p>Investimentos</p></td><td><p>409.100</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Seminários</p></td><td><p>16.328</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td></td><td><p>Atividade Cursos de Valorização Social</p></td><td><p>Cursos</p></td><td><p>2.022.831</p></td><td><p>Pessoal e Encargos</p></td><td><p>8.502.392</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Oficinas</p></td><td><p>140.525</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>6.908.446</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Palestras</p></td><td><p>2.983</p></td><td><p>Despesas Financeiras</p></td><td><p>7</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>5.200</p></td></tr><tr><td><p></p></td><td></td><td><p>Atividade Educação em Ciências e Humanidade</p></td><td><p>Apresentação</p></td><td><p>72.349</p></td><td><p>Pessoal e Encargos</p></td><td><p>29.299.081</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Cursos</p></td><td><p>176.954</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>54.317.113</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Debates</p></td><td><p>15.130</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Exposições</p></td><td><p>571.980</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Oficinas</p></td><td><p>316.473</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Palestras</p></td><td><p>73.936</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Rodas de conversa</p></td><td><p>76.515</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Visitas mediadas</p></td><td><p>179.623</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Vivências</p></td><td><p>63.269</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Internet</p></td><td><p>1.106.238</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Prog. de Rádio</p></td><td><p>90</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td><p>Prog. de TV</p></td><td><p>57.000</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>Publicações</p></td><td><p>637</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>122 - Administração Geral</p></td><td><p>Atividade Comunicação Institucional</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>1.664.155</p></td></tr><tr><td><p></p></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>6.163.932</p></td></tr><tr><td><p></p></td><td></td><td><p>Atividade Infraestrutura, Operações e Serviços</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>44.112.634</p></td></tr><tr><td><p></p></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>130.891.324</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>1.128.587</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>1.115.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>2.735.693</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>90.000</p></td></tr><tr><td><p></p></td><td></td><td><p>Atividade Pesquisas e Estudos Especializados</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>2.524.656</p></td></tr><tr><td><p></p></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>2.041.760</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>75.176</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>10.000</p></td></tr><tr><td><p></p></td><td></td><td><p>Atividade Desenvolvimento de Projetos-Piloto</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>2.411.263</p></td></tr><tr><td><p></p></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>9.294.246</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>699.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>5.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos</p></td><td><p>255.000</p></td></tr><tr><td><p></p></td><td></td><td><p>Atividade Direção, Coordenação e Supervisão</p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos</p></td><td><p>74.775.498</p></td></tr><tr><td><p></p></td><td></td><td></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>5.745.425</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p>Despesas Financeiras</p></td><td><p>26.667</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>280.980</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td><p></p></td><td><p>Inversões Financeiras</p></td><td><p>30.000</p></td></tr><tr><td><p></p></td><td></td><td><p>Atividade Cooperação Financeira</p></td><td><p>DDRR</p></td><td><p>27</p></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições</p></td><td><p>1.764.675</p></td></tr><tr><td><p></p></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>30.422.850</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos</p></td><td><p>2.647.013</p></td></tr><tr><td><p></p></td><td></td><td><p>Atividade Cooperação Técnica</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>7.229.334</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>4.227.882</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>10.100</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>2.116.051</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos</p></td><td><p>50.000</p></td></tr><tr><td><p></p></td><td></td><td><p>Atividade Capacitação e Desenvolvimento de Pessoas</p></td><td><p>Servidores</p></td><td><p>5.642</p></td><td><p>Pessoal e Encargos</p></td><td><p>7.816.639</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>5.207.868</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>21.207.398</p></td></tr><tr><td><p></p></td><td></td><td><p>Implantação, Ampliação e Modernização de Unidades Físicas</p></td><td><p>UUOO</p></td><td><p>106</p></td><td><p>Pessoal e Encargos</p></td><td><p>763.867</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>1.832.194</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>20.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>20.595.938</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>25.688.213</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos</p></td><td><p>25.000</p></td></tr><tr><td><p>Total do Programa Educação</p></td><td><p>886.577.537</p></td></tr></table>
+| R$ 1,00 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Função | Subfunção | Ação | Meta de Desempenho | Grupo de Despesa | Valor |  |
+|  |  |  | Realização | Meta |  |  |
+| 08 Assistência Social | 365 - Educação Infantil | Atividade Educação Infantil | Creche | 3.392.945 | Pessoal e Encargos | 64.960.733 |
+|  |  |  | Pré-escola | 13.820.213 | Uso de Bens e Serviços | 19.957.933 |
+|  |  |  |  |  | Despesas Financeiras | 45.687 |
+|  | 361 - Educação Fundamental | Atividade Educação Fundamental | Anos iniciais | 20.690.732 | Pessoal e Encargos | 79.045.973 |
+|  |  |  | Anos finais | 7.427.006 | Uso de Bens e Serviços | 15.877.116 |
+|  |  |  | Progressão Parcial | 23 | Despesas Financeiras | 91.889 |
+|  | 362 - Ensino Médio | Atividade Ensino Médio | Anos letivos | 3.561.072 | Pessoal e Encargos | 37.545.554 |
+|  |  |  | Progressão Parcial | 16 | Uso de Bens e Serviços | 13.151.951 |
+|  |  |  |  |  | Despesas Financeiras | 1.405 |
+|  | 366 - Educação de Jovens e Adultos | Atividade Educação de Jovens e Adultos | Alfabetização | 1.614.473 | Pessoal e Encargos | 21.225.198 |
+|  |  |  | Anos iniciais do ens. fund. | 2.288.548 | Uso de Bens e Serviços | 7.985.999 |
+|  |  |  | Anos finais do ens. fund. | 794.092 |  |  |
+|  |  |  | Ensino médio | 2.005.135 |  |  |
+|  |  | Atividade Educação Complementar | Cursos | 14.695.444 | Pessoal e Encargos | 84.892.334 |
+|  |  |  | Oficinas | 370.279 | Uso de Bens e Serviços | 24.651.433 |
+|  |  |  | Palestras | 54.376 | Despesas Financeiras | 1.975 |
+|  |  |  | Congressos | 16.800 | Investimentos | 409.100 |
+|  |  |  | Seminários | 16.328 |  |  |
+|  |  | Atividade Cursos de Valorização Social | Cursos | 2.022.831 | Pessoal e Encargos | 8.502.392 |
+|  |  |  | Oficinas | 140.525 | Uso de Bens e Serviços | 6.908.446 |
+|  |  |  | Palestras | 2.983 | Despesas Financeiras | 7 |
+|  |  |  |  |  | Investimentos | 5.200 |
+|  |  | Atividade Educação em Ciências e Humanidade | Apresentação | 72.349 | Pessoal e Encargos | 29.299.081 |
+|  |  |  | Cursos | 176.954 | Uso de Bens e Serviços | 54.317.113 |
+|  |  |  | Debates | 15.130 |  |  |
+|  |  |  | Exposições | 571.980 |  |  |
+|  |  |  | Oficinas | 316.473 |  |  |
+|  |  |  | Palestras | 73.936 |  |  |
+|  |  |  | Rodas de conversa | 76.515 |  |  |
+|  |  |  | Visitas mediadas | 179.623 |  |  |
+|  |  |  | Vivências | 63.269 |  |  |
+|  |  |  | Internet | 1.106.238 |  |  |
+|  |  |  | Prog. de Rádio | 90 |  |  |
+|  |  |  | Prog. de TV | 57.000 |  |  |
+|  |  |  | Publicações | 637 |  |  |
+|  | 122 - Administração Geral | Atividade Comunicação Institucional | DN/DDRR | 28 | Pessoal e Encargos | 1.664.155 |
+|  |  |  |  |  | Uso de Bens e Serviços | 6.163.932 |
+|  |  | Atividade Infraestrutura, Operações e Serviços | DN/DDRR | 28 | Pessoal e Encargos | 44.112.634 |
+|  |  |  |  |  | Uso de Bens e Serviços | 130.891.324 |
+|  |  |  |  |  | Despesas Financeiras | 1.128.587 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 1.115.000 |
+|  |  |  |  |  | Investimentos | 2.735.693 |
+|  |  |  |  |  | Inversões Financeiras | 90.000 |
+|  |  | Atividade Pesquisas e Estudos Especializados | DN/DDRR | 28 | Pessoal e Encargos | 2.524.656 |
+|  |  |  |  |  | Uso de Bens e Serviços | 2.041.760 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 75.176 |
+|  |  |  |  |  | Investimentos | 10.000 |
+|  |  | Atividade Desenvolvimento de Projetos-Piloto | DN/DDRR | 28 | Pessoal e Encargos | 2.411.263 |
+|  |  |  |  |  | Uso de Bens e Serviços | 9.294.246 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 699.000 |
+|  |  |  |  |  | Investimentos | 5.000 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos | 255.000 |
+|  |  | Atividade Direção, Coordenação e Supervisão |  |  | Pessoal e Encargos | 74.775.498 |
+|  |  |  | DN/DDRR | 28 | Uso de Bens e Serviços | 5.745.425 |
+|  |  |  |  |  | Despesas Financeiras | 26.667 |
+|  |  |  |  |  | Investimentos | 280.980 |
+|  |  |  |  |  | Inversões Financeiras | 30.000 |
+|  |  | Atividade Cooperação Financeira | DDRR | 27 | Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições | 1.764.675 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 30.422.850 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos | 2.647.013 |
+|  |  | Atividade Cooperação Técnica | DN/DDRR | 28 | Pessoal e Encargos | 7.229.334 |
+|  |  |  |  |  | Uso de Bens e Serviços | 4.227.882 |
+|  |  |  |  |  | Despesas Financeiras | 10.100 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 2.116.051 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos | 50.000 |
+|  |  | Atividade Capacitação e Desenvolvimento de Pessoas | Servidores | 5.642 | Pessoal e Encargos | 7.816.639 |
+|  |  |  |  |  | Uso de Bens e Serviços | 5.207.868 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 21.207.398 |
+|  |  | Implantação, Ampliação e Modernização de Unidades Físicas | UUOO | 106 | Pessoal e Encargos | 763.867 |
+|  |  |  |  |  | Uso de Bens e Serviços | 1.832.194 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 20.000 |
+|  |  |  |  |  | Investimentos | 20.595.938 |
+|  |  |  |  |  | Inversões Financeiras | 25.688.213 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos | 25.000 |
+| Total do Programa Educação | 886.577.537 |  |  |  |  |  |
 
 ANEXO - IIDETALHAMENTO DA DESPESA ORÇAMENTÁRIA
 
@@ -63,7 +181,71 @@ Objetivo do Programa: Assegurar ao trabalhador do comércio de bens, serviços, 
 
 Indicadores do Programa: Alcance da meta estabelecida e Custo médio das ações
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Função</p></td><td><p>Subfunção</p></td><td><p>Ação</p></td><td><p>Meta de Desempenho</p></td><td><p>Grupo de Despesa</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td><td><p>Realização</p></td><td><p>Meta</p></td><td></td><td></td></tr><tr><td><p>08 Assistência Social</p></td><td><p>301 - Atenção Básica</p></td><td><p>Atividade Nutrição</p></td><td><p>Clínica ambulatorial</p></td><td><p></p></td><td><p>Pessoal e Encargos</p></td><td><p>164.403.094</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>27.422</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>308.677.689</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Lanche</p></td><td><p>25.162.979</p></td><td><p>Despesas Financeiras</p></td><td><p>21.004</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Refeições</p></td><td><p>19.726.108</p></td><td><p>Investimentos</p></td><td><p>1.153.190</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Sessão diagnóstica</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>225.658</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Saúde Bucal</p></td><td><p>Clínica ambulatorial</p></td><td><p>2.449.178</p></td><td><p>Pessoal e Encargos</p></td><td><p>176.326.800</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>42.604.431</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>10.240</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Sessão clínica</p></td><td><p>471.821</p></td><td><p>Investimentos</p></td><td><p>142.734</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Educação em Saúde</p></td><td><p>Campanha</p></td><td><p>611.490</p></td><td><p>Pessoal e Encargos</p></td><td><p>20.644.911</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Curso</p></td><td><p>38.939</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>11.858.110</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Encontro</p></td><td><p>380.293</p></td><td><p>Investimentos</p></td><td><p>5.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Exposição mediada</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>421.551</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Oficina</p></td><td><p>138.205</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Orientação</p></td><td><p>3.100.888</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Palestra</p></td><td><p>833.718</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Roda de conversa</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>327.433</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Sessão diagnóstica</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>51.369</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Videodebate</p></td><td><p>112.131</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Vivência</p></td><td><p>70.936</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Cuidado Terapêutico</p></td><td><p>Clínicas ambulatoriais</p></td><td><p></p></td><td><p>Pessoal e Encargos</p></td><td><p>30.085.551</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>451.691</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>16.006.596</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Rotinas de cuidado</p></td><td><p></p></td><td><p>Despesas Financeiras</p></td><td><p>58.626</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>206.360</p></td><td><p>Investimentos</p></td><td><p>128.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Exames por imagem</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>105.245</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Práticas Coletivas</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>17.762</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>122 - Administração Geral</p></td><td><p>Atividade Comunicação Institucional</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>744.209</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>5.339.477</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Infraestrutura, Operações e Serviços</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>24.573.350</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>114.310.608</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>105.487</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>513.818</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Pesquisas e Estudos Especializados</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>391.157</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>373.041</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Desenvolvimento de Projetos-Piloto</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>1.390.345</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>5.764.907</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>70.600</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>60.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Direção, Coordenação e Supervisão</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>67.343.134</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>6.427.857</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>35.667</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>74.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Cooperação Financeira</p></td><td><p>DDRR</p></td><td><p>27</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>5.072.047</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições</p></td><td><p>2.867.598</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>7.113.515</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos</p></td><td><p>4.301.397</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Cooperação Técnica</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>7.004.222</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>967.145</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>2.605.689</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Capacitação e Desenvolvimento de Pessoas</p></td><td><p>Servidores</p></td><td><p>4.962</p></td><td><p>Pessoal e Encargos</p></td><td><p>2.108.352</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>479.443</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Implantação, Ampliação e Modernização de Unidades Físicas</p></td><td><p>UUOO</p></td><td><p>82</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>662.232</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>20.873.753</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>59.326.961</p></td></tr><tr><td><p>Total do Programa Saúde</p></td><td><p>1.113.025.987</p></td></tr></table>
+| R$ 1,00 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Função | Subfunção | Ação | Meta de Desempenho | Grupo de Despesa | Valor |  |
+|  |  |  | Realização | Meta |  |  |
+| 08 Assistência Social | 301 - Atenção Básica | Atividade Nutrição | Clínica ambulatorial |  | Pessoal e Encargos | 164.403.094 |
+|  |  |  |  | 27.422 | Uso de Bens e Serviços | 308.677.689 |
+|  |  |  | Lanche | 25.162.979 | Despesas Financeiras | 21.004 |
+|  |  |  | Refeições | 19.726.108 | Investimentos | 1.153.190 |
+|  |  |  | Sessão diagnóstica |  |  |  |
+|  |  |  |  | 225.658 |  |  |
+|  |  | Atividade Saúde Bucal | Clínica ambulatorial | 2.449.178 | Pessoal e Encargos | 176.326.800 |
+|  |  |  |  |  | Uso de Bens e Serviços | 42.604.431 |
+|  |  |  |  |  | Despesas Financeiras | 10.240 |
+|  |  |  | Sessão clínica | 471.821 | Investimentos | 142.734 |
+|  |  | Atividade Educação em Saúde | Campanha | 611.490 | Pessoal e Encargos | 20.644.911 |
+|  |  |  | Curso | 38.939 | Uso de Bens e Serviços | 11.858.110 |
+|  |  |  | Encontro | 380.293 | Investimentos | 5.000 |
+|  |  |  | Exposição mediada |  |  |  |
+|  |  |  |  | 421.551 |  |  |
+|  |  |  | Oficina | 138.205 |  |  |
+|  |  |  | Orientação | 3.100.888 |  |  |
+|  |  |  | Palestra | 833.718 |  |  |
+|  |  |  | Roda de conversa |  |  |  |
+|  |  |  |  | 327.433 |  |  |
+|  |  |  | Sessão diagnóstica |  |  |  |
+|  |  |  |  | 51.369 |  |  |
+|  |  |  | Videodebate | 112.131 |  |  |
+|  |  |  | Vivência | 70.936 |  |  |
+|  |  | Atividade Cuidado Terapêutico | Clínicas ambulatoriais |  | Pessoal e Encargos | 30.085.551 |
+|  |  |  |  | 451.691 | Uso de Bens e Serviços | 16.006.596 |
+|  |  |  | Rotinas de cuidado |  | Despesas Financeiras | 58.626 |
+|  |  |  |  | 206.360 | Investimentos | 128.000 |
+|  |  |  | Exames por imagem |  |  |  |
+|  |  |  |  | 105.245 |  |  |
+|  |  |  | Práticas Coletivas |  |  |  |
+|  |  |  |  | 17.762 |  |  |
+|  | 122 - Administração Geral | Atividade Comunicação Institucional | DN/DDRR | 28 | Pessoal e Encargos | 744.209 |
+|  |  |  |  |  | Uso de Bens e Serviços | 5.339.477 |
+|  |  | Atividade Infraestrutura, Operações e Serviços | DN/DDRR | 28 | Pessoal e Encargos | 24.573.350 |
+|  |  |  |  |  | Uso de Bens e Serviços | 114.310.608 |
+|  |  |  |  |  | Despesas Financeiras | 105.487 |
+|  |  |  |  |  | Investimentos | 513.818 |
+|  |  | Atividade Pesquisas e Estudos Especializados | DN/DDRR | 28 | Uso de Bens e Serviços | 391.157 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 373.041 |
+|  |  | Atividade Desenvolvimento de Projetos-Piloto | DN/DDRR | 28 | Pessoal e Encargos | 1.390.345 |
+|  |  |  |  |  | Uso de Bens e Serviços | 5.764.907 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 70.600 |
+|  |  |  |  |  | Investimentos | 60.000 |
+|  |  | Atividade Direção, Coordenação e Supervisão | DN/DDRR | 28 | Pessoal e Encargos | 67.343.134 |
+|  |  |  |  |  | Uso de Bens e Serviços | 6.427.857 |
+|  |  |  |  |  | Despesas Financeiras | 35.667 |
+|  |  |  |  |  | Inversões Financeiras | 74.000 |
+|  |  | Atividade Cooperação Financeira | DDRR | 27 | Uso de Bens e Serviços | 5.072.047 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições | 2.867.598 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 7.113.515 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos | 4.301.397 |
+|  |  | Atividade Cooperação Técnica | DN/DDRR | 28 | Pessoal e Encargos | 7.004.222 |
+|  |  |  |  |  | Uso de Bens e Serviços | 967.145 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 2.605.689 |
+|  |  | Atividade Capacitação e Desenvolvimento de Pessoas | Servidores | 4.962 | Pessoal e Encargos | 2.108.352 |
+|  |  |  |  |  | Uso de Bens e Serviços | 479.443 |
+|  |  | Implantação, Ampliação e Modernização de Unidades Físicas | UUOO | 82 | Uso de Bens e Serviços | 662.232 |
+|  |  |  |  |  | Investimentos | 20.873.753 |
+|  |  |  |  |  | Inversões Financeiras | 59.326.961 |
+| Total do Programa Saúde | 1.113.025.987 |  |  |  |  |  |
 
 ANEXO - IIDETALHAMENTO DA DESPESA ORÇAMENTÁRIA
 
@@ -77,7 +259,102 @@ Objetivo do Programa: Assegurar ao trabalhador do comércio de bens, serviços, 
 
 Indicadores do Programa: Alcance da meta estabelecida e Custo médio das ações
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Função</p></td><td><p>Subfunção</p></td><td><p>Ação</p></td><td><p>Meta de Desempenho</p></td><td><p>Grupo de Despesa</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td><td><p>Realização</p></td><td><p>Meta</p></td><td></td><td></td></tr><tr><td><p>08 Assistência Social</p><p></p></td><td><p>392 - Difusão Cultural</p></td><td><p>Atividade Artes Cênicas</p></td><td><p>Apresentações</p></td><td><p>3.828.572</p></td><td><p>Pessoal e Encargos</p></td><td><p>94.115.127</p></td></tr><tr><td></td><td><p></p></td><td></td><td><p>Cursos</p></td><td><p>1.669.463</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>132.742.184</p></td></tr><tr><td></td><td><p></p></td><td></td><td><p>Debates</p></td><td><p>99.427</p></td><td><p>Despesas Financeiras</p></td><td><p>3.280</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Desenv. de experimentações</p></td><td><p></p></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>5.500</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>25.335</p></td><td><p></p></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Exposições</p></td><td><p>16.640</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Incent. artísticos</p></td><td><p>448</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Intervenções urbanas</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>131</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Oficinas</p></td><td><p>611.495</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Palestras</p></td><td><p>13.512</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Artes Visuais</p></td><td><p>Curso</p></td><td><p>553.972</p></td><td><p>Pessoal e Encargos</p></td><td><p>11.878.385</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Debate</p></td><td><p>6.790</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>75.285.704</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Desenv. de experimentações</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>16.083</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Expo. de arte</p></td><td><p>2.902.862</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Incent. artístico</p></td><td><p>960</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Intervenção urbana</p></td><td><p>149</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Oficina</p></td><td><p>259.888</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Palestra</p></td><td><p>207.994</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Performance</p></td><td><p>24.705</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Visita mediada à exposição</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>363.083</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Música</p></td><td><p>Apresentação</p></td><td><p>3.766.740</p></td><td><p>Pessoal e Encargos</p></td><td><p>32.800.635</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>1.013.785</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>173.239.972</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Curso</p></td><td><p>35.209</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Debate</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Desenv. de experiment.</p></td><td><p>10.595</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Exposição</p></td><td><p>13.245</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Incent. artístico</p></td><td><p>342</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Intervenção urbana</p></td><td><p>71</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Oficina</p></td><td><p>276.109</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Palestra</p></td><td><p>11.575</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Literatura</p></td><td><p>Apresentação</p></td><td><p>863.290</p></td><td><p>Pessoal e Encargos</p></td><td><p>5.477.622</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Curso</p></td><td><p>124.849</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>20.806.521</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Debate</p></td><td><p>94.982</p></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>1.641.762</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Desenv. de experimentações</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>11.935</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Exposição</p></td><td><p>467.981</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Incent. artístico</p></td><td><p>395</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Intervenção urbana</p></td><td><p>125</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Mediação</p></td><td><p>198.520</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Oficina</p></td><td><p>122.070</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Palestra</p></td><td><p>193.420</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Audiovisual</p></td><td><p>Curso</p></td><td><p>75.699</p></td><td><p>Pessoal e Encargos</p></td><td><p>8.360.616</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Debate</p></td><td><p>105.402</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>17.207.487</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Desenv. de experimentações</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>5.421</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Exibição</p></td><td><p>844.414</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Exposição</p></td><td><p>10.840</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Incent. artístico</p></td><td><p>140</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Intervenção urbana</p></td><td><p>5.010</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Oficina</p></td><td><p>58.337</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Palestra</p></td><td><p>4.118</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Biblioteca</p></td><td><p>Captação e difusão de livros</p></td><td><p></p></td><td><p>Pessoal e Encargos</p></td><td><p>24.767.570</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>27.713</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>8.604.457</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Consulta</p></td><td><p>4.424.217</p></td><td><p>Investimentos</p></td><td><p>131.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Empréstimo</p></td><td><p>659.587</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Oficina</p></td><td><p>34.369</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Pesquisa doc.</p></td><td><p>5.707</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>122 - Administração Geral</p></td><td><p>Atividade Comunicação Institucional</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>12.717.617</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>46.600.661</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Infraestrutura, Operações e Serviços</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>156.622.228</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>169.326.037</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>57.975</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>480.932</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>49.461</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Pesquisas e Estudos Especializados</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>10.045.326</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>5.594.967</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Desenvolvimento de Projetos-Piloto</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>33.479.807</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>12.258.722</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>534.520</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Direção, Coordenação e Supervisão</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>105.541.391</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>5.341.353</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>27.167</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>10.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Cooperação Financeira</p></td><td><p>DDRR</p></td><td><p>27</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>100.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições</p></td><td><p>2.867.598</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos</p></td><td><p>4.301.397</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Cooperação Técnica</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>8.786.856</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>8.458.540</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>16.955.579</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>190.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos</p></td><td><p>200.573</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Capacitação e Desenvolvimento de Pessoas</p></td><td><p>Servidores</p></td><td><p>4.102</p></td><td><p>Pessoal e Encargos</p></td><td><p>3.056.343</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>928.071</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>595.067</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Implantação, Ampliação e Modernização de Unidades Físicas</p></td><td><p>UUOO</p></td><td><p>107</p></td><td><p>Pessoal e Encargos</p></td><td><p>862</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>1.766.100</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>122.625.328</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>110.553.443</p></td></tr><tr><td><p>Total do Programa Cultura</p></td><td><p>1.447.141.743</p></td></tr></table>
+| R$ 1,00 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Função | Subfunção | Ação | Meta de Desempenho | Grupo de Despesa | Valor |  |
+|  |  |  | Realização | Meta |  |  |
+| 08 Assistência Social | 392 - Difusão Cultural | Atividade Artes Cênicas | Apresentações | 3.828.572 | Pessoal e Encargos | 94.115.127 |
+|  |  |  | Cursos | 1.669.463 | Uso de Bens e Serviços | 132.742.184 |
+|  |  |  | Debates | 99.427 | Despesas Financeiras | 3.280 |
+|  |  |  | Desenv. de experimentações |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 5.500 |
+|  |  |  |  | 25.335 |  |  |
+|  |  |  | Exposições | 16.640 |  |  |
+|  |  |  | Incent. artísticos | 448 |  |  |
+|  |  |  | Intervenções urbanas |  |  |  |
+|  |  |  |  | 131 |  |  |
+|  |  |  | Oficinas | 611.495 |  |  |
+|  |  |  | Palestras | 13.512 |  |  |
+|  |  | Atividade Artes Visuais | Curso | 553.972 | Pessoal e Encargos | 11.878.385 |
+|  |  |  | Debate | 6.790 | Uso de Bens e Serviços | 75.285.704 |
+|  |  |  | Desenv. de experimentações |  |  |  |
+|  |  |  |  | 16.083 |  |  |
+|  |  |  | Expo. de arte | 2.902.862 |  |  |
+|  |  |  | Incent. artístico | 960 |  |  |
+|  |  |  | Intervenção urbana | 149 |  |  |
+|  |  |  | Oficina | 259.888 |  |  |
+|  |  |  | Palestra | 207.994 |  |  |
+|  |  |  | Performance | 24.705 |  |  |
+|  |  |  | Visita mediada à exposição |  |  |  |
+|  |  |  |  | 363.083 |  |  |
+|  |  | Atividade Música | Apresentação | 3.766.740 | Pessoal e Encargos | 32.800.635 |
+|  |  |  |  | 1.013.785 | Uso de Bens e Serviços | 173.239.972 |
+|  |  |  | Curso | 35.209 |  |  |
+|  |  |  | Debate |  |  |  |
+|  |  |  | Desenv. de experiment. | 10.595 |  |  |
+|  |  |  | Exposição | 13.245 |  |  |
+|  |  |  | Incent. artístico | 342 |  |  |
+|  |  |  | Intervenção urbana | 71 |  |  |
+|  |  |  | Oficina | 276.109 |  |  |
+|  |  |  | Palestra | 11.575 |  |  |
+|  |  | Atividade Literatura | Apresentação | 863.290 | Pessoal e Encargos | 5.477.622 |
+|  |  |  | Curso | 124.849 | Uso de Bens e Serviços | 20.806.521 |
+|  |  |  | Debate | 94.982 | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 1.641.762 |
+|  |  |  | Desenv. de experimentações |  |  |  |
+|  |  |  |  | 11.935 |  |  |
+|  |  |  | Exposição | 467.981 |  |  |
+|  |  |  | Incent. artístico | 395 |  |  |
+|  |  |  | Intervenção urbana | 125 |  |  |
+|  |  |  | Mediação | 198.520 |  |  |
+|  |  |  | Oficina | 122.070 |  |  |
+|  |  |  | Palestra | 193.420 |  |  |
+|  |  | Atividade Audiovisual | Curso | 75.699 | Pessoal e Encargos | 8.360.616 |
+|  |  |  | Debate | 105.402 | Uso de Bens e Serviços | 17.207.487 |
+|  |  |  | Desenv. de experimentações |  |  |  |
+|  |  |  |  | 5.421 |  |  |
+|  |  |  | Exibição | 844.414 |  |  |
+|  |  |  | Exposição | 10.840 |  |  |
+|  |  |  | Incent. artístico | 140 |  |  |
+|  |  |  | Intervenção urbana | 5.010 |  |  |
+|  |  |  | Oficina | 58.337 |  |  |
+|  |  |  | Palestra | 4.118 |  |  |
+|  |  | Atividade Biblioteca | Captação e difusão de livros |  | Pessoal e Encargos | 24.767.570 |
+|  |  |  |  | 27.713 | Uso de Bens e Serviços | 8.604.457 |
+|  |  |  | Consulta | 4.424.217 | Investimentos | 131.000 |
+|  |  |  | Empréstimo | 659.587 |  |  |
+|  |  |  | Oficina | 34.369 |  |  |
+|  |  |  | Pesquisa doc. | 5.707 |  |  |
+|  | 122 - Administração Geral | Atividade Comunicação Institucional | DN/DDRR | 28 | Pessoal e Encargos | 12.717.617 |
+|  |  |  |  |  | Uso de Bens e Serviços | 46.600.661 |
+|  |  | Atividade Infraestrutura, Operações e Serviços | DN/DDRR | 28 | Pessoal e Encargos | 156.622.228 |
+|  |  |  |  |  | Uso de Bens e Serviços | 169.326.037 |
+|  |  |  |  |  | Despesas Financeiras | 57.975 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 480.932 |
+|  |  |  |  |  | Investimentos | 49.461 |
+|  |  | Atividade Pesquisas e Estudos Especializados | DN/DDRR | 28 | Pessoal e Encargos | 10.045.326 |
+|  |  |  |  |  | Uso de Bens e Serviços | 5.594.967 |
+|  |  | Atividade Desenvolvimento de Projetos-Piloto | DN/DDRR | 28 | Pessoal e Encargos | 33.479.807 |
+|  |  |  |  |  | Uso de Bens e Serviços | 12.258.722 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 534.520 |
+|  |  | Atividade Direção, Coordenação e Supervisão | DN/DDRR | 28 | Pessoal e Encargos | 105.541.391 |
+|  |  |  |  |  | Uso de Bens e Serviços | 5.341.353 |
+|  |  |  |  |  | Despesas Financeiras | 27.167 |
+|  |  |  |  |  | Investimentos | 10.000 |
+|  |  | Atividade Cooperação Financeira | DDRR | 27 | Uso de Bens e Serviços | 100.000 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições | 2.867.598 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos | 4.301.397 |
+|  |  | Atividade Cooperação Técnica | DN/DDRR | 28 | Pessoal e Encargos | 8.786.856 |
+|  |  |  |  |  | Uso de Bens e Serviços | 8.458.540 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 16.955.579 |
+|  |  |  |  |  | Investimentos | 190.000 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos | 200.573 |
+|  |  | Atividade Capacitação e Desenvolvimento de Pessoas | Servidores | 4.102 | Pessoal e Encargos | 3.056.343 |
+|  |  |  |  |  | Uso de Bens e Serviços | 928.071 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 595.067 |
+|  |  | Implantação, Ampliação e Modernização de Unidades Físicas | UUOO | 107 | Pessoal e Encargos | 862 |
+|  |  |  |  |  | Uso de Bens e Serviços | 1.766.100 |
+|  |  |  |  |  | Investimentos | 122.625.328 |
+|  |  |  |  |  | Inversões Financeiras | 110.553.443 |
+| Total do Programa Cultura | 1.447.141.743 |  |  |  |  |  |
 
 ANEXO - IIDETALHAMENTO DA DESPESA ORÇAMENTÁRIA
 
@@ -91,7 +368,76 @@ Objetivo do Programa: Assegurar ao trabalhador do comércio de bens, serviços, 
 
 Indicadores do Programa: Alcance da meta estabelecida e Custo médio das ações
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Função</p></td><td><p>Subfunção</p></td><td><p>Ação</p></td><td><p>Meta de Desempenho</p></td><td><p>Grupo de Despesa</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td><td><p>Realização</p></td><td><p>Meta</p></td><td></td><td></td></tr><tr><td><p>08 Assistência Social</p></td><td><p>813 - Lazer</p></td><td><p>Atividade Desenvolvimento Físico-Esportivo</p></td><td><p>Avaliação</p></td><td><p>80.538</p></td><td><p>Pessoal e Encargos</p></td><td><p>226.663.276</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Reavaliação</p></td><td><p>41.419</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>79.975.559</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Apresentação esportiva</p></td><td><p>148.595</p></td><td><p>Despesas Financeiras</p></td><td><p>98.938</p></td></tr><tr><td></td><td></td><td></td><td><p>Aula especial</p></td><td><p>2.722.075</p></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>115.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Competição</p></td><td><p>1.982.321</p></td><td><p>Investimentos</p></td><td><p>59.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Oficina</p></td><td><p>56.303</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Palestra</p></td><td><p>26.589</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Treino</p></td><td><p>65.378</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Exercício físico coletivo</p></td><td><p>7.286.320</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Exercício físico individual</p></td><td><p>12.844.785</p></td><td></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Esporte coletivo</p></td><td><p>2.415.103</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Esporte individual</p></td><td><p>2.925.107</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Esporte radical e da natureza</p></td><td><p>105.631</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Luta</p></td><td><p>548.185</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Multipráticas esportivas</p></td><td><p>1.316.349</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Recreação</p></td><td><p>Colônia de Férias</p></td><td><p>280.920</p></td><td><p>Pessoal e Encargos</p></td><td><p>62.102.394</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Festa/Festividade</p></td><td><p>1.010.246</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>59.674.826</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Frequência a parque aquático</p></td><td><p></p></td><td><p>Despesas Financeiras</p></td><td><p>68.807</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7.658.184</p></td><td><p>Investimentos</p></td><td><p>176.750</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Jogos, brinquedos e brincadeiras</p></td><td><p></p></td><td><p>Inversões Financeiras</p></td><td><p>210.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7.163.849</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Jogos de salão</p></td><td><p>2.159.943</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Passeio recreativo</p></td><td><p>148.967</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Recreação esportiva</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>14.885.270</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Reunião dançante</p></td><td><p>472.500</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Sarau recreativo</p></td><td><p>95.961</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Turismo Social</p></td><td><p>Excursão</p></td><td><p>391.935</p></td><td><p>Pessoal e Encargos</p></td><td><p>65.979.895</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Passeio</p></td><td><p>85.025</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>118.376.067</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Hospedagem</p></td><td><p>2.102.241</p></td><td><p>Despesas Financeiras</p></td><td><p>604.739</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Hospedagem day-use</p></td><td><p></p></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>- 4.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>84.695</p></td><td><p>Investimentos</p></td><td><p>546.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Passeio local</p></td><td><p>133.805</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Traslado</p></td><td><p>66.749</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>122 - Administração Geral</p></td><td><p>Atividade Comunicação Institucional</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>3.278.114</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>33.948.460</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Infraestrutura, Operações e Serviços</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>128.440.405</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>293.687.048</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>737.031</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>1.340.104</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>710.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Pesquisas e Estudos Especializados</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>80.854</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>274.811</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>81.245</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Desenvolvimento de Projetos-Piloto</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>9.761.971</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>24.609.351</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>733.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Direção, Coordenação e Supervisão</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>102.767.414</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>6.231.218</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>29.157</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>408.800</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>211.383</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Cooperação Financeira</p></td><td><p>DDRR</p></td><td><p>27</p></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições</p></td><td><p>2.867.598</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos</p></td><td><p>4.301.397</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Cooperação Técnica</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>5.490.184</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>2.314.413</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>4.392.398</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>22.040</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Capacitação e Desenvolvimento de Pessoas</p></td><td><p>Servidores</p></td><td><p>4.585</p></td><td><p>Pessoal e Encargos</p></td><td><p>3.133.960</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>1.257.944</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>59.552</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Implantação, Ampliação e Modernização de Unidades Físicas</p></td><td><p>UUOO</p></td><td><p>146</p></td><td><p>Pessoal e Encargos</p></td><td><p>2.377.470</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>6.012.798</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>59.911.313</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>87.068.028</p></td></tr><tr><td><p>Total do Programa Lazer</p></td><td><p>1.401.186.712</p></td></tr></table>
+| R$ 1,00 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Função | Subfunção | Ação | Meta de Desempenho | Grupo de Despesa | Valor |  |
+|  |  |  | Realização | Meta |  |  |
+| 08 Assistência Social | 813 - Lazer | Atividade Desenvolvimento Físico-Esportivo | Avaliação | 80.538 | Pessoal e Encargos | 226.663.276 |
+|  |  |  | Reavaliação | 41.419 | Uso de Bens e Serviços | 79.975.559 |
+|  |  |  | Apresentação esportiva | 148.595 | Despesas Financeiras | 98.938 |
+|  |  |  | Aula especial | 2.722.075 | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 115.000 |
+|  |  |  | Competição | 1.982.321 | Investimentos | 59.000 |
+|  |  |  | Oficina | 56.303 |  |  |
+|  |  |  | Palestra | 26.589 |  |  |
+|  |  |  | Treino | 65.378 |  |  |
+|  |  |  | Exercício físico coletivo | 7.286.320 |  |  |
+|  |  |  | Exercício físico individual | 12.844.785 |  |  |
+|  |  |  | Esporte coletivo | 2.415.103 |  |  |
+|  |  |  | Esporte individual | 2.925.107 |  |  |
+|  |  |  | Esporte radical e da natureza | 105.631 |  |  |
+|  |  |  | Luta | 548.185 |  |  |
+|  |  |  | Multipráticas esportivas | 1.316.349 |  |  |
+|  |  | Atividade Recreação | Colônia de Férias | 280.920 | Pessoal e Encargos | 62.102.394 |
+|  |  |  | Festa/Festividade | 1.010.246 | Uso de Bens e Serviços | 59.674.826 |
+|  |  |  | Frequência a parque aquático |  | Despesas Financeiras | 68.807 |
+|  |  |  |  | 7.658.184 | Investimentos | 176.750 |
+|  |  |  | Jogos, brinquedos e brincadeiras |  | Inversões Financeiras | 210.000 |
+|  |  |  |  | 7.163.849 |  |  |
+|  |  |  | Jogos de salão | 2.159.943 |  |  |
+|  |  |  | Passeio recreativo | 148.967 |  |  |
+|  |  |  | Recreação esportiva |  |  |  |
+|  |  |  |  | 14.885.270 |  |  |
+|  |  |  | Reunião dançante | 472.500 |  |  |
+|  |  |  | Sarau recreativo | 95.961 |  |  |
+|  |  | Atividade Turismo Social | Excursão | 391.935 | Pessoal e Encargos | 65.979.895 |
+|  |  |  | Passeio | 85.025 | Uso de Bens e Serviços | 118.376.067 |
+|  |  |  | Hospedagem | 2.102.241 | Despesas Financeiras | 604.739 |
+|  |  |  | Hospedagem day-use |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | - 4.000 |
+|  |  |  |  | 84.695 | Investimentos | 546.000 |
+|  |  |  | Passeio local | 133.805 |  |  |
+|  |  |  | Traslado | 66.749 |  |  |
+|  | 122 - Administração Geral | Atividade Comunicação Institucional | DN/DDRR | 28 | Pessoal e Encargos | 3.278.114 |
+|  |  |  |  |  | Uso de Bens e Serviços | 33.948.460 |
+|  |  | Atividade Infraestrutura, Operações e Serviços | DN/DDRR | 28 | Pessoal e Encargos | 128.440.405 |
+|  |  |  |  |  | Uso de Bens e Serviços | 293.687.048 |
+|  |  |  |  |  | Despesas Financeiras | 737.031 |
+|  |  |  |  |  | Investimentos | 1.340.104 |
+|  |  |  |  |  | Inversões Financeiras | 710.000 |
+|  |  | Atividade Pesquisas e Estudos Especializados | DN/DDRR | 28 | Pessoal e Encargos | 80.854 |
+|  |  |  |  |  | Uso de Bens e Serviços | 274.811 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 81.245 |
+|  |  | Atividade Desenvolvimento de Projetos-Piloto | DN/DDRR | 28 | Pessoal e Encargos | 9.761.971 |
+|  |  |  |  |  | Uso de Bens e Serviços | 24.609.351 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 733.000 |
+|  |  | Atividade Direção, Coordenação e Supervisão | DN/DDRR | 28 | Pessoal e Encargos | 102.767.414 |
+|  |  |  |  |  | Uso de Bens e Serviços | 6.231.218 |
+|  |  |  |  |  | Despesas Financeiras | 29.157 |
+|  |  |  |  |  | Investimentos | 408.800 |
+|  |  |  |  |  | Inversões Financeiras | 211.383 |
+|  |  | Atividade Cooperação Financeira | DDRR | 27 | Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições | 2.867.598 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos | 4.301.397 |
+|  |  | Atividade Cooperação Técnica | DN/DDRR | 28 | Pessoal e Encargos | 5.490.184 |
+|  |  |  |  |  | Uso de Bens e Serviços | 2.314.413 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 4.392.398 |
+|  |  |  |  |  | Investimentos | 22.040 |
+|  |  | Atividade Capacitação e Desenvolvimento de Pessoas | Servidores | 4.585 | Pessoal e Encargos | 3.133.960 |
+|  |  |  |  |  | Uso de Bens e Serviços | 1.257.944 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 59.552 |
+|  |  | Implantação, Ampliação e Modernização de Unidades Físicas | UUOO | 146 | Pessoal e Encargos | 2.377.470 |
+|  |  |  |  |  | Uso de Bens e Serviços | 6.012.798 |
+|  |  |  |  |  | Investimentos | 59.911.313 |
+|  |  |  |  |  | Inversões Financeiras | 87.068.028 |
+| Total do Programa Lazer | 1.401.186.712 |  |  |  |  |  |
 
 ANEXO - IIDETALHAMENTO DA DESPESA ORÇAMENTÁRIA
 
@@ -105,7 +451,88 @@ Objetivo do Programa: Assegurar ao trabalhador do comércio de bens, serviços, 
 
 Indicadores do Programa: Alcance da meta estabelecida e Custo médio das ações
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Função</p></td><td><p>Subfunção</p></td><td><p>Ação</p></td><td><p>Meta de Desempenho</p></td><td><p>Grupo de Despesa</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td><td><p>Realização</p></td><td><p>Meta</p></td><td></td><td></td></tr><tr><td><p>08 Assistência Social</p></td><td><p>244 - Assistência Comunitária</p></td><td><p>Atividade Desenvolvimento Comunitário</p></td><td><p>Campanha</p></td><td><p>133.369</p></td><td><p>Pessoal e Encargos</p></td><td><p>6.330.659</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Curso</p></td><td><p>309.417</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>5.159.782</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Encontro</p></td><td><p>105.429</p></td><td><p>Investimentos</p></td><td><p>5.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Oficina</p></td><td><p>252.372</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Palestra</p></td><td><p>38.669</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Reunião</p></td><td><p>19.788</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Roda de conversa</p></td><td><p>43.563</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Segurança Alimentar e Apoio Social</p></td><td><p>Curso</p></td><td><p>30.665</p></td><td><p>Pessoal e Encargos</p></td><td><p>19.058.437</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Encontro</p></td><td><p>12.261</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>16.701.025</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Oficina</p></td><td><p>71.139</p></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>100.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Orientação</p></td><td><p>14.499</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Palestra</p></td><td><p>42.840</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Distribuição (kg)</p></td><td><p>40.350.287</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Doadores</p></td><td><p>1.147.377</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Pessoas cadastradas</p></td><td><p>2.241.050</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Vestuário:</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Distrib. (Unid)</p></td><td><p>1.157.963</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td><p>Beneficiados</p></td><td><p>379.432</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Prod. higiene pessoal:</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Distrib. (Unid)</p></td><td><p>208.613</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td><p>Beneficiados</p></td><td><p>153.205</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Produtos de limpeza:</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Distrib. (Unid)</p></td><td><p>137.544</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td><p>Beneficiados</p></td><td><p>73.231</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Outros:</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Distrib. (Unid)</p></td><td><p>177.263</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td><p>Beneficiados</p></td><td><p>107.861</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Trabalho Social com Grupos</p></td><td><p>Ação de voluntariado</p></td><td><p>9.985</p></td><td><p>Pessoal e Encargos</p></td><td><p>21.909.224</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Campanha</p></td><td><p>59.612</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>10.351.540</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Consulta social</p></td><td><p>27.570</p></td><td><p>Despesas Financeiras</p></td><td><p>661</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Curso</p></td><td><p>318.202</p></td><td><p>Investimentos</p></td><td><p>27.840</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Encontro</p></td><td><p>69.534</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Oficina</p></td><td><p>297.476</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Palestra</p></td><td><p>64.676</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Reunião</p></td><td><p>201.647</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Visita domiciliar, inst. e com.</p></td><td><p>187.971</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Grupos:</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>de Idosos</p></td><td><p>547</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>de Crianças</p></td><td><p>405</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>de Adolescentes</p></td><td><p>26</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>de Pais</p></td><td><p>36</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Intergeracionais</p></td><td><p>29</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Voluntários</p></td><td><p>37</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Outros</p></td><td><p>28</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Assistência Especializada</p></td><td><p>Odontologia</p></td><td><p>282</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>149.399</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Turismo Social (hospedagem)</p></td><td><p>270</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Turismo Social (excursões)</p></td><td><p>4</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Outros</p></td><td><p>69</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td><p>Referenc. de Serviços</p></td><td><p>898</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>122 - Administração Geral</p></td><td><p>Atividade Comunicação Institucional</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>1.416.553</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>8.780.727</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>90.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Infraestrutura, Operações e Serviços</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>28.102.247</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>42.606.211</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>45.009</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>328.554</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Pesquisas e Estudos Especializados</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>534.063</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>703.307</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>114.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Desenvolvimento de Projetos-Piloto</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>2.186.991</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>3.406.054</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>227.094</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Direção, Coordenação e Supervisão</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>34.489.891</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>2.622.717</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>26.666</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Cooperação Financeira</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>535.783</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>12.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Cooperação Técnica</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>1.508.481</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>776.273</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>469.600</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Capacitação e Desenvolvimento de Pessoas</p></td><td><p>Servidores</p></td><td><p>788</p></td><td><p>Pessoal e Encargos</p></td><td><p>776.621</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>699.359</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>243.441</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Implantação, Ampliação e Modernização de Unidades Físicas</p></td><td><p>UUOO</p></td><td><p>61</p></td><td><p>Pessoal e Encargos</p></td><td><p>736.865</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>3.827.847</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>64.436.029</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>24.790.000</p></td></tr><tr><td><p>Total do Programa Assistência</p></td><td><p>316.273.950</p></td></tr></table>
+| R$ 1,00 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Função | Subfunção | Ação | Meta de Desempenho | Grupo de Despesa | Valor |  |
+|  |  |  | Realização | Meta |  |  |
+| 08 Assistência Social | 244 - Assistência Comunitária | Atividade Desenvolvimento Comunitário | Campanha | 133.369 | Pessoal e Encargos | 6.330.659 |
+|  |  |  | Curso | 309.417 | Uso de Bens e Serviços | 5.159.782 |
+|  |  |  | Encontro | 105.429 | Investimentos | 5.000 |
+|  |  |  | Oficina | 252.372 |  |  |
+|  |  |  | Palestra | 38.669 |  |  |
+|  |  |  | Reunião | 19.788 |  |  |
+|  |  |  | Roda de conversa | 43.563 |  |  |
+|  |  | Atividade Segurança Alimentar e Apoio Social | Curso | 30.665 | Pessoal e Encargos | 19.058.437 |
+|  |  |  | Encontro | 12.261 | Uso de Bens e Serviços | 16.701.025 |
+|  |  |  | Oficina | 71.139 | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 100.000 |
+|  |  |  | Orientação | 14.499 |  |  |
+|  |  |  | Palestra | 42.840 |  |  |
+|  |  |  | Distribuição (kg) | 40.350.287 |  |  |
+|  |  |  | Doadores | 1.147.377 |  |  |
+|  |  |  | Pessoas cadastradas | 2.241.050 |  |  |
+|  |  |  | Vestuário: |  |  |  |
+|  |  |  | Distrib. (Unid) | 1.157.963 |  |  |
+|  |  |  | Beneficiados | 379.432 |  |  |
+|  |  |  | Prod. higiene pessoal: |  |  |  |
+|  |  |  | Distrib. (Unid) | 208.613 |  |  |
+|  |  |  | Beneficiados | 153.205 |  |  |
+|  |  |  | Produtos de limpeza: |  |  |  |
+|  |  |  | Distrib. (Unid) | 137.544 |  |  |
+|  |  |  | Beneficiados | 73.231 |  |  |
+|  |  |  | Outros: |  |  |  |
+|  |  |  | Distrib. (Unid) | 177.263 |  |  |
+|  |  |  | Beneficiados | 107.861 |  |  |
+|  |  | Atividade Trabalho Social com Grupos | Ação de voluntariado | 9.985 | Pessoal e Encargos | 21.909.224 |
+|  |  |  | Campanha | 59.612 | Uso de Bens e Serviços | 10.351.540 |
+|  |  |  | Consulta social | 27.570 | Despesas Financeiras | 661 |
+|  |  |  | Curso | 318.202 | Investimentos | 27.840 |
+|  |  |  | Encontro | 69.534 |  |  |
+|  |  |  | Oficina | 297.476 |  |  |
+|  |  |  | Palestra | 64.676 |  |  |
+|  |  |  | Reunião | 201.647 |  |  |
+|  |  |  | Visita domiciliar, inst. e com. | 187.971 |  |  |
+|  |  |  | Grupos: |  |  |  |
+|  |  |  | de Idosos | 547 |  |  |
+|  |  |  | de Crianças | 405 |  |  |
+|  |  |  | de Adolescentes | 26 |  |  |
+|  |  |  | de Pais | 36 |  |  |
+|  |  |  | Intergeracionais | 29 |  |  |
+|  |  |  | Voluntários | 37 |  |  |
+|  |  |  | Outros | 28 |  |  |
+|  |  | Atividade Assistência Especializada | Odontologia | 282 | Uso de Bens e Serviços | 149.399 |
+|  |  |  | Turismo Social (hospedagem) | 270 |  |  |
+|  |  |  | Turismo Social (excursões) | 4 |  |  |
+|  |  |  | Outros | 69 |  |  |
+|  |  |  | Referenc. de Serviços | 898 |  |  |
+|  | 122 - Administração Geral | Atividade Comunicação Institucional | DN/DDRR | 28 | Pessoal e Encargos | 1.416.553 |
+|  |  |  |  |  | Uso de Bens e Serviços | 8.780.727 |
+|  |  |  |  |  | Investimentos | 90.000 |
+|  |  | Atividade Infraestrutura, Operações e Serviços | DN/DDRR | 28 | Pessoal e Encargos | 28.102.247 |
+|  |  |  |  |  | Uso de Bens e Serviços | 42.606.211 |
+|  |  |  |  |  | Despesas Financeiras | 45.009 |
+|  |  |  |  |  | Investimentos | 328.554 |
+|  |  | Atividade Pesquisas e Estudos Especializados | DN/DDRR | 28 | Pessoal e Encargos | 534.063 |
+|  |  |  |  |  | Uso de Bens e Serviços | 703.307 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 114.000 |
+|  |  | Atividade Desenvolvimento de Projetos-Piloto | DN/DDRR | 28 | Pessoal e Encargos | 2.186.991 |
+|  |  |  |  |  | Uso de Bens e Serviços | 3.406.054 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 227.094 |
+|  |  | Atividade Direção, Coordenação e Supervisão | DN/DDRR | 28 | Pessoal e Encargos | 34.489.891 |
+|  |  |  |  |  | Uso de Bens e Serviços | 2.622.717 |
+|  |  |  |  |  | Despesas Financeiras | 26.666 |
+|  |  | Atividade Cooperação Financeira | DN/DDRR | 28 | Uso de Bens e Serviços | 535.783 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 12.000.000 |
+|  |  | Atividade Cooperação Técnica | DN/DDRR | 28 | Pessoal e Encargos | 1.508.481 |
+|  |  |  |  |  | Uso de Bens e Serviços | 776.273 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 469.600 |
+|  |  | Atividade Capacitação e Desenvolvimento de Pessoas | Servidores | 788 | Pessoal e Encargos | 776.621 |
+|  |  |  |  |  | Uso de Bens e Serviços | 699.359 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 243.441 |
+|  |  | Implantação, Ampliação e Modernização de Unidades Físicas | UUOO | 61 | Pessoal e Encargos | 736.865 |
+|  |  |  |  |  | Uso de Bens e Serviços | 3.827.847 |
+|  |  |  |  |  | Investimentos | 64.436.029 |
+|  |  |  |  |  | Inversões Financeiras | 24.790.000 |
+| Total do Programa Assistência | 316.273.950 |  |  |  |  |  |
 
 ANEXO - IIDETALHAMENTO DA DESPESA ORÇAMENTÁRIA
 
@@ -119,7 +546,87 @@ Objetivo do Programa: Assegurar a realização de ações de apoio administrativ
 
 Indicadores do Programa: Alcance da meta estabelecida e Custo médio das ações
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Função</p></td><td><p>Subfunção</p></td><td><p>Ação</p></td><td><p>Meta de Desempenho</p></td><td><p>Grupo de Despesa</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td><td><p>Realização</p></td><td><p>Meta</p></td><td></td><td></td></tr><tr><td><p>08 Assistência Social</p></td><td><p>122 - Administração Geral</p></td><td><p>Atividade Deliberação</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>5.810.293</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>5.742.290</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>500</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Administração de Pessoal</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>138.627.654</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>33.820.488</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>- 45.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>90.795</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>5.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Logística e Patrimônio</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>80.454.940</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>21.200.884</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>541.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Gestão de Tecnologia da Informação e Telecomunicação</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>42.013.953</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>65.837.335</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrat.</p></td><td><p>10.491</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>471.779</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Programação e Avaliação</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>14.120.802</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>2.097.199</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrat.</p></td><td><p>63.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>- 160.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Amortização e Encargos de Financiamento</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Despesas Financeiras</p></td><td><p>- 5.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições</p></td><td><p>6.572.591</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>- 170.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Serviços Financeiros</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>49.277.174</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>190.581.493</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>10.884.901</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições</p></td><td><p>166.483.138</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrat.</p></td><td><p>200.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>26.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Controladoria, Auditoria e Fiscalização</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>7.510.764</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>5.741.286</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Relacionamento com Clientes</p></td><td><p>Comerciários e</p><p>Dependentes</p></td><td><p>5.815.437</p></td><td><p>Pessoal e Encargos</p></td><td><p>61.305.505</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>24.590.250</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>26.626</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>35.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Serviços Jurídicos</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>22.809.134</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>42.087.701</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Comunicação Institucional</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>14.061.556</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>22.313.589</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrativos</p></td><td><p>315.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Infraestrutura, Operações e Serviços</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>68.925.656</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>56.630.524</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>68.170</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>3.588.862</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>2.745.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Pesquisas e Estudos Especializados</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>600.684</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>13.477.149</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrat.</p></td><td><p>158.466</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Desenvolvimento de Projetos-Piloto</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>1.112.845</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>1.778.314</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrat.</p></td><td><p>275.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Direção, Coordenação e Supervisão</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>232.452.176</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>76.379.056</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>42.166</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrat.</p></td><td><p>950.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>708.700</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>2.496.197</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Cooperação Financeira</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>- 1</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>1.813.141</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>195.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições</p></td><td><p>253.046.568</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>60.772.150</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>3.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos</p></td><td><p>152.393.534</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Cooperação Técnica</p></td><td><p>DN/DDRR</p></td><td><p>28</p></td><td><p>Pessoal e Encargos</p></td><td><p>23.178.154</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>14.625.954</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Outras Transf. a Instit. Privadas s/Fins Lucrat.</p></td><td><p>1.243.316</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividade Capacitação e Desenvolvimento de Pessoas</p></td><td><p>Servidores</p></td><td><p>8.149</p></td><td><p>Pessoal e Encargos</p></td><td><p>12.090.862</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>7.245.904</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Despesas Financeiras</p></td><td><p>100</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Implantação, Ampliação e Modernização de Unidades Físicas</p></td><td><p>UUOO</p></td><td><p>187</p></td><td><p>Pessoal e Encargos</p></td><td><p>10.507.161</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Uso de Bens e Serviços</p></td><td><p>7.860.356</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições</p></td><td><p>2.655.221</p></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td><p>Investimentos</p></td><td><p>267.576.340</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Inversões Financeiras</p></td><td><p>95.420.809</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos</p></td><td><p>3.000.000</p></td></tr><tr><td><p>Total do Programa Administração</p></td><td><p>2.414.363.645</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>7.578.569.574</p></td></tr></table>
+| R$ 1,00 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Função | Subfunção | Ação | Meta de Desempenho | Grupo de Despesa | Valor |  |
+|  |  |  | Realização | Meta |  |  |
+| 08 Assistência Social | 122 - Administração Geral | Atividade Deliberação | DN/DDRR | 28 | Pessoal e Encargos | 5.810.293 |
+|  |  |  |  |  | Uso de Bens e Serviços | 5.742.290 |
+|  |  |  |  |  | Despesas Financeiras | 500 |
+|  |  | Atividade Administração de Pessoal | DN/DDRR | 28 | Pessoal e Encargos | 138.627.654 |
+|  |  |  |  |  | Uso de Bens e Serviços | 33.820.488 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | - 45.000 |
+|  |  |  |  |  | Investimentos | 90.795 |
+|  |  |  |  |  | Inversões Financeiras | 5.000 |
+|  |  | Atividade Logística e Patrimônio | DN/DDRR | 28 | Pessoal e Encargos | 80.454.940 |
+|  |  |  |  |  | Uso de Bens e Serviços | 21.200.884 |
+|  |  |  |  |  | Investimentos | 541.000 |
+|  |  | Atividade Gestão de Tecnologia da Informação e Telecomunicação | DN/DDRR | 28 | Pessoal e Encargos | 42.013.953 |
+|  |  |  |  |  | Uso de Bens e Serviços | 65.837.335 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrat. | 10.491 |
+|  |  |  |  |  | Investimentos | 471.779 |
+|  |  | Atividade Programação e Avaliação | DN/DDRR | 28 | Pessoal e Encargos | 14.120.802 |
+|  |  |  |  |  | Uso de Bens e Serviços | 2.097.199 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrat. | 63.000 |
+|  |  |  |  |  | Investimentos | - 160.000 |
+|  |  | Amortização e Encargos de Financiamento | DN/DDRR | 28 | Despesas Financeiras | - 5.000 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições | 6.572.591 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | - 170.000 |
+|  |  | Atividade Serviços Financeiros | DN/DDRR | 28 | Pessoal e Encargos | 49.277.174 |
+|  |  |  |  |  | Uso de Bens e Serviços | 190.581.493 |
+|  |  |  |  |  | Despesas Financeiras | 10.884.901 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições | 166.483.138 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrat. | 200.000 |
+|  |  |  |  |  | Investimentos | 26.000 |
+|  |  | Atividade Controladoria, Auditoria e Fiscalização | DN/DDRR | 28 | Pessoal e Encargos | 7.510.764 |
+|  |  |  |  |  | Uso de Bens e Serviços | 5.741.286 |
+|  |  | Atividade Relacionamento com Clientes | Comerciários e<br>Dependentes | 5.815.437 | Pessoal e Encargos | 61.305.505 |
+|  |  |  |  |  | Uso de Bens e Serviços | 24.590.250 |
+|  |  |  |  |  | Despesas Financeiras | 26.626 |
+|  |  |  |  |  | Investimentos | 35.000 |
+|  |  | Atividade Serviços Jurídicos | DN/DDRR | 28 | Pessoal e Encargos | 22.809.134 |
+|  |  |  |  |  | Uso de Bens e Serviços | 42.087.701 |
+|  |  | Atividade Comunicação Institucional | DN/DDRR | 28 | Pessoal e Encargos | 14.061.556 |
+|  |  |  |  |  | Uso de Bens e Serviços | 22.313.589 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrativos | 315.000 |
+|  |  | Atividade Infraestrutura, Operações e Serviços | DN/DDRR | 28 | Pessoal e Encargos | 68.925.656 |
+|  |  |  |  |  | Uso de Bens e Serviços | 56.630.524 |
+|  |  |  |  |  | Despesas Financeiras | 68.170 |
+|  |  |  |  |  | Investimentos | 3.588.862 |
+|  |  |  |  |  | Inversões Financeiras | 2.745.000 |
+|  |  | Atividade Pesquisas e Estudos Especializados | DN/DDRR | 28 | Pessoal e Encargos | 600.684 |
+|  |  |  |  |  | Uso de Bens e Serviços | 13.477.149 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrat. | 158.466 |
+|  |  | Atividade Desenvolvimento de Projetos-Piloto | DN/DDRR | 28 | Pessoal e Encargos | 1.112.845 |
+|  |  |  |  |  | Uso de Bens e Serviços | 1.778.314 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrat. | 275.000 |
+|  |  | Atividade Direção, Coordenação e Supervisão | DN/DDRR | 28 | Pessoal e Encargos | 232.452.176 |
+|  |  |  |  |  | Uso de Bens e Serviços | 76.379.056 |
+|  |  |  |  |  | Despesas Financeiras | 42.166 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrat. | 950.000 |
+|  |  |  |  |  | Investimentos | 708.700 |
+|  |  |  |  |  | Inversões Financeiras | 2.496.197 |
+|  |  | Atividade Cooperação Financeira | DN/DDRR | 28 | Pessoal e Encargos | - 1 |
+|  |  |  |  |  | Uso de Bens e Serviços | 1.813.141 |
+|  |  |  |  |  | Despesas Financeiras | 195.000 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições | 253.046.568 |
+|  |  |  |  |  | Investimentos | 60.772.150 |
+|  |  |  |  |  | Inversões Financeiras | 3.000.000 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos | 152.393.534 |
+|  |  | Atividade Cooperação Técnica | DN/DDRR | 28 | Pessoal e Encargos | 23.178.154 |
+|  |  |  |  |  | Uso de Bens e Serviços | 14.625.954 |
+|  |  |  |  |  | Outras Transf. a Instit. Privadas s/Fins Lucrat. | 1.243.316 |
+|  |  | Atividade Capacitação e Desenvolvimento de Pessoas | Servidores | 8.149 | Pessoal e Encargos | 12.090.862 |
+|  |  |  |  |  | Uso de Bens e Serviços | 7.245.904 |
+|  |  |  |  |  | Despesas Financeiras | 100 |
+|  |  | Implantação, Ampliação e Modernização de Unidades Físicas | UUOO | 187 | Pessoal e Encargos | 10.507.161 |
+|  |  |  |  |  | Uso de Bens e Serviços | 7.860.356 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Contribuições | 2.655.221 |
+|  |  |  |  |  | Investimentos | 267.576.340 |
+|  |  |  |  |  | Inversões Financeiras | 95.420.809 |
+|  |  |  |  |  | Transf. a Inst. Priv. s/Fins Lucrat. - Investimentos | 3.000.000 |
+| Total do Programa Administração | 2.414.363.645 |  |  |  |  |  |
+| TOTAL GERAL | 7.578.569.574 |  |  |  |  |  |
 
 ANEXO - IIIRESUMO DA RECEITA E DA DESPESA SEGUNDO A CATEGORIA ECONÔMICA E GRUPO DE DESPESA
 
@@ -127,4 +634,21 @@ ANEXO - IIIRESUMO DA RECEITA E DA DESPESA SEGUNDO A CATEGORIA ECONÔMICA E GRUPO
 
 Unidade: Serviço Social do Comércio - Sesc - Retificativo Orçamentário 2018
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Receita</p></td><td><p>Despesa</p></td></tr><tr><td><p>Especificação</p></td><td><p>Valor</p></td><td><p>Especificação</p></td><td><p>Valor</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>6.623.420.154</p></td><td><p>Despesas Correntes</p></td><td><p>6.363.748.978</p></td></tr><tr><td><p></p></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Receita de Contribuições Sociais</p></td><td><p>5.250.062.988</p></td><td><p>Pessoal e Encargos</p></td><td><p>2.981.028.945</p></td></tr><tr><td><p>Receitas de Prestação de Serviços</p></td><td><p>897.020.382</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>2.821.582.529</p></td></tr><tr><td><p>Receitas de Outros Serviços</p></td><td><p>14.917.684</p></td><td><p>Despesas Financeiras</p></td><td><p>14.449.234</p></td></tr><tr><td><p>Receitas Financeiras</p></td><td><p>414.645.744</p></td><td><p>Transferências a Instituições Privadas s/ Fins Lucrativos - Contribuições</p></td><td><p>439.124.987</p></td></tr><tr><td><p>Transferências de Outras Fontes</p></td><td><p>33.441.431</p></td><td></td><td></td></tr><tr><td><p>Outras Receitas Correntes</p></td><td><p>13.331.925</p></td><td><p>Outras Transferências a Instituições Privadas s/ Fins Lucrativos</p></td><td><p>107.563.283</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>5.262.553</p></td><td><p>Despesas de Capital</p></td><td><p>1.214.820.596</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Outras Receitas de Capital</p></td><td><p>5.262.553</p></td><td><p>Investimentos</p></td><td><p>630.926.251</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Inversões Financeiras</p></td><td><p>412.419.034</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Transferências a Instituições Privadas s/ Fins Lucrativos - Investimentos</p></td><td><p>171.475.311</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Total</p></td><td><p>6.628.682.707</p></td><td><p>Total</p></td><td><p>7.578.569.574</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Mobilização de Recursos Financeiros</p></td><td><p>949.886.867</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p>7.578.569.574</p></td><td><p>TOTAL</p></td><td><p>7.578.569.574</p></td></tr></table>
+| R$ 1,00 |  |  |  |
+| --- | --- | --- | --- |
+| Receita | Despesa |  |  |
+| Especificação | Valor | Especificação | Valor |
+| Receitas Correntes | 6.623.420.154 | Despesas Correntes | 6.363.748.978 |
+| Receita de Contribuições Sociais | 5.250.062.988 | Pessoal e Encargos | 2.981.028.945 |
+| Receitas de Prestação de Serviços | 897.020.382 | Uso de Bens e Serviços | 2.821.582.529 |
+| Receitas de Outros Serviços | 14.917.684 | Despesas Financeiras | 14.449.234 |
+| Receitas Financeiras | 414.645.744 | Transferências a Instituições Privadas s/ Fins Lucrativos - Contribuições | 439.124.987 |
+| Transferências de Outras Fontes | 33.441.431 |  |  |
+| Outras Receitas Correntes | 13.331.925 | Outras Transferências a Instituições Privadas s/ Fins Lucrativos | 107.563.283 |
+| Receitas de Capital | 5.262.553 | Despesas de Capital | 1.214.820.596 |
+| Outras Receitas de Capital | 5.262.553 | Investimentos | 630.926.251 |
+|  |  | Inversões Financeiras | 412.419.034 |
+|  |  | Transferências a Instituições Privadas s/ Fins Lucrativos - Investimentos | 171.475.311 |
+| Total | 6.628.682.707 | Total | 7.578.569.574 |
+| Mobilização de Recursos Financeiros | 949.886.867 |  |  |
+| TOTAL | 7.578.569.574 | TOTAL | 7.578.569.574 |

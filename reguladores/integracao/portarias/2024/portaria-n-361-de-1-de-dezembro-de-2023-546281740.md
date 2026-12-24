@@ -27,8 +27,17 @@ Fernando Marcondes de Araújo Leão
 
 ## Anexo I — Valor da Tarifa d água, parcela k2, para o Projeto Público de Irrigação do DNOCS - Plano Operativo de 2023/2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p><p>CEST-PI</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K2.1 (R$/1000m3)</p></td>      <td rowspan="1" colspan="1"><p>K2.2 (R$/ha/mês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tabuleiros Litorâneos do Piauí</p></td>      <td rowspan="1" colspan="1"><p>R$ 124,20</p></td>      <td rowspan="1" colspan="1"><p>R$ 35,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria<br>CEST-PI</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2</td></tr>
+<tr><td></td><td></td><td>K2.1 (R$/1000m3)</td><td>K2.2 (R$/ha/mês)</td></tr>
+<tr><td></td><td>Tabuleiros Litorâneos do Piauí</td><td>R$ 124,20</td><td>R$ 35,00</td></tr>
+</table>
 
 ## Anexo II — Previsão de Arrecadamento da Tarifa k2 do Projeto Público de Irrigação do DNOCS - Plano Operativo de 2023/2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-PI</p></td>      <td rowspan="1" colspan="1"><p>Tabuleiros Litorâneos do Piauí</p></td>      <td rowspan="1" colspan="1"><p>R$ 501.050,37</p></td>      <td rowspan="1" colspan="1"><p>R$ 813.779,40</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.314.829,77</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-PI</td><td>Tabuleiros Litorâneos do Piauí</td><td>R$ 501.050,37</td><td>R$ 813.779,40</td><td>R$ 1.314.829,77</td></tr>
+</table>

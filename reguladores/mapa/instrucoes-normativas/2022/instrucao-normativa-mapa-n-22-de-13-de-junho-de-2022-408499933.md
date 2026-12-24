@@ -147,7 +147,15 @@ b) trinta por cento para a avaliação das metas intermediárias.
 
 **§ 2º** A pontuação de que trata o § 1º será concedida de acordo com os seguintes intervalos de percentual de cumprimento das metas institucionais globais e intermediárias:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual de cumprimento das metas institucionais</p></td>      <td rowspan="1" colspan="1"><p>pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt;= 80%</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 70% e  &lt;  80%</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 60% e  &lt;  70%</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 50% e  &lt;  60%</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 40% e  &lt;  50%</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 30% e  &lt;  40%</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 20% e  &lt;  30%</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+| Percentual de cumprimento das metas institucionais | pontos |
+| --- | --- |
+| &gt;= 80% | 80 |
+| &gt; = 70% e &lt; 80% | 70 |
+| &gt; = 60% e &lt; 70% | 60 |
+| &gt; = 50% e &lt; 60% | 50 |
+| &gt; = 40% e &lt; 50% | 40 |
+| &gt; = 30% e &lt; 40% | 30 |
+| &gt; = 20% e &lt; 30% | 20 |
 
 **§ 3º** Na hipótese de não haver metas intermediárias estabelecidas para a avaliação de desempenho em determinada unidade de avaliação, será considerado o índice de cumprimento das metas institucionais globais para a avaliação de desempenho institucional.
 
@@ -169,7 +177,11 @@ V - cumprimento das normas de procedimento e de conduta no desempenho das atribu
 
 **Art. 15.** A avaliação de desempenho individual será realizada pela chefia imediata, pelos pares da equipe de trabalho e pelo próprio servidor e terá, de acordo com o responsável pela avaliação, os seguintes pesos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Responsável pela Avaliação</p></td>      <td rowspan="1" colspan="1"><p>Peso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefia Imediata</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Integrantes da Equipe de Trabalho (Pares)</p></td>      <td rowspan="1" colspan="1"><p>25%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autoavaliação</p></td>      <td rowspan="1" colspan="1"><p>15%</p></td>     </tr>    </tbody>   </table>
+| Responsável pela Avaliação | Peso |
+| --- | --- |
+| Chefia Imediata | 60% |
+| Integrantes da Equipe de Trabalho (Pares) | 25% |
+| Autoavaliação | 15% |
 
 **§ 1º** A avaliação de desempenho individual será realizada, por meio da Ficha de Avaliação de Desempenho Individual, pela Chefia Imediata, e da Ficha de Avaliação de Desempenho Individual, pelos pares e pelo próprio servidor, constantes nos Anexos I e II desta Instrução Normativa, respectivamente.
 
@@ -229,7 +241,17 @@ II - um servidor indicado pela chefia imediata.
 
 **Art. 24.** O resultado final referente à autoavaliação será definido de acordo com os seguintes intervalos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Pontuação relativa à avaliação individual</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 40</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 35 e  &lt;  40</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 30 e  &lt;  35</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 25 e  &lt;  30</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 20 e  &lt;  25</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 15 e  &lt;  20</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 10 e  &lt;  15</p></td>      <td rowspan="1" colspan="1"><p>08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; = 5 e  &lt;  10</p></td>      <td rowspan="1" colspan="1"><p>06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> &lt;  5</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>     </tr>    </tbody>   </table>
+| Pontuação relativa à avaliação individual | Pontos |
+| --- | --- |
+| &gt; = 40 | 20 |
+| &gt; = 35 e &lt; 40 | 18 |
+| &gt; = 30 e &lt; 35 | 16 |
+| &gt; = 25 e &lt; 30 | 14 |
+| &gt; = 20 e &lt; 25 | 12 |
+| &gt; = 15 e &lt; 20 | 10 |
+| &gt; = 10 e &lt; 15 | 08 |
+| &gt; = 5 e &lt; 10 | 06 |
+| &lt; 5 | 04 |
 
 #### CAPÍTULO IV — DO PLANO DE TRABALHO
 
@@ -269,7 +291,11 @@ II - os servidores investidos em cargo em comissão do Grupo-Direção e Assesso
 
 **Art. 27.** Os servidores investidos em função de confiança ou cargo em comissão do Grupo-Direção e Assessoramento Superiores - DAS, níveis 3, 2 ou 1, serão avaliados pela chefia imediata, pelos pares da equipe de trabalho e por meio de autoavaliação, e a avaliação de desempenho individual terá, de acordo com o responsável pela avaliação, os seguintes pesos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Responsável pela Avaliação</p></td>      <td rowspan="1" colspan="1"><p>Peso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefia Imediata</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Integrantes da Equipe de Trabalho Subordinada</p></td>      <td rowspan="1" colspan="1"><p>25%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autoavaliação</p></td>      <td rowspan="1" colspan="1"><p>15%</p></td>     </tr>    </tbody>   </table>
+| Responsável pela Avaliação | Peso |
+| --- | --- |
+| Chefia Imediata | 60% |
+| Integrantes da Equipe de Trabalho Subordinada | 25% |
+| Autoavaliação | 15% |
 
 **§ 1º** Aplica-se aos servidores de que trata o caput o disposto nos arts. 14, 16, 17, 23 e 24 desta Instrução Normativa.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65945/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65945/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65945"
-sha256_texto: "d3d60f460247c81100eaee8d3f0107ba35a653a943eb524160e5d186dba3b2b0"
+sha256_texto: "a4242005784f4db84db8b48c51aed03f83cd981fb9d659c11c8fa1ccd67d4f7f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VCA nº 33, de 7 de julho de 2015
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<tr>  		<td>  			<p>13.878.426/0001-94</p>  		</td>  	</tr>  </table>
+13.878.426/0001-94

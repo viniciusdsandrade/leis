@@ -31,7 +31,9 @@ Considerando a Nota Técnica nº 27/2019, contida no NUP-SEI nº 25000.033586/20
 
 **Art. 1º** Ficam suspensos os recursos de incentivo de custeio e qualificação da Unidade de Pronto Atendimento (UPA 24h), a seguir descrita.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de habilitação em custeio</p></td><td><p>Portaria de qualificação</p></td><td><p>Custeio Anual</p></td><td><p>Qualificação Anual</p></td><td><p>Total de custeio anual repassado</p></td><td><p>Gestão</p></td></tr><tr><td><p>PR</p></td><td><p>Foz do Iguaçu</p></td><td><p>410830</p></td><td><p>6613136</p></td><td><p>PORTARIA Nº 3.463/GM/MS, DE 11 DE NOVEMBRO DE 2010</p></td><td><p>PORTARIA Nº 383/SAS/MS, DE 2 DE MAIO DE 2012 e PORTARIA Nº 1.155/GM/MS, DE 5 DE JUNHO DE 2012.</p></td><td><p>R$ 3.000.000,00</p></td><td><p>R$ 3.000.000,00</p></td><td><p>R$ 6.000.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de habilitação em custeio | Portaria de qualificação | Custeio Anual | Qualificação Anual | Total de custeio anual repassado | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Foz do Iguaçu | 410830 | 6613136 | PORTARIA Nº 3.463/GM/MS, DE 11 DE NOVEMBRO DE 2010 | PORTARIA Nº 383/SAS/MS, DE 2 DE MAIO DE 2012 e PORTARIA Nº 1.155/GM/MS, DE 5 DE JUNHO DE 2012. | R$ 3.000.000,00 | R$ 3.000.000,00 | R$ 6.000.000,00 | Municipal |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos financeiros a partir da 3ª (terceira) parcela de 2019.
 

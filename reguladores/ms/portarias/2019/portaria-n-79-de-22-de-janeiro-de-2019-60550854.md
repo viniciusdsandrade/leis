@@ -37,7 +37,15 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 02 00 PR 19</p></td></tr><tr><td><p>II - denominação: Hospital Angelina Caron/Sociedade Hospitalar Angelina Caron</p></td></tr><tr><td><p>III - CNPJ: 07.088.017/0001-91</p></td></tr><tr><td><p>IV - CNES: 0013633</p></td></tr><tr><td><p>V - endereço: Rodovia do Caqui, nº 1150, Bairro: Aracatuba, Campina Grande do Sul/PR, CEP: 83430-000.</p></td></tr></table>
+I - Nº do SNT: 2 02 00 PR 19
+
+II - denominação: Hospital Angelina Caron/Sociedade Hospitalar Angelina Caron
+
+III - CNPJ: 07.088.017/0001-91
+
+IV - CNES: 0013633
+
+V - endereço: Rodovia do Caqui, nº 1150, Bairro: Aracatuba, Campina Grande do Sul/PR, CEP: 83430-000.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,35 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 09 PR 05</p></td></tr><tr><td><p>II - responsável técnico: Mauro Roberto Duarte Monteiro, gastrenterologista e hepatologista, CRM 14718;</p></td></tr><tr><td><p>III - membro: Matheus Martins Macri, cirurgião do aparelho digestivo, CRM 20197;</p></td></tr><tr><td><p>IV - membro: José Sampaio Neto, cirurgião geral, CRM 24905;</p></td></tr><tr><td><p>V - membro: Ezequiel Milani Machado, anestesiologista, CRM 18483;</p></td></tr><tr><td><p>VI - membro: Filipe Carlos Caron, cirurgião cardiovascular, CRM 24313;</p></td></tr><tr><td><p>VII - membro: Carla Martinez Menini, cirurgiã geral, CRM 19467;</p></td></tr><tr><td><p>VIII - membro: Matheus Takahashi Garcia, cirurgião geral, CRM 24781;</p></td></tr><tr><td><p>IX - membro: Gabriel Luiz Varaschin, cirurgião geral, CRM 22596;</p></td></tr><tr><td><p>X - membro: Eduardo Ferreira de Oliveira, anestesiologista, CRM 8314;</p></td></tr><tr><td><p>XI - membro: Everson Keiti Takaiama, anestesiologista, CRM 15632;</p></td></tr><tr><td><p>XII - membro: Eduardo Ferreira de Oliveira, anestesiologista, CRM 8314;</p></td></tr><tr><td><p>XIII - membro: Pedro Ernesto Caron, cirurgião geral, CRM 7921;</p></td></tr><tr><td><p>XIV - membro: João Eduardo Nicoluzzi, cirurgião do aparelho digestivo, CRM 14148;</p></td></tr><tr><td><p>XV - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126.</p></td></tr></table>
+I - Nº do SNT: 1 02 09 PR 05
+
+II - responsável técnico: Mauro Roberto Duarte Monteiro, gastrenterologista e hepatologista, CRM 14718;
+
+III - membro: Matheus Martins Macri, cirurgião do aparelho digestivo, CRM 20197;
+
+IV - membro: José Sampaio Neto, cirurgião geral, CRM 24905;
+
+V - membro: Ezequiel Milani Machado, anestesiologista, CRM 18483;
+
+VI - membro: Filipe Carlos Caron, cirurgião cardiovascular, CRM 24313;
+
+VII - membro: Carla Martinez Menini, cirurgiã geral, CRM 19467;
+
+VIII - membro: Matheus Takahashi Garcia, cirurgião geral, CRM 24781;
+
+IX - membro: Gabriel Luiz Varaschin, cirurgião geral, CRM 22596;
+
+X - membro: Eduardo Ferreira de Oliveira, anestesiologista, CRM 8314;
+
+XI - membro: Everson Keiti Takaiama, anestesiologista, CRM 15632;
+
+XII - membro: Eduardo Ferreira de Oliveira, anestesiologista, CRM 8314;
+
+XIII - membro: Pedro Ernesto Caron, cirurgião geral, CRM 7921;
+
+XIV - membro: João Eduardo Nicoluzzi, cirurgião do aparelho digestivo, CRM 14148;
+
+XV - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126.
 
 **Art. 3°** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o estado de calamidade pública nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Itatira</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>023</p></td>      <td rowspan="1" colspan="1"><p>19/07/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.016920/2022-19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>David Canabarro</p></td>      <td rowspan="1" colspan="1"><p>Granizo - 1.3.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>28/06/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017058/2022-53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Campo Alegre do Fidalgo</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>016</p></td>      <td rowspan="1" colspan="1"><p>28/07/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017087/2022-15</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Itatira | Estiagem - 1.4.1.1.0 | 023 | 19/07/2022 | 59051.016920/2022-19 |
+| RS | David Canabarro | Granizo - 1.3.2.1.3 | 31 | 28/06/2022 | 59051.017058/2022-53 |
+| PI | Campo Alegre do Fidalgo | Estiagem - 1.4.1.1.0 | 016 | 28/07/2022 | 59051.017087/2022-15 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

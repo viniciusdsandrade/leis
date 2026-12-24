@@ -47,4 +47,9 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>Tipo de eMAESM</p></td><td><p>Código</p></td><td><p>Plano Interno</p></td><td><p>CNES</p></td><td><p>Nome do Hospital ou Clinica</p></td><td><p>Gestão</p></td><td><p>CNPJ</p></td><td><p>Valor do Custeio Anual</p></td></tr><tr><td><p>RS</p></td><td><p>Porto Alegre</p></td><td><p>431490</p></td><td><p>27997</p></td><td><p>1</p></td><td><p>57</p></td><td><p>0</p></td><td><p>6883141</p></td><td><p>EESCA RES</p></td><td><p>Municipal</p></td><td><p>11.358.235/0001-76</p></td><td><p>R$ 144.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>Porto Alegre</p></td><td><p>431490</p></td><td><p>27998</p></td><td><p>1</p></td><td><p>57</p></td><td><p>0</p></td><td><p>6883443</p></td><td><p>ESMA PLP</p></td><td><p>Municipal</p></td><td><p>11.358.235/0001-76</p></td><td><p>R$ 144.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>Porto Alegre</p></td><td><p>431490</p></td><td><p>27999</p></td><td><p>1</p></td><td><p>57</p></td><td><p>0</p></td><td><p>6882935</p></td><td><p>EESCA NEB</p></td><td><p>Municipal</p></td><td><p>11.358.235/0001-76</p></td><td><p>R$ 144.000,00</p></td></tr><tr><td><p>TOTAL R$ 432.000,00</p></td></tr></table>
+| UF | Município | IBGE | Nº PROPOSTA SAIPS | Tipo de eMAESM | Código | Plano Interno | CNES | Nome do Hospital ou Clinica | Gestão | CNPJ | Valor do Custeio Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Porto Alegre | 431490 | 27997 | 1 | 57 | 0 | 6883141 | EESCA RES | Municipal | 11.358.235/0001-76 | R$ 144.000,00 |
+| RS | Porto Alegre | 431490 | 27998 | 1 | 57 | 0 | 6883443 | ESMA PLP | Municipal | 11.358.235/0001-76 | R$ 144.000,00 |
+| RS | Porto Alegre | 431490 | 27999 | 1 | 57 | 0 | 6882935 | EESCA NEB | Municipal | 11.358.235/0001-76 | R$ 144.000,00 |
+| TOTAL R$ 432.000,00 |  |  |  |  |  |  |  |  |  |  |  |

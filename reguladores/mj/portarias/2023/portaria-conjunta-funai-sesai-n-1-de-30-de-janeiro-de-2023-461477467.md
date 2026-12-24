@@ -57,7 +57,16 @@ TERMO DE COMPROMISSO INDIVIDUAL (com normas de conduta)
 
 I - Identificação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RG:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nacionalidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Profissão:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Registro Profissional em Conselho (se houver):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nº. de Registro no Cadastro Técnico Federal Ibama:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Instituição/Empresa:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td>RG:</td><td>CPF:</td></tr>
+<tr><td colspan="2">Nacionalidade:</td></tr>
+<tr><td colspan="2">Profissão:</td></tr>
+<tr><td colspan="2">Registro Profissional em Conselho (se houver):</td></tr>
+<tr><td colspan="2">Nº. de Registro no Cadastro Técnico Federal Ibama:</td></tr>
+<tr><td colspan="2">Instituição/Empresa:</td></tr>
+</table>
 
 II - Objetivo da solicitação
 

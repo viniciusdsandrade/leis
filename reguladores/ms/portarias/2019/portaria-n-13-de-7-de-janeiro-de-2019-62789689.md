@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica excluída a proposta do anexo da Portaria nº 3.313/GM/MS, de 29 de dezembro de 2009, que habilita Municípios, Estados e o Distrito Federal a receberem recursos federais destinados à aquisição de equipamentos e material permanente para estabelecimentos de saúde, publicada no Diário Oficial da União nº 249 de 30 de dezembro de 2009, Seção 1, página 38, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>ENTIDADE</p></td><td><p>NÚMERO DA PROPOSTA</p></td><td><p>VAL O R</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AM</p></td><td><p>SECRETARIA ESTADUAL DE SAUDE DO AMAZONAS</p></td><td><p>06023708000109010</p></td><td><p>2.958.933,00</p></td><td><p>10302122085351614</p></td></tr></table>
+| UF | ENTIDADE | NÚMERO DA PROPOSTA | VAL O R | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- |
+| AM | SECRETARIA ESTADUAL DE SAUDE DO AMAZONAS | 06023708000109010 | 2.958.933,00 | 10302122085351614 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54470/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54470/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54470"
-sha256_texto: "55e9fb08e42a0be1dae258ff3df0c641ee340c7e51acf7b85243aa091a9539dd"
+sha256_texto: "5d8ec2d19ee0a803d0ac7ab7926b351e4bae38def37bcf0c16095b5f7c26d5b2"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 101, de 23 de julho de 2014
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a 
 
 Parágrafo Único – A exclusão de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com §2º, art.5º da Lei 9964/2000.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>56.017.338/0001-00</p>  		</td>  		<td>  			<p>SOCIEDADE  			HIPICA DE RIBEIRÃO PRETO</p>  		</td>  		<td>  			<p>12915.000577/2012-42</p>  		</td>  		<td>  			<p>Parágrafo  			Único   			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 56.017.338/0001-00 | SOCIEDADE HIPICA DE RIBEIRÃO PRETO | 12915.000577/2012-42 | Parágrafo Único |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -21,7 +21,10 @@ O REITOR DA UNIVERSIDADE FEDERAL DO DELTA DO PARNAÍBA -UFDPar, nomeado pela Por
 
 **Art. 1º** Homologar o resultado final do Processo Seletivo para a contratação de Professor Substituto, Classe Auxiliar Nível I, TI-40, com lotação no Curso de Psicologia, do Campus Ministro Reis Velloso, da Universidade Federal do Delta do Parnaíba, da forma como se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º lugar</p></td>      <td rowspan="1" colspan="1"><p>Bruna Saraiva Candeira</p></td>      <td rowspan="1" colspan="1"><p>Aprovada/Classificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º lugar</p></td>      <td rowspan="1" colspan="1"><p>Mônica de Araújo Damasceno</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Resultado |
+| --- | --- | --- |
+| 1º lugar | Bruna Saraiva Candeira | Aprovada/Classificada |
+| 2º lugar | Mônica de Araújo Damasceno | Aprovada |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

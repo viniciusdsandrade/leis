@@ -27,4 +27,6 @@ HENILTON PARENTE MENEZES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>SEGMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FILEMON TIAGO ALMEIDA CAFEZEIRO LEITE</p></td>      <td rowspan="1" colspan="1"><p>03444398522</p></td>      <td rowspan="1" colspan="1"><p>Artes Cênicas</p></td>      <td rowspan="1" colspan="1"><p>Teatro</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | ÁREA | SEGMENTO |
+| --- | --- | --- | --- |
+| FILEMON TIAGO ALMEIDA CAFEZEIRO LEITE | 03444398522 | Artes Cênicas | Teatro |

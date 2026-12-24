@@ -29,7 +29,12 @@ CONSIDERANDO o Termo de Ajuste de Conduta nº 43/2015 firmado entre o CREFITO-3 
 
 ## ANEXO IV — FUNÇÕES DE CONFIANÇA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Função</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade</strong></p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC-3</p></td>      <td rowspan="1" colspan="1"><p>Presidente de CPL</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.138,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC-2</p></td>      <td rowspan="1" colspan="1"><p>Gestor de projeto</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.778,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC-1</p></td>      <td rowspan="1" colspan="1"><p>Membro de CPL</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>R$ 532,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>11</strong></p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| **Código** | **Função** | **Quantidade** | Valor |
+| --- | --- | --- | --- |
+| FC-3 | Presidente de CPL | 3 | R$ 4.138,31 |
+| FC-2 | Gestor de projeto | 4 | R$ 2.778,58 |
+| FC-1 | Membro de CPL | 4 | R$ 532,07 |
+|  | **TOTAL** | **11** | - |
 
 **Art. 2º** - Esta Resolução entra em vigor na data de sua publicação.
 

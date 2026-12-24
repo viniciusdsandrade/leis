@@ -23,11 +23,15 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 **Art. 1º** O item 145 do Anexo Único do Ato COTEPE/ICMS nº 13, de 13 de março de 2013, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>145</p></td>      <td rowspan="1" colspan="1"><p>GGNET Telecomunicações LTDA</p></td>      <td rowspan="1" colspan="1"><p>04.873.690/0001-44</p></td>      <td rowspan="1" colspan="1"><p>Caçador - SC</p></td>      <td rowspan="1" colspan="1"><p>PR e SC</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 145 | GGNET Telecomunicações LTDA | 04.873.690/0001-44 | Caçador - SC | PR e SC |
 
 **Art. 2º** O item 160 fica acrescido ao Ato COTEPE/ICMS nº13/13, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>160</p></td>      <td rowspan="1" colspan="1"><p>INFOR BARRA COMERCIO E SERVICO LTDA</p></td>      <td rowspan="1" colspan="1"><p>04.502.458/0001-08</p></td>      <td rowspan="1" colspan="1"><p>Barra do Choça - BA</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 160 | INFOR BARRA COMERCIO E SERVICO LTDA | 04.502.458/0001-08 | Barra do Choça - BA | BA |
 
 **Art. 3º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
 

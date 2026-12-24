@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.219259/2013-86</p></td><td><p>YENEY RIVAS ALFONSO</p></td><td><p>1700043</p></td><td><p>TO</p></td><td><p>ARAGUAINA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.219259/2013-86 | YENEY RIVAS ALFONSO | 1700043 | TO | ARAGUAINA |

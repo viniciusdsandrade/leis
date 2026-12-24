@@ -27,12 +27,16 @@ I - Não constatado “não conformidade”:
 
 a) Pontíficia Universidade Católica de São Paulo – PUC/SP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SENDA do Brasil Servicos de Tecnologia Ltda</p> <p>Av. Nove de Julho, 3228, Edif. First Office Flat, Sala 604, Jardim Paulista</p> <p>São Paulo/SP</p> <p>CEP: 01.406-000</p> </td> <td> <p>29.004.078/0001-66</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0202019</p> <p>Nome: Vista Point Of Sale</p> <p>Versão: 5.0.2.23</p> <p>Código MD5:</p> <p>135CA844C6BACAA03CFBF8CA145477EB</p> <p>Data do término da análise: 06/05/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SENDA do Brasil Servicos de Tecnologia Ltda<br>Av. Nove de Julho, 3228, Edif. First Office Flat, Sala 604, Jardim Paulista<br>São Paulo/SP<br>CEP: 01.406-000 | 29.004.078/0001-66 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0202019<br>Nome: Vista Point Of Sale<br>Versão: 5.0.2.23<br>Código MD5:<br>135CA844C6BACAA03CFBF8CA145477EB<br>Data do término da análise: 06/05/2019 |
 
 II - Constatado “não conformidade”:
 
 a) Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Impulso Automacao de Informatica Ltda ME</p> <p>R. São Paulo, 21, Bucarein</p> <p>Joinville/SC</p> <p>CEP: 89.202-200</p> </td> <td> <p>03.804.315/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0152019</p> <p>Nome: DYNAMIS PAF</p> <p>Versão: 19.04.01</p> <p>Código MD5: E2DAB60EFFC6A1AEA253179422F1D4CC *DYNAMIS_FC</p> <p>Data do término da análise: 26/04/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Impulso Automacao de Informatica Ltda ME<br>R. São Paulo, 21, Bucarein<br>Joinville/SC<br>CEP: 89.202-200 | 03.804.315/0001-80 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0152019<br>Nome: DYNAMIS PAF<br>Versão: 19.04.01<br>Código MD5: E2DAB60EFFC6A1AEA253179422F1D4CC \*DYNAMIS\_FC<br>Data do término da análise: 26/04/2019 |
 
 BRUNO PESSANHA NEGRIS

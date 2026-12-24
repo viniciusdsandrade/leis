@@ -27,4 +27,5 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>JANAINA CARRER</p></td><td><p>00513266127</p></td><td><p>Artes Cênicas</p></td><td><p>Teatro - Dança - Circo - Mímica</p></td><td><p>Nível III</p></td></tr></table>
+| JANAINA CARRER | 00513266127 | Artes Cênicas | Teatro - Dança - Circo - Mímica | Nível III |
+| --- | --- | --- | --- | --- |

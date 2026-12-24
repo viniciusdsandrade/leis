@@ -35,7 +35,13 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 19 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Alessander Tieo Tsuneto, oftalmologista, CRM 33494 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Leonardo Tamada Okimoto, oftalmologista, CRM 24059 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Lorena Diamante Domingues, oftalmologista, CRM 33608 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 19 PR 05
+
+VII - membro: Alessander Tieo Tsuneto, oftalmologista, CRM 33494 - PR;
+
+VIII - membro: Leonardo Tamada Okimoto, oftalmologista, CRM 24059 - PR;
+
+IX - membro: Lorena Diamante Domingues, oftalmologista, CRM 33608 - PR.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 10 da Portaria nº 303/SAS/MS, de 07 de março de 2019, publicada no Diário Oficial da União (DOU) nº 50, de 14 de março de 2019, seção 1, página 93, o membro a seguir:
 
@@ -43,7 +49,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PIAUÍ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 PI 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Mateus Martins Cortez Vilar, oftalmologista, CRM 5804 - PI.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 PI 01
+
+IV - membro: Mateus Martins Cortez Vilar, oftalmologista, CRM 5804 - PI.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

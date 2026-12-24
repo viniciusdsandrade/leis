@@ -37,7 +37,16 @@ Em 21 de setembro de 2007, por meio da Circular SECEX nº 53, de 20 de setembro 
 
 Tendo sido constatada a existência de dumping nas exportações para o Brasil de PVC-S, originárias da China e da Coreia do Sul, e de dano à indústria doméstica decorrente de tal prática, conforme o disposto no art. 42 do Decreto nº 1.602, de 23 de agosto de 1995, vigente à época, a investigação foi encerrada, de acordo com a Resolução CAMEX no51, de 28 de agosto de 2008, publicada no Diário Oficial da União (DOU), de 29 de agosto de 2008, com a aplicação, por um prazo de até 5 anos, do direito antidumping, a ser recolhido sob a forma de alíquotas ad valorem, nos percentuais abaixo especificados, à exceção das exportações realizadas pela empresa Hanwha Chemical Corporation, cuja margem de dumping foi considerada de minimis.
 
-<table><tr><td><p>Direitos antidumping aplicados pela Resolução CAMEX nº 51, de 2008</p></td></tr><tr><td><p>País</p></td><td><p>Empresas</p></td><td><p>Direito Antidumping</p></td></tr><tr><td><p>China</p></td><td><p>Shanghai Chlor-Alkali Chemical Co.; Ltd.</p></td><td><p>10,5%</p></td></tr><tr><td></td><td><p>Suzhou Huansu Plastics Co., Ltd.</p></td><td><p>10,5%</p></td></tr><tr><td></td><td><p>Tianjin Dagu Chemical Co., Ltd.,</p></td><td><p>10,5%</p></td></tr><tr><td></td><td><p>LG Dagu Chemical Co., Ltd.</p></td><td><p>10,5%</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>21,6%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>LG Chemical Ltd.</p></td><td><p>2,7%</p></td></tr><tr><td></td><td><p>Demais, exceto Hanwha Chemical Corporation</p></td><td><p>18,9%</p></td></tr></table>
+| Direitos antidumping aplicados pela Resolução CAMEX nº 51, de 2008 |  |  |
+| --- | --- | --- |
+| País | Empresas | Direito Antidumping |
+| China | Shanghai Chlor-Alkali Chemical Co.; Ltd. | 10,5% |
+|  | Suzhou Huansu Plastics Co., Ltd. | 10,5% |
+|  | Tianjin Dagu Chemical Co., Ltd., | 10,5% |
+|  | LG Dagu Chemical Co., Ltd. | 10,5% |
+|  | Demais | 21,6% |
+| Coreia do Sul | LG Chemical Ltd. | 2,7% |
+|  | Demais, exceto Hanwha Chemical Corporation | 18,9% |
 
 1.2. Da primeira revisão
 
@@ -49,7 +58,16 @@ Considerando o que constava do Parecer DECOM nº 27, de 26 de agosto de 2013, e 
 
 No dia 15 de agosto de 2014, foi publicada, no D.O.U., a Resolução CAMEX nº 68, de 14 de agosto de 2014, encerrando a revisão com a prorrogação da aplicação do direito antidumping, por um prazo de até 5 anos, a ser recolhido sob a forma de alíquota ad valorem, nos percentuais abaixo especificados:
 
-<table><tr><td><p>Direitos antidumping aplicados pela Resolução CAMEX n o 68, de 2014</p></td></tr><tr><td><p>País</p></td><td><p>Empresas</p></td><td><p>Direito Antidumping</p></td></tr><tr><td><p>China</p></td><td><p>Shanghai Chlor-Alkali Chemical Co.; Ltd.</p></td><td><p>21,6%</p></td></tr><tr><td></td><td><p>Suzhou Huansu Plastics Co., Ltd.</p></td><td><p>21,6%</p></td></tr><tr><td></td><td><p>Tianjin Dagu Chemical Co., Ltd.,</p></td><td><p>21,6%</p></td></tr><tr><td></td><td><p>LG Dagu Chemical Co., Ltd.</p></td><td><p>21,6%</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>21,6%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>LG Chemical Ltd.</p></td><td><p>2,7%</p></td></tr><tr><td></td><td><p>Demais, exceto Hanwha Chemical Corporation</p></td><td><p>18,9%</p></td></tr></table>
+| Direitos antidumping aplicados pela Resolução CAMEX n o 68, de 2014 |  |  |
+| --- | --- | --- |
+| País | Empresas | Direito Antidumping |
+| China | Shanghai Chlor-Alkali Chemical Co.; Ltd. | 21,6% |
+|  | Suzhou Huansu Plastics Co., Ltd. | 21,6% |
+|  | Tianjin Dagu Chemical Co., Ltd., | 21,6% |
+|  | LG Dagu Chemical Co., Ltd. | 21,6% |
+|  | Demais empresas | 21,6% |
+| Coreia do Sul | LG Chemical Ltd. | 2,7% |
+|  | Demais, exceto Hanwha Chemical Corporation | 18,9% |
 
 1.3. Do direito antidumping aplicado sobre as importações de outras origens (Estados Unidos da América e México)
 
@@ -57,7 +75,11 @@ Em 30 de novembro de 2015, foi iniciada, por meio da Circular SECEX no75, de 27 
 
 Nesse caso, ficou demonstrado que a extinção do direito antidumping aplicado às importações de PVC-S originárias dos EUA e do México levaria, muito provavelmente, à continuação ou à retomada do dumping e à retomada do dano decorrente de tal prática, de modo que a revisão foi encerrada, por meio da Resolução CAMEX no89, de 27 de setembro de 2016, publicada no DOU de 28 de setembro de 2016, com a prorrogação do direito antidumping, na forma de alíquota ad valorem, no montante de 16% para os EUA e de 18% para o México:
 
-<table><tr><td><p>Direito antidumping aplicado por meio da Resolução CAMEX no 89, de 2016</p></td></tr><tr><td><p>Origem</p></td><td><p>%</p></td></tr><tr><td><p>EUA</p></td><td><p>16%</p></td></tr><tr><td><p>México</p></td><td><p>18%</p></td></tr></table>
+| Direito antidumping aplicado por meio da Resolução CAMEX no 89, de 2016 |  |
+| --- | --- |
+| Origem | % |
+| EUA | 16% |
+| México | 18% |
 
 2\. DA PRESENTE REVISÃO
 
@@ -189,7 +211,13 @@ Em razão da realização da audiência na data referida no item anterior, faz-s
 
 São apresentados no quadro abaixo os prazos a que fazem referência os arts. 59 a 63 do Decreto nº 8.058, de 2013, conforme estabelecido pelo § 5º do art. 65 do Regulamento Brasileiro. Recorde-se que tais prazos servirão de parâmetro para o restante da presente revisão:
 
-<table><tr></tr><tr><td><p>Disposição legal</p><p>Decreto n o 8.058/2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>Art. 59</p></td><td><p>Encerramento da fase probatória da investigação.</p></td><td><p>06/04/2020</p></td></tr><tr><td><p>Art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos.</p></td><td><p>27/04/2020</p></td></tr><tr><td><p>Art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final.</p></td><td><p>27/05/2020</p></td></tr><tr><td><p>Art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo.</p></td><td><p>16/06/2020</p></td></tr><tr><td><p>Art. 63</p></td><td><p>Expedição, pela SDCOM, do parecer de determinação final.</p></td><td><p>06/07/2020</p></td></tr></table>
+| Disposição legal<br>Decreto n o 8.058/2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| Art. 59 | Encerramento da fase probatória da investigação. | 06/04/2020 |
+| Art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos. | 27/04/2020 |
+| Art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final. | 27/05/2020 |
+| Art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo. | 16/06/2020 |
+| Art. 63 | Expedição, pela SDCOM, do parecer de determinação final. | 06/07/2020 |
 
 3\. DO PRODUTO E DA SIMILARIDADE
 
@@ -245,7 +273,9 @@ Por seu turno, as resinas de PVC-S produzidas pela Unipar são comercializadas n
 
 O produto objeto do direito antidumping é comumente classificado no subitem 3904.10.10 da NCM, denominado "policloreto de vinila, não misturado com outras substâncias, obtido por processo em suspensão".
 
-<table><tr></tr><tr><td><p>Subitem da NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>3904.10.10</p></td><td><p>- Poli(cloreto de vinila), não misturado com outras substâncias, obtido por processo de suspensão</p></td></tr></table>
+| Subitem da NCM | Descrição |
+| --- | --- |
+| 3904.10.10 | - Poli(cloreto de vinila), não misturado com outras substâncias, obtido por processo de suspensão |
 
 As alíquotas do Imposto de Importação desse subitem tarifário foram definidas em 14%, conforme Resolução Camex no42, de 2001, alterada pela Resolução CAMEX no41, de 2003, e permaneceu nesse patamar durante todo o período de análise de indícios de continuação/retomada do dano.
 
@@ -315,7 +345,9 @@ Para fins de início da revisão, considerou-se que o preço da indústria domé
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(R$/t)</p><p>(a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t)</p><p>(b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t)</p><p>(c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%)</p><p>(d) = (c) / (b)</p></td></tr><tr><td><p>4.802,58</p></td><td><p>3.839,13</p></td><td><p>963,45</p></td><td><p>25,1%</p></td></tr></table>
+| Valor Normal CIF Internado<br>(R$/t)<br>(a) | Preço da Indústria Doméstica<br>(R$/t)<br>(b) | Diferença Absoluta<br>(R$/t)<br>(c) = (a) - (b) | Diferença Relativa<br>(%)<br>(d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 4.802,58 | 3.839,13 | 963,45 | 25,1% |
 
 5.1.2. Da Coreia do Sul
 
@@ -337,7 +369,9 @@ Para fins de início da revisão, considerou-se que o preço da indústria domé
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor CIF Internado</p><p>(R$/t)</p><p>(a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t)</p><p>(b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t)</p><p>(c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%)</p><p>(d) = (c) / (b)</p></td></tr><tr><td><p>4.470,57</p></td><td><p>3.839,13</p></td><td><p>631,44</p></td><td><p>16,4%</p></td></tr></table>
+| Valor CIF Internado<br>(R$/t)<br>(a) | Preço da Indústria Doméstica<br>(R$/t)<br>(b) | Diferença Absoluta<br>(R$/t)<br>(c) = (a) - (b) | Diferença Relativa<br>(%)<br>(d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 4.470,57 | 3.839,13 | 631,44 | 16,4% |
 
 5.1.3. Das manifestações acerca do dumping para efeito de início de investigação
 
@@ -371,11 +405,21 @@ Tendo em vista a ausência de resposta aos questionários enviados aos produtore
 
 Considerando-se manifestação apresentada pela Braskem, conforme descrito nos itens 5.1.3 e 5.1.4, adicionalmente, procedeu-se ao ajuste indicado, que resultou na exclusão da incidência do imposto sobre o valor agregado do preço apresentado para a rota acetileno. Assim, atualiza-se o valor normal para essa rota de US$ 1.014,21/t para US$ 882,61/t. Dessa forma, o novo cálculo é apresentado na tabela a seguir:
 
-<table><tr><td><p>Preço ajustado - China - PVC-S</p></td></tr><tr><td><p>Rota Produtiva do PVC</p></td><td><p>Preço original (US$/t)</p><p>(A)</p></td><td><p>15% sobre custos de operação(1)</p><p>(B)</p></td><td><p>Preço ajustado (US$/t)</p><p>(C=A+B)</p></td><td><p>IVA (16%)</p><p>(D)</p></td><td><p>Preço ajustado final (US$/t)</p><p>(E= C-D)</p></td></tr><tr><td><p>Rota etileno</p></td><td><p>941,67</p></td><td><p>23,07</p></td><td><p>964,74</p></td><td><p>-</p></td><td><p>964,74</p></td></tr><tr><td><p>Rota acetileno</p></td><td><p>1.014,21</p></td><td><p>9,62</p></td><td><p>1.023,83</p></td><td><p>141,22</p></td><td><p>882,61</p></td></tr><tr><td><p>(1) Ajuste descrito no item 5.1.1.1.</p></td></tr></table>
+| Preço ajustado - China - PVC-S |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Rota Produtiva do PVC | Preço original (US$/t)<br>(A) | 15% sobre custos de operação(1)<br>(B) | Preço ajustado (US$/t)<br>(C=A+B) | IVA (16%)<br>(D) | Preço ajustado final (US$/t)<br>(E= C-D) |
+| Rota etileno | 941,67 | 23,07 | 964,74 | - | 964,74 |
+| Rota acetileno | 1.014,21 | 9,62 | 1.023,83 | 141,22 | 882,61 |
+| (1) Ajuste descrito no item 5.1.1.1. |  |  |  |  |  |
 
 Em seguida, os preços do PVC-S obtidos para cada rota, ajustados conforme o parágrafo anterior, foram ponderados pela capacidade produtiva constante do relatório IHS Markit, qual seja, o preço da rota acetileno, responsável por cerca de 87% do valor final, e o preço da rota etileno, responsável por 13%.
 
-<table><tr><td><p>Valor Normal - China - Ponderado</p><p>PVC-S</p></td></tr><tr><td><p>Rota Produtiva do MVC</p></td><td><p>Preço ajustado (US$/t)</p></td><td><p>Percentual (%)</p></td><td><p>Valor normal (US$/t)</p></td></tr><tr><td><p>Rota etileno</p></td><td><p>964,74</p></td><td><p>13,1%</p></td><td><p>126,19</p></td></tr><tr><td><p>Rota acetileno</p></td><td><p>882,61</p></td><td><p>86,9%</p></td><td><p>767,17</p></td></tr><tr><td><p>Valor normal ponderado pela capacidade de cada rota produtiva</p></td><td><p>893,36</p></td></tr></table>
+| Valor Normal - China - Ponderado<br>PVC-S |  |  |  |
+| --- | --- | --- | --- |
+| Rota Produtiva do MVC | Preço ajustado (US$/t) | Percentual (%) | Valor normal (US$/t) |
+| Rota etileno | 964,74 | 13,1% | 126,19 |
+| Rota acetileno | 882,61 | 86,9% | 767,17 |
+| Valor normal ponderado pela capacidade de cada rota produtiva | 893,36 |  |  |
 
 Dessa forma, para fins de determinação preliminar, o valor normal apurado para a China, na condição delivered, correspondeu a US$ 893,36/t (oitocentos e noventa e três dólares estadunidenses e trinta e seis centavos por tonelada).
 
@@ -387,13 +431,31 @@ Para o cálculo das despesas de exportação (frete interno), manteve-se sugest�
 
 Ressalte-se que o frete internacional foi ajustado, em relação ao início da revisão, em razão das informações apresentadas pela Braskem. Entendeu-se que o frete internacional de P1 e P2 poderia não mais refletir o frete internacional do período de análise de continuação/retomada do dumping. Por outro lado, ante a ausência de importações das origens investigadas e dada a existência de fontes de importação de origens próximas ao Brasil, como, por exemplo, Colômbia e Argentina, compondo os custos médios totais de frete internacional das importações brasileiras em P5, optou-se por utilizar o frete internacional de Taipé Chinês como parâmetro do frete da China e da Coreia do Sul, obtido com base nos dados oficiais de importação fornecidos pela RFB. A utilização de Taipé Chinês decorre do fato de essa ser a única fonte em volume significativo de importações localizada na região do nordeste asiático, tendo sido considerado adequado para fins de proxy do frete das origens investigadas. O seguro internacional também foi obtido a partir dos dados oficiais de importação fornecidos pela RFB para Taipé Chinês.
 
-<table><tr><td><p>Valor Normal China - CIF (US$/t)</p><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal ajustado (condição delivered)</p></td><td><p>893,36</p></td></tr><tr><td><p>Despesas de Exportação</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Valor normal FOB</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Frete internacional</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Seguro internacional</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Valor normal CIF</p></td><td><p>981,02</p></td></tr></table>
+| Valor Normal China - CIF (US$/t)<br>[CONFIDENCIAL] |  |
+| --- | --- |
+| Rubrica | US$/t |
+| Valor normal ajustado (condição delivered) | 893,36 |
+| Despesas de Exportação | [CONFIDENCIAL] |
+| Valor normal FOB | [CONFIDENCIAL] |
+| Frete e seguro internacionais | [CONFIDENCIAL] |
+| Frete internacional | [CONFIDENCIAL] |
+| Seguro internacional | [CONFIDENCIAL] |
+| Valor normal CIF | 981,02 |
 
 Em sequência, foram acrescidos os valores relativos ao imposto de importação, ao AFRMM e às despesas de internação. À título de despesas de internação, conforme adotado para o início da revisão, a peticionária utilizou orçamento elaborado por empresa especializada em serviços logísticos. De acordo com o orçamento, a internação de um contêiner dry de 40 pés, com 25 toneladas, custa [CONFIDENCIAL]. Assim, utilizou-se para as despesas de internação o valor de [CONFIDENCIAL] por tonelada.
 
 Por fim, o valor CIF internado foi convertido de US$ para R$ utilizando-se a taxa média de câmbio de P5, calculada a partir de dados divulgados pelo Bacen.
 
-<table><tr><td><p>Valor Normal China - CIF Internado (US$/t e R$/t)</p></td></tr><tr><td><p>Rubrica</p></td><td><p>Valor</p></td></tr><tr><td><p>Preço médio exportação CIF (US$/t) (a)</p></td><td><p>981,02</p></td></tr><tr><td><p>Imposto de importação (US$/t) (b) = (a) x 14%</p></td><td><p>137,34</p></td></tr><tr><td><p>AFRMM (US$/t) (c) = frete internacional x 25%</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Despesas de internação (US$/t) (d)</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d)</p></td><td><p>1.151,22</p></td></tr><tr><td><p>Paridade média (f)</p></td><td><p>3,66</p></td></tr><tr><td><p>Valor normal CIF internado (R$/t) (g) = (e) x (f)</p></td><td><p>4.208,62</p></td></tr></table>
+| Valor Normal China - CIF Internado (US$/t e R$/t) |  |
+| --- | --- |
+| Rubrica | Valor |
+| Preço médio exportação CIF (US$/t) (a) | 981,02 |
+| Imposto de importação (US$/t) (b) = (a) x 14% | 137,34 |
+| AFRMM (US$/t) (c) = frete internacional x 25% | [CONFIDENCIAL] |
+| Despesas de internação (US$/t) (d) | [CONFIDENCIAL] |
+| Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d) | 1.151,22 |
+| Paridade média (f) | 3,66 |
+| Valor normal CIF internado (R$/t) (g) = (e) x (f) | 4.208,62 |
 
 De acordo com a metodologia detalhada ao longo deste item, alcançou-se o valor normal CIF internalizado para a China de R$ 4.208,62/t (quatro mil duzentos e oito reais e sessenta e dois centavos por tonelada).
 
@@ -409,7 +471,9 @@ Para fins de determinação preliminar, considerou-se que o preço da indústria
 
 Apresentam-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado - China (R$/t)</p><p>(a)</p></td><td><p>Preço da Indústria Doméstica (R$/t)</p><p>(b)</p></td><td><p>Diferença Absoluta (R$/t)</p><p>(c) = (a) - (b)</p></td><td><p>Diferença Relativa (%)</p><p>(d) = (c) / (b)</p></td></tr><tr><td><p>4.208,62</p></td><td><p>3.770,73</p></td><td><p>437,89</p></td><td><p>11,6%</p></td></tr></table>
+| Valor Normal CIF Internado - China (R$/t)<br>(a) | Preço da Indústria Doméstica (R$/t)<br>(b) | Diferença Absoluta (R$/t)<br>(c) = (a) - (b) | Diferença Relativa (%)<br>(d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 4.208,62 | 3.770,73 | 437,89 | 11,6% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da China superou o preço de venda da indústria doméstica, conclui-se que os produtores/exportadores chineses necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -463,13 +527,30 @@ Ante o exposto, o valor normal da LG Chem, na condição ex fabrica, alcançou U
 
 A partir do valor normal na condição ex fabrica, apresentado no item anterior, apurou-se o valor normal médio internado no mercado brasileiro, por meio da adição das seguintes rubricas: despesas de exportação (frete interno), frete internacional, seguro internacional, Imposto de Importação, Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) e despesas de internação da mercadoria no mercado brasileiro. Ressalte-se que o frete interno no território sul-coreano foi obtido a partir dos dados reportados pela LG Chem. O cálculo é apresentado na tabela a seguir:
 
-<table><tr><td><p>Valor Normal Coreia do Sul Internado - CIF (US$/t)</p><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Rubrica</p></td><td><p>US$/t</p></td></tr><tr><td><p>Valor normal ajustado (condição ex fabrica)</p></td><td><p>960,16</p></td></tr><tr><td><p>Despesas de exportação</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Valor normal FOB</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Frete internacional</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Seguro internacional</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Valor normal CIF</p></td><td><p>1.028,78</p></td></tr></table>
+| Valor Normal Coreia do Sul Internado - CIF (US$/t)<br>[CONFIDENCIAL] |  |
+| --- | --- |
+| Rubrica | US$/t |
+| Valor normal ajustado (condição ex fabrica) | 960,16 |
+| Despesas de exportação | [CONFIDENCIAL] |
+| Valor normal FOB | [CONFIDENCIAL] |
+| Frete e seguro internacionais | [CONFIDENCIAL] |
+| Frete internacional | [CONFIDENCIAL] |
+| Seguro internacional | [CONFIDENCIAL] |
+| Valor normal CIF | 1.028,78 |
 
 Em sequência, foram acrescidos os valores relativos ao imposto de importação, ao AFRMM e às despesas de internação. À título de despesas de internação, conforme adotado para o início da revisão, a peticionária utilizou orçamento elaborado por empresa especializada em serviços logísticos. De acordo com o orçamento, a internação de um contêiner dry de 40 pés, com 25 toneladas, custa [CONFIDENCIAL]. Assim, utilizou-se para as despesas de internação o valor de [CONFIDENCIAL] por tonelada.
 
 Por fim, o valor CIF internado foi convertido de US$ para R$ utilizando-se a taxa média de câmbio de P5, calculada a partir de dados divulgados pelo Bacen.
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>Valor</p></td></tr><tr><td><p>Preço médio exportação CIF (US$/t) (a)</p></td><td><p>1.028,78</p></td></tr><tr><td><p>Imposto de importação (US$/t) (b) = (a) x 14%</p></td><td><p>144,03</p></td></tr><tr><td><p>AFRMM (US$/t) (c) = frete internacional x 25%</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Despesas de internação (US$/t) (d)</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d)</p></td><td><p>1.207,97</p></td></tr><tr><td><p>Paridade média (f)</p></td><td><p>3,66</p></td></tr><tr><td><p>Valor normal CIF internado (R$/t) (g) = (e) x (f)</p></td><td><p>4.416,08</p></td></tr></table>
+| Rubrica | Valor |
+| --- | --- |
+| Preço médio exportação CIF (US$/t) (a) | 1.028,78 |
+| Imposto de importação (US$/t) (b) = (a) x 14% | 144,03 |
+| AFRMM (US$/t) (c) = frete internacional x 25% | [CONFIDENCIAL] |
+| Despesas de internação (US$/t) (d) | [CONFIDENCIAL] |
+| Valor normal CIF internado (US$/t) (e) = (a) + (b) + (c) + (d) | 1.207,97 |
+| Paridade média (f) | 3,66 |
+| Valor normal CIF internado (R$/t) (g) = (e) x (f) | 4.416,08 |
 
 De acordo com a metodologia detalhada ao longo deste item, alcançou-se o valor normal CIF internalizado para a LG Chem de R$ 4.416,08/t (quatro mil quatrocentos e dezesseis reais e oito centavos por tonelada).
 
@@ -485,7 +566,9 @@ Para fins de determinação preliminar, considerou-se que o preço da indústria
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado - Coreia do Sul</p><p>(R$/t)</p><p>(a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t)</p><p>(b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t)</p><p>(c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%)</p><p>(d) = (c) / (b)</p></td></tr><tr><td><p>4.416,08</p></td><td><p>3.770,73</p></td><td><p>645,35</p></td><td><p>17,1%</p></td></tr></table>
+| Valor Normal CIF Internado - Coreia do Sul<br>(R$/t)<br>(a) | Preço da Indústria Doméstica<br>(R$/t)<br>(b) | Diferença Absoluta<br>(R$/t)<br>(c) = (a) - (b) | Diferença Relativa<br>(%)<br>(d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 4.416,08 | 3.770,73 | 645,35 | 17,1% |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da LG Chem superou o preço de venda da indústria doméstica, conclui-se que a empresa necessitaria, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -511,7 +594,24 @@ Buscaram-se outras fontes de informação pública para contrastar com as inform
 
 A evolução das referidas exportações, de janeiro de 2014 a dezembro de 2018, consta da tabela reproduzida a seguir.
 
-<table><tr><td><p>Volume exportado (t) - 10 maiores exportadores</p></td></tr><tr><td><p>Exportadores</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td><td><p>P5/P1 (%)</p></td></tr><tr><td><p>China (A)</p></td><td><p>1.105.802</p></td><td><p>773.974</p></td><td><p>1.038.239</p></td><td><p>956.265</p></td><td><p>592.158</p></td><td><p>-46,4%</p></td></tr><tr><td><p>Coreia do Sul (B)</p></td><td><p>574.637</p></td><td><p>589.912</p></td><td><p>535.525</p></td><td><p>514.127</p></td><td><p>584.381</p></td><td><p>1,7%</p></td></tr><tr><td><p>Investigadas (C) (C = A + B)</p></td><td><p>1.680.439</p></td><td><p>1.363.886</p></td><td><p>1.573.764</p></td><td><p>1.470.392</p></td><td><p>1.176.539</p></td><td><p>-30,0%</p></td></tr><tr><td><p>EUA</p></td><td><p>2.658.714</p></td><td><p>2.611.637</p></td><td><p>2.754.970</p></td><td><p>2.729.318</p></td><td><p>2.965.489</p></td><td><p>11,5%</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>743.992</p></td><td><p>846.873</p></td><td><p>933.359</p></td><td><p>1.205.604</p></td><td><p>1.293.082</p></td><td><p>73,8%</p></td></tr><tr><td><p>França</p></td><td><p>785.646</p></td><td><p>726.920</p></td><td><p>803.789</p></td><td><p>863.849</p></td><td><p>816.178</p></td><td><p>3,9%</p></td></tr><tr><td><p>Alemanha</p></td><td><p>996.406</p></td><td><p>798.221</p></td><td><p>797.995</p></td><td><p>858.431</p></td><td><p>804.892</p></td><td><p>-19,2%</p></td></tr><tr><td><p>Holanda</p></td><td><p>713.719</p></td><td><p>697.333</p></td><td><p>742.027</p></td><td><p>728.798</p></td><td><p>748.988</p></td><td><p>4,9%</p></td></tr><tr><td><p>Japão</p></td><td><p>344.250</p></td><td><p>597.476</p></td><td><p>611.701</p></td><td><p>637.878</p></td><td><p>606.815</p></td><td><p>76,3%</p></td></tr><tr><td><p>Tailândia</p></td><td><p>296.857</p></td><td><p>330.230</p></td><td><p>308.163</p></td><td><p>461.219</p></td><td><p>377.771</p></td><td><p>27,3%</p></td></tr><tr><td><p>México</p></td><td><p>322.819</p></td><td><p>291.384</p></td><td><p>321.298</p></td><td><p>341.107</p></td><td><p>334.247</p></td><td><p>3,5%</p></td></tr><tr><td><p>Subtotal demais (D)</p></td><td><p>6.879.942</p></td><td><p>6.913.158</p></td><td><p>7.282.758</p></td><td><p>7.834.616</p></td><td><p>7.957.849</p></td><td><p>15,8%</p></td></tr><tr><td><p>Mundo (E)</p></td><td><p>11.522.297</p></td><td><p>11.204.007</p></td><td><p>12.109.312</p></td><td><p>12.897.330</p></td><td><p>12.704.707</p></td><td><p>10,3%</p></td></tr><tr><td><p>C/E</p></td><td><p>14,6%</p></td><td><p>12,2%</p></td><td><p>13,0%</p></td><td><p>11,4%</p></td><td><p>9,3%</p></td><td><p>-</p></td></tr><tr><td><p>D/E</p></td><td><p>59,6%</p></td><td><p>61,6%</p></td><td><p>60,1%</p></td><td><p>60,7%</p></td><td><p>62,6%</p></td><td><p>-</p></td></tr></table>
+| Volume exportado (t) - 10 maiores exportadores |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Exportadores | P1 | P2 | P3 | P4 | P5 | P5/P1 (%) |
+| China (A) | 1.105.802 | 773.974 | 1.038.239 | 956.265 | 592.158 | -46,4% |
+| Coreia do Sul (B) | 574.637 | 589.912 | 535.525 | 514.127 | 584.381 | 1,7% |
+| Investigadas (C) (C = A + B) | 1.680.439 | 1.363.886 | 1.573.764 | 1.470.392 | 1.176.539 | -30,0% |
+| EUA | 2.658.714 | 2.611.637 | 2.754.970 | 2.729.318 | 2.965.489 | 11,5% |
+| Taipé Chinês | 743.992 | 846.873 | 933.359 | 1.205.604 | 1.293.082 | 73,8% |
+| França | 785.646 | 726.920 | 803.789 | 863.849 | 816.178 | 3,9% |
+| Alemanha | 996.406 | 798.221 | 797.995 | 858.431 | 804.892 | -19,2% |
+| Holanda | 713.719 | 697.333 | 742.027 | 728.798 | 748.988 | 4,9% |
+| Japão | 344.250 | 597.476 | 611.701 | 637.878 | 606.815 | 76,3% |
+| Tailândia | 296.857 | 330.230 | 308.163 | 461.219 | 377.771 | 27,3% |
+| México | 322.819 | 291.384 | 321.298 | 341.107 | 334.247 | 3,5% |
+| Subtotal demais (D) | 6.879.942 | 6.913.158 | 7.282.758 | 7.834.616 | 7.957.849 | 15,8% |
+| Mundo (E) | 11.522.297 | 11.204.007 | 12.109.312 | 12.897.330 | 12.704.707 | 10,3% |
+| C/E | 14,6% | 12,2% | 13,0% | 11,4% | 9,3% | - |
+| D/E | 59,6% | 61,6% | 60,1% | 60,7% | 62,6% | - |
 
 As exportações mundiais de PVC-S aumentaram 10,3% no período de P1 a P5, sendo que as oito principais origens, desconsiderando China e Coreia do Sul, foram responsáveis pelo aumento de 15,8%. Por outro lado, as exportações das origens investigadas diminuíram 30% no mesmo período, principalmente impactadas pela queda de 46,4% das exportações chinesas, de P1 para P5. Não obstante, as exportações sul-coreanas apresentaram um quadro bastante regular durante o período investigado, com uma variação positiva de 1,7%.
 
@@ -525,7 +625,15 @@ Ressalta-se que, em P5, as exportações de PVC das origens investigadas, 1.176.
 
 Ressalte-se também que, além de relevantes exportadores de PVC-S, as duas origens investigadas são relevantes importadores do produto. A evolução das importações de PVC-S pela China e pela a Coreia do Sul, assim como da análise de fluxo de comércio do produto, de janeiro de 2014 a dezembro de 2018, consta da tabela reproduzida a seguir. Ressalte-se que os dados apresentados neste documento refletem a última atualização dos dados do Trade Map. Ademais, para a China, os volumes foram atualizados para refletir apenas os produtos classificados no subitem tarifário 3904.10.90 do SH.
 
-<table><tr></tr><tr><td><p>Volume importado (t)</p></td></tr><tr><td><p>Importadores</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China (A)</p></td><td><p>678.038</p></td><td><p>711.325</p></td><td><p>647.987</p></td><td><p>771.585</p></td><td><p>736.185</p></td></tr><tr><td><p>Exportações líquidas China</p></td><td><p>427.764</p></td><td><p>62.650</p></td><td><p>390.252</p></td><td><p>184.680</p></td><td><p>(144.027)</p></td></tr><tr><td><p>Coreia do Sul (B)</p></td><td><p>124.125</p></td><td><p>108.584</p></td><td><p>102.118</p></td><td><p>118.412</p></td><td><p>112.819</p></td></tr><tr><td><p>Exportações líquidas Coreia do Sul</p></td><td><p>450.512</p></td><td><p>481.328</p></td><td><p>433.407</p></td><td><p>395.715</p></td><td><p>471.562</p></td></tr><tr><td><p>Investigadas (C) (C = A + B)</p></td><td><p>802.163</p></td><td><p>819.909</p></td><td><p>750.105</p></td><td><p>889.997</p></td><td><p>849.004</p></td></tr><tr><td><p>Exportações - Importações</p></td><td><p>878.276</p></td><td><p>543.978</p></td><td><p>823.659</p></td><td><p>580.395</p></td><td><p>327.535</p></td></tr></table>
+| Volume importado (t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Importadores | P1 | P2 | P3 | P4 | P5 |
+| China (A) | 678.038 | 711.325 | 647.987 | 771.585 | 736.185 |
+| Exportações líquidas China | 427.764 | 62.650 | 390.252 | 184.680 | (144.027) |
+| Coreia do Sul (B) | 124.125 | 108.584 | 102.118 | 118.412 | 112.819 |
+| Exportações líquidas Coreia do Sul | 450.512 | 481.328 | 433.407 | 395.715 | 471.562 |
+| Investigadas (C) (C = A + B) | 802.163 | 819.909 | 750.105 | 889.997 | 849.004 |
+| Exportações - Importações | 878.276 | 543.978 | 823.659 | 580.395 | 327.535 |
 
 A peticionária apresentou dados de importação das origens investigadas extraídos do relatório sobre vinílicos publicado pela IHS Markit (edição 2019), em base confidencial. Contudo, optou-se por utilizar os dados disponíveis no Trade Map, de forma a possibilitar comparação mais justa com os dados de exportação, que também foram obtidos nessa base de dados, além de permitir o contraditório pelas partes interessadas.
 
@@ -537,9 +645,29 @@ Para os dados de mercado, a Braskem apresentou o relatório de vinílicos, publi
 
 Em relação especificamente aos mercados chinês e sul-coreano, o referido relatório destaca que, muito embora a capacidade das origens investigadas tenha permanecido estável ao longo do período de revisão, a previsão para o próximo quinquênio é de aumento na ordem de 13%, conforme os dados abaixo.
 
-<table><tr><td><p>Dados de mercado - China</p><p>Em mil toneladas</p></td></tr><tr><td><p>CHINA</p></td><td><p>Período investigado</p></td><td><p>Previsão</p></td></tr><tr><td></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td><td><p>2018</p></td><td><p>2019</p></td><td><p>2020</p></td></tr><tr><td><p>Capacidade (A)</p></td><td><p>24.855</p></td><td><p>23.655</p></td><td><p>22.925</p></td><td><p>23.255</p></td><td><p>24.525</p></td><td><p>25.585</p></td><td><p>25.895</p></td></tr><tr><td><p>Produção (B)</p></td><td><p>16.157</p></td><td><p>16.020</p></td><td><p>16.650</p></td><td><p>17.900</p></td><td><p>18.954</p></td><td><p>20.029</p></td><td><p>21.057</p></td></tr><tr><td><p>Capacidade ociosa (C) (C = A - B)</p></td><td><p>8.698</p></td><td><p>7.635</p></td><td><p>6.275</p></td><td><p>5.355</p></td><td><p>5.571</p></td><td><p>5.556</p></td><td><p>4.838</p></td></tr><tr><td><p>Taxa de operação (B/A)</p></td><td><p>65%</p></td><td><p>68%</p></td><td><p>73%</p></td><td><p>77%</p></td><td><p>77%</p></td><td><p>78%</p></td><td><p>81%</p></td></tr><tr><td><p>Demanda interna (D)</p></td><td><p>15.944</p></td><td><p>16.143</p></td><td><p>16.404</p></td><td><p>17.841</p></td><td><p>18.716</p></td><td><p>19.529</p></td><td><p>20.357</p></td></tr><tr><td><p>Demanda mundial (E)</p></td><td><p>55.032</p></td><td><p>53.918</p></td><td><p>53.396</p></td><td><p>53.851</p></td><td><p>55.287</p></td><td><p>57.432</p></td><td><p>58.573</p></td></tr><tr><td><p>Demanda brasileira (F)</p></td><td><p>1.272</p></td><td><p>1.048</p></td><td><p>1.023</p></td><td><p>1.021</p></td><td><p>1.049</p></td><td><p>1.081</p></td><td><p>1.122</p></td></tr></table>
+| Dados de mercado - China<br>Em mil toneladas |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CHINA | Período investigado | Previsão |  |  |  |  |  |
+|  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+| Capacidade (A) | 24.855 | 23.655 | 22.925 | 23.255 | 24.525 | 25.585 | 25.895 |
+| Produção (B) | 16.157 | 16.020 | 16.650 | 17.900 | 18.954 | 20.029 | 21.057 |
+| Capacidade ociosa (C) (C = A - B) | 8.698 | 7.635 | 6.275 | 5.355 | 5.571 | 5.556 | 4.838 |
+| Taxa de operação (B/A) | 65% | 68% | 73% | 77% | 77% | 78% | 81% |
+| Demanda interna (D) | 15.944 | 16.143 | 16.404 | 17.841 | 18.716 | 19.529 | 20.357 |
+| Demanda mundial (E) | 55.032 | 53.918 | 53.396 | 53.851 | 55.287 | 57.432 | 58.573 |
+| Demanda brasileira (F) | 1.272 | 1.048 | 1.023 | 1.021 | 1.049 | 1.081 | 1.122 |
 
-<table><tr><td><p>Dados de mercado - Coreia do Sul</p><p>Em mil toneladas</p></td></tr><tr><td><p>COREIA DO SUL</p></td><td><p>Período investigado</p></td><td><p>Previsão</p></td></tr><tr><td></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td><td><p>2018</p></td><td><p>2019</p></td><td><p>2020</p></td></tr><tr><td><p>Capacidade (A)</p></td><td><p>1.475</p></td><td><p>1.475</p></td><td><p>1.490</p></td><td><p>1.505</p></td><td><p>1.505</p></td><td><p>1.505</p></td><td><p>1.505</p></td></tr><tr><td><p>Produção (B)</p></td><td><p>1.368</p></td><td><p>1.408</p></td><td><p>1.448</p></td><td><p>1.495</p></td><td><p>1.470</p></td><td><p>1.476</p></td><td><p>1.454</p></td></tr><tr><td><p>Capacidade ociosa (C) (C = A - B)</p></td><td><p>107</p></td><td><p>67</p></td><td><p>42</p></td><td><p>10</p></td><td><p>35</p></td><td><p>29</p></td><td><p>51</p></td></tr><tr><td><p>Taxa de operação (B/A)</p></td><td><p>93%</p></td><td><p>95%</p></td><td><p>97%</p></td><td><p>99%</p></td><td><p>98%</p></td><td><p>98%</p></td><td><p>97%</p></td></tr><tr><td><p>Demanda interna (D)</p></td><td><p>875</p></td><td><p>923</p></td><td><p>1.007</p></td><td><p>1.115</p></td><td><p>1.125</p></td><td><p>1.131</p></td><td><p>1.134</p></td></tr><tr><td><p>Demanda mundial (E)</p></td><td><p>55.032</p></td><td><p>53.918</p></td><td><p>53.396</p></td><td><p>53.851</p></td><td><p>55.287</p></td><td><p>57.432</p></td><td><p>58.573</p></td></tr><tr><td><p>Demanda brasileira (F)</p></td><td><p>1.272</p></td><td><p>1.048</p></td><td><p>1.023</p></td><td><p>1.021</p></td><td><p>1.049</p></td><td><p>1.081</p></td><td><p>1.122</p></td></tr></table>
+| Dados de mercado - Coreia do Sul<br>Em mil toneladas |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| COREIA DO SUL | Período investigado | Previsão |  |  |  |  |  |
+|  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+| Capacidade (A) | 1.475 | 1.475 | 1.490 | 1.505 | 1.505 | 1.505 | 1.505 |
+| Produção (B) | 1.368 | 1.408 | 1.448 | 1.495 | 1.470 | 1.476 | 1.454 |
+| Capacidade ociosa (C) (C = A - B) | 107 | 67 | 42 | 10 | 35 | 29 | 51 |
+| Taxa de operação (B/A) | 93% | 95% | 97% | 99% | 98% | 98% | 97% |
+| Demanda interna (D) | 875 | 923 | 1.007 | 1.115 | 1.125 | 1.131 | 1.134 |
+| Demanda mundial (E) | 55.032 | 53.918 | 53.396 | 53.851 | 55.287 | 57.432 | 58.573 |
+| Demanda brasileira (F) | 1.272 | 1.048 | 1.023 | 1.021 | 1.049 | 1.081 | 1.122 |
 
 Em relação à produção mundial de PVC-S, o relatório da IHS Markit (edição 2019) destacou que, durante o período de revisão, a produção mundial de resinas PVC-S aumentou em 13%, muito embora a capacidade produtiva tenha se mantido estável. O relatório pontua que a previsão para o próximo quinquênio é um crescimento de 20% na produção de resina PVC-S, atrelado a um aumento de 12% na capacidade produtiva.
 
@@ -607,7 +735,12 @@ O art. 107 c/c o inciso IV do art. 103 do Decreto nº 8.058, de 2013, estabelece
 
 Em pesquisa ao sítio eletrônico do Portal Integrado de Inteligência Comercial (Integrated Trade Intelligence Portal - I-TIP) da Organização Mundial do Comércio - OMC, verificou-se que, em 31 de dezembro de 2018, as seguintes medidas de defesa comercial estariam em vigor sobre as importações originárias de China e Coreia do Sul, além da medida aplicada pelo Brasil objeto da presente revisão:
 
-<table><tr></tr><tr><td><p>Origem afetada</p></td><td><p>Tipo de medida</p></td><td><p>País que aplicou/manteve medida</p></td></tr><tr><td><p>China</p></td><td><p>Antidumping</p></td><td><p>Índia</p></td></tr><tr><td></td><td></td><td><p>Paquistão</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Antidumping</p></td><td><p>China</p></td></tr><tr><td></td><td></td><td><p>Paquistão</p></td></tr></table>
+| Origem afetada | Tipo de medida | País que aplicou/manteve medida |
+| --- | --- | --- |
+| China | Antidumping | Índia |
+|  |  | Paquistão |
+| Coreia do Sul | Antidumping | China |
+|  |  | Paquistão |
 
 Cumpre destacar que a medida antidumping aplicada pela Índia para as importações oriundas da China está em vigor desde 23 de janeiro de 2008. Já a medida do Paquistão em face às importações da China e da Coreia do Sul entrou em vigor em 25 de abril de 2018. Com relação à medida antidumping aplicada pela China contra as importações sul-coreanas, cabe destacar que sua vigência é datada de 29 de setembro de 2003 e que está em curso, desde 29 de setembro de 2018, revisão de final de período para manutenção ou não do direito imposto.
 
@@ -653,7 +786,21 @@ Muito embora o referido código tarifário abarque apenas o produto objeto da re
 
 A tabela seguinte apresenta os volumes de importações totais de PVC-S no período de investigação de indícios de retomada de dano à indústria doméstica.
 
-<table><tr><td><p>Importações totais</p><p>[RESTRITO]</p><p>Em número-índice</p></td></tr><tr><td><p>Origem</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>53,9</p></td><td><p>2,0</p></td><td><p>0,6</p></td><td><p>0,6</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>100,0</p></td><td><p>54,1</p></td><td><p>2,0</p></td><td><p>0,6</p></td><td><p>0,6</p></td></tr><tr><td><p>Colômbia</p></td><td><p>100,0</p></td><td><p>82,6</p></td><td><p>64,6</p></td><td><p>76,4</p></td><td><p>90,1</p></td></tr><tr><td><p>Argentina</p></td><td><p>100,0</p></td><td><p>76,4</p></td><td><p>83,4</p></td><td><p>63,2</p></td><td><p>78,8</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>100,0</p></td><td><p>90,0</p></td><td><p>66,4</p></td><td><p>51,8</p></td><td><p>44,5</p></td></tr><tr><td><p>França</p></td><td><p>100,0</p></td><td><p>40,2</p></td><td><p>139,1</p></td><td><p>182,8</p></td><td><p>222,1</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>50,9</p></td><td><p>94,3</p></td><td><p>95,6</p></td><td><p>108,7</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>100,0</p></td><td><p>81,3</p></td><td><p>71,9</p></td><td><p>106,9</p></td><td><p>51,9</p></td></tr><tr><td><p>Demais Países</p></td><td><p>100,0</p></td><td><p>21,0</p></td><td><p>33,9</p></td><td><p>61,9</p></td><td><p>113,9</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>100,0</p></td><td><p>78,8</p></td><td><p>71,1</p></td><td><p>73,7</p></td><td><p>82,8</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>78,2</p></td><td><p>69,5</p></td><td><p>72,0</p></td><td><p>80,9</p></td></tr></table>
+| Importações totais<br>[RESTRITO]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Origem | P1 | P2 | P3 | P4 | P5 |
+| China | - | 100,0 | - | - | - |
+| Coreia do Sul | 100,0 | 53,9 | 2,0 | 0,6 | 0,6 |
+| Total sob Análise | 100,0 | 54,1 | 2,0 | 0,6 | 0,6 |
+| Colômbia | 100,0 | 82,6 | 64,6 | 76,4 | 90,1 |
+| Argentina | 100,0 | 76,4 | 83,4 | 63,2 | 78,8 |
+| Taipé Chinês | 100,0 | 90,0 | 66,4 | 51,8 | 44,5 |
+| França | 100,0 | 40,2 | 139,1 | 182,8 | 222,1 |
+| Alemanha | 100,0 | 50,9 | 94,3 | 95,6 | 108,7 |
+| Estados Unidos da América | 100,0 | 81,3 | 71,9 | 106,9 | 51,9 |
+| Demais Países | 100,0 | 21,0 | 33,9 | 61,9 | 113,9 |
+| Total Exceto sob Análise | 100,0 | 78,8 | 71,1 | 73,7 | 82,8 |
+| Total Geral | 100,0 | 78,2 | 69,5 | 72,0 | 80,9 |
 
 O volume das importações brasileiras de PVC-S das origens analisadas diminuiu de P1 para P2, 45,9%, decresceu ainda mais de P2 para P3, 96,3%, e de P3 para P4, 70,3%, e registrou aumento de P4 para P5 (3,8%). Observando-se os extremos da série, houve diminuição de 99,4% das importações brasileiras da China e da Coreia do Sul.
 
@@ -667,13 +814,41 @@ Visando a tornar a análise do valor das importações mais uniforme, consideran
 
 Os quadros a seguir apresentam a evolução do valor total e do preço CIF das importações totais de resinas PVC-S no período de investigação de indícios de retomada de dano à indústria doméstica. [RESTRITO].
 
-<table><tr><td><p>Valor das Importações Totais</p><p>[RESTRITO]</p><p>Em número-índice</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>48,7</p></td><td><p>1,4</p></td><td><p>0,5</p></td><td><p>0,6</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>100,0</p></td><td><p>48,9</p></td><td><p>1,4</p></td><td><p>0,5</p></td><td><p>0,6</p></td></tr><tr><td><p>Colômbia</p></td><td><p>100,0</p></td><td><p>65,7</p></td><td><p>50,2</p></td><td><p>66,5</p></td><td><p>75,8</p></td></tr><tr><td><p>Argentina</p></td><td><p>100,0</p></td><td><p>64,7</p></td><td><p>60,8</p></td><td><p>55,5</p></td><td><p>67,5</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>100,0</p></td><td><p>74,0</p></td><td><p>46,1</p></td><td><p>45,1</p></td><td><p>38,6</p></td></tr><tr><td><p>França</p></td><td><p>100,0</p></td><td><p>32,7</p></td><td><p>100,1</p></td><td><p>149,3</p></td><td><p>184,0</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>42,6</p></td><td><p>65,2</p></td><td><p>75,6</p></td><td><p>86,0</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>100,0</p></td><td><p>60,3</p></td><td><p>51,7</p></td><td><p>85,9</p></td><td><p>41,7</p></td></tr><tr><td><p>Demais Países</p></td><td><p>100,0</p></td><td><p>18,1</p></td><td><p>25,6</p></td><td><p>51,2</p></td><td><p>92,1</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>100,0</p></td><td><p>63,8</p></td><td><p>52,9</p></td><td><p>63,5</p></td><td><p>70,0</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>63,5</p></td><td><p>51,8</p></td><td><p>62,0</p></td><td><p>68,4</p></td></tr></table>
+| Valor das Importações Totais<br>[RESTRITO]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| China | - | 100,0 | - | - | - |
+| Coreia do Sul | 100,0 | 48,7 | 1,4 | 0,5 | 0,6 |
+| Total sob Análise | 100,0 | 48,9 | 1,4 | 0,5 | 0,6 |
+| Colômbia | 100,0 | 65,7 | 50,2 | 66,5 | 75,8 |
+| Argentina | 100,0 | 64,7 | 60,8 | 55,5 | 67,5 |
+| Taipé Chinês | 100,0 | 74,0 | 46,1 | 45,1 | 38,6 |
+| França | 100,0 | 32,7 | 100,1 | 149,3 | 184,0 |
+| Alemanha | 100,0 | 42,6 | 65,2 | 75,6 | 86,0 |
+| Estados Unidos da América | 100,0 | 60,3 | 51,7 | 85,9 | 41,7 |
+| Demais Países | 100,0 | 18,1 | 25,6 | 51,2 | 92,1 |
+| Total Exceto sob Análise | 100,0 | 63,8 | 52,9 | 63,5 | 70,0 |
+| Total Geral | 100,0 | 63,5 | 51,8 | 62,0 | 68,4 |
 
 O valor das importações de PVC-S das origens sob análise sofreu retração no período de investigado. Entre P1 e P5, o valor dessas importações recuaram 99,4%, chegando ao patamar de US$ [RESTRITO]. Em P1 e P2, o valor das importações representaram cerca de 2,3% e 1,6%, respectivamente do valor total de PVC-S importado. Nos demais períodos esses percentuais foram inferiores a 1%.
 
 Em relação às demais origens, observou-se queda de P1 para P2 e de P2 para P3 de, respectivamente 36,2% e 17,1%. Já de P3 a P4, o valor dessas importações subiu 19,9% e 10,3% de P4 para P5. Considerando o período total, houve queda de 30% dos valores das importações de outras origens.
 
-<table><tr><td><p>Preços das Importações Totais</p><p>[RESTRITO]</p><p>Em número-índice</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>90,4</p></td><td><p>69,0</p></td><td><p>89,9</p></td><td><p>90,0</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>100,0</p></td><td><p>90,3</p></td><td><p>69,0</p></td><td><p>89,9</p></td><td><p>90,0</p></td></tr><tr><td><p>Colômbia</p></td><td><p>100,0</p></td><td><p>79,6</p></td><td><p>77,7</p></td><td><p>87,1</p></td><td><p>84,2</p></td></tr><tr><td><p>Argentina</p></td><td><p>100,0</p></td><td><p>84,6</p></td><td><p>72,9</p></td><td><p>87,8</p></td><td><p>85,6</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>100,0</p></td><td><p>82,3</p></td><td><p>69,5</p></td><td><p>87,0</p></td><td><p>86,7</p></td></tr><tr><td><p>França</p></td><td><p>100,0</p></td><td><p>81,4</p></td><td><p>72,0</p></td><td><p>81,7</p></td><td><p>82,9</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>83,7</p></td><td><p>69,1</p></td><td><p>79,1</p></td><td><p>79,1</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>100,0</p></td><td><p>74,2</p></td><td><p>72,0</p></td><td><p>80,4</p></td><td><p>80,5</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>100,0</p></td><td><p>86,2</p></td><td><p>75,3</p></td><td><p>82,7</p></td><td><p>80,9</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>100,0</p></td><td><p>81,0</p></td><td><p>74,5</p></td><td><p>86,1</p></td><td><p>84,5</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>81,2</p></td><td><p>74,5</p></td><td><p>86,2</p></td><td><p>84,6</p></td></tr></table>
+| Preços das Importações Totais<br>[RESTRITO]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| China | - | 100,0 | - | - | - |
+| Coreia do Sul | 100,0 | 90,4 | 69,0 | 89,9 | 90,0 |
+| Total sob Análise | 100,0 | 90,3 | 69,0 | 89,9 | 90,0 |
+| Colômbia | 100,0 | 79,6 | 77,7 | 87,1 | 84,2 |
+| Argentina | 100,0 | 84,6 | 72,9 | 87,8 | 85,6 |
+| Taipé Chinês | 100,0 | 82,3 | 69,5 | 87,0 | 86,7 |
+| França | 100,0 | 81,4 | 72,0 | 81,7 | 82,9 |
+| Alemanha | 100,0 | 83,7 | 69,1 | 79,1 | 79,1 |
+| Estados Unidos da América | 100,0 | 74,2 | 72,0 | 80,4 | 80,5 |
+| Demais Países\* | 100,0 | 86,2 | 75,3 | 82,7 | 80,9 |
+| Total Exceto sob Análise | 100,0 | 81,0 | 74,5 | 86,1 | 84,5 |
+| Total Geral | 100,0 | 81,2 | 74,5 | 86,2 | 84,6 |
 
 Observou-se que o preço CIF médio por tonelada das importações de resinas PVC-S das origens sob análise caiu 10% em P5, comparativamente a P1. Houve diminuições de 9,7% de P1 para P2 e de 23,6% de P2 para P3. De P3 para P4 houve aumento de 30,3% e de P4 para P5 o valor foi praticamente o mesmo, com aumento de 0,1%.
 
@@ -685,7 +860,14 @@ Com o objetivo de dimensionar o mercado brasileiro de PVC-S, foram consideradas 
 
 Considerou-se que o mercado brasileiro e o consumo nacional aparente se equivaleram, tendo em vista que não houve consumo cativo pela indústria doméstica.
 
-<table><tr><td><p>Mercado Brasileiro</p><p>[RESTRITO]</p><p>Em número-índice</p></td></tr><tr><td></td><td><p>Vendas Indústria Doméstica</p></td><td><p>Vendas Outras Empresas</p></td><td><p>Importações Origens Investigadas</p></td><td><p>Importações Outras Origens</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>87,0</p></td><td><p>-</p></td><td><p>54,1</p></td><td><p>78,8</p></td><td><p>84,2</p></td></tr><tr><td><p>P3</p></td><td><p>90,6</p></td><td><p>-</p></td><td><p>2,0</p></td><td><p>71,1</p></td><td><p>83,8</p></td></tr><tr><td><p>P4</p></td><td><p>86,1</p></td><td><p>-</p></td><td><p>0,6</p></td><td><p>73,7</p></td><td><p>81,6</p></td></tr><tr><td><p>P5</p></td><td><p>84,0</p></td><td><p>-</p></td><td><p>0,6</p></td><td><p>82,8</p></td><td><p>83,0</p></td></tr></table>
+| Mercado Brasileiro<br>[RESTRITO]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Vendas Indústria Doméstica | Vendas Outras Empresas | Importações Origens Investigadas | Importações Outras Origens | Mercado Brasileiro |
+| P1 | 100,0 | - | 100,0 | 100,0 | 100,0 |
+| P2 | 87,0 | - | 54,1 | 78,8 | 84,2 |
+| P3 | 90,6 | - | 2,0 | 71,1 | 83,8 |
+| P4 | 86,1 | - | 0,6 | 73,7 | 81,6 |
+| P5 | 84,0 | - | 0,6 | 82,8 | 83,0 |
 
 Observou-se que o indicador de mercado brasileiro de PVC-S diminuiu 15,8% de P1 para P2 e reduziu 0,5% de P2 para P3. Nos períodos subsequentes, houve redução de 2,6%, entre P3 e P4, e considerando o intervalo entre P4 e P5, houve crescimento de 1,7%. Ao se considerar todo o período de análise, o indicador de mercado brasileiro de PVC-S revelou variação negativa de 17,0% em P5, comparativamente a P1.
 
@@ -697,7 +879,14 @@ Nota-se, portanto, que o mercado brasileiro é abastecido, em média, em 70,3% p
 
 A tabela a seguir apresenta a participação das importações no mercado brasileiro de resinas PVC-S.
 
-<table><tr><td><p>Participação das Importações no Mercado Brasileiro</p><p>[RESTRITO]</p><p>Em número-índice</p></td></tr><tr><td></td><td><p>Mercado Brasileiro</p><p>(A)</p></td><td><p>Importações origens investigadas</p><p>(B)</p></td><td><p>Participação no Mercado Brasileiro</p><p>(%) (B/A)</p></td><td><p>Importações outras origens</p><p>(C)</p></td><td><p>Participação no Mercado Brasileiro (%)</p><p>(C/A)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>84,2</p></td><td><p>54,1</p></td><td><p>71,4</p></td><td><p>78,8</p></td><td><p>93,3</p></td></tr><tr><td><p>P3</p></td><td><p>83,8</p></td><td><p>2,0</p></td><td><p>-</p></td><td><p>71,1</p></td><td><p>84,8</p></td></tr><tr><td><p>P4</p></td><td><p>81,6</p></td><td><p>0,6</p></td><td><p>-</p></td><td><p>73,7</p></td><td><p>90,2</p></td></tr><tr><td><p>P5</p></td><td><p>83,0</p></td><td><p>0,6</p></td><td><p>-</p></td><td><p>82,8</p></td><td><p>99,7</p></td></tr></table>
+| Participação das Importações no Mercado Brasileiro<br>[RESTRITO]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Mercado Brasileiro<br>(A) | Importações origens investigadas<br>(B) | Participação no Mercado Brasileiro<br>(%) (B/A) | Importações outras origens<br>(C) | Participação no Mercado Brasileiro (%)<br>(C/A) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 84,2 | 54,1 | 71,4 | 78,8 | 93,3 |
+| P3 | 83,8 | 2,0 | - | 71,1 | 84,8 |
+| P4 | 81,6 | 0,6 | - | 73,7 | 90,2 |
+| P5 | 83,0 | 0,6 | - | 82,8 | 99,7 |
 
 Em P1 e P2, as importações brasileiras de resinas PVC-S originárias da China e da Coreia do Sul tiveram participação de menos de 1% do mercado brasileiro. Nos demais períodos, essas importações foram praticamente eliminadas.
 
@@ -709,7 +898,14 @@ Apresenta-se, na tabela a seguir, a relação entre as importações objeto do d
 
 Ressalta-se que, para o cálculo da produção nacional, utilizaram-se os dados primários aportados pela Braskem e pela Unipar por ocasião do protocolo da petição e da resposta ao questionário do outro produtor nacional, respectivamente.
 
-<table><tr><td><p>Relação entre as importações investigadas e a produção nacional</p><p>[RESTRITO]</p><p>Em número-índice</p></td></tr><tr><td></td><td><p>Produção Nacional</p><p>(A)</p></td><td><p>Importações origens</p><p>investigadas (B)</p></td><td><p>Relação (%)</p><p>(B/A)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>89,3</p></td><td><p>54,1</p></td><td><p>60,0</p></td></tr><tr><td><p>P3</p></td><td><p>98,2</p></td><td><p>2,0</p></td><td><p>-</p></td></tr><tr><td><p>P4</p></td><td><p>97,6</p></td><td><p>0,6</p></td><td><p>-</p></td></tr><tr><td><p>P5</p></td><td><p>88,1</p></td><td><p>0,6</p></td><td><p>-</p></td></tr></table>
+| Relação entre as importações investigadas e a produção nacional<br>[RESTRITO]<br>Em número-índice |  |  |  |
+| --- | --- | --- | --- |
+|  | Produção Nacional<br>(A) | Importações origens<br>investigadas (B) | Relação (%)<br>(B/A) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 89,3 | 54,1 | 60,0 |
+| P3 | 98,2 | 2,0 | - |
+| P4 | 97,6 | 0,6 | - |
+| P5 | 88,1 | 0,6 | - |
 
 Observou-se que, em P1, as importações objeto do direito representavam 1% da produção nacional de PVC-S. De P1 para P2, a relação entre as importações e a produção nacional sofreu redução de 0,4 p.p. Nos demais períodos sob análise, as importações decaíram de tal forma que passaram a ser insignificantes diante da quantidade produzida.
 
@@ -747,7 +943,14 @@ Cumpre ressaltar que os dados reportados pelas empresas na petição e no questi
 
 A tabela a seguir apresenta as vendas da indústria doméstica de PVC-S de fabricação própria, destinadas ao mercado interno e ao mercado externo, líquidas de devoluções.
 
-<table><tr><td><p>Vendas da Indústria Doméstica</p><p>[RESTRITO]</p><p>Em número-índice</p></td></tr><tr><td></td><td><p>Vendas Totais (A)</p></td><td><p>Vendas no Mercado Interno (B)</p></td><td><p>B/A (%)</p></td><td><p>Vendas no Mercado Externo (C)</p></td><td><p>C/A (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>95,5</p></td><td><p>87,0</p></td><td><p>91,0</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>P3</p></td><td><p>107,5</p></td><td><p>90,6</p></td><td><p>84,2</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>P4</p></td><td><p>100,8</p></td><td><p>86,1</p></td><td><p>85,4</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>P5</p></td><td><p>91,1</p></td><td><p>84,0</p></td><td><p>92,2</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Vendas da Indústria Doméstica<br>[RESTRITO]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Vendas Totais (A) | Vendas no Mercado Interno (B) | B/A (%) | Vendas no Mercado Externo (C) | C/A (%) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 95,5 | 87,0 | 91,0 | - | - |
+| P3 | 107,5 | 90,6 | 84,2 | - | - |
+| P4 | 100,8 | 86,1 | 85,4 | - | - |
+| P5 | 91,1 | 84,0 | 92,2 | - | - |
 
 Observou-se que o indicador de vendas da indústria doméstica destinadas ao mercado interno diminuiu 13,0% de P1 para P2 e aumentou 4,1% de P2 para P3. Nos períodos subsequentes, houve redução de 4,9% entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve diminuição de 2,5%. Ao se considerar todo o período de análise, o indicador de vendas da indústria doméstica destinadas ao mercado interno revelou variação negativa de 16,0% em P5, comparativamente a P1.
 
@@ -759,7 +962,14 @@ Ressalta-se, nesse ponto, que as vendas externas da indústria doméstica repres
 
 Apresenta-se, na tabela seguinte, a participação das vendas da indústria doméstica no mercado brasileiro.
 
-<table><tr><td><p>Participação das Vendas da Indústria Doméstica no Mercado Brasileiro</p><p>[RESTRITO]</p><p>Em número-índice</p></td></tr><tr><td></td><td><p>Vendas no Mercado Interno</p></td><td><p>Mercado Brasileiro</p></td><td><p>Participação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>87,0</p></td><td><p>84,2</p></td><td><p>103,4</p></td></tr><tr><td><p>P3</p></td><td><p>90,6</p></td><td><p>83,8</p></td><td><p>108,1</p></td></tr><tr><td><p>P4</p></td><td><p>86,1</p></td><td><p>81,6</p></td><td><p>105,6</p></td></tr><tr><td><p>P5</p></td><td><p>84,0</p></td><td><p>83,0</p></td><td><p>101,2</p></td></tr></table>
+| Participação das Vendas da Indústria Doméstica no Mercado Brasileiro<br>[RESTRITO]<br>Em número-índice |  |  |  |
+| --- | --- | --- | --- |
+|  | Vendas no Mercado Interno | Mercado Brasileiro | Participação (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 87,0 | 84,2 | 103,4 |
+| P3 | 90,6 | 83,8 | 108,1 |
+| P4 | 86,1 | 81,6 | 105,6 |
+| P5 | 84,0 | 83,0 | 101,2 |
 
 Quando considerados os extremos da série, de P1 a P5, a participação das vendas da indústria doméstica no mercado brasileiro aumentou 0,8 p.p. A referida participação apresentou o seguinte comportamento, quanto considerados os intervalos individualmente: aumento de 2,3 p.p. de P1 para P2, e de 3,2 de P2 para P3. Em seguida ocorreram diminuições de 1,7, de P3 para P4, e de 3,0 p.p. de P4 para P5.
 
@@ -771,7 +981,14 @@ Para o cálculo da capacidade instalada efetiva, a Braskem demonstrou, durante a
 
 A Unipar produz o PVC-S no Brasil em uma planta, localizada em Santo André (SP), produzindo diferentes modelos de PVC-S (grades). Houve necessidade de ajuste no volume da capacidade nominal reportada pela Unipar, pois identificou-se, na verificação in loco, a utilização de coeficiente redutor de [CONFIDENCIAL]%, que não foi justificado pela empresa. Assim, para fins da determinação preliminar, desconsiderou-se tal coeficiente redutor, ocasionando alteração da capacidade nominal da empresa de [RESTRITO]t/ano. Considerando que não houve ampliação das instalações fabris no período de revisão, adotou-se tal quantidade para o cálculo da capacidade instalada efetiva.
 
-<table><tr><td><p>Capacidade Instalada, Produção e Grau de Ocupação</p><p>[RESTRITO]/[CONFIDENCIAL]</p><p>Em número-índice</p></td></tr><tr><td><p>Período</p></td><td><p>Capacidade Instalada Efetiva</p></td><td><p>Produção</p><p>(Produto Similar)</p></td><td><p>Produção</p><p>(Outros Produtos)</p></td><td><p>Grau de ocupação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>104,7</p></td><td><p>89,3</p></td><td><p>69,5</p></td><td><p>84,9</p></td></tr><tr><td><p>P3</p></td><td><p>103,7</p></td><td><p>98,2</p></td><td><p>83,0</p></td><td><p>94,4</p></td></tr><tr><td><p>P4</p></td><td><p>104,7</p></td><td><p>97,6</p></td><td><p>103,1</p></td><td><p>93,2</p></td></tr><tr><td><p>P5</p></td><td><p>103,8</p></td><td><p>88,1</p></td><td><p>101,0</p></td><td><p>85,1</p></td></tr></table>
+| Capacidade Instalada, Produção e Grau de Ocupação<br>[RESTRITO]/[CONFIDENCIAL]<br>Em número-índice |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Período | Capacidade Instalada Efetiva | Produção<br>(Produto Similar) | Produção<br>(Outros Produtos) | Grau de ocupação (%) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 104,7 | 89,3 | 69,5 | 84,9 |
+| P3 | 103,7 | 98,2 | 83,0 | 94,4 |
+| P4 | 104,7 | 97,6 | 103,1 | 93,2 |
+| P5 | 103,8 | 88,1 | 101,0 | 85,1 |
 
 Observou-se que o indicador de volume de produção do produto similar da indústria doméstica diminuiu 10,7%, de P1 para P2, e aumentou 9,9%, de P2 para P3. Nos períodos subsequentes, houve redução de 0,6%, entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve diminuição de 9,7%. Ao se considerar todo o período de análise, o indicador de volume de produção do produto similar da indústria doméstica revelou variação negativa de 11,9% em P5, comparativamente a P1.
 
@@ -785,7 +1002,14 @@ Observou-se que o indicador de grau de ocupação da capacidade instalada diminu
 
 A tabela a seguir indica o estoque acumulado no final de cada período investigado, considerando o estoque inicial, em P1, de [RESTRITO] t.
 
-<table><tr><td><p>Estoques</p><p>[RESTRITO]</p><p>Em número-índice</p></td></tr><tr><td><p>Período</p></td><td><p>Produção</p><p>(+)</p></td><td><p>Vendas Mercado Interno (-)</p></td><td><p>Vendas Mercado Externo (-)</p></td><td><p>Importações (-) Revendas</p></td><td><p>Outras Entradas/ Saídas</p></td><td><p>Estoque Final</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>-100,0</p></td><td><p>-100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>89,3</p></td><td><p>87,0</p></td><td><p>-</p></td><td><p>-718,6</p></td><td><p>36,9</p></td><td><p>83,1</p></td></tr><tr><td><p>P3</p></td><td><p>98,2</p></td><td><p>90,6</p></td><td><p>-</p></td><td><p>-37,5</p></td><td><p>66,6</p></td><td><p>50,1</p></td></tr><tr><td><p>P4</p></td><td><p>97,6</p></td><td><p>86,1</p></td><td><p>-</p></td><td><p>-0,4</p></td><td><p>52,1</p></td><td><p>70,0</p></td></tr><tr><td><p>P5</p></td><td><p>88,1</p></td><td><p>84,0</p></td><td><p>-</p></td><td><p>35,2</p></td><td><p>18,9</p></td><td><p>87,9</p></td></tr></table>
+| Estoques<br>[RESTRITO]<br>Em número-índice |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Período | Produção<br>(+) | Vendas Mercado Interno (-) | Vendas Mercado Externo (-) | Importações (-) Revendas | Outras Entradas/ Saídas | Estoque Final |
+| P1 | 100,0 | 100,0 | 100,0 | -100,0 | -100,0 | 100,0 |
+| P2 | 89,3 | 87,0 | - | -718,6 | 36,9 | 83,1 |
+| P3 | 98,2 | 90,6 | - | -37,5 | 66,6 | 50,1 |
+| P4 | 97,6 | 86,1 | - | -0,4 | 52,1 | 70,0 |
+| P5 | 88,1 | 84,0 | - | 35,2 | 18,9 | 87,9 |
 
 Registre-se que as vendas no mercado interno e no mercado externo já estão líquidas de devoluções. As outras entradas/saídas referem-se a: [CONFIDENCIAL], entre outros.
 
@@ -793,7 +1017,14 @@ Observou-se que o indicador de volume de estoque final de PVC-S diminuiu 16,9%, 
 
 A tabela a seguir, por sua vez, apresenta a relação entre o estoque acumulado e a produção da indústria doméstica em cada período de análise:
 
-<table><tr><td><p>Relação Estoque Final/Produção</p><p>[RESTRITO]</p><p>Em número-índice</p></td></tr><tr><td><p>Período</p></td><td><p>Estoque Final (t) (A)</p></td><td><p>Produção (t) (B)</p></td><td><p>Relação (A/B) (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>83,1</p></td><td><p>89,3</p></td><td><p>93,5</p></td></tr><tr><td><p>P3</p></td><td><p>50,1</p></td><td><p>98,2</p></td><td><p>50,9</p></td></tr><tr><td><p>P4</p></td><td><p>70,0</p></td><td><p>97,6</p></td><td><p>72,2</p></td></tr><tr><td><p>P5</p></td><td><p>87,9</p></td><td><p>88,1</p></td><td><p>100,0</p></td></tr></table>
+| Relação Estoque Final/Produção<br>[RESTRITO]<br>Em número-índice |  |  |  |
+| --- | --- | --- | --- |
+| Período | Estoque Final (t) (A) | Produção (t) (B) | Relação (A/B) (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 83,1 | 89,3 | 93,5 |
+| P3 | 50,1 | 98,2 | 50,9 |
+| P4 | 70,0 | 97,6 | 72,2 |
+| P5 | 87,9 | 88,1 | 100,0 |
 
 Observou-se que o indicador de relação estoque final/produção diminuiu [RESTRITO] p.p., de P1 para P2, e, [RESTRITO] p.p., de P2 para P3. Nos períodos subsequentes, houve aumento de [RESTRITO] p.p., entre P3 e P4, e crescimento de [RESTRITO] p.p., entre P4 e P5. Ao se considerar todo o período de análise, o indicador de relação estoque final/produção não demonstrou variação entre P5 e P1.
 
@@ -803,7 +1034,12 @@ As tabelas a seguir apresentam o número de empregados, a produtividade e a mass
 
 Foi aplicado critérios de rateio para determinação de empregados referentes a PVC-S das seguintes categorias: produção indireta, administração e vendas. No caso da Braskem, utilizou-se a proporção de empregados de produção direta de PVC-S pelo total de empregados de produção direta da linha de vinílicos. Por outro lado, a Unipar aplicou a [CONFIDENCIAL].
 
-<table><tr><td><p>Número de Empregados</p><p>[RESTRITO]</p><p>Em número-índice</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>98,3</p></td><td><p>97,5</p></td><td><p>98,0</p></td><td><p>96,1</p></td></tr><tr><td><p>Administração e Vendas</p></td><td><p>100,0</p></td><td><p>88,7</p></td><td><p>77,3</p></td><td><p>82,5</p></td><td><p>85,6</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>96,0</p></td><td><p>93,2</p></td><td><p>94,7</p></td><td><p>93,8</p></td></tr></table>
+| Número de Empregados<br>[RESTRITO]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de Produção | 100,0 | 98,3 | 97,5 | 98,0 | 96,1 |
+| Administração e Vendas | 100,0 | 88,7 | 77,3 | 82,5 | 85,6 |
+| Total | 100,0 | 96,0 | 93,2 | 94,7 | 93,8 |
 
 Observou-se que o indicador de número de empregados que atuam em linha de produção diminuiu 1,7%, de P1 para P2, e, reduziu 0,9%, de P2 para P3. Nos períodos subsequentes, houve aumento de 0,6%, entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve diminuição de 2,0%. Ao se considerar todo o período de análise, o indicador de número de empregados que atuam em linha de produção revelou variação negativa de 3,9% em P5, comparativamente a P1.
 
@@ -813,13 +1049,25 @@ Avaliando a variação de quantidade total de empregados no período analisado, 
 
 A tabela a seguir apresenta a produtividade por empregado da indústria doméstica em cada período de análise:
 
-<table><tr><td><p>Produtividade por empregado ligado à produção</p><p>[RESTRITO]</p><p>Em número-índice</p></td></tr><tr><td><p>Período</p></td><td><p>Empregados ligados à produção (n)</p></td><td><p>Produção (t)</p></td><td><p>Produtividade (t/n)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>98,3</p></td><td><p>89,3</p></td><td><p>90,8</p></td></tr><tr><td><p>P3</p></td><td><p>97,5</p></td><td><p>98,2</p></td><td><p>100,7</p></td></tr><tr><td><p>P4</p></td><td><p>98,0</p></td><td><p>97,6</p></td><td><p>99,5</p></td></tr><tr><td><p>P5</p></td><td><p>96,1</p></td><td><p>88,1</p></td><td><p>91,7</p></td></tr></table>
+| Produtividade por empregado ligado à produção<br>[RESTRITO]<br>Em número-índice |  |  |  |
+| --- | --- | --- | --- |
+| Período | Empregados ligados à produção (n) | Produção (t) | Produtividade (t/n) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 98,3 | 89,3 | 90,8 |
+| P3 | 97,5 | 98,2 | 100,7 |
+| P4 | 98,0 | 97,6 | 99,5 |
+| P5 | 96,1 | 88,1 | 91,7 |
 
 Observou-se que o indicador da produtividade por empregado ligado à produção diminuiu 9,2%, de P1 para P2, e aumentou 10,9%, de P2 para P3. Nos períodos subsequentes, houve redução de 1,2%, entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve diminuição de 7,8%. Ao se considerar todo o período de análise, o indicador da produtividade por empregado ligado à produção revelou variação negativa de 8,3% em P5, comparativamente a P1.
 
 As informações sobre a massa salarial relacionada à produção/venda de resinas PVC-S pela indústria doméstica encontram-se sumarizadas na tabela a seguir.
 
-<table><tr><td><p>Massa Salarial</p><p>[CONFIDENCIAL]</p><p>Em número-índice</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>99,5</p></td><td><p>99,7</p></td><td><p>103,0</p></td><td><p>100,2</p></td></tr><tr><td><p>Administração e Vendas</p></td><td><p>100,0</p></td><td><p>74,8</p></td><td><p>70,7</p></td><td><p>73,3</p></td><td><p>75,8</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>93,4</p></td><td><p>92,6</p></td><td><p>95,8</p></td><td><p>94,3</p></td></tr></table>
+| Massa Salarial<br>[CONFIDENCIAL]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de Produção | 100,0 | 99,5 | 99,7 | 103,0 | 100,2 |
+| Administração e Vendas | 100,0 | 74,8 | 70,7 | 73,3 | 75,8 |
+| Total | 100,0 | 93,4 | 92,6 | 95,8 | 94,3 |
 
 Ressalta-se que os dados referentes à massa salarial da Unipar não foram considerados para compor a indústria doméstica, considerando que não houve comprovação durante os procedimentos da verificação in loco realizada na empresa.
 
@@ -835,7 +1083,15 @@ A massa salarial total aumentou somente em um dos períodos analisados, de P3 pa
 
 A tabela a seguir indica as receitas líquidas obtidas pela indústria doméstica com a venda do produto similar nos mercados interno e externo. Cabe ressaltar que as receitas líquidas apresentadas estão deduzidas dos valores de fretes incorridos sobre essas vendas.
 
-<table><tr><td><p>Receita Líquida</p><p>[RESTRITO]/[CONFIDENCIAL]</p><p>Em número-índice</p></td></tr><tr><td></td><td><p>Receita Total</p></td><td><p>Mercado Interno</p></td><td><p>Mercado Externo</p></td></tr><tr><td></td><td></td><td><p>Valor</p></td><td><p>% total</p></td><td><p>Valor</p></td><td><p>% total</p></td></tr><tr><td><p>P1</p></td><td><p>Confidencial</p></td><td><p>100,0</p></td><td><p>Confidencial</p></td><td><p>-</p></td><td><p>Confidencial</p></td></tr><tr><td><p>P2</p></td><td><p>Confidencial</p></td><td><p>91,8</p></td><td><p>Confidencial</p></td><td><p>100,0</p></td><td><p>Confidencial</p></td></tr><tr><td><p>P3</p></td><td><p>Confidencial</p></td><td><p>88,3</p></td><td><p>Confidencial</p></td><td><p>166,2</p></td><td><p>Confidencial</p></td></tr><tr><td><p>P4</p></td><td><p>Confidencial</p></td><td><p>85,9</p></td><td><p>Confidencial</p></td><td><p>150,1</p></td><td><p>Confidencial</p></td></tr><tr><td><p>P5</p></td><td><p>Confidencial</p></td><td><p>85,2</p></td><td><p>Confidencial</p></td><td><p>79,2</p></td><td><p>Confidencial</p></td></tr></table>
+| Receita Líquida<br>[RESTRITO]/[CONFIDENCIAL]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Receita Total | Mercado Interno | Mercado Externo |  |  |
+|  |  | Valor | % total | Valor | % total |
+| P1 | Confidencial | 100,0 | Confidencial | - | Confidencial |
+| P2 | Confidencial | 91,8 | Confidencial | 100,0 | Confidencial |
+| P3 | Confidencial | 88,3 | Confidencial | 166,2 | Confidencial |
+| P4 | Confidencial | 85,9 | Confidencial | 150,1 | Confidencial |
+| P5 | Confidencial | 85,2 | Confidencial | 79,2 | Confidencial |
 
 Observou-se que o indicador de receita líquida, em reais atualizados, referente às vendas no mercado interno diminuiu 8,2%, de P1 para P2, e, reduziu 3,9%, de P2 para P3. Nos períodos subsequentes, houve redução de 2,7%, entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve diminuição de 0,8%. Ao se considerar todo o período de análise, o indicador de receita líquida, em reais atualizados, referente às vendas no mercado interno revelou variação negativa de 14,8% em P5, comparativamente a P1.
 
@@ -847,7 +1103,14 @@ Avaliando a variação de receita líquida total no período analisado, entre P1
 
 Os preços médios ponderados de venda, constantes da tabela seguinte, foram obtidos pela razão entre as receitas líquidas e as respectivas quantidades vendidas de PVC-S, líquidas de devolução, apresentadas anteriormente.
 
-<table><tr><td><p>Preço Médio de Venda da Indústria Doméstica</p><p>[RESTRITO]/[CONFIDENCIAL]</p><p>Em número-índice</p></td></tr><tr><td><p>Período</p></td><td><p>Preço de Venda Mercado Interno</p></td><td><p>Preço de Venda Mercado Externo</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>-</p></td></tr><tr><td><p>P2</p></td><td><p>105,6</p></td><td><p>100,0</p></td></tr><tr><td><p>P3</p></td><td><p>97,4</p></td><td><p>83,8</p></td></tr><tr><td><p>P4</p></td><td><p>99,7</p></td><td><p>87,4</p></td></tr><tr><td><p>P5</p></td><td><p>101,5</p></td><td><p>95,9</p></td></tr></table>
+| Preço Médio de Venda da Indústria Doméstica<br>[RESTRITO]/[CONFIDENCIAL]<br>Em número-índice |  |  |
+| --- | --- | --- |
+| Período | Preço de Venda Mercado Interno | Preço de Venda Mercado Externo |
+| P1 | 100,0 | - |
+| P2 | 105,6 | 100,0 |
+| P3 | 97,4 | 83,8 |
+| P4 | 99,7 | 87,4 |
+| P5 | 101,5 | 95,9 |
 
 Observou-se que o indicador de preço médio de venda no mercado interno cresceu 5,6%, de P1 para P2, e, reduziu 7,7%, de P2 para P3. Nos períodos subsequentes, houve aumento de 2,3%, entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve crescimento de 1,8%. Ao se considerar todo o período de análise, o indicador de preço médio de venda no mercado interno revelou variação positiva de 1,4% em P5, comparativamente a P1.
 
@@ -857,7 +1120,20 @@ Com relação à variação de preço médio de venda para o mercado externo ao 
 
 O quadro a seguir apresenta o demonstrativo de resultado obtido com a venda de PVC-S de fabricação própria no mercado interno.
 
-<table><tr><td><p>Demonstrativo de Resultados</p><p>[RESTRITO]/[CONFIDENCIAL]</p><p>Em número-índice</p></td></tr><tr><td><p>---</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>91,8</p></td><td><p>88,3</p></td><td><p>85,9</p></td><td><p>85,2</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>82,1</p></td><td><p>82,6</p></td><td><p>77,6</p></td><td><p>84,4</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>343,5</p></td><td><p>236,1</p></td><td><p>301,1</p></td><td><p>107,0</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>120,2</p></td><td><p>94,2</p></td><td><p>94,7</p></td><td><p>80,8</p></td></tr><tr><td><p>Despesas administrativas</p></td><td><p>100,0</p></td><td><p>102,4</p></td><td><p>97,9</p></td><td><p>55,0</p></td><td><p>61,5</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>139,4</p></td><td><p>47,0</p></td><td><p>54,1</p></td><td><p>59,0</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>93,9</p></td><td><p>79,0</p></td><td><p>63,2</p></td><td><p>71,5</p></td></tr><tr><td><p>Outras despesas (OD)</p></td><td><p>(100,0)</p></td><td><p>36,9</p></td><td><p>69,9</p></td><td><p>306,5</p></td><td><p>89,1</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>(100,0)</p></td><td><p>(21,4)</p></td><td><p>(31,4)</p></td><td><p>(3,3)</p></td><td><p>(69,2)</p></td></tr><tr><td><p>Resultado Op. s/RF</p></td><td><p>(100,0)</p></td><td><p>148,8</p></td><td><p>80,3</p></td><td><p>137,2</p></td><td><p>(63,7)</p></td></tr><tr><td><p>Resultado Op. s/RF e OD</p></td><td><p>(100,0)</p></td><td><p>112,5</p></td><td><p>76,9</p></td><td><p>192,1</p></td><td><p>(14,2)</p></td></tr></table>
+| Demonstrativo de Resultados<br>[RESTRITO]/[CONFIDENCIAL]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| --- | P1 | P2 | P3 | P4 | P5 |
+| Receita Líquida | 100,0 | 91,8 | 88,3 | 85,9 | 85,2 |
+| CPV | 100,0 | 82,1 | 82,6 | 77,6 | 84,4 |
+| Resultado Bruto | 100,0 | 343,5 | 236,1 | 301,1 | 107,0 |
+| Despesas Operacionais | 100,0 | 120,2 | 94,2 | 94,7 | 80,8 |
+| Despesas administrativas | 100,0 | 102,4 | 97,9 | 55,0 | 61,5 |
+| Despesas com vendas | 100,0 | 139,4 | 47,0 | 54,1 | 59,0 |
+| Resultado financeiro (RF) | 100,0 | 93,9 | 79,0 | 63,2 | 71,5 |
+| Outras despesas (OD) | (100,0) | 36,9 | 69,9 | 306,5 | 89,1 |
+| Resultado Operacional | (100,0) | (21,4) | (31,4) | (3,3) | (69,2) |
+| Resultado Op. s/RF | (100,0) | 148,8 | 80,3 | 137,2 | (63,7) |
+| Resultado Op. s/RF e OD | (100,0) | 112,5 | 76,9 | 192,1 | (14,2) |
 
 As receitas e despesas operacionais foram calculadas com base em rateio, pela representatividade do faturamento líquido do produto similar nacional em relação ao faturamento total da empresa.
 
@@ -873,7 +1149,13 @@ Com relação à variação de resultado operacional, excluídos o resultado fin
 
 Encontram-se apresentadas, na tabela a seguir, as margens de lucro associadas aos resultados detalhados anteriormente.
 
-<table><tr><td><p>Margens de Lucro</p><p>[CONFIDENCIAL]</p><p>Em número-índice</p></td></tr><tr><td><p>---</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Margem Bruta</p></td><td><p>100,0</p></td><td><p>373,0</p></td><td><p>267,6</p></td><td><p>351,4</p></td><td><p>124,3</p></td></tr><tr><td><p>Margem Operacional</p></td><td><p>(100,0)</p></td><td><p>(22,6)</p></td><td><p>(35,7)</p></td><td><p>(3,6)</p></td><td><p>(81,0)</p></td></tr><tr><td><p>Margem Operacional s/RF</p></td><td><p>(100,0)</p></td><td><p>160,0</p></td><td><p>92,0</p></td><td><p>160,0</p></td><td><p>(76,0)</p></td></tr><tr><td><p>Margem Operacional s/RF e OD</p></td><td><p>(100,0)</p></td><td><p>121,6</p></td><td><p>86,5</p></td><td><p>224,3</p></td><td><p>(16,2)</p></td></tr></table>
+| Margens de Lucro<br>[CONFIDENCIAL]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| --- | P1 | P2 | P3 | P4 | P5 |
+| Margem Bruta | 100,0 | 373,0 | 267,6 | 351,4 | 124,3 |
+| Margem Operacional | (100,0) | (22,6) | (35,7) | (3,6) | (81,0) |
+| Margem Operacional s/RF | (100,0) | 160,0 | 92,0 | 160,0 | (76,0) |
+| Margem Operacional s/RF e OD | (100,0) | 121,6 | 86,5 | 224,3 | (16,2) |
 
 Observou-se que o indicador de margem bruta sofreu incremento da ordem de [CONFIDENCIAL] p.p., de P1 para P2, e, reduziu [CONFIDENCIAL] p.p. de P2 para P3. Nos períodos subsequentes, houve aumento de [CONFIDENCIAL] p.p. entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve diminuição de [CONFIDENCIAL] p.p. Ao se considerar todo o período de análise, o indicador de margem bruta revelou variação positiva de [CONFIDENCIAL] p.p. em P5, comparativamente a P1.
 
@@ -885,7 +1167,20 @@ Observou-se que o indicador de margem operacional, excluído o resultado finance
 
 O quadro a seguir apresenta o demonstrativo de resultados obtido com a venda do produto similar no mercado interno, por tonelada vendida.
 
-<table><tr><td><p>Demonstrativo de Resultados</p><p>[RESTRITO] / [CONFIDENCIAL]</p><p>Em número-índice</p></td></tr><tr><td><p>---</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>105,6</p></td><td><p>97,4</p></td><td><p>99,7</p></td><td><p>101,5</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>94,4</p></td><td><p>91,2</p></td><td><p>90,1</p></td><td><p>100,5</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>394,9</p></td><td><p>260,6</p></td><td><p>349,6</p></td><td><p>127,3</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>138,2</p></td><td><p>104,0</p></td><td><p>109,9</p></td><td><p>96,2</p></td></tr><tr><td><p>Despesas administrativas</p></td><td><p>100,0</p></td><td><p>117,7</p></td><td><p>108,1</p></td><td><p>63,9</p></td><td><p>73,3</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>160,3</p></td><td><p>51,9</p></td><td><p>62,8</p></td><td><p>70,3</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>107,9</p></td><td><p>87,2</p></td><td><p>73,3</p></td><td><p>85,2</p></td></tr><tr><td><p>Outras despesas (OD)</p></td><td><p>(100,0)</p></td><td><p>42,4</p></td><td><p>77,2</p></td><td><p>355,9</p></td><td><p>106,0</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>(100,0)</p></td><td><p>(24,6)</p></td><td><p>(34,6)</p></td><td><p>(3,8)</p></td><td><p>(82,4)</p></td></tr><tr><td><p>Resultado Operac. s/RF</p></td><td><p>(100,0)</p></td><td><p>171,0</p></td><td><p>88,6</p></td><td><p>159,3</p></td><td><p>(75,9)</p></td></tr><tr><td><p>Resultado Operac. s/RF e OD</p></td><td><p>(100,0)</p></td><td><p>129,4</p></td><td><p>84,9</p></td><td><p>223,0</p></td><td><p>(16,9)</p></td></tr></table>
+| Demonstrativo de Resultados<br>[RESTRITO] / [CONFIDENCIAL]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| --- | P1 | P2 | P3 | P4 | P5 |
+| Receita Líquida | 100,0 | 105,6 | 97,4 | 99,7 | 101,5 |
+| CPV | 100,0 | 94,4 | 91,2 | 90,1 | 100,5 |
+| Resultado Bruto | 100,0 | 394,9 | 260,6 | 349,6 | 127,3 |
+| Despesas Operacionais | 100,0 | 138,2 | 104,0 | 109,9 | 96,2 |
+| Despesas administrativas | 100,0 | 117,7 | 108,1 | 63,9 | 73,3 |
+| Despesas com vendas | 100,0 | 160,3 | 51,9 | 62,8 | 70,3 |
+| Resultado financeiro (RF) | 100,0 | 107,9 | 87,2 | 73,3 | 85,2 |
+| Outras despesas (OD) | (100,0) | 42,4 | 77,2 | 355,9 | 106,0 |
+| Resultado Operacional | (100,0) | (24,6) | (34,6) | (3,8) | (82,4) |
+| Resultado Operac. s/RF | (100,0) | 171,0 | 88,6 | 159,3 | (75,9) |
+| Resultado Operac. s/RF e OD | (100,0) | 129,4 | 84,9 | 223,0 | (16,9) |
 
 Observou-se que o indicador de CPV unitário diminuiu 5,6%, de P1 para P2, e, reduziu 3,5%, de P2 para P3. Nos períodos subsequentes, houve redução de 1,2%, entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve crescimento de 11,5%. Ao se considerar todo o período de análise, o indicador de CPV unitário revelou variação positiva de 0,5% em P5, comparativamente a P1.
 
@@ -903,7 +1198,19 @@ Com relação à variação de resultado operacional unitário, excluídos o res
 
 A tabela a seguir apresenta o custo de produção associado à fabricação de PVC-S pela indústria doméstica.
 
-<table><tr><td><p>Evolução dos Custos</p><p>[CONFIDENCIAL]</p><p>Em número-índice</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>1. Custos Variáveis</p></td><td><p>100,0</p></td><td><p>93,7</p></td><td><p>88,1</p></td><td><p>87,7</p></td><td><p>99,9</p></td></tr><tr><td><p>1.1. Matéria-prima</p></td><td><p>100,0</p></td><td><p>91,6</p></td><td><p>85,7</p></td><td><p>86,4</p></td><td><p>98,9</p></td></tr><tr><td><p>1.2 Outros insumos</p></td><td><p>100,0</p></td><td><p>114,3</p></td><td><p>125,7</p></td><td><p>117,8</p></td><td><p>132,5</p></td></tr><tr><td><p>1.3 Utilidades</p></td><td><p>100,0</p></td><td><p>115,3</p></td><td><p>111,5</p></td><td><p>95,3</p></td><td><p>108,7</p></td></tr><tr><td><p>1.4 Outros custos variáveis</p></td><td><p>100,0</p></td><td><p>99,8</p></td><td><p>85,6</p></td><td><p>84,6</p></td><td><p>83,7</p></td></tr><tr><td><p>2. Custos Fixos</p></td><td><p>100,0</p></td><td><p>103,2</p></td><td><p>112,4</p></td><td><p>113,1</p></td><td><p>113,2</p></td></tr><tr><td><p>2.1. Mão de obra direta</p></td><td><p>100,0</p></td><td><p>112,3</p></td><td><p>114,1</p></td><td><p>117,9</p></td><td><p>121,9</p></td></tr><tr><td><p>2.2. Depreciação</p></td><td><p>100,0</p></td><td><p>94,9</p></td><td><p>103,1</p></td><td><p>95,3</p></td><td><p>100,2</p></td></tr><tr><td><p>2.3. Outros custos fixos</p></td><td><p>100,0</p></td><td><p>110,2</p></td><td><p>125,6</p></td><td><p>137,6</p></td><td><p>127,5</p></td></tr><tr><td><p>3. Custo de Produção Total</p></td><td><p>100,0</p></td><td><p>94,4</p></td><td><p>89,9</p></td><td><p>89,6</p></td><td><p>100,9</p></td></tr></table>
+| Evolução dos Custos<br>[CONFIDENCIAL]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| 1. Custos Variáveis | 100,0 | 93,7 | 88,1 | 87,7 | 99,9 |
+| 1.1. Matéria-prima | 100,0 | 91,6 | 85,7 | 86,4 | 98,9 |
+| 1.2 Outros insumos | 100,0 | 114,3 | 125,7 | 117,8 | 132,5 |
+| 1.3 Utilidades | 100,0 | 115,3 | 111,5 | 95,3 | 108,7 |
+| 1.4 Outros custos variáveis | 100,0 | 99,8 | 85,6 | 84,6 | 83,7 |
+| 2. Custos Fixos | 100,0 | 103,2 | 112,4 | 113,1 | 113,2 |
+| 2.1. Mão de obra direta | 100,0 | 112,3 | 114,1 | 117,9 | 121,9 |
+| 2.2. Depreciação | 100,0 | 94,9 | 103,1 | 95,3 | 100,2 |
+| 2.3. Outros custos fixos | 100,0 | 110,2 | 125,6 | 137,6 | 127,5 |
+| 3. Custo de Produção Total | 100,0 | 94,4 | 89,9 | 89,6 | 100,9 |
 
 Observou-se que o indicador de custo unitário de diminuiu 5,6%. de P1 para P2 e reduziu 4,8%, de P2 para P3. Nos períodos subsequentes, houve redução de 0,4%, entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve crescimento de 12,6%. Ao se considerar todo o período de análise, o indicador de custo unitário de revelou variação positiva de 0,9% em P5, comparativamente a P1.
 
@@ -911,7 +1218,14 @@ Observou-se que o indicador de custo unitário de diminuiu 5,6%. de P1 para P2 e
 
 A relação entre o custo e o preço, explicitada na tabela seguinte, indica a participação desse custo no preço de venda da indústria doméstica, no mercado interno, ao longo do período de investigação de indícios de retomada de dano.
 
-<table><tr><td><p>Participação do Custo no Preço de Venda</p><p>[RESTRITO]/[CONFIDENCIAL]</p><p>Em número-índice</p></td></tr><tr><td><p>Período</p></td><td><p>Custo (A)</p></td><td><p>Preço no Mercado Interno (B)</p></td><td><p>(A) / (B)</p><p>(%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>94,4</p></td><td><p>105,6</p></td><td><p>89,5</p></td></tr><tr><td><p>P3</p></td><td><p>89,9</p></td><td><p>97,4</p></td><td><p>92,3</p></td></tr><tr><td><p>P4</p></td><td><p>89,6</p></td><td><p>99,7</p></td><td><p>89,9</p></td></tr><tr><td><p>P5</p></td><td><p>100,9</p></td><td><p>101,5</p></td><td><p>99,5</p></td></tr></table>
+| Participação do Custo no Preço de Venda<br>[RESTRITO]/[CONFIDENCIAL]<br>Em número-índice |  |  |  |
+| --- | --- | --- | --- |
+| Período | Custo (A) | Preço no Mercado Interno (B) | (A) / (B)<br>(%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 94,4 | 105,6 | 89,5 |
+| P3 | 89,9 | 97,4 | 92,3 |
+| P4 | 89,6 | 99,7 | 89,9 |
+| P5 | 100,9 | 101,5 | 99,5 |
 
 Observou-se que o indicador de participação do custo de produção no preço de venda diminuiu [CONFIDENCIAL] p.p., de P1 para P2, e, aumentou [CONFIDENCIAL] p.p., de P2 para P3. Nos períodos subsequentes, houve redução de [CONFIDENCIAL] p.p., entre P3 e P4, e, crescimento de [CONFIDENCIAL] p.p., entre P4 e P5. Ao se considerar todo o período de análise, o indicador de participação do custo de produção no preço de venda revelou variação negativa de [CONFIDENCIAL] p.p. em P5, comparativamente a P1.
 
@@ -919,7 +1233,13 @@ Observou-se que o indicador de participação do custo de produção no preço d
 
 A tabela a seguir mostra o fluxo de caixa apresentado pela indústria doméstica. Tendo em vista a impossibilidade de as empresas apresentarem fluxo de caixa completo e exclusivo para as linhas de produção de PVC-S, a análise do fluxo de caixa foi realizada em função dos dados relativos à totalidade dos negócios da indústria doméstica.
 
-<table><tr><td><p>Fluxo de Caixa</p><p>[CONFIDENCIAL]</p><p>Em número-índice</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Caixa Líquido Gerado pelas Atividades Operacionais</p></td><td><p>100,0</p></td><td><p>121,4</p></td><td><p>134,7</p></td><td><p>144,0</p></td><td><p>197,8</p></td></tr><tr><td><p>Caixa Líquido das Atividades de Investimentos</p></td><td><p>(100,0)</p></td><td><p>(60,3)</p></td><td><p>(73,3)</p></td><td><p>(331,6)</p></td><td><p>(212,7)</p></td></tr><tr><td><p>Caixa Líquido das Atividades de Financiamento</p></td><td><p>100,0</p></td><td><p>(505,9)</p></td><td><p>53,1</p></td><td><p>(147,8)</p></td><td><p>(139,0)</p></td></tr><tr><td><p>Aumento (Redução) Líquido (a) nas Disponibilidades</p></td><td><p>100,0</p></td><td><p>(87,5)</p></td><td><p>160,3</p></td><td><p>(166,9)</p></td><td><p>38,5</p></td></tr></table>
+| Fluxo de Caixa<br>[CONFIDENCIAL]<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Caixa Líquido Gerado pelas Atividades Operacionais | 100,0 | 121,4 | 134,7 | 144,0 | 197,8 |
+| Caixa Líquido das Atividades de Investimentos | (100,0) | (60,3) | (73,3) | (331,6) | (212,7) |
+| Caixa Líquido das Atividades de Financiamento | 100,0 | (505,9) | 53,1 | (147,8) | (139,0) |
+| Aumento (Redução) Líquido (a) nas Disponibilidades | 100,0 | (87,5) | 160,3 | (166,9) | 38,5 |
 
 Observou-se que o indicador de caixa líquido total gerado nas atividades da indústria doméstica diminuiu 187,5%, de P1 para P2, e registrou variação positiva: 283,2%, de P2 para P3. Nos períodos subsequentes, houve redução de 204,1%, entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve crescimento de 123,0%. Ao se considerar todo o período de análise, o indicador de caixa líquido total gerado nas atividades da indústria doméstica revelou variação negativa de 61,5% em P5, comparativamente a P1.
 
@@ -927,7 +1247,12 @@ Observou-se que o indicador de caixa líquido total gerado nas atividades da ind
 
 Apresenta-se, na tabela seguinte, o retorno sobre investimentos, conforme constou da petição e do questionário de outro produtor nacional, considerando a divisão dos valores dos lucros líquidos da indústria doméstica pelos valores do ativo total de cada período, constantes das demonstrações financeiras das empresas. Ou seja, o cálculo refere-se ao lucro e ativo da indústria doméstica como um todo, e não somente os relacionados ao produto similar.
 
-<table><tr><td><p>Retorno dos Investimentos</p><p>Em mil R$ atualizados</p></td></tr><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Lucro Líquido (A)</p></td><td><p>(36.962.728)</p></td><td><p>(47.481.956)</p></td><td><p>(15.798.368)</p></td><td><p>50.879.460</p></td><td><p>87.802.023</p></td></tr><tr><td><p>Ativo Total (B)</p></td><td><p>327.876.402</p></td><td><p>301.409.792</p></td><td><p>278.922.777</p></td><td><p>287.651.986</p></td><td><p>308.988.499</p></td></tr><tr><td><p>Retorno (A/B) (%)</p></td><td><p>(11,3)</p></td><td><p>(15,8)</p></td><td><p>(5,7)</p></td><td><p>17,7</p></td><td><p>28,4</p></td></tr></table>
+| Retorno dos Investimentos<br>Em mil R$ atualizados |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Lucro Líquido (A) | (36.962.728) | (47.481.956) | (15.798.368) | 50.879.460 | 87.802.023 |
+| Ativo Total (B) | 327.876.402 | 301.409.792 | 278.922.777 | 287.651.986 | 308.988.499 |
+| Retorno (A/B) (%) | (11,3) | (15,8) | (5,7) | 17,7 | 28,4 |
 
 Observou-se que o indicador de taxa de retorno sobre investimentos da indústria doméstica diminuiu 4,5 p.p., de P1 para P2, e, aumentou 10,1 p.p., de P2 para P3. Nos períodos subsequentes, houve aumento de 23,4 p.p., entre P3 e P4, e crescimento de 10,7 p.p., entre P4 e P5. Ao se considerar todo o período de análise, o indicador de taxa de retorno sobre investimentos da indústria doméstica revelou variação positiva de 39,7 p.p. em P5, comparativamente a P1.
 
@@ -937,7 +1262,15 @@ Para avaliar a capacidade de captar recursos, foram calculados os índices de li
 
 O índice de liquidez geral indica a capacidade de pagamento das obrigações de curto e de longo prazo e o índice de liquidez corrente, a capacidade de pagamento das obrigações de curto prazo.
 
-<table><tr><td><p>Capacidade de captar recursos ou investimentos</p><p>Em mil R$ atualizados</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Ativo Circulante</p></td><td><p>15.031.646</p></td><td><p>18.412.461</p></td><td><p>17.182.169</p></td><td><p>18.435.210</p></td><td><p>21.920.284</p></td></tr><tr><td><p>Ativo Realizável a Longo Prazo</p></td><td><p>35.265.310</p></td><td><p>43.007.044</p></td><td><p>36.084.477</p></td><td><p>35.395.151</p></td><td><p>37.956.429</p></td></tr><tr><td><p>Passivo Circulante</p></td><td><p>14.737.618</p></td><td><p>18.314.496</p></td><td><p>23.988.166</p></td><td><p>19.493.153</p></td><td><p>23.443.258</p></td></tr><tr><td><p>Passivo Não Circulante</p></td><td><p>29.473.927</p></td><td><p>42.120.874</p></td><td><p>27.536.829</p></td><td><p>29.018.097</p></td><td><p>30.762.856</p></td></tr><tr><td><p>Índice de Liquidez Geral</p></td><td><p>1,14</p></td><td><p>1,02</p></td><td><p>1,03</p></td><td><p>1,11</p></td><td><p>1,10</p></td></tr><tr><td><p>Índice de Liquidez Corrente</p></td><td><p>1,02</p></td><td><p>1,01</p></td><td><p>0,72</p></td><td><p>0,95</p></td><td><p>0,94</p></td></tr></table>
+| Capacidade de captar recursos ou investimentos<br>Em mil R$ atualizados |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Ativo Circulante | 15.031.646 | 18.412.461 | 17.182.169 | 18.435.210 | 21.920.284 |
+| Ativo Realizável a Longo Prazo | 35.265.310 | 43.007.044 | 36.084.477 | 35.395.151 | 37.956.429 |
+| Passivo Circulante | 14.737.618 | 18.314.496 | 23.988.166 | 19.493.153 | 23.443.258 |
+| Passivo Não Circulante | 29.473.927 | 42.120.874 | 27.536.829 | 29.018.097 | 30.762.856 |
+| Índice de Liquidez Geral | 1,14 | 1,02 | 1,03 | 1,11 | 1,10 |
+| Índice de Liquidez Corrente | 1,02 | 1,01 | 0,72 | 0,95 | 0,94 |
 
 Observou-se que o indicador de liquidez geral diminuiu 10,5%, de P1 para P2, e aumentou 1%, de P2 para P3. Nos períodos subsequentes, houve aumento de 7,8%, entre P3 e P4, e, considerando o intervalo entre P4 e P5, houve diminuição de 0,9%. Ao se considerar todo o período de análise, o indicador de liquidez geral revelou uma retração de 3,5%, de P5 a P1.
 
@@ -1025,7 +1358,19 @@ O preço de venda da indústria doméstica no mercado interno foi obtido a parti
 
 As tabelas a seguir demonstram os cálculos efetuados pela peticionária e os valores de subcotação obtidos em P5:
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>China para Uzbequistão e Coreia do Sul para Turquia</p><p>[RESTRITO]/[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>China</p></td><td><p>Coreia do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>813,57</p></td><td><p>837,40</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>885,27</p></td><td><p>909,15</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>123,94</p></td><td><p>127,28</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.048,98</p></td><td><p>1.078,25</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>1.059,48</p></td><td><p>1.059,48</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>10,49</p></td><td><p>-18,78</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>China para Uzbequistão e Coreia do Sul para Turquia<br>[RESTRITO]/[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | China | Coreia do Sul |
+| Preço FOB (US$/t) | 813,57 | 837,40 |
+| Frete Internacional (US$/t) | [CONF] | [CONF] |
+| Seguro Internacional (US$/t) | [CONF] | [CONF] |
+| Preço CIF (US$/t) | 885,27 | 909,15 |
+| Imposto de Importação (US$/t) | 123,94 | 127,28 |
+| AFRMM (US$/t) | [CONF] | [CONF] |
+| Despesas de internação (US$/t) | [CONF] | [CONF] |
+| CIF Internado (US$/t) | 1.048,98 | 1.078,25 |
+| Preço da Indústria Doméstica (US$/t) | 1.059,48 | 1.059,48 |
+| Subcotação (US$/t) (b-a) | 10,49 | -18,78 |
 
 Observou-se que, na hipótese da China e Coreia do Sul voltarem a exportar PVC-S em volumes significantes para o Brasil, sem aplicação do direito antidumping, a preços semelhantes aos praticados para Uzbequistão e Turquia, respectivamente, em P5, apenas as importações chinesas entrariam no mercado brasileiro com preços subcotados em relação ao preço da indústria doméstica. Dessa forma, ter-se-ia, por efeito provável da retirada da medida protetiva para a China, um aumento da pressão sobre o preço do produto similar fabricado pela indústria doméstica.
 
@@ -1033,21 +1378,69 @@ Observou-se que, na hipótese da China e Coreia do Sul voltarem a exportar PVC-S
 
 Adicionalmente, a título de exercício, a subcotação foi analisada considerando cenários alternativos, tendo como base, inicialmente, o preço médio efetivamente praticado pelas origens objeto da revisão em suas exportações de PVC-S para o mundo, utilizando as mesmas premissas consideradas no item anterior.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação - Mundo</p><p>[RESTRITO]/[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>China</p></td><td><p>Coreia do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>866,48</p></td><td><p>942,82</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>938,30</p></td><td><p>1.014,84</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>131,36</p></td><td><p>142,08</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.109,44</p></td><td><p>1.198,74</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>1.059,48</p></td><td><p>1.059,48</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>-49,97</p></td><td><p>-139,26</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação - Mundo<br>[RESTRITO]/[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | China | Coreia do Sul |
+| Preço FOB (US$/t) | 866,48 | 942,82 |
+| Frete Internacional (US$/t) | [CONF] | [CONF] |
+| Seguro Internacional (US$/t) | [CONF] | [CONF] |
+| Preço CIF (US$/t) | 938,30 | 1.014,84 |
+| Imposto de Importação (US$/t) | 131,36 | 142,08 |
+| AFRMM (US$/t) | [CONF] | [CONF] |
+| Despesas de internação (US$/t) | [CONF] | [CONF] |
+| CIF Internado (US$/t) | 1.109,44 | 1.198,74 |
+| Preço da Indústria Doméstica (US$/t) | 1.059,48 | 1.059,48 |
+| Subcotação (US$/t) (b-a) | -49,97 | -139,26 |
 
 Verificou-se que, caso China e Coreia do Sul praticassem para o Brasil os preços exibidos no cenário apresentado anteriormente, não haveria subcotação em relação ao preço da indústria doméstica em nenhum dos dois cenários.
 
 Considerando o pontuado pela peticionária em relação a não adequabilidade do preço de exportação para o mercado indiano, em decorrência da medida antidumping aplicadas às importações daquele país de PVC-S, decidiu-se, a título de exercício, analisar-se também a subcotação considerando o preço médio efetivamente praticado pelas origens objeto da revisão em suas exportações de PVC-S para o mundo, excluindo os valores e quantidades relativos à Índia, utilizando-se das mesmas premissas consideradas nas análises anteriores pela própria peticionária, com os devidos ajustes já mencionados.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação - Mundo (sem Índia)</p><p>[RESTRITO]/[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>China</p></td><td><p>Coreia do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>863,93</p></td><td><p>1.003,71</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>935,75</p></td><td><p>1.075,88</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>131,01</p></td><td><p>150,62</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.106,54</p></td><td><p>1.268,32</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>1.059,48</p></td><td><p>1.059,48</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>-47,06</p></td><td><p>-208,85</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação - Mundo (sem Índia)<br>[RESTRITO]/[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | China | Coreia do Sul |
+| Preço FOB (US$/t) | 863,93 | 1.003,71 |
+| Frete Internacional (US$/t) | [CONF] | [CONF] |
+| Seguro Internacional (US$/t) | [CONF] | [CONF] |
+| Preço CIF (US$/t) | 935,75 | 1.075,88 |
+| Imposto de Importação (US$/t) | 131,01 | 150,62 |
+| AFRMM (US$/t) | [CONF] | [CONF] |
+| Despesas de internação (US$/t) | [CONF] | [CONF] |
+| CIF Internado (US$/t) | 1.106,54 | 1.268,32 |
+| Preço da Indústria Doméstica (US$/t) | 1.059,48 | 1.059,48 |
+| Subcotação (US$/t) (b-a) | -47,06 | -208,85 |
 
 De maneira similar ao visualizado no cenário anterior, caso China e Coreia do Sul praticassem para o Brasil os preços exibidos no cenário apresentado, não haveria subcotação em relação ao preço da indústria doméstica em nenhum dos dois cenários. Cumpre destacar que, diferentemente do intuído, os preços de exportação para a Índia não tiveram o efeito de inflar o preço de exportação para o mundo. Comparando-se os dois últimos cenários, o preço FOB da China praticamente se manteve, enquanto que o preço FOB da Coreia do Sul para o mundo, sem considerar a Índia, foi superior se comparado ao preço praticado nas exportações para o mundo.
 
 Foram realizados ainda dois exercícios suplementares. O primeiro considerou o preço praticado nas exportações das origens objeto de análise para seus 10 maiores destinos em volume e o segundo para os 5 maiores destinos, conforme apresentado a seguir.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação -10 maiores destinos em volume</p><p>[RESTRITO]/[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>China</p></td><td><p>Coreia do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>868,84</p></td><td><p>933,95</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>940,67</p></td><td><p>1.005,94</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>131,69</p></td><td><p>140,83</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.112,15</p></td><td><p>1.188,60</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>1.059,48</p></td><td><p>1.059,48</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>-52,67</p></td><td><p>-129,12</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação -10 maiores destinos em volume<br>[RESTRITO]/[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | China | Coreia do Sul |
+| Preço FOB (US$/t) | 868,84 | 933,95 |
+| Frete Internacional (US$/t) | [CONF] | [CONF] |
+| Seguro Internacional (US$/t) | [CONF] | [CONF] |
+| Preço CIF (US$/t) | 940,67 | 1.005,94 |
+| Imposto de Importação (US$/t) | 131,69 | 140,83 |
+| AFRMM (US$/t) | [CONF] | [CONF] |
+| Despesas de internação (US$/t) | [CONF] | [CONF] |
+| CIF Internado (US$/t) | 1.112,15 | 1.188,60 |
+| Preço da Indústria Doméstica (US$/t) | 1.059,48 | 1.059,48 |
+| Subcotação (US$/t) (b-a) | -52,67 | -129,12 |
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação -5 maiores destinos em volume</p><p>[RESTRITO]/[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>China</p></td><td><p>Coreia do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>852,44</p></td><td><p>923,20</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>924,23</p></td><td><p>995,17</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>129,39</p></td><td><p>139,32</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.093,40</p></td><td><p>1.176,31</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>1.054,43</p></td><td><p>1.054,43</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>-38,97</p></td><td><p>-121,88</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação -5 maiores destinos em volume<br>[RESTRITO]/[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | China | Coreia do Sul |
+| Preço FOB (US$/t) | 852,44 | 923,20 |
+| Frete Internacional (US$/t) | [CONF] | [CONF] |
+| Seguro Internacional (US$/t) | [CONF] | [CONF] |
+| Preço CIF (US$/t) | 924,23 | 995,17 |
+| Imposto de Importação (US$/t) | 129,39 | 139,32 |
+| AFRMM (US$/t) | [CONF] | [CONF] |
+| Despesas de internação (US$/t) | [CONF] | [CONF] |
+| CIF Internado (US$/t) | 1.093,40 | 1.176,31 |
+| Preço da Indústria Doméstica (US$/t) | 1.054,43 | 1.054,43 |
+| Subcotação (US$/t) (b-a) | -38,97 | -121,88 |
 
 Novamente, nas metodologias alternativas apresentadas, não haveria subcotação para ambos os países.
 
@@ -1153,19 +1546,103 @@ O preço médio da indústria doméstica foi apurado a partir dos dados atualiza
 
 Os cenários elaborados consideram as seguintes perspectivas para a definição do preço provável e consequente cálculo da subcotação: (i) preço médio de exportação para o principal destino de cada origem (exclusive Índia), conforme proposto pela peticionária; (ii) preço médio de exportação para o mundo (todos os destinos); (iii) preço médio de exportação para o mundo (exclusive Índia); (iv) preço médio de exportação para os destinos mais representativos - Top 10 China e Top 8 Coreia do Sul (A LG Chem apresentou as suas exportações somente para os oito principais destinos); (v) preço médio de exportação para os destinos mais representativos (exclusive Índia) - Top 10 China e Top 7 Coreia do Sul (A LG Chem apresentou as suas exportações somente para os oito principais destinos, sendo a Índia o principal deles em termos de volume); (vi) preço médio de exportação para os cinco principais destinos; e (vii) preço médio de exportação para os cinco principais destinos (exclusive Índia).
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Principal destino (exclusive Índia) - Uzbequistão (China) e Turquia (Coreia do Sul)</p><p>[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>China</p></td><td><p>Coreia do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>812,81</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>856,47</p></td><td><p>912,72</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>119,91</p></td><td><p>127,78</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.009,24</p></td><td><p>1.075,39</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>1.031,44</p></td><td><p>1.031,44</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>22,21</p></td><td><p>-43,95</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Principal destino (exclusive Índia) - Uzbequistão (China) e Turquia (Coreia do Sul)<br>[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | China | Coreia do Sul |
+| Preço FOB (US$/t) | 812,81 | [CONF.] |
+| Frete Internacional (US$/t) | [CONF.] | [CONF.] |
+| Seguro Internacional (US$/t) | [CONF.] | [CONF.] |
+| Preço CIF (US$/t) | 856,47 | 912,72 |
+| Imposto de Importação (US$/t) | 119,91 | 127,78 |
+| AFRMM (US$/t) | [CONF.] | [CONF.] |
+| Despesas de internação (US$/t) | [CONF.] | [CONF.] |
+| CIF Internado (US$/t) | 1.009,24 | 1.075,39 |
+| Preço da Indústria Doméstica (US$/t) | 1.031,44 | 1.031,44 |
+| Subcotação (US$/t) (b-a) | 22,21 | -43,95 |
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações para o mundo</p><p>[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>China</p></td><td><p>Coreia do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>854,25</p></td><td><p>942,82</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>897,92</p></td><td><p>986,49</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>125,71</p></td><td><p>138,11</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.056,48</p></td><td><p>1.159,49</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>1.031,44</p></td><td><p>1.031,44</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>-25,04</p></td><td><p>-128,05</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações para o mundo<br>[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | China | Coreia do Sul |
+| Preço FOB (US$/t) | 854,25 | 942,82 |
+| Frete Internacional (US$/t) | [CONF.] | [CONF.] |
+| Seguro Internacional (US$/t) | [CONF.] | [CONF.] |
+| Preço CIF (US$/t) | 897,92 | 986,49 |
+| Imposto de Importação (US$/t) | 125,71 | 138,11 |
+| AFRMM (US$/t) | [CONF.] | [CONF.] |
+| Despesas de internação (US$/t) | [CONF.] | [CONF.] |
+| CIF Internado (US$/t) | 1.056,48 | 1.159,49 |
+| Preço da Indústria Doméstica (US$/t) | 1.031,44 | 1.031,44 |
+| Subcotação (US$/t) (b-a) | -25,04 | -128,05 |
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Exportações para o mundo (exclusive Índia)</p><p>[RESTRITO]/[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>China</p></td><td><p>Coreia do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>849,36</p></td><td><p>1.003,73</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>893,02</p></td><td><p>1.047,39</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>125,02</p></td><td><p>146,64</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.050,90</p></td><td><p>1.228,92</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>1.031,44</p></td><td><p>1.031,44</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>-19,46</p></td><td><p>-197,48</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Exportações para o mundo (exclusive Índia)<br>[RESTRITO]/[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | China | Coreia do Sul |
+| Preço FOB (US$/t) | 849,36 | 1.003,73 |
+| Frete Internacional (US$/t) | [CONF.] | [CONF.] |
+| Seguro Internacional (US$/t) | [CONF.] | [CONF.] |
+| Preço CIF (US$/t) | 893,02 | 1.047,39 |
+| Imposto de Importação (US$/t) | 125,02 | 146,64 |
+| AFRMM (US$/t) | [CONF.] | [CONF.] |
+| Despesas de internação (US$/t) | [CONF.] | [CONF.] |
+| CIF Internado (US$/t) | 1.050,90 | 1.228,92 |
+| Preço da Indústria Doméstica (US$/t) | 1.031,44 | 1.031,44 |
+| Subcotação (US$/t) (b-a) | -19,46 | -197,48 |
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Top 10 (China) e Top 8 (Coreia do Sul)</p><p>[RESTRITO]/[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>China</p></td><td><p>Coreia do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>855,52</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>899,19</p></td><td><p>952,15</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>125,89</p></td><td><p>133,30</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.057,93</p></td><td><p>1.120,35</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>1.031,44</p></td><td><p>1.031,44</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>-26,49</p></td><td><p>-88,91</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Top 10 (China) e Top 8 (Coreia do Sul)<br>[RESTRITO]/[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | China | Coreia do Sul |
+| Preço FOB (US$/t) | 855,52 | [CONF.] |
+| Frete Internacional (US$/t) | [CONF.] | [CONF.] |
+| Seguro Internacional (US$/t) | [CONF.] | [CONF.] |
+| Preço CIF (US$/t) | 899,19 | 952,15 |
+| Imposto de Importação (US$/t) | 125,89 | 133,30 |
+| AFRMM (US$/t) | [CONF.] | [CONF.] |
+| Despesas de internação (US$/t) | [CONF.] | [CONF.] |
+| CIF Internado (US$/t) | 1.057,93 | 1.120,35 |
+| Preço da Indústria Doméstica (US$/t) | 1.031,44 | 1.031,44 |
+| Subcotação (US$/t) (b-a) | -26,49 | -88,91 |
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Top 10 (China) e Top 7 (Coreia do Sul) - (exclusive Índia)</p><p>[RESTRITO]/[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>China</p></td><td><p>Coreia do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>846,21</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>889,88</p></td><td><p>918,56</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>124,58</p></td><td><p>128,60</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.047,31</p></td><td><p>1.082,05</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>1.031,44</p></td><td><p>1.031,44</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>-15,87</p></td><td><p>-50,61</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Top 10 (China) e Top 7 (Coreia do Sul) - (exclusive Índia)<br>[RESTRITO]/[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | China | Coreia do Sul |
+| Preço FOB (US$/t) | 846,21 | [CONF.] |
+| Frete Internacional (US$/t) | [CONF.] | [CONF.] |
+| Seguro Internacional (US$/t) | [CONF.] | [CONF.] |
+| Preço CIF (US$/t) | 889,88 | 918,56 |
+| Imposto de Importação (US$/t) | 124,58 | 128,60 |
+| AFRMM (US$/t) | [CONF.] | [CONF.] |
+| Despesas de internação (US$/t) | [CONF.] | [CONF.] |
+| CIF Internado (US$/t) | 1.047,31 | 1.082,05 |
+| Preço da Indústria Doméstica (US$/t) | 1.031,44 | 1.031,44 |
+| Subcotação (US$/t) (b-a) | -15,87 | -50,61 |
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Top 5</p><p>[RESTRITO]/[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>China</p></td><td><p>Coreia do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>849,94</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>893,60</p></td><td><p>927,85</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>125,10</p></td><td><p>129,90</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.051,56</p></td><td><p>1.092,65</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>1.031,44</p></td><td><p>1.031,44</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>-20,12</p></td><td><p>-61,21</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Top 5<br>[RESTRITO]/[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | China | Coreia do Sul |
+| Preço FOB (US$/t) | 849,94 | [CONF.] |
+| Frete Internacional (US$/t) | [CONF.] | [CONF.] |
+| Seguro Internacional (US$/t) | [CONF.] | [CONF.] |
+| Preço CIF (US$/t) | 893,60 | 927,85 |
+| Imposto de Importação (US$/t) | 125,10 | 129,90 |
+| AFRMM (US$/t) | [CONF.] | [CONF.] |
+| Despesas de internação (US$/t) | [CONF.] | [CONF.] |
+| CIF Internado (US$/t) | 1.051,56 | 1.092,65 |
+| Preço da Indústria Doméstica (US$/t) | 1.031,44 | 1.031,44 |
+| Subcotação (US$/t) (b-a) | -20,12 | -61,21 |
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação</p><p>Top 5 - Exclusive Índia</p><p>[RESTRITO]/[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>China</p></td><td><p>Coreia do Sul</p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>840,74</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Frete Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Seguro Internacional (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>884,40</p></td><td><p>918,22</p></td></tr><tr><td><p>Imposto de Importação (US$/t)</p></td><td><p>123,82</p></td><td><p>128,55</p></td></tr><tr><td><p>AFRMM (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>Despesas de internação (US$/t)</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>CIF Internado (US$/t)</p></td><td><p>1.041,07</p></td><td><p>1.081,67</p></td></tr><tr><td><p>Preço da Indústria Doméstica (US$/t)</p></td><td><p>1.031,44</p></td><td><p>1.031,44</p></td></tr><tr><td><p>Subcotação (US$/t) (b-a)</p></td><td><p>-9,63</p></td><td><p>-50,23</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação<br>Top 5 - Exclusive Índia<br>[RESTRITO]/[CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | China | Coreia do Sul |
+| Preço FOB (US$/t) | 840,74 | [CONF.] |
+| Frete Internacional (US$/t) | [CONF.] | [CONF.] |
+| Seguro Internacional (US$/t) | [CONF.] | [CONF.] |
+| Preço CIF (US$/t) | 884,40 | 918,22 |
+| Imposto de Importação (US$/t) | 123,82 | 128,55 |
+| AFRMM (US$/t) | [CONF.] | [CONF.] |
+| Despesas de internação (US$/t) | [CONF.] | [CONF.] |
+| CIF Internado (US$/t) | 1.041,07 | 1.081,67 |
+| Preço da Indústria Doméstica (US$/t) | 1.031,44 | 1.031,44 |
+| Subcotação (US$/t) (b-a) | -9,63 | -50,23 |
 
 Da análise das tabelas anteriores, constatou-se que o preço provável de exportação do produto similar da China, na condição CIF internado, estaria subcotado com relação ao preço da indústria doméstica, convertido para dólar estadunidense pela média da cotação em P5, somente no cenário apresentado pela peticionária, qual seja, considerando-se o preço de exportação (FOB) para o principal destino (Uzbequistão), ao se desconsiderar a Índia. De outra forma, nos demais cenários analisados para fins da determinação preliminar (preço de exportação da China para: todos os destinos, todos os destinos exclusive a Índia, dez principais destinos, dez principais destinos exclusive a Índia, cinco principais destinos e, por último, cinco principais destinos exclusive a Índia) apurou-se que o preço provável de exportação não estaria subcotado com relação ao preço da indústria doméstica.
 
@@ -1407,7 +1884,13 @@ Em 21 de setembro de 2007, por meio da Circular SECEX nº 53, de 20 de setembro 
 
 Tendo sido constatada a existência de dumping nas exportações do produto para o Brasil, e de dano à indústria doméstica decorrente de tal prática, a investigação foi encerrada, de acordo com a Resolução CAMEX nº 51, de 28 de agosto de 2008, publicada no D.O.U. de 29 de agosto de 2008, com a aplicação, por um prazo de até 5 (cinco) anos, do direito antidumping, recolhido sob a forma de alíquotas ad valorem, nos percentuais abaixo especificados, à exceção das exportações realizadas pela empresa Hanwha Chemical Corporation, cuja margem de dumping foi considerada de minimis.
 
-<table><tr><td><p>Tabela 1 - Direitos antidumping aplicados pela Resolução CAMEX nº 51, de 2008</p></td></tr><tr><td><p>País</p></td><td><p>Empresas</p></td><td><p>Direito Antidumping</p></td></tr><tr><td><p>China</p></td><td><p>- Shanghai Chlor-Alkali Chemical Co., Ltd.</p><p>- Suzhou Huansu Plastics Co., Ltd.</p><p>- Tianjin Dagu Chemical Co., Ltd.,</p><p>- LG Dagu Chemical Co., Ltd.</p></td><td><p>10,5%</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>21,6%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>- LG Chemical Ltd.</p></td><td><p>2,7%</p></td></tr><tr><td></td><td><p>Demais, exceto Hanwha Chemical Corporation</p></td><td><p>18,9%</p></td></tr></table>
+| Tabela 1 - Direitos antidumping aplicados pela Resolução CAMEX nº 51, de 2008 |  |  |
+| --- | --- | --- |
+| País | Empresas | Direito Antidumping |
+| China | - Shanghai Chlor-Alkali Chemical Co., Ltd.<br>- Suzhou Huansu Plastics Co., Ltd.<br>- Tianjin Dagu Chemical Co., Ltd.,<br>- LG Dagu Chemical Co., Ltd. | 10,5% |
+|  | Demais | 21,6% |
+| Coreia do Sul | - LG Chemical Ltd. | 2,7% |
+|  | Demais, exceto Hanwha Chemical Corporation | 18,9% |
 
 1.3.2. Primeira revisão
 
@@ -1419,7 +1902,16 @@ Considerando o que constava do Parecer DECOM nº 27, de 26 de agosto de 2013, e 
 
 No dia 15 de agosto de 2014, foi publicada, no D.O.U., a Resolução CAMEX nº 68, de 14 de agosto de 2014, encerrando a revisão com a prorrogação da aplicação do direito antidumping, por um prazo de até 5 (cinco) anos, recolhido sob a forma de alíquota ad valorem, nos percentuais abaixo especificados:
 
-<table><tr><td><p>Tabela 2 - Direitos antidumping aplicados pela Resolução CAMEX no 68, de 2014</p></td></tr><tr><td><p>País</p></td><td><p>Empresas</p></td><td><p>Direito Antidumping</p></td></tr><tr><td><p>China</p></td><td><p>- Shanghai Chlor-Alkali Chemical Co., Ltd.</p></td><td><p>21,6%</p></td></tr><tr><td></td><td><p>- Suzhou Huansu Plastics Co., Ltd.</p></td><td></td></tr><tr><td></td><td><p>- Tianjin Dagu Chemical Co., Ltd.</p></td><td></td></tr><tr><td></td><td><p>- LG Dagu Chemical Co., Ltd.</p></td><td></td></tr><tr><td></td><td><p>Demais empresa</p></td><td></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>- LG Chemical Ltd.</p></td><td><p>2,7%</p></td></tr><tr><td></td><td><p>Demais, exceto Hanwha Chemical Corporation</p></td><td><p>18,9%</p></td></tr></table>
+| Tabela 2 - Direitos antidumping aplicados pela Resolução CAMEX no 68, de 2014 |  |  |
+| --- | --- | --- |
+| País | Empresas | Direito Antidumping |
+| China | - Shanghai Chlor-Alkali Chemical Co., Ltd. | 21,6% |
+|  | - Suzhou Huansu Plastics Co., Ltd. |  |
+|  | - Tianjin Dagu Chemical Co., Ltd. |  |
+|  | - LG Dagu Chemical Co., Ltd. |  |
+|  | Demais empresa |  |
+| Coreia do Sul | - LG Chemical Ltd. | 2,7% |
+|  | Demais, exceto Hanwha Chemical Corporation | 18,9% |
 
 1.3.3. Segunda revisão
 
@@ -1441,7 +1933,24 @@ P5 - janeiro a dezembro de 2018.
 
 Para fins de interesse público, buscou-se estender temporalmente a análise no intuito de comparar o cenário recente de importações com o vigente antes da aplicação do direito antidumping, conforme a tabela a seguir:
 
-<table><tr><td><p>Tabela 3 - Correspondência entre períodos</p></td></tr><tr><td><p>Período</p></td><td><p>Intervalo temporal</p></td><td><p>Processo de referência</p></td><td><p>Período original</p></td></tr><tr><td><p>T1</p></td><td><p>Julho de 2002 a Junho de 2003</p></td><td><p>Investigação original de dumping - PVC-S (China e Coréia do Sul)</p><p>Processo: MDIC/SECEX 52100.003066/2007-10</p></td><td><p>P1</p></td></tr><tr><td><p>T2</p></td><td><p>Julho de 2003 a Junho de 2004</p></td><td></td><td><p>P2</p></td></tr><tr><td><p>T3</p></td><td><p>Julho de 2004 a Junho de 2005</p></td><td></td><td><p>P3</p></td></tr><tr><td><p>T4</p></td><td><p>Julho de 2005 a Junho de 2006</p></td><td></td><td><p>P4</p></td></tr><tr><td><p>T5</p></td><td><p>Julho de 2006 a Junho de 2007</p></td><td></td><td><p>P5</p></td></tr><tr><td><p>T6</p></td><td><p>Julho de 2008 a Junho de 2009</p></td><td><p>Revisão de direito antidumping (1ª) - PVC-S (China e Coréia do Sul)</p><p>Processo: MDIC/SECEX 52272.001180/2013-73</p></td><td><p>P1</p></td></tr><tr><td><p>T7</p></td><td><p>Julho de 2009 a Junho de 2010</p></td><td></td><td><p>P2</p></td></tr><tr><td><p>T8</p></td><td><p>Julho de 2010 a Junho de 2011</p></td><td></td><td><p>P3</p></td></tr><tr><td><p>T9</p></td><td><p>Julho de 2011 a Junho de 2012</p></td><td></td><td><p>P4</p></td></tr><tr><td><p>T10</p></td><td><p>Julho de 2012 a Junho de 2013</p></td><td></td><td><p>P5</p></td></tr><tr><td><p>T11</p></td><td><p>Janeiro a Dezembro de 2014</p></td><td><p>Revisão de direito antidumping (2ª) - PVC-S (China e Coréia do Sul)</p><p>Processo: SECEX</p><p>52272.003090/2019-11</p></td><td><p>P1</p></td></tr><tr><td><p>T12</p></td><td><p>Janeiro a Dezembro de 2015</p></td><td></td><td><p>P2</p></td></tr><tr><td><p>T13</p></td><td><p>Janeiro a Dezembro de 2016</p></td><td></td><td><p>P3</p></td></tr><tr><td><p>T14</p></td><td><p>Janeiro a Dezembro de 2017</p></td><td></td><td><p>P4</p></td></tr><tr><td><p>T15</p></td><td><p>Janeiro a Dezembro de 2018</p></td><td></td><td><p>P5</p></td></tr></table>
+| Tabela 3 - Correspondência entre períodos |  |  |  |
+| --- | --- | --- | --- |
+| Período | Intervalo temporal | Processo de referência | Período original |
+| T1 | Julho de 2002 a Junho de 2003 | Investigação original de dumping - PVC-S (China e Coréia do Sul)<br>Processo: MDIC/SECEX 52100.003066/2007-10 | P1 |
+| T2 | Julho de 2003 a Junho de 2004 |  | P2 |
+| T3 | Julho de 2004 a Junho de 2005 |  | P3 |
+| T4 | Julho de 2005 a Junho de 2006 |  | P4 |
+| T5 | Julho de 2006 a Junho de 2007 |  | P5 |
+| T6 | Julho de 2008 a Junho de 2009 | Revisão de direito antidumping (1ª) - PVC-S (China e Coréia do Sul)<br>Processo: MDIC/SECEX 52272.001180/2013-73 | P1 |
+| T7 | Julho de 2009 a Junho de 2010 |  | P2 |
+| T8 | Julho de 2010 a Junho de 2011 |  | P3 |
+| T9 | Julho de 2011 a Junho de 2012 |  | P4 |
+| T10 | Julho de 2012 a Junho de 2013 |  | P5 |
+| T11 | Janeiro a Dezembro de 2014 | Revisão de direito antidumping (2ª) - PVC-S (China e Coréia do Sul)<br>Processo: SECEX<br>52272.003090/2019-11 | P1 |
+| T12 | Janeiro a Dezembro de 2015 |  | P2 |
+| T13 | Janeiro a Dezembro de 2016 |  | P3 |
+| T14 | Janeiro a Dezembro de 2017 |  | P4 |
+| T15 | Janeiro a Dezembro de 2018 |  | P5 |
 
 1.3.4. Outras
 
@@ -1543,7 +2052,14 @@ c) Altamente concentrados: HHI acima de 2.500.
 
 No caso em análise, o índice HHI foi calculado de forma mais ampla, englobando a participação de grandes produtores/exportadores e países estrangeiros no mercado brasileiro de PVC-S. As exportações realizadas pela empresa Unipar Argentina para o Brasil foram somadas às vendas domésticas da Unipar (brasileira) para apuração do grau de concentração de mercado, haja vista que as duas empresas são partes relacionadas. Os dados de participação e índices de concentração por período estão descritos no quadro a seguir.
 
-<table><tr><td><p>Tabela 4 - Participação (%) no mercado brasileiro de PVC-S e índice HHI</p><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Período</p></td><td><p>Braskem</p></td><td><p>Unipar</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>Origens Analisadas</p></td><td><p>Demais</p></td><td><p>HHI</p></td></tr><tr><td><p>T11</p></td><td><p>[40-50%[</p></td><td><p>[20-30%[</p></td><td><p>[10-20%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[0-1%[</p></td><td><p>[1-5%[</p></td><td><p>3.360</p></td></tr><tr><td><p>T12</p></td><td><p>[40-50%[</p></td><td><p>[20-30%[</p></td><td><p>[10-20%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[0-1%[</p></td><td><p>[1-5%[</p></td><td><p>3.412</p></td></tr><tr><td><p>T13</p></td><td><p>[50-60%[</p></td><td><p>[30-40%[</p></td><td><p>[10-20%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[0-1%[</p></td><td><p>[1-5%[</p></td><td><p>3.612</p></td></tr><tr><td><p>T14</p></td><td><p>[50-60%[</p></td><td><p>[20-30%[</p></td><td><p>[10-20%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[1-5%[</p></td><td><p>3.570</p></td></tr><tr><td><p>T15</p></td><td><p>[40-50%[</p></td><td><p>[20-30%[</p></td><td><p>[10-20%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[1-5%[</p></td><td><p>3.340</p></td></tr></table>
+| Tabela 4 - Participação (%) no mercado brasileiro de PVC-S e índice HHI<br>[CONFIDENCIAL] |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Período | Braskem | Unipar | [CONF.] | [CONF.] | [CONF.] | [CONF.] | Origens Analisadas | Demais | HHI |
+| T11 | [40-50%[ | [20-30%[ | [10-20%[ | [1-5%[ | [1-5%[ | [1-5%[ | [0-1%[ | [1-5%[ | 3.360 |
+| T12 | [40-50%[ | [20-30%[ | [10-20%[ | [1-5%[ | [1-5%[ | [1-5%[ | [0-1%[ | [1-5%[ | 3.412 |
+| T13 | [50-60%[ | [30-40%[ | [10-20%[ | [1-5%[ | [1-5%[ | [1-5%[ | [0-1%[ | [1-5%[ | 3.612 |
+| T14 | [50-60%[ | [20-30%[ | [10-20%[ | [1-5%[ | [1-5%[ | [0-1%[ | [0-1%[ | [1-5%[ | 3.570 |
+| T15 | [40-50%[ | [20-30%[ | [10-20%[ | [1-5%[ | [1-5%[ | [0-1%[ | [0-1%[ | [1-5%[ | 3.340 |
 
 Como é possível verificar, o mercado é altamente concentrado ao longo de todo o período de investigação de continuidade/retomada do dano, mantendo níveis sempre superiores a 3 mil pontos. Em T15, período de menor concentração, observa-se que a participação era ligeiramente melhor distribuída entre os agentes (indústria nacional e exportadores estrangeiros), com destaque para aumento nas participações da empresa colombiana [CONFIDENCIAL] no mercado brasileiro e queda na participação da Braskem em relação aos períodos anteriores.
 
@@ -1571,7 +2087,25 @@ Os dois países com maior capacidade produtiva relativa ao PVC-S seriam [CONFIDE
 
 Como forma de compreender as alegações interpostas, buscou-se, primeiramente, identificar os maiores exportadores mundiais do produto classificado no código 390410 do Sistema Harmonizado (SH), conforme tabela abaixo.
 
-<table><tr><td><p>Tabela 5 - Lista Dos Países Exportadores Do Código SH 390410</p></td></tr><tr><td><p>Exportadores</p></td><td><p>Valor Exportado em 2018 (Milhares de US$)</p></td><td><p>Participação nas exportações mundiais (%)</p></td></tr><tr><td><p>EUA</p></td><td><p>2.590.088</p></td><td><p>21,7%</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>1.161.112</p></td><td><p>9,7%</p></td></tr><tr><td><p>Alemanha</p></td><td><p>944.369</p></td><td><p>7,9%</p></td></tr><tr><td><p>França</p></td><td><p>822.337</p></td><td><p>6,9%</p></td></tr><tr><td><p>Bélgica</p></td><td><p>726.268</p></td><td><p>6,1%</p></td></tr><tr><td><p>Países Baixos</p></td><td><p>657.493</p></td><td><p>5,5%</p></td></tr><tr><td><p>Coréia do Sul</p></td><td><p>550.968</p></td><td><p>4,6%</p></td></tr><tr><td><p>Japão</p></td><td><p>547.814</p></td><td><p>4,6%</p></td></tr><tr><td><p>China</p></td><td><p>543.896</p></td><td><p>4,6%</p></td></tr><tr><td><p>Tailândia</p></td><td><p>345.328</p></td><td><p>2,9%</p></td></tr><tr><td><p>México</p></td><td><p>310.922</p></td><td><p>2,6%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>289.593</p></td><td><p>2,4%</p></td></tr><tr><td><p>Hungria</p></td><td><p>242.994</p></td><td><p>2,0%</p></td></tr><tr><td><p>Espanha</p></td><td><p>239.743</p></td><td><p>2,0%</p></td></tr><tr><td><p>Suécia</p></td><td><p>238.324</p></td><td><p>2,0%</p></td></tr><tr><td><p>Outros</p></td><td><p>1.726.142</p></td><td><p>14,5%</p></td></tr></table>
+| Tabela 5 - Lista Dos Países Exportadores Do Código SH 390410 |  |  |
+| --- | --- | --- |
+| Exportadores | Valor Exportado em 2018 (Milhares de US$) | Participação nas exportações mundiais (%) |
+| EUA | 2.590.088 | 21,7% |
+| Taipé Chinês | 1.161.112 | 9,7% |
+| Alemanha | 944.369 | 7,9% |
+| França | 822.337 | 6,9% |
+| Bélgica | 726.268 | 6,1% |
+| Países Baixos | 657.493 | 5,5% |
+| Coréia do Sul | 550.968 | 4,6% |
+| Japão | 547.814 | 4,6% |
+| China | 543.896 | 4,6% |
+| Tailândia | 345.328 | 2,9% |
+| México | 310.922 | 2,6% |
+| Colômbia | 289.593 | 2,4% |
+| Hungria | 242.994 | 2,0% |
+| Espanha | 239.743 | 2,0% |
+| Suécia | 238.324 | 2,0% |
+| Outros | 1.726.142 | 14,5% |
 
 A tabela anterior mostra que o principal exportador global de PVC-S são os EUA, sujeito a uma medida antidumping nas importações brasileiras do produto desde 1992, assim como o México, 11º exportador global em 2018. China e Coreia do Sul, origens sob análise na atual revisão de direito, são responsáveis por 4,6% das vendas globais cada, ocupando respectivamente a 7ª e 9ª posição entre os maiores exportadores de PVC-S do mundo.
 
@@ -1579,7 +2113,24 @@ Apesar da existência de quatro origens afetadas por medidas de defesa comercial
 
 Por meio da mesma base de dados, é possível também comparar o fluxo de importações e exportações das origens mais relevantes. No quadro abaixo apresenta-se o saldo das trocas comerciais, agora em volume, dos maiores exportadores do código SH 390410. Não foi possível realizar a referida comparação em volume para Bélgica e Hungria, já que não há dados de quantidade disponíveis para essas origens no Trade Map para 2018.
 
-<table><tr><td><p>Tabela 6 - Exportações Líquidas Do Código SH 390410 Por País Em 2018 (Ton)</p></td></tr><tr><td><p>Exportadores</p></td><td><p>Volume Exportado (A)</p></td><td><p>Volume importado (B)</p></td><td><p>Exportações Líquidas (A-B)</p></td></tr><tr><td><p>EUA</p></td><td><p>2.965.489</p></td><td><p>263.563</p></td><td><p>2.701.926</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>1.293.082</p></td><td><p>17.761</p></td><td><p>1.275.321</p></td></tr><tr><td><p>Alemanha</p></td><td><p>818.270</p></td><td><p>592.947</p></td><td><p>225.323</p></td></tr><tr><td><p>França</p></td><td><p>816.386</p></td><td><p>212.458</p></td><td><p>603.928</p></td></tr><tr><td><p>Países Baixos</p></td><td><p>748.988</p></td><td><p>173.096</p></td><td><p>575.892</p></td></tr><tr><td><p>China</p></td><td><p>627.711</p></td><td><p>838.809</p></td><td><p>-211.098</p></td></tr><tr><td><p>Japão</p></td><td><p>607.100</p></td><td><p>4.774</p></td><td><p>602.326</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>584.381</p></td><td><p>123.571</p></td><td><p>460.810</p></td></tr><tr><td><p>Tailândia</p></td><td><p>377.771</p></td><td><p>77.818</p></td><td><p>299.953</p></td></tr><tr><td><p>México</p></td><td><p>344.141</p></td><td><p>272.287</p></td><td><p>71.854</p></td></tr><tr><td><p>Colômbia</p></td><td><p>304.327</p></td><td><p>64.005</p></td><td><p>240.322</p></td></tr><tr><td><p>Espanha</p></td><td><p>239.828</p></td><td><p>128.553</p></td><td><p>111.275</p></td></tr><tr><td><p>Indonésia</p></td><td><p>237.762</p></td><td><p>54.870</p></td><td><p>182.892</p></td></tr><tr><td><p>Suécia</p></td><td><p>216.968</p></td><td><p>65.153</p></td><td><p>151.815</p></td></tr><tr><td><p>Canadá</p></td><td><p>193.054</p></td><td><p>500.893</p></td><td><p>-307.839</p></td></tr></table>
+| Tabela 6 - Exportações Líquidas Do Código SH 390410 Por País Em 2018 (Ton) |  |  |  |
+| --- | --- | --- | --- |
+| Exportadores | Volume Exportado (A) | Volume importado (B) | Exportações Líquidas (A-B) |
+| EUA | 2.965.489 | 263.563 | 2.701.926 |
+| Taipé Chinês | 1.293.082 | 17.761 | 1.275.321 |
+| Alemanha | 818.270 | 592.947 | 225.323 |
+| França | 816.386 | 212.458 | 603.928 |
+| Países Baixos | 748.988 | 173.096 | 575.892 |
+| China | 627.711 | 838.809 | -211.098 |
+| Japão | 607.100 | 4.774 | 602.326 |
+| Coreia do Sul | 584.381 | 123.571 | 460.810 |
+| Tailândia | 377.771 | 77.818 | 299.953 |
+| México | 344.141 | 272.287 | 71.854 |
+| Colômbia | 304.327 | 64.005 | 240.322 |
+| Espanha | 239.828 | 128.553 | 111.275 |
+| Indonésia | 237.762 | 54.870 | 182.892 |
+| Suécia | 216.968 | 65.153 | 151.815 |
+| Canadá | 193.054 | 500.893 | -307.839 |
 
 Em linhas gerais, os maiores exportadores em volume do código tarifário em questão são os mesmos identificados na análise de valor exportado. Comparando com esta última, por questões de preço médio, a China e o Coreia do Sul trocam posições no ranking de exportações em volume, ocupando a 6ª e a 8ª posição, respectivamente. Dentre os 15 maiores exportadores identificados na tabela anterior, apenas a China e o Canadá registram mais importações do que exportações, o primeiro com um saldo de importações líquidas equivalente a 33,6% do total exportado. A Coreia do Sul, por sua vez, exporta muito mais produtos classificados no SH 390410 do que importa, com saldo líquido de 78,9% do volume exportado.
 
@@ -1587,9 +2138,40 @@ Em linhas gerais, os maiores exportadores em volume do código tarifário em que
 
 No exame de possíveis fontes alternativas, há ainda que se observar o perfil das importações brasileiras desde a vigência do direito antidumping. Nesse sentido, a tabela abaixo apresenta a evolução do volume de importações brasileiras de PVC-S, dividido por suas principais origens, desde o período anterior à aplicação do direito antidumping sobre as importações originárias da China e da Coreia do Sul.
 
-<table><tr><td><p>Tabela 7 - Importações totais (em números-índices - T1 = 100)</p><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Origem</p></td><td><p>T1</p></td><td><p>T2</p></td><td><p>T3</p></td><td><p>T4</p></td><td><p>T5</p></td><td><p>T6</p></td><td><p>T7</p></td><td><p>T8</p></td></tr><tr><td><p>China</p></td><td><p>100</p></td><td><p>47</p></td><td><p>-</p></td><td><p>657</p></td><td><p>3.723</p></td><td><p>422</p></td><td><p>-</p></td><td><p>30</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100</p></td><td><p>173</p></td><td><p>66</p></td><td><p>507</p></td><td><p>671</p></td><td><p>728</p></td><td><p>622</p></td><td><p>962</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>100</p></td><td><p>141</p></td><td><p>49</p></td><td><p>546</p></td><td><p>1.447</p></td><td><p>650</p></td><td><p>463</p></td><td><p>725</p></td></tr><tr><td><p>Colômbia</p></td><td><p>100</p></td><td><p>88</p></td><td><p>76</p></td><td><p>58</p></td><td><p>64</p></td><td><p>806</p></td><td><p>1.759</p></td><td><p>1.777</p></td></tr><tr><td><p>Argentina</p></td><td><p>100</p></td><td><p>64</p></td><td><p>109</p></td><td><p>95</p></td><td><p>96</p></td><td><p>92</p></td><td><p>85</p></td><td><p>82</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>100</p></td><td><p>59</p></td><td><p>35</p></td><td><p>34</p></td><td><p>41</p></td><td><p>104</p></td><td><p>145</p></td><td><p>214</p></td></tr><tr><td><p>França</p></td><td><p>100</p></td><td><p>374</p></td><td><p>-</p></td><td><p>161</p></td><td><p>-</p></td><td><p>655</p></td><td><p>69</p></td><td><p>697</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100</p></td><td><p>41</p></td><td><p>129</p></td><td><p>69</p></td><td><p>4</p></td><td><p>106</p></td><td><p>193</p></td><td><p>94</p></td></tr><tr><td><p>EUA</p></td><td><p>100</p></td><td><p>9</p></td><td><p>11.252</p></td><td><p>1.043</p></td><td><p>4</p></td><td><p>139.319</p></td><td><p>70.994</p></td><td><p>94.941</p></td></tr><tr><td><p>México</p></td><td><p>100</p></td><td><p>3</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>137</p></td><td><p>34</p></td></tr><tr><td><p>Venezuela</p></td><td><p>100</p></td><td><p>108</p></td><td><p>127</p></td><td><p>151</p></td><td><p>108</p></td><td><p>180</p></td><td><p>144</p></td><td><p>-</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>100</p></td><td><p>51</p></td><td><p>58</p></td><td><p>41</p></td><td><p>19</p></td><td><p>116</p></td><td><p>145</p></td><td><p>499</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>100</p></td><td><p>65</p></td><td><p>102</p></td><td><p>82</p></td><td><p>75</p></td><td><p>244</p></td><td><p>295</p></td><td><p>336</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100</p></td><td><p>67</p></td><td><p>101</p></td><td><p>96</p></td><td><p>115</p></td><td><p>256</p></td><td><p>300</p></td><td><p>348</p></td></tr></table>
+| Tabela 7 - Importações totais (em números-índices - T1 = 100)<br>[CONFIDENCIAL] |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Origem | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 |
+| China | 100 | 47 | - | 657 | 3.723 | 422 | - | 30 |
+| Coreia do Sul | 100 | 173 | 66 | 507 | 671 | 728 | 622 | 962 |
+| Total sob Análise | 100 | 141 | 49 | 546 | 1.447 | 650 | 463 | 725 |
+| Colômbia | 100 | 88 | 76 | 58 | 64 | 806 | 1.759 | 1.777 |
+| Argentina | 100 | 64 | 109 | 95 | 96 | 92 | 85 | 82 |
+| Taipé Chinês | 100 | 59 | 35 | 34 | 41 | 104 | 145 | 214 |
+| França | 100 | 374 | - | 161 | - | 655 | 69 | 697 |
+| Alemanha | 100 | 41 | 129 | 69 | 4 | 106 | 193 | 94 |
+| EUA | 100 | 9 | 11.252 | 1.043 | 4 | 139.319 | 70.994 | 94.941 |
+| México | 100 | 3 | - | - | - | 2 | 137 | 34 |
+| Venezuela | 100 | 108 | 127 | 151 | 108 | 180 | 144 | - |
+| Demais Países\* | 100 | 51 | 58 | 41 | 19 | 116 | 145 | 499 |
+| Total Exceto sob Análise | 100 | 65 | 102 | 82 | 75 | 244 | 295 | 336 |
+| Total Geral | 100 | 67 | 101 | 96 | 115 | 256 | 300 | 348 |
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>T9</p></td><td><p>T10</p></td><td><p>T11</p></td><td><p>T12</p></td><td><p>T13</p></td><td><p>T14</p></td><td><p>T15</p></td></tr><tr><td><p>China</p></td><td><p>16</p></td><td><p>12</p></td><td><p>-</p></td><td><p>2</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>1.121</p></td><td><p>803</p></td><td><p>401</p></td><td><p>216</p></td><td><p>8</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>840</p></td><td><p>602</p></td><td><p>299</p></td><td><p>162</p></td><td><p>6</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>Colômbia</p></td><td><p>2.130</p></td><td><p>2.302</p></td><td><p>2.229</p></td><td><p>1.841</p></td><td><p>1.440</p></td><td><p>1.703</p></td><td><p>2.008</p></td></tr><tr><td><p>Argentina</p></td><td><p>103</p></td><td><p>136</p></td><td><p>153</p></td><td><p>117</p></td><td><p>127</p></td><td><p>97</p></td><td><p>120</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>559</p></td><td><p>338</p></td><td><p>614</p></td><td><p>553</p></td><td><p>408</p></td><td><p>318</p></td><td><p>273</p></td></tr><tr><td><p>França</p></td><td><p>199</p></td><td><p>294</p></td><td><p>4.086</p></td><td><p>1.641</p></td><td><p>5.683</p></td><td><p>7.470</p></td><td><p>9.074</p></td></tr><tr><td><p>Alemanha</p></td><td><p>129</p></td><td><p>131</p></td><td><p>177</p></td><td><p>90</p></td><td><p>167</p></td><td><p>169</p></td><td><p>192</p></td></tr><tr><td><p>EUA</p></td><td><p>120.944</p></td><td><p>77.219</p></td><td><p>36.465</p></td><td><p>29.648</p></td><td><p>26.204</p></td><td><p>38.969</p></td><td><p>18.911</p></td></tr><tr><td><p>México</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Venezuela</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>224</p></td><td><p>165</p></td><td><p>98</p></td><td><p>21</p></td><td><p>33</p></td><td><p>61</p></td><td><p>112</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>397</p></td><td><p>383</p></td><td><p>390</p></td><td><p>307</p></td><td><p>277</p></td><td><p>287</p></td><td><p>323</p></td></tr><tr><td><p>Total Geral</p></td><td><p>410</p></td><td><p>390</p></td><td><p>387</p></td><td><p>303</p></td><td><p>269</p></td><td><p>279</p></td><td><p>313</p></td></tr></table>
+| Origem | T9 | T10 | T11 | T12 | T13 | T14 | T15 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| China | 16 | 12 | - | 2 | - | - | - |
+| Coreia do Sul | 1.121 | 803 | 401 | 216 | 8 | 2 | 2 |
+| Total sob Análise | 840 | 602 | 299 | 162 | 6 | 2 | 2 |
+| Colômbia | 2.130 | 2.302 | 2.229 | 1.841 | 1.440 | 1.703 | 2.008 |
+| Argentina | 103 | 136 | 153 | 117 | 127 | 97 | 120 |
+| Taipé Chinês | 559 | 338 | 614 | 553 | 408 | 318 | 273 |
+| França | 199 | 294 | 4.086 | 1.641 | 5.683 | 7.470 | 9.074 |
+| Alemanha | 129 | 131 | 177 | 90 | 167 | 169 | 192 |
+| EUA | 120.944 | 77.219 | 36.465 | 29.648 | 26.204 | 38.969 | 18.911 |
+| México | - | - | - | - | - | - | - |
+| Venezuela | - | - | - | - | - | - | - |
+| Demais Países\* | 224 | 165 | 98 | 21 | 33 | 61 | 112 |
+| Total Exceto sob Análise | 397 | 383 | 390 | 307 | 277 | 287 | 323 |
+| Total Geral | 410 | 390 | 387 | 303 | 269 | 279 | 313 |
 
 A análise da evolução das importações brasileiras por origem no longo prazo é sugestiva do impacto exercido pela aplicação da medida antidumping. As importações de PVC-S originárias da China, menores apenas que as de origem argentina em T5, foram significativamente reduzidas em T6, intervalo no qual o direito definitivo foi aplicado pela primeira vez, e se tornaram praticamente insignificantes a partir de T7. A Coreia do Sul, outra origem gravada pela medida, manteve ainda seu nível de vendas de PVC-S para o Brasil em volume de T6 a T10, mas após a primeira revisão do direito em T11 a importação do produto sul-coreano foi progressivamente reduzida a valores muito baixos. Ao fim da série temporal analisada (T14 e T15), pouco mais de [CONFIDENCIAL] toneladas foram importadas anualmente das origens sujeitas ao direito sob revisão.
 
@@ -1597,9 +2179,40 @@ A partir de T6, Colômbia e Taipé Chinês ganham importância absoluta e relati
 
 Na tabela a seguir são apresentadas as participações por origem de T1 a T15. Em complemento às conclusões dos parágrafos anteriores, visualiza-se que a participação das origens sob análise nas importações brasileira de PVC-S foi superior a 10% apenas em T4 e T5, este último o período de análise de ocorrência de dumping na investigação original. Nos primeiros anos da série (T1 a T3) e nos anos após a aplicação da medida de defesa comercial, a participação da China e da Coreia do Sul no produto importado pelo Brasil oscila entre [CONFIDENCIAL]% do total. A partir da segunda revisão, as origens analisadas saem de [CONFIDENCIAL]% do volume de PVC-S importado para valores próximos a 0% nos três intervalos finais (T13, T14 e T15).
 
-<table><tr><td><p>Tabela 8 - Participação nas Importações totais (%)</p><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Origem</p></td><td><p>T1</p></td><td><p>T2</p></td><td><p>T3</p></td><td><p>T4</p></td><td><p>T5</p></td><td><p>T6</p></td><td><p>T7</p></td><td><p>T8</p></td></tr><tr><td><p>China</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[5-10%[</p></td><td><p>[20-30%[</p></td><td><p>[1-5%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>[1-5%[</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[10-20%[</p></td><td><p>[10-20%[</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[5-10%[</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>[1-5%[</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[10-20%[</p></td><td><p>[30-40%[</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[5-10%[</p></td></tr><tr><td><p>Colômbia</p></td><td><p>[5-10%[</p></td><td><p>[10-20%[</p></td><td><p>[5-10%[</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[20-30%[</p></td><td><p>[50-60%[</p></td><td><p>[40-50%[</p></td></tr><tr><td><p>Argentina</p></td><td><p>[50-60%[</p></td><td><p>[50-60%[</p></td><td><p>[60-70%[</p></td><td><p>[50-60%[</p></td><td><p>[40-50%[</p></td><td><p>[20-30%[</p></td><td><p>[10-20%[</p></td><td><p>[10-20%[</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>[5-10%[</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[5-10%[</p></td></tr><tr><td><p>França</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td></tr><tr><td><p>Alemanha</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[0-1%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td></tr><tr><td><p>EUA</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[5-10%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[30-40%[</p></td><td><p>[10-20%[</p></td><td><p>[10-20%[</p></td></tr><tr><td><p>México</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td></tr><tr><td><p>Venezuela</p></td><td><p>[5-10%[</p></td><td><p>[5-10%[</p></td><td><p>[5-10%[</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[0-1%[</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>[5-10%[</p></td><td><p>[5-10%[</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[10-20%[</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>[90-100%]</p></td><td><p>[90-100%]</p></td><td><p>[90-100%]</p></td><td><p>[80-90%[</p></td><td><p>[60-70%[</p></td><td><p>[90-100%]</p></td><td><p>[90-100%]</p></td><td><p>[90-100%]</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td></tr></table>
+| Tabela 8 - Participação nas Importações totais (%)<br>[CONFIDENCIAL] |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Origem | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 |
+| China | [0-1%[ | [0-1%[ | [0-1%[ | [5-10%[ | [20-30%[ | [1-5%[ | [0-1%[ | [0-1%[ |
+| Coreia do Sul | [1-5%[ | [5-10%[ | [1-5%[ | [10-20%[ | [10-20%[ | [5-10%[ | [1-5%[ | [5-10%[ |
+| Total sob Análise | [1-5%[ | [5-10%[ | [1-5%[ | [10-20%[ | [30-40%[ | [5-10%[ | [1-5%[ | [5-10%[ |
+| Colômbia | [5-10%[ | [10-20%[ | [5-10%[ | [5-10%[ | [1-5%[ | [20-30%[ | [50-60%[ | [40-50%[ |
+| Argentina | [50-60%[ | [50-60%[ | [60-70%[ | [50-60%[ | [40-50%[ | [20-30%[ | [10-20%[ | [10-20%[ |
+| Taipé Chinês | [5-10%[ | [5-10%[ | [1-5%[ | [1-5%[ | [1-5%[ | [1-5%[ | [1-5%[ | [5-10%[ |
+| França | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ |
+| Alemanha | [5-10%[ | [1-5%[ | [5-10%[ | [1-5%[ | [0-1%[ | [1-5%[ | [1-5%[ | [1-5%[ |
+| EUA | [0-1%[ | [0-1%[ | [5-10%[ | [0-1%[ | [0-1%[ | [30-40%[ | [10-20%[ | [10-20%[ |
+| México | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ |
+| Venezuela | [5-10%[ | [5-10%[ | [5-10%[ | [5-10%[ | [1-5%[ | [1-5%[ | [1-5%[ | [0-1%[ |
+| Demais Países\* | [5-10%[ | [5-10%[ | [5-10%[ | [1-5%[ | [1-5%[ | [1-5%[ | [1-5%[ | [10-20%[ |
+| Total Exceto sob Análise | [90-100%] | [90-100%] | [90-100%] | [80-90%[ | [60-70%[ | [90-100%] | [90-100%] | [90-100%] |
+| Total Geral | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>T9</p></td><td><p>T10</p></td><td><p>T11</p></td><td><p>T12</p></td><td><p>T13</p></td><td><p>T14</p></td><td><p>T15</p></td></tr><tr><td><p>China</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td></tr><tr><td><p>Colômbia</p></td><td><p>[40-50%[</p></td><td><p>[50-60%[</p></td><td><p>[40-50%[</p></td><td><p>[50-60%[</p></td><td><p>[40-50%[</p></td><td><p>[50-60%[</p></td><td><p>[50-60%[</p></td></tr><tr><td><p>Argentina</p></td><td><p>[10-20%[</p></td><td><p>[20-30%[</p></td><td><p>[20-30%[</p></td><td><p>[20-30%[</p></td><td><p>[20-30%[</p></td><td><p>[20-30%[</p></td><td><p>[20-30%[</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>[10-20%[</p></td><td><p>[5-10%[</p></td><td><p>[10-20%[</p></td><td><p>[10-20%[</p></td><td><p>[10-20%[</p></td><td><p>[5-10%[</p></td><td><p>[5-10%[</p></td></tr><tr><td><p>França</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[1-5%[</p></td><td><p>[0-1%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td></tr><tr><td><p>Alemanha</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td></tr><tr><td><p>EUA</p></td><td><p>[10-20%[</p></td><td><p>[10-20%[</p></td><td><p>[5-10%[</p></td><td><p>[5-10%[</p></td><td><p>[5-10%[</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td></tr><tr><td><p>México</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td></tr><tr><td><p>Venezuela</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td><td><p>[0-1%[</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>[5-10%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td><td><p>[1-5%[</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>[90-100%]</p></td><td><p>[90-100%]</p></td><td><p>[90-100%]</p></td><td><p>[90-100%]</p></td><td><p>[90-100%]</p></td><td><p>[90-100%]</p></td><td><p>[90-100%]</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td></tr></table>
+| Origem | T9 | T10 | T11 | T12 | T13 | T14 | T15 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| China | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ |
+| Coreia do Sul | [5-10%[ | [1-5%[ | [1-5%[ | [1-5%[ | [0-1%[ | [0-1%[ | [0-1%[ |
+| Total sob Análise | [5-10%[ | [1-5%[ | [1-5%[ | [1-5%[ | [0-1%[ | [0-1%[ | [0-1%[ |
+| Colômbia | [40-50%[ | [50-60%[ | [40-50%[ | [50-60%[ | [40-50%[ | [50-60%[ | [50-60%[ |
+| Argentina | [10-20%[ | [20-30%[ | [20-30%[ | [20-30%[ | [20-30%[ | [20-30%[ | [20-30%[ |
+| Taipé Chinês | [10-20%[ | [5-10%[ | [10-20%[ | [10-20%[ | [10-20%[ | [5-10%[ | [5-10%[ |
+| França | [0-1%[ | [0-1%[ | [1-5%[ | [0-1%[ | [1-5%[ | [1-5%[ | [1-5%[ |
+| Alemanha | [1-5%[ | [1-5%[ | [1-5%[ | [1-5%[ | [1-5%[ | [1-5%[ | [1-5%[ |
+| EUA | [10-20%[ | [10-20%[ | [5-10%[ | [5-10%[ | [5-10%[ | [5-10%[ | [1-5%[ |
+| México | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ |
+| Venezuela | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ | [0-1%[ |
+| Demais Países\* | [5-10%[ | [1-5%[ | [1-5%[ | [1-5%[ | [1-5%[ | [1-5%[ | [1-5%[ |
+| Total Exceto sob Análise | [90-100%] | [90-100%] | [90-100%] | [90-100%] | [90-100%] | [90-100%] | [90-100%] |
+| Total Geral | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 
 Mais uma vez, evidencia-se o aumento da importância das importações de PVC-S com origem na Colômbia ao longo do período analisado. Se nos cinco primeiros intervalos da série as vendas da Colômbia para o Brasil representaram no máximo [CONFIDENCIAL]% (T2) no total do produto importado, a partir de T7 a origem apresentou participações sempre oscilando em valores próximos a 50% do volume total de PVC-S.
 
@@ -1619,9 +2232,40 @@ Para aprofundar o exame da existência de possíveis fontes alternativas do prod
 
 Conforme descrito na tabela abaixo, observa-se que o preço das origens sob análise evolui de forma análoga ao das demais origens. De T5, período de análise de dumping na investigação original, a T10, o preço por tonelada de PVC-S praticado por China e Coreia do Sul aumentou 19,4%, comparado com 21,3% para as outras origens. Já de T5 a T15, o crescimento do preço foi de 9,7% para as origens sujeitas ao direito sob análise e de 4% para as outras, reflexo de uma queda menor nos preços das importações da China e da Coreia do Sul de T10 a T15 - redução de 8,1% para as origens sob análise e 14% para as outras origens. Com exceção de T13, o preço das origens analisadas é superior ao dos outros países nos últimos cinco períodos de análise. No intervalo que vai de T1 a T10, o preço do PVC-S vendido por China e Coreia do Sul foi em regra inferior ao do produto similar vendido por outros países, com exceção do preço em T3 apenas.
 
-<table><tr><td><p>Tabela 9 - Preço médio das importações de PVC-S (em números-índices - T1 = 100)</p><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>Origem</p></td><td><p>T1</p></td><td><p>T2</p></td><td><p>T3</p></td><td><p>T4</p></td><td><p>T5</p></td><td><p>T6</p></td><td><p>T7</p></td><td><p>T8</p></td></tr><tr><td><p>China</p></td><td><p>100</p></td><td><p>101</p></td><td><p>-</p></td><td><p>137</p></td><td><p>137</p></td><td><p>207</p></td><td><p>-</p></td><td><p>175</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100</p></td><td><p>114</p></td><td><p>168</p></td><td><p>147</p></td><td><p>155</p></td><td><p>171</p></td><td><p>178</p></td><td><p>193</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>100</p></td><td><p>111</p></td><td><p>164</p></td><td><p>144</p></td><td><p>149</p></td><td><p>176</p></td><td><p>173</p></td><td><p>188</p></td></tr><tr><td><p>Colômbia</p></td><td><p>100</p></td><td><p>107</p></td><td><p>146</p></td><td><p>146</p></td><td><p>158</p></td><td><p>164</p></td><td><p>175</p></td><td><p>187</p></td></tr><tr><td><p>Argentina</p></td><td><p>100</p></td><td><p>109</p></td><td><p>129</p></td><td><p>123</p></td><td><p>129</p></td><td><p>142</p></td><td><p>147</p></td><td><p>171</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>100</p></td><td><p>103</p></td><td><p>154</p></td><td><p>135</p></td><td><p>143</p></td><td><p>137</p></td><td><p>149</p></td><td><p>173</p></td></tr><tr><td><p>França</p></td><td><p>100</p></td><td><p>90</p></td><td><p>-</p></td><td><p>127</p></td><td><p>-</p></td><td><p>151</p></td><td><p>162</p></td><td><p>157</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100</p></td><td><p>109</p></td><td><p>138</p></td><td><p>120</p></td><td><p>276</p></td><td><p>154</p></td><td><p>143</p></td><td><p>166</p></td></tr><tr><td><p>EUA</p></td><td><p>100</p></td><td><p>325</p></td><td><p>123</p></td><td><p>110</p></td><td><p>689</p></td><td><p>149</p></td><td><p>115</p></td><td><p>141</p></td></tr><tr><td><p>México</p></td><td><p>100</p></td><td><p>116</p></td><td><p>1599</p></td><td><p>-</p></td><td><p>-</p></td><td><p>197</p></td><td><p>175</p></td><td><p>175</p></td></tr><tr><td><p>Venezuela</p></td><td><p>100</p></td><td><p>110</p></td><td><p>156</p></td><td><p>133</p></td><td><p>150</p></td><td><p>164</p></td><td><p>141</p></td><td><p>-</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>100</p></td><td><p>110</p></td><td><p>145</p></td><td><p>144</p></td><td><p>136</p></td><td><p>165</p></td><td><p>151</p></td><td><p>172</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>100</p></td><td><p>108</p></td><td><p>136</p></td><td><p>127</p></td><td><p>134</p></td><td><p>161</p></td><td><p>158</p></td><td><p>176</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100</p></td><td><p>108</p></td><td><p>136</p></td><td><p>127</p></td><td><p>134</p></td><td><p>161</p></td><td><p>159</p></td><td><p>176</p></td></tr></table>
+| Tabela 9 - Preço médio das importações de PVC-S (em números-índices - T1 = 100)<br>[CONFIDENCIAL] |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Origem | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 |
+| China | 100 | 101 | - | 137 | 137 | 207 | - | 175 |
+| Coreia do Sul | 100 | 114 | 168 | 147 | 155 | 171 | 178 | 193 |
+| Total sob Análise | 100 | 111 | 164 | 144 | 149 | 176 | 173 | 188 |
+| Colômbia | 100 | 107 | 146 | 146 | 158 | 164 | 175 | 187 |
+| Argentina | 100 | 109 | 129 | 123 | 129 | 142 | 147 | 171 |
+| Taipé Chinês | 100 | 103 | 154 | 135 | 143 | 137 | 149 | 173 |
+| França | 100 | 90 | - | 127 | - | 151 | 162 | 157 |
+| Alemanha | 100 | 109 | 138 | 120 | 276 | 154 | 143 | 166 |
+| EUA | 100 | 325 | 123 | 110 | 689 | 149 | 115 | 141 |
+| México | 100 | 116 | 1599 | - | - | 197 | 175 | 175 |
+| Venezuela | 100 | 110 | 156 | 133 | 150 | 164 | 141 | - |
+| Demais Países\* | 100 | 110 | 145 | 144 | 136 | 165 | 151 | 172 |
+| Total Exceto sob Análise | 100 | 108 | 136 | 127 | 134 | 161 | 158 | 176 |
+| Total Geral | 100 | 108 | 136 | 127 | 134 | 161 | 159 | 176 |
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>T9</p></td><td><p>T10</p></td><td><p>T11</p></td><td><p>T12</p></td><td><p>T13</p></td><td><p>T14</p></td><td><p>T15</p></td></tr><tr><td><p>China</p></td><td><p>172</p></td><td><p>122</p></td><td><p>-</p></td><td><p>127</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>199</p></td><td><p>183</p></td><td><p>186</p></td><td><p>168</p></td><td><p>128</p></td><td><p>167</p></td><td><p>167</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>194</p></td><td><p>178</p></td><td><p>181</p></td><td><p>164</p></td><td><p>125</p></td><td><p>163</p></td><td><p>163</p></td></tr><tr><td><p>Colômbia</p></td><td><p>190</p></td><td><p>171</p></td><td><p>173</p></td><td><p>138</p></td><td><p>134</p></td><td><p>151</p></td><td><p>146</p></td></tr><tr><td><p>Argentina</p></td><td><p>167</p></td><td><p>1449</p></td><td><p>163</p></td><td><p>138</p></td><td><p>119</p></td><td><p>143</p></td><td><p>139</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>168</p></td><td><p>163</p></td><td><p>163</p></td><td><p>134</p></td><td><p>114</p></td><td><p>142</p></td><td><p>142</p></td></tr><tr><td><p>França</p></td><td><p>137</p></td><td><p>158</p></td><td><p>152</p></td><td><p>124</p></td><td><p>110</p></td><td><p>125</p></td><td><p>126</p></td></tr><tr><td><p>Alemanha</p></td><td><p>164</p></td><td><p>161</p></td><td><p>157</p></td><td><p>131</p></td><td><p>108</p></td><td><p>124</p></td><td><p>124</p></td></tr><tr><td><p>EUA</p></td><td><p>142</p></td><td><p>126</p></td><td><p>128</p></td><td><p>95</p></td><td><p>92</p></td><td><p>103</p></td><td><p>103</p></td></tr><tr><td><p>México</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Venezuela</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>164</p></td><td><p>167</p></td><td><p>165</p></td><td><p>142</p></td><td><p>124</p></td><td><p>136</p></td><td><p>133</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>176</p></td><td><p>163</p></td><td><p>166</p></td><td><p>134</p></td><td><p>123</p></td><td><p>143</p></td><td><p>140</p></td></tr><tr><td><p>Total Geral</p></td><td><p>176</p></td><td><p>163</p></td><td><p>166</p></td><td><p>135</p></td><td><p>124</p></td><td><p>143</p></td><td><p>140</p></td></tr></table>
+| Origem | T9 | T10 | T11 | T12 | T13 | T14 | T15 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| China | 172 | 122 | - | 127 | - | - | - |
+| Coreia do Sul | 199 | 183 | 186 | 168 | 128 | 167 | 167 |
+| Total sob Análise | 194 | 178 | 181 | 164 | 125 | 163 | 163 |
+| Colômbia | 190 | 171 | 173 | 138 | 134 | 151 | 146 |
+| Argentina | 167 | 1449 | 163 | 138 | 119 | 143 | 139 |
+| Taipé Chinês | 168 | 163 | 163 | 134 | 114 | 142 | 142 |
+| França | 137 | 158 | 152 | 124 | 110 | 125 | 126 |
+| Alemanha | 164 | 161 | 157 | 131 | 108 | 124 | 124 |
+| EUA | 142 | 126 | 128 | 95 | 92 | 103 | 103 |
+| México | - | - | - | - | - | - | - |
+| Venezuela | - | - | - | - | - | - | - |
+| Demais Países\* | 164 | 167 | 165 | 142 | 124 | 136 | 133 |
+| Total Exceto sob Análise | 176 | 163 | 166 | 134 | 123 | 143 | 140 |
+| Total Geral | 176 | 163 | 166 | 135 | 124 | 143 | 140 |
 
 Em resumo, a análise longitudinal dos dados de importação dá a entender que o direito antidumping aplicado inibiu as importações das duas origens afetadas em relação ao período de análise de dumping original (T5), em especial da China. No caso da Coreia do Sul, talvez pelo montante reduzido dos direitos aplicados, não houve redução significativa imediatamente após a imposição, mas a redução do volume importado da origem a partir de T11 carece de análise mais detalhada, já que não houve alteração das alíquotas do país na primeira revisão.
 
@@ -1647,7 +2291,26 @@ Como já mencionado neste parecer, além de China e Coréia de Sul, encontram-se
 
 O produto classificado no SH 3904.10 é objeto de aplicação de medidas de defesa comercial por outros países do mundo, conforme descrito na tabela a seguir:
 
-<table><tr><td><p>Tabela 10 - Medidas De Defesa Comercial. SH 3904.10</p></td></tr><tr><td><p>Medida de Defesa Comercial</p></td><td><p>País/Membro aplicador</p></td><td><p>Parceiro Afetado</p></td><td><p>Data da primeira aplicação</p></td></tr><tr><td><p>Antidumping</p></td><td><p>China</p></td><td><p>Japão</p></td><td><p>29/09/2003</p></td></tr><tr><td></td><td></td><td><p>Coréia do Sul</p></td><td></td></tr><tr><td></td><td></td><td><p>Taipé Chinês</p></td><td></td></tr><tr><td></td><td></td><td><p>EUA</p></td><td></td></tr><tr><td></td><td><p>Índia</p></td><td><p>China</p></td><td><p>26/07/2011</p></td></tr><tr><td></td><td></td><td><p>União Europeia</p></td><td><p>07/10/2004</p></td></tr><tr><td></td><td></td><td></td><td><p>13/06/2014</p></td></tr><tr><td></td><td></td><td><p>México</p></td><td></td></tr><tr><td></td><td><p>Marrocos</p></td><td><p>União Europeia</p></td><td><p>14/07/2017</p></td></tr><tr><td></td><td></td><td><p>México</p></td><td></td></tr><tr><td></td><td></td><td><p>EUA</p></td><td><p>27/12/2013</p></td></tr><tr><td></td><td><p>Paquistão</p></td><td><p>China</p></td><td><p>25/04/2018</p></td></tr><tr><td></td><td></td><td><p>Coréia do Sul</p></td><td></td></tr><tr><td></td><td></td><td><p>Taipé Chinês</p></td><td></td></tr><tr><td></td><td></td><td><p>Tailândia</p></td><td></td></tr><tr><td></td><td><p>Turquia</p></td><td><p>Alemanha</p></td><td><p>06/02/2003</p></td></tr><tr><td></td><td></td><td><p>EUA</p></td><td></td></tr></table>
+| Tabela 10 - Medidas De Defesa Comercial. SH 3904.10 |  |  |  |
+| --- | --- | --- | --- |
+| Medida de Defesa Comercial | País/Membro aplicador | Parceiro Afetado | Data da primeira aplicação |
+| Antidumping | China | Japão | 29/09/2003 |
+|  |  | Coréia do Sul |  |
+|  |  | Taipé Chinês |  |
+|  |  | EUA |  |
+|  | Índia | China | 26/07/2011 |
+|  |  | União Europeia | 07/10/2004 |
+|  |  |  | 13/06/2014 |
+|  |  | México |  |
+|  | Marrocos | União Europeia | 14/07/2017 |
+|  |  | México |  |
+|  |  | EUA | 27/12/2013 |
+|  | Paquistão | China | 25/04/2018 |
+|  |  | Coréia do Sul |  |
+|  |  | Taipé Chinês |  |
+|  |  | Tailândia |  |
+|  | Turquia | Alemanha | 06/02/2003 |
+|  |  | EUA |  |
 
 Atualmente, encontram-se em vigor 17 (dezessete) medidas de defesa comercial em outros 5 (cinco) países, relacionadas ao código 3904.10 do Sistema Harmonizado, todas medidas antidumping. Dentre as origens sujeitas ao direito sob revisão, a Coréia do Sul é alvo de medidas antidumping de outros dois países (China e Paquistão), enquanto a China tem medidas aplicadas por Paquistão e Índia, ainda que a descrição do produto objeto do direito indiano não seja exatamente igual ao da presente revisão. Com relação às outras origens afetadas por direitos antidumping nas importações brasileiras de PVC-S, os EUA são objeto de medidas antidumping aplicadas por China, Marrocos e Turquia, enquanto o México é alvo de medidas da Índia e do Marrocos. Além desses, Taipé Chinês e União Europeia são objeto de duas medidas antidumping cada nas vendas de PVC-S, enquanto Tailândia, Japão e Alemanha (de forma separada à União Europeia) apenas uma.
 
@@ -1663,7 +2326,19 @@ Ademais, a tarifa brasileira é mais alta que a média mundial dos países da OM
 
 O subitem referente ao produto em análise é objeto das seguintes preferências tarifárias, concedidas pelo Brasil/Mercosul, que reduzem a alíquota do Imposto de Importação incidente sobre o produto:
 
-<table><tr><td><p>Tabela 11 - Preferências Tarifárias. NCM 3904.10.10</p></td></tr><tr><td><p>País/Bloco</p></td><td><p>Base Legal</p></td><td><p>Preferência Tarifária</p></td></tr><tr><td><p>México</p></td><td><p>PTR-04: ALADI</p></td><td><p>20%</p></td></tr><tr><td><p>Mercosul</p></td><td><p>ACE-18: Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE-35: Mercosul-Chile</p></td><td><p>100%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE-36: Mercosul-Bolívia</p></td><td><p>100%</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE-58: Mercosul-Peru</p></td><td><p>100%</p></td></tr><tr><td><p>Colômbia e Equador</p></td><td><p>ACE-59: Mercosul-Colômbia/Equador/Venezuela</p></td><td><p>100%</p></td></tr><tr><td><p>Cuba</p></td><td><p>ACE-62: Mercosul-Cuba</p></td><td><p>100%</p></td></tr><tr><td><p>Venezuela</p></td><td><p>ACE-69: Brasil-Venezuela</p></td><td><p>100%</p></td></tr><tr><td><p>Israel</p></td><td><p>ALC: Mercosul-Israel</p></td><td><p>100%</p></td></tr><tr><td><p>Egito</p></td><td><p>ALC: Mercosul-Egito</p></td><td><p>37,5%</p></td></tr></table>
+| Tabela 11 - Preferências Tarifárias. NCM 3904.10.10 |  |  |
+| --- | --- | --- |
+| País/Bloco | Base Legal | Preferência Tarifária |
+| México | PTR-04: ALADI | 20% |
+| Mercosul | ACE-18: Mercosul | 100% |
+| Chile | ACE-35: Mercosul-Chile | 100% |
+| Bolívia | ACE-36: Mercosul-Bolívia | 100% |
+| Peru | ACE-58: Mercosul-Peru | 100% |
+| Colômbia e Equador | ACE-59: Mercosul-Colômbia/Equador/Venezuela | 100% |
+| Cuba | ACE-62: Mercosul-Cuba | 100% |
+| Venezuela | ACE-69: Brasil-Venezuela | 100% |
+| Israel | ALC: Mercosul-Israel | 100% |
+| Egito | ALC: Mercosul-Egito | 37,5% |
 
 Dentre os países aos quais foram concedidas preferências tarifárias nos cinco últimos períodos de análise (T11 a T15), nenhum passou a ser origem alternativa para as importações de PVC-S.
 
@@ -1687,7 +2362,25 @@ A base de dados "i-TIP" da OMC contabiliza o início da adoção de barreiras sa
 
 Para compreensão da oferta de PVC-S no Brasil no longo prazo, descreve-se o mercado brasileiro do produto, a partir dos dados utilizados na investigação original, bem como na primeira e segunda revisão (em curso) de direito antidumping. Haja vista não ter sido identificado consumo cativo de PVC-S pela indústria doméstica ou pelo outro produtor nacional de T1 a T15, considerou-se que o mercado brasileiro e o consumo nacional aparente se equivaleram. O volume de vendas, líquido de devoluções, e a participação dos produtores domésticos e países importadores no mercado doméstico de PVC-S estão expostos na tabela a seguir:
 
-<table><tr><td><p>Tabela 12 - Mercado Brasileiro De PVC-S (Em Números-Índices - T1 = 100)</p><p>[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>Vendas Braskem</p></td><td><p>Vendas Unipar</p></td><td><p>Importações Sob Análise</p></td><td><p>Importações Outras Origens</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td></td><td><p>kton</p></td><td><p>%</p></td><td><p>kton</p></td><td><p>%</p></td><td><p>kton</p></td><td><p>%</p></td><td><p>kton</p></td><td><p>%</p></td><td><p>kton</p></td><td><p>%</p></td></tr><tr><td><p>T1</p></td><td><p>100</p></td><td><p>[50-60%[</p></td><td><p>100</p></td><td><p>[30-40%[</p></td><td><p>100</p></td><td><p>[0-1%[</p></td><td><p>100</p></td><td><p>[10-20%[</p></td><td><p>100</p></td><td><p>100,0%</p></td></tr><tr><td><p>T2</p></td><td><p>112</p></td><td><p>[50-60%[</p></td><td><p>109</p></td><td><p>[30-40%[</p></td><td><p>141</p></td><td><p>[0-1%[</p></td><td><p>65</p></td><td><p>[10-20%[</p></td><td><p>104</p></td><td><p>100,0%</p></td></tr><tr><td><p>T3</p></td><td><p>112</p></td><td><p>[50-60%[</p></td><td><p>94</p></td><td><p>[20-30%[</p></td><td><p>48</p></td><td><p>[0-1%[</p></td><td><p>102</p></td><td><p>[10-20%[</p></td><td><p>105</p></td><td><p>100,0%</p></td></tr><tr><td><p>T4</p></td><td><p>121</p></td><td><p>[50-60%[</p></td><td><p>108</p></td><td><p>[20-30%[</p></td><td><p>548</p></td><td><p>[1-5%[</p></td><td><p>82</p></td><td><p>[10-20%[</p></td><td><p>113</p></td><td><p>100,0%</p></td></tr><tr><td><p>T5</p></td><td><p>126</p></td><td><p>[50-60%[</p></td><td><p>115</p></td><td><p>[20-30%[</p></td><td><p>1459</p></td><td><p>[5-10%[</p></td><td><p>74</p></td><td><p>[10-20%[</p></td><td><p>121</p></td><td><p>100,0%</p></td></tr><tr><td><p>T6</p></td><td><p>130</p></td><td><p>[40-50%[</p></td><td><p>90</p></td><td><p>[10-20%[</p></td><td><p>334</p></td><td><p>[1-5%[</p></td><td><p>253</p></td><td><p>[20-30%[</p></td><td><p>140</p></td><td><p>100,0%</p></td></tr><tr><td><p>T7</p></td><td><p>154</p></td><td><p>[40-50%[</p></td><td><p>128</p></td><td><p>[20-30%[</p></td><td><p>317</p></td><td><p>[0-1%[</p></td><td><p>299</p></td><td><p>[20-30%[</p></td><td><p>170</p></td><td><p>100,0%</p></td></tr><tr><td><p>T8</p></td><td><p>145</p></td><td><p>[40-50%[</p></td><td><p>132</p></td><td><p>[20-30%[</p></td><td><p>393</p></td><td><p>[1-5%[</p></td><td><p>346</p></td><td><p>[30-40%[</p></td><td><p>175</p></td><td><p>100,0%</p></td></tr><tr><td><p>T9</p></td><td><p>149</p></td><td><p>[40-50%[</p></td><td><p>138</p></td><td><p>[20-30%[</p></td><td><p>434</p></td><td><p>[1-5%[</p></td><td><p>409</p></td><td><p>[30-40%[</p></td><td><p>190</p></td><td><p>100,0%</p></td></tr><tr><td><p>T10</p></td><td><p>181</p></td><td><p>[40-50%[</p></td><td><p>134</p></td><td><p>[10-20%[</p></td><td><p>252</p></td><td><p>[0-1%[</p></td><td><p>394</p></td><td><p>[30-40%[</p></td><td><p>202</p></td><td><p>100,0%</p></td></tr><tr><td><p>T11</p></td><td><p>187</p></td><td><p>[40-50%[</p></td><td><p>126</p></td><td><p>[10-20%[</p></td><td><p>300</p></td><td><p>[0-1%[</p></td><td><p>389</p></td><td><p>[30-40%[</p></td><td><p>203</p></td><td><p>100,0%</p></td></tr><tr><td><p>T12</p></td><td><p>156</p></td><td><p>[40-50%[</p></td><td><p>122</p></td><td><p>[20-30%[</p></td><td><p>162</p></td><td><p>[0-1%[</p></td><td><p>307</p></td><td><p>[20-30%[</p></td><td><p>170</p></td><td><p>100,0%</p></td></tr><tr><td><p>T13</p></td><td><p>160</p></td><td><p>[50-60%[</p></td><td><p>131</p></td><td><p>[20-30%[</p></td><td><p>7</p></td><td><p>[0-1%[</p></td><td><p>277</p></td><td><p>[20-30%[</p></td><td><p>170</p></td><td><p>100,0%</p></td></tr><tr><td><p>T14</p></td><td><p>161</p></td><td><p>[50-60%[</p></td><td><p>109</p></td><td><p>[10-20%[</p></td><td><p>3</p></td><td><p>[0-1%[</p></td><td><p>287</p></td><td><p>[20-30%[</p></td><td><p>165</p></td><td><p>100,0%</p></td></tr><tr><td><p>T15</p></td><td><p>149</p></td><td><p>[40-50%[</p></td><td><p>121</p></td><td><p>[20-30%[</p></td><td><p>3</p></td><td><p>[0-1%[</p></td><td><p>323</p></td><td><p>[30-40%[</p></td><td><p>168</p></td><td><p>100,0%</p></td></tr></table>
+| Tabela 12 - Mercado Brasileiro De PVC-S (Em Números-Índices - T1 = 100)<br>[CONFIDENCIAL] |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Vendas Braskem | Vendas Unipar | Importações Sob Análise | Importações Outras Origens | Mercado Brasileiro |  |  |  |  |  |
+|  | kton | % | kton | % | kton | % | kton | % | kton | % |
+| T1 | 100 | [50-60%[ | 100 | [30-40%[ | 100 | [0-1%[ | 100 | [10-20%[ | 100 | 100,0% |
+| T2 | 112 | [50-60%[ | 109 | [30-40%[ | 141 | [0-1%[ | 65 | [10-20%[ | 104 | 100,0% |
+| T3 | 112 | [50-60%[ | 94 | [20-30%[ | 48 | [0-1%[ | 102 | [10-20%[ | 105 | 100,0% |
+| T4 | 121 | [50-60%[ | 108 | [20-30%[ | 548 | [1-5%[ | 82 | [10-20%[ | 113 | 100,0% |
+| T5 | 126 | [50-60%[ | 115 | [20-30%[ | 1459 | [5-10%[ | 74 | [10-20%[ | 121 | 100,0% |
+| T6 | 130 | [40-50%[ | 90 | [10-20%[ | 334 | [1-5%[ | 253 | [20-30%[ | 140 | 100,0% |
+| T7 | 154 | [40-50%[ | 128 | [20-30%[ | 317 | [0-1%[ | 299 | [20-30%[ | 170 | 100,0% |
+| T8 | 145 | [40-50%[ | 132 | [20-30%[ | 393 | [1-5%[ | 346 | [30-40%[ | 175 | 100,0% |
+| T9 | 149 | [40-50%[ | 138 | [20-30%[ | 434 | [1-5%[ | 409 | [30-40%[ | 190 | 100,0% |
+| T10 | 181 | [40-50%[ | 134 | [10-20%[ | 252 | [0-1%[ | 394 | [30-40%[ | 202 | 100,0% |
+| T11 | 187 | [40-50%[ | 126 | [10-20%[ | 300 | [0-1%[ | 389 | [30-40%[ | 203 | 100,0% |
+| T12 | 156 | [40-50%[ | 122 | [20-30%[ | 162 | [0-1%[ | 307 | [20-30%[ | 170 | 100,0% |
+| T13 | 160 | [50-60%[ | 131 | [20-30%[ | 7 | [0-1%[ | 277 | [20-30%[ | 170 | 100,0% |
+| T14 | 161 | [50-60%[ | 109 | [10-20%[ | 3 | [0-1%[ | 287 | [20-30%[ | 165 | 100,0% |
+| T15 | 149 | [40-50%[ | 121 | [20-30%[ | 3 | [0-1%[ | 323 | [30-40%[ | 168 | 100,0% |
 
 Ao longo da série analisada, que se inicia no período de análise de dano da investigação original do direito antidumping em tela, o mercado brasileiro de PVC-S apresentou tendência geral de crescimento, relativamente revertida nos 4 (quatro) últimos períodos. De T1 a T15, houve aumento de 68,1% no PVC-S comercializado no mercado brasileiro. Quando se compara T15 com T11 (2014), por outro lado, observa-se redução de 17% no volume do produto comercializado. O crescimento no tamanho do mercado foi, todavia, ocupado em sua maior parte pelo aumento do volume importado das origens não gravadas por direitos antidumping, principalmente das vendas entre parte relacionadas a partir da Argentina e da Colômbia.
 
@@ -1697,7 +2390,24 @@ As vendas da Braskem, principal produtor nacional, cresceram 17,9% em T15 em rel
 
 Para avaliação de eventual risco de desabastecimento e de interrupção do fornecimento no mercado brasileiro de PVC-S, analisa-se inicialmente o nível de produção e o grau de utilização da capacidade instalada da indústria doméstica (Braskem e Unipar), a partir dos dados fornecidos na investigação original de dumping e nas duas revisões posteriores.
 
-<table><tr><td><p>Tabela 13 - Capacidade Instalada, Produção E Grau De Ocupação</p><p>(Em Números-Índices - T1 = 100)</p><p>[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>Capacidade Instalada Efetiva</p></td><td><p>Produção</p><p>(PVC-S)</p></td><td><p>Produção (Outros Produtos)</p></td><td><p>Grau de ocupação (%)</p></td><td><p>Mercado brasileiro</p></td></tr><tr><td><p>T1</p></td><td><p>100</p></td><td><p>100</p></td><td><p>-</p></td><td><p>[90-100%]</p></td><td><p>100</p></td></tr><tr><td><p>T2</p></td><td><p>104</p></td><td><p>102</p></td><td><p>-</p></td><td><p>[80-90%[</p></td><td><p>104</p></td></tr><tr><td><p>T3</p></td><td><p>104</p></td><td><p>106</p></td><td><p>-</p></td><td><p>[90-100%]</p></td><td><p>105</p></td></tr><tr><td><p>T4</p></td><td><p>111</p></td><td><p>104</p></td><td><p>-</p></td><td><p>[80-90%[</p></td><td><p>113</p></td></tr><tr><td><p>T5</p></td><td><p>115</p></td><td><p>115</p></td><td><p>-</p></td><td><p>[90-100%]</p></td><td><p>121</p></td></tr><tr><td><p>T6</p></td><td><p>123</p></td><td><p>109</p></td><td><p>-</p></td><td><p>[80-90%[</p></td><td><p>140</p></td></tr><tr><td><p>T7</p></td><td><p>128</p></td><td><p>125</p></td><td><p>-</p></td><td><p>[80-90%[</p></td><td><p>170</p></td></tr><tr><td><p>T8</p></td><td><p>128</p></td><td><p>119</p></td><td><p>-</p></td><td><p>[80-90%[</p></td><td><p>175</p></td></tr><tr><td><p>T9</p></td><td><p>129</p></td><td><p>127</p></td><td><p>-</p></td><td><p>[80-90%[</p></td><td><p>190</p></td></tr><tr><td><p>T10</p></td><td><p>162</p></td><td><p>143</p></td><td><p>-</p></td><td><p>[80-90%[</p></td><td><p>202</p></td></tr><tr><td><p>T11</p></td><td><p>158</p></td><td><p>152</p></td><td><p>100</p></td><td><p>[80-90%[</p></td><td><p>203</p></td></tr><tr><td><p>T12</p></td><td><p>165</p></td><td><p>136</p></td><td><p>69</p></td><td><p>[70-80%[</p></td><td><p>170</p></td></tr><tr><td><p>T13</p></td><td><p>164</p></td><td><p>150</p></td><td><p>83</p></td><td><p>[80-90%[</p></td><td><p>170</p></td></tr><tr><td><p>T14</p></td><td><p>165</p></td><td><p>149</p></td><td><p>103</p></td><td><p>[80-90%[</p></td><td><p>165</p></td></tr><tr><td><p>T15</p></td><td><p>164</p></td><td><p>134</p></td><td><p>101</p></td><td><p>[70-80%[</p></td><td><p>168</p></td></tr></table>
+| Tabela 13 - Capacidade Instalada, Produção E Grau De Ocupação<br>(Em Números-Índices - T1 = 100)<br>[CONFIDENCIAL] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Capacidade Instalada Efetiva | Produção<br>(PVC-S) | Produção (Outros Produtos) | Grau de ocupação (%) | Mercado brasileiro |
+| T1 | 100 | 100 | - | [90-100%] | 100 |
+| T2 | 104 | 102 | - | [80-90%[ | 104 |
+| T3 | 104 | 106 | - | [90-100%] | 105 |
+| T4 | 111 | 104 | - | [80-90%[ | 113 |
+| T5 | 115 | 115 | - | [90-100%] | 121 |
+| T6 | 123 | 109 | - | [80-90%[ | 140 |
+| T7 | 128 | 125 | - | [80-90%[ | 170 |
+| T8 | 128 | 119 | - | [80-90%[ | 175 |
+| T9 | 129 | 127 | - | [80-90%[ | 190 |
+| T10 | 162 | 143 | - | [80-90%[ | 202 |
+| T11 | 158 | 152 | 100 | [80-90%[ | 203 |
+| T12 | 165 | 136 | 69 | [70-80%[ | 170 |
+| T13 | 164 | 150 | 83 | [80-90%[ | 170 |
+| T14 | 165 | 149 | 103 | [80-90%[ | 165 |
+| T15 | 164 | 134 | 101 | [70-80%[ | 168 |
 
 Destaca-se que, do período de análise de dano da investigação original (T1 a T5) ao de análise da continuidade/retomada do dano da primeira revisão (T6 a T10), a Braskem apresentou crescimento de 25,4% em sua capacidade efetiva média. Com isso, apesar de crescimento no volume de produção de PVC-S, houve queda no grau de ocupação nos períodos que se seguem após a aplicação do direito antidumping. Em T5, período de análise de dumping, o grau de ocupação da capacidade instalada da indústria doméstica é o 3º maior da série analisada, atrás apenas de T1 e T3 - este último o de maior ocupação. Por outro lado, ao fim da série (T15), registra-se o segundo menor nível de ocupação da capacidade efetiva entre os quinze períodos, de [CONFIDENCIAL]%, ligeiramente acima ([CONFIDENCIAL] p.p.) de T12.
 
@@ -1731,7 +2441,24 @@ Observa-se que o preço da indústria doméstica acompanhou a evolução dos cus
 
 Ainda com relação à evolução de preços, cabe ainda comparar a trajetória no preço dos produtores domésticos de T1 a T15 com o das importações brasileiras de PVC-S. Na tabela a seguir utiliza-se como base de comparação as importações das origens analisadas (China e Coreia do Sul) e a média das importações de outras origens, em reais CIF por toneladas, de acordo com as estatísticas de importação da RFB.
 
-<table><tr><td><p>Tabela 14 - Comparação De Preços Da Indústria Doméstica E Importações</p><p>(R$ CIF/Ton)</p><p>[CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>Indústria Doméstica</p></td><td><p>Origens sob Análise</p></td><td><p>Outras origens</p></td></tr><tr><td><p>T1</p></td><td><p>100</p></td><td><p>100</p></td><td><p>100</p></td></tr><tr><td><p>T2</p></td><td><p>105</p></td><td><p>102</p></td><td><p>96</p></td></tr><tr><td><p>T3</p></td><td><p>139</p></td><td><p>134</p></td><td><p>111</p></td></tr><tr><td><p>T4</p></td><td><p>102</p></td><td><p>111</p></td><td><p>86</p></td></tr><tr><td><p>T5</p></td><td><p>107</p></td><td><p>99</p></td><td><p>85</p></td></tr><tr><td><p>T6</p></td><td><p>97</p></td><td><p>136</p></td><td><p>103</p></td></tr><tr><td><p>T7</p></td><td><p>99</p></td><td><p>109</p></td><td><p>103</p></td></tr><tr><td><p>T8</p></td><td><p>104</p></td><td><p>110</p></td><td><p>120</p></td></tr><tr><td><p>T9</p></td><td><p>98</p></td><td><p>123</p></td><td><p>98</p></td></tr><tr><td><p>T10</p></td><td><p>117</p></td><td><p>122</p></td><td><p>104</p></td></tr><tr><td><p>T11</p></td><td><p>132</p></td><td><p>133</p></td><td><p>117</p></td></tr><tr><td><p>T12</p></td><td><p>148</p></td><td><p>158</p></td><td><p>129</p></td></tr><tr><td><p>T13</p></td><td><p>147</p></td><td><p>145</p></td><td><p>130</p></td></tr><tr><td><p>T14</p></td><td><p>154</p></td><td><p>167</p></td><td><p>137</p></td></tr><tr><td><p>T15</p></td><td><p>169</p></td><td><p>201</p></td><td><p>155</p></td></tr></table>
+| Tabela 14 - Comparação De Preços Da Indústria Doméstica E Importações<br>(R$ CIF/Ton)<br>[CONFIDENCIAL] |  |  |  |
+| --- | --- | --- | --- |
+|  | Indústria Doméstica | Origens sob Análise | Outras origens |
+| T1 | 100 | 100 | 100 |
+| T2 | 105 | 102 | 96 |
+| T3 | 139 | 134 | 111 |
+| T4 | 102 | 111 | 86 |
+| T5 | 107 | 99 | 85 |
+| T6 | 97 | 136 | 103 |
+| T7 | 99 | 109 | 103 |
+| T8 | 104 | 110 | 120 |
+| T9 | 98 | 123 | 98 |
+| T10 | 117 | 122 | 104 |
+| T11 | 132 | 133 | 117 |
+| T12 | 148 | 158 | 129 |
+| T13 | 147 | 145 | 130 |
+| T14 | 154 | 167 | 137 |
+| T15 | 169 | 201 | 155 |
 
 Primeiramente, nota-se que o preço de venda da indústria doméstica é em regra superior ao do PVC-S importado. Em comparação ao preço praticado por China e Coreia do Sul, ainda que estes estejam influenciados pelo volume reduzido após a imposição do direito antidumping, o preço do PVC-S doméstico é inferior apenas em T6, T9 e T15. Já com relação às demais importações, a indústria doméstica praticou preços inferiores em T1 e de T6 a T9 e superiores no restante da série. De T11 a T15 o preço da indústria doméstica em reais foi em média [CONFIDENCIAL]% superior ao praticado por China e Coreia do Sul e [CONFIDENCIAL]% superior ao das outras origens, em suas exportações para o Brasil. Em termos de evolução ao longo da série, os preços analisados seguem trajetórias semelhantes. Não obstante, de T1 a T15 o preço da indústria doméstica cresceu 14,4 p.p. a mais em valores nominais do que o preço CIF do produto importado de outras origens e 31,4 p.p. a menos do que o preço chinês e coreano.
 

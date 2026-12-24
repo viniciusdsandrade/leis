@@ -41,7 +41,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 24 MG 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: HCO Hospital de Cirurgia Ocular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 26.155.523/0001-09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3510999</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Av. Getúlio Vargas, n° 1.700, Bairro: Martins, Uberlândia/MG, CEP: 38401-122.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 24 MG 02
+
+I - denominação: HCO Hospital de Cirurgia Ocular
+
+II - CNPJ: 26.155.523/0001-09
+
+III - CNES: 3510999
+
+IV - endereço: Av. Getúlio Vargas, n° 1.700, Bairro: Martins, Uberlândia/MG, CEP: 38401-122.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,11 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 24 MG 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: José Marcos Santos Gonçalves, oftalmologista, CRM 16984;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Cláudio Rabelo Santos Picosse, oftalmologista, CRM 44139.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 24 MG 02
+
+I - responsável técnico: José Marcos Santos Gonçalves, oftalmologista, CRM 16984;
+
+II - membro: Cláudio Rabelo Santos Picosse, oftalmologista, CRM 44139.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria para equipe especializada e estabelecimento de saúde terão validade de 1 (um) ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

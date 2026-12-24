@@ -27,7 +27,11 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 420 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      OTACÍLIA MARIA PEREIRA     </p>    </td>    <td>     <p>      10.564.074/0001-04     </p>    </td>    <td>     <p>      Rua Comendador Custódio Ribeiro, 33 loja 01 -  Centro     </p>     <p>      Santa Rita do Sapucaí -                          MG     </p>     <p>      CEP: 37.540-000     </p>    </td>   </tr><tr><td>     <p>      COMERCIAL FRIGEL LTDA     </p>    </td>    <td>     <p>      26.004.218/0001-08     </p>    </td>    <td>     <p>      Av. José Remígio Prézia 1417 - Jardim Santa  Rosalia     </p>     <p>      Poços de Caldas - MG     </p>     <p>      CEP: 37.701.102     </p>    </td>   </tr><tr><td>     <p>      JUSSARA LUIZA JUSTINO MAIA - ME     </p>    </td>    <td>     <p>      11.795.245/0001-79     </p>    </td>    <td>     <p>      Rua Elvira Silveira Coimbra, 444 - 2º Andar -  Centro     </p>     <p>      Passos - MG     </p>     <p>      CEP: 37.900.042     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| OTACÍLIA MARIA PEREIRA | 10.564.074/0001-04 | Rua Comendador Custódio Ribeiro, 33 loja 01 - Centro<br>Santa Rita do Sapucaí - MG<br>CEP: 37.540-000 |
+| COMERCIAL FRIGEL LTDA | 26.004.218/0001-08 | Av. José Remígio Prézia 1417 - Jardim Santa Rosalia<br>Poços de Caldas - MG<br>CEP: 37.701.102 |
+| JUSSARA LUIZA JUSTINO MAIA - ME | 11.795.245/0001-79 | Rua Elvira Silveira Coimbra, 444 - 2º Andar - Centro<br>Passos - MG<br>CEP: 37.900.042 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

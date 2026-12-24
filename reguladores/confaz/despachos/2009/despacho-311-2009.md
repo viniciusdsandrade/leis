@@ -26,6 +26,9 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 311 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     MAURO DE MORAIS JUNIOR ME    </p>   </td>   <td>    <p>     21.631.056/0001-14    </p>   </td>   <td>    <p>     Rua Batista Luzardo, 248 - Centro    </p>    <p>     São Lourenço - MG    </p>    <p>     CEP: 37.470-000    </p>   </td>  </tr><tr><td>    <p>     VINHESOFT INFORMÁTICA                      LTDA    </p>   </td>   <td>    <p>     10.173.012/0001-71    </p>   </td>   <td>    <p>     Av. Nossa Senhora do Carmo, 5 VI    </p>    <p>     Santana Vinhedo - SP    </p>    <p>     CEP: 13.280-000    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| MAURO DE MORAIS JUNIOR ME | 21.631.056/0001-14 | Rua Batista Luzardo, 248 - Centro<br>São Lourenço - MG<br>CEP: 37.470-000 |
+| VINHESOFT INFORMÁTICA LTDA | 10.173.012/0001-71 | Av. Nossa Senhora do Carmo, 5 VI<br>Santana Vinhedo - SP<br>CEP: 13.280-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

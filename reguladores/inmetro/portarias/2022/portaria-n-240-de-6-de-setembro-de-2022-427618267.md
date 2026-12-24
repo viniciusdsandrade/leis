@@ -27,12 +27,18 @@ Onde se lê:
 
 Tabela 1 - Características Metrológicas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo</p><p></p></td>      <td rowspan="1" colspan="1"><p>ti100</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Valores de Divisão de Verificação (n)</p><p></p></td>      <td rowspan="1" colspan="1"><p>3200</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa de Temperatura</p><p></p></td>      <td rowspan="1" colspan="1"><p>0 ºC / 40 ºC </p><p></p></td>     </tr>    </tbody>   </table>
+| Modelo | ti100 |
+| --- | --- |
+| Nº de Valores de Divisão de Verificação (n) | 3200 |
+| Faixa de Temperatura | 0 ºC / 40 ºC |
 
 Leia-se:
 
 Tabela 1 - Características Metrológicas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo</p><p></p></td>      <td rowspan="1" colspan="1"><p>ti100</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Valores de Divisão de Verificação (n)</p><p></p></td>      <td rowspan="1" colspan="1"><p>6400</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa de Temperatura</p><p></p></td>      <td rowspan="1" colspan="1"><p>0 ºC / 40 ºC </p><p></p></td>     </tr>    </tbody>   </table>
+| Modelo | ti100 |
+| --- | --- |
+| Nº de Valores de Divisão de Verificação (n) | 6400 |
+| Faixa de Temperatura | 0 ºC / 40 ºC |
 
 PERICELES JOSE VIEIRA VIANNA

@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL dE PROTEÇÃO E dEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do desastre - FIdE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>desastre</p></td>      <td rowspan="1" colspan="1"><p>decreto</p></td>      <td rowspan="1" colspan="1"><p>data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Campestre da Serra</p></td>      <td rowspan="1" colspan="1"><p>Enxurradas - 1.2.2.0.0</p></td>      <td rowspan="1" colspan="1"><p>1.909</p></td>      <td rowspan="1" colspan="1"><p>06/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.032630/2024-76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Capão Bonito do Sul</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>06/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033171/2024-48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Porto Vera Cruz</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2.742</p></td>      <td rowspan="1" colspan="1"><p>06/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033172/2024-92</p></td>     </tr>    </tbody>   </table>
+| UF | Município | desastre | decreto | data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Campestre da Serra | Enxurradas - 1.2.2.0.0 | 1.909 | 06/05/2024 | 59051.032630/2024-76 |
+| RS | Capão Bonito do Sul | Chuvas Intensas - 1.3.2.1.4 | 2019 | 06/05/2024 | 59051.033171/2024-48 |
+| RS | Porto Vera Cruz | Chuvas Intensas - 1.3.2.1.4 | 2.742 | 06/05/2024 | 59051.033172/2024-92 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

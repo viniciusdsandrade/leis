@@ -31,15 +31,101 @@ Considerando a necessidade de propiciar a melhoria qualitativa e quantitativa da
 
 I - Valor total notificado e recolhido de FGTS e de Contribuição Social: R$ 3.800.000.000,00 (três bilhões e oitocentos milhões de reais) distribuídos entre as unidades do Ministério do trabalho conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p>Unidade</p></td><td><p>FGTS arrecadado/Recolhido (em R$ milhões)</p></td></tr><tr><td><p>AC</p></td><td><p>6,50</p></td></tr><tr><td><p>AL</p></td><td><p>36,00</p></td></tr><tr><td><p>AM</p></td><td><p>32,00</p></td></tr><tr><td><p>AP</p></td><td><p>5,00</p></td></tr><tr><td><p>BA</p></td><td><p>120,00</p></td></tr><tr><td><p>CE</p></td><td><p>48,00</p></td></tr><tr><td><p>DF</p></td><td><p>65,00</p></td></tr><tr><td><p>ES</p></td><td><p>38,00</p></td></tr><tr><td><p>GO</p></td><td><p>55,00</p></td></tr><tr><td><p>MA</p></td><td><p>32,00</p></td></tr><tr><td><p>MG</p></td><td><p>152,00</p></td></tr><tr><td><p>MS</p></td><td><p>26,00</p></td></tr><tr><td><p>MT</p></td><td><p>31,00</p></td></tr><tr><td><p>PA</p></td><td><p>70,00</p></td></tr><tr><td><p>PB</p></td><td><p>25,00</p></td></tr><tr><td><p>PE</p></td><td><p>82,00</p></td></tr><tr><td><p>PI</p></td><td><p>30,40</p></td></tr><tr><td><p>PR</p></td><td><p>155,00</p></td></tr><tr><td><p>RJ</p></td><td><p>305,00</p></td></tr><tr><td><p>RN</p></td><td><p>30,00</p></td></tr><tr><td><p>RO</p></td><td><p>9,00</p></td></tr><tr><td><p>RR</p></td><td><p>3,00</p></td></tr><tr><td><p>RS</p></td><td><p>160,00</p></td></tr><tr><td><p>SC</p></td><td><p>100,00</p></td></tr><tr><td><p>SE</p></td><td><p>15,00</p></td></tr><tr><td><p>SP</p></td><td><p>660,00</p></td></tr><tr><td><p>TO</p></td><td><p>9,10</p></td></tr><tr><td><p>FT-FGTS</p></td><td><p>1500,00</p></td></tr></table>
+| Unidade | FGTS arrecadado/Recolhido (em R$ milhões) |
+| --- | --- |
+| AC | 6,50 |
+| AL | 36,00 |
+| AM | 32,00 |
+| AP | 5,00 |
+| BA | 120,00 |
+| CE | 48,00 |
+| DF | 65,00 |
+| ES | 38,00 |
+| GO | 55,00 |
+| MA | 32,00 |
+| MG | 152,00 |
+| MS | 26,00 |
+| MT | 31,00 |
+| PA | 70,00 |
+| PB | 25,00 |
+| PE | 82,00 |
+| PI | 30,40 |
+| PR | 155,00 |
+| RJ | 305,00 |
+| RN | 30,00 |
+| RO | 9,00 |
+| RR | 3,00 |
+| RS | 160,00 |
+| SC | 100,00 |
+| SE | 15,00 |
+| SP | 660,00 |
+| TO | 9,10 |
+| FT-FGTS | 1500,00 |
 
 II - Quantidade de processos de Notificação de Débito de FGTS e Contribuição Social encerrados: 20.000 (vinte mil) distribuídos entre as unidades do Ministério do Trabalho conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p>Unidade</p></td><td><p>Processos Encerrados</p></td></tr><tr><td><p>AC</p></td><td><p>110</p></td></tr><tr><td><p>AL</p></td><td><p>309</p></td></tr><tr><td><p>AM</p></td><td><p>204</p></td></tr><tr><td><p>AP</p></td><td><p>88</p></td></tr><tr><td><p>BA</p></td><td><p>942</p></td></tr><tr><td><p>CE</p></td><td><p>532</p></td></tr><tr><td><p>DF</p></td><td><p>640</p></td></tr><tr><td><p>ES</p></td><td><p>644</p></td></tr><tr><td><p>GO</p></td><td><p>444</p></td></tr><tr><td><p>MA</p></td><td><p>344</p></td></tr><tr><td><p>MG</p></td><td><p>2444</p></td></tr><tr><td><p>MS</p></td><td><p>379</p></td></tr><tr><td><p>MT</p></td><td><p>362</p></td></tr><tr><td><p>PA</p></td><td><p>537</p></td></tr><tr><td><p>PB</p></td><td><p>434</p></td></tr><tr><td><p>PE</p></td><td><p>804</p></td></tr><tr><td><p>PI</p></td><td><p>286</p></td></tr><tr><td><p>PR</p></td><td><p>1608</p></td></tr><tr><td><p>RJ</p></td><td><p>1509</p></td></tr><tr><td><p>RN</p></td><td><p>557</p></td></tr><tr><td><p>RO</p></td><td><p>127</p></td></tr><tr><td><p>RR</p></td><td><p>50</p></td></tr><tr><td><p>RS</p></td><td><p>1780</p></td></tr><tr><td><p>SC</p></td><td><p>726</p></td></tr><tr><td><p>SE</p></td><td><p>362</p></td></tr><tr><td><p>SP</p></td><td><p>3628</p></td></tr><tr><td><p>TO</p></td><td><p>150</p></td></tr></table>
+| Unidade | Processos Encerrados |
+| --- | --- |
+| AC | 110 |
+| AL | 309 |
+| AM | 204 |
+| AP | 88 |
+| BA | 942 |
+| CE | 532 |
+| DF | 640 |
+| ES | 644 |
+| GO | 444 |
+| MA | 344 |
+| MG | 2444 |
+| MS | 379 |
+| MT | 362 |
+| PA | 537 |
+| PB | 434 |
+| PE | 804 |
+| PI | 286 |
+| PR | 1608 |
+| RJ | 1509 |
+| RN | 557 |
+| RO | 127 |
+| RR | 50 |
+| RS | 1780 |
+| SC | 726 |
+| SE | 362 |
+| SP | 3628 |
+| TO | 150 |
 
 III - Quantidade de fiscalizações realizadas para verificação do atributo FGTS: 35.000 (trinta e cinco mil) distribuídas entre as unidades do Ministério do Trabalho conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p>Unidade</p></td><td><p>Fiscalizações</p></td></tr><tr><td><p>AC</p></td><td><p>126</p></td></tr><tr><td><p>AL</p></td><td><p>409</p></td></tr><tr><td><p>AM</p></td><td><p>348</p></td></tr><tr><td><p>AP</p></td><td><p>109</p></td></tr><tr><td><p>BA</p></td><td><p>1823</p></td></tr><tr><td><p>CE</p></td><td><p>1188</p></td></tr><tr><td><p>DF</p></td><td><p>824</p></td></tr><tr><td><p>ES</p></td><td><p>952</p></td></tr><tr><td><p>GO</p></td><td><p>1157</p></td></tr><tr><td><p>MA</p></td><td><p>445</p></td></tr><tr><td><p>MG</p></td><td><p>3690</p></td></tr><tr><td><p>MS</p></td><td><p>570</p></td></tr><tr><td><p>MT</p></td><td><p>780</p></td></tr><tr><td><p>PA</p></td><td><p>859</p></td></tr><tr><td><p>PB</p></td><td><p>516</p></td></tr><tr><td><p>PE</p></td><td><p>1310</p></td></tr><tr><td><p>PI</p></td><td><p>550</p></td></tr><tr><td><p>PR</p></td><td><p>2215</p></td></tr><tr><td><p>RJ</p></td><td><p>3456</p></td></tr><tr><td><p>RN</p></td><td><p>605</p></td></tr><tr><td><p>RO</p></td><td><p>352</p></td></tr><tr><td><p>RR</p></td><td><p>94</p></td></tr><tr><td><p>RS</p></td><td><p>2529</p></td></tr><tr><td><p>SC</p></td><td><p>1509</p></td></tr><tr><td><p>SE</p></td><td><p>372</p></td></tr><tr><td><p>SP</p></td><td><p>7821</p></td></tr><tr><td><p>TO</p></td><td><p>281</p></td></tr><tr><td><p>FT-FGTS</p></td><td><p>110</p></td></tr></table>
+| Unidade | Fiscalizações |
+| --- | --- |
+| AC | 126 |
+| AL | 409 |
+| AM | 348 |
+| AP | 109 |
+| BA | 1823 |
+| CE | 1188 |
+| DF | 824 |
+| ES | 952 |
+| GO | 1157 |
+| MA | 445 |
+| MG | 3690 |
+| MS | 570 |
+| MT | 780 |
+| PA | 859 |
+| PB | 516 |
+| PE | 1310 |
+| PI | 550 |
+| PR | 2215 |
+| RJ | 3456 |
+| RN | 605 |
+| RO | 352 |
+| RR | 94 |
+| RS | 2529 |
+| SC | 1509 |
+| SE | 372 |
+| SP | 7821 |
+| TO | 281 |
+| FT-FGTS | 110 |
 
 IV - Produzir malha com todas as empresas que realizam operações de empréstimo e financiamento com recursos do FGTS, fiscalizando aquelas para as quais foram apontados indícios de irregularidades.
 

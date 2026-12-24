@@ -31,7 +31,9 @@ Considerando a correspondente avaliação pela Coordenação Geral de Atenção 
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 421.283,62 (quatrocentos e vinte e um mil, duzentos e oitenta e três reais e sessenta e dois centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado da Bahia.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>290000</p></td><td><p>BA</p></td><td><p>CAPIM GROSSO</p></td><td><p>HOSPITAL DE CAPIM GROSSO</p></td><td><p>2387727</p></td><td><p>ESTADUAL</p></td><td><p>421.283,62</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 290000 | BA | CAPIM GROSSO | HOSPITAL DE CAPIM GROSSO | 2387727 | ESTADUAL | 421.283,62 |
 
 **Parágrafo único.** O não cumprimento das obrigações previstas pela Portaria de Consolidação nº 6/GM/MS, conforme disposto nos Arts. 340 a 349 implicará na suspensão das transferências financeiras.
 

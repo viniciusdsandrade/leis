@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS) R$</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>HIAS HOSPITAL INFANTIL ALBERT SABIN</p></td><td><p>2563681</p></td><td><p>MUNICIPAL</p></td><td><p>102856</p></td><td><p>PEDIÁTRICO TIPO II</p></td><td><p>26.03 - UTI II PEDIÁTRICO</p></td><td><p>8</p></td><td><p>37</p></td><td><p>1.118.289,92</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | 230440 | FORTALEZA | HIAS HOSPITAL INFANTIL ALBERT SABIN | 2563681 | MUNICIPAL | 102856 | PEDIÁTRICO TIPO II | 26.03 - UTI II PEDIÁTRICO | 8 | 37 | 1.118.289,92 |

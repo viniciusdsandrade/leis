@@ -21,6 +21,8 @@ O SECRETÁRIO DE COMUNICAÇÃO SOCIAL ELETRÔNICA DO MINISTÉRIO DAS COMUNICAÇ�
 
 **Art. 1º** O Anexo da Portaria MCOM nº 12.219, de 19 de fevereiro de 2024, passa a vigorar com o acréscimo de dispensa da obrigação de transmitir o Programa Oficial de Informações dos Poderes da República (A Voz do Brasil), no dia 1º de outubro de 2024, com abrangência restrita ao município de Ubatuba, no estado de São Paulo, em decorrência da realização do debate eleitoral entre os candidatos à Prefeitura de Ubatuba/SP, conforme indicado na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Evento</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Abrangência</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Debate eleitoral entre os candidatos à Prefeitura de Ubatuba/SP</p></td>      <td rowspan="1" colspan="1"><p>1º de outubro de 2024</p></td>      <td rowspan="1" colspan="1"><p>Dispensa</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Ubatuba</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>     </tr>    </tbody>   </table>
+| Evento | Data | Modalidade | Abrangência | Município | UF |
+| --- | --- | --- | --- | --- | --- |
+| Debate eleitoral entre os candidatos à Prefeitura de Ubatuba/SP | 1º de outubro de 2024 | Dispensa | Municipal | Ubatuba | SP |
 
 Wilson Diniz Wellisch

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54342/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54342/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54342"
-sha256_texto: "b744a12085c96d921180969d9b487bb33f2d7e8a3d59deedaa9ce2329bf24e2b"
+sha256_texto: "9dd6579cfa07f373d7529df8d07765dd9a87190817f5769c0f05d2131075141f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 14, de 21 de julho de 2014
@@ -43,4 +43,22 @@ Três parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento p
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<tr>  		<td>  			<p>01.037.630/0001-01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.406.553/0001-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.480.851/0001-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.596.459/0001-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.525.016/0001-58</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>22.617.195/0001-56</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>23.939.929/0001-86</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>25.480.377/0001-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>66.463.621/0001-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>86.658.978/0001-60</p>  		</td>  	</tr>  </table>
+01.037.630/0001-01
+
+02.406.553/0001-74
+
+02.480.851/0001-04
+
+04.596.459/0001-50
+
+16.525.016/0001-58
+
+22.617.195/0001-56
+
+23.939.929/0001-86
+
+25.480.377/0001-16
+
+66.463.621/0001-10
+
+86.658.978/0001-60

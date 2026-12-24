@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46136/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46136/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46136"
-sha256_texto: "c5353470aafcebe18aed4de0a87191adb543daeb808b0218b7f684da70fb549d"
+sha256_texto: "8d4b1ec895c68325278d585371cc98a6f8b67b768f14dd3387be18025344783e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 54, de 13 de setembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Nulidade do estabelecimento abaixo, em razão de vício verificado na sua constituição:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>11.907.016/0001-07 </p>    </td>    <td>    <p>Maria Alice Santos Carvalho    Filha 05985921565 </p>    </td>    <td>    <p>10580.727444/2013-99 </p>    </td>   </tr>  </table>
+| CNPJ |  | PROCESSO |
+| --- | --- | --- |
+| 11.907.016/0001-07 | Maria Alice Santos Carvalho Filha 05985921565 | 10580.727444/2013-99 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

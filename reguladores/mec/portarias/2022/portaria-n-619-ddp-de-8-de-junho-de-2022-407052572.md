@@ -27,7 +27,9 @@ Regime de Trabalho: 20 (vinte) horas semanais, sendo esta, preferencialmente, re
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Geannina Terezinha dos Santos Lima</p></td>      <td rowspan="1" colspan="1"><p>9,0</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Geannina Terezinha dos Santos Lima | 9,0 |
 
 Lista de Pessoas com Deficiência:
 

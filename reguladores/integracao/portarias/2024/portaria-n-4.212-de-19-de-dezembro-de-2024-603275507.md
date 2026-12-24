@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Glaucilândia</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>308</p></td>      <td rowspan="1" colspan="1"><p>25/11/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039507/2024-86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Salinas</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>11.184</p></td>      <td rowspan="1" colspan="1"><p>02/12/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039529/2024-46</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Glaucilândia | Chuvas Intensas - 1.3.2.1.4 | 308 | 25/11/2024 | 59051.039507/2024-86 |
+| MG | Salinas | Chuvas Intensas - 1.3.2.1.4 | 11.184 | 02/12/2024 | 59051.039529/2024-46 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -33,7 +33,12 @@ FERNANDO MOMBELLI
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1ATIVIDADES</p></td>      <td rowspan="1" colspan="2"><p>2CHT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3META</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FORMULAÇÃO DE ATOS NORMATIVOS; FORMULAÇÃO DE ATOS INTERPRETATIVOS; JULGAR RECURSOS HIERÁRQUICOS EM MATÉRIA TRIBUTÁRIA E ADUANEIRA; ELABORAÇÃO DE PARECER EM PEDIDO DE RELEVAÇÃO DE PENA DE PERDIMENTO; e ELABORAÇÃO DE PROPOSTA DE SÚMULA NO CONTENCIOSO ADMINISTRATIVO</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,35</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>1ATIVIDADES</td><td colspan="2">2CHT</td></tr>
+<tr><td></td><td>3META</td><td>RESULTADO</td></tr>
+<tr><td>FORMULAÇÃO DE ATOS NORMATIVOS; FORMULAÇÃO DE ATOS INTERPRETATIVOS; JULGAR RECURSOS HIERÁRQUICOS EM MATÉRIA TRIBUTÁRIA E ADUANEIRA; ELABORAÇÃO DE PARECER EM PEDIDO DE RELEVAÇÃO DE PENA DE PERDIMENTO; e ELABORAÇÃO DE PROPOSTA DE SÚMULA NO CONTENCIOSO ADMINISTRATIVO</td><td>1,00</td><td>1,35</td></tr>
+</table>
 
 1 Atividades autorizadas para execução na modalidade de teletrabalho, conforme anexo único da Portaria RFB nº 390, de 21 de fevereiro de 2019.
 

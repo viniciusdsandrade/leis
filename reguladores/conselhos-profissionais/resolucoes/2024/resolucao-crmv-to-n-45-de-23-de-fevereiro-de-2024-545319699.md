@@ -487,4 +487,12 @@ Secretária-Geral
 
 ANEXO I Tabela Salarial dos Cargos em Comissão
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Especial da Diretoria Executiva</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Técnico Veterinário/Zootecnista</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor de Comunicação</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.613,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Jurídico</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Contábil</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Administrativo</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.934,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Administrativo Financeiro</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.500,00</p></td>     </tr>    </tbody>   </table>
+| Cargo | Valor |
+| --- | --- |
+| Assessor Especial da Diretoria Executiva | R$ 3.600,00 |
+| Assessor Técnico Veterinário/Zootecnista | R$ 5.000,00 |
+| Assessor de Comunicação | R$ 2.613,00 |
+| Assessor Jurídico | R$ 7.000,00 |
+| Assessor Contábil | R$ 3.000,00 |
+| Assessor Administrativo | R$ 1.934,00 |
+| Assessor Administrativo Financeiro | R$ 2.500,00 |

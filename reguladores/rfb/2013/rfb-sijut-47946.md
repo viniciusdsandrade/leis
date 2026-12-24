@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47946/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47946/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47946"
-sha256_texto: "19f22c89d79a1ba82afe37fa89cac04430b20617fbf782fea8f97b15591f710e"
+sha256_texto: "984771a66080f700f3cc20df36a8a19acbaf59d12120da24abff9d4b6a6edeb3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 237, de 20 de novembro de 2013
@@ -37,4 +37,7 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO Letra (Nº    recibo)</p>    </td>   </tr>   <tr>    <td>    <p>08.175.533/0001-16 </p>    </td>    <td>    <p>JOHN WAYNE </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90-00 </p>    </td>    <td>    <p>D </p>    </td>    <td>    <p>06001076743109 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO Letra (Nº recibo)</td></tr>
+<tr><td>08.175.533/0001-16</td><td>JOHN WAYNE</td><td>De 671ml até 1000ml</td><td>2206.00.90-00</td><td>D</td><td>06001076743109</td></tr>
+</table>

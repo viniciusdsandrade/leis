@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41771/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41771/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41771"
-sha256_texto: "e2837ad55379b4ebadaf616c115e2c08892b9146e577e984fb2fac28a8fb00df"
+sha256_texto: "728d4119590614bc3f0dbcf10973d9ae2bb59c5cc7ef75e667ee8f1b49cf75b2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/MCE nº 5, de 9 de maio de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MACAÉ - RJ, no uso das atribuições
 
 **Artigo 2º** Incluídas no Registro de Ajudante de Despachante Aduaneiro, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Interessado </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>THÁBATA NOGUEIRA MACHADO </p>    </td>    <td>    <p>132.149.947-78 </p>    </td>    <td>    <p>12747.720338/2012-89 </p>    </td>   </tr>   <tr>    <td>    <p>SOFI VASCONCELOS KNUST </p>    </td>    <td>    <p>112.040.747-80 </p>    </td>    <td>    <p>12747.720341/2012-01 </p>    </td>   </tr>  </table>
+| Interessado | CPF | Processo |
+| --- | --- | --- |
+| THÁBATA NOGUEIRA MACHADO | 132.149.947-78 | 12747.720338/2012-89 |
+| SOFI VASCONCELOS KNUST | 112.040.747-80 | 12747.720341/2012-01 |
 
 **Artigo 3º** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

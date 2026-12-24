@@ -33,13 +33,27 @@ Considerando a análise da execução orçamentária, em que foi verificada a ne
 
 **Art. 1º** Aprovar a abertura de crédito adicional especial ao orçamento do Conselho Federal de Contabilidade para o exercício financeiro de 2018, adicionando em R$140.000,00 (cento e quarenta mil reais), conforme demonstrado:
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>140.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>140.000,00</p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>OUTRAS DESPESAS CORRENTES</p></td><td><p>140.000,00</p></td></tr><tr><td><p>6.3.1.9.01</p></td><td><p>OUTRAS DESPESAS CORRENTES</p></td><td><p>140.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01</p></td><td><p>DEMAIS DESPESAS CORRENTES</p></td><td><p>140.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01.006</p></td><td><p>REEMBOLSO DE DESPESA COM COBRANÇA</p></td><td><p>140.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 140.000,00 |
+| 6.3.1 | DESPESAS CORRENTES | 140.000,00 |
+| 6.3.1.9 | OUTRAS DESPESAS CORRENTES | 140.000,00 |
+| 6.3.1.9.01 | OUTRAS DESPESAS CORRENTES | 140.000,00 |
+| 6.3.1.9.01.01 | DEMAIS DESPESAS CORRENTES | 140.000,00 |
+| 6.3.1.9.01.01.006 | REEMBOLSO DE DESPESA COM COBRANÇA | 140.000,00 |
 
 Folha 02 da Resolução CFC N.º 1.551/2018
 
 **Art. 2º** Será utilizada como fonte de recurso a anulação no valor de R$ 140.000,00 (cento e quarenta mil reais), conforme demonstrado:
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>140.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>140.000,00</p></td></tr><tr><td><p>6.3.1.4</p></td><td><p>FINANCEIRAS</p></td><td><p>140.000,00</p></td></tr><tr><td><p>6.3.1.4.01</p></td><td><p>FINANCEIRAS</p></td><td><p>140.000,00</p></td></tr><tr><td><p>6.3.1.4.01.02</p></td><td><p>SERVIÇOS BANCÁRIOS</p></td><td><p>140.000,00</p></td></tr><tr><td><p>6.3.1.4.01.02.002</p></td><td><p>TAXA SOBRE SERVIÇOS BANCÁRIOS</p></td><td><p>140.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 140.000,00 |
+| 6.3.1 | DESPESAS CORRENTES | 140.000,00 |
+| 6.3.1.4 | FINANCEIRAS | 140.000,00 |
+| 6.3.1.4.01 | FINANCEIRAS | 140.000,00 |
+| 6.3.1.4.01.02 | SERVIÇOS BANCÁRIOS | 140.000,00 |
+| 6.3.1.4.01.02.002 | TAXA SOBRE SERVIÇOS BANCÁRIOS | 140.000,00 |
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua assinatura.
 

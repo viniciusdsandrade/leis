@@ -23,7 +23,12 @@ O SECRETÁRIO DE EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA DO MINISTÉRIO DA EDUCA�
 
 **Art. 1º** Autorizar o Fundo Nacional de Desenvolvimento da Educação (FNDE) a realizar o empenho, a liquidação e o pagamento de recursos orçamentários e financeiros, conforme quadro abaixo, às instituições de ensino que tiveram suas propostas aprovadas no âmbito da Bolsa-Formação - Pronatec, prevista na Lei nº 12.513, de 26 de outubro de 2011, para oferta de cursos técnicos articulados com o ensino médio em tempo integral (EM-EPT), previsto na Portaria nº 1.495, de 2 de agosto de 2023. O valor a ser repassado se refere ao percentual de 50% (cinquenta por cento) do valor total pactuado, a título de fomento, nos termos do § 1º do art. 46 da Portaria nº 1.042 de 2021, alterado pela Portaria nº 1.045, de 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Processo SEI</p></td>      <td rowspan="1" colspan="1"><p>Vagas aprovadas</p></td>      <td rowspan="1" colspan="1"><p>Valor Fomento - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Fundação de Educação Profissional e Tecnologia, Amaro a Pesquisa, Políticas Sociais e Desenvolvimento Socioeconômico de Tanguá (FAG/RJ)</p></td>      <td rowspan="1" colspan="1"><p>48.907.389/0001-80</p></td>      <td rowspan="1" colspan="1"><p>23000.048293/2024-97</p></td>      <td rowspan="1" colspan="1"><p>960</p></td>      <td rowspan="1" colspan="1"><p>1.152.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>960</p></td>      <td rowspan="1" colspan="1"><p>1.152.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>Instituição</td><td>CNPJ</td><td>Processo SEI</td><td>Vagas aprovadas</td><td>Valor Fomento - R$</td></tr>
+<tr><td>RJ</td><td>Fundação de Educação Profissional e Tecnologia, Amaro a Pesquisa, Políticas Sociais e Desenvolvimento Socioeconômico de Tanguá (FAG/RJ)</td><td>48.907.389/0001-80</td><td>23000.048293/2024-97</td><td>960</td><td>1.152.000,00</td></tr>
+<tr><td colspan="4">Total</td><td>960</td><td>1.152.000,00</td></tr>
+</table>
 
 **Art. 2º** O empenho e a transferência de que se trata o art. 1º desta Portaria deverão ser emitidos à conta da Classificação Funcional Programática: 10.26298.12.363.5112.21B4 - Apoio à Formação Profissional e Tecnológica - Plano Interno LFP07P1916N Pronatec Transferência instituições estaduais e municipais, Plano Orçamentário 0002 PTRES 230485.
 

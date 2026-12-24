@@ -33,7 +33,9 @@ Considerando o ofício nº 13/2018, de 16 de janeiro de 2018, enviado ao Minist�
 
 **Art. 1º** Fica excluído o Município de Olho d'Agua (PB) e fica incluído Município de Igaracy (PB) na composição de agrupamento de municípios habilitados com Equipes Multiprofissionais de Atenção Domiciliar (EMAD) e Equipes Multiprofissionais de Apoio (EMAP) com sede no Município de Piancó (PB), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROPONENTE</p></td><td><p>AGRUPAMENTO</p></td><td><p>Nº EMAD 1</p></td><td><p>Nº EMAD 2</p></td><td><p>Nº EMAP</p></td><td><p>VALOR MENSAL</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>PB</p></td><td><p>Piancó</p></td><td><p>251130</p></td><td><p>Municipal</p></td><td><p>Igaracy</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 40.000,00</p></td><td><p>R$ 480.000,0</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | AGRUPAMENTO | Nº EMAD 1 | Nº EMAD 2 | Nº EMAP | VALOR MENSAL | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Piancó | 251130 | Municipal | Igaracy | 0 | 1 | 1 | R$ 40.000,00 | R$ 480.000,0 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

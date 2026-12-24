@@ -23,7 +23,12 @@ O SECRETÁRIO-GERAL DO CONSELHO DA JUSTIÇA FEDERAL, no uso de suas atribuiçõe
 
 **Art. 1º** Estabelecer as datas das sessões ordinárias presenciais e virtuais do Plenário do Conselho da Justiça Federal, do período de setembro a dezembro de 2022, da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Mês</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Sessões</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 26, às 14h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 24, às 14h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária virtual: iniciando no dia 16, às 9h, e encerrando no dia 18, às 18h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 12, às 14h</p></td>     </tr>    </tbody>   </table>
+| **Mês** | **Sessões** |
+| --- | --- |
+| Setembro | Sessão ordinária presencial: dia 26, às 14h |
+| Outubro | Sessão ordinária presencial: dia 24, às 14h |
+| Novembro | Sessão ordinária virtual: iniciando no dia 16, às 9h, e encerrando no dia 18, às 18h |
+| Dezembro | Sessão ordinária presencial: dia 12, às 14h |
 
 **Art. 2º** Os dias e horários das sessões poderão ser alterados, caso haja necessidade.
 

@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>310000</p></td><td><p>MG</p></td><td><p>CARANGOLA</p></td><td><p>CASA DE CARIDADE DE CARANGOLA</p></td><td><p>2764776</p></td><td><p>MUNICIPAL</p></td><td><p>23.04 - ENTERAL E PARENTERAL</p></td><td><p>214.024,46</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 310000 | MG | CARANGOLA | CASA DE CARIDADE DE CARANGOLA | 2764776 | MUNICIPAL | 23.04 - ENTERAL E PARENTERAL | 214.024,46 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4928/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4928/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4928"
-sha256_texto: "ae454858d5b876137438cf727a3d3da054b15e1d3bfc2203180cd039c9216a32"
+sha256_texto: "29402dcaf76dda88d8b1515783f717cc96eff2843488efb4b29421fbd08c87b9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cofis nº 53, de 10 de novembro de 2009
@@ -27,7 +27,16 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO SUBSTITUTO, no uso da atribuição que lhe
 
 1) Quantidade autorizada de vintenas 805.000 (oitocentos e cinco mil) 2) Marca comercial Dunhill Nanocut Black 3) Características dos produtos 3.1 - Cigarros Classificação: King Size Superslims Comprimento: 83mm Circunferência: 16.96mm Filtro: 27mm Ponteira: 32mm 3.2 - Embalagens 20's: HL (Box) 200's: Caixa Cartão 4) Classe de enquadramento III-R 5) Preço de venda no varejo R$ 4,75 a vintena, nos Estados de MT e PR R$ 4,50 a vintena, nos demais Estados 6) Tipo de selo Produto estrangeiro 7) Cor do selo Vermelho combinado com azul
 
-<table>    <tbody>      <tr>        <td>          <p>1)           Quantidade autorizada de vintenas                     </p>          <div>          </div>        </td>        <td>          <p>805.000           (oitocentos e cinco mil)                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>2)           Marca comercial                     </p>          <div>          </div>        </td>        <td>          <p>Dunhill           Nanocut Black                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>3)           Características dos produtos                     </p>          <div>          </div>        </td>        <td>          <p>                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>3.1           - Cigarros                     </p>          <div>          </div>        </td>        <td>          <p>Classificação:           King Size Superslims                     </p>          <div>          </div>          <p>Comprimento:           83mm                     </p>          <div>          </div>          <p>Circunferência:           16.96mm                     </p>          <div>          </div>          <p>Filtro:           27mm                     </p>          <div>          </div>          <p>Ponteira:           32mm                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>3.2           - Embalagens                     </p>          <div>          </div>        </td>        <td>          <p>20's:           HL (Box)                     </p>          <div>          </div>          <p>200's:           Caixa Cartão                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>4)           Classe de enquadramento                     </p>          <div>          </div>        </td>        <td>          <p>III-R                               </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>5)           Preço de venda no varejo                     </p>          <div>          </div>        </td>        <td>          <p>R$           4,75 a vintena, nos Estados de MT e PR                    </p>          <div>          </div>          <p>R$           4,50 a vintena, nos demais Estados                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>6)           Tipo de selo                     </p>          <div>          </div>        </td>        <td>          <p>Produto           estrangeiro                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>7)           Cor do selo                     </p>          <div>          </div>        </td>        <td>          <p>Vermelho           combinado com azul                     </p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| 1) Quantidade autorizada de vintenas | 805.000 (oitocentos e cinco mil) |
+| --- | --- |
+| 2) Marca comercial | Dunhill Nanocut Black |
+| 3) Características dos produtos |  |
+| 3.1 - Cigarros | Classificação: King Size Superslims<br>Comprimento: 83mm<br>Circunferência: 16.96mm<br>Filtro: 27mm<br>Ponteira: 32mm |
+| 3.2 - Embalagens | 20's: HL (Box)<br>200's: Caixa Cartão |
+| 4) Classe de enquadramento | III-R |
+| 5) Preço de venda no varejo | R$ 4,75 a vintena, nos Estados de MT e PR<br>R$ 4,50 a vintena, nos demais Estados |
+| 6) Tipo de selo | Produto estrangeiro |
+| 7) Cor do selo | Vermelho combinado com azul |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

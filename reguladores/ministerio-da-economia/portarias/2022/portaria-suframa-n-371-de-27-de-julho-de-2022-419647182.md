@@ -21,7 +21,9 @@ O SUPERINTENDENTE DA SUPERINTENDÊNCIA DA ZONA FRANCA DE MANAUS, no uso das atri
 
 **Art. 1º** Suspender, por 90 dias, com base no § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos às linhas dos produtos de informática, abaixo listados, da empresa EVADIN INDÚSTRIAS AMAZÔNIA S.A., que deixou de realizar investimentos em P&D conforme dispõe o art. 5º da Portaria Interministerial nº 58, de 2 de agosto de 2017.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO PRODUTO /CÓDIGO SUFRAMA</p></td>      <td rowspan="1" colspan="1"><p>DOCUMENTO APROBATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE CELULAR COMBINADO OU NÃO COM OUTRAS TECNOLOGIAS/0089</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 486 de 14/10/2016</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO DO PRODUTO /CÓDIGO SUFRAMA | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| TELEFONE CELULAR COMBINADO OU NÃO COM OUTRAS TECNOLOGIAS/0089 | Portaria nº 486 de 14/10/2016 |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS, com ressarcimento previsto no art. 26 a Resolução SUFRAMA nº 71, de 6 de maio de 2016, relativo aos tributos do período de inadimplemento.
 

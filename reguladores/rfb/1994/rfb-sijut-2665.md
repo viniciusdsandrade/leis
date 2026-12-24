@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2665/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2665/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2665"
-sha256_texto: "f889cd2194357b7c98ad5e1f6cb9768412a78fedabf791bc13678f161e981615"
+sha256_texto: "916d97e5e7b6745209ed4588e91cf331b9221b77a64fed1e61f930c2f8d53e7d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 114, de 23 de agosto de 1994
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 24, 25 e 26 de agos
 
 DIA R$ 24/08/94 0,5919 25/08/94 0,5927 26/08/94 0,5936
 
-<table>   <tr>    <td>                       DIA            R$                    24/08/94       0,5919                    25/08/94       0,5927                    26/08/94       0,5936</td>   </tr>  </table>
+DIA R$ 24/08/94 0,5919 25/08/94 0,5927 26/08/94 0,5936
 
 SÁLVIO MEDEIROS COSTA

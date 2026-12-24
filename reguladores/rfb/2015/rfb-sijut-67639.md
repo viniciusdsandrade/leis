@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67639/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67639/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67639"
-sha256_texto: "ae2e35bced4096097396d88357e03f8df5ae7b68e2bd4e2a69acb59cf16befab"
+sha256_texto: "56e26ad946bded4da25fd8854e7ae9fdee76d2d4a738d7864b5fdd9f871dbda9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 13, de 8 de setembro de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>Processo</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Fabrício  				Pinho Costa</p>  			</td>  			<td>  				<p>030.638.820-03</p>  			</td>  			<td>  				<p>11050.721130/2015-03</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Fabrício Pinho Costa | 030.638.820-03 | 11050.721130/2015-03 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

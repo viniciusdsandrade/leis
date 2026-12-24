@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73030/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73030/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73030"
-sha256_texto: "9b6ebe2e34d24c4183c8bacd3e94154f63aeafcc1eb4e7568c2d0047bc34b217"
+sha256_texto: "441fc3d6788b99d90e955631bff6d831591caf2049e7bc814fa018eee16f0557"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STS nº 16, de 14 de abril de 2016
@@ -27,7 +27,10 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO:</p>  		</td>  		<td>  			<p>10882.722214/2014-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL:</p>  		</td>  		<td>  			<p>ESIN  			SERVIÇOS AUXILIARES DE ENGENHARIA LTDA - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>62.876.974/0001-90</p>  		</td>  	</tr>  </table>
+| PROCESSO: | 10882.722214/2014-10 |
+| --- | --- |
+| NOME EMPRESARIAL: | ESIN SERVIÇOS AUXILIARES DE ENGENHARIA LTDA - EPP |
+| CNPJ: | 62.876.974/0001-90 |
 
 Art. 2~~º~~ - Os efeitos da exclusão dar-se-ão a partir do mês subsequente àquele em que a contribuinte for cientificada do ato de exclusão.
 

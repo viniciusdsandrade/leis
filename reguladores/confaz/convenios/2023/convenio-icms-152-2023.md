@@ -39,4 +39,7 @@ CONVÊNIO
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Eletrolisador – NCM: 8543.30.10</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Sistema de Compressão com Armazenamento e Abastecimento com Gás Hidrogênio</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO |
+| --- | --- |
+| 1 | Eletrolisador – NCM: 8543.30.10 |
+| 2 | Sistema de Compressão com Armazenamento e Abastecimento com Gás Hidrogênio |

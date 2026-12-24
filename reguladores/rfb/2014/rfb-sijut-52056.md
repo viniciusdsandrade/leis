@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52056/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52056/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52056"
-sha256_texto: "ae04dd75b7d905462094f4ba9ec87e9d5795b35e94d27148a93d603e9cf7ffce"
+sha256_texto: "23b2355932f6db843b058f853109fba081ea61ed92a83e6e21d474fb42f265f9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 4, de 17 de abril de 2014
@@ -27,7 +27,9 @@ RESOLVE:
 
 **Art. 1º** Conceder Registro de Ajudante Despachante Aduaneiro, em razão da solicitação da interessada:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>054.959.069-26</p>    </td>    <td>    <p>BRUNO LOPES SOUSA</p>    </td>    <td>    <p>12719.720048/2014-34</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 054.959.069-26 | BRUNO LOPES SOUSA | 12719.720048/2014-34 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -33,7 +33,9 @@ Considerando a Nota Técnica n° 118/2022-CGSNT/DAET/SAES/MS, constante no NUP/S
 
 1º Fica substituído o responsável técnico da equipe de transplante autorizada pelo art. 14 da Portaria SAES/MS nº 74, de 8 de março de 2022, publicada no Diário Oficial da União nº 49, de 14 de março de 2022, seção 1, páginas 91 a 93, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 10 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Israel Lopes de Medeiros, cirurgião geral e torácico, CRM 9079 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 10 CE 01
+
+I - responsável técnico: Israel Lopes de Medeiros, cirurgião geral e torácico, CRM 9079 - CE.
 
 **Parágrafo único.** Antero Gomes Neto, cirurgião cardiovascular e torácico, CRM 3674 - CE passa a atuar como membro da referida equipe de transplante.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40342/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40342/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40342"
-sha256_texto: "732bfaca32b4d0cdc4dd3ee932d28f3279fb634faa2b029f69f89400c5ece5ab"
+sha256_texto: "922ee7d1749e7fe8dfbc783a5fbb71698e5f992ef24035cc70ec552682946c22"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 71, de 12 de março de 2013
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica - CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>UNISOURCE SISTEMAS S/C    LTDA. </p>    </td>    <td>    <p>54.640.057/0001-84 </p>    </td>    <td>    <p>19515.720082/2012-82 </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| UNISOURCE SISTEMAS S/C LTDA. | 54.640.057/0001-84 | 19515.720082/2012-82 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011.
 

@@ -25,7 +25,12 @@ CONSIDERANDO a solicitação da Secretaria de Estado da Fazenda do Rio de Janeir
 
 **Art. 1º** O item 18 fica acrescido no campo referente ao Estado do Rio de Janeiro do Anexo Único do Ato COTEPE/ICMS nº 2, de 03 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO GRANDE DO NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>16.974.249/0001-38</p></td>      <td rowspan="1" colspan="1"><p>11.052.819</p></td>      <td rowspan="1" colspan="1"><p>GALP ENERGIA BRASIL S/A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO GRANDE DO NORTE</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>18</td><td>RJ</td><td>16.974.249/0001-38</td><td>11.052.819</td><td>GALP ENERGIA BRASIL S/A</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

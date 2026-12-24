@@ -27,6 +27,32 @@ O DEFENSOR PÚBLICO-GERAL FEDERAL, em exercício, usando das atribuições que l
 
 JAIR SOARES JÚNIOR
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 29000 - Defensoria Pública da União</p></td></tr><tr><td><p>UNIDADE: 29101 - Defensoria Pública da União</p></td><td><p></p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2129</p></td><td><p>Prestação de Assistência Jurídica Gratuita pela Defensoria Pública da União</p></td><td><p>7.422.155</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>03 122</p></td><td><p>2129 20TP</p></td><td><p>Ativos Civis da União</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>7.422.155</p></td></tr><tr><td><p>03 122</p></td><td><p>2129 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>7.422.155</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>7.422.155</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>7.422.155</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>7.422.155</p></td></tr></table>
+| ÓRGÃO: 29000 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 29101 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2129 | Prestação de Assistência Jurídica Gratuita pela Defensoria Pública da União | 7.422.155 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 122 | 2129 20TP | Ativos Civis da União |  |  |  |  |  |  | 7.422.155 |
+| 03 122 | 2129 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 7.422.155 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 7.422.155 |
+| TOTAL - FISCAL | 7.422.155 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 7.422.155 |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 29000 - Defensoria Pública da União</p></td></tr><tr><td><p>UNIDADE: 29101 - Defensoria Pública da União</p></td><td><p></p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0999</p></td><td><p>Reserva de Contingência</p></td><td><p>7.422.155</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Operações Especiais</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>99 999</p></td><td><p>0999 0Z01</p></td><td><p>Reserva de Contingência Fiscal - Primária</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>7.422.155</p></td></tr><tr><td><p>99 999</p></td><td><p>0999 0Z01 0001</p></td><td><p>Reserva de Contingência Fiscal - Primária - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>7.422.155</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>7.422.155</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>7.422.155</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>7.422.155</p></td></tr></table>
+| ÓRGÃO: 29000 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 29101 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0999 | Reserva de Contingência | 7.422.155 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 99 999 | 0999 0Z01 | Reserva de Contingência Fiscal - Primária |  |  |  |  |  |  | 7.422.155 |
+| 99 999 | 0999 0Z01 0001 | Reserva de Contingência Fiscal - Primária - Nacional |  |  |  |  |  |  | 7.422.155 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 7.422.155 |
+| TOTAL - FISCAL | 7.422.155 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 7.422.155 |  |  |  |  |  |  |  |  |

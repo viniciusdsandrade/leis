@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71639/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71639/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71639"
-sha256_texto: "d6096402f2fb96c050d97b9d76379b5c9129857c8befcff1ab168e863d998e0b"
+sha256_texto: "511a85ab2e172551cc657760e3a261177d5bf13f90a20357e1cff98964b9b13b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 26, de 16 de fevereiro de 2016
@@ -25,7 +25,12 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL, EM FORTALEZA-CE, no uso das atr
 
 NULA a inscrição no Cadastro Nacional de Pessoas Jurídicas do Ministério da Fazenda CNPJ, conforme relação abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME  			DO MEI</p>  		</td>  		<td>  			<p>Nº  			CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16707.004837/2010-91</p>  		</td>  		<td>  			<p>ANTONIO  			PINTO   			</p>  		</td>  		<td>  			<p>12.038.815/0001-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10380.729005/2015-39</p>  		</td>  		<td>  			<p>RAIMUNDO  			FRANCISCO DO NASCIMENTO</p>  		</td>  		<td>  			<p>15.422.335/0001-75</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13310.720104/2015-77</p>  		</td>  		<td>  			<p>CARLA  			PATRÍCIA DE MOURA   			</p>  		</td>  		<td>  			<p>20.762.966/0001-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13310.720181/2015-27</p>  		</td>  		<td>  			<p>EDNETE  			BANDEIRA DO NASCIMENTO RODRIGUES   			</p>  		</td>  		<td>  			<p>20.763.961/0001-65</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME DO MEI | Nº CNPJ |
+| --- | --- | --- |
+| 16707.004837/2010-91 | ANTONIO PINTO | 12.038.815/0001-49 |
+| 10380.729005/2015-39 | RAIMUNDO FRANCISCO DO NASCIMENTO | 15.422.335/0001-75 |
+| 13310.720104/2015-77 | CARLA PATRÍCIA DE MOURA | 20.762.966/0001-73 |
+| 13310.720181/2015-27 | EDNETE BANDEIRA DO NASCIMENTO RODRIGUES | 20.763.961/0001-65 |
 
 Haja vista ter sido constatado vício no ato cadastral das supracitadas pessoas jurídicas.
 

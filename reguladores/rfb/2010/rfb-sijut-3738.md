@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3738/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3738/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3738"
-sha256_texto: "ca1f67697d2ed759e10ad83f146f0ca3e009f6e0ccde353b90266b00732542ee"
+sha256_texto: "54d6eb29b823c61ed58d70588b6bb6f95f7e49f530231c4ac3f854f6c6148aa3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 13, de 30 de junho de 2010
@@ -39,16 +39,33 @@ OTACÍLIO DANTAS CARTAXO
 
 NCM DESCRIÇÃO 9021.90.81 Implantes expansíveis ("Stents"), mesmo montados sobre cateter do tipo balão
 
-<table>      <tbody>        <tr>          <td>            <p>NCM                                    </p>          </td>          <td>            <p>DESCRIÇÃO                                    </p>          </td>        </tr>        <tr>          <td>            <p>9021.90.81                                    </p>          </td>          <td>            <p>Implantes            expansíveis ("Stents"), mesmo montados sobre cateter do            tipo balão                         </p>          </td>        </tr>      </tbody>    </table>
+| NCM | DESCRIÇÃO |
+| --- | --- |
+| 9021.90.81 | Implantes expansíveis ("Stents"), mesmo montados sobre cateter do tipo balão |
 
 ## ANEXO II
 
 NCM DESCRIÇÃO ALÍQUOTA (%) 2204.29 Outros 2204.29.1 Vinhos 2204.29.11 Em recipientes de capacidade não superior a 5 litros 10 2204.29.19 Outros 10 2204.29.20 Mostos 10 2309.90.60 Preparações contendo xilanase e betagluconase, com suporte de farinha de trigo 0 8481.20.1 Rotativas, de caixas de direção hidráulica 8481.20.11 Com pinhão 5 8481.20.19 Outras 5 8510.90.20 Pentes e contrapentes para máquinas de tosquiar 20
 
-<table>      <tbody>        <tr>          <td>            <p>NCM                                    </p>          </td>          <td>            <p>DESCRIÇÃO                                    </p>          </td>          <td>            <p>ALÍQUOTA            (%)                         </p>          </td>        </tr>        <tr>          <td>            <p>2204.29                                    </p>          </td>          <td>            <p>Outros                                                            </p>          </td>                                        <td>            <p>                         </p>          </td>        </tr>        <tr>          <td>            <p>2204.29.1                                    </p>          </td>          <td>            <p>Vinhos                                                            </p>          </td>                                        <td>            <p>                         </p>          </td>        </tr>        <tr>          <td>            <p>2204.29.11                                    </p>          </td>          <td>            <p>Em            recipientes de capacidade não superior a 5 litros                         </p>          </td>          <td>            <p>10                                    </p>          </td>        </tr>        <tr>          <td>            <p>2204.29.19                                    </p>          </td>          <td>            <p>Outros                                    </p>          </td>          <td>            <p>10                                    </p>          </td>        </tr>        <tr>          <td>            <p>2204.29.20                                    </p>          </td>          <td>            <p>Mostos                                    </p>          </td>          <td>            <p>10                                    </p>          </td>        </tr>        <tr>          <td>            <p>2309.90.60                                    </p>          </td>          <td>            <p>Preparações            contendo xilanase e betagluconase, com suporte de farinha de trigo                        </p>          </td>          <td>            <p>0                                    </p>          </td>        </tr>        <tr>          <td>            <p>                         </p>          </td>          <td>            <p>                         </p>          </td>          <td>            <p>                         </p>          </td>        </tr>        <tr>          <td>            <p>8481.20.1                                    </p>          </td>          <td>            <p>Rotativas,            de caixas de direção hidráulica                                                 </p>          </td>                                        <td>            <p>                         </p>          </td>        </tr>        <tr>          <td>            <p>8481.20.11                                    </p>          </td>          <td>            <p>Com            pinhão                         </p>          </td>          <td>            <p>5                                    </p>          </td>        </tr>        <tr>          <td>            <p>8481.20.19                                    </p>          </td>          <td>            <p>Outras                                    </p>          </td>          <td>            <p>5                                    </p>          </td>        </tr>        <tr>          <td>            <p>8510.90.20                                    </p>          </td>          <td>            <p>Pentes            e contrapentes para máquinas de tosquiar                         </p>          </td>          <td>            <p>20                                    </p>          </td>        </tr>      </tbody>    </table>
+| NCM | DESCRIÇÃO | ALÍQUOTA (%) |
+| --- | --- | --- |
+| 2204.29 | Outros |  |
+| 2204.29.1 | Vinhos |  |
+| 2204.29.11 | Em recipientes de capacidade não superior a 5 litros | 10 |
+| 2204.29.19 | Outros | 10 |
+| 2204.29.20 | Mostos | 10 |
+| 2309.90.60 | Preparações contendo xilanase e betagluconase, com suporte de farinha de trigo | 0 |
+| 8481.20.1 | Rotativas, de caixas de direção hidráulica |  |
+| 8481.20.11 | Com pinhão | 5 |
+| 8481.20.19 | Outras | 5 |
+| 8510.90.20 | Pentes e contrapentes para máquinas de tosquiar | 20 |
 
 ## ANEXO III
 
 NCM DESCRIÇÃO ALÍQUOTA (%) 2204.29.11 Ex 01 - Vinhos da madeira, do porto e de xerez 40 2204.29.19 Ex 01 - Vinhos da madeira, do porto e de xerez 40 2309.90.60 Ex 01 - Preparações alimentícias para cães e gatos, não acondicionadas para a venda a retalho 10
 
-<table>      <tbody>        <tr>          <td>            <p>NCM                                    </p>          </td>          <td>            <p>DESCRIÇÃO                                    </p>          </td>          <td>            <p>ALÍQUOTA            (%)                         </p>          </td>        </tr>        <tr>          <td>            <p>2204.29.11                                    </p>          </td>          <td>            <p>Ex            01 - Vinhos da madeira, do porto e de xerez                         </p>          </td>          <td>            <p>40                                    </p>          </td>        </tr>        <tr>          <td>            <p>2204.29.19                                    </p>          </td>          <td>            <p>Ex            01 - Vinhos da madeira, do porto e de xerez                         </p>          </td>          <td>            <p>40                                    </p>          </td>        </tr>        <tr>          <td>            <p>2309.90.60                                    </p>          </td>          <td>            <p>Ex            01 - Preparações alimentícias para cães e gatos, não            acondicionadas para a venda a retalho                        </p>          </td>          <td>            <p>10                                    </p>          </td>        </tr>      </tbody>    </table>
+| NCM | DESCRIÇÃO | ALÍQUOTA (%) |
+| --- | --- | --- |
+| 2204.29.11 | Ex 01 - Vinhos da madeira, do porto e de xerez | 40 |
+| 2204.29.19 | Ex 01 - Vinhos da madeira, do porto e de xerez | 40 |
+| 2309.90.60 | Ex 01 - Preparações alimentícias para cães e gatos, não acondicionadas para a venda a retalho | 10 |

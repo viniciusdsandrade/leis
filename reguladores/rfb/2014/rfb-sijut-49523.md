@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49523/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49523/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49523"
-sha256_texto: "600564bf524cf93a70577680b699bf1c4cf2f447d18e72a8199a59ef04eb5954"
+sha256_texto: "76d55ec4929c1857e3884c69f7d87afede14ced1eea09ad50893d0c2d49c9c0a"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SJR nº 8, de 27 de janeiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO JOSÉ DO RIO PRETO/SP, tendo em 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - Inadimplência, por três meses consecutivos ou seis meses alternados, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>68.976.018/0001-67 </p>    </td>    <td>    <p>RAGONHA COMERCIO DE MOVEIS    LTDA - ME </p>    </td>    <td>    <p>10850.723224/2013-69 </p>    </td>    <td>    <p>01/02/2014 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 68.976.018/0001-67 | RAGONHA COMERCIO DE MOVEIS LTDA - ME | 10850.723224/2013-69 | 01/02/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

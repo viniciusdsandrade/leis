@@ -29,4 +29,14 @@ HINDENBURGO CHATEAUBRIAND PEREIRA DINIZ FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>34000 - MINISTÉRIO PÚBLICO DA UNIÃO</p><p>CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2024</p><p>PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL</p><p>R$1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS DESPESAS CORRENTES E DE CAPITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>6.219.322.148</p></td>      <td rowspan="1" colspan="1"><p>1.379.544.660</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>6.892.304.380</p></td>      <td rowspan="1" colspan="1"><p>1.522.041.142</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>7.565.286.611</p></td>      <td rowspan="1" colspan="1"><p>1.664.537.623</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ DEZEMBRO</p></td>      <td rowspan="1" colspan="1"><p>7.575.286.611</p></td>      <td rowspan="1" colspan="1"><p>1.807.034.105</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nota: Esta programação não contém créditos especiais reabertos, e poderá sofrer alterações em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação de empenho ou créditos adicionais.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">34000 - MINISTÉRIO PÚBLICO DA UNIÃO<br>CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2024<br>PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL<br>R$1,00</td></tr>
+<tr><td>MÊS</td><td>PESSOAL E ENCARGOS SOCIAIS</td><td>OUTRAS DESPESAS CORRENTES E DE CAPITAL</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>ATÉ SETEMBRO</td><td>6.219.322.148</td><td>1.379.544.660</td></tr>
+<tr><td>ATÉ OUTUBRO</td><td>6.892.304.380</td><td>1.522.041.142</td></tr>
+<tr><td>ATÉ NOVEMBRO</td><td>7.565.286.611</td><td>1.664.537.623</td></tr>
+<tr><td>ATÉ DEZEMBRO</td><td>7.575.286.611</td><td>1.807.034.105</td></tr>
+<tr><td colspan="3">Nota: Esta programação não contém créditos especiais reabertos, e poderá sofrer alterações em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação de empenho ou créditos adicionais.</td></tr>
+</table>

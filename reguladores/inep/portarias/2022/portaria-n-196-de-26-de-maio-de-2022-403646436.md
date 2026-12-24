@@ -27,4 +27,8 @@ DANILO DUPAS RIBEIRO
 
 ## ANEXO I — RESULTADOS FINAIS - PARTICIPANTES APROVADOS SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CO_INSCRICAO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nome</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>211120210391752</p></td>      <td rowspan="1" colspan="1"><p>RAPHAEL LENON DE JESUS MOURA CARDOSO DA SILVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>211120210402997</p></td>      <td rowspan="1" colspan="1"><p>TAILA MYLENA CARVALHO PEREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>211120210369824</p></td>      <td rowspan="1" colspan="1"><p>BISMARCK MARTIN ORTEGA</p></td>     </tr>    </tbody>   </table>
+| **Nº** | **CO\_INSCRICAO** | **Nome** |
+| --- | --- | --- |
+| 1 | 211120210391752 | RAPHAEL LENON DE JESUS MOURA CARDOSO DA SILVA |
+| 2 | 211120210402997 | TAILA MYLENA CARVALHO PEREIRA |
+| 3 | 211120210369824 | BISMARCK MARTIN ORTEGA |

@@ -29,7 +29,13 @@ CONSIDERANDO os termos do Artigo 43, Parágrafo 1º, Inciso I, da Lei nº 4320, 
 
 **Artigo 1º** - Aprovar a abertura de CRÉDITO ADICIONAL SUPLEMENTAR ao orçamento do exercício de 2024, do Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região, no valor de R$ 610.023,69 (seiscentos e dez mil vinte e três reais e sessenta e nove centavos), nas seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SUPLEMENTAR:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.06 - DEMAIS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.06.001 - Sentenças Judiciais</p></td>      <td rowspan="1" colspan="1"><p>R$ 610.023,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 610.023,69</p></td>     </tr>    </tbody>   </table>
+| SUPLEMENTAR: |  |
+| --- | --- |
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| 6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.06 - DEMAIS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.06.001 - Sentenças Judiciais | R$ 610.023,69 |
+| TOTAL | R$ 610.023,69 |
 
 **Artigo 2º** - O valor dos presentes créditos será coberto com recursos provenientes da parte do superávit financeiro do exercício anterior.
 

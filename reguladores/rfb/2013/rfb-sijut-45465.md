@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45465/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45465/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45465"
-sha256_texto: "d647e743cd4563faa8c96d1ccbc86525a84e5ba0abdabb05b0ed0ae74685e8fe"
+sha256_texto: "3c043a5a642ede59559f59f295dcbd09e2fd07cadcb802622dd379979c06144f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 34, de 2 de setembro de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.836.560/0001-80 </p>    </td>    <td>    <p>56.191.828/0001-29 </p>    </td>    <td>    <p>72.545.692/0001-64 </p>    </td>   </tr>  </table>
+| 00.836.560/0001-80 | 56.191.828/0001-29 | 72.545.692/0001-64 |
+| --- | --- | --- |

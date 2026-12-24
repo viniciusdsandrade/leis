@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Senhor do Bonfim</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>324</p></td>      <td rowspan="1" colspan="1"><p>17/07/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.036932/2024-13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Alagoinha</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>047</p></td>      <td rowspan="1" colspan="1"><p>04/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037409/2024-12</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Senhor do Bonfim | Estiagem - 1.4.1.1.0 | 324 | 17/07/2024 | 59051.036932/2024-13 |
+| PE | Alagoinha | Estiagem - 1.4.1.1.0 | 047 | 04/09/2024 | 59051.037409/2024-12 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

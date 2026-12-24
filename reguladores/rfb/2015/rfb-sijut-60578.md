@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60578/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60578/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60578"
-sha256_texto: "c3c196096f638c5fa608e27d4265f02254df5b0c99ba8d5ccf6dbee0917c29f5"
+sha256_texto: "011d6c969792b7a7b6d01a83e36ff411b940aa50bc979378c0e286bd4fd2d677"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 7, de 28 de janeiro de 2015
@@ -27,7 +27,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Vincular a concessão ao projeto descrito abaixo:
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Projeto</p>  			</td>  			<td>  				<p>EOL  				Angico</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Pessoa  				Jurídica Titular</p>  			</td>  			<td>  				<p>Centrais  				Eólicas Angico S.A.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				nº</p>  			</td>  			<td>  				<p>18.870.073/0001-08</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nº  				da Portaria de aprovação</p>  			</td>  			<td>  				<p>MME  				nº 232, de 28 de agosto de 2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Setor  				de infraestrutura favorecido</p>  			</td>  			<td>  				<p>Energia  				elétrica</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Prazo  				estimado para execução da obra</p>  			</td>  			<td>  				<p>De  				01/01/2015 a 01/09/2015</p>  			</td>  		</tr>  	</table>
+| Projeto | EOL Angico |
+| --- | --- |
+| Pessoa Jurídica Titular | Centrais Eólicas Angico S.A. |
+| CNPJ nº | 18.870.073/0001-08 |
+| Nº da Portaria de aprovação | MME nº 232, de 28 de agosto de 2014 |
+| Setor de infraestrutura favorecido | Energia elétrica |
+| Prazo estimado para execução da obra | De 01/01/2015 a 01/09/2015 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

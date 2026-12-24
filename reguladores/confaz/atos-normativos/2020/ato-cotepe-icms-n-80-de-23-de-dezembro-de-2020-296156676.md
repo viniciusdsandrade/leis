@@ -25,7 +25,14 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estados da Bah
 
 **Art. 1º** Ficam acrescidos os itens 11, 12 e 13 no campo referente ao Estado da Bahia do Anexo Único do Ato COTEPE/ICMS 02/20, de 3 de janeiro de 2020, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>27.515.154/0011-44</p></td>      <td rowspan="1" colspan="1"><p>075.099.799</p></td>      <td rowspan="1" colspan="1"><p>PROQUIGEL QUÍMICA S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>27.515.154/0018-10</p></td>      <td rowspan="1" colspan="1"><p>165.401.754</p></td>      <td rowspan="1" colspan="1"><p>PROQUIGEL QUÍMICA S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>27.515.154/0012-25</p></td>      <td rowspan="1" colspan="1"><p>075.123.401</p></td>      <td rowspan="1" colspan="1"><p>PROQUIGEL QUÍMICA S/A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>11</td><td>BA</td><td>27.515.154/0011-44</td><td>075.099.799</td><td>PROQUIGEL QUÍMICA S/A</td></tr>
+<tr><td>12</td><td>BA</td><td>27.515.154/0018-10</td><td>165.401.754</td><td>PROQUIGEL QUÍMICA S/A</td></tr>
+<tr><td>13</td><td>BA</td><td>27.515.154/0012-25</td><td>075.123.401</td><td>PROQUIGEL QUÍMICA S/A</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

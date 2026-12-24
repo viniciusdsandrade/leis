@@ -25,7 +25,10 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, as seguintes naturezas de receita:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO</p></td><td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>1.9.9.0.16.0.0</p></td><td rowspan="1" colspan="1"><p>Títulos executivos extrajudiciais</p></td></tr><tr><td rowspan="1" colspan="1"><p>1.9.9.0.16.1.0</p></td><td rowspan="1" colspan="1"><p>Termo de Ajustamento de Conduta - TAC</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.9.0.16.0.0 | Títulos executivos extrajudiciais |
+| 1.9.9.0.16.1.0 | Termo de Ajustamento de Conduta - TAC |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

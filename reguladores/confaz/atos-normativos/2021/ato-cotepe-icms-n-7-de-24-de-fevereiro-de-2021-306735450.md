@@ -25,7 +25,8 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 296ª Reunião Ext
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Rumo Malha Central S.A</p></td>      <td rowspan="1" colspan="1"><p>Ferrovia Norte Sul Tramo Central</p></td>      <td rowspan="1" colspan="1"><p>Goiás, Minas Gerais, São Paulo e Tocantins</p></td>     </tr>    </tbody>   </table>
+| 25 | Rumo Malha Central S.A | Ferrovia Norte Sul Tramo Central | Goiás, Minas Gerais, São Paulo e Tocantins |
+| --- | --- | --- | --- |
 
 ".
 

@@ -27,11 +27,19 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 I - o campo referente ao Estado do Rio Grande do Norte, com os itens 1 a 3:
 
-<table><tr></tr><tr><td><p>Unidade Federada: RIO GRANDE DO NORTE</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>RN</p></td><td><p>33.000.167/1091-11</p></td><td><p>20.018.054-1</p></td><td><p>Petróleo Brasileiro S.A. - PETROBRAS</p></td></tr><tr><td><p>2</p></td><td><p>RN</p></td><td><p>33.000.167/0148-38</p></td><td><p>20.214.046-6</p></td><td><p>Petróleo Brasileiro S.A. - PETROBRAS</p></td></tr><tr><td><p>3</p></td><td><p>RN</p></td><td><p>33.000.167/1049-00</p></td><td><p>20.067.139-1</p></td><td><p>Petróleo Brasileiro S.A. - PETROBRAS</p></td></tr></table>
+| Unidade Federada: RIO GRANDE DO NORTE |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | RN | 33.000.167/1091-11 | 20.018.054-1 | Petróleo Brasileiro S.A. - PETROBRAS |
+| 2 | RN | 33.000.167/0148-38 | 20.214.046-6 | Petróleo Brasileiro S.A. - PETROBRAS |
+| 3 | RN | 33.000.167/1049-00 | 20.067.139-1 | Petróleo Brasileiro S.A. - PETROBRAS |
 
 II - o campo referente ao Estado de Sergipe, com o item 1:
 
-<table><tr></tr><tr><td><p>Unidade Federada: SERGIPE</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>SE</p></td><td><p>06.248.349/0009-80</p></td><td><p>27.121.421-0</p></td><td><p>Transportadora Associada de Gás S/A - TAG</p></td></tr></table>
+| Unidade Federada: SERGIPE |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | SE | 06.248.349/0009-80 | 27.121.421-0 | Transportadora Associada de Gás S/A - TAG |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial.
 

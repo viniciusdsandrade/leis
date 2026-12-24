@@ -167,7 +167,16 @@ II - pelo próprio servidor, em relação às competências, correspondendo a 27
 
 **Art. 12.** A correlação entre o resultado da avaliação de desempenho individual (ADI) e a pontuação individual para fins de gratificação será estabelecida com base na tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação de Desempenho Individual</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>80% £ ADI</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70% &lt; ADI &lt; 80%</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60% &lt; ADI &lt; 70%</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50% &lt; ADI &lt; 60%</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40% &lt; ADI &lt; 50%</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30% &lt; ADI &lt; 40%</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20% &lt; ADI &lt; 30%</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADI &lt; 20%</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>    </tbody>   </table>
+| Avaliação de Desempenho Individual | Pontuação |
+| --- | --- |
+| 80% £ ADI | 20 |
+| 70% &lt; ADI &lt; 80% | 18 |
+| 60% &lt; ADI &lt; 70% | 16 |
+| 50% &lt; ADI &lt; 60% | 14 |
+| 40% &lt; ADI &lt; 50% | 12 |
+| 30% &lt; ADI &lt; 40% | 10 |
+| 20% &lt; ADI &lt; 30% | 8 |
+| ADI &lt; 20% | 6 |
 
 **Art. 13.** A avaliação de desempenho individual somente produzirá efeitos financeiros se o servidor tiver permanecido em exercício nas atividades relacionadas ao plano de trabalho por, no mínimo, 2/3 (dois terços) de um período completo de avaliação.
 

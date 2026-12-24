@@ -21,7 +21,9 @@ PORTARIA Nº 275, DE 19 DE SETEMBRO DE 2018
 
 **Art. 1º** Ficam restabelecidos os efeitos e a validade do registro único para exercício da medicina concedido à profissional YANARA CUESTA PEREZ, para fins de atuação no Projeto Mais Médicos para o Brasil, por meio da Portaria nº 270/SGTES/MS, de 14 de setembro de 2017, publicada no D.O.U nº 178, de 15 de setembro de 2017, Seção 1, p. 72:
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>YANARA CUESTA PEREZ</p></td><td><p>G378526-R</p></td><td><p>3200510</p></td><td><p>25000.422991/2017-65</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| YANARA CUESTA PEREZ | G378526-R | 3200510 | 25000.422991/2017-65 |
 
 **Art. 2º** Fica revogada a Portaria nº 243/SGTES/MS, de 13 de agosto de 2018, publicada no D.O.U nº 156, de 14 de agosto de 2018, Seção 1, p.162.
 

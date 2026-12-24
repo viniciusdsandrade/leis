@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56692/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56692/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56692"
-sha256_texto: "8e2ce11068c45b20d177793f424eed3755f372a4a1d56100b766d63b2f4a7311"
+sha256_texto: "c9b8d1ca81c16f9d45eecbdc3618eeebf2ef6fee95c38e706a4b1a32b1041d97"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 52, de 26 de setembro de 2014
@@ -35,4 +35,12 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>O  			ANDANTE PRATA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>DO  			DEDE EDIÇÃO LIMITADA (CARVALHO)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>GALOPEIRA  			(CARVALHO)</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>GALOPEIRA  			(CARVALHO)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>GALOPEIRA  			(AMBURANA)</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>GALOPEIRA  			(AMBURANA)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>GALOPEIRA  			PRATA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 13.085.837/0001-22 | O ANDANTE PRATA | De 181ml até 375ml | 2208.40.00 | F |
+| 13.085.837/0001-22 | DO DEDE EDIÇÃO LIMITADA (CARVALHO) | De 671ml até 1000ml | 2208.40.00 | N |
+| 13.085.837/0001-22 | GALOPEIRA (CARVALHO) | De 376ml até 670ml | 2208.40.00 | K |
+| 13.085.837/0001-22 | GALOPEIRA (CARVALHO) | De 671ml até 1000ml | 2208.40.00 | L |
+| 13.085.837/0001-22 | GALOPEIRA (AMBURANA) | De 376ml até 670ml | 2208.40.00 | K |
+| 13.085.837/0001-22 | GALOPEIRA (AMBURANA) | De 671ml até 1000ml | 2208.40.00 | L |
+| 13.085.837/0001-22 | GALOPEIRA PRATA | De 376ml até 670ml | 2208.40.00 | K |

@@ -39,4 +39,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS SUPORTE VENTILATÓRIO PULMONAR - CÓD. 28.06</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL (60 DIAS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130370</p></td>      <td rowspan="1" colspan="1"><p>SANTO ANTONIO DO IÇÁ</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE HOSPITALAR DE SANTO ANTONIO DO IÇÁ</p></td>      <td rowspan="1" colspan="1"><p>3220966</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>137997</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>R$ 57.446,40</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | Nº LEITOS SUPORTE VENTILATÓRIO PULMONAR - CÓD. 28.06 | VALOR TOTAL (60 DIAS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 130370 | SANTO ANTONIO DO IÇÁ | UNIDADE HOSPITALAR DE SANTO ANTONIO DO IÇÁ | 3220966 | ESTADUAL | 137997 | 2 | R$ 57.446,40 |

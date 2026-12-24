@@ -41,7 +41,9 @@ ANEXO Manual de Experiência do Cliente no Open Finance Versão 7.0
 
 Sumário de alterações
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Versão</p></td>      <td rowspan="1" colspan="1"><p>Descrição das alterações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4/12/2024</p></td>      <td rowspan="1" colspan="1"><p>7.0</p></td>      <td rowspan="1" colspan="1"><p>Inclusão da jornada de compartilhamento de serviço de iniciação de transação de pagamento sem redirecionamento na subseção 4.1.3</p></td>     </tr>    </tbody>   </table>
+| Data | Versão | Descrição das alterações |
+| --- | --- | --- |
+| 4/12/2024 | 7.0 | Inclusão da jornada de compartilhamento de serviço de iniciação de transação de pagamento sem redirecionamento na subseção 4.1.3 |
 
 Termos de Uso
 

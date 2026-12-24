@@ -29,13 +29,18 @@ CONVÊNIO
 
 Passam a vigorar com a redação que se segue os itens 29, 30 e 63 do Anexo único do Convênio ICMS 126/98 , de 11 de dezembro de 1998.
 
-<table><tr><td>               <p>      "29     </p>    </td>    <td>               <p>      Brasil Telecom S/A - CRT     </p>    </td>    <td>               <p>      Porto Alegre - RS     </p>    </td>    <td>               <p>      RS     </p>    </td>   </tr><tr><td>               <p>      30     </p>    </td>    <td>               <p>      Cia de Telecomunicações do Brasil Central     </p>    </td>    <td>               <p>      Uberlândia - MG     </p>    </td>    <td>               <p>      MG, MS, GO e SP     </p>    </td>   </tr><tr><td>               <p>      63     </p>    </td>    <td>               <p>      CTBC Celular S/A     </p>    </td>    <td>               <p>      Uberlândia - MG     </p>    </td>    <td>               <p>      MG, MS, GO e SP.".     </p>    </td>   </tr></table>
+| "29 | Brasil Telecom S/A - CRT | Porto Alegre - RS | RS |
+| --- | --- | --- | --- |
+| 30 | Cia de Telecomunicações do Brasil Central | Uberlândia - MG | MG, MS, GO e SP |
+| 63 | CTBC Celular S/A | Uberlândia - MG | MG, MS, GO e SP.". |
 
 **Cláusula segunda**
 
 Ficam acrescentados os itens 76 e 77 ao Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, com a seguinte redação:
 
-<table><tr><td>               <p>      "76     </p>    </td>    <td>               <p>      TNL PCS S/A     </p>    </td>    <td>               <p>      Rio de Janeiro - RJ     </p>    </td>    <td>               <p>      RJ, MG, ES, BA, SE, AL, PE, PB, RN, CE, PI, PA, AM, AP, RR, MA     </p>    </td>   </tr><tr><td>               <p>      77     </p>    </td>    <td>               <p>      TIM SÃO PAULO S.A.     </p>    </td>    <td>               <p>      São Paulo - SP     </p>    </td>    <td>               <p>      SP.".     </p>    </td>   </tr></table>
+| "76 | TNL PCS S/A | Rio de Janeiro - RJ | RJ, MG, ES, BA, SE, AL, PE, PB, RN, CE, PI, PA, AM, AP, RR, MA |
+| --- | --- | --- | --- |
+| 77 | TIM SÃO PAULO S.A. | São Paulo - SP | SP.". |
 
 **Cláusula terceira**
 

@@ -23,6 +23,8 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 528 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      STRUTURA INFORMÁTICA LTDA     </p>    </td>    <td>     <p>      04.359.313/0001-91     </p>    </td>    <td>     <p>      Rua Dr. José Bíscaro, 60 - Centro     </p>     <p>      Varginha - MG     </p>     <p>      CEP: 37.004-000     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| STRUTURA INFORMÁTICA LTDA | 04.359.313/0001-91 | Rua Dr. José Bíscaro, 60 - Centro<br>Varginha - MG<br>CEP: 37.004-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

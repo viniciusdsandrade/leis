@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo Adulto, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS:</p><p>22.688</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 7866801</p></td><td><p>Hospital Metropolitano Doutor Celio de Castro HMDCC - Serviço Social Autônomo Hospital Metropolitano Doutor Celio - Belo Horizonte/MG</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>70</p></td></tr></table>
+| Proposta SAIPS:<br>22.688 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 7866801 | Hospital Metropolitano Doutor Celio de Castro HMDCC - Serviço Social Autônomo Hospital Metropolitano Doutor Celio - Belo Horizonte/MG |  |
+| Leito: 26.01 Adulto |  | 70 |
 
 **Art. 2º** Fica determinada que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017 - Título X, terão suspensos os efeitos de seu cadastramento.
 

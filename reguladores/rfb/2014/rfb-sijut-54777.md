@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54777/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54777/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54777"
-sha256_texto: "aa5866629ee191ca3280186ccb4e7cd89c3cac0af5055ba4cf0ce6f28f2cec25"
+sha256_texto: "1d5212e2f5d3c134ce7e42981cdcbbc7e6bfd1c800473b7a56839f8e81a75b33"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/NAT nº 67, de 4 de agosto de 2014
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NATAL, tendo em vista a competência 
 
 **Art.1º.** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplência por três meses consecutivos ou seis meses alternados relativamente às parcelas do débito consolidado, considerada inclusive a decorrente do recolhimento inferior aos percentuais mínimos legalmente definidos, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 1º de setembro de 2014, conforme propostas exaradas nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.324.600/0001-17</p>  		</td>  		<td>  			<p>RADIO  			TRAIRY LIMITADA - EPP</p>  		</td>  		<td>  			<p>10469.724794/2014-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.406.746/0001-01</p>  		</td>  		<td>  			<p>J  			OLIMPIO &amp; CIA LTDA - EPP</p>  		</td>  		<td>  			<p>10469.724792/2014-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.514.036/0001-03</p>  		</td>  		<td>  			<p>RADIO  			FM CIDADE DO SOL LTDA</p>  		</td>  		<td>  			<p>10469.724785/2014-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.694.416/0001-69</p>  		</td>  		<td>  			<p>DIGITEC  			LTDA - ME</p>  		</td>  		<td>  			<p>10469.724790/2014-82</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.697.609/0001-73</p>  		</td>  		<td>  			<p>MARFISA  			IMOVEIS LTDA - ME</p>  		</td>  		<td>  			<p>10469.724793/2014-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>24.527.855/0001-33</p>  		</td>  		<td>  			<p>RESET  			REPRESENTACOES SERVICOS E COMERCIO LTDA - ME</p>  		</td>  		<td>  			<p>10469.724788/2014-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>35.282.706/0001-78</p>  		</td>  		<td>  			<p>DISTRIBUIDORA  			TEC-VIDROS LTDA - ME   			</p>  		</td>  		<td>  			<p>10469.724789/2014-58</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 08.324.600/0001-17 | RADIO TRAIRY LIMITADA - EPP | 10469.724794/2014-61 |
+| 08.406.746/0001-01 | J OLIMPIO &amp; CIA LTDA - EPP | 10469.724792/2014-71 |
+| 08.514.036/0001-03 | RADIO FM CIDADE DO SOL LTDA | 10469.724785/2014-70 |
+| 08.694.416/0001-69 | DIGITEC LTDA - ME | 10469.724790/2014-82 |
+| 08.697.609/0001-73 | MARFISA IMOVEIS LTDA - ME | 10469.724793/2014-16 |
+| 24.527.855/0001-33 | RESET REPRESENTACOES SERVICOS E COMERCIO LTDA - ME | 10469.724788/2014-11 |
+| 35.282.706/0001-78 | DISTRIBUIDORA TEC-VIDROS LTDA - ME | 10469.724789/2014-58 |
 
 **Art. 2º.** A presente portaria entra em vigor na data de sua publicação.
 

@@ -48,4 +48,26 @@ Signatários: Ministério da Fazenda, AC, AL, AM, BA, CE, DF, ES, GO, MA, MG, MS
 
 LISTA A QUE SE REFERE O CONVÊNIO ICM 06/79
 
-<table><tr><td>                  <p>       NOME      </p>     </td>     <td>                  <p>       INSCRIÇÃO ESTADUAL      </p>     </td>    </tr><tr><td>                  <p>       ALBERTO CRUZ DE OLIVEIRA      </p>     </td>     <td>                  <p>       01001709-7      </p>     </td>    </tr><tr><td>                  <p>       CLEONICE PORTELA IDUINO      </p>     </td>     <td>                  <p>       01000936-1      </p>     </td>    </tr><tr><td>                  <p>       EDIGAR PEREIRA DA SILVA      </p>     </td>     <td>                  <p>       01000912-4      </p>     </td>    </tr><tr><td>                  <p>       ELIFAS LIMA DE FREITAS      </p>     </td>     <td>                  <p>       01005061-2      </p>     </td>    </tr><tr><td>                  <p>       FRANCISCO FLORENCIO DA COSTA      </p>     </td>     <td>                  <p>       01000918-3      </p>     </td>    </tr><tr><td>                  <p>       HILÁRIO PEREIRA DA SILVA      </p>     </td>     <td>                  <p>       01004437-0      </p>     </td>    </tr><tr><td>                  <p>       JOSÉ FLAVIANO MARQUES      </p>     </td>     <td>                  <p>       01004412-4      </p>     </td>    </tr><tr><td>                  <p>       JOSÉ ALVES DO NASCIMENTO      </p>     </td>     <td>                  <p>       01003200-2      </p>     </td>    </tr><tr><td>                  <p>       JOSÉ FAÇANHA DE ARAUJO      </p>     </td>     <td>                  <p>       01004469-8      </p>     </td>    </tr><tr><td>                  <p>       LENIR CAVALCANTE VASCONCELOS      </p>     </td>     <td>                  <p>       01003207-0      </p>     </td>    </tr><tr><td>                  <p>       LEONARDO BARBOSA DE OLIVEIRA      </p>     </td>     <td>                  <p>       01005147-3      </p>     </td>    </tr><tr><td>                  <p>       M. R. LIRA      </p>     </td>     <td>                  <p>       01002310-0      </p>     </td>    </tr><tr><td>                  <p>       NILTON ARAUJO      </p>     </td>     <td>                  <p>       01000447-5      </p>     </td>    </tr><tr><td>                  <p>       RICARDO PONTES DA SILVA      </p>     </td>     <td>                  <p>       01005062-0      </p>     </td>    </tr><tr><td>                  <p>       SEBASTIÃO ARAÚJO      </p>     </td>     <td>                  <p>       01000443-2      </p>     </td>    </tr><tr><td>                  <p>       ZIMAR BANDEIRA DE SOUZA      </p>     </td>     <td>                  <p>       01005108-2      </p>     </td>    </tr><tr><td>                  <p>       ANTONIO ABRAHÃO TUMA      </p>     </td>     <td>                  <p>       01000442-4      </p>     </td>    </tr><tr><td>                  <p>       ALBERTO JOSE KAIRALA      </p>     </td>     <td>                  <p>       01001702-0      </p>     </td>    </tr><tr><td>                  <p>       ALBERTO DE CASTRO      </p>     </td>     <td>                  <p>       01000921-3      </p>     </td>    </tr><tr><td>                  <p>       FRANCISCO SOARES      </p>     </td>     <td>                  <p>       01000452-1      </p>     </td>    </tr><tr><td>                  <p>       IRMÃOS MOREIRA      </p>     </td>     <td>                  <p>       01000927-2      </p>     </td>    </tr></table>
+| NOME | INSCRIÇÃO ESTADUAL |
+| --- | --- |
+| ALBERTO CRUZ DE OLIVEIRA | 01001709-7 |
+| CLEONICE PORTELA IDUINO | 01000936-1 |
+| EDIGAR PEREIRA DA SILVA | 01000912-4 |
+| ELIFAS LIMA DE FREITAS | 01005061-2 |
+| FRANCISCO FLORENCIO DA COSTA | 01000918-3 |
+| HILÁRIO PEREIRA DA SILVA | 01004437-0 |
+| JOSÉ FLAVIANO MARQUES | 01004412-4 |
+| JOSÉ ALVES DO NASCIMENTO | 01003200-2 |
+| JOSÉ FAÇANHA DE ARAUJO | 01004469-8 |
+| LENIR CAVALCANTE VASCONCELOS | 01003207-0 |
+| LEONARDO BARBOSA DE OLIVEIRA | 01005147-3 |
+| M. R. LIRA | 01002310-0 |
+| NILTON ARAUJO | 01000447-5 |
+| RICARDO PONTES DA SILVA | 01005062-0 |
+| SEBASTIÃO ARAÚJO | 01000443-2 |
+| ZIMAR BANDEIRA DE SOUZA | 01005108-2 |
+| ANTONIO ABRAHÃO TUMA | 01000442-4 |
+| ALBERTO JOSE KAIRALA | 01001702-0 |
+| ALBERTO DE CASTRO | 01000921-3 |
+| FRANCISCO SOARES | 01000452-1 |
+| IRMÃOS MOREIRA | 01000927-2 |

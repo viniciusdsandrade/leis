@@ -27,7 +27,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 33: Departamento de Psicologia - Processo nº 23071.915624/2024-71 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO MELLO DE SOUSA</p></td>      <td rowspan="1" colspan="1"><p>7,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANNA RITA MACIEL SIMIÃO</p></td>      <td rowspan="1" colspan="1"><p>7,36</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LEONARDO MELLO DE SOUSA | 7,51 |
+| 2º | ANNA RITA MACIEL SIMIÃO | 7,36 |
 
 2 - Edital nº 40/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,11 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 35: Departamento de Artes e Design - Processo nº 23071.916975/2024-07 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GABRIELLA SILVEIRA MURTA PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>8,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LETÍCIA TORRES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>7,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ERICK TEIXEIRA DE ARAUJO</p></td>      <td rowspan="1" colspan="1"><p>7,09</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | GABRIELLA SILVEIRA MURTA PINHEIRO | 8,23 |
+| 2º | LETÍCIA TORRES DA SILVA | 7,25 |
+| 3º | ERICK TEIXEIRA DE ARAUJO | 7,09 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

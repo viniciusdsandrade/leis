@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.422988/2017-41</p></td><td><p>DENNY SILVA MATOS</p></td><td><p>1100383</p></td><td><p>RO</p></td><td><p>RIO CRESPO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.422988/2017-41 | DENNY SILVA MATOS | 1100383 | RO | RIO CRESPO |

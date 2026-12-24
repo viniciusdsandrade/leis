@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>NOME FANTASIA</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>2248190</p></td><td><p>HOSPITAL SANTA CASA DE MISERICÓRDIA DE URUGUAIANA /RS</p></td><td><p>R$ 2.046.420,19</p><p></p></td></tr></table>
+| CNES | NOME FANTASIA | VALOR ANUAL |
+| --- | --- | --- |
+| 2248190 | HOSPITAL SANTA CASA DE MISERICÓRDIA DE URUGUAIANA /RS | R$ 2.046.420,19 |

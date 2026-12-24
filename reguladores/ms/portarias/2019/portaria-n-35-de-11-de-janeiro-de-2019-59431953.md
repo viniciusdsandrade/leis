@@ -35,7 +35,9 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 07 MG 01</p></td></tr><tr><td><p>II - membro: Carlos Henrique Oliveira de Matos, cirurgião geral, CRM 56296.</p></td></tr></table>
+I - Nº do SNT 1 01 07 MG 01
+
+II - membro: Carlos Henrique Oliveira de Matos, cirurgião geral, CRM 56296.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada pela Portaria nº 1.790/SAS/MS, de 24 de dezembro de 2017, publicada no Diário Oficial da União nº 226, de 27 de novembro de 2017, Seção 1, página 117 e 118, o membro a seguir:
 
@@ -47,7 +49,9 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 07 SP 55</p></td></tr><tr><td><p>II - membro: Ana Cristina Mendonça, oncologista pediátrica, CRM 134747.</p></td></tr></table>
+I - Nº do SNT 1 21 07 SP 55
+
+II - membro: Ana Cristina Mendonça, oncologista pediátrica, CRM 134747.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 43ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>PED</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL/CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>Exoesqueletos ExOn USR Pró e Exoesqueleto DAF</p></td>      <td rowspan="1" colspan="1"><p>Cycor Cibernética Pesquisa, Desenvolvimento, Fabricação e Venda de Tecnologias S/A-31.031.795/0001-29</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM-MD nº 4.785, de 26 de setembro de 2023.</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | PED | NOME EMPRESARIAL/CNPJ | PORTARIA DE CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 1. | Exoesqueletos ExOn USR Pró e Exoesqueleto DAF | Cycor Cibernética Pesquisa, Desenvolvimento, Fabricação e Venda de Tecnologias S/A-31.031.795/0001-29 | Portaria GM-MD nº 4.785, de 26 de setembro de 2023. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -39,7 +39,9 @@ Considerando a documentação apresentada pelo Município de Fortaleza (CE) na P
 
 **Art. 1º** Fica habilitada a Casa da Gestante, Bebê e Puérpera - CGBP, vinculada ao estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>TIPO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>230440</p></td><td><p>CE</p></td><td><p>FORTALEZA</p></td><td><p>MATERNIDADE ESCOLA ASSIS CHATEAUBRIAND</p></td><td><p>2481286</p></td><td><p>MUNICIPAL</p></td><td><p>14.15 - CASA DA GESTANTE, BEBE E PUERPERA</p></td><td><p>CGBP (COM 15 CAMAS)</p></td><td><p>360.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | TIPO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 230440 | CE | FORTALEZA | MATERNIDADE ESCOLA ASSIS CHATEAUBRIAND | 2481286 | MUNICIPAL | 14.15 - CASA DA GESTANTE, BEBE E PUERPERA | CGBP (COM 15 CAMAS) | 360.000,00 |
 
 **Parágrafo único.** O estabelecimento de saúde está sujeito à avaliação por técnicos da Secretaria de Atenção Primária à Saúde - SAPS/MS e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

@@ -27,4 +27,6 @@ LEANDRO RODRIGUES PEREIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p> </p><p><strong>Razão Social - CNPJ</strong></p><p></p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente do Pedido de Desistência</p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente da Petição</p><p></p></td>      <td rowspan="1" colspan="1"><p>Assunto</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BIOMECÂNICA INDÚSTRIA E COMÉRCIO DE PRODUTOS ORTOPÉDICOS LTDA - 58.526.047/0001-73</p><p></p></td>      <td rowspan="1" colspan="1"><p>25351.359676/2009-72</p><p></p></td>      <td rowspan="1" colspan="1"><p>3381747/21-2</p><p></p></td>      <td rowspan="1" colspan="1"><p>3027989/21-5</p><p></p></td>      <td rowspan="1" colspan="1"><p>80248 - MATERIAL ORTOPEDIA - Alteração de registro - Aprovação requerida - Alteração de informações do dossiê técnico</p><p></p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | Nº do Processo | Expediente do Pedido de Desistência | Expediente da Petição | Assunto |
+| --- | --- | --- | --- | --- |
+| BIOMECÂNICA INDÚSTRIA E COMÉRCIO DE PRODUTOS ORTOPÉDICOS LTDA - 58.526.047/0001-73 | 25351.359676/2009-72 | 3381747/21-2 | 3027989/21-5 | 80248 - MATERIAL ORTOPEDIA - Alteração de registro - Aprovação requerida - Alteração de informações do dossiê técnico |

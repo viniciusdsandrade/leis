@@ -29,4 +29,21 @@ FLÁVIO AUGUSTO VIANA ROCHA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA ESPECIAL DE ASSUNTOS ESTRATÉGICOS DA PRESIDÊNCIA DA REPÚBLICA</p></td>      <td rowspan="1" colspan="1"><p>SEAE/PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GABIN/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL DE ASSUNTOS INTERNACIONAIS</p></td>      <td rowspan="1" colspan="1"><p>AEAI/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL DE COMUNICAÇÃO ESTRATÉGICA</p></td>      <td rowspan="1" colspan="1"><p>AECE/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL DE INTELIGÊNCIA ESTRATÉGICA</p></td>      <td rowspan="1" colspan="1"><p>AEIE/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE FORMULAÇÃO DE POLÍTICAS E ESTRATÉGIAS</p></td>      <td rowspan="1" colspan="1"><p>DFPE/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Planejamento</p></td>      <td rowspan="1" colspan="1"><p>CGP/DFPE/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE PROJETOS ESTRATÉGICOS</p></td>      <td rowspan="1" colspan="1"><p>DPE/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Acompanhamento de Projetos</p></td>      <td rowspan="1" colspan="1"><p>CGAP/DPE/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE CIÊNCIA, TECNOLOGIA E INOVAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>DCTI/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Estudos de Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>CGECTI/DCTI/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE DESENVOLVIMENTO ECONÔMICO E SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DDES/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Estudos Econômicos e Sociais</p></td>      <td rowspan="1" colspan="1"><p>CGEES/DDES/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE DEFESA, SEGURANÇA E ESTUDOS ESPECIAIS</p></td>      <td rowspan="1" colspan="1"><p>DDSEE/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Estudos de Defesa e Segurança</p></td>      <td rowspan="1" colspan="1"><p>CGEDS/DDSEE/SEAE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Estudos Especiais</p></td>      <td rowspan="1" colspan="1"><p>CGEE/DDSEE/SEAE</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | SIGLA |
+| --- | --- |
+| SECRETARIA ESPECIAL DE ASSUNTOS ESTRATÉGICOS DA PRESIDÊNCIA DA REPÚBLICA | SEAE/PR |
+| Gabinete | GABIN/SEAE |
+| ASSESSORIA ESPECIAL DE ASSUNTOS INTERNACIONAIS | AEAI/SEAE |
+| ASSESSORIA ESPECIAL DE COMUNICAÇÃO ESTRATÉGICA | AECE/SEAE |
+| ASSESSORIA ESPECIAL DE INTELIGÊNCIA ESTRATÉGICA | AEIE/SEAE |
+| DIRETORIA DE FORMULAÇÃO DE POLÍTICAS E ESTRATÉGIAS | DFPE/SEAE |
+| Coordenação-Geral de Planejamento | CGP/DFPE/SEAE |
+| DIRETORIA DE PROJETOS ESTRATÉGICOS | DPE/SEAE |
+| Coordenação-Geral de Acompanhamento de Projetos | CGAP/DPE/SEAE |
+| DIRETORIA DE CIÊNCIA, TECNOLOGIA E INOVAÇÕES | DCTI/SEAE |
+| Coordenação-Geral de Estudos de Ciência, Tecnologia e Inovações | CGECTI/DCTI/SEAE |
+| DIRETORIA DE DESENVOLVIMENTO ECONÔMICO E SOCIAL | DDES/SEAE |
+| Coordenação-Geral de Estudos Econômicos e Sociais | CGEES/DDES/SEAE |
+| DIRETORIA DE DEFESA, SEGURANÇA E ESTUDOS ESPECIAIS | DDSEE/SEAE |
+| Coordenação-Geral de Estudos de Defesa e Segurança | CGEDS/DDSEE/SEAE |
+| Coordenação-Geral de Estudos Especiais | CGEE/DDSEE/SEAE |

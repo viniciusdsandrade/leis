@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64556/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64556/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64556"
-sha256_texto: "ec0764091b65a21558635a5d0e13badc9ba31e0ed414651b998d182b65de2dc8"
+sha256_texto: "7f353000b7eb5836f78c8772ed24eb6e8c7175095c3dc0e3b63af60e13993269"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SDR nº 3, de 26 de maio de 2015
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SALVADOR
 
 **Art. 1º** Os interessados abaixo relacionados atenderam os requisitos para inscrição no Registro Informatizado de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>090.312.355-04</p>  		</td>  		<td>  			<p>EDNILSON  			DA ROCHA CERQUEIRA</p>  		</td>  		<td>  			<p>12689.721872/2014-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>831.453.385-87</p>  		</td>  		<td>  			<p>NAILMA  			CUNHA DOS SANTOS LAGO</p>  		</td>  		<td>  			<p>12689.721045/2014-12</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO Nº |
+| --- | --- | --- |
+| 090.312.355-04 | EDNILSON DA ROCHA CERQUEIRA | 12689.721872/2014-14 |
+| 831.453.385-87 | NAILMA CUNHA DOS SANTOS LAGO | 12689.721045/2014-12 |
 
 **Art. 2º** Os interessados relacionados no art. 1º deverão se inscrever no Registro Informatizado de Despachantes Aduaneiros, por meio do Sistema CAD-ADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º, 2º e 4º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

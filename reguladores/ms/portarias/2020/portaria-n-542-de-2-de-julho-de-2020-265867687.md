@@ -39,7 +39,11 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 03 SP 57</p></td></tr><tr><td><p>XII - membro: Cristiano Trindade de Andrade, urologista, CRM 129489;</p></td></tr><tr><td><p>XIII - membro: Lucas Mira Gon, urologista, CRM 150968.</p></td></tr></table>
+Nº do SNT 1 01 03 SP 57
+
+XII - membro: Cristiano Trindade de Andrade, urologista, CRM 129489;
+
+XIII - membro: Lucas Mira Gon, urologista, CRM 150968.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

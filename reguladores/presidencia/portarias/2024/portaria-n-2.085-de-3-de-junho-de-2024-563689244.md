@@ -37,4 +37,11 @@ LUIZ FERNANDO CORRÊA
 
 DISTRIBUIÇÃO DAS GRATIFICAÇÕES DE REPRESENTAÇÃO DA PRESIDÊNCIA DA REPÚBLICA ENTRE RGA e RMA DE ACORDO COM O QUANTITATIVO CONSTANTE DO ANEXO II, ALÍNEA "d", DO DECRETO nº 11.816, DE 06 DE DEZEMBRO DE 2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>RGA</p></td>      <td rowspan="1" colspan="1"><p>RMA</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível I</p></td>      <td rowspan="1" colspan="1"><p>135</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>135</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível II</p></td>      <td rowspan="1" colspan="1"><p>109</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>115</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível III</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível IV</p></td>      <td rowspan="1" colspan="1"><p>77</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível V</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>371</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>411</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | RGA | RMA | TOTAL |
+| --- | --- | --- | --- |
+| Nível I | 135 | 0 | 135 |
+| Nível II | 109 | 6 | 115 |
+| Nível III | 18 | 4 | 22 |
+| Nível IV | 77 | 17 | 94 |
+| Nível V | 32 | 13 | 45 |
+| TOTAL | 371 | 40 | 411 |

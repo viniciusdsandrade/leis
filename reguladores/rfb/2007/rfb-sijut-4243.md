@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4243/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4243/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4243"
-sha256_texto: "25fe5b29f22ff04a58dc67dc00dfd1c9695933b1f0583c2b0d8ff82a23b0d704"
+sha256_texto: "fbbc938219f6cdbcb747d7234ffbd0f339a6e6f375e8ff7f865d9f7432626b4e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 27, de 4 de abril de 2007
@@ -27,6 +27,18 @@ Artigo único. Dar publicidade ao número total de parcelamentos deferidos e res
 
 RF PARCELAMENTOS DEFERIDOS VALOR PARCELADO (R$) 1ª 1.183 19.797.533,34 2ª 808 23.056.812,10 3ª 492 8.021.329,05 4ª 1.129 11.589.674,06 5ª 731 13.204.449,72 6ª 1.297 21.384.462,26 7ª 1.148 38.687.831,76 8ª 2.839 80.021.278,40 9ª 1.068 41.330.559,04 10ª 869 13.319.680,68 TOTA L 11.564 270.413.610,41
 
-<table>    <tbody><tr>     <td>     <p>RF</p>       </td>          <td>     <p>PARCELAMENTOS DEFERIDOS</p>     </td>          <td>     <p>VALOR PARCELADO (R$)</p>     </td>         </tr>      <tr>     <td>     <p>1<del>ª</del></p>     </td>          <td>     <p>1.183</p>     </td>            <td>     <p>19.797.533,34</p>     </td>         </tr>    <tr>     <td>     <p>2<del>ª</del></p>       </td>          <td>     <p>808</p>     </td>          <td>     <p>23.056.812,10</p>     </td>         </tr>      <tr>     <td>     <p>3<del>ª</del></p>     </td>          <td>     <p>492</p>     </td>            <td>     <p>8.021.329,05</p>     </td>         </tr>    <tr>     <td>     <p>4<del>ª</del></p>       </td>          <td>     <p>1.129</p>     </td>          <td>     <p>11.589.674,06</p>     </td>         </tr>      <tr>     <td>     <p>5<del>ª</del></p>     </td>          <td>     <p>731</p>     </td>            <td>     <p>13.204.449,72</p>     </td>         </tr>    <tr>     <td>     <p>6<del>ª</del></p>       </td>          <td>     <p>1.297</p>     </td>          <td>     <p>21.384.462,26</p>     </td>         </tr>      <tr>     <td>     <p>7<del>ª</del></p>     </td>          <td>     <p>1.148</p>     </td>            <td>     <p>38.687.831,76</p>     </td>         </tr>    <tr>     <td>     <p>8<del>ª</del></p>       </td>          <td>     <p>2.839</p>     </td>          <td>     <p>80.021.278,40</p>     </td>         </tr>      <tr>     <td>     <p>9<del>ª</del></p>     </td>          <td>     <p>1.068</p>     </td>            <td>     <p>41.330.559,04</p>     </td>         </tr>    <tr>     <td>     <p>10<del>ª</del></p>       </td>          <td>     <p>869</p>     </td>          <td>     <p>13.319.680,68</p>     </td>         </tr>      <tr>     <td>     <p>TOTA L</p>     </td>          <td>     <p>11.564</p>     </td>          <td>       <p>270.413.610,41</p>     </td>         </tr>   </tbody></table>
+| RF | PARCELAMENTOS DEFERIDOS | VALOR PARCELADO (R$) |
+| --- | --- | --- |
+| 1~~ª~~ | 1.183 | 19.797.533,34 |
+| 2~~ª~~ | 808 | 23.056.812,10 |
+| 3~~ª~~ | 492 | 8.021.329,05 |
+| 4~~ª~~ | 1.129 | 11.589.674,06 |
+| 5~~ª~~ | 731 | 13.204.449,72 |
+| 6~~ª~~ | 1.297 | 21.384.462,26 |
+| 7~~ª~~ | 1.148 | 38.687.831,76 |
+| 8~~ª~~ | 2.839 | 80.021.278,40 |
+| 9~~ª~~ | 1.068 | 41.330.559,04 |
+| 10~~ª~~ | 869 | 13.319.680,68 |
+| TOTA L | 11.564 | 270.413.610,41 |
 
 ALEXANDRA W. GRUGINSKI

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63763/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63763/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63763"
-sha256_texto: "85f59ff953f67eace0c1f69645d34a9feca67e0d2520d0a6a130097237b2b00e"
+sha256_texto: "76cf87b7575027cfc3a37b752191f4f33737d424e4a1b832a73ef8f31d3ac31d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 159, de 5 de maio de 2015
@@ -41,4 +41,8 @@ Relação da pessoa excluída do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>RELAÇÃO  			DO CNPJ da PESSOA JURÍDICA EXCLUÍDA (DRF 07108) LOTE  			70</p>  		</td>  	</tr>  	<tr>  		<td>  			  			NI  		</td>  		<td>  			  			NOME  		</td>  	</tr>  	<tr>  		<td>  			  			04.120.190/0001-31  		</td>  		<td>  			  			WALL  			BARRA LAMPS PROJETOS COMÉRCIO E INDÚSTRIA DE  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">RELAÇÃO DO CNPJ da PESSOA JURÍDICA EXCLUÍDA (DRF 07108) LOTE 70</td></tr>
+<tr><td>NI</td><td>NOME</td></tr>
+<tr><td>04.120.190/0001-31</td><td>WALL BARRA LAMPS PROJETOS COMÉRCIO E INDÚSTRIA DE</td></tr>
+</table>

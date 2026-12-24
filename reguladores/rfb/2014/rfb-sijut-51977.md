@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51977/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51977/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51977"
-sha256_texto: "a569f2279e88561ba7c5971616ff40640a89ba1f49f13f4ef8b21ea9991ff846"
+sha256_texto: "7c4521040e41158b3de1f75d1785d3131cf6044304343dc23f8f7c094d45c701"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/AJU nº 6, de 25 de abril de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.091.275/0001-88</p>    </td>    <td>    <p>13.247.937/0001-08</p>    </td>    <td>    <p>15.585.243/0001-06</p>    </td>   </tr>   <tr>    <td>    <p>32.887.374/0001-67</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.091.275/0001-88 | 13.247.937/0001-08 | 15.585.243/0001-06 |
+| --- | --- | --- |
+| 32.887.374/0001-67 |  |  |

@@ -33,7 +33,9 @@ Considerando a avaliação técnica da Coordenação de Saúde das Mulheres - CO
 
 **Art. 1º** Fica atualizada a habilitação do estabelecimento a seguir descrito, como Referência Hospitalar na Atenção à Saúde em Gestação de Alto Risco (GAR), Tipo 2, Cód. Habilitação 14.14.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO DE SAÚDE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL DE REFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>MACEIÓ</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL UNIVERSITÁRIO PROFESSOR ALBERTO ANTUNES</p></td>      <td rowspan="1" colspan="1"><p>2006197</p></td>      <td rowspan="1" colspan="1"><p>TIPO 2</p></td>      <td rowspan="1" colspan="1"><p>14.14</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | GESTÃO | ESTABELECIMENTO DE SAÚDE | CNES | NÍVEL DE REFERÊNCIA | CÓDIGO DE HABILITAÇÃO | Nº DE LEITOS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | MACEIÓ | MUNICIPAL | HOSPITAL UNIVERSITÁRIO PROFESSOR ALBERTO ANTUNES | 2006197 | TIPO 2 | 14.14 | 20 |
 
 **§ 1º** O estabelecimento de saúde estará sujeito à avaliação de técnicos da Secretaria de Atenção Primária à Saúde (SAPS/MS) e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

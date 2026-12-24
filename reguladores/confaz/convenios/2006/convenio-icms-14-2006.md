@@ -37,7 +37,11 @@ I) acrescido dos itens 105, 106 e 107:
 
 "
 
-<table><tr><td>            <p>     Item    </p>   </td>   <td>            <p>     Empresa    </p>   </td>   <td>            <p>     Sede    </p>   </td>   <td>            <p>     Área de Atuação    </p>   </td>  </tr><tr><td>            <p>     105    </p>   </td>   <td>            <p>     NEXUS TELECOMUNICAÇÕES LTDA.    </p>   </td>   <td>            <p>     São Paulo - SP    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC Local, LDN, LDI)    </p>   </td>  </tr><tr><td>            <p>     106    </p>   </td>   <td>            <p>     CONVERGIA TELECOMUNICAÇÕES DO BRASIL LTDA.    </p>   </td>   <td>            <p>     São Paulo - SP    </p>   </td>   <td>            <p>     SP, RJ, MG, PR e RS (STFC Local, LDN e LDI)    </p>   </td>  </tr><tr><td>            <p>     107    </p>   </td>   <td>            <p>     SERMATEL COMÉRCIO E SERVIÇOS DE TELECOMUNICAÇÕES LTDA.    </p>   </td>   <td>            <p>     Rio de Janeiro - RJ    </p>   </td>   <td>            <p>     Todo Território Nacional exceto município de Saquarema - RJ (STFC Local, LDN, LDI)    </p>   </td>  </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 105 | NEXUS TELECOMUNICAÇÕES LTDA. | São Paulo - SP | Todo Território Nacional (STFC Local, LDN, LDI) |
+| 106 | CONVERGIA TELECOMUNICAÇÕES DO BRASIL LTDA. | São Paulo - SP | SP, RJ, MG, PR e RS (STFC Local, LDN e LDI) |
+| 107 | SERMATEL COMÉRCIO E SERVIÇOS DE TELECOMUNICAÇÕES LTDA. | Rio de Janeiro - RJ | Todo Território Nacional exceto município de Saquarema - RJ (STFC Local, LDN, LDI) |
 
 ";
 
@@ -45,7 +49,11 @@ II) com as seguintes alterações nos itens 05, 92 e 95 a seguir listados:
 
 "
 
-<table><tr><td>            <p>     Item    </p>   </td>   <td>            <p>     Empresa    </p>   </td>   <td>            <p>     Sede    </p>   </td>   <td>            <p>     Área de Atuação    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>            <p>     TRANSIT DO BRASIL LTDA.    </p>   </td>   <td>             <p>     São Paulo - SP    </p>   </td>   <td>                      <p>     DF, BA, CE, ES, PE, GO, MS, AL, RN, PB, SE, MT, PI, AM, PA, MA, AP, RR, TO, RO, AC e SP (STFC Local, em LDN e LDI)    </p>   </td>  </tr><tr><td>            <p>     92    </p>   </td>   <td>            <p>     IDT BRASIL TELECOMUNICAÇÕES LTDA.    </p>   </td>   <td>             <p>     São Paulo - SP    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC Local, em LDN e LDI), excetuando o município de Uchoa - SP    </p>   </td>  </tr><tr><td>            <p>     95    </p>   </td>   <td>            <p>     NOVAÇÃO TELECOMUNICAÇÕES LTDA.    </p>   </td>   <td>             <p>     São Paulo - SP    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC Local, LDN, LDI)    </p>   </td>  </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 05 | TRANSIT DO BRASIL LTDA. | São Paulo - SP | DF, BA, CE, ES, PE, GO, MS, AL, RN, PB, SE, MT, PI, AM, PA, MA, AP, RR, TO, RO, AC e SP (STFC Local, em LDN e LDI) |
+| 92 | IDT BRASIL TELECOMUNICAÇÕES LTDA. | São Paulo - SP | Todo Território Nacional (STFC Local, em LDN e LDI), excetuando o município de Uchoa - SP |
+| 95 | NOVAÇÃO TELECOMUNICAÇÕES LTDA. | São Paulo - SP | Todo Território Nacional (STFC Local, LDN, LDI) |
 
 ".
 

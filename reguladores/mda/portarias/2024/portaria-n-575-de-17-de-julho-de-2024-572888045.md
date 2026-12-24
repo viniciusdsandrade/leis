@@ -27,7 +27,13 @@ Considerando o pedido formulado pela Superintendência Regional de São Paulo - 
 
 **Art. 1º** Prorrogar o prazo de vencimento das parcelas dos contratos de Crédito Habitacional firmados com assentados(as) abaixo especificados, pelo período de 03 (três) anos, sem prejuízo dos rebates até então concedidos, beneficiários(as) do Projeto de Assentamento Estadual Irmã Doroth Stang, localizado no município de Mirante do Paranapanema/SP:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Código do Beneficiário</p></td>      <td rowspan="1" colspan="1"><p>Nome do Beneficiário</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>SP001020000005</p></td>      <td rowspan="1" colspan="1"><p>CLAUDENICE LIMA NOMURA</p></td>      <td rowspan="1" colspan="1"><p>***21893864</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>SP001020000010</p></td>      <td rowspan="1" colspan="1"><p>MARIA CASSIANA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>***77767833</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>SP001020000013</p></td>      <td rowspan="1" colspan="1"><p>MONICA ALVES DE LEMOS</p></td>      <td rowspan="1" colspan="1"><p>***60168820</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>SP001020000017</p></td>      <td rowspan="1" colspan="1"><p>MARIA DE JESUS SILVA</p></td>      <td rowspan="1" colspan="1"><p>***58952800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>SP001020000030</p></td>      <td rowspan="1" colspan="1"><p>LUCIANO LOPES FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>***21370816</p></td>     </tr>    </tbody>   </table>
+| Nº | Código do Beneficiário | Nome do Beneficiário | CPF |
+| --- | --- | --- | --- |
+| 1 | SP001020000005 | CLAUDENICE LIMA NOMURA | \*\*\*21893864 |
+| 2 | SP001020000010 | MARIA CASSIANA DOS SANTOS | \*\*\*77767833 |
+| 3 | SP001020000013 | MONICA ALVES DE LEMOS | \*\*\*60168820 |
+| 4 | SP001020000017 | MARIA DE JESUS SILVA | \*\*\*58952800 |
+| 5 | SP001020000030 | LUCIANO LOPES FERREIRA | \*\*\*21370816 |
 
 **Art. 2º** Determinar a gestão necessária das Diretorias de Gestão Operacional - DO e de Desenvolvimento e Consolidação de Projetos de Assentamento - DD, no tocante ao trato operacional junto ao Sistema Nacional de Concessão do Crédito Instalação - SNCCI, no sentido de disponibilizar a emissão de Guia de Recolhimento da União - GRU quanto à fixação de nova data de vencimento.
 

@@ -27,10 +27,16 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> Solimões Transportes de Passageiros e Cargas Eireli</p> <p> </p> <p> </p> </td> <td> <p> </p> <p>07.549.414/0001-13</p> <p> </p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1972015, nome: SGE, versão: 3.0, código MD-5:</p> <p>CDEC5DF99B765A0687674184A29CD065</p> <p>* SGE_CLIENTE</p> </td> </tr><tr><td> <p>RJ Consultores e Informática Ltda</p> <p> </p> </td> <td> <p>00.073.778/0001-20</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2022015, nome: SRVP FX, versão: 1.0.0, código MD-5:</p> <p>EC5CEC2B90662AC4A3B82D6859CF966F</p> <p>* SRVP-PV</p> </td> </tr><tr><td> <p>Expresso Itamarati S.A</p> <p> </p> </td> <td> <p>59.965.038/0001-41</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2042015, nome: SEPA, versão: 201510, código MD-5:</p> <p>4DB92A01BA028C909E1655F5F279DB08 *SEPACLIENT</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Solimões Transportes de Passageiros e Cargas Eireli | 07.549.414/0001-13 | Laudo de Análise Funcional de PAF-ECF número: POL1972015, nome: SGE, versão: 3.0, código MD-5:<br>CDEC5DF99B765A0687674184A29CD065<br>\* SGE\_CLIENTE |
+| RJ Consultores e Informática Ltda | 00.073.778/0001-20 | Laudo de Análise Funcional de PAF-ECF número: POL2022015, nome: SRVP FX, versão: 1.0.0, código MD-5:<br>EC5CEC2B90662AC4A3B82D6859CF966F<br>\* SRVP-PV |
+| Expresso Itamarati S.A | 59.965.038/0001-41 | Laudo de Análise Funcional de PAF-ECF número: POL2042015, nome: SEPA, versão: 201510, código MD-5:<br>4DB92A01BA028C909E1655F5F279DB08 \*SEPACLIENT |
 
 2\. Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Anderson Binotto e Cia Ltda – ME</p> </td> <td> <p> </p> <p>83.055.855/0001-47</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0152015, nome: TrollPDV, versão: 2.00, código MD-5:</p> <p>CF198BD1C3651E512DCB5D24F49C1518</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Anderson Binotto e Cia Ltda – ME | 83.055.855/0001-47 | Laudo de Análise Funcional de PAF-ECF número: TEC0152015, nome: TrollPDV, versão: 2.00, código MD-5:<br>CF198BD1C3651E512DCB5D24F49C1518 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

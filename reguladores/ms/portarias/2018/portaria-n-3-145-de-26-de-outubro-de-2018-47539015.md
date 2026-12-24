@@ -35,7 +35,9 @@ Considerando a documentação apresentada pelo Município de São Borja (RS) no 
 
 **Art. 1º** Fica habilitado o Serviço Hospitalar de Referência - SHR para atenção às pessoas com sofrimento ou transtorno mental e com necessidades de saúde decorrentes do uso de álcool, crack e outras drogas, a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde (SUS):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Nº Leitos</p></td><td><p>Razão Social</p></td><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Habilitação</p></td><td><p>Número proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>RS</p></td><td><p>São Borja</p></td><td><p>431800</p></td><td><p>14</p></td><td><p>FUNDAÇÃO IVAN GOULART</p></td><td><p>10.610.784/0001-23</p></td><td><p>2248298</p></td><td><p>Municipal</p></td><td><p>636</p></td><td><p>41293</p></td><td><p>942.498,48</p></td></tr></table>
+| UF | Município | Código do IBGE | Nº Leitos | Razão Social | CNPJ | CNES | Gestão | Habilitação | Número proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | São Borja | 431800 | 14 | FUNDAÇÃO IVAN GOULART | 10.610.784/0001-23 | 2248298 | Municipal | 636 | 41293 | 942.498,48 |
 
 **Art. 2º** Ficam estabelecidos recursos no montante anual de R$ 942.498,48 (novecentos e quarenta e dois mil e quatrocentos e noventa e oito reais e quarenta e oito centavos) a serem incorporados ao Bloco de Custeio das Ações e Serviços Públicos de Saúde do Estado do Rio Grande do Sul e Município de São Borja (RS).
 

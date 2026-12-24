@@ -21,7 +21,15 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso de suas atr
 
 **Art. 1º** Tornar pública a aprovação pelo CGFSA, em sua 63ª Reunião, realizada em 25 de novembro de 2022, da alocação do saldo de R$ 63.000.000,00 (sessenta e três milhões de reais) não utilizados na Chamada Pública BRDE/FSA COMPLEMENTAÇÃO 2021, nas seguintes ações do Plano de Ação de Chamadas Públicas do FSA para 2022, definido pela RESOLUÇÃO DO COMITÊ GESTOR DO FSA/ANCINE/ N.º 237/2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMAS / AÇÕES</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>      <td rowspan="1" colspan="1"><p>COTA REGIONAL (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRODECINE</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produção Cinema</p></td>      <td rowspan="1" colspan="1"><p>88.000.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nacional</p></td>      <td rowspan="1" colspan="1"><p>48.000.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regional</p></td>      <td rowspan="1" colspan="1"><p>40.000.000</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produção Cinema - via Distribuidora</p></td>      <td rowspan="1" colspan="1"><p>75.000.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produção</p></td>      <td rowspan="1" colspan="1"><p>55.000.000</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comercialização</p></td>      <td rowspan="1" colspan="1"><p>20.000.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| PROGRAMAS / AÇÕES | VALOR (R$) | COTA REGIONAL (%) |
+| --- | --- | --- |
+| PRODECINE |  |  |
+| Produção Cinema | 88.000.000 | - |
+| Nacional | 48.000.000 | - |
+| Regional | 40.000.000 | 100% |
+| Produção Cinema - via Distribuidora | 75.000.000 | - |
+| Produção | 55.000.000 | 40% |
+| Comercialização | 20.000.000 | - |
 
 **Art. 2º** Fica aprovado o lançamento das Chamadas Públicas PRODUÇÃO CINEMA e PRODUÇÃO CINEMA - VIA DISTRIBUIDORA, mantidos os termos da RESOLUÇÃO DO COMITÊ GESTOR DO FSA/ANCINE/ N.º 237/2022, com as seguintes alterações:
 

@@ -53,8 +53,41 @@ EVALDO FERREIRA VILELA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Situação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Descrição</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>Suspenso por estágio no país</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>A ser transferido para bolsa em curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Aguardando afastamento no país</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Suspenso por possuir outro processo em folha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Suspenso por motivo de saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Suspenso para doutorado no exterior por outra agência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>Suspenso para estágio no exterior sem bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>Suspenso a pedido do coordenador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>Licença maternidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>Suspenso (outro motivo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>Suspenso para doutorado no exterior pelo CNPq</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>Em curso (somente passagens)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>Em curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>Em curso (somente taxas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>Suspensa pelo CNPq</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>Suspensa por falta de relatório técnico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>Suspensa aguardando renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69</p></td>      <td rowspan="1" colspan="1"><p>Em exigência pelo CNPq</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>Suspensa pelo CNPq para averiguação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>88</p></td>      <td rowspan="1" colspan="1"><p>Em trâmite de importação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>92</p></td>      <td rowspan="1" colspan="1"><p>Encerrada aguardando prestação de contas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A0</p></td>      <td rowspan="1" colspan="1"><p>Suspenso pelo CNPq devido a débito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A1</p></td>      <td rowspan="1" colspan="1"><p>Aguardando parecer relatório técnico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A2</p></td>      <td rowspan="1" colspan="1"><p>Suspenso para emissão de novo documento de implementação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A5</p></td>      <td rowspan="1" colspan="1"><p>Comprovando permanência no Brasil</p></td>     </tr>    </tbody>   </table>
+| **Situação** | **Descrição** |
+| --- | --- |
+| 06 | Suspenso por estágio no país |
+| 09 | A ser transferido para bolsa em curso |
+| 16 | Aguardando afastamento no país |
+| 22 | Suspenso por possuir outro processo em folha |
+| 27 | Suspenso por motivo de saúde |
+| 28 | Suspenso para doutorado no exterior por outra agência |
+| 29 | Suspenso para estágio no exterior sem bolsa |
+| 32 | Suspenso a pedido do coordenador |
+| 33 | Licença maternidade |
+| 35 | Suspenso (outro motivo) |
+| 36 | Suspenso para doutorado no exterior pelo CNPq |
+| 50 | Em curso (somente passagens) |
+| 51 | Em curso |
+| 54 | Em curso (somente taxas) |
+| 55 | Suspensa pelo CNPq |
+| 56 | Suspensa por falta de relatório técnico |
+| 58 | Suspensa aguardando renovação |
+| 69 | Em exigência pelo CNPq |
+| 70 | Suspensa pelo CNPq para averiguação |
+| 88 | Em trâmite de importação |
+| 92 | Encerrada aguardando prestação de contas |
+| A0 | Suspenso pelo CNPq devido a débito |
+| A1 | Aguardando parecer relatório técnico |
+| A2 | Suspenso para emissão de novo documento de implementação |
+| A5 | Comprovando permanência no Brasil |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Situação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Descrição</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C5</p></td>      <td rowspan="1" colspan="1"><p>Em tomada de contas especial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C7</p></td>      <td rowspan="1" colspan="1"><p>Em cobrança e acompanhamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C8</p></td>      <td rowspan="1" colspan="1"><p>Em cobrança administrativa (enviado à AGU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C9</p></td>      <td rowspan="1" colspan="1"><p>Em tomada de contas especial (encaminhado ao TCU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74</p></td>      <td rowspan="1" colspan="1"><p>Encerrado com débito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>93</p></td>      <td rowspan="1" colspan="1"><p>Encerrada com pendência de prestação de contas</p></td>     </tr>    </tbody>   </table>
+| **Situação** | **Descrição** |
+| --- | --- |
+| C5 | Em tomada de contas especial |
+| C7 | Em cobrança e acompanhamento |
+| C8 | Em cobrança administrativa (enviado à AGU) |
+| C9 | Em tomada de contas especial (encaminhado ao TCU) |
+| 74 | Encerrado com débito |
+| 93 | Encerrada com pendência de prestação de contas |

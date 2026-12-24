@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/622/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/622/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "622"
-sha256_texto: "1761983c90c3e9ebff09b2f612f2ef4e54eb5a0bf92243f38899e7308c9ca836"
+sha256_texto: "d08eae7d72c2221d43fb89822821db7f965e7bc43562d73483c5c8b0f6797d86"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 7, de 18 de janeiro de 1993
@@ -27,6 +27,8 @@ Declara a expressão monetária da UFIR diária para 19 a 21 de janeiro de 1993:
 
 CR$ DIAS 19/1/93 8.389,67 20/1/93 8.488,03 21/1/93 8.587,54
 
-<table>        <tbody>          <tr>            <td>              <div>                              CR$                    DIAS              </div>                           19/1/93              8.389,67                           20/1/93              8.488,03                           21/1/93               8.587,54            </td>          </tr>        </tbody>      </table>
+CR$ DIAS
+
+19/1/93 8.389,67 20/1/93 8.488,03 21/1/93 8.587,54
 
 ANTÔNIO CARLOS MONTEIRO

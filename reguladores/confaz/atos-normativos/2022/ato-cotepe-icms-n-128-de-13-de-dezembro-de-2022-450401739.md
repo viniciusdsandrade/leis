@@ -31,7 +31,9 @@ CONSIDERANDO os valores da média móvel dos preços médios praticados ao consu
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DIESEL S10</p><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>ÓLEO DIESEL</p><p>(R$/ litro)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>*4,3053</p></td>      <td rowspan="1" colspan="1"><p>*4,2214</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | DIESEL S10<br>(R$/ litro) | ÓLEO DIESEL<br>(R$/ litro) |
+| --- | --- | --- | --- |
+| 10 | MA | \*4,3053 | \*4,2214 |
 
 " .
 

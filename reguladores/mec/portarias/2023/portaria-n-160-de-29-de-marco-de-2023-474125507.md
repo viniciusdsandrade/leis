@@ -31,4 +31,9 @@ RESULTADO FINAL DO PROCESSO SELETIVO
 
 ÁREA DE ESTUDO: ATENDIMENTO EDUCACIONAL ESPECIALIZADO - 40 Horas - Campus Cariacica
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO FINAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>009</p></td>      <td rowspan="1" colspan="1"><p>DANIELA CAMPOREZ</p></td>      <td rowspan="1" colspan="1"><p>58,24</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>011</p></td>      <td rowspan="1" colspan="1"><p>IZAIONARA COSMEA JADJESKY</p></td>      <td rowspan="1" colspan="1"><p>56,84</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>MIRELLI CORREA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>50,4</p></td>      <td rowspan="1" colspan="1"><p>3°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>004</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL JACSON DA SILVA CARNEIRO</p></td>      <td rowspan="1" colspan="1"><p>47,9</p></td>      <td rowspan="1" colspan="1"><p>4°</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | CANDIDATO | PONTUAÇÃO | CLASSIFICAÇÃO FINAL |
+| --- | --- | --- | --- |
+| 009 | DANIELA CAMPOREZ | 58,24 | 1° |
+| 011 | IZAIONARA COSMEA JADJESKY | 56,84 | 2° |
+| 002 | MIRELLI CORREA DA SILVA | 50,4 | 3° |
+| 004 | RAFAEL JACSON DA SILVA CARNEIRO | 47,9 | 4° |

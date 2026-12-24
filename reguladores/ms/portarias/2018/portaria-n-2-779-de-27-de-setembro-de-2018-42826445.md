@@ -27,7 +27,9 @@ Considerando a Seção VII - Do Financiamento dos Centros de Especialidades Odon
 
 **Art. 1°** Fica habilitado o Estado descrito a seguir a receber os incentivos de custeio mensal dos serviços especializados referentes ao Centro de Especialidades Odontológicas (CEO).
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME FANTASIA</p></td><td><p>CÓD.</p><p>CNES</p></td><td><p>HABILITAÇÃO</p><p>CNES</p></td><td><p>TIPO DE</p><p>REPASSE</p></td><td><p>CLASSIFICAÇÃO</p><p>CEO TIPO</p></td><td><p>INCENTIVO DE</p><p>CUSTEIO MENSAL</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>MODULO ODONTOLÓGICO</p><p>RAIMUNDO MARINHO</p></td><td><p>2720094</p></td><td><p>0405</p></td><td><p>ESTADUAL</p></td><td><p>III</p></td><td><p>R$ 19.250,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | NOME FANTASIA | CÓD.<br>CNES | HABILITAÇÃO<br>CNES | TIPO DE<br>REPASSE | CLASSIFICAÇÃO<br>CEO TIPO | INCENTIVO DE<br>CUSTEIO MENSAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270430 | MACEIÓ | MODULO ODONTOLÓGICO<br>RAIMUNDO MARINHO | 2720094 | 0405 | ESTADUAL | III | R$ 19.250,00 |
 
 **Parágrafo único.** Os recursos orçamentários, objeto desta Portaria, correrão por conta do orçamento do Ministério da Saúde, devendo onerar o Programa de Trabalho 10.301.2015.219A - Piso da Atenção Básica Variável, PO 0003 - Atenção a Saúde Bucal.
 

@@ -30,7 +30,10 @@ A J U S T E
 
 “**ANEXO V**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZAO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>OCEANAIR  Linhas Aéreas Ltda</p> </td> <td> <p>02.575.829/0001 48</p> </td> <td> <p>Praça Sen. Salgado Filho, S/N – entre Eixos 4-5/E-F, Aeroporto Santos Dumont, Rio de Janeiro, RJ</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>VASP ViaVASP Viação Aérea São Paulo S/A</p> </td> <td> <p>60.703.923/0001 31</p> </td> <td> <p>Praça Cte. Lineu Gomes, S/N, Ed. Sede VASP, Aeroporto de Congonhas, São Paulo, SP</p> </td> </tr></tbody></table>
+| ITEM | RAZAO SOCIAL | CNPJ | ENDEREÇO |
+| --- | --- | --- | --- |
+| 3 | OCEANAIR Linhas Aéreas Ltda | 02.575.829/0001 48 | Praça Sen. Salgado Filho, S/N – entre Eixos 4-5/E-F, Aeroporto Santos Dumont, Rio de Janeiro, RJ |
+| 4 | VASP ViaVASP Viação Aérea São Paulo S/A | 60.703.923/0001 31 | Praça Cte. Lineu Gomes, S/N, Ed. Sede VASP, Aeroporto de Congonhas, São Paulo, SP |
 
 Cláusula segunda Este ajuste entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 2004.
 

@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td></tr><tr><td><p>500370</p></td><td><p>MS</p></td><td><p>DOURADOS</p></td><td><p>HOSPITAL CASSEMS UNIDADE DOURADOS</p></td><td><p>6201059</p></td><td><p>MUNICIPAL</p></td><td><p>82.894</p></td><td><p>UTI ADULTO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>2</p></td><td><p>2</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 500370 | MS | DOURADOS | HOSPITAL CASSEMS UNIDADE DOURADOS | 6201059 | MUNICIPAL | 82.894 | UTI ADULTO II | 26.01 - UTI II ADULTO | 2 | 2 |

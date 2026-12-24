@@ -27,10 +27,14 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Abase Sistemas e Soluções Ltda</p> <p>Av.Senador Alberto Pasqualini, 2 andar, 347, Centro</p> <p>Três de Maio/RS</p> <p>CEP: 98.910-000</p> </td> <td> <p>93.088.649/0001-97</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3822021</p> <p>Nome: GESTOR - CUPOM FISCAL VAREJO</p> <p>Versão: 7.6.0.0</p> <p>Código MD5: ECC5DB1E66657FCED20B787C72A6B419</p> <p>Data do término da análise: 24/06/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Abase Sistemas e Soluções Ltda<br>Av.Senador Alberto Pasqualini, 2 andar, 347, Centro<br>Três de Maio/RS<br>CEP: 98.910-000 | 93.088.649/0001-97 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3822021<br>Nome: GESTOR - CUPOM FISCAL VAREJO<br>Versão: 7.6.0.0<br>Código MD5: ECC5DB1E66657FCED20B787C72A6B419<br>Data do término da análise: 24/06/2021 |
 
 b) Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Dataweb Tecnologia Ltda ME</p> <p>Av. Carlos Gomes, 817, Térreo, Auxiliadora</p> <p>Porto Alegre/RS</p> <p>CEP: 90.480-003</p> </td> <td> <p>09.321.296/0001-17</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0032021</p> <p>Nome: Dataweb Commercio</p> <p>Versão: 2021.01</p> <p>Código MD5: 8C33AF379749950C4B582A8B6378C3FC</p> <p>Data do término da análise: 23/06/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dataweb Tecnologia Ltda ME<br>Av. Carlos Gomes, 817, Térreo, Auxiliadora<br>Porto Alegre/RS<br>CEP: 90.480-003 | 09.321.296/0001-17 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0032021<br>Nome: Dataweb Commercio<br>Versão: 2021.01<br>Código MD5: 8C33AF379749950C4B582A8B6378C3FC<br>Data do término da análise: 23/06/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

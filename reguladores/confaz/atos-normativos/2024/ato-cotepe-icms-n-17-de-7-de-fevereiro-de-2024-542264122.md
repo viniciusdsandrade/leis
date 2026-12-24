@@ -23,7 +23,13 @@ O Secretário-Executivo da Secretaria-Executiva do Conselho Nacional de Polític
 
 **Art. 1º** Os itens 1 e 2 do campo referente ao Estado de Mato Grosso do Sul do Anexo II do Ato COTEPE/ICMS nº 43, de 27 de abril de 2023, passam a vigorar com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>MATO GROSSO DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/OPERAÇÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p></p><p>07.903.169/0017-68</p></td>      <td rowspan="1" colspan="1"><p></p><p>28.337.553-1</p></td>      <td rowspan="1" colspan="1"><p>ADECOAGRO VALE DO IVINHEMA S/A</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/OPERAÇÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p></p><p>07.903.169/0001-09</p></td>      <td rowspan="1" colspan="1"><p></p><p>28.338.917-6</p></td>      <td rowspan="1" colspan="1"><p>ADECOAGRO VALE DO IVINHEMA S/A</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">MATO GROSSO DO SUL</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>1</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/OPERAÇÃO INTERNA</td><td>07.903.169/0017-68</td><td>28.337.553-1</td><td>ADECOAGRO VALE DO IVINHEMA S/A</td><td>1º.06.2023</td></tr>
+<tr><td>2</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/OPERAÇÃO INTERNA</td><td>07.903.169/0001-09</td><td>28.338.917-6</td><td>ADECOAGRO VALE DO IVINHEMA S/A</td><td>1º.06.2023</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

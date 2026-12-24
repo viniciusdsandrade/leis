@@ -65,7 +65,9 @@ C O N V Ê N I O
 
 **Cláusula primeira** Fica isenta do ICMS a saída do seguinte reagente destinada a órgão ou entidade da administração pública direta, suas autarquias e fundações:
 
-<table><tbody><tr><td> <p>Descrição do produto</p> </td> <td> <p>NCM/SH</p> </td> </tr><tr><td> <p>Reagente para diagnóstico da Doença de Chagas pela técnica de enzimaimunoesai (ELISA) em microplacas utilizando uma mistura de Antigenos Recombinantes e Antígenos lisados purificados, para detecção simultânea qualitativa e semi-quantitativa de anticorpos IgG e IgM anti Trypanosoma cruzi em soro ou plasma humano</p> </td> <td> <p>3002.10.29</p> </td> </tr></tbody></table>
+| Descrição do produto | NCM/SH |
+| --- | --- |
+| Reagente para diagnóstico da Doença de Chagas pela técnica de enzimaimunoesai (ELISA) em microplacas utilizando uma mistura de Antigenos Recombinantes e Antígenos lisados purificados, para detecção simultânea qualitativa e semi-quantitativa de anticorpos IgG e IgM anti Trypanosoma cruzi em soro ou plasma humano | 3002.10.29 |
 
 **Parágrafo único.** A isenção de que trata o *caput* fica condicionada:
 

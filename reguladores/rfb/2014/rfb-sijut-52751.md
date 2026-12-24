@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52751/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52751/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52751"
-sha256_texto: "7bc3af97c857e9f85cda7db11af3ac19449cb7ec33e15f5a709dc9afe49fb3ee"
+sha256_texto: "356e1ecb2d6c71a4cbd65d1c0e496d60515b77f3e8f1158fd4d0f5a93e5edacd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 87, de 26 de maio de 2014
@@ -39,4 +39,34 @@ ANEXO ÚNICO
 
 Relação dos Contribuintes excluídos do Parcelamento Especial (PAES).
 
-<table>   <tr>    <td>    <p>NI</p>    </td>    <td>    <p>NOME</p>    </td>   </tr>   <tr>    <td>    <p>00.171.001/0001-07</p>    </td>    <td>    <p>ELETROPEL INFORMATICA E COMERCIO LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>00.193.635/0001-52</p>    </td>    <td>    <p>INGEBAU CONSULTORIA E URBANIZACAO LTDA</p>    </td>   </tr>   <tr>    <td>    <p>00.310.510/0001-65</p>    </td>    <td>    <p>MEGAMIND EDUCACAO ESCOLAR E CORPORATIVA LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>00.529.533/0001-65</p>    </td>    <td>    <p>KOBRAF COMERCIO DE MATERIAL MEDICO HOSPITALAR LTDA</p>    </td>   </tr>   <tr>    <td>    <p>00.886.100/0001-67</p>    </td>    <td>    <p>AUTO SOCORRO DOIS FLAVIOS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>02.053.084/0001-57</p>    </td>    <td>    <p>ORTOP – ORTOPEDIA E TRAUMATOLOGIA LTDA - EPP</p>    </td>   </tr>   <tr>    <td>    <p>02.108.381/0001-52</p>    </td>    <td>    <p>GUARATIBA RIO COMERCIO DE FERRO LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>02.207.445/0001-72</p>    </td>    <td>    <p>AUTO MECANICA ABR LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>27.655.695/0001-04</p>    </td>    <td>    <p>AUTO PECAS ANCHIETA LTDA</p>    </td>   </tr>   <tr>    <td>    <p>28.083.954/0001-24</p>    </td>    <td>    <p>CONTELCO CONSTRUCOES TELECOMUNICACOES LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>28.312.965/0001-39</p>    </td>    <td>    <p>MICROLOGOS MAQUINAS E SERVICOS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>28.996.213/0001-34</p>    </td>    <td>    <p>SCORPIONS VALQUEIRE BAR LTDA - EPP</p>    </td>   </tr>   <tr>    <td>    <p>29.320.348/0001-48</p>    </td>    <td>    <p>VALBATIZAN CONSERVACAO E DEDETIZACAO LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>30.496.764/0001-80</p>    </td>    <td>    <p>SOCIEDADE COMERCIAL DE PEDRAS E JOALHERIA LTDA</p>    </td>   </tr>   <tr>    <td>    <p>32.308.082/0001-22</p>    </td>    <td>    <p>BERNARDES PUCCI COMERCIO E REPRESENTACAO DE ROUPAS</p>    </td>   </tr>   <tr>    <td>    <p>33.315.169/0001-90</p>    </td>    <td>    <p>ELETRO MOTORES SENADOR LTDA - EPP</p>    </td>   </tr>   <tr>    <td>    <p>34.089.656/0001-44</p>    </td>    <td>    <p>ASTIL EQUIPAMENTOS INDUSTRIAIS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>35.801.182/0001-84</p>    </td>    <td>    <p>MS    ADVISORS S/S - EPP</p>    </td>   </tr>   <tr>    <td>    <p>35.884.519/0001-64</p>    </td>    <td>    <p>RENTEX ASSESSORIA CONTABIL LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>39.133.343/0001-60</p>    </td>    <td>    <p>VIDROCORTE INDUSTRIA E COMERCIO LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>40.162.802/0001-12</p>    </td>    <td>    <p>SITE TEC ENGENHARIADE INTALACOES LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>40.179.871/0001-39</p>    </td>    <td>    <p>S.T.T.R. INDUSTRIA E COMERCIO LTDA - EPP</p>    </td>   </tr>   <tr>    <td>    <p>40.334.849/0001-16</p>    </td>    <td>    <p>CASTRO NAZARETH ADMINISTRADORA E COR DE SEGUROS LT</p>    </td>   </tr>   <tr>    <td>    <p>40.387.607/0001-90</p>    </td>    <td>    <p>RIO LIGHTS COMERCIAL DE CUTELARIA LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>40.421.109/0001-17</p>    </td>    <td>    <p>NOVA CONVERT SERVICOS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>68.574.409/0001-55</p>    </td>    <td>    <p>CENTRO EDUCACIONAL OS PRIMEIROS P. DA CRIANCA LTDA</p>    </td>   </tr>   <tr>    <td>    <p>68.741.776/0001-04</p>    </td>    <td>    <p>IRMAOS BLOISE FERRAGENS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>68.826.148/0001-13</p>    </td>    <td>    <p>CICLOTEC QUIMICA LTDA</p>    </td>   </tr>   <tr>    <td>    <p>74.094.335/0001-52</p>    </td>    <td>    <p>SALATI CONSULTORIA E PROJETOS S/S LTDA. - EPP</p>    </td>   </tr>  </table>
+| NI | NOME |
+| --- | --- |
+| 00.171.001/0001-07 | ELETROPEL INFORMATICA E COMERCIO LTDA - ME |
+| 00.193.635/0001-52 | INGEBAU CONSULTORIA E URBANIZACAO LTDA |
+| 00.310.510/0001-65 | MEGAMIND EDUCACAO ESCOLAR E CORPORATIVA LTDA - ME |
+| 00.529.533/0001-65 | KOBRAF COMERCIO DE MATERIAL MEDICO HOSPITALAR LTDA |
+| 00.886.100/0001-67 | AUTO SOCORRO DOIS FLAVIOS LTDA - ME |
+| 02.053.084/0001-57 | ORTOP – ORTOPEDIA E TRAUMATOLOGIA LTDA - EPP |
+| 02.108.381/0001-52 | GUARATIBA RIO COMERCIO DE FERRO LTDA - ME |
+| 02.207.445/0001-72 | AUTO MECANICA ABR LTDA - ME |
+| 27.655.695/0001-04 | AUTO PECAS ANCHIETA LTDA |
+| 28.083.954/0001-24 | CONTELCO CONSTRUCOES TELECOMUNICACOES LTDA - ME |
+| 28.312.965/0001-39 | MICROLOGOS MAQUINAS E SERVICOS LTDA - ME |
+| 28.996.213/0001-34 | SCORPIONS VALQUEIRE BAR LTDA - EPP |
+| 29.320.348/0001-48 | VALBATIZAN CONSERVACAO E DEDETIZACAO LTDA - ME |
+| 30.496.764/0001-80 | SOCIEDADE COMERCIAL DE PEDRAS E JOALHERIA LTDA |
+| 32.308.082/0001-22 | BERNARDES PUCCI COMERCIO E REPRESENTACAO DE ROUPAS |
+| 33.315.169/0001-90 | ELETRO MOTORES SENADOR LTDA - EPP |
+| 34.089.656/0001-44 | ASTIL EQUIPAMENTOS INDUSTRIAIS LTDA - ME |
+| 35.801.182/0001-84 | MS ADVISORS S/S - EPP |
+| 35.884.519/0001-64 | RENTEX ASSESSORIA CONTABIL LTDA - ME |
+| 39.133.343/0001-60 | VIDROCORTE INDUSTRIA E COMERCIO LTDA - ME |
+| 40.162.802/0001-12 | SITE TEC ENGENHARIADE INTALACOES LTDA - ME |
+| 40.179.871/0001-39 | S.T.T.R. INDUSTRIA E COMERCIO LTDA - EPP |
+| 40.334.849/0001-16 | CASTRO NAZARETH ADMINISTRADORA E COR DE SEGUROS LT |
+| 40.387.607/0001-90 | RIO LIGHTS COMERCIAL DE CUTELARIA LTDA - ME |
+| 40.421.109/0001-17 | NOVA CONVERT SERVICOS LTDA - ME |
+| 68.574.409/0001-55 | CENTRO EDUCACIONAL OS PRIMEIROS P. DA CRIANCA LTDA |
+| 68.741.776/0001-04 | IRMAOS BLOISE FERRAGENS LTDA - ME |
+| 68.826.148/0001-13 | CICLOTEC QUIMICA LTDA |
+| 74.094.335/0001-52 | SALATI CONSULTORIA E PROJETOS S/S LTDA. - EPP |

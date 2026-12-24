@@ -21,7 +21,9 @@ O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO
 
 **Art. 1º** Em cumprimento à decisão proferida no Processo nº 0086504-38.2014.4.01.3400, fica DIVULGADO, referente à candidata MAYANA ANDRÉA RODRIGUES VALINHOS TOMAZ, inscrição 420675638, a retificação do resultado definitivo da avaliação de títulos e resultado final de aprovados no certame em caráter sub judice, conforme abaixo:
 
-<table><tr></tr><tr><td><p>Cargo</p></td><td><p>Local Cargo</p></td><td><p>Inscrição</p></td><td><p>Nome</p></td><td><p>Avaliação de Títulos Inicial</p></td><td><p>Avaliação de Títulos - Sub Judice</p></td><td><p>Nota Final Inicial</p></td><td><p>Nota Final - Sub Judice</p></td><td><p>Classificação Inicial</p></td><td><p>Classificação - Sub Judice</p></td></tr><tr><td><p>FFA - VETERINÁRIO</p></td><td><p>CAMPINAS (LANAGRO)*</p></td><td><p>420675638</p></td><td><p>Mayana Andréa Rodrigues Valinhos Tomaz</p></td><td><p>3,25</p></td><td><p>4,25</p></td><td><p>80,75</p></td><td><p>81,75</p></td><td><p>5º</p></td><td><p>3º</p></td></tr></table>
+| Cargo | Local Cargo | Inscrição | Nome | Avaliação de Títulos Inicial | Avaliação de Títulos - Sub Judice | Nota Final Inicial | Nota Final - Sub Judice | Classificação Inicial | Classificação - Sub Judice |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| FFA - VETERINÁRIO | CAMPINAS (LANAGRO)\* | 420675638 | Mayana Andréa Rodrigues Valinhos Tomaz | 3,25 | 4,25 | 80,75 | 81,75 | 5º | 3º |
 
 **Art. 2º** Considerando a retificação acima citada, ficam os demais candidatos ao cargo FFA - VETERINÁRIO - SP - Campinas (LANAGRO)\* reclassificados no resultado final de aprovados, publicado em 1º de julho de 2014.
 

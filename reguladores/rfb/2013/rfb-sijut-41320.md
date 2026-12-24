@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41320/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41320/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41320"
-sha256_texto: "9d194b3aed5cd04bafe54d43d2e9e20ce55a06d29e2b77087f6369a9cfb85b53"
+sha256_texto: "15b10cbda7e2b37be71f6645e3967f14ba6781643ab76a55959b189de2c5209b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 21, de 12 de abril de 2013
@@ -33,6 +33,8 @@ O Delegado da Receita Federal do Brasil em Joaçaba - Santa Catarina, no uso das
 
 Art. 4º
 
-<table>   <tr>    <td>    <p>Pessoa Jurídica</p>    </td>    <td>    <p>CNPJ N.º</p>    </td>   </tr>   <tr>    <td>    <p>ELIO I CANTARELLI E    CIA LTDA - ME</p>    </td>    <td>    <p>07.228.894/0001-10</p>    </td>   </tr>  </table>
+| Pessoa Jurídica | CNPJ N.º |
+| --- | --- |
+| ELIO I CANTARELLI E CIA LTDA - ME | 07.228.894/0001-10 |
 
 OTTO MARESCH

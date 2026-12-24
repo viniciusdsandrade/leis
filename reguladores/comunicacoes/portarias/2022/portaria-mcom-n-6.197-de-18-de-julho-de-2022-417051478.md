@@ -239,15 +239,54 @@ FÁBIO FARIA
 
 I-A: Identificação da Pessoa Jurídica Titular do Projeto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome comercial:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão social:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEP:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante legal:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente do projeto de investimento:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone(s):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correio(s) eletrônico(s):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome comercial:
+
+Razão social:
+
+CNPJ:
+
+Endereço:
+
+Município:
+
+UF:
+
+CEP:
+
+Representante legal:
+
+Gerente do projeto de investimento:
+
+Telefone(s):
+
+Correio(s) eletrônico(s):
 
 I-B: Identificação da Sociedade Controladora, no caso de Pessoa Jurídica Titular do Projeto constituída sob a forma de companhia aberta com valores mobiliários admitidos à negociação no mercado acionário
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome comercial:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão social:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEP:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante legal:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone(s):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correio(s) eletrônico(s):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome comercial:
+
+Razão social:
+
+CNPJ:
+
+Endereço:
+
+Município:
+
+UF:
+
+CEP:
+
+Representante legal:
+
+Telefone(s):
+
+Correio(s) eletrônico(s):
 
 I-C: Relação de pessoas jurídicas que integram a Pessoa Jurídica Titular do Projeto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Razão social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| CNPJ | Razão social |
+| --- | --- |
 
 I-D: Descrição do Projeto de Investimento Proposto
 
@@ -291,7 +330,20 @@ Dados:
 
 Realizado até: \_\_\_/\_\_\_/\_\_\_
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Reembolsos de gastos, despesas ou dívidas</p></td>      <td rowspan="1" colspan="1"><p>Pagamentos Posteriores</p></td>      <td rowspan="1" colspan="1"><p>Valor Total Estimado</p></td>      <td rowspan="1" colspan="1"><p>% sobre o VTP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Usos</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Bens e serviços associados a obras civis</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Bens de TIC</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Serviços de TIC</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Outros itens</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Fontes</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Recursos próprios</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Instituições financeiras</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Recursos captados</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Outras fontes</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Item</td><td>Reembolsos de gastos, despesas ou dívidas</td><td>Pagamentos Posteriores</td><td>Valor Total Estimado</td><td>% sobre o VTP</td></tr>
+<tr><td colspan="2">Usos</td><td></td><td></td><td></td><td>100%</td></tr>
+<tr><td>1</td><td>Bens e serviços associados a obras civis</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td>Bens de TIC</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td>Serviços de TIC</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td>Outros itens</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Fontes</td><td></td><td></td><td></td><td>100%</td></tr>
+<tr><td>5</td><td>Recursos próprios</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td>Instituições financeiras</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7</td><td>Recursos captados</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8</td><td>Outras fontes</td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO II — RELATÓRIO DE ACOMPANHAMENTO PARCIAL OU FINAL
 
@@ -303,7 +355,27 @@ Preencher somente se houver alteração, com as alterações e suas justificativ
 
 Dados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome comercial:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão social:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEP:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante legal:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente do projeto de investimento:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone(s):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correio(s) eletrônico(s):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome comercial:
+
+Razão social:
+
+CNPJ:
+
+Endereço:
+
+Município:
+
+UF:
+
+CEP:
+
+Representante legal:
+
+Gerente do projeto de investimento:
+
+Telefone(s):
+
+Correio(s) eletrônico(s):
 
 Justificativas das alterações:
 
@@ -315,7 +387,25 @@ Preencher somente se houver alteração, com as alterações e suas justificativ
 
 Dados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome comercial:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão social:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEP:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante legal:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone(s):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correio(s) eletrônico(s):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome comercial:
+
+Razão social:
+
+CNPJ:
+
+Endereço:
+
+Município:
+
+UF:
+
+CEP:
+
+Representante legal:
+
+Telefone(s):
+
+Correio(s) eletrônico(s):
 
 Justificativas das alterações:
 
@@ -327,7 +417,8 @@ Preencher somente se houver alteração, com as alterações e suas justificativ
 
 Dados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Razão social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| CNPJ | Razão social |
+| --- | --- |
 
 Justificativas das alterações:
 
@@ -383,7 +474,22 @@ Dados:
 
 Realizado até: \_\_\_/\_\_\_/\_\_\_
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Reembolsos de gastos, despesas ou dívidas</p></td>      <td rowspan="1" colspan="1"><p>Pagamentos Posteriores</p></td>      <td rowspan="1" colspan="1"><p>Valor Total Executado</p></td>      <td rowspan="1" colspan="1"><p>% sobre o VTP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Usos</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Bens e serviços associados a obras civis</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Bens de TIC</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Serviços de TIC</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Outros itens</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Fontes</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Recursos próprios</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Instituições financeiras</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Debêntures incentivadas</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Certificado de Recebíveis Imobiliários</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Fundo de Investimento em Direitos Creditórios</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Outras fontes</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Item</td><td>Reembolsos de gastos, despesas ou dívidas</td><td>Pagamentos Posteriores</td><td>Valor Total Executado</td><td>% sobre o VTP</td></tr>
+<tr><td colspan="2">Usos</td><td></td><td></td><td></td><td>100%</td></tr>
+<tr><td>1</td><td>Bens e serviços associados a obras civis</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td>Bens de TIC</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td>Serviços de TIC</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td>Outros itens</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Fontes</td><td></td><td></td><td></td><td>100%</td></tr>
+<tr><td>5</td><td>Recursos próprios</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td>Instituições financeiras</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7</td><td>Debêntures incentivadas</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8</td><td>Certificado de Recebíveis Imobiliários</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>9</td><td>Fundo de Investimento em Direitos Creditórios</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>10</td><td>Outras fontes</td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Eventuais alterações e suas respectivas justificativas:
 
@@ -415,4 +521,4 @@ Orientações:
 
 Dados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="11"><p>Preencher para todos os bens ou conjunto de bens, e para todos os serviços</p></td>      <td rowspan="1" colspan="4"><p>Preencher apenas para bens ou conjunto de bens de TIC cujo valor seja igual ou superior a R$ 30.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação do item</p></td>      <td rowspan="1" colspan="1"><p>CNPJ do emissor (apenas números)</p></td>      <td rowspan="1" colspan="1"><p>Número da nota fiscal (apenas números)</p></td>      <td rowspan="1" colspan="1"><p>Data da emissão (DD/MM/AAAA)</p></td>      <td rowspan="1" colspan="1"><p>Nome do bem ou do serviço na NF</p></td>      <td rowspan="1" colspan="1"><p>Descrição do item (características funcionais ou técnicas)</p></td>      <td rowspan="1" colspan="1"><p>Unidade de medida (ex.: m, m <sup>2</sup> , m <sup>3</sup> , g, l, unidade)</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Valor unitário</p></td>      <td rowspan="1" colspan="1"><p>Valor total</p></td>      <td rowspan="1" colspan="1"><p>Código IBGE do Município onde o bem está ou onde o serviço foi prestado</p></td>      <td rowspan="1" colspan="1"><p>Latitude</p></td>      <td rowspan="1" colspan="1"><p>Longitude</p></td>      <td rowspan="1" colspan="1"><p>Endereço físico dos bens ou conjunto de bens TIC instalados</p></td>      <td rowspan="1" colspan="1"><p>Justificativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="11"><p>Preencher para todos os bens ou conjunto de bens, e para todos os serviços</p></td> <td rowspan="1" colspan="4"><p>Preencher apenas para bens ou conjunto de bens de TIC cujo valor seja igual ou superior a R$ 30.000,00</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Classificação do item</p></td> <td rowspan="1" colspan="1"><p>CNPJ do emissor (apenas números)</p></td> <td rowspan="1" colspan="1"><p>Número da nota fiscal (apenas números)</p></td> <td rowspan="1" colspan="1"><p>Data da emissão (DD/MM/AAAA)</p></td> <td rowspan="1" colspan="1"><p>Nome do bem ou do serviço na NF</p></td> <td rowspan="1" colspan="1"><p>Descrição do item (características funcionais ou técnicas)</p></td> <td rowspan="1" colspan="1"><p>Unidade de medida (ex.: m, m <sup>2</sup> , m <sup>3</sup> , g, l, unidade)</p></td> <td rowspan="1" colspan="1"><p>Quantidade</p></td> <td rowspan="1" colspan="1"><p>Valor unitário</p></td> <td rowspan="1" colspan="1"><p>Valor total</p></td> <td rowspan="1" colspan="1"><p>Código IBGE do Município onde o bem está ou onde o serviço foi prestado</p></td> <td rowspan="1" colspan="1"><p>Latitude</p></td> <td rowspan="1" colspan="1"><p>Longitude</p></td> <td rowspan="1" colspan="1"><p>Endereço físico dos bens ou conjunto de bens TIC instalados</p></td> <td rowspan="1" colspan="1"><p>Justificativa</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> <td rowspan="1" colspan="1"><p></p></td> </tr> </tbody> </table>

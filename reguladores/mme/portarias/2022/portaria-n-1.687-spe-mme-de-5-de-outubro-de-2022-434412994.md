@@ -35,4 +35,7 @@ JOSÉ GUILHERME DE LARA RESENDE
 
 GARANTIA FÍSICA DE ENERGIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CEG</p></td>      <td rowspan="1" colspan="1"><p>Usina</p></td>      <td rowspan="1" colspan="1"><p>Potência (kW)</p></td>      <td rowspan="1" colspan="1"><p>GF (MWmed)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UFV.RS.CE.049926-9.02</p></td>      <td rowspan="1" colspan="1"><p>Lins 01</p></td>      <td rowspan="1" colspan="1"><p>90.000</p></td>      <td rowspan="1" colspan="1"><p>26,6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UFV.RS.CE.049927-7.02</p></td>      <td rowspan="1" colspan="1"><p>Lins 02</p></td>      <td rowspan="1" colspan="1"><p>92.000</p></td>      <td rowspan="1" colspan="1"><p>27,2</p></td>     </tr>    </tbody>   </table>
+| CEG | Usina | Potência (kW) | GF (MWmed) |
+| --- | --- | --- | --- |
+| UFV.RS.CE.049926-9.02 | Lins 01 | 90.000 | 26,6 |
+| UFV.RS.CE.049927-7.02 | Lins 02 | 92.000 | 27,2 |

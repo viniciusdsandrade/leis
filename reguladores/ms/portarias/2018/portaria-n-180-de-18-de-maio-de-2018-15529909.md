@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.081458/2015-77</p></td><td><p>JAMES MARCILIO NASCIMENTO CASSIANO</p></td><td><p>2600597</p></td><td><p>PE</p></td><td><p>Vitória de Santo Antão</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.081458/2015-77 | JAMES MARCILIO NASCIMENTO CASSIANO | 2600597 | PE | Vitória de Santo Antão |

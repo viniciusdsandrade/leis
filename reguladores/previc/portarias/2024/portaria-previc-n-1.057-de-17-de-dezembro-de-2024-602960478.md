@@ -29,4 +29,6 @@ RICARDO PENA PINHEIRO
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Dispositivo Regulamentar</p></td>      <td rowspan="1" colspan="1"><p>Valor Atualizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>§2º do art. 263 da Resolução Previc nº 23, de 14 de agosto de 2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 65.773,66 a R$ 5.481.137,80</p></td>     </tr>    </tbody>   </table>
+| Dispositivo Regulamentar | Valor Atualizado |
+| --- | --- |
+| §2º do art. 263 da Resolução Previc nº 23, de 14 de agosto de 2023 | R$ 65.773,66 a R$ 5.481.137,80 |

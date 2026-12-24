@@ -23,7 +23,11 @@ O Diretor do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atr
 
 CONSIDERANDO a solicitação da Secretaria de Fazenda do Estado de RONDÔNIA por meio de mensagem eletrônica do dia 13.05.2019, registrada no processo SEI nº 12004.100475/2019-62, fica alterado o Ato COTEPE/PMPF 10/19, de 9 de maio de 2019, na linha referente à unidade federada supracitada:
 
-<table><tr></tr><tr><td><p>PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL</p></td></tr><tr><td><p>UF</p></td><td><p>GAC</p></td><td><p>GAP</p></td><td><p>DIESEL S10</p></td><td><p>ÓLEO DIESEL</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>AEHC</p></td><td><p>GNV</p></td><td><p>GNI</p></td><td><p>ÓLEO COMBUSTÍVEL</p></td></tr><tr><td></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ Kg)</p></td></tr><tr><td><p>RO</p></td><td><p>*4,7060</p></td><td><p>*4,7060</p></td><td><p>*3,9620</p></td><td><p>*3,8780</p></td><td><p>-</p></td><td><p>**6,0510</p></td><td><p>-</p></td><td><p>*3,8600</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2,9656</p></td><td><p>-</p></td></tr></table>
+| PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UF | GAC | GAP | DIESEL S10 | ÓLEO DIESEL | GLP (P13) | GLP | QAV | AEHC | GNV | GNI | ÓLEO COMBUSTÍVEL |  |
+|  | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ kg) | (R$/ kg) | (R$/ litro) | (R$/ litro) | (R$/ m³) | (R$/ m³) | (R$/ litro) | (R$/ Kg) |
+| RO | \*4,7060 | \*4,7060 | \*3,9620 | \*3,8780 | - | \*\*6,0510 | - | \*3,8600 | - | - | 2,9656 | - |
 
 Notas Explicativas:
 

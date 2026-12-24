@@ -89,4 +89,226 @@ Considerando a Portaria nº 55/GM/MS, de 17 de janeiro de 2019, que desabilita o
 
 LUIZ HENRIQUE MANDETTA
 
-<table><tr></tr><tr><td><p>ANEXO I</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>AC</p></td><td><p>120000</p></td><td><p>SES ACRE</p></td><td><p>106.000,00</p></td><td><p>1.272.000,00</p></td></tr><tr><td><p>AC</p></td><td><p>120040</p></td><td><p>RIO BRANCO</p></td><td><p>25.000,00</p></td><td><p>300.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>131.000,00</p></td><td><p>1.572.000,00</p></td></tr><tr><td><p>ANEXO II</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>AL</p></td><td><p>270000</p></td><td><p>SES ALAGOAS</p></td><td><p>376.000,00</p></td><td><p>4.512.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>17.000,00</p></td><td><p>204.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>393.000,00</p></td><td><p>4.716.000,00</p></td></tr><tr><td><p>ANEXO III</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>AM</p></td><td><p>130000</p></td><td><p>SES AMAZONAS</p></td><td><p>408.000,00</p></td><td><p>4.896.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>21.000,00</p></td><td><p>252.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>429.000,00</p></td><td><p>5.148.000,00</p></td></tr><tr><td><p>ANEXO IV</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>AP</p></td><td><p>160000</p></td><td><p>SES AMAPÁ</p></td><td><p>124.000,00</p></td><td><p>1.488.000,00</p></td></tr><tr><td><p>AP</p></td><td><p>160030</p></td><td><p>MACAPÁ</p></td><td><p>15.000,00</p></td><td><p>180.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>139.000,00</p></td><td><p>1.668.000,00</p></td></tr><tr><td><p>ANEXO V</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>BA</p></td><td><p>290000</p></td><td><p>SES BAHIA</p></td><td><p>593.500,00</p></td><td><p>7.122.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>41.000,00</p></td><td><p>492.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>634.500,00</p></td><td><p>7.614.000,00</p></td></tr><tr><td><p>ANEXO VI</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>CE</p></td><td><p>230000</p></td><td><p>SES CEARÁ</p></td><td><p>508.142,84</p></td><td><p>6.097.714,08</p></td></tr><tr><td><p>CE</p></td><td><p>230190</p></td><td><p>BARBALHA</p></td><td><p>39.285,71</p></td><td><p>471.428,52</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>25.285,74</p></td><td><p>303.428,88</p></td></tr><tr><td><p>CE</p></td><td><p>231290</p></td><td><p>SOBRAL</p></td><td><p>4.285,71</p></td><td><p>51.428,52</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>577.000,00</p></td><td><p>6.924.000,00</p></td></tr><tr><td><p>ANEXO VII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>SES DISTRITO FEDERAL</p></td><td><p>276.000,00</p></td><td><p>3.312.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>276.000,00</p></td><td><p>3.312.000,00</p></td></tr><tr><td><p>ANEXO VIII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>ES</p></td><td><p>320000</p></td><td><p>SES ESPÍRITO SANTO</p></td><td><p>236.000,00</p></td><td><p>2.832.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>320530</p></td><td><p>VITÓRIA</p></td><td><p>25.000,00</p></td><td><p>300.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>261.000,00</p></td><td><p>3.132.000,00</p></td></tr><tr><td><p>ANEXO IX</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>GO</p></td><td><p>520000</p></td><td><p>SES GOIÁS</p></td><td><p>288.000,00</p></td><td><p>3.456.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520110</p></td><td><p>ANÁPOLIS</p></td><td><p>46.000,00</p></td><td><p>552.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520140</p></td><td><p>APARECIDA DE GOIÂNIA</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520450</p></td><td><p>CALDAS NOVAS</p></td><td><p>35.000,00</p></td><td><p>420.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520540</p></td><td><p>CERES</p></td><td><p>35.000,00</p></td><td><p>420.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520800</p></td><td><p>FORMOSA</p></td><td><p>35.000,00</p></td><td><p>420.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520870</p></td><td><p>GOIÂNIA</p></td><td><p>74.000,00</p></td><td><p>888.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521190</p></td><td><p>JATAI</p></td><td><p>2.000,00</p></td><td><p>24.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521250</p></td><td><p>LUZIÂNIA</p></td><td><p>45.000,00</p></td><td><p>540.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521880</p></td><td><p>RIO VERDE</p></td><td><p>40.000,00</p></td><td><p>480.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>522160</p></td><td><p>URUAÇU</p></td><td><p>35.000,00</p></td><td><p>420.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>638.000,00</p></td><td><p>7.656.000,00</p></td></tr><tr><td><p>ANEXO X</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>MA</p></td><td><p>210000</p></td><td><p>SES MARANHÃO</p></td><td><p>327.000,00</p></td><td><p>3.924.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210300</p></td><td><p>CAXIAS</p></td><td><p>2.500,00</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210530</p></td><td><p>IMPERATRIZ</p></td><td><p>2.500,00</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211130</p></td><td><p>SÃO LUIS</p></td><td><p>24.500,00</p></td><td><p>294.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>356.500,00</p></td><td><p>4.278.000,00</p></td></tr><tr><td><p>ANEXO XI</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>SES MINAS GERAIS</p></td><td><p>596.000,00</p></td><td><p>7.152.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310160</p></td><td><p>ALFENAS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310400</p></td><td><p>ARAXÁ</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310620</p></td><td><p>BELO HORIZONTE</p></td><td><p>41.000,00</p></td><td><p>492.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310670</p></td><td><p>BETIM</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310740</p></td><td><p>BOM DESPACHO</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311330</p></td><td><p>CARANGOLA</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>CONTAGEM</p></td><td><p>8.000,00</p></td><td><p>96.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312770</p></td><td><p>GOVERNADOR VALADARES</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314330</p></td><td><p>MONTES CLAROS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314790</p></td><td><p>PASSOS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315210</p></td><td><p>PONTE NOVA</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315250</p></td><td><p>POUSO ALEGRE</p></td><td><p>8.000,00</p></td><td><p>96.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316860</p></td><td><p>TEÓFILO OTONI</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317070</p></td><td><p>VARGINHA</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>706.000,00</p></td><td><p>8.472.000,00</p></td></tr><tr><td><p>ANEXO XII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>MS</p></td><td><p>500000</p></td><td><p>SES MATO GROSSO DO SUL</p></td><td><p>276.000,00</p></td><td><p>3.312.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>32.000,00</p></td><td><p>384.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>308.000,00</p></td><td><p>3.696.000,00</p></td></tr><tr><td><p>ANEXO XIII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>MT</p></td><td><p>510000</p></td><td><p>SES MATO GROSSO</p></td><td><p>221.000,00</p></td><td><p>2.652.000,00</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>CUIABÁ</p></td><td><p>17.000,00</p></td><td><p>204.000,00</p></td></tr><tr><td><p>MT</p></td><td><p>510840</p></td><td><p>VARZEA GRANDE</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>243.000,00</p></td><td><p>2.916.000,00</p></td></tr><tr><td><p>ANEXO XIV</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>PA</p></td><td><p>150000</p></td><td><p>SES PARÁ</p></td><td><p>255.000,00</p></td><td><p>3.060.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150060</p></td><td><p>ALTAMIRA</p></td><td><p>2.000,00</p></td><td><p>24.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150140</p></td><td><p>BELÉM</p></td><td><p>21.000,00</p></td><td><p>252.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150530</p></td><td><p>ORIXIMINÁ</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150680</p></td><td><p>SANTARÉM</p></td><td><p>2.000,00</p></td><td><p>24.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>283.000,00</p></td><td><p>3.396.000,00</p></td></tr><tr><td><p>ANEXO XV</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>PB</p></td><td><p>250000</p></td><td><p>SES PARAÍBA</p></td><td><p>231.000,00</p></td><td><p>2.772.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>250750</p></td><td><p>JOÃO PESSOA</p></td><td><p>17.000,00</p></td><td><p>204.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>248.000,00</p></td><td><p>2.976.000,00</p></td></tr><tr><td><p>ANEXO XVI</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>PE</p></td><td><p>260000</p></td><td><p>SES PERNAMBUCO</p></td><td><p>641.000,00</p></td><td><p>7.692.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>261160</p></td><td><p>RECIFE</p></td><td><p>21.000,00</p></td><td><p>252.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>662.000,00</p></td><td><p>7.944.000,00</p></td></tr><tr><td><p>ANEXO XVII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>PI</p></td><td><p>220000</p></td><td><p>SES PIAUÍ</p></td><td><p>183.000,00</p></td><td><p>2.196.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>27.000,00</p></td><td><p>324.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>210.000,00</p></td><td><p>2.520.000,00</p></td></tr><tr><td><p>ANEXO XVIII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>SES PARANÁ</p></td><td><p>416.000,00</p></td><td><p>4.992.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410370</p></td><td><p>CAMBÉ</p></td><td><p>10.000,00</p></td><td><p>120.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410400</p></td><td><p>CAMPINA GRANDE DO SUL</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410430</p></td><td><p>CAMPO MOURÃO</p></td><td><p>10.000,00</p></td><td><p>120.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410480</p></td><td><p>CASCAVEL</p></td><td><p>10.000,00</p></td><td><p>120.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410490</p></td><td><p>CASTRO</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>62.000,00</p></td><td><p>744.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410830</p></td><td><p>FOZ DO IGUAÇU</p></td><td><p>58.000,00</p></td><td><p>696.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410840</p></td><td><p>FRANCISCO BELTRÃO</p></td><td><p>10.000,00</p></td><td><p>120.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410940</p></td><td><p>GUARAPUAVA</p></td><td><p>10.000,00</p></td><td><p>120.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411150</p></td><td><p>IVAIPORÃ</p></td><td><p>10.000,00</p></td><td><p>120.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411180</p></td><td><p>JACAREZINHO</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411370</p></td><td><p>LONDRINA</p></td><td><p>15.000,00</p></td><td><p>180.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411520</p></td><td><p>MARINGÁ</p></td><td><p>15.000,00</p></td><td><p>180.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411840</p></td><td><p>PARANAVAÍ</p></td><td><p>10.000,00</p></td><td><p>120.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411850</p></td><td><p>PATO BRANCO</p></td><td><p>10.000,00</p></td><td><p>120.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411990</p></td><td><p>PONTA GROSSA</p></td><td><p>10.000,00</p></td><td><p>120.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412625</p></td><td><p>SARANDI</p></td><td><p>10.000,00</p></td><td><p>120.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412820</p></td><td><p>UNIÃO DA VITÓRIA</p></td><td><p>10.000,00</p></td><td><p>120.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>687.000,00</p></td><td><p>8.244.000,00</p></td></tr><tr><td><p>ANEXO XIX</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>RJ</p></td><td><p>330000</p></td><td><p>SES RIO DE JANEIRO</p></td><td><p>350.000,00</p></td><td><p>4.200.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330010</p></td><td><p>ANGRA DOS REIS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330100</p></td><td><p>CAMPOS DOS GOYTACAZES</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330220</p></td><td><p>ITAPERUNA</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330340</p></td><td><p>NOVA FRIBURGO</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330350</p></td><td><p>NOVA IGUAÇU</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330452</p></td><td><p>RIO DAS OSTRAS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330455</p></td><td><p>RIO DE JANEIRO</p></td><td><p>10.000,00</p></td><td><p>120.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330620</p></td><td><p>VASSOURAS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330630</p></td><td><p>VOLTA REDONDA</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>400.000,00</p></td><td><p>4.800.000,00</p></td></tr><tr><td><p>ANEXO XX</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>RN</p></td><td><p>240000</p></td><td><p>SES RIO GRANDE DO NORTE</p></td><td><p>176.000,00</p></td><td><p>2.112.000,00</p></td></tr><tr><td><p>RN</p></td><td><p>240800</p></td><td><p>MOSSORÓ</p></td><td><p>40.000,00</p></td><td><p>480.000,00</p></td></tr><tr><td><p>RN</p></td><td><p>240810</p></td><td><p>NATAL</p></td><td><p>17.000,00</p></td><td><p>204.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>233.000,00</p></td><td><p>2.796.000,00</p></td></tr><tr><td><p>ANEXO XXI</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>RO</p></td><td><p>110000</p></td><td><p>SES RONDÔNIA</p></td><td><p>137.000,00</p></td><td><p>1.644.000,00</p></td></tr><tr><td><p>RO</p></td><td><p>110020</p></td><td><p>PORTO VELHO</p></td><td><p>15.000,00</p></td><td><p>180.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>152.000,00</p></td><td><p>1.824.000,00</p></td></tr><tr><td><p>ANEXO XXII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>RR</p></td><td><p>140000</p></td><td><p>SES RORAIMA</p></td><td><p>106.000,00</p></td><td><p>1.272.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>140010</p></td><td><p>BOA VISTA</p></td><td><p>25.000,00</p></td><td><p>300.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>131.000,00</p></td><td><p>1.572.000,00</p></td></tr><tr><td><p>ANEXO XXIII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>RS</p></td><td><p>430000</p></td><td><p>SES RIO GRANDE DO SUL</p></td><td><p>236.000,00</p></td><td><p>2.832.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430460</p></td><td><p>CANOAS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430510</p></td><td><p>CAXIAS DO SUL</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431410</p></td><td><p>PASSO FUNDO</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431440</p></td><td><p>PELOTAS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431490</p></td><td><p>PORTO ALEGRE</p></td><td><p>26.000,00</p></td><td><p>312.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431560</p></td><td><p>RIO GRANDE</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431720</p></td><td><p>SANTA ROSA</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>432240</p></td><td><p>URUGUAIANA</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>297.000,00</p></td><td><p>3.564.000,00</p></td></tr><tr><td><p>ANEXO XXIV</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>SC</p></td><td><p>420000</p></td><td><p>SES SANTA CATARINA</p></td><td><p>241.000,00</p></td><td><p>2.892.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420240</p></td><td><p>BLUMENAU</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420420</p></td><td><p>CHAPECÓ</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>15.000,00</p></td><td><p>180.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420910</p></td><td><p>JOINVILLE</p></td><td><p>55.000,00</p></td><td><p>660.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>421870</p></td><td><p>TUBARAO</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>326.000,00</p></td><td><p>3.912.000,00</p></td></tr><tr><td><p>ANEXO XXV</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>SE</p></td><td><p>280000</p></td><td><p>SES SERGIPE</p></td><td><p>170.500,00</p></td><td><p>2.046.000,00</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>ARACAJU</p></td><td><p>27.000,00</p></td><td><p>324.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>197.500,00</p></td><td><p>2.370.000,00</p></td></tr><tr><td><p>ANEXO XXVI</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SES SÃO PAULO</p></td><td><p>1.105.000,00</p></td><td><p>13.260.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350550</p></td><td><p>BARRETOS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350600</p></td><td><p>BAURU</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350950</p></td><td><p>CAMPINAS</p></td><td><p>31.000,00</p></td><td><p>372.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351050</p></td><td><p>CARAGUATATUBA</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351620</p></td><td><p>FRANCA</p></td><td><p>40.000,00</p></td><td><p>480.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351880</p></td><td><p>GUARULHOS</p></td><td><p>66.000,00</p></td><td><p>792.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352240</p></td><td><p>ITAPEVA</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352530</p></td><td><p>JAÚ</p></td><td><p>4.500,00</p></td><td><p>54.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>MAUÁ</p></td><td><p>8.000,00</p></td><td><p>96.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353050</p></td><td><p>MOCOCA</p></td><td><p>45.000,00</p></td><td><p>540.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353060</p></td><td><p>MOGI DAS CRUZES</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353440</p></td><td><p>OSASCO</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354340</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354780</p></td><td><p>SANTO ANDRÉ</p></td><td><p>8.000,00</p></td><td><p>96.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354850</p></td><td><p>SANTOS</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354870</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354890</p></td><td><p>SÃO CARLOS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354990</p></td><td><p>SÃO JOSÉ DOS CAMPOS</p></td><td><p>5.000,00</p></td><td><p>60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354980</p></td><td><p>SÃO JOSÉ DO RIO PRETO</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td><p>146.000,00</p></td><td><p>1.752.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355220</p></td><td><p>SOROCABA</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355410</p></td><td><p>TAUBATÉ</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>1.507.500,00</p></td><td><p>18.090.000,00</p></td></tr><tr><td><p>ANEXO XXVII</p></td></tr><tr><td><p></p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>TO</p></td><td><p>170000</p></td><td><p>SES TOCANTINS</p></td><td><p>176.000,00</p></td><td><p>2.112.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>172100</p></td><td><p>PALMAS</p></td><td><p>15.000,00</p></td><td><p>180.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p>191.000,00</p></td><td><p>2.292.000,00</p></td></tr></table>
+| ANEXO I |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| AC | 120000 | SES ACRE | 106.000,00 | 1.272.000,00 |
+| AC | 120040 | RIO BRANCO | 25.000,00 | 300.000,00 |
+| TOTAL |  |  | 131.000,00 | 1.572.000,00 |
+| ANEXO II |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| AL | 270000 | SES ALAGOAS | 376.000,00 | 4.512.000,00 |
+| AL | 270430 | MACEIÓ | 17.000,00 | 204.000,00 |
+| TOTAL |  |  | 393.000,00 | 4.716.000,00 |
+| ANEXO III |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| AM | 130000 | SES AMAZONAS | 408.000,00 | 4.896.000,00 |
+| AM | 130260 | MANAUS | 21.000,00 | 252.000,00 |
+| TOTAL |  |  | 429.000,00 | 5.148.000,00 |
+| ANEXO IV |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| AP | 160000 | SES AMAPÁ | 124.000,00 | 1.488.000,00 |
+| AP | 160030 | MACAPÁ | 15.000,00 | 180.000,00 |
+| TOTAL |  |  | 139.000,00 | 1.668.000,00 |
+| ANEXO V |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| BA | 290000 | SES BAHIA | 593.500,00 | 7.122.000,00 |
+| BA | 292740 | SALVADOR | 41.000,00 | 492.000,00 |
+| TOTAL |  |  | 634.500,00 | 7.614.000,00 |
+| ANEXO VI |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| CE | 230000 | SES CEARÁ | 508.142,84 | 6.097.714,08 |
+| CE | 230190 | BARBALHA | 39.285,71 | 471.428,52 |
+| CE | 230440 | FORTALEZA | 25.285,74 | 303.428,88 |
+| CE | 231290 | SOBRAL | 4.285,71 | 51.428,52 |
+| TOTAL |  |  | 577.000,00 | 6.924.000,00 |
+| ANEXO VII |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| DF | 530000 | SES DISTRITO FEDERAL | 276.000,00 | 3.312.000,00 |
+| TOTAL |  |  | 276.000,00 | 3.312.000,00 |
+| ANEXO VIII |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| ES | 320000 | SES ESPÍRITO SANTO | 236.000,00 | 2.832.000,00 |
+| ES | 320530 | VITÓRIA | 25.000,00 | 300.000,00 |
+| TOTAL |  |  | 261.000,00 | 3.132.000,00 |
+| ANEXO IX |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| GO | 520000 | SES GOIÁS | 288.000,00 | 3.456.000,00 |
+| GO | 520110 | ANÁPOLIS | 46.000,00 | 552.000,00 |
+| GO | 520140 | APARECIDA DE GOIÂNIA | 3.000,00 | 36.000,00 |
+| GO | 520450 | CALDAS NOVAS | 35.000,00 | 420.000,00 |
+| GO | 520540 | CERES | 35.000,00 | 420.000,00 |
+| GO | 520800 | FORMOSA | 35.000,00 | 420.000,00 |
+| GO | 520870 | GOIÂNIA | 74.000,00 | 888.000,00 |
+| GO | 521190 | JATAI | 2.000,00 | 24.000,00 |
+| GO | 521250 | LUZIÂNIA | 45.000,00 | 540.000,00 |
+| GO | 521880 | RIO VERDE | 40.000,00 | 480.000,00 |
+| GO | 522160 | URUAÇU | 35.000,00 | 420.000,00 |
+| TOTAL |  |  | 638.000,00 | 7.656.000,00 |
+| ANEXO X |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| MA | 210000 | SES MARANHÃO | 327.000,00 | 3.924.000,00 |
+| MA | 210300 | CAXIAS | 2.500,00 | 30.000,00 |
+| MA | 210530 | IMPERATRIZ | 2.500,00 | 30.000,00 |
+| MA | 211130 | SÃO LUIS | 24.500,00 | 294.000,00 |
+| TOTAL |  |  | 356.500,00 | 4.278.000,00 |
+| ANEXO XI |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| MG | 310000 | SES MINAS GERAIS | 596.000,00 | 7.152.000,00 |
+| MG | 310160 | ALFENAS | 5.000,00 | 60.000,00 |
+| MG | 310400 | ARAXÁ | 5.000,00 | 60.000,00 |
+| MG | 310620 | BELO HORIZONTE | 41.000,00 | 492.000,00 |
+| MG | 310670 | BETIM | 3.000,00 | 36.000,00 |
+| MG | 310740 | BOM DESPACHO | 5.000,00 | 60.000,00 |
+| MG | 311330 | CARANGOLA | 5.000,00 | 60.000,00 |
+| MG | 311860 | CONTAGEM | 8.000,00 | 96.000,00 |
+| MG | 312770 | GOVERNADOR VALADARES | 5.000,00 | 60.000,00 |
+| MG | 314330 | MONTES CLAROS | 5.000,00 | 60.000,00 |
+| MG | 314790 | PASSOS | 5.000,00 | 60.000,00 |
+| MG | 315210 | PONTE NOVA | 5.000,00 | 60.000,00 |
+| MG | 315250 | POUSO ALEGRE | 8.000,00 | 96.000,00 |
+| MG | 316860 | TEÓFILO OTONI | 5.000,00 | 60.000,00 |
+| MG | 317070 | VARGINHA | 5.000,00 | 60.000,00 |
+| TOTAL |  |  | 706.000,00 | 8.472.000,00 |
+| ANEXO XII |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| MS | 500000 | SES MATO GROSSO DO SUL | 276.000,00 | 3.312.000,00 |
+| MS | 500270 | CAMPO GRANDE | 32.000,00 | 384.000,00 |
+| TOTAL |  |  | 308.000,00 | 3.696.000,00 |
+| ANEXO XIII |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| MT | 510000 | SES MATO GROSSO | 221.000,00 | 2.652.000,00 |
+| MT | 510340 | CUIABÁ | 17.000,00 | 204.000,00 |
+| MT | 510840 | VARZEA GRANDE | 5.000,00 | 60.000,00 |
+| TOTAL |  |  | 243.000,00 | 2.916.000,00 |
+| ANEXO XIV |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| PA | 150000 | SES PARÁ | 255.000,00 | 3.060.000,00 |
+| PA | 150060 | ALTAMIRA | 2.000,00 | 24.000,00 |
+| PA | 150140 | BELÉM | 21.000,00 | 252.000,00 |
+| PA | 150530 | ORIXIMINÁ | 3.000,00 | 36.000,00 |
+| PA | 150680 | SANTARÉM | 2.000,00 | 24.000,00 |
+| TOTAL |  |  | 283.000,00 | 3.396.000,00 |
+| ANEXO XV |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| PB | 250000 | SES PARAÍBA | 231.000,00 | 2.772.000,00 |
+| PB | 250750 | JOÃO PESSOA | 17.000,00 | 204.000,00 |
+| TOTAL |  |  | 248.000,00 | 2.976.000,00 |
+| ANEXO XVI |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| PE | 260000 | SES PERNAMBUCO | 641.000,00 | 7.692.000,00 |
+| PE | 261160 | RECIFE | 21.000,00 | 252.000,00 |
+| TOTAL |  |  | 662.000,00 | 7.944.000,00 |
+| ANEXO XVII |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| PI | 220000 | SES PIAUÍ | 183.000,00 | 2.196.000,00 |
+| PI | 221100 | TERESINA | 27.000,00 | 324.000,00 |
+| TOTAL |  |  | 210.000,00 | 2.520.000,00 |
+| ANEXO XVIII |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| PR | 410000 | SES PARANÁ | 416.000,00 | 4.992.000,00 |
+| PR | 410370 | CAMBÉ | 10.000,00 | 120.000,00 |
+| PR | 410400 | CAMPINA GRANDE DO SUL | 5.000,00 | 60.000,00 |
+| PR | 410430 | CAMPO MOURÃO | 10.000,00 | 120.000,00 |
+| PR | 410480 | CASCAVEL | 10.000,00 | 120.000,00 |
+| PR | 410490 | CASTRO | 3.000,00 | 36.000,00 |
+| PR | 410690 | CURITIBA | 62.000,00 | 744.000,00 |
+| PR | 410830 | FOZ DO IGUAÇU | 58.000,00 | 696.000,00 |
+| PR | 410840 | FRANCISCO BELTRÃO | 10.000,00 | 120.000,00 |
+| PR | 410940 | GUARAPUAVA | 10.000,00 | 120.000,00 |
+| PR | 411150 | IVAIPORÃ | 10.000,00 | 120.000,00 |
+| PR | 411180 | JACAREZINHO | 3.000,00 | 36.000,00 |
+| PR | 411370 | LONDRINA | 15.000,00 | 180.000,00 |
+| PR | 411520 | MARINGÁ | 15.000,00 | 180.000,00 |
+| PR | 411840 | PARANAVAÍ | 10.000,00 | 120.000,00 |
+| PR | 411850 | PATO BRANCO | 10.000,00 | 120.000,00 |
+| PR | 411990 | PONTA GROSSA | 10.000,00 | 120.000,00 |
+| PR | 412625 | SARANDI | 10.000,00 | 120.000,00 |
+| PR | 412820 | UNIÃO DA VITÓRIA | 10.000,00 | 120.000,00 |
+| TOTAL |  |  | 687.000,00 | 8.244.000,00 |
+| ANEXO XIX |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| RJ | 330000 | SES RIO DE JANEIRO | 350.000,00 | 4.200.000,00 |
+| RJ | 330010 | ANGRA DOS REIS | 5.000,00 | 60.000,00 |
+| RJ | 330100 | CAMPOS DOS GOYTACAZES | 5.000,00 | 60.000,00 |
+| RJ | 330220 | ITAPERUNA | 5.000,00 | 60.000,00 |
+| RJ | 330340 | NOVA FRIBURGO | 5.000,00 | 60.000,00 |
+| RJ | 330350 | NOVA IGUAÇU | 5.000,00 | 60.000,00 |
+| RJ | 330452 | RIO DAS OSTRAS | 5.000,00 | 60.000,00 |
+| RJ | 330455 | RIO DE JANEIRO | 10.000,00 | 120.000,00 |
+| RJ | 330620 | VASSOURAS | 5.000,00 | 60.000,00 |
+| RJ | 330630 | VOLTA REDONDA | 5.000,00 | 60.000,00 |
+| TOTAL |  |  | 400.000,00 | 4.800.000,00 |
+| ANEXO XX |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| RN | 240000 | SES RIO GRANDE DO NORTE | 176.000,00 | 2.112.000,00 |
+| RN | 240800 | MOSSORÓ | 40.000,00 | 480.000,00 |
+| RN | 240810 | NATAL | 17.000,00 | 204.000,00 |
+| TOTAL |  |  | 233.000,00 | 2.796.000,00 |
+| ANEXO XXI |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| RO | 110000 | SES RONDÔNIA | 137.000,00 | 1.644.000,00 |
+| RO | 110020 | PORTO VELHO | 15.000,00 | 180.000,00 |
+| TOTAL |  |  | 152.000,00 | 1.824.000,00 |
+| ANEXO XXII |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| RR | 140000 | SES RORAIMA | 106.000,00 | 1.272.000,00 |
+| RR | 140010 | BOA VISTA | 25.000,00 | 300.000,00 |
+| TOTAL |  |  | 131.000,00 | 1.572.000,00 |
+| ANEXO XXIII |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| RS | 430000 | SES RIO GRANDE DO SUL | 236.000,00 | 2.832.000,00 |
+| RS | 430460 | CANOAS | 5.000,00 | 60.000,00 |
+| RS | 430510 | CAXIAS DO SUL | 5.000,00 | 60.000,00 |
+| RS | 431410 | PASSO FUNDO | 5.000,00 | 60.000,00 |
+| RS | 431440 | PELOTAS | 5.000,00 | 60.000,00 |
+| RS | 431490 | PORTO ALEGRE | 26.000,00 | 312.000,00 |
+| RS | 431560 | RIO GRANDE | 5.000,00 | 60.000,00 |
+| RS | 431720 | SANTA ROSA | 5.000,00 | 60.000,00 |
+| RS | 432240 | URUGUAIANA | 5.000,00 | 60.000,00 |
+| TOTAL |  |  | 297.000,00 | 3.564.000,00 |
+| ANEXO XXIV |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| SC | 420000 | SES SANTA CATARINA | 241.000,00 | 2.892.000,00 |
+| SC | 420240 | BLUMENAU | 5.000,00 | 60.000,00 |
+| SC | 420420 | CHAPECÓ | 5.000,00 | 60.000,00 |
+| SC | 420540 | FLORIANÓPOLIS | 15.000,00 | 180.000,00 |
+| SC | 420910 | JOINVILLE | 55.000,00 | 660.000,00 |
+| SC | 421870 | TUBARAO | 5.000,00 | 60.000,00 |
+| TOTAL |  |  | 326.000,00 | 3.912.000,00 |
+| ANEXO XXV |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| SE | 280000 | SES SERGIPE | 170.500,00 | 2.046.000,00 |
+| SE | 280030 | ARACAJU | 27.000,00 | 324.000,00 |
+| TOTAL |  |  | 197.500,00 | 2.370.000,00 |
+| ANEXO XXVI |  |  |  |  |
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| SP | 350000 | SES SÃO PAULO | 1.105.000,00 | 13.260.000,00 |
+| SP | 350550 | BARRETOS | 5.000,00 | 60.000,00 |
+| SP | 350600 | BAURU | 3.000,00 | 36.000,00 |
+| SP | 350950 | CAMPINAS | 31.000,00 | 372.000,00 |
+| SP | 351050 | CARAGUATATUBA | 5.000,00 | 60.000,00 |
+| SP | 351620 | FRANCA | 40.000,00 | 480.000,00 |
+| SP | 351880 | GUARULHOS | 66.000,00 | 792.000,00 |
+| SP | 352240 | ITAPEVA | 5.000,00 | 60.000,00 |
+| SP | 352530 | JAÚ | 4.500,00 | 54.000,00 |
+| SP | 352940 | MAUÁ | 8.000,00 | 96.000,00 |
+| SP | 353050 | MOCOCA | 45.000,00 | 540.000,00 |
+| SP | 353060 | MOGI DAS CRUZES | 3.000,00 | 36.000,00 |
+| SP | 353440 | OSASCO | 5.000,00 | 60.000,00 |
+| SP | 354340 | RIBEIRÃO PRETO | 3.000,00 | 36.000,00 |
+| SP | 354780 | SANTO ANDRÉ | 8.000,00 | 96.000,00 |
+| SP | 354850 | SANTOS | 3.000,00 | 36.000,00 |
+| SP | 354870 | SÃO BERNARDO DO CAMPO | 3.000,00 | 36.000,00 |
+| SP | 354890 | SÃO CARLOS | 5.000,00 | 60.000,00 |
+| SP | 354990 | SÃO JOSÉ DOS CAMPOS | 5.000,00 | 60.000,00 |
+| SP | 354980 | SÃO JOSÉ DO RIO PRETO | 3.000,00 | 36.000,00 |
+| SP | 355030 | SÃO PAULO | 146.000,00 | 1.752.000,00 |
+| SP | 355220 | SOROCABA | 3.000,00 | 36.000,00 |
+| SP | 355410 | TAUBATÉ | 3.000,00 | 36.000,00 |
+| TOTAL |  |  | 1.507.500,00 | 18.090.000,00 |
+| ANEXO XXVII |  |  |  |  |
+|  | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| TO | 170000 | SES TOCANTINS | 176.000,00 | 2.112.000,00 |
+| TO | 172100 | PALMAS | 15.000,00 | 180.000,00 |
+| TOTAL |  |  | 191.000,00 | 2.292.000,00 |

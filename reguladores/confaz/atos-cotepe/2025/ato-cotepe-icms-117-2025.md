@@ -31,7 +31,11 @@ I - o item 230 ao campo referente ao Estado de São Paulo do Anexo II:
 
 “ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP,<br> Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA<br> /OPERAÇÃO INTERNA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>230</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p> </td> <td> <p>17.246.618/0001-39</p> </td> <td> <p>126.755.560.116</p> </td> <td> <p>ITUMBIARA TRADING COMERCIO IMPORTACAO E EXPORTACAO LTDA</p> </td> <td> <p>16.09.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP,<br>Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA<br>/OPERAÇÃO INTERNA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>230</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>17.246.618/0001-39</td><td>126.755.560.116</td><td>ITUMBIARA TRADING COMERCIO IMPORTACAO E EXPORTACAO LTDA</td><td>16.09.2025</td></tr>
+</table>
 
 ”.
 
@@ -39,7 +43,20 @@ II - os itens 39 a 48 ao campo referente ao Estado de São Paulo do Anexo IV:
 
 “ANEXO IV
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (EAC)</p> </td> <td> <p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>Operação Interna e Interestadual<br> Armazenagem</p> </td> <td> <p>45.335.934/0001-12</p> </td> <td> <p>134.310.253.116</p> </td> <td> <p>ECE S.A</p> </td> <td> <p>10.09.2025</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>Operação Interna e Interestadual<br> Armazenagem</p> </td> <td> <p>45.335.934/0009-70</p> </td> <td> <p>503.137.395.116</p> </td> <td> <p>ECE S.A</p> </td> <td> <p>10.09.2025</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>Operação Interna e Interestadual<br> Armazenagem</p> </td> <td> <p>45.335.934/0020-85</p> </td> <td> <p>664.325.936.114</p> </td> <td> <p>ECE S.A</p> </td> <td> <p>10.09.2025</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>Operação Interna e Interestadual<br> Armazenagem</p> </td> <td> <p>45.335.934/0019-41</p> </td> <td> <p>543.060.278.119</p> </td> <td> <p>ECE S.A</p> </td> <td> <p>10.09.2025</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>Operação Interna e Interestadual<br> Armazenagem</p> </td> <td> <p>45.335.934/0017-80</p> </td> <td> <p>664.325.927.113</p> </td> <td> <p>ECE S.A</p> </td> <td> <p>10.09.2025</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>Operação Interna e Interestadual<br> Armazenagem</p> </td> <td> <p>45.335.934/0018-60</p> </td> <td> <p>543.060.269.118</p> </td> <td> <p>ECE S.A</p> </td> <td> <p>10.09.2025</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>Operação Interna e Interestadual<br> Armazenagem</p> </td> <td> <p>45.335.934/0015-18</p> </td> <td> <p>391.202.918.110</p> </td> <td> <p>ECE S.A</p> </td> <td> <p>10.09.2025</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>Operação Interna e Interestadual<br> Armazenagem</p> </td> <td> <p>45.335.934/0013-56</p> </td> <td> <p>205.053.503.110</p> </td> <td> <p>ECE S.A</p> </td> <td> <p>10.09.2025</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>Operação Interna e Interestadual<br> Armazenagem</p> </td> <td> <p>45.335.934/0016-07</p> </td> <td> <p>664.325.918.112</p> </td> <td> <p>ECE S.A</p> </td> <td> <p>10.09.2025</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>Operação Interna e Interestadual<br> Armazenagem</p> </td> <td> <p>45.335.934/0014-37</p> </td> <td> <p>453.175.253.118</p> </td> <td> <p>ECE S.A</p> </td> <td> <p>10.09.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>39</td><td>SP</td><td>EAC</td><td>Operação Interna e Interestadual<br>Armazenagem</td><td>45.335.934/0001-12</td><td>134.310.253.116</td><td>ECE S.A</td><td>10.09.2025</td></tr>
+<tr><td>40</td><td>SP</td><td>EAC</td><td>Operação Interna e Interestadual<br>Armazenagem</td><td>45.335.934/0009-70</td><td>503.137.395.116</td><td>ECE S.A</td><td>10.09.2025</td></tr>
+<tr><td>41</td><td>SP</td><td>EAC</td><td>Operação Interna e Interestadual<br>Armazenagem</td><td>45.335.934/0020-85</td><td>664.325.936.114</td><td>ECE S.A</td><td>10.09.2025</td></tr>
+<tr><td>42</td><td>SP</td><td>EAC</td><td>Operação Interna e Interestadual<br>Armazenagem</td><td>45.335.934/0019-41</td><td>543.060.278.119</td><td>ECE S.A</td><td>10.09.2025</td></tr>
+<tr><td>43</td><td>SP</td><td>EAC</td><td>Operação Interna e Interestadual<br>Armazenagem</td><td>45.335.934/0017-80</td><td>664.325.927.113</td><td>ECE S.A</td><td>10.09.2025</td></tr>
+<tr><td>44</td><td>SP</td><td>EAC</td><td>Operação Interna e Interestadual<br>Armazenagem</td><td>45.335.934/0018-60</td><td>543.060.269.118</td><td>ECE S.A</td><td>10.09.2025</td></tr>
+<tr><td>45</td><td>SP</td><td>EAC</td><td>Operação Interna e Interestadual<br>Armazenagem</td><td>45.335.934/0015-18</td><td>391.202.918.110</td><td>ECE S.A</td><td>10.09.2025</td></tr>
+<tr><td>46</td><td>SP</td><td>EAC</td><td>Operação Interna e Interestadual<br>Armazenagem</td><td>45.335.934/0013-56</td><td>205.053.503.110</td><td>ECE S.A</td><td>10.09.2025</td></tr>
+<tr><td>47</td><td>SP</td><td>EAC</td><td>Operação Interna e Interestadual<br>Armazenagem</td><td>45.335.934/0016-07</td><td>664.325.918.112</td><td>ECE S.A</td><td>10.09.2025</td></tr>
+<tr><td>48</td><td>SP</td><td>EAC</td><td>Operação Interna e Interestadual<br>Armazenagem</td><td>45.335.934/0014-37</td><td>453.175.253.118</td><td>ECE S.A</td><td>10.09.2025</td></tr>
+</table>
 
 ”.
 

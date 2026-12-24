@@ -25,7 +25,9 @@ Acrescenta item ao anexo único do Ato Cotepe/ICMS nº 2/08 que divulga relaçã
 
 **Art. 1º** Acrescentar o item 11 ao Anexo Único do Ato COTEPE/ICMS nº 2 , de 14 de abril de 2008, com a seguinte redação:
 
-<table><tr><td>      <p>                        </p><p></p>                  </td>     <td>      <p>       EMPRESA      </p>     </td>     <td>      <p>       ENDEREÇO      </p>     </td>     <td>      <p>       INSCRIÇÃO ESTADUAL      </p>     </td>     <td>      <p>               C.N.P.J.        </p><p></p>                  </td>     <td>      <p>       COR DOS ”PALETES” E “CONTENTORES”      </p>     </td>     <td>      <p>       MARCA DISTINTIVA      </p>     </td>    </tr><tr><td>      <p>               11        </p><p></p>                  </td>     <td>      <p>       AL DE      </p>      <p>       CARVALHO FERREIRA PISSINATTI EMBALAGENS               </p><p></p>                  </td>     <td>      <p>       Av. Carlos Franco de Faria, n. 10, Distrito    Industrial Getulio Vargas II Mogi Guaçu- São Paulo      </p>      <p>                        </p><p></p>                  </td>     <td>      <p>       455.159.050.115               </p><p></p>                  </td>     <td>      <p>       071.976.708/0001-20               </p><p></p>                  </td>     <td>      <p>       palha               </p><p></p>                  </td>     <td>      <p>       “CIAP”               </p><p></p>                  </td>    </tr></table>
+|  | EMPRESA | ENDEREÇO | INSCRIÇÃO ESTADUAL | C.N.P.J. | COR DOS ”PALETES” E “CONTENTORES” | MARCA DISTINTIVA |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 | AL DE<br>CARVALHO FERREIRA PISSINATTI EMBALAGENS | Av. Carlos Franco de Faria, n. 10, Distrito Industrial Getulio Vargas II Mogi Guaçu- São Paulo | 455.159.050.115 | 071.976.708/0001-20 | palha | “CIAP” |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de outubro de 2010.
 

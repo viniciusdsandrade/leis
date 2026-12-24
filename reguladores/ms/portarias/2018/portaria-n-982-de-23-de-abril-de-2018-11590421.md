@@ -35,15 +35,24 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos da Unidade de Tratamento Intensivo - UTI Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>0011746</p></td><td><p>Hospital Santa Casa de Vitória - Irmandade da Santa Casa de Misericórdia de Vitória - Vitória/ES</p></td><td><p></p></td></tr><tr><td><p>26.10 Neonatal</p></td><td><p></p></td><td><p>06</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 0011746 | Hospital Santa Casa de Vitória - Irmandade da Santa Casa de Misericórdia de Vitória - Vitória/ES |  |
+| 26.10 Neonatal |  | 06 |
 
 **Art. 2º** Fica estabelecida a dedução de recursos do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 241.274,88 (duzentos e quarenta e um mil, duzentos e setenta e quatro reais e oitenta e oito centavos), incorporados ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar do Estado do Espírito Santo, em decorrência da desabilitação de que trata o Art. 1º, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>LEITOS UTI TIPO II</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>PORTARIA DE CUSTEIO</p></td><td><p>VALORA SER DEDUZIDO DO TETO MAC R$ ANO</p></td></tr><tr><td><p>ES</p></td><td><p>VITÓRIA</p></td><td><p>Hospital Santa Casa de Vitória</p></td><td><p>11746</p></td><td><p>Estadual</p></td><td><p>6 LEITOS UTI NEONATAL</p></td><td><p>PT/GM 2.259 DE 26/11/2003</p></td><td><p>PT/GM 2.367 DE 15/12/2003</p></td><td><p>R$ 241.274,88</p></td></tr><tr><td><p>TOTAL A SER DEDUZIDO DO TETO MAC</p></td><td><p>06 LEITOS</p></td><td><p></p></td><td><p></p></td><td><p>R$ 241.274,88</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | LEITOS UTI TIPO II | PORTARIA DE HABILITAÇÃO | PORTARIA DE CUSTEIO | VALORA SER DEDUZIDO DO TETO MAC R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | VITÓRIA | Hospital Santa Casa de Vitória | 11746 | Estadual | 6 LEITOS UTI NEONATAL | PT/GM 2.259 DE 26/11/2003 | PT/GM 2.367 DE 15/12/2003 | R$ 241.274,88 |
+| TOTAL A SER DEDUZIDO DO TETO MAC | 06 LEITOS |  |  | R$ 241.274,88 |  |  |  |  |
 
 **Art. 3º** Fica desabilitado o número de leitos da Unidade de Cuidado Intermediário do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>0011746</p></td><td><p>Hospital Santa Casa de Vitória - Irmandade da Santa Casa de Misericórdia de Vitória - Vitória/ES</p></td><td><p></p></td></tr><tr><td><p>28.01 Cuidado Intermediário</p></td><td><p></p></td><td><p>05</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 0011746 | Hospital Santa Casa de Vitória - Irmandade da Santa Casa de Misericórdia de Vitória - Vitória/ES |  |
+| 28.01 Cuidado Intermediário |  | 05 |
 
 **Parágrafo único.** Os 5 (cinco) leitos de Cuidado Intermediário desabilitados referenciados neste art. foram habilitados e custeados pelo respectivo Gestor, não havendo assim, repasses de recursos para custeio por parte da União.
 

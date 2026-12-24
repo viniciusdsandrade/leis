@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57044/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57044/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57044"
-sha256_texto: "f5e197852b1da01249ea69f35e3efa0858a01f1e7fc60477ccd576033b7eee3d"
+sha256_texto: "63ba0637a8c7beb947ecd8cb16d24e6950088d3a7b0de547cece5eb785d866a7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 39, de 4 de setembro de 2014
@@ -41,4 +41,9 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento de IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06.336.675/0001-92</p>  		</td>  		<td>  			<p>IG  			IPEGUASSU</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>56.925.019/0001-01</p>  		</td>  		<td>  			<p>SKARLOFF  			SEVEN LIMAO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>56.925.019/0001-01</p>  		</td>  		<td>  			<p>SKARLOFF  			SEVEN MARACUJA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>56.925.019/0001-01</p>  		</td>  		<td>  			<p>FELINA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 06.336.675/0001-92 | IG IPEGUASSU | De 376ml até 670ml | 2208.40.00 | M |
+| 56.925.019/0001-01 | SKARLOFF SEVEN LIMAO | De 671ml até 1000ml | 2206.00.90 | G |
+| 56.925.019/0001-01 | SKARLOFF SEVEN MARACUJA | De 671ml até 1000ml | 2206.00.90 | G |
+| 56.925.019/0001-01 | FELINA | De 671ml até 1000ml | 2206.00.90 | D |

@@ -119,14 +119,50 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Amaury Rainho Neto.</p></td><td><p>CPF: 053.743.579-48.</p></td></tr><tr><td><p>Representante legal: Nicolas Paul Antoine Thouverez.</p></td><td><p>CPF: 233.971.118-54.</p></td></tr><tr><td><p>Responsável técnico: Vitor Rodrigo Alves Emerenciano.</p></td><td><p>CPF: 046.596.904-66.</p></td></tr><tr><td><p>Contador: Olivia Raquel Vieira dos Santos.</p></td><td><p>CPF: 118.055.627-54.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>143.789.100,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>4.195.100,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>4.478.300,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>152.462.500,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>130.488.610,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>3.807.050,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>4.064.960,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>138.360.620,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de fevereiro de 2022 a 1º de dezembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Amaury Rainho Neto. | CPF: 053.743.579-48. |
+| Representante legal: Nicolas Paul Antoine Thouverez. | CPF: 233.971.118-54. |
+| Responsável técnico: Vitor Rodrigo Alves Emerenciano. | CPF: 046.596.904-66. |
+| Contador: Olivia Raquel Vieira dos Santos. | CPF: 118.055.627-54. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 143.789.100,00. |
+| Serviços | 4.195.100,00. |
+| Outros | 4.478.300,00. |
+| Total (1) | 152.462.500,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 130.488.610,00. |
+| Serviços | 3.807.050,00. |
+| Outros | 4.064.960,00. |
+| Total (2) | 138.360.620,00. |
+| Período de execução do projeto: De 1º de fevereiro de 2022 a 1º de dezembro de 2022. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Voltalia Energia do Brasil Ltda.</p><p>Voltalia S.A.</p></td><td><p>CNPJ</p><p>08.351.042/0001-89.</p><p>08.477.084/0001-60.</p></td><td><p>Participação</p><p>10 %</p><p>90 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Voltalia Energia do Brasil Ltda.<br>Voltalia S.A. | CNPJ<br>08.351.042/0001-89.<br>08.477.084/0001-60. | Participação<br>10 %<br>90 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Vila Acre II</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>719020</p></td><td><p>9442056</p></td></tr><tr><td><p>2</p></td><td><p>719017</p></td><td><p>9441663</p></td></tr><tr><td><p>3</p></td><td><p>719019</p></td><td><p>9441297</p></td></tr><tr><td><p>4</p></td><td><p>719019</p></td><td><p>9440938</p></td></tr><tr><td><p>5</p></td><td><p>719395</p></td><td><p>9439607</p></td></tr><tr><td><p>6</p></td><td><p>719389</p></td><td><p>9439912</p></td></tr><tr><td><p>7</p></td><td><p>719385</p></td><td><p>9439256</p></td></tr><tr><td><p>8</p></td><td><p>719399</p></td><td><p>9438918</p></td></tr><tr><td><p>9</p></td><td><p>719395</p></td><td><p>9438584</p></td></tr><tr><td><p>10</p></td><td><p>717856</p></td><td><p>9439509</p></td></tr><tr><td><p>11</p></td><td><p>717870</p></td><td><p>9439199</p></td></tr><tr><td><p>12</p></td><td><p>717893</p></td><td><p>9438878</p></td></tr><tr><td><p>13</p></td><td><p>717893</p></td><td><p>9438573</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Vila Acre II |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 719020 | 9442056 |
+| 2 | 719017 | 9441663 |
+| 3 | 719019 | 9441297 |
+| 4 | 719019 | 9440938 |
+| 5 | 719395 | 9439607 |
+| 6 | 719389 | 9439912 |
+| 7 | 719385 | 9439256 |
+| 8 | 719399 | 9438918 |
+| 9 | 719395 | 9438584 |
+| 10 | 717856 | 9439509 |
+| 11 | 717870 | 9439199 |
+| 12 | 717893 | 9438878 |
+| 13 | 717893 | 9438573 |
 
 Fuso/Datum: 24S/SIRGAS2000.

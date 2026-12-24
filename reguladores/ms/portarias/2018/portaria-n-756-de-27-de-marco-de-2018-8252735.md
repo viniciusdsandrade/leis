@@ -53,4 +53,6 @@ RICARDO BARROS
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>AC</p></td><td><p>Sena Madureira</p></td><td><p>Instituto Socioeducativo PURUS</p></td><td><p>Municipal</p></td><td><p>42</p></td><td><p>R$ 8.556,00</p></td><td><p>R$ 8.556,00</p></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| AC | Sena Madureira | Instituto Socioeducativo PURUS | Municipal | 42 | R$ 8.556,00 | R$ 8.556,00 |

@@ -77,6 +77,58 @@ PROPOSTA DE LISTAS DE UNIDADES JURISDICIONADAS
 
 2019-2020
 
-<table><tr></tr><tr><td><p>LUJ</p><p>2019-2020</p></td><td><p>LUJ</p><p>2017-2018</p></td><td><p>VINCULADOR</p></td><td><p>SIGLA</p></td><td><p>HD</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Lista 01</p></td><td><p>Lista 04</p></td><td><p>MINISTÉRIO DA CIÊNCIA, TECNOLOGIA, INOVAÇÕES E COMUNICAÇÕES</p></td><td><p>PE-MCTI</p></td><td><p>322</p></td></tr><tr><td></td><td><p>Lista 01</p></td><td><p>MINISTÉRIO DA EDUCAÇÃO (Vinculador)</p></td><td><p>PE-MEC</p></td><td><p>394</p></td></tr><tr><td></td><td><p>Lista 01</p></td><td><p>MINISTÉRIO DA TRANSPARÊNCIA E CONTROLADORIA-GERAL DA UNIÃO</p></td><td><p>PE-CGU</p></td><td><p>56</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>772</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Lista 02</p></td><td><p>Lista 03</p></td><td><p>MINISTÉRIO DA INTEGRAÇÃO</p></td><td><p>PE-MI</p></td><td><p>194</p></td></tr><tr><td></td><td><p>Lista 02</p></td><td><p>MINISTÉRIO DAS CIDADES</p></td><td><p>PE-MICI</p></td><td><p>300</p></td></tr><tr><td></td><td><p>Lista 02</p></td><td><p>MINISTÉRIO DO PLANEJAMENTO, DESENVOLVIMENTO E GESTÃO</p></td><td><p>PE-MP</p></td><td><p>353</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>847</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Lista 03</p></td><td><p>Lista 03</p></td><td><p>MINISTÉRIO DA SAÚDE</p></td><td><p>PE-MS</p></td><td><p>557</p></td></tr><tr><td></td><td><p>Lista 10</p></td><td><p>MINISTÉRIO DO DESENVOLVIMENTO SOCIAL</p></td><td><p>PE-MDS</p></td><td><p>99</p></td></tr><tr><td></td><td><p>Lista 08</p></td><td><p>PODER LEGISLATIVO</p></td><td><p>PL</p></td><td><p>58</p></td></tr><tr><td></td><td><p>Lista 04</p></td><td><p>TRIBUNAL DE CONTAS DA UNIÃO</p></td><td><p>PL-TCU</p></td><td><p>33</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>747</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Lista 04</p></td><td><p>Lista 08</p></td><td><p>MINISTÉRIO DOS TRANSPORTES, PORTOS E AVIAÇÃO CIVIL (Vinculador)</p></td><td><p>PE-MT</p></td><td><p>419</p></td></tr><tr><td></td><td><p>Lista 04</p></td><td><p>PRESIDÊNCIA DA REPÚBLICA</p></td><td><p>PE-PR</p></td><td><p>352</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>771</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Lista 05</p></td><td><p>Lista 05</p></td><td><p>MINISTÉRIO DA FAZENDA</p></td><td><p>PE-MF</p></td><td><p>726</p></td></tr><tr><td></td><td><p>Lista 02</p></td><td><p>CONSELHO NACIONAL DO MINISTÉRIO PÚBLICO</p></td><td><p>CNMP</p></td><td><p>6</p></td></tr><tr><td></td><td><p>Lista 02</p></td><td><p>MINISTÉRIO PÚBLICO DA UNIÃO</p></td><td><p>MPU</p></td><td><p>9</p></td></tr><tr><td></td><td><p>Lista 07</p></td><td><p>DEFENSORIA PÚBLICA DA UNIÃO</p></td><td><p>DPU</p></td><td><p>4</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>745</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Lista 06</p></td><td><p>Novo</p></td><td><p>MINISTÉRIO DE MINAS E ENERGIA (Petróleo e Gás)</p></td><td><p>PE-MME-PET</p></td><td><p>258</p></td></tr><tr><td></td><td><p>Novo</p></td><td><p>MINISTÉRIO DA EDUCAÇÃO (Universidades)</p></td><td><p>PE-MEC-UNI</p></td><td><p>495</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>753</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Lista 07</p></td><td><p>Lista 07</p></td><td><p>MINISTÉRIO DE MINAS E ENERGIA (Vinculador)</p></td><td><p>PE-MME</p></td><td><p>802</p></td></tr><tr><td></td><td><p>Lista 09</p></td><td><p>MINISTÉRIO DAS RELAÇÕES EXTERIORES</p></td><td><p>PE-MRE</p></td><td><p>13</p></td></tr><tr><td></td><td><p>Novo</p></td><td><p>MINISTÉRIO EXTRAORDINÁRIO DA SEGURANÇA PÚBLICA</p></td><td><p>PE-MESP</p></td><td><p>-</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>815</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Lista 08</p></td><td><p>Novo</p></td><td><p>MINISTÉRIO DOS TRANSPORTES, PORTOS E AVIAÇÃO CIVIL (Rodovias e Ferrovias)</p></td><td><p>PE-MT-ROD</p></td><td><p>611</p></td></tr><tr><td></td><td><p>Lista 05</p></td><td><p>PODER JUDICIÁRIO</p></td><td><p>PJ</p></td><td><p>185</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>796</p></td></tr></table>
+| LUJ<br>2019-2020 | LUJ<br>2017-2018 | VINCULADOR | SIGLA | HD |
+| --- | --- | --- | --- | --- |
+| Lista 01 | Lista 04 | MINISTÉRIO DA CIÊNCIA, TECNOLOGIA, INOVAÇÕES E COMUNICAÇÕES | PE-MCTI | 322 |
+|  | Lista 01 | MINISTÉRIO DA EDUCAÇÃO (Vinculador) | PE-MEC | 394 |
+|  | Lista 01 | MINISTÉRIO DA TRANSPARÊNCIA E CONTROLADORIA-GERAL DA UNIÃO | PE-CGU | 56 |
+|  |  |  |  | 772 |
+| Lista 02 | Lista 03 | MINISTÉRIO DA INTEGRAÇÃO | PE-MI | 194 |
+|  | Lista 02 | MINISTÉRIO DAS CIDADES | PE-MICI | 300 |
+|  | Lista 02 | MINISTÉRIO DO PLANEJAMENTO, DESENVOLVIMENTO E GESTÃO | PE-MP | 353 |
+|  |  |  |  | 847 |
+| Lista 03 | Lista 03 | MINISTÉRIO DA SAÚDE | PE-MS | 557 |
+|  | Lista 10 | MINISTÉRIO DO DESENVOLVIMENTO SOCIAL | PE-MDS | 99 |
+|  | Lista 08 | PODER LEGISLATIVO | PL | 58 |
+|  | Lista 04 | TRIBUNAL DE CONTAS DA UNIÃO | PL-TCU | 33 |
+|  |  |  |  | 747 |
+| Lista 04 | Lista 08 | MINISTÉRIO DOS TRANSPORTES, PORTOS E AVIAÇÃO CIVIL (Vinculador) | PE-MT | 419 |
+|  | Lista 04 | PRESIDÊNCIA DA REPÚBLICA | PE-PR | 352 |
+|  |  |  |  | 771 |
+| Lista 05 | Lista 05 | MINISTÉRIO DA FAZENDA | PE-MF | 726 |
+|  | Lista 02 | CONSELHO NACIONAL DO MINISTÉRIO PÚBLICO | CNMP | 6 |
+|  | Lista 02 | MINISTÉRIO PÚBLICO DA UNIÃO | MPU | 9 |
+|  | Lista 07 | DEFENSORIA PÚBLICA DA UNIÃO | DPU | 4 |
+|  |  |  |  | 745 |
+| Lista 06 | Novo | MINISTÉRIO DE MINAS E ENERGIA (Petróleo e Gás) | PE-MME-PET | 258 |
+|  | Novo | MINISTÉRIO DA EDUCAÇÃO (Universidades) | PE-MEC-UNI | 495 |
+|  |  |  |  | 753 |
+| Lista 07 | Lista 07 | MINISTÉRIO DE MINAS E ENERGIA (Vinculador) | PE-MME | 802 |
+|  | Lista 09 | MINISTÉRIO DAS RELAÇÕES EXTERIORES | PE-MRE | 13 |
+|  | Novo | MINISTÉRIO EXTRAORDINÁRIO DA SEGURANÇA PÚBLICA | PE-MESP | - |
+|  |  |  |  | 815 |
+| Lista 08 | Novo | MINISTÉRIO DOS TRANSPORTES, PORTOS E AVIAÇÃO CIVIL (Rodovias e Ferrovias) | PE-MT-ROD | 611 |
+|  | Lista 05 | PODER JUDICIÁRIO | PJ | 185 |
+|  |  |  |  | 796 |
 
-<table><tr></tr><tr><td><p>LUJ</p><p>2019-2020</p></td><td><p>LUJ</p><p>2017-2018</p></td><td><p>VINCULADOR</p></td><td><p>SIGLA</p></td><td><p>HD</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Lista 09</p></td><td><p>Lista 09</p></td><td><p>CONSELHOS DE FISCALIZAÇÃO DO EXERCÍCIO PROFISSIONAL</p></td><td><p>PE-CONS</p></td><td><p>169</p></td></tr><tr><td></td><td><p>Lista 06</p></td><td><p>MINISTÉRIO DO TRABALHO</p></td><td><p>PE-MT</p></td><td><p>131</p></td></tr><tr><td></td><td><p>Lista 09</p></td><td><p>MINISTÉRIO DA INDÚSTRIA E COMÉRCIO</p></td><td><p>PE-MIC</p></td><td><p>37</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>337</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Lista 10</p></td><td><p>Lista 06</p></td><td><p>MINISTÉRIO DO TURISMO</p></td><td><p>PE-MTUR</p></td><td><p>48</p></td></tr><tr><td></td><td><p>Lista 10</p></td><td><p>MINISTÉRIO DA CULTURA</p></td><td><p>PE-MINC</p></td><td><p>64</p></td></tr><tr><td></td><td><p>Novo</p></td><td><p>SERVIÇOS SOCIAIS AUTÔNOMOS (Sistema S)</p></td><td><p>PE-SS</p></td><td><p>206</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>318</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Lista 11</p></td><td><p>Lista 04</p></td><td><p>MINISTÉRIO DA DEFESA</p></td><td><p>PE-MD</p></td><td><p>71</p></td></tr><tr><td></td><td><p>Lista 11</p></td><td><p>MINISTÉRIO DA DEFESA/COMANDO DA AERONÁUTICA</p></td><td><p>PE-MD/CA</p></td><td><p>38</p></td></tr><tr><td></td><td><p>Lista 11</p></td><td><p>MINISTÉRIO DA DEFESA/COMANDO DA MARINHA</p></td><td><p>PE-MD/CM</p></td><td><p>7</p></td></tr><tr><td></td><td><p>Lista 11</p></td><td><p>MINISTÉRIO DA DEFESA/COMANDO DO EXÉRCITO</p></td><td><p>PE-MD/CE</p></td><td><p>34</p></td></tr><tr><td></td><td><p>Novo</p></td><td><p>MINISTÉRIO DOS DIREITOS HUMANOS</p></td><td><p>PE-MDH</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Lista 04</p></td><td><p>MINISTÉRIO DA JUSTIÇA</p></td><td><p>PE-MJ</p></td><td><p>133</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>285</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Lista 12</p></td><td><p>Lista 12</p></td><td><p>MINISTÉRIO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO</p></td><td><p>PE-MAPA</p></td><td><p>62</p></td></tr><tr><td></td><td><p>Lista 06</p></td><td><p>MINISTÉRIO DOS ESPORTES</p></td><td><p>PE-MESP</p></td><td><p>207</p></td></tr><tr><td></td><td><p>Lista 12</p></td><td><p>MINISTÉRIO DO MEIO AMBIENTE</p></td><td><p>PE-MMA</p></td><td><p>72</p><p></p></td></tr><tr><td></td><td></td><td></td><td><p>TOTAL</p></td><td><p>7.527</p></td></tr></table>
+| LUJ<br>2019-2020 | LUJ<br>2017-2018 | VINCULADOR | SIGLA | HD |
+| --- | --- | --- | --- | --- |
+| Lista 09 | Lista 09 | CONSELHOS DE FISCALIZAÇÃO DO EXERCÍCIO PROFISSIONAL | PE-CONS | 169 |
+|  | Lista 06 | MINISTÉRIO DO TRABALHO | PE-MT | 131 |
+|  | Lista 09 | MINISTÉRIO DA INDÚSTRIA E COMÉRCIO | PE-MIC | 37 |
+|  |  |  |  | 337 |
+| Lista 10 | Lista 06 | MINISTÉRIO DO TURISMO | PE-MTUR | 48 |
+|  | Lista 10 | MINISTÉRIO DA CULTURA | PE-MINC | 64 |
+|  | Novo | SERVIÇOS SOCIAIS AUTÔNOMOS (Sistema S) | PE-SS | 206 |
+|  |  |  |  | 318 |
+| Lista 11 | Lista 04 | MINISTÉRIO DA DEFESA | PE-MD | 71 |
+|  | Lista 11 | MINISTÉRIO DA DEFESA/COMANDO DA AERONÁUTICA | PE-MD/CA | 38 |
+|  | Lista 11 | MINISTÉRIO DA DEFESA/COMANDO DA MARINHA | PE-MD/CM | 7 |
+|  | Lista 11 | MINISTÉRIO DA DEFESA/COMANDO DO EXÉRCITO | PE-MD/CE | 34 |
+|  | Novo | MINISTÉRIO DOS DIREITOS HUMANOS | PE-MDH | 2 |
+|  | Lista 04 | MINISTÉRIO DA JUSTIÇA | PE-MJ | 133 |
+|  |  |  |  | 285 |
+| Lista 12 | Lista 12 | MINISTÉRIO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO | PE-MAPA | 62 |
+|  | Lista 06 | MINISTÉRIO DOS ESPORTES | PE-MESP | 207 |
+|  | Lista 12 | MINISTÉRIO DO MEIO AMBIENTE | PE-MMA | 72 |
+|  |  |  | TOTAL | 7.527 |

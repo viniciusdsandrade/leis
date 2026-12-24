@@ -21,7 +21,30 @@ O Conselho Universitário da Universidade Federal de Ouro Preto, em sua Reunião
 
 **Art. 1º** Homologar o resultado final do Concurso Público para o provimento de cargos da carreira Técnico-Administrativa em Educação, objeto do EDITAL PROGEP Nº 87, de 21 de dezembro de 2023, conforme disposto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Cargo: 203 - Engenheiro/ Engenharia Geológica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CAMPUS: OURO PRETO / MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103264</p></td>      <td rowspan="1" colspan="1"><p>ITALO LOPES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>97,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102038</p></td>      <td rowspan="1" colspan="1"><p>STENIO TOLEDO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>87,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102736</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO BRANDAO NOGUEIRA</p></td>      <td rowspan="1" colspan="1"><p>79,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100764</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO PENA TESTASICCA</p></td>      <td rowspan="1" colspan="1"><p>73,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101817</p></td>      <td rowspan="1" colspan="1"><p>SYRO GUSTHAVO LACERDA</p></td>      <td rowspan="1" colspan="1"><p>72,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102023</p></td>      <td rowspan="1" colspan="1"><p>ISABELA NAHAS RIBEIRO GUEDES</p></td>      <td rowspan="1" colspan="1"><p>71,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103635</p></td>      <td rowspan="1" colspan="1"><p>VIVIANE VIANA COELHO</p></td>      <td rowspan="1" colspan="1"><p>70,00</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100728</p></td>      <td rowspan="1" colspan="1"><p>TULIO DELOGO TAVARES</p></td>      <td rowspan="1" colspan="1"><p>67,00</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100720</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME AUGUSTO MAGALHAES GOMES</p></td>      <td rowspan="1" colspan="1"><p>64,00</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102042</p></td>      <td rowspan="1" colspan="1"><p>MARIA JOSE CAMPOS DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>62,00</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103922</p></td>      <td rowspan="1" colspan="1"><p>RAFAELA ELIZABETE ARAUJO MAIA</p></td>      <td rowspan="1" colspan="1"><p>60,00</p></td>      <td rowspan="1" colspan="1"><p>11º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100728</p></td>      <td rowspan="1" colspan="1"><p>TULIO DELOGO TAVARES</p></td>      <td rowspan="1" colspan="1"><p>67,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Cargo: 203 - Engenheiro/ Engenharia Geológica</td></tr>
+<tr><td colspan="4">CAMPUS: OURO PRETO / MARIANA</td></tr>
+<tr><td colspan="4">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>103264</td><td>ITALO LOPES DE OLIVEIRA</td><td>97,00</td><td>1º</td></tr>
+<tr><td>102038</td><td>STENIO TOLEDO NASCIMENTO</td><td>87,00</td><td>2º</td></tr>
+<tr><td>102736</td><td>LEONARDO BRANDAO NOGUEIRA</td><td>79,00</td><td>3º</td></tr>
+<tr><td>100764</td><td>LEONARDO PENA TESTASICCA</td><td>73,00</td><td>4º</td></tr>
+<tr><td>101817</td><td>SYRO GUSTHAVO LACERDA</td><td>72,00</td><td>5º</td></tr>
+<tr><td>102023</td><td>ISABELA NAHAS RIBEIRO GUEDES</td><td>71,00</td><td>6º</td></tr>
+<tr><td>103635</td><td>VIVIANE VIANA COELHO</td><td>70,00</td><td>7º</td></tr>
+<tr><td>100728</td><td>TULIO DELOGO TAVARES</td><td>67,00</td><td>8º</td></tr>
+<tr><td>100720</td><td>GUILHERME AUGUSTO MAGALHAES GOMES</td><td>64,00</td><td>9º</td></tr>
+<tr><td>102042</td><td>MARIA JOSE CAMPOS DE OLIVEIRA</td><td>62,00</td><td>10º</td></tr>
+<tr><td>103922</td><td>RAFAELA ELIZABETE ARAUJO MAIA</td><td>60,00</td><td>11º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td colspan="4">Não houve candidato aprovado</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: PcD (Pessoa com Deficiência)</td></tr>
+<tr><td>100728</td><td>TULIO DELOGO TAVARES</td><td>67,00</td><td>1º</td></tr>
+</table>
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos, tratado nesta Resolução, será de dois anos, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União, conforme o disposto no item 1.5 do Edital PROGEP 87/2023.
 

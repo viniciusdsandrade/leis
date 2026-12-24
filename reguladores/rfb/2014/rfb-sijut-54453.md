@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54453/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54453/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54453"
-sha256_texto: "76735debfd3b96740e02feced778da4a9b195e177e4cf64cfe4fb8d5a5dd17ef"
+sha256_texto: "293863db925dd4279e28e43fd085b356229e5e125e45548165c4fe48e0ecd121"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 24, de 23 de julho de 2014
@@ -25,7 +25,10 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 Art.1º.- Inscrita no Registro Especial sob o nº 06104/182, a empresa CACHAÇA CASA VERDE LTDA - ME, CNPJ 17.949.854/0001-11, situada no Sítio Boa Vista, s/nº, Zona Rural, Teixeiras, - MG, não alcançando este registro qualquer outro estabelecimento da mesma empresa, que exerce a atividade de engarrafador de aguardente de cana das marcas comerciais e em recipientes abaixo discriminados:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			DO RECIPIENTE (ml)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CASA  			VERDE “OURO”</p>  		</td>  		<td>  			<p>670</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CASA  			VERDE “PRATA”</p>  		</td>  		<td>  			<p>600</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE (ml) |
+| --- | --- |
+| CASA VERDE “OURO” | 670 |
+| CASA VERDE “PRATA” | 600 |
 
 **Art. 2º** - O estabelecimento acima deverá cumprir as obrigações citadas na IN/RFB nº 1.432/2013, sob pena de suspensão ou cancelamento da inscrição.
 

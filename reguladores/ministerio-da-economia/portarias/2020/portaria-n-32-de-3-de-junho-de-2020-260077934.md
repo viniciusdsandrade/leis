@@ -33,19 +33,25 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 XXVII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 36, de 4 de maio de 2020, publicada no D.O.U. de 5 de maio de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5402.46.00</p></td><td><p>-- Outros, de poliésteres, parcialmente orientados</p></td><td><p>2%</p></td><td><p>127.575 toneladas</p></td><td><p>04/07/2020 a 03/07/2021</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5402.46.00 | -- Outros, de poliésteres, parcialmente orientados | 2% | 127.575 toneladas | 04/07/2020 a 03/07/2021 |
 
 ..........................................................................................................
 
 LXXXII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 46, de 19 de maio de 2020, publicada no D.O.U. de 21 de maio de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3808.91.95</p></td><td><p>À base de fosfeto de alumínio</p></td><td><p>2%</p></td><td><p>1.500 toneladas</p></td><td><p>04/07/2020 a 03/07/2021</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3808.91.95 | À base de fosfeto de alumínio | 2% | 1.500 toneladas | 04/07/2020 a 03/07/2021 |
 
 ..........................................................................................................
 
 LXXXIX - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 46, de 19 de maio de 2020, publicada no D.O.U. de 21 de maio de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>7502.10.10</p></td><td><p>Catodos</p></td><td><p>2%</p></td><td><p>7.200 toneladas</p></td><td><p>04/07/2020 a 03/07/2021</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 7502.10.10 | Catodos | 2% | 7.200 toneladas | 04/07/2020 a 03/07/2021 |
 
 ..........................................................................................."(NR)
 

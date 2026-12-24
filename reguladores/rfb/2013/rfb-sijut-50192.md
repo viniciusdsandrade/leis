@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50192/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50192/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50192"
-sha256_texto: "e963a2b75882be567856257b78d1aba63ce3a40778a07ebccfe910f21105628d"
+sha256_texto: "fa38f329b80b633ae0a68687615c7d841d4e5858ac6656c48c52eb6b9af367f0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 422, de 26 de dezembro de 2013
@@ -25,7 +25,9 @@ A INSPETORA-CHEFE ADJUNTA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>CRISTIANE DOLORES DE    CARVALHO </p>    </td>    <td>    <p>052.572.437-09 </p>    </td>    <td>    <p>10074.723506/2013-11 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| CRISTIANE DOLORES DE CARVALHO | 052.572.437-09 | 10074.723506/2013-11 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

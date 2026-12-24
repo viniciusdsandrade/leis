@@ -27,4 +27,6 @@ LEANDRO RODRIGUES PEREIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>Razão Social</p></td><td><p>Nº do Processo</p></td><td><p>Nº do Expediente</p></td><td><p>Nome Comercial</p></td><td><p>Nº do Registro</p></td></tr><tr><td><p>07699581000140</p></td><td><p>POLLITEX ARTEFATOS DE LATEX LTDA ME</p></td><td><p>25351303891201013</p></td><td><p>1752900200</p></td><td><p>LENÇOL DE BORRACHA POLLITEX</p></td><td><p>80557559001</p></td></tr></table>
+| CNPJ | Razão Social | Nº do Processo | Nº do Expediente | Nome Comercial | Nº do Registro |
+| --- | --- | --- | --- | --- | --- |
+| 07699581000140 | POLLITEX ARTEFATOS DE LATEX LTDA ME | 25351303891201013 | 1752900200 | LENÇOL DE BORRACHA POLLITEX | 80557559001 |

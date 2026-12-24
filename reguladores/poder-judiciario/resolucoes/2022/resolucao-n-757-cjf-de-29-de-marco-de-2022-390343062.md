@@ -33,8 +33,28 @@ Min. HUMBERTO MARTINS
 
 CERTIDÃO DE DEFINIÇÃO DO VALOR DO BENEFÍCIO ESPECIAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nº DA CERTIDÃO:</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nº DO PROCESSO:</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nº DE FOLHAS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO EXPEDITOR:</p><p></p><p></p></td>      <td rowspan="1" colspan="3"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME DO SERVIDOR:</p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>SEXO:</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RG/ÓRGÃO EXPEDITOR:</p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="2"><p>PIS/PASEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>FILIAÇÃO:</p><p></p></td>      <td rowspan="1" colspan="2"><p>DATA DE NACIMENTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CARGO EFETIVO:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>ÓRGÃO DE LOTAÇÃO:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DATA DE EXERCÍCIO:</p></td>      <td rowspan="1" colspan="2"><p>DATA DE ALTERAÇÃO DO REGIME PREVIDENCIÁRIO</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA CERTIDÃO:</p><p></p><p>DE ___/___/_____ A ___/___/_____</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>FONTE DE INFORMAÇÃO:</p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nº DA CERTIDÃO:</td><td>Nº DO PROCESSO:</td><td>Nº DE FOLHAS:</td></tr>
+<tr><td>ÓRGÃO EXPEDITOR:</td><td colspan="3">CNPJ:</td></tr>
+<tr><td colspan="2">NOME DO SERVIDOR:</td><td>SEXO:</td><td>MATRÍCULA:</td></tr>
+<tr><td>RG/ÓRGÃO EXPEDITOR:</td><td>CPF:</td><td colspan="2">PIS/PASEP:</td></tr>
+<tr><td colspan="2">FILIAÇÃO:</td><td colspan="2">DATA DE NACIMENTO:</td></tr>
+<tr><td colspan="4">CARGO EFETIVO:</td></tr>
+<tr><td colspan="4">ÓRGÃO DE LOTAÇÃO:</td></tr>
+<tr><td colspan="2">DATA DE EXERCÍCIO:</td><td colspan="2">DATA DE ALTERAÇÃO DO REGIME PREVIDENCIÁRIO</td></tr>
+<tr><td colspan="4">PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA CERTIDÃO:<br>DE ___/___/_____ A ___/___/_____</td></tr>
+<tr><td colspan="4">FONTE DE INFORMAÇÃO:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CERTIFICO, em face do apurado, que o valor do Benefício Especial a ser concedido ao servidor é de R$ XXXXXX, na data da alteração de regime previdenciário, nos termos dos §§ 1º e 2º do art. 3º da Lei n. 12.618/2012.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lavrei a Certidão que não contém emendas nem rasura</p><p></p><p>Local e data: __________________</p><p></p><p></p><p>Assinatura e carimbo do servidor</p></td>      <td rowspan="1" colspan="1"><p>Visto do Dirigente da Unidade de Recursos Humanos</p><p></p><p>Data ___/___/_____</p><p></p><p></p><p>Assinatura e carimbo</p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CERTIFICO, em face do apurado, que o valor do Benefício Especial a ser concedido ao servidor é de R$ XXXXXX, na data da alteração de regime previdenciário, nos termos dos §§ 1º e 2º do art. 3º da Lei n. 12.618/2012.</td></tr>
+<tr><td>Lavrei a Certidão que não contém emendas nem rasura<br>Local e data: __________________<br>Assinatura e carimbo do servidor</td><td>Visto do Dirigente da Unidade de Recursos Humanos<br>Data ___/___/_____<br>Assinatura e carimbo</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Visto Autoridade máxima do órgão</p><p></p><p>Data ___/___/_____</p><p></p><p></p><p>Assinatura e carimbo</p><p></p></td>     </tr>    </tbody>   </table>
+Visto Autoridade máxima do órgão
+
+Data \_\_\_/\_\_\_/\_\_\_\_\_
+
+Assinatura e carimbo

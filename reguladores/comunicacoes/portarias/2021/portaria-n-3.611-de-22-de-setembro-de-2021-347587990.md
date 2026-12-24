@@ -23,6 +23,8 @@ O DIRETOR DO DEPARTAMENTO DE INOVAÇÃO, REGULAMENTAÇÃO E FISCALIZAÇÃO SUBST
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>SANÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53900.002525/2015</p></td>      <td rowspan="1" colspan="1"><p>Carajás Fm Ltda</p></td>      <td rowspan="1" colspan="1"><p>FM</p></td>      <td rowspan="1" colspan="1"><p>Belém</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Arquivamento</p></td>      <td rowspan="1" colspan="1"><p>Portaria DEIRF n° 3611 de 22/092021</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | SANÇÃO | Portaria |
+| --- | --- | --- | --- | --- | --- | --- |
+| 53900.002525/2015 | Carajás Fm Ltda | FM | Belém | PA | Arquivamento | Portaria DEIRF n° 3611 de 22/092021 |
 
 THIAGO AGUIAR SOARES

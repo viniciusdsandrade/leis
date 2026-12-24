@@ -31,4 +31,6 @@ MARCIO ANDRÉ SANTOS DE ALBUQUERQUE
 
 ANEXO ÚNICO
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>Atividade</p></td><td rowspan="1" colspan="1"><p>Grupo de Natureza de Despesa</p></td><td rowspan="1" colspan="1"><p>Valor</p><p>(em R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p>01.032.0034.4018.0001 - Fiscalização da Aplicação dos Recursos Públicos Federais</p></td><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>2.700,00</p></td></tr></tbody></table>
+| Atividade | Grupo de Natureza de Despesa | Valor<br>(em R$) |
+| --- | --- | --- |
+| 01.032.0034.4018.0001 - Fiscalização da Aplicação dos Recursos Públicos Federais | 3 | 2.700,00 |

@@ -21,7 +21,18 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DO
 
 **Art. 1º** Cancelar a Habilitação dos(as) Médicos(as) Veterinários(as) listados abaixo, para fins de execução de atividades previstas no Regulamento Técnico do Programa Nacional de Controle e Erradicação de Brucelose e Tuberculose Animal- PNCEBT, no Estado do Pará, observando as normas e dispositivos legais em vigor. Motivo dos cancelamentos: Não possuem sala de diagnóstico.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MÉDICO VETERINÁRIO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leandro Oliveira Graciano- CRMV-PA nº 1747</p></td>      <td rowspan="1" colspan="1"><p>64/2006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antônio Ribeiro de Sousa- CRMV-PA nº 3891</p></td>      <td rowspan="1" colspan="1"><p>111/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Otávio Mitio Ohashi- CRMV- PA nº 0298</p></td>      <td rowspan="1" colspan="1"><p>105/2006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Evaldson Joaquim Corrêa dos Santos- CRMV-PA nº 1337</p></td>      <td rowspan="1" colspan="1"><p>76/2006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eranildo Lustosa Alves- CRMV-PA nº 0989</p></td>      <td rowspan="1" colspan="1"><p>51/2006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Shirley Renata Neves de Oliveira- CRMV-PA nº 2141</p></td>      <td rowspan="1" colspan="1"><p>129/2010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kim de Borborma Nunes- CRMV-PA nº 2088</p></td>      <td rowspan="1" colspan="1"><p>145/2009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cláudia Bouth de Melo Silva- CRMV-PA nº 1225</p></td>      <td rowspan="1" colspan="1"><p>133/2009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Maria Ribeiro Filho- CRMV-PA nº 1147</p></td>      <td rowspan="1" colspan="1"><p>93/2006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Magno Chaves Oliveira- CRMV-PA nº 1203</p></td>      <td rowspan="1" colspan="1"><p>65/2007</p></td>     </tr>    </tbody>   </table>
+| MÉDICO VETERINÁRIO | PORTARIA DE HABILITAÇÃO |
+| --- | --- |
+| Leandro Oliveira Graciano- CRMV-PA nº 1747 | 64/2006 |
+| Antônio Ribeiro de Sousa- CRMV-PA nº 3891 | 111/2020 |
+| Otávio Mitio Ohashi- CRMV- PA nº 0298 | 105/2006 |
+| Evaldson Joaquim Corrêa dos Santos- CRMV-PA nº 1337 | 76/2006 |
+| Eranildo Lustosa Alves- CRMV-PA nº 0989 | 51/2006 |
+| Shirley Renata Neves de Oliveira- CRMV-PA nº 2141 | 129/2010 |
+| Kim de Borborma Nunes- CRMV-PA nº 2088 | 145/2009 |
+| Cláudia Bouth de Melo Silva- CRMV-PA nº 1225 | 133/2009 |
+| José Maria Ribeiro Filho- CRMV-PA nº 1147 | 93/2006 |
+| Carlos Magno Chaves Oliveira- CRMV-PA nº 1203 | 65/2007 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -25,35 +25,84 @@ O Secretário Executivo do CONFAZ , no uso de suas atribuições, torna público
 
 1\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>     <p>             1.1.     Razão    Social       </p><p></p>               </td>    <td>     <p>             1.2.     CNPJ       </p><p></p>               </td>   </tr><tr><td>     <p>             DATAREGIS    S.A.           </p>    </td>    <td>     <p>             54.268.438/0001-84           </p>    </td>   </tr></table>
+| 1.1. Razão Social | 1.2. CNPJ |
+| --- | --- |
+| DATAREGIS S.A. | 54.268.438/0001-84 |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO
 
-<table><tr><td colspan="3">     <p>             EQUIPAMENTO       </p><p></p>               </td>    <td colspan="3">     <p>             <em>        SOFTWARE       </em>                   BÁSICO       </p><p></p>               </td>   </tr><tr><td>                  MARCA       <p></p>               </td>    <td>     <p>             TIPO       </p><p></p>               </td>    <td>     <p>             MODELO       </p><p></p>               </td>    <td>     <p>             VERSÃO       </p><p></p>               </td>    <td>     <p>             CHECKSUM       </p><p></p>               </td>    <td>     <p>             MEMÓRIA       </p><p></p>               </td>   </tr><tr><td>     <p>             DATAREGIS       </p><p></p>               </td>    <td>     <p>             ECF-IF       </p><p></p>               </td>    <td>     <p>             675EP       </p><p></p>               </td>    <td>     <p>             01.00.00       </p><p></p>               </td>    <td>     <p>             0FB9 hex       </p><p></p>               </td>    <td>                  27C512       <p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3"><em>SOFTWARE</em> BÁSICO</td></tr>
+<tr><td>MARCA</td><td>TIPO</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>MEMÓRIA</td></tr>
+<tr><td>DATAREGIS</td><td>ECF-IF</td><td>675EP</td><td>01.00.00</td><td>0FB9 hex</td><td>27C512</td></tr>
+</table>
 
 3\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO *SOFTWARE* BÁSICO:
 
-<table><tr><td>     <p>             ITEM       </p><p></p>               </td>    <td>     <p>             CARACTERISTICAS       </p><p></p>               </td>    <td>     <p>             SITUAÇÃO       </p><p></p>               </td>   </tr><tr><td>     <p>             3.1.                                                      </p><p></p>               </td>    <td>     <p>             Identifica no documento fiscal o    consumidor, pelo CNPJ ou CPF, em campo próprio       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>   </tr><tr><td>     <p>             3.2.                                                      </p><p></p>               </td>    <td>     <p>             Autenticação       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>   </tr><tr><td>     <p>             3.3.                                                      </p><p></p>               </td>    <td>     <p>             Impressão de cheque       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>   </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 3.1. | Identifica no documento fiscal o consumidor, pelo CNPJ ou CPF, em campo próprio | Sim |
+| 3.2. | Autenticação | Sim |
+| 3.3. | Impressão de cheque | Sim |
 
 3.4. OPERAÇÃO DE CANCELAMENTO, ACRÉSCIMO E DESCONTO:
 
-<table><tr><td colspan="6">     <p>             CANCELAMENTO       </p><p></p>               </td>    <td colspan="4">     <p>             ACRÉSCIMO       </p><p></p>               </td>    <td colspan="4">     <p>             DESCONTO       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Cupom Emitido       </p><p></p>               </td>    <td colspan="2">     <p>             Cupom em Emissão       </p><p></p>               </td>    <td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Subtotal       </p><p></p>               </td>    <td colspan="2">     <p>             Item       </p><p></p>               </td>    <td colspan="2">     <p>             Subtotal       </p><p></p>               </td>   </tr><tr><td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>    <td>     <p>             ICMS       </p><p></p>               </td>    <td>     <p>             ISSQN       </p><p></p>               </td>   </tr><tr><td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Não       </p><p></p>               </td>    <td>     <p>             Não       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>    <td>     <p>             Sim       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             Observação:       </p><p></p>               </td>    <td colspan="12">     <p>             Desconto em ISSQN mediante parâmetro de    programação.       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="6">CANCELAMENTO</td><td colspan="4">ACRÉSCIMO</td><td colspan="4">DESCONTO</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Cupom Emitido</td><td colspan="2">Cupom em Emissão</td><td colspan="2">Item</td><td colspan="2">Subtotal</td><td colspan="2">Item</td><td colspan="2">Subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Não</td><td>Não</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+<tr><td colspan="2">Observação:</td><td colspan="12">Desconto em ISSQN mediante parâmetro de programação.</td></tr>
+</table>
 
 3.5 TOTALIZADOR:
 
-<table><tr><td>     <p>             QTD       </p><p></p>               </td>    <td>     <p>             TOTALIZADOR       </p><p></p>               </td>   </tr><tr><td>     <p>             até 22       </p><p></p>               </td>    <td>     <p>             PARCIAIS DE OPERAÇÕES E PRESTAÇÕES TRIBUTADAS PELO    ICMS       </p><p></p>               </td>   </tr><tr><td>     <p>             até 22       </p><p></p>               </td>    <td>     <p>             PARCIAIS DE OPERAÇÕES E PRESTAÇÕES TRIBUTADAS PELO    ISSQN       </p><p></p>               </td>   </tr><tr><td>     <p>             1       </p><p></p>               </td>    <td>     <p>             ISENTO ICMS       </p><p></p>               </td>   </tr><tr><td>     <p>             1       </p><p></p>               </td>    <td>     <p>             SUBSTITUIÇÃO TRIBUTÁRIA ICMS       </p><p></p>               </td>   </tr><tr><td>     <p>             1       </p><p></p>               </td>    <td>     <p>             NÃO INCIDÊNCIA ICMS       </p><p></p>               </td>   </tr><tr><td>     <p>             1       </p><p></p>               </td>    <td>     <p>             ISENTO ISSQN       </p><p></p>               </td>   </tr><tr><td>     <p>             1       </p><p></p>               </td>    <td>     <p>             SUBSTITUIÇÃO TRIBUTÁRIA ISSQN       </p><p></p>               </td>   </tr><tr><td>     <p>             1       </p><p></p>               </td>    <td>     <p>             NÃO INCIDÊNCIA ISSQN       </p><p></p>               </td>   </tr><tr><td>     <p>             20       </p><p></p>               </td>    <td>     <p>             TOTALIZADORES DE MEIOS DE PAGAMENTO       </p><p></p>               </td>   </tr></table>
+| QTD | TOTALIZADOR |
+| --- | --- |
+| até 22 | PARCIAIS DE OPERAÇÕES E PRESTAÇÕES TRIBUTADAS PELO ICMS |
+| até 22 | PARCIAIS DE OPERAÇÕES E PRESTAÇÕES TRIBUTADAS PELO ISSQN |
+| 1 | ISENTO ICMS |
+| 1 | SUBSTITUIÇÃO TRIBUTÁRIA ICMS |
+| 1 | NÃO INCIDÊNCIA ICMS |
+| 1 | ISENTO ISSQN |
+| 1 | SUBSTITUIÇÃO TRIBUTÁRIA ISSQN |
+| 1 | NÃO INCIDÊNCIA ISSQN |
+| 20 | TOTALIZADORES DE MEIOS DE PAGAMENTO |
 
 4\. CARACTERISTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
 
-<table><tr><td colspan="6">     <p>             LACRAÇÃO       </p><p></p>               </td>   </tr><tr><td>     <p>             Quantidade de Lacres: 02       </p><p></p>               </td>    <td colspan="5">     <p>             Externo: um aposto    em parafuso perfurado e localizado na parte posterior e outro aposto em    parafuso perfurado localizado na lateral esquerda       </p><p></p>               </td>   </tr><tr><td colspan="6">     <p>             PLAQUETA DE IDENTIFICAÇÃO       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             Material: Metálica       </p><p></p>               </td>    <td colspan="2">     <p>             Fixação: Rebitada       </p><p></p>               </td>    <td colspan="2">     <p>             Local: lateral direita       </p><p></p>               </td>   </tr><tr><td colspan="6">     <p>             MECANISMO IMPRESSOR       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             Marca:                              EPSON       </p><p></p>               </td>    <td>     <p>             Modelo: TM-U675       </p><p></p>               </td>    <td colspan="2">     <p>             Impressão: impacto (matricial)       </p><p></p>               </td>    <td>     <p>             Colunas: 42       </p><p></p>               </td>   </tr><tr><td colspan="6">     <p>             SENSOR DE PAPEL: de proximidade e    de fim de papel       </p><p></p>               </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td colspan="6">LACRAÇÃO</td></tr>
+<tr><td>Quantidade de Lacres: 02</td><td colspan="5">Externo: um aposto em parafuso perfurado e localizado na parte posterior e outro aposto em parafuso perfurado localizado na lateral esquerda</td></tr>
+<tr><td colspan="6">PLAQUETA DE IDENTIFICAÇÃO</td></tr>
+<tr><td colspan="2">Material: Metálica</td><td colspan="2">Fixação: Rebitada</td><td colspan="2">Local: lateral direita</td></tr>
+<tr><td colspan="6">MECANISMO IMPRESSOR</td></tr>
+<tr><td colspan="2">Marca: EPSON</td><td>Modelo: TM-U675</td><td colspan="2">Impressão: impacto (matricial)</td><td>Colunas: 42</td></tr>
+<tr><td colspan="6">SENSOR DE PAPEL: de proximidade e de fim de papel</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4.1. CONECTORES E JUMPERS DA PCF:
 
-<table><tr><td>     <p>             IDENTIFICAÇÃO       </p><p></p>               </td>    <td>     <p>             LOCAL       </p><p></p>               </td>    <td>     <p>             TIPO       </p><p></p>               </td>    <td>     <p>             FUNÇÃO       </p><p></p>               </td>   </tr><tr><td>     <p>             RJ11       </p><p></p>               </td>    <td>     <p>             externo       </p><p></p>               </td>    <td>     <p>             RJ11       </p><p></p>               </td>    <td>     <p>             conexão com gaveta de    valores       </p><p></p>               </td>   </tr><tr><td>     <p>             circular de três pinos       </p><p></p>               </td>    <td>     <p>             externo       </p><p></p>               </td>    <td>     <p>             circular de três pinos       </p><p></p>               </td>    <td>     <p>             conexão com fonte de    alimentação       </p><p></p>               </td>   </tr><tr><td>     <p>             DB9 FÊMEA       </p><p></p>               </td>    <td>     <p>             externo       </p><p></p>               </td>    <td>     <p>             DB9 FÊMEA       </p><p></p>               </td>    <td>     <p>             RS232-C para comunicação    com computador       </p><p></p>               </td>   </tr><tr><td>     <p>             DB9 FÊMEA       </p><p></p>               </td>    <td>     <p>             externo       </p><p></p>               </td>    <td>     <p>             DB9 FÊMEA       </p><p></p>               </td>    <td>     <p>             RS232-C para uso do fisco       </p><p></p>               </td>   </tr><tr><td>     <p>             CN1       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             cinco fios       </p><p></p>               </td>    <td>     <p>             alimentação com a Placa    Controladora Fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>             CN2       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             dez furos metálicos       </p><p></p>               </td>    <td>     <p>             acesso e leitura de DLP    identificado por “U6”       </p><p></p>               </td>   </tr><tr><td>     <p>             CN3       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             barra de pinos 2 X 5       </p><p></p>               </td>    <td>     <p>             RS232-C comunicação com    mecanismo impressor       </p><p></p>               </td>   </tr><tr><td>     <p>             CN5       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             barra de pinos 2 X 17       </p><p></p>               </td>    <td>     <p>             conexão com Memória Fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>             J1       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             barra de pinos 1 X 2       </p><p></p>               </td>    <td>     <p>             conexão com botão externo    para emissão de leituras       </p><p></p>               </td>   </tr><tr><td>     <p>             DB23 macho       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             DB25 macho       </p><p></p>               </td>    <td>     <p>             RS232-C para comunicação    do mecanismo impressor com a Placa Controladora Fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>             RJ45       </p><p></p>               </td>    <td>     <p>             interno       </p><p></p>               </td>    <td>     <p>             RJ45       </p><p></p>               </td>    <td>     <p>             conexão com display       </p><p></p>               </td>   </tr></table>
+| IDENTIFICAÇÃO | LOCAL | TIPO | FUNÇÃO |
+| --- | --- | --- | --- |
+| RJ11 | externo | RJ11 | conexão com gaveta de valores |
+| circular de três pinos | externo | circular de três pinos | conexão com fonte de alimentação |
+| DB9 FÊMEA | externo | DB9 FÊMEA | RS232-C para comunicação com computador |
+| DB9 FÊMEA | externo | DB9 FÊMEA | RS232-C para uso do fisco |
+| CN1 | interno | cinco fios | alimentação com a Placa Controladora Fiscal |
+| CN2 | interno | dez furos metálicos | acesso e leitura de DLP identificado por “U6” |
+| CN3 | interno | barra de pinos 2 X 5 | RS232-C comunicação com mecanismo impressor |
+| CN5 | interno | barra de pinos 2 X 17 | conexão com Memória Fiscal |
+| J1 | interno | barra de pinos 1 X 2 | conexão com botão externo para emissão de leituras |
+| DB23 macho | interno | DB25 macho | RS232-C para comunicação do mecanismo impressor com a Placa Controladora Fiscal |
+| RJ45 | interno | RJ45 | conexão com display |
 
 4.2. MEMÓRIA FISCAL:
 
-<table><tr><td>     <p>             TIPO       </p><p></p>               </td>    <td>     <p>             IDENTIFICAÇÃO       </p><p></p>               </td>    <td>     <p>             CAPACIDADE       </p><p></p>               </td>    <td>     <p>             RECEPTÁCULO    ADICIONAL       </p><p></p>               </td>   </tr><tr><td>     <p>             OTP EPROM       </p><p></p>               </td>    <td>     <p>             27C040 ou 27C4001       </p><p></p>               </td>    <td>     <p>             512 KBytes       </p><p></p>               </td>    <td>     <p>             Um       </p><p></p>               </td>   </tr></table>
+| TIPO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
+| OTP EPROM | 27C040 ou 27C4001 | 512 KBytes | Um |
 
 5\. PROCEDIMENTOS PARA EMISSÃO DE LEITURAS NO ECF:
 

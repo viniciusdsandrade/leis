@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.006163/2017-83</p></td><td><p>DAMIAN COSME CABRERA SUAREZ</p></td><td><p>2902268</p></td><td><p>BA</p></td><td><p>EUNÁPOLIS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.006163/2017-83 | DAMIAN COSME CABRERA SUAREZ | 2902268 | BA | EUNÁPOLIS |

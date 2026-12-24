@@ -27,7 +27,9 @@ Considerando a avaliação da Secretaria de Atenção Especializada à Saúde - 
 
 **Art.1º** Ficam incluídos, para os procedimentos listados, os seguintes atributos complementares:
 
-<table><tr></tr><tr><td><p>Procedimento</p><p>Código/Nome</p></td><td><p>Alteração</p></td></tr><tr><td><p>03.01.07.017-2- MANUTENÇÃO DA PRÓTESE DE IMPLANTE COCLEAR</p><p>03.01.13.006-0 ACOMPANHAMENTO MULTIPROFISSIONAL EM DRC ESTÁGIO O5 PRÉ DIÁLISE</p></td><td><p>009-Exige CNS</p><p>014- Admite APAC de Continuidade</p></td></tr></table>
+| Procedimento<br>Código/Nome | Alteração |
+| --- | --- |
+| 03.01.07.017-2- MANUTENÇÃO DA PRÓTESE DE IMPLANTE COCLEAR<br>03.01.13.006-0 ACOMPANHAMENTO MULTIPROFISSIONAL EM DRC ESTÁGIO O5 PRÉ DIÁLISE | 009-Exige CNS<br>014- Admite APAC de Continuidade |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS-SIA/SUS a partir da competência agosto 2019
 

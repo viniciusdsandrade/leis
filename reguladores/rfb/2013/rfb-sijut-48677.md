@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48677/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48677/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48677"
-sha256_texto: "681f1e8ad6b2cba9e23cbb274e33d17826eb11a931cd3297cbc4816451a396e2"
+sha256_texto: "3a056bede40435d37ce6805c6711679ce9623886d15c5be4f91b8353ec1c088a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 292, de 17 de dezembro de 2013
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE CAXIAS DO SUL (RS), no uso da atribui
 
 Artigo único. Fica autorizado o fornecimento de 3.960 selos de controle Uísque Amarelo ao estabelecimento importador Möet Hennessy do Brasil - Vinhos e Destilados Ltda, inscrito no CNPJ sob nº 43.993.591/0004-09 e Registro Especial de Importador nº 10106/067, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por MacDonald & Muir Ltd, localizado em The Alba Campus, Livingston, West Lothian EH547LW, Scotland, UK:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade </p>    </td>    <td>    <p>Graduação Alcoólica</p>    </td>    <td>    <p>Unidades Importadas</p>    </td>   </tr>   <tr>    <td>    <p>Glenmorangie uísque malte    puro The Origional 10 YO </p>    </td>    <td>    <p>Glenmorangie </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>43% </p>    </td>    <td>    <p>3.300 </p>    </td>   </tr>   <tr>    <td>    <p>Glenmorangie Uísque malte    puro Néctar D'Or Malt Scotch Whisky </p>    </td>    <td>    <p>Glenmorangie </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>46% </p>    </td>    <td>    <p>660 </p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- |
+| Glenmorangie uísque malte puro The Origional 10 YO | Glenmorangie | 750 ml | 43% | 3.300 |
+| Glenmorangie Uísque malte puro Néctar D'Or Malt Scotch Whisky | Glenmorangie | 750 ml | 46% | 660 |
 
 LUIZ WESCHENFELDER

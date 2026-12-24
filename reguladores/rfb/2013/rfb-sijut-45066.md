@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45066/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45066/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45066"
-sha256_texto: "73b51c09bf3b8e24b66921d57e49e0865b71d71ecb80600c68d151f54f4bf9b7"
+sha256_texto: "7e3f918d0ab74327466792e8b6b25f1f3f127b486bd626c466ea820ba7b4e4b6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 21, de 21 de agosto de 2013
@@ -25,7 +25,9 @@ A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO - SECAT, no uso das
 
 declara NULA em virtude de ter sido constatado VÍCIO no ato cadastral, a inscrição no Cadastro Nacional das Pessoas Jurídicas a pessoa jurídica a seguir mencionada:
 
-<table>   <tr>    <td>    <p>EMPRESA: </p>    </td>    <td>    <p>DORA APARECIDA MAGRINI 00014312859 </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ: </p>    </td>    <td>    <p>17.424.196/0001-44 </p>    </td>   </tr>  </table>
+| EMPRESA: | DORA APARECIDA MAGRINI 00014312859 |
+| --- | --- |
+| CNPJ: | 17.424.196/0001-44 |
 
 E são considerados tributariamente ineficazes (desde 17/01/2013) os documentos emitidos com utilização da inscrição CNPJ acima mencionada (Processo 10830.722429/2013-65).
 

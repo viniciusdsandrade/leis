@@ -81,4 +81,9 @@ ALBERTO BELTRAME
 
 ANEXO Cronograma de escalonamento
 
-<table><tr></tr><tr><td><p>Lote</p></td><td><p>Período de aniversário do beneficiário</p></td><td><p>Data limite para emissão da notificação</p></td><td><p>Competência inicial da suspensão</p></td><td><p>Período máximo do bloqueio de que trata o art. 4º</p></td></tr><tr><td><p>1º</p></td><td><p>01/01 a 31/03</p></td><td><p>31/12/2018</p></td><td><p>Abril de 2019</p></td><td><p>01/05/2019 a 30/05/2019</p></td></tr><tr><td><p>2º</p></td><td><p>01/04 a 30/06</p></td><td><p>31/03/2019</p></td><td><p>Julho de 2019</p></td><td><p>01/08/2019 a 30/08/2019</p></td></tr><tr><td><p>3º</p></td><td><p>01/07 a 30/09</p></td><td><p>30/06/2019</p></td><td><p>Outubro 2019</p></td><td><p>01/11/2019 a 30/11/2019</p></td></tr><tr><td><p>4º</p></td><td><p>01/10 a 31/12</p></td><td><p>30/09/2019</p></td><td><p>Janeiro de 2020</p></td><td><p>01/02/2020 a 01/03/2020</p></td></tr></table>
+| Lote | Período de aniversário do beneficiário | Data limite para emissão da notificação | Competência inicial da suspensão | Período máximo do bloqueio de que trata o art. 4º |
+| --- | --- | --- | --- | --- |
+| 1º | 01/01 a 31/03 | 31/12/2018 | Abril de 2019 | 01/05/2019 a 30/05/2019 |
+| 2º | 01/04 a 30/06 | 31/03/2019 | Julho de 2019 | 01/08/2019 a 30/08/2019 |
+| 3º | 01/07 a 30/09 | 30/06/2019 | Outubro 2019 | 01/11/2019 a 30/11/2019 |
+| 4º | 01/10 a 31/12 | 30/09/2019 | Janeiro de 2020 | 01/02/2020 a 01/03/2020 |

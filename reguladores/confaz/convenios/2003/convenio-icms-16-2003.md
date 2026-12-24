@@ -816,7 +816,13 @@ FABRICANTE DE ECF
 
 Sócio, Titular ou Diretor com procuração outorgada pela Assembléia de Acionistas
 
-<table><tr><td>     <p>      ENDOSSO     </p>     <p>      Autorizo a Secretaria de Fazenda....... (unidade    federada) a fazer uso do presente vale-equipamento.     </p>     <p>      DATA:     </p>     <p>      ASSINATURA:     </p>     <p>             </p><p></p>         </td>   </tr></table>
+ENDOSSO
+
+Autorizo a Secretaria de Fazenda....... (unidade federada) a fazer uso do presente vale-equipamento.
+
+DATA:
+
+ASSINATURA:
 
 RECIBO
 

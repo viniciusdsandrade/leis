@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54502/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54502/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54502"
-sha256_texto: "fd7a8a18f2faa18d3f5a262b4a9285aefafed5e2b7776f3dd108208d0a337bbc"
+sha256_texto: "d33e048ea37c1f6012ec3a5cc455fd6a28100827568242bb033f2640eac3aea0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 25, de 25 de julho de 2014
@@ -25,8 +25,16 @@ O Chefe do Serviço de Controle e Acompanhamento Tributário da Delegacia da Rec
 
 **Art. 1º.** Declarar CANCELADAS as inscrições no Cadastro de Pessoas Físicas - CPF sob nº 214.058.858-40 e 044.166.068-18, por multiplicidade de inscrição para a mesma pessoa física.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Processo:  			14311.720328/2013-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Contribuinte:  			MARCOS DISSEI VARELLA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF:  			214.058.858-40</p>  		</td>  	</tr>  </table>
+Processo: 14311.720328/2013-70
 
-<table>  	<col>  	<tr>  		<td>  			<p>Processo:  			14311.720328/2013-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Contribuinte:  			MARCOS DISSEI VARELA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF:   			044.166.068-18</p>  		</td>  	</tr>  </table>
+Contribuinte: MARCOS DISSEI VARELLA
+
+CPF: 214.058.858-40
+
+Processo: 14311.720328/2013-70
+
+Contribuinte: MARCOS DISSEI VARELA
+
+CPF: 044.166.068-18
 
 GUILHERME BASTOS GOLDSTEIN

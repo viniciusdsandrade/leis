@@ -23,7 +23,11 @@ O Conselho Federal de Fonoaudiologia, no uso das atribuições conferidas pela L
 
 **Art. 1º** Aprovar a 1ª Reformulação Orçamentária do Conselho Regional de Fonoaudiologia 5ª Região, exercício 2021, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação da Receita</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Discriminação da Despesa</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>1.610.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>1.600.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>538.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>548.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>2.148.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>2.148.000,00</p></td>     </tr>    </tbody>   </table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 1.610.000,00 | Despesas Correntes | 1.600.000,00 |
+| Receitas de Capital | 538.000,00 | Despesas de Capital | 548.000,00 |
+| Total Geral | 2.148.000,00 | Total Geral | 2.148.000,00 |
 
 **Art. 2º** Esta Resolução entrará em vigor na data de sua publicação.
 

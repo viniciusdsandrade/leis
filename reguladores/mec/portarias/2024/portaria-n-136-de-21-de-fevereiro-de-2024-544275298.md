@@ -33,4 +33,9 @@ CAMILO SOBREIRA DE SANTANA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Código do curso</p></td>      <td rowspan="1" colspan="1"><p>Ato autorizativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestão de Recursos Humanos, tecnológico</p></td>      <td rowspan="1" colspan="1"><p>1387836</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 1179, de 28 de outubro de 2021; DOU, de 29 de outubro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1310350</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 180, de 21 de março de 2017; DOU, de 22 de 21 de março de 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direito, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1386692</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 667, de 5 de outubro de 2018; DOU, de 8 de outubro de 2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enfermagem, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1310352</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 180, de 21 de março de 2017; DOU, de 22 de março de 2017</p></td>     </tr>    </tbody>   </table>
+| Curso | Código do curso | Ato autorizativo |
+| --- | --- | --- |
+| Gestão de Recursos Humanos, tecnológico | 1387836 | Portaria SERES/MEC nº 1179, de 28 de outubro de 2021; DOU, de 29 de outubro de 2021 |
+| Administração, bacharelado | 1310350 | Portaria SERES/MEC nº 180, de 21 de março de 2017; DOU, de 22 de 21 de março de 2017 |
+| Direito, bacharelado | 1386692 | Portaria SERES/MEC nº 667, de 5 de outubro de 2018; DOU, de 8 de outubro de 2018 |
+| Enfermagem, bacharelado | 1310352 | Portaria SERES/MEC nº 180, de 21 de março de 2017; DOU, de 22 de março de 2017 |

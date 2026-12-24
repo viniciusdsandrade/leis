@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50682/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50682/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50682"
-sha256_texto: "cf13cd8af65e07406cd783ad8fd752bdbe65609e7717ac3cddfb4570525a8fbe"
+sha256_texto: "b0c2a6c419423f792218435eebd701670e08f7baf41d638b989c65c48deb6129"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/AJU nº 5, de 14 de março de 2014
@@ -45,8 +45,12 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>067.850.935-20 </p>    </td>    <td>    <p>127.293.295-87 </p>    </td>    <td>    <p>199.356.415-20 </p>    </td>   </tr>   <tr>    <td>    <p>038.671.455-04 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 067.850.935-20 | 127.293.295-87 | 199.356.415-20 |
+| --- | --- | --- |
+| 038.671.455-04 |  |  |
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.329.054/0001-03 </p>    </td>    <td>    <p>01.871.560/0001-84 </p>    </td>    <td>    <p>03.417.211/0001-12 </p>    </td>   </tr>   <tr>    <td>    <p>13.150.388/0001-59 </p>    </td>    <td>    <p>16.467.268/0001-78 </p>    </td>    <td>    <p>32.718.256/0001-25 </p>    </td>   </tr>  </table>
+| 00.329.054/0001-03 | 01.871.560/0001-84 | 03.417.211/0001-12 |
+| --- | --- | --- |
+| 13.150.388/0001-59 | 16.467.268/0001-78 | 32.718.256/0001-25 |

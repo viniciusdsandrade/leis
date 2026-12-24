@@ -21,6 +21,9 @@ A SECRETÁRIA-GERAL DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art. 
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto nº 5.978, de 04 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Missão</p></td>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedro Henrique Giocondo Guerra</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete do Vice-Presidente da República</p></td>      <td rowspan="1" colspan="1"><p>Acompanhar o Sr. Vice-Presidente da República do Brasil em suas atividades oficiais pela duração do mandato dessa autoridade.</p></td>      <td rowspan="1" colspan="1"><p>Vice-Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>30/06/2027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedro Batista Lamoso Junior</p></td>      <td rowspan="1" colspan="1"><p>Assessor especial da Vice-Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>Acompanhar o Sr. Vice-Presidente da República do Brasil em suas atividades oficiais pela duração do mandato dessa autoridade.</p></td>      <td rowspan="1" colspan="1"><p>Vice-Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>30/06/2027</p></td>     </tr>    </tbody>   </table>
+| Nomes | Cargo | Missão | Órgão | Validade do passaporte |
+| --- | --- | --- | --- | --- |
+| Pedro Henrique Giocondo Guerra | Chefe de Gabinete do Vice-Presidente da República | Acompanhar o Sr. Vice-Presidente da República do Brasil em suas atividades oficiais pela duração do mandato dessa autoridade. | Vice-Presidência da República | 30/06/2027 |
+| Pedro Batista Lamoso Junior | Assessor especial da Vice-Presidência da República | Acompanhar o Sr. Vice-Presidente da República do Brasil em suas atividades oficiais pela duração do mandato dessa autoridade. | Vice-Presidência da República | 30/06/2027 |
 
 MARIA LAURA DA ROCHA

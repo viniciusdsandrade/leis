@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64738/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64738/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64738"
-sha256_texto: "96843c46e5effccdd1df161f94b520e845438ffc97940a937b6a7af3076b8c99"
+sha256_texto: "c6dbba2b68d9b728ee9b376b4eb3e34799f5f13f04dffc0bf81b0f7e7011b10a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 201, de 1º de junho de 2015
@@ -31,7 +31,9 @@ DATA INÍCIO VIGÊNCIA: 22/05/2015
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANDREW  			ARTHUR GROOM</p>  		</td>  		<td>  			<p>063.251.697-60</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| ANDREW ARTHUR GROOM | 063.251.697-60 |
 
 **Art. 2º** - O aludido benefício será aplicado à matriz e a todos os seus estabelecimentos.
 

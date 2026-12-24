@@ -41,7 +41,15 @@ RIM: 24.08
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 19 BA 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Liga Alvaro Bahia Contra Mortalidade Infantil / Hospital Martagão Gesteira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.170.723/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0004278</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua José Duarte, nº 114, Bairro: Tororo, Salvador/BA, CEP: 40.050-050.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 19 BA 06
+
+I - denominação: Liga Alvaro Bahia Contra Mortalidade Infantil / Hospital Martagão Gesteira
+
+II - CNPJ: 15.170.723/0001-06
+
+III - CNES: 0004278
+
+IV - endereço: Rua José Duarte, nº 114, Bairro: Tororo, Salvador/BA, CEP: 40.050-050.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,15 @@ RIM: 24.08
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 19 BA 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marina da Rocha Lordelo, nefrologista pediátrica, CRM 22545 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Daniela Teixeira Leal Braga, nefrologista pediátrica, CRM 15218 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Mauricio Sanches Jorge, urologista, CRM 10803 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Braulio Xavier da Silva Pereira Neto, cirurgião pediátrico, CRM 12819 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 19 BA 06
+
+I - responsável técnico: Marina da Rocha Lordelo, nefrologista pediátrica, CRM 22545 - BA;
+
+II - membro: Daniela Teixeira Leal Braga, nefrologista pediátrica, CRM 15218 - BA;
+
+III - membro: Mauricio Sanches Jorge, urologista, CRM 10803 - BA;
+
+IV - membro: Braulio Xavier da Silva Pereira Neto, cirurgião pediátrico, CRM 12819 - BA.
 
 **Art. 3°** As renovações de autorizações concedidas por meio desta Portaria - para estabelecimento de saúde e equipe especializada - terão validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

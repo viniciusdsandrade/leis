@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42476/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42476/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42476"
-sha256_texto: "334be10cb5d80aca398a3182df712078f2e7489993b819f69b5831456ca7d269"
+sha256_texto: "b0642b0e8a40db3fcd14e730317484828076981e24db73c8fee02f7cbd4f631c"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/CPS nº 11, de 27 de maio de 2013
@@ -25,7 +25,10 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAMPINAS/SP, tendo em vista a compet
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>Processo </p>    </td>    <td>    <p>Nome </p>    </td>    <td>    <p>CNPJ </p>    </td>   </tr>   <tr>    <td>    <p>12971.720095/2013-14 </p>    </td>    <td>    <p>ESTIL ESTAMPARIA INDAIA LTDA-EPP </p>    </td>    <td>    <p>74.248.030/0001-58 </p>    </td>   </tr>   <tr>    <td>    <p>12971.720096/2013-51 </p>    </td>    <td>    <p>MANUTENCAO ELETRICA CAMPINAS LTDA-EPP</p>    </td>    <td>    <p>45.800.836/0001-09 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| Processo | Nome | CNPJ |
+| --- | --- | --- |
+| 12971.720095/2013-14 | ESTIL ESTAMPARIA INDAIA LTDA-EPP | 74.248.030/0001-58 |
+| 12971.720096/2013-51 | MANUTENCAO ELETRICA CAMPINAS LTDA-EPP | 45.800.836/0001-09 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

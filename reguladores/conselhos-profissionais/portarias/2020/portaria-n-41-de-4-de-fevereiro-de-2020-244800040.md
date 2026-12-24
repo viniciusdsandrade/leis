@@ -25,7 +25,20 @@ O PRESIDENTE DO CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SANTA CATARINA -
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional serão utilizados recursos provenientes da redução/anulação de igual importância das dotações conforme abaixo.
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>RUBRICAS</p></td><td><p>SUPLEMENTA</p></td><td><p>ANULA</p></td></tr><tr><td><p>6.3.1.3.01.01.015</p></td><td><p>GÊNEROS DE ALIMENTAÇÃO</p></td><td><p>25.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.04.002</p></td><td><p>PASSAGENS - CONSELHEIROS</p></td><td><p>25.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.03.002</p></td><td><p>DIÁRIAS - CONSELHEIROS</p></td><td><p>10.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.036</p></td><td><p>SERVIÇOS DE TELECOMUNICAÇÕES</p></td><td><p>15.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.026</p></td><td><p>LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP.</p></td><td><p>20.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.017</p></td><td><p>SERVIÇOS FOTOGRÁFICOS E VÍDEOS</p></td><td><p>3.000,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.01.010</p></td><td><p>INDENIZAÇÕES TRABALHISTAS</p></td><td><p>68.000,00</p></td><td></td></tr><tr><td><p>6.3.1.9.01.01.003</p></td><td><p>DESPESAS DE EXERCÍCIOS ANTERIORES</p></td><td><p>4.000,00</p></td><td></td></tr><tr><td><p>6.3.3.1.01.01.001</p></td><td><p>RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA</p></td><td></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.1.01.02.001</p></td><td><p>INSS ENTIDADE</p></td><td></td><td><p>52.000,00</p></td></tr><tr><td><p>6.3.1.6.01.02.002</p></td><td><p>FIDES</p></td><td></td><td><p>89.681,00</p></td></tr><tr><td><p>6.3.1.3.02.01.030</p></td><td><p>MANUTENÇÃO E CONSERV. DOS BENS IMÓVEIS</p></td><td></td><td><p>8.319,00</p></td></tr></table>
+| CÓDIGO | RUBRICAS | SUPLEMENTA | ANULA |
+| --- | --- | --- | --- |
+| 6.3.1.3.01.01.015 | GÊNEROS DE ALIMENTAÇÃO | 25.000,00 |  |
+| 6.3.1.3.02.04.002 | PASSAGENS - CONSELHEIROS | 25.000,00 |  |
+| 6.3.1.3.02.03.002 | DIÁRIAS - CONSELHEIROS | 10.000,00 |  |
+| 6.3.1.3.02.01.036 | SERVIÇOS DE TELECOMUNICAÇÕES | 15.000,00 |  |
+| 6.3.1.3.02.01.026 | LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP. | 20.000,00 |  |
+| 6.3.1.3.02.01.017 | SERVIÇOS FOTOGRÁFICOS E VÍDEOS | 3.000,00 |  |
+| 6.3.1.1.01.01.010 | INDENIZAÇÕES TRABALHISTAS | 68.000,00 |  |
+| 6.3.1.9.01.01.003 | DESPESAS DE EXERCÍCIOS ANTERIORES | 4.000,00 |  |
+| 6.3.3.1.01.01.001 | RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA |  | 20.000,00 |
+| 6.3.1.1.01.02.001 | INSS ENTIDADE |  | 52.000,00 |
+| 6.3.1.6.01.02.002 | FIDES |  | 89.681,00 |
+| 6.3.1.3.02.01.030 | MANUTENÇÃO E CONSERV. DOS BENS IMÓVEIS |  | 8.319,00 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua assinatura.
 

@@ -29,11 +29,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional- UCINCo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 13.527</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2351994</p></td><td><p>Hospital de Caruaru Jesus Nazareno - Caruaru/PE</p></td><td><p></p></td></tr><tr><td><p>Leito: 28.02 UCINCo</p></td><td><p></p></td><td><p>16</p></td></tr></table>
+| Proposta SAIPS: 13.527 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2351994 | Hospital de Caruaru Jesus Nazareno - Caruaru/PE |  |
+| Leito: 28.02 UCINCo |  | 16 |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Cuidado Intermediário Neonatal Canguru- UCINCa, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 13.540</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2351994</p></td><td><p>Hospital de Caruaru Jesus Nazareno - Caruaru/PE</p></td><td><p></p></td></tr><tr><td><p>Leito: 28.03 UCINCa</p></td><td><p></p></td><td><p>08</p></td></tr></table>
+| Proposta SAIPS: 13.540 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2351994 | Hospital de Caruaru Jesus Nazareno - Caruaru/PE |  |
+| Leito: 28.03 UCINCa |  | 08 |
 
 **Art. 3º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017 - Título X, terão suspensos os efeitos de seu cadastramento.
 
@@ -51,4 +57,8 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>Proposta SAIPS</p></td><td><p>GESTÃO</p></td><td><p>LEITOS UTI</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>PE</p></td><td><p>CARUARU</p></td><td><p>HOSPITAL DE CARUARU JESUS NAZARENO</p></td><td><p>2351994</p></td><td><p>13.527</p></td><td><p>ESTADUAL</p></td><td><p>6</p></td><td><p>315.360,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>13.540</p></td><td></td><td><p>8</p></td><td><p>394.200,00</p></td></tr><tr><td><p>TOTAL IMPACTO FINANCEIRO</p></td><td><p>14</p></td><td><p>709.560,00</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | Proposta SAIPS | GESTÃO | LEITOS UTI | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | CARUARU | HOSPITAL DE CARUARU JESUS NAZARENO | 2351994 | 13.527 | ESTADUAL | 6 | 315.360,00 |
+|  |  |  |  | 13.540 |  | 8 | 394.200,00 |
+| TOTAL IMPACTO FINANCEIRO | 14 | 709.560,00 |  |  |  |  |  |

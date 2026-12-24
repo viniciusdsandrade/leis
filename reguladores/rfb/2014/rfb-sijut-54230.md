@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54230/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54230/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54230"
-sha256_texto: "1a5246a64020d7183605605649b532ffbeb38d073a2a8c9fa7719436affe21e0"
+sha256_texto: "5894184def783a55f8fa85a92ed74e3b1cea2b6a3c064181218d8c52049fc5d6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MOS nº 4, de 16 de julho de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF  			/ CNPJ</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>40.764.136/0001-92</p>  		</td>  		<td>  			<p>LORAM  			INDUSTRIA COMERCIO E REPRESENTAÇÕES LTDA</p>  		</td>  	</tr>  </table>
+| CPF / CNPJ | CONTRIBUINTE |
+| --- | --- |
+| 40.764.136/0001-92 | LORAM INDUSTRIA COMERCIO E REPRESENTAÇÕES LTDA |

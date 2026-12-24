@@ -23,6 +23,9 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 22 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      MICRO STORAGE COMERCIAL LTDA.ME     </p>    </td>    <td>     <p>      02.111.015/0001-52     </p>    </td>    <td>     <p>      Rua Candido Reis, 13 Parte – Bairro     </p>     <p>      Coelho     </p>     <p>      São Gonçalo - RJ     </p>     <p>      CEP 24.740-000     </p>    </td>   </tr><tr><td>     <p>      BRUNO B DE SOUZA AUTOMAÇÃO COMERCIAL – ME     </p>    </td>    <td>     <p>      13.098.592/0001-78     </p>    </td>    <td>     <p>      Av. Almirante Heleno Nunes, nº 1081 –     </p>     <p>      casa 05 Bairro Costa Azul     </p>     <p>      Rio das Ostras - RJ     </p>     <p>      CEP 28.890-000     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| MICRO STORAGE COMERCIAL LTDA.ME | 02.111.015/0001-52 | Rua Candido Reis, 13 Parte – Bairro<br>Coelho<br>São Gonçalo - RJ<br>CEP 24.740-000 |
+| BRUNO B DE SOUZA AUTOMAÇÃO COMERCIAL – ME | 13.098.592/0001-78 | Av. Almirante Heleno Nunes, nº 1081 –<br>casa 05 Bairro Costa Azul<br>Rio das Ostras - RJ<br>CEP 28.890-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

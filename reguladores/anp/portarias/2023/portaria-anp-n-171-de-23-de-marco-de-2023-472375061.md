@@ -113,14 +113,50 @@ Diretor-Geral
 
 Quadro I - Formulário para indicação dos servidores para a lista de substituição
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Diretor: _________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Posição</p></td>      <td rowspan="1" colspan="1"><p>Servidor</p></td>      <td rowspan="1" colspan="1"><p>UORG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª posição</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª posição</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª posição</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª posição</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª posição</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª posição</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª posição</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8ª posição</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9ª posição</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Diretor: _________________________________</td></tr>
+<tr><td>Posição</td><td>Servidor</td><td>UORG</td></tr>
+<tr><td>1ª posição</td><td></td><td></td></tr>
+<tr><td>2ª posição</td><td></td><td></td></tr>
+<tr><td>3ª posição</td><td></td><td></td></tr>
+<tr><td>4ª posição</td><td></td><td></td></tr>
+<tr><td>5ª posição</td><td></td><td></td></tr>
+<tr><td>6ª posição</td><td></td><td></td></tr>
+<tr><td>7ª posição</td><td></td><td></td></tr>
+<tr><td>8ª posição</td><td></td><td></td></tr>
+<tr><td>9ª posição</td><td></td><td></td></tr>
+</table>
 
 Quadro II - Tabela de Pontuação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Posição</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª posição</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª posição</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª posição</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª posição</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª posição</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª posição</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª posição</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8ª posição</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9ª posição</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Posição | Pontos |
+| --- | --- |
+| 1ª posição | 9 |
+| 2ª posição | 8 |
+| 3ª posição | 7 |
+| 4ª posição | 6 |
+| 5ª posição | 5 |
+| 6ª posição | 4 |
+| 7ª posição | 3 |
+| 8ª posição | 2 |
+| 9ª posição | 1 |
 
 ## Anexo II
 
 (de que trata o § 3º do art. 5º da Portaria ANP nº 171, 23 de março de 2023)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Resultado das indicações dos diretores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Posição</p></td>      <td rowspan="1" colspan="1"><p>Servidor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª vaga</p></td>      <td rowspan="1" colspan="1"><p>1ª posição</p></td>      <td rowspan="1" colspan="1"><p>1ª maior pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2ª posição</p></td>      <td rowspan="1" colspan="1"><p>4ª maior pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3ª posição</p></td>      <td rowspan="1" colspan="1"><p>7ª maior pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª vaga</p></td>      <td rowspan="1" colspan="1"><p>1ª posição</p></td>      <td rowspan="1" colspan="1"><p>2ª maior pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2ª posição</p></td>      <td rowspan="1" colspan="1"><p>5ª maior pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3ª posição</p></td>      <td rowspan="1" colspan="1"><p>8ª maior pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª vaga</p></td>      <td rowspan="1" colspan="1"><p>1ª posição</p></td>      <td rowspan="1" colspan="1"><p>3ª maior pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2ª posição</p></td>      <td rowspan="1" colspan="1"><p>6ª maior pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3ª posição</p></td>      <td rowspan="1" colspan="1"><p>9ª maior pontuação</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Resultado das indicações dos diretores</td></tr>
+<tr><td colspan="2">Posição</td><td>Servidor</td></tr>
+<tr><td>1ª vaga</td><td>1ª posição</td><td>1ª maior pontuação</td></tr>
+<tr><td></td><td>2ª posição</td><td>4ª maior pontuação</td></tr>
+<tr><td></td><td>3ª posição</td><td>7ª maior pontuação</td></tr>
+<tr><td>2ª vaga</td><td>1ª posição</td><td>2ª maior pontuação</td></tr>
+<tr><td></td><td>2ª posição</td><td>5ª maior pontuação</td></tr>
+<tr><td></td><td>3ª posição</td><td>8ª maior pontuação</td></tr>
+<tr><td>3ª vaga</td><td>1ª posição</td><td>3ª maior pontuação</td></tr>
+<tr><td></td><td>2ª posição</td><td>6ª maior pontuação</td></tr>
+<tr><td></td><td>3ª posição</td><td>9ª maior pontuação</td></tr>
+</table>

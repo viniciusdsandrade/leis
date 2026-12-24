@@ -29,6 +29,10 @@ Nº de Vagas: 01.
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Eduarda Boing Pinheiro</p></td>      <td rowspan="1" colspan="1"><p>9,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Kátia da Costa Leite</p></td>      <td rowspan="1" colspan="1"><p>8,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Octavio Lisboa Guterres Fernandes</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Eduarda Boing Pinheiro | 9,41 |
+| 2º | Kátia da Costa Leite | 8,15 |
+| 3º | Octavio Lisboa Guterres Fernandes | 8,03 |
 
 NILTON JORGE DE QUADRA

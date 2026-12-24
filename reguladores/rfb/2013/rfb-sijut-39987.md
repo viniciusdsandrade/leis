@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39987/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39987/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39987"
-sha256_texto: "7010e658ad1dbd4cd79839627772f33fe43c18fcaddaa15b5c7504bdb626f9ea"
+sha256_texto: "2e1176d7128fff958847b23384e78124d492cd7fb49342a2c8a143aad7abfdf3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/BHE nº 7, de 1º de março de 2013
@@ -25,11 +25,17 @@ O INSPETOR - CHEFE DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE, no uso das at
 
 **Art. 1º** Cancelado o Registro de Ajudante de Despachante Aduaneiro das seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO:</p>    </td>    <td>    <p>NOME: </p>    </td>    <td>    <p>CPF: </p>    </td>    <td>    <p>Nº PROCESSO: </p>    </td>   </tr>   <tr>    <td>    <p>6A/00.0845 </p>    </td>    <td>    <p>WESLEI RODRIGUES XAVIER </p>    </td>    <td>    <p>838.766.006-00 </p>    </td>    <td>    <p>10611.000014/2013-11 </p>    </td>   </tr>   <tr>    <td>    <p>6A/00.1163</p>    </td>    <td>    <p>GLEISON JUNIOR DE PAULA TEIXEIRA</p>    </td>    <td>    <p>884.954.776-53</p>    </td>    <td>    <p>10611.000013/2013-77</p>    </td>   </tr>  </table>
+| Nº REGISTRO: | NOME: | CPF: | Nº PROCESSO: |
+| --- | --- | --- | --- |
+| 6A/00.0845 | WESLEI RODRIGUES XAVIER | 838.766.006-00 | 10611.000014/2013-11 |
+| 6A/00.1163 | GLEISON JUNIOR DE PAULA TEIXEIRA | 884.954.776-53 | 10611.000013/2013-77 |
 
 **Art. 2º** Incluídas no Registro de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME: </p>    </td>    <td>    <p>CPF/Nº REGISTRO:</p>    </td>    <td>    <p>Nº PROCESSO: </p>    </td>   </tr>   <tr>    <td>    <p>WESLEI RODRIGUES XAVIER </p>    </td>    <td>    <p>838.766.006-00 </p>    </td>    <td>    <p>10611.000014/2013-11 </p>    </td>   </tr>   <tr>    <td>    <p>GLEISON JUNIOR DE PAULA TEIXEIRA</p>    </td>    <td>    <p>884.954.776-53</p>    </td>    <td>    <p>10611.000013/2013-77</p>    </td>   </tr>  </table>
+| NOME: | CPF/Nº REGISTRO: | Nº PROCESSO: |
+| --- | --- | --- |
+| WESLEI RODRIGUES XAVIER | 838.766.006-00 | 10611.000014/2013-11 |
+| GLEISON JUNIOR DE PAULA TEIXEIRA | 884.954.776-53 | 10611.000013/2013-77 |
 
 **Art. 3º** Os interessados relacionados no art. 2º deverão se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CADADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

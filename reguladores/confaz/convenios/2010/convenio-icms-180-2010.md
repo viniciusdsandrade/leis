@@ -33,7 +33,38 @@ C O N V Ê N I O
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>Medicamentos e Reagentes Químicos</p> </td> </tr><tr><td> <p>91</p> </td> <td> <p>3004.90.69</p> </td> <td> <p>TMC 125 Etravirina 25mg</p> </td> </tr><tr><td> <p>92</p> </td> <td> <p>3004.90.69</p> </td> <td> <p>TMC 125 Etravirina 100mg</p> </td> </tr><tr><td> <p>93</p> </td> <td> <p>3004.90.79</p> </td> <td> <p>TMC 114 (Darunavir) 75mg</p> </td> </tr><tr><td> <p>94</p> </td> <td> <p>3004.90.79</p> </td> <td> <p>TMC 114 (Darunavir) 300mg</p> </td> </tr><tr><td> <p>95</p> </td> <td> <p>3004.90.79</p> </td> <td> <p>TMC 114 (Darunavir) 600mg</p> </td> </tr><tr><td> <p>96</p> </td> <td> <p>3004.90.69</p> </td> <td> <p>Rabeprazol sódico 1mg</p> </td> </tr><tr><td> <p>97</p> </td> <td> <p>3004.90.69</p> </td> <td> <p>Rabeprazol sódico 5mg</p> </td> </tr><tr><td> <p>98</p> </td> <td> <p>3004.90.69</p> </td> <td> <p>Palmitato de Paliperdona 100mg/ml</p> </td> </tr><tr><td> <p>99</p> </td> <td> <p>3004.90.69</p> </td> <td> <p>Risperidona 1mg</p> </td> </tr><tr><td> <p>100</p> </td> <td> <p>3004.90.69</p> </td> <td> <p>Risperidona 2mg</p> </td> </tr><tr><td> <p>101</p> </td> <td> <p>3004.90.69</p> </td> <td> <p>Risperidona 4mg</p> </td> </tr><tr><td> <p>102</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>TMC 278 25mg</p> </td> </tr><tr><td> <p>103</p> </td> <td> <p>3004.90.78</p> </td> <td> <p>Efavirenz 600mg</p> </td> </tr><tr><td> <p>104</p> </td> <td> <p>3004.90.78</p> </td> <td> <p>Entricitabina 200 mg + Fumarato Tenofovir Disopropila (300mg)</p> </td> </tr><tr><td> <p>105</p> </td> <td> <p>3004.20.99</p> </td> <td> <p>Doripenem 500mg</p> </td> </tr><tr><td> <p>106</p> </td> <td> <p>3004.20.99</p> </td> <td> <p>Imipenem 500mg + Cilastatina sódica 500mg</p> </td> </tr><tr><td> <p>107</p> </td> <td> <p>3004.90.69</p> </td> <td> <p>TMC 207 100mg</p> </td> </tr><tr><td> <p>108</p> </td> <td> <p>3002.10.35</p> </td> <td> <p>CNTO328 20mg/ml</p> </td> </tr><tr><td> <p>109</p> </td> <td> <p>3004.90.68</p> </td> <td> <p>Bortezomibe 3,5mg</p> </td> </tr><tr><td> <p>110</p> </td> <td> <p>3004.32.90</p> </td> <td> <p>Dexametasona 8mg</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>3004.90.79</p> </td> <td> <p>Ciclosfamida 1g</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>3004.20.69</p> </td> <td> <p>Doxorrubicina 50mg</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>3004.39.99</p> </td> <td> <p>Prednisona 5mg</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>3004.39.99</p> </td> <td> <p>Prednisona 20mg</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>3004.40.10</p> </td> <td> <p>Vincristina 1mg</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>3004.90.78</p> </td> <td> <p>Ritonavir 100mg</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>RWJ-3369 (Carisbamato) 50mg</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>RWJ-3369 (Carisbamato) 100mg</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>RWJ-3369 (Carisbamato) 200mg</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>RWJ-3369 (Carisbamato) 400mg</p> </td> </tr></tbody></table>
+| Item | NCM/SH | Medicamentos e Reagentes Químicos |
+| --- | --- | --- |
+| 91 | 3004.90.69 | TMC 125 Etravirina 25mg |
+| 92 | 3004.90.69 | TMC 125 Etravirina 100mg |
+| 93 | 3004.90.79 | TMC 114 (Darunavir) 75mg |
+| 94 | 3004.90.79 | TMC 114 (Darunavir) 300mg |
+| 95 | 3004.90.79 | TMC 114 (Darunavir) 600mg |
+| 96 | 3004.90.69 | Rabeprazol sódico 1mg |
+| 97 | 3004.90.69 | Rabeprazol sódico 5mg |
+| 98 | 3004.90.69 | Palmitato de Paliperdona 100mg/ml |
+| 99 | 3004.90.69 | Risperidona 1mg |
+| 100 | 3004.90.69 | Risperidona 2mg |
+| 101 | 3004.90.69 | Risperidona 4mg |
+| 102 | 3004.90.99 | TMC 278 25mg |
+| 103 | 3004.90.78 | Efavirenz 600mg |
+| 104 | 3004.90.78 | Entricitabina 200 mg + Fumarato Tenofovir Disopropila (300mg) |
+| 105 | 3004.20.99 | Doripenem 500mg |
+| 106 | 3004.20.99 | Imipenem 500mg + Cilastatina sódica 500mg |
+| 107 | 3004.90.69 | TMC 207 100mg |
+| 108 | 3002.10.35 | CNTO328 20mg/ml |
+| 109 | 3004.90.68 | Bortezomibe 3,5mg |
+| 110 | 3004.32.90 | Dexametasona 8mg |
+| 111 | 3004.90.79 | Ciclosfamida 1g |
+| 112 | 3004.20.69 | Doxorrubicina 50mg |
+| 113 | 3004.39.99 | Prednisona 5mg |
+| 114 | 3004.39.99 | Prednisona 20mg |
+| 115 | 3004.40.10 | Vincristina 1mg |
+| 116 | 3004.90.78 | Ritonavir 100mg |
+| 117 | 3004.90.99 | RWJ-3369 (Carisbamato) 50mg |
+| 118 | 3004.90.99 | RWJ-3369 (Carisbamato) 100mg |
+| 119 | 3004.90.99 | RWJ-3369 (Carisbamato) 200mg |
+| 120 | 3004.90.99 | RWJ-3369 (Carisbamato) 400mg |
 
 .”.
 
@@ -49,13 +80,35 @@ a) na cláusula primeira, **onde se lê** : “... itens 91 a 121 ...”, **leia
 
 b) no Anexo Único, **onde se lê** : “...
 
-<table><tbody><tr><td> <p>110</p> </td> <td> <p>3004.32.90</p> </td> <td> <p>Dexametasona 8mg</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>3004.90.79</p> </td> <td> <p>Ciclosfamida 1g</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>3004.20.69</p> </td> <td> <p>Doxorrubicina 50mg</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>3004.39.99</p> </td> <td> <p>Prednisona 5mg</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>3004.39.99</p> </td> <td> <p>Prednisona 20mg</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>3004.40.10</p> </td> <td> <p>Vincristina 1mg</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>3004.90.78</p> </td> <td> <p>Ritonavir 100mg</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>RWJ-3369 (Carisbamato) 50mg</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>RWJ-3369 (Carisbamato) 100mg</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>RWJ-3369 (Carisbamato) 200mg</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>RWJ-3369 (Carisbamato) 400mg</p> </td> </tr></tbody></table>
+| 110 | 3004.32.90 | Dexametasona 8mg |
+| --- | --- | --- |
+| 112 | 3004.90.79 | Ciclosfamida 1g |
+| 113 | 3004.20.69 | Doxorrubicina 50mg |
+| 114 | 3004.39.99 | Prednisona 5mg |
+| 115 | 3004.39.99 | Prednisona 20mg |
+| 116 | 3004.40.10 | Vincristina 1mg |
+| 117 | 3004.90.78 | Ritonavir 100mg |
+| 118 | 3004.90.99 | RWJ-3369 (Carisbamato) 50mg |
+| 119 | 3004.90.99 | RWJ-3369 (Carisbamato) 100mg |
+| 120 | 3004.90.99 | RWJ-3369 (Carisbamato) 200mg |
+| 121 | 3004.90.99 | RWJ-3369 (Carisbamato) 400mg |
 
 ”
 
 **leia-se** : “ ...
 
-<table><tbody><tr><td> <p>110</p> </td> <td> <p>3004.32.90</p> </td> <td> <p>Dexametasona 8mg</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>3004.90.79</p> </td> <td> <p>Ciclosfamida 1g</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>3004.20.69</p> </td> <td> <p>Doxorrubicina 50mg</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>3004.39.99</p> </td> <td> <p>Prednisona 5mg</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>3004.39.99</p> </td> <td> <p>Prednisona 20mg</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>3004.40.10</p> </td> <td> <p>Vincristina 1mg</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>3004.90.78</p> </td> <td> <p>Ritonavir 100mg</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>RWJ-3369 (Carisbamato) 50mg</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>RWJ-3369 (Carisbamato) 100mg</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>RWJ-3369 (Carisbamato) 200mg</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>RWJ-3369 (Carisbamato) 400mg</p> </td> </tr></tbody></table>
+| 110 | 3004.32.90 | Dexametasona 8mg |
+| --- | --- | --- |
+| 111 | 3004.90.79 | Ciclosfamida 1g |
+| 112 | 3004.20.69 | Doxorrubicina 50mg |
+| 113 | 3004.39.99 | Prednisona 5mg |
+| 114 | 3004.39.99 | Prednisona 20mg |
+| 115 | 3004.40.10 | Vincristina 1mg |
+| 116 | 3004.90.78 | Ritonavir 100mg |
+| 117 | 3004.90.99 | RWJ-3369 (Carisbamato) 50mg |
+| 118 | 3004.90.99 | RWJ-3369 (Carisbamato) 100mg |
+| 119 | 3004.90.99 | RWJ-3369 (Carisbamato) 200mg |
+| 120 | 3004.90.99 | RWJ-3369 (Carisbamato) 400mg |
 
 ”.
 

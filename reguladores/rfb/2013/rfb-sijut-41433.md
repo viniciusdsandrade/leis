@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41433/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41433/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41433"
-sha256_texto: "a167435fc1c5c9c286a63c674e9363f930d1fec8bba8f1530129924869d17b04"
+sha256_texto: "a923d732818d6b12b9138738b9ef50606c7179e5c3dc5f602a5de3824ae2aa41"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 3, de 26 de março de 2013
@@ -25,7 +25,8 @@ O Inspetor-Chefe da Alfândega da Receita Federal do Brasil no Aeroporto Interna
 
 1\. Incluída, no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no artigo 810 do Regulamento Aduaneiro baixado com o Decreto 6.759/2009, com a redação dada pelo Decreto 7.213/2010, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Dayane    Ferreira dos Santos</p>    </td>    <td>    <p>358.198.168-89</p>    </td>    <td>    <p>15924.720630/2011-11</p>    </td>   </tr>  </table>
+| Dayane Ferreira dos Santos | 358.198.168-89 | 15924.720630/2011-11 |
+| --- | --- | --- |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

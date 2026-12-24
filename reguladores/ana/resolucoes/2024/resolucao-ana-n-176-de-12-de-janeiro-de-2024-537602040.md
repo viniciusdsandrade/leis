@@ -677,7 +677,14 @@ Esta declaração deve ser subscrita por agentes públicos civis ocupantes de ca
 
 IDENTIFICAÇÃO DO SERVIDOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATRÍCULA SIAPE</p></td>      <td rowspan="1" colspan="1"><p>RG:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE INGRESSO NA ANA:</p></td>      <td rowspan="1" colspan="2"><p>UORG DE EXERCÍCIO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO EM COMISSÃO</p></td>      <td rowspan="1" colspan="2"><p>CÓDIGO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>SITUAÇÃO:]</p><p>( ) REQUISITADO (A) ( )SEM VÍNCULO COM A ADMINISTRAÇÃO PÚBLICA FEDERAL</p><p>( ) CARGO EFETIVO DO QUADRO DE PESSOAL DA ANA:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">NOME</td></tr>
+<tr><td>MATRÍCULA SIAPE</td><td>RG:</td><td>CPF:</td></tr>
+<tr><td>DATA DE INGRESSO NA ANA:</td><td colspan="2">UORG DE EXERCÍCIO:</td></tr>
+<tr><td>CARGO EM COMISSÃO</td><td colspan="2">CÓDIGO:</td></tr>
+<tr><td colspan="3">SITUAÇÃO:]<br>( ) REQUISITADO (A) ( )SEM VÍNCULO COM A ADMINISTRAÇÃO PÚBLICA FEDERAL<br>( ) CARGO EFETIVO DO QUADRO DE PESSOAL DA ANA:</td></tr>
+</table>
 
 DECLARO, ciente das consequências legais acerca da veracidade de minha informação, que:
 
@@ -705,7 +712,8 @@ VI - Estou ciente de que qualquer modificação fática em minha situação fami
 
 Caso exista um ou mais de um vínculo familiar, informar: nome; cargo/função; órgão/entidade; vínculo/atividade na Administração Pública Federal (Tabela 3) e respectivo grau de parentesco (Tabelas 1 e 2).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ORGÃO/ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VÍNCULO ATIVIDADE</p><p>(nº 1 a 12)</p></td>      <td rowspan="1" colspan="1"><p>GRAU DE PARENTESCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| NOME | CARGO/FUNÇÃO | ORGÃO/ENTIDADE | VÍNCULO ATIVIDADE<br>(nº 1 a 12) | GRAU DE PARENTESCO |
+| --- | --- | --- | --- | --- |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -715,13 +723,35 @@ Tabela 1
 
 PARENTES EM LINHA RETA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRAU</p></td>      <td rowspan="1" colspan="1"><p>CONSANGUINIDADE</p></td>      <td rowspan="1" colspan="1"><p>AFINIDADE (vínculos atuais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Pai/mãe, filho(a)</p></td>      <td rowspan="1" colspan="1"><p>Sogro(a), genro/nora; madrasta/padrasto, enteado(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2°</p></td>      <td rowspan="1" colspan="1"><p>Avô/avó, neto(a)</p></td>      <td rowspan="1" colspan="1"><p>Avô/avó, neto(a) do cônjuge ou companheiro(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Bisavô/bisavó, bisneto(a)</p></td>      <td rowspan="1" colspan="1"><p>Bisavô/bisneto(a) do cônjuge ou companheiro(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Tabela 2</p><p>PARENTES EM LINHA COLATERAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRAU</p></td>      <td rowspan="1" colspan="1"><p>CONSANGUINIDADE</p></td>      <td rowspan="1" colspan="1"><p>AFINIDADE (vínculos atuais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2°</p></td>      <td rowspan="1" colspan="1"><p>Irmão/irmã</p></td>      <td rowspan="1" colspan="1"><p>Cunhado(a)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Tio(a), sobrinho(a)</p></td>      <td rowspan="1" colspan="1"><p>Tia(a), sobrinho(a) do cônjuge ou companheiro(a)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>GRAU</td><td>CONSANGUINIDADE</td><td>AFINIDADE (vínculos atuais)</td></tr>
+<tr><td>1º</td><td>Pai/mãe, filho(a)</td><td>Sogro(a), genro/nora; madrasta/padrasto, enteado(a)</td></tr>
+<tr><td>2°</td><td>Avô/avó, neto(a)</td><td>Avô/avó, neto(a) do cônjuge ou companheiro(a)</td></tr>
+<tr><td>3º</td><td>Bisavô/bisavó, bisneto(a)</td><td>Bisavô/bisneto(a) do cônjuge ou companheiro(a)</td></tr>
+<tr><td colspan="3">Tabela 2<br>PARENTES EM LINHA COLATERAL</td></tr>
+<tr><td>GRAU</td><td>CONSANGUINIDADE</td><td>AFINIDADE (vínculos atuais)</td></tr>
+<tr><td>1º</td><td>--</td><td>--</td></tr>
+<tr><td>2°</td><td>Irmão/irmã</td><td>Cunhado(a)</td></tr>
+<tr><td>3º</td><td>Tio(a), sobrinho(a)</td><td>Tia(a), sobrinho(a) do cônjuge ou companheiro(a)</td></tr>
+</table>
 
 Tabela 3
 
 VÍNCULO COM A ADMINISTRAÇÃO PÚBLICA FEDERAL/ATIVIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>VÍNCULO COM A ADMINISTRAÇÃO PÚBLICA FEDERAL/ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>ATIVIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Servidor efetivo do Quadro Pessoal da ANA.</p></td>      <td rowspan="1" colspan="1"><p>10. Estagiário.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Servidor efetivo do Quadro Pessoal da ANA, ocupante de cargo comissionado.</p></td>      <td rowspan="1" colspan="1"><p>11. Terceirizado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Servidor requisitado ocupante de cargo comissionado.</p></td>      <td rowspan="1" colspan="1"><p>12. Consultor contratado por organismo internacional.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Servidor ocupante de cargo efetivo de órgão entidade da administração pública federal.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Servidor efetivo do Quadro Pessoal da ANA, ocupante de cargo comissionado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Servidor requisitado ocupante de cargo comissionado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Servidor ocupante de cargo comissionado sem vínculo com a administração pública federal.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Servidor federal de outros Poderes, do Ministério Público ou do Tribunal de Contas da União.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Empregado público federal (CLT).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Contratado temporário (Lei nº 8.745/93).</p></td>     </tr>    </tbody>   </table>
+| VÍNCULO COM A ADMINISTRAÇÃO PÚBLICA FEDERAL/ATIVIDADE | ATIVIDADE |
+| --- | --- |
+| 1. Servidor efetivo do Quadro Pessoal da ANA. | 10. Estagiário. |
+| 2. Servidor efetivo do Quadro Pessoal da ANA, ocupante de cargo comissionado. | 11. Terceirizado. |
+| 3. Servidor requisitado ocupante de cargo comissionado. | 12. Consultor contratado por organismo internacional. |
+| 4. Servidor ocupante de cargo efetivo de órgão entidade da administração pública federal. |  |
+| 2. Servidor efetivo do Quadro Pessoal da ANA, ocupante de cargo comissionado. |  |
+| 3. Servidor requisitado ocupante de cargo comissionado. |  |
+| 5. Servidor ocupante de cargo comissionado sem vínculo com a administração pública federal. |  |
+| 6. Servidor federal de outros Poderes, do Ministério Público ou do Tribunal de Contas da União. |  |
+| 8. Empregado público federal (CLT). |  |
+| 9. Contratado temporário (Lei nº 8.745/93). |  |
 
 EBASAMENTO LEGAL
 
@@ -867,7 +897,11 @@ A etapa de avaliação será realizada no período compreendido de XX/XX/20XX a 
 
 DO CRONOGRAMA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Etapa</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>XX/XX/XXXX a XX/XX/XXXX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação e</p></td>      <td rowspan="1" colspan="1"><p>até XX/XX/XXXX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Homologação</p></td>      <td rowspan="1" colspan="1"><p>até XX/XX/XXXX</p></td>     </tr>    </tbody>   </table>
+| Etapa | Data |
+| --- | --- |
+| Inscrição | XX/XX/XXXX a XX/XX/XXXX |
+| Avaliação e | até XX/XX/XXXX |
+| Homologação | até XX/XX/XXXX |
 
 DA HOMOLOGAÇÃO
 

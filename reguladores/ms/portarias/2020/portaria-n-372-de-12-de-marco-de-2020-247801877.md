@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Campo Grande/MS na 
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Terapia Intensiva (UTI) Adulto Tipo III, do estabelecimento de saúde descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>SANTA CASA - ASSOCIAÇÃO BENEFICENTE DE CAMPO GRANDE</p></td><td><p>0009717</p></td><td><p>MUNICIPAL</p></td><td><p>111653</p></td><td><p>UTI ADULTO TIPO III</p></td><td><p>26.04 - UTI ADULTO TIPO III</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>10</p></td><td><p>67</p></td><td><p>R$ 2.628.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | 500270 | CAMPO GRANDE | SANTA CASA - ASSOCIAÇÃO BENEFICENTE DE CAMPO GRANDE | 0009717 | MUNICIPAL | 111653 | UTI ADULTO TIPO III | 26.04 - UTI ADULTO TIPO III | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 10 | 67 | R$ 2.628.000,00 |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação de técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terá suspenso os efeitos de sua habilitação.
 

@@ -33,4 +33,9 @@ Substituta
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Unidade Federada: ESPÍRITO SANTO</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>ES</p></td><td><p>33.000167/0004-54</p></td><td><p>082.119.36-8</p></td><td><p>PETRÓLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>2</p></td><td><p>ES</p></td><td><p>10.456.016/0007-52</p></td><td><p>082.772.04-5</p></td><td><p>SHELL BRASIL PETROLEO LTDA</p></td></tr><tr><td><p>3</p></td><td><p>ES</p></td><td><p>10.456.016/0006-71</p></td><td><p>082.750.84-0</p></td><td><p>SHELL BRASIL PETROLEO LTDA</p></td></tr></table>
+| Unidade Federada: ESPÍRITO SANTO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | ES | 33.000167/0004-54 | 082.119.36-8 | PETRÓLEO BRASILEIRO S/A - PETROBRAS |
+| 2 | ES | 10.456.016/0007-52 | 082.772.04-5 | SHELL BRASIL PETROLEO LTDA |
+| 3 | ES | 10.456.016/0006-71 | 082.750.84-0 | SHELL BRASIL PETROLEO LTDA |

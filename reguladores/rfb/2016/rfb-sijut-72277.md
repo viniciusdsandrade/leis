@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72277/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72277/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72277"
-sha256_texto: "7ecf20e6550574a992e7e81fcc8cc22c9a2e202eb675da026e5e4da237f2cdb3"
+sha256_texto: "da9e72f588f8875e71ccd3fc9f5e53d574098073286ca4037f2594011bdd8049"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 12, de 15 de março de 2016
@@ -27,7 +27,10 @@ A DELEGADA-SUBSTITUTA DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ/SP, no uso das at
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  		<td>  			<p>Unidades</p>  		</td>  		<td>  			<p>Caixas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chivas  			Regal 12 YO</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 1 litro de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>25.920</p>  		</td>  		<td>  			<p>2.160</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vodca  			Absolut</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 1 litro de vodca, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>55.200</p>  		</td>  		<td>  			<p>4.600</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do produto | Unidades | Caixas |
+| --- | --- | --- | --- |
+| Chivas Regal 12 YO | Caixas com 12 garrafas de 1 litro de uísque, de graduação alcoólica de 40% | 25.920 | 2.160 |
+| Vodca Absolut | Caixas com 12 garrafas de 1 litro de vodca, de graduação alcoólica de 40% | 55.200 | 4.600 |
 
 **Artigo 2º** – O importador terá o prazo de quinze dias, contados da publicação deste Ato Declaratório Executivo, para efetuar o pagamento dos selos e retirá-los nesta Delegacia da Receita Federal do Brasil.
 

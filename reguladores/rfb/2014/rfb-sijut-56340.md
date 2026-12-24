@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56340/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56340/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56340"
-sha256_texto: "e889f1254eb6f21ef59f730248f5f1f55dc3355e6f4d4727131f44eacc4d912d"
+sha256_texto: "21dc947286c54e2904834a2f796a42c4e8c9b9b9fe316d8435a14617b6ace456"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LIM nº 20, de 16 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM LIMEIRA -SP, no uso das at
 
 **Art. 1º** O produto relacionado neste Ato Declaratório Executivo (ADE), para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o art. 1º da Lei nº 7.798, de 10 de julho de 1989, passa a ser classificado ou a ter sua classificação alterada, de acordo com a tabela abaixo:
 
-<table>  							<col>  							<col>  							<col>  							<col>  							<col>  							<tr>  								<td>  									<p>CNPJ</p>  								</td>  								<td>  									<p>MARCA  									COMERCIAL</p>  								</td>  								<td>  									<p>CAPACIDADE  									(mililitros)</p>  								</td>  								<td>  									<p>CÓDIGO  									TIPI</p>  								</td>  								<td>  									<p>ENQUADRAMENTO  									(letra)</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>03.485.775/0001-92</p>  								</td>  								<td>  									<p>51  									ICE SENSAÇÕES CREAM COLA</p>  								</td>  								<td>  									<p>De  									181ml até 375ml</p>  								</td>  								<td>  									<p>2208.90.00  									Ex 02</p>  								</td>  								<td>  									<p>E</p>  								</td>  							</tr>  						</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.485.775/0001-92 | 51 ICE SENSAÇÕES CREAM COLA | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
 
 **Art. 2º** A classe de enquadramento, prevista neste ADE, salvo nos casos expressamente definidos, refere-se a produtos comercializados em qualquer tipo de vasilhame.
 

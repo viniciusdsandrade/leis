@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51995/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51995/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51995"
-sha256_texto: "5ea06e3ffc2ec14d8a1b400730d5d0a9bc36dba41d6c92e31b94d4b44193d240"
+sha256_texto: "223cfba2d2028e44754d560377382f8cef5c7d12af3ce7fc22840b1b31a22dd3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 63, de 25 de abril de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, tendo em vista a constatação de vício no ato de inscrição praticado perante o CNPJ, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>ALEXANDRE DA SILVA MACHADO - ME</p>    </td>    <td>    <p>13.619.430/0001-38</p>    </td>    <td>    <p>11089.720027/2014-10</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| ALEXANDRE DA SILVA MACHADO - ME | 13.619.430/0001-38 | 11089.720027/2014-10 |
 
 ARTHUR CEZAR ROCHA CAZELLA

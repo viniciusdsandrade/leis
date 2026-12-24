@@ -35,4 +35,7 @@ LUIZ FERNANDO CORRÊA
 
 ALTERAÇÕES NA DISTRIBUIÇÃO DE GRATIFICAÇÕES DE REPRESENTAÇÃODA PRESIDÊNCIA DA REPÚBLICA CONSTANTES DO ANEXO II, ALÍNEA "D",DO DECRETO Nº 11.816, DE 07 DE DEZEMBRO DE 2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Gratificação</p></td>      <td rowspan="1" colspan="1"><p>Quantidade Atual</p></td>      <td rowspan="1" colspan="1"><p>Quantidade Nova</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>278464</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível II</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>278463</p></td>      <td rowspan="1" colspan="1"><p>RGA Nível II</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| Unidade | Gratificação | Quantidade Atual | Quantidade Nova |
+| --- | --- | --- | --- |
+| 278464 | RGA Nível II | 2 | 1 |
+| 278463 | RGA Nível II | 1 | 2 |

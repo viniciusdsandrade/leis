@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48078/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48078/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48078"
-sha256_texto: "d108f30b83ce35d472ab6c922b06944c90a4b43988405723387a9c90336cfa73"
+sha256_texto: "5732830d954892634ec1ef0cd37615b0f3c624dc020f8959bd410b0b57e7d094"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 278, de 19 de novembro de 2013
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>M1 &amp; M2 SYSTEM COMÉRCIO    DE ELETRO-ELETRÔNICOS LTDA.</p>    </td>    <td>    <p>11.114.698/0001-92</p>    </td>    <td>    <p>19515.721966/2013-35</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| M1 &amp; M2 SYSTEM COMÉRCIO DE ELETRO-ELETRÔNICOS LTDA. | 11.114.698/0001-92 | 19515.721966/2013-35 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 51, de 23 de setembro de 2013, publicado no DOU nº 188, de 27 de setembro de 2013, pág. 103, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

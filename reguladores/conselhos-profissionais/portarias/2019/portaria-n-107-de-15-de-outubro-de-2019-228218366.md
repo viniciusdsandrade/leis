@@ -25,7 +25,14 @@ O PRESIDENTE DO CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SANTA CATARINA -
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional serão utilizados recursos provenientes da redução/anulação de igual importância das dotações conforme abaixo.
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>RUBRICAS</p></td><td><p>SUPLEMENTA</p></td><td><p>ANULA</p></td></tr><tr><td><p>6.3.2.1.03.01.002</p></td><td><p>MÁQUINAS E EQUIPAMENTOS</p></td><td><p>40.000,00</p></td><td></td></tr><tr><td><p>6.3.1.9.01.01.004</p></td><td><p>DESPESAS MIÚDAS DE PRONTO PAGAMENTO</p></td><td><p>7.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.002</p></td><td><p>SERVIÇO DE ASSESSORIA E CONSULTORIA</p></td><td><p>75.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.004</p></td><td><p>SERVIÇOS DE INSTRUTORES</p></td><td></td><td><p>75.000,00</p></td></tr><tr><td><p>6.3.2.1.01.01.001</p></td><td><p>OBRAS E INSTALAÇÕES</p></td><td></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.005</p></td><td><p>SERVIÇOS DE INFORMÁTICA</p></td><td></td><td><p>37.000,00</p></td></tr></table>
+| CÓDIGO | RUBRICAS | SUPLEMENTA | ANULA |
+| --- | --- | --- | --- |
+| 6.3.2.1.03.01.002 | MÁQUINAS E EQUIPAMENTOS | 40.000,00 |  |
+| 6.3.1.9.01.01.004 | DESPESAS MIÚDAS DE PRONTO PAGAMENTO | 7.000,00 |  |
+| 6.3.1.3.02.01.002 | SERVIÇO DE ASSESSORIA E CONSULTORIA | 75.000,00 |  |
+| 6.3.1.3.02.01.004 | SERVIÇOS DE INSTRUTORES |  | 75.000,00 |
+| 6.3.2.1.01.01.001 | OBRAS E INSTALAÇÕES |  | 10.000,00 |
+| 6.3.1.3.02.01.005 | SERVIÇOS DE INFORMÁTICA |  | 37.000,00 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua assinatura.
 

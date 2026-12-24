@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47211/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47211/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47211"
-sha256_texto: "be7cf49d7f0e1552641c368c8d8a7434b1b712c24f280e1a549f36b74b154de3"
+sha256_texto: "7f2b9783d81085fc9300e21676036e194c11373c94a36b4ff6a9ee7ca5e223d4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 281, de 23 de outubro de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.222.523/0001-45 </p>    </td>    <td>    <p>73.371.197/0001-49 </p>    </td>    <td>    <p>78.939.402/0001-43 </p>    </td>    <td>    <p>84.920.776/0001-10 </p>    </td>   </tr>  </table>
+| 01.222.523/0001-45 | 73.371.197/0001-49 | 78.939.402/0001-43 | 84.920.776/0001-10 |
+| --- | --- | --- | --- |

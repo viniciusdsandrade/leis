@@ -31,4 +31,11 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="5"><p>Despesas Primárias Discricionárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Emendas Impositivas</p></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Individuais</p></td>      <td rowspan="1" colspan="1"><p>Bancada</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - LIMITES ATÉ NOVEMBRO</p><p>39000 Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>160.000.000</p></td>      <td rowspan="1" colspan="1"><p>160.000.000</p></td>      <td rowspan="1" colspan="1"><p>160.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE ANTECIPAÇÃO ATÉ NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>160.000.000</p></td>      <td rowspan="1" colspan="1"><p>160.000.000</p></td>      <td rowspan="1" colspan="1"><p>160.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Órgãos/Unidades Orçamentárias</td><td colspan="5">Despesas Primárias Discricionárias</td></tr>
+<tr><td></td><td colspan="2">Emendas Impositivas</td><td>Demais</td><td>Total</td><td>TOTAL</td></tr>
+<tr><td></td><td>Individuais</td><td>Bancada</td><td></td><td></td><td></td></tr>
+<tr><td>I - LIMITES ATÉ NOVEMBRO<br>39000 Ministério da Infraestrutura</td><td>0</td><td>0</td><td>160.000.000</td><td>160.000.000</td><td>160.000.000</td></tr>
+<tr><td>TOTAL DE ANTECIPAÇÃO ATÉ NOVEMBRO</td><td>0</td><td>0</td><td>160.000.000</td><td>160.000.000</td><td>160.000.000</td></tr>
+</table>

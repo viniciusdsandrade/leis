@@ -23,7 +23,9 @@ A COMISSÃO ORGANIZADORA DA IV CONFERÊNCIA NACIONAL DE ECONOMIA SOLIDÁRIA, no 
 
 **Art. 1º** - Alterar o Cronograma com Prazos das Conferências Preparatórias Municipais e Locais de Economia Solidária.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Período Previsto</p></td>      <td rowspan="1" colspan="1"><p>Período Prorrogado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Realização de Conferências Locais (Municipais ou Intermunicipais)</p></td>      <td rowspan="1" colspan="1"><p>01 de abril de 2024 a 20 de maio de 2024</p></td>      <td rowspan="1" colspan="1"><p>01 de abril de 2024 a 30 de setembro de 2024</p></td>     </tr>    </tbody>   </table>
+| Atividade | Período Previsto | Período Prorrogado |
+| --- | --- | --- |
+| Realização de Conferências Locais (Municipais ou Intermunicipais) | 01 de abril de 2024 a 20 de maio de 2024 | 01 de abril de 2024 a 30 de setembro de 2024 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da publicação.
 

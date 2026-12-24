@@ -31,7 +31,15 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25000</p></td><td><p>Ministério da Economia</p></td><td><p>0</p></td><td><p>600.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>600.000</p></td></tr><tr><td><p>26000</p></td><td><p>Ministério da Educação</p></td><td><p>0</p></td><td><p>3.530.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3.530.000</p></td></tr><tr><td><p>54000</p></td><td><p>Ministério do Turismo</p></td><td><p>0</p></td><td><p>2.054.430</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2.054.430</p></td></tr><tr><td><p>81000</p></td><td><p>Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>0</p></td><td><p>50.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>50.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>6.234.430</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6.234.430</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 25000 | Ministério da Economia | 0 | 600.000 | 0 | 0 | 600.000 |
+| 26000 | Ministério da Educação | 0 | 3.530.000 | 0 | 0 | 3.530.000 |
+| 54000 | Ministério do Turismo | 0 | 2.054.430 | 0 | 0 | 2.054.430 |
+| 81000 | Ministério da Mulher, da Família e dos Direitos Humanos | 0 | 50.000 | 0 | 0 | 50.000 |
+| TOTAL |  | 0 | 6.234.430 | 0 | 0 | 6.234.430 |
 
 ## ANEXO II — ACRÉSCIMO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
@@ -39,4 +47,13 @@ R$ 1,00
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>22000</p></td><td><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>0</p></td><td><p>750.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>750.000</p></td></tr><tr><td><p>24000</p></td><td><p>Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>0</p></td><td><p>3.630.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3.630.000</p></td></tr><tr><td><p>44000</p></td><td><p>Ministério do Meio Ambiente</p></td><td><p>0</p></td><td><p>500.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>500.000</p></td></tr><tr><td><p>53000</p></td><td><p>Ministério do Desenvolvimento Regional</p></td><td><p>0</p></td><td><p>100.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>100.000</p></td></tr><tr><td><p>55000</p></td><td><p>Ministério da Cidadania</p></td><td><p>0</p></td><td><p>1.254.430</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.254.430</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>6.234.430</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6.234.430</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 22000 | Ministério da Agricultura, Pecuária e Abastecimento | 0 | 750.000 | 0 | 0 | 750.000 |
+| 24000 | Ministério da Ciência, Tecnologia, Inovações e Comunicações | 0 | 3.630.000 | 0 | 0 | 3.630.000 |
+| 44000 | Ministério do Meio Ambiente | 0 | 500.000 | 0 | 0 | 500.000 |
+| 53000 | Ministério do Desenvolvimento Regional | 0 | 100.000 | 0 | 0 | 100.000 |
+| 55000 | Ministério da Cidadania | 0 | 1.254.430 | 0 | 0 | 1.254.430 |
+| TOTAL |  | 0 | 6.234.430 | 0 | 0 | 6.234.430 |

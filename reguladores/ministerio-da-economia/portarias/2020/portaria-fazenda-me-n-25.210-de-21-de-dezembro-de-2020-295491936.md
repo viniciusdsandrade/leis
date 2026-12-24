@@ -33,7 +33,14 @@ ACRÉSCIMO NO ANEXO II AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRONO
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>2.160.033</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30211 Conselho Administrativo de Defesa Econômica - CADE*</p></td>      <td rowspan="1" colspan="1"><p>1.224</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37000 Controladoria-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>900.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>236.213</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>3.307.470</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 25000 Ministério da Economia | 2.160.033 |
+| 30211 Conselho Administrativo de Defesa Econômica - CADE\* | 1.224 |
+| 37000 Controladoria-Geral da União | 10.000 |
+| 53000 Ministério do Desenvolvimento Regional | 900.000 |
+| 54000 Ministério do Turismo | 236.213 |
+| Total | 3.307.470 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -47,7 +54,9 @@ Acréscimo no ANEXO IV AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRONO
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30211 Conselho Administrativo de Defesa Econômica - CADE*</p></td>      <td rowspan="1" colspan="1"><p>1.921</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 30211 Conselho Administrativo de Defesa Econômica - CADE\* | 1.921 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -61,7 +70,9 @@ Acréscimo no ANEXO XII AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRON
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30211 Conselho Administrativo de Defesa Econômica - CADE*</p></td>      <td rowspan="1" colspan="1"><p>3.855</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 30211 Conselho Administrativo de Defesa Econômica - CADE\* | 3.855 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -73,6 +84,8 @@ Redução no ANEXO XIII AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRON
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55000 Ministério da Cidadania</p></td>      <td rowspan="1" colspan="1"><p>3.313.246</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 55000 Ministério da Cidadania | 3.313.246 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

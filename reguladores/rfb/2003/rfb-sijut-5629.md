@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5629/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5629/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5629"
-sha256_texto: "5543898d87501e9877c3137b5af2bc8c98415b37636291773eee1afebfee8fda"
+sha256_texto: "818602ad13c4db5429810bf6f828b1201e127c44feb957ba81eb22c8a8993b3f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Interpretativo Coana nº 10, de 31 de julho de 2003
@@ -27,6 +27,8 @@ Artigo único. O regime aduaneiro especial de exportação e importação de ben
 
 BEM NCM Microprocessador eletrônico, sem dispositivos próprios de entrada e saída, próprio para utilização em equipamentos de perfilagem de poços de petróleo ou de gás natural 9015.90.90
 
-<table>      <tbody><tr>     <td>     <p>BEM</p>     </td>          <td>     <p>NCM</p>     </td>         </tr>      <tr>     <td>     <p>Microprocessador     eletrônico, sem dispositivos próprios de entrada e saída, próprio para     utilização em equipamentos de perfilagem de poços de petróleo ou de gás     natural</p>     </td>          <td>     <p>9015.90.90</p>     </td>         </tr>     </tbody></table>
+| BEM | NCM |
+| --- | --- |
+| Microprocessador eletrônico, sem dispositivos próprios de entrada e saída, próprio para utilização em equipamentos de perfilagem de poços de petróleo ou de gás natural | 9015.90.90 |
 
 RONALDO LÁZARO MEDINA

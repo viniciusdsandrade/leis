@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59412/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59412/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59412"
-sha256_texto: "4a61857c48f8e57b597353865da9cc4184160d139cb794652836cb3ea28a5304"
+sha256_texto: "a311f9d602d1091617c215c5a8b2866e671b0689e83ba1a645161a45ed66ac3e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MAC nº 25, de 24 de novembro de 2014
@@ -25,7 +25,16 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MACEIÓ-ALAGOAS, no uso da atribuiç�
 
 **Art. 1º** Ficam BAIXADAS, de ofício, as seguintes inscrições CNPJ, perante o Cadastro Nacional da Pessoa Jurídica:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.257.567/0001-48</p>  		</td>  		<td>  			<p>MOAB  			SILVA DE MENDONÇA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.164.501/0001-00</p>  		</td>  		<td>  			<p>CORREIA  			DE ANDRADE REP. LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.440.777/0001-20</p>  		</td>  		<td>  			<p>AUTO  			PEÇAS SANTOS E CALISTO LTDA -ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.919.470/0001-07</p>  		</td>  		<td>  			<p>TRANSCOSTA  			TRANSPORTADORA CONST. E PAVIMENTAÇÕES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>24.329.583/0001-67</p>  		</td>  		<td>  			<p>LIVRARIA  			TEOTONIO VILELA LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>69.982.585/0001-99</p>  		</td>  		<td>  			<p>CENTURION  			SEGURANÇA LTDA – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>70.010.731/0001-01</p>  		</td>  		<td>  			<p>JOSE  			CICERO DE LIRA SILVA – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.623.746/0001-63</p>  		</td>  		<td>  			<p>LOS  			PAMPAS TURISMO POUSADA E MOTEIS LTDA</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME |
+| --- | --- |
+| 00.257.567/0001-48 | MOAB SILVA DE MENDONÇA |
+| 03.164.501/0001-00 | CORREIA DE ANDRADE REP. LTDA |
+| 10.440.777/0001-20 | AUTO PEÇAS SANTOS E CALISTO LTDA -ME |
+| 10.919.470/0001-07 | TRANSCOSTA TRANSPORTADORA CONST. E PAVIMENTAÇÕES |
+| 24.329.583/0001-67 | LIVRARIA TEOTONIO VILELA LTDA |
+| 69.982.585/0001-99 | CENTURION SEGURANÇA LTDA – ME |
+| 70.010.731/0001-01 | JOSE CICERO DE LIRA SILVA – ME |
+| 08.623.746/0001-63 | LOS PAMPAS TURISMO POUSADA E MOTEIS LTDA |
 
 **Art. 2°** O Presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

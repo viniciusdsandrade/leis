@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73012/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73012/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73012"
-sha256_texto: "90f3a1c9e94d66da94cca7c9f59d077106acd23bfb8d8aa3908ff6012c39697a"
+sha256_texto: "6a03c7bfaf1b15dc49a8cf194899750876e755d2826f761355fcc8d75f6a3e65"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/MGA nº 2, de 13 de abril de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal - REFIS, por estar conf
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Razão  			Social</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NEWTON  			E DA GAMA E CIA LTDA ME</p>  		</td>  		<td>  			<p>77.934.552/0001-00  			  			</p>  		</td>  		<td>  			<p>10950.721.162/2016-75</p>  		</td>  	</tr>  </table>
+| Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| NEWTON E DA GAMA E CIA LTDA ME | 77.934.552/0001-00 | 10950.721.162/2016-75 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

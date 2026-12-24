@@ -27,11 +27,17 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção 107: Departamento de Medicina - Processo nº 23071.935455/2021-83 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JORGE FELIPE SOUSA MENENGUCI</p></td>      <td rowspan="1" colspan="1"><p>73,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | JORGE FELIPE SOUSA MENENGUCI | 73,00 |
 
 1.1.2 - Seleção 108: Departamento de Medicina - Processo nº 23071.935339/2021-14 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RAFAELLA ROSA DE OLIVEIRA FERNANDES</p></td>      <td rowspan="1" colspan="1"><p>94,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>NATHANAEL MACHADO COELHO NETO</p></td>      <td rowspan="1" colspan="1"><p>89,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>JORGE FELIPE SOUSA MENENGUCI</p></td>      <td rowspan="1" colspan="1"><p>78,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | RAFAELLA ROSA DE OLIVEIRA FERNANDES | 94,15 |
+| 2º | NATHANAEL MACHADO COELHO NETO | 89,85 |
+| 3º | JORGE FELIPE SOUSA MENENGUCI | 78,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

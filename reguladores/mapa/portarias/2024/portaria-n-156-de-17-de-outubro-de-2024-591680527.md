@@ -27,4 +27,28 @@ JOSÉ CLEBER DIAS DE SOUZA
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALANA CAROLINA KRINDGES DE QUADROS</p></td>      <td rowspan="1" colspan="1"><p>23396</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALESSANDRA MAYER COELHO</p></td>      <td rowspan="1" colspan="1"><p>23165</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALIANDRA ZIESEMER MOREIRA</p></td>      <td rowspan="1" colspan="1"><p>21847</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA CAROLINA TOMASI</p></td>      <td rowspan="1" colspan="1"><p>22992</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRESSA GARCIA MOTTA</p></td>      <td rowspan="1" colspan="1"><p>22807</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRESSA IGARÇABA RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>22373</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CASSIANO LOPES DE AVELAR</p></td>      <td rowspan="1" colspan="1"><p>22793</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIOI BATAGLIM SEVERO</p></td>      <td rowspan="1" colspan="1"><p>22369</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDA CRISTINA DE BRITTO</p></td>      <td rowspan="1" colspan="1"><p>14486</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GIOVANA PAULA PIVOTTO</p></td>      <td rowspan="1" colspan="1"><p>18531</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HELOÍSA FOCHEZATO VENDRAMIN</p></td>      <td rowspan="1" colspan="1"><p>21448</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ISABELLA DA SILVA BERTOLUCI</p></td>      <td rowspan="1" colspan="1"><p>23428</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JADE CORREA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>22786</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LAIRA GOMES MIDON</p></td>      <td rowspan="1" colspan="1"><p>23262</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LEONARDO CANSAN</p></td>      <td rowspan="1" colspan="1"><p>22120</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCELLO DA SILVA LIMA</p></td>      <td rowspan="1" colspan="1"><p>23392</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAYCON WILIAN MOTTA</p></td>      <td rowspan="1" colspan="1"><p>16786</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MILENA MIOLO ANTUNES</p></td>      <td rowspan="1" colspan="1"><p>22100</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAOLA RECHEMBAK MARCHESE</p></td>      <td rowspan="1" colspan="1"><p>22951</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PIETRA HÜBNER</p></td>      <td rowspan="1" colspan="1"><p>23319</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SOFIA KLEIN SANTOLIN</p></td>      <td rowspan="1" colspan="1"><p>21493</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TARCIANA DA SILVA LORENZI</p></td>      <td rowspan="1" colspan="1"><p>21952</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VITÓRIA BOFF</p></td>      <td rowspan="1" colspan="1"><p>22855</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ALANA CAROLINA KRINDGES DE QUADROS | 23396 | RS |
+| ALESSANDRA MAYER COELHO | 23165 | RS |
+| ALIANDRA ZIESEMER MOREIRA | 21847 | RS |
+| ANA CAROLINA TOMASI | 22992 | RS |
+| ANDRESSA GARCIA MOTTA | 22807 | RS |
+| ANDRESSA IGARÇABA RODRIGUES | 22373 | RS |
+| CASSIANO LOPES DE AVELAR | 22793 | RS |
+| DIOI BATAGLIM SEVERO | 22369 | RS |
+| FERNANDA CRISTINA DE BRITTO | 14486 | RS |
+| GIOVANA PAULA PIVOTTO | 18531 | RS |
+| HELOÍSA FOCHEZATO VENDRAMIN | 21448 | RS |
+| ISABELLA DA SILVA BERTOLUCI | 23428 | RS |
+| JADE CORREA PEREIRA | 22786 | RS |
+| LAIRA GOMES MIDON | 23262 | RS |
+| LEONARDO CANSAN | 22120 | RS |
+| MARCELLO DA SILVA LIMA | 23392 | RS |
+| MAYCON WILIAN MOTTA | 16786 | RS |
+| MILENA MIOLO ANTUNES | 22100 | RS |
+| PAOLA RECHEMBAK MARCHESE | 22951 | RS |
+| PIETRA HÜBNER | 23319 | RS |
+| SOFIA KLEIN SANTOLIN | 21493 | RS |
+| TARCIANA DA SILVA LORENZI | 21952 | RS |
+| VITÓRIA BOFF | 22855 | RS |

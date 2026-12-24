@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica habilitado, como Unidade de Atenção Especializada em Doença Renal Crônica - DRC com Hemodiálise - código 15.04 e Unidade de Atenção Especializada em Doença Renal Crônica - DRC com Diálise Peritoneal - código 15.05, o seguinte estabelecimento de saúde:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>19.454.607/0002-50</p></td><td><p>9048456</p></td><td><p>RENALMAIS TERESOPOLIS/RENAL ASSISTENCIA MEDICA LTDA/TERESÓPOLIS/RJ</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 19.454.607/0002-50 | 9048456 | RENALMAIS TERESOPOLIS/RENAL ASSISTENCIA MEDICA LTDA/TERESÓPOLIS/RJ |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação - FAEC no montante anual de R$ 4.333.298,83 (quatro milhões e trezentos e trinta e três mil e duzentos e noventa e oito reais e oitenta e três centavos) ao Estado do Rio de Janeiro e Município de Teresópolis, destinado ao custeio da Nefrologia.
 

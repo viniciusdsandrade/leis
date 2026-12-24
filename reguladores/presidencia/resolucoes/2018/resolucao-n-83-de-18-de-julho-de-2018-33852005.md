@@ -25,7 +25,25 @@ Considerando a reunião do CDR, havida na data de 18 de julho de 2018;
 
 Considerando o contido na planilha abaixo relacionada:
 
-<table><tbody><tr></tr><tr><td><p>MUNICÍPIO</p></td><td><p>UF</p></td><td><p>PROJETO DE ASSENTAMENTO</p></td><td><p>VALOR MÍNIMO PPR</p></td><td><p>VALOR APLICÁVEL ARTIGO 28 DO DECRETO 9311</p></td></tr><tr><td><p>Buritis</p></td><td><p>MG</p></td><td><p>Vida Nova</p></td><td><p>1.655,00</p></td><td><p>165.50</p></td></tr><tr><td><p>Buritis</p></td><td><p>MG</p></td><td><p>Vanderli Ribeiro dos Santos</p></td><td><p>1.655,00</p></td><td><p>165,50</p></td></tr><tr><td><p>Buritis</p></td><td><p>MG</p></td><td><p>Cristo Rei</p></td><td><p>1.655,00</p></td><td><p>165,50</p></td></tr><tr><td><p>Buritis</p></td><td><p>MG</p></td><td><p>Roseli Nunes</p></td><td><p>1.655,00</p></td><td><p>165,50</p></td></tr><tr><td><p>Unaí</p></td><td><p>MG</p></td><td><p>Brejinho</p></td><td><p>1.655,00</p></td><td><p>165,50</p></td></tr><tr><td><p>Unaí</p></td><td><p>MG</p></td><td><p>Cachoeira</p></td><td><p>1.655,00</p></td><td><p>165,50</p></td></tr><tr><td><p>Unaí</p></td><td><p>MG</p></td><td><p>Jiboia</p></td><td><p>1.655,00</p></td><td><p>165,50</p></td></tr><tr><td><p>Unaí</p></td><td><p>MG</p></td><td><p>Tamboril</p></td><td><p>1.655,00</p></td><td><p>165,50</p></td></tr><tr><td><p>Unaí</p></td><td><p>MG</p></td><td><p>Santa Marta</p></td><td><p>1.655,00</p></td><td><p>165,50</p></td></tr><tr><td><p>Unaí</p></td><td><p>MG</p></td><td><p>Papa Mel</p></td><td><p>1.655,00</p></td><td><p>165,50</p></td></tr><tr><td><p>Unaí</p></td><td><p>MG</p></td><td><p>Menino Jesus</p></td><td><p>1.655,00</p></td><td><p>165,50</p></td></tr><tr><td><p>Formoso</p></td><td><p>MG</p></td><td><p>Capão do Mel</p></td><td><p>451,00</p></td><td><p>45,10</p></td></tr><tr><td><p>Arinos</p></td><td><p>MG</p></td><td><p>Carlos Lamarca</p></td><td><p>600,00</p></td><td><p>60,00</p></td></tr><tr><td><p>Arinos</p></td><td><p>MG</p></td><td><p>Roça</p></td><td><p>600,00</p></td><td><p>60,00</p></td></tr><tr><td><p>Cristalina</p></td><td><p>GO</p></td><td><p>Vitória</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr><tr><td><p>Nova roma</p></td><td><p>GO</p></td><td><p>Cana brava II</p></td><td><p>1.581,00</p></td><td><p>158,10</p></td></tr><tr><td><p>Flores de Goiás</p></td><td><p>GO</p></td><td><p>Santa Clara</p></td><td><p>1.581,00</p></td><td><p>158,10</p></td></tr></tbody></table>
+| MUNICÍPIO | UF | PROJETO DE ASSENTAMENTO | VALOR MÍNIMO PPR | VALOR APLICÁVEL ARTIGO 28 DO DECRETO 9311 |
+| --- | --- | --- | --- | --- |
+| Buritis | MG | Vida Nova | 1.655,00 | 165.50 |
+| Buritis | MG | Vanderli Ribeiro dos Santos | 1.655,00 | 165,50 |
+| Buritis | MG | Cristo Rei | 1.655,00 | 165,50 |
+| Buritis | MG | Roseli Nunes | 1.655,00 | 165,50 |
+| Unaí | MG | Brejinho | 1.655,00 | 165,50 |
+| Unaí | MG | Cachoeira | 1.655,00 | 165,50 |
+| Unaí | MG | Jiboia | 1.655,00 | 165,50 |
+| Unaí | MG | Tamboril | 1.655,00 | 165,50 |
+| Unaí | MG | Santa Marta | 1.655,00 | 165,50 |
+| Unaí | MG | Papa Mel | 1.655,00 | 165,50 |
+| Unaí | MG | Menino Jesus | 1.655,00 | 165,50 |
+| Formoso | MG | Capão do Mel | 451,00 | 45,10 |
+| Arinos | MG | Carlos Lamarca | 600,00 | 60,00 |
+| Arinos | MG | Roça | 600,00 | 60,00 |
+| Cristalina | GO | Vitória | 2.151,00 | 215,10 |
+| Nova roma | GO | Cana brava II | 1.581,00 | 158,10 |
+| Flores de Goiás | GO | Santa Clara | 1.581,00 | 158,10 |
 
 **Art. 1º** Decide**p**ara fins de Titulação de Projetos de Assentamento aprovar os valores conforme planilha acima, a qual encontra-se em consonância com o Artigo 38º do Decreto 9.311 de 15 de março de 2018, e Instrução Normativa 90 de 03 de abril de 2018.
 

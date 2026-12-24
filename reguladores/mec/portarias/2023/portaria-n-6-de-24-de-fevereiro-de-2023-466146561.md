@@ -21,7 +21,11 @@ O PRÓ-REITOR DE GESTÃO DE PESSOAS, DA UNIVERSIDADE FEDERAL DO DELTA DO PARNAÍ
 
 **Art. 1º** Homologar o resultado final do Processo Seletivo para a contratação de Professor Substituto, Classe Auxiliar Nível I, TI-40, com lotação no Curso de Psicologia, do Campus Ministro Reis Velloso, da Universidade Federal do Delta do Parnaíba, da forma como segue
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RICARDO NEVES COUTO</p></td>      <td rowspan="1" colspan="1"><p>Aprovado/classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>BRUNA DE JESUS LOPES</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>BRUNO DE BRITO SILVA</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Resultado |
+| --- | --- | --- |
+| 1º | RICARDO NEVES COUTO | Aprovado/classificado |
+| 2º | BRUNA DE JESUS LOPES | Aprovada |
+| 3º | BRUNO DE BRITO SILVA | Aprovado |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

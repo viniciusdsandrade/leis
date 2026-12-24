@@ -109,8 +109,28 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Lino Lopes Cançado</p></td><td><p>CPF: 012.321.167-00</p></td></tr><tr><td><p>Representante legal: Thiago Freitas</p></td><td><p>CPF: 082.043.927-45</p></td></tr><tr><td><p>Responsável técnico: Homero Alves de Menezes Junior</p></td><td><p>CPF: 926.317.467-91</p></td></tr><tr><td><p>Contador: Bruno Campelo de Azevedo</p></td><td><p>CPF: 109.394.197-93</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>656.107.630,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>432.686.970,00</p></td></tr><tr><td><p>Outros</p></td><td><p>0</p></td></tr><tr><td><p>Total (1)</p></td><td><p>1.088.794.600,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>595.417.670,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>416.893.900,00</p></td></tr><tr><td><p>Outros</p></td><td><p>0</p></td></tr><tr><td><p>Total (2)</p></td><td><p>1.012.311.570,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de julho de 2021 a 1º de janeiro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Lino Lopes Cançado | CPF: 012.321.167-00 |
+| Representante legal: Thiago Freitas | CPF: 082.043.927-45 |
+| Responsável técnico: Homero Alves de Menezes Junior | CPF: 926.317.467-91 |
+| Contador: Bruno Campelo de Azevedo | CPF: 109.394.197-93 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 656.107.630,00 |
+| Serviços | 432.686.970,00 |
+| Outros | 0 |
+| Total (1) | 1.088.794.600,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 595.417.670,00 |
+| Serviços | 416.893.900,00 |
+| Outros | 0 |
+| Total (2) | 1.012.311.570,00 |
+| Período de execução do projeto: De 1º de julho de 2021 a 1º de janeiro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Parnaíba Participações S.A.</p><p>Eneva S.A.</p></td><td><p>CNPJ</p><p>15.439.528/0001-39</p><p>04.423.567/0001-21</p></td><td><p>Participação</p><p>70 %</p><p>30 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Parnaíba Participações S.A.<br>Eneva S.A. | CNPJ<br>15.439.528/0001-39<br>04.423.567/0001-21 | Participação<br>70 %<br>30 % |

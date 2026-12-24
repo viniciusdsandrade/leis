@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55555/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55555/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55555"
-sha256_texto: "772bab34a3e392dc05dae265fbf955b44acd464da3ce740d1f9a6184bd202ac2"
+sha256_texto: "7e0cf98453e727c1e146491dd45ec3c78c5df8432dea66b8689c320c8e7c1b6a"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/NAT nº 85, de 26 de agosto de 2014
@@ -25,7 +25,39 @@ O Delegado da Receita Federal do Brasil em Natal/RN, no uso das atribuições qu
 
 Art. 1º- Outorgar o credenciamento para os candidatos habilitados, por área, pelo período de dois anos, a partir da data de publicação desta Portaria em DOU:
 
-<table>  	<col>  	<tr>  		<td>  			<p>ARQUEAÇÃO  			DE EMBARCAÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>José  			Roberto da Silva</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Wladiney  			Barros Carvalho</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Hélio  			Renato Strobel</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Jorge  			Campelo Cabral</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Wilmar  			Barros de Carvalho</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Agnaldo  			Araújo Santana</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENGENHARIA  			CIVIL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Hélio  			Renato Strobel</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Daniel  			Dantas Viana Medeiros</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENGENHARIA  			QUÍMICA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Jorge  			Campelo Cabral</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENGENHARIA  			MECÂNICA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>José  			Augusto Correa do Prado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Agnaldo  			Araújo Santana</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rosemar  			Gomes de Santana Filho</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>César  			Castro Silva</p>  		</td>  	</tr>  </table>
+ARQUEAÇÃO DE EMBARCAÇÃO
+
+José Roberto da Silva
+
+Wladiney Barros Carvalho
+
+Hélio Renato Strobel
+
+Jorge Campelo Cabral
+
+Wilmar Barros de Carvalho
+
+Agnaldo Araújo Santana
+
+ENGENHARIA CIVIL
+
+Hélio Renato Strobel
+
+Daniel Dantas Viana Medeiros
+
+ENGENHARIA QUÍMICA
+
+Jorge Campelo Cabral
+
+ENGENHARIA MECÂNICA
+
+José Augusto Correa do Prado
+
+Agnaldo Araújo Santana
+
+Rosemar Gomes de Santana Filho
+
+César Castro Silva
 
 **Art. 2º.** A presente portaria entra em vigor na data de sua publicação.
 

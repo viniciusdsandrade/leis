@@ -31,13 +31,23 @@ CONSIDERANDO os termos do Artigo 43, Parágrafo 1º, Inciso I, da Lei nº 4320, 
 
 SUPLEMENTAR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.06 - DEMAIS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.06.001 - Sentenças Judiciais</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.987,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.987,51</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.06 - DEMAIS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.06.001 - Sentenças Judiciais | R$ 70.987,51 |
+| TOTAL | R$ 70.987,51 |
 
 **Art. 2º** - Aprovar a anulação de dotação orçamentária do exercício de 2022, do Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região, no valor de R$ R$ 70.987,51 (setenta mil novecentos e oitenta e sete reais e cinquenta e um centavos), nas seguintes dotações:
 
 ANULAÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.043 - Reparos, Manutenção e Conservação de Bens Imóveis</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.987,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.987,51</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.04 - OUTRAS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.04 - SERVIÇOS TERCEIROS - PESSOAS JURÍDICAS |  |
+| 6.2.2.1.1.01.04.04.043 - Reparos, Manutenção e Conservação de Bens Imóveis | R$ 70.987,51 |
+| TOTAL | R$ 70.987,51 |
 
 **Art. 3º** - O valor do presente crédito será coberto com recursos provenientes da anulação que trata o Artigo 2º.
 

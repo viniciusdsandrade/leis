@@ -27,6 +27,16 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 02 (duas).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Felipe Monte Cardoso</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Lazzari Freitas</p></td>      <td rowspan="1" colspan="1"><p>9,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Jardel Corrêa de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>9,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Suliane Motta do Nascimento</p></td>      <td rowspan="1" colspan="1"><p>8,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Wagner Omar Cury Silva</p></td>      <td rowspan="1" colspan="1"><p>8,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Bianca Eastwood Gruginski</p></td>      <td rowspan="1" colspan="1"><p>8,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Paula Thais Avila do Nascimento</p></td>      <td rowspan="1" colspan="1"><p>7,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Donavan de Souza Lucio</p></td>      <td rowspan="1" colspan="1"><p>7,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Ligia de Almeida Gama</p></td>      <td rowspan="1" colspan="1"><p>7,35</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Felipe Monte Cardoso | 10,0 |
+| 2º | Fernanda Lazzari Freitas | 9,51 |
+| 3º | Jardel Corrêa de Oliveira | 9,21 |
+| 4º | Suliane Motta do Nascimento | 8,76 |
+| 5º | Wagner Omar Cury Silva | 8,75 |
+| 6º | Bianca Eastwood Gruginski | 8,24 |
+| 7º | Paula Thais Avila do Nascimento | 7,91 |
+| 8º | Donavan de Souza Lucio | 7,75 |
+| 9º | Ligia de Almeida Gama | 7,35 |
 
 ELIETE WARQUEN BAHIA COSTA

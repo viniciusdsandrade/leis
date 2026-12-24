@@ -39,4 +39,7 @@ JOAO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>PROPONENTE</p></td><td><p>EMAD I</p></td><td><p>EMAP</p></td><td><p>VALOR ANUAL EMAD 1</p></td><td><p>VALOR ANUAL EMAP</p></td><td><p>VALOR ANUAL TOTAL</p></td><td><p>Nº SAIPS EMAD</p></td><td><p>Nº SAIPS EMAP</p></td></tr><tr><td><p>BA</p></td><td><p>290320</p></td><td><p>BARREIRAS</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 600.000,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 672.000,00</p></td><td><p>99389</p></td><td><p>99389</p></td></tr><tr><td><p>BA</p></td><td><p>291360</p></td><td><p>ILHÉUS</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 600.000,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 672.000,00</p></td><td><p>99383</p></td><td><p>99392</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | PROPONENTE | EMAD I | EMAP | VALOR ANUAL EMAD 1 | VALOR ANUAL EMAP | VALOR ANUAL TOTAL | Nº SAIPS EMAD | Nº SAIPS EMAP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 290320 | BARREIRAS | Municipal | 1 | 1 | R$ 600.000,00 | R$ 72.000,00 | R$ 672.000,00 | 99389 | 99389 |
+| BA | 291360 | ILHÉUS | Municipal | 1 | 1 | R$ 600.000,00 | R$ 72.000,00 | R$ 672.000,00 | 99383 | 99392 |

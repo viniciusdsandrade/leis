@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58633/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58633/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58633"
-sha256_texto: "48db19388a6f480332639dc054739b171dd2a21283533aaea0a1feac9febbe86"
+sha256_texto: "1c904293a755f7f4e088afbd6031883e1db038f3b6c5e6585aecdecbb7869106"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 140, de 25 de novembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, com efeitos a partir de 16/07/2001, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SET  			DA CULTURA – SOCIEDADE CIVIL LTDA – ME   			</p>  		</td>  		<td>  			<p>19.767.890/0001-90</p>  		</td>  		<td>  			<p>19985.723136/2014-97</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| SET DA CULTURA – SOCIEDADE CIVIL LTDA – ME | 19.767.890/0001-90 | 19985.723136/2014-97 |
 
 ARTHUR CEZAR ROCHA CAZELLA

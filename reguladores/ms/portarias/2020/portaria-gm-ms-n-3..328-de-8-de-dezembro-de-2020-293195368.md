@@ -39,8 +39,12 @@ EDUARDO PAZUELLO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p><p></p></td>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p><p></p></td>      <td rowspan="1" colspan="1"><p>CNES</p><p></p></td>      <td rowspan="1" colspan="1"><p>TIPO CEO</p><p></p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>250400</p><p></p></td>      <td rowspan="1" colspan="1"><p>PB</p><p></p></td>      <td rowspan="1" colspan="1"><p>CAMPINA GRANDE</p><p></p></td>      <td rowspan="1" colspan="1"><p>2363062</p><p></p></td>      <td rowspan="1" colspan="1"><p>2</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p><p></p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| 250400 | PB | CAMPINA GRANDE | 2363062 | 2 | MUNICIPAL |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p><p></p></td>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p><p></p></td>      <td rowspan="1" colspan="1"><p>CNES</p><p></p></td>      <td rowspan="1" colspan="1"><p>TIPO CEO</p><p></p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>250400</p><p></p></td>      <td rowspan="1" colspan="1"><p>PB</p><p></p></td>      <td rowspan="1" colspan="1"><p>CAMPINA GRANDE</p><p></p></td>      <td rowspan="1" colspan="1"><p>2362228</p><p></p></td>      <td rowspan="1" colspan="1"><p>2</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p><p></p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| 250400 | PB | CAMPINA GRANDE | 2362228 | 2 | MUNICIPAL |

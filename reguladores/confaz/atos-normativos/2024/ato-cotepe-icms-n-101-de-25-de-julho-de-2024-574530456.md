@@ -29,7 +29,12 @@ I - o item 5 ao campo referente ao Estado de Minas Gerais:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>34.274.233/0025-71</p></td>      <td rowspan="1" colspan="1"><p>067.059023.00-25</p></td>      <td rowspan="1" colspan="1"><p>VIBRA ENERGIA S.A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: MINAS GERAIS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>5</td><td>MG</td><td>34.274.233/0025-71</td><td>067.059023.00-25</td><td>VIBRA ENERGIA S.A</td></tr>
+</table>
 
 ";
 
@@ -37,7 +42,13 @@ II - os itens 26 e 27 ao campo referente ao Estado do Rio de Janeiro:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>33.042.730/0017-71</p></td>      <td rowspan="1" colspan="1"><p>80.541.767</p></td>      <td rowspan="1" colspan="1"><p>COMPANHIA SIDERÚRGICA NACIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>34.274.233/0001-02</p></td>      <td rowspan="1" colspan="1"><p>81.293.279</p></td>      <td rowspan="1" colspan="1"><p>VIBRA ENERGIA S.A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>26</td><td>RJ</td><td>33.042.730/0017-71</td><td>80.541.767</td><td>COMPANHIA SIDERÚRGICA NACIONAL</td></tr>
+<tr><td>27</td><td>RJ</td><td>34.274.233/0001-02</td><td>81.293.279</td><td>VIBRA ENERGIA S.A</td></tr>
+</table>
 
 ".
 

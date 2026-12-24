@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49404/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49404/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49404"
-sha256_texto: "a557fcbb54d3bb1711845e4ef34147a1d2e00c1fed2a9a6e9a683fbd4d9736bb"
+sha256_texto: "c9549b7567af58a77c13b2562f50a9b0d827b129dc0bf88e001316936245202b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 13, de 22 de janeiro de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 11.100 (onze mil e cem) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>9.900</p>    </td>    <td>    <p>825</p>    </td>    <td>    <p>Jack    Daniel´s </p>    </td>    <td>    <p>Uísque    escocês, em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>1.200</p>    </td>    <td>    <p>200</p>    </td>    <td>    <p>Jack    Daniel´s Sinatra Select Tennessee</p>    </td>    <td>    <p>Uísque    escocês, em caixas de 06 garrafas de 1000 ml 45 GL idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 9.900 | 825 | Jack Daniel´s | Uísque escocês, em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 1.200 | 200 | Jack Daniel´s Sinatra Select Tennessee | Uísque escocês, em caixas de 06 garrafas de 1000 ml 45 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

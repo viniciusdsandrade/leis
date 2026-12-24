@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45926/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45926/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45926"
-sha256_texto: "50c9949dc8dc49e213d8aa05bf551bc5c90bf0eab61bdaef3563657ca0b995f1"
+sha256_texto: "af6e4d654aff454bfe465d7349ec4e17ee85ea212ddc575f40b024fbe349faa2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 196, de 11 de setembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 10.080 (dez mil e oitenta) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>10.080</p>    </td>    <td>    <p>1.680</p>    </td>    <td>    <p>Jack    Daniel’s Single Barrel Redesign</p>    </td>    <td>    <p>Uísque    Americano, em caixas de 6 garrafas de 750 ml 47 GL idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 10.080 | 1.680 | Jack Daniel’s Single Barrel Redesign | Uísque Americano, em caixas de 6 garrafas de 750 ml 47 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

@@ -27,9 +27,13 @@ Autorizar, com as ressalvas estipuladas, a preparação do projeto, nos seguinte
 
 3\. Garantidor: República Federativa do Brasil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Entidades Financiadoras:</p></td>      <td rowspan="1" colspan="1"><p>Banco Interamericano de Desenvolvimento - BID e Fundo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Internacional para o Desenvolvimento da Agricultura - FIDA</p></td>     </tr>    </tbody>   </table>
+| 4. Entidades Financiadoras: | Banco Interamericano de Desenvolvimento - BID e Fundo |
+| --- | --- |
+|  | Internacional para o Desenvolvimento da Agricultura - FIDA |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Valor dos Empréstimos:</p></td>      <td rowspan="1" colspan="1"><p>até US$ 100.000.000,00 - Banco Interamericano de Desenvolvimento - BID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>até US$ 18.000.000,00 - Fundo Internacional para o Desenvolvimento da Agricultura - FIDA</p></td>     </tr>    </tbody>   </table>
+| 5. Valor dos Empréstimos: | até US$ 100.000.000,00 - Banco Interamericano de Desenvolvimento - BID |
+| --- | --- |
+|  | até US$ 18.000.000,00 - Fundo Internacional para o Desenvolvimento da Agricultura - FIDA |
 
 6\. Valor da Contrapartida: no mínimo 20% do total do Programa
 

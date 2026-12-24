@@ -29,6 +29,12 @@ O Presidente Substituto do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DCTI</p></td>      <td rowspan="1" colspan="1"><p>DIRETORIA CIENTÍFICA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>DIRETOR</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>ASSISTENTE</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>ASSISTENTE</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>CHEFE DE PROJETO I</p></td>      <td rowspan="1" colspan="1"><p>FCE 3.05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DCAD</p></td>      <td rowspan="1" colspan="1"><p>DIRETORIA CIENTÍFICA ADJUNTA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>DIRETOR ADJUNTO</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.14</p></td>     </tr>    </tbody>   </table>
+| SIGLA | UNIDADE | CARGO/ FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- | --- |
+| DCTI | DIRETORIA CIENTÍFICA | 1 | DIRETOR | CCE 1.15 |
+|  |  | 1 | ASSISTENTE | CCE 2.07 |
+|  |  | 1 | ASSISTENTE | FCE 2.07 |
+|  |  | 3 | CHEFE DE PROJETO I | FCE 3.05 |
+| DCAD | DIRETORIA CIENTÍFICA ADJUNTA | 1 | DIRETOR ADJUNTO | FCE 1.14 |
 
 OLIVAL FREIRE JÚNIOR

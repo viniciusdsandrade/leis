@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55202/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55202/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55202"
-sha256_texto: "a035733abb6773314ed28c791e17105401edd65621089ceb5718416016fca120"
+sha256_texto: "4c6c740dcdcd715381e1ee03ce63a0609c484889bea0c133407c53d4dd4296a0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 39, de 12 de agosto de 2014
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão das empresas abaixo relacionadas, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.163.678/0001-46</p>  		</td>  		<td>  			<p>POLO  			PROFESSIONAL SERVIÇOS LTDA - EPP</p>  		</td>  		<td>  			<p>10580.726127/2014-36</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.056.753/0001-70</p>  		</td>  		<td>  			<p>PRECAVER  			SEGURANÇA E VIGILÂNCIA LTDA</p>  		</td>  		<td>  			<p>580.725686/2014-29</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.926.555/0001-70</p>  		</td>  		<td>  			<p>R.C.A.  			EMPREENDIMENTOS IMOBILIARIOS LTDA</p>  		</td>  		<td>  			<p>10580.724883/2014-21</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 04.163.678/0001-46 | POLO PROFESSIONAL SERVIÇOS LTDA - EPP | 10580.726127/2014-36 |
+| 04.056.753/0001-70 | PRECAVER SEGURANÇA E VIGILÂNCIA LTDA | 580.725686/2014-29 |
+| 08.926.555/0001-70 | R.C.A. EMPREENDIMENTOS IMOBILIARIOS LTDA | 10580.724883/2014-21 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

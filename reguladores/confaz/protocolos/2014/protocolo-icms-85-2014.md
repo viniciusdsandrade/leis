@@ -27,7 +27,10 @@ Altera o Protocolo ICMS 98/09, que dispõe sobre a substituição tributária na
 
 **Cláusula primeira** Ficam acrescentados os itens 58 e 59 ao Anexo Único do Protocolo ICMS 98, de 23 de julho de 2009, com a seguinte redação:
 
-<table><tbody><tr><td> <p>IITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p> DESCRIÇÃO</p> </td> </tr><tr><td> <p>"58</p> </td> <td> <p>3307.90.00</p> </td> <td> <p> Soluções para lentes de contato ou para olhos artificiais</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>4818.90.90</p> </td> <td> <p>Toalhas de cozinha (papel toalha de uso doméstico)"</p> </td> </tr></tbody></table>
+| IITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "58 | 3307.90.00 | Soluções para lentes de contato ou para olhos artificiais |
+| 59 | 4818.90.90 | Toalhas de cozinha (papel toalha de uso doméstico)" |
 
 **Cláusula segunda** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 

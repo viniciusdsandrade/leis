@@ -23,7 +23,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS - SC, usando da compet
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000, combinado com o art. 15, inciso II do Decreto nº 3.431, de 24 de abril de 2000 e art. 2, inciso II da Resolução CG/REFIS nº 09, de 12 de janeiro de 2001 - inadimplência por três meses consecutivos ou seis alternados, com efeitos a partir de 01 de outubro de 2019, as pessoas jurídicas relacionadas no quadro abaixo, conforme despachos decisórios exarados nos processos administrativos a seguir indicados:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CONTRIBUINTE</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>85.328.474/0001-10</p></td><td><p>PERCY HAENSCH</p></td><td><p>10983.729176/2019-01</p></td></tr><tr><td><p>83.802.835/0001-92</p></td><td><p>SUPLETIVO ENERGIA LTDA</p></td><td><p>10983.729177/2019-47</p></td></tr></table>
+| CNPJ | CONTRIBUINTE | PROCESSO |
+| --- | --- | --- |
+| 85.328.474/0001-10 | PERCY HAENSCH | 10983.729176/2019-01 |
+| 83.802.835/0001-92 | SUPLETIVO ENERGIA LTDA | 10983.729177/2019-47 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

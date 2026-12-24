@@ -23,7 +23,13 @@ A DIRETORA SUBSTITUTA DE ADMINISTRAÇÃO, FINANÇAS E CONTABILIDADE DO MINISTÉR
 
 **Art. 1º** Delegar competência à Diretoria de Administração e Logística do Ministério da Economia, para conduzir o procedimento licitatório e de inexigibilidade, referente aos processos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo SEI</p></td>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12600.102795/2020-61</p></td>      <td rowspan="1" colspan="1"><p>Serviços de sustentação e manutenção de ambientes de Tecnologia da Informação e Comunicação.</p></td>      <td rowspan="1" colspan="1"><p>Pregão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12600.101006/2021-56</p></td>      <td rowspan="1" colspan="1"><p>Serviços de seguro para cobertura dos bens patrimoniais móveis e imóveis.</p></td>      <td rowspan="1" colspan="1"><p>Pregão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12600.102151/2021-54</p></td>      <td rowspan="1" colspan="1"><p>Aquisição de contêineres.</p></td>      <td rowspan="1" colspan="1"><p>Pregão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12600.101390/2022-78</p></td>      <td rowspan="1" colspan="1"><p>Serviços de vigilância armada e desarmada.</p></td>      <td rowspan="1" colspan="1"><p>Pregão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12600.101153/2021-26</p></td>      <td rowspan="1" colspan="1"><p>Fornecimento contínuo de energia elétrica para o funcionamento normal dos Bloco F e Anexo F.</p></td>      <td rowspan="1" colspan="1"><p>Inexigibilidade de Licitação</p></td>     </tr>    </tbody>   </table>
+| Processo SEI | Objeto | Modalidade |
+| --- | --- | --- |
+| 12600.102795/2020-61 | Serviços de sustentação e manutenção de ambientes de Tecnologia da Informação e Comunicação. | Pregão |
+| 12600.101006/2021-56 | Serviços de seguro para cobertura dos bens patrimoniais móveis e imóveis. | Pregão |
+| 12600.102151/2021-54 | Aquisição de contêineres. | Pregão |
+| 12600.101390/2022-78 | Serviços de vigilância armada e desarmada. | Pregão |
+| 12600.101153/2021-26 | Fornecimento contínuo de energia elétrica para o funcionamento normal dos Bloco F e Anexo F. | Inexigibilidade de Licitação |
 
 **Art. 2º** O prazo desta Portaria se extingue com a sub-rogação dos instrumentos contratuais derivados das licitações e inexigibilidade.
 

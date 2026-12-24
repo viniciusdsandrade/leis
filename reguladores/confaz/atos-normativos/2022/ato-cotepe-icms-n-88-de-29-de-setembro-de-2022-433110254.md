@@ -25,7 +25,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Amaz
 
 **Art. 1º** O item 24 fica incluído no Anexo Único do Ato COTEPE/ICMS nº 36, de 30 de junho de 2021, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>40180943000168</p></td>      <td rowspan="1" colspan="1"><p>054274877</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MANAUS S/A</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 24 | AM | 40180943000168 | 054274877 | REFINARIA DE MANAUS S/A |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

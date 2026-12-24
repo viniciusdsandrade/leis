@@ -27,10 +27,18 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Raia Drogasil S/A</p> </td> <td> <p> </p> <p>61.585.865/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1182017, nome: PDVRD, versão: 5009, código MD5: D4DE17DD8670DEFC1F0EC0F68E82EF79 * PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Raia Drogasil S/A | 61.585.865/0001-51 | Laudo de Análise Funcional PAF-ECF número: POL1182017, nome: PDVRD, versão: 5009, código MD5: D4DE17DD8670DEFC1F0EC0F68E82EF79 \* PDV |
 
 2\. Pontíficia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0252017, nome: COMMERCE PDV, versão: 201711-IPE, código MD5:</p> <p>E81669E3CEFADAED243472F4542FDA42</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0262017, nome: COMMERCE PDV, versão:  201711-SWE, código MD5:</p> <p>6884969F5D12303DDBD3DE9659FEE1B6</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0272017, nome: COMMERCE PDV, versão:  201711-DAR, código MD5:</p> <p>5550461B5AADF9DD6278D48EEE8CA573</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:PSP0282017,nome:AUTOSYSTEM PAF, versão:   3.2.4.31, código MD5:</p> <p>0B345F5A32657C894E7BD19503F60CF4</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0292017, nome:</p> <p> AUTOSYSTEM PAF LINUX, versão:   3.2.4.31, código MD5:</p> <p>B1FA12E03DFBA176C9466B0FD3C23262</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número: PSP0252017, nome: COMMERCE PDV, versão: 201711-IPE, código MD5:<br>E81669E3CEFADAED243472F4542FDA42 |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número: PSP0262017, nome: COMMERCE PDV, versão: 201711-SWE, código MD5:<br>6884969F5D12303DDBD3DE9659FEE1B6 |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número: PSP0272017, nome: COMMERCE PDV, versão: 201711-DAR, código MD5:<br>5550461B5AADF9DD6278D48EEE8CA573 |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número:PSP0282017,nome:AUTOSYSTEM PAF, versão: 3.2.4.31, código MD5:<br>0B345F5A32657C894E7BD19503F60CF4 |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número: PSP0292017, nome:<br>AUTOSYSTEM PAF LINUX, versão: 3.2.4.31, código MD5:<br>B1FA12E03DFBA176C9466B0FD3C23262 |
 
 BRUNO PESSANHA NEGRIS

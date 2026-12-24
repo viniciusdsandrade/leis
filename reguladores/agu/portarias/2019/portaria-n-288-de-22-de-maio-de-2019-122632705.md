@@ -45,7 +45,16 @@ QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DA SE
 
 ..............................6
 
-<table><tr></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Superintendência de Administração em São Paulo</p></td><td><p>1</p></td><td><p>Superintendente-Regional</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Administração</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Serviço de Logística e Infraestrutura</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Licitações e Contratos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Superintendência de Administração em Pernambuco</p></td><td><p>1</p></td><td><p>Superintendente-Regional</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Administração</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Serviço Orçamentário e Financeiro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Logística e Infraestrutura</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Licitações e Contratos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td></td><td></td><td></td><td></td></tr></table>
+| Superintendência de Administração em São Paulo | 1 | Superintendente-Regional | FCPE 101.4 |
+| --- | --- | --- | --- |
+| Coordenação de Administração | 1 | Coordenador | FCPE 101.3 |
+| Serviço de Logística e Infraestrutura | 1 | Chefe | DAS 101.1 |
+| Serviço de Licitações e Contratos | 1 | Chefe | FCPE 101.1 |
+| Superintendência de Administração em Pernambuco | 1 | Superintendente-Regional | FCPE 101.4 |
+| Coordenação de Administração | 1 | Coordenador | FCPE 101.3 |
+| Serviço Orçamentário e Financeiro | 1 | Chefe | FCPE 101.1 |
+| Serviço de Logística e Infraestrutura | 1 | Chefe | DAS 101.1 |
+| Serviço de Licitações e Contratos | 1 | Chefe | FCPE 101.1 |
 
 (NR)."
 

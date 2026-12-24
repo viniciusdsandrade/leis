@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica excluída do Anexo, da Portaria nº 2.059/GM/MS, de 5 de julho de 2018, publicada no Diário Oficial da União nº 128-A, de 5 de julho de 2018, páginas 5 e 6, a proposta do Município a seguir descrito:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICIPIO</p></td><td><p>ENTIDADE</p></td><td><p>NU_SUBPROJETO</p></td><td><p>VALOR</p></td><td><p>EMENDA</p></td><td><p>FUNCIONAL PROGRAMATICA</p></td></tr><tr><td><p>RJ</p></td><td><p>PARACAMBI</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE PARACAMBI (FMS)</p></td><td><p>36000207665201800</p></td><td><p>R$ 1.000.000,00</p></td><td><p>27860007</p></td><td><p>10122201545253348</p></td></tr></table>
+| UF | MUNICIPIO | ENTIDADE | NU\_SUBPROJETO | VALOR | EMENDA | FUNCIONAL PROGRAMATICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| RJ | PARACAMBI | FUNDO MUNICIPAL DE SAUDE DE PARACAMBI (FMS) | 36000207665201800 | R$ 1.000.000,00 | 27860007 | 10122201545253348 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

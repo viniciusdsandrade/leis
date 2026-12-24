@@ -23,7 +23,14 @@ O SUPERINTENDENTE DE TRANSPORTE FERROVIÁRIO DA AGÊNCIA NACIONAL DE TRANSPORTES
 
 "[...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Rumo Malha Oeste S/A - RMO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Representante</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Titular</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Suplente</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTT</p></td>      <td rowspan="1" colspan="1"><p>Eduardo Makoto Acega</p></td>      <td rowspan="1" colspan="1"><p>Flávio Henrique Nóbrega</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ferrovia</p></td>      <td rowspan="1" colspan="1"><p>Cassia Regina Malacarne Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Ticiano Augusto Callai Bragatto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Usuário</p></td>      <td rowspan="1" colspan="1"><p>Ferdinando Mario Duque de Paiva Giudice</p></td>      <td rowspan="1" colspan="1"><p>Patrícia Dutra Lascosque</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Rumo Malha Oeste S/A - RMO</td></tr>
+<tr><td><strong>Representante</strong></td><td><strong>Titular</strong></td><td><strong>Suplente</strong></td></tr>
+<tr><td>ANTT</td><td>Eduardo Makoto Acega</td><td>Flávio Henrique Nóbrega</td></tr>
+<tr><td>Ferrovia</td><td>Cassia Regina Malacarne Oliveira</td><td>Ticiano Augusto Callai Bragatto</td></tr>
+<tr><td>Usuário</td><td>Ferdinando Mario Duque de Paiva Giudice</td><td>Patrícia Dutra Lascosque</td></tr>
+</table>
 
 [...]" (NR)
 

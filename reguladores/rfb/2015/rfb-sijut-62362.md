@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62362/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62362/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62362"
-sha256_texto: "268f4a256041fe30a9d9f164e320b5795a8c57a03c0b1c37192e4cf4a617bf43"
+sha256_texto: "d91fdfd35b2332b6d8dff7b299a4a860b7379ae9d2cfaedf6e4ff3dbd3263cc5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 12, de 16 de março de 2015
@@ -41,4 +41,30 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes). Três parcelas
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>00.892.610/0001-47</p>  		</td>  		<td>  			<p>PATUREBA  			COMERCIO E REPRESENTACAO LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.957.194/0001-18</p>  		</td>  		<td>  			<p>USILIDER  			INDUSTRIA E COMERCIO DE USINAGEM LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.881.546/0001-24</p>  		</td>  		<td>  			<p>INFOWEB  			- SISTEMAS E SERVICOS LTDA - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.187.610/0001-34</p>  		</td>  		<td>  			<p>PEJOTEC  			INDUSTRIAL LTDA. - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.358.353/0001-56</p>  		</td>  		<td>  			<p>A.L.F.  			UNIDOS FERRAMENTAS E EQUIPAMENTOS LTDA - EP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>27.968.841/0001-43</p>  		</td>  		<td>  			<p>M  			.A. GRACIOLI DA SILVA COLEGIO - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>28.041.879/0001-39</p>  		</td>  		<td>  			<p>FARMACIA  			DROGA NILMA LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>28.999.324/0001-02</p>  		</td>  		<td>  			<p>AMBAI  			DISTRIBUIDORA DE ALIMENTOS LTDA - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>29.141.868/0001-93</p>  		</td>  		<td>  			<p>ACOUGUE  			FLOR DE MIRALVA LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>29.403.763/0001-65</p>  		</td>  		<td>  			<p>SOCIEDADE  			NILZA CORDEIRO HERDY DE EDUCACAO E CULTU</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>29.691.334/0001-30</p>  		</td>  		<td>  			<p>COMERCIAL  			TRIRRIENSE LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>30.811.186/0001-20</p>  		</td>  		<td>  			<p>MINUANO  			DIVERSOES LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>31.059.702/0001-74</p>  		</td>  		<td>  			<p>AUTO  			PECAS DOS CAMINHONEIROS LTDA - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>31.591.530/0001-85</p>  		</td>  		<td>  			<p>AUTO  			PECAS SARACURUNA LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>32.229.825/0001-79</p>  		</td>  		<td>  			<p>J.F.  			COMERCIAL LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>32.290.405/0001-06</p>  		</td>  		<td>  			<p>HEXA  			QUIMICA LTDA - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36.077.618/0001-05</p>  		</td>  		<td>  			<p>BAZAR  			PRESIDENTE 90 LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36.425.676/0001-74</p>  		</td>  		<td>  			<p>ACOUGUE  			CENTRAL DE JAPERI LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36.439.040/0001-81</p>  		</td>  		<td>  			<p>DISTRIBUIDORA  			DE BEBIDAS GUAIANA LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36.551.869/0001-71</p>  		</td>  		<td>  			<p>WJA  			EMPREITEIRA S/C LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>36.553.352/0001-11</p>  		</td>  		<td>  			<p>VANTUIL  			TRANSPORTES LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.754.403/0001-61</p>  		</td>  		<td>  			<p>SCAN  			DIAGNOSTICO POR IMAGEM LTDA. - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>42.204.073/0001-45</p>  		</td>  		<td>  			<p>GATAO  			VEICULOS LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>68.686.245/0001-58</p>  		</td>  		<td>  			<p>MARCELO  			CORADI PORTO - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.165.681/0001-59</p>  		</td>  		<td>  			<p>CENTRO  			DE DIAGNOSTICO PORIMAGEM DE NOVA IGUACU LTD</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>73.818.783/0001-99</p>  		</td>  		<td>  			<p>REFRIGERACAO  			ALTERNATIVA LTDA - EPP</p>  		</td>  	</tr>  </table>
+| 00.892.610/0001-47 | PATUREBA COMERCIO E REPRESENTACAO LTDA - ME |
+| --- | --- |
+| 00.957.194/0001-18 | USILIDER INDUSTRIA E COMERCIO DE USINAGEM LTDA |
+| 02.881.546/0001-24 | INFOWEB - SISTEMAS E SERVICOS LTDA - EPP |
+| 03.187.610/0001-34 | PEJOTEC INDUSTRIAL LTDA. - EPP |
+| 03.358.353/0001-56 | A.L.F. UNIDOS FERRAMENTAS E EQUIPAMENTOS LTDA - EP |
+| 27.968.841/0001-43 | M .A. GRACIOLI DA SILVA COLEGIO - ME |
+| 28.041.879/0001-39 | FARMACIA DROGA NILMA LTDA - ME |
+| 28.999.324/0001-02 | AMBAI DISTRIBUIDORA DE ALIMENTOS LTDA - EPP |
+| 29.141.868/0001-93 | ACOUGUE FLOR DE MIRALVA LTDA - ME |
+| 29.403.763/0001-65 | SOCIEDADE NILZA CORDEIRO HERDY DE EDUCACAO E CULTU |
+| 29.691.334/0001-30 | COMERCIAL TRIRRIENSE LTDA - ME |
+| 30.811.186/0001-20 | MINUANO DIVERSOES LTDA - ME |
+| 31.059.702/0001-74 | AUTO PECAS DOS CAMINHONEIROS LTDA - EPP |
+| 31.591.530/0001-85 | AUTO PECAS SARACURUNA LTDA - ME |
+| 32.229.825/0001-79 | J.F. COMERCIAL LTDA - ME |
+| 32.290.405/0001-06 | HEXA QUIMICA LTDA - EPP |
+| 36.077.618/0001-05 | BAZAR PRESIDENTE 90 LTDA - ME |
+| 36.425.676/0001-74 | ACOUGUE CENTRAL DE JAPERI LTDA - ME |
+| 36.439.040/0001-81 | DISTRIBUIDORA DE BEBIDAS GUAIANA LTDA - ME |
+| 36.551.869/0001-71 | WJA EMPREITEIRA S/C LTDA - ME |
+| 36.553.352/0001-11 | VANTUIL TRANSPORTES LTDA |
+| 39.754.403/0001-61 | SCAN DIAGNOSTICO POR IMAGEM LTDA. - EPP |
+| 42.204.073/0001-45 | GATAO VEICULOS LTDA |
+| 68.686.245/0001-58 | MARCELO CORADI PORTO - ME |
+| 72.165.681/0001-59 | CENTRO DE DIAGNOSTICO PORIMAGEM DE NOVA IGUACU LTD |
+| 73.818.783/0001-99 | REFRIGERACAO ALTERNATIVA LTDA - EPP |

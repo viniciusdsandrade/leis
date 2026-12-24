@@ -31,7 +31,10 @@ Considerando a avaliação da Coordenação-Geral da Atenção Especializada do 
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir descrito, como Unidade de Assistência em Alta Complexidade Cardiovascular (0801), para realizar procedimentos no serviço especificado:
 
-<table><tr></tr><tr><td><p>Hospital/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital São Vicente de Paulo/Mafra/SC</p></td><td><p>2379333</p></td><td><p>85.131.993/0001-93</p></td></tr><tr><td><p>Cirurgia Cardiovascular e Procedimentos da Cardiologia Intervencionista (0803)</p></td></tr></table>
+| Hospital/Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| Hospital São Vicente de Paulo/Mafra/SC | 2379333 | 85.131.993/0001-93 |
+| Cirurgia Cardiovascular e Procedimentos da Cardiologia Intervencionista (0803) |  |  |
 
 **Art. 2º** Fica estabelecido recurso financeiro do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 3.245.474,20 (três milhões, duzentos e quarenta e cinco mil, quatrocentos e setenta e quatro reais e vinte centavos) a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar-MAC do Estado de Santa Catarina
 

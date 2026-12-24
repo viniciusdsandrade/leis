@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45030/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45030/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45030"
-sha256_texto: "e6bb2cc8af0d78705bd279919434722a8b3672f3fb3164631f1284893b6adddc"
+sha256_texto: "45903bcc0ba975322077751814bbe21b280466ffb9f31a6130ec3b4932d89e49"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 158, de 19 de agosto de 2013
@@ -35,4 +35,10 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO (letra/ nº recibo) </p>    </td>   </tr>   <tr>    <td>    <p>08.175.533/0001-16 </p>    </td>    <td>    <p>DA ERVA </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>    <td>    <p>05934307742442 </p>    </td>   </tr>   <tr>    <td>    <p>08.175.533/0001-16 </p>    </td>    <td>    <p>DA ERVA </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>B </p>    </td>    <td>    <p>05934406742443 </p>    </td>   </tr>   <tr>    <td>    <p>08.175.533/0001-16 </p>    </td>    <td>    <p>DA ERVA </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>C </p>    </td>    <td>    <p>05934513742444 </p>    </td>   </tr>   <tr>    <td>    <p>08.175.533/0001-16 </p>    </td>    <td>    <p>MOSCOVIA LEMON </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.60.00 </p>    </td>    <td>    <p>L </p>    </td>    <td>    <p>05936823742467 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo)</td></tr>
+<tr><td>08.175.533/0001-16</td><td>DA ERVA</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td><td>05934307742442</td></tr>
+<tr><td>08.175.533/0001-16</td><td>DA ERVA</td><td>De 181ml até 375ml</td><td>2206.00.90</td><td>B</td><td>05934406742443</td></tr>
+<tr><td>08.175.533/0001-16</td><td>DA ERVA</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td><td>05934513742444</td></tr>
+<tr><td>08.175.533/0001-16</td><td>MOSCOVIA LEMON</td><td>De 671ml até 1000ml</td><td>2208.60.00</td><td>L</td><td>05936823742467</td></tr>
+</table>

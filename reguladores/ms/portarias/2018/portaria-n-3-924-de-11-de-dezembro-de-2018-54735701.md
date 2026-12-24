@@ -59,14 +59,23 @@ GILBERTO OCCHI
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERADO/CNPJ</p></td><td><p>AÇÕES E SERVIÇOS</p></td><td><p>GESTÃO</p></td><td><p>VALOR MENSAL (R$)</p></td></tr><tr><td><p>GO</p></td><td><p>520110</p></td><td><p>SMS/Anápolis</p></td><td><p>SERVIÇO DE VERIFICAÇÃO DE ÓBITO</p></td><td><p>Municipal</p></td><td><p>40.000,00</p></td></tr><tr><td><p>TOTAL MENSAL:</p></td><td><p>40.000,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERADO/CNPJ | AÇÕES E SERVIÇOS | GESTÃO | VALOR MENSAL (R$) |
+| --- | --- | --- | --- | --- | --- |
+| GO | 520110 | SMS/Anápolis | SERVIÇO DE VERIFICAÇÃO DE ÓBITO | Municipal | 40.000,00 |
+| TOTAL MENSAL: | 40.000,00 |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERADO</p></td><td><p>GESTÃO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>GO</p></td><td><p>520110</p></td><td><p>SMS/Anápolis</p></td><td><p>Municipal</p></td><td><p>46.000,00</p></td><td><p>552.000,00</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>46.000,00</p></td><td><p>552.000,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERADO | GESTÃO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- |
+| GO | 520110 | SMS/Anápolis | Municipal | 46.000,00 | 552.000,00 |
+| TOTAL: | 46.000,00 | 552.000,00 |  |  |  |
 
 ## ANEXO III
 
 (parcela única)
 
-<table><tr></tr><tr><td><p></p></td><td><p>IBGE</p></td><td><p>ENTE FEDERADO</p></td><td><p>VALOR MENSAL (R$)</p></td></tr><tr><td><p>UF</p></td><td></td><td></td><td></td></tr><tr><td><p>GO</p></td><td><p>520110</p></td><td><p>SMS/Anápolis</p></td><td><p>40.000,00</p></td></tr></table>
+|  | IBGE | ENTE FEDERADO | VALOR MENSAL (R$) |
+| --- | --- | --- | --- |
+| UF |  |  |  |
+| GO | 520110 | SMS/Anápolis | 40.000,00 |

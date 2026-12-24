@@ -23,7 +23,11 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 CFN - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2020
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td><td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td></tr><tr><td rowspan="1" colspan="1"><p>Receita Corrente: 13.725.000,00</p></td><td rowspan="1" colspan="1"><p>Despesa Corrente: 13.725.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Receita Capital: 1.370.000,00</p></td><td rowspan="1" colspan="1"><p>Despesa Capital: 1.370.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>TOTAL: 15.095.000,00</p></td><td rowspan="1" colspan="1"><p>TOTAL: 15.095.000,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 13.725.000,00 | Despesa Corrente: 13.725.000,00 |
+| Receita Capital: 1.370.000,00 | Despesa Capital: 1.370.000,00 |
+| TOTAL: 15.095.000,00 | TOTAL: 15.095.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação com efeitos a partir de 27 de agosto de 2020.
 

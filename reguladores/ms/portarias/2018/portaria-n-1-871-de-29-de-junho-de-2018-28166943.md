@@ -51,4 +51,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>CE</p></td><td><p>Fortaleza</p></td><td><p>230440</p></td><td><p>7434308</p></td><td><p>15941</p></td><td><p>Opção VIII</p></td><td><p>82.03</p></td><td><p>25000.110358/2014-84</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | CÓD | SIPAR | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Fortaleza | 230440 | 7434308 | 15941 | Opção VIII | 82.03 | 25000.110358/2014-84 | R$ 3.000.000,00 | Municipal |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50460/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50460/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50460"
-sha256_texto: "80ba965ac11a2e2d1739201941e5d311d01bf535aca78274d75bd270b1ec09c1"
+sha256_texto: "c51fefbed2ff24cbfeead1fc40551c2066b70f122d1561f13a6c541a0f515d32"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 38, de 6 de março de 2014
@@ -25,7 +25,19 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art. 1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações posteriores, nos exatos termos da Portaria nº 429, de 17 de julho de 2012, do Ministério das Minas e Energia, publicada no D.O.U de 19 de julho de 2012.
 
-<table>   <tr>    <td>    <p>EMPRESA: TUCUMANN ENGENHARIA E EMPREENDIMENTOS LTDA, empresa    participante do consórcio ENGETUC, CNPJ 17.883.480/0001-89 </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ : 81.750.697/0001-10 </p>    </td>   </tr>   <tr>    <td>    <p>CEI: 51.219.40906/72, (obra RIBEIRÃOZINHO, 51.219.40868/73 (obra PARANAITA)    e 51.219.40878/70 (obra PARANATINGA) </p>    </td>   </tr>   <tr>    <td>    <p>NOME DO PROJETO: Projetos de transmissão de energia elétrica    envolvendo vários empreendimentos conforme descritos na Portaria 429, de 17    de julho de 2012, de titularidade da empresa Matrinchã Transmissora de    Energia ( TP Norte) S/A, CNPJ 15.286.382/0001-39, habilitada pelo Ato    Declaratório Executivo da Delegacia da Receita Federal do Brasil no Rio de    Janeiro I nº 70, de 15 de Julho de 2013,publicado no DOU de 26 de julho de    2013 </p>    </td>   </tr>   <tr>    <td>    <p>ATO AUTORIZATIVO: Aviso de Homologação e Adjudicação Leilão nº 2/2012,    publicado no DOU de 05 de abril de 2012 e contrato de Concessão Aneell nº    012/2012, de 10 de maio de 2012. </p>    </td>   </tr>   <tr>    <td>    <p>PRAZO ESTIMADO DE EXECUÇÃO: até 11/07/2014 conforme consta no    cronograma do contrato. </p>    </td>   </tr>   <tr>    <td>    <p>SETOR DE INFRAESTRUTURA: Energia Elétrica. </p>    </td>   </tr>  </table>
+EMPRESA: TUCUMANN ENGENHARIA E EMPREENDIMENTOS LTDA, empresa participante do consórcio ENGETUC, CNPJ 17.883.480/0001-89
+
+CNPJ : 81.750.697/0001-10
+
+CEI: 51.219.40906/72, (obra RIBEIRÃOZINHO, 51.219.40868/73 (obra PARANAITA) e 51.219.40878/70 (obra PARANATINGA)
+
+NOME DO PROJETO: Projetos de transmissão de energia elétrica envolvendo vários empreendimentos conforme descritos na Portaria 429, de 17 de julho de 2012, de titularidade da empresa Matrinchã Transmissora de Energia ( TP Norte) S/A, CNPJ 15.286.382/0001-39, habilitada pelo Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil no Rio de Janeiro I nº 70, de 15 de Julho de 2013,publicado no DOU de 26 de julho de 2013
+
+ATO AUTORIZATIVO: Aviso de Homologação e Adjudicação Leilão nº 2/2012, publicado no DOU de 05 de abril de 2012 e contrato de Concessão Aneell nº 012/2012, de 10 de maio de 2012.
+
+PRAZO ESTIMADO DE EXECUÇÃO: até 11/07/2014 conforme consta no cronograma do contrato.
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art. 2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

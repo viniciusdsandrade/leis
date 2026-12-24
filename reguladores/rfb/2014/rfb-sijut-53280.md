@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53280/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53280/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53280"
-sha256_texto: "09dfe260c7d91462912baa6205fbe420c12140b9af30d4b0842c8fea9ec3c0a2"
+sha256_texto: "99a471010df083d77496b80e57b4cce6328e9dcb66914271433b5736bfd649cb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SCS nº 5, de 11 de junho de 2014
@@ -27,7 +27,11 @@ I - INSCRITA NO REGISTRO ESPECIAL, sob nº 10111/88, como ENGARRAFADOR, o estabe
 
 II - Este Ato Declaratório Executivo autoriza o estabelecimento acima descrito a engarrafar os seguintes produtos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto</p>  		</td>  		<td>  			<p>Classificação  			Fiscal – NCM</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>Paniz</p>  		</td>  		<td>  			<p>2.000  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>Paniz</p>  		</td>  		<td>  			<p>2.000  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Niágara Rosa</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>Paniz</p>  		</td>  		<td>  			<p>2.000  			ml</p>  		</td>  	</tr>  </table>
+| Produto | Classificação Fiscal – NCM | Marca Comercial | Capacidade |
+| --- | --- | --- | --- |
+| Vinho Tinto | 2204.29.00 | Paniz | 2.000 ml |
+| Vinho Branco | 2204.29.00 | Paniz | 2.000 ml |
+| Vinho Niágara Rosa | 2204.29.00 | Paniz | 2.000 ml |
 
 III - A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do registro.
 

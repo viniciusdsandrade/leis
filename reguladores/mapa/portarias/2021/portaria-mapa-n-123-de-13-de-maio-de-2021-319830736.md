@@ -159,7 +159,15 @@ TEREZA CRISTINA CORREA DA COSTA DIAS
 
 4.1. Os parâmetros químicos, físicos e microbiológicos de bebida composta e seus preparados sólido e líquido deverão estar de acordo com a composição registrada, com os limites estabelecidos em legislação específica, bem como com os limites da tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Parâmetros</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Mínimo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Máximo</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, em %, em v/v a 20 °C</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>£ 0,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Pressão, em atm, a 20 °C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- para a bebida Gaseificada</p></td>      <td rowspan="1" colspan="1"><p>³ 2</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- para a bebida Levemente Gaseificada</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>&lt; 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sódio, em mg/200 mL, quando adicionado de cloreto de sódio</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>£ 5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Parâmetros</strong></td><td><strong>Mínimo</strong></td><td><strong>Máximo</strong></td></tr>
+<tr><td>Graduação alcoólica, em %, em v/v a 20 °C</td><td></td><td>£ 0,5</td></tr>
+<tr><td colspan="3">Pressão, em atm, a 20 °C</td></tr>
+<tr><td>- para a bebida Gaseificada</td><td>³ 2</td><td></td></tr>
+<tr><td>- para a bebida Levemente Gaseificada</td><td></td><td>&lt; 2</td></tr>
+<tr><td>Sódio, em mg/200 mL, quando adicionado de cloreto de sódio</td><td></td><td>£ 5</td></tr>
+</table>
 
 5\. Composição
 
@@ -167,7 +175,39 @@ TEREZA CRISTINA CORREA DA COSTA DIAS
 
 5.1.1. Ingrediente vegetal, em quantidade mínima prevista na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Bebida Composta de Fruta ou de Vegetal</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade mínima de suco ou polpa, em ml/100 ml</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abacaxi</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açaí, quantidade em sólidos totais</p></td>      <td rowspan="1" colspan="1"><p>4,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cana de açúcar</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiaba</p></td>      <td rowspan="1" colspan="1"><p>15,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juçara, quantidade em sólidos totais</p></td>      <td rowspan="1" colspan="1"><p>4,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laranja</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limão (5,0% de acidez)</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maçã</p></td>      <td rowspan="1" colspan="1"><p>20,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manga</p></td>      <td rowspan="1" colspan="1"><p>20,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mangaba</p></td>      <td rowspan="1" colspan="1"><p>15,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maracujá</p></td>      <td rowspan="1" colspan="1"><p>6,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Morango</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pêssego</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pêra</p></td>      <td rowspan="1" colspan="1"><p>20,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tangerina</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tomate</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uva</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras frutas ou vegetais</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>-------------------------------------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Bebida Composta de Extrato Padronizado</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade mínima de extrato, em g/100 ml</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guaraná: Semente de guaraná, ou seu equivalente em extrato com no mínimo 1,2% de cafeína</p></td>      <td rowspan="1" colspan="1"><p>0,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de noz de cola</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de lúpulo</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de mate</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de café</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de açaí (mínimo 0,025% de antocianinas)</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de gengibre (mínimo 0,03% de gingerol)</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>-------------------------------------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Produto Misto com dois ou mais ingredientes vegetais (oriundos de duas ou mais espécies vegetais)</strong></p></td>      <td rowspan="1" colspan="1"><p>O somatório da quantidade de suco, polpa ou extrato padronizado deve ser igual ou superior ao mínimo estabelecido para o ingrediente vegetal exigido em maior quantidade nos itens anteriores desta tabela.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Bebida Composta de Fruta ou de Vegetal</strong></td><td><strong>Quantidade mínima de suco ou polpa, em ml/100 ml</strong></td></tr>
+<tr><td>Abacaxi</td><td>30,0</td></tr>
+<tr><td>Açaí, quantidade em sólidos totais</td><td>4,0</td></tr>
+<tr><td>Cana de açúcar</td><td>30,0</td></tr>
+<tr><td>Goiaba</td><td>15,0</td></tr>
+<tr><td>Juçara, quantidade em sólidos totais</td><td>4,0</td></tr>
+<tr><td>Laranja</td><td>30,0</td></tr>
+<tr><td>Limão (5,0% de acidez)</td><td>5,0</td></tr>
+<tr><td>Maçã</td><td>20,0</td></tr>
+<tr><td>Manga</td><td>20,0</td></tr>
+<tr><td>Mangaba</td><td>15,0</td></tr>
+<tr><td>Maracujá</td><td>6,0</td></tr>
+<tr><td>Morango</td><td>5,0</td></tr>
+<tr><td>Pêssego</td><td>30,0</td></tr>
+<tr><td>Pêra</td><td>20,0</td></tr>
+<tr><td>Tangerina</td><td>30,0</td></tr>
+<tr><td>Tomate</td><td>30,0</td></tr>
+<tr><td>Uva</td><td>30,0</td></tr>
+<tr><td>Outras frutas ou vegetais</td><td>10,0</td></tr>
+<tr><td colspan="2">-------------------------------------------------------------------------------------</td></tr>
+<tr><td><strong>Bebida Composta de Extrato Padronizado</strong></td><td><strong>Quantidade mínima de extrato, em g/100 ml</strong></td></tr>
+<tr><td>Guaraná: Semente de guaraná, ou seu equivalente em extrato com no mínimo 1,2% de cafeína</td><td>0,02</td></tr>
+<tr><td>Extrato de noz de cola</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de lúpulo</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de mate</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de café</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de açaí (mínimo 0,025% de antocianinas)</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de gengibre (mínimo 0,03% de gingerol)</td><td><em>Quantum satis</em></td></tr>
+<tr><td colspan="2">-------------------------------------------------------------------------------------</td></tr>
+<tr><td><strong>Produto Misto com dois ou mais ingredientes vegetais (oriundos de duas ou mais espécies vegetais)</strong></td><td>O somatório da quantidade de suco, polpa ou extrato padronizado deve ser igual ou superior ao mínimo estabelecido para o ingrediente vegetal exigido em maior quantidade nos itens anteriores desta tabela.</td></tr>
+</table>
 
 a) A quantidade mínima a que se refere a tabela do item 5.1.1 dos preparados sólido e líquido para bebida composta deve ser aquela obtida após a diluição do produto de acordo com a orientação do fabricante.
 
@@ -285,7 +325,15 @@ b) "Chá Mate Verde" ou "Mate Verde", facultativamente, quando o chá mate estiv
 
 4.1. Os parâmetros químicos, físicos e microbiológicos do chá pronto para o consumo e de seus preparados sólido e líquido deverão estar de acordo com a composição registrada, com os limites estabelecidos em legislação específica, bem como com os limites da tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Parâmetros</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Mínimo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Máximo</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, em %, em v/v a 20 °C</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>£ 0,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Pressão, em atm, a 20 °C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- para a bebida Gaseificada</p></td>      <td rowspan="1" colspan="1"><p>³ 2</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- para a bebida Levemente Gaseificada</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>&lt; 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sódio, em mg/200 mL, quando adicionado de cloreto de sódio</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>£ 5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Parâmetros</strong></td><td><strong>Mínimo</strong></td><td><strong>Máximo</strong></td></tr>
+<tr><td>Graduação alcoólica, em %, em v/v a 20 °C</td><td></td><td>£ 0,5</td></tr>
+<tr><td colspan="3">Pressão, em atm, a 20 °C</td></tr>
+<tr><td>- para a bebida Gaseificada</td><td>³ 2</td><td></td></tr>
+<tr><td>- para a bebida Levemente Gaseificada</td><td></td><td>&lt; 2</td></tr>
+<tr><td>Sódio, em mg/200 mL, quando adicionado de cloreto de sódio</td><td></td><td>£ 5</td></tr>
+</table>
 
 5\. Composição
 
@@ -421,7 +469,15 @@ a) Quando o produto de ingrediente vegetal utilizar ingredientes oriundos de mai
 
 4.1. Os parâmetros químicos, físicos e microbiológicos do refresco, preparados sólido e líquido para refresco e xarope deverão estar de acordo com a composição registrada, com os limites estabelecidos em legislação específica, bem como com os limites da tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Parâmetros</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Mínimo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Máximo</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, em %, em v/v a 20 °C</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>£ 0,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Pressão, em atm, a 20 °C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- para a bebida Gaseificada</p></td>      <td rowspan="1" colspan="1"><p>³ 2</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- para a bebida Levemente Gaseificada</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>&lt; 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sódio, em mg/200 mL, quando adicionado de cloreto de sódio</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>£ 5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Parâmetros</strong></td><td><strong>Mínimo</strong></td><td><strong>Máximo</strong></td></tr>
+<tr><td>Graduação alcoólica, em %, em v/v a 20 °C</td><td></td><td>£ 0,5</td></tr>
+<tr><td colspan="3">Pressão, em atm, a 20 °C</td></tr>
+<tr><td>- para a bebida Gaseificada</td><td>³ 2</td><td></td></tr>
+<tr><td>- para a bebida Levemente Gaseificada</td><td></td><td>&lt; 2</td></tr>
+<tr><td>Sódio, em mg/200 mL, quando adicionado de cloreto de sódio</td><td></td><td>£ 5</td></tr>
+</table>
 
 5\. Composição
 
@@ -429,7 +485,39 @@ a) Quando o produto de ingrediente vegetal utilizar ingredientes oriundos de mai
 
 5.1.1. Ingrediente vegetal, em quantidade mínima prevista na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Refresco de Fruta ou de Vegetal</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade mínima de suco ou polpa, em ml/100 ml</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açaí, quantidade em sólidos totais</p></td>      <td rowspan="1" colspan="1"><p>4,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abacaxi</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cana de açúcar</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiaba</p></td>      <td rowspan="1" colspan="1"><p>15,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juçara, quantidade em sólidos totais</p></td>      <td rowspan="1" colspan="1"><p>4,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laranja</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limão (5,0% de acidez)</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maçã</p></td>      <td rowspan="1" colspan="1"><p>20,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manga</p></td>      <td rowspan="1" colspan="1"><p>20,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mangaba</p></td>      <td rowspan="1" colspan="1"><p>15,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maracujá</p></td>      <td rowspan="1" colspan="1"><p>6,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Morango</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pêssego</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pêra</p></td>      <td rowspan="1" colspan="1"><p>20,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tangerina</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tomate</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uva</p></td>      <td rowspan="1" colspan="1"><p>30,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras frutas ou vegetais</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>-------------------------------------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Refresco de Extrato Padronizado</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade mínima de extrato, em g/100 ml</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guaraná: Semente de guaraná, ou seu equivalente em extrato com no mínimo 1,2% de cafeína</p></td>      <td rowspan="1" colspan="1"><p>0,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de noz de cola</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de lúpulo</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de mate</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de café</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de açaí (mínimo 0,025% de antocianinas)</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de gengibre (mínimo 0,03% de gingerol)</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>-------------------------------------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Produto Misto com dois ou mais ingredientes vegetais (oriundos de duas ou mais espécies vegetais)</strong></p></td>      <td rowspan="1" colspan="1"><p>O somatório da quantidade de suco, polpa ou extrato padronizado deve ser igual ou superior ao mínimo estabelecido para o ingrediente vegetal exigido em maior quantidade nos itens anteriores desta tabela.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Refresco de Fruta ou de Vegetal</strong></td><td><strong>Quantidade mínima de suco ou polpa, em ml/100 ml</strong></td></tr>
+<tr><td>Açaí, quantidade em sólidos totais</td><td>4,0</td></tr>
+<tr><td>Abacaxi</td><td>30,0</td></tr>
+<tr><td>Cana de açúcar</td><td>30,0</td></tr>
+<tr><td>Goiaba</td><td>15,0</td></tr>
+<tr><td>Juçara, quantidade em sólidos totais</td><td>4,0</td></tr>
+<tr><td>Laranja</td><td>30,0</td></tr>
+<tr><td>Limão (5,0% de acidez)</td><td>5,0</td></tr>
+<tr><td>Maçã</td><td>20,0</td></tr>
+<tr><td>Manga</td><td>20,0</td></tr>
+<tr><td>Mangaba</td><td>15,0</td></tr>
+<tr><td>Maracujá</td><td>6,0</td></tr>
+<tr><td>Morango</td><td>5,0</td></tr>
+<tr><td>Pêssego</td><td>30,0</td></tr>
+<tr><td>Pêra</td><td>20,0</td></tr>
+<tr><td>Tangerina</td><td>30,0</td></tr>
+<tr><td>Tomate</td><td>30,0</td></tr>
+<tr><td>Uva</td><td>30,0</td></tr>
+<tr><td>Outras frutas ou vegetais</td><td>10,0</td></tr>
+<tr><td colspan="2">-------------------------------------------------------------------------------------</td></tr>
+<tr><td><strong>Refresco de Extrato Padronizado</strong></td><td><strong>Quantidade mínima de extrato, em g/100 ml</strong></td></tr>
+<tr><td>Guaraná: Semente de guaraná, ou seu equivalente em extrato com no mínimo 1,2% de cafeína</td><td>0,02</td></tr>
+<tr><td>Extrato de noz de cola</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de lúpulo</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de mate</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de café</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de açaí (mínimo 0,025% de antocianinas)</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de gengibre (mínimo 0,03% de gingerol)</td><td><em>Quantum satis</em></td></tr>
+<tr><td colspan="2">-------------------------------------------------------------------------------------</td></tr>
+<tr><td><strong>Produto Misto com dois ou mais ingredientes vegetais (oriundos de duas ou mais espécies vegetais)</strong></td><td>O somatório da quantidade de suco, polpa ou extrato padronizado deve ser igual ou superior ao mínimo estabelecido para o ingrediente vegetal exigido em maior quantidade nos itens anteriores desta tabela.</td></tr>
+</table>
 
 a) A quantidade mínima a que se refere a tabela do item 5.1.1 do preparado líquido para refresco, do preparado sólido para refresco e do xarope deve ser aquela obtida após a diluição do produto de acordo com a orientação do fabricante.
 
@@ -555,7 +643,15 @@ c) Levemente Gaseificado, quando o produto for adicionado de dióxido de carbono
 
 4.1. Os parâmetros químicos, físicos e microbiológicos do refrigerante e do preparado líquido para refrigerante deverão estar de acordo com a composição registrada, com os limites estabelecidos em legislação específica, bem como com os limites da tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Parâmetros</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Mínimo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Máximo</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, em %, em v/v a 20 °C</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>£ 0,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Pressão, em atm, a 20 °C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- para a bebida Gaseificada</p></td>      <td rowspan="1" colspan="1"><p>³ 2</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- para a bebida Levemente Gaseificada</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>&lt; 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sódio, em mg/200 mL, quando adicionado de cloreto de sódio</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>£ 5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Parâmetros</strong></td><td><strong>Mínimo</strong></td><td><strong>Máximo</strong></td></tr>
+<tr><td>Graduação alcoólica, em %, em v/v a 20 °C</td><td></td><td>£ 0,5</td></tr>
+<tr><td colspan="3">Pressão, em atm, a 20 °C</td></tr>
+<tr><td>- para a bebida Gaseificada</td><td>³ 2</td><td></td></tr>
+<tr><td>- para a bebida Levemente Gaseificada</td><td></td><td>&lt; 2</td></tr>
+<tr><td>Sódio, em mg/200 mL, quando adicionado de cloreto de sódio</td><td></td><td>£ 5</td></tr>
+</table>
 
 5\. Composição
 
@@ -563,7 +659,42 @@ c) Levemente Gaseificado, quando o produto for adicionado de dióxido de carbono
 
 5.1.1. Ingrediente vegetal, em quantidade mínima prevista na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Refrigerante de Fruta ou de Vegetal</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade mínima de suco ou polpa, em ml/100 ml</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açaí, quantidade em sólidos totais</p></td>      <td rowspan="1" colspan="1"><p>2,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abacaxi</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cana de açúcar</p></td>      <td rowspan="1" colspan="1"><p>20,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiaba</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juçara, quantidade em sólidos totais</p></td>      <td rowspan="1" colspan="1"><p>2,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laranja</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limão (5,0% de acidez)</p></td>      <td rowspan="1" colspan="1"><p>2,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maçã</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manga</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mangaba</p></td>      <td rowspan="1" colspan="1"><p>3,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maracujá</p></td>      <td rowspan="1" colspan="1"><p>3,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Morango</p></td>      <td rowspan="1" colspan="1"><p>2,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pêssego</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pêra</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tangerina</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tomate</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uva</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras frutas ou vegetais</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>-------------------------------------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Refresco de Extrato Padronizado</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade mínima de extrato, em g/100 ml</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guaraná: Semente de guaraná, ou seu equivalente em extrato com no mínimo 1,2% de cafeína</p></td>      <td rowspan="1" colspan="1"><p>0,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de noz de cola</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de lúpulo</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de mate</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de café</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de açaí (mínimo 0,025% de antocianinas)</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato de gengibre (mínimo 0,03% de gingerol)</p></td>      <td rowspan="1" colspan="1"><p><em>Quantum satis</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>-------------------------------------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Produto Misto com dois ou mais ingredientes vegetais (oriundos de duas ou mais espécies vegetais)</strong></p></td>      <td rowspan="1" colspan="1"><p>O somatório da quantidade de suco, polpa ou extrato padronizado deve ser igual ou superior ao mínimo estabelecido para o ingrediente vegetal exigido em maior quantidade nos itens anteriores desta tabela.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>-------------------------------------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Água Tônica de Quinino</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade de extrato (mg/100ml)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quinino, seus sais ou extrato de cinchona (Cinchona spp), expresso em quinino anidro</p></td>      <td rowspan="1" colspan="1"><p>min 3,0 - max 7,0</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Refrigerante de Fruta ou de Vegetal</strong></td><td><strong>Quantidade mínima de suco ou polpa, em ml/100 ml</strong></td></tr>
+<tr><td>Açaí, quantidade em sólidos totais</td><td>2,0</td></tr>
+<tr><td>Abacaxi</td><td>10,0</td></tr>
+<tr><td>Cana de açúcar</td><td>20,0</td></tr>
+<tr><td>Goiaba</td><td>5,0</td></tr>
+<tr><td>Juçara, quantidade em sólidos totais</td><td>2,0</td></tr>
+<tr><td>Laranja</td><td>10,0</td></tr>
+<tr><td>Limão (5,0% de acidez)</td><td>2,5</td></tr>
+<tr><td>Maçã</td><td>5,0</td></tr>
+<tr><td>Manga</td><td>5,0</td></tr>
+<tr><td>Mangaba</td><td>3,0</td></tr>
+<tr><td>Maracujá</td><td>3,0</td></tr>
+<tr><td>Morango</td><td>2,5</td></tr>
+<tr><td>Pêssego</td><td>5,0</td></tr>
+<tr><td>Pêra</td><td>5,0</td></tr>
+<tr><td>Tangerina</td><td>10,0</td></tr>
+<tr><td>Tomate</td><td>10,0</td></tr>
+<tr><td>Uva</td><td>10,0</td></tr>
+<tr><td>Outras frutas ou vegetais</td><td>5,0</td></tr>
+<tr><td colspan="2">-------------------------------------------------------------------------------------</td></tr>
+<tr><td><strong>Refresco de Extrato Padronizado</strong></td><td><strong>Quantidade mínima de extrato, em g/100 ml</strong></td></tr>
+<tr><td>Guaraná: Semente de guaraná, ou seu equivalente em extrato com no mínimo 1,2% de cafeína</td><td>0,02</td></tr>
+<tr><td>Extrato de noz de cola</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de lúpulo</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de mate</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de café</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de açaí (mínimo 0,025% de antocianinas)</td><td><em>Quantum satis</em></td></tr>
+<tr><td>Extrato de gengibre (mínimo 0,03% de gingerol)</td><td><em>Quantum satis</em></td></tr>
+<tr><td colspan="2">-------------------------------------------------------------------------------------</td></tr>
+<tr><td><strong>Produto Misto com dois ou mais ingredientes vegetais (oriundos de duas ou mais espécies vegetais)</strong></td><td>O somatório da quantidade de suco, polpa ou extrato padronizado deve ser igual ou superior ao mínimo estabelecido para o ingrediente vegetal exigido em maior quantidade nos itens anteriores desta tabela.</td></tr>
+<tr><td colspan="2">-------------------------------------------------------------------------------------</td></tr>
+<tr><td><strong>Água Tônica de Quinino</strong></td><td><strong>Quantidade de extrato (mg/100ml)</strong></td></tr>
+<tr><td>Quinino, seus sais ou extrato de cinchona (Cinchona spp), expresso em quinino anidro</td><td>min 3,0 - max 7,0</td></tr>
+</table>
 
 a) A quantidade mínima a que se refere a tabela do item 5.1.1 do preparado líquido para refrigerante deverá ser aquela obtida após a diluição do produto de acordo com a orientação do fabricante na rotulagem.
 
@@ -645,7 +776,15 @@ a) A quantidade mínima a que se refere a tabela do item 5.1.1 do preparado líq
 
 4.1. Os parâmetros químicos, físicos e microbiológicos da soda deverão estar de acordo com a composição registrada, com os limites estabelecidos em legislação específica, bem como com os limites da tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Parâmetros</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Mínimo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Máximo</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, em %, em v/v a 20 °C</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>£ 0,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Pressão, em atm, a 20 °C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- para a bebida Gaseificada</p></td>      <td rowspan="1" colspan="1"><p>³ 2</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- para a bebida Levemente Gaseificada</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>&lt; 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sódio, em mg/200 mL, quando adicionado de cloreto de sódio</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>£ 5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Parâmetros</strong></td><td><strong>Mínimo</strong></td><td><strong>Máximo</strong></td></tr>
+<tr><td>Graduação alcoólica, em %, em v/v a 20 °C</td><td></td><td>£ 0,5</td></tr>
+<tr><td colspan="3">Pressão, em atm, a 20 °C</td></tr>
+<tr><td>- para a bebida Gaseificada</td><td>³ 2</td><td></td></tr>
+<tr><td>- para a bebida Levemente Gaseificada</td><td></td><td>&lt; 2</td></tr>
+<tr><td>Sódio, em mg/200 mL, quando adicionado de cloreto de sódio</td><td></td><td>£ 5</td></tr>
+</table>
 
 5\. Composição
 

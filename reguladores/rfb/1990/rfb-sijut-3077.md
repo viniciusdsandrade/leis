@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3077/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3077/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3077"
-sha256_texto: "92296692cbaf37057c65906733b8c20f07b0aab9d61390c13652d2692cbd9608"
+sha256_texto: "0fcd0c3f57995ee0549605b14c72f270774dc0dca9bd5cf04b60ac5525d8e87d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 225, de 28 de dezembro de 1990
@@ -27,7 +27,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO EM EXERCÍCIO, no uso de suas atribuiç
 
 DECLARA que o valor do BTN Fiscal, no período de 25 a 31 de dezembro de 1990 é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR Cr$</p>    </td>   </tr>   <tr>    <td>    <p>25/12/90</p>    </td>    <td>    <p>99,2324</p>    </td>   </tr>   <tr>    <td>    <p>26/12/90</p>    </td>    <td>    <p>99,2324</p>    </td>   </tr>   <tr>    <td>    <p>27/12/90</p>    </td>    <td>    <p>100,3704</p>    </td>   </tr>   <tr>    <td>    <p>28/12/90</p>    </td>    <td>    <p>101,5214</p>    </td>   </tr>   <tr>    <td>    <p>29/12/90</p>    </td>    <td>    <p>103,5081</p>    </td>   </tr>   <tr>    <td>    <p>30/12/90</p>    </td>    <td>    <p>103,5081</p>    </td>   </tr>   <tr>    <td>    <p>31/12/90</p>    </td>    <td>    <p>103,5081</p>    </td>   </tr>  </table>
+| DIA | VALOR Cr$ |
+| --- | --- |
+| 25/12/90 | 99,2324 |
+| 26/12/90 | 99,2324 |
+| 27/12/90 | 100,3704 |
+| 28/12/90 | 101,5214 |
+| 29/12/90 | 103,5081 |
+| 30/12/90 | 103,5081 |
+| 31/12/90 | 103,5081 |
 
 NIVALDO CORREIA BARBOSA
 

@@ -112,7 +112,11 @@ Redação original, efeitos a partir da data prevista em Decreto do Poder Execut
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p> Código N  C  M/SH </p> </td> <td> <p> Descrição </p> </td> </tr><tr><td> <p> 6115.10   </p> </td> <td> <p> Meias-calças, meias até o joelho e meias acima do joelho, de compressão degressiva (por exemplo, meias para varizes)   </p> </td> </tr><tr><td> <p> 6115.2   </p> </td> <td> <p> Outras meias-calças   </p> </td> </tr><tr><td> <p> 6115.30   </p> </td> <td> <p> Outras meias até o joelho e meias acima do joelho, de uso feminino, de título inferior a 67 decitex por fio simples   </p> </td> </tr></tbody></table>
+| Código N C M/SH | Descrição |
+| --- | --- |
+| 6115.10 | Meias-calças, meias até o joelho e meias acima do joelho, de compressão degressiva (por exemplo, meias para varizes) |
+| 6115.2 | Outras meias-calças |
+| 6115.30 | Outras meias até o joelho e meias acima do joelho, de uso feminino, de título inferior a 67 decitex por fio simples |
 
 **RETIFICAÇÃO**
 

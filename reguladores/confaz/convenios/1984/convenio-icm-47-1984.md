@@ -33,7 +33,12 @@ CONVÊNIO
 
 Ficam os Estados e o Distrito Federal autorizados a conceder dispensa do pagamento e a cancelar créditos tributários, constituídos ou não, do Imposto sobre Circulação de Mercadorias e acréscimos legais, relativamente às entradas no estabelecimento do importador dos adubos potássicos, abaixo especificados e quando exclusivamente destinados à utilização na agropecuária e à preparação e/ou fabricação de produtos também destinados à agropecuária, no período compreendido entre 19 de fevereiro de 1981 e 15 de março de 1984:
 
-<table><tr><td>            <p>     CÓDIGO (TAB)    </p>   </td>   <td>            <p>     MERCADORIA    </p>   </td>  </tr><tr><td>            <p>     28.39.23.01    </p>   </td>   <td>            <p>     Nitrato de potássio com teor de KNO3 de 98% ou menos    </p>   </td>  </tr><tr><td>            <p>     31.04.02.00    </p>    <p>     31.04.03.00    </p>   </td>   <td>            <p>     Cloreto de potássio    </p>    <p>     Sulfato de Potássio    </p>   </td>  </tr><tr><td>            <p>     31.04.04.00    </p>   </td>   <td>            <p>     Sulfato duplo de magnésio e potássio    </p>   </td>  </tr><tr><td>            <p>     31.05.04.00    </p>   </td>   <td>            <p>     Nitrato de sódio e potássio com teor de nitrogênio de 15% ou menos e de K20 de 15% ou menos    </p>   </td>  </tr></table>
+| CÓDIGO (TAB) | MERCADORIA |
+| --- | --- |
+| 28.39.23.01 | Nitrato de potássio com teor de KNO3 de 98% ou menos |
+| 31.04.02.00<br>31.04.03.00 | Cloreto de potássio<br>Sulfato de Potássio |
+| 31.04.04.00 | Sulfato duplo de magnésio e potássio |
+| 31.05.04.00 | Nitrato de sódio e potássio com teor de nitrogênio de 15% ou menos e de K20 de 15% ou menos |
 
 **Cláusula segunda**
 

@@ -49,4 +49,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>LEITOS DE ENFERMARIA DE RETAGUARDA</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>NOVOS</p></td><td><p>QUALIFICADOS</p></td><td><p>TOTAL DE LEITOS</p></td><td><p>651.525,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330030</p></td><td><p>BARRA DO PIRAÍ</p></td><td><p>CASA DE CARIDADE SANTA RITA</p></td><td><p>2287919</p></td><td><p>MUNICIPAL</p></td><td><p>82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA</p></td><td><p>5</p></td><td><p>3</p></td><td><p>8</p></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | LEITOS DE ENFERMARIA DE RETAGUARDA | VALOR ANUAL R$ |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | NOVOS | QUALIFICADOS | TOTAL DE LEITOS | 651.525,00 |
+| RJ | 330030 | BARRA DO PIRAÍ | CASA DE CARIDADE SANTA RITA | 2287919 | MUNICIPAL | 82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA | 5 | 3 | 8 |  |

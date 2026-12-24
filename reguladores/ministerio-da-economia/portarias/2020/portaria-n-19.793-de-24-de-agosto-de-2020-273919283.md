@@ -135,11 +135,22 @@ CARLOS ALEXANDRE DA COSTA
 
 3\. Dados do Projeto:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Identificação do produto ou linha de produto</p></td><td rowspan="1" colspan="1"><p>Volume de produção estimado</p></td><td rowspan="1" colspan="1"><p>Investimentos vinculados (R$)</p></td><td rowspan="1" colspan="1"><p>Início das vendas no mercado interno</p></td></tr><tr><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr></table>
+| Identificação do produto ou linha de produto | Volume de produção estimado | Investimentos vinculados (R$) | Início das vendas no mercado interno |
+| --- | --- | --- | --- |
 
 4\. Investimentos programados por ano:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Discriminação</p></td><td rowspan="1" colspan="1"><p>2021 (R$)</p></td><td rowspan="1" colspan="1"><p>2022 (R$)</p></td><td rowspan="1" colspan="1"><p>2023 (R$)</p></td><td rowspan="1" colspan="1"><p>2024 (R$)</p></td><td rowspan="1" colspan="1"><p>2025 (R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p>A - Investimento fixo (1+2+3)</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>1. Máquinas nacionais</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>2. Máquinas importadas</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>3. Outras imobilizações (obras civis , terrenos, etc.)</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>B - Despesas com tecnologia (1+2)</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>1. Inovação tecnológica</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>2. Pesquisa tecnológica</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>C - Incremento do capital de giro</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>TOTAL</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr></table>
+| Discriminação | 2021 (R$) | 2022 (R$) | 2023 (R$) | 2024 (R$) | 2025 (R$) |
+| --- | --- | --- | --- | --- | --- |
+| A - Investimento fixo (1+2+3) |  |  |  |  |  |
+| 1. Máquinas nacionais |  |  |  |  |  |
+| 2. Máquinas importadas |  |  |  |  |  |
+| 3. Outras imobilizações (obras civis , terrenos, etc.) |  |  |  |  |  |
+| B - Despesas com tecnologia (1+2) |  |  |  |  |  |
+| 1. Inovação tecnológica |  |  |  |  |  |
+| 2. Pesquisa tecnológica |  |  |  |  |  |
+| C - Incremento do capital de giro |  |  |  |  |  |
+| TOTAL |  |  |  |  |  |
 
 ## ANEXO II — TERMO DE COMPROMISSO
 
@@ -201,10 +212,26 @@ Nome completo e assinatura do(s) representante(s) legal(is)
 
 3\. Investimentos realizados:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Discriminação</p></td><td rowspan="1" colspan="1"><p>1º Trimestre (R$)</p></td><td rowspan="1" colspan="1"><p>2º Trimestre (R$)</p></td><td rowspan="1" colspan="1"><p>3º Trimestre (R$)</p></td><td rowspan="1" colspan="1"><p>4º Trimestre (R$)</p></td><td rowspan="1" colspan="1"><p>Acumulado no ano (R$)</p></td><td rowspan="1" colspan="1"><p>Acumulado total (R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p>A - Investimento fixo (1+2+3)</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>1. Máquinas nacionais</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>2. Máquinas importadas</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>3. Outras imobilizações (obras civis , terrenos, etc.)</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>B - Despesas com tecnologia (1+2)</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>1. Inovação tecnológica</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>2. Pesquisa tecnológica</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>C - Incremento do capital de giro</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>TOTAL</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr></table>
+| Discriminação | 1º Trimestre (R$) | 2º Trimestre (R$) | 3º Trimestre (R$) | 4º Trimestre (R$) | Acumulado no ano (R$) | Acumulado total (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| A - Investimento fixo (1+2+3) |  |  |  |  |  |  |
+| 1. Máquinas nacionais |  |  |  |  |  |  |
+| 2. Máquinas importadas |  |  |  |  |  |  |
+| 3. Outras imobilizações (obras civis , terrenos, etc.) |  |  |  |  |  |  |
+| B - Despesas com tecnologia (1+2) |  |  |  |  |  |  |
+| 1. Inovação tecnológica |  |  |  |  |  |  |
+| 2. Pesquisa tecnológica |  |  |  |  |  |  |
+| C - Incremento do capital de giro |  |  |  |  |  |  |
+| TOTAL |  |  |  |  |  |  |
 
 4\. Vendas dos produtos beneficiados:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Identificação do produto</p><p></p></td><td rowspan="1" colspan="1"><p>Data do primeiro faturamento</p><p></p></td><td rowspan="1" colspan="4"><p>Trimestre</p><p></p></td><td rowspan="1" colspan="1"><p>Acumulado no ano</p></td><td rowspan="1" colspan="1"><p>Acumulado total</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Valor faturado (R$)</p></td><td rowspan="1" colspan="1"><p>Débitos PIS/COFINS (R$)</p></td><td rowspan="1" colspan="1"><p>Fator multiplicador</p></td><td rowspan="1" colspan="1"><p>Valor apurado do benefício (R$)</p></td><td rowspan="1" colspan="1"><p>Valor apurado do benefício (R$)</p></td><td rowspan="1" colspan="1"><p>Valor apurado do benefício (R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p>-</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p></p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>Identificação do produto</td><td>Data do primeiro faturamento</td><td colspan="4">Trimestre</td><td>Acumulado no ano</td><td>Acumulado total</td></tr>
+<tr><td></td><td></td><td>Valor faturado (R$)</td><td>Débitos PIS/COFINS (R$)</td><td>Fator multiplicador</td><td>Valor apurado do benefício (R$)</td><td>Valor apurado do benefício (R$)</td><td>Valor apurado do benefício (R$)</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">TOTAL</td><td></td><td></td><td>-</td><td></td><td></td><td></td></tr>
+</table>
 
 5\. Número de empregados (empregos diretos):

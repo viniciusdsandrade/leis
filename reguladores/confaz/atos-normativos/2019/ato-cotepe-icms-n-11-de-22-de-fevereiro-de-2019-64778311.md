@@ -33,4 +33,10 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>RIO DE JANEIRO</p></td></tr><tr><td><p>DS AIR TÁXI AÉREO LTDA</p><p>CNPJ: 36.177.426/0001-62</p><p>I.E.: 84.088.951</p></td></tr></table>
+RIO DE JANEIRO
+
+DS AIR TÁXI AÉREO LTDA
+
+CNPJ: 36.177.426/0001-62
+
+I.E.: 84.088.951

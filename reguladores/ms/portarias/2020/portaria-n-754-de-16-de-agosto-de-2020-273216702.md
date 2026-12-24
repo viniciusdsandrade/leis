@@ -37,7 +37,13 @@ NÍVEL D: 24.29
 
 PARÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Regional do Baixo Amazonas Dr. Waldemar Penna</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 050.549.290/001-17</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 5585422</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Avenida Sergio Henn, n° 1.100, Bairro: Diamantino, Santarém/PA, CEP: 68.020-000.</p></td></tr></table>
+I - denominação: Hospital Regional do Baixo Amazonas Dr. Waldemar Penna
+
+II - CNPJ: 050.549.290/001-17
+
+III - CNES: 5585422
+
+IV - endereço: Avenida Sergio Henn, n° 1.100, Bairro: Diamantino, Santarém/PA, CEP: 68.020-000.
 
 **Art. 2º** A classificação concedida ao estabelecimento de saúde, por meio desta Portaria, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

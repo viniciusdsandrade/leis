@@ -35,7 +35,9 @@ RAFAEL INÁCIO MARQUES VELOSO LEMES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Pernambuco</p><p>Processo nº 50000. 034533/2023-68</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Pernambuco
+
+Processo nº 50000. 034533/2023-68
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
@@ -43,8 +45,17 @@ Relação do Empreendimento
 
 Programa de Conservação Terceirizada
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conserva e Manutenção Terceirizada no Sistema Rodoviário</p></td>      <td rowspan="1" colspan="1"><p>14.664.076,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>14.664.076,73</p></td>     </tr>    </tbody>   </table>
+| Descrição | Valor R$ |
+| --- | --- |
+| Conserva e Manutenção Terceirizada no Sistema Rodoviário | 14.664.076,73 |
+| Total do Programa | 14.664.076,73 |
 
 Cronograma Físico-Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="4"><p>TRIMESTRE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conservação Terceirizada</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>7.332.038,37</p></td>      <td rowspan="1" colspan="1"><p>7.332.038,37</p></td>      <td rowspan="1" colspan="1"><p>14.664.076,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>7.332.038,37</p></td>      <td rowspan="1" colspan="1"><p>7.332.038,37</p></td>      <td rowspan="1" colspan="1"><p>14.664.076,73</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DISCRIMINAÇÃO</td><td colspan="4">TRIMESTRE</td><td>TOTAL</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Conservação Terceirizada</td><td>-</td><td>-</td><td>7.332.038,37</td><td>7.332.038,37</td><td>14.664.076,73</td></tr>
+<tr><td>TOTAL</td><td>-</td><td>-</td><td>7.332.038,37</td><td>7.332.038,37</td><td>14.664.076,73</td></tr>
+</table>

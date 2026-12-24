@@ -27,7 +27,12 @@ CONSIDERANDO o constante dos autos do processo nº 53500.031464/2021-26, resolve
 
 **Art. 3º** Em razão das transformações, o quantitativo final dos cargos comissionados estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Quantidade após a</p><p>Portaria nº 1846/2020</p></td>      <td rowspan="1" colspan="1"><p>Quantidade proposta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA-II</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-V</p></td>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-IV</p></td>      <td rowspan="1" colspan="1"><p>275</p></td>      <td rowspan="1" colspan="1"><p>270</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-III</p></td>      <td rowspan="1" colspan="1"><p>96</p></td>      <td rowspan="1" colspan="1"><p>98</p></td>     </tr>    </tbody>   </table>
+| Código | Quantidade após a<br>Portaria nº 1846/2020 | Quantidade proposta |
+| --- | --- | --- |
+| CA-II | 19 | 20 |
+| CCT-V | 67 | 66 |
+| CCT-IV | 275 | 270 |
+| CCT-III | 96 | 98 |
 
 **Art. 4º** Esta Portaria entrará em vigor na data da sua publicação.
 

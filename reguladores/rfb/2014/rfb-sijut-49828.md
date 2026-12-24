@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49828/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49828/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49828"
-sha256_texto: "6b145f7a49475234c8aece57c51684dbbd3c5c47a782b2d5d92ed678fcd47689"
+sha256_texto: "517c7232d4a77f98c87a0f3c648598d75673d0918d82414b61ae6eb8cc2e284d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 29, de 6 de fevereiro de 2014
@@ -25,6 +25,8 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso das 
 
 **Artigo 1º.** Declarar a Baixa da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por se encontrar com seu registro cancelado/extinto na Junta Comercial do Paraná - JUCEPAR conforme disposto no artigo 27, inciso IV da IN RFB nº 1.183/2011 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>TECELAGEM FRANCESA COMÉRCIO DE    TECIDOS LTDA</p>    </td>    <td>    <p>84.820.935/0001-04 </p>    </td>    <td>    <p>19985.720013/2014-02 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| TECELAGEM FRANCESA COMÉRCIO DE TECIDOS LTDA | 84.820.935/0001-04 | 19985.720013/2014-02 |
 
 EDAIR RIBEIRO DA SILVA

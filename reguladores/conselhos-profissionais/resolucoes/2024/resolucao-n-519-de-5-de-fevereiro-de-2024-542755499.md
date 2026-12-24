@@ -65,27 +65,39 @@ IV - Carteira de Recebíveis: conjunto composto pelas contribuições, anuidades
 
 I - A média do exercício imediatamente anterior ao corrente será determinada pela seguinte fórmula matemática:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Créditos recebidos de registrados até 31/12/x0 acrescido do desconto aplicado em Resolução específica</p></td>      <td rowspan="1" colspan="1"><p>X 100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valores a receber em 01/01/x1</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Créditos recebidos de registrados até 31/12/x0 acrescido do desconto aplicado em Resolução específica | X 100 |
+| --- | --- |
+| Valores a receber em 01/01/x1 |  |
 
 (+)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Créditos recebidos de novos registrados no exercício x1 acrescido do desconto aplicado em Resolução específica</p></td>      <td rowspan="1" colspan="1"><p>X 100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valores a receber de novos registrados no exercício x1</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Créditos recebidos de novos registrados no exercício x1 acrescido do desconto aplicado em Resolução específica | X 100 |
+| --- | --- |
+| Valores a receber de novos registrados no exercício x1 |  |
 
 II - A média do segundo exercício anterior ao corrente será determinada pela seguinte fórmula matemática:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Créditos recebidos de registrados até 31/12/x1</p></td>      <td rowspan="1" colspan="1"><p>X 100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valores a receber em 01/01/x2</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Créditos recebidos de registrados até 31/12/x1 | X 100 |
+| --- | --- |
+| Valores a receber em 01/01/x2 |  |
 
 III - A média do terceiro exercício anterior ao corrente será determinada pela seguinte fórmula matemática:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Créditos recebidos de registrados até 31/12/x2</p></td>      <td rowspan="1" colspan="1"><p>X 100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valores a receber em 01/01/x3</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Créditos recebidos de registrados até 31/12/x2 | X 100 |
+| --- | --- |
+| Valores a receber em 01/01/x3 |  |
 
 IV - A média do quarto exercício anterior ao corrente será determinada pela seguinte fórmula matemática:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Créditos recebidos de registrados até 31/12/x3</p></td>      <td rowspan="1" colspan="1"><p>X 100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valores a receber em 01/01/x4</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Créditos recebidos de registrados até 31/12/x3 | X 100 |
+| --- | --- |
+| Valores a receber em 01/01/x4 |  |
 
 V - A média do quinto exercício anterior ao corrente será determinada pela seguinte fórmula matemática:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Créditos recebidos de registrados até 31/12/x4</p></td>      <td rowspan="1" colspan="1"><p>X 100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valores a receber em 01/01/x5</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Créditos recebidos de registrados até 31/12/x4 | X 100 |
+| --- | --- |
+| Valores a receber em 01/01/x5 |  |
 
 **§ 2º** - Para fins de obtenção da média ponderada disposta no caput deste artigo, aos resultados dos incisos I, II, III, IV e V do § 1º deste artigo serão atribuídos os pesos 5, 4 3, 2, e 1, respectivamente.
 

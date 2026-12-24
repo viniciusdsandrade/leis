@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40731/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40731/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40731"
-sha256_texto: "731044be16f88fab6dbcd67ad5be4d2a8bb6c63252da4788ca5e768974a0164e"
+sha256_texto: "fe4662853836fd006fba2457d08da6afe33bdc4161b7b93f8837e3fb1047a3fa"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 35, de 3 de abril de 2013
@@ -25,7 +25,22 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO - II, no 
 
 **Art. 1º** Autorizar o fornecimento de 5.640 (Cinco mil seiscentos e quarenta) selos de controle, Código 9822-13, tipo Vinho Importação, Cor Amarela, para selagem no exterior, requerido no processo administrativo n° 18470.721276/2013-87, pela empresa GRENACHE IMPORTAÇÃO EXPORTAÇÃO E COMERCIO DE BEBIDAS E ALIMENTOS LTDA, CNPJ 09.025.005/0001-43, situada na Rua Gildásio Amado, n° 55 , SL 1609, Barra da Tijuca - Rio de janeiro RJ, CEP 22631-020, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob n° 07109-001, Na categoria de Importador, de acordo com os seguintes elementos discriminados, marca comercial, características e quantidades:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Quantidade/Caixa</p>    </td>    <td>    <p>Quant./Garrafas/Volume</p>    </td>   </tr>   <tr>    <td>    <p>Mostazal Carbenet Sauvignon Gran Reserva </p>    </td>    <td>    <p>12</p>    </td>    <td>    <p>120/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Mostazal Carmene Reserva </p>    </td>    <td>    <p>12</p>    </td>    <td>    <p>240/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Mostazal Merlot </p>    </td>    <td>    <p>12</p>    </td>    <td>    <p>240/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Mostazal Carbenet Sauvignon </p>    </td>    <td>    <p>12</p>    </td>    <td>    <p>360/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Mostazal Carbenet Sauvignon/Carmenere </p>    </td>    <td>    <p>12</p>    </td>    <td>    <p>360/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Mostazal Chardonnay </p>    </td>    <td>    <p>12</p>    </td>    <td>    <p>480/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Mostazal Sauvignon Blanc </p>    </td>    <td>    <p>12</p>    </td>    <td>    <p>600/750ml</p>    </td>   </tr>   <tr>    <td>    <p>Mostazal Carmenere </p>    </td>    <td>    <p>24</p>    </td>    <td>    <p>720/375ml</p>    </td>   </tr>   <tr>    <td>    <p>Mostazal Carmenere Reserva </p>    </td>    <td>    <p>24</p>    </td>    <td>    <p>360/375ml</p>    </td>   </tr>   <tr>    <td>    <p>Mostazal Chadonnay </p>    </td>    <td>    <p>24</p>    </td>    <td>    <p>720/375ml</p>    </td>   </tr>   <tr>    <td>    <p>Mostazal Carbenet Sauvignon </p>    </td>    <td>    <p>24</p>    </td>    <td>    <p>960/375ml</p>    </td>   </tr>   <tr>    <td>    <p>Mostazal Sauvignon Blanc </p>    </td>    <td>    <p>24</p>    </td>    <td>    <p>480/375ml</p>    </td>   </tr>   <tr>    <td colspan="2">    <p> </p>    </td>    <td>    <p>Total    5.640</p>    </td>   </tr>  </table>
+<table>
+<tr><td>Marca Comercial</td><td>Quantidade/Caixa</td><td>Quant./Garrafas/Volume</td></tr>
+<tr><td>Mostazal Carbenet Sauvignon Gran Reserva</td><td>12</td><td>120/750ml</td></tr>
+<tr><td>Mostazal Carmene Reserva</td><td>12</td><td>240/750ml</td></tr>
+<tr><td>Mostazal Merlot</td><td>12</td><td>240/750ml</td></tr>
+<tr><td>Mostazal Carbenet Sauvignon</td><td>12</td><td>360/750ml</td></tr>
+<tr><td>Mostazal Carbenet Sauvignon/Carmenere</td><td>12</td><td>360/750ml</td></tr>
+<tr><td>Mostazal Chardonnay</td><td>12</td><td>480/750ml</td></tr>
+<tr><td>Mostazal Sauvignon Blanc</td><td>12</td><td>600/750ml</td></tr>
+<tr><td>Mostazal Carmenere</td><td>24</td><td>720/375ml</td></tr>
+<tr><td>Mostazal Carmenere Reserva</td><td>24</td><td>360/375ml</td></tr>
+<tr><td>Mostazal Chadonnay</td><td>24</td><td>720/375ml</td></tr>
+<tr><td>Mostazal Carbenet Sauvignon</td><td>24</td><td>960/375ml</td></tr>
+<tr><td>Mostazal Sauvignon Blanc</td><td>24</td><td>480/375ml</td></tr>
+<tr><td colspan="2"></td><td>Total 5.640</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação.
 

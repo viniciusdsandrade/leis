@@ -25,7 +25,8 @@ Altera o Anexo Único do ATO COTEPE/ICMS nº 19/07, que divulga relação dos co
 
 **Art. 1º** O Anexo Único do Ato COTEPE/ICMS 19/07 , de 18 de dezembro de 2007, fica acrescido do item 22, com a seguinte redação:
 
-<table><tr><td>      <p>       22      </p>     </td>     <td>      <p>       Ferrovia Norte Sul                              S.A.      </p>     </td>     <td>      <p>       Ferrovia Norte Sul      </p>     </td>     <td>      <p>       Maranhão e Tocantins      </p>     </td>    </tr></table>
+| 22 | Ferrovia Norte Sul S.A. | Ferrovia Norte Sul | Maranhão e Tocantins |
+| --- | --- | --- | --- |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de abril de 2008.
 

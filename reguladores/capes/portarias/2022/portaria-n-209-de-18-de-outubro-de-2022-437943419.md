@@ -37,7 +37,9 @@ VI - migração.
 
 **Parágrafo único.** A mudança de nomenclatura poderá ser solicitada a qualquer tempo, mas os pedidos realizados até 24 de março de 2023 serão analisados nos prazos estabelecidos por esta Portaria.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Período</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança de nomenclatura</p><p>Mudança de área básica</p><p>Mudança de modalidade do programa</p><p>Mudança na forma de atuação</p><p>Fusão e Migração</p></td>      <td rowspan="1" colspan="1"><p>Submissão</p><p>Análise Técnica - DAV</p><p>Publicação do Resultado</p><p>Análise de mérito - Áreas de Avaliação</p></td>      <td rowspan="1" colspan="1"><p>21/10/22 a 20/01/23</p><p>23/01/23 a 24/03/23</p><p>27/03/23 a 30/06/23</p><p>Até 24/07/23</p></td>     </tr>    </tbody>   </table>
+| Processo | Atividade | Período |
+| --- | --- | --- |
+| Mudança de nomenclatura<br>Mudança de área básica<br>Mudança de modalidade do programa<br>Mudança na forma de atuação<br>Fusão e Migração | Submissão<br>Análise Técnica - DAV<br>Publicação do Resultado<br>Análise de mérito - Áreas de Avaliação | 21/10/22 a 20/01/23<br>23/01/23 a 24/03/23<br>27/03/23 a 30/06/23<br>Até 24/07/23 |
 
 **Art. 2º** As mudanças de que trata esta portaria produzirão efeitos concretos de acordo com o determinado na Portaria nº 201, de 7 de outubro de 2022, que dispõe sobre os procedimentos de alteração aplicáveis aos programas de pós-graduação stricto sensu regulares e em funcionamento.
 

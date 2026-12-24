@@ -31,22 +31,46 @@ Período apurado: 01/05/2018 a 31/07/2018
 
 Gerência de Outorga e Licenciamento de Estações - ORLE
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Regime de Trabalho</p> 			</td> 			<td> 			<p>Meta IDQ</p> 			</td> 			<td> 			<p>IDQ médio apurado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Presencial</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 			<td> 			<p>1,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Teletrabalhador</p> 			</td> 			<td> 			<p>1,15</p> 			</td> 			<td> 			<p>1,42</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>O Índice de Desempenho e Qualidade (IDQ) representa o desempenho realizado pelo servidor, considerando a carga de trabalho atribuída, o prazo de entrega e a qualidade do trabalho, tendo em vista o que era esperado.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>Regime de Trabalho</td><td>Meta IDQ</td><td>IDQ médio apurado</td></tr>
+<tr><td>Presencial</td><td>1,00</td><td>1,15</td></tr>
+<tr><td>Teletrabalhador</td><td>1,15</td><td>1,42</td></tr>
+<tr><td colspan="3">O Índice de Desempenho e Qualidade (IDQ) representa o desempenho realizado pelo servidor, considerando a carga de trabalho atribuída, o prazo de entrega e a qualidade do trabalho, tendo em vista o que era esperado.</td></tr>
+</table>
 
 Gerência de Certificação e Numeração - ORCN
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Regime de Trabalho</p> 			</td> 			<td> 			<p>Meta</p> 			</td> 			<td> 			<p>Apurado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Presencial</p> 			</td> 			<td> 			<p>120</p> 			</td> 			<td> 			<p>126</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Teletrabalhador</p> 			</td> 			<td> 			<p>2940</p> 			</td> 			<td> 			<p>3133</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>A meta e o apurado referem-se à quantidade de requerimentos analisados.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>Regime de Trabalho</td><td>Meta</td><td>Apurado</td></tr>
+<tr><td>Presencial</td><td>120</td><td>126</td></tr>
+<tr><td>Teletrabalhador</td><td>2940</td><td>3133</td></tr>
+<tr><td colspan="3">A meta e o apurado referem-se à quantidade de requerimentos analisados.</td></tr>
+</table>
 
 Período apurado: 07/05/2018 a 05/08/2018
 
 Superintendência de Controle de Obrigações - SCO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Regime de Trabalho</p> 			</td> 			<td> 			<p>Meta Ipado</p> 			</td> 			<td> 			<p>Ipado médio Apurado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Presencial</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 			<td> 			<p>0,818</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Teletrabalhador</p> 			</td> 			<td> 			<p>1,15</p> 			</td> 			<td> 			<p>1,275</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>O Índice de Instrução de Pados (Ipado) representa as tarefas realizadas pelos servidores em relação a produtividade mínima esperada.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>Regime de Trabalho</td><td>Meta Ipado</td><td>Ipado médio Apurado</td></tr>
+<tr><td>Presencial</td><td>1,00</td><td>0,818</td></tr>
+<tr><td>Teletrabalhador</td><td>1,15</td><td>1,275</td></tr>
+<tr><td colspan="3">O Índice de Instrução de Pados (Ipado) representa as tarefas realizadas pelos servidores em relação a produtividade mínima esperada.</td></tr>
+</table>
 
 Período apurado: 06/05/2018 a 04/08/2018
 
 Superintendência de Fiscalização - SFI
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Regime de Trabalho</p> 			</td> 			<td> 			<p>Meta Ipado</p> 			</td> 			<td> 			<p>Ipado médio Apurado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Presencial</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 			<td> 			<p>1,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Teletrabalhador</p> 			</td> 			<td> 			<p>1,15</p> 			</td> 			<td> 			<p>1,35</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>O Índice de Instrução de Pados (Ipado) representa as tarefas realizadas pelos servidores em relação a produtividade mínima esperada.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>Regime de Trabalho</td><td>Meta Ipado</td><td>Ipado médio Apurado</td></tr>
+<tr><td>Presencial</td><td>1,00</td><td>1,11</td></tr>
+<tr><td>Teletrabalhador</td><td>1,15</td><td>1,35</td></tr>
+<tr><td colspan="3">O Índice de Instrução de Pados (Ipado) representa as tarefas realizadas pelos servidores em relação a produtividade mínima esperada.</td></tr>
+</table>
 
 Informações sobre o desempenho individual por servidor estão disponíveis no endereço http://www.anatel.gov.br/seiusuarioexterno. Para informações sobre o Relatório de Acompanhamento ORCN consultar o Processo 53500.066220/2017-88, documento (SEI nº 3046992), para informações sobre o Relatório de Acompanhamento ORLE consultar o Processo 53500.066206/2017-84, documento (SEI nº 2976432), para informações sobre o Relatório de Acompanhamento SCO consultar o Processo 53500.069270/2017-17, documento (SEI nº 3103272) e para informações sobre o Relatório de Acompanhamento SFI consultar o Processo 53500.002785/2018-18, documento (SEI nº 3080487).

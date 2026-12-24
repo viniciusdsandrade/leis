@@ -45,10 +45,481 @@ FERNANDO HENRIQUE KOHLMANN SCHWANKE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código</p></td></tr><tr><td><p>AC</p></td><td><p>Capixaba</p></td><td><p>1200179</p></td></tr><tr><td><p>AC</p></td><td><p>Epitaciolândia</p></td><td><p>1200252</p></td></tr><tr><td><p>AC</p></td><td><p>Plácido de Castro</p></td><td><p>1200385</p></td></tr><tr><td><p>AC</p></td><td><p>Tarauacá</p></td><td><p>1200609</p></td></tr><tr><td><p>AL</p></td><td><p>Água Branca</p></td><td><p>2700102</p></td></tr><tr><td><p>AL</p></td><td><p>Barra de Santo Antônio</p></td><td><p>2700508</p></td></tr><tr><td><p>AL</p></td><td><p>Delmiro Gouveia</p></td><td><p>2702405</p></td></tr><tr><td><p>AL</p></td><td><p>Girau do Ponciano</p></td><td><p>2702900</p></td></tr><tr><td><p>AL</p></td><td><p>Ibateguara</p></td><td><p>2703007</p></td></tr><tr><td><p>AL</p></td><td><p>Inhapi</p></td><td><p>2703304</p></td></tr><tr><td><p>AL</p></td><td><p>Jequiá da Praia</p></td><td><p>2703759</p></td></tr><tr><td><p>AL</p></td><td><p>Junqueiro</p></td><td><p>2704005</p></td></tr><tr><td><p>AL</p></td><td><p>Limoeiro de Anadia</p></td><td><p>2704203</p></td></tr><tr><td><p>AL</p></td><td><p>Messias</p></td><td><p>2705200</p></td></tr><tr><td><p>AL</p></td><td><p>Murici</p></td><td><p>2705507</p></td></tr><tr><td><p>AL</p></td><td><p>Piaçabuçu</p></td><td><p>2706802</p></td></tr><tr><td><p>AM</p></td><td><p>Alvarães</p></td><td><p>1300029</p></td></tr><tr><td><p>AM</p></td><td><p>Anamã</p></td><td><p>1300086</p></td></tr><tr><td><p>AM</p></td><td><p>Apuí</p></td><td><p>1300144</p></td></tr><tr><td><p>AM</p></td><td><p>Barreirinha</p></td><td><p>1300508</p></td></tr><tr><td><p>AM</p></td><td><p>Carauari</p></td><td><p>1301001</p></td></tr><tr><td><p>AM</p></td><td><p>Manicoré</p></td><td><p>1302702</p></td></tr><tr><td><p>AM</p></td><td><p>Pauini</p></td><td><p>1303502</p></td></tr><tr><td><p>AM</p></td><td><p>Rio Preto da Eva</p></td><td><p>1303569</p></td></tr><tr><td><p>AM</p></td><td><p>Tabatinga</p></td><td><p>1304062</p></td></tr><tr><td><p>AP</p></td><td><p>Cutias</p></td><td><p>1600212</p></td></tr><tr><td><p>BA</p></td><td><p>Abaíra</p></td><td><p>2900108</p></td></tr><tr><td><p>BA</p></td><td><p>Aramari</p></td><td><p>2902203</p></td></tr><tr><td><p>BA</p></td><td><p>Baixa Grande</p></td><td><p>2902609</p></td></tr><tr><td><p>BA</p></td><td><p>Barra do Choça</p></td><td><p>2902906</p></td></tr><tr><td><p>BA</p></td><td><p>Belo Campo</p></td><td><p>2903508</p></td></tr><tr><td><p>BA</p></td><td><p>Cabaceiras do Paraguaçu</p></td><td><p>2904852</p></td></tr><tr><td><p>BA</p></td><td><p>Campo Formoso</p></td><td><p>2906006</p></td></tr><tr><td><p>BA</p></td><td><p>Capela do Alto Alegre</p></td><td><p>2906857</p></td></tr><tr><td><p>BA</p></td><td><p>Casa Nova</p></td><td><p>2907202</p></td></tr><tr><td><p>BA</p></td><td><p>Cocos</p></td><td><p>2908101</p></td></tr><tr><td><p>BA</p></td><td><p>Contendas do Sincorá</p></td><td><p>2908804</p></td></tr><tr><td><p>BA</p></td><td><p>Correntina</p></td><td><p>2909307</p></td></tr><tr><td><p>BA</p></td><td><p>Dom Basílio</p></td><td><p>2910107</p></td></tr><tr><td><p>BA</p></td><td><p>Ibicoara</p></td><td><p>2912202</p></td></tr><tr><td><p>BA</p></td><td><p>Ibipeba</p></td><td><p>2912400</p></td></tr><tr><td><p>BA</p></td><td><p>Ibiquera</p></td><td><p>2912608</p></td></tr><tr><td><p>BA</p></td><td><p>Igaporã</p></td><td><p>2913408</p></td></tr><tr><td><p>BA</p></td><td><p>Itaparica</p></td><td><p>2916104</p></td></tr><tr><td><p>BA</p></td><td><p>Itapebi</p></td><td><p>2916302</p></td></tr><tr><td><p>BA</p></td><td><p>Itatim</p></td><td><p>2916856</p></td></tr><tr><td><p>BA</p></td><td><p>Itororó</p></td><td><p>2917102</p></td></tr><tr><td><p>BA</p></td><td><p>Jaborandi</p></td><td><p>2917359</p></td></tr><tr><td><p>BA</p></td><td><p>Jacaraci</p></td><td><p>2917409</p></td></tr><tr><td><p>BA</p></td><td><p>Lajedo do Tabocal</p></td><td><p>2919058</p></td></tr><tr><td><p>BA</p></td><td><p>Mascote</p></td><td><p>2920908</p></td></tr><tr><td><p>BA</p></td><td><p>Mata de São João</p></td><td><p>2921005</p></td></tr><tr><td><p>BA</p></td><td><p>Milagres</p></td><td><p>2921302</p></td></tr><tr><td><p>BA</p></td><td><p>Monte Santo</p></td><td><p>2921500</p></td></tr><tr><td><p>BA</p></td><td><p>Muquém de São Francisco</p></td><td><p>2922250</p></td></tr><tr><td><p>BA</p></td><td><p>Novo Triunfo</p></td><td><p>2923050</p></td></tr><tr><td><p>BA</p></td><td><p>Palmas de Monte Alto</p></td><td><p>2923407</p></td></tr><tr><td><p>BA</p></td><td><p>Paramirim</p></td><td><p>2923605</p></td></tr><tr><td><p>BA</p></td><td><p>Queimadas</p></td><td><p>2925808</p></td></tr><tr><td><p>BA</p></td><td><p>Remanso</p></td><td><p>2926004</p></td></tr><tr><td><p>BA</p></td><td><p>Ribeira do Pombal</p></td><td><p>2926608</p></td></tr><tr><td><p>BA</p></td><td><p>Rio de Contas</p></td><td><p>2926707</p></td></tr><tr><td><p>BA</p></td><td><p>Santaluz</p></td><td><p>2928000</p></td></tr><tr><td><p>BA</p></td><td><p>São Félix do Coribe</p></td><td><p>2929057</p></td></tr><tr><td><p>BA</p></td><td><p>São José da Vitória</p></td><td><p>2929354</p></td></tr><tr><td><p>BA</p></td><td><p>Senhor do Bonfim</p></td><td><p>2930105</p></td></tr><tr><td><p>BA</p></td><td><p>Serrinha</p></td><td><p>2930501</p></td></tr><tr><td><p>BA</p></td><td><p>Serrolândia</p></td><td><p>2930600</p></td></tr><tr><td><p>BA</p></td><td><p>Sítio do Mato</p></td><td><p>2930758</p></td></tr><tr><td><p>BA</p></td><td><p>Tanhaçu</p></td><td><p>2931004</p></td></tr><tr><td><p>BA</p></td><td><p>Teofilândia</p></td><td><p>2931509</p></td></tr><tr><td><p>BA</p></td><td><p>Teolândia</p></td><td><p>2931608</p></td></tr><tr><td><p>CE</p></td><td><p>Assaré</p></td><td><p>2301604</p></td></tr><tr><td><p>CE</p></td><td><p>Barbalha</p></td><td><p>2301901</p></td></tr><tr><td><p>CE</p></td><td><p>Barreira</p></td><td><p>2301950</p></td></tr><tr><td><p>CE</p></td><td><p>Barroquinha</p></td><td><p>2302057</p></td></tr><tr><td><p>CE</p></td><td><p>Caririaçu</p></td><td><p>2303204</p></td></tr><tr><td><p>CE</p></td><td><p>Catarina</p></td><td><p>2303600</p></td></tr><tr><td><p>CE</p></td><td><p>Catunda</p></td><td><p>2303659</p></td></tr><tr><td><p>CE</p></td><td><p>Caucaia</p></td><td><p>2303709</p></td></tr><tr><td><p>CE</p></td><td><p>Croatá</p></td><td><p>2304236</p></td></tr><tr><td><p>CE</p></td><td><p>Ererê</p></td><td><p>2304277</p></td></tr><tr><td><p>CE</p></td><td><p>Icapuí</p></td><td><p>2305357</p></td></tr><tr><td><p>CE</p></td><td><p>Itaitinga</p></td><td><p>2306256</p></td></tr><tr><td><p>CE</p></td><td><p>Novo Oriente</p></td><td><p>2309409</p></td></tr><tr><td><p>CE</p></td><td><p>Pacoti</p></td><td><p>2309805</p></td></tr><tr><td><p>CE</p></td><td><p>Quixeramobim</p></td><td><p>2311405</p></td></tr><tr><td><p>CE</p></td><td><p>Reriutaba</p></td><td><p>2311702</p></td></tr><tr><td><p>CE</p></td><td><p>Salitre</p></td><td><p>2311959</p></td></tr><tr><td><p>CE</p></td><td><p>São Luís do Curu</p></td><td><p>2312601</p></td></tr><tr><td><p>CE</p></td><td><p>Senador Pompeu</p></td><td><p>2312700</p></td></tr><tr><td><p>CE</p></td><td><p>Tarrafas</p></td><td><p>2313252</p></td></tr><tr><td><p>CE</p></td><td><p>Trairi</p></td><td><p>2313500</p></td></tr><tr><td><p>ES</p></td><td><p>Água Doce do Norte</p></td><td><p>3200169</p></td></tr><tr><td><p>ES</p></td><td><p>Atilio Vivacqua</p></td><td><p>3200706</p></td></tr></table>
+| UF | Município | Código |
+| --- | --- | --- |
+| AC | Capixaba | 1200179 |
+| AC | Epitaciolândia | 1200252 |
+| AC | Plácido de Castro | 1200385 |
+| AC | Tarauacá | 1200609 |
+| AL | Água Branca | 2700102 |
+| AL | Barra de Santo Antônio | 2700508 |
+| AL | Delmiro Gouveia | 2702405 |
+| AL | Girau do Ponciano | 2702900 |
+| AL | Ibateguara | 2703007 |
+| AL | Inhapi | 2703304 |
+| AL | Jequiá da Praia | 2703759 |
+| AL | Junqueiro | 2704005 |
+| AL | Limoeiro de Anadia | 2704203 |
+| AL | Messias | 2705200 |
+| AL | Murici | 2705507 |
+| AL | Piaçabuçu | 2706802 |
+| AM | Alvarães | 1300029 |
+| AM | Anamã | 1300086 |
+| AM | Apuí | 1300144 |
+| AM | Barreirinha | 1300508 |
+| AM | Carauari | 1301001 |
+| AM | Manicoré | 1302702 |
+| AM | Pauini | 1303502 |
+| AM | Rio Preto da Eva | 1303569 |
+| AM | Tabatinga | 1304062 |
+| AP | Cutias | 1600212 |
+| BA | Abaíra | 2900108 |
+| BA | Aramari | 2902203 |
+| BA | Baixa Grande | 2902609 |
+| BA | Barra do Choça | 2902906 |
+| BA | Belo Campo | 2903508 |
+| BA | Cabaceiras do Paraguaçu | 2904852 |
+| BA | Campo Formoso | 2906006 |
+| BA | Capela do Alto Alegre | 2906857 |
+| BA | Casa Nova | 2907202 |
+| BA | Cocos | 2908101 |
+| BA | Contendas do Sincorá | 2908804 |
+| BA | Correntina | 2909307 |
+| BA | Dom Basílio | 2910107 |
+| BA | Ibicoara | 2912202 |
+| BA | Ibipeba | 2912400 |
+| BA | Ibiquera | 2912608 |
+| BA | Igaporã | 2913408 |
+| BA | Itaparica | 2916104 |
+| BA | Itapebi | 2916302 |
+| BA | Itatim | 2916856 |
+| BA | Itororó | 2917102 |
+| BA | Jaborandi | 2917359 |
+| BA | Jacaraci | 2917409 |
+| BA | Lajedo do Tabocal | 2919058 |
+| BA | Mascote | 2920908 |
+| BA | Mata de São João | 2921005 |
+| BA | Milagres | 2921302 |
+| BA | Monte Santo | 2921500 |
+| BA | Muquém de São Francisco | 2922250 |
+| BA | Novo Triunfo | 2923050 |
+| BA | Palmas de Monte Alto | 2923407 |
+| BA | Paramirim | 2923605 |
+| BA | Queimadas | 2925808 |
+| BA | Remanso | 2926004 |
+| BA | Ribeira do Pombal | 2926608 |
+| BA | Rio de Contas | 2926707 |
+| BA | Santaluz | 2928000 |
+| BA | São Félix do Coribe | 2929057 |
+| BA | São José da Vitória | 2929354 |
+| BA | Senhor do Bonfim | 2930105 |
+| BA | Serrinha | 2930501 |
+| BA | Serrolândia | 2930600 |
+| BA | Sítio do Mato | 2930758 |
+| BA | Tanhaçu | 2931004 |
+| BA | Teofilândia | 2931509 |
+| BA | Teolândia | 2931608 |
+| CE | Assaré | 2301604 |
+| CE | Barbalha | 2301901 |
+| CE | Barreira | 2301950 |
+| CE | Barroquinha | 2302057 |
+| CE | Caririaçu | 2303204 |
+| CE | Catarina | 2303600 |
+| CE | Catunda | 2303659 |
+| CE | Caucaia | 2303709 |
+| CE | Croatá | 2304236 |
+| CE | Ererê | 2304277 |
+| CE | Icapuí | 2305357 |
+| CE | Itaitinga | 2306256 |
+| CE | Novo Oriente | 2309409 |
+| CE | Pacoti | 2309805 |
+| CE | Quixeramobim | 2311405 |
+| CE | Reriutaba | 2311702 |
+| CE | Salitre | 2311959 |
+| CE | São Luís do Curu | 2312601 |
+| CE | Senador Pompeu | 2312700 |
+| CE | Tarrafas | 2313252 |
+| CE | Trairi | 2313500 |
+| ES | Água Doce do Norte | 3200169 |
+| ES | Atilio Vivacqua | 3200706 |
 
-<table><tr></tr><tr><td><p>ES</p></td><td><p>Conceição da Barra</p></td><td><p>3201605</p></td></tr><tr><td><p>ES</p></td><td><p>Conceição do Castelo</p></td><td><p>3201704</p></td></tr><tr><td><p>ES</p></td><td><p>Iconha</p></td><td><p>3202603</p></td></tr><tr><td><p>ES</p></td><td><p>Irupi</p></td><td><p>3202652</p></td></tr><tr><td><p>ES</p></td><td><p>Jerônimo Monteiro</p></td><td><p>3203106</p></td></tr><tr><td><p>ES</p></td><td><p>Marataízes</p></td><td><p>3203320</p></td></tr><tr><td><p>ES</p></td><td><p>Mimoso do Sul</p></td><td><p>3203403</p></td></tr><tr><td><p>ES</p></td><td><p>São Domingos do Norte</p></td><td><p>3204658</p></td></tr><tr><td><p>GO</p></td><td><p>Davinópolis</p></td><td><p>5206909</p></td></tr><tr><td><p>GO</p></td><td><p>Guaraíta</p></td><td><p>5209291</p></td></tr><tr><td><p>GO</p></td><td><p>Itaguari</p></td><td><p>5210562</p></td></tr><tr><td><p>GO</p></td><td><p>Palmeiras de Goiás</p></td><td><p>5215702</p></td></tr><tr><td><p>GO</p></td><td><p>Pirenópolis</p></td><td><p>5217302</p></td></tr><tr><td><p>GO</p></td><td><p>Santo Antônio de Goiás</p></td><td><p>5219738</p></td></tr><tr><td><p>GO</p></td><td><p>Turvelândia</p></td><td><p>5221551</p></td></tr><tr><td><p>MA</p></td><td><p>Afonso Cunha</p></td><td><p>2100105</p></td></tr><tr><td><p>MA</p></td><td><p>Água Doce do Maranhão</p></td><td><p>2100154</p></td></tr><tr><td><p>MA</p></td><td><p>Alcantara</p></td><td><p>2100204</p></td></tr><tr><td><p>MA</p></td><td><p>Altamira do Maranhão</p></td><td><p>2100402</p></td></tr><tr><td><p>MA</p></td><td><p>Araioses</p></td><td><p>2100907</p></td></tr><tr><td><p>MA</p></td><td><p>Axixa</p></td><td><p>2101103</p></td></tr><tr><td><p>MA</p></td><td><p>Barão de Grajaú</p></td><td><p>2101509</p></td></tr><tr><td><p>MA</p></td><td><p>Brejo de Areia</p></td><td><p>2102150</p></td></tr><tr><td><p>MA</p></td><td><p>Centro Novo do Maranhão</p></td><td><p>2103174</p></td></tr><tr><td><p>MA</p></td><td><p>Gonçalves Dias</p></td><td><p>2104404</p></td></tr><tr><td><p>MA</p></td><td><p>Lago Verde</p></td><td><p>2105906</p></td></tr><tr><td><p>MA</p></td><td><p>Lima Campos</p></td><td><p>2106003</p></td></tr><tr><td><p>MA</p></td><td><p>Luis Domingues</p></td><td><p>2106201</p></td></tr><tr><td><p>MA</p></td><td><p>Matinha</p></td><td><p>2106508</p></td></tr><tr><td><p>MA</p></td><td><p>Matões</p></td><td><p>2106607</p></td></tr><tr><td><p>MA</p></td><td><p>Mirador</p></td><td><p>2106706</p></td></tr><tr><td><p>MA</p></td><td><p>Pio XII</p></td><td><p>2108702</p></td></tr><tr><td><p>MA</p></td><td><p>Porto Franco</p></td><td><p>2109007</p></td></tr><tr><td><p>MA</p></td><td><p>Raposa</p></td><td><p>2109452</p></td></tr><tr><td><p>MA</p></td><td><p>Ribamar Fiquene</p></td><td><p>2109551</p></td></tr><tr><td><p>MA</p></td><td><p>Sambaíba</p></td><td><p>2109700</p></td></tr><tr><td><p>MA</p></td><td><p>São Bento</p></td><td><p>2110500</p></td></tr><tr><td><p>MA</p></td><td><p>São Bernardo</p></td><td><p>2110609</p></td></tr><tr><td><p>MA</p></td><td><p>Sucupira do Riachão</p></td><td><p>2111953</p></td></tr><tr><td><p>MA</p></td><td><p>Vitoria do Mearim</p></td><td><p>2112902</p></td></tr><tr><td><p>MA</p></td><td><p>Vitorino Freire</p></td><td><p>2113009</p></td></tr><tr><td><p>MA</p></td><td><p>Zé Doca</p></td><td><p>2114007</p></td></tr><tr><td><p>MG</p></td><td><p>Alterosa</p></td><td><p>3102001</p></td></tr><tr><td><p>MG</p></td><td><p>Amparo do Serra</p></td><td><p>3102506</p></td></tr><tr><td><p>MG</p></td><td><p>Antônio Dias</p></td><td><p>3103009</p></td></tr><tr><td><p>MG</p></td><td><p>Ataléia</p></td><td><p>3104700</p></td></tr><tr><td><p>MG</p></td><td><p>Bandeira do Sul</p></td><td><p>3105301</p></td></tr><tr><td><p>MG</p></td><td><p>Barão de Cocais</p></td><td><p>3105400</p></td></tr><tr><td><p>MG</p></td><td><p>Berizal</p></td><td><p>3106655</p></td></tr><tr><td><p>MG</p></td><td><p>Bom Jesus do Amparo</p></td><td><p>3107703</p></td></tr><tr><td><p>MG</p></td><td><p>Bom Jesus do Galho</p></td><td><p>3107802</p></td></tr><tr><td><p>MG</p></td><td><p>Braúnas</p></td><td><p>3108800</p></td></tr><tr><td><p>MG</p></td><td><p>Bugre</p></td><td><p>3109253</p></td></tr><tr><td><p>MG</p></td><td><p>Buritis</p></td><td><p>3109303</p></td></tr><tr><td><p>MG</p></td><td><p>Cachoeira da Prata</p></td><td><p>3109600</p></td></tr><tr><td><p>MG</p></td><td><p>Caeté</p></td><td><p>3110004</p></td></tr><tr><td><p>MG</p></td><td><p>Camacho</p></td><td><p>3110400</p></td></tr><tr><td><p>MG</p></td><td><p>Canaã</p></td><td><p>3111705</p></td></tr><tr><td><p>MG</p></td><td><p>Carbonita</p></td><td><p>3113503</p></td></tr><tr><td><p>MG</p></td><td><p>Carmésia</p></td><td><p>3113800</p></td></tr><tr><td><p>MG</p></td><td><p>Carmo da Cachoeira</p></td><td><p>3113909</p></td></tr><tr><td><p>MG</p></td><td><p>Carmo da Mata</p></td><td><p>3114006</p></td></tr><tr><td><p>MG</p></td><td><p>Catas Altas da Noruega</p></td><td><p>3115409</p></td></tr><tr><td><p>MG</p></td><td><p>Catuji</p></td><td><p>3115458</p></td></tr><tr><td><p>MG</p></td><td><p>Catuti</p></td><td><p>3115474</p></td></tr><tr><td><p>MG</p></td><td><p>Chapada do Norte</p></td><td><p>3116100</p></td></tr><tr><td><p>MG</p></td><td><p>Chapada Gaúcha</p></td><td><p>3116159</p></td></tr><tr><td><p>MG</p></td><td><p>Coluna</p></td><td><p>3116803</p></td></tr><tr><td><p>MG</p></td><td><p>Conceição da Barra de Minas</p></td><td><p>3115201</p></td></tr><tr><td><p>MG</p></td><td><p>Conceição de Ipanema</p></td><td><p>3117405</p></td></tr><tr><td><p>MG</p></td><td><p>Conego Marinho</p></td><td><p>3117836</p></td></tr><tr><td><p>MG</p></td><td><p>Confins</p></td><td><p>3117876</p></td></tr><tr><td><p>MG</p></td><td><p>Corinto</p></td><td><p>3119104</p></td></tr><tr><td><p>MG</p></td><td><p>Coroaci</p></td><td><p>3119203</p></td></tr><tr><td><p>MG</p></td><td><p>Córrego Danta</p></td><td><p>3119807</p></td></tr><tr><td><p>MG</p></td><td><p>Córrego Fundo</p></td><td><p>3119955</p></td></tr><tr><td><p>MG</p></td><td><p>Cristalia</p></td><td><p>3120300</p></td></tr><tr><td><p>MG</p></td><td><p>Cuparaque</p></td><td><p>3120839</p></td></tr><tr><td><p>MG</p></td><td><p>Entre Folhas</p></td><td><p>3123858</p></td></tr><tr><td><p>MG</p></td><td><p>Felixlândia</p></td><td><p>3125705</p></td></tr><tr><td><p>MG</p></td><td><p>Florestal</p></td><td><p>3126000</p></td></tr><tr><td><p>MG</p></td><td><p>Frei Gaspar</p></td><td><p>3126802</p></td></tr><tr><td><p>MG</p></td><td><p>Guanhães</p></td><td><p>3128006</p></td></tr><tr><td><p>MG</p></td><td><p>Ibiracatu</p></td><td><p>3129657</p></td></tr><tr><td><p>MG</p></td><td><p>Icaraí de Minas</p></td><td><p>3130051</p></td></tr><tr><td><p>MG</p></td><td><p>Imbé de Minas</p></td><td><p>3130556</p></td></tr><tr><td><p>MG</p></td><td><p>Ipaba</p></td><td><p>3131158</p></td></tr><tr><td><p>MG</p></td><td><p>Jaiba</p></td><td><p>3135050</p></td></tr><tr><td><p>MG</p></td><td><p>Japonvar</p></td><td><p>3135357</p></td></tr><tr><td><p>MG</p></td><td><p>Jesuânia</p></td><td><p>3135902</p></td></tr><tr><td><p>MG</p></td><td><p>José Gonçalves de Minas</p></td><td><p>3136520</p></td></tr><tr><td><p>MG</p></td><td><p>Juatuba</p></td><td><p>3136652</p></td></tr><tr><td><p>MG</p></td><td><p>Juruaia</p></td><td><p>3136900</p></td></tr><tr><td><p>MG</p></td><td><p>Lagoa dos Patos</p></td><td><p>3137304</p></td></tr><tr><td><p>MG</p></td><td><p>Liberdade</p></td><td><p>3138500</p></td></tr><tr><td><p>MG</p></td><td><p>Lontra</p></td><td><p>3138658</p></td></tr><tr><td><p>MG</p></td><td><p>Machado</p></td><td><p>3139003</p></td></tr><tr><td><p>MG</p></td><td><p>Mamonas</p></td><td><p>3139250</p></td></tr><tr><td><p>MG</p></td><td><p>Manhumirim</p></td><td><p>3139508</p></td></tr><tr><td><p>MG</p></td><td><p>Medina</p></td><td><p>3141405</p></td></tr><tr><td><p>MG</p></td><td><p>Mesquita</p></td><td><p>3141702</p></td></tr><tr><td><p>MG</p></td><td><p>Mirabela</p></td><td><p>3142007</p></td></tr><tr><td><p>MG</p></td><td><p>Miraí</p></td><td><p>3142205</p></td></tr><tr><td><p>MG</p></td><td><p>Monte Alegre de Minas</p></td><td><p>3142809</p></td></tr><tr><td><p>MG</p></td><td><p>Morro do Pilar</p></td><td><p>3143708</p></td></tr><tr><td><p>MG</p></td><td><p>Nazareno</p></td><td><p>3144508</p></td></tr><tr><td><p>MG</p></td><td><p>Nova Resende</p></td><td><p>3145109</p></td></tr><tr><td><p>MG</p></td><td><p>Nova União</p></td><td><p>3136603</p></td></tr><tr><td><p>MG</p></td><td><p>Novo Cruzeiro</p></td><td><p>3145307</p></td></tr><tr><td><p>MG</p></td><td><p>Orizânia</p></td><td><p>3145877</p></td></tr><tr><td><p>MG</p></td><td><p>Padre Carvalho</p></td><td><p>3146255</p></td></tr><tr><td><p>MG</p></td><td><p>Pai Pedro</p></td><td><p>3146552</p></td></tr><tr><td><p>MG</p></td><td><p>Paiva</p></td><td><p>3146602</p></td></tr><tr><td><p>MG</p></td><td><p>Paraguaçu</p></td><td><p>3147204</p></td></tr><tr><td><p>MG</p></td><td><p>Paula Cândido</p></td><td><p>3148301</p></td></tr><tr><td><p>MG</p></td><td><p>Pedra do Indaiá</p></td><td><p>3148905</p></td></tr><tr><td><p>MG</p></td><td><p>Pedras de Maria da Cruz</p></td><td><p>3149150</p></td></tr><tr><td><p>MG</p></td><td><p>Pedro Teixeira</p></td><td><p>3149408</p></td></tr><tr><td><p>MG</p></td><td><p>Perdigão</p></td><td><p>3149705</p></td></tr><tr><td><p>MG</p></td><td><p>Pescador</p></td><td><p>3150000</p></td></tr><tr><td><p>MG</p></td><td><p>Piracema</p></td><td><p>3150604</p></td></tr><tr><td><p>MG</p></td><td><p>Pratápolis</p></td><td><p>3152907</p></td></tr><tr><td><p>MG</p></td><td><p>Resplendor</p></td><td><p>3154309</p></td></tr><tr><td><p>MG</p></td><td><p>Salinas</p></td><td><p>3157005</p></td></tr><tr><td><p>MG</p></td><td><p>Santa Cruz de Salinas</p></td><td><p>3157377</p></td></tr><tr><td><p>MG</p></td><td><p>Santa Maria do Suaçuí</p></td><td><p>3158201</p></td></tr><tr><td><p>MG</p></td><td><p>Santa Rita de Minas</p></td><td><p>3159357</p></td></tr><tr><td><p>MG</p></td><td><p>Santana do Deserto</p></td><td><p>3158607</p></td></tr><tr><td><p>MG</p></td><td><p>Santo Antônio do Monte</p></td><td><p>3160405</p></td></tr><tr><td><p>MG</p></td><td><p>São Domingos das Dores</p></td><td><p>3160959</p></td></tr><tr><td><p>MG</p></td><td><p>São Domingos do Prata</p></td><td><p>3161007</p></td></tr><tr><td><p>MG</p></td><td><p>São Francisco de Paula</p></td><td><p>3161205</p></td></tr><tr><td><p>MG</p></td><td><p>São Francisco de Sales</p></td><td><p>3161304</p></td></tr><tr><td><p>MG</p></td><td><p>São Gonçalo do Pará</p></td><td><p>3161809</p></td></tr><tr><td><p>MG</p></td><td><p>São Gonçalo do Sapucaí</p></td><td><p>3162005</p></td></tr><tr><td><p>MG</p></td><td><p>São João da Lagoa</p></td><td><p>3162252</p></td></tr><tr><td><p>MG</p></td><td><p>São João da Mata</p></td><td><p>3162302</p></td></tr><tr><td><p>MG</p></td><td><p>São João do Manteninha</p></td><td><p>3162575</p></td></tr><tr><td><p>MG</p></td><td><p>São José da Barra</p></td><td><p>3162948</p></td></tr><tr><td><p>MG</p></td><td><p>São José do Alegre</p></td><td><p>3163201</p></td></tr><tr><td><p>MG</p></td><td><p>São Romão</p></td><td><p>3164209</p></td></tr><tr><td><p>MG</p></td><td><p>São Tiago</p></td><td><p>3165008</p></td></tr><tr><td><p>MG</p></td><td><p>Senador Modestino Gonçalves</p></td><td><p>3165909</p></td></tr><tr><td><p>MG</p></td><td><p>Seritinga</p></td><td><p>3166402</p></td></tr><tr><td><p>MG</p></td><td><p>Tabuleiro</p></td><td><p>3167905</p></td></tr><tr><td><p>MG</p></td><td><p>Toledo</p></td><td><p>3169109</p></td></tr><tr><td><p>MG</p></td><td><p>Turvolândia</p></td><td><p>3169802</p></td></tr><tr><td><p>MG</p></td><td><p>Ubaporanga</p></td><td><p>3170057</p></td></tr><tr><td><p>MG</p></td><td><p>Urucuia</p></td><td><p>3170529</p></td></tr><tr><td><p>MG</p></td><td><p>Varjão de Minas</p></td><td><p>3170750</p></td></tr><tr><td><p>MG</p></td><td><p>Virgínia</p></td><td><p>3171709</p></td></tr><tr><td><p>MT</p></td><td><p>Campinápolis</p></td><td><p>5102603</p></td></tr><tr><td><p>MT</p></td><td><p>Chapada dos Guimarães</p></td><td><p>5103007</p></td></tr><tr><td><p>MT</p></td><td><p>Cotriguaçu</p></td><td><p>5103379</p></td></tr><tr><td><p>MT</p></td><td><p>Nova Bandeirantes</p></td><td><p>5106158</p></td></tr><tr><td><p>MT</p></td><td><p>Nova Marilândia</p></td><td><p>5108857</p></td></tr></table>
+| ES | Conceição da Barra | 3201605 |
+| --- | --- | --- |
+| ES | Conceição do Castelo | 3201704 |
+| ES | Iconha | 3202603 |
+| ES | Irupi | 3202652 |
+| ES | Jerônimo Monteiro | 3203106 |
+| ES | Marataízes | 3203320 |
+| ES | Mimoso do Sul | 3203403 |
+| ES | São Domingos do Norte | 3204658 |
+| GO | Davinópolis | 5206909 |
+| GO | Guaraíta | 5209291 |
+| GO | Itaguari | 5210562 |
+| GO | Palmeiras de Goiás | 5215702 |
+| GO | Pirenópolis | 5217302 |
+| GO | Santo Antônio de Goiás | 5219738 |
+| GO | Turvelândia | 5221551 |
+| MA | Afonso Cunha | 2100105 |
+| MA | Água Doce do Maranhão | 2100154 |
+| MA | Alcantara | 2100204 |
+| MA | Altamira do Maranhão | 2100402 |
+| MA | Araioses | 2100907 |
+| MA | Axixa | 2101103 |
+| MA | Barão de Grajaú | 2101509 |
+| MA | Brejo de Areia | 2102150 |
+| MA | Centro Novo do Maranhão | 2103174 |
+| MA | Gonçalves Dias | 2104404 |
+| MA | Lago Verde | 2105906 |
+| MA | Lima Campos | 2106003 |
+| MA | Luis Domingues | 2106201 |
+| MA | Matinha | 2106508 |
+| MA | Matões | 2106607 |
+| MA | Mirador | 2106706 |
+| MA | Pio XII | 2108702 |
+| MA | Porto Franco | 2109007 |
+| MA | Raposa | 2109452 |
+| MA | Ribamar Fiquene | 2109551 |
+| MA | Sambaíba | 2109700 |
+| MA | São Bento | 2110500 |
+| MA | São Bernardo | 2110609 |
+| MA | Sucupira do Riachão | 2111953 |
+| MA | Vitoria do Mearim | 2112902 |
+| MA | Vitorino Freire | 2113009 |
+| MA | Zé Doca | 2114007 |
+| MG | Alterosa | 3102001 |
+| MG | Amparo do Serra | 3102506 |
+| MG | Antônio Dias | 3103009 |
+| MG | Ataléia | 3104700 |
+| MG | Bandeira do Sul | 3105301 |
+| MG | Barão de Cocais | 3105400 |
+| MG | Berizal | 3106655 |
+| MG | Bom Jesus do Amparo | 3107703 |
+| MG | Bom Jesus do Galho | 3107802 |
+| MG | Braúnas | 3108800 |
+| MG | Bugre | 3109253 |
+| MG | Buritis | 3109303 |
+| MG | Cachoeira da Prata | 3109600 |
+| MG | Caeté | 3110004 |
+| MG | Camacho | 3110400 |
+| MG | Canaã | 3111705 |
+| MG | Carbonita | 3113503 |
+| MG | Carmésia | 3113800 |
+| MG | Carmo da Cachoeira | 3113909 |
+| MG | Carmo da Mata | 3114006 |
+| MG | Catas Altas da Noruega | 3115409 |
+| MG | Catuji | 3115458 |
+| MG | Catuti | 3115474 |
+| MG | Chapada do Norte | 3116100 |
+| MG | Chapada Gaúcha | 3116159 |
+| MG | Coluna | 3116803 |
+| MG | Conceição da Barra de Minas | 3115201 |
+| MG | Conceição de Ipanema | 3117405 |
+| MG | Conego Marinho | 3117836 |
+| MG | Confins | 3117876 |
+| MG | Corinto | 3119104 |
+| MG | Coroaci | 3119203 |
+| MG | Córrego Danta | 3119807 |
+| MG | Córrego Fundo | 3119955 |
+| MG | Cristalia | 3120300 |
+| MG | Cuparaque | 3120839 |
+| MG | Entre Folhas | 3123858 |
+| MG | Felixlândia | 3125705 |
+| MG | Florestal | 3126000 |
+| MG | Frei Gaspar | 3126802 |
+| MG | Guanhães | 3128006 |
+| MG | Ibiracatu | 3129657 |
+| MG | Icaraí de Minas | 3130051 |
+| MG | Imbé de Minas | 3130556 |
+| MG | Ipaba | 3131158 |
+| MG | Jaiba | 3135050 |
+| MG | Japonvar | 3135357 |
+| MG | Jesuânia | 3135902 |
+| MG | José Gonçalves de Minas | 3136520 |
+| MG | Juatuba | 3136652 |
+| MG | Juruaia | 3136900 |
+| MG | Lagoa dos Patos | 3137304 |
+| MG | Liberdade | 3138500 |
+| MG | Lontra | 3138658 |
+| MG | Machado | 3139003 |
+| MG | Mamonas | 3139250 |
+| MG | Manhumirim | 3139508 |
+| MG | Medina | 3141405 |
+| MG | Mesquita | 3141702 |
+| MG | Mirabela | 3142007 |
+| MG | Miraí | 3142205 |
+| MG | Monte Alegre de Minas | 3142809 |
+| MG | Morro do Pilar | 3143708 |
+| MG | Nazareno | 3144508 |
+| MG | Nova Resende | 3145109 |
+| MG | Nova União | 3136603 |
+| MG | Novo Cruzeiro | 3145307 |
+| MG | Orizânia | 3145877 |
+| MG | Padre Carvalho | 3146255 |
+| MG | Pai Pedro | 3146552 |
+| MG | Paiva | 3146602 |
+| MG | Paraguaçu | 3147204 |
+| MG | Paula Cândido | 3148301 |
+| MG | Pedra do Indaiá | 3148905 |
+| MG | Pedras de Maria da Cruz | 3149150 |
+| MG | Pedro Teixeira | 3149408 |
+| MG | Perdigão | 3149705 |
+| MG | Pescador | 3150000 |
+| MG | Piracema | 3150604 |
+| MG | Pratápolis | 3152907 |
+| MG | Resplendor | 3154309 |
+| MG | Salinas | 3157005 |
+| MG | Santa Cruz de Salinas | 3157377 |
+| MG | Santa Maria do Suaçuí | 3158201 |
+| MG | Santa Rita de Minas | 3159357 |
+| MG | Santana do Deserto | 3158607 |
+| MG | Santo Antônio do Monte | 3160405 |
+| MG | São Domingos das Dores | 3160959 |
+| MG | São Domingos do Prata | 3161007 |
+| MG | São Francisco de Paula | 3161205 |
+| MG | São Francisco de Sales | 3161304 |
+| MG | São Gonçalo do Pará | 3161809 |
+| MG | São Gonçalo do Sapucaí | 3162005 |
+| MG | São João da Lagoa | 3162252 |
+| MG | São João da Mata | 3162302 |
+| MG | São João do Manteninha | 3162575 |
+| MG | São José da Barra | 3162948 |
+| MG | São José do Alegre | 3163201 |
+| MG | São Romão | 3164209 |
+| MG | São Tiago | 3165008 |
+| MG | Senador Modestino Gonçalves | 3165909 |
+| MG | Seritinga | 3166402 |
+| MG | Tabuleiro | 3167905 |
+| MG | Toledo | 3169109 |
+| MG | Turvolândia | 3169802 |
+| MG | Ubaporanga | 3170057 |
+| MG | Urucuia | 3170529 |
+| MG | Varjão de Minas | 3170750 |
+| MG | Virgínia | 3171709 |
+| MT | Campinápolis | 5102603 |
+| MT | Chapada dos Guimarães | 5103007 |
+| MT | Cotriguaçu | 5103379 |
+| MT | Nova Bandeirantes | 5106158 |
+| MT | Nova Marilândia | 5108857 |
 
-<table><tr></tr><tr><td><p>MT</p></td><td><p>Nova Maringá</p></td><td><p>5108907</p></td></tr><tr><td><p>MT</p></td><td><p>Novo Mundo</p></td><td><p>5106265</p></td></tr><tr><td><p>MT</p></td><td><p>Poxoréu</p></td><td><p>5107008</p></td></tr><tr><td><p>MT</p></td><td><p>Serra Nova Dourada</p></td><td><p>5107883</p></td></tr><tr><td><p>PA</p></td><td><p>Afuá</p></td><td><p>1500305</p></td></tr><tr><td><p>PA</p></td><td><p>Concórdia do Pará</p></td><td><p>1502756</p></td></tr><tr><td><p>PA</p></td><td><p>Inhangapi</p></td><td><p>1503408</p></td></tr><tr><td><p>PA</p></td><td><p>Pacajá</p></td><td><p>1505486</p></td></tr><tr><td><p>PA</p></td><td><p>São João de Pirabas</p></td><td><p>1507474</p></td></tr><tr><td><p>PA</p></td><td><p>Tomé-açu</p></td><td><p>1508001</p></td></tr><tr><td><p>PB</p></td><td><p>Água Branca</p></td><td><p>2500106</p></td></tr><tr><td><p>PB</p></td><td><p>Aguiar</p></td><td><p>2500205</p></td></tr><tr><td><p>PB</p></td><td><p>Alagoa Grande</p></td><td><p>2500304</p></td></tr><tr><td><p>PB</p></td><td><p>Alagoa Nova</p></td><td><p>2500403</p></td></tr><tr><td><p>PB</p></td><td><p>Alagoinha</p></td><td><p>2500502</p></td></tr><tr><td><p>PB</p></td><td><p>Aparecida</p></td><td><p>2500775</p></td></tr><tr><td><p>PB</p></td><td><p>Areia</p></td><td><p>2501104</p></td></tr><tr><td><p>PB</p></td><td><p>Areia de Baraúnas</p></td><td><p>2501153</p></td></tr><tr><td><p>PB</p></td><td><p>Areial</p></td><td><p>2501203</p></td></tr><tr><td><p>PB</p></td><td><p>Baía da Traição</p></td><td><p>2501401</p></td></tr><tr><td><p>PB</p></td><td><p>Bananeiras</p></td><td><p>2501500</p></td></tr><tr><td><p>PB</p></td><td><p>Barra de Santana</p></td><td><p>2501575</p></td></tr><tr><td><p>PB</p></td><td><p>Barra de São Miguel</p></td><td><p>2501708</p></td></tr><tr><td><p>PB</p></td><td><p>Belém</p></td><td><p>2501906</p></td></tr><tr><td><p>PB</p></td><td><p>Belém do Brejo do Cruz</p></td><td><p>2502003</p></td></tr><tr><td><p>PB</p></td><td><p>Bernardino Batista</p></td><td><p>2502052</p></td></tr><tr><td><p>PB</p></td><td><p>Bom Jesus</p></td><td><p>2502201</p></td></tr><tr><td><p>PB</p></td><td><p>Boqueirão</p></td><td><p>2502508</p></td></tr><tr><td><p>PB</p></td><td><p>Borborema</p></td><td><p>2502706</p></td></tr><tr><td><p>PB</p></td><td><p>Brejo dos Santos</p></td><td><p>2502904</p></td></tr><tr><td><p>PB</p></td><td><p>Caaporã</p></td><td><p>2503001</p></td></tr><tr><td><p>PB</p></td><td><p>Cabaceiras</p></td><td><p>2503100</p></td></tr><tr><td><p>PB</p></td><td><p>Cachoeira dos Índios</p></td><td><p>2503308</p></td></tr><tr><td><p>PB</p></td><td><p>Cacimba de Areia</p></td><td><p>2503407</p></td></tr><tr><td><p>PB</p></td><td><p>Cacimbas</p></td><td><p>2503555</p></td></tr><tr><td><p>PB</p></td><td><p>Caiçara</p></td><td><p>2503605</p></td></tr><tr><td><p>PB</p></td><td><p>Cajazeiras</p></td><td><p>2503704</p></td></tr><tr><td><p>PB</p></td><td><p>Cajazeirinhas</p></td><td><p>2503753</p></td></tr><tr><td><p>PB</p></td><td><p>Camalaú</p></td><td><p>2503902</p></td></tr><tr><td><p>PB</p></td><td><p>Campina Grande</p></td><td><p>2504009</p></td></tr><tr><td><p>PB</p></td><td><p>Capim</p></td><td><p>2504033</p></td></tr><tr><td><p>PB</p></td><td><p>Caraúbas</p></td><td><p>2504074</p></td></tr><tr><td><p>PB</p></td><td><p>Catingueira</p></td><td><p>2504207</p></td></tr><tr><td><p>PB</p></td><td><p>Catolé do Rocha</p></td><td><p>2504306</p></td></tr><tr><td><p>PB</p></td><td><p>Caturité</p></td><td><p>2504355</p></td></tr><tr><td><p>PB</p></td><td><p>Congo</p></td><td><p>2504702</p></td></tr><tr><td><p>PB</p></td><td><p>Cruz do Espírito Santo</p></td><td><p>2504900</p></td></tr><tr><td><p>PB</p></td><td><p>Cubati</p></td><td><p>2505006</p></td></tr><tr><td><p>PB</p></td><td><p>Cuité de Mamanguape</p></td><td><p>2505238</p></td></tr><tr><td><p>PB</p></td><td><p>Curral de Cima</p></td><td><p>2505279</p></td></tr><tr><td><p>PB</p></td><td><p>Curral Velho</p></td><td><p>2505303</p></td></tr><tr><td><p>PB</p></td><td><p>Damião</p></td><td><p>2505352</p></td></tr><tr><td><p>PB</p></td><td><p>Diamante</p></td><td><p>2505600</p></td></tr><tr><td><p>PB</p></td><td><p>Dona Inês</p></td><td><p>2505709</p></td></tr><tr><td><p>PB</p></td><td><p>Gado Bravo</p></td><td><p>2506251</p></td></tr><tr><td><p>PB</p></td><td><p>Guarabira</p></td><td><p>2506301</p></td></tr><tr><td><p>PB</p></td><td><p>Gurinhém</p></td><td><p>2506400</p></td></tr><tr><td><p>PB</p></td><td><p>Ibiara</p></td><td><p>2506608</p></td></tr><tr><td><p>PB</p></td><td><p>Igaracy</p></td><td><p>2502607</p></td></tr><tr><td><p>PB</p></td><td><p>Imaculada</p></td><td><p>2506707</p></td></tr><tr><td><p>PB</p></td><td><p>Itabaiana</p></td><td><p>2506905</p></td></tr><tr><td><p>PB</p></td><td><p>Itapororoca</p></td><td><p>2507101</p></td></tr><tr><td><p>PB</p></td><td><p>Itatuba</p></td><td><p>2507200</p></td></tr><tr><td><p>PB</p></td><td><p>Jacarau</p></td><td><p>2507309</p></td></tr><tr><td><p>PB</p></td><td><p>Joca Claudino</p></td><td><p>2513653</p></td></tr><tr><td><p>PB</p></td><td><p>Juarez Távora</p></td><td><p>2507606</p></td></tr><tr><td><p>PB</p></td><td><p>Junco do Seridó</p></td><td><p>2507804</p></td></tr><tr><td><p>PB</p></td><td><p>Juru</p></td><td><p>2508000</p></td></tr><tr><td><p>PB</p></td><td><p>Lagoa</p></td><td><p>2508109</p></td></tr><tr><td><p>PB</p></td><td><p>Lagoa Seca</p></td><td><p>2508307</p></td></tr><tr><td><p>PB</p></td><td><p>Lastro</p></td><td><p>2508406</p></td></tr><tr><td><p>PB</p></td><td><p>Logradouro</p></td><td><p>2508554</p></td></tr><tr><td><p>PB</p></td><td><p>Mãe dAgua</p></td><td><p>2508703</p></td></tr><tr><td><p>PB</p></td><td><p>Malta</p></td><td><p>2508802</p></td></tr><tr><td><p>PB</p></td><td><p>Manaíra</p></td><td><p>2509008</p></td></tr><tr><td><p>PB</p></td><td><p>Marcação</p></td><td><p>2509057</p></td></tr><tr><td><p>PB</p></td><td><p>Mari</p></td><td><p>2509107</p></td></tr><tr><td><p>PB</p></td><td><p>Marizópolis</p></td><td><p>2509156</p></td></tr><tr><td><p>PB</p></td><td><p>Matinhas</p></td><td><p>2509339</p></td></tr><tr><td><p>PB</p></td><td><p>Mato Grosso</p></td><td><p>2509370</p></td></tr><tr><td><p>PB</p></td><td><p>Maturéia</p></td><td><p>2509396</p></td></tr><tr><td><p>PB</p></td><td><p>Montadas</p></td><td><p>2509503</p></td></tr><tr><td><p>PB</p></td><td><p>Mulungu</p></td><td><p>2509800</p></td></tr><tr><td><p>PB</p></td><td><p>Natuba</p></td><td><p>2509909</p></td></tr><tr><td><p>PB</p></td><td><p>Nazarezinho</p></td><td><p>2510006</p></td></tr><tr><td><p>PB</p></td><td><p>Nova Floresta</p></td><td><p>2510105</p></td></tr><tr><td><p>PB</p></td><td><p>Nova Olinda</p></td><td><p>2510204</p></td></tr><tr><td><p>PB</p></td><td><p>Nova Palmeira</p></td><td><p>2510303</p></td></tr><tr><td><p>PB</p></td><td><p>Olho dAgua</p></td><td><p>2510402</p></td></tr><tr><td><p>PB</p></td><td><p>Olivedos</p></td><td><p>2510501</p></td></tr><tr><td><p>PB</p></td><td><p>Ouro Velho</p></td><td><p>2510600</p></td></tr><tr><td><p>PB</p></td><td><p>Patos</p></td><td><p>2510808</p></td></tr><tr><td><p>PB</p></td><td><p>Pedra Branca</p></td><td><p>2511004</p></td></tr><tr><td><p>PB</p></td><td><p>Pedras De Fogo</p></td><td><p>2511202</p></td></tr><tr><td><p>PB</p></td><td><p>Pedro Regis</p></td><td><p>2512721</p></td></tr><tr><td><p>PB</p></td><td><p>Piancó</p></td><td><p>2511301</p></td></tr><tr><td><p>PB</p></td><td><p>Pirpirituba</p></td><td><p>2511806</p></td></tr><tr><td><p>PB</p></td><td><p>Pocinhos</p></td><td><p>2512002</p></td></tr><tr><td><p>PB</p></td><td><p>Puxinanã</p></td><td><p>2512408</p></td></tr><tr><td><p>PB</p></td><td><p>Queimadas</p></td><td><p>2512507</p></td></tr><tr><td><p>PB</p></td><td><p>Quixabá</p></td><td><p>2512606</p></td></tr><tr><td><p>PB</p></td><td><p>Riachão</p></td><td><p>2512747</p></td></tr><tr><td><p>PB</p></td><td><p>Riacho de Santo Antônio</p></td><td><p>2512788</p></td></tr><tr><td><p>PB</p></td><td><p>Salgado de São Félix</p></td><td><p>2513109</p></td></tr><tr><td><p>PB</p></td><td><p>Santa Cruz</p></td><td><p>2513208</p></td></tr><tr><td><p>PB</p></td><td><p>Santa Luzia</p></td><td><p>2513406</p></td></tr><tr><td><p>PB</p></td><td><p>Santa Teresinha</p></td><td><p>2513802</p></td></tr><tr><td><p>PB</p></td><td><p>Santana de Mangueira</p></td><td><p>2513505</p></td></tr><tr><td><p>PB</p></td><td><p>Santana dos Garrotes</p></td><td><p>2513604</p></td></tr><tr><td><p>PB</p></td><td><p>São Bentinho</p></td><td><p>2513927</p></td></tr><tr><td><p>PB</p></td><td><p>São Bento</p></td><td><p>2513901</p></td></tr><tr><td><p>PB</p></td><td><p>São Domingos do Cariri</p></td><td><p>2513943</p></td></tr><tr><td><p>PB</p></td><td><p>São Francisco</p></td><td><p>2513984</p></td></tr><tr><td><p>PB</p></td><td><p>São João do Tigre</p></td><td><p>2514107</p></td></tr><tr><td><p>PB</p></td><td><p>São José da Lagoa Tapada</p></td><td><p>2514206</p></td></tr><tr><td><p>PB</p></td><td><p>São José de Caiana</p></td><td><p>2514305</p></td></tr><tr><td><p>PB</p></td><td><p>São José de Espinharas</p></td><td><p>2514404</p></td></tr><tr><td><p>PB</p></td><td><p>São José de Piranhas</p></td><td><p>2514503</p></td></tr><tr><td><p>PB</p></td><td><p>São José de Princesa</p></td><td><p>2514552</p></td></tr><tr><td><p>PB</p></td><td><p>São José do Bonfim</p></td><td><p>2514602</p></td></tr><tr><td><p>PB</p></td><td><p>São José do Brejo do Cruz</p></td><td><p>2514651</p></td></tr><tr><td><p>PB</p></td><td><p>São José dos Cordeiros</p></td><td><p>2514800</p></td></tr><tr><td><p>PB</p></td><td><p>São José dos Ramos</p></td><td><p>2514453</p></td></tr><tr><td><p>PB</p></td><td><p>São Sebastião de Lagoa</p></td><td><p>2515104</p></td></tr><tr><td><p>PB</p></td><td><p>Serra Grande</p></td><td><p>2515708</p></td></tr><tr><td><p>PB</p></td><td><p>Serra Redonda</p></td><td><p>2515807</p></td></tr><tr><td><p>PB</p></td><td><p>Serraria</p></td><td><p>2515906</p></td></tr><tr><td><p>PB</p></td><td><p>Sertãozinho</p></td><td><p>2515930</p></td></tr><tr><td><p>PB</p></td><td><p>Solânea</p></td><td><p>2516003</p></td></tr><tr><td><p>PB</p></td><td><p>Sousa</p></td><td><p>2516201</p></td></tr><tr><td><p>PB</p></td><td><p>Tacima</p></td><td><p>2516409</p></td></tr><tr><td><p>PB</p></td><td><p>Taperoá</p></td><td><p>2516508</p></td></tr><tr><td><p>PB</p></td><td><p>Tavares</p></td><td><p>2516607</p></td></tr><tr><td><p>PB</p></td><td><p>Teixeira</p></td><td><p>2516706</p></td></tr><tr><td><p>PB</p></td><td><p>Triunfo</p></td><td><p>2516805</p></td></tr><tr><td><p>PB</p></td><td><p>Uiraúna</p></td><td><p>2516904</p></td></tr><tr><td><p>PB</p></td><td><p>Umbuzeiro</p></td><td><p>2517001</p></td></tr><tr><td><p>PB</p></td><td><p>Vieirópolis</p></td><td><p>2517209</p></td></tr><tr><td><p>PB</p></td><td><p>Vista Serrana</p></td><td><p>2505501</p></td></tr><tr><td><p>PB</p></td><td><p>Zabelê</p></td><td><p>2517407</p></td></tr><tr><td><p>PE</p></td><td><p>Machados</p></td><td><p>2609105</p></td></tr><tr><td><p>PE</p></td><td><p>Santa Cruz do Capibaribe</p></td><td><p>2612505</p></td></tr><tr><td><p>PE</p></td><td><p>Terezinha</p></td><td><p>2615102</p></td></tr><tr><td><p>PE</p></td><td><p>Vicência</p></td><td><p>2616308</p></td></tr><tr><td><p>PI</p></td><td><p>Betânia do Piauí</p></td><td><p>2201739</p></td></tr><tr><td><p>PI</p></td><td><p>Demerval Lobão</p></td><td><p>2203305</p></td></tr><tr><td><p>RJ</p></td><td><p>Cantagalo</p></td><td><p>3301108</p></td></tr><tr><td><p>RJ</p></td><td><p>Miracema</p></td><td><p>3303005</p></td></tr><tr><td><p>RJ</p></td><td><p>Rio das Flores</p></td><td><p>3304508</p></td></tr><tr><td><p>RJ</p></td><td><p>São João da Barra</p></td><td><p>3305000</p></td></tr><tr><td><p>RN</p></td><td><p>Caraúbas</p></td><td><p>2402303</p></td></tr><tr><td><p>RN</p></td><td><p>Currais Novos</p></td><td><p>2403103</p></td></tr><tr><td><p>RN</p></td><td><p>Grossos</p></td><td><p>2404408</p></td></tr><tr><td><p>RN</p></td><td><p>Itaú</p></td><td><p>2404903</p></td></tr><tr><td><p>RN</p></td><td><p>Lagoa de Velhos</p></td><td><p>2406403</p></td></tr><tr><td><p>RN</p></td><td><p>Pau dos Ferros</p></td><td><p>2409407</p></td></tr></table>
+| MT | Nova Maringá | 5108907 |
+| --- | --- | --- |
+| MT | Novo Mundo | 5106265 |
+| MT | Poxoréu | 5107008 |
+| MT | Serra Nova Dourada | 5107883 |
+| PA | Afuá | 1500305 |
+| PA | Concórdia do Pará | 1502756 |
+| PA | Inhangapi | 1503408 |
+| PA | Pacajá | 1505486 |
+| PA | São João de Pirabas | 1507474 |
+| PA | Tomé-açu | 1508001 |
+| PB | Água Branca | 2500106 |
+| PB | Aguiar | 2500205 |
+| PB | Alagoa Grande | 2500304 |
+| PB | Alagoa Nova | 2500403 |
+| PB | Alagoinha | 2500502 |
+| PB | Aparecida | 2500775 |
+| PB | Areia | 2501104 |
+| PB | Areia de Baraúnas | 2501153 |
+| PB | Areial | 2501203 |
+| PB | Baía da Traição | 2501401 |
+| PB | Bananeiras | 2501500 |
+| PB | Barra de Santana | 2501575 |
+| PB | Barra de São Miguel | 2501708 |
+| PB | Belém | 2501906 |
+| PB | Belém do Brejo do Cruz | 2502003 |
+| PB | Bernardino Batista | 2502052 |
+| PB | Bom Jesus | 2502201 |
+| PB | Boqueirão | 2502508 |
+| PB | Borborema | 2502706 |
+| PB | Brejo dos Santos | 2502904 |
+| PB | Caaporã | 2503001 |
+| PB | Cabaceiras | 2503100 |
+| PB | Cachoeira dos Índios | 2503308 |
+| PB | Cacimba de Areia | 2503407 |
+| PB | Cacimbas | 2503555 |
+| PB | Caiçara | 2503605 |
+| PB | Cajazeiras | 2503704 |
+| PB | Cajazeirinhas | 2503753 |
+| PB | Camalaú | 2503902 |
+| PB | Campina Grande | 2504009 |
+| PB | Capim | 2504033 |
+| PB | Caraúbas | 2504074 |
+| PB | Catingueira | 2504207 |
+| PB | Catolé do Rocha | 2504306 |
+| PB | Caturité | 2504355 |
+| PB | Congo | 2504702 |
+| PB | Cruz do Espírito Santo | 2504900 |
+| PB | Cubati | 2505006 |
+| PB | Cuité de Mamanguape | 2505238 |
+| PB | Curral de Cima | 2505279 |
+| PB | Curral Velho | 2505303 |
+| PB | Damião | 2505352 |
+| PB | Diamante | 2505600 |
+| PB | Dona Inês | 2505709 |
+| PB | Gado Bravo | 2506251 |
+| PB | Guarabira | 2506301 |
+| PB | Gurinhém | 2506400 |
+| PB | Ibiara | 2506608 |
+| PB | Igaracy | 2502607 |
+| PB | Imaculada | 2506707 |
+| PB | Itabaiana | 2506905 |
+| PB | Itapororoca | 2507101 |
+| PB | Itatuba | 2507200 |
+| PB | Jacarau | 2507309 |
+| PB | Joca Claudino | 2513653 |
+| PB | Juarez Távora | 2507606 |
+| PB | Junco do Seridó | 2507804 |
+| PB | Juru | 2508000 |
+| PB | Lagoa | 2508109 |
+| PB | Lagoa Seca | 2508307 |
+| PB | Lastro | 2508406 |
+| PB | Logradouro | 2508554 |
+| PB | Mãe dAgua | 2508703 |
+| PB | Malta | 2508802 |
+| PB | Manaíra | 2509008 |
+| PB | Marcação | 2509057 |
+| PB | Mari | 2509107 |
+| PB | Marizópolis | 2509156 |
+| PB | Matinhas | 2509339 |
+| PB | Mato Grosso | 2509370 |
+| PB | Maturéia | 2509396 |
+| PB | Montadas | 2509503 |
+| PB | Mulungu | 2509800 |
+| PB | Natuba | 2509909 |
+| PB | Nazarezinho | 2510006 |
+| PB | Nova Floresta | 2510105 |
+| PB | Nova Olinda | 2510204 |
+| PB | Nova Palmeira | 2510303 |
+| PB | Olho dAgua | 2510402 |
+| PB | Olivedos | 2510501 |
+| PB | Ouro Velho | 2510600 |
+| PB | Patos | 2510808 |
+| PB | Pedra Branca | 2511004 |
+| PB | Pedras De Fogo | 2511202 |
+| PB | Pedro Regis | 2512721 |
+| PB | Piancó | 2511301 |
+| PB | Pirpirituba | 2511806 |
+| PB | Pocinhos | 2512002 |
+| PB | Puxinanã | 2512408 |
+| PB | Queimadas | 2512507 |
+| PB | Quixabá | 2512606 |
+| PB | Riachão | 2512747 |
+| PB | Riacho de Santo Antônio | 2512788 |
+| PB | Salgado de São Félix | 2513109 |
+| PB | Santa Cruz | 2513208 |
+| PB | Santa Luzia | 2513406 |
+| PB | Santa Teresinha | 2513802 |
+| PB | Santana de Mangueira | 2513505 |
+| PB | Santana dos Garrotes | 2513604 |
+| PB | São Bentinho | 2513927 |
+| PB | São Bento | 2513901 |
+| PB | São Domingos do Cariri | 2513943 |
+| PB | São Francisco | 2513984 |
+| PB | São João do Tigre | 2514107 |
+| PB | São José da Lagoa Tapada | 2514206 |
+| PB | São José de Caiana | 2514305 |
+| PB | São José de Espinharas | 2514404 |
+| PB | São José de Piranhas | 2514503 |
+| PB | São José de Princesa | 2514552 |
+| PB | São José do Bonfim | 2514602 |
+| PB | São José do Brejo do Cruz | 2514651 |
+| PB | São José dos Cordeiros | 2514800 |
+| PB | São José dos Ramos | 2514453 |
+| PB | São Sebastião de Lagoa | 2515104 |
+| PB | Serra Grande | 2515708 |
+| PB | Serra Redonda | 2515807 |
+| PB | Serraria | 2515906 |
+| PB | Sertãozinho | 2515930 |
+| PB | Solânea | 2516003 |
+| PB | Sousa | 2516201 |
+| PB | Tacima | 2516409 |
+| PB | Taperoá | 2516508 |
+| PB | Tavares | 2516607 |
+| PB | Teixeira | 2516706 |
+| PB | Triunfo | 2516805 |
+| PB | Uiraúna | 2516904 |
+| PB | Umbuzeiro | 2517001 |
+| PB | Vieirópolis | 2517209 |
+| PB | Vista Serrana | 2505501 |
+| PB | Zabelê | 2517407 |
+| PE | Machados | 2609105 |
+| PE | Santa Cruz do Capibaribe | 2612505 |
+| PE | Terezinha | 2615102 |
+| PE | Vicência | 2616308 |
+| PI | Betânia do Piauí | 2201739 |
+| PI | Demerval Lobão | 2203305 |
+| RJ | Cantagalo | 3301108 |
+| RJ | Miracema | 3303005 |
+| RJ | Rio das Flores | 3304508 |
+| RJ | São João da Barra | 3305000 |
+| RN | Caraúbas | 2402303 |
+| RN | Currais Novos | 2403103 |
+| RN | Grossos | 2404408 |
+| RN | Itaú | 2404903 |
+| RN | Lagoa de Velhos | 2406403 |
+| RN | Pau dos Ferros | 2409407 |
 
-<table><tr></tr><tr><td><p>RN</p></td><td><p>Pedra Preta</p></td><td><p>2409605</p></td></tr><tr><td><p>RN</p></td><td><p>Pedro Avelino</p></td><td><p>2409704</p></td></tr><tr><td><p>RN</p></td><td><p>Serra do Mel</p></td><td><p>2413359</p></td></tr><tr><td><p>RN</p></td><td><p>Várzea</p></td><td><p>2414704</p></td></tr><tr><td><p>RN</p></td><td><p>Viçosa</p></td><td><p>2414902</p></td></tr><tr><td><p>RO</p></td><td><p>Guajará-Mirim</p></td><td><p>1100106</p></td></tr><tr><td><p>RO</p></td><td><p>Santa Luzia dOeste</p></td><td><p>1100296</p></td></tr><tr><td><p>RR</p></td><td><p>Iracema</p></td><td><p>1400282</p></td></tr><tr><td><p>RS</p></td><td><p>Cacequi</p></td><td><p>4302907</p></td></tr><tr><td><p>RS</p></td><td><p>Camargo</p></td><td><p>4303558</p></td></tr><tr><td><p>RS</p></td><td><p>Chuí</p></td><td><p>4305439</p></td></tr><tr><td><p>RS</p></td><td><p>David Canabarro</p></td><td><p>4306304</p></td></tr><tr><td><p>RS</p></td><td><p>Morrinhos do Sul</p></td><td><p>4312443</p></td></tr><tr><td><p>RS</p></td><td><p>Tapera</p></td><td><p>4321006</p></td></tr><tr><td><p>RS</p></td><td><p>Terra de Areia</p></td><td><p>4321436</p></td></tr><tr><td><p>RS</p></td><td><p>Tramandaí</p></td><td><p>4321600</p></td></tr><tr><td><p>RS</p></td><td><p>Unistalda</p></td><td><p>4322376</p></td></tr><tr><td><p>SC</p></td><td><p>Bela Vista do Toldo</p></td><td><p>4202131</p></td></tr><tr><td><p>SC</p></td><td><p>Canelinha</p></td><td><p>4203709</p></td></tr><tr><td><p>SC</p></td><td><p>Capivari de Baixo</p></td><td><p>4203956</p></td></tr><tr><td><p>SC</p></td><td><p>Itapema</p></td><td><p>4208302</p></td></tr><tr><td><p>SC</p></td><td><p>Jacinto Machado</p></td><td><p>4208708</p></td></tr><tr><td><p>SC</p></td><td><p>Meleiro</p></td><td><p>4210803</p></td></tr><tr><td><p>SC</p></td><td><p>Ponte Alta</p></td><td><p>4213302</p></td></tr><tr><td><p>SC</p></td><td><p>Urubici</p></td><td><p>4218905</p></td></tr><tr><td><p>SE</p></td><td><p>Barra dos Coqueiros</p></td><td><p>2800605</p></td></tr><tr><td><p>SE</p></td><td><p>Monte Alegre de Sergipe</p></td><td><p>2804201</p></td></tr><tr><td><p>SE</p></td><td><p>Pirambu</p></td><td><p>2805307</p></td></tr><tr><td><p>SP</p></td><td><p>Águas de Lindóia</p></td><td><p>3500501</p></td></tr><tr><td><p>SP</p></td><td><p>Águas de Santa Bárbara</p></td><td><p>3500550</p></td></tr><tr><td><p>SP</p></td><td><p>Agudos</p></td><td><p>3500709</p></td></tr><tr><td><p>SP</p></td><td><p>Alfredo Marcondes</p></td><td><p>3500808</p></td></tr><tr><td><p>SP</p></td><td><p>Araçariguama</p></td><td><p>3502754</p></td></tr><tr><td><p>SP</p></td><td><p>Areias</p></td><td><p>3503505</p></td></tr><tr><td><p>SP</p></td><td><p>Avanhandava</p></td><td><p>3504404</p></td></tr><tr><td><p>SP</p></td><td><p>Bananal</p></td><td><p>3504909</p></td></tr><tr><td><p>SP</p></td><td><p>Bocaina</p></td><td><p>3506805</p></td></tr><tr><td><p>SP</p></td><td><p>Borebi</p></td><td><p>3507456</p></td></tr><tr><td><p>SP</p></td><td><p>Cachoeira Paulista</p></td><td><p>3508603</p></td></tr><tr><td><p>SP</p></td><td><p>Cajobi</p></td><td><p>3509304</p></td></tr><tr><td><p>SP</p></td><td><p>Cajuru</p></td><td><p>3509403</p></td></tr><tr><td><p>SP</p></td><td><p>Campos do Jordão</p></td><td><p>3509700</p></td></tr><tr><td><p>SP</p></td><td><p>Cravinhos</p></td><td><p>3513108</p></td></tr><tr><td><p>SP</p></td><td><p>Duartina</p></td><td><p>3514502</p></td></tr><tr><td><p>SP</p></td><td><p>Embaúba</p></td><td><p>3514957</p></td></tr><tr><td><p>SP</p></td><td><p>Guatapará</p></td><td><p>3518859</p></td></tr><tr><td><p>SP</p></td><td><p>Ibirarema</p></td><td><p>3519501</p></td></tr><tr><td><p>SP</p></td><td><p>Iracemápolis</p></td><td><p>3521408</p></td></tr><tr><td><p>SP</p></td><td><p>Itapirapuã Paulista</p></td><td><p>3522653</p></td></tr><tr><td><p>SP</p></td><td><p>Itapuí</p></td><td><p>3522901</p></td></tr><tr><td><p>SP</p></td><td><p>Jales</p></td><td><p>3524808</p></td></tr><tr><td><p>SP</p></td><td><p>Jeriquara</p></td><td><p>3525409</p></td></tr><tr><td><p>SP</p></td><td><p>Lucélia</p></td><td><p>3527405</p></td></tr><tr><td><p>SP</p></td><td><p>Pederneiras</p></td><td><p>3536703</p></td></tr><tr><td><p>SP</p></td><td><p>Planalto</p></td><td><p>3539608</p></td></tr><tr><td><p>SP</p></td><td><p>Reginópolis</p></td><td><p>3542503</p></td></tr><tr><td><p>SP</p></td><td><p>Rio Grande da Serra</p></td><td><p>3544103</p></td></tr><tr><td><p>SP</p></td><td><p>Rubiácea</p></td><td><p>3544400</p></td></tr><tr><td><p>SP</p></td><td><p>Socorro</p></td><td><p>3552106</p></td></tr><tr><td><p>SP</p></td><td><p>Tapiraí</p></td><td><p>3553500</p></td></tr><tr><td><p>SP</p></td><td><p>Trabiju</p></td><td><p>3554755</p></td></tr><tr><td><p>SP</p></td><td><p>Turmalina</p></td><td><p>3555307</p></td></tr><tr><td><p>TO</p></td><td><p>Colinas do Tocantins</p></td><td><p>1705508</p></td></tr></table>
+| RN | Pedra Preta | 2409605 |
+| --- | --- | --- |
+| RN | Pedro Avelino | 2409704 |
+| RN | Serra do Mel | 2413359 |
+| RN | Várzea | 2414704 |
+| RN | Viçosa | 2414902 |
+| RO | Guajará-Mirim | 1100106 |
+| RO | Santa Luzia dOeste | 1100296 |
+| RR | Iracema | 1400282 |
+| RS | Cacequi | 4302907 |
+| RS | Camargo | 4303558 |
+| RS | Chuí | 4305439 |
+| RS | David Canabarro | 4306304 |
+| RS | Morrinhos do Sul | 4312443 |
+| RS | Tapera | 4321006 |
+| RS | Terra de Areia | 4321436 |
+| RS | Tramandaí | 4321600 |
+| RS | Unistalda | 4322376 |
+| SC | Bela Vista do Toldo | 4202131 |
+| SC | Canelinha | 4203709 |
+| SC | Capivari de Baixo | 4203956 |
+| SC | Itapema | 4208302 |
+| SC | Jacinto Machado | 4208708 |
+| SC | Meleiro | 4210803 |
+| SC | Ponte Alta | 4213302 |
+| SC | Urubici | 4218905 |
+| SE | Barra dos Coqueiros | 2800605 |
+| SE | Monte Alegre de Sergipe | 2804201 |
+| SE | Pirambu | 2805307 |
+| SP | Águas de Lindóia | 3500501 |
+| SP | Águas de Santa Bárbara | 3500550 |
+| SP | Agudos | 3500709 |
+| SP | Alfredo Marcondes | 3500808 |
+| SP | Araçariguama | 3502754 |
+| SP | Areias | 3503505 |
+| SP | Avanhandava | 3504404 |
+| SP | Bananal | 3504909 |
+| SP | Bocaina | 3506805 |
+| SP | Borebi | 3507456 |
+| SP | Cachoeira Paulista | 3508603 |
+| SP | Cajobi | 3509304 |
+| SP | Cajuru | 3509403 |
+| SP | Campos do Jordão | 3509700 |
+| SP | Cravinhos | 3513108 |
+| SP | Duartina | 3514502 |
+| SP | Embaúba | 3514957 |
+| SP | Guatapará | 3518859 |
+| SP | Ibirarema | 3519501 |
+| SP | Iracemápolis | 3521408 |
+| SP | Itapirapuã Paulista | 3522653 |
+| SP | Itapuí | 3522901 |
+| SP | Jales | 3524808 |
+| SP | Jeriquara | 3525409 |
+| SP | Lucélia | 3527405 |
+| SP | Pederneiras | 3536703 |
+| SP | Planalto | 3539608 |
+| SP | Reginópolis | 3542503 |
+| SP | Rio Grande da Serra | 3544103 |
+| SP | Rubiácea | 3544400 |
+| SP | Socorro | 3552106 |
+| SP | Tapiraí | 3553500 |
+| SP | Trabiju | 3554755 |
+| SP | Turmalina | 3555307 |
+| TO | Colinas do Tocantins | 1705508 |

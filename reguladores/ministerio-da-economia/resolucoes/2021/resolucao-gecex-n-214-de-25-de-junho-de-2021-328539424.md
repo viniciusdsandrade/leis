@@ -23,11 +23,24 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam incluídos no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, até 31 de dezembro de 2021, os itens relacionados abaixo, com descrição, alíquota e quota a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALIQUOTA (%)</p></td>      <td rowspan="1" colspan="1"><p>QUOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2902.43.00</p></td>      <td rowspan="1" colspan="1"><p>P-xileno</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>150 mil toneladas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3908.10.24</p></td>      <td rowspan="1" colspan="1"><p>Poliamida 6, ou poliamida-6,6, sem carga</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Poliamida 6, sem carga, com viscosidade relativa superior ou igual a 2,38 e inferior ou igual a 2,46.</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3.600 toneladas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 002 - Poliamida-6, com viscosidade, em ácido sulfúrico, superior ou igual a 128 cm3/g e inferior ou igual a 154 cm3/g.</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3.500 toneladas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 003 - Poliamida-6, apresentada sob a forma de grânulos, sem carga, concebida para ser utilizada na fabricação de tripas plásticas para embutidos cozidos.</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>500 toneladas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4002.20.90</p></td>      <td rowspan="1" colspan="1"><p>Outras</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Borracha 1,2-polibutadieno sindiotáctico, apresentada em grânulos, para a produção de solados de calçados.</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1.800 toneladas</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | ALIQUOTA (%) | QUOTA |
+| --- | --- | --- | --- |
+| 2902.43.00 | P-xileno | 0 | 150 mil toneladas |
+| 3908.10.24 | Poliamida 6, ou poliamida-6,6, sem carga | 14 |  |
+|  | Ex 001 - Poliamida 6, sem carga, com viscosidade relativa superior ou igual a 2,38 e inferior ou igual a 2,46. | 2 | 3.600 toneladas |
+|  | Ex 002 - Poliamida-6, com viscosidade, em ácido sulfúrico, superior ou igual a 128 cm3/g e inferior ou igual a 154 cm3/g. | 2 | 3.500 toneladas |
+|  | Ex 003 - Poliamida-6, apresentada sob a forma de grânulos, sem carga, concebida para ser utilizada na fabricação de tripas plásticas para embutidos cozidos. | 2 | 500 toneladas |
+| 4002.20.90 | Outras | 12 |  |
+|  | Ex 001 - Borracha 1,2-polibutadieno sindiotáctico, apresentada em grânulos, para a produção de solados de calçados. | 0 | 1.800 toneladas |
 
 **Art. 2º** Ficam incluídos no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 2016, os itens relacionados abaixo, conforme descrição e alíquota a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALIQUOTA (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.39.29</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 011 - Contendo Avelumabe</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.69</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 082 - Contendo Upadacitinibe</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | ALIQUOTA (%) |
+| --- | --- | --- |
+| 3004.39.29 | Outros | 8 |
+|  | Ex 011 - Contendo Avelumabe | 0 |
+| 3004.90.69 | Outros | 8 |
+|  | Ex 082 - Contendo Upadacitinibe | 0 |
 
 **Art. 3º** A Secretaria de Comércio Exterior do Ministério da Economia editará norma complementar, visando estabelecer os critérios de alocação das quotas mencionadas nesta Resolução.
 

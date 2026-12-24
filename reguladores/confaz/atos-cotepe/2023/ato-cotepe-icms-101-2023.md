@@ -27,7 +27,15 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “
 
-<table><tbody><tr><td> <p>UF</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>REFINARIA DE PETRÓLEO OU BASE</p> </td> </tr><tr><td rowspan="6"> <p>RO</p> </td> <td> <p>Óleo Diesel</p> </td> <td> <p>PETRÓLEO BRASILEIRO S.A. – PETROBRÁS</p> <p>CNPJ 33.000.167/0381-84</p> <p>CRATO – CARLOS HENRIQUE MOEHRING, JAUARY II, ITACOATIARA/AM – CEP 69104-404</p> </td> </tr><tr><td> <p>Gasolina Automotiva</p> </td> <td> <p>PETRÓLEO BRASILEIRO S.A. – PETROBRÁS</p> <p>CNPJ 33.000.167/0381-84</p> <p>CRATO – CARLOS HENRIQUE MOEHRING, JAUARY II, ITACOATIARA/AM – CEP 69104-404</p> </td> </tr><tr><td> <p>Gasolina de Aviação</p> </td> <td> <p>A responsável por substituição tributária é a Distribuidora</p> </td> </tr><tr><td> <p>Querosene de Aviação</p> </td> <td> <p>A responsável por substituição tributária é a Distribuidora</p> </td> </tr><tr><td> <p>Gás Liquefeito de Petróleo - GLP</p> </td> <td> <p>PETRÓLEO BRASILEIRO S.A. – PETROBRÁS</p> <p>CNPJ 33.000.167/0381-84</p> <p>CRATO – CARLOS HENRIQUE MOEHRING, JAUARY II, ITACOATIARA/AM – CEP 69104-404</p> </td> </tr><tr><td> <p>Óleo Combustível</p> </td> <td> <p>A responsável por substituição tributária é a Distribuidora</p> </td> </tr></tbody></table>
+<table>
+<tr><td>UF</td><td>PRODUTO</td><td>REFINARIA DE PETRÓLEO OU BASE</td></tr>
+<tr><td rowspan="6">RO</td><td>Óleo Diesel</td><td>PETRÓLEO BRASILEIRO S.A. – PETROBRÁS<br>CNPJ 33.000.167/0381-84<br>CRATO – CARLOS HENRIQUE MOEHRING, JAUARY II, ITACOATIARA/AM – CEP 69104-404</td></tr>
+<tr><td>Gasolina Automotiva</td><td>PETRÓLEO BRASILEIRO S.A. – PETROBRÁS<br>CNPJ 33.000.167/0381-84<br>CRATO – CARLOS HENRIQUE MOEHRING, JAUARY II, ITACOATIARA/AM – CEP 69104-404</td></tr>
+<tr><td>Gasolina de Aviação</td><td>A responsável por substituição tributária é a Distribuidora</td></tr>
+<tr><td>Querosene de Aviação</td><td>A responsável por substituição tributária é a Distribuidora</td></tr>
+<tr><td>Gás Liquefeito de Petróleo - GLP</td><td>PETRÓLEO BRASILEIRO S.A. – PETROBRÁS<br>CNPJ 33.000.167/0381-84<br>CRATO – CARLOS HENRIQUE MOEHRING, JAUARY II, ITACOATIARA/AM – CEP 69104-404</td></tr>
+<tr><td>Óleo Combustível</td><td>A responsável por substituição tributária é a Distribuidora</td></tr>
+</table>
 
 ”.
 

@@ -107,4 +107,12 @@ ANDRÉ PEPITONE DA NÓBREGA
 
 ANEXO I DA RESOLUÇÃO NORMATIVA Nº XXX/2018 - Módulos das Regras de Comercialização
 
-<table><tr></tr><tr><td><p>Módulo</p></td><td><p>Vigência</p></td><td><p>Versão aprovada</p></td></tr><tr><td><p>Contratos</p></td><td><p>jan/19</p></td><td><p>2019.2.0</p></td></tr><tr><td><p>Penalidades de Energia</p></td><td><p>jan/19</p></td><td><p>2019.2.0</p></td></tr><tr><td><p>Reajuste dos Parâmetros da Receita de Contrato de Comercialização de Energia no Ambiente Regulado - CCEAR</p></td><td><p>jan/19</p></td><td><p>2019.2.0</p></td></tr><tr><td><p>Receita de Venda de CCEAR</p></td><td><p>jan/19</p></td><td><p>2019.2.0</p></td></tr><tr><td><p>MCSD</p></td><td><p>jan/19</p></td><td><p>2019.2.0</p></td></tr><tr><td><p>Mecanismo de Venda de Excedentes</p></td><td><p>jan/19</p></td><td><p>2019.2.0</p></td></tr><tr><td><p>Tratamento das Exposições</p></td><td><p>jan/19</p></td><td><p>2019.2.0</p></td></tr></table>
+| Módulo | Vigência | Versão aprovada |
+| --- | --- | --- |
+| Contratos | jan/19 | 2019.2.0 |
+| Penalidades de Energia | jan/19 | 2019.2.0 |
+| Reajuste dos Parâmetros da Receita de Contrato de Comercialização de Energia no Ambiente Regulado - CCEAR | jan/19 | 2019.2.0 |
+| Receita de Venda de CCEAR | jan/19 | 2019.2.0 |
+| MCSD | jan/19 | 2019.2.0 |
+| Mecanismo de Venda de Excedentes | jan/19 | 2019.2.0 |
+| Tratamento das Exposições | jan/19 | 2019.2.0 |

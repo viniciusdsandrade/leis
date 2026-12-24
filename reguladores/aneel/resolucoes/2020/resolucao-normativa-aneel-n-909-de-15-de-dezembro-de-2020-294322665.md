@@ -63,4 +63,18 @@ ANDRÉ PEPITONE DA NÓBREGA
 
 ANEXO I DA RESOLUÇÃO NORMATIVA Nº 909, de 2020 - Módulos das Regras de Comercialização
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Módulo</p></td>      <td rowspan="1" colspan="1"><p>Vigência</p></td>      <td rowspan="1" colspan="1"><p>Versão aprovada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Preço de Liquidação das Diferenças</p></td>      <td rowspan="1" colspan="1"><p>jan/2021</p></td>      <td rowspan="1" colspan="1"><p>2021.1.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contratos</p></td>      <td rowspan="1" colspan="1"><p>jan/2021</p></td>      <td rowspan="1" colspan="1"><p>2021.1.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tratamento de Exposições</p></td>      <td rowspan="1" colspan="1"><p>jan/2021</p></td>      <td rowspan="1" colspan="1"><p>2021.1.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comprometimento de Usinas</p></td>      <td rowspan="1" colspan="1"><p>jan/2021</p></td>      <td rowspan="1" colspan="1"><p>2021.1.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Encargos</p></td>      <td rowspan="1" colspan="1"><p>jan/2021</p></td>      <td rowspan="1" colspan="1"><p>2021.1.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Consolidação de Resultados</p></td>      <td rowspan="1" colspan="1"><p>jan/2021</p></td>      <td rowspan="1" colspan="1"><p>2021.1.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Penalidades de Energia</p></td>      <td rowspan="1" colspan="1"><p>jan/2021</p></td>      <td rowspan="1" colspan="1"><p>2021.1.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cálculo do Desconto Aplicado à TUSD/TUST</p></td>      <td rowspan="1" colspan="1"><p>jan/2021</p></td>      <td rowspan="1" colspan="1"><p>2021.1.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reajuste dos Parâmetros da Receita de CCEAR</p></td>      <td rowspan="1" colspan="1"><p>jan/2021</p></td>      <td rowspan="1" colspan="1"><p>2021.1.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Venda de CCEAR</p></td>      <td rowspan="1" colspan="1"><p>jan/2021</p></td>      <td rowspan="1" colspan="1"><p>2021.1.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alocação de Geração Própria - AGP</p></td>      <td rowspan="1" colspan="1"><p>jan/2021</p></td>      <td rowspan="1" colspan="1"><p>2021.1.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alocação de Geração Própria - AGP</p></td>      <td rowspan="1" colspan="1"><p>jan/2022</p></td>      <td rowspan="1" colspan="1"><p>2022.1.0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Penalidade de Energia de Reserva</p></td>      <td rowspan="1" colspan="1"><p>jan/2022</p></td>      <td rowspan="1" colspan="1"><p>2022.1.0</p></td>     </tr>    </tbody>   </table>
+| Módulo | Vigência | Versão aprovada |
+| --- | --- | --- |
+| Preço de Liquidação das Diferenças | jan/2021 | 2021.1.0 |
+| Contratos | jan/2021 | 2021.1.0 |
+| Tratamento de Exposições | jan/2021 | 2021.1.0 |
+| Comprometimento de Usinas | jan/2021 | 2021.1.0 |
+| Encargos | jan/2021 | 2021.1.0 |
+| Consolidação de Resultados | jan/2021 | 2021.1.0 |
+| Penalidades de Energia | jan/2021 | 2021.1.0 |
+| Cálculo do Desconto Aplicado à TUSD/TUST | jan/2021 | 2021.1.0 |
+| Reajuste dos Parâmetros da Receita de CCEAR | jan/2021 | 2021.1.0 |
+| Receita de Venda de CCEAR | jan/2021 | 2021.1.0 |
+| Alocação de Geração Própria - AGP | jan/2021 | 2021.1.0 |
+| Alocação de Geração Própria - AGP | jan/2022 | 2022.1.0 |
+| Penalidade de Energia de Reserva | jan/2022 | 2022.1.0 |

@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Nº Proposta SAIPS</p></td><td><p>Opção</p></td><td><p>Código e Descrição do Incentivo</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>Curitiba</p></td><td><p>5323495</p></td><td><p>Municipal</p></td><td><p>102571</p></td><td><p>VIII</p></td><td><p>82.43 - UPA 24H Nova Opção VIII</p></td><td><p>3.000.000,00</p></td></tr></table>
+| UF | IBGE | Município | CNES | Gestão | Nº Proposta SAIPS | Opção | Código e Descrição do Incentivo | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 410690 | Curitiba | 5323495 | Municipal | 102571 | VIII | 82.43 - UPA 24H Nova Opção VIII | 3.000.000,00 |

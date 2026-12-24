@@ -23,7 +23,15 @@ O A Presidenta do Conselho Federal de Nutrição (CFN), no uso das atribuições
 
 **Art. 1º** A tabela anexa à Resolução CFN nº 770, de 21 de dezembro de 2023, publicada no Diário Oficial da União (DOU), de 22 de dezembro de 2023, página 232, Seção 1, passará a vigorar com os seguintes valores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXAS DO CAPITAL SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>VALORES - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - Diárias dentro do território nacional</p></td>      <td rowspan="1" colspan="1"><p>R$ 635,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - Diárias internacionais</p></td>      <td rowspan="1" colspan="1"><p>U$ 308,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Deslocamentos</p></td>      <td rowspan="1" colspan="1"><p>R$ 480,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D - Auxílio Deslocamento</p></td>      <td rowspan="1" colspan="1"><p>R$ 239,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E - Auxílio Representação para o comparecimento em reuniões plenárias, de diretoria, de comissões e em representações oficiais com tempo de duração superior a quatro horas</p></td>      <td rowspan="1" colspan="1"><p>R$ 317,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F - Auxílio Representação para o comparecimento em reuniões plenárias, de diretoria, de comissões e em representações oficiais com tempo de duração até quatro horas</p></td>      <td rowspan="1" colspan="1"><p>R$ 158,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>G - Auxílio Representação para a execução de atos administrativos do Sistema CFN/CRN</p></td>      <td rowspan="1" colspan="1"><p>R$ 158,00</p></td>     </tr>    </tbody>   </table>
+| FAIXAS DO CAPITAL SOCIAL | VALORES - R$ |
+| --- | --- |
+| A - Diárias dentro do território nacional | R$ 635,00 |
+| B - Diárias internacionais | U$ 308,00 |
+| C - Deslocamentos | R$ 480,00 |
+| D - Auxílio Deslocamento | R$ 239,00 |
+| E - Auxílio Representação para o comparecimento em reuniões plenárias, de diretoria, de comissões e em representações oficiais com tempo de duração superior a quatro horas | R$ 317,00 |
+| F - Auxílio Representação para o comparecimento em reuniões plenárias, de diretoria, de comissões e em representações oficiais com tempo de duração até quatro horas | R$ 158,00 |
+| G - Auxílio Representação para a execução de atos administrativos do Sistema CFN/CRN | R$ 158,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação e produzirá efeitos a partir de 1º de janeiro de 2025.
 

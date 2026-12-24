@@ -21,7 +21,14 @@ O REITOR EM EXERCÍCIO DA UNIVERSIDADE FEDERAL DE LAVRAS, no uso de suas atribui
 
 **Art. 1º** Consolidar os atos normativos inferiores a Decreto, emitidos no âmbito da Universidade Federal de Lavras, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Ato Normativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Reitoria de Pós-Graduação</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 100/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Reitoria de Pós-Graduação</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 28/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Reitoria de Pós-Graduação</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 27/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Reitoria de Pós-Graduação</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 976/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Genética e Melhoramento de Plantas (Acadêmico)</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 1/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Ciência e Tecnologia da Madeira</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 3/2016</p></td>     </tr>    </tbody>   </table>
+| Órgão | Ato Normativo |
+| --- | --- |
+| Pró-Reitoria de Pós-Graduação | Resolução nº 100/2016 |
+| Pró-Reitoria de Pós-Graduação | Resolução nº 28/2017 |
+| Pró-Reitoria de Pós-Graduação | Resolução nº 27/2018 |
+| Pró-Reitoria de Pós-Graduação | Portaria nº 976/2018 |
+| Programa de Pós-Graduação em Genética e Melhoramento de Plantas (Acadêmico) | Resolução nº 1/2016 |
+| Programa de Pós-Graduação em Ciência e Tecnologia da Madeira | Resolução nº 3/2016 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

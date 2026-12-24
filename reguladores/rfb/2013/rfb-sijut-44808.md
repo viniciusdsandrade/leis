@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44808/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44808/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44808"
-sha256_texto: "95deb8f76b58c6e19a361f4bf56237b541508277e66ae8e34845254f256e194e"
+sha256_texto: "934571e170e6198eb560072666d47bdfdb907947274629649b21ae3d30b54d37"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF04 nº 14, de 14 de agosto de 2013
@@ -27,11 +27,45 @@ A SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 4ª REGIÃO FISCAL, no uso da 
 
 **Art. 2º** Aplica-se o regime aos produtos abaixo relacionados, os quais serão remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 17 TSY E HTS 32 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 20 TSY E HTS 32 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 30 TSY E HTS 32 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 20 TPY 02 E 03 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 17 TPY 12 E 03 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 17 TMS E HTS 10 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 20 TMS E HTS 10 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 20 TMS 20 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 30 TMS 10 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 18 TMS 13 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 20 E 30 TMT 10 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 25 E 28 EP </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 20 TMA 12 18G </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 20 THB 10 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 20/22/26 TBP 32 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 26 TBM 10 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 26 TBB 32 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 20 TMA 32 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 17 E 20 135/202 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 40 TPY02 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 20 TSYCTW32 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 22 TBPCTW32 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 47 E 50 EP </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 22 TBPCTW32 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 20 TMAPLN02 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 22TBPCTW32 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 30 TPY02 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME BOPP 20TSYL82 </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| FILME BOPP 17 TSY E HTS 32 | 3920.20.19 | 15% |
+| FILME BOPP 20 TSY E HTS 32 | 3920.20.19 | 15% |
+| FILME BOPP 30 TSY E HTS 32 | 3920.20.19 | 15% |
+| FILME BOPP 20 TPY 02 E 03 | 3920.20.19 | 15% |
+| FILME BOPP 17 TPY 12 E 03 | 3920.20.19 | 15% |
+| FILME BOPP 17 TMS E HTS 10 | 3920.20.19 | 15% |
+| FILME BOPP 20 TMS E HTS 10 | 3920.20.19 | 15% |
+| FILME BOPP 20 TMS 20 | 3920.20.19 | 15% |
+| FILME BOPP 30 TMS 10 | 3920.20.19 | 15% |
+| FILME BOPP 18 TMS 13 | 3920.20.19 | 15% |
+| FILME BOPP 20 E 30 TMT 10 | 3920.20.19 | 15% |
+| FILME BOPP 25 E 28 EP | 3920.20.19 | 15% |
+| FILME BOPP 20 TMA 12 18G | 3920.20.19 | 15% |
+| FILME BOPP 20 THB 10 | 3920.20.19 | 15% |
+| FILME BOPP 20/22/26 TBP 32 | 3920.20.19 | 15% |
+| FILME BOPP 26 TBM 10 | 3920.20.19 | 15% |
+| FILME BOPP 26 TBB 32 | 3920.20.19 | 15% |
+| FILME BOPP 20 TMA 32 | 3920.20.19 | 15% |
+| FILME BOPP 17 E 20 135/202 | 3920.20.19 | 15% |
+| FILME BOPP 40 TPY02 | 3920.20.19 | 15% |
+| FILME BOPP 20 TSYCTW32 | 3920.20.19 | 15% |
+| FILME BOPP 22 TBPCTW32 | 3920.20.19 | 15% |
+| FILME BOPP 47 E 50 EP | 3920.20.19 | 15% |
+| FILME BOPP 22 TBPCTW32 | 3920.20.19 | 15% |
+| FILME BOPP 20 TMAPLN02 | 3920.20.19 | 15% |
+| FILME BOPP 22TBPCTW32 | 3920.20.19 | 15% |
+| FILME BOPP 30 TPY02 | 3920.20.19 | 15% |
+| FILME BOPP 20TSYL82 | 3920.20.19 | 15% |
 
 **Art. 3º** Os produtos constantes do art. 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos seguintes produtos:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>EMBALAGEM DE PRODUTO ALIMENTÍCIO </p>    </td>    <td>    <p>EMBALAGEM </p>    </td>    <td>    <p>3921.90.90 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>EMBALAGEM DE PRODUTO ALIMENTÍCIO </p>    </td>    <td>    <p>EMBALAGEM </p>    </td>    <td>    <p>3921.90.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>EMBALAGEM DE RÓTULO DE LIMPEZA </p>    </td>    <td>    <p>EMBALAGEM </p>    </td>    <td>    <p>3921.90.90 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>EMBALAGEM DE RÓTULO DE LIMPEZA </p>    </td>    <td>    <p>EMBALAGEM </p>    </td>    <td>    <p>3921.90.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| EMBALAGEM DE PRODUTO ALIMENTÍCIO | EMBALAGEM | 3921.90.90 | 15% |
+| EMBALAGEM DE PRODUTO ALIMENTÍCIO | EMBALAGEM | 3921.90.19 | 15% |
+| EMBALAGEM DE RÓTULO DE LIMPEZA | EMBALAGEM | 3921.90.90 | 15% |
+| EMBALAGEM DE RÓTULO DE LIMPEZA | EMBALAGEM | 3921.90.19 | 15% |
 
 **Art. 4º** Este ADE não convalida a classificação fiscal nem a correspondente alíquota dos produtos mencionados nos arts. 2º e 3º.
 

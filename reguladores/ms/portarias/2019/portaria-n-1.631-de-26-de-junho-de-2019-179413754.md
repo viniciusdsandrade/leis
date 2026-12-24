@@ -57,4 +57,9 @@ JOAO GABBARDO DOS REIS
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CENTRO DE ATENÇÃO PSICOSSOCIAL
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AL</p></td><td><p>ARAPIRACA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE ARAPIRACA</p></td><td><p>21013754000119006</p></td><td><p>37280004</p></td><td><p>1.415.000,00</p></td><td><p>1.415.000,00</p></td><td><p>10302201585350027</p></td></tr><tr><td><p>ES</p></td><td><p>PINHEIROS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>10836927000119001</p></td><td><p>27720007</p></td><td><p>1.346.000,00</p></td><td><p>1.346.000,00</p></td><td><p>10302201585353251</p></td></tr><tr><td><p>RO</p></td><td><p>CACOAL</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE CACOAL</p></td><td><p>19112323000119011</p></td><td><p>29170006</p></td><td><p>1.313.000,00</p></td><td><p>1.313.000,00</p></td><td><p>10302201585359172</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>4.074.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | ARAPIRACA | FUNDO MUNICIPAL DE SAUDE DE ARAPIRACA | 21013754000119006 | 37280004 | 1.415.000,00 | 1.415.000,00 | 10302201585350027 |
+| ES | PINHEIROS | FUNDO MUNICIPAL DE SAUDE | 10836927000119001 | 27720007 | 1.346.000,00 | 1.346.000,00 | 10302201585353251 |
+| RO | CACOAL | FUNDO MUNICIPAL DE SAUDE DE CACOAL | 19112323000119011 | 29170006 | 1.313.000,00 | 1.313.000,00 | 10302201585359172 |
+| TOTAL | 3 PROPOSTAS |  | 4.074.000,00 |  |  |  |  |

@@ -25,7 +25,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Fazenda do Rio 
 
 Art. O item 20 fica acrescido ao campo referente ao Estado do Rio de Janeiro do Anexo Único do Ato COTEPE/ICMS nº 25, de 7 de junho de 2021, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>21.082.216/0001-13</p></td>      <td rowspan="1" colspan="1"><p>11.119.026</p></td>      <td rowspan="1" colspan="1"><p>PETROCHINA INTERNATIONAL BRAZIL TRADING LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>20</td><td>RJ</td><td>21.082.216/0001-13</td><td>11.119.026</td><td>PETROCHINA INTERNATIONAL BRAZIL TRADING LTDA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

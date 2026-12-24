@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41474/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41474/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41474"
-sha256_texto: "fddfab94790278e483edc1536c2b07bebeea6082b15d213fd3036425cb4e3c76"
+sha256_texto: "d8ba343d8c82dd9ed0b98d8cff0dcbadefff1453b09b0e587e016228ba667afc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 65, de 25 de abril de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU-PR, no uso das atribui
 
 Artigo único. Cancelada a inscrição no Cadastro de Pessoas Físicas (CPF) abaixo identificada, com efeitos a partir da data de publicação deste ADE, tendo em vista a constatação de duplicidade de inscrição, conforme apurado no processo administrativo fiscal nº 10945.720669/2013-38.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>FRANCISCO JOSE SANTIL BRAGA </p>    </td>    <td>    <p>122.913.233-34 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF |
+| --- | --- |
+| FRANCISCO JOSE SANTIL BRAGA | 122.913.233-34 |
 
 RAFAEL RODRIGUES DOLZAN
 

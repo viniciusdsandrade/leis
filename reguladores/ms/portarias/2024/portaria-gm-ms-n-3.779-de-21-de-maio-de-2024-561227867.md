@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431830</p></td>      <td rowspan="1" colspan="1"><p>SÃO GABRIEL</p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA DE SÃO GABRIEL</p></td>      <td rowspan="1" colspan="1"><p>2248204</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>191111</p></td>      <td rowspan="1" colspan="1"><p>15.06- ATENÇÃO ESPECIALIZADA EM DRC NOS ESTÁGIOS 4 E 5 PRÉ-DIALÍTICO</p></td>     </tr>    </tbody>   </table>
+| **UF** | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431830 | SÃO GABRIEL | SANTA CASA DE SÃO GABRIEL | 2248204 | ESTADUAL | 191111 | 15.06- ATENÇÃO ESPECIALIZADA EM DRC NOS ESTÁGIOS 4 E 5 PRÉ-DIALÍTICO |

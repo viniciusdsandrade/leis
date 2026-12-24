@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69164/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69164/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69164"
-sha256_texto: "9fee2c7f22e0b570d55cc9a79984fc1818d56b285c3eb4a0c1e514671e755af3"
+sha256_texto: "c0bbf2c861b2f3f5491c986d08535b39f2ea95bc8302b624acf22dc2314cdda2"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/BLU nº 14, de 29 de fevereiro de 2012
@@ -27,7 +27,9 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal-REFIS, por estar config
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>EDICAR  				PEÇAS E ACESSÓRIOS LTDA ME   				</p>  			</td>  			<td>  				<p>79.256.202/0001-59  				  				</p>  			</td>  			<td>  				<p>13971.000350/2012-82  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>EDAL  				TORNEADOS DE MADEIRAS LTDA EPP   				</p>  			</td>  			<td>  				<p>83.546.481/0001-62  				  				</p>  			</td>  			<td>  				<p>13971.000351/2012-27  				  				</p>  			</td>  		</tr>  	</table>
+| EDICAR PEÇAS E ACESSÓRIOS LTDA ME | 79.256.202/0001-59 | 13971.000350/2012-82 |
+| --- | --- | --- |
+| EDAL TORNEADOS DE MADEIRAS LTDA EPP | 83.546.481/0001-62 | 13971.000351/2012-27 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

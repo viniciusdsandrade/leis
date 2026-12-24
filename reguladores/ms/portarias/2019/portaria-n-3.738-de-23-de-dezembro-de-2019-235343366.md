@@ -29,4 +29,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>NO_PROPOSTA</p></td><td><p>VALOR_PROPOSTA</p></td><td><p>CÓDIGO_EMENDA</p></td><td><p>VALOR_PARLAMENTAR</p></td><td><p>FUNCIONAL_PROGRAMÁTICA</p></td></tr><tr><td><p>PA</p></td><td><p>LIMOEIRO DO AJURU</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE LIMOEIRO DO AJURU</p></td><td><p>36000263615201900</p></td><td><p>150.000,00</p></td><td><p>34910001</p></td><td><p>150.000,00</p></td><td><p>1030120152E890015</p></td></tr><tr><td><p>PA</p></td><td><p>SÃO JOAO DA PONTA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE SÃO JOAO DA PONTA</p></td><td><p>36000277310201900</p></td><td><p>105.193,00</p></td><td><p>37960001</p></td><td><p>105.193,00</p></td><td><p>1030120152E890015</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CÓDIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | LIMOEIRO DO AJURU | FUNDO MUNICIPAL DE SAÚDE DE LIMOEIRO DO AJURU | 36000263615201900 | 150.000,00 | 34910001 | 150.000,00 | 1030120152E890015 |
+| PA | SÃO JOAO DA PONTA | FUNDO MUNICIPAL DE SAÚDE DE SÃO JOAO DA PONTA | 36000277310201900 | 105.193,00 | 37960001 | 105.193,00 | 1030120152E890015 |

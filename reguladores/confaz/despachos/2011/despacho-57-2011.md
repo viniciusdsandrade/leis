@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. FundaçãoInstituto Nacional de Telecomunicações – FINATEL
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      TCA División Informática SA     </p>    </td>    <td>     <p>      04.363.301/0001-30     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  INA0182011, nome: Innsist POS, versão: 8.1.9, código MD-5:  a3b457fbae9b4f6542dfd71f12f53142     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TCA División Informática SA | 04.363.301/0001-30 | Laudo de Análise Funcional de PAF-ECF número INA0182011, nome: Innsist POS, versão: 8.1.9, código MD-5: a3b457fbae9b4f6542dfd71f12f53142 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

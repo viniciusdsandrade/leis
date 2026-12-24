@@ -37,8 +37,88 @@ PAULO GUEDES
 
 ## ANEXO I — NOVOS LIMITE DE EMPENHO 2019
 
-<table><tr></tr><tr><td><p>SECRETARIA / UNIDADE</p></td><td><p>LIMITE DE EMPENHO 2019</p></td><td><p></p></td></tr><tr><td></td><td></td><td><p></p></td></tr><tr><td><p>PROGRAMAÇÕES ESPECIAIS</p></td><td><p>2.199.967.260</p></td><td><p></p></td></tr><tr><td><p>REMUNERAÇÃO DE AGENTES FINANCEIROS</p></td><td><p>637.450.162</p></td><td><p></p></td></tr><tr><td><p>FUNDO DE GARANTIA À EXPORTAÇÃO - FGE</p></td><td><p>1.163.911.152</p></td><td><p></p></td></tr><tr><td><p>CONTRIBUIÇÃO A ORGANISMOS</p></td><td><p>122.355.452</p></td><td><p></p></td></tr><tr><td><p>IBGE/CENSO</p></td><td><p>239.106.656</p></td><td><p></p></td></tr><tr><td><p>FUNDO DE ESTABILIDADE DO SEGURO RURAL - FESR</p></td><td><p>22.568.189</p></td><td><p></p></td></tr><tr><td><p>AJUDA CUSTO E AUXILIOS TERRITÓRIOS</p></td><td><p>14.575.649</p></td><td><p></p></td></tr><tr><td><p>MINISTÉRIO DA ECONOMIA - ADM CENTRAL</p></td><td><p>496.546.172</p></td><td><p></p></td></tr><tr><td><p>SEC DE GESTÃO CORPORATIVA/DAL</p></td><td><p>373.835.389</p></td><td><p></p></td></tr><tr><td><p>SEC DE GESTÃO CORPORATIVA/DTI</p></td><td><p>98.837.009</p></td><td><p></p></td></tr><tr><td><p>SEC DE GESTÃO CORPORATIVA/DGE</p></td><td><p>4.306.305</p></td><td><p></p></td></tr><tr><td><p>SEC DE GESTÃO CORPORATIVA/DGP</p></td><td><p>5.244.844</p></td><td><p></p></td></tr><tr><td><p>SEC DE GESTÃO CORPORATIVA</p></td><td><p>4.000.000</p></td><td><p></p></td></tr><tr><td><p>ASSESSORIA DE COMUNICAÇÃO SOCIAL/GM</p></td><td><p>3.322.625</p></td><td><p></p></td></tr><tr><td><p>OUVIDORIA /SE</p></td><td><p>7.000.000</p></td><td><p></p></td></tr><tr><td><p>SEC ESPECIAL DA RECEITA FEDERAL - SRF</p></td><td><p>2.244.256.817</p></td><td><p></p></td></tr><tr><td><p>PROCURADORIA-GERAL DA FAZENDA NACIONAL - PGFN</p></td><td><p>293.371.569</p></td><td><p></p></td></tr><tr><td><p>SEC ESPECIAL DE FAZENDA - FAZENDA</p></td><td><p>235.826.009</p></td><td><p></p></td></tr><tr><td><p>SEC DE POLÍTICA ECONÔMICA - SPE</p></td><td><p>1.556.788</p></td><td><p></p></td></tr><tr><td><p>SEC ACOMP FISCAL, ENERGIA E LOTERIAS - SECAP</p></td><td><p>986.962</p></td><td><p></p></td></tr><tr><td><p>SEC DO TESOURO NACIONAL - STN</p></td><td><p>226.486.004</p></td><td><p></p></td></tr><tr><td><p>SEC DE ORÇAMENTO FEDERAL - SOF</p></td><td><p>6.796.255</p></td><td><p></p></td></tr><tr><td><p>SEC ESPECIAL DE PREVIDÊNCIA E TRABALHO - SEPRET</p></td><td><p>71.299.617</p></td><td><p></p></td></tr><tr><td><p>FUNDO DE AMPARO AO TRABALHADOR - FAT</p></td><td><p>371.510.722</p></td><td><p></p></td></tr><tr><td><p>FAT/CONSELHOS</p></td><td><p>23.261.842</p></td><td><p></p></td></tr><tr><td><p>FAT/STRAB</p></td><td><p>26.432.251</p></td><td><p></p></td></tr><tr><td><p>FAT/UNIDADES DESCENTRALIZADAS</p></td><td><p>133.044.625</p></td><td><p></p></td></tr><tr><td><p>FAT/SPPE</p></td><td><p>5.100.000</p></td><td><p></p></td></tr><tr><td><p>FAT/FAZENDA</p></td><td><p>275.741</p></td><td><p></p></td></tr><tr><td><p>FAT/DTI</p></td><td><p>157.799.374</p></td><td><p></p></td></tr><tr><td><p>FAT/DAL/ADM UNID</p></td><td><p>25.596.889</p></td><td><p></p></td></tr><tr><td><p>SEC ESP COMÉRCIO EXT E ASSUNTOS INTERNAC - SECINT</p></td><td><p>64.591.624</p></td><td><p></p></td></tr><tr><td><p>SEC DE ASSUNTOS INTERNACIONAIS - SAIN</p></td><td><p>2.609.367</p></td><td><p></p></td></tr><tr><td><p>SEC DE COMÉRCIO EXTERIOR - SECEX</p></td><td><p>61.794.084</p></td><td><p></p></td></tr><tr><td><p>CÂMARA DE COMÉRCIO EXTERIOR - CAMEX</p></td><td><p>188.173</p></td><td><p></p></td></tr><tr><td><p>SEC ESP DE DESESTATIZAÇÃO E DESINVESTIMENTO - SEDD</p></td><td><p>40.835.546</p></td><td><p></p></td></tr><tr><td><p>SEC DO PATRIMÔNIO DA UNIÃO - SPU</p></td><td><p>40.540.638</p></td><td><p></p></td></tr><tr><td><p>SEC DAS EMPRESAS ESTATAIS - SEST</p></td><td><p>294.908</p></td><td><p></p></td></tr><tr><td><p>SEC ESP PRODUTIV, EMPREGO E COMPETITIV - SEPEC</p></td><td><p>22.613.332</p></td><td><p></p></td></tr><tr><td><p>SEC DESENV INDÚST, COMÉRCIO, SERV E INOV - SEDIC</p></td><td><p>10.169.239</p></td><td><p></p></td></tr><tr><td><p>SEC ADVOCACIA CONCORRÊNCIA E COMPETITIV - SEAE</p></td><td><p>566.000</p></td><td><p></p></td></tr><tr><td><p>CONSELHO NAC ZONAS DE PROCESSAM EXPORT - CZPE</p></td><td><p>137.277</p></td><td><p></p></td></tr><tr><td><p>SEC DESENVOLVIMENTO DA INFRAESTRUTURA - SDI</p></td><td><p>11.740.816</p></td><td><p></p></td></tr><tr><td><p>SEC ESP DESBUROC, GESTÃO E GOV DIGITAL - SEDGGD</p></td><td><p>173.408.481</p></td><td><p></p></td></tr><tr><td><p>SEC DE GESTÃO - SEGES</p></td><td><p>7.053.775</p></td><td><p></p></td></tr><tr><td><p>SEC DE GOVERNO DIGITAL - SGD</p></td><td><p>160.927.579</p></td><td><p></p></td></tr><tr><td><p>SEC DE GESTÃO DE PESSOAS - SGP</p></td><td><p>5.427.127</p></td><td><p></p></td></tr><tr><td><p>ADMINISTRAÇÃO INDIRETA</p></td><td><p>2.790.534.782</p></td><td><p></p></td></tr><tr><td><p>BACEN</p></td><td><p>259.591.315</p></td><td><p></p></td></tr><tr><td><p>CVM</p></td><td><p>24.082.045</p></td><td><p></p></td></tr><tr><td><p>PREVIC</p></td><td><p>15.399.033</p></td><td><p></p></td></tr><tr><td><p>SUSEP</p></td><td><p>15.238.450</p></td><td><p></p></td></tr><tr><td><p>INMETRO</p></td><td><p>342.285.454</p></td><td><p></p></td></tr><tr><td><p>INPI</p></td><td><p>69.831.897</p></td><td><p></p></td></tr><tr><td><p>SUFRAMA</p></td><td><p>59.557.353</p></td><td><p></p></td></tr><tr><td><p>FUNDACENTRO</p></td><td><p>14.186.990</p></td><td><p></p></td></tr><tr><td><p>IPEA</p></td><td><p>50.274.071</p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>169.356.865</p></td><td><p></p></td></tr><tr><td><p>ENAP</p></td><td><p>41.260.569</p></td><td><p></p></td></tr><tr><td><p>INSS</p></td><td><p>1.729.470.740</p></td><td><p></p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.004.761.931</p></td><td><p></p></td></tr></table>
+| SECRETARIA / UNIDADE | LIMITE DE EMPENHO 2019 |
+| --- | --- |
+| PROGRAMAÇÕES ESPECIAIS | 2.199.967.260 |
+| REMUNERAÇÃO DE AGENTES FINANCEIROS | 637.450.162 |
+| FUNDO DE GARANTIA À EXPORTAÇÃO - FGE | 1.163.911.152 |
+| CONTRIBUIÇÃO A ORGANISMOS | 122.355.452 |
+| IBGE/CENSO | 239.106.656 |
+| FUNDO DE ESTABILIDADE DO SEGURO RURAL - FESR | 22.568.189 |
+| AJUDA CUSTO E AUXILIOS TERRITÓRIOS | 14.575.649 |
+| MINISTÉRIO DA ECONOMIA - ADM CENTRAL | 496.546.172 |
+| SEC DE GESTÃO CORPORATIVA/DAL | 373.835.389 |
+| SEC DE GESTÃO CORPORATIVA/DTI | 98.837.009 |
+| SEC DE GESTÃO CORPORATIVA/DGE | 4.306.305 |
+| SEC DE GESTÃO CORPORATIVA/DGP | 5.244.844 |
+| SEC DE GESTÃO CORPORATIVA | 4.000.000 |
+| ASSESSORIA DE COMUNICAÇÃO SOCIAL/GM | 3.322.625 |
+| OUVIDORIA /SE | 7.000.000 |
+| SEC ESPECIAL DA RECEITA FEDERAL - SRF | 2.244.256.817 |
+| PROCURADORIA-GERAL DA FAZENDA NACIONAL - PGFN | 293.371.569 |
+| SEC ESPECIAL DE FAZENDA - FAZENDA | 235.826.009 |
+| SEC DE POLÍTICA ECONÔMICA - SPE | 1.556.788 |
+| SEC ACOMP FISCAL, ENERGIA E LOTERIAS - SECAP | 986.962 |
+| SEC DO TESOURO NACIONAL - STN | 226.486.004 |
+| SEC DE ORÇAMENTO FEDERAL - SOF | 6.796.255 |
+| SEC ESPECIAL DE PREVIDÊNCIA E TRABALHO - SEPRET | 71.299.617 |
+| FUNDO DE AMPARO AO TRABALHADOR - FAT | 371.510.722 |
+| FAT/CONSELHOS | 23.261.842 |
+| FAT/STRAB | 26.432.251 |
+| FAT/UNIDADES DESCENTRALIZADAS | 133.044.625 |
+| FAT/SPPE | 5.100.000 |
+| FAT/FAZENDA | 275.741 |
+| FAT/DTI | 157.799.374 |
+| FAT/DAL/ADM UNID | 25.596.889 |
+| SEC ESP COMÉRCIO EXT E ASSUNTOS INTERNAC - SECINT | 64.591.624 |
+| SEC DE ASSUNTOS INTERNACIONAIS - SAIN | 2.609.367 |
+| SEC DE COMÉRCIO EXTERIOR - SECEX | 61.794.084 |
+| CÂMARA DE COMÉRCIO EXTERIOR - CAMEX | 188.173 |
+| SEC ESP DE DESESTATIZAÇÃO E DESINVESTIMENTO - SEDD | 40.835.546 |
+| SEC DO PATRIMÔNIO DA UNIÃO - SPU | 40.540.638 |
+| SEC DAS EMPRESAS ESTATAIS - SEST | 294.908 |
+| SEC ESP PRODUTIV, EMPREGO E COMPETITIV - SEPEC | 22.613.332 |
+| SEC DESENV INDÚST, COMÉRCIO, SERV E INOV - SEDIC | 10.169.239 |
+| SEC ADVOCACIA CONCORRÊNCIA E COMPETITIV - SEAE | 566.000 |
+| CONSELHO NAC ZONAS DE PROCESSAM EXPORT - CZPE | 137.277 |
+| SEC DESENVOLVIMENTO DA INFRAESTRUTURA - SDI | 11.740.816 |
+| SEC ESP DESBUROC, GESTÃO E GOV DIGITAL - SEDGGD | 173.408.481 |
+| SEC DE GESTÃO - SEGES | 7.053.775 |
+| SEC DE GOVERNO DIGITAL - SGD | 160.927.579 |
+| SEC DE GESTÃO DE PESSOAS - SGP | 5.427.127 |
+| ADMINISTRAÇÃO INDIRETA | 2.790.534.782 |
+| BACEN | 259.591.315 |
+| CVM | 24.082.045 |
+| PREVIC | 15.399.033 |
+| SUSEP | 15.238.450 |
+| INMETRO | 342.285.454 |
+| INPI | 69.831.897 |
+| SUFRAMA | 59.557.353 |
+| FUNDACENTRO | 14.186.990 |
+| IPEA | 50.274.071 |
+| IBGE | 169.356.865 |
+| ENAP | 41.260.569 |
+| INSS | 1.729.470.740 |
+| TOTAL GERAL | 9.004.761.931 |
 
 ## ANEXO II — REDUÇÃO DOS VALORES DE DESPESA EMPENHADA A OCORRER ATÉ 31 DE DEZEMBRO DE 2019
 
-<table><tr></tr><tr><td><p>Item da Despesa</p></td><td><p>Percentual mínimo em 2019</p></td></tr><tr><td><p>Mão de obra terceirizada</p></td><td><p>5%</p></td></tr><tr><td><p>Estagiários</p></td><td><p>20%</p></td></tr><tr><td><p>Café (máquinas e insumos)</p></td><td><p>100%</p></td></tr><tr><td><p>Telefonia móvel (exceto para atividades de fiscalização)</p></td><td><p>50%</p></td></tr><tr><td><p>Manutenção de bens imóveis</p></td><td><p>25%</p></td></tr><tr><td><p>Serviços técnicos profissionais</p></td><td><p>50%</p></td></tr><tr><td><p>Material de consumo</p></td><td><p>50%</p></td></tr><tr><td><p>Equipamentos e materiais permanentes</p></td><td><p>25%</p></td></tr><tr><td><p>Obras e instalações</p></td><td><p>25%</p></td></tr><tr><td><p>Transporte e locomoção</p></td><td><p>25%</p></td></tr><tr><td><p>Bolsa de estudo e auxílio a pesquisadores</p></td><td><p>25%</p></td></tr><tr><td><p>Capacitação de servidores</p></td><td><p>25%</p></td></tr><tr><td><p>Serviços gráficos e editoriais</p></td><td><p>50%</p></td></tr><tr><td><p>Publicidade</p></td><td><p>25%</p></td></tr><tr><td><p>Assinatura de periódicos e anuidades</p></td><td><p>25%</p></td></tr><tr><td><p>Consultoria especializada</p></td><td><p>15%</p></td></tr><tr><td><p>Demais despesas não mencionadas</p></td><td><p>25%</p></td></tr></table>
+| Item da Despesa | Percentual mínimo em 2019 |
+| --- | --- |
+| Mão de obra terceirizada | 5% |
+| Estagiários | 20% |
+| Café (máquinas e insumos) | 100% |
+| Telefonia móvel (exceto para atividades de fiscalização) | 50% |
+| Manutenção de bens imóveis | 25% |
+| Serviços técnicos profissionais | 50% |
+| Material de consumo | 50% |
+| Equipamentos e materiais permanentes | 25% |
+| Obras e instalações | 25% |
+| Transporte e locomoção | 25% |
+| Bolsa de estudo e auxílio a pesquisadores | 25% |
+| Capacitação de servidores | 25% |
+| Serviços gráficos e editoriais | 50% |
+| Publicidade | 25% |
+| Assinatura de periódicos e anuidades | 25% |
+| Consultoria especializada | 15% |
+| Demais despesas não mencionadas | 25% |

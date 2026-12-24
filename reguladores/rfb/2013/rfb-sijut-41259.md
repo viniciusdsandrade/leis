@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41259/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41259/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41259"
-sha256_texto: "098d2afe51842c3991e71d14d8d4d144b0a161ecd9289cc71c29eea881a23fe1"
+sha256_texto: "26349851ac170f94c4762151f29cba1e7ffee19336f742f180a78bc2cfc7aad2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 5, de 19 de abril de 2013
@@ -27,7 +27,9 @@ O Delegado da Receita Federal do Brasil em Natal-RN, no uso da atribuição que 
 
 VIDALVO DADA COSTA - CNPJ: 07.020.166/0001-19
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade (mililitros)</p>    </td>    <td>    <p>Código TIPI </p>    </td>    <td>    <p>Enquadramento (letra) </p>    </td>   </tr>   <tr>    <td>    <p>Samanaú Prata Orgânica (Recipiente não retornável</p>    </td>    <td>    <p>De 671 a 1000 ml </p>    </td>    <td>    <p>22.08.40.03 </p>    </td>    <td>    <p>N </p>    </td>   </tr>  </table>
+| Marca Comercial | Capacidade (mililitros) | Código TIPI | Enquadramento (letra) |
+| --- | --- | --- | --- |
+| Samanaú Prata Orgânica (Recipiente não retornável | De 671 a 1000 ml | 22.08.40.03 | N |
 
 **Art. 2º** As classes de enquadramento previstas neste ADE, salvo nos casos expressamente definidos, referem-se a produtos comercializados em qualquer tipo de vasilhame.
 

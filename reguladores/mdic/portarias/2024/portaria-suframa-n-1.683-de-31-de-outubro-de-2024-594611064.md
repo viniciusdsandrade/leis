@@ -23,7 +23,9 @@ O SUPERINTENDENTE DA SUPERINTENDÊNCIA DA ZONA FRANCA DE MANAUS, no uso das atri
 
 **Art. 1º** Reestabelecer, com base no § 4º, art. 27 da Resolução CAS nº 71/2016, os incentivos fiscais concedidos à linha do produto abaixo listado, da empresa GRIBBON INDÚSTRIA E COMÉRCIO DE FITAS LTDA., beneficiária do incentivo previsto no § 4º ,art. 7º do Decreto-Lei nº 288, de 28 de fevereiro de 1967, frente a adimplência com as obrigações em investimentos em Pesquisa, Desenvolvimento e Inovação (PD&I) no ano-base 2022, decorrentes do usufruto dos benefícios previstos no § 1° do art. 3º da Portaria Interministerial MDIC/MCTIC nº 141, de 08/05/2013, regulamentado pelo inciso II, art. 4º, da Resolução CAS nº 171, de 10/12/2019.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO/CÓDIGO SUFRAMA</p><p>FITA DE POLIESTER PARA IMPRESSÃO (CÓDIGO SUFRAMA 1257)</p></td>     </tr>    </tbody>   </table>
+DESCRIÇÃO/CÓDIGO SUFRAMA
+
+FITA DE POLIESTER PARA IMPRESSÃO (CÓDIGO SUFRAMA 1257)
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

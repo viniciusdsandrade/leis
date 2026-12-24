@@ -35,4 +35,16 @@ ALTERAÇÕES DO QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE C
 
 (Anexo II, alínea "a" do Decreto nº 9.980, de 20 de agosto de 2019)
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/</p><p>FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p><p>CARGO/FUNÇÃO</p></td><td><p>NE/DAS/FCPE</p></td></tr><tr><td><p>SECRETARIA-EXECUTIVA</p></td><td></td><td></td><td></td></tr><tr><td><p>............</p></td><td><p>.............</p></td><td><p>..............</p></td><td><p>......</p></td></tr><tr><td><p>DEPARTAMENTO DE PLANEJAMENTO E GOVERNANÇA</p></td><td></td><td></td><td></td></tr><tr><td><p>............</p></td><td><p>.............</p></td><td><p>..............</p></td><td><p>......</p></td></tr><tr><td><p>Coordenação-Geral de Gestão Interna</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p>............</p></td><td><p>.............</p></td><td><p>..............</p></td><td><p>......</p></td></tr><tr><td><p>SECRETARIA ESPECIAL DE ARTICULAÇÃO SOCIAL</p></td><td></td><td></td><td></td></tr><tr><td><p>............</p></td><td><p>.............</p></td><td><p>..............</p></td><td><p>......</p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>FCPE 102.3</p></td></tr><tr><td><p>............</p></td><td><p>.............</p></td><td><p>..............</p></td><td><p>......</p></td></tr></table>
+| UNIDADE | CARGO/<br>FUNÇÃO/Nº | DENOMINAÇÃO<br>CARGO/FUNÇÃO | NE/DAS/FCPE |
+| --- | --- | --- | --- |
+| SECRETARIA-EXECUTIVA |  |  |  |
+| ............ | ............. | .............. | ...... |
+| DEPARTAMENTO DE PLANEJAMENTO E GOVERNANÇA |  |  |  |
+| ............ | ............. | .............. | ...... |
+| Coordenação-Geral de Gestão Interna |  |  |  |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| ............ | ............. | .............. | ...... |
+| SECRETARIA ESPECIAL DE ARTICULAÇÃO SOCIAL |  |  |  |
+| ............ | ............. | .............. | ...... |
+| Gabinete | 1 | Assessor Técnico | FCPE 102.3 |
+| ............ | ............. | .............. | ...... |

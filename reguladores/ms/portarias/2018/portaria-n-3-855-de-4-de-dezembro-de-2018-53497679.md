@@ -63,4 +63,8 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AM</p></td><td><p>IPIXUNA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE - FMS</p></td><td><p>13709333000118001</p></td><td><p>29090003</p></td><td><p>199.997,00</p></td><td><p>199.997,00</p></td><td><p>10301201585810013</p></td></tr><tr><td><p>GO</p></td><td><p>GAMELEIRA DE GOIAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE GAMELEIRA DE GOIAS</p></td><td><p>11270838000118002</p></td><td><p>19550016</p></td><td><p>275.696,00</p></td><td><p>275.696,00</p></td><td><p>10301201585810052</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>475.693,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | IPIXUNA | FUNDO MUNICIPAL DE SAUDE - FMS | 13709333000118001 | 29090003 | 199.997,00 | 199.997,00 | 10301201585810013 |
+| GO | GAMELEIRA DE GOIAS | FUNDO MUNICIPAL DE SAUDE DE GAMELEIRA DE GOIAS | 11270838000118002 | 19550016 | 275.696,00 | 275.696,00 | 10301201585810052 |
+| TOTAL | 2 PROPOSTAS |  | 475.693,00 |  |  |  |  |

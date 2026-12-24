@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5576/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5576/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5576"
-sha256_texto: "14bc850c74b7206312370da132890e4723677af11cbac039a895736e90469a34"
+sha256_texto: "5e670b61b29a167c13cd6d594aa74c0ff73299357a181fad0b22d4229d95e94e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Interpretativo Coana nº 4, de 4 de fevereiro de 2002
@@ -25,6 +25,8 @@ O COORDENADOR-GERAL DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 O regime aduaneiro especial de exportação e importação de bens destinados às atividades de pesquisa e de lavra das jazidas de petróleo e de gás natural - REPETRO, instituído pelo Decreto nº 3.161, de 2 de setembro de 1999, com alterações introduzidas pelo Decreto nº 3.663, de 16 de novembro de 2000, aplica-se ao bem a seguir relacionado, por ser adequado à utilização direta nas atividades-fim para aplicação do regime, e por garantir a operacionalidade de pelo menos um dos bens constantes do anexo único à IN SRF nº 4/01, desde que não se enquadre na restrição prevista no inciso II do § 2º do art. 2º da referida Instrução Normativa.
 
-<table>   <tr>    <td>    <p>BEM</p>    </td>    <td>    <p>NCM</p>    </td>   </tr>   <tr>    <td>    <p>Transformador do tipo seco, para    fornecimento de 460V, com potência de 2.500kVA, para uso em embarcações    destinadas à perfuração, exploração ou produção de petróleo ou de gás natural</p>    </td>    <td>    <p>8504.34.00</p>    </td>   </tr>  </table>
+| BEM | NCM |
+| --- | --- |
+| Transformador do tipo seco, para fornecimento de 460V, com potência de 2.500kVA, para uso em embarcações destinadas à perfuração, exploração ou produção de petróleo ou de gás natural | 8504.34.00 |
 
 RONALDO LÁZARO MEDINA

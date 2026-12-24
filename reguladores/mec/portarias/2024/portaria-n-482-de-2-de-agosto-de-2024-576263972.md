@@ -21,6 +21,10 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Prorrogar por 01 (um) ano, a partir de 29/09/2024, o prazo de validade do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 08/2022, publicado no Diário Oficial da União de 29/12/2022, e cuja homologação foi publicada conforme Portaria n. 1059/2023, no Diário Oficial da União de 29/09/2023.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus:</em>Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina da Bahia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Anestesiologia e Cirurgia</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: MED232 Internato I em Clínica Cirúrgica - Módulo de Anestesiologia, MEDE43 Anestesiologia, MED910 Programa de Residência Médica em Anestesiologia e MEDE22 Urgência e Emergência III</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 Horas Semanais</p></td>     </tr>    </tbody>   </table>
+| *Campus:*Salvador | Unidade Universitária: Faculdade de Medicina da Bahia |
+| --- | --- |
+| Departamento: Anestesiologia e Cirurgia | Área de Conhecimento: MED232 Internato I em Clínica Cirúrgica - Módulo de Anestesiologia, MEDE43 Anestesiologia, MED910 Programa de Residência Médica em Anestesiologia e MEDE22 Urgência e Emergência III |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente A | Regime de Trabalho: 20 Horas Semanais |
 
 JEILSON BARRETO ANDRADE

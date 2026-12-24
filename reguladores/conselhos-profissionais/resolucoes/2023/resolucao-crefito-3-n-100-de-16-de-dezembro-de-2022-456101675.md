@@ -51,19 +51,46 @@ IV - Executar, em geral, os demais atos e medidas relacionados com suas finalida
 
 (LIVRE PROVIMENTO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão</p><p>Superior</p></td>      <td rowspan="1" colspan="1"><p>Cargo Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidência</p></td>      <td rowspan="1" colspan="1"><p>Procurador-Chefe</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidência</p></td>      <td rowspan="1" colspan="1"><p>Controlador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Gerente de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Gerente de Comunicação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Assessor Jurídico-Financeiro</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Gerente de Administração e RH</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>    </tbody>   </table>
+| Órgão<br>Superior | Cargo Quantidade | Quantidade |
+| --- | --- | --- |
+| Presidência | Procurador-Chefe | 1 |
+| Presidência | Controlador | 1 |
+| Diretoria | Gerente de Tecnologia da Informação | 1 |
+| Diretoria | Gerente de Comunicação | 1 |
+| Diretoria | Assessor Jurídico-Financeiro | 1 |
+| Diretoria | Coordenador Geral | 1 |
+| Diretoria | Gerente de Administração e RH | 1 |
+|  | TOTAL | 7 |
 
 ESTRUTURA DOS CARGOS DE CONFIANÇA
 
 (PROVIMENTO EFETIVO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão</p><p>Superior</p></td>      <td rowspan="1" colspan="1"><p>Cargo Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Processo</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Fiscalização</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Planejamento</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Gabinete da Presidência</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Contador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Auditor Interno</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Crédito e Cobrança</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Gestão de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação DEFIS</p></td>      <td rowspan="1" colspan="1"><p>Supervisor de Fiscalização</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL 10</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>    </tbody>   </table>
+| Órgão<br>Superior | Cargo Quantidade | Quantidade |
+| --- | --- | --- |
+| Diretoria | Coordenador de Processo | 1 |
+| Diretoria | Coordenador de Fiscalização | 1 |
+| Diretoria | Coordenador de Planejamento | 1 |
+| Diretoria | Coordenador de Gabinete da Presidência | 1 |
+| Diretoria | Contador | 1 |
+| Diretoria | Auditor Interno | 1 |
+| Diretoria | Coordenador de Atendimento | 1 |
+| Diretoria | Coordenador de Crédito e Cobrança | 1 |
+| Diretoria | Coordenador de Gestão de Pessoas | 1 |
+| Coordenação DEFIS | Supervisor de Fiscalização | 2 |
+|  | TOTAL 10 | 11 |
 
 **Art. 3º** - O Anexo IV da Resolução CREFITO-3 nº 49/2017 passa a vigorar conforme o disposto a seguir:
 
 ## ANEXO IV — FUNÇÕES DE CONFIANÇA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC-3</p></td>      <td rowspan="1" colspan="1"><p>Presidente de CPL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.640,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC-2</p></td>      <td rowspan="1" colspan="1"><p>Gestor de projeto</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.115,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC-2</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar de Agente de Contratação da CPL</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.115,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC-1</p></td>      <td rowspan="1" colspan="1"><p>Membro de CPL</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.193,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Código | Função | Quantidade | Valor |
+| --- | --- | --- | --- |
+| FC-3 | Presidente de CPL | 1 | R$ 4.640,29 |
+| FC-2 | Gestor de projeto | 6 | R$ 3.115,62 |
+| FC-2 | Auxiliar de Agente de Contratação da CPL | 2 | R$ 3.115,62 |
+| FC-1 | Membro de CPL | 4 | R$ 1.193,22 |
+|  | TOTAL | 13 | - |
 
 **Art. 4º** - Esta Resolução entra em vigor na data de sua publicação.
 

@@ -47,4 +47,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROPONENTE</p></td><td><p>Nº EMAD I</p></td><td><p>VALOR ANUAL EMAD I</p></td><td><p>VALOR ANUAL TOTAL</p></td><td><p>Nº SAIPS EMAD</p></td></tr><tr><td><p>RJ</p></td><td><p>PARATY</p></td><td><p>330380</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>R$ 600.000,00</p></td><td><p>R$ 600.000,00</p></td><td><p>17557</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | Nº EMAD I | VALOR ANUAL EMAD I | VALOR ANUAL TOTAL | Nº SAIPS EMAD |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | PARATY | 330380 | MUNICIPAL | 1 | R$ 600.000,00 | R$ 600.000,00 | 17557 |

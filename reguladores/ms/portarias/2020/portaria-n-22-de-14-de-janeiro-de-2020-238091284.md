@@ -35,7 +35,13 @@ NÍVEL A: 24.26
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Rio Grande - Natal Hospital Center S.A.</p></td></tr><tr><td><p>II - CNPJ: 02.109.397/0001-80</p></td></tr><tr><td><p>III - CNES: 2656930</p></td></tr><tr><td><p>IV - endereço: Avenida Afonso Pena, n° 754, Bairro: Tirol, Natal/RN, CEP: 59.020-100.</p></td></tr></table>
+I - denominação: Hospital Rio Grande - Natal Hospital Center S.A.
+
+II - CNPJ: 02.109.397/0001-80
+
+III - CNES: 2656930
+
+IV - endereço: Avenida Afonso Pena, n° 754, Bairro: Tirol, Natal/RN, CEP: 59.020-100.
 
 **Art. 2º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -43,7 +49,13 @@ NÍVEL C: 24.28
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital das Clínicas da Faculdade de Medicina de Botucatu</p></td></tr><tr><td><p>II - CNPJ: 46.230.439/0001-01</p></td></tr><tr><td><p>III - CNES: 2748223</p></td></tr><tr><td><p>IV - endereço: Avenida Professor Mario Rubens Guimarães Montenegro, s/n°, Bairro: UNESP Campus, Botucatu/SP, CEP: 18.618-687.</p></td></tr></table>
+I - denominação: Hospital das Clínicas da Faculdade de Medicina de Botucatu
+
+II - CNPJ: 46.230.439/0001-01
+
+III - CNES: 2748223
+
+IV - endereço: Avenida Professor Mario Rubens Guimarães Montenegro, s/n°, Bairro: UNESP Campus, Botucatu/SP, CEP: 18.618-687.
 
 **Art. 3º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +63,13 @@ NÍVEL D: 24.29
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital de Caridade de Ijuí</p></td></tr><tr><td><p>II - CNPJ: 90.730.508/0001-38</p></td></tr><tr><td><p>III - CNES: 2261057</p></td></tr><tr><td><p>IV - endereço: Avenida David José Martins, n° 152, Bairro: Centro, Ijuí/RS, CEP: 98.700-000.</p></td></tr></table>
+I - denominação: Hospital de Caridade de Ijuí
+
+II - CNPJ: 90.730.508/0001-38
+
+III - CNES: 2261057
+
+IV - endereço: Avenida David José Martins, n° 152, Bairro: Centro, Ijuí/RS, CEP: 98.700-000.
 
 **Art. 4º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

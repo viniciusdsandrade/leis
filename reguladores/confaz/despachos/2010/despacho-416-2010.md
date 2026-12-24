@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Faculdades Integradas Espírito Santenses - FAESA
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Tecsis Tecnologia em Sistemas de Computador LTDA     </p>    </td>    <td>     <p>      02.565.249/0001-70     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  FAE0272010, nome: Axial PAF-ECF, versão: 1.0, código MD-5:  B8B8195FBA1949985E21CC15AE3C0AC6     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Tecsis Tecnologia em Sistemas de Computador LTDA | 02.565.249/0001-70 | Laudo de Análise Funcional de PAF-ECF número FAE0272010, nome: Axial PAF-ECF, versão: 1.0, código MD-5: B8B8195FBA1949985E21CC15AE3C0AC6 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

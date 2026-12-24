@@ -111,10 +111,28 @@ ADLER ANAXIMANDRO DE CRUZ E ALVES
 
 FATOR DE REAJUSTE DOS BENEFÍCIOS CONCEDIDOS DE ACORDO COM AS RESPECTIVAS DATAS DE INÍCIO, APLICÁVEL A PARTIR DE JANEIRO DE 2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DATA DE INÍCIO DO BENEFÍCIO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>REAJUSTE (%)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até janeiro de 2020</p></td>      <td rowspan="1" colspan="1"><p>5,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em fevereiro de 2020</p></td>      <td rowspan="1" colspan="1"><p>5,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em março de 2020</p></td>      <td rowspan="1" colspan="1"><p>5,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em abril de 2020</p></td>      <td rowspan="1" colspan="1"><p>4,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em maio de 2020</p></td>      <td rowspan="1" colspan="1"><p>5,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em junho de 2020</p></td>      <td rowspan="1" colspan="1"><p>5,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em julho de 2020</p></td>      <td rowspan="1" colspan="1"><p>5,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em agosto de 2020</p></td>      <td rowspan="1" colspan="1"><p>4,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em setembro de 2020</p></td>      <td rowspan="1" colspan="1"><p>4,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em outubro de 2020</p></td>      <td rowspan="1" colspan="1"><p>3,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em novembro de 2020</p></td>      <td rowspan="1" colspan="1"><p>2,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em dezembro de 2020</p></td>      <td rowspan="1" colspan="1"><p>1,46</p></td>     </tr>    </tbody>   </table>
+| **DATA DE INÍCIO DO BENEFÍCIO** | **REAJUSTE (%)** |
+| --- | --- |
+| Até janeiro de 2020 | 5,45 |
+| em fevereiro de 2020 | 5,25 |
+| em março de 2020 | 5,07 |
+| em abril de 2020 | 4,88 |
+| em maio de 2020 | 5,12 |
+| em junho de 2020 | 5,39 |
+| em julho de 2020 | 5,07 |
+| em agosto de 2020 | 4,61 |
+| em setembro de 2020 | 4,23 |
+| em outubro de 2020 | 3,34 |
+| em novembro de 2020 | 2,42 |
+| em dezembro de 2020 | 1,46 |
 
 ## ANEXO II
 
 TABELA DE CONTRIBUIÇÃO DOS SEGURADOS EMPREGADO, EMPREGADO DOMÉSTICO E TRABALHADOR AVULSO, PARA PAGAMENTO DE REMUNERAÇÃO A PARTIR DE 1º DE JANEIRO DE 2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>SALÁRIO-DE-CONTRIBUIÇÃO (R$)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>ALÍQUOTA PROGRESSIVA PARA FINS DE RECOLHIMENTO AO INSS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até 1.100,00</p></td>      <td rowspan="1" colspan="1"><p>7,5%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 1.100,01 até 2.203,48</p></td>      <td rowspan="1" colspan="1"><p>9%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 2.203,49 até 3.305,22</p></td>      <td rowspan="1" colspan="1"><p>12 %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de 3.305,23 até 6.433,57</p></td>      <td rowspan="1" colspan="1"><p>14%</p></td>     </tr>    </tbody>   </table>
+| **SALÁRIO-DE-CONTRIBUIÇÃO (R$)** | **ALÍQUOTA PROGRESSIVA PARA FINS DE RECOLHIMENTO AO INSS** |
+| --- | --- |
+| até 1.100,00 | 7,5% |
+| de 1.100,01 até 2.203,48 | 9% |
+| de 2.203,49 até 3.305,22 | 12 % |
+| de 3.305,23 até 6.433,57 | 14% |

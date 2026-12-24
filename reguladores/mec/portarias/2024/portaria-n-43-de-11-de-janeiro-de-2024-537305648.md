@@ -21,10 +21,45 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 08/2022, publicado no Diário Oficial da União de 29/12/2022, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Campus:</em>Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola Politécnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Engenharia Mecânica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Processos de Fabricação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Assistente A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.070100/2023-39</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 08/2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral:</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Helen Rodrigues Araujo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Hugo Emanoel de Andrade Costa</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><em>Campus:</em>Salvador</td><td>Unidade Universitária: Escola Politécnica</td></tr>
+<tr><td colspan="2">Departamento: Engenharia Mecânica</td><td>Área de Conhecimento: Processos de Fabricação</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Assistente A</td><td>Regime de Trabalho: 20 horas</td></tr>
+<tr><td colspan="2">Processo: 23066.070100/2023-39</td><td>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 08/2022.</td></tr>
+<tr><td>Ordem de Classificação Geral:</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td></td><td>Helen Rodrigues Araujo</td></tr>
+<tr><td>2º</td><td>1º</td><td>Hugo Emanoel de Andrade Costa</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Campus:</em>Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Biologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Coordenação Acadêmica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Ecologia Aplicada à Gestão Ambiental</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.072295/2023-51</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1 Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 08/2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral:</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mariana Silva Ferreira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel Barros Gonçalves de Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Maria Pereira de Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Luara Tourinho de Oliveira Pereira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geiziane Tessarolo</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><em>Campus:</em>Salvador</td><td>Unidade Universitária: Instituto de Biologia</td></tr>
+<tr><td colspan="2">Departamento: Coordenação Acadêmica</td><td>Área de Conhecimento: Ecologia Aplicada à Gestão Ambiental</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Adjunto A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Processo: 23066.072295/2023-51</td><td>Vagas: 1 Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 08/2022.</td></tr>
+<tr><td>Ordem de Classificação Geral:</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td></td><td>Mariana Silva Ferreira</td></tr>
+<tr><td>2º</td><td>1º</td><td>Gabriel Barros Gonçalves de Souza</td></tr>
+<tr><td>3º</td><td>2º</td><td>Fernanda Maria Pereira de Oliveira</td></tr>
+<tr><td>4º</td><td></td><td>Luara Tourinho de Oliveira Pereira</td></tr>
+<tr><td>5º</td><td></td><td>Geiziane Tessarolo</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><em>Campus:</em>Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Biologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Coordenação Acadêmica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Ecologia e Evolução Microbiana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.071965/2023-12</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 08/2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral:</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Juliana Aparecida dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Thiago Bruce Rodrigues</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Patricia Oliveira Fiuza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>João Manoel da Silva</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><em>Campus:</em>Salvador</td><td>Unidade Universitária: Instituto de Biologia</td></tr>
+<tr><td colspan="2">Departamento: Coordenação Acadêmica</td><td>Área de Conhecimento: Ecologia e Evolução Microbiana</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Adjunto A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Processo: 23066.071965/2023-12</td><td>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 08/2022.</td></tr>
+<tr><td>Ordem de Classificação Geral:</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td></td><td>Juliana Aparecida dos Santos</td></tr>
+<tr><td>2º</td><td></td><td>Thiago Bruce Rodrigues</td></tr>
+<tr><td>3º</td><td>1º</td><td>Patricia Oliveira Fiuza</td></tr>
+<tr><td>4º</td><td>2º</td><td>João Manoel da Silva</td></tr>
+</table>
 
 Jeilson Barreto Andrade

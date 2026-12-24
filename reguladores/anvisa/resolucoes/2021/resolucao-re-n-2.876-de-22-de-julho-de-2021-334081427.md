@@ -29,4 +29,6 @@ GRAZIELA COSTA ARAÚJO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código na REBLAS </p></td>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p></td>      <td rowspan="1" colspan="1"><p>Expediente</p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p></td>      <td rowspan="1" colspan="1"><p>Motivação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>142</p></td>      <td rowspan="1" colspan="1"><p>Kosmoscience Ciência E Tecnologia Cosmética, Importação E Exportação Ltda.</p></td>      <td rowspan="1" colspan="1"><p>2011291/21-6</p></td>      <td rowspan="1" colspan="1"><p>R. Sandoval Meirelles, 72 - Vila São Jorge</p></td>      <td rowspan="1" colspan="1"><p>Campinas/SP</p></td>      <td rowspan="1" colspan="1"><p>05.944.444/0002-80</p></td>      <td rowspan="1" colspan="1"><p>Descumprimento do art 7º, inciso II da Resolução de Diretoria Colegiada -  RDC nº 390/2020</p></td>     </tr>    </tbody>   </table>
+| Código na REBLAS | Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ | Motivação |
+| --- | --- | --- | --- | --- | --- | --- |
+| 142 | Kosmoscience Ciência E Tecnologia Cosmética, Importação E Exportação Ltda. | 2011291/21-6 | R. Sandoval Meirelles, 72 - Vila São Jorge | Campinas/SP | 05.944.444/0002-80 | Descumprimento do art 7º, inciso II da Resolução de Diretoria Colegiada - RDC nº 390/2020 |

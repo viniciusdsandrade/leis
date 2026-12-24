@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53425/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53425/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53425"
-sha256_texto: "460954a98d917b12a5c44493196cda53e9461b8318025cc964040addd268d971"
+sha256_texto: "fc10c70679d17ad38d0047c37d8d2d8e4c765411ec8448b42f12c252c71d46ed"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 5, de 18 de junho de 2014
@@ -43,4 +43,7 @@ Uma parcela em atraso, por mais de dois meses.
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>00.214.745/0001-53</p>  		</td>  		<td>  			<p>01.236.288/0001-60</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.936.262/0001-25</p>  		</td>  		<td>  			<p>13.588.975/0001-24</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.107.211/0001-68</p>  		</td>  		<td>  			<p>42.034.199/0001-19</p>  		</td>  	</tr>  </table>
+| 00.214.745/0001-53 | 01.236.288/0001-60 |
+| --- | --- |
+| 01.936.262/0001-25 | 13.588.975/0001-24 |
+| 16.107.211/0001-68 | 42.034.199/0001-19 |

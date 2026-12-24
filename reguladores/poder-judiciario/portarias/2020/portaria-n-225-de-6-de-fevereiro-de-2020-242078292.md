@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS, no uso 
 
 **Art. 1º** Remanejar o Cargo em Comissão, abaixo relacionado, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Origem</p></td><td><p>Destino</p></td></tr><tr><td><p>1</p></td><td><p>01 (um) CJ-02 de Assessor Jurídico da Assessoria Jurídica da Corregedoria -AJC (seq. 3396)</p></td><td><p>01 (um) CJ-02 de Assessor da Assessoria Administrativa da Secretaria-Geral da Corregedoria -ASGC</p><p></p></td></tr></table>
+| Item | Origem | Destino |
+| --- | --- | --- |
+| 1 | 01 (um) CJ-02 de Assessor Jurídico da Assessoria Jurídica da Corregedoria -AJC (seq. 3396) | 01 (um) CJ-02 de Assessor da Assessoria Administrativa da Secretaria-Geral da Corregedoria -ASGC |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

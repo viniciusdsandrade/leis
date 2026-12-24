@@ -31,4 +31,17 @@ ANEXO ÚNICO
 
 DELEGADOS DIRIGENTES DAS EQUIPES REGIONAIS - 1ª REGIÃO FISCAL
 
-<table><tr></tr><tr><td><p>Equipe Regional</p></td><td><p>Delegado Dirigente</p></td></tr><tr><td><p>Contencioso Administrativo</p></td><td><p>Delegado da RFB em Goiânia-GO</p></td></tr><tr><td><p>Contencioso Judicial</p></td><td><p>Delegado da RFB em Goiânia-GO</p></td></tr><tr><td><p>Garantia do Crédito Tributário</p></td><td><p>Delegado da RFB em Goiânia-GO</p></td></tr><tr><td><p>Parcelamento</p></td><td><p>Delegado da RFB em Cuiabá-MT</p></td></tr><tr><td><p>Cadastro</p></td><td><p>Delegado da RFB em Anápolis-GO</p></td></tr><tr><td><p>Cobrança</p></td><td><p>Delegado da RFB em Brasília-DF</p></td></tr><tr><td><p>Execução do Direito Creditório</p></td><td><p>Delegado da RFB em Goiânia-GO</p></td></tr><tr><td><p>Revisão do Crédito Tributário</p></td><td><p>Delegado da RFB em Brasília-DF</p></td></tr><tr><td><p>Análise do Direito Creditório (Ressarcimento)</p></td><td><p>Delegado da RFB em Goiânia-GO</p></td></tr><tr><td><p>Análise do Direito Creditório (Previdenciário)</p></td><td><p>Delegado da RFB em Brasília-DF</p></td></tr><tr><td><p>Análise do Direito Creditório (Demais)</p></td><td><p>Delegado da RFB em Brasília-DF</p></td></tr><tr><td><p>Benefícios Fiscais</p></td><td><p>Delegado da RFB em Cuiabá-MT</p></td></tr></table>
+| Equipe Regional | Delegado Dirigente |
+| --- | --- |
+| Contencioso Administrativo | Delegado da RFB em Goiânia-GO |
+| Contencioso Judicial | Delegado da RFB em Goiânia-GO |
+| Garantia do Crédito Tributário | Delegado da RFB em Goiânia-GO |
+| Parcelamento | Delegado da RFB em Cuiabá-MT |
+| Cadastro | Delegado da RFB em Anápolis-GO |
+| Cobrança | Delegado da RFB em Brasília-DF |
+| Execução do Direito Creditório | Delegado da RFB em Goiânia-GO |
+| Revisão do Crédito Tributário | Delegado da RFB em Brasília-DF |
+| Análise do Direito Creditório (Ressarcimento) | Delegado da RFB em Goiânia-GO |
+| Análise do Direito Creditório (Previdenciário) | Delegado da RFB em Brasília-DF |
+| Análise do Direito Creditório (Demais) | Delegado da RFB em Brasília-DF |
+| Benefícios Fiscais | Delegado da RFB em Cuiabá-MT |

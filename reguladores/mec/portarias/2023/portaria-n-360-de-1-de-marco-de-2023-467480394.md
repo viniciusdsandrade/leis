@@ -21,6 +21,14 @@ O Pró-Reitor de Desenvolvimento de Pessoas, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 04/2022, publicado no DOU de 21/07/2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Escola de Enfermagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Coordenação Acadêmica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Fundamentos de Enfermagem no Cuidado Individual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Assistente A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.004408/23-96</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord. Classif. Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Valdenir Almeida da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Cajuhy dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Renata da Silva Schulz</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Escola de Enfermagem |
+| --- | --- |
+| Departamento: Coordenação Acadêmica | Área de Conhecimento: Fundamentos de Enfermagem no Cuidado Individual |
+| Classe: Assistente A | Regime de Trabalho: 20 horas |
+| Processo: 23066.004408/23-96 | Vagas: 1 |
+| Ord. Classif. Geral | Nome |
+| 1º | Valdenir Almeida da Silva |
+| 2º | Fernanda Cajuhy dos Santos |
+| 3º | Renata da Silva Schulz |
 
 JEILSON BARRETO ANDRADE

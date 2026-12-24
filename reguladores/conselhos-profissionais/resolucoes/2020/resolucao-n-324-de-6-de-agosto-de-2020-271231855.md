@@ -25,7 +25,11 @@ O CONSELHO FEDERAL DE BIOMEDICINA - CFBM, no uso de suas atribuições que lhe c
 
 CONSELHO FEDERAL DE BIOMEDICINA, 1ª REFORMULAÇÃO ORÇAMENTÁRIA - EXERCÍCIO 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>RECEITA</p></td><td rowspan="1" colspan="1"><p>DESPESA</p></td></tr><tr><td rowspan="1" colspan="1"><p>Receitas e Despesas Correntes</p></td><td rowspan="1" colspan="1"><p>6.922.778,17</p></td><td rowspan="1" colspan="1"><p>6.422.778,17</p></td></tr><tr><td rowspan="1" colspan="1"><p>Receitas e Despesas de Capital</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>500.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Total</p></td><td rowspan="1" colspan="1"><p>6.922.778,17</p></td><td rowspan="1" colspan="1"><p>6.922.778,17</p></td></tr></table>
+|  | RECEITA | DESPESA |
+| --- | --- | --- |
+| Receitas e Despesas Correntes | 6.922.778,17 | 6.422.778,17 |
+| Receitas e Despesas de Capital |  | 500.000,00 |
+| Total | 6.922.778,17 | 6.922.778,17 |
 
 SILVIO JOSÉ CECCHI
 

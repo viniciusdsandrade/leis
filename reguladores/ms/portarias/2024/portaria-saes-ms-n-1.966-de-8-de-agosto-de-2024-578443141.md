@@ -41,7 +41,15 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 03 23 PE 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Santa Joana Recife - Hospitais Associados de Pernambuco LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 10.839.561/0001-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2517132</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Joaquim Nabuco, nº 200, Bairro: Graças, Recife/PE, CEP: 52.011-005.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 03 23 PE 06
+
+I - denominação: Hospital Santa Joana Recife - Hospitais Associados de Pernambuco LTDA
+
+II - CNPJ: 10.839.561/0001-32
+
+III - CNES: 2517132
+
+IV - endereço: Rua Joaquim Nabuco, nº 200, Bairro: Graças, Recife/PE, CEP: 52.011-005.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano aos estabelecimentos de saúde a seguir identificados:
 
@@ -51,7 +59,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 11 SC 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Regional de São José Dr. Homero Miranda Gomes / Secretaria de Estado da Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 82.951.245/0010-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2555646</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Adolfo Donato da Silva, s/n, Bairro: Praia Comprida, São José/SC. CEP: 88103-901.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 11 SC 04
+
+I - denominação: Hospital Regional de São José Dr. Homero Miranda Gomes / Secretaria de Estado da Saúde
+
+II - CNPJ: 82.951.245/0010-50
+
+III - CNES: 2555646
+
+IV - endereço: Rua Adolfo Donato da Silva, s/n, Bairro: Praia Comprida, São José/SC. CEP: 88103-901.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar transplante de tecido musculoesquelético aos estabelecimentos de saúde a seguir identificados:
 
@@ -61,11 +77,27 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 18 SC 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Regional de São José Dr. Homero Miranda Gomes / Secretaria de Estado da Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 82.951.245/0010-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2555646</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Adolfo Donato da Silva, s/n, Bairro: Praia Comprida, São José/SC. CEP: 88103-901.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 12 18 SC 02
+
+I - denominação: Hospital Regional de São José Dr. Homero Miranda Gomes / Secretaria de Estado da Saúde
+
+II - CNPJ: 82.951.245/0010-50
+
+III - CNES: 2555646
+
+IV - endereço: Rua Adolfo Donato da Silva, s/n, Bairro: Praia Comprida, São José/SC. CEP: 88103-901.
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 23 PE 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Santa Joana Recife - Hospitais Associados de Pernambuco LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 10.839.561/0001-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2517132</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Joaquim Nabuco, nº 200, Bairro: Graças, Recife/PE, CEP: 52.011- 005.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 12 23 PE 03
+
+I - denominação: Hospital Santa Joana Recife - Hospitais Associados de Pernambuco LTDA
+
+II - CNPJ: 10.839.561/0001-32
+
+III - CNES: 2517132
+
+IV - endereço: Rua Joaquim Nabuco, nº 200, Bairro: Graças, Recife/PE, CEP: 52.011- 005.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -73,7 +105,31 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 23 PE 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Fernando Ribeiro de Moraes Neto, cirurgião cardiovascular, CRM 9398-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Carlos Roberto Ribeiro de Moraes, cirurgião cardiovascular, CRM 1631 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Ana Cíntia Carneiro Leão, anestesista, CRM 12687 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Deuzeny de Oliveira Tenório, cardiologista clínico, CRM 3034 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: João Henrique de Andrade Torres, cirurgião cardiovascular, CRM 25138 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Gabriela Carvalho Silva, cirurgiã cardiovascular, CRM 26305 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Edmilson Cardoso dos Santos Filho, cirurgião geral e cardiovascular, CRM 12006 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII -membro: Luziene Alencar Bonates dos Santos, cardiologista pediátrica, CRM 12438-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Flávio Hilton Feijó Cavalcanti Silva, cardiologista clínico, CRM 16613-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X- membro: Anna Paula Lins Duarte, anestesista, CRM 10041 -PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Antônio Silvino de Souza Teles, anestesista, CRM 11050-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Waston Vieira Silva, anestesista, CRM 17951-PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 23 PE 08
+
+I - responsável técnico: Fernando Ribeiro de Moraes Neto, cirurgião cardiovascular, CRM 9398-PE;
+
+II - membro: Carlos Roberto Ribeiro de Moraes, cirurgião cardiovascular, CRM 1631 - PE;
+
+III - membro: Ana Cíntia Carneiro Leão, anestesista, CRM 12687 - PE;
+
+IV - membro: Deuzeny de Oliveira Tenório, cardiologista clínico, CRM 3034 - PE;
+
+V - membro: João Henrique de Andrade Torres, cirurgião cardiovascular, CRM 25138 - PE;
+
+VI - membro: Gabriela Carvalho Silva, cirurgiã cardiovascular, CRM 26305 - PE;
+
+VII - membro: Edmilson Cardoso dos Santos Filho, cirurgião geral e cardiovascular, CRM 12006 - PE;
+
+VIII -membro: Luziene Alencar Bonates dos Santos, cardiologista pediátrica, CRM 12438-PE;
+
+IX - membro: Flávio Hilton Feijó Cavalcanti Silva, cardiologista clínico, CRM 16613-PE;
+
+X- membro: Anna Paula Lins Duarte, anestesista, CRM 10041 -PE;
+
+XI - membro: Antônio Silvino de Souza Teles, anestesista, CRM 11050-PE;
+
+XII - membro: Waston Vieira Silva, anestesista, CRM 17951-PE.
 
 **Art. 5°** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificadas:
 
@@ -81,7 +137,21 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 SC 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Fernando dos Reis Spada, oftalmologista, CRM 9176-SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Raquel Campos Galvão de Queiros, oftalmologista, CRM 8786-SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Mayara Prim Pauli, oftalmologista, CRM 21944-SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Marilia Bastos Quirino Brasil, oftalmologista, CRM 10634-SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Gherusa Helena Milbratz More, oftalmologista, CRM 13370-SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Gabriela Coutinho Cavalieri, oftalmologista, CRM 22348-SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Juliana Schultz Waterloo, oftalmologista, CRM 34792-SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 SC 04
+
+I - responsável técnico: Fernando dos Reis Spada, oftalmologista, CRM 9176-SC;
+
+II - membro: Raquel Campos Galvão de Queiros, oftalmologista, CRM 8786-SC;
+
+III - membro: Mayara Prim Pauli, oftalmologista, CRM 21944-SC;
+
+IV - membro: Marilia Bastos Quirino Brasil, oftalmologista, CRM 10634-SC;
+
+V - membro: Gherusa Helena Milbratz More, oftalmologista, CRM 13370-SC;
+
+VI - membro: Gabriela Coutinho Cavalieri, oftalmologista, CRM 22348-SC;
+
+VII - membro: Juliana Schultz Waterloo, oftalmologista, CRM 34792-SC.
 
 qqArt. 6º Fica concedida renovação de autorização para realizar retirada e transplante de tecido musculoesquelético às equipes de saúde a seguir identificadas:
 
@@ -89,11 +159,21 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 18 SC 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Silvio Passarini de Resende Júnior, ortopedista e traumatologista, CRM 24058-SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Douglas Kosvoski de Ourique, ortopedista e traumatologista, CRM 23900-SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Élcio André Madruga, ortopedista e traumatologista, CRM 5882-SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Leandro Medeiros da Costa, ortopedista e traumatologista, CRM 12497-SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 18 SC 02
+
+I - responsável técnico: Silvio Passarini de Resende Júnior, ortopedista e traumatologista, CRM 24058-SC;
+
+II - membro: Douglas Kosvoski de Ourique, ortopedista e traumatologista, CRM 23900-SC;
+
+III - membro: Élcio André Madruga, ortopedista e traumatologista, CRM 5882-SC;
+
+IV - membro: Leandro Medeiros da Costa, ortopedista e traumatologista, CRM 12497-SC.
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 23 PE 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Luis Fernando Jordão dos Santos, ortopedista e traumatologista, CRM 34511-PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 23 PE 05
+
+I - responsável técnico: Luis Fernando Jordão dos Santos, ortopedista e traumatologista, CRM 34511-PE.
 
 **Art. 7º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 1 (um) ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

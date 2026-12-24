@@ -25,13 +25,17 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "LXXI - Resolução CAMEX nº 57, de 22 de agosto de 2018, publicada no D.O.U. de 23 de agosto de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>0802.22.00</p></td><td><p>- - Sem casca</p></td><td><p>2%</p></td><td><p>2.500 toneladas</p></td><td><p>23/08/2018 a 31/12/2018</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 0802.22.00 | - - Sem casca | 2% | 2.500 toneladas | 23/08/2018 a 31/12/2018 |
 
 .........................................................................." (NR)
 
 "CI - Resolução CAMEX nº 57, de 22 de agosto de 2018, publicada no D.O.U. de 23 de agosto de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>1210.20.10</p></td><td><p>Cones de Lúpulo</p></td><td><p>2%</p></td><td><p>1.800 toneladas</p></td><td><p>23/08/2018 a 22/08/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 1210.20.10 | Cones de Lúpulo | 2% | 1.800 toneladas | 23/08/2018 a 22/08/2019 |
 
 .........................................................................." (NR)
 
@@ -39,7 +43,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "CXXV - Resolução CAMEX nº 57, de 22 de agosto de 2018, publicada no D.O.U. de 23 de agosto de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2921.51.33</p></td><td><p>N-(1,3-Dimetilbutil)-N´-fenil-p-fenilenodiamina</p></td><td><p>2%</p></td><td><p>10.440 toneladas</p></td><td><p>23/08/2018 a 22/08/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2921.51.33 | N-(1,3-Dimetilbutil)-N´-fenil-p-fenilenodiamina | 2% | 10.440 toneladas | 23/08/2018 a 22/08/2019 |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -51,7 +57,10 @@ d) caso seja constatado o esgotamento da cota global, o DECEX não emitirá nova
 
 CXXVI - Resolução CAMEX nº 57, de 22 de agosto de 2018, publicada no D.O.U. de 23 de agosto de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3002.20.29</p></td><td><p>Outras</p></td><td><p>0%</p></td><td><p>1.000.000 de doses</p></td><td><p>23/08/2018 a 22/02/2019</p></td></tr><tr><td></td><td><p>Ex 003 - Vacina contra dengue, sorotipo 1, 2, 3 e 4, recombinante atenuada, apresentada em doses ou acondicionada para venda a retalho</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3002.20.29 | Outras | 0% | 1.000.000 de doses | 23/08/2018 a 22/02/2019 |
+|  | Ex 003 - Vacina contra dengue, sorotipo 1, 2, 3 e 4, recombinante atenuada, apresentada em doses ou acondicionada para venda a retalho |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -61,7 +70,9 @@ c) caso seja constatado o esgotamento da cota global, o DECEX não emitirá nova
 
 CXXVII - Resolução CAMEX nº 57, de 22 de agosto de 2018, publicada no D.O.U. de 23 de agosto de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5501.30.00</p></td><td><p>- Acrílicos ou modacrílicos</p></td><td><p>2%</p></td><td><p>6.240 toneladas</p></td><td><p>23/08/2018 a 22/08/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5501.30.00 | - Acrílicos ou modacrílicos | 2% | 6.240 toneladas | 23/08/2018 a 22/08/2019 |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

@@ -35,4 +35,11 @@ ONYX DORNELLES LORENZONI
 
 ALTERAÇÕES DO QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DO MINISTÉRIO DA CIDADANIA
 
-<table><tr></tr><tr><td><p>DE</p></td><td><p>PARA</p></td></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO</p></td><td><p>DENOMINAÇÃO</p></td><td><p>DAS/FCPE/FG</p></td><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO</p></td><td><p>DENOMINAÇÃO</p></td><td><p>DAS/FCPE/FG</p></td></tr><tr><td><p>SECRETARIA ESPECIAL DE DESENVOLVIMENTO SOCIAL</p></td><td></td><td></td><td></td><td><p>SECRETARIA ESPECIAL DE DESENVOLVIMENTO SOCIAL</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>SECRETARIA NACIONAL DE RENDA DE CIDADANIA</p></td><td></td><td></td><td></td><td><p>SECRETARIA NACIONAL DE RENDA DE CIDADANIA</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.4</p></td><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.4</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>DEPARTAMENTO DE BENEFÍCIOS</p></td><td></td><td></td><td></td><td><p>DEPARTAMENTO DE BENEFÍCIOS</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Gestão e Análise de Informações</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td><td><p>Coordenação-Geral de Gestão e Análise de Informações</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr></table>
+| DE | PARA |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE | CARGO/FUNÇÃO | DENOMINAÇÃO | DAS/FCPE/FG | UNIDADE | CARGO/FUNÇÃO | DENOMINAÇÃO | DAS/FCPE/FG |
+| SECRETARIA ESPECIAL DE DESENVOLVIMENTO SOCIAL |  |  |  | SECRETARIA ESPECIAL DE DESENVOLVIMENTO SOCIAL |  |  |  |
+| SECRETARIA NACIONAL DE RENDA DE CIDADANIA |  |  |  | SECRETARIA NACIONAL DE RENDA DE CIDADANIA |  |  |  |
+| Gabinete | 1 | Chefe | FCPE 101.4 | Gabinete | 1 | Chefe | DAS 101.4 |
+| DEPARTAMENTO DE BENEFÍCIOS |  |  |  | DEPARTAMENTO DE BENEFÍCIOS |  |  |  |
+| Coordenação-Geral de Gestão e Análise de Informações | 1 | Coordenador-Geral | DAS 101.4 | Coordenação-Geral de Gestão e Análise de Informações | 1 | Coordenador-Geral | FCPE 101.4 |

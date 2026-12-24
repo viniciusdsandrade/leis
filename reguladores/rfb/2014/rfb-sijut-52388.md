@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52388/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52388/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52388"
-sha256_texto: "a23fc10a125a958c76f0b8710dbdab8e6ecca165b199b77cd940fb1dc0312c78"
+sha256_texto: "8715052e1c3927880405d4e0f39c5a31e5418c1d90310592da6f9093a6edfb65"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 71, de 8 de maio de 2014
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA, no uso das atribuições qu
 
 **Art. 1º** Autorizar o fornecimento de 75.048 selos de controle tipo Uísque, cor amarela, para selagem pelo fabricante no exterior, à empresa CASA FLORA LTDA, CNPJ nº 62.808.506/0004-21, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 09101/065, na categoria de Importador, conforme discriminado abaixo:
 
-<table>   <tr>    <td>    <p>Produto (em garrafas de vidro)    Características físicas</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>QTDE.</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 0,5 L     Vol. 40%  (Blended Scotch    Whisky) Caixa c/24</p>    </td>    <td>    <p>GRANT'S FAMILY RESERVE</p>    </td>    <td>    <p>17.640</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 1 L Vol. 40%     (Blended Scotch Whisky) Caixa c/12</p>    </td>    <td>    <p>GRANT'S FAMILY RESERVE</p>    </td>    <td>    <p>38.400</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 0,75 L Vol. 40%    (Single scotch Whisky) caixa c/12</p>    </td>    <td>    <p>GLENFIDDICH 12 YEARS</p>    </td>    <td>    <p>14.544</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 0,75 L Vol. 40% (Single scotch Whisky) caixa    c/ 12</p>    </td>    <td>    <p>GLENFIDDICH 15 YEARS</p>    </td>    <td>    <p>2.544</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 0,75 L Vol. 40% (Single scotch Whisky) caixa    c/ 12</p>    </td>    <td>    <p>GLENFIDDICH 18 YEARS</p>    </td>    <td>    <p>1.920</p>    </td>   </tr>  </table>
+| Produto (em garrafas de vidro) Características físicas | MARCA COMERCIAL | QTDE. |
+| --- | --- | --- |
+| Garrafas de 0,5 L Vol. 40% (Blended Scotch Whisky) Caixa c/24 | GRANT'S FAMILY RESERVE | 17.640 |
+| Garrafas de 1 L Vol. 40% (Blended Scotch Whisky) Caixa c/12 | GRANT'S FAMILY RESERVE | 38.400 |
+| Garrafas de 0,75 L Vol. 40% (Single scotch Whisky) caixa c/12 | GLENFIDDICH 12 YEARS | 14.544 |
+| Garrafas de 0,75 L Vol. 40% (Single scotch Whisky) caixa c/ 12 | GLENFIDDICH 15 YEARS | 2.544 |
+| Garrafas de 0,75 L Vol. 40% (Single scotch Whisky) caixa c/ 12 | GLENFIDDICH 18 YEARS | 1.920 |
 
 **Art. 3º** O presente Ato Declaratório entra em vigor na data de sua publicação no Diário Oficial da União.
 

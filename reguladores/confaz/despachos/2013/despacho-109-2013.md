@@ -27,14 +27,20 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MWA SISTEMAS LTDA</p> </td> <td> <p>03.902.771/0001-62</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0172013, nome: ECF_MWA, versão: 1.0, código: MD-5:</p> <p>c849f8c0e15f01b2129cbc292f85878d</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MWA SISTEMAS LTDA | 03.902.771/0001-62 | Laudo de Análise Funcional de PAF-ECF número: IFL0172013, nome: ECF\_MWA, versão: 1.0, código: MD-5:<br>c849f8c0e15f01b2129cbc292f85878d |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0112013, nome: D-PDV LINUX, versão: 02.0.7, código: MD-5:</p> <p>5701a1bb600358bf96a7c40c33ce8bd9</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: PRS0112013, nome: D-PDV LINUX, versão: 02.0.7, código: MD-5:<br>5701a1bb600358bf96a7c40c33ce8bd9 |
 
 3\. Fundação Universidade Regional de Blumenau - URB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SIMADRI SERVIÇOS EM INFORMÁTICA LTDA</p> </td> <td> <p>07.218.898/0001-18</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: URB0182013, nome: MAGNUS II, versão: 4.8, código: MD-5: dff3af4be98b500a352f766958f2d33f</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SIMADRI SERVIÇOS EM INFORMÁTICA LTDA | 07.218.898/0001-18 | Laudo de Análise Funcional de PAF-ECF número: URB0182013, nome: MAGNUS II, versão: 4.8, código: MD-5: dff3af4be98b500a352f766958f2d33f |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

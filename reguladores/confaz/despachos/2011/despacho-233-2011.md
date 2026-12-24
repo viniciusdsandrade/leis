@@ -25,10 +25,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. EscolaPolitécnica de Minas Gerais – POLIMIG
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Anchorlogic  Comércio Representação e Administração de Sistemas Ltda       </p><p></p>               </td>    <td>     <p>             04.736.792/0001-18                   </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL3642011, nome: PDV PAF versão:  1.0.8, código MD-5: E5B276D328F02D36A3D5246391FD9ACA *PDV                   </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Anchorlogic Comércio Representação e Administração de Sistemas Ltda | 04.736.792/0001-18 | Laudo de Análise Funcional de PAF-ECF número POL3642011, nome: PDV PAF versão: 1.0.8, código MD-5: E5B276D328F02D36A3D5246391FD9ACA \*PDV |
 
 2\. Fundação Universidade Regional de Blumenau – FURB
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             WK  WK Sistemas de Computação Ltda       </p><p></p>               </td>    <td>     <p>             77.910.651/0001-43       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número URB0962011, nome:                   Radar ECF,                   versão: 5.1                               , código MD-5: 4b883b8e70035abf5011c36a85c74169       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| WK WK Sistemas de Computação Ltda | 77.910.651/0001-43 | Laudo de Análise Funcional de PAF-ECF número URB0962011, nome: Radar ECF, versão: 5.1 , código MD-5: 4b883b8e70035abf5011c36a85c74169 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

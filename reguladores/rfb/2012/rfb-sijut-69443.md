@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69443/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69443/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69443"
-sha256_texto: "9feaf8b925f06dd5c58fb4b7edf34d5c1233f9ef2fd87abe76b11a591755e5fb"
+sha256_texto: "30fedcfec4f6137547403bc1cf80aefebe7d35a8ce6af709f1e12bcf08c151b9"
 baixado_em: "2026-10-21"
 ---
 # Portaria Derat/SPO nº 351, de 16 de outubro de 2012
@@ -27,7 +27,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>DT.  			EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>68.872.878/0001-50  			  			</p>  		</td>  		<td>  			<p>ACCESS  			CONFECÇÕES LTDA – EPP   			</p>  		</td>  		<td>  			<p>16152-720.246/2012-40  			  			</p>  		</td>  		<td>  			<p>01/11/2012  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 68.872.878/0001-50 | ACCESS CONFECÇÕES LTDA – EPP | 16152-720.246/2012-40 | 01/11/2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

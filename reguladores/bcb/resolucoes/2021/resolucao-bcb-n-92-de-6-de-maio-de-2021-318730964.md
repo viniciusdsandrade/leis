@@ -113,4 +113,25 @@ Diretor de Regulação
 
 ## ANEXO I — Lista de atributo identificador do tipo da instituição
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo</p></td>      <td rowspan="1" colspan="1"><p>Tipo de instituição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Sociedades de Arrendamento Mercantil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>Bancos Comerciais e Bancos de Câmbio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Sociedades Corretoras de Títulos e Valores Mobiliários e Sociedades Corretoras de Câmbio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Bancos de Desenvolvimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F</p></td>      <td rowspan="1" colspan="1"><p>Sociedades de Crédito, Financiamento e Investimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>H</p></td>      <td rowspan="1" colspan="1"><p>Administradoras de Consórcio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Bancos de Investimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>J</p></td>      <td rowspan="1" colspan="1"><p>Sociedades de Crédito ao Microempreendedor e à Empresa de Pequeno Porte, Sociedades de Crédito Direto e Sociedades de Empréstimo entre Pessoas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>K</p></td>      <td rowspan="1" colspan="1"><p>Agências de Fomento ou de Desenvolvimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>L</p></td>      <td rowspan="1" colspan="1"><p>Banco do Brasil S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N</p></td>      <td rowspan="1" colspan="1"><p>Banco Nacional de Desenvolvimento Econômico e Social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P</p></td>      <td rowspan="1" colspan="1"><p>Grupos de Consórcio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R</p></td>      <td rowspan="1" colspan="1"><p>Cooperativas de Crédito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>S</p></td>      <td rowspan="1" colspan="1"><p>Sociedades de Crédito Imobiliário e Associações de Poupança e Empréstimo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>T</p></td>      <td rowspan="1" colspan="1"><p>Sociedades Distribuidoras de Títulos e Valores Mobiliários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>U</p></td>      <td rowspan="1" colspan="1"><p>Bancos Múltiplos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>W</p></td>      <td rowspan="1" colspan="1"><p>Companhias Hipotecárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Y</p></td>      <td rowspan="1" colspan="1"><p>Instituições de Pagamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Z</p></td>      <td rowspan="1" colspan="1"><p>Empresas em Liquidação Extrajudicial</p></td>     </tr>    </tbody>   </table>
+| Atributo | Tipo de instituição |
+| --- | --- |
+| A | Sociedades de Arrendamento Mercantil |
+| B | Bancos Comerciais e Bancos de Câmbio |
+| C | Sociedades Corretoras de Títulos e Valores Mobiliários e Sociedades Corretoras de Câmbio |
+| D | Bancos de Desenvolvimento |
+| F | Sociedades de Crédito, Financiamento e Investimento |
+| H | Administradoras de Consórcio |
+| I | Bancos de Investimento |
+| J | Sociedades de Crédito ao Microempreendedor e à Empresa de Pequeno Porte, Sociedades de Crédito Direto e Sociedades de Empréstimo entre Pessoas |
+| K | Agências de Fomento ou de Desenvolvimento |
+| L | Banco do Brasil S.A. |
+| M | Caixa Econômica Federal |
+| N | Banco Nacional de Desenvolvimento Econômico e Social |
+| P | Grupos de Consórcio |
+| R | Cooperativas de Crédito |
+| S | Sociedades de Crédito Imobiliário e Associações de Poupança e Empréstimo |
+| T | Sociedades Distribuidoras de Títulos e Valores Mobiliários |
+| U | Bancos Múltiplos |
+| W | Companhias Hipotecárias |
+| Y | Instituições de Pagamento |
+| Z | Empresas em Liquidação Extrajudicial |

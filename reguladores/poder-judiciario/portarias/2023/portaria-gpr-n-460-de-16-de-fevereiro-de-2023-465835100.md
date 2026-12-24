@@ -21,7 +21,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar/Transformar o Cargo em Comissão e a Função Comissionada abaixo relacionados, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código CJ/FC</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e origem CJ/FC</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e destino CJ/FC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6975</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 do Gabinete da Segunda Vice-Presidência - GSVP</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 de Coordenador do Núcleo Permanente Judiciário de Solução de Conflitos e Cidadania da Mulher em Situação de Violência Doméstica-NJM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3931</p></td>      <td rowspan="1" colspan="1"><p>FC-05 de Supervisor do Núcleo Permanente Judiciário de Solução de Conflitos e Cidadania da Mulher em Situação de Violência Doméstica-NJM</p></td>      <td rowspan="1" colspan="1"><p>FC-05 do Núcleo Permanente Judiciário de Solução de Conflitos e Cidadania da Mulher em Situação de Violência Doméstica-NJM</p></td>     </tr>    </tbody>   </table>
+| item | código CJ/FC | nível, descrição e origem CJ/FC | nível, descrição e destino CJ/FC |
+| --- | --- | --- | --- |
+| 1 | 6975 | CJ-01 do Gabinete da Segunda Vice-Presidência - GSVP | CJ-01 de Coordenador do Núcleo Permanente Judiciário de Solução de Conflitos e Cidadania da Mulher em Situação de Violência Doméstica-NJM |
+| 2 | 3931 | FC-05 de Supervisor do Núcleo Permanente Judiciário de Solução de Conflitos e Cidadania da Mulher em Situação de Violência Doméstica-NJM | FC-05 do Núcleo Permanente Judiciário de Solução de Conflitos e Cidadania da Mulher em Situação de Violência Doméstica-NJM |
 
 **Art.2º** Esta Portaria entra em vigor na data de sua publicação.
 

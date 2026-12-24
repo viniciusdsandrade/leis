@@ -29,7 +29,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Economia de Goi
 
 "ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE SUSPENSÃO</p><p>(OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>AEC</p></td>      <td rowspan="1" colspan="1"><p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p></td>      <td rowspan="1" colspan="1"><p>08.517.600/0001-33</p></td>      <td rowspan="1" colspan="1"><p>10.407.275-4</p></td>      <td rowspan="1" colspan="1"><p>ITUMBIARA BIOENERGIA S/A</p></td>      <td rowspan="1" colspan="1"><p>22.10.2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p></td>      <td rowspan="1" colspan="1"><p>08.195.806/0001-94</p></td>      <td rowspan="1" colspan="1"><p>10.403.013-5</p></td>      <td rowspan="1" colspan="1"><p>BP BIOENERGIA TROPICAL S/A</p></td>      <td rowspan="1" colspan="1"><p>22.10.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">GOIÁS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO<br>(OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>2</td><td>GO</td><td>AEC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>08.517.600/0001-33</td><td>10.407.275-4</td><td>ITUMBIARA BIOENERGIA S/A</td><td>22.10.2024</td></tr>
+<tr><td>3</td><td>GO</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>08.195.806/0001-94</td><td>10.403.013-5</td><td>BP BIOENERGIA TROPICAL S/A</td><td>22.10.2024</td></tr>
+</table>
 
 ".
 

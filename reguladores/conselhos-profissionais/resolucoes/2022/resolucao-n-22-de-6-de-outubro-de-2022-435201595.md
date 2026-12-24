@@ -25,7 +25,14 @@ CONSIDERANDO o decidido na 66ª Reunião Plenária, do XVIII Plenário do Consel
 
 **Art. 1º** - Aprovar a primeira Reformulação Orçamentária do Conselho Regional de Psicologia - 16ª Região, para o exercício de 2022, conforme o que segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>3.603.260,90</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>3.244.694,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>00,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>358.566,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Total</p></td>      <td rowspan="1" colspan="1"><p>3.603.260,90</p></td>      <td rowspan="1" colspan="1"><p>Despesa Total</p></td>      <td rowspan="1" colspan="1"><p>3.603.260,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Crédito Adicional por Fonte (Superávit Financeiro)</p></td>      <td rowspan="1" colspan="1"><p>95.721,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Orçamento Bruto</p></td>      <td rowspan="1" colspan="1"><p>3.698.982,43</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Receita Corrente</td><td>3.603.260,90</td><td>Despesa Corrente</td><td>3.244.694,90</td></tr>
+<tr><td>Receita de Capital</td><td>00,00</td><td>Despesa de Capital</td><td>358.566,00</td></tr>
+<tr><td>Receita Total</td><td>3.603.260,90</td><td>Despesa Total</td><td>3.603.260,90</td></tr>
+<tr><td colspan="3">Crédito Adicional por Fonte (Superávit Financeiro)</td><td>95.721,53</td></tr>
+<tr><td colspan="3">Orçamento Bruto</td><td>3.698.982,43</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

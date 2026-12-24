@@ -29,7 +29,11 @@ considerando a Resolução-RE n° 392, de 20 de fevereiro de 2018; resolve:
 
 **Art. 1º** Fica reconhecido pela Agência Nacional de Vigilância Sanitária (Anvisa), para realização de Auditorias Regulatórias em estabelecimentos fabris de produtos para saúde, o seguinte Organismo Auditor:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nome do Organismo Auditor</strong>: TÜV Rheinland of North America, Inc.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço: 295 Foster St. Suite 100 Littleton, MA 01460, USA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº do Processo SEI</strong>: 25351.923030/2022-51</p></td>     </tr>    </tbody>   </table>
+**Nome do Organismo Auditor**: TÜV Rheinland of North America, Inc.
+
+Endereço: 295 Foster St. Suite 100 Littleton, MA 01460, USA
+
+**Nº do Processo SEI**: 25351.923030/2022-51
 
 **Art. 2º** O Organismo Auditor reconhecido deve assegurar livre acesso aos técnicos da Anvisa às suas dependências, documentos e registros para realização de avaliações, quando assim for necessário, para averiguar a devida observância aos requisitos regulatórios aplicáveis ao escopo de sua atuação.
 

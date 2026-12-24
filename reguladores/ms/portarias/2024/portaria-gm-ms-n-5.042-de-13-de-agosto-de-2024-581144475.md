@@ -51,4 +51,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>NOME FANTASIA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>IMPACTO ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>354390</p></td>      <td rowspan="1" colspan="1"><p>RIO CLARO</p></td>      <td rowspan="1" colspan="1"><p>SAMU 192 AVANCADO RIO CLARO</p></td>      <td rowspan="1" colspan="1"><p>6948960</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>27.11 - ADMINISTRAÇÃO PRÉ-HOSPITALAR TENECTEPLASE - SAMU 192</p></td>      <td rowspan="1" colspan="1"><p>R$ 99.078,21</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | NOME FANTASIA | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | IMPACTO ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 354390 | RIO CLARO | SAMU 192 AVANCADO RIO CLARO | 6948960 | MUNICIPAL | 27.11 - ADMINISTRAÇÃO PRÉ-HOSPITALAR TENECTEPLASE - SAMU 192 | R$ 99.078,21 |

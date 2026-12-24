@@ -29,7 +29,13 @@ Considerando a correspondente avaliação pela Coordenação de Saúde das Mulhe
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 2.508.497,91 (dois milhões, quinhentos e oito mil quatrocentos e noventa e sete reais e noventa e um centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de São Paulo, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>ARAÇATUBA</p></td><td><p>SANTA CASA DE ARACATUBA HOSPITAL SAGRADO CORACAO DE JESUS</p></td><td><p>2078775</p></td><td><p>ESTADUAL</p></td><td><p>1.260.169,80</p></td></tr><tr><td></td><td></td><td><p>CATANDUVA</p></td><td><p>HOSPITAL PADRE ALBINO CATANDUVA</p></td><td><p>2089327</p></td><td></td><td><p>615.085,23</p></td></tr><tr><td></td><td></td><td><p>JALES</p></td><td><p>SANTA CASA DE MISERICORDIA DE JALES</p></td><td><p>2079895</p></td><td></td><td><p>316.621,44</p></td></tr><tr><td></td><td></td><td><p>VOTUPORANGA</p></td><td><p>SANTA CASA DE VOTUPORANGA</p></td><td><p>2081377</p></td><td></td><td><p>316.621,44</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.508.497,91</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | ARAÇATUBA | SANTA CASA DE ARACATUBA HOSPITAL SAGRADO CORACAO DE JESUS | 2078775 | ESTADUAL | 1.260.169,80 |
+|  |  | CATANDUVA | HOSPITAL PADRE ALBINO CATANDUVA | 2089327 |  | 615.085,23 |
+|  |  | JALES | SANTA CASA DE MISERICORDIA DE JALES | 2079895 |  | 316.621,44 |
+|  |  | VOTUPORANGA | SANTA CASA DE VOTUPORANGA | 2081377 |  | 316.621,44 |
+| TOTAL | 2.508.497,91 |  |  |  |  |  |
 
 **Parágrafo único.** Os recursos estabelecidos referem-se aos estabelecimentos previstos no Plano de Ação Regional - PAR da Rede Cegonha do Estado de São Paulo, referente à Rede Regional de Atenção à Saúde - RRAS 12 - São José do Rio Preto/SP, não contemplados na Portaria nº 2.495/GM/MS, de 28 de setembro de 2017.
 

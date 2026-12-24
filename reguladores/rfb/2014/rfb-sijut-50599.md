@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50599/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50599/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50599"
-sha256_texto: "e11443c119a6a324d2f32f4bd0f36fde0d01eac30bc10d6072394fb91f9b72cc"
+sha256_texto: "04633b4ef193f0f95a0ac39f899db61c5f2bbceee68bcf8905d6a756f33c9463"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/MGA nº 1, de 13 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM MARINGÁ/PR, tendo em vista a
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, a pedido, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme registrado nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DATA DE EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>77.647.469/0001-41 </p>    </td>    <td>    <p>KEBRA SOL INDUSTRIA E    COMÉRCIO DE TELHAS DE AÇO E PRODUTOS METALÚRGICOS</p>    </td>    <td>    <p>13956.720029/2014-78 </p>    </td>    <td>    <p>24/01/2014 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 77.647.469/0001-41 | KEBRA SOL INDUSTRIA E COMÉRCIO DE TELHAS DE AÇO E PRODUTOS METALÚRGICOS | 13956.720029/2014-78 | 24/01/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

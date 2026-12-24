@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/21279/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/21279/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "21279"
-sha256_texto: "03cca9edb1601ece2a0f58b409209707b81fc90ade693bd85f34494d0c32f556"
+sha256_texto: "dd88e4dc77a181910c18015e291ef0219c7f45326c863697fb29e42b60493bd3"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 20, de 26 de janeiro de 2006
@@ -27,7 +27,9 @@ O MINISTRO DE ESTADO DA FAZENDA, no uso de suas atribuições e tendo em vista o
 
 PERÍODO META GIFA/PRÓ-LABORE ARRECADAÇÃO EFETIVA ÍNDICE REALIZAÇÃO DA META até dezembro/2005 319.024 333.007 104%
 
-<table>   <tbody><tr>    <td>    <p>PERÍODO META</p>      </td>    <td>     <p>GIFA/PRÓ-LABORE</p>      </td>    <td>    <p>ARRECADAÇÃO EFETIVA</p>      </td>    <td>    <p>ÍNDICE REALIZAÇÃO DA META</p>       </td>    </tr>   <tr>    <td>    <p>até dezembro/2005</p>      </td>    <td>    <p>319.024</p>       </td>    <td>    <p>333.007</p>      </td>    <td>    <p>104%</p>            </td>    </tr>  </tbody></table>
+| PERÍODO META | GIFA/PRÓ-LABORE | ARRECADAÇÃO EFETIVA | ÍNDICE REALIZAÇÃO DA META |
+| --- | --- | --- | --- |
+| até dezembro/2005 | 319.024 | 333.007 | 104% |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

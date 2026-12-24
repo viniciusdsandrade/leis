@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4005/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4005/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4005"
-sha256_texto: "146bf90d4e8b1a874fe238bed279b2eddfecc6e008f8061e9737c777b2a653ea"
+sha256_texto: "cb39c3adf40a6e85f3d9b8d5b03f1fbf3e164567e11220882dff220c5d6cba13"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cofis nº 20, de 29 de julho de 2011
@@ -27,7 +27,9 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO DA SUBSECRETARIA DE FISCALIZAÇÃO DA SECR
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>Classe Fiscal</p>    </td>    <td>    <p>Embalagem</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Versão</p>    </td>    <td>    <p>Vigência</p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>Maço</p>    </td>    <td>    <p>Hollywood</p>    </td>    <td>    <p>Gold</p>    </td>    <td>    <p>18/07/2011</p>    </td>   </tr>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| I | Maço | Hollywood | Gold | 18/07/2011 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 219, inciso III, do Decreto Nº 7.212, de 2010.
 

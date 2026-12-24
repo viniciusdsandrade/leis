@@ -37,4 +37,9 @@ LUCÍOLA MAURÍCIO DE ARRUDA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Grupo</p></td>      <td rowspan="1" colspan="1"><p>Descrição do Grupo</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Descrição do Cargo</p></td>      <td rowspan="1" colspan="1"><p>Quantitativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>403</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>003</p></td>      <td rowspan="1" colspan="1"><p>Especialista em Políticas Públicas e Gestão Governamental</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>448</p></td>      <td rowspan="1" colspan="1"><p>Carreira de Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>Analista de Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>449</p></td>      <td rowspan="1" colspan="1"><p>Cargo Isolado de Especialista</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>Especialista em Infraestrutura Sênior</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>631</p></td>      <td rowspan="1" colspan="1"><p>Carreira de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>Analista em Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| Grupo | Descrição do Grupo | Cargo | Descrição do Cargo | Quantitativo |
+| --- | --- | --- | --- | --- |
+| 403 | Gestão | 003 | Especialista em Políticas Públicas e Gestão Governamental | 66 |
+| 448 | Carreira de Infraestrutura | 001 | Analista de Infraestrutura | 23 |
+| 449 | Cargo Isolado de Especialista | 001 | Especialista em Infraestrutura Sênior | 13 |
+| 631 | Carreira de Tecnologia da Informação | 001 | Analista em Tecnologia da Informação | 2 |

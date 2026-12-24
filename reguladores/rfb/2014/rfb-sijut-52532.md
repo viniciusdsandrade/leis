@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52532/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52532/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52532"
-sha256_texto: "e51d9bc3f071b1bd09488c471935ff31cc3946a49c846bbbfcbfb9730f4c7b1e"
+sha256_texto: "fdcebbbd6ab3d287878ad2424f34d1f454bcfb6b8a916b43fb41784009fd2311"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 160, de 16 de maio de 2014
@@ -25,7 +25,11 @@ O CHEFE DA SEÇÃO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVIDADE FISCAL 
 
 **Artigo 1º** – Autorizar o fornecimento de 18.000 (dezoito mil) selos de controle de IPI tipo vinho, cor amarelo, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa SLENA SALAZAR IMPORTADORA E EXPORTADORA PARTICIPAÇÕES LTDA, CNPJ 13.792.634/0001-76, para os produtos e quantidades abaixo informados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Total de Unidades</p>    </td>   </tr>   <tr>    <td>    <p>SLENA SALAZAR VARIETAL </p>    </td>    <td>    <p>2.600 cx com 6 garrafas de 750 ml</p>    </td>    <td>    <p>15.600</p>    </td>   </tr>   <tr>    <td>    <p>SLENA SALAZAR RESERVA</p>    </td>    <td>    <p>300 cx com 6 garrafas de 750 ml</p>    </td>    <td>    <p>1.800</p>    </td>   </tr>   <tr>    <td>    <p>SLENA SALAZAR GRAN RESERVA</p>    </td>    <td>    <p>100 cx com 6 garrafas de 750 ml</p>    </td>    <td>    <p>600</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| SLENA SALAZAR VARIETAL | 2.600 cx com 6 garrafas de 750 ml | 15.600 |
+| SLENA SALAZAR RESERVA | 300 cx com 6 garrafas de 750 ml | 1.800 |
+| SLENA SALAZAR GRAN RESERVA | 100 cx com 6 garrafas de 750 ml | 600 |
 
 **Artigo 2º** – O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

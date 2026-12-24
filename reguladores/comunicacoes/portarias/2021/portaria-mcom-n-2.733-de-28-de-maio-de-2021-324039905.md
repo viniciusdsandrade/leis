@@ -33,4 +33,7 @@ FÁBIO FARIA
 
 ANEXO I - Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Requerimento no Chamamento Público</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° Lugar</p></td>      <td rowspan="1" colspan="1"><p>PROGRESSO DO ACRE COMUNICAÇÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>53115.007343/2020- 26</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° Lugar</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO, TV E JORNAL IMPRESSO AMAZÔNIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>53115.008121/2020- 21</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Requerimento no Chamamento Público | Situação |
+| --- | --- | --- | --- |
+| 1° Lugar | PROGRESSO DO ACRE COMUNICAÇÕES LTDA | 53115.007343/2020- 26 | HABILITADA |
+| 2° Lugar | RÁDIO, TV E JORNAL IMPRESSO AMAZÔNIA LTDA | 53115.008121/2020- 21 | HABILITADA |

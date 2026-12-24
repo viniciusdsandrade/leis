@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2725/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2725/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2725"
-sha256_texto: "0e9e7d91a79c200dbed2569df2f3ff25e271ee400096976b0e475dd0ccb68499"
+sha256_texto: "0d17dfd95b795d5647b0204a9d1ac03024736a5a0094e0a48f0a6aac8ab80e63"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 125, de 27 de agosto de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 31 de agosto e 1º 
 
 DIA CR$ 31/08/93 55,72 01/09/93 56,48
 
-<table>    <tbody>      <tr>        <td>          <div>                                   DIA            CR$                                  31/08/93        55,72                                  01/09/93        56,48          </div>        </td>      </tr>    </tbody>  </table>
+DIA CR$ 31/08/93 55,72 01/09/93 56,48
 
 OSIRIS DE AZEVEDO LOPES FILHO

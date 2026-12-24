@@ -39,4 +39,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>RESOLUÇÃO CIB Nº</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>500110</p></td><td><p>MS</p></td><td><p>AQUIDAUANA</p></td><td><p>75/2018</p></td><td><p>919.999,92</p></td></tr><tr><td><p>500295</p></td><td><p>MS</p></td><td><p>CHAPADÃO DO SUL</p></td><td><p>40/2019</p></td><td><p>2.444.512,68</p></td></tr><tr><td><p>500325</p></td><td><p>MS</p></td><td><p>COSTA RICA</p></td><td><p>71/2018</p></td><td><p>600.000,00</p></td></tr><tr><td><p>500330</p></td><td><p>MS</p></td><td><p>COXIM</p></td><td><p>59/2018</p></td><td><p>480.000,00</p></td></tr><tr><td><p>500560</p></td><td><p>MS</p></td><td><p>MIRANDA</p></td><td><p>73/2018</p></td><td><p>76.680,00</p></td></tr><tr><td><p>500660</p></td><td><p>MS</p></td><td><p>PONTA PORÃ</p></td><td><p>74/2018</p></td><td><p>1.080.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>5.601.192,60</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | RESOLUÇÃO CIB Nº | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- |
+| 500110 | MS | AQUIDAUANA | 75/2018 | 919.999,92 |
+| 500295 | MS | CHAPADÃO DO SUL | 40/2019 | 2.444.512,68 |
+| 500325 | MS | COSTA RICA | 71/2018 | 600.000,00 |
+| 500330 | MS | COXIM | 59/2018 | 480.000,00 |
+| 500560 | MS | MIRANDA | 73/2018 | 76.680,00 |
+| 500660 | MS | PONTA PORÃ | 74/2018 | 1.080.000,00 |
+| TOTAL | 5.601.192,60 |  |  |  |

@@ -21,7 +21,24 @@ A Diretoria Colegiada da Agência Nacional de Transportes Terrestres - ANTT, no 
 
 **Art. 1º** Alterar os quantitativos dos Cargos Comissionados desta Agência, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>CARGO</p></td><td><p>QUANTIDADE</p></td></tr><tr><td><p>CD I</p></td><td><p>1</p></td></tr><tr><td><p>CD II</p></td><td><p>4</p></td></tr><tr><td><p>CGE I</p></td><td><p>10</p></td></tr><tr><td><p>CGE II</p></td><td><p>33</p></td></tr><tr><td><p>CGE III</p></td><td><p>3</p></td></tr><tr><td><p>CGE IV</p></td><td><p>28</p></td></tr><tr><td><p>CA I</p></td><td><p>1</p></td></tr><tr><td><p>CA II</p></td><td><p>4</p></td></tr><tr><td><p>CA III</p></td><td><p>14</p></td></tr><tr><td><p>CAS I</p></td><td><p>10</p></td></tr><tr><td><p>CAS II</p></td><td><p>11</p></td></tr><tr><td><p>CCT I</p></td><td><p>36</p></td></tr><tr><td><p>CCT II</p></td><td><p>26</p></td></tr><tr><td><p>CCT III</p></td><td><p>22</p></td></tr><tr><td><p>CCT IV</p></td><td><p>53</p></td></tr><tr><td><p>CCT V</p></td><td><p>111</p></td></tr></table>
+| CARGO | QUANTIDADE |
+| --- | --- |
+| CD I | 1 |
+| CD II | 4 |
+| CGE I | 10 |
+| CGE II | 33 |
+| CGE III | 3 |
+| CGE IV | 28 |
+| CA I | 1 |
+| CA II | 4 |
+| CA III | 14 |
+| CAS I | 10 |
+| CAS II | 11 |
+| CCT I | 36 |
+| CCT II | 26 |
+| CCT III | 22 |
+| CCT IV | 53 |
+| CCT V | 111 |
 
 **Art. 2º** Esta Deliberação entra em vigor na data de sua publicação.
 

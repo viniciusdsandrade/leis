@@ -29,7 +29,13 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 Classe D I, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TIAGO NOGUEIRA GALINARI</p></td>      <td rowspan="1" colspan="1"><p>9,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>RAQUEL AUGUSTA MELILO CARRIERI</p></td>      <td rowspan="1" colspan="1"><p>9,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>JEAN LUCAS DA SILVA BRUM</p></td>      <td rowspan="1" colspan="1"><p>8,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>ALEX PERIM MARTINS</p></td>      <td rowspan="1" colspan="1"><p>8,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>MAGNO ANGELO KELMER</p></td>      <td rowspan="1" colspan="1"><p>8,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | TIAGO NOGUEIRA GALINARI | 9,29 |
+| 2º | RAQUEL AUGUSTA MELILO CARRIERI | 9,15 |
+| 3º | JEAN LUCAS DA SILVA BRUM | 8,78 |
+| 4º | ALEX PERIM MARTINS | 8,72 |
+| 5º | MAGNO ANGELO KELMER | 8,60 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

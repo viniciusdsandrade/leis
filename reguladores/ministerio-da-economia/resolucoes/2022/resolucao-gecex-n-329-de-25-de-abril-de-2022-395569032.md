@@ -23,7 +23,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Ficam incluídos no Anexo VII da Resolução nº 272, de 19 de novembro de 2021, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, os itens relacionados abaixo:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>NCM</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Nº Ex</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>DESCRIÇÃO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>INÍCIO DA VIGÊNCIA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>TÉRMINO DA VIGÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3003.20.79</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>002</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Contendo baricitinibe</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>01/05/2022</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>30/06/2022</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3004.20.79</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>002</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Contendo baricitinibe</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>01/05/2022</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>30/06/2022</p> 			</td> 		</tr> 	</tbody> </table>
+| NCM | Nº Ex | DESCRIÇÃO | INÍCIO DA VIGÊNCIA | TÉRMINO DA VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3003.20.79 | 002 | Contendo baricitinibe | 01/05/2022 | 30/06/2022 |
+| 3004.20.79 | 002 | Contendo baricitinibe | 01/05/2022 | 30/06/2022 |
 
 **Art. 2º** Esta Resolução entra em vigor em 1º de maio de 2022.
 

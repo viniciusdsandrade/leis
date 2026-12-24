@@ -29,7 +29,11 @@ O Presidente do Conselho Regional de Educação Física da 3aRegião - CREF3/SC,
 
 **Art. 4°** - O pagamento da anuidade para o exercício de 2019 das Pessoas Jurídicas que se inscreveram no Sistema CONFEF/CREFs até o ano de 2018, inclusive, poderá ser efetuado da seguinte forma: Parágrafo primeiro - À pessoa jurídica serão concedidos descontos a serem aplicados conforme a quantidade de Profissionais de Educação Física inscritos no respectivo quadro técnico, em conformidade com a legislação vigente de acordo com a área da intervenção profissional e ainda em virtude da data de pagamento antecipado, conforme a tabela abaixo:
 
-<table><tr></tr><tr><td><p>Quantidade de profissionais</p></td><td><p>% de desconto</p></td><td><p>Pagamento até 31/03/2019</p></td><td><p>% de desconto</p></td><td><p>Pagamento até 31/05/2019</p></td><td><p>% de desconto</p></td><td><p>Pagamento até 31/07/2019</p></td></tr><tr><td><p>Até 03</p></td><td><p>65,00%</p></td><td><p>R$521,64</p></td><td><p>60%</p></td><td><p>R$596,16</p></td><td><p>50%</p></td><td><p>R$745,20</p></td></tr><tr><td><p>De 04 a 06</p></td><td><p>60,00%</p></td><td><p>R$596,16</p></td><td><p>50%</p></td><td><p>R$745,20</p></td><td><p>40%</p></td><td><p>R$894,24</p></td></tr><tr><td><p>07 ou mais</p></td><td><p>55,00%</p></td><td><p>R$670,68</p></td><td><p>45%</p></td><td><p>R$819,72</p></td><td><p>25%</p></td><td><p>R$1.117,80</p></td></tr></table>
+| Quantidade de profissionais | % de desconto | Pagamento até 31/03/2019 | % de desconto | Pagamento até 31/05/2019 | % de desconto | Pagamento até 31/07/2019 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Até 03 | 65,00% | R$521,64 | 60% | R$596,16 | 50% | R$745,20 |
+| De 04 a 06 | 60,00% | R$596,16 | 50% | R$745,20 | 40% | R$894,24 |
+| 07 ou mais | 55,00% | R$670,68 | 45% | R$819,72 | 25% | R$1.117,80 |
 
 Parágrafo segundo - Sobre o valor pago em atraso, a partir de 1º de agosto, incidirá a correção com base no índice IPCA do período além de multa de 2% (dois por cento) e juros de 1% (um por cento) ao mês, referente ao valor previsto no Art. 3º. Parágrafo terceiro - Caso seja constatado pelo CREF3/SC que o quadro técnico informado pelo representante da pessoa jurídica contenha omissão ou simulação dolosa de dados, será encaminhada denúncia ao Ministério Público para apuração. Parágrafo quarto - Em razão do disposto no Art. 6º desta Resolução, não serão alcançadas pela política de desconto deste artigo as Associações e Federações sem Fins Lucrativos.
 

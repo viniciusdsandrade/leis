@@ -33,7 +33,9 @@ CONVÊNIO
 
 Passa a viger com a seguinte redação o item 2 da cláusula primeira do Convênio ICMS 84/97 , de 26 de setembro de 1997:
 
-<table><tr><td>               <p>      Descrição dos Produtos     </p>    </td>    <td>               <p>      Posição NBM/SH     </p>    </td>   </tr><tr><td>               <p>      2. Da linha de sorologia     </p>     <p>      Reagentes para diagnósticos de enfermidades transmissíveis pela técnica ID-PaGIA;     </p>     <p>      Reagentes para diagnóstico de malária e leishmaniose pelas técnicas de Elisa, Imunocromatografia ou em qualquer suporte.     </p>     <p>     </p>    </td>    <td>               <p>            </p>     <p>            </p>     <p>      3822.00.00     </p>     <p>     </p>     <p>      3822.00.90     </p>     <p>     </p>    </td>   </tr></table>
+| Descrição dos Produtos | Posição NBM/SH |
+| --- | --- |
+| 2. Da linha de sorologia<br>Reagentes para diagnósticos de enfermidades transmissíveis pela técnica ID-PaGIA;<br>Reagentes para diagnóstico de malária e leishmaniose pelas técnicas de Elisa, Imunocromatografia ou em qualquer suporte. | 3822.00.00<br>3822.00.90 |
 
 Cláusula segunda
 

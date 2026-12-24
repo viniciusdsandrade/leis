@@ -27,11 +27,19 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>AUTOBYTE COMÉRCIO E INFORMÁTICA LTDA</p> </td> <td> <p>62.204.821/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0302017, nome: Autobyte PAF, versão: H7 Sitef, código MD-5:C04A0BA24056E7CF3AF4815166F98AA7 *ATBTPAF</p> </td> </tr><tr><td> <p>TEXS SERVIÇOS DE INFORMÁTICA LTDA EPP</p> </td> <td> <p>06.698.676/0001-87</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0222017, nome: Caixa Medicator, versão: 5.0, código MD-5:159EAFABC4A2569F6B026347E9718A05 *CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| AUTOBYTE COMÉRCIO E INFORMÁTICA LTDA | 62.204.821/0001-05 | Laudo de Análise Funcional PAF-ECF número: POL0302017, nome: Autobyte PAF, versão: H7 Sitef, código MD-5:C04A0BA24056E7CF3AF4815166F98AA7 \*ATBTPAF |
+| TEXS SERVIÇOS DE INFORMÁTICA LTDA EPP | 06.698.676/0001-87 | Laudo de Análise Funcional PAF-ECF número: POL0222017, nome: Caixa Medicator, versão: 5.0, código MD-5:159EAFABC4A2569F6B026347E9718A05 \*CAIXA |
 
 2\. Fundação Visconde De Cairu -FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TOTAL EASY SOFTWARE LTDA - ME</p> </td> <td> <p>19.154.732/0001-64</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC1092016, nome:</p> <p>TOTAL EASY SHOP, versão: 2017, código MD-5:</p> <p>03346024d8e955aa177b08bb9241f3b5 SHOP</p> </td> </tr><tr><td> <p>JOASIEL DE LIMA ANDRADE - ME</p> </td> <td> <p>07.159.364/0001-68</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0162017, nome: VITPDV, versão: 3.0, código MD-5:f4f6e238b62ef3232afe3a9895eaf566</p> <p>VITPDV</p> </td> </tr><tr><td> <p>SISTEMAS AUTOMOTIVOS SERCON LTDA</p> </td> <td> <p>03.416.331/0001-03</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0102017, nome: SERCON PAF, versão: 2017-2019, código MD-5:709b3dba21d30a725afcdea8081a47bd</p> <p>Caixa</p> </td> </tr><tr><td> <p>LINCOLN MONSEFFE DE CASTRO - ME</p> </td> <td> <p>21.628.043/0001-96</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0112017, nome: NEXUP, versão: 1.5, código MD-5:</p> <p>709b3dba21d30a725afcdea8081a47bd</p> <p>Caixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TOTAL EASY SOFTWARE LTDA - ME | 19.154.732/0001-64 | Laudo de Análise Funcional PAF-ECF número: FVC1092016, nome:<br>TOTAL EASY SHOP, versão: 2017, código MD-5:<br>03346024d8e955aa177b08bb9241f3b5 SHOP |
+| JOASIEL DE LIMA ANDRADE - ME | 07.159.364/0001-68 | Laudo de Análise Funcional PAF-ECF número: FVC0162017, nome: VITPDV, versão: 3.0, código MD-5:f4f6e238b62ef3232afe3a9895eaf566<br>VITPDV |
+| SISTEMAS AUTOMOTIVOS SERCON LTDA | 03.416.331/0001-03 | Laudo de Análise Funcional PAF-ECF número: FVC0102017, nome: SERCON PAF, versão: 2017-2019, código MD-5:709b3dba21d30a725afcdea8081a47bd<br>Caixa |
+| LINCOLN MONSEFFE DE CASTRO - ME | 21.628.043/0001-96 | Laudo de Análise Funcional PAF-ECF número: FVC0112017, nome: NEXUP, versão: 1.5, código MD-5:<br>709b3dba21d30a725afcdea8081a47bd<br>Caixa |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

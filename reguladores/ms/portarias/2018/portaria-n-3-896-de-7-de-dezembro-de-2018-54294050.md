@@ -47,4 +47,7 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Gestor</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>280030</p></td><td><p>SE</p></td><td><p>Aracaju</p></td><td><p>Hospital Santa Izabel</p></td><td><p>0002232</p></td><td><p>Municipal</p></td><td><p>317.251,89</p></td></tr><tr><td><p>280350</p></td><td><p>SE</p></td><td><p>Lagarto</p></td><td><p>Maternidade Zacarias Junior</p></td><td><p>2503824</p></td><td><p>Estadual</p></td><td><p>75.476,74</p></td></tr></table>
+| IBGE | UF | Gestor | Estabelecimento | CNES | Gestão | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- |
+| 280030 | SE | Aracaju | Hospital Santa Izabel | 0002232 | Municipal | 317.251,89 |
+| 280350 | SE | Lagarto | Maternidade Zacarias Junior | 2503824 | Estadual | 75.476,74 |

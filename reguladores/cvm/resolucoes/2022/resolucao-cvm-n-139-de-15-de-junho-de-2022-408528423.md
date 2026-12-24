@@ -39,7 +39,26 @@ CONTABILIDADE EM ECONOMIA HIPERINFLACIONÁRIA
 
 Correlação às Normas Internacionais de Contabilidade - IAS 29
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>1 - 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATUALIZAÇÃO MONETÁRIA DAS DEMONSTRAÇÕES CONTÁBEIS</p></td>      <td rowspan="1" colspan="1"><p>5 - 37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demonstrações contábeis pelo custo histórico</p></td>      <td rowspan="1" colspan="1"><p>11 - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balanço patrimonial</p></td>      <td rowspan="1" colspan="1"><p>11 - 25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demonstração do resultado abrangente</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ganho ou perda na posição monetária líquida</p></td>      <td rowspan="1" colspan="1"><p>27 - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demonstrações contábeis pelo custo corrente</p></td>      <td rowspan="1" colspan="1"><p>29 - 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balanço patrimonial</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demonstração do resultado abrangente</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ganho ou perda na posição monetária líquida</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributos sobre o lucro</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demonstrações dos fluxos de caixa e do valor adicionado</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valores correspondentes</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demonstrações contábeis consolidadas</p></td>      <td rowspan="1" colspan="1"><p>35 - 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Seleção e uso do Índice Geral de Preços</p></td>      <td rowspan="1" colspan="1"><p>37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ECONOMIA QUE DEIXA DE SER HIPERINFLACIONÁRIA</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>39 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>41</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| ALCANCE | 1 - 4 |
+| ATUALIZAÇÃO MONETÁRIA DAS DEMONSTRAÇÕES CONTÁBEIS | 5 - 37 |
+| Demonstrações contábeis pelo custo histórico | 11 - 28 |
+| Balanço patrimonial | 11 - 25 |
+| Demonstração do resultado abrangente | 26 |
+| Ganho ou perda na posição monetária líquida | 27 - 28 |
+| Demonstrações contábeis pelo custo corrente | 29 - 31 |
+| Balanço patrimonial | 29 |
+| Demonstração do resultado abrangente | 30 |
+| Ganho ou perda na posição monetária líquida | 31 |
+| Tributos sobre o lucro | 32 |
+| Demonstrações dos fluxos de caixa e do valor adicionado | 33 |
+| Valores correspondentes | 34 |
+| Demonstrações contábeis consolidadas | 35 - 36 |
+| Seleção e uso do Índice Geral de Preços | 37 |
+| ECONOMIA QUE DEIXA DE SER HIPERINFLACIONÁRIA | 38 |
+| DIVULGAÇÃO | 39 - 40 |
+| VIGÊNCIA | 41 |
 
 Alcance
 

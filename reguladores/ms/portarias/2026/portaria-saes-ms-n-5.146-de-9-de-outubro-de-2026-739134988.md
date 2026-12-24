@@ -23,7 +23,9 @@ O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que
 
 **Art. 1º** Fica habilitado, para atuação no componente créditos financeiros do Programa Agora Tem Especialistas, na modalidade Terapia Renal Substitutiva (hemodiálise), o estabelecimento a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO E CÓDIGO DE HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>PARÁ DE MINAS</p></td>      <td rowspan="1" colspan="1"><p>IRMANDADE NOSSA SENHORA DA CONCEIÇÃO DE PARÁ DE MINAS</p></td>      <td rowspan="1" colspan="1"><p>2206064</p></td>      <td rowspan="1" colspan="1"><p>01.816.967/0001-09</p></td>      <td rowspan="1" colspan="1"><p>38.05 - AGORA TEM ESPECIALISTAS- COMPONENTE DE CRÉDITOS FINANCEIROS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | CNPJ | DESCRIÇÃO E CÓDIGO DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| MG | PARÁ DE MINAS | IRMANDADE NOSSA SENHORA DA CONCEIÇÃO DE PARÁ DE MINAS | 2206064 | 01.816.967/0001-09 | 38.05 - AGORA TEM ESPECIALISTAS- COMPONENTE DE CRÉDITOS FINANCEIROS |
 
 **Art. 2º** O estabelecimento listado fará jus ao incremento financeiro incidente sobre o valor unitário dos procedimentos de hemodiálise, conforme as regras de valoração dispostas no art. 8º da Portaria SAES/MS nº 4.105, de 13 de maio de 2026.
 

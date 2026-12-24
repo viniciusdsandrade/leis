@@ -151,8 +151,27 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Igor Meyer Montenegro</p></td><td><p>CPF: 017.501.013-78</p></td></tr><tr><td><p>Responsável técnico: Thiago José Palareti Fortunato</p></td><td><p>CPF: 284.876.928-93</p></td></tr><tr><td><p>Contador: Raul Pinheiro Gomes</p></td><td><p>CPF: 316.640.388-41</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>119.750.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>14.370.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>7.390.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>141.510.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>108.673.130,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>13.040.780,00</p></td></tr><tr><td><p>Outros</p></td><td><p>6.706.430,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>128.420.340,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de janeiro de 2023 a 1º de março de 2025.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Igor Meyer Montenegro | CPF: 017.501.013-78 |
+| Responsável técnico: Thiago José Palareti Fortunato | CPF: 284.876.928-93 |
+| Contador: Raul Pinheiro Gomes | CPF: 316.640.388-41 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 119.750.000,00 |
+| Serviços | 14.370.000,00 |
+| Outros | 7.390.000,00 |
+| Total (1) | 141.510.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 108.673.130,00 |
+| Serviços | 13.040.780,00 |
+| Outros | 6.706.430,00 |
+| Total (2) | 128.420.340,00 |
+| Período de execução do projeto: De 1º de janeiro de 2023 a 1º de março de 2025. |  |
 
 ## ANEXO Ii
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Canadian Solar Inc.</p><p>Geradora de Energia Gameleira Ltda.</p></td><td><p>CNPJ</p><p>16.968.044/0001-40</p><p>28.539.293/0001-07</p></td><td><p>Participação</p><p>99,99%</p><p>0,01%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Canadian Solar Inc.<br>Geradora de Energia Gameleira Ltda. | CNPJ<br>16.968.044/0001-40<br>28.539.293/0001-07 | Participação<br>99,99%<br>0,01% |

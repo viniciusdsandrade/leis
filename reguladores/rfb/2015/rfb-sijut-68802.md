@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68802/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68802/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68802"
-sha256_texto: "b81b0b995a3bce0126e361d641b13200e2ad398b80aaf47a812f6f9bde404685"
+sha256_texto: "67cca586e5a8bfce8f1a240e11c0ff54b235bf5d57b4bcb58fbf1f0b9777b225"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 37, de 23 de outubro de 2015
@@ -27,6 +27,8 @@ Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARIA  			ISABEL ESTEFANO 03769656814</p>  		</td>  		<td>  			<p>12.379.768/0001-05</p>  		</td>  		<td>  			<p>13887.720190/2015-93</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| MARIA ISABEL ESTEFANO 03769656814 | 12.379.768/0001-05 | 13887.720190/2015-93 |
 
 MARIA ELISA AMARAL DOS REIS

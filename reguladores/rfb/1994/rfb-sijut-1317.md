@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1317/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1317/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1317"
-sha256_texto: "f075d5f20b21892b01c1e1b662f12313bf2229f5110118d97235303e0efd23d2"
+sha256_texto: "e50a8f04fdc8b3b9f5ed66398f56d983c486896aba139416ddb6a1ddfcb5fb4f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 24, de 25 de fevereiro de 1994
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para o dia 28 de fevereiro e 1º
 
 DIA CR$ 28/02/94 358,26 01/03/94 365,06
 
-<table>    <tbody>      <tr>        <td>          <div>                                   DIA                    CR$                      28/02/94                358,26                      01/03/94                365,06          </div>        </td>      </tr>    </tbody>  </table>
+DIA CR$ 28/02/94 358,26 01/03/94 365,06
 
 OSIRIS DE AZEVEDO LOPES FILHO

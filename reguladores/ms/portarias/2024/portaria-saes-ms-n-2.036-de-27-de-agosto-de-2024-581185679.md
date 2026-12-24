@@ -33,7 +33,9 @@ Considerando a Nota Técnica nº 39/2024-CGSNT/DAET/SAES/MS, constante no NUP/SE
 
 1º Fica substituída a responsável técnica da equipe de transplante autorizada pelo art. 7º da Portaria SAES/MS nº 508, de 20 de junho de 2023, publicada no Diário Oficial da União (DOU) nº 117, de 22 de junho de 2023, seção 1, página 299, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 MG 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Mariana Motta Baeta Salvador Chalup, hematologista e hemoterapeuta, CRM 52895 -MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 MG 09
+
+I - responsável técnico: Mariana Motta Baeta Salvador Chalup, hematologista e hemoterapeuta, CRM 52895 -MG.
 
 **Parágrafo único.** Andréa Wandalsen Arndt Almeida, hematologista, CRM 25511- MG, passa a atuar como membro da referida equipe de transplante.
 

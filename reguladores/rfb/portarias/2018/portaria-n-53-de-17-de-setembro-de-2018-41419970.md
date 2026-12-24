@@ -23,7 +23,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM FEIRA DE SANTANA/BA, tendo
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5° da Lei n° 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereito de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 01 de outubro de 2018, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>73.834.822/0001-41</p></td><td><p>P &amp; A - COMERCIAL LTDA - ME</p></td><td><p>11046-002498/2012-87</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 73.834.822/0001-41 | P &amp; A - COMERCIAL LTDA - ME | 11046-002498/2012-87 |
 
 **Art. 2º** É facultado ao sujeito passivo, no prazo de quinze dias, contado da data de publicação desta Portaria no Diário Oficial da União (DOU), apresentar recurso administrativo dirigido ao Delegado da Reiceita Federal do Brasil em Feira de Santana/BA.
 

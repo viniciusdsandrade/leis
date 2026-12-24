@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63084/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63084/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63084"
-sha256_texto: "220bc6ce80e498251a667fa0defdd5292074b6a4def0646e2418eca6dacb4b62"
+sha256_texto: "99b98b6654698ae96e1b91021c8e6e1563c8843b0a5645c25b9413a831b91dc7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 7, de 10 de abril de 2015
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 1\. INCLUIR no Registro de Despachantes Aduaneiros a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Fernanda  			Anselmo Arrieche   			</p>  		</td>  		<td>  			<p>001.811.580-27</p>  		</td>  		<td>  			<p>11050.720551/2015-17</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| Fernanda Anselmo Arrieche | 001.811.580-27 | 11050.720551/2015-17 |
 
 2\. CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, da seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10A.02.301</p>  		</td>  		<td>  			<p>Fernanda  			Anselmo Arrieche</p>  		</td>  		<td>  			<p>001.811.580-27</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.02.301 | Fernanda Anselmo Arrieche | 001.811.580-27 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

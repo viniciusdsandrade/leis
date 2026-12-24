@@ -35,4 +35,11 @@ HÉLVIO NEVES GUERRA
 
 GARANTIA FÍSICA DE ENERGIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código Único de</p><p>Empreendimentos de Geração</p><p>(CEG) - ANEEL</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Potência Instalada (kW)</p></td>      <td rowspan="1" colspan="1"><p>Garantia física de energia (MWmed)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EOL.CV.RN.036977-2.01</p></td>      <td rowspan="1" colspan="1"><p>Vila Alagoas II</p></td>      <td rowspan="1" colspan="1"><p>21.000</p></td>      <td rowspan="1" colspan="1"><p>10,9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EOL.CV.RN.040594-9.01</p></td>      <td rowspan="1" colspan="1"><p>Vila Espírito Santo I</p></td>      <td rowspan="1" colspan="1"><p>33.600</p></td>      <td rowspan="1" colspan="1"><p>17,6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EOL.CV.RN.040595-7.01</p></td>      <td rowspan="1" colspan="1"><p>Vila Espírito Santo II</p></td>      <td rowspan="1" colspan="1"><p>37.800</p></td>      <td rowspan="1" colspan="1"><p>18,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EOL.CV.RN.040596-5.01</p></td>      <td rowspan="1" colspan="1"><p>Vila Espírito Santo III</p></td>      <td rowspan="1" colspan="1"><p>37.800</p></td>      <td rowspan="1" colspan="1"><p>18,7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EOL.CV.RN.040597-3.01</p></td>      <td rowspan="1" colspan="1"><p>Vila Espírito Santo IV</p></td>      <td rowspan="1" colspan="1"><p>37.800</p></td>      <td rowspan="1" colspan="1"><p>19,3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EOL.CV.RN.040598-1.01</p></td>      <td rowspan="1" colspan="1"><p>Vila Espírito Santo V</p></td>      <td rowspan="1" colspan="1"><p>37.800</p></td>      <td rowspan="1" colspan="1"><p>20,2</p></td>     </tr>    </tbody>   </table>
+| Código Único de<br>Empreendimentos de Geração<br>(CEG) - ANEEL | Empreendimento | Potência Instalada (kW) | Garantia física de energia (MWmed) |
+| --- | --- | --- | --- |
+| EOL.CV.RN.036977-2.01 | Vila Alagoas II | 21.000 | 10,9 |
+| EOL.CV.RN.040594-9.01 | Vila Espírito Santo I | 33.600 | 17,6 |
+| EOL.CV.RN.040595-7.01 | Vila Espírito Santo II | 37.800 | 18,5 |
+| EOL.CV.RN.040596-5.01 | Vila Espírito Santo III | 37.800 | 18,7 |
+| EOL.CV.RN.040597-3.01 | Vila Espírito Santo IV | 37.800 | 19,3 |
+| EOL.CV.RN.040598-1.01 | Vila Espírito Santo V | 37.800 | 20,2 |

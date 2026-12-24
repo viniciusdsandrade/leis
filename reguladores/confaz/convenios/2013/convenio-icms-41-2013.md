@@ -39,7 +39,21 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p> MUNICÍPIO </p><p></p>  </td> </tr><tr><td> <p> (...) </p><p></p>  </td> </tr><tr><td> <p> 34. Arapiraca </p><p></p>  </td> </tr><tr><td> <p> 35. Coitê do Nóia </p><p></p>  </td> </tr><tr><td> <p> 36. Igaci </p><p></p>  </td> </tr><tr><td> <p> 37. Quebrangulo </p><p></p>  </td> </tr><tr><td> <p> 38. Mar Vermelho </p><p></p>  </td> </tr><tr><td> <p> 39. Viçosa </p><p></p>  </td> </tr></tbody></table>
+MUNICÍPIO
+
+(...)
+
+34. Arapiraca
+
+35. Coitê do Nóia
+
+36. Igaci
+
+37. Quebrangulo
+
+38. Mar Vermelho
+
+39. Viçosa
 
 “
 

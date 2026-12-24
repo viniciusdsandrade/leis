@@ -27,20 +27,28 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Impactus Sistemas e Assessoria Ltda ME</p> <p>Rua Tiroleses, 714, Das Capitais</p> <p>Timbo/SC</p> <p>CEP: 89.120-000</p> </td> <td> <p>05.006.981/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0452018</p> <p>Nome: IMPACTUS COMMERCE</p> <p>Versão: 1.04</p> <p>Código MD5: f415c6514c5e23a0b2e442df5a647c3b Cupom</p> <p>Data do término da análise: 29/10/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Impactus Sistemas e Assessoria Ltda ME<br>Rua Tiroleses, 714, Das Capitais<br>Timbo/SC<br>CEP: 89.120-000 | 05.006.981/0001-06 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0452018<br>Nome: IMPACTUS COMMERCE<br>Versão: 1.04<br>Código MD5: f415c6514c5e23a0b2e442df5a647c3b Cupom<br>Data do término da análise: 29/10/2018 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RP Info Sistemas Ltda<br> PRT 280, KM 122, 700, Grígolo</p> <p>Mariópolis/PR</p> <p>CEP: 85.525-000</p> </td> <td> <p>82.454.265/0001-24</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3022018</p> <p>Nome: WRPDV</p> <p>Versão: 1.45.01</p> <p>Código MD5: 3953512F4C3B31294BCC32A14B073A5F</p> <p>Data do término da análise: 31/10/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RP Info Sistemas Ltda<br>PRT 280, KM 122, 700, Grígolo<br>Mariópolis/PR<br>CEP: 85.525-000 | 82.454.265/0001-24 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3022018<br>Nome: WRPDV<br>Versão: 1.45.01<br>Código MD5: 3953512F4C3B31294BCC32A14B073A5F<br>Data do término da análise: 31/10/2018 |
 
 c) FUNDAÇÃO VISCONDE DE CAIRU – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Secrel Soluções de Informática Ltda</p> <p>Av. Dom Luis, 500, Aldeota</p> <p>Fortaleza/CE</p> <p>CEP: 60.160-230</p> </td> <td> <p>03.240.156/0001-38</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0102018</p> <p>Nome: NEXGEN PDV</p> <p>Versão: 2.4.2</p> <p>Código MD5: b75a992f595a048370e90667979c5f4a</p> <p> PDV-1.0</p> <p> Data do término da análise: 23/10/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Secrel Soluções de Informática Ltda<br>Av. Dom Luis, 500, Aldeota<br>Fortaleza/CE<br>CEP: 60.160-230 | 03.240.156/0001-38 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0102018<br>Nome: NEXGEN PDV<br>Versão: 2.4.2<br>Código MD5: b75a992f595a048370e90667979c5f4a<br>PDV-1.0<br>Data do término da análise: 23/10/2018 |
 
 II - Constatado “não conformidade”:
 
 a) Instituto Filadélfia de Londrina – UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Bytecom Sistemas e Serviços Ltda Rua Ambrósio Pinter, 125, Centro</p> <p>Jaraguá do Sul/SC</p> <p>CEP: 89.251-370</p> </td> <td> <p>05.063.495/0001-11</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0222018</p> <p>Nome: VENDA FACIL - PDV</p> <p>Versão: 3.0</p> <p>Código MD5: E5B46046273EC0C41CAAA5D3F63C4B33</p> <p>Data do término da análise: 17/10/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Bytecom Sistemas e Serviços Ltda Rua Ambrósio Pinter, 125, Centro<br>Jaraguá do Sul/SC<br>CEP: 89.251-370 | 05.063.495/0001-11 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0222018<br>Nome: VENDA FACIL - PDV<br>Versão: 3.0<br>Código MD5: E5B46046273EC0C41CAAA5D3F63C4B33<br>Data do término da análise: 17/10/2018 |
 
 BRUNO PESSANHA NEGRIS

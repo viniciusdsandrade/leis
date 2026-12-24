@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Pontifícia Universidade Católica do Rio Grande doSul - PUCRS
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA           </p><p></p>            </td>   <td>    <p>     CNPJ           </p><p></p>            </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO           </p><p></p>            </td>  </tr><tr><td>    <p>     TECNICON SERVICOS E INFORMÁTICA LTDA - EPP    </p>   </td>   <td>    <p>           93.070.159/0001-63      </p><p></p>             <p>           </p><p></p>       </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  PRS0012014, nome: Tecnicon PAF-ECF, versão: 2013.005.0, código: MD-5:  03c622edf33d60abb7b607e9519cc13d*TecniconEcf.jar    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TECNICON SERVICOS E INFORMÁTICA LTDA - EPP | 93.070.159/0001-63 | Laudo de Análise Funcional de PAF-ECF número: PRS0012014, nome: Tecnicon PAF-ECF, versão: 2013.005.0, código: MD-5: 03c622edf33d60abb7b607e9519cc13d\*TecniconEcf.jar |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

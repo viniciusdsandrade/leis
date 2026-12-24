@@ -25,7 +25,9 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, tendo em vista 
 
 **Parágrafo único.** Fica incluído, até 31 de dezembro de 2021, com a alíquota do Imposto de Importação de zero por cento, o código 8529.40.16 da Nomenclatura Comum do Mercosul, conforme discriminado no quadro abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>8541.40.16</p></td><td><p>Células solares</p></td></tr></table>
+| NCM | Descrição |
+| --- | --- |
+| 8541.40.16 | Células solares |
 
 **Art. 2º** No Anexo I da Resolução CAMEX no 125, de 2016, a alíquota correspondente ao código 8541.40.16, da Nomenclatura Comum do Mercosul, passa a ser assinalada com o sinal gráfico §.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50232/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50232/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50232"
-sha256_texto: "c8580750da525e134ef4199c9feb72ee4504f2ae56d20bad374daa5cd0510dee"
+sha256_texto: "dee1cd5392ced316970592adc456dcc72ea96da813c40f6023967a182b701f7b"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 35, de 19 de fevereiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por incidência na hipótese prevista nos incisos VI do art.3º e no inciso XI do art. 5º da Lei 9.964/2000,combinados com o art. 15, inciso II do Decreto nº 3.431/2000; a pessoa jurídica relacionada no quadro abaixo.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DATA DE EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>64.512.064/0001-54 </p>    </td>    <td>    <p>TRANSPORTADORA NEUMAR    LTDA-ME </p>    </td>    <td>    <p>19651-720.008/2014-63 </p>    </td>    <td>    <p>Parágrafo Único </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 64.512.064/0001-54 | TRANSPORTADORA NEUMAR LTDA-ME | 19651-720.008/2014-63 | Parágrafo Único |
 
 Parágrafo Único - A exclusão de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com § 2º, art.5º da Lei 9964/2000.
 

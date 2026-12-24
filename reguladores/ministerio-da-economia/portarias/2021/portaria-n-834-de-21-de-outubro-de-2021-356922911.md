@@ -27,7 +27,9 @@ CONSIDERANDO que foram esgotadas todas as providências para que a empresa se pr
 
 **Art. 1º** Suspender, por 90 dias, com base no § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos à linha do produto abaixo listado, da empresa NOVAMED FABRICAÇÃO DE PRODUTOS FARMACÊUTICOS LTDA., beneficiária do incentivo previsto no art. 7º, § 4º do Decreto-Lei nº 288, de 28 de fevereiro de 1967, que se encontra inadimplente quanto aos investimentos em P&D previstos na Portaria Interministerial nº 241/MDIC/MCTIC, de 7 de novembro de 2012.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO PRODUTO /CÓDIGO SUFRAMA</p></td>      <td rowspan="1" colspan="1"><p>DOCUMENTO APROBATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MEDICAMENTO - 2065/ 2933.39.46; 2935.00.21; 2937.29.50; 3003.39.94; 3003.80.83; 3003.90.37; 3003.90.39; 3003.90.47; 3003.90.52; 3003.90.55; 3003.90.69; 3003.90.72; 3003.90.74; 3003.90.77; 3003.90.79; 3003.90.86; 3003.90.89; 3003.90.99; 3004.90.42; 3004.90.45; 3004.90.64; 3004.90.66; 3004.90.67; 3004.90.73; 3004.90.76</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 131/2013, de 19 de agosto de 2013.</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO DO PRODUTO /CÓDIGO SUFRAMA | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| MEDICAMENTO - 2065/ 2933.39.46; 2935.00.21; 2937.29.50; 3003.39.94; 3003.80.83; 3003.90.37; 3003.90.39; 3003.90.47; 3003.90.52; 3003.90.55; 3003.90.69; 3003.90.72; 3003.90.74; 3003.90.77; 3003.90.79; 3003.90.86; 3003.90.89; 3003.90.99; 3004.90.42; 3004.90.45; 3004.90.64; 3004.90.66; 3004.90.67; 3004.90.73; 3004.90.76 | Resolução nº 131/2013, de 19 de agosto de 2013. |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS.
 

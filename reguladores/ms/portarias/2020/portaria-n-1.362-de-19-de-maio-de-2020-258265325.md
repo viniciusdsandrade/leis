@@ -33,7 +33,9 @@ Considerando o Parecer Técnico nº 548/2020 da Coordenação-Geral de Urgência
 
 "Art. 2º Esta Portaria entra em vigor na data de sua publicação. " (NR)
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR DE CUSTEIO - MENSAL R$</p></td></tr><tr><td><p>221120</p></td><td><p>PI</p></td><td><p>URUÇUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>7056265</p></td><td><p>USB</p></td><td><p>13.125,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | GESTÃO | CNES | DESCRIÇÃO | VALOR DE CUSTEIO - MENSAL R$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 221120 | PI | URUÇUÍ | MUNICIPAL | 7056265 | USB | 13.125,00 |
 
 "(NR).
 

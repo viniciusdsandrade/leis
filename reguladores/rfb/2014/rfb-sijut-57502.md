@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57502/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57502/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57502"
-sha256_texto: "9ce0d40067dd83ef9119579674043b71300de23316dc85ce9dcf2a398bb6162a"
+sha256_texto: "0c2acb6edbdd9023998ecec453599b11be03df5773795e9c406a08be9bad7cb6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 315, de 20 de outubro de 2014
@@ -25,6 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 49.724 (quarenta e nove mil, setecentos e vinte e quatro) selos de controle, Código 9729-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>35.820</p>  		</td>  		<td>  			<p>2.985</p>  		</td>  		<td>  			<p>Buchanan’s</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 12 garrafas de 1000 ml 40 GL idade até  			12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5.310</p>  		</td>  		<td>  			<p>885</p>  		</td>  		<td>  			<p>Dimple</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 6 garrafas de 1000 ml 40 GL idade  			acima 12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8.496</p>  		</td>  		<td>  			<p>1.416</p>  		</td>  		<td>  			<p>Johnnie  			Walker Red Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 6 garrafas de 1500 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>98</p>  		</td>  		<td>  			<p>49</p>  		</td>  		<td>  			<p>Johnnie  			Walker Odyssey</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 2 garrafas de 750 ml 40 GL idade acima  			12 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 35.820 | 2.985 | Buchanan’s | Uísque escocês em caixas com 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| 5.310 | 885 | Dimple | Uísque escocês em caixas com 6 garrafas de 1000 ml 40 GL idade acima 12 anos. |
+| 8.496 | 1.416 | Johnnie Walker Red Label | Uísque escocês em caixas com 6 garrafas de 1500 ml 40 GL idade até 8 anos. |
+| 98 | 49 | Johnnie Walker Odyssey | Uísque escocês em caixas com 2 garrafas de 750 ml 40 GL idade acima 12 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

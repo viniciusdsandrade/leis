@@ -37,4 +37,18 @@ CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2024
 
 OUTRAS DESPESAS CORRENTES E INVESTIMENTOS
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>LIMITE MENSAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro</p></td>      <td rowspan="1" colspan="1"><p>153.085.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até fevereiro</p></td>      <td rowspan="1" colspan="1"><p>306.170.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até março</p></td>      <td rowspan="1" colspan="1"><p>459.255.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até abril</p></td>      <td rowspan="1" colspan="1"><p>612.340.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até maio</p></td>      <td rowspan="1" colspan="1"><p>765.425.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até junho</p></td>      <td rowspan="1" colspan="1"><p>918.510.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até julho</p></td>      <td rowspan="1" colspan="1"><p>1.071.595.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até agosto</p></td>      <td rowspan="1" colspan="1"><p>1.224.498.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até setembro</p></td>      <td rowspan="1" colspan="1"><p>1.377.401.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até outubro</p></td>      <td rowspan="1" colspan="1"><p>1.530.304.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até novembro</p></td>      <td rowspan="1" colspan="1"><p>1.683.207.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até dezembro</p></td>      <td rowspan="1" colspan="1"><p>1.837.052.322</p></td>     </tr>    </tbody>   </table>
+|  | R$1,00 |
+| --- | --- |
+| MÊS | LIMITE MENSAL |
+| Janeiro | 153.085.000 |
+| Até fevereiro | 306.170.000 |
+| Até março | 459.255.000 |
+| Até abril | 612.340.000 |
+| Até maio | 765.425.000 |
+| Até junho | 918.510.000 |
+| Até julho | 1.071.595.000 |
+| Até agosto | 1.224.498.000 |
+| Até setembro | 1.377.401.000 |
+| Até outubro | 1.530.304.000 |
+| Até novembro | 1.683.207.000 |
+| Até dezembro | 1.837.052.322 |

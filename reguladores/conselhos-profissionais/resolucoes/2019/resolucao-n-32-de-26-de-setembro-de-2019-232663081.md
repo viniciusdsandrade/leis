@@ -33,11 +33,18 @@ CONSIDERANDO a deliberação tomada em Reunião Plenária do CREF13/BA realizada
 
 **Art. 2º** - As receitas foram previstas observando o seguinte desdobramento:
 
-<table><tr></tr><tr><td><p>6.2.1.1.01</p></td><td><p>RECEITA CORRENTE</p></td><td><p>R$ 3.621.409,84</p></td></tr><tr><td><p>6.2.1.1.01.01</p></td><td><p>RECEITA - CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA - CREF13/BA</p></td><td><p>R$ 3.181.992,96</p></td></tr><tr><td><p>6.2.1.1.01.05</p></td><td><p>FINANCEIRAS</p></td><td><p>R$ 439.416,88</p></td></tr><tr><td></td><td><p>TOTAL DA RECEITA</p></td><td><p>R$ 3.621.409,84</p></td></tr></table>
+| 6.2.1.1.01 | RECEITA CORRENTE | R$ 3.621.409,84 |
+| --- | --- | --- |
+| 6.2.1.1.01.01 | RECEITA - CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA - CREF13/BA | R$ 3.181.992,96 |
+| 6.2.1.1.01.05 | FINANCEIRAS | R$ 439.416,88 |
+|  | TOTAL DA RECEITA | R$ 3.621.409,84 |
 
 **Art. 3º** - As despesas foram fixadas em observância ao seguinte desdobramento:
 
-<table><tr></tr><tr><td><p>6.2.2.1.01.01</p></td><td><p>DESPESA CORRENTE</p></td><td><p>R$ 3.596.409,84</p></td></tr><tr><td><p>6.2.2.1.01.02</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>R$ 25.000,00</p></td></tr><tr><td></td><td><p>TOTAL DA DESPESA</p></td><td><p>R$ 3.621.409,84</p></td></tr></table>
+| 6.2.2.1.01.01 | DESPESA CORRENTE | R$ 3.596.409,84 |
+| --- | --- | --- |
+| 6.2.2.1.01.02 | DESPESAS DE CAPITAL | R$ 25.000,00 |
+|  | TOTAL DA DESPESA | R$ 3.621.409,84 |
 
 **Art. 4º** - Para a abertura de créditos adicionais, conforme estabelecido no Título V da Lei Federal 4.230/64, será exigida, obrigatoriamente, a indicação das fontes de recursos, ficando o Presidente autorizado a abrir créditos suplementares até o limite de 50% (cinquenta por cento) do total deste orçamento.
 

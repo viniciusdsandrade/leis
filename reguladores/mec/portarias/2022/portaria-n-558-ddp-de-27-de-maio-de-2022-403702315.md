@@ -27,6 +27,12 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Luiz Magno Pinto Bastos Junior</p></td>      <td rowspan="1" colspan="1"><p>9,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Weber Luiz de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>8,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Gisele Witte</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo de Abreu</p></td>      <td rowspan="1" colspan="1"><p>8,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Allana Ariel Wilmsen Dalla Santa</p></td>      <td rowspan="1" colspan="1"><p>8,22</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Luiz Magno Pinto Bastos Junior | 9,75 |
+| 2º | Weber Luiz de Oliveira | 8,94 |
+| 3º | Gisele Witte | 8,40 |
+| 4º | Rodrigo de Abreu | 8,29 |
+| 5º | Allana Ariel Wilmsen Dalla Santa | 8,22 |
 
 ELIETE WARQUEN BAHIA COSTA

@@ -31,7 +31,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitada a Associação dos Deficientes Físicos do Município de Maribondo (ADEFIMAR) descrita nesta Portaria, como Centro Especializado em Reabilitação (CER II) nas modalidades física e intelectual, previsto na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, Anexo VI.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Código e Descrição das Habilitações</p></td><td><p>Código e Descrição dos Incentivos</p></td><td><p>Custeio anual</p></td><td><p>Custeio mensal</p></td></tr><tr><td><p>AL</p></td><td><p>Maribondo</p></td><td><p>59514</p></td><td><p>Associação dos Deficientes Físicos do município de Maribondo (ADEFIMAR)</p></td><td><p>6826547</p></td><td><p>Municipal</p></td><td><p>22.08 - Física</p><p>22.09 - Intelectual</p></td><td><p>82.23</p><p>CER II</p></td><td><p>R$ 1.680.000,00</p></td><td><p>R$</p><p>140.000,00</p></td></tr></table>
+| UF | Município | Número da Proposta SAIPS | Estabelecimento | CNES | Gestão | Código e Descrição das Habilitações | Código e Descrição dos Incentivos | Custeio anual | Custeio mensal |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | Maribondo | 59514 | Associação dos Deficientes Físicos do município de Maribondo (ADEFIMAR) | 6826547 | Municipal | 22.08 - Física<br>22.09 - Intelectual | 82.23<br>CER II | R$ 1.680.000,00 | R$<br>140.000,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.680.000,00 (um milhão e seiscentos e oitenta mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de Alagoas e Município de Maribondo.
 

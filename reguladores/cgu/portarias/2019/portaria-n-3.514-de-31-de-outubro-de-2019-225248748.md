@@ -41,6 +41,166 @@ JOSE MARCELO CASTRO DE CARVALHO
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Unidade Gestora</p></td><td><p>Interno/Externo</p></td><td><p>Solução de TI</p></td><td><p>Gestão compartilhada</p></td></tr><tr><td><p>CRG</p></td><td><p>Interno</p></td><td><p>CGU-PJ - Sistema de Gestão de Processos de Responsabilização de Empresas</p></td><td><p></p></td></tr><tr><td><p>CRG</p></td><td><p>Interno</p></td><td><p>Portal de corregedorias da administração pública federal</p></td><td><p></p></td></tr><tr><td><p>CRG</p></td><td><p>Interno</p></td><td><p>Relatórios gerenciais de PAD e PAR</p></td><td><p></p></td></tr><tr><td><p>CRG</p></td><td><p>Interno</p></td><td><p>SGI - Sistema de Gestão de Informações da CGU</p></td><td><p>DGI</p></td></tr><tr><td><p>CRG</p></td><td><p>Interno</p></td><td><p>SGI - Sistema de Gestão de Informações da CGU - Módulo Correição</p></td><td><p></p></td></tr><tr><td><p>CRG</p></td><td><p>Interno</p></td><td><p>SISCOR - Sistema de Gestão Correicional - Módulo Cadastro</p></td><td><p></p></td></tr><tr><td><p>CRG</p></td><td><p>Interno</p></td><td><p>SISCOR - Sistema de Gestão Correicional - Módulo Consulta</p></td><td><p></p></td></tr><tr><td><p>CRG</p></td><td><p>Interno</p></td><td><p>SISCOR - Sistema de Gestão Correicional - Módulo Treinamento</p></td><td><p></p></td></tr><tr><td><p>CRG/CEIS</p></td><td><p>Interno</p></td><td><p>CEIS Cadastro - Sistema integrado de registro do CEIS/CNEP</p></td><td><p></p></td></tr><tr><td><p>DGI</p></td><td><p>Externo</p></td><td><p>SIASG - Sistema de integrado de administração e serviços gerais</p></td><td><p>SFC/CGPRI</p></td></tr><tr><td><p>DGI</p></td><td><p>Externo</p></td><td><p>SPIU-NET - Sistema de gerenciamento dos imóveis de uso especial da união</p></td><td><p>SFC/CGPRI</p></td></tr><tr><td><p>DGI</p></td><td><p>Interno</p></td><td><p>Câmeras do berçário - Monitoramento do berçário da sede</p></td><td><p></p></td></tr><tr><td><p>DGI</p></td><td><p>Interno</p></td><td><p>SEI - Sistema eletrônico de informações - Sistema de processo administrativo eletrônico</p></td><td><p></p></td></tr><tr><td><p>DGI</p></td><td><p>Interno</p></td><td><p>SGI - Sistema de Gestão de Informações da CGU</p></td><td><p>CRG</p></td></tr><tr><td><p>DGI</p></td><td><p>Interno</p></td><td><p>SGI - Sistema de Gestão de Informações da CGU - Módulo CGU Prod</p></td><td><p></p></td></tr><tr><td><p>DGI</p></td><td><p>Interno</p></td><td><p>SGI - Sistema de Gestão de Informações da CGU - Módulo Numdoc</p></td><td><p></p></td></tr><tr><td><p>DGI</p></td><td><p>Interno</p></td><td><p>SIGA - Sistema de administração dos sistemas (Técnica e Gestão)</p></td><td><p></p></td></tr><tr><td><p>DGI</p></td><td><p>Interno</p></td><td><p>SIGRH - Sistema de gestão de recursos humanos</p></td><td><p></p></td></tr><tr><td><p>DGI</p></td><td><p>Interno</p></td><td><p>Sistema de abertura de chamados técnicos para a terceirizada RCS Tecnologia - DGI</p></td><td><p></p></td></tr><tr><td><p>DGI</p></td><td><p>Interno</p></td><td><p>Visitas</p></td><td><p></p></td></tr><tr><td><p>DGI/CGCOF</p></td><td><p>Externo</p></td><td><p>SCDP - Sistema de controle de diárias e passagens da administração pública federal</p></td><td><p></p></td></tr><tr><td><p>DGI/CGCOF</p></td><td><p>Externo</p></td><td><p>SIAFI - Sistema integrado de administração financeira</p></td><td><p>SFC/CGPRI</p></td></tr><tr><td><p>DGI/CGCOF</p></td><td><p>Externo</p></td><td><p>SIOP - Sistema integrado de planejamento e orçamento</p></td><td><p>SFC/CGPRI</p></td></tr><tr><td><p>DGI/CGCOF</p></td><td><p>Externo</p></td><td><p>Tesouro Gerencial</p></td><td><p>SFC/CGPRI</p></td></tr><tr><td><p>DGI/CGLCD</p></td><td><p>Externo</p></td><td><p>PGC - Sistema de planejamento e gerenciamento de contratações</p></td><td><p></p></td></tr><tr><td><p>DGI/CGLCD</p></td><td><p>Externo</p></td><td><p>SIASG - Sistema de integrado de administração e serviços gerais</p></td><td><p>DGI/CGLPE; SFC/CGPRI</p></td></tr><tr><td><p>DGI/CGLCD</p></td><td><p>Externo</p></td><td><p>SIASG DW - Sistema integrado de administração de serviços gerais (Data Warehouse)</p></td><td><p>SFC/CGPRI</p></td></tr><tr><td><p>DGI/CGLCD</p></td><td><p>Interno</p></td><td><p>Conta - Sistema de gestão de contratos</p></td><td><p></p></td></tr><tr><td><p>DGI/CGLPE</p></td><td><p>Externo</p></td><td><p>SIADS - Sistema integrado de administração de serviços</p></td><td><p></p></td></tr><tr><td><p>DGI/COGEP</p></td><td><p>Externo</p></td><td><p>AFD - Sistema de gestão de acesso</p></td><td><p></p></td></tr><tr><td><p>DGI/COGEP</p></td><td><p>Externo</p></td><td><p>e-Pessoal (Acesso pelo SIGAC - Sistema de gestão de acesso)</p></td><td><p></p></td></tr><tr><td><p>DGI/COGEP</p></td><td><p>Externo</p></td><td><p>GEFIP-SEFIP (Acesso pelo SIGAC - Sistema de gestão de acesso)</p></td><td><p></p></td></tr><tr><td><p>DGI/COGEP</p></td><td><p>Externo</p></td><td><p>SIAPE</p></td><td><p></p></td></tr><tr><td><p>DGI/COGEP</p></td><td><p>Externo</p></td><td><p>SIAPE DW</p></td><td><p>SFC/CGPRI</p></td></tr><tr><td><p>DGI/COGEP</p></td><td><p>Externo</p></td><td><p>SIAPE Extrator</p></td><td><p>SFC/CGPRI</p></td></tr><tr><td><p>DGI/COGEP</p></td><td><p>Externo</p></td><td><p>Siapenet</p></td><td><p>SFC/CGPRI</p></td></tr><tr><td><p>DGI/COGEP</p></td><td><p>Externo</p></td><td><p>SIGEPE -Sistema de gestão de pessoas da administração pública federal</p></td><td><p></p></td></tr><tr><td><p>DGI/COGEP</p></td><td><p>Externo</p></td><td><p>SIORG - Sistema de informações organizacionais do governo federal</p></td><td><p></p></td></tr><tr><td><p>DGI/COGEP</p></td><td><p>Interno</p></td><td><p>SIPAC - Sistema integrado de patrimônio, administração e contratos</p></td><td><p></p></td></tr><tr><td><p>DGI/COGEP/CGCAP</p></td><td><p>Interno</p></td><td><p>Portal interno de educação a distância da CGU</p></td><td><p></p></td></tr><tr><td><p>DGI/COGEP/CGCAP</p></td><td><p>Interno</p></td><td><p>Revista Eletrônica da CGU</p></td><td><p></p></td></tr><tr><td><p>DIPLAD</p></td><td><p>Interno</p></td><td><p>CGUProj - Gerenciamento de projetos</p></td><td><p></p></td></tr><tr><td><p>DIPLAD</p></td><td><p>Interno</p></td><td><p>Clarity - Plataforma de gestão de projetos/demandas</p></td><td><p></p></td></tr><tr><td><p>DIPLAD</p></td><td><p>Interno</p></td><td><p>DSPACE - Base de conhecimento</p></td><td><p></p></td></tr><tr><td><p>DIPLAD</p></td><td><p>Interno</p></td><td><p>Wiki DIPLAD</p></td><td><p></p></td></tr><tr><td><p>GMCGU</p></td><td><p>Interno</p></td><td><p>Sistema de gerenciamento de acordos de leniência</p></td><td><p></p></td></tr><tr><td><p>GMCGU/AINT</p></td><td><p>Interno</p></td><td><p>Conecta - Acompanhamento de foros e convenções internacionais</p></td><td><p></p></td></tr><tr><td><p>GMCGU/ASCOM</p></td><td><p>Interno</p></td><td><p>Clipping - Sistema de consolidação de notícias sobre a CGU</p></td><td><p></p></td></tr><tr><td><p>GMCGU/ASCOM</p></td><td><p>Interno</p></td><td><p>Intranet</p></td><td><p></p></td></tr><tr><td><p>GMCGU/ASCOM</p></td><td><p>Interno</p></td><td><p>Publicação de agenda de autoridades da CGU</p></td><td><p></p></td></tr><tr><td><p>GMCGU/ASCOM</p></td><td><p>Interno</p></td><td><p>Site oficial da CGU</p></td><td><p></p></td></tr><tr><td><p>OGU</p></td><td><p>Interno</p></td><td><p>Banco de Denúncias</p></td><td><p>CRG</p></td></tr><tr><td><p>OGU</p></td><td><p>Interno</p></td><td><p>Busca de Precedentes</p></td><td><p></p></td></tr><tr><td><p>OGU</p></td><td><p>Interno</p></td><td><p>e-Ouv - Chatbot</p></td><td><p></p></td></tr><tr><td><p>OGU</p></td><td><p>Interno</p></td><td><p>e-Ouv - Portal de conteúdos relacionados ao programa Simplifique!</p></td><td><p></p></td></tr><tr><td><p>OGU</p></td><td><p>Interno</p></td><td><p>e-Ouv - SGIA - Sistema Gerenciador da Inteligência Assistiva</p></td><td><p></p></td></tr><tr><td><p>OGU</p></td><td><p>Interno</p></td><td><p>e-Ouv - Sistema Nacional Informatizado em Ouvidoria</p></td><td><p></p></td></tr><tr><td><p>OGU</p></td><td><p>Interno</p></td><td><p>Portal das ouvidorias da administração pública federal</p></td><td><p></p></td></tr><tr><td><p>SCC/DIE</p></td><td><p>Externo</p></td><td><p>SINESP - Sistema nacional de informações de segurança pública</p></td><td><p></p></td></tr><tr><td><p>SCC/DIE</p></td><td><p>Interno</p></td><td><p>CGU Data - Ambiente de gestão de dados institucionais da CGU</p></td><td><p></p></td></tr><tr><td><p>SCC/DIE</p></td><td><p>Interno</p></td><td><p>Macros - Sistema de informação de apoio a ações de controle.</p></td><td><p>SCC/DIE</p></td></tr><tr><td><p>SCC/DIE</p></td><td><p>Interno</p></td><td><p>Malha fina convênios</p></td><td><p>SFC/CGLOT</p></td></tr><tr><td><p>SCC/DIE</p></td><td><p>Interno</p></td><td><p>Nomear - Sistema de consulta à nomeação</p></td><td><p></p></td></tr><tr><td><p>SCC/DIE</p></td><td><p>Interno</p></td><td><p>Pessoas expostas publicamente</p></td><td><p></p></td></tr><tr><td><p>SCC/DIE</p></td><td><p>Interno</p></td><td><p>Portal ODP - Plataforma de Informações do Observatório da despesa pública</p></td><td><p></p></td></tr><tr><td><p>SCC/DIE</p></td><td><p>Interno</p></td><td><p>STI -Sistema de transferência de informações</p></td><td><p></p></td></tr><tr><td><p>SCC/DIE</p></td><td><p>Interno</p></td><td><p>Web ODP</p></td><td><p></p></td></tr><tr><td><p>SCC/DOP</p></td><td><p>Interno</p></td><td><p>Argus - Sistema de gestão de quebra de sigilo bancário</p></td><td><p></p></td></tr><tr><td><p>SCC/DOP</p></td><td><p>Interno</p></td><td><p>Harpo - Sistema de operações especiais</p></td><td><p></p></td></tr><tr><td><p>SE</p></td><td><p>Interno</p></td><td><p>Iara - Sistema de modelagem e execução de processos de negócio</p></td><td><p></p></td></tr><tr><td><p>SE</p></td><td><p>Interno</p></td><td><p>Sistema de gerenciamento do Programa de Gestão de Demandas</p></td><td><p></p></td></tr><tr><td><p>SFC/CGATI</p></td><td><p>Interno</p></td><td><p>ALICE - Sistema de análise de editais</p></td><td><p></p></td></tr><tr><td><p>SFC/CGLOT</p></td><td><p>Interno</p></td><td><p>Malha fina convênios</p></td><td><p>SCC/DIE</p></td></tr><tr><td><p>SFC/CGPES</p></td><td><p>Interno</p></td><td><p>SCAP - Simulador de Aposentadorias do Servidor Público Federal</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPES</p></td><td><p>Interno</p></td><td><p>SGI - Sistema de Gestão de Informações da CGU - Módulo TCE</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPES</p></td><td><p>Interno</p></td><td><p>Trilhas</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>CNIS Cidadão - Sistema de gestão do cadastro nacional de informações sociais</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>RPB-BB - Sistema de repasses de programas governamentais provido pelo Banco do Brasil</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>SIAFI - Sistema integrado de administração financeira</p></td><td><p>DGI/CGCOF</p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>SIAFI Extrator - Sistema integrado de administração financeira (Extrator)</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>SIAPE DW</p></td><td><p>DGI/COGEP</p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>SIAPE Extrator</p></td><td><p>DGI/COGEP</p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>Siapenet</p></td><td><p>DGI/COGEP</p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>SIASG - Sistema de integrado de administração e serviços gerais</p></td><td><p>DGI/CGLCD</p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>SIASG DW - Sistema integrado de administração de serviços gerais (Data Warehouse)</p></td><td><p>DGI/CGLCD</p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>SIASG Treinamento - Sistema integrado de administração de serviços gerais (Treinamento)</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>SICONV - Sistema de gestão de convênios e contratos de repasse do governo federal</p></td><td><p></p></td></tr></table>
+| Unidade Gestora | Interno/Externo | Solução de TI | Gestão compartilhada |
+| --- | --- | --- | --- |
+| CRG | Interno | CGU-PJ - Sistema de Gestão de Processos de Responsabilização de Empresas |  |
+| CRG | Interno | Portal de corregedorias da administração pública federal |  |
+| CRG | Interno | Relatórios gerenciais de PAD e PAR |  |
+| CRG | Interno | SGI - Sistema de Gestão de Informações da CGU | DGI |
+| CRG | Interno | SGI - Sistema de Gestão de Informações da CGU - Módulo Correição |  |
+| CRG | Interno | SISCOR - Sistema de Gestão Correicional - Módulo Cadastro |  |
+| CRG | Interno | SISCOR - Sistema de Gestão Correicional - Módulo Consulta |  |
+| CRG | Interno | SISCOR - Sistema de Gestão Correicional - Módulo Treinamento |  |
+| CRG/CEIS | Interno | CEIS Cadastro - Sistema integrado de registro do CEIS/CNEP |  |
+| DGI | Externo | SIASG - Sistema de integrado de administração e serviços gerais | SFC/CGPRI |
+| DGI | Externo | SPIU-NET - Sistema de gerenciamento dos imóveis de uso especial da união | SFC/CGPRI |
+| DGI | Interno | Câmeras do berçário - Monitoramento do berçário da sede |  |
+| DGI | Interno | SEI - Sistema eletrônico de informações - Sistema de processo administrativo eletrônico |  |
+| DGI | Interno | SGI - Sistema de Gestão de Informações da CGU | CRG |
+| DGI | Interno | SGI - Sistema de Gestão de Informações da CGU - Módulo CGU Prod |  |
+| DGI | Interno | SGI - Sistema de Gestão de Informações da CGU - Módulo Numdoc |  |
+| DGI | Interno | SIGA - Sistema de administração dos sistemas (Técnica e Gestão) |  |
+| DGI | Interno | SIGRH - Sistema de gestão de recursos humanos |  |
+| DGI | Interno | Sistema de abertura de chamados técnicos para a terceirizada RCS Tecnologia - DGI |  |
+| DGI | Interno | Visitas |  |
+| DGI/CGCOF | Externo | SCDP - Sistema de controle de diárias e passagens da administração pública federal |  |
+| DGI/CGCOF | Externo | SIAFI - Sistema integrado de administração financeira | SFC/CGPRI |
+| DGI/CGCOF | Externo | SIOP - Sistema integrado de planejamento e orçamento | SFC/CGPRI |
+| DGI/CGCOF | Externo | Tesouro Gerencial | SFC/CGPRI |
+| DGI/CGLCD | Externo | PGC - Sistema de planejamento e gerenciamento de contratações |  |
+| DGI/CGLCD | Externo | SIASG - Sistema de integrado de administração e serviços gerais | DGI/CGLPE; SFC/CGPRI |
+| DGI/CGLCD | Externo | SIASG DW - Sistema integrado de administração de serviços gerais (Data Warehouse) | SFC/CGPRI |
+| DGI/CGLCD | Interno | Conta - Sistema de gestão de contratos |  |
+| DGI/CGLPE | Externo | SIADS - Sistema integrado de administração de serviços |  |
+| DGI/COGEP | Externo | AFD - Sistema de gestão de acesso |  |
+| DGI/COGEP | Externo | e-Pessoal (Acesso pelo SIGAC - Sistema de gestão de acesso) |  |
+| DGI/COGEP | Externo | GEFIP-SEFIP (Acesso pelo SIGAC - Sistema de gestão de acesso) |  |
+| DGI/COGEP | Externo | SIAPE |  |
+| DGI/COGEP | Externo | SIAPE DW | SFC/CGPRI |
+| DGI/COGEP | Externo | SIAPE Extrator | SFC/CGPRI |
+| DGI/COGEP | Externo | Siapenet | SFC/CGPRI |
+| DGI/COGEP | Externo | SIGEPE -Sistema de gestão de pessoas da administração pública federal |  |
+| DGI/COGEP | Externo | SIORG - Sistema de informações organizacionais do governo federal |  |
+| DGI/COGEP | Interno | SIPAC - Sistema integrado de patrimônio, administração e contratos |  |
+| DGI/COGEP/CGCAP | Interno | Portal interno de educação a distância da CGU |  |
+| DGI/COGEP/CGCAP | Interno | Revista Eletrônica da CGU |  |
+| DIPLAD | Interno | CGUProj - Gerenciamento de projetos |  |
+| DIPLAD | Interno | Clarity - Plataforma de gestão de projetos/demandas |  |
+| DIPLAD | Interno | DSPACE - Base de conhecimento |  |
+| DIPLAD | Interno | Wiki DIPLAD |  |
+| GMCGU | Interno | Sistema de gerenciamento de acordos de leniência |  |
+| GMCGU/AINT | Interno | Conecta - Acompanhamento de foros e convenções internacionais |  |
+| GMCGU/ASCOM | Interno | Clipping - Sistema de consolidação de notícias sobre a CGU |  |
+| GMCGU/ASCOM | Interno | Intranet |  |
+| GMCGU/ASCOM | Interno | Publicação de agenda de autoridades da CGU |  |
+| GMCGU/ASCOM | Interno | Site oficial da CGU |  |
+| OGU | Interno | Banco de Denúncias | CRG |
+| OGU | Interno | Busca de Precedentes |  |
+| OGU | Interno | e-Ouv - Chatbot |  |
+| OGU | Interno | e-Ouv - Portal de conteúdos relacionados ao programa Simplifique! |  |
+| OGU | Interno | e-Ouv - SGIA - Sistema Gerenciador da Inteligência Assistiva |  |
+| OGU | Interno | e-Ouv - Sistema Nacional Informatizado em Ouvidoria |  |
+| OGU | Interno | Portal das ouvidorias da administração pública federal |  |
+| SCC/DIE | Externo | SINESP - Sistema nacional de informações de segurança pública |  |
+| SCC/DIE | Interno | CGU Data - Ambiente de gestão de dados institucionais da CGU |  |
+| SCC/DIE | Interno | Macros - Sistema de informação de apoio a ações de controle. | SCC/DIE |
+| SCC/DIE | Interno | Malha fina convênios | SFC/CGLOT |
+| SCC/DIE | Interno | Nomear - Sistema de consulta à nomeação |  |
+| SCC/DIE | Interno | Pessoas expostas publicamente |  |
+| SCC/DIE | Interno | Portal ODP - Plataforma de Informações do Observatório da despesa pública |  |
+| SCC/DIE | Interno | STI -Sistema de transferência de informações |  |
+| SCC/DIE | Interno | Web ODP |  |
+| SCC/DOP | Interno | Argus - Sistema de gestão de quebra de sigilo bancário |  |
+| SCC/DOP | Interno | Harpo - Sistema de operações especiais |  |
+| SE | Interno | Iara - Sistema de modelagem e execução de processos de negócio |  |
+| SE | Interno | Sistema de gerenciamento do Programa de Gestão de Demandas |  |
+| SFC/CGATI | Interno | ALICE - Sistema de análise de editais |  |
+| SFC/CGLOT | Interno | Malha fina convênios | SCC/DIE |
+| SFC/CGPES | Interno | SCAP - Simulador de Aposentadorias do Servidor Público Federal |  |
+| SFC/CGPES | Interno | SGI - Sistema de Gestão de Informações da CGU - Módulo TCE |  |
+| SFC/CGPES | Interno | Trilhas |  |
+| SFC/CGPRI | Externo | CNIS Cidadão - Sistema de gestão do cadastro nacional de informações sociais |  |
+| SFC/CGPRI | Externo | RPB-BB - Sistema de repasses de programas governamentais provido pelo Banco do Brasil |  |
+| SFC/CGPRI | Externo | SIAFI - Sistema integrado de administração financeira | DGI/CGCOF |
+| SFC/CGPRI | Externo | SIAFI Extrator - Sistema integrado de administração financeira (Extrator) |  |
+| SFC/CGPRI | Externo | SIAPE DW | DGI/COGEP |
+| SFC/CGPRI | Externo | SIAPE Extrator | DGI/COGEP |
+| SFC/CGPRI | Externo | Siapenet | DGI/COGEP |
+| SFC/CGPRI | Externo | SIASG - Sistema de integrado de administração e serviços gerais | DGI/CGLCD |
+| SFC/CGPRI | Externo | SIASG DW - Sistema integrado de administração de serviços gerais (Data Warehouse) | DGI/CGLCD |
+| SFC/CGPRI | Externo | SIASG Treinamento - Sistema integrado de administração de serviços gerais (Treinamento) |  |
+| SFC/CGPRI | Externo | SICONV - Sistema de gestão de convênios e contratos de repasse do governo federal |  |
 
-<table><tr></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>SIOP - Sistema integrado de planejamento e orçamento</p></td><td><p>DGI/CGCOF</p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>Sistemas Dataprev</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>SPIU-NET - Sistema de gerenciamento dos imóveis de uso especial da união</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Externo</p></td><td><p>Tesouro Gerencial</p></td><td><p>DGI/CGCOF</p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Interno</p></td><td><p>BDI (Antigo)</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Interno</p></td><td><p>e-Aud - Sistema de gestão de auditoria</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Interno</p></td><td><p>Monitor - Sistema de monitoramento de recomendações de auditoria</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Interno</p></td><td><p>Novo Ativa</p></td><td><p></p></td></tr><tr><td><p>SFC/CGPRI</p></td><td><p>Interno</p></td><td><p>Publicação de relatórios de auditoria</p></td><td><p></p></td></tr><tr><td><p>STPC</p></td><td><p>Interno</p></td><td><p>Consulta e-Sic</p></td><td><p></p></td></tr><tr><td><p>STPC</p></td><td><p>Interno</p></td><td><p>EBT - Portal da Escala Brasil Transparente</p></td><td><p></p></td></tr><tr><td><p>STPC</p></td><td><p>Interno</p></td><td><p>e-Sic - Sistema eletrônico do serviço de informação ao cidadão</p></td><td><p></p></td></tr><tr><td><p>STPC</p></td><td><p>Interno</p></td><td><p>Forum SIC</p></td><td><p></p></td></tr><tr><td><p>STPC</p></td><td><p>Interno</p></td><td><p>Governo Aberto - Portal de parcerias para governo aberto (OGP)</p></td><td><p></p></td></tr><tr><td><p>STPC</p></td><td><p>Interno</p></td><td><p>Portal da Transparência - Portal de publicação de informações do governo federal</p></td><td><p></p></td></tr><tr><td><p>STPC</p></td><td><p>Interno</p></td><td><p>Portal de acesso a informação</p></td><td><p></p></td></tr><tr><td><p>STPC</p></td><td><p>Interno</p></td><td><p>Portal educação combate à corrupção</p></td><td><p></p></td></tr><tr><td><p>STPC</p></td><td><p>Interno</p></td><td><p>SECI - Sistema eletrônico de prevenção de conflito de interesses Governo Federal</p></td><td><p></p></td></tr><tr><td><p>STPC</p></td><td><p>Interno</p></td><td><p>Sistema de gestão do programa Pro-ética</p></td><td><p></p></td></tr><tr><td><p>STPC/DTC/CFECS</p></td><td><p>Interno</p></td><td><p>Gerenciamento de concursos realizados pela CGU</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Externo</p></td><td><p>REDE SERPRO - Portal de acesso aos sistemas de mainframe do Serpro</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Antispam</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>CADU - Sistema de cadastro de usuários externos</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Connectit</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Correio</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Elasticsearch</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Extranet</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Formulários Apps</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Guia de sistemas</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>HPSM - HP Service Manager</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Internet</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Jenkins</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Karpersky</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Kubernetes IDC</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Kubernetes Sede</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Limesurvey - Gestão de formulários e questionários</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Mensageria</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Portal da Transparência - Controle E-mail</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Portal de Serviços da CGU</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Rede Wifi</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Sistema de publicação de painéis internos baseado em Qlikview</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Videoconferência</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>VPN</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Wiki CGU</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Wiki DTI</p></td><td><p></p></td></tr><tr><td><p>DTI</p></td><td><p>Interno</p></td><td><p>Wikis</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>Alfresco (SGI)</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>Artifactory - Armazena bibliotecas utilizadas pelos sistemas</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>Catálogo de web services</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>Forum CGU - Fórum compartilhado com usuários externos</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>FTP - Plataforma de publicação de arquivos FTP interno da CGU</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>Gitlab Externo</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>Gitlab Interno</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>Icescrum - Utilizado para planejamento e execução da sprint</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>Interface Carga</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>Portal da Transparência - Sistema de gestão de mala direta de convênios</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>Relatórios em reporting services</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>SOLR - Ferramenta de indexação de informações</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>Sonar - Realiza análise de qualidade de código</p></td><td><p></p></td></tr><tr><td><p>DTI/CGSIS</p></td><td><p>Interno</p></td><td><p>Team Foundation - Controle de ciclo de vida de aplicações</p></td><td><p></p></td></tr><tr><td><p>DTI/CGTEC</p></td><td><p>Interno</p></td><td><p>Acesso - Sistema de gestão de acessos</p></td><td><p></p></td></tr><tr><td><p>DTI/CGTEC</p></td><td><p>Interno</p></td><td><p>Airwave - Cadastro Wi-Fi Visitante</p></td><td><p></p></td></tr><tr><td><p>DTI/CGTEC</p></td><td><p>Interno</p></td><td><p>Aplicação de troca de senhas</p></td><td><p></p></td></tr><tr><td><p>DTI/CGTEC</p></td><td><p>Interno</p></td><td><p>Correios expresso</p></td><td><p></p></td></tr><tr><td><p>DTI/CGTEC</p></td><td><p>Interno</p></td><td><p>HPOO</p></td><td><p></p></td></tr><tr><td><p>DTI/CGTEC</p></td><td><p>Interno</p></td><td><p>Monitoramento</p></td><td><p></p></td></tr><tr><td><p>DTI/CGTEC</p></td><td><p>Interno</p></td><td><p>Opendcim</p></td><td><p></p></td></tr><tr><td><p>DTI/CGTEC</p></td><td><p>Interno</p></td><td><p>SGI - Sistema de Gestão de Informações da CGU - Módulo Gestão de Chefes</p></td><td><p></p></td></tr><tr><td><p>DTI/CGTEC</p></td><td><p>Interno</p></td><td><p>Teampass</p></td><td><p></p></td></tr><tr><td><p>DTI/CGTEC</p></td><td><p>Interno</p></td><td><p>Trafip</p></td><td><p></p></td></tr><tr><td><p>DTI/CGTEC</p></td><td><p>Interno</p></td><td><p>Wiki Algar</p></td><td><p></p></td></tr><tr><td><p>DTI/CGTEC</p></td><td><p>Interno</p></td><td><p>Zabbix Legado</p></td><td><p></p></td></tr></table>
+| SFC/CGPRI | Externo | SIOP - Sistema integrado de planejamento e orçamento | DGI/CGCOF |
+| --- | --- | --- | --- |
+| SFC/CGPRI | Externo | Sistemas Dataprev |  |
+| SFC/CGPRI | Externo | SPIU-NET - Sistema de gerenciamento dos imóveis de uso especial da união |  |
+| SFC/CGPRI | Externo | Tesouro Gerencial | DGI/CGCOF |
+| SFC/CGPRI | Interno | BDI (Antigo) |  |
+| SFC/CGPRI | Interno | e-Aud - Sistema de gestão de auditoria |  |
+| SFC/CGPRI | Interno | Monitor - Sistema de monitoramento de recomendações de auditoria |  |
+| SFC/CGPRI | Interno | Novo Ativa |  |
+| SFC/CGPRI | Interno | Publicação de relatórios de auditoria |  |
+| STPC | Interno | Consulta e-Sic |  |
+| STPC | Interno | EBT - Portal da Escala Brasil Transparente |  |
+| STPC | Interno | e-Sic - Sistema eletrônico do serviço de informação ao cidadão |  |
+| STPC | Interno | Forum SIC |  |
+| STPC | Interno | Governo Aberto - Portal de parcerias para governo aberto (OGP) |  |
+| STPC | Interno | Portal da Transparência - Portal de publicação de informações do governo federal |  |
+| STPC | Interno | Portal de acesso a informação |  |
+| STPC | Interno | Portal educação combate à corrupção |  |
+| STPC | Interno | SECI - Sistema eletrônico de prevenção de conflito de interesses Governo Federal |  |
+| STPC | Interno | Sistema de gestão do programa Pro-ética |  |
+| STPC/DTC/CFECS | Interno | Gerenciamento de concursos realizados pela CGU |  |
+| DTI | Externo | REDE SERPRO - Portal de acesso aos sistemas de mainframe do Serpro |  |
+| DTI | Interno | Antispam |  |
+| DTI | Interno | CADU - Sistema de cadastro de usuários externos |  |
+| DTI | Interno | Connectit |  |
+| DTI | Interno | Correio |  |
+| DTI | Interno | Elasticsearch |  |
+| DTI | Interno | Extranet |  |
+| DTI | Interno | Formulários Apps |  |
+| DTI | Interno | Guia de sistemas |  |
+| DTI | Interno | HPSM - HP Service Manager |  |
+| DTI | Interno | Internet |  |
+| DTI | Interno | Jenkins |  |
+| DTI | Interno | Karpersky |  |
+| DTI | Interno | Kubernetes IDC |  |
+| DTI | Interno | Kubernetes Sede |  |
+| DTI | Interno | Limesurvey - Gestão de formulários e questionários |  |
+| DTI | Interno | Mensageria |  |
+| DTI | Interno | Portal da Transparência - Controle E-mail |  |
+| DTI | Interno | Portal de Serviços da CGU |  |
+| DTI | Interno | Rede Wifi |  |
+| DTI | Interno | Sistema de publicação de painéis internos baseado em Qlikview |  |
+| DTI | Interno | Videoconferência |  |
+| DTI | Interno | VPN |  |
+| DTI | Interno | Wiki CGU |  |
+| DTI | Interno | Wiki DTI |  |
+| DTI | Interno | Wikis |  |
+| DTI/CGSIS | Interno | Alfresco (SGI) |  |
+| DTI/CGSIS | Interno | Artifactory - Armazena bibliotecas utilizadas pelos sistemas |  |
+| DTI/CGSIS | Interno | Catálogo de web services |  |
+| DTI/CGSIS | Interno | Forum CGU - Fórum compartilhado com usuários externos |  |
+| DTI/CGSIS | Interno | FTP - Plataforma de publicação de arquivos FTP interno da CGU |  |
+| DTI/CGSIS | Interno | Gitlab Externo |  |
+| DTI/CGSIS | Interno | Gitlab Interno |  |
+| DTI/CGSIS | Interno | Icescrum - Utilizado para planejamento e execução da sprint |  |
+| DTI/CGSIS | Interno | Interface Carga |  |
+| DTI/CGSIS | Interno | Portal da Transparência - Sistema de gestão de mala direta de convênios |  |
+| DTI/CGSIS | Interno | Relatórios em reporting services |  |
+| DTI/CGSIS | Interno | SOLR - Ferramenta de indexação de informações |  |
+| DTI/CGSIS | Interno | Sonar - Realiza análise de qualidade de código |  |
+| DTI/CGSIS | Interno | Team Foundation - Controle de ciclo de vida de aplicações |  |
+| DTI/CGTEC | Interno | Acesso - Sistema de gestão de acessos |  |
+| DTI/CGTEC | Interno | Airwave - Cadastro Wi-Fi Visitante |  |
+| DTI/CGTEC | Interno | Aplicação de troca de senhas |  |
+| DTI/CGTEC | Interno | Correios expresso |  |
+| DTI/CGTEC | Interno | HPOO |  |
+| DTI/CGTEC | Interno | Monitoramento |  |
+| DTI/CGTEC | Interno | Opendcim |  |
+| DTI/CGTEC | Interno | SGI - Sistema de Gestão de Informações da CGU - Módulo Gestão de Chefes |  |
+| DTI/CGTEC | Interno | Teampass |  |
+| DTI/CGTEC | Interno | Trafip |  |
+| DTI/CGTEC | Interno | Wiki Algar |  |
+| DTI/CGTEC | Interno | Zabbix Legado |  |

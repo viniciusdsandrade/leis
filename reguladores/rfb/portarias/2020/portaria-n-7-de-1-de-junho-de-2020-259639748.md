@@ -21,7 +21,9 @@ O SUPERVISOR DA EQUIPE REGIONAL DE PARCELAMENTOS FAZENDÁRIOS, tendo em vista a 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso V da Lei nº 9.964, de 10 de abril de 2000 - decretação de falência, extinção, pela liquidação, ou cisão da pessoa jurídica - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>00.983.895/0001-21</p></td><td><p>CALCADOS SANTO ANTONIO E ARTIGOS ESPORTIVOS LTDA</p></td><td><p>10840.723619/2020-18</p></td><td><p>01/07/2014</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 00.983.895/0001-21 | CALCADOS SANTO ANTONIO E ARTIGOS ESPORTIVOS LTDA | 10840.723619/2020-18 | 01/07/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

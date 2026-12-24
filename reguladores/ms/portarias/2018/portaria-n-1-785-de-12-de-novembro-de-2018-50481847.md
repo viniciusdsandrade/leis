@@ -39,4 +39,58 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município/Estado</p></td><td><p>Valor anual (R$)</p></td></tr><tr><td><p>MG</p></td><td><p>310160</p></td><td><p>Alfenas</p></td><td><p>8.931.334,80</p></td></tr><tr><td><p>MG</p></td><td><p>310350</p></td><td><p>Araguari</p></td><td><p>3.114.338,52</p></td></tr><tr><td><p>MG</p></td><td><p>310400</p></td><td><p>Araxá</p></td><td><p>4.252.438,08</p></td></tr><tr><td><p>MG</p></td><td><p>310560</p></td><td><p>Barbacena</p></td><td><p>5.338.790,16</p></td></tr><tr><td><p>MG</p></td><td><p>310620</p></td><td><p>Belo Horizonte</p></td><td><p>80.897.764,20</p></td></tr><tr><td><p>MG</p></td><td><p>310670</p></td><td><p>Betim</p></td><td><p>14.708.911,92</p></td></tr><tr><td><p>MG</p></td><td><p>310740</p></td><td><p>Bom Despacho</p></td><td><p>4.069.932,60</p></td></tr><tr><td><p>MG</p></td><td><p>310860</p></td><td><p>Brasília de Minas</p></td><td><p>6.165.089,04</p></td></tr><tr><td><p>MG</p></td><td><p>311120</p></td><td><p>Campo Belo</p></td><td><p>4.680.365,16</p></td></tr><tr><td><p>MG</p></td><td><p>311340</p></td><td><p>Caratinga</p></td><td><p>5.898.597,48</p></td></tr><tr><td><p>MG</p></td><td><p>311530</p></td><td><p>Cataguases</p></td><td><p>2.415.087,00</p></td></tr><tr><td><p>MG</p></td><td><p>311830</p></td><td><p>Conselheiro Lafaiete</p></td><td><p>4.837.048,44</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>Contagem</p></td><td><p>19.146.025,56</p></td></tr><tr><td><p>MG</p></td><td><p>312090</p></td><td><p>Curvelo</p></td><td><p>4.925.355,24</p></td></tr><tr><td><p>MG</p></td><td><p>312160</p></td><td><p>Diamantina</p></td><td><p>3.515.973,36</p></td></tr><tr><td><p>MG</p></td><td><p>312230</p></td><td><p>Divinópolis</p></td><td><p>7.439.890,80</p></td></tr><tr><td><p>MG</p></td><td><p>312710</p></td><td><p>Frutal</p></td><td><p>2.135.826,24</p></td></tr><tr><td><p>MG</p></td><td><p>312770</p></td><td><p>Governador Valadares</p></td><td><p>13.463.067,36</p></td></tr><tr><td><p>MG</p></td><td><p>312870</p></td><td><p>Guaxupé</p></td><td><p>3.375.219,72</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>Ipatinga</p></td><td><p>11.627.274,72</p></td></tr><tr><td><p>MG</p></td><td><p>313170</p></td><td><p>Itabira</p></td><td><p>6.067.746,00</p></td></tr><tr><td><p>MG</p></td><td><p>313240</p></td><td><p>Itajubá</p></td><td><p>5.304.411,84</p></td></tr><tr><td><p>MG</p></td><td><p>313380</p></td><td><p>Itaúna</p></td><td><p>3.389.386,92</p></td></tr><tr><td><p>MG</p></td><td><p>313420</p></td><td><p>Ituiutaba</p></td><td><p>4.530.034,68</p></td></tr><tr><td><p>MG</p></td><td><p>313510</p></td><td><p>Janaúba</p></td><td><p>5.737.696,92</p></td></tr><tr><td><p>MG</p></td><td><p>313620</p></td><td><p>João Monlevade</p></td><td><p>5.597.454,48</p></td></tr><tr><td><p>MG</p></td><td><p>313670</p></td><td><p>Juiz de Fora</p></td><td><p>15.518.517,24</p></td></tr><tr><td><p>MG</p></td><td><p>313820</p></td><td><p>Lavras</p></td><td><p>5.189.509,08</p></td></tr><tr><td><p>MG</p></td><td><p>313940</p></td><td><p>Manhuaçu</p></td><td><p>6.629.653,44</p></td></tr><tr><td><p>MG</p></td><td><p>314330</p></td><td><p>Montes Claros</p></td><td><p>10.222.097,16</p></td></tr><tr><td><p>MG</p></td><td><p>314710</p></td><td><p>Pará de Minas</p></td><td><p>2.469.786,60</p></td></tr><tr><td><p>MG</p></td><td><p>314700</p></td><td><p>Paracatu</p></td><td><p>1.427.566,92</p></td></tr><tr><td><p>MG</p></td><td><p>314800</p></td><td><p>Patos de Minas</p></td><td><p>5.977.114,56</p></td></tr><tr><td><p>MG</p></td><td><p>314810</p></td><td><p>Patrocínio</p></td><td><p>4.202.974,08</p></td></tr><tr><td><p>MG</p></td><td><p>315120</p></td><td><p>Pirapora</p></td><td><p>2.463.909,00</p></td></tr><tr><td><p>MG</p></td><td><p>315180</p></td><td><p>Poços de Caldas</p></td><td><p>2.922.691,44</p></td></tr><tr><td><p>MG</p></td><td><p>315210</p></td><td><p>Ponte Nova</p></td><td><p>4.825.001,52</p></td></tr><tr><td><p>MG</p></td><td><p>315250</p></td><td><p>Pouso Alegre</p></td><td><p>5.697.320,76</p></td></tr><tr><td><p>MG</p></td><td><p>315700</p></td><td><p>Salinas</p></td><td><p>2.938.191,72</p></td></tr><tr><td><p>MG</p></td><td><p>316250</p></td><td><p>São João del Rei</p></td><td><p>5.144.945,64</p></td></tr><tr><td><p>MG</p></td><td><p>316370</p></td><td><p>São Lourenço</p></td><td><p>5.114.682,36</p></td></tr><tr><td><p>MG</p></td><td><p>316470</p></td><td><p>São Sebastião do Paraíso</p></td><td><p>3.131.402,64</p></td></tr><tr><td><p>MG</p></td><td><p>316720</p></td><td><p>Sete Lagoas</p></td><td><p>6.068.622,60</p></td></tr><tr><td><p>MG</p></td><td><p>316860</p></td><td><p>Teófilo Otoni</p></td><td><p>9.228.727,68</p></td></tr><tr><td><p>MG</p></td><td><p>316930</p></td><td><p>Três Corações</p></td><td><p>3.378.728,64</p></td></tr><tr><td><p>MG</p></td><td><p>317010</p></td><td><p>Uberaba</p></td><td><p>6.427.898,76</p></td></tr><tr><td><p>MG</p></td><td><p>317020</p></td><td><p>Uberlândia</p></td><td><p>16.553.580,00</p></td></tr><tr><td><p>MG</p></td><td><p>317040</p></td><td><p>Unaí</p></td><td><p>2.879.944,32</p></td></tr><tr><td><p>MG</p></td><td><p>317070</p></td><td><p>Varginha</p></td><td><p>5.320.217,28</p></td></tr><tr><td><p>MG</p></td><td><p>317130</p></td><td><p>Viçosa</p></td><td><p>3.627.349,08</p></td></tr><tr><td><p>Total Gestão Municipal</p></td><td><p>378.925.493,76</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>Gestão Estadual MG</p></td><td><p>46.154.399,28</p></td></tr><tr><td><p>Total do Estado MG</p></td><td><p>425.079.893,04</p></td></tr></table>
+| UF | IBGE | Município/Estado | Valor anual (R$) |
+| --- | --- | --- | --- |
+| MG | 310160 | Alfenas | 8.931.334,80 |
+| MG | 310350 | Araguari | 3.114.338,52 |
+| MG | 310400 | Araxá | 4.252.438,08 |
+| MG | 310560 | Barbacena | 5.338.790,16 |
+| MG | 310620 | Belo Horizonte | 80.897.764,20 |
+| MG | 310670 | Betim | 14.708.911,92 |
+| MG | 310740 | Bom Despacho | 4.069.932,60 |
+| MG | 310860 | Brasília de Minas | 6.165.089,04 |
+| MG | 311120 | Campo Belo | 4.680.365,16 |
+| MG | 311340 | Caratinga | 5.898.597,48 |
+| MG | 311530 | Cataguases | 2.415.087,00 |
+| MG | 311830 | Conselheiro Lafaiete | 4.837.048,44 |
+| MG | 311860 | Contagem | 19.146.025,56 |
+| MG | 312090 | Curvelo | 4.925.355,24 |
+| MG | 312160 | Diamantina | 3.515.973,36 |
+| MG | 312230 | Divinópolis | 7.439.890,80 |
+| MG | 312710 | Frutal | 2.135.826,24 |
+| MG | 312770 | Governador Valadares | 13.463.067,36 |
+| MG | 312870 | Guaxupé | 3.375.219,72 |
+| MG | 313130 | Ipatinga | 11.627.274,72 |
+| MG | 313170 | Itabira | 6.067.746,00 |
+| MG | 313240 | Itajubá | 5.304.411,84 |
+| MG | 313380 | Itaúna | 3.389.386,92 |
+| MG | 313420 | Ituiutaba | 4.530.034,68 |
+| MG | 313510 | Janaúba | 5.737.696,92 |
+| MG | 313620 | João Monlevade | 5.597.454,48 |
+| MG | 313670 | Juiz de Fora | 15.518.517,24 |
+| MG | 313820 | Lavras | 5.189.509,08 |
+| MG | 313940 | Manhuaçu | 6.629.653,44 |
+| MG | 314330 | Montes Claros | 10.222.097,16 |
+| MG | 314710 | Pará de Minas | 2.469.786,60 |
+| MG | 314700 | Paracatu | 1.427.566,92 |
+| MG | 314800 | Patos de Minas | 5.977.114,56 |
+| MG | 314810 | Patrocínio | 4.202.974,08 |
+| MG | 315120 | Pirapora | 2.463.909,00 |
+| MG | 315180 | Poços de Caldas | 2.922.691,44 |
+| MG | 315210 | Ponte Nova | 4.825.001,52 |
+| MG | 315250 | Pouso Alegre | 5.697.320,76 |
+| MG | 315700 | Salinas | 2.938.191,72 |
+| MG | 316250 | São João del Rei | 5.144.945,64 |
+| MG | 316370 | São Lourenço | 5.114.682,36 |
+| MG | 316470 | São Sebastião do Paraíso | 3.131.402,64 |
+| MG | 316720 | Sete Lagoas | 6.068.622,60 |
+| MG | 316860 | Teófilo Otoni | 9.228.727,68 |
+| MG | 316930 | Três Corações | 3.378.728,64 |
+| MG | 317010 | Uberaba | 6.427.898,76 |
+| MG | 317020 | Uberlândia | 16.553.580,00 |
+| MG | 317040 | Unaí | 2.879.944,32 |
+| MG | 317070 | Varginha | 5.320.217,28 |
+| MG | 317130 | Viçosa | 3.627.349,08 |
+| Total Gestão Municipal | 378.925.493,76 |  |  |
+| MG | 310000 | Gestão Estadual MG | 46.154.399,28 |
+| Total do Estado MG | 425.079.893,04 |  |  |

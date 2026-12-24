@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE / RG</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>PABLO BARRERA ROWLEY</p></td><td><p>G0102867</p></td><td><p>3500921</p></td><td><p>25000.067208/2014-43</p></td></tr></table>
+| NOME | RNE / RG | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| PABLO BARRERA ROWLEY | G0102867 | 3500921 | 25000.067208/2014-43 |

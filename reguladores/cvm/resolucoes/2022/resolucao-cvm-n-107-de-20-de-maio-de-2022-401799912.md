@@ -39,7 +39,27 @@ PROPRIEDADE PARA INVESTIMENTO
 
 Correlação às Normas Internacionais de Contabilidade - IAS 40
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>5 - 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>16 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MENSURAÇÃO NO RECONHECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>20 - 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MENSURAÇÃO APÓS RECONHECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>30 - 56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Política contábil</p></td>      <td rowspan="1" colspan="1"><p>30 - 32C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Método do valor justo</p></td>      <td rowspan="1" colspan="1"><p>33 - 55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Incapacidade de determinar confiavelmente o justo valor</p></td>      <td rowspan="1" colspan="1"><p>53 - 55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Método do custo</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>57 - 65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALIENAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>66 - 73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>74 - 79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Método do valor justo e método do custo</p></td>      <td rowspan="1" colspan="1"><p>74 - 79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Método do valor justo</p></td>      <td rowspan="1" colspan="1"><p>76 - 78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Método do custo</p></td>      <td rowspan="1" colspan="1"><p>79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISPOSIÇÕES TRANSITÓRIAS</p></td>      <td rowspan="1" colspan="1"><p>80 - 84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Método do valor justo</p></td>      <td rowspan="1" colspan="1"><p>80 - 82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Método do custo</p></td>      <td rowspan="1" colspan="1"><p>83 - 84</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 - 4 |
+| DEFINIÇÕES | 5 - 15 |
+| RECONHECIMENTO | 16 - 19 |
+| MENSURAÇÃO NO RECONHECIMENTO | 20 - 29 |
+| MENSURAÇÃO APÓS RECONHECIMENTO | 30 - 56 |
+| Política contábil | 30 - 32C |
+| Método do valor justo | 33 - 55 |
+| Incapacidade de determinar confiavelmente o justo valor | 53 - 55 |
+| Método do custo | 56 |
+| TRANSFERÊNCIA | 57 - 65 |
+| ALIENAÇÃO | 66 - 73 |
+| DIVULGAÇÃO | 74 - 79 |
+| Método do valor justo e método do custo | 74 - 79 |
+| Método do valor justo | 76 - 78 |
+| Método do custo | 79 |
+| DISPOSIÇÕES TRANSITÓRIAS | 80 - 84 |
+| Método do valor justo | 80 - 82 |
+| Método do custo | 83 - 84 |
 
 Objetivo
 

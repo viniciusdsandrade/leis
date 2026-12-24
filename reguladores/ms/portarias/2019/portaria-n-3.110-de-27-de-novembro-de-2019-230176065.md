@@ -57,4 +57,9 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CENTRO DE ATENÇÃO PSICOSSOCIAL
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AP</p></td><td><p>SANTANA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE SANTANA</p></td><td><p>11193442000119004</p></td><td><p>26750004</p></td><td><p>1.313.000,00</p></td><td><p>1.313.000,00</p></td><td><p>10302201585350016</p></td></tr><tr><td><p>MS</p></td><td><p>AMAMBAI</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE AMAMBAI</p></td><td><p>13823697000119012</p></td><td><p>14450001</p></td><td><p>1.312.000,00</p></td><td><p>1.312.000,00</p></td><td><p>10302201585350054</p></td></tr><tr><td><p>RR</p></td><td><p>BOA VISTA</p></td><td><p>FUNDO ESTADUAL DE SAUDE DO ESTADO RORAIMA</p></td><td><p>05370016000119022</p></td><td><p>30660012</p></td><td><p>1.529.000,00</p></td><td><p>1.529.000,00</p></td><td><p>10302201585350014</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>4.154.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AP | SANTANA | FUNDO MUNICIPAL DE SAUDE DE SANTANA | 11193442000119004 | 26750004 | 1.313.000,00 | 1.313.000,00 | 10302201585350016 |
+| MS | AMAMBAI | FUNDO MUNICIPAL DE SAUDE DE AMAMBAI | 13823697000119012 | 14450001 | 1.312.000,00 | 1.312.000,00 | 10302201585350054 |
+| RR | BOA VISTA | FUNDO ESTADUAL DE SAUDE DO ESTADO RORAIMA | 05370016000119022 | 30660012 | 1.529.000,00 | 1.529.000,00 | 10302201585350014 |
+| TOTAL | 3 PROPOSTAS |  | 4.154.000,00 |  |  |  |  |

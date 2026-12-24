@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41455/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41455/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41455"
-sha256_texto: "7cb5037fbbb42b60bf5ce33dcce8ac7568111ac1b1376eb095b4d85308adcd6a"
+sha256_texto: "f9493cc9dd5fe9e0ce4172da9b8fcc2ef2cf253ec3a40a0aea856723507b320d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/IMP nº 8, de 26 de abril de 2013
@@ -45,4 +45,6 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>03.822.148/0001-08    </p>    </td>    <td>    <p>23.432.107/0001-04    </p>    </td>    <td>    <p>35.180.249/0001-00    </p>    </td>   </tr>   <tr>    <td>    <p>41.375.163/0001-36    </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 03.822.148/0001-08 | 23.432.107/0001-04 | 35.180.249/0001-00 |
+| --- | --- | --- |
+| 41.375.163/0001-36 |  |  |

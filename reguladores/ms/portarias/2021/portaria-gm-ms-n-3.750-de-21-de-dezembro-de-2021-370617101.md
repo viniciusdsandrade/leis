@@ -29,7 +29,12 @@ Considerando a Nota Técnica n° 143/2021/CGRA/DRAC/SAES/MS, de 3 de dezembro de
 
 **Art. 1º** Fica habilitado o Município de Campo Grande/MS a receber o recurso incluído no Bloco de de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporado ao limite financeiro de Média e Alta Complexidade (MAC), destinado ao custeio da central de regulação de consultas e exames (ambulatorial), conforme descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Estado/Município</p></td>      <td rowspan="1" colspan="1"><p>Central de Regulação</p></td>      <td rowspan="1" colspan="1"><p>Código CNES</p></td>      <td rowspan="1" colspan="1"><p>Porte</p></td>      <td rowspan="1" colspan="1"><p>Valor Mensal</p></td>      <td rowspan="1" colspan="1"><p>Valor Anual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>5002704</p></td>      <td rowspan="1" colspan="1"><p>SMS</p></td>      <td rowspan="1" colspan="1"><p>Campo Grande</p></td>      <td rowspan="1" colspan="1"><p>Ambulatorial</p></td>      <td rowspan="1" colspan="1"><p>7099428</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>27.900,00</p></td>      <td rowspan="1" colspan="1"><p>334.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>27.900,00</p></td>      <td rowspan="1" colspan="1"><p>334.800,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Entidade</td><td>Estado/Município</td><td>Central de Regulação</td><td>Código CNES</td><td>Porte</td><td>Valor Mensal</td><td>Valor Anual</td></tr>
+<tr><td>MS</td><td>5002704</td><td>SMS</td><td>Campo Grande</td><td>Ambulatorial</td><td>7099428</td><td>III</td><td>27.900,00</td><td>334.800,00</td></tr>
+<tr><td colspan="4"></td><td></td><td></td><td>TOTAL</td><td>27.900,00</td><td>334.800,00</td></tr>
+</table>
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, regular e automática, dos montantes descritos no art. 1º, em parcelas mensais para Fundo Municipal de Saúde correspondente.
 

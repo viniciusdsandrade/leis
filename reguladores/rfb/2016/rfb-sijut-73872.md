@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73872/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73872/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73872"
-sha256_texto: "01f59f081ba38f39ac2bf7815f8fc6a1bfd7a8847553391637e3c0277054fc32"
+sha256_texto: "d671d7fbb1ce15d8be503517e67001dab694bf653a79918791970696bd7142bb"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 59, de 13 de maio de 2016
@@ -27,6 +27,10 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			  			Marca  			Comercial  		</td>  		<td>  			  			Características  			do Produto  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			  			GRAND  			OLD PARR  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos  		</td>  		<td>  			<p>45.156</p>  		</td>  	</tr>  	<tr>  		<td>  			  			JW  			RED LABEL  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 750 ml, 40 GL, idade até 8 anos  		</td>  		<td>  			<p>33.972</p>  		</td>  	</tr>  	<tr>  		<td>  			  			GRAND  			OLD PARR  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 750 ml, 40 GL, idade até 12 anos  		</td>  		<td>  			<p>31.848</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| GRAND OLD PARR | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 45.156 |
+| JW RED LABEL | Caixas de 12 garrafas de 750 ml, 40 GL, idade até 8 anos | 33.972 |
+| GRAND OLD PARR | Caixas de 12 garrafas de 750 ml, 40 GL, idade até 12 anos | 31.848 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

@@ -51,4 +51,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR (R$) CUSTEIO DIÁRIA COVID-19 (MÊS)</p></td><td><p>VALOR (R$)</p></td></tr><tr><td><p>AL</p></td><td><p>270000</p></td><td><p>MACEIÓ</p></td><td><p>HOSPITAL METROPOLITANO DE ALAGOAS</p></td><td><p>0136581</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>30</p></td><td><p>30</p></td><td><p>1.440.000,00</p></td><td><p>4.320.000,00</p></td></tr><tr><td></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>HOSPITAL UNIVERSITÁRIO PROF ALBERTO ANTUNES</p></td><td><p>2006197</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>8</p></td><td><p>14</p></td><td><p>384.000,00</p></td><td><p>1.152.000,00</p></td></tr><tr><td><p>TOTAL R$</p></td><td><p>38</p></td><td><p>44</p></td><td><p>1.824.000,00</p></td><td><p>5.472.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR (R$) CUSTEIO DIÁRIA COVID-19 (MÊS) | VALOR (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270000 | MACEIÓ | HOSPITAL METROPOLITANO DE ALAGOAS | 0136581 | ESTADUAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 30 | 30 | 1.440.000,00 | 4.320.000,00 |
+|  | 270430 | MACEIÓ | HOSPITAL UNIVERSITÁRIO PROF ALBERTO ANTUNES | 2006197 | MUNICIPAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 8 | 14 | 384.000,00 | 1.152.000,00 |
+| TOTAL R$ | 38 | 44 | 1.824.000,00 | 5.472.000,00 |  |  |  |  |  |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43323/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43323/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43323"
-sha256_texto: "f06c6c0812ef3a8dc4095dee8987d6d33d1a20be8ec7a109f65bed10d78e02f7"
+sha256_texto: "8f099b81933999cf130e24ae3f769c89392313ead2977fdd7065bdd4cfe73b08"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 22, de 26 de junho de 2013
@@ -25,7 +25,13 @@ O Delegado Adjunto da Receita Federal do Brasil em Salvador/ BA, no uso das atri
 
 **Art. 1º** - Concedida Inscrição no Registro Especial instituída pelo art. 1º do Decreto-lei nº 1.593, de 1977, com a redação dada pela Lei nº 10.833, de 29 de dezembro de 2003, para estabelecimentos produtores, engarrafadores, cooperativas de produtores, estabelecimentos comerciais atacadistas e importadores de bebidas alcoólicas relacionadas no Anexo I da IN-SRF nº 504/2005 e alterações posteriores, ao estabelecimento abaixo identificado, sob o número e na atividade que especifica:
 
-<table>   <tr>    <td>    <p>Nome empresarial</p>    </td>    <td>    <p>Le Canard Dore -Gastronomia e Vinhos Importação    Ltda-ME </p>    </td>   </tr>   <tr>    <td>    <p>Endereço </p>    </td>    <td>    <p>Rua Padre Feijó, 2 - Lj. B1 e B2, Canela,  Salvador-Ba. 40110-170</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>17.366.536/0001-28 </p>    </td>   </tr>   <tr>    <td>    <p>Processo administrativo</p>    </td>    <td>    <p>10580.724197/2013-79 </p>    </td>   </tr>   <tr>    <td>    <p>Nº Registro Especial </p>    </td>    <td>    <p>05101/67 </p>    </td>   </tr>   <tr>    <td>    <p>Atividade </p>    </td>    <td>    <p>Importador </p>    </td>   </tr>  </table>
+| Nome empresarial | Le Canard Dore -Gastronomia e Vinhos Importação Ltda-ME |
+| --- | --- |
+| Endereço | Rua Padre Feijó, 2 - Lj. B1 e B2, Canela, Salvador-Ba. 40110-170 |
+| CNPJ | 17.366.536/0001-28 |
+| Processo administrativo | 10580.724197/2013-79 |
+| Nº Registro Especial | 05101/67 |
+| Atividade | Importador |
 
 **Art. 2º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

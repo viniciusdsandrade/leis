@@ -23,10 +23,18 @@ O REITOR DA UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO, nomeado pelo Decreto de 30
 
 Onde se lê: [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ESTRUTURA ANTERIOR</p></td>      <td rowspan="1" colspan="2"><p>ESTRUTURA ATUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>S/FG</p></td>      <td rowspan="1" colspan="1"><p>Secretário Executivo da Comissão de Ética - SECE</p></td>      <td rowspan="1" colspan="1"><p>FG-06</p></td>      <td rowspan="1" colspan="1"><p>Secretário Executivo da Comissão de Ética - SECE</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ESTRUTURA ANTERIOR</td><td colspan="2">ESTRUTURA ATUAL</td></tr>
+<tr><td>S/FG</td><td>Secretário Executivo da Comissão de Ética - SECE</td><td>FG-06</td><td>Secretário Executivo da Comissão de Ética - SECE</td></tr>
+</table>
 
 Leia-se: [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ESTRUTURA ANTERIOR</p></td>      <td rowspan="1" colspan="2"><p>ESTRUTURA ATUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>S/FG</p></td>      <td rowspan="1" colspan="1"><p>Secretário Executivo da Comissão de Ética - SECE</p></td>      <td rowspan="1" colspan="1"><p>FG-06</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Executiva da Comissão de Ética - SECE</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ESTRUTURA ANTERIOR</td><td colspan="2">ESTRUTURA ATUAL</td></tr>
+<tr><td>S/FG</td><td>Secretário Executivo da Comissão de Ética - SECE</td><td>FG-06</td><td>Secretaria Executiva da Comissão de Ética - SECE</td></tr>
+</table>
 
 MARCELO BRITO CARNEIRO LEÃO

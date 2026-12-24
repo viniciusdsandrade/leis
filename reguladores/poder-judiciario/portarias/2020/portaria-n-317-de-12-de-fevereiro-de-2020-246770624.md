@@ -35,12 +35,24 @@ DOTAÇÃO DE ARMAMENTO, MUNIÇÃO E EQUIPAMENTO DE PROTEÇÃO BALÍSTICA.
 
 1\. TABELA DE DOTAÇÃO DE ARMAMENTO E MUNIÇÃO
 
-<table><tr></tr><tr><td><p></p><p>ARMAMENTO</p></td><td><p>Tipo</p></td><td><p>Pistola</p></td><td><p>Carabina</p></td><td><p>Espingarda</p></td></tr><tr><td></td><td><p>Emprego</p></td><td><p>De Porte</p></td><td><p>Portátil</p></td></tr><tr><td></td><td><p>Calibre</p></td><td><p>.40</p></td><td><p>5,56</p></td><td><p>12</p></td></tr><tr><td></td><td><p>Dotação (unidade)</p></td><td><p>04</p></td><td><p>02</p></td><td><p>02</p></td></tr><tr><td><p></p><p>MUNIÇÃO</p></td><td><p>Operações diárias (estimativa anual)</p></td><td><p>400</p></td><td><p>100</p></td><td><p>100</p></td></tr><tr><td></td><td><p>Treinamento (estimativa anual)</p></td><td><p>2000</p></td><td><p>500</p></td><td><p>500</p></td></tr></table>
+| ARMAMENTO | Tipo | Pistola | Carabina | Espingarda |
+| --- | --- | --- | --- | --- |
+|  | Emprego | De Porte | Portátil |  |
+|  | Calibre | .40 | 5,56 | 12 |
+|  | Dotação (unidade) | 04 | 02 | 02 |
+| MUNIÇÃO | Operações diárias (estimativa anual) | 400 | 100 | 100 |
+|  | Treinamento (estimativa anual) | 2000 | 500 | 500 |
 
 2\. TABELA DE DOTAÇÃO DE ARMAMENTO E MUNIÇÃO NÃO LETAL
 
-<table><tr></tr><tr><td><p>Acessório</p></td><td><p>Quantidade</p></td></tr><tr><td><p>Dispositivo lançador de dardos elétricos incapacitantes</p></td><td><p>08</p></td></tr><tr><td><p>Cartuchos de dardos energizantes com alcance mínimo de 05 (cinco) metros</p></td><td><p>100</p></td></tr><tr><td><p>Espargidor do Agente Pimenta (ambiente interno e externo)</p></td><td><p>15</p></td></tr></table>
+| Acessório | Quantidade |
+| --- | --- |
+| Dispositivo lançador de dardos elétricos incapacitantes | 08 |
+| Cartuchos de dardos energizantes com alcance mínimo de 05 (cinco) metros | 100 |
+| Espargidor do Agente Pimenta (ambiente interno e externo) | 15 |
 
 3\. TABELA DE DOTAÇÃO DE EQUIPAMENTOS DE PROTEÇÃO BALÍSTICA
 
-<table><tr></tr><tr><td><p>TIPO</p></td><td><p>NIVEL DE PROTEÇÃO</p></td><td><p>Quantidade</p></td></tr><tr><td><p>Colete à prova de balas</p></td><td><p>III-A</p></td><td><p>10</p></td></tr></table>
+| TIPO | NIVEL DE PROTEÇÃO | Quantidade |
+| --- | --- | --- |
+| Colete à prova de balas | III-A | 10 |

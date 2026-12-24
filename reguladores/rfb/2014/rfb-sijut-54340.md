@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54340/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54340/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54340"
-sha256_texto: "069f24ad366164d63c36461e7a666f3c3874d983a1ca8554dfcb4c6f1f021e1a"
+sha256_texto: "7ae23e88ec4e807e8de39772b1668158be97d1e463d4646df80ee4db710eb90a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FSA nº 13, de 21 de julho de 2014
@@ -25,7 +25,67 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM FEIRA DE SANTANA – BA, n
 
 **Art. 1º** Anulados os atos cadastrais que inscreveram no Cadastro Nacional da Pessoa Jurídica (CNPJ) as pessoas jurídicas abaixo relacionadas, com fundamento no disposto no inciso II do artigo 33 da Instrução Normativa RFB nº 1.470, de 30 de maio de 2014, observado ainda o que consta do processo administrativo nº 10530.722580/2014-69.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>JUAGRÍCOLA  			– AGRICULTURA, COMÉRCIO, IMPORTAÇÃO E  			EXPORTAÇÃO LTDA EPP – EPP</p>  		</td>  		<td>  			<p>13.279.631/0001-33</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMERCIAL  			DE HORTIFRUTIGRANJEIROS BEZERRA LTDA – EPP</p>  		</td>  		<td>  			<p>15.730.813/0001-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMÉRCIO  			ATACADISTA DE FRUTAS TAVEIRA LTDA – EPP</p>  		</td>  		<td>  			<p>15.731.031/0001-90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AGRO  			NORTE DISTRIBUIDORA DE HORTIFRUTIGRANJEIROS LTDA - EPP</p>  		</td>  		<td>  			<p>16.576.705/0001-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMERCIAL  			DE ALIMENTOS ALIANÇA LTDA – EPP</p>  		</td>  		<td>  			<p>16.881.235/0001-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AGROMINAS  			DISTRIBUIDORA DE HORTIFRUTIGRANJEIROS LTDA – EPP</p>  		</td>  		<td>  			<p>16.994.193/0001-83</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DISTRIBUIDORA  			DE FRUTAS SOBRADO LTDA – ME</p>  		</td>  		<td>  			<p>17.039.985/0001-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMERCIAL  			DE FRUTAS BEIRA RIO</p>  			<p> LTDA  			- ME</p>  		</td>  		<td>  			<p>17.087.056/0001-28</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DISTRIBUIDORA  			FRUTOS DA TERRA LTDA – ME</p>  		</td>  		<td>  			<p>17.366.622/0001-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEREALISTA  			DISTRIBUIDORA DO VALLE LTDA – ME</p>  		</td>  		<td>  			<p>17.455.946/0001-45</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>A  			&amp; J DISTRIBUIDORA DE HORTIFRUT LTDA – ME</p>  		</td>  		<td>  			<p>17.489.069/0001-23</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMERCIAL  			FRUTA &amp; CIA LTDA - ME</p>  		</td>  		<td>  			<p>17.703.465/0001-01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ESPECIAL  			FRUT DISTRIBUIDORA LTDA - ME</p>  		</td>  		<td>  			<p>17.745.124/0001-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SÃO  			FRANCISCO DISTRIBUIDORA LTDA - ME</p>  		</td>  		<td>  			<p>17.771.816/0001-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMERCIAL  			DE ALIMENTOS SANTO ANTÔNIO LTDA – ME</p>  		</td>  		<td>  			<p>17.782.765/0001-23</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>M  			&amp; A DISTRIBUIDORA LTDA – ME</p>  		</td>  		<td>  			<p>17.900.444/0001-86</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DISTRIBUIDORA  			TERRA FORTE LTDA – ME</p>  		</td>  		<td>  			<p>17.956.189/0001-93</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VALLE  			FRUTAS G &amp; M LTDA - ME</p>  		</td>  		<td>  			<p>18.026.250/0001-66</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMERCIAL  			REMANFRUT LTDA - ME</p>  		</td>  		<td>  			<p>17.055.485/0001-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FRUTOS  			DO VALLE COMÉRCIO E DISTRIBUIDORA DE FRUTAS LTDA - EPP</p>  		</td>  		<td>  			<p>16.655.775/0001-35</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TROPICAL  			FRUT COMÉRCIO E TRANSPORTES DE HORTIFRUTIGRANJEIROS LTDA -  			EPP</p>  		</td>  		<td>  			<p>16.455.962/0001-75</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALIANÇA  			DISTRIBUIDORA DE ALIMENTOS LTDA - EPP</p>  		</td>  		<td>  			<p>16.911.770/0001-26</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMERCIAL  			MEL DA FRUTA LTDA - ME</p>  		</td>  		<td>  			<p>17.226.444/0001-42</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TUTI  			FRUTI COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP</p>  		</td>  		<td>  			<p>12.668.756/0001-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AZEVEDO  			MADEIRA E PRODUTOS DERIVADOS LTDA - EPP</p>  		</td>  		<td>  			<p>13.773.077/0001-46</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMERCIAL  			DE FRUTAS VELHO CHICO LTDA – ME</p>  		</td>  		<td>  			<p>16.917.690/0001-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RICARDO  			SILVA BATISTA</p>  		</td>  		<td>  			<p>02.548.688/0001-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HABITAR  			MATERIAL DE CONSTRUÇÃO E EMPREENDIMENTOS IMOBILIÁRIO  			LTDA - EPP</p>  		</td>  		<td>  			<p>13.821.313/0001-52</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BYA  			COMÉRCIO DE CONFECÇÕES LTDA - EPP</p>  		</td>  		<td>  			<p>14.861.749/0001-38</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TRANSPORTADORA  			ATLÂNTICO SUL LTDA - EPP</p>  		</td>  		<td>  			<p>12.997.298/0001-35</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SANTANA  			COMÉRCIO DE CARVÃO VEGETAL LTDA - EPP</p>  		</td>  		<td>  			<p>13.633.708/0001-21</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SENA  			COMÉRCIO DE MADEIRA E DERIVADOS LTDA - EPP</p>  		</td>  		<td>  			<p>13.774.462/0001-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TRANSPORTADORA  			ATLÂNTICO NORTE LTDA - EPP</p>  		</td>  		<td>  			<p>14.069.713/0001-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JC  			GOMES COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP</p>  		</td>  		<td>  			<p>14.350.782/0001-01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TERRA  			&amp; CIA COMÉRCIO DE FRUTAS LTDA - EPP</p>  		</td>  		<td>  			<p>14.410.747/0001-22</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>IPE  			AMAZONAS COMÉRCIO DE MADEIRAS E MATERIAIS DE CONSTRUÇÃO  			LTDA - EPP</p>  		</td>  		<td>  			<p>14.974.544/0001-69</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONSTRULAR  			CONSTRUTORA E EMPREENDIMENTOS LTDA - EPP</p>  		</td>  		<td>  			<p>15.185.343/0001-45</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>J  			SANTOS COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP</p>  		</td>  		<td>  			<p>13.054.434/0001-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>POLY  			COMÉRCIO ATACADISTA DE CARVÃO VEGETAL LTDA - EPP</p>  		</td>  		<td>  			<p>13.357.996/0001-39</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MENDES  			COMÉRCIO DE MADEIRA LTDA - EPP</p>  		</td>  		<td>  			<p>13.976.524/0001-64</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ITAMOTINGA  			COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP</p>  		</td>  		<td>  			<p>14.627.765/0001-60</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SANTANA  			&amp; TAVARES HORTIFRUTIGRANJEIROS LTDA - EPP</p>  		</td>  		<td>  			<p>14.659.439/0001-35</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VALE  			RIO COMÉRCIO ATACADISTA DE FRUTAS LTDA - EPP</p>  		</td>  		<td>  			<p>14.821.959/0001-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>REMANSO  			COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP</p>  		</td>  		<td>  			<p>14.871.740/0001-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JUCA  			COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP</p>  		</td>  		<td>  			<p>14.951.187/0001-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JUAZEIRO  			DISTRIBUIDORA DE BEBIDAS LTDA - EPP</p>  		</td>  		<td>  			<p>15.015.920/0001-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMÉRCIO  			DE HORTIFRUTAS E TRANSPORTES DO VALLE LTDA – EPP</p>  		</td>  		<td>  			<p>15.579.787/0001-65</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MORAIS  			SILVA HORTIFRUTIGRANJEIROS LTDA - EPP</p>  		</td>  		<td>  			<p>13.631.456/0001-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>M  			D DE SÁ HORTIFRUTIGRANJEIROS - EPP</p>  		</td>  		<td>  			<p>13.631.950/0001-66</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMÉRCIO  			DE CARNES &amp; FRIOS J DIAS LTDA - EPP</p>  		</td>  		<td>  			<p>13.691.061/0001-94</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TEMPERO  			NACIONAL LTDA - EPP</p>  		</td>  		<td>  			<p>13.791.854/0001-85</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CENTRAL  			COMÉRCIO E DERIVADOS DE MADEIRA LTDA - EPP</p>  		</td>  		<td>  			<p>13.969.463/0001-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NORTE  			FRUT COMÉRCIO E TRANSPORTES DE HORTIFRUTIGRANJEIROS LTDA -  			EPP</p>  		</td>  		<td>  			<p>14.092.534/0001-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CURAÇÁ  			COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP</p>  		</td>  		<td>  			<p>14.912.659/0001-29</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMERCIAL  			DE ALIMENTOS SILVA ASSUNÇÃO LTDA - EPP</p>  		</td>  		<td>  			<p>15.768.098/0001-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VALE  			RIO COMÉRCIO DE COMBUSTÍVEL VEGETAL LTDA - EPP</p>  		</td>  		<td>  			<p>15.779.090/0001-38</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NORTE  			COMÉRCIO DE FRUTAS E VERDURAS LTDA - EPP</p>  		</td>  		<td>  			<p>13.027.212/0001-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRITO  			COMÉRCIO ATACADISTA DE FRUTAS LTDA - EPP</p>  		</td>  		<td>  			<p>13.757.754/0001-32</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>F  			P DA SILVA HORTIFRUTIGRANJEIROS - EPP</p>  		</td>  		<td>  			<p>14.912.324/0001-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>F  			C DA SILVA ASSUNÇÃO HORTIFRUTIGRANJEIROS - EPP</p>  		</td>  		<td>  			<p>16.455.724/0001-60</p>  		</td>  	</tr>  </table>
+| JUAGRÍCOLA – AGRICULTURA, COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO LTDA EPP – EPP | 13.279.631/0001-33 |
+| --- | --- |
+| COMERCIAL DE HORTIFRUTIGRANJEIROS BEZERRA LTDA – EPP | 15.730.813/0001-04 |
+| COMÉRCIO ATACADISTA DE FRUTAS TAVEIRA LTDA – EPP | 15.731.031/0001-90 |
+| AGRO NORTE DISTRIBUIDORA DE HORTIFRUTIGRANJEIROS LTDA - EPP | 16.576.705/0001-91 |
+| COMERCIAL DE ALIMENTOS ALIANÇA LTDA – EPP | 16.881.235/0001-70 |
+| AGROMINAS DISTRIBUIDORA DE HORTIFRUTIGRANJEIROS LTDA – EPP | 16.994.193/0001-83 |
+| DISTRIBUIDORA DE FRUTAS SOBRADO LTDA – ME | 17.039.985/0001-61 |
+| COMERCIAL DE FRUTAS BEIRA RIO<br>LTDA - ME | 17.087.056/0001-28 |
+| DISTRIBUIDORA FRUTOS DA TERRA LTDA – ME | 17.366.622/0001-30 |
+| CEREALISTA DISTRIBUIDORA DO VALLE LTDA – ME | 17.455.946/0001-45 |
+| A &amp; J DISTRIBUIDORA DE HORTIFRUT LTDA – ME | 17.489.069/0001-23 |
+| COMERCIAL FRUTA &amp; CIA LTDA - ME | 17.703.465/0001-01 |
+| ESPECIAL FRUT DISTRIBUIDORA LTDA - ME | 17.745.124/0001-07 |
+| SÃO FRANCISCO DISTRIBUIDORA LTDA - ME | 17.771.816/0001-11 |
+| COMERCIAL DE ALIMENTOS SANTO ANTÔNIO LTDA – ME | 17.782.765/0001-23 |
+| M &amp; A DISTRIBUIDORA LTDA – ME | 17.900.444/0001-86 |
+| DISTRIBUIDORA TERRA FORTE LTDA – ME | 17.956.189/0001-93 |
+| VALLE FRUTAS G &amp; M LTDA - ME | 18.026.250/0001-66 |
+| COMERCIAL REMANFRUT LTDA - ME | 17.055.485/0001-13 |
+| FRUTOS DO VALLE COMÉRCIO E DISTRIBUIDORA DE FRUTAS LTDA - EPP | 16.655.775/0001-35 |
+| TROPICAL FRUT COMÉRCIO E TRANSPORTES DE HORTIFRUTIGRANJEIROS LTDA - EPP | 16.455.962/0001-75 |
+| ALIANÇA DISTRIBUIDORA DE ALIMENTOS LTDA - EPP | 16.911.770/0001-26 |
+| COMERCIAL MEL DA FRUTA LTDA - ME | 17.226.444/0001-42 |
+| TUTI FRUTI COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP | 12.668.756/0001-92 |
+| AZEVEDO MADEIRA E PRODUTOS DERIVADOS LTDA - EPP | 13.773.077/0001-46 |
+| COMERCIAL DE FRUTAS VELHO CHICO LTDA – ME | 16.917.690/0001-88 |
+| RICARDO SILVA BATISTA | 02.548.688/0001-74 |
+| HABITAR MATERIAL DE CONSTRUÇÃO E EMPREENDIMENTOS IMOBILIÁRIO LTDA - EPP | 13.821.313/0001-52 |
+| BYA COMÉRCIO DE CONFECÇÕES LTDA - EPP | 14.861.749/0001-38 |
+| TRANSPORTADORA ATLÂNTICO SUL LTDA - EPP | 12.997.298/0001-35 |
+| SANTANA COMÉRCIO DE CARVÃO VEGETAL LTDA - EPP | 13.633.708/0001-21 |
+| SENA COMÉRCIO DE MADEIRA E DERIVADOS LTDA - EPP | 13.774.462/0001-08 |
+| TRANSPORTADORA ATLÂNTICO NORTE LTDA - EPP | 14.069.713/0001-16 |
+| JC GOMES COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP | 14.350.782/0001-01 |
+| TERRA &amp; CIA COMÉRCIO DE FRUTAS LTDA - EPP | 14.410.747/0001-22 |
+| IPE AMAZONAS COMÉRCIO DE MADEIRAS E MATERIAIS DE CONSTRUÇÃO LTDA - EPP | 14.974.544/0001-69 |
+| CONSTRULAR CONSTRUTORA E EMPREENDIMENTOS LTDA - EPP | 15.185.343/0001-45 |
+| J SANTOS COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP | 13.054.434/0001-16 |
+| POLY COMÉRCIO ATACADISTA DE CARVÃO VEGETAL LTDA - EPP | 13.357.996/0001-39 |
+| MENDES COMÉRCIO DE MADEIRA LTDA - EPP | 13.976.524/0001-64 |
+| ITAMOTINGA COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP | 14.627.765/0001-60 |
+| SANTANA &amp; TAVARES HORTIFRUTIGRANJEIROS LTDA - EPP | 14.659.439/0001-35 |
+| VALE RIO COMÉRCIO ATACADISTA DE FRUTAS LTDA - EPP | 14.821.959/0001-00 |
+| REMANSO COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP | 14.871.740/0001-08 |
+| JUCA COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP | 14.951.187/0001-13 |
+| JUAZEIRO DISTRIBUIDORA DE BEBIDAS LTDA - EPP | 15.015.920/0001-50 |
+| COMÉRCIO DE HORTIFRUTAS E TRANSPORTES DO VALLE LTDA – EPP | 15.579.787/0001-65 |
+| MORAIS SILVA HORTIFRUTIGRANJEIROS LTDA - EPP | 13.631.456/0001-00 |
+| M D DE SÁ HORTIFRUTIGRANJEIROS - EPP | 13.631.950/0001-66 |
+| COMÉRCIO DE CARNES &amp; FRIOS J DIAS LTDA - EPP | 13.691.061/0001-94 |
+| TEMPERO NACIONAL LTDA - EPP | 13.791.854/0001-85 |
+| CENTRAL COMÉRCIO E DERIVADOS DE MADEIRA LTDA - EPP | 13.969.463/0001-08 |
+| NORTE FRUT COMÉRCIO E TRANSPORTES DE HORTIFRUTIGRANJEIROS LTDA - EPP | 14.092.534/0001-08 |
+| CURAÇÁ COMÉRCIO DE HORTIFRUTIGRANJEIROS LTDA - EPP | 14.912.659/0001-29 |
+| COMERCIAL DE ALIMENTOS SILVA ASSUNÇÃO LTDA - EPP | 15.768.098/0001-07 |
+| VALE RIO COMÉRCIO DE COMBUSTÍVEL VEGETAL LTDA - EPP | 15.779.090/0001-38 |
+| NORTE COMÉRCIO DE FRUTAS E VERDURAS LTDA - EPP | 13.027.212/0001-04 |
+| BRITO COMÉRCIO ATACADISTA DE FRUTAS LTDA - EPP | 13.757.754/0001-32 |
+| F P DA SILVA HORTIFRUTIGRANJEIROS - EPP | 14.912.324/0001-00 |
+| F C DA SILVA ASSUNÇÃO HORTIFRUTIGRANJEIROS - EPP | 16.455.724/0001-60 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do termo inicial de vigência do ato cadastral declarado nulo, conforme o disposto no § 2º do artigo 33 da Instrução Normativa RFB nº 1.470, de 30 de maio de 2014.
 

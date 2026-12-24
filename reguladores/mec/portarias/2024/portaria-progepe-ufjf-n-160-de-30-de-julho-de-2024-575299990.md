@@ -27,7 +27,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 36: Departamento de Letras Estrangeiras Modernas - Processo nº 23071.917952/2024-10 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE PROVINZANO AMARAL</p></td>      <td rowspan="1" colspan="1"><p>9,53</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | HENRIQUE PROVINZANO AMARAL | 9,53 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50566/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50566/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50566"
-sha256_texto: "fae5e9d11f08626e5588ee6deb9930e2493cdb0557522fc8ba2dff658ef658c5"
+sha256_texto: "956d6edc9500ec38fe40fdb1767fbb2e8076ad8d0b2678d5134702855e9c0dd1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 39, de 12 de março de 2014
@@ -25,7 +25,12 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das 
 
 **Art. 1º** Fica autorizado o fornecimento de 1.980 selos de controle de Uísque Amarelo ao estabelecimento importador Möet Hennessy do Brasil - Vinhos e Destilados Ltda, inscrito no CNPJ sob nº 43.993.591/0004-09 e Registro Especial de Importador nº 10106/067, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por MacDonald & Muir Ltd, localizado em The Alba Campus, Livingston, West Lothian EH547LW, Scotland, UK:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca </p>    </td>    <td>    <p>Comercial</p>    </td>    <td>    <p>Capacidade </p>    </td>    <td>    <p>Graduação Alcoólica </p>    </td>    <td>    <p>Unidades Importadas </p>    </td>   </tr>   <tr>    <td>    <p>Glenmorangie uísque malte puro Ardbeg 10 YO </p>    </td>    <td>    <p>Ardbeg </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>46% </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>Glenmorangie Uísque malte puro The Original com 2 copos</p>    </td>    <td colspan="2">    <p>Glenmorangie </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>43% </p>    </td>    <td>    <p>720 </p>    </td>   </tr>   <tr>    <td>    <p>Glenmorangie Uísque malte puro Lasanta </p>    </td>    <td colspan="2">    <p>Glenmorangie </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>46% </p>    </td>    <td>    <p>660 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Produto</td><td>Marca</td><td>Comercial</td><td>Capacidade</td><td>Graduação Alcoólica</td><td>Unidades Importadas</td></tr>
+<tr><td>Glenmorangie uísque malte puro Ardbeg 10 YO</td><td>Ardbeg</td><td></td><td>750 ml</td><td>46%</td><td>600</td></tr>
+<tr><td>Glenmorangie Uísque malte puro The Original com 2 copos</td><td colspan="2">Glenmorangie</td><td>750 ml</td><td>43%</td><td>720</td></tr>
+<tr><td>Glenmorangie Uísque malte puro Lasanta</td><td colspan="2">Glenmorangie</td><td>750 ml</td><td>46%</td><td>660</td></tr>
+</table>
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -31,7 +31,9 @@ Procedimento Operacional Padrão Nº 1, DE 22 DE abril DE 2021
 
 HISTÓRICO DE REVISÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Revisão</p></td>      <td rowspan="1" colspan="1"><p>Versão</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1 (um)</p></td>      <td rowspan="1" colspan="1"><p>Julevânia Olegário</p></td>     </tr>    </tbody>   </table>
+| Revisão | Versão | Responsável |
+| --- | --- | --- |
+|  | 1 (um) | Julevânia Olegário |
 
 1\. OBJETIVO
 

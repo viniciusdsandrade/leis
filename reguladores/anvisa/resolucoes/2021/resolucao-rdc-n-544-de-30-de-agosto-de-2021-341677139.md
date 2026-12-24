@@ -761,36 +761,69 @@ Nota: Outras metodologias poderão ser utilizadas para os ensaios físicos, quí
 
 Solução de Adenina, Glicose, Fosfato e Citrato (CPDA-1):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPONENTE</p></td>      <td rowspan="1" colspan="1"><p>TEOR (g/1000 ml de solução)</p></td>      <td rowspan="1" colspan="1"><p>ENSAIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fosfato diácido de sódio monoidratado (NaH2PO4.H2O)</p></td>      <td rowspan="1" colspan="1"><p>entre 2,11 e 2,33</p></td>      <td rowspan="1" colspan="1"><p>2.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicose monoidratada</p><p>(C6H12O6.H2O)</p></td>      <td rowspan="1" colspan="1"><p>entre 30,30 e 33,50</p></td>      <td rowspan="1" colspan="1"><p>2.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Citrato total, expresso em ácido cítrico anidro (C6H8O7)</p></td>      <td rowspan="1" colspan="1"><p>entre 19,16 e 21,18</p></td>      <td rowspan="1" colspan="1"><p>2.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sódio</p></td>      <td rowspan="1" colspan="1"><p>entre 6,21 e 6,86</p></td>      <td rowspan="1" colspan="1"><p>2.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adenina (C5H5N5)</p></td>      <td rowspan="1" colspan="1"><p>entre 0,247 e 0,303</p></td>      <td rowspan="1" colspan="1"><p>2.5</p></td>     </tr>    </tbody>   </table>
+| COMPONENTE | TEOR (g/1000 ml de solução) | ENSAIO |
+| --- | --- | --- |
+| Fosfato diácido de sódio monoidratado (NaH2PO4.H2O) | entre 2,11 e 2,33 | 2.1 |
+| Glicose monoidratada<br>(C6H12O6.H2O) | entre 30,30 e 33,50 | 2.2 |
+| Citrato total, expresso em ácido cítrico anidro (C6H8O7) | entre 19,16 e 21,18 | 2.3 |
+| Sódio | entre 6,21 e 6,86 | 2.4 |
+| Adenina (C5H5N5) | entre 0,247 e 0,303 | 2.5 |
 
 Solução de Glicose, Fosfato e Citrato (CPD):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPONENTE</p></td>      <td rowspan="1" colspan="1"><p>TEOR (g/1000 ml de solução)</p></td>      <td rowspan="1" colspan="1"><p>ENSAIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(Fosfato diácido de sódio monoidratado (NaH2PO4.H2O)</p></td>      <td rowspan="1" colspan="1"><p>entre 2,11 e 2,33</p></td>      <td rowspan="1" colspan="1"><p>2.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicose monoidratada (C6H12O6.H2O)</p></td>      <td rowspan="1" colspan="1"><p>entre 24,22 e 26,77</p></td>      <td rowspan="1" colspan="1"><p>2.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Citrato total, expresso em ácido cítrico anidro (C6H8O7)</p></td>      <td rowspan="1" colspan="1"><p>entre 19,16 e 21,18</p></td>      <td rowspan="1" colspan="1"><p>2.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sódio</p></td>      <td rowspan="1" colspan="1"><p>entre 6,21 e 6,86</p></td>      <td rowspan="1" colspan="1"><p>2.4</p></td>     </tr>    </tbody>   </table>
+| COMPONENTE | TEOR (g/1000 ml de solução) | ENSAIO |
+| --- | --- | --- |
+| (Fosfato diácido de sódio monoidratado (NaH2PO4.H2O) | entre 2,11 e 2,33 | 2.1 |
+| Glicose monoidratada (C6H12O6.H2O) | entre 24,22 e 26,77 | 2.2 |
+| Citrato total, expresso em ácido cítrico anidro (C6H8O7) | entre 19,16 e 21,18 | 2.3 |
+| Sódio | entre 6,21 e 6,86 | 2.4 |
 
 Solução de Glicose e Citrato (ACD):
 
 Solução A
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPONENTE</p></td>      <td rowspan="1" colspan="1"><p>TEOR (g/1000 ml de solução)</p></td>      <td rowspan="1" colspan="1"><p>ENSAIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicose monoidratada (C6H12O6.H2O)</p></td>      <td rowspan="1" colspan="1"><p>entre 23,28 e 25,73</p></td>      <td rowspan="1" colspan="1"><p>2.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Citrato total, expresso em ácido cítrico anidro (C6H8O7)</p></td>      <td rowspan="1" colspan="1"><p>entre 20,59 e 22,75</p></td>      <td rowspan="1" colspan="1"><p>2.3</p></td>     </tr>    </tbody>   </table>
+| COMPONENTE | TEOR (g/1000 ml de solução) | ENSAIO |
+| --- | --- | --- |
+| Glicose monoidratada (C6H12O6.H2O) | entre 23,28 e 25,73 | 2.2 |
+| Citrato total, expresso em ácido cítrico anidro (C6H8O7) | entre 20,59 e 22,75 | 2.3 |
 
 Solução B
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPONENTE</p></td>      <td rowspan="1" colspan="1"><p>TEOR (g/1000 ml de solução)</p></td>      <td rowspan="1" colspan="1"><p>ENSAIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicose monoidratada (C6H12O6.H2O)</p></td>      <td rowspan="1" colspan="1"><p>entre 13,96 e 15,44</p></td>      <td rowspan="1" colspan="1"><p>2.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Citrato total, expresso em ácido cítrico anidro (C6H8O7)</p></td>      <td rowspan="1" colspan="1"><p>entre 12,37 e 13,67</p></td>      <td rowspan="1" colspan="1"><p>2.3</p></td>     </tr>    </tbody>   </table>
+| COMPONENTE | TEOR (g/1000 ml de solução) | ENSAIO |
+| --- | --- | --- |
+| Glicose monoidratada (C6H12O6.H2O) | entre 13,96 e 15,44 | 2.2 |
+| Citrato total, expresso em ácido cítrico anidro (C6H8O7) | entre 12,37 e 13,67 | 2.3 |
 
 Solução CPD/ SAG-Manitol - Solução 1:
 
 SAG-Manitol 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPONENTE</p></td>      <td rowspan="1" colspan="1"><p>TEOR (g/1000 ml de solução)</p></td>      <td rowspan="1" colspan="1"><p>ENSAIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicose monoidratada (C6H12O6.H2O)</p></td>      <td rowspan="1" colspan="1"><p>entre 8,55 e 9,45 g</p></td>      <td rowspan="1" colspan="1"><p>2.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manitol (C6 H14 O6)</p></td>      <td rowspan="1" colspan="1"><p>entre 4,99 e 5,51 g</p></td>      <td rowspan="1" colspan="1"><p>2.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adenina (C5 H5 N5)</p></td>      <td rowspan="1" colspan="1"><p>entre 0,161 e 0,177 g</p></td>      <td rowspan="1" colspan="1"><p>2.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloreto de Sódio (NaCI)</p></td>      <td rowspan="1" colspan="1"><p>entre 8,33 e 9,20 g</p></td>      <td rowspan="1" colspan="1"><p>2.4 (dosar sódio e expressar o resultado como NaCl)</p></td>     </tr>    </tbody>   </table>
+| COMPONENTE | TEOR (g/1000 ml de solução) | ENSAIO |
+| --- | --- | --- |
+| Glicose monoidratada (C6H12O6.H2O) | entre 8,55 e 9,45 g | 2.2 |
+| Manitol (C6 H14 O6) | entre 4,99 e 5,51 g | 2.2 |
+| Adenina (C5 H5 N5) | entre 0,161 e 0,177 g | 2.5 |
+| Cloreto de Sódio (NaCI) | entre 8,33 e 9,20 g | 2.4 (dosar sódio e expressar o resultado como NaCl) |
 
 Solução CPD/Sag-manitol - Solução 2:
 
 SAG-Manitol 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPONENTE</p></td>      <td rowspan="1" colspan="1"><p>TEOR (g/1000 ml de solução)</p></td>      <td rowspan="1" colspan="1"><p>ENSAIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicose monoidratada</p><p>(C6H12O6.H2O)</p></td>      <td rowspan="1" colspan="1"><p>entre 20,90 e 23,10 g</p></td>      <td rowspan="1" colspan="1"><p>2.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manitol (C6 H14 O6)</p></td>      <td rowspan="1" colspan="1"><p>entre 7,12 e 7,87 g</p></td>      <td rowspan="1" colspan="1"><p>2.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adenina (C5 H5 N5)</p></td>      <td rowspan="1" colspan="1"><p>entre 0,256 e 0,283 g</p></td>      <td rowspan="1" colspan="1"><p>2.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloreto de Sódio (NaCl)</p></td>      <td rowspan="1" colspan="1"><p>entre 8,55 e 9,45 g</p></td>      <td rowspan="1" colspan="1"><p>2.4 (dosar sódio e expressar o resultado como NaCl)</p></td>     </tr>    </tbody>   </table>
+| COMPONENTE | TEOR (g/1000 ml de solução) | ENSAIO |
+| --- | --- | --- |
+| Glicose monoidratada<br>(C6H12O6.H2O) | entre 20,90 e 23,10 g | 2.2 |
+| Manitol (C6 H14 O6) | entre 7,12 e 7,87 g | 2.2 |
+| Adenina (C5 H5 N5) | entre 0,256 e 0,283 g | 2.5 |
+| Cloreto de Sódio (NaCl) | entre 8,55 e 9,45 g | 2.4 (dosar sódio e expressar o resultado como NaCl) |
 
 ## ANEXO III
 
 Limites para o 5 - Hidroximetil Furfural:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Solução</p></td>      <td rowspan="1" colspan="1"><p>Teor de Glicose (g/1000 ml)</p></td>      <td rowspan="1" colspan="1"><p>Limite (ppm)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ACD</p><p>Solução A</p><p>Solução B</p></td>      <td rowspan="1" colspan="1"><p></p><p>(23,28 - 25,73)</p><p>(13,96 - 15,44)</p></td>      <td rowspan="1" colspan="1"><p></p><p>&lt; ou =5</p><p>&lt; ou = 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPD</p></td>      <td rowspan="1" colspan="1"><p>(24,22 - 26,77)</p></td>      <td rowspan="1" colspan="1"><p>&lt; ou = 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPDA-1</p></td>      <td rowspan="1" colspan="1"><p>(30,30 e 33,50)</p></td>      <td rowspan="1" colspan="1"><p>&lt; ou = 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SAG-M1</p></td>      <td rowspan="1" colspan="1"><p>(8,55 e 9,45 g)</p></td>      <td rowspan="1" colspan="1"><p>&lt; ou = 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SAG-M2</p></td>      <td rowspan="1" colspan="1"><p>(20,90 e 23,10g)</p></td>      <td rowspan="1" colspan="1"><p>&lt; ou = 5</p></td>     </tr>    </tbody>   </table>
+| Solução | Teor de Glicose (g/1000 ml) | Limite (ppm) |
+| --- | --- | --- |
+| ACD<br>Solução A<br>Solução B | (23,28 - 25,73)<br>(13,96 - 15,44) | &lt; ou =5<br>&lt; ou = 3 |
+| CPD | (24,22 - 26,77) | &lt; ou = 5 |
+| CPDA-1 | (30,30 e 33,50) | &lt; ou = 5 |
+| SAG-M1 | (8,55 e 9,45 g) | &lt; ou = 3 |
+| SAG-M2 | (20,90 e 23,10g) | &lt; ou = 5 |

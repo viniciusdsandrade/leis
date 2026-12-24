@@ -31,7 +31,12 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ACRÉSCIMO AO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>141.505</p></td>      <td rowspan="1" colspan="1"><p>141.505</p></td>      <td rowspan="1" colspan="1"><p>128.250</p></td>      <td rowspan="1" colspan="1"><p>70.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>141.505</td><td>141.505</td><td>128.250</td><td>70.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -41,7 +46,12 @@ ACRÉSCIMO AO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALOR
 
 REDUÇÃO NO ANEXO III DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) (2) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 COM IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>70.000</p></td>      <td rowspan="1" colspan="1"><p>70.000</p></td>      <td rowspan="1" colspan="1"><p>70.000</p></td>      <td rowspan="1" colspan="1"><p>70.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>70.000</td><td>70.000</td><td>70.000</td><td>70.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -51,7 +61,12 @@ REDUÇÃO NO ANEXO III DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALOR
 
 ACRÉSCIMO AO ANEXO IV DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>39.548</p></td>      <td rowspan="1" colspan="1"><p>39.548</p></td>      <td rowspan="1" colspan="1"><p>19.774</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>39.548</td><td>39.548</td><td>19.774</td><td>-</td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -61,6 +76,11 @@ ACRÉSCIMO AO ANEXO IV DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALOR
 
 ACRÉSCIMO AO ANEXO VI DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR - RECURSOS ORIUNDOS DE LEIS OU ACORDOS ANTICORRUPÇÃO (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22000 Ministério da Agricultura, Pecuária e Abastecimento</p></td>      <td rowspan="1" colspan="1"><p>2.837</p></td>      <td rowspan="1" colspan="1"><p>1.892</p></td>      <td rowspan="1" colspan="1"><p>946</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>22000 Ministério da Agricultura, Pecuária e Abastecimento</td><td>2.837</td><td>1.892</td><td>946</td><td>-</td></tr>
+</table>
 
 1\. Fontes: 21 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

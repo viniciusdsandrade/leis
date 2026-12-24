@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47573/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47573/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47573"
-sha256_texto: "35aeacaf5b808336a563465718d3ca3d3be7176dced20dc551916f648b9b86d9"
+sha256_texto: "b42b2ef47d46711d5b49f7010e05ae74521da7205fcd75519f55afbb09227109"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 20, de 1º de novembro de 2013
@@ -25,7 +25,9 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>JOSÉ CHARLES PINHEIRO SOUZA    DA SILVA</p>    </td>    <td>    <p>882.877.422-34</p>    </td>    <td>    <p>11131.721421/ 2013- 21</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JOSÉ CHARLES PINHEIRO SOUZA DA SILVA | 882.877.422-34 | 11131.721421/ 2013- 21 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro retromencionado deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012.
 

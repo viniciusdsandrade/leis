@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55489/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55489/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55489"
-sha256_texto: "d4cfa7e309167d1141402835273881e768deb6f22b710d4511a77168c3266faa"
+sha256_texto: "0e85843dbe0a9b599a4c7949c00331946f0092e616252a452acde2a637fd08ed"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derpf/SPO nº 4, de 21 de agosto de 2014
@@ -27,13 +27,29 @@ DECLARA:
 
 **Art. 1º** Ficam anulados os CPF descritos abaixo, nos termos dos art. 32, 33 e 34 da I.N. RFB nº 1.042/2010
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			10880.723242/2014-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			RAFHAEL LOPES LIVRERI    			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF:  			172.584.188-65</p>  		</td>  	</tr>  </table>
+PROCESSO: 10880.723242/2014-74
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			10880.723443/2014-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			RAFHAEL LOPES LIVRERI    			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF:  			263.460.428-90</p>  		</td>  	</tr>  </table>
+CONTRIBUINTE: RAFHAEL LOPES LIVRERI
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			10880.723444/2014-63</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			RAFHAEL LOPES LIVRERI   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF:  			288.491.558-32</p>  		</td>  	</tr>  </table>
+CPF: 172.584.188-65
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			14311.720133/2013-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			ALAYR RIBOLDI FILHO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF:  			013.546.726-82</p>  		</td>  	</tr>  </table>
+PROCESSO: 10880.723443/2014-19
+
+CONTRIBUINTE: RAFHAEL LOPES LIVRERI
+
+CPF: 263.460.428-90
+
+PROCESSO: 10880.723444/2014-63
+
+CONTRIBUINTE: RAFHAEL LOPES LIVRERI
+
+CPF: 288.491.558-32
+
+PROCESSO: 14311.720133/2013-20
+
+CONTRIBUINTE: ALAYR RIBOLDI FILHO
+
+CPF: 013.546.726-82
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154530
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154530/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154530"
-sha256_texto: "f6b247ccedd969b763edb1b981b00282a3b94c9973a9a3d5f0cd22c30d7b622e"
+sha256_texto: "cd3aecfc5a10a679be0f0ce33ac4411ecb1edaeb8cf5368984146192e0d752cc"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/REC nº 27, de 11 de novembro de 2026
@@ -27,6 +27,10 @@ Autorizar o fornecimento de 164.760 (Cento e sessenta e quatro mil, setecentos e
 
 Tabela
 
-<table>   <tr>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Características    do Produto</p>    </td>    <td>    <p>Quantidade    de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>BALLANTINES</p>    </td>    <td>    <p>Caixas    com 12 garrafas de 1000 ml, 40 % GL</p>    </td>    <td>    <p>33.120</p>    </td>   </tr>   <tr>    <td>    <p>BALLANTINES</p>    </td>    <td>    <p>Caixas    com 12 garrafas de 750 ml, 40 % GL</p>    </td>    <td>    <p>15.480</p>    </td>   </tr>   <tr>    <td>    <p>CHIVAS</p>    </td>    <td>    <p>Caixas    com 06 garrafas de 1000 ml, 40 % GL</p>    </td>    <td>    <p>116.160</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BALLANTINES | Caixas com 12 garrafas de 1000 ml, 40 % GL | 33.120 |
+| BALLANTINES | Caixas com 12 garrafas de 750 ml, 40 % GL | 15.480 |
+| CHIVAS | Caixas com 06 garrafas de 1000 ml, 40 % GL | 116.160 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

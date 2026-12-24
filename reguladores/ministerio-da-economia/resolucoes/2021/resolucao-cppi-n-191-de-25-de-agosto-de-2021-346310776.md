@@ -45,4 +45,6 @@ Secretária Especial do Programa de Parcerias de Investimentos do Ministério da
 
 Cronograma
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Nova Concessão</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Estimativa de publicação de edital</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Estimativa de leilão</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BR-060/153/262/DF/GO/MG</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2º Semestre de 2022</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2º Semestre de 2022</p> 			</td> 		</tr> 	</tbody> </table>
+| Nova Concessão | Estimativa de publicação de edital | Estimativa de leilão |
+| --- | --- | --- |
+| BR-060/153/262/DF/GO/MG | 2º Semestre de 2022 | 2º Semestre de 2022 |

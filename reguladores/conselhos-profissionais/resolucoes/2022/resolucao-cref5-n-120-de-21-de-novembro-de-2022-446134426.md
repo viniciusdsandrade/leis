@@ -23,7 +23,14 @@ O Plenário do Conselho Regional de Educação Física - CREF5, no uso das atrib
 
 **Art.1º** - Fixar o valor da anuidade em: l - Pessoa Física - R$603,07 (Seiscentos e três reais e sete centavos); ll - Pessoa Jurídica - R$ 1.490,40 (um mil, quatrocentos e noventa e quarenta centavos). Parágrafo 1º - As anuidades de Pessoa Física com descontos, terão vencimentos com 50% até o dia 10 de março de 2023, com 35% até o dia 10 de abril de 2023, com 25% até o dia 10 de maio de 2023 e as anuidades de Pessoas Jurídicas com descontos, terão vencimentos com 50% até o dia 31 de julho de 2023, com 35% até o dia 31 de agosto de 2023, com 25% até o dia 30 de setembro de 2023. Parágrafo 2º - Para requerentes de primeiro registro que colaram até o ano de 2022, a anuidade será cobrada de forma proporcional no ato do registro de acordo com a tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ANUIDADE PESSOA FÍSICA 2023</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06/12 = R$ 301,53</p></td>      <td rowspan="1" colspan="1"><p>JANEIRO A JULHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05/12 = R$ 251,28</p></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04/12 = R$ 201,02</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03/12 = R$ 150,77</p></td>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02/12 = R$ 100,51</p></td>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/12 = ISENTO</p></td>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>     </tr>    </tbody>   </table>
+| ANUIDADE PESSOA FÍSICA 2023 |  |
+| --- | --- |
+| 06/12 = R$ 301,53 | JANEIRO A JULHO |
+| 05/12 = R$ 251,28 | AGOSTO |
+| 04/12 = R$ 201,02 | SETEMBRO |
+| 03/12 = R$ 150,77 | OUTUBRO |
+| 02/12 = R$ 100,51 | NOVEMBRO |
+| 01/12 = ISENTO | DEZEMBRO |
 
 Parágrafo 3º - Para os requerentes de primeiro registro que colarem grau de dezembro de 2022 até dezembro em 2023 terão um desconto de 50% nos valores da tabela de acordo com o parágrafo 2º.
 

@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Arambaré</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>0104</p></td>      <td rowspan="1" colspan="1"><p>02/12/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039447/2024-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Arambaré</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>088</p></td>      <td rowspan="1" colspan="1"><p>26/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039274/2024-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Doutor Maurício Cardoso</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>3.583</p></td>      <td rowspan="1" colspan="1"><p>29/11/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039449/2024-91</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Arambaré | Vendaval - 1.3.2.1.5 | 0104 | 02/12/2024 | 59051.039447/2024-00 |
+| RS | Arambaré | Chuvas Intensas - 1.3.2.1.4 | 088 | 26/09/2024 | 59051.039274/2024-11 |
+| RS | Doutor Maurício Cardoso | Chuvas Intensas - 1.3.2.1.4 | 3.583 | 29/11/2024 | 59051.039449/2024-91 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

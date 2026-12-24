@@ -29,4 +29,6 @@ FELIPE PROENÇO DE OLIVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.008029/2019-89</p></td>      <td rowspan="1" colspan="1"><p>XXX.381.552-XX</p></td>      <td rowspan="1" colspan="1"><p>LEANDRO LIMA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1205617</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>DISTRITO SANITARIO ESPECIAL INDIGENA ALTO JURUA</p></td>      <td rowspan="1" colspan="1"><p>04/03/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.008029/2019-89 | XXX.381.552-XX | LEANDRO LIMA DA SILVA | 1205617 | AC | DISTRITO SANITARIO ESPECIAL INDIGENA ALTO JURUA | 04/03/2024 |

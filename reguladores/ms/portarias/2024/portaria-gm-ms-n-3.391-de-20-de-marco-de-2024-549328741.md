@@ -37,8 +37,29 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I — VALORES DESTINADOS AOS ESTADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>160000</p></td>      <td rowspan="1" colspan="1"><p>R$ 522.133,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>320000</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.860.160,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO ESTADUAL | IBGE | Total |
+| --- | --- | --- | --- |
+| AP | Amapá | 160000 | R$ 522.133,00 |
+| ES | Espírito Santo | 320000 | R$ 1.860.160,00 |
 
 ## ANEXO II — VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>Capixaba</p></td>      <td rowspan="1" colspan="1"><p>120017</p></td>      <td rowspan="1" colspan="1"><p>R$ 39.004,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>Cruzeiro do Sul</p></td>      <td rowspan="1" colspan="1"><p>120020</p></td>      <td rowspan="1" colspan="1"><p>R$ 261.334,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>Feijó</p></td>      <td rowspan="1" colspan="1"><p>120030</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.943,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>Rodrigues Alves</p></td>      <td rowspan="1" colspan="1"><p>120042</p></td>      <td rowspan="1" colspan="1"><p>R$ 42.628,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Abadiânia</p></td>      <td rowspan="1" colspan="1"><p>520010</p></td>      <td rowspan="1" colspan="1"><p>R$ 34.893,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Santa Isabel</p></td>      <td rowspan="1" colspan="1"><p>521935</p></td>      <td rowspan="1" colspan="1"><p>R$ 11.674,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Campo do Meio</p></td>      <td rowspan="1" colspan="1"><p>311130</p></td>      <td rowspan="1" colspan="1"><p>R$ 25.420,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Cataguases</p></td>      <td rowspan="1" colspan="1"><p>311530</p></td>      <td rowspan="1" colspan="1"><p>R$ 127.777,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Conceição do Pará</p></td>      <td rowspan="1" colspan="1"><p>311760</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.730,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Cônego Marinho</p></td>      <td rowspan="1" colspan="1"><p>311783</p></td>      <td rowspan="1" colspan="1"><p>R$ 24.984,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Divino</p></td>      <td rowspan="1" colspan="1"><p>312200</p></td>      <td rowspan="1" colspan="1"><p>R$ 42.750,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Itutinga</p></td>      <td rowspan="1" colspan="1"><p>313450</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.924,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Planura</p></td>      <td rowspan="1" colspan="1"><p>315160</p></td>      <td rowspan="1" colspan="1"><p>R$ 19.492,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Rio Casca</p></td>      <td rowspan="1" colspan="1"><p>315490</p></td>      <td rowspan="1" colspan="1"><p>R$ 30.874,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Barra do Piraí</p></td>      <td rowspan="1" colspan="1"><p>330030</p></td>      <td rowspan="1" colspan="1"><p>R$ 115.326,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Iraí</p></td>      <td rowspan="1" colspan="1"><p>431050</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.422,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Bragança Paulista</p></td>      <td rowspan="1" colspan="1"><p>350760</p></td>      <td rowspan="1" colspan="1"><p>R$ 276.257,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | Total |
+| --- | --- | --- | --- |
+| AC | Capixaba | 120017 | R$ 39.004,00 |
+| AC | Cruzeiro do Sul | 120020 | R$ 261.334,00 |
+| AC | Feijó | 120030 | R$ 70.943,00 |
+| AC | Rodrigues Alves | 120042 | R$ 42.628,00 |
+| GO | Abadiânia | 520010 | R$ 34.893,00 |
+| GO | Santa Isabel | 521935 | R$ 11.674,00 |
+| MG | Campo do Meio | 311130 | R$ 25.420,00 |
+| MG | Cataguases | 311530 | R$ 127.777,00 |
+| MG | Conceição do Pará | 311760 | R$ 12.730,00 |
+| MG | Cônego Marinho | 311783 | R$ 24.984,00 |
+| MG | Divino | 312200 | R$ 42.750,00 |
+| MG | Itutinga | 313450 | R$ 10.924,00 |
+| MG | Planura | 315160 | R$ 19.492,00 |
+| MG | Rio Casca | 315490 | R$ 30.874,00 |
+| RJ | Barra do Piraí | 330030 | R$ 115.326,00 |
+| RS | Iraí | 431050 | R$ 15.422,00 |
+| SP | Bragança Paulista | 350760 | R$ 276.257,00 |

@@ -29,7 +29,9 @@ considerando a Resolução - RE nº 392, de 20 de fevereiro de 2018, resolve:
 
 **Art. 1º** Fica reconhecido pela Agência Nacional de Vigilância Sanitária (Anvisa), para realização de Auditorias Regulatórias em estabelecimentos fabris de produtos para saúde, o seguinte Organismo Auditor:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da empresa:</p><p></p><p>MedCert</p><p></p></td>      <td rowspan="1" colspan="1"><p> Número de identificação DUNS:  </p><p></p><p>312559990</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pilatuspool 2, D-20355, Hamburg, Alemanha</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo: 25351.908773/2021-10</p><p></p></td>     </tr>    </tbody>   </table>
+| Nome da empresa:<br>MedCert | Número de identificação DUNS:<br>312559990 |
+| --- | --- |
+| Pilatuspool 2, D-20355, Hamburg, Alemanha | Nº do Processo: 25351.908773/2021-10 |
 
 **Art. 2º** O Organismo Auditor reconhecido deve assegurar livre acesso aos técnicos da Anvisa às suas dependências, documentos e registros para realização de avaliações, quando assim for necessário, para averiguar a devida observância aos requisitos regulatórios aplicáveis ao escopo de sua atuação.
 

@@ -43,4 +43,7 @@ MARIA DO CARMO BRANT DE CARVALHO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO/ESTADO</p></td><td><p>ENTE</p></td><td><p>CNPJ</p></td><td><p>NÚMERO PROGRAMAÇÃO</p></td><td><p>EMENDA</p></td><td><p>AÇÃO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>VALOR DE CUSTEIO</p></td><td><p>VALOR DE INVESTIMENTO</p></td><td><p>VALOR TOTAL DA PROGRAMAÇÃO</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL DE MANAUS</p></td><td><p>01171014000130</p></td><td><p>130260320180001</p></td><td><p>-</p></td><td><p>2A69</p></td><td><p>0824420372A690001</p></td><td><p>R$ 1.920.000,00</p></td><td><p>R$ -</p></td><td><p>R$ 1.920.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>R$ 1.920.000,00</p></td><td><p>R$ -</p></td><td><p>R$ 1.920.000,00</p></td></tr></table>
+| UF | MUNICÍPIO/ESTADO | ENTE | CNPJ | NÚMERO PROGRAMAÇÃO | EMENDA | AÇÃO | FUNCIONAL PROGRAMÁTICA | VALOR DE CUSTEIO | VALOR DE INVESTIMENTO | VALOR TOTAL DA PROGRAMAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | MANAUS | FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL DE MANAUS | 01171014000130 | 130260320180001 | - | 2A69 | 0824420372A690001 | R$ 1.920.000,00 | R$ - | R$ 1.920.000,00 |
+| Total Geral | R$ 1.920.000,00 | R$ - | R$ 1.920.000,00 |  |  |  |  |  |  |  |

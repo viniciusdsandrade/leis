@@ -59,4 +59,14 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 Cadastros Nacionais de Estabelecimentos de Saúde (CNES) referentes aos polos do Programa Academia da Saúde, por município, para fins da transferência do incentivo de custeio federal, acompanhamento, monitoramento e avaliação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>293077</p></td>      <td rowspan="1" colspan="1"><p>SOBRADINHO</p></td>      <td rowspan="1" colspan="1"><p>9477888</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>230160</p></td>      <td rowspan="1" colspan="1"><p>ASSARÉ</p></td>      <td rowspan="1" colspan="1"><p>9756728</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>210110</p></td>      <td rowspan="1" colspan="1"><p>AXIXÁ</p></td>      <td rowspan="1" colspan="1"><p>9675000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>312890</p></td>      <td rowspan="1" colspan="1"><p>GUIMARÂNIA</p></td>      <td rowspan="1" colspan="1"><p>7819722</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411850</p></td>      <td rowspan="1" colspan="1"><p>PATO BRANCO</p></td>      <td rowspan="1" colspan="1"><p>9461280</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>351520</p></td>      <td rowspan="1" colspan="1"><p>ESTRELA D'OESTE</p></td>      <td rowspan="1" colspan="1"><p>9736891</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>6 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>6 POLOS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICIPIO</td><td>CNES</td></tr>
+<tr><td>BA</td><td>293077</td><td>SOBRADINHO</td><td>9477888</td></tr>
+<tr><td>CE</td><td>230160</td><td>ASSARÉ</td><td>9756728</td></tr>
+<tr><td>MA</td><td>210110</td><td>AXIXÁ</td><td>9675000</td></tr>
+<tr><td>MG</td><td>312890</td><td>GUIMARÂNIA</td><td>7819722</td></tr>
+<tr><td>PR</td><td>411850</td><td>PATO BRANCO</td><td>9461280</td></tr>
+<tr><td>SP</td><td>351520</td><td>ESTRELA D'OESTE</td><td>9736891</td></tr>
+<tr><td colspan="2">TOTAL</td><td>6 MUNICÍPIOS</td><td>6 POLOS</td></tr>
+</table>

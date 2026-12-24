@@ -35,4 +35,6 @@ Substituta
 
 ANEXO ÚNICO
 
-<table><tr><td><p>RIO DE JANEIRO</p></td></tr><tr><td><p>95.</p></td><td><p>WHITE MARTINS GASES INDUSTRIAIS LTDA - CNPJ: 35.820.448/0007-21 - I.E: 83.118.113</p></td></tr></table>
+| RIO DE JANEIRO |  |
+| --- | --- |
+| 95. | WHITE MARTINS GASES INDUSTRIAIS LTDA - CNPJ: 35.820.448/0007-21 - I.E: 83.118.113 |

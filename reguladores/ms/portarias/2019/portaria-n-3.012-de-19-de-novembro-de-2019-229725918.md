@@ -65,8 +65,38 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — CREDENCIAMENTO DE EQUIPE DE SAÚDE DA FAMÍLIA E EQUIPE DE SAÚDE BUCAL
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESF</p></td><td><p>ESB I</p></td><td><p>ESB II</p></td></tr><tr><td></td><td></td><td></td><td><p>ESF NOVO</p></td><td><p>ESF TOTAL APÓS CREDENCIAMENTO</p></td><td><p>ESB I NOVO</p></td><td><p>ESB I TOTAL APÓS CREDENCIAMENTO</p></td><td><p>ESB II NOVO</p></td><td><p>ESB II TOTAL APÓS CREDENCIAMENTO</p></td></tr><tr><td><p>AM</p></td><td><p>130340</p></td><td><p>PARINTINS</p></td><td><p>0</p></td><td><p>29</p></td><td><p>0</p></td><td><p>1</p></td><td><p>3</p></td><td><p>13</p></td></tr><tr><td><p>GO</p></td><td><p>521570</p></td><td><p>PALMEIRAS DE GOIÁS</p></td><td><p>1</p></td><td><p>8</p></td><td><p>1</p></td><td><p>5</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>317130</p></td><td><p>VIÇOSA</p></td><td><p>3</p></td><td><p>23</p></td><td><p>1</p></td><td><p>9</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150680</p></td><td><p>SANTARÉM</p></td><td><p>0</p></td><td><p>51</p></td><td><p>1</p></td><td><p>6</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>PR</p></td><td><p>411295</p></td><td><p>JURANDA</p></td><td><p>1</p></td><td><p>4</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>430940</p></td><td><p>GUAPORÉ</p></td><td><p>1</p></td><td><p>8</p></td><td><p>1</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RS</p></td><td><p>431800</p></td><td><p>SÃO BORJA</p></td><td><p>6</p></td><td><p>20</p></td><td><p>3</p></td><td><p>17</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SC</p></td><td><p>421800</p></td><td><p>TIJUCAS</p></td><td><p>1</p></td><td><p>13</p></td><td><p>0</p></td><td><p>9</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>351940</p></td><td><p>IBIRÁ</p></td><td><p>1</p></td><td><p>4</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>355600</p></td><td><p>URUPÊS</p></td><td><p>1</p></td><td><p>7</p></td><td><p>0</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL</p></td><td><p>15</p></td><td><p>167</p></td><td><p>8</p></td><td><p>60</p></td><td><p>3</p></td><td><p>23</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESF | ESB I | ESB II |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | ESF NOVO | ESF TOTAL APÓS CREDENCIAMENTO | ESB I NOVO | ESB I TOTAL APÓS CREDENCIAMENTO | ESB II NOVO | ESB II TOTAL APÓS CREDENCIAMENTO |
+| AM | 130340 | PARINTINS | 0 | 29 | 0 | 1 | 3 | 13 |
+| GO | 521570 | PALMEIRAS DE GOIÁS | 1 | 8 | 1 | 5 | 0 | 1 |
+| MG | 317130 | VIÇOSA | 3 | 23 | 1 | 9 | 0 | 0 |
+| PA | 150680 | SANTARÉM | 0 | 51 | 1 | 6 | 0 | 8 |
+| PR | 411295 | JURANDA | 1 | 4 | 0 | 2 | 0 | 1 |
+| RS | 430940 | GUAPORÉ | 1 | 8 | 1 | 5 | 0 | 0 |
+| RS | 431800 | SÃO BORJA | 6 | 20 | 3 | 17 | 0 | 0 |
+| SC | 421800 | TIJUCAS | 1 | 13 | 0 | 9 | 0 | 0 |
+| SP | 351940 | IBIRÁ | 1 | 4 | 1 | 3 | 0 | 0 |
+| SP | 355600 | URUPÊS | 1 | 7 | 0 | 3 | 0 | 0 |
+| TOTAL | 15 | 167 | 8 | 60 | 3 | 23 |  |  |
 
 ## ANEXO II — UNIDADES DE SAÚDE DA FAMÍLIA COM ADESÃO AO PROGRAMA SAÚDE NA HORA HOMOLOGADAS
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>QUANTIDADE DE ESF</p></td><td><p>QUANTIDADE DE ESB</p></td><td><p>FORMATO DE FUNCIONAMENTO</p></td><td><p>CÓDIGO</p></td></tr><tr><td><p>AM</p></td><td><p>130340</p></td><td><p>PARINTINS</p></td><td><p>5602041</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com saúde bucal</p></td><td><p>09.17</p></td></tr><tr><td><p>AM</p></td><td><p>130340</p></td><td><p>PARINTINS</p></td><td><p>9640347</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com saúde bucal</p></td><td><p>09.17</p></td></tr><tr><td><p>GO</p></td><td><p>521570</p></td><td><p>PALMEIRAS DE GOIÁS</p></td><td><p>6514472</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com saúde bucal</p></td><td><p>09.17</p></td></tr><tr><td><p>MG</p></td><td><p>317130</p></td><td><p>VIÇOSA</p></td><td><p>2099446</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com saúde bucal</p></td><td><p>09.17</p></td></tr><tr><td><p>MG</p></td><td><p>317130</p></td><td><p>VIÇOSA</p></td><td><p>3805131</p></td><td><p>3</p></td><td><p>0</p></td><td><p>USF com 60 horas</p></td><td><p>09.16</p></td></tr><tr><td><p>MG</p></td><td><p>317130</p></td><td><p>VIÇOSA</p></td><td><p>6479359</p></td><td><p>3</p></td><td><p>0</p></td><td><p>USF com 60 horas</p></td><td><p>09.16</p></td></tr><tr><td><p>PA</p></td><td><p>150680</p></td><td><p>SANTARÉM</p></td><td><p>3736695</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com saúde bucal</p></td><td><p>09.17</p></td></tr><tr><td><p>PR</p></td><td><p>411295</p></td><td><p>JURANDA</p></td><td><p>2731665</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com saúde bucal</p></td><td><p>09.17</p></td></tr><tr><td><p>RS</p></td><td><p>430940</p></td><td><p>GUAPORÉ</p></td><td><p>2238128</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com saúde bucal</p></td><td><p>09.17</p></td></tr><tr><td><p>RS</p></td><td><p>431800</p></td><td><p>SÃO BORJA</p></td><td><p>4067215</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com saúde bucal</p></td><td><p>09.17</p></td></tr><tr><td><p>RS</p></td><td><p>431800</p></td><td><p>SÃO BORJA</p></td><td><p>4067223</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com saúde bucal</p></td><td><p>09.17</p></td></tr><tr><td><p>RS</p></td><td><p>431800</p></td><td><p>SÃO BORJA</p></td><td><p>4067274</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com saúde bucal</p></td><td><p>09.17</p></td></tr><tr><td><p>SC</p></td><td><p>421800</p></td><td><p>TIJUCAS</p></td><td><p>7063237</p></td><td><p>3</p></td><td><p>0</p></td><td><p>USF com 60 horas</p></td><td><p>09.16</p></td></tr><tr><td><p>SP</p></td><td><p>351940</p></td><td><p>IBIRÁ</p></td><td><p>2044633</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com saúde bucal</p></td><td><p>09.17</p></td></tr><tr><td><p>SP</p></td><td><p>355600</p></td><td><p>URUPÊS</p></td><td><p>2077892</p></td><td><p>3</p></td><td><p>0</p></td><td><p>USF com 60 horas</p></td><td><p>09.16</p></td></tr><tr><td><p>TOTAL</p></td><td><p>15</p></td><td><p>45</p></td><td><p>22</p></td><td><p>-</p></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | QUANTIDADE DE ESF | QUANTIDADE DE ESB | FORMATO DE FUNCIONAMENTO | CÓDIGO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 130340 | PARINTINS | 5602041 | 3 | 2 | USF com 60 horas com saúde bucal | 09.17 |
+| AM | 130340 | PARINTINS | 9640347 | 3 | 2 | USF com 60 horas com saúde bucal | 09.17 |
+| GO | 521570 | PALMEIRAS DE GOIÁS | 6514472 | 3 | 2 | USF com 60 horas com saúde bucal | 09.17 |
+| MG | 317130 | VIÇOSA | 2099446 | 3 | 2 | USF com 60 horas com saúde bucal | 09.17 |
+| MG | 317130 | VIÇOSA | 3805131 | 3 | 0 | USF com 60 horas | 09.16 |
+| MG | 317130 | VIÇOSA | 6479359 | 3 | 0 | USF com 60 horas | 09.16 |
+| PA | 150680 | SANTARÉM | 3736695 | 3 | 2 | USF com 60 horas com saúde bucal | 09.17 |
+| PR | 411295 | JURANDA | 2731665 | 3 | 2 | USF com 60 horas com saúde bucal | 09.17 |
+| RS | 430940 | GUAPORÉ | 2238128 | 3 | 2 | USF com 60 horas com saúde bucal | 09.17 |
+| RS | 431800 | SÃO BORJA | 4067215 | 3 | 2 | USF com 60 horas com saúde bucal | 09.17 |
+| RS | 431800 | SÃO BORJA | 4067223 | 3 | 2 | USF com 60 horas com saúde bucal | 09.17 |
+| RS | 431800 | SÃO BORJA | 4067274 | 3 | 2 | USF com 60 horas com saúde bucal | 09.17 |
+| SC | 421800 | TIJUCAS | 7063237 | 3 | 0 | USF com 60 horas | 09.16 |
+| SP | 351940 | IBIRÁ | 2044633 | 3 | 2 | USF com 60 horas com saúde bucal | 09.17 |
+| SP | 355600 | URUPÊS | 2077892 | 3 | 0 | USF com 60 horas | 09.16 |
+| TOTAL | 15 | 45 | 22 | - |  |  |  |

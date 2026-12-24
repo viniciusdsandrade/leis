@@ -155,7 +155,23 @@ LEONARDO CARNEIRO MONTEIRO PICCIANI
 
 ## ANEXO I — PEDIDO DE PARCELAMENTO
 
-<table><tr></tr><tr><td><p>REQUERENTE:</p></td></tr><tr><td><p>CNPJ/CPF:</p></td></tr><tr><td><p>ENDEREÇO COMPLETO (logradouro /nº./bairro/cidade/ UF / CEP):</p></td></tr><tr><td><p>TELEFONE:</p></td></tr><tr><td><p>E-MAIL:</p></td></tr><tr><td><p>REPRESENTANTE LEGAL:</p></td></tr><tr><td><p>CARGO:</p></td></tr><tr><td><p>CPF/MF:</p></td></tr><tr><td><p>RG/EXPEDIDOR/UF</p></td></tr></table>
+REQUERENTE:
+
+CNPJ/CPF:
+
+ENDEREÇO COMPLETO (logradouro /nº./bairro/cidade/ UF / CEP):
+
+TELEFONE:
+
+E-MAIL:
+
+REPRESENTANTE LEGAL:
+
+CARGO:
+
+CPF/MF:
+
+RG/EXPEDIDOR/UF
 
 Ao Ministério do Esporte
 
@@ -199,7 +215,7 @@ Nome/(Representante Legal) ou Pessoa Física
 
 ## ANEXO III — TERMO DE PARCELAMENTO ADMINISTRATIVO
 
-<table><tr></tr><tr><td><p>Nº.... /.........- DEPARTAMENTO DE GESTÃO INTERNA</p></td></tr></table>
+Nº.... /.........- DEPARTAMENTO DE GESTÃO INTERNA
 
 (Para o caso de Pessoa Jurídica)
 
@@ -239,4 +255,5 @@ Ensejará a rescisão automática e unilateral do presente Termo, pelo CONCEDENT
 
 Brasília- DF, ....... de......................................de 20... .
 
-<table><tr></tr><tr><td><p>Pelo CONCEDENTE:</p><p></p><p>(Assinatura)</p><p>Nome</p><p>Representante legal do Ministério do Esporte</p><p>Diretor (a) do Departamento de Gestão Interna</p><p></p></td><td><p>Pelo TOMADOR:</p><p>(Assinatura)</p><p>Nome</p><p>Tomador (Representante Legal do ente federativo ou entidade sem fins lucrativos ou Pessoa Física)</p><p>Cargo</p><p></p></td></tr></table>
+| Pelo CONCEDENTE:<br>(Assinatura)<br>Nome<br>Representante legal do Ministério do Esporte<br>Diretor (a) do Departamento de Gestão Interna | Pelo TOMADOR:<br>(Assinatura)<br>Nome<br>Tomador (Representante Legal do ente federativo ou entidade sem fins lucrativos ou Pessoa Física)<br>Cargo |
+| --- | --- |

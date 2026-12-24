@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>OPÇÃO DE CUSTEIO</p></td><td><p>PORTARIA HABILITAÇÃO EM CUSTEIO</p></td><td><p>PORTARIA QUALIFICAÇÃO EM CUSTEIO</p></td><td><p>VALOR DO CUSTEIO DA HABILITAÇÃO ANUAL R$</p></td><td><p>VALOR DO CUSTEIO DA QUALIFICAÇÃO ANUAL R$</p></td><td><p>VALOR DO REPASSE A SER SUSPENSO ANUAL R$</p></td></tr><tr><td><p>330320</p></td><td><p>RJ</p></td><td><p>Nilópolis</p></td><td><p>6899919</p></td><td><p>Municipal</p></td><td><p>Opção VIII</p></td><td><p>Portaria nº 2.854/GM/MS, de 2 de dezembro de 2011</p></td><td><p>Portaria nº 2.518/GM/MS,</p><p>de 5 de novembro de 2012</p></td><td><p>3.000.000,00</p></td><td><p>3.000.000,00</p></td><td><p>6.000.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | OPÇÃO DE CUSTEIO | PORTARIA HABILITAÇÃO EM CUSTEIO | PORTARIA QUALIFICAÇÃO EM CUSTEIO | VALOR DO CUSTEIO DA HABILITAÇÃO ANUAL R$ | VALOR DO CUSTEIO DA QUALIFICAÇÃO ANUAL R$ | VALOR DO REPASSE A SER SUSPENSO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330320 | RJ | Nilópolis | 6899919 | Municipal | Opção VIII | Portaria nº 2.854/GM/MS, de 2 de dezembro de 2011 | Portaria nº 2.518/GM/MS,<br>de 5 de novembro de 2012 | 3.000.000,00 | 3.000.000,00 | 6.000.000,00 |

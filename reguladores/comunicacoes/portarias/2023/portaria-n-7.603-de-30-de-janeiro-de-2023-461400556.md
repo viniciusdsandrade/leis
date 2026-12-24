@@ -23,6 +23,8 @@ O CORDENADOR-GERAL DE FISCALIZAÇÃO, MONITORAMENTO E APURAÇÃO DE INFRAÇÕES,
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Sanção</p></td>      <td rowspan="1" colspan="1"><p>Enquadramento Legal</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>      <td rowspan="1" colspan="1"><p>Embasamento da Portaria de Multa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53504.019321/2018</p></td>      <td rowspan="1" colspan="1"><p>Associação Comunitária Rádio Mongaguá Fm</p></td>      <td rowspan="1" colspan="1"><p>RADCOM</p></td>      <td rowspan="1" colspan="1"><p>Mongaguá</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Advertência</p></td>      <td rowspan="1" colspan="1"><p>Art. 40, XII do Decreto nº 2.615/98.</p></td>      <td rowspan="1" colspan="1"><p>Portaria CGFM n° 7603 de 30/01/2023</p></td>      <td rowspan="1" colspan="1"><p>Portaria MC n° 112/2013</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | Sanção | Enquadramento Legal | Portaria | Embasamento da Portaria de Multa |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 53504.019321/2018 | Associação Comunitária Rádio Mongaguá Fm | RADCOM | Mongaguá | SP | Advertência | Art. 40, XII do Decreto nº 2.615/98. | Portaria CGFM n° 7603 de 30/01/2023 | Portaria MC n° 112/2013 |
 
 FERNANDO RIBEIRO RAMOS

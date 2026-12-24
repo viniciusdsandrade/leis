@@ -23,6 +23,9 @@ Cancelamento de habilitação para exercer a atividade dedistribuição e revend
 
 **Nº 38 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, considerando o dispostona cláusula décima sétima do ConvênioICMS 09/09 , de 3 de abril de 2009 e atendendo ao pedido formulado pelasempresas abaixo relacionadas, torna público o cancelamento da habilitação dasmesmas para exercer a atividade de distribuição e revenda de equipamentosEmissores de Cupom Fiscal (ECF):
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      DESPACHO DE HABILITAÇÃO     </p>    </td>   </tr><tr><td>     <p>      MAXTEC COMÉRCIO DE EQUIP. DE AUTOMAÇÃO COMERCIAL  LTDA.     </p>    </td>    <td>     <p>      08.542.658/0001-37     </p>    </td>    <td>     <p>                     115/09                   , de 7 de maio de 2009     </p>    </td>   </tr><tr><td>     <p>      WAGNER BATISTA MENDONÇA &amp; CIA LTDA     </p>    </td>    <td>     <p>      06.176.709/0001-29     </p>    </td>    <td>     <p>                     406/10                   , de 1 de julho de 2010     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | DESPACHO DE HABILITAÇÃO |
+| --- | --- | --- |
+| MAXTEC COMÉRCIO DE EQUIP. DE AUTOMAÇÃO COMERCIAL LTDA. | 08.542.658/0001-37 | 115/09 , de 7 de maio de 2009 |
+| WAGNER BATISTA MENDONÇA &amp; CIA LTDA | 06.176.709/0001-29 | 406/10 , de 1 de julho de 2010 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

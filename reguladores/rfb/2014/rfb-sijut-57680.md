@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57680/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57680/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57680"
-sha256_texto: "b3b7e1a552ea2636bfc23d1e2b8bee726e46f7bf824945bc6451997bc8408db7"
+sha256_texto: "abd1d274302449c91cd3986a6495abeea970698a22f548cc503a4b9b27892e7b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BVT nº 4, de 29 de outubro de 2014
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BOA VISTA, Estado de Roraima, no uso 
 
 **Art. 1º.** Declarar INAPTA as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das seguintes Empresas por irregularidade em operações de comércio exterior, conforme art. 37, III da Instrução Normativa RFB nº 1.470/2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Nome  			Contribuinte</p>  		</td>  		<td>  			<p>Número  			Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.683.099/0001-24</p>  		</td>  		<td>  			<p>J.  			A. L. FERREIRA – ME</p>  		</td>  		<td>  			<p>12266.723968/2012-18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.580.973/0001-11</p>  		</td>  		<td>  			<p>I.  			R. DE ARAUJO SILVA – ME   			</p>  		</td>  		<td>  			<p>12266.723967/2012-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.642.976/0001-11</p>  		</td>  		<td>  			<p>G.  			CAVALCANTE LIME – ME</p>  		</td>  		<td>  			<p>10245.720593/2012-57</p>  		</td>  	</tr>  </table>
+| CNPJ | Nome Contribuinte | Número Processo |
+| --- | --- | --- |
+| 04.683.099/0001-24 | J. A. L. FERREIRA – ME | 12266.723968/2012-18 |
+| 09.580.973/0001-11 | I. R. DE ARAUJO SILVA – ME | 12266.723967/2012-73 |
+| 10.642.976/0001-11 | G. CAVALCANTE LIME – ME | 10245.720593/2012-57 |
 
 **Art. 2º.** Este Ato Declaratório Executivo entra em vigor na data de sua publicação, produzindo os efeitos previstos nos artigos 42, 43 e 45 da Instrução Normativa RFB nº 1.470/2014, sendo considerados inidôneos e tributariamente ineficazes os documentos emitidos pelo citado contribuinte a partir da referida data.
 

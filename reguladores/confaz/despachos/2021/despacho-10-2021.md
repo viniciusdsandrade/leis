@@ -27,12 +27,16 @@ I - Não constatada “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Limber Software e Consultoria Ltda</p> <p>Av. Elisa Rosa Cola Padoan, 45, Fraron</p> <p>Pato Branco/PR</p> <p>CEP: 85.503-380</p> </td> <td> <p>05.350.853/0001-77</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0012021</p> <p>Nome: ECONTABIL-PAF</p> <p>Versão: 8.005 R1</p> <p>Código MD5: 67b9fcae03e1a591b81c3f7475ae9cf5</p> <p>Data do término da análise: 22/02/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Limber Software e Consultoria Ltda<br>Av. Elisa Rosa Cola Padoan, 45, Fraron<br>Pato Branco/PR<br>CEP: 85.503-380 | 05.350.853/0001-77 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0012021<br>Nome: ECONTABIL-PAF<br>Versão: 8.005 R1<br>Código MD5: 67b9fcae03e1a591b81c3f7475ae9cf5<br>Data do término da análise: 22/02/2021 |
 
 II - Constatada “não conformidade”:
 
 a) Fundação Instituto Nacional de Telecomunicações - FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Dufry do Brasil Duty Free Shop Ltda</p> <p>Rua da Assembleia, 51, Centro</p> <p>Rio de Janeiro/RJ</p> <p>CEP: 20.011-001</p> </td> <td> <p>27.197.888/0001-50</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0012021</p> <p>Nome: i-TEK</p> <p>Versão: 5.15G</p> <p>Código MD5: 5497D2CA92272FB0582C18284519DF3C</p> <p>Data do término da análise: 12/02/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dufry do Brasil Duty Free Shop Ltda<br>Rua da Assembleia, 51, Centro<br>Rio de Janeiro/RJ<br>CEP: 20.011-001 | 27.197.888/0001-50 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0012021<br>Nome: i-TEK<br>Versão: 5.15G<br>Código MD5: 5497D2CA92272FB0582C18284519DF3C<br>Data do término da análise: 12/02/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3824/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3824/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3824"
-sha256_texto: "3e172f8a16c8f5608858f791cd8c2057638b781f91d91c63786798c85b48c633"
+sha256_texto: "5a7a72f81e196685104d22d66b86fa3f7915dcb20d8b142bb2034b44b5ba4b0a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 16, de 26 de março de 2002
@@ -31,4 +31,34 @@ ANEXO ÚNICO
 
 Nome do veículo: Ducato Combinato ersão: Combinato Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: Fiat Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2002 Nome do veículo: Ducato Minibus Versão: Minibus Capacidade de transporte: 10 (dez) e 16 (dezesseis) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: Fiat Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2002
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: Ducato Combinato<br>     ersão: Combinato<br>    Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o    motorista <br>    Tipo de Ignição: por compressão a diesel<br>    Cilindradas: 2.800cm³<br>    Marca: Fiat<br>    Fabricante: Iveco Fiat Brasil Ltda - Brasil<br>     Ano/modelo: 2002</p>    </td>    </tr>   <tr>    <td>    <p>Nome do veículo: Ducato Minibus<br>    Versão: Minibus<br>     Capacidade de transporte: 10 (dez) e 16 (dezesseis) pessoas sentadas,    incluindo o motorista<br>    Tipo de Ignição: por compressão a diesel<br>    Cilindradas: 2.800cm³<br>    Marca: Fiat<br>    Fabricante: Iveco Fiat Brasil Ltda - Brasil<br>     Ano/modelo: 2002</p>     </td>    </tr>  </tbody></table>
+Nome do veículo: Ducato Combinato
+
+ersão: Combinato
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: Fiat
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2002
+
+Nome do veículo: Ducato Minibus
+
+Versão: Minibus
+
+Capacidade de transporte: 10 (dez) e 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: Fiat
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2002

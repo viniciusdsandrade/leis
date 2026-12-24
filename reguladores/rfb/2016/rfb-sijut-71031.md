@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71031/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71031/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71031"
-sha256_texto: "72632eac614a9e72414a553c8f99034257dfad7f0bb260b7da11468e02356c74"
+sha256_texto: "814020a102641aec603baa7d66f994d3e5f71b7364402bb50868c8366ceabf70"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 4, de 18 de janeiro de 2016
@@ -25,7 +25,21 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA 
 
 Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações, nos exatos termos da Portaria MME nº 968, de 13 de dezembro de 2010 ( anexo II), publicada no D.O.U de 14 de dezembro de 2010.
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			RGK CONSTRUÇÕES E EMPREENDIMENTOS LTDA   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			00.278.768/0001-21</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:  			51.231.55974/73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOME  			DO PROJETO: Projeto de Transmissão de Energia Elétrica,  			relativo à construção do seguinte  			empreendimento: Linha de Transmissão Araraquara 2 e término  			na subestação Taubaté, constituída de  			Entradas de Linha, Barramentos, Interligação de  			Barras, Reatores Manobráveis de Linha, instalações  			vinculadas e demais instalações necessárias  			às funções de   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>medição,  			supervisão, proteção, comando, controle,  			telecomunicação, administração e  			apoio, de titularidade da empresa COPEL GERAÇÃO E  			TRANSMISSÃO S/A, CNPJ 04.370.282/0001-70, habilitada ao  			REIDI pelo Ato Declaratório Executivo nº 41, de 16 de  			março de 2011, DOU de 18/03/2011.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: de acordo com o contrato seria  			de 240 (duzentos e quarenta dias) a contar da data de emissão  			da ordem de execução da obra, ressaltando que  			conforme o disposto no artigo 3º do Decreto 6.144/2007 a  			suspensão de que trata o benefício   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>do  			REIDI pode ser usufruída pelo período de cinco anos  			contados da data da habilitação da pessoa jurídica  			titular do projeto de infraestrutura, ou seja, contados do dia  			18/03/2011, data da publicação do Ato Declaratório  			Executivo nº 41, de 16 de março de 2011.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Energia</p>  		</td>  	</tr>  </table>
+EMPRESA: RGK CONSTRUÇÕES E EMPREENDIMENTOS LTDA
+
+CNPJ: 00.278.768/0001-21
+
+CEI: 51.231.55974/73
+
+NOME DO PROJETO: Projeto de Transmissão de Energia Elétrica, relativo à construção do seguinte empreendimento: Linha de Transmissão Araraquara 2 e término na subestação Taubaté, constituída de Entradas de Linha, Barramentos, Interligação de Barras, Reatores Manobráveis de Linha, instalações vinculadas e demais instalações necessárias às funções de
+
+medição, supervisão, proteção, comando, controle, telecomunicação, administração e apoio, de titularidade da empresa COPEL GERAÇÃO E TRANSMISSÃO S/A, CNPJ 04.370.282/0001-70, habilitada ao REIDI pelo Ato Declaratório Executivo nº 41, de 16 de março de 2011, DOU de 18/03/2011.
+
+PRAZO ESTIMADO DE EXECUÇÃO: de acordo com o contrato seria de 240 (duzentos e quarenta dias) a contar da data de emissão da ordem de execução da obra, ressaltando que conforme o disposto no artigo 3º do Decreto 6.144/2007 a suspensão de que trata o benefício
+
+do REIDI pode ser usufruída pelo período de cinco anos contados da data da habilitação da pessoa jurídica titular do projeto de infraestrutura, ou seja, contados do dia 18/03/2011, data da publicação do Ato Declaratório Executivo nº 41, de 16 de março de 2011.
+
+SETOR DE INFRAESTRUTURA: Energia
 
 **Art. 2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

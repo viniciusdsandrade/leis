@@ -37,4 +37,6 @@ ALEXANDRE BALDY
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td></tr><tr><td><p>Prefeitura Municipal de Três Palmeiras/RS</p></td><td><p>677.2.2809/2017</p></td><td><p>Obras de Qualificação Viária do Município de Três Palmeiras/RS</p></td></tr></table>
+| Proponente | Protocolo | Objeto |
+| --- | --- | --- |
+| Prefeitura Municipal de Três Palmeiras/RS | 677.2.2809/2017 | Obras de Qualificação Viária do Município de Três Palmeiras/RS |

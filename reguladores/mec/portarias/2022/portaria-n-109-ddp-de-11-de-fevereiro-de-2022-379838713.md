@@ -29,7 +29,13 @@ Classe/Nível: DI/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>THIAGO REGINALDO</p></td>      <td rowspan="1" colspan="1"><p>8,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA DE SOUZA KINCHESCKI</p></td>      <td rowspan="1" colspan="1"><p>8,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>LUANDA ALVARIZA GOMES NEY</p></td>      <td rowspan="1" colspan="1"><p>8,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>GUSTAVO RUGONI DE SOUSA</p></td>      <td rowspan="1" colspan="1"><p>8,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>JULIANA FATIMA SERRAGLIO PASINI</p></td>      <td rowspan="1" colspan="1"><p>8,13</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | THIAGO REGINALDO | 8,99 |
+| 2º | ANA PAULA DE SOUZA KINCHESCKI | 8,72 |
+| 3º | LUANDA ALVARIZA GOMES NEY | 8,55 |
+| 4º | GUSTAVO RUGONI DE SOUSA | 8,53 |
+| 5º | JULIANA FATIMA SERRAGLIO PASINI | 8,13 |
 
 Lista de Pessoas com Deficiência:
 

@@ -35,4 +35,11 @@ ANTECIPAÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 (I - LIMITES ATÉ NOVEMBRO)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="8"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="6"><p>Despesas Primárias Discricionárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="2"><p>Emendas Impositivas</p></td>      <td rowspan="1" colspan="3"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>I - LIMITES ATÉ NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>Individuais (RP 6)</p></td>      <td rowspan="1" colspan="1"><p>Bancada (RP 7)</p></td>      <td rowspan="1" colspan="1"><p>Comissão (RP 8)</p></td>      <td rowspan="1" colspan="1"><p>RP 2</p></td>      <td rowspan="1" colspan="1"><p>RP 3</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84000</p></td>      <td rowspan="1" colspan="1"><p>Ministério dos Povos Indígenas</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>56.460.556</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>56.460.556</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL ANTECIPADO</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>56.460.556</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>56.460.556</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="8">R$ 1,00</td></tr>
+<tr><td colspan="2"></td><td colspan="6">Despesas Primárias Discricionárias</td></tr>
+<tr><td colspan="2">Órgãos/Unidades Orçamentárias</td><td colspan="2">Emendas Impositivas</td><td colspan="3">Demais</td><td>Total</td></tr>
+<tr><td colspan="2">I - LIMITES ATÉ NOVEMBRO</td><td>Individuais (RP 6)</td><td>Bancada (RP 7)</td><td>Comissão (RP 8)</td><td>RP 2</td><td>RP 3</td><td></td></tr>
+<tr><td>84000</td><td>Ministério dos Povos Indígenas</td><td>0</td><td>0</td><td>0</td><td>56.460.556</td><td>0</td><td>56.460.556</td></tr>
+<tr><td colspan="2">TOTAL ANTECIPADO</td><td>0</td><td>0</td><td>0</td><td>56.460.556</td><td>0</td><td>56.460.556</td></tr>
+</table>

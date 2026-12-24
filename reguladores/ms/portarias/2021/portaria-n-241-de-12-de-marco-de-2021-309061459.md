@@ -39,7 +39,13 @@ NÍVEL C: 24.28
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital São Carlos LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 11.794.674/0001-21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3189546</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Pontes Vieira, nº 2.531, Bairro: Dionisio Torres, Fortaleza/CE, CEP: 60.135-237.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital São Carlos LTDA
+
+II - CNPJ: 11.794.674/0001-21
+
+III - CNES: 3189546
+
+IV - endereço: Avenida Pontes Vieira, nº 2.531, Bairro: Dionisio Torres, Fortaleza/CE, CEP: 60.135-237.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL C: 24.28
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de Curitiba / Hospital Santa Casa de Curitiba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.613.835/0001-89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015334</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Praça Rui Barbosa, nº 245, Bairro: Centro, Curitiba/PR, CEP: 80.010-030.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade da Santa Casa de Misericórdia de Curitiba / Hospital Santa Casa de Curitiba
+
+II - CNPJ: 76.613.835/0001-89
+
+III - CNES: 0015334
+
+IV - endereço: Praça Rui Barbosa, nº 245, Bairro: Centro, Curitiba/PR, CEP: 80.010-030.
 
 **Art. 3º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

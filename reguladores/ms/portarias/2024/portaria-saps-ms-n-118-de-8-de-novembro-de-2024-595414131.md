@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.170771/2023-99</p></td>      <td rowspan="1" colspan="1"><p>XXX.419.669-XX</p></td>      <td rowspan="1" colspan="1"><p>ALVARO FERNANDO COPANSKI GOIS</p></td>      <td rowspan="1" colspan="1"><p>5005717</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>CAMPO GRANDE</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.143958/2023-10</p></td>      <td rowspan="1" colspan="1"><p>XXX.973.951-XX</p></td>      <td rowspan="1" colspan="1"><p>ALTAIR JUNIOR COLARES MENEGATI</p></td>      <td rowspan="1" colspan="1"><p>5105613</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>SINOP</p></td>      <td rowspan="1" colspan="1"><p>05/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.170771/2023-99 | XXX.419.669-XX | ALVARO FERNANDO COPANSKI GOIS | 5005717 | MS | CAMPO GRANDE | 08/04/2024 |
+| 25000.143958/2023-10 | XXX.973.951-XX | ALTAIR JUNIOR COLARES MENEGATI | 5105613 | MT | SINOP | 05/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.170771/2023-99</p></td>      <td rowspan="1" colspan="1"><p>XXX.419.669-XX</p></td>      <td rowspan="1" colspan="1"><p>ALVARO FERNANDO COPANSKI GOIS</p></td>      <td rowspan="1" colspan="1"><p>5105778</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>SINOP</p></td>      <td rowspan="1" colspan="1"><p>30/09/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.143958/2023-10</p></td>      <td rowspan="1" colspan="1"><p>XXX.973.951-XX</p></td>      <td rowspan="1" colspan="1"><p>ALTAIR JUNIOR COLARES MENEGATI</p></td>      <td rowspan="1" colspan="1"><p>5005747</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>CAMPO GRANDE</p></td>      <td rowspan="1" colspan="1"><p>30/09/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.170771/2023-99 | XXX.419.669-XX | ALVARO FERNANDO COPANSKI GOIS | 5105778 | MT | SINOP | 30/09/2024 |
+| 25000.143958/2023-10 | XXX.973.951-XX | ALTAIR JUNIOR COLARES MENEGATI | 5005747 | MS | CAMPO GRANDE | 30/09/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

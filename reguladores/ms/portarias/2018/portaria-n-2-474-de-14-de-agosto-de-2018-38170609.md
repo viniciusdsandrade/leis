@@ -61,16 +61,36 @@ GILBERTO OCCHI
 
 ## ANEXO I — Municípios com adequação de ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1304203</p></td><td><p>Tefé</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1304203</p></td><td><p>Tefé</p></td><td><p>-</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>2</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AM | 1301852 | Iranduba | 1 |
+| AM | 1301852 | Iranduba | 1 |
+| AM | 1301852 | Iranduba | 1 |
+| AM | 1301852 | Iranduba | 1 |
+| AM | 1304203 | Tefé | - |
+| AM | 1304203 | Tefé | - |
+| Total | - | 2 | 4 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Número de Unidade de Apoio</p></td><td><p>Número de Embarcação</p></td><td><p>Custeio mensal das embarcações</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td><td><p>0000009164</p></td><td><p>4</p></td><td><p>1 porte diferenciado*</p></td><td><p>R$ 5.347,50</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td><td><p>0000009156</p></td><td><p>4</p></td><td><p>1 porte diferenciado*</p></td><td><p>R$ 5.347,50</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td><td><p>0000009237</p></td><td><p>4</p></td><td><p>1 porte diferenciado*</p></td><td><p>R$ 5.347,50</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td><td><p>0000009199</p></td><td><p>4</p></td><td><p>1 porte diferenciado*</p></td><td><p>R$ 5.347,50</p></td></tr><tr><td><p>AM</p></td><td><p>1304203</p></td><td><p>Tefé</p></td><td><p>-</p></td><td><p>0000014788</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1304203</p></td><td><p>Tefé</p></td><td><p>-</p></td><td><p>0000014753</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Número de Unidade de Apoio | Número de Embarcação | Custeio mensal das embarcações |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301852 | Iranduba | 1 | 0000009164 | 4 | 1 porte diferenciado\* | R$ 5.347,50 |
+| AM | 1301852 | Iranduba | 1 | 0000009156 | 4 | 1 porte diferenciado\* | R$ 5.347,50 |
+| AM | 1301852 | Iranduba | 1 | 0000009237 | 4 | 1 porte diferenciado\* | R$ 5.347,50 |
+| AM | 1301852 | Iranduba | 1 | 0000009199 | 4 | 1 porte diferenciado\* | R$ 5.347,50 |
+| AM | 1304203 | Tefé | - | 0000014788 | 1 | - | - |
+| AM | 1304203 | Tefé | - | 0000014753 | 1 | - | - |
 
 \* Conforme estabelece os parágrafos 1º e 2º do Artigo 72 da Seção IX da Portaria de Consolidação nº 6 de 28 de setembro de 2017.
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td><td><p>0000009164</p></td><td><p>-</p></td><td><p>1</p></td><td><p>11</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td><td><p>0000009156</p></td><td><p>-</p></td><td><p>1</p></td><td><p>6</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td><td><p>0000009237</p></td><td><p>10*</p></td><td><p>-</p></td><td><p>8</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td><td><p>0000009199</p></td><td><p>10*</p></td><td><p>-</p></td><td><p>9</p></td><td><p>1</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301852 | Iranduba | 1 | 0000009164 | - | 1 | 11 | 1 | 2 |
+| AM | 1301852 | Iranduba | 1 | 0000009156 | - | 1 | 6 | 1 | 2 |
+| AM | 1301852 | Iranduba | 1 | 0000009237 | 10\* | - | 8 | 1 | 2 |
+| AM | 1301852 | Iranduba | 1 | 0000009199 | 10\* | - | 9 | 1 | 2 |
 
 \* Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo município.

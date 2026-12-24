@@ -29,15 +29,49 @@ Considerando o constante dos autos do processo nº 25000.100437/2021-14, resolve
 
 GEAP Autogestão em Saúde - ANS nº 32308-0
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arnaldo de Barros Sa</p></td>      <td rowspan="1" colspan="1"><p>371.568.107-15</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-31327-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daiana Araujo Soares</p></td>      <td rowspan="1" colspan="1"><p>117.935.457</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.280.833</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniela Carvalho Roque</p></td>      <td rowspan="1" colspan="1"><p>045.452.927-98</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 5269744-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ellen Cristina Pierre Martins</p></td>      <td rowspan="1" colspan="1"><p>113.513.557-67</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.281.411</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Felipe Teixeira da Silva</p></td>      <td rowspan="1" colspan="1"><p>070.453.327-85</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.288.075</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janaina Figueira Senra</p></td>      <td rowspan="1" colspan="1"><p>093.454.166-33</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 368.799</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jane Daye</p></td>      <td rowspan="1" colspan="1"><p>956.854.567-00</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-0048159-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Karina Severiano Martins</p></td>      <td rowspan="1" colspan="1"><p>146.669.927-23</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-0110277-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kattia Yakoshva Yanez Alurralde Robadey</p></td>      <td rowspan="1" colspan="1"><p>058.599.547-86</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-85422-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leni de Almeida</p></td>      <td rowspan="1" colspan="1"><p>673.242.237-53</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-38030-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciana Santos Carvalho</p></td>      <td rowspan="1" colspan="1"><p>095.350.287-23</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.143.229</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciano Torres de Sousa</p></td>      <td rowspan="1" colspan="1"><p>079.345.837-45</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-73298-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiz Antonio Bataglin Dalcastel</p></td>      <td rowspan="1" colspan="1"><p>775.143.949-15</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-0095110-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marco Aureliano Bezerra Fernandes</p></td>      <td rowspan="1" colspan="1"><p>944.648.637-87</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-55426-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Elizabeth de Araujo</p></td>      <td rowspan="1" colspan="1"><p>600.127.907-10</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-40191-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Monica Eshriqui</p></td>      <td rowspan="1" colspan="1"><p>882.964.317-34</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-45099-7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nilmo Sabino de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>732.933.187-20</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-0054038-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Priscilla de Aguiar Tasca Marambaia</p></td>      <td rowspan="1" colspan="1"><p>123.045397-00</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.328.180</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rayenne Vicente Cordeiro</p></td>      <td rowspan="1" colspan="1"><p>122.869507-50</p></td>      <td rowspan="1" colspan="1"><p>COREN - R J000.479.998</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rosana Sangiovanni Amato Di Leone</p></td>      <td rowspan="1" colspan="1"><p>984954.537-20</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-56593-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agati Vivie da Silva Messerschmidt</p></td>      <td rowspan="1" colspan="1"><p>908.721.850-87</p></td>      <td rowspan="1" colspan="1"><p>COREN RS - 000.254.578</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Liliam Temer Gomes Silva</p></td>      <td rowspan="1" colspan="1"><p>874.436.274-91</p></td>      <td rowspan="1" colspan="1"><p>COREN - PB 000.261.637</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcia Juliana de Holanda Martins Barbosa</p></td>      <td rowspan="1" colspan="1"><p>022.910.324-37</p></td>      <td rowspan="1" colspan="1"><p>COREN - PB 000.081.593</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sayonara Karla Jorge da Silva Helman Palitot</p></td>      <td rowspan="1" colspan="1"><p>010.807.134-09</p></td>      <td rowspan="1" colspan="1"><p>CRM - PB 11989</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sheila Viviany Lima de Medeiros Lopes</p></td>      <td rowspan="1" colspan="1"><p>038.391.114-12</p></td>      <td rowspan="1" colspan="1"><p>COREN - PB 000.177.438</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Wilma Honorato de Souza Barros</p></td>      <td rowspan="1" colspan="1"><p>266.582.751-49</p></td>      <td rowspan="1" colspan="1"><p>COREN - DF n000.219.422</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Arnaldo de Barros Sa | 371.568.107-15 | CRM - RJ 52-31327-0 |
+| Daiana Araujo Soares | 117.935.457 | COREN - RJ 000.280.833 |
+| Daniela Carvalho Roque | 045.452.927-98 | CRM - RJ 5269744-3 |
+| Ellen Cristina Pierre Martins | 113.513.557-67 | COREN - RJ 000.281.411 |
+| Felipe Teixeira da Silva | 070.453.327-85 | COREN - RJ 000.288.075 |
+| Janaina Figueira Senra | 093.454.166-33 | COREN - RJ 368.799 |
+| Jane Daye | 956.854.567-00 | CRM - RJ 52-0048159-0 |
+| Karina Severiano Martins | 146.669.927-23 | CRM - RJ 52-0110277-0 |
+| Kattia Yakoshva Yanez Alurralde Robadey | 058.599.547-86 | CRM - RJ 52-85422-0 |
+| Leni de Almeida | 673.242.237-53 | CRM - RJ 52-38030-2 |
+| Luciana Santos Carvalho | 095.350.287-23 | COREN - RJ 000.143.229 |
+| Luciano Torres de Sousa | 079.345.837-45 | CRM - RJ 52-73298-2 |
+| Luiz Antonio Bataglin Dalcastel | 775.143.949-15 | CRM - RJ 52-0095110-2 |
+| Marco Aureliano Bezerra Fernandes | 944.648.637-87 | CRM - RJ 52-55426-3 |
+| Maria Elizabeth de Araujo | 600.127.907-10 | CRM - RJ 52-40191-2 |
+| Monica Eshriqui | 882.964.317-34 | CRM - RJ 52-45099-7 |
+| Nilmo Sabino de Oliveira | 732.933.187-20 | CRM - RJ 52-0054038-0 |
+| Priscilla de Aguiar Tasca Marambaia | 123.045397-00 | COREN - RJ 000.328.180 |
+| Rayenne Vicente Cordeiro | 122.869507-50 | COREN - R J000.479.998 |
+| Rosana Sangiovanni Amato Di Leone | 984954.537-20 | CRM - RJ 52-56593-0 |
+| Agati Vivie da Silva Messerschmidt | 908.721.850-87 | COREN RS - 000.254.578 |
+| Liliam Temer Gomes Silva | 874.436.274-91 | COREN - PB 000.261.637 |
+| Marcia Juliana de Holanda Martins Barbosa | 022.910.324-37 | COREN - PB 000.081.593 |
+| Sayonara Karla Jorge da Silva Helman Palitot | 010.807.134-09 | CRM - PB 11989 |
+| Sheila Viviany Lima de Medeiros Lopes | 038.391.114-12 | COREN - PB 000.177.438 |
+| Wilma Honorato de Souza Barros | 266.582.751-49 | COREN - DF n000.219.422 |
 
 Caixa de Previdência e Assistência dos Servidores da Fundação Nacional de Saúde - ANS 324.477
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bruno Lopes Costa Alves dos Santos</p></td>      <td rowspan="1" colspan="1"><p>987.348.307-15</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-79456-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gisele Monteiro Vettiner</p></td>      <td rowspan="1" colspan="1"><p>199.402.668-55</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-67583-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Magna Ribeiro Pimentel</p></td>      <td rowspan="1" colspan="1"><p>084.707.617-22</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-81484-9</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Bruno Lopes Costa Alves dos Santos | 987.348.307-15 | CRM - RJ 52-79456-2 |
+| Gisele Monteiro Vettiner | 199.402.668-55 | CRM - RJ 52-67583-0 |
+| Magna Ribeiro Pimentel | 084.707.617-22 | CRM - RJ 52-81484-9 |
 
 Unimed do Estado de São Paulo - Federação Estadual das Cooperativas Médicas - ANS 31999-6
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telma Elisabeth Ferreira Iazzette</p></td>      <td rowspan="1" colspan="1"><p>253.297.208-42</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 79078</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regiane de Almeida Gomes</p></td>      <td rowspan="1" colspan="1"><p>166.689.078-22</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 236263</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Telma Elisabeth Ferreira Iazzette | 253.297.208-42 | CRM - SP 79078 |
+| Regiane de Almeida Gomes | 166.689.078-22 | COREN - SP 236263 |
 
 SAMED Serviços de Assistência Médica e Hospitalares S.A. - ANS 309192
 
@@ -47,21 +81,60 @@ Mediplan Assistencial Ltda. - ANS 368849
 
 SMEDSJ - Serviços Médicos São José Ltda. - ANS 349755
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Osorobal Carneiro de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>070.852.144-49</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 26864</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Osorobal Carneiro de Oliveira | 070.852.144-49 | CRM - SP 26864 |
 
 **Art. 2º** - Descadastrar os profissionais de saúde, da atribuição de auditores das Operadoras de Planos e Seguros de Saúde abaixo relacionados:
 
 GEAP Autogestão em Saúde - ANS nº 32308-0
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adelson Maia Mendonça Filho</p></td>      <td rowspan="1" colspan="1"><p>034.389.374-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Helena Melo e Silva Guimaraes Bisi</p></td>      <td rowspan="1" colspan="1"><p>295.177.962-34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Andreza Marinho da Cruz</p></td>      <td rowspan="1" colspan="1"><p>264.892.408-66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bianca Lustosa Bentes</p></td>      <td rowspan="1" colspan="1"><p>661.256.692-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cesar Francisco Pazello Skripnik</p></td>      <td rowspan="1" colspan="1"><p>167.766.159-34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Charlys Fonseca de Sousa</p></td>      <td rowspan="1" colspan="1"><p>015.197.021-16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cristiane da Paz Oliveira Silva</p></td>      <td rowspan="1" colspan="1"><p>002.496.941-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cristiano Ferraz Moreira</p></td>      <td rowspan="1" colspan="1"><p>776.986.065-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Debora Cristina Martins de Araújo</p></td>      <td rowspan="1" colspan="1"><p>035.537.924-72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dulce Pimentel Moreira de Andrade Lima</p></td>      <td rowspan="1" colspan="1"><p>962.715.154-87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elizandra Suerda Maia Alves</p></td>      <td rowspan="1" colspan="1"><p>011.282.554-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enzo Rinaldini Guimarães Soares</p></td>      <td rowspan="1" colspan="1"><p>001.338.285-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Nilton Gomes Bomfim</p></td>      <td rowspan="1" colspan="1"><p>461.256.121-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leidyane Silva Caldas Coelho</p></td>      <td rowspan="1" colspan="1"><p>000.452.453-55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nancy Nascimento Freitas</p></td>      <td rowspan="1" colspan="1"><p>678.341.082-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rafael Lelis Floriano</p></td>      <td rowspan="1" colspan="1"><p>316.047.268-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regina Claudia Rebouças Mendes Alho</p></td>      <td rowspan="1" colspan="1"><p>378.315.502-91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renata Kaline Barreto Fernandes</p></td>      <td rowspan="1" colspan="1"><p>010.363.574-22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rosemary Macheone Rosa</p></td>      <td rowspan="1" colspan="1"><p>401.243.477-20</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF |
+| --- | --- |
+| Adelson Maia Mendonça Filho | 034.389.374-68 |
+| Ana Helena Melo e Silva Guimaraes Bisi | 295.177.962-34 |
+| Andreza Marinho da Cruz | 264.892.408-66 |
+| Bianca Lustosa Bentes | 661.256.692-20 |
+| Cesar Francisco Pazello Skripnik | 167.766.159-34 |
+| Charlys Fonseca de Sousa | 015.197.021-16 |
+| Cristiane da Paz Oliveira Silva | 002.496.941-90 |
+| Cristiano Ferraz Moreira | 776.986.065-20 |
+| Debora Cristina Martins de Araújo | 035.537.924-72 |
+| Dulce Pimentel Moreira de Andrade Lima | 962.715.154-87 |
+| Elizandra Suerda Maia Alves | 011.282.554-05 |
+| Enzo Rinaldini Guimarães Soares | 001.338.285-30 |
+| José Nilton Gomes Bomfim | 461.256.121-04 |
+| Leidyane Silva Caldas Coelho | 000.452.453-55 |
+| Nancy Nascimento Freitas | 678.341.082-04 |
+| Rafael Lelis Floriano | 316.047.268-06 |
+| Regina Claudia Rebouças Mendes Alho | 378.315.502-91 |
+| Renata Kaline Barreto Fernandes | 010.363.574-22 |
+| Rosemary Macheone Rosa | 401.243.477-20 |
 
 Caixa de Previdência e Assistência dos Servidores da Fundação Nacional de Saúde - ANS 324.477
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Luiza de Oliveira Fernandes</p></td>      <td rowspan="1" colspan="1"><p>100.183.207-83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Andre Luiz Sales de Paula</p></td>      <td rowspan="1" colspan="1"><p>883.004.987-53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Betania Machado Loures</p></td>      <td rowspan="1" colspan="1"><p>059.568.486-69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bianca Farias de Carvalho Lopes Bastos</p></td>      <td rowspan="1" colspan="1"><p>021.071.627-43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bruno de Faria Pereira</p></td>      <td rowspan="1" colspan="1"><p>002.763.987-85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julio Cesar Bezerra Neves</p></td>      <td rowspan="1" colspan="1"><p>094.784.183-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Cristina de Moraes Pires</p></td>      <td rowspan="1" colspan="1"><p>810.605.217-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria de Fatima Fernandes Miranda</p></td>      <td rowspan="1" colspan="1"><p>721.025.947-34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mauricio de Freitas Lima</p></td>      <td rowspan="1" colspan="1"><p>596.626.037-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Neiliana Marino Ceia Tebaldi</p></td>      <td rowspan="1" colspan="1"><p>003.366.247-94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pericles de Mont Alverne M Bourguignon</p></td>      <td rowspan="1" colspan="1"><p>374.652.957-34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roberto Issamu Yosida</p></td>      <td rowspan="1" colspan="1"><p>412.951.299-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sonia Cristina Carlos Quimas</p></td>      <td rowspan="1" colspan="1"><p>475.728.337-72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zenia Maria Dantas Maia</p></td>      <td rowspan="1" colspan="1"><p>466.993.924-68</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF |
+| --- | --- |
+| Ana Luiza de Oliveira Fernandes | 100.183.207-83 |
+| Andre Luiz Sales de Paula | 883.004.987-53 |
+| Betania Machado Loures | 059.568.486-69 |
+| Bianca Farias de Carvalho Lopes Bastos | 021.071.627-43 |
+| Bruno de Faria Pereira | 002.763.987-85 |
+| Julio Cesar Bezerra Neves | 094.784.183-00 |
+| Maria Cristina de Moraes Pires | 810.605.217-68 |
+| Maria de Fatima Fernandes Miranda | 721.025.947-34 |
+| Mauricio de Freitas Lima | 596.626.037-00 |
+| Neiliana Marino Ceia Tebaldi | 003.366.247-94 |
+| Pericles de Mont Alverne M Bourguignon | 374.652.957-34 |
+| Roberto Issamu Yosida | 412.951.299-49 |
+| Sonia Cristina Carlos Quimas | 475.728.337-72 |
+| Zenia Maria Dantas Maia | 466.993.924-68 |
 
 Unimed do Estado de São Paulo - Federação Estadual das Cooperativas Médicas - ANS 31999-6
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Wilson Gambier Costa</p></td>      <td rowspan="1" colspan="1"><p>750.069.368-00</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF |
+| --- | --- |
+| José Wilson Gambier Costa | 750.069.368-00 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

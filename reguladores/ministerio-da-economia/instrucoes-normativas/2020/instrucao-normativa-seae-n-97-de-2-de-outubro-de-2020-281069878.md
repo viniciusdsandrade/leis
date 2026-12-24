@@ -355,7 +355,23 @@ GEANLUCA LORENZON
 
 ## ANEXO I
 
-<table><tr></tr><tr><td rowspan="1" colspan="3"><p>Anexo I - Análise de Admissibilidade de Requerimento - FIARC</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>RELEVÂNCIA E INTERESSE PÚBLICO</p></td><td rowspan="1" colspan="1"><p>SIM</p></td><td rowspan="1" colspan="1"><p>NÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>1) Demonstrou extensão e alcance do impacto ao setor regulado?</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>2) Demonstrou extensão e alcance do impacto à livre concorrência?</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>3) Demonstrou extensão e alcance do impacto à livre iniciativa?</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>POTENCIAL IMPACTO CONCORRENCIAL RELEVANTE</p></td><td rowspan="1" colspan="1"><p>SIM</p></td><td rowspan="1" colspan="1"><p>NÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>1) Demonstrou os efeitos e impactos econômicos concretos produzidos sobre a dinâmica competitiva do setor afetado?</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>2) Demonstrou os efeitos e impactos econômicos concretos produzidos na eficiência em atividade regulada?</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Análise efetuada por (assinalar):</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Secretário de Advocacia da Concorrência e Competitividade</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Secretário de Advocacia da Concorrência e Competitividade, Adjunto</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Subsecretário de Advocacia da Concorrência</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Coordenador-Geral de Advocacia da Concorrência</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Anexo I - Análise de Admissibilidade de Requerimento - FIARC</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>RELEVÂNCIA E INTERESSE PÚBLICO</td><td>SIM</td><td>NÃO</td></tr>
+<tr><td>1) Demonstrou extensão e alcance do impacto ao setor regulado?</td><td></td><td></td></tr>
+<tr><td>2) Demonstrou extensão e alcance do impacto à livre concorrência?</td><td></td><td></td></tr>
+<tr><td>3) Demonstrou extensão e alcance do impacto à livre iniciativa?</td><td></td><td></td></tr>
+<tr><td>POTENCIAL IMPACTO CONCORRENCIAL RELEVANTE</td><td>SIM</td><td>NÃO</td></tr>
+<tr><td>1) Demonstrou os efeitos e impactos econômicos concretos produzidos sobre a dinâmica competitiva do setor afetado?</td><td></td><td></td></tr>
+<tr><td>2) Demonstrou os efeitos e impactos econômicos concretos produzidos na eficiência em atividade regulada?</td><td></td><td></td></tr>
+<tr><td>Análise efetuada por (assinalar):</td><td></td><td></td></tr>
+<tr><td>Secretário de Advocacia da Concorrência e Competitividade</td><td></td><td></td></tr>
+<tr><td>Secretário de Advocacia da Concorrência e Competitividade, Adjunto</td><td></td><td></td></tr>
+<tr><td>Subsecretário de Advocacia da Concorrência</td><td></td><td></td></tr>
+<tr><td>Coordenador-Geral de Advocacia da Concorrência</td><td></td><td></td></tr>
+</table>
 
 ## ANEXO II — MODELO OFÍCIO Nº XXXXX/2020/ME
 

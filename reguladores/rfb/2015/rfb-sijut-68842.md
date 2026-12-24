@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68842/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68842/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68842"
-sha256_texto: "e08585348c89cc52bbacd278994608fa2668e155f1f5449de3f43d49fc2d9fb4"
+sha256_texto: "a6184928cd5cfeb44bcb2a8405c42f1bb660c2cdb6a74aad7b9abf52283efbc3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 29, de 26 de outubro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuições que 
 
 **Art. 1º** - Excluir do Regime Especial Unificado de Arrecadação de Tributos e Contribuições Devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), a pessoa jurídica a seguir identificada, uma vez que a fiscalização verificou a ocorrência da situação para exclusão de ofício prevista no inciso V do artigo 29 da Lei Complementar nº 123/2006, pela constatação de prática reiterada de infração ao disposto na mencionada lei complementar, com os fatos relatados nos autos do processo administrativo nº 15983.720186/2015-62:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL:</p>  		</td>  		<td>  			<p>L.  			M. DE SOUSA SANTOS ESPORTES - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>10.403.733/0001-20</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL: | L. M. DE SOUSA SANTOS ESPORTES - ME |
+| --- | --- |
+| CNPJ: | 10.403.733/0001-20 |
 
 Art. 2~~º~~ - Os efeitos da exclusão dar-se-ão a partir de dia 01/03/2012, impedindo nova opção pelo Simples Nacional pelos 3 (três) anos-calendário subsequentes, conforme disposto § 1~~º~~ do artigo 29 da Lei Complementar n~~º~~ 123/2006.
 

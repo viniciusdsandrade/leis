@@ -45,8 +45,28 @@ SITUAÇÃO ATUAL DO QUADRO DE CARGOS E FUNÇÕES DO DEPARTAMENTO DE EQUILÍBRIO 
 
 (Anexo II, alínea "a" do Decreto nº 10.174, de 13 de dezembro de 2019)
 
-<table><tr></tr><tr><td><p>DEPARTAMENTO DE EQUILÍBRIO TRABALHO-FAMÍLIA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Conciliação Trabalho-Família e Projeção Econômica</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Estudos, Pesquisas e Avaliação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE DESAFIOS SOCIAIS NO ÂMBITO FAMILIAR</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Enfrentamento à Violência nas Famílias, Abandono, Pedofilia e Pornografia</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Enfrentamento a Vícios e Impactos Negativos do Uso Imoderado de Novas Tecnologias</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr></table>
+| DEPARTAMENTO DE EQUILÍBRIO TRABALHO-FAMÍLIA | 1 | Diretor | DAS 101.5 |
+| --- | --- | --- | --- |
+| Coordenação-Geral de Conciliação Trabalho-Família e Projeção Econômica | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Estudos, Pesquisas e Avaliação | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| DEPARTAMENTO DE DESAFIOS SOCIAIS NO ÂMBITO FAMILIAR | 1 | Diretor | DAS 101.5 |
+| Coordenação-Geral de Enfrentamento à Violência nas Famílias, Abandono, Pedofilia e Pornografia | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Enfrentamento a Vícios e Impactos Negativos do Uso Imoderado de Novas Tecnologias | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
 
 NOVA SITUAÇÃO DO QUADRO DE CARGOS E FUNÇÕES DO DEPARTAMENTO DE EQUILÍBRIO TRABALHO-FAMÍLIA E DO DEPARTAMENTO DE DESAFIOS SOCIAIS NO ÂMBITO FAMILIAR, DA SECRETARIA NACIONAL DA FAMÍLIA
 
-<table><tr></tr><tr><td><p>DEPARTAMENTO DE EQUILÍBRIO TRABALHO-FAMÍLIA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Conciliação Trabalho-Família e Projeção Econômica</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Estudos, Pesquisas e Avaliação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>DEPARTAMENTO DE DESAFIOS SOCIAIS NO ÂMBITO FAMILIAR</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Enfrentamento à Violência nas Famílias, Abandono, Pedofilia e Pornografia</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Enfrentamento a Vícios e Impactos Negativos do Uso Imoderado de Novas Tecnologias</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr></table>
+| DEPARTAMENTO DE EQUILÍBRIO TRABALHO-FAMÍLIA | 1 | Diretor | DAS 101.5 |
+| --- | --- | --- | --- |
+| Coordenação-Geral de Conciliação Trabalho-Família e Projeção Econômica | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Estudos, Pesquisas e Avaliação | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| DEPARTAMENTO DE DESAFIOS SOCIAIS NO ÂMBITO FAMILIAR | 1 | Diretor | DAS 101.5 |
+| Coordenação-Geral de Enfrentamento à Violência nas Famílias, Abandono, Pedofilia e Pornografia | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação-Geral de Enfrentamento a Vícios e Impactos Negativos do Uso Imoderado de Novas Tecnologias | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |

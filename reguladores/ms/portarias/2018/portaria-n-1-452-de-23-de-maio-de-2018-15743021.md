@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica habilitado, como Unidade Especializada em DRC com TRS/Diálise tipo IV com hemodiálise e como Unidade Especializada em DRC com TRS/Diálise tipo IV com diálise peritoneal, códigos 15.13 e 15.14, o estabelecimento de saúde:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome/Razão Social/Município/UF</p></td></tr><tr><td><p>08.896.723/0002-03</p></td><td><p>9189564</p></td><td><p>CENTRO DE NEFROLOGIA DRA DEBORA PAULA DE CASTRO/CLINEFRAN CLINICA DE NEFROLOGIA FRANCO DA ROCHA LTDA EPP / CAMPO LIMPO PAULISTA / SP</p></td></tr></table>
+| CNPJ | CNES | Nome/Razão Social/Município/UF |
+| --- | --- | --- |
+| 08.896.723/0002-03 | 9189564 | CENTRO DE NEFROLOGIA DRA DEBORA PAULA DE CASTRO/CLINEFRAN CLINICA DE NEFROLOGIA FRANCO DA ROCHA LTDA EPP / CAMPO LIMPO PAULISTA / SP |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 6.448.571,48 (seis milhões, quatrocentos e quarenta e oito mil quinhentos e setenta e um reais e quarenta e oito centavos), ao Estado de São Paulo e Município de Campo Limpo Paulista, destinado ao custeio da Nefrologia, da seguinte forma:
 

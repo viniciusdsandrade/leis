@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55491/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55491/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55491"
-sha256_texto: "1d22cfb51a5585875006d7dece1ab70e5d7f2ec24f0c00e29fe5cb50f21af5df"
+sha256_texto: "35c801cdf2c866cdbbb088fbb2d984864bbec1c0f35300ec3cb2c3886e82063d"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CXL nº 59, de 25 de agosto de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL/RS, tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 – inadimplência por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000 – as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de setembro de 2014, conforme proposta exarada nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>88.210.018/0001-69</p>  		</td>  		<td>  			<p>R  			ZANATTA MADEIRAS LTDA - ME</p>  		</td>  		<td>  			<p>11020.722488/2014-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90.575.069/0001-36</p>  		</td>  		<td>  			<p>OSMANI  			D FAGUNDES – ME</p>  		</td>  		<td>  			<p>11020.722483/2014-99</p>  			<p> </p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 88.210.018/0001-69 | R ZANATTA MADEIRAS LTDA - ME | 11020.722488/2014-11 |
+| 90.575.069/0001-36 | OSMANI D FAGUNDES – ME | 11020.722483/2014-99 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

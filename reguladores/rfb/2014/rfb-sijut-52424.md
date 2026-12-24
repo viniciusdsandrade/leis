@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52424/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52424/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52424"
-sha256_texto: "2d5eb6721733e64c2c3b013ed6ce9d1d055e6c79b10bca26bb79c7b1b6673fca"
+sha256_texto: "1344115361174d35ff7463f243fa4a11c88d20720d8e8f537e06197d46a0d7e5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 72, de 9 de maio de 2014
@@ -27,6 +27,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR no uso das atribuiç�
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos por estas empresas, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>WILLIAN COSTA MENDONÇA &amp; CIA LTDA - ME</p>    </td>    <td>    <p>10.532.849/0001-60</p>    </td>    <td>    <p>10907.721514/2013-75</p>    </td>   </tr>   <tr>    <td>    <p>PINHEIRÃO - EXPORTAÇÃO E IMPORTAÇÃO LTDA. - ME</p>    </td>    <td>    <p>10.795.574/0001-57</p>    </td>    <td>    <p>15165.724007/2013-38</p>    </td>   </tr>   <tr>    <td>    <p>MORO EMPREENDIMENTOS E PARTICIPAÇÕES S.A</p>    </td>    <td>    <p>01.007.311/0001-45</p>    </td>    <td>    <p>10980.720284/2014-25</p>    </td>   </tr>   <tr>    <td>    <p>INTERFABRIC INDÚSTRIAS E COMÉRCIO LTDA</p>    </td>    <td>    <p>04.246.208/0001-46</p>    </td>    <td>    <p>10980.720733/2014-35</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| WILLIAN COSTA MENDONÇA &amp; CIA LTDA - ME | 10.532.849/0001-60 | 10907.721514/2013-75 |
+| PINHEIRÃO - EXPORTAÇÃO E IMPORTAÇÃO LTDA. - ME | 10.795.574/0001-57 | 15165.724007/2013-38 |
+| MORO EMPREENDIMENTOS E PARTICIPAÇÕES S.A | 01.007.311/0001-45 | 10980.720284/2014-25 |
+| INTERFABRIC INDÚSTRIAS E COMÉRCIO LTDA | 04.246.208/0001-46 | 10980.720733/2014-35 |
 
 ARTHUR CEZAR ROCHA CAZELLA

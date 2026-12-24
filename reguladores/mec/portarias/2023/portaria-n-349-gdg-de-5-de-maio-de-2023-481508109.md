@@ -23,10 +23,19 @@ Homologar o Resultado do Processo Seletivo Simplificado destinado à Contrataç�
 
 ÁREA DE ESTUDO/DISCIPLINA: Biologia - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0001</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Couto Zaidan</p></td>      <td rowspan="1" colspan="1"><p>90,50</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0031</p></td>      <td rowspan="1" colspan="1"><p>Marcos Thiago Gaudio Gomes</p></td>      <td rowspan="1" colspan="1"><p>89,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0023</p></td>      <td rowspan="1" colspan="1"><p>Thaís de Assis Volpi</p></td>      <td rowspan="1" colspan="1"><p>89,10</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0028</p></td>      <td rowspan="1" colspan="1"><p>Augusto Barros Mendes</p></td>      <td rowspan="1" colspan="1"><p>86,90</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0024</p></td>      <td rowspan="1" colspan="1"><p>Aline Gonçalves Louzada</p></td>      <td rowspan="1" colspan="1"><p>86,40</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Nº DE INSCRIÇÃO | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0001 | Fernanda Couto Zaidan | 90,50 | 1º |
+| 0031 | Marcos Thiago Gaudio Gomes | 89,40 | 2º |
+| 0023 | Thaís de Assis Volpi | 89,10 | 3º |
+| 0028 | Augusto Barros Mendes | 86,90 | 4º |
+| 0024 | Aline Gonçalves Louzada | 86,40 | 5º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Matemática - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0019</p></td>      <td rowspan="1" colspan="1"><p>Elciele Ebermam</p></td>      <td rowspan="1" colspan="1"><p>66,10</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0004</p></td>      <td rowspan="1" colspan="1"><p>Yasmin Giles Santana</p></td>      <td rowspan="1" colspan="1"><p>64,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Nº DE INSCRIÇÃO | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0019 | Elciele Ebermam | 66,10 | 1º |
+| 0004 | Yasmin Giles Santana | 64,80 | 2º |
 
 HUDSON LUIZ COGO

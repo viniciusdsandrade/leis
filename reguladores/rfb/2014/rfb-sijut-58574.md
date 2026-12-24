@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58574/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58574/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58574"
-sha256_texto: "8e0a64dffd01663c8bb0d6bb87162be79905eeb5e52dd2d75a9575fff220655b"
+sha256_texto: "36481bddfaf28246fc03aa64bed1e187bffd6eb370f54db3aca70a9231d6dcf9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 64, de 19 de novembro de 2014
@@ -35,4 +35,7 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.417.774/0001-27</p>  		</td>  		<td>  			<p>CACHAÇA  			SOUZA PAIOL PRATA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.417.774/0001-27</p>  		</td>  		<td>  			<p>CACHAÇA  			SOUZA PAIOL OURO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 14.417.774/0001-27 | CACHAÇA SOUZA PAIOL PRATA | De 376ml até 670ml | 2208.40.00 | J |
+| 14.417.774/0001-27 | CACHAÇA SOUZA PAIOL OURO | De 376ml até 670ml | 2208.40.00 | K |

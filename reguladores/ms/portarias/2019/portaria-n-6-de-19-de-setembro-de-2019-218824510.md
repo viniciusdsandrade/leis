@@ -29,15 +29,23 @@ Considerando o constante dos autos do processo nº 25000.146732/2019-94, resolve
 
 Unimed Uberlândia - Cooperativa Regional de Trabalho Médico - ANS nº 384577
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Adriana Gonçalves Lopes Cançado</p></td><td><p>672.019.386-49</p></td><td><p>CRM - MG 26080</p></td></tr><tr><td><p>Abadio Lourivam Pereira Junior</p></td><td><p>061.873.246-25</p></td><td><p>CRM - MG 56786</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Adriana Gonçalves Lopes Cançado | 672.019.386-49 | CRM - MG 26080 |
+| Abadio Lourivam Pereira Junior | 061.873.246-25 | CRM - MG 56786 |
 
 Central Nacional Unimed - Cooperativa Central - ANS nº 33967-9
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Paulo Santana de Souza</p></td><td><p>148.609.168-75</p></td><td><p>COREN - SP 299.324</p></td></tr><tr><td><p>André Luiz Afonso Lourenço</p></td><td><p>064.796.896-74</p></td><td><p>COREM - SP 188.681</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Paulo Santana de Souza | 148.609.168-75 | COREN - SP 299.324 |
+| André Luiz Afonso Lourenço | 064.796.896-74 | COREM - SP 188.681 |
 
 Associação Dr. Bartholomeu Tacchini - ANS nº 34255-6
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Ana Paula Boscato</p></td><td><p>018.654.950-42</p></td><td><p>CRM - RS 36698</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Ana Paula Boscato | 018.654.950-42 | CRM - RS 36698 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

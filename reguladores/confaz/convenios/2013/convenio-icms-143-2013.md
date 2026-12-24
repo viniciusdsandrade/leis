@@ -47,4 +47,16 @@ II - o Anexo Único, com a redação dada pelo Anexo Único deste convênio.
 
 **Cláusula quarta** Este convênio entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
 
-<table><tbody><tr><td colspan="2"> <p>ANEXO ÚNICO</p> </td> </tr><tr><td> <p>UNIDADES FEDERADAS</p> </td> <td> <p>DATA</p> </td> </tr><tr><td> <p>Minas Gerais</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Mato Grosso</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Santa Catarina</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Sergipe</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>São Paulo</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Bahia</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>Goiás</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>Maranhão</p> </td> <td> <p>01/01/2013</p> </td> </tr><tr><td> <p>Pernambuco</p> </td> <td> <p>01/01/2014</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td></tr>
+<tr><td>UNIDADES FEDERADAS</td><td>DATA</td></tr>
+<tr><td>Minas Gerais</td><td>01/01/2012</td></tr>
+<tr><td>Mato Grosso</td><td>01/01/2012</td></tr>
+<tr><td>Santa Catarina</td><td>01/01/2012</td></tr>
+<tr><td>Sergipe</td><td>01/01/2012</td></tr>
+<tr><td>São Paulo</td><td>01/01/2012</td></tr>
+<tr><td>Bahia</td><td>01/09/2012</td></tr>
+<tr><td>Goiás</td><td>01/09/2012</td></tr>
+<tr><td>Maranhão</td><td>01/01/2013</td></tr>
+<tr><td>Pernambuco</td><td>01/01/2014</td></tr>
+</table>

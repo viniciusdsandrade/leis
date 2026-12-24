@@ -33,7 +33,21 @@ ACRÉSCIMO NO ANEXO II AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRONO
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20000 Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>78.400</p></td>      <td rowspan="1" colspan="1"><p>102.439</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22000 Ministério da Agricultura, Pecuária e Abastecimento</p></td>      <td rowspan="1" colspan="1"><p>364.527</p></td>      <td rowspan="1" colspan="1"><p>1.428.596</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000 Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>113.000</p></td>      <td rowspan="1" colspan="1"><p>113.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35000 Ministério das Relações Exteriores</p></td>      <td rowspan="1" colspan="1"><p>216.000</p></td>      <td rowspan="1" colspan="1"><p>216.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>1.339.000</p></td>      <td rowspan="1" colspan="1"><p>1.589.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>29.123</p></td>      <td rowspan="1" colspan="1"><p>29.123</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>161.000</p></td>      <td rowspan="1" colspan="1"><p>161.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>187.000</p></td>      <td rowspan="1" colspan="1"><p>187.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63000 Advocacia-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>36.000</p></td>      <td rowspan="1" colspan="1"><p>36.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>2.919.050</p></td>      <td rowspan="1" colspan="1"><p>4.257.158</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Nov | Até Dez |
+| --- | --- | --- |
+| 20000 Presidência da República | 78.400 | 102.439 |
+| 22000 Ministério da Agricultura, Pecuária e Abastecimento | 364.527 | 1.428.596 |
+| 24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações | 35.000 | 35.000 |
+| 25000 Ministério da Economia | 60.000 | 60.000 |
+| 32000 Ministério de Minas e Energia | 113.000 | 113.000 |
+| 35000 Ministério das Relações Exteriores | 216.000 | 216.000 |
+| 36000 Ministério da Saúde | 300.000 | 300.000 |
+| 39000 Ministério da Infraestrutura | 1.339.000 | 1.589.000 |
+| 44000 Ministério do Meio Ambiente | 29.123 | 29.123 |
+| 52000 Ministério da Defesa | 161.000 | 161.000 |
+| 54000 Ministério do Turismo | 187.000 | 187.000 |
+| 63000 Advocacia-Geral da União | 36.000 | 36.000 |
+| Total | 2.919.050 | 4.257.158 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +59,9 @@ ACRÉSCIMO NO ANEXO III AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRON
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>160.000</p></td>      <td rowspan="1" colspan="1"><p>160.000</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Nov | Até Dez |
+| --- | --- | --- |
+| 52000 Ministério da Defesa | 160.000 | 160.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -57,7 +73,12 @@ ACRÉSCIMO NO ANEXO IV AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRONO
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000 Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>280.000</p></td>      <td rowspan="1" colspan="1"><p>280.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>36.952</p></td>      <td rowspan="1" colspan="1"><p>36.952</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>44.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>346.952</p></td>      <td rowspan="1" colspan="1"><p>360.952</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Nov | Até Dez |
+| --- | --- | --- |
+| 32000 Ministério de Minas e Energia | 280.000 | 280.000 |
+| 44000 Ministério do Meio Ambiente | 36.952 | 36.952 |
+| 52000 Ministério da Defesa | 30.000 | 44.000 |
+| Total | 346.952 | 360.952 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -69,7 +90,11 @@ ACRÉSCIMO NO ANEXO X AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRONOG
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>350.000</p></td>      <td rowspan="1" colspan="1"><p>350.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>7.300</p></td>      <td rowspan="1" colspan="1"><p>7.300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>357.300</p></td>      <td rowspan="1" colspan="1"><p>357.300</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Nov | Até Dez |
+| --- | --- | --- |
+| 39000 Ministério da Infraestrutura | 350.000 | 350.000 |
+| 44000 Ministério do Meio Ambiente | 7.300 | 7.300 |
+| Total | 357.300 | 357.300 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -79,6 +104,8 @@ REDUÇÃO NO ANEXO XIII AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRON
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55000 Ministério da Cidadania</p></td>      <td rowspan="1" colspan="1"><p>2.498.919</p></td>      <td rowspan="1" colspan="1"><p>5.135.409</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Nov | Até Dez |
+| --- | --- | --- |
+| 55000 Ministério da Cidadania | 2.498.919 | 5.135.409 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

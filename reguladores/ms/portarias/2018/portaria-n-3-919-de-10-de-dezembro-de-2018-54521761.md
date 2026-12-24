@@ -33,7 +33,9 @@ Considerando as documentações apresentadas pelo Município de São José do Ri
 
 **Art. 1º** Fica habilitado o Centro de Atenção Psicossocial a seguir relacionado, para realizarem os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>Plano Interno</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>SP</p></td><td><p>São José do Rio Preto</p></td><td><p>344980</p></td><td><p>CAPS II</p></td><td><p>2096773</p></td><td><p>RSM-RSME</p></td><td><p>11.956.112/0001-01</p></td><td><p>Municipal</p></td><td><p>7718</p></td><td><p>R$ 397.035,00</p></td></tr></table>
+| UF | Município | Código do IBGE | Tipo | CNES | Plano Interno | CNPJ | Gestão | Número da Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | São José do Rio Preto | 344980 | CAPS II | 2096773 | RSM-RSME | 11.956.112/0001-01 | Municipal | 7718 | R$ 397.035,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 397.035,00 (trezentos e noventa e sete mil e trinta e cinco reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar-MAC do Estado de São Paulo e Município de São José do Rio Preto (SP).
 

@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>Miranda</p></td>      <td rowspan="1" colspan="1"><p>Incêndio Florestal - 1.4.1.3.2</p></td>      <td rowspan="1" colspan="1"><p>4202</p></td>      <td rowspan="1" colspan="1"><p>05/08/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.036867/2024-26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>Juscimeira</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>1.069</p></td>      <td rowspan="1" colspan="1"><p>15/08/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.036990/2024-47</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MS | Miranda | Incêndio Florestal - 1.4.1.3.2 | 4202 | 05/08/2024 | 59051.036867/2024-26 |
+| MT | Juscimeira | Estiagem - 1.4.1.1.0 | 1.069 | 15/08/2024 | 59051.036990/2024-47 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

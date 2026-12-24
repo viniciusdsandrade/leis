@@ -37,13 +37,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Especial
 
 **Art. 1º** Fica desabilitado o estabelecimento a seguir descrito como Centro de Atendimento de Urgência tipo III aos Pacientes com Acidente Vascular Cerebral (AVC).
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>CNPJ</p></td><td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td><td rowspan="1" colspan="1"><p>Código da Habilitação</p></td></tr><tr><td rowspan="1" colspan="1"><p>INSTITUTO BRASILEIRO DE GESTAO DA SAUDE - IBG SAÚDE - JUIZ DE FORA / MG</p></td><td rowspan="1" colspan="1"><p>2153114</p></td><td rowspan="1" colspan="1"><p>26.000.523/0001-21</p></td><td rowspan="1" colspan="1"><p>Centro de Atendimento de Urgência tipo III aos Pacientes com Acidente Vascular Cerebral (AVC).</p></td><td rowspan="1" colspan="1"><p>16.17</p></td></tr></table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| INSTITUTO BRASILEIRO DE GESTAO DA SAUDE - IBG SAÚDE - JUIZ DE FORA / MG | 2153114 | 26.000.523/0001-21 | Centro de Atendimento de Urgência tipo III aos Pacientes com Acidente Vascular Cerebral (AVC). | 16.17 |
 
 **Art. 2º** Fica excluído o código de habilitação 16.17 - Centro de Atendimento de Urgência tipo III aos Pacientes com Acidente Vascular Cerebral (AVC) do Instituto Brasileiro de Gestão da Saúde.
 
 **Art. 3º** Fica habilitado o estabelecimento a seguir descrito Centro de Atendimento de Urgência tipo III aos Pacientes com Acidente Vascular Cerebral (AVC).
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>CNPJ</p></td><td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td><td rowspan="1" colspan="1"><p>Código da Habilitação</p></td></tr><tr><td rowspan="1" colspan="1"><p>HOSPITAL E MATERNIDADE THEREZINHA DE JESUS / JUIZ DE FORA / MG</p></td><td rowspan="1" colspan="1"><p>2153084</p></td><td rowspan="1" colspan="1"><p>21.583.042/0001-72</p></td><td rowspan="1" colspan="1"><p>Centro de Atendimento de Urgência tipo III aos Pacientes com Acidente Vascular Cerebral (AVC).</p></td><td rowspan="1" colspan="1"><p>16.17</p></td></tr></table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| HOSPITAL E MATERNIDADE THEREZINHA DE JESUS / JUIZ DE FORA / MG | 2153084 | 21.583.042/0001-72 | Centro de Atendimento de Urgência tipo III aos Pacientes com Acidente Vascular Cerebral (AVC). | 16.17 |
 
 **Parágrafo único.** O recurso para o custeio da habilitação constante do art. 3º já está alocado no Teto de Média e Alta Complexidade de Juiz de Fora/MG, decorrente da desabilitação do IBG SAÚDE, no montante anual de R$ 3.265.030,62 (três milhões, duzentos e sessenta e cinco mil, trinta reais e sessenta e dois centavos), sendo R$ 3.257.625,00 (três milhões, duzentos e cinquenta e sete mil, seiscentos e vinte e cinco reais), relativo ao custeio dos leitos de AVC e R$ 7.405,62 (sete mil quatrocentos e cinco reais e sessenta e dois centavos), relativo ao custeio do medicamento para realizar a trombólise.
 

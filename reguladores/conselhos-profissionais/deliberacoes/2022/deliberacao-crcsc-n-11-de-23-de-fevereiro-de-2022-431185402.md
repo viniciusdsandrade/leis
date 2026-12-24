@@ -31,7 +31,37 @@ Presidente do CRCSC
 
 Aprovada na 1.407ª Reunião Plenária do CRCSC, realizada em 23 de fevereiro de 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHO FEDERAL DE CONTABILIDADE</p><p>CAMARA DE CONTROLE INTERNO</p><p>DELIBERAÇÃO 064/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO N.º: 90796110000017.000028/2022-72</p><p>INTERESSADO: CONSELHO REGIONAL DE CONTABILIDADE DE SANTA CATARINA</p><p>A CÂMARA DE CONTROLE INTERNO (CCI) DO CFC, no exercício de suas atribuições legais e regimentais, delibera:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Art. 1º Fica aprovada a Prestação de Contas do Exercício de 2021 do Conselho Regional de Contabilidade de Santa Catarina, concluindo pela Regularidade, conforme decisão da Câmara de Controle Interno.</p><p>Relator: Contador LEONARDO SILVEIRA DO NASCIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATA CCI N.º: 345</p><p>Contadora Vitória Maria da Silva</p><p>Vice-Presidente de Controle Interno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HOMOLOGAÇÃO: Decisão homologada pelo Plenário do Conselho Federal de Contabilidade.</p><p>ATA N.º: 1088</p><p>Brasília-DF, 19 de julho de 2022.</p><p>Contador Aécio Prado Dantas Júnior</p><p>Presidente</p></td>     </tr>    </tbody>   </table>
+CONSELHO FEDERAL DE CONTABILIDADE
+
+CAMARA DE CONTROLE INTERNO
+
+DELIBERAÇÃO 064/2022
+
+PROCESSO N.º: 90796110000017.000028/2022-72
+
+INTERESSADO: CONSELHO REGIONAL DE CONTABILIDADE DE SANTA CATARINA
+
+A CÂMARA DE CONTROLE INTERNO (CCI) DO CFC, no exercício de suas atribuições legais e regimentais, delibera:
+
+Art. 1º Fica aprovada a Prestação de Contas do Exercício de 2021 do Conselho Regional de Contabilidade de Santa Catarina, concluindo pela Regularidade, conforme decisão da Câmara de Controle Interno.
+
+Relator: Contador LEONARDO SILVEIRA DO NASCIMENTO
+
+ATA CCI N.º: 345
+
+Contadora Vitória Maria da Silva
+
+Vice-Presidente de Controle Interno
+
+HOMOLOGAÇÃO: Decisão homologada pelo Plenário do Conselho Federal de Contabilidade.
+
+ATA N.º: 1088
+
+Brasília-DF, 19 de julho de 2022.
+
+Contador Aécio Prado Dantas Júnior
+
+Presidente
 
 As demonstrações contábeis anuais e o processo de prestação de contas do CRCSC estão disponíveis para consulta no portal da transparência, por meio do endereço eletrônico:https://www3.cfc.org.br/spw/PortalTransparencia/Consulta.aspx?CS=ppI8RmyxyEA=
 

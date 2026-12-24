@@ -35,4 +35,12 @@ Ato Declaratório Executivo DRF/JNE/SARAC nº 3, de 2 de Março de 2020
 
 Anexo único
 
-<table><tr></tr><tr><td><p>NOME/NOME EMPRESARIAL</p></td><td><p>NÚMERO DO CNPJ/CPF</p></td></tr><tr><td><p>ANTONIO HUMBERTO GONÇALVES MINA</p></td><td><p>223.544.843-72</p></td></tr><tr><td><p>JOSE ALENIO FERREIRA</p></td><td><p>806.227.123-49</p></td></tr><tr><td><p>INDÚSTRIA E COMÉRCIO DE CONFECÇÕES J G LTDA</p></td><td><p>11.659.679/0001-41</p></td></tr><tr><td><p>JUAZEIRO TECIDOS LTDA</p></td><td><p>07.809.163/0001-69</p></td></tr><tr><td><p>RAIMUNDO FILHO DE SOUZA</p></td><td><p>054.350.053-53</p></td></tr><tr><td><p>HOSPITAL E MATERNIDADE SANTA ISABEL</p></td><td><p>07.435.159/0001-88</p></td></tr><tr><td><p>FRANCISCO EVERARDO GONÇALVES ESMERALDO</p></td><td><p>136.429.953-49</p></td></tr></table>
+| NOME/NOME EMPRESARIAL | NÚMERO DO CNPJ/CPF |
+| --- | --- |
+| ANTONIO HUMBERTO GONÇALVES MINA | 223.544.843-72 |
+| JOSE ALENIO FERREIRA | 806.227.123-49 |
+| INDÚSTRIA E COMÉRCIO DE CONFECÇÕES J G LTDA | 11.659.679/0001-41 |
+| JUAZEIRO TECIDOS LTDA | 07.809.163/0001-69 |
+| RAIMUNDO FILHO DE SOUZA | 054.350.053-53 |
+| HOSPITAL E MATERNIDADE SANTA ISABEL | 07.435.159/0001-88 |
+| FRANCISCO EVERARDO GONÇALVES ESMERALDO | 136.429.953-49 |

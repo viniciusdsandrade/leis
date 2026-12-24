@@ -33,17 +33,65 @@ Considerando a necessidade de suplementar a despesa estimada anteriormente, para
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>657.400,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>301.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>61.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>61.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>15.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.047</p></td><td><p>INCRIÇÕES</p></td><td><p>15.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>DIÁRIAS</p></td><td><p>40.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03.001</p></td><td><p>FUNCIONÁRIOS - DIÁRIAS</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03.002</p></td><td><p>CONSELHEIROS - DIÁRIAS</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>PASSAGENS</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04.001</p></td><td><p>FUNCIONÁRIOS - PASSAGENS</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.5</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>230.000,00</p></td></tr><tr><td><p>6.3.1.5.01</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>230.000,00</p></td></tr><tr><td><p>6.3.1.5.01.01</p></td><td><p>SUBVENÇÕES</p></td><td><p>230.000,00</p></td></tr><tr><td><p>6.3.1.5.01.01.001</p></td><td><p>SUBVENÇÕES</p></td><td><p>230.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 657.400,00 |
+| 6.3.1 | DESPESAS CORRENTES | 301.000,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 61.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 61.000,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 15.000,00 |
+| 6.3.1.3.02.01.047 | INCRIÇÕES | 15.000,00 |
+| 6.3.1.3.02.03 | DIÁRIAS | 40.000,00 |
+| 6.3.1.3.02.03.001 | FUNCIONÁRIOS - DIÁRIAS | 20.000,00 |
+| 6.3.1.3.02.03.002 | CONSELHEIROS - DIÁRIAS | 20.000,00 |
+| 6.3.1.3.02.04 | PASSAGENS | 6.000,00 |
+| 6.3.1.3.02.04.001 | FUNCIONÁRIOS - PASSAGENS | 6.000,00 |
+| 6.3.1.5 | TRANSFERÊNCIAS CORRENTES | 230.000,00 |
+| 6.3.1.5.01 | TRANSFERÊNCIAS CORRENTES | 230.000,00 |
+| 6.3.1.5.01.01 | SUBVENÇÕES | 230.000,00 |
+| 6.3.1.5.01.01.001 | SUBVENÇÕES | 230.000,00 |
 
 Fl. 2 - Portaria CFC N.º 356, de 16/10/2018
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.6.01.01</p></td><td><p>TRIBUTOS</p></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.6.01.01.002</p></td><td><p>IMPOSTOS E TAXAS</p></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>356.400,00</p></td></tr><tr><td><p>6.3.2.4</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>356.400,00</p></td></tr><tr><td><p>6.3.2.4.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>356.400,00</p></td></tr><tr><td><p>6.3.2.4.01.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>356.400,00</p></td></tr><tr><td><p>6.3.2.4.01.01.001</p></td><td><p>AUXÍLIOS</p></td><td><p>356.400,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>657.400,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3.1.6 | TRIBUTÁRIAS E CONTRIBUTIVAS | 10.000,00 |
+| 6.3.1.6.01 | TRIBUTÁRIAS E CONTRIBUTIVAS | 10.000,00 |
+| 6.3.1.6.01.01 | TRIBUTOS | 10.000,00 |
+| 6.3.1.6.01.01.002 | IMPOSTOS E TAXAS | 10.000,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 356.400,00 |
+| 6.3.2.4 | TRANSFERÊNCIAS DE CAPITAL | 356.400,00 |
+| 6.3.2.4.01 | TRANSFERÊNCIAS DE CAPITAL | 356.400,00 |
+| 6.3.2.4.01.01 | TRANSFERÊNCIAS DE CAPITAL | 356.400,00 |
+| 6.3.2.4.01.01.001 | AUXÍLIOS | 356.400,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 657.400,00 |  |
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
 ANULAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>657.400,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>657.400,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>627.400,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01.001</p></td><td><p>MATERIAIS DE EXPEDIENTE</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>621.400,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>586.400,00</p></td></tr><tr><td><p>6.3.1.3.02.01.002</p></td><td><p>SERVIÇO DE ASSESSORIA E CONSULTORIA</p></td><td><p>162.020,00</p></td></tr><tr><td><p>6.3.1.3.02.01.006</p></td><td><p>SERVIÇOS DE TRANSPORTE</p></td><td><p>377.500,00</p></td></tr><tr><td><p>6.3.1.3.02.01.038</p></td><td><p>TELEMARKETING</p></td><td><p>46.880,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>DIÁRIAS</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03.002</p></td><td><p>CONSELHEIROS - DIÁRIAS</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>PASSAGEM</p></td><td><p>15.000,00</p></td></tr><tr><td><p>6.3.1.3.02.04.003</p></td><td><p>COLABORADORES - PASSAGENS</p></td><td><p>15.000,00</p></td></tr><tr><td><p>6.3.1.5</p></td><td><p>TRANSFERENCIAS CORRENTES</p></td><td><p>30.000,00</p></td></tr><tr><td><p>6.3.1.5.01</p></td><td><p>TRANSFERENCIAS CORRENTES</p></td><td><p>30.000,00</p></td></tr><tr><td><p>6.3.1.5.01.01</p></td><td><p>SUBVENÇÕES</p></td><td><p>30.000,00</p></td></tr><tr><td><p>6.3.1.5.01.01.001</p></td><td><p>SUBVENÇÕES</p></td><td><p>30.000,00</p></td></tr><tr><td><p>TOTAL DAS ANULAÇÕES</p></td><td><p>657.400,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 657.400,00 |
+| 6.3.1 | DESPESAS CORRENTES | 657.400,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 627.400,00 |
+| 6.3.1.3.01 | MATERIAL DE CONSUMO | 6.000,00 |
+| 6.3.1.3.01.01 | MATERIAL DE CONSUMO | 6.000,00 |
+| 6.3.1.3.01.01.001 | MATERIAIS DE EXPEDIENTE | 6.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 621.400,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 586.400,00 |
+| 6.3.1.3.02.01.002 | SERVIÇO DE ASSESSORIA E CONSULTORIA | 162.020,00 |
+| 6.3.1.3.02.01.006 | SERVIÇOS DE TRANSPORTE | 377.500,00 |
+| 6.3.1.3.02.01.038 | TELEMARKETING | 46.880,00 |
+| 6.3.1.3.02.03 | DIÁRIAS | 20.000,00 |
+| 6.3.1.3.02.03.002 | CONSELHEIROS - DIÁRIAS | 20.000,00 |
+| 6.3.1.3.02.04 | PASSAGEM | 15.000,00 |
+| 6.3.1.3.02.04.003 | COLABORADORES - PASSAGENS | 15.000,00 |
+| 6.3.1.5 | TRANSFERENCIAS CORRENTES | 30.000,00 |
+| 6.3.1.5.01 | TRANSFERENCIAS CORRENTES | 30.000,00 |
+| 6.3.1.5.01.01 | SUBVENÇÕES | 30.000,00 |
+| 6.3.1.5.01.01.001 | SUBVENÇÕES | 30.000,00 |
+| TOTAL DAS ANULAÇÕES | 657.400,00 |  |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

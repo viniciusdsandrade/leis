@@ -29,7 +29,13 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Flávia Renata de Souza</p></td>      <td rowspan="1" colspan="1"><p>9,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Paulo Alexandre da Silva Pires</p></td>      <td rowspan="1" colspan="1"><p>8,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>João Paulo Machado Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>8,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Douglas Sergio da Cunha</p></td>      <td rowspan="1" colspan="1"><p>8,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Ana Carolina da Costa</p></td>      <td rowspan="1" colspan="1"><p>7,04</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Flávia Renata de Souza | 9,73 |
+| 2º | Paulo Alexandre da Silva Pires | 8,65 |
+| 3º | João Paulo Machado Ribeiro | 8,31 |
+| 4º | Douglas Sergio da Cunha | 8,17 |
+| 5º | Ana Carolina da Costa | 7,04 |
 
 Lista de pessoas candidatas com deficiência:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47688/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47688/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47688"
-sha256_texto: "3ea49c02acb54056463e79682237942c91169f24970054569b055d9ceec74a3a"
+sha256_texto: "6d8286a854c87b2935fd2e92d494568e34c8f2e8ca999e1056a6ffce91a7828f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 222, de 11 de novembro de 2013
@@ -25,7 +25,15 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM UBERABA-MG, no uso de suas at
 
 Artº 1º - Credenciamento, a título precário, pelo prazo de 2 (dois) anos, a partir da publicação deste, ao exercício das atividades concernentes à prestação de assistência técnica para identificação e quantificação de mercadorias importadas ou a importar, conforme o processo nº 10650.721129/2013-87, os seguintes técnicos de nível superior:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF nº </p>    </td>    <td>    <p>Área de Atuação </p>    </td>   </tr>   <tr>    <td>    <p>Hugo José Cardoso Vale </p>    </td>    <td>    <p>175.626.196-20 </p>    </td>    <td>    <p>Engenharia Mecânica </p>    </td>   </tr>   <tr>    <td>    <p>Roberto de Melo Montes </p>    </td>    <td>    <p>182.605.436-72 </p>    </td>    <td>    <p>Engenharia Mecânica </p>    </td>   </tr>   <tr>    <td>    <p>Armando Carlos do Prado </p>    </td>    <td>    <p>928.037.868-15 </p>    </td>    <td>    <p>Engenharia    Elétrica/Eletrônica </p>    </td>   </tr>   <tr>    <td>    <p>Itamar Marcelino de Souza </p>    </td>    <td>    <p>123.607.596-04 </p>    </td>    <td>    <p>Engenharia    Elétrica/Eletrônica </p>    </td>   </tr>   <tr>    <td>    <p>Gustavo Marano Franco de    Abreu </p>    </td>    <td>    <p>279.536.128-01 </p>    </td>    <td>    <p>Engenharia    Elétrica/Eletrônica </p>    </td>   </tr>   <tr>    <td>    <p>Antônio Pinto dos Santos    Filho </p>    </td>    <td>    <p>417.186.586-72 </p>    </td>    <td>    <p>Engenharia    Elétrica/Eletrônica </p>    </td>   </tr>   <tr>    <td>    <p>Mário Cezar Cardoso Assis </p>    </td>    <td>    <p>300.692.706-00 </p>    </td>    <td>    <p>Engenharia    Elétrica/Eletrônica </p>    </td>   </tr>  </table>
+| Nome | CPF nº | Área de Atuação |
+| --- | --- | --- |
+| Hugo José Cardoso Vale | 175.626.196-20 | Engenharia Mecânica |
+| Roberto de Melo Montes | 182.605.436-72 | Engenharia Mecânica |
+| Armando Carlos do Prado | 928.037.868-15 | Engenharia Elétrica/Eletrônica |
+| Itamar Marcelino de Souza | 123.607.596-04 | Engenharia Elétrica/Eletrônica |
+| Gustavo Marano Franco de Abreu | 279.536.128-01 | Engenharia Elétrica/Eletrônica |
+| Antônio Pinto dos Santos Filho | 417.186.586-72 | Engenharia Elétrica/Eletrônica |
+| Mário Cezar Cardoso Assis | 300.692.706-00 | Engenharia Elétrica/Eletrônica |
 
 Artº 2º - Os técnicos serão considerados cientificados a partir da data da publicação deste Ato no Diário Oficial da União.
 

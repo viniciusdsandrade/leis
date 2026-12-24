@@ -29,7 +29,12 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CARLOS RAFAEL SILVA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>BRENNO HENRIQUE SILVA FELIPE</p></td>      <td rowspan="1" colspan="1"><p>8,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>CAMILLA BORELLI</p></td>      <td rowspan="1" colspan="1"><p>7,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>JOZIEL APARECIDO DA CRUZ</p></td>      <td rowspan="1" colspan="1"><p>7,59</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | CARLOS RAFAEL SILVA DE OLIVEIRA | 8,28 |
+| 2º | BRENNO HENRIQUE SILVA FELIPE | 8,22 |
+| 3º | CAMILLA BORELLI | 7,90 |
+| 4º | JOZIEL APARECIDO DA CRUZ | 7,59 |
 
 Lista de Pessoas com Deficiência:
 

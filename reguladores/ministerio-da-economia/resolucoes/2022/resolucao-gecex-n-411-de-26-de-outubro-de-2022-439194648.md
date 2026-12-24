@@ -23,11 +23,15 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Fica excluído do Anexo V da Resolução Gecex nº 272, de 19 de novembro de 2021, o produto conforme discriminado no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8507.60.00</p></td>      <td rowspan="1" colspan="1"><p>031</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex |
+| --- | --- |
+| 8507.60.00 | 031 |
 
 **Art. 2º** Fica incluído no Anexo V da Resolução Gecex nº 272, de 2021, o produto conforme discriminado no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Unidade Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Observação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8507.60.00</p></td>      <td rowspan="1" colspan="1"><p>032</p></td>      <td rowspan="1" colspan="1"><p>9%</p></td>      <td rowspan="1" colspan="1"><p>Módulos de acumuladores elétricos de íons de lítio, com sistemas de monitoramento de baterias (BMS), para aplicação em sistemas de armazenamento de energia, estacionários ou tracionários, apresentados em invólucro ou gabinete único, com tensão nominal igual ou superior a 12 V.</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1º/12/2022</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota (%) | Descrição | Quota | Unidade Quota | Início da Vigência | Término da Vigência | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 8507.60.00 | 032 | 9% | Módulos de acumuladores elétricos de íons de lítio, com sistemas de monitoramento de baterias (BMS), para aplicação em sistemas de armazenamento de energia, estacionários ou tracionários, apresentados em invólucro ou gabinete único, com tensão nominal igual ou superior a 12 V. | - | - | 1º/12/2022 | - | - |
 
 **Art. 3º** Esta Resolução entra em vigor em 1º de dezembro de 2022.
 

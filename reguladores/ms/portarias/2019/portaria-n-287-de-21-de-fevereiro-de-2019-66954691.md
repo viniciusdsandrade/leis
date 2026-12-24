@@ -41,11 +41,17 @@ Considerando a avaliação técnica realizada pela Coordenação-Geral de Saúde
 
 **Art. 1º** Fica desabilitada a Associação de Assistência à Criança Deficiente (AACD) como Serviço de Referência em Medicina Física e Reabilitação e Oficina Ortopédica Fixa, conforme descrito a seguir:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ESTABELECIMENTO</p> 			</td> 			<td> 			<p>CNES</p> 			</td> 			<td> 			<p>GESTÃO</p> 			</td> 			<td> 			<p>MODALIDADE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>Nova Iguaçu</p> 			</td> 			<td> 			<p>Associação de Assistência à Criança Deficiente (AACD)</p> 			</td> 			<td> 			<p>5492556</p> 			</td> 			<td> 			<p>Municipal</p> 			</td> 			<td> 			<p>Centro de Referência em Medicina Física e Reabilitação - código 22.01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>Nova Iguaçu</p> 			</td> 			<td> 			<p>Associação de Assistência à Criança Deficiente (AACD)</p> 			</td> 			<td> 			<p>5492556</p> 			</td> 			<td> 			<p>Municipal</p> 			</td> 			<td> 			<p>Oficina Ortopédica Fixa - código de incentivo 8234.</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | MODALIDADE |
+| --- | --- | --- | --- | --- | --- |
+| RJ | Nova Iguaçu | Associação de Assistência à Criança Deficiente (AACD) | 5492556 | Municipal | Centro de Referência em Medicina Física e Reabilitação - código 22.01 |
+| RJ | Nova Iguaçu | Associação de Assistência à Criança Deficiente (AACD) | 5492556 | Municipal | Oficina Ortopédica Fixa - código de incentivo 8234. |
 
 **Art. 2º** Fica habilitado o Centro de Atenção em Saúde Funcional Ramos Pereira de Freitas (CASF) como Serviço de Referência em Medicina Física e Reabilitação e Oficina Ortopédica Fixa, para realizar serviço de reabilitação previsto na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, conforme descrito a seguir:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ESTABELECIMENTO</p> 			</td> 			<td> 			<p>CNES</p> 			</td> 			<td> 			<p>GESTÃO</p> 			</td> 			<td> 			<p>MODALIDADE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>Nova Iguaçu</p> 			</td> 			<td> 			<p>Centro de Atenção em Saúde Funcional Ramos Pereira de Freitas (CASF)</p> 			</td> 			<td> 			<p>9471618</p> 			</td> 			<td> 			<p>Municipal</p> 			</td> 			<td> 			<p>Centro de Referência em Medicina Física e Reabilitação - código 22.01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>Nova Iguaçu</p> 			</td> 			<td> 			<p>Centro de Atenção em Saúde Funcional Ramos Pereira de Freitas (CASF)</p> 			</td> 			<td> 			<p>9471618</p> 			</td> 			<td> 			<p>Municipal</p> 			</td> 			<td> 			<p>Oficina Ortopédica Fixa - código de incentivo 8234.</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | MODALIDADE |
+| --- | --- | --- | --- | --- | --- |
+| RJ | Nova Iguaçu | Centro de Atenção em Saúde Funcional Ramos Pereira de Freitas (CASF) | 9471618 | Municipal | Centro de Referência em Medicina Física e Reabilitação - código 22.01 |
+| RJ | Nova Iguaçu | Centro de Atenção em Saúde Funcional Ramos Pereira de Freitas (CASF) | 9471618 | Municipal | Oficina Ortopédica Fixa - código de incentivo 8234. |
 
 **Art. 3º** Fica determinado que a habilitação listada será monitorada e caso apresente irregularidades na prestação dos serviços, a mesma será advertida, ficando a cargo da Coordenação Geral de Saúde da Pessoa com Deficiência (Deficiente/DAPES/SAS/MS) a análise sobre a continuidade ou não da habilitação.
 

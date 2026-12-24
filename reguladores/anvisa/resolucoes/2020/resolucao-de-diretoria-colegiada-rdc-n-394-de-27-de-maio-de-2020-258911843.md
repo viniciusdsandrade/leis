@@ -29,4 +29,34 @@ ANTONIO BARRA TORRES
 
 ANEXO I - DENOMINAÇÕES INCLUÍDAS À LISTA DE DCB
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Nº DCB</p></td><td><p>DENOMINAÇÃO COMUM BRASILEIRA</p></td><td><p>Nº CAS</p></td></tr><tr><td><p>1</p></td><td><p>12421</p></td><td><p>abicipar pegol</p></td><td><p>1327278-94-3</p></td></tr><tr><td><p>2</p></td><td><p>12422</p></td><td><p>betaidursulfase</p></td><td><p>1271734-34-9</p></td></tr><tr><td><p>3</p></td><td><p>12423</p></td><td><p>eptinezumabe</p></td><td><p>1644539-04-7</p></td></tr><tr><td><p>4</p></td><td><p>12424</p></td><td><p>luspatercepte</p></td><td><p>1373715-00-4</p></td></tr><tr><td><p>5</p></td><td><p>12425</p></td><td><p>vacina herpes-zóster (recombinante)</p></td><td><p>[Ref. 8]</p></td></tr><tr><td><p>6</p></td><td><p>12426</p></td><td><p>vacina rotavírus humano/bovino G1, G2, G3, G4 e G9 (atenuada)</p></td><td><p>[Ref. 8]</p></td></tr><tr><td><p>7</p></td><td><p>12427</p></td><td><p>vosoritida</p></td><td><p>1480724-61-5</p></td></tr><tr><td><p>8</p></td><td><p>12428</p></td><td><p>cococaprilocaprato</p></td><td><p>[Ref. 12]</p></td></tr><tr><td><p>9</p></td><td><p>12429</p></td><td><p>copolímero de acetato de vinila e etileno</p></td><td><p>24937-78-8</p></td></tr><tr><td><p>10</p></td><td><p>12430</p></td><td><p>dextromanose</p></td><td><p>3458-28-4</p></td></tr><tr><td><p>11</p></td><td><p>12431</p></td><td><p>monoleato de glicerila</p></td><td><p>25496-72-4</p></td></tr><tr><td><p>12</p></td><td><p>12432</p></td><td><p>polilactida</p></td><td><p>26680-10-4</p></td></tr><tr><td><p>13</p></td><td><p>12433</p></td><td><p>alginato de magnésio</p></td><td><p>37251-44-8</p></td></tr><tr><td><p>14</p></td><td><p>12434</p></td><td><p>dicloridrato de capmatinibe monoidratado</p></td><td><p>1865733-40-9</p></td></tr><tr><td><p>15</p></td><td><p>12435</p></td><td><p>edaravona</p></td><td><p>89-25-8</p></td></tr><tr><td><p>16</p></td><td><p>12436</p></td><td><p>elexacaftor</p></td><td><p>2216712-66-0</p></td></tr><tr><td><p>17</p></td><td><p>12437</p></td><td><p>filgotinibe</p></td><td><p>1206161-97-8</p></td></tr><tr><td><p>18</p></td><td><p>12438</p></td><td><p>hemissuccinato de lasmiditana</p></td><td><p>439239-92-6</p></td></tr><tr><td><p>19</p></td><td><p>12439</p></td><td><p>lasmiditana</p></td><td><p>439239-90-4</p></td></tr><tr><td><p>20</p></td><td><p>12440</p></td><td><p>lemborexante</p></td><td><p>1369764-02-2</p></td></tr><tr><td><p>21</p></td><td><p>12441</p></td><td><p>lumasirana</p></td><td><p>1834610-13-7</p></td></tr><tr><td><p>22</p></td><td><p>12442</p></td><td><p>lumasirana sódica</p></td><td><p>1834612-06-4</p></td></tr><tr><td><p>23</p></td><td><p>12443</p></td><td><p>maleato de filgotinibe</p></td><td><p>1802998-75-9</p></td></tr><tr><td><p>24</p></td><td><p>12444</p></td><td><p>niraparibe</p></td><td><p>1038915-60-4</p></td></tr><tr><td><p>25</p></td><td><p>12445</p></td><td><p>ozenoxacino</p></td><td><p>245765-41-7</p></td></tr><tr><td><p>26</p></td><td><p>12446</p></td><td><p>pretomanida</p></td><td><p>187235-37-6</p></td></tr><tr><td><p>27</p></td><td><p>12447</p></td><td><p>tosilato de niraparibe monoidratado</p></td><td><p>1613220-15-7</p></td></tr><tr><td><p>28</p></td><td><p>12448</p></td><td><p>volanesorsena</p></td><td><p>915430-78-3</p></td></tr><tr><td><p>29</p></td><td><p>12449</p></td><td><p>volanesorsena sódica</p></td><td><p>1573402-50-2</p></td></tr></table>
+| Item | Nº DCB | DENOMINAÇÃO COMUM BRASILEIRA | Nº CAS |
+| --- | --- | --- | --- |
+| 1 | 12421 | abicipar pegol | 1327278-94-3 |
+| 2 | 12422 | betaidursulfase | 1271734-34-9 |
+| 3 | 12423 | eptinezumabe | 1644539-04-7 |
+| 4 | 12424 | luspatercepte | 1373715-00-4 |
+| 5 | 12425 | vacina herpes-zóster (recombinante) | [Ref. 8] |
+| 6 | 12426 | vacina rotavírus humano/bovino G1, G2, G3, G4 e G9 (atenuada) | [Ref. 8] |
+| 7 | 12427 | vosoritida | 1480724-61-5 |
+| 8 | 12428 | cococaprilocaprato | [Ref. 12] |
+| 9 | 12429 | copolímero de acetato de vinila e etileno | 24937-78-8 |
+| 10 | 12430 | dextromanose | 3458-28-4 |
+| 11 | 12431 | monoleato de glicerila | 25496-72-4 |
+| 12 | 12432 | polilactida | 26680-10-4 |
+| 13 | 12433 | alginato de magnésio | 37251-44-8 |
+| 14 | 12434 | dicloridrato de capmatinibe monoidratado | 1865733-40-9 |
+| 15 | 12435 | edaravona | 89-25-8 |
+| 16 | 12436 | elexacaftor | 2216712-66-0 |
+| 17 | 12437 | filgotinibe | 1206161-97-8 |
+| 18 | 12438 | hemissuccinato de lasmiditana | 439239-92-6 |
+| 19 | 12439 | lasmiditana | 439239-90-4 |
+| 20 | 12440 | lemborexante | 1369764-02-2 |
+| 21 | 12441 | lumasirana | 1834610-13-7 |
+| 22 | 12442 | lumasirana sódica | 1834612-06-4 |
+| 23 | 12443 | maleato de filgotinibe | 1802998-75-9 |
+| 24 | 12444 | niraparibe | 1038915-60-4 |
+| 25 | 12445 | ozenoxacino | 245765-41-7 |
+| 26 | 12446 | pretomanida | 187235-37-6 |
+| 27 | 12447 | tosilato de niraparibe monoidratado | 1613220-15-7 |
+| 28 | 12448 | volanesorsena | 915430-78-3 |
+| 29 | 12449 | volanesorsena sódica | 1573402-50-2 |

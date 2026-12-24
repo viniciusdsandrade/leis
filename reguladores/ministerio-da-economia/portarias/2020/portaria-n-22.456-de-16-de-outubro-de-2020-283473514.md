@@ -25,7 +25,9 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, a seguinte natureza de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.3.0.06.1.0</p></td>      <td rowspan="1" colspan="1"><p>Bens, direitos e valores objeto de renúncia voluntária em acordo de</p><p>não persecução penal</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.3.0.06.1.0 | Bens, direitos e valores objeto de renúncia voluntária em acordo de<br>não persecução penal |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44497/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44497/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44497"
-sha256_texto: "385ec6f8538787d1397f565edf41834520f0b41c2651254bcee3a45a06bef79e"
+sha256_texto: "6c91bab153901becc0c62d37ca6952ee536a2fb9811f9843d731c0bc3d0ca8ad"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 4, de 5 de agosto de 2013
@@ -25,15 +25,21 @@ O INSPETOR CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 **Art. 1º.** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11077-720.279/2013-05 </p>    </td>    <td>    <p>Franciele Batista Sasso </p>    </td>    <td>    <p>018.041.500-02 </p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077-720.279/2013-05 | Franciele Batista Sasso | 018.041.500-02 |
 
 **Art. 2º.** INCLUIR no Registro de Despachantes Aduaneiros a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11077-720.322/2013-24 </p>    </td>    <td>    <p>Leandro Lago Dotto</p>    </td>    <td>    <p>002.833.460-43</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077-720.322/2013-24 | Leandro Lago Dotto | 002.833.460-43 |
 
 **Art. 3º.** CANCELAR a inscrição no Registro de Ajudantes de Despachante Aduaneiro, em razão da inclusão no Registro de Despachantes Aduaneiros, da seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>10A.02.303 </p>    </td>    <td>    <p>Leandro Lago Dotto </p>    </td>    <td>    <p>002.833.460-43 </p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.02.303 | Leandro Lago Dotto | 002.833.460-43 |
 
 **Art. 4º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

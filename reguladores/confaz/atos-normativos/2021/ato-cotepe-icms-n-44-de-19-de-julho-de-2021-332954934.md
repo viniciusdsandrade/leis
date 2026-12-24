@@ -29,7 +29,9 @@ Considerando as solicitação recebida da Secretaria de Fazenda do Estado do Esp
 
 ## ANEXO II — ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>VIA CAFÉ - COMÉRCIO E EXPORTAÇÃO EIRELI</p></td>      <td rowspan="1" colspan="1"><p>15.143.063/0001-74</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 34 | VIA CAFÉ - COMÉRCIO E EXPORTAÇÃO EIRELI | 15.143.063/0001-74 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

@@ -31,7 +31,22 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="8"> <p>67</p> </td> <td rowspan="8"> <p>Mesalazina</p> </td> <td rowspan="8"> <p>2922.50.99</p> </td> <td> <p>Mesalazina 1000 mg - por supositório</p> </td> <td rowspan="8"> <p>3003.90.49/ 3004.90.39</p> </td> </tr><tr><td> <p>Mesalazina 400 mg - por comprimido</p> </td> </tr><tr><td> <p>Mesalazina 500 mg - por comprimido</p> </td> </tr><tr><td> <p>Mesalazina 250 mg -  por supositório</p> </td> </tr><tr><td> <p>Mesalazina 500 mg -  por supositório</p> </td> </tr><tr><td> <p>Mesalazina 800 mg - por comprimido</p> </td> </tr><tr><td> <p>Mesalazina 1 g + diluente 100 ml (enema)-por dose</p> </td> </tr><tr><td> <p>Mesalazina - 2g – sachê</p> </td> </tr><tr><td rowspan="2"> <p>101</p> </td> <td rowspan="2"> <p>Toxina Botulínica tipo A</p> </td> <td rowspan="2"> <p>3002.90.92</p> </td> <td> <p>Toxina Botulínica tipo A - 100 UI - injetável (por frasco/ampola)</p> </td> <td rowspan="2"> <p>3002.90.92/ 3002.49.92</p> </td> </tr><tr><td> <p>Toxina Botulínica tipo A - 500 UI - injetável - (por frasco/ampola)</p> </td> </tr><tr><td rowspan="2"> <p>174</p> </td> <td rowspan="2"> <p>Dipropionato de beclometasona</p> </td> <td rowspan="2"> <p>2937.22.90</p> </td> <td> <p>Dipropionato de beclometasona 50 mcg</p> </td> <td rowspan="2"> <p>3004.32.90</p> </td> </tr><tr><td> <p>Dipropionato de beclometasona 200 mcg - solução aerossol</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="8">67</td><td rowspan="8">Mesalazina</td><td rowspan="8">2922.50.99</td><td>Mesalazina 1000 mg - por supositório</td><td rowspan="8">3003.90.49/ 3004.90.39</td></tr>
+<tr><td>Mesalazina 400 mg - por comprimido</td></tr>
+<tr><td>Mesalazina 500 mg - por comprimido</td></tr>
+<tr><td>Mesalazina 250 mg - por supositório</td></tr>
+<tr><td>Mesalazina 500 mg - por supositório</td></tr>
+<tr><td>Mesalazina 800 mg - por comprimido</td></tr>
+<tr><td>Mesalazina 1 g + diluente 100 ml (enema)-por dose</td></tr>
+<tr><td>Mesalazina - 2g – sachê</td></tr>
+<tr><td rowspan="2">101</td><td rowspan="2">Toxina Botulínica tipo A</td><td rowspan="2">3002.90.92</td><td>Toxina Botulínica tipo A - 100 UI - injetável (por frasco/ampola)</td><td rowspan="2">3002.90.92/ 3002.49.92</td></tr>
+<tr><td>Toxina Botulínica tipo A - 500 UI - injetável - (por frasco/ampola)</td></tr>
+<tr><td rowspan="2">174</td><td rowspan="2">Dipropionato de beclometasona</td><td rowspan="2">2937.22.90</td><td>Dipropionato de beclometasona 50 mcg</td><td rowspan="2">3004.32.90</td></tr>
+<tr><td>Dipropionato de beclometasona 200 mcg - solução aerossol</td></tr>
+</table>
 
 ”.
 
@@ -39,7 +54,11 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>276</p> </td> <td> <p>Beta-agalsidase</p> </td> <td> <p>3507.90.39</p> </td> <td> <p>35 mg - pó liofilizado para solução injetável</p> </td> <td> <p>3004.90.19</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>276</td><td>Beta-agalsidase</td><td>3507.90.39</td><td>35 mg - pó liofilizado para solução injetável</td><td>3004.90.19</td></tr>
+</table>
 
 ”.
 

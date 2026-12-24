@@ -23,11 +23,28 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional suplementar no valor de R$ 230.000,00 (duzentos e trinta mil reais) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SALÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>69.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>GRATIFICAÇÃO DE NATAL-13º SALÁRIO</p></td>      <td rowspan="1" colspan="1"><p>24.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.005</p></td>      <td rowspan="1" colspan="1"><p>FÉRIAS</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.006</p></td>      <td rowspan="1" colspan="1"><p>ABONO PECUNIÁRIO DE FÉRIAS</p></td>      <td rowspan="1" colspan="1"><p>25.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>INSS ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>18.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.002</p></td>      <td rowspan="1" colspan="1"><p>FGTS</p></td>      <td rowspan="1" colspan="1"><p>8.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.003</p></td>      <td rowspan="1" colspan="1"><p>PIS SOBRE FOLHA DE PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.002</p></td>      <td rowspan="1" colspan="1"><p>PROG. ALIMENT. AO TRABALHADOR</p></td>      <td rowspan="1" colspan="1"><p>45.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC. DE BENS MÓVEIS, MÁQ. E EQUIP.</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.039</p></td>      <td rowspan="1" colspan="1"><p>ASSINATURAS</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>12.720,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.003</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>11.280,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>230.00,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.1.01.01.001 | SALÁRIOS | 69.500,00 |
+| 6.3.1.1.01.01.004 | GRATIFICAÇÃO DE NATAL-13º SALÁRIO | 24.000,00 |
+| 6.3.1.1.01.01.005 | FÉRIAS | 10.000,00 |
+| 6.3.1.1.01.01.006 | ABONO PECUNIÁRIO DE FÉRIAS | 25.000,00 |
+| 6.3.1.1.01.02.001 | INSS ENTIDADE | 18.000,00 |
+| 6.3.1.1.01.02.002 | FGTS | 8.000,00 |
+| 6.3.1.1.01.02.003 | PIS SOBRE FOLHA DE PAGAMENTO | 500,00 |
+| 6.3.1.1.01.03.002 | PROG. ALIMENT. AO TRABALHADOR | 45.000,00 |
+| 6.3.1.3.02.01.026 | LOC. DE BENS MÓVEIS, MÁQ. E EQUIP. | 3.000,00 |
+| 6.3.1.3.02.01.039 | ASSINATURAS | 3.000,00 |
+| 6.3.1.3.02.03.002 | DIÁRIAS - CONSELHEIROS | 12.720,00 |
+| 6.3.1.3.02.03.003 | DIÁRIAS - COLABORADORES | 11.280,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 230.00,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é com fonte de recursos proveniente do superávit financeiro de exercícios anteriores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>230.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>230.000,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.2.3.1.01.01.001 | SUPERÁVIT FINANCEIRO | 230.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 230.000,00 |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

@@ -23,7 +23,10 @@ O PRESIDENTE DO CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV -, no uso das a
 
 **Art. 1º** Homologa-se, ad referendum do Plenário do CFMV, a 1ª Reformulação Orçamentária do CFMV, conforme a seguir:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>33.800.000,00</p></td><td><p>Despesa Corrente</p></td><td><p>43.800.000,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>20.250.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>10.250.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>54.050.000,00</p></td><td><p>TOTAL</p></td><td><p>54.050.000,00</p></td></tr></table>
+| Receita Corrente | 33.800.000,00 | Despesa Corrente | 43.800.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 20.250.000,00 | Despesa de Capital | 10.250.000,00 |
+| TOTAL | 54.050.000,00 | TOTAL | 54.050.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

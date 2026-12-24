@@ -43,4 +43,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>Gestão</p></td><td rowspan="1" colspan="1"><p>Nº de Leitos</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>Nome do Estabelecimento</p></td><td rowspan="1" colspan="1"><p>Nº da proposta SAIPS</p></td><td rowspan="1" colspan="1"><p>Valor (Parcela única)</p></td></tr><tr><td rowspan="1" colspan="1"><p>RS</p></td><td rowspan="1" colspan="1"><p>Arroio do Meio</p></td><td rowspan="1" colspan="1"><p>430100</p></td><td rowspan="1" colspan="1"><p>Municipal</p></td><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>2252198</p></td><td rowspan="1" colspan="1"><p>Hospital São José Arroio do Meio</p></td><td rowspan="1" colspan="1"><p>115235</p></td><td rowspan="1" colspan="1"><p>R$ 66.000,00</p></td></tr></table>
+| UF | Município | IBGE | Gestão | Nº de Leitos | CNES | Nome do Estabelecimento | Nº da proposta SAIPS | Valor (Parcela única) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Arroio do Meio | 430100 | Municipal | 11 | 2252198 | Hospital São José Arroio do Meio | 115235 | R$ 66.000,00 |

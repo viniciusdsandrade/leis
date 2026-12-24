@@ -25,11 +25,15 @@ Art1º O Anexo da Portaria SAPS/MS nº 10, de 8 de fevereiro de 2024, que divulg
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.139053/2023-45</p></td>      <td rowspan="1" colspan="1"><p>XXX.238.352-XX</p></td>      <td rowspan="1" colspan="1"><p>LÍGIA CARDOSO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>3105946</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>FREI INOCÊNCIO</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.139053/2023-45 | XXX.238.352-XX | LÍGIA CARDOSO DA SILVA | 3105946 | MG | FREI INOCÊNCIO | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.139053/2023-45</p></td>      <td rowspan="1" colspan="1"><p>XXX.238.352-XX</p></td>      <td rowspan="1" colspan="1"><p>LÍGIA CARDOSO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1105691</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>ALTO PARAÍSO</p></td>      <td rowspan="1" colspan="1"><p>16/12/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.139053/2023-45 | XXX.238.352-XX | LÍGIA CARDOSO DA SILVA | 1105691 | RO | ALTO PARAÍSO | 16/12/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

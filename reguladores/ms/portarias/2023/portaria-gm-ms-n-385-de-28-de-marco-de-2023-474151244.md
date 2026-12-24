@@ -53,4 +53,10 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>230970</p></td>      <td rowspan="1" colspan="1"><p>PACATUBA</p></td>      <td rowspan="1" colspan="1"><p>0075000</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>165556</p></td>      <td rowspan="1" colspan="1"><p>CAPS I</p></td>      <td rowspan="1" colspan="1"><p>06.16 - CAPS I</p></td>      <td rowspan="1" colspan="1"><p>R$ 385.560,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0074969</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>165705</p></td>      <td rowspan="1" colspan="1"><p>CAPS II</p></td>      <td rowspan="1" colspan="1"><p>06.17 - CAPS II</p></td>      <td rowspan="1" colspan="1"><p>R$ 397.035,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 782.595,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td><td>GESTÃO</td><td>Nº PROPOSTA SAIPS</td><td>TIPO</td><td>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</td><td>VALOR ANUAL</td></tr>
+<tr><td>CE</td><td>230970</td><td>PACATUBA</td><td>0075000</td><td>MUNICIPAL</td><td>165556</td><td>CAPS I</td><td>06.16 - CAPS I</td><td>R$ 385.560,00</td></tr>
+<tr><td></td><td></td><td></td><td>0074969</td><td></td><td>165705</td><td>CAPS II</td><td>06.17 - CAPS II</td><td>R$ 397.035,00</td></tr>
+<tr><td colspan="8">TOTAL</td><td>R$ 782.595,00</td></tr>
+</table>

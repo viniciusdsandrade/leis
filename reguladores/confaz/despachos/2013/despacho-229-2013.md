@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>OPÇÃO VIRTUAL TECNOLOGIA E SEVIÇO LTDA ME</p> </td> <td> <p>15.353.349/0001-84</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: udb0122013, nome: ATENDPAF, versão: 3.0, código: MD-5: 8dd069e5c441f2798ea36913d59c20ee</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| OPÇÃO VIRTUAL TECNOLOGIA E SEVIÇO LTDA ME | 15.353.349/0001-84 | Laudo de Análise Funcional de PAF-ECF número: udb0122013, nome: ATENDPAF, versão: 3.0, código: MD-5: 8dd069e5c441f2798ea36913d59c20ee |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

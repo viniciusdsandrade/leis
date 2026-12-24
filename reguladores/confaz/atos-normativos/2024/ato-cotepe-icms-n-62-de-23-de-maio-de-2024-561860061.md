@@ -29,7 +29,11 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda do Estado de Minas Gerais
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>97.</p></td>      <td rowspan="1" colspan="1"><p>HBR AVIACAO S.A.</p><p>CNPJ: 07.418.547/0003-12</p><p>IE: 003.176.677.0002</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MINAS GERAIS</td></tr>
+<tr><td>97.</td><td>HBR AVIACAO S.A.<br>CNPJ: 07.418.547/0003-12<br>IE: 003.176.677.0002</td></tr>
+</table>
 
 ".
 

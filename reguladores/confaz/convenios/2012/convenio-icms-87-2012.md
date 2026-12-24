@@ -31,7 +31,17 @@ CO N V Ê N I O
 
 “ ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>  EMPRESAS </p> </td> </tr><tr><td> <p>  Associação Rede Nacional de Ensino e Pesquisa (RNP)  </p> </td> </tr><tr><td> <p>  Associação Instituto de Matemática Pura e Aplicada (IMPA)  </p> </td> </tr><tr><td> <p>  Centro Nacional de Pesquisa em Energia e Materiais- CNPEM  </p> </td> </tr><tr><td> <p>  Centro de Gestão e Estudos Estratégicos – CGEE  </p> </td> </tr><tr><td> <p>  Instituto de Desenvolvimento Sustentável Mamirauá  </p> </td> </tr></tbody></table>
+EMPRESAS
+
+Associação Rede Nacional de Ensino e Pesquisa (RNP)
+
+Associação Instituto de Matemática Pura e Aplicada (IMPA)
+
+Centro Nacional de Pesquisa em Energia e Materiais- CNPEM
+
+Centro de Gestão e Estudos Estratégicos – CGEE
+
+Instituto de Desenvolvimento Sustentável Mamirauá
 
 ”.
 

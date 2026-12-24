@@ -27,17 +27,32 @@ Considerando a Lei nº 12.514 de 28/10/2011, que define os limites de valores a 
 
 **Artigo 1º** - As contribuições a serem recolhidas aos CRQs, pelas pessoas jurídicas na forma de Anuidade para o exercício 2018, ficam definidas da seguinte forma: de acordo com a receita bruta para as microempresas e as empresas de pequeno porte conforme a Lei Complementar 123/06, art. 3º, I e II; as demais empresas com os respectivos capitais sociais:
 
-<table><tr></tr><tr><td><p> a)</p></td><td><p>Microempresa com receita bruta anual igual ou inferior a R$360.000,00 (trezentos e sessenta mil reais): R$702,00 (setecentos e dois reais)</p></td></tr><tr><td><p> b)</p></td><td><p>Empresa de pequeno porte com receita bruta anual superior a R$360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a R$4.800.000,00 (quatro milhões e oitocentos mil reais): R$1.415,00 (um mil, quatrocentos e quinze reais)</p></td></tr><tr><td><p> c)</p></td><td><p>Até R$50.000,00 (cinquenta mil reais) de capital social: R$724,00 (setecentos e vinte e quatro reais).</p></td></tr><tr><td><p> d)</p></td><td><p>Acima de R$50.000,00 (cinquenta mil reais) e até R$200.000,00 (duzentos mil reais) de capital social: R$1.450,00 (um mil, quatrocentos e cinquenta reais).</p></td></tr><tr><td><p> e)</p></td><td><p>Acima de R$200.000,00 (duzentos mil reais) e até R$500.000,00 (quinhentos mil reais) de capital social: R$2.176,00 (dois mil, cento e setenta e seis reais).</p></td></tr><tr><td><p> f)</p></td><td><p>Acima de R$500.000,00 (quinhentos mil reais) e até R$1.000.000,00 (um milhão de reais) de capital social: R$2.897,00 (dois mil, oitocentos e noventa e sete reais).</p></td></tr><tr><td><p> g)</p></td><td><p>Acima de R$1.000.000,00 (um milhão de reais) e até R$2.000.000,00 (dois milhões de reais) de capital social: R$3.624,00 (três mil, seiscentos e vinte e quatro reais).</p></td></tr><tr><td><p> h)</p></td><td><p>Acima de 2.000.000,00 (dois milhões de reais) e até R$10.000.000,00 (dez milhões de reais) de capital social: R$4.349,00 (quatro mil, trezentos e quarenta e nove reais).</p></td></tr><tr><td><p> i)</p></td><td><p>Acima de R$10.000.000,00 (dez milhões de reais) de capital social: R$5.788,00 (cinco mil, setecentos e oitenta e oito reais).</p></td></tr></table>
+| a) | Microempresa com receita bruta anual igual ou inferior a R$360.000,00 (trezentos e sessenta mil reais): R$702,00 (setecentos e dois reais) |
+| --- | --- |
+| b) | Empresa de pequeno porte com receita bruta anual superior a R$360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a R$4.800.000,00 (quatro milhões e oitocentos mil reais): R$1.415,00 (um mil, quatrocentos e quinze reais) |
+| c) | Até R$50.000,00 (cinquenta mil reais) de capital social: R$724,00 (setecentos e vinte e quatro reais). |
+| d) | Acima de R$50.000,00 (cinquenta mil reais) e até R$200.000,00 (duzentos mil reais) de capital social: R$1.450,00 (um mil, quatrocentos e cinquenta reais). |
+| e) | Acima de R$200.000,00 (duzentos mil reais) e até R$500.000,00 (quinhentos mil reais) de capital social: R$2.176,00 (dois mil, cento e setenta e seis reais). |
+| f) | Acima de R$500.000,00 (quinhentos mil reais) e até R$1.000.000,00 (um milhão de reais) de capital social: R$2.897,00 (dois mil, oitocentos e noventa e sete reais). |
+| g) | Acima de R$1.000.000,00 (um milhão de reais) e até R$2.000.000,00 (dois milhões de reais) de capital social: R$3.624,00 (três mil, seiscentos e vinte e quatro reais). |
+| h) | Acima de 2.000.000,00 (dois milhões de reais) e até R$10.000.000,00 (dez milhões de reais) de capital social: R$4.349,00 (quatro mil, trezentos e quarenta e nove reais). |
+| i) | Acima de R$10.000.000,00 (dez milhões de reais) de capital social: R$5.788,00 (cinco mil, setecentos e oitenta e oito reais). |
 
 Parágrafo Único - As microempresas e as empresas de pequeno porte deverão comprovar esta condição pela apresentação da Certidão Simplificada atualizada emitida pela Junta Comercial.
 
 **Artigo 2º** - Os valores de Anuidades a serem recolhidos pelas pessoas físicas aos Conselhos Regionais de Química para o exercício de 2018, ficam estabelecidos, conforme especificado a seguir:
 
-<table><tr></tr><tr><td><p>a) Nível Superior</p></td><td><p>R$505,00.</p></td></tr><tr><td><p>b) Nível Médio</p></td><td><p>R$250,00.</p></td></tr><tr><td><p>c) Auxiliares e Provisionados</p></td><td><p>R$178,00.</p></td></tr></table>
+| a) Nível Superior | R$505,00. |
+| --- | --- |
+| b) Nível Médio | R$250,00. |
+| c) Auxiliares e Provisionados | R$178,00. |
 
 **§ 1º** - O recolhimento das Anuidades pelas pessoas físicas, quando feito em cota única, será efetuado ao CRQ, de acordo com o disposto a seguir:
 
-<table><tr></tr><tr><td><p>até 31 de janeiro</p></td><td><p>desconto de 20%.</p></td></tr><tr><td><p>até 28 de fevereiro</p></td><td><p>desconto de 10%.</p></td></tr><tr><td><p>após 28 de fevereiro até 31 de março</p></td><td><p>sem desconto.</p></td></tr></table>
+| até 31 de janeiro | desconto de 20%. |
+| --- | --- |
+| até 28 de fevereiro | desconto de 10%. |
+| após 28 de fevereiro até 31 de março | sem desconto. |
 
 **§ 2º** - No caso de profissionais formados em meados de ano letivo e que adquiram emprego, será devida, apenas, a parcela proporcional ao período não vencido e com redução de 20% do valor devido, se pago em parcela única, no ato da inscrição.
 
@@ -45,7 +60,10 @@ Parágrafo Único - As microempresas e as empresas de pequeno porte deverão com
 
 **Artigo 3º** - O recolhimento das anuidades pelas pessoas jurídicas, quando feito em cota única, será efetuado ao CRQ de acordo com o disposto a seguir:
 
-<table><tr></tr><tr><td><p>até 31 de janeiro</p></td><td><p>desconto de 5%.</p></td></tr><tr><td><p>até 28 de fevereiro</p></td><td><p>desconto de 3%.</p></td></tr><tr><td><p>após 28 de fevereiro até 31 de março</p></td><td><p>sem desconto.</p></td></tr></table>
+| até 31 de janeiro | desconto de 5%. |
+| --- | --- |
+| até 28 de fevereiro | desconto de 3%. |
+| após 28 de fevereiro até 31 de março | sem desconto. |
 
 Parágrafo Único - No caso de pessoas jurídicas que comprovarem que estão classificadas como microempresas nos termos da legislação vigente, ficam os CRQs autorizados a fazer o desconto não cumulativo de 20%, se efetuado o pagamento até 31 de janeiro. Caso o pagamento seja efetuado em fevereiro, o desconto será de 10%, também, não cumulativo.
 
@@ -55,7 +73,15 @@ Parágrafo Único - A fixação do valor da anuidade a ser recolhida por Filiais
 
 **Artigo 5º** - Os valores das taxas correspondentes a serviços relativos aos atos indispensáveis ao exercício da profissão ficam estabelecidos conforme designado a seguir:
 
-<table><tr></tr><tr><td><p> a)</p></td><td><p>Inscrição de Pessoa Física</p></td><td><p>R$50,00.</p></td></tr><tr><td><p> b)</p></td><td><p>Inscrição de Pessoa Jurídica</p></td><td><p>R$232,00.</p></td></tr><tr><td><p> c)</p></td><td><p>Expedição de carteira profissional</p></td><td><p>R$115,00.</p></td></tr><tr><td><p> d)</p></td><td><p>Substituição de carteira profissional ou expedição 2ª via</p></td><td><p>R$115,00.</p></td></tr><tr><td><p> e)</p></td><td><p>Certidões</p></td><td><p>R$72,00.</p></td></tr><tr><td><p> f)</p></td><td><p>Anotação de Função Técnica de empresa</p></td><td><p>R$217,00.</p></td></tr><tr><td><p> g)</p></td><td><p>Anotação de Função Técnica de firmas individuais de profissionais</p></td><td><p>R$145,00.</p></td></tr><tr><td><p> h)</p></td><td><p>Anotação de Função Técnica profissionais autônomos, por projeto.</p></td><td><p>R$72,00.</p></td></tr></table>
+| a) | Inscrição de Pessoa Física | R$50,00. |
+| --- | --- | --- |
+| b) | Inscrição de Pessoa Jurídica | R$232,00. |
+| c) | Expedição de carteira profissional | R$115,00. |
+| d) | Substituição de carteira profissional ou expedição 2ª via | R$115,00. |
+| e) | Certidões | R$72,00. |
+| f) | Anotação de Função Técnica de empresa | R$217,00. |
+| g) | Anotação de Função Técnica de firmas individuais de profissionais | R$145,00. |
+| h) | Anotação de Função Técnica profissionais autônomos, por projeto. | R$72,00. |
 
 **Artigo 6º** - Ficam os CRQs autorizados a procederem o parcelamento das anuidades de profissionais e empresas, em 05 (cinco) parcelas mensais, quando solicitado, considerando o valor integral da anuidade.
 

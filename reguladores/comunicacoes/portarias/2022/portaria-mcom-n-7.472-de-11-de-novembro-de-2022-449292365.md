@@ -23,7 +23,11 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso da atribuição que lhe confere 
 
 **Art. 2º** O quadro diretivo da cessionária, após a operação realizada, ficará assim constituídos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valdomir Almeida Machado</p></td>      <td rowspan="1" colspan="1"><p>Diretor Executivo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roseli Meretka Delmonaco</p></td>      <td rowspan="1" colspan="1"><p>Diretora Secretária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alessando Neves dos Santos</p></td>      <td rowspan="1" colspan="1"><p>Diretor Tesoureiro</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| Valdomir Almeida Machado | Diretor Executivo |
+| Roseli Meretka Delmonaco | Diretora Secretária |
+| Alessando Neves dos Santos | Diretor Tesoureiro |
 
 **Art. 3º** A execução do serviço de radiodifusão, cuja outorga é transferida por esta Portaria, reger-se-á de acordo com o Código Brasileiro de Telecomunicações, leis subsequentes e seus regulamentos.
 

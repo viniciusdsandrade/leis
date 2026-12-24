@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48869/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48869/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48869"
-sha256_texto: "b175206cf5b4341597bcfe45c860260a50f4593a88d2a1d7e77aaadd32fb0bd5"
+sha256_texto: "bdf9bcd8c9f11655fea4ca3576ab88ec2f4af5bda3675128aa11f3d33c9cd2b7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MCA nº 12, de 26 de dezembro de 2013
@@ -41,8 +41,16 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>066.761.972-00 </p>    </td>    <td>    <p>091.330.112-49 </p>    </td>    <td>    <p>169.636.792-15 </p>    </td>   </tr>   <tr>    <td>    <p>209.648.112-00 </p>    </td>    <td>    <p>318.847.412-15 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 066.761.972-00 | 091.330.112-49 | 169.636.792-15 |
+| --- | --- | --- |
+| 209.648.112-00 | 318.847.412-15 |  |
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.262.137/0001-14 </p>    </td>    <td>    <p>00.331.336/0001-37 </p>    </td>    <td>    <p>00.772.956/0001-01 </p>    </td>   </tr>   <tr>    <td>    <p>01.652.199/0001-03 </p>    </td>    <td>    <p>01.687.382/0001-36 </p>    </td>    <td>    <p>02.617.657/0001-28 </p>    </td>   </tr>   <tr>    <td>    <p>02.930.390/0001-24 </p>    </td>    <td>    <p>02.947.780/0001-07 </p>    </td>    <td>    <p>03.092.230/0001-16 </p>    </td>   </tr>   <tr>    <td>    <p>03.233.564/0001-62 </p>    </td>    <td>    <p>03.465.912/0001-27 </p>    </td>    <td>    <p>03.582.600/0001-01 </p>    </td>   </tr>   <tr>    <td>    <p>04.221.256/0001-80 </p>    </td>    <td>    <p>04.303.604/0001-68 </p>    </td>    <td>    <p>05.964.093/0001-98 </p>    </td>   </tr>   <tr>    <td>    <p>34.931.998/0001-60 </p>    </td>    <td>    <p>34.932.749/0001-99 </p>    </td>    <td>    <p>34.949.404/0001-48 </p>    </td>   </tr>  </table>
+| 00.262.137/0001-14 | 00.331.336/0001-37 | 00.772.956/0001-01 |
+| --- | --- | --- |
+| 01.652.199/0001-03 | 01.687.382/0001-36 | 02.617.657/0001-28 |
+| 02.930.390/0001-24 | 02.947.780/0001-07 | 03.092.230/0001-16 |
+| 03.233.564/0001-62 | 03.465.912/0001-27 | 03.582.600/0001-01 |
+| 04.221.256/0001-80 | 04.303.604/0001-68 | 05.964.093/0001-98 |
+| 34.931.998/0001-60 | 34.932.749/0001-99 | 34.949.404/0001-48 |

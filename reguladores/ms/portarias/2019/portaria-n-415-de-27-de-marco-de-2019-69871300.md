@@ -35,7 +35,15 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 13 RJ 05</p></td></tr><tr><td><p>II - denominação: Hospital São Francisco de Assis na Providência de Deus</p></td></tr><tr><td><p>III - CNPJ: 53.221.255/0049-95</p></td></tr><tr><td><p>IV - CNES: 7065515</p></td></tr><tr><td><p>V - endereço: Rua Conde de Bonfim, nº 1.033, Bairro: Tijuca/RJ, CEP: 20.530-001.</p></td></tr></table>
+I - Nº do SNT: 2 01 13 RJ 05
+
+II - denominação: Hospital São Francisco de Assis na Providência de Deus
+
+III - CNPJ: 53.221.255/0049-95
+
+IV - CNES: 7065515
+
+V - endereço: Rua Conde de Bonfim, nº 1.033, Bairro: Tijuca/RJ, CEP: 20.530-001.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de fígado ao estabelecimento de saúde a seguir identificado:
 
@@ -43,7 +51,15 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 02 13 RJ 04</p></td></tr><tr><td><p>II - denominação: Hospital São Francisco de Assis na Providência de Deus</p></td></tr><tr><td><p>III - CNPJ: 53.221.255/0049-95</p></td></tr><tr><td><p>IV - CNES: 7065515</p></td></tr><tr><td><p>V - endereço: Rua Conde de Bonfim, nº 1.033, Bairro: Tijuca/RJ, CEP: 20.530-001.</p></td></tr></table>
+I - Nº do SNT: 2 02 13 RJ 04
+
+II - denominação: Hospital São Francisco de Assis na Providência de Deus
+
+III - CNPJ: 53.221.255/0049-95
+
+IV - CNES: 7065515
+
+V - endereço: Rua Conde de Bonfim, nº 1.033, Bairro: Tijuca/RJ, CEP: 20.530-001.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -51,7 +67,45 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 13 RJ 08</p></td></tr><tr><td><p>II - responsável técnico: Deise Rosa de Boni Monteiro de carvalho, nefrologista, CRM 52131699;</p><p>III - membro: Ana Cláudia Pires da Costa, nefrologista, CRM 52562417;</p><p>IV - membro: Claudia Gonçalves Fagundes Pereira, nefrologista, CRM 52750433;</p></td></tr><tr><td><p>V - membro: Eloa Oliveira Nunes, nefrologista, CRM 52856657;</p><p>VI - membro: Luciano Morgado, nefrologista, CRM 52407671;</p><p>VII - membro: Maria de Fátima Arruda Correia de Alvarenga, nefrologista, CRM 52298486;</p><p>VIII - membro: Marília Carvalho Drumond Reis, nefrologista, CRM 52641596;</p></td></tr><tr><td><p>IX - membro: Onofre de Oliveira Barros Junior, nefrologista, CRM 52828645;</p><p>X - membro: Patrícia Elizabeth de Sá Finni, nefrologista, CRM 52679798;</p><p>XI - membro: Tereza Azevedo Matuck, nefrologista, CRM 52355675;</p><p>XII - membro: Felippe Luiz Guimarães Fonseca, cirurgião geral, CRM 52885410;</p><p>XIII - membro: Leandro Tavares Barbosa de Matos cirurgião geral, CRM 52883271;</p></td></tr><tr><td><p>XIV - membro: Ricardo Ribas de Almeida Leite, cirurgião geral, CRM 52871850;</p><p>XV - membro: Rivaldo José Melo Tavares cirurgião geral, 52872652;</p><p>XVI - membro: Alícia Christiane Imada, cirurgiã geral, CRM 52919179;</p></td></tr><tr><td><p>XVII - membro: Maria Sueli Correa, cirurgiã geral, CRM 52438720;</p><p>XVIII - membro: Vitor Alves Felippe, anestesiologista, CRM 52962627;</p><p>XIX - membro: Camila Soriano de Araújo Pedrinha, anestesiologista, CRM 5201028111;</p><p>XX - membro: Mauricio Bregman, anestesiologista, CRM 5200985023.</p></td></tr></table>
+I - Nº do SNT: 1 01 13 RJ 08
+
+II - responsável técnico: Deise Rosa de Boni Monteiro de carvalho, nefrologista, CRM 52131699;
+
+III - membro: Ana Cláudia Pires da Costa, nefrologista, CRM 52562417;
+
+IV - membro: Claudia Gonçalves Fagundes Pereira, nefrologista, CRM 52750433;
+
+V - membro: Eloa Oliveira Nunes, nefrologista, CRM 52856657;
+
+VI - membro: Luciano Morgado, nefrologista, CRM 52407671;
+
+VII - membro: Maria de Fátima Arruda Correia de Alvarenga, nefrologista, CRM 52298486;
+
+VIII - membro: Marília Carvalho Drumond Reis, nefrologista, CRM 52641596;
+
+IX - membro: Onofre de Oliveira Barros Junior, nefrologista, CRM 52828645;
+
+X - membro: Patrícia Elizabeth de Sá Finni, nefrologista, CRM 52679798;
+
+XI - membro: Tereza Azevedo Matuck, nefrologista, CRM 52355675;
+
+XII - membro: Felippe Luiz Guimarães Fonseca, cirurgião geral, CRM 52885410;
+
+XIII - membro: Leandro Tavares Barbosa de Matos cirurgião geral, CRM 52883271;
+
+XIV - membro: Ricardo Ribas de Almeida Leite, cirurgião geral, CRM 52871850;
+
+XV - membro: Rivaldo José Melo Tavares cirurgião geral, 52872652;
+
+XVI - membro: Alícia Christiane Imada, cirurgiã geral, CRM 52919179;
+
+XVII - membro: Maria Sueli Correa, cirurgiã geral, CRM 52438720;
+
+XVIII - membro: Vitor Alves Felippe, anestesiologista, CRM 52962627;
+
+XIX - membro: Camila Soriano de Araújo Pedrinha, anestesiologista, CRM 5201028111;
+
+XX - membro: Mauricio Bregman, anestesiologista, CRM 5200985023.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -59,7 +113,37 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 16 RJ 07</p></td></tr><tr><td><p>II - responsável técnico: Eduardo de Souza Martins Fernandes, cirurgião geral, CRM 52731242;</p><p>III - membro: Ronaldo de Oliveira Andrade, cirurgião geral, CRM 52908525;</p></td></tr><tr><td><p>IV - membro: Felipe Pedreira Tavares de Mello, cirurgião geral, CRM 52849162;</p><p>V - membro: Leandro Moreira Savattone Pimentel, cirurgião geral, CRM 52892831;</p><p>VI - membro:, Camila Cesar, cirurgiã geral, CRM 521064886;</p></td></tr><tr><td><p>VII - membro: Giltamar da Costa Marques, anestesiologista, CRM 52559830;</p></td></tr><tr><td><p>VIII - membro: Ronie Muniz Marques, anestesiologista, CRM 52775495;</p><p>IX - membro: Bruno Vila Nova, anestesiologista, CRM 52821187;</p><p>X - membro: Claudia Cristina Tavares de Sousa, clínica médica, CRM 52630942;</p><p>XI - membro: Anderson Brito de Azevedo Silva, clínica médica, CRM 52863270;</p></td></tr><tr><td><p>XII - membro: Samanta Teixeira Basto, clínica médica, CRM 52644153;</p><p>XIII - membro: Fernanda Gdalevici Miodownik, clínica médica, CRM 52875848;</p><p>XIV - membro: Camila Liberato Girão, cirurgiã geral, CRM 52977730;</p><p>XV - membro: Ubiratan Cassano Santos, cirurgião geral, CRM 52994774;</p><p>XVI - membro: Gabriel da Costa Mourad, anestesiologista</p></td></tr></table>
+I - Nº do SNT: 1 02 16 RJ 07
+
+II - responsável técnico: Eduardo de Souza Martins Fernandes, cirurgião geral, CRM 52731242;
+
+III - membro: Ronaldo de Oliveira Andrade, cirurgião geral, CRM 52908525;
+
+IV - membro: Felipe Pedreira Tavares de Mello, cirurgião geral, CRM 52849162;
+
+V - membro: Leandro Moreira Savattone Pimentel, cirurgião geral, CRM 52892831;
+
+VI - membro:, Camila Cesar, cirurgiã geral, CRM 521064886;
+
+VII - membro: Giltamar da Costa Marques, anestesiologista, CRM 52559830;
+
+VIII - membro: Ronie Muniz Marques, anestesiologista, CRM 52775495;
+
+IX - membro: Bruno Vila Nova, anestesiologista, CRM 52821187;
+
+X - membro: Claudia Cristina Tavares de Sousa, clínica médica, CRM 52630942;
+
+XI - membro: Anderson Brito de Azevedo Silva, clínica médica, CRM 52863270;
+
+XII - membro: Samanta Teixeira Basto, clínica médica, CRM 52644153;
+
+XIII - membro: Fernanda Gdalevici Miodownik, clínica médica, CRM 52875848;
+
+XIV - membro: Camila Liberato Girão, cirurgiã geral, CRM 52977730;
+
+XV - membro: Ubiratan Cassano Santos, cirurgião geral, CRM 52994774;
+
+XVI - membro: Gabriel da Costa Mourad, anestesiologista
 
 **Art. 5º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

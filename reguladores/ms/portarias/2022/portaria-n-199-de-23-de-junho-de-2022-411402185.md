@@ -39,11 +39,27 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 01 SP 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital São Paulo Hospital de Ensino da Unifesp São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 61.699.567/0001-92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2077485</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Napoleão de Barros, nº 715, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.024-002.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 01 SP 04
+
+I - Denominação: Hospital São Paulo Hospital de Ensino da Unifesp São Paulo
+
+II - CNPJ: 61.699.567/0001-92
+
+III - CNES: 2077485
+
+IV - Endereço: Rua Napoleão de Barros, nº 715, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.024-002.
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 09 SC 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital Regional de São José Dr. Homero Miranda Gomes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 82.951.245/0010-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2555646</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Adolfo Donato da Silva, S/N, Bairro: Praia Comprida, São José/SC, CEP: 88.103-901.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 09 SC 01
+
+I - Denominação: Hospital Regional de São José Dr. Homero Miranda Gomes
+
+II - CNPJ: 82.951.245/0010-50
+
+III - CNES: 2555646
+
+IV - Endereço: Rua Adolfo Donato da Silva, S/N, Bairro: Praia Comprida, São José/SC, CEP: 88.103-901.
 
 **Art. 2°** As renovações de autorização concedidas por meio desta Portaria terão validade de 4 (quatro) anos.
 

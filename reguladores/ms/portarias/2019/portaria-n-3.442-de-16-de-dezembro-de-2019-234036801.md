@@ -49,4 +49,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>RJ</p></td><td><p>330170</p></td><td><p>Duque de Caxias</p></td><td><p>HOSPITAL MOACYR RODRIGUES DO CARMO</p></td><td><p>6007317</p></td><td><p>MUNICIPAL</p></td><td><p>23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL</p></td><td><p>800.271,73</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.04 - ENTERAL E PARENTERAL</p></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330170 | Duque de Caxias | HOSPITAL MOACYR RODRIGUES DO CARMO | 6007317 | MUNICIPAL | 23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL | 800.271,73 |
+|  |  |  |  |  |  | 23.04 - ENTERAL E PARENTERAL |  |

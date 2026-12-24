@@ -27,7 +27,9 @@ O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 "
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td></tr><tr><td><p>5</p></td><td><p>COOPERATIVA DOS CAFEICULTORES DA REGIÃO DE LAGINHA LTDA.</p></td><td><p>21.025.069/0011-11</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 5 | COOPERATIVA DOS CAFEICULTORES DA REGIÃO DE LAGINHA LTDA. | 21.025.069/0011-11 |
 
 "
 

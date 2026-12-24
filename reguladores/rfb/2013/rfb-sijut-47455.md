@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47455/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47455/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47455"
-sha256_texto: "8357c9b6beb080a8dc21b134d90f2c70102bb8b3b79378cf700b7f711138b186"
+sha256_texto: "b53f2ea4ff8ef05dd4ec3c315869026d320d24c238fd676b0d8578ece7a8d2fa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 231, de 31 de outubro de 2013
@@ -25,6 +25,13 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso
 
 Artigo único. Fica autorizado o fornecimento de 4.680 selos de controle Vinho Amarelo ao estabelecimento importador Layoanny Importadora Ltda, inscrito no CNPJ sob nº 15.803.934/0001-39 e Registro Especial de Importador nº 10106/417 para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Tuniche Winery Exp. E Comerc. Ltda, Camino a Tuniche s/n, Setor Santa Eugenia Rancagua-Casilla 169 – Chile.
 
-<table>   <tr>    <td>    <p>Produto</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Capacidade</p>    </td>    <td>    <p>Graduação    Alcoólica</p>    </td>    <td>    <p>Safra</p>    </td>    <td>    <p>Unidades    Importadas</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco Fino Chardonnay</p>    </td>    <td>    <p>Hache</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>12,8º</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>600</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco Fino Sauvignon Blanc</p>    </td>    <td>    <p>Hache</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>13,2º</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>600</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino Cabernet Sauvignon</p>    </td>    <td>    <p>Hache</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>14º</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>960</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino Carmenere</p>    </td>    <td>    <p>Hache</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>14º</p>    </td>    <td>    <p>2012</p>    </td>    <td>    <p>960</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino Carmenere Reserva</p>    </td>    <td>    <p>Hache</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>13,6º</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>960</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino Camernere  Gran    Reserva</p>    </td>    <td>    <p>Hache</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>14º</p>    </td>    <td>    <p>2009</p>    </td>    <td>    <p>600</p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Safra | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Seco Fino Chardonnay | Hache | 750 ml | 12,8º | 2013 | 600 |
+| Vinho Branco Seco Fino Sauvignon Blanc | Hache | 750 ml | 13,2º | 2013 | 600 |
+| Vinho Tinto Seco Fino Cabernet Sauvignon | Hache | 750 ml | 14º | 2011 | 960 |
+| Vinho Tinto Seco Fino Carmenere | Hache | 750 ml | 14º | 2012 | 960 |
+| Vinho Tinto Seco Fino Carmenere Reserva | Hache | 750 ml | 13,6º | 2011 | 960 |
+| Vinho Tinto Seco Fino Camernere Gran Reserva | Hache | 750 ml | 14º | 2009 | 600 |
 
 VALMOR JOSÉ LÁZZARI

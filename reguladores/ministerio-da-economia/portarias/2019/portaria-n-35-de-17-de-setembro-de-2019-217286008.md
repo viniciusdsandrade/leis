@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "CXXXVII - Portaria SECINT nº 1.683, de 11 de setembro de 2019, publicada no D.O.U. de 16 de setembro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2832.10.10</p></td><td><p>De dissódio</p></td><td><p>2%</p></td><td><p>24.650 toneladas</p></td><td><p>18/09/2019 a 17/09/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Metabissulfito de sódio, com teor de Na2S2O5 igual ou superior a 98%, em peso</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2832.10.10 | De dissódio | 2% | 24.650 toneladas | 18/09/2019 a 17/09/2020 |
+|  | Ex 001 - Metabissulfito de sódio, com teor de Na2S2O5 igual ou superior a 98%, em peso |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -39,7 +42,11 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXXXVIII - Portaria SECINT nº 1.683, de 11 de setembro de 2019, publicada no D.O.U. de 16 de setembro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>7507.12.00</p></td><td><p>-- De ligas de níquel</p></td><td><p>2%</p></td><td><p>2.500 toneladas</p></td><td><p>18/09/2019 a 17/09/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Tubos de liga de níquel-cromo-molibdênio, de diâmetro externo igual ou superior a 114,3 mm, mas não superior a 406,4</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>mm, próprios para revestimento interno de outros tipos de tubos de ferro ou aço</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 7507.12.00 | -- De ligas de níquel | 2% | 2.500 toneladas | 18/09/2019 a 17/09/2020 |
+|  | Ex 001 - Tubos de liga de níquel-cromo-molibdênio, de diâmetro externo igual ou superior a 114,3 mm, mas não superior a 406,4 |  |  |  |
+|  | mm, próprios para revestimento interno de outros tipos de tubos de ferro ou aço |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -53,7 +60,10 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXXXIX - Portaria SECINT nº 1.683, de 11 de setembro de 2019, publicada no D.O.U. de 16 de setembro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>9001.30.00</p></td><td><p>- Lentes de contato</p></td><td><p>2%</p></td><td><p>6.500.000 unidades</p></td><td><p>18/09/2019 a 17/09/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Lentes de contato, de silicone-hidrogel, concebidas para o tratamento de miopia, hipermetropia e astigmatismo</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 9001.30.00 | - Lentes de contato | 2% | 6.500.000 unidades | 18/09/2019 a 17/09/2020 |
+|  | Ex 001 - Lentes de contato, de silicone-hidrogel, concebidas para o tratamento de miopia, hipermetropia e astigmatismo |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -67,7 +77,10 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXL - Portaria SECINT nº 1.683, de 11 de setembro de 2019, publicada no D.O.U. de 16 de setembro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>9018.90.92</p></td><td><p>Aparelhos para medida da pressão arterial</p></td><td><p>2%</p></td><td><p>2.500.000 unidades</p></td><td><p>18/09/2019 a 17/09/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Braçadeiras, dos tipos para serem aplicados em braços ou pulsos, próprias para serem utilizadas em aparelhos para medida da pressão arterial</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 9018.90.92 | Aparelhos para medida da pressão arterial | 2% | 2.500.000 unidades | 18/09/2019 a 17/09/2020 |
+|  | Ex 001 - Braçadeiras, dos tipos para serem aplicados em braços ou pulsos, próprias para serem utilizadas em aparelhos para medida da pressão arterial |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

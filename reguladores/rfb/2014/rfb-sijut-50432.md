@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50432/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50432/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50432"
-sha256_texto: "6722e146a21c100e425124a0fd1490ad41985792afb74a562937fa2dab6b876d"
+sha256_texto: "6d4edafd61e76d0222f637e4958211f6ec8f730bec6eb13918e057d46ca8c41c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SCS nº 3, de 6 de março de 2014
@@ -41,8 +41,9 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Relação do CPF da pessoa física excluída
 
-<table>   <tr>    <td>    <p>320.127.050-49 </p>    </td>   </tr>  </table>
+320.127.050-49
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>02.087.985/0001-60 </p>    </td>    <td>    <p>73.300.899/0001-31 </p>    </td>    <td>    <p>73.747.404/0001-17 </p>    </td>    <td>    <p>93.053.296/0001-90 </p>    </td>   </tr>  </table>
+| 02.087.985/0001-60 | 73.300.899/0001-31 | 73.747.404/0001-17 | 93.053.296/0001-90 |
+| --- | --- | --- | --- |

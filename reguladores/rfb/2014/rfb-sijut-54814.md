@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54814/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54814/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54814"
-sha256_texto: "af2bc2523c7161ff3e757b5017dada44bc74a79a2f43aeb5026a96699b5877c0"
+sha256_texto: "e5438ea3e65e5e05d5073013020b31801653b8cc769d9de1ae71c5881958656a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 3, de 4 de agosto de 2014
@@ -33,4 +33,9 @@ JOÃO MINELLI NETO
 
 ANEXO ÚNICO ENQUADRAMENTO DE PRODUTO PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.493.776/0001-90</p>  		</td>  		<td>  			<p>VALE  			DAS ÁGUAS QUENTES</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.493.776/0001-90</p>  		</td>  		<td>  			<p>VALE  			DAS ÁGUAS QUENTES</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.609.696/0001-01</p>  		</td>  		<td>  			<p>VOSNOF  			RED FRUITS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.609.696/0001-01</p>  		</td>  		<td>  			<p>VOSNOF  			MARACUJÁ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO |
+| --- | --- | --- | --- | --- |
+| 00.493.776/0001-90 | VALE DAS ÁGUAS QUENTES | De 181ml até 375ml | 2208.40.00 | J |
+| 00.493.776/0001-90 | VALE DAS ÁGUAS QUENTES | De 181ml até 375ml | 2208.70.00 | K |
+| 10.609.696/0001-01 | VOSNOF RED FRUITS | De 671ml até 1000ml | 2206.00.90 | D |
+| 10.609.696/0001-01 | VOSNOF MARACUJÁ | De 671ml até 1000ml | 2206.00.90 | D |

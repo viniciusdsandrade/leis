@@ -43,4 +43,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Código de Incentivo</p></td><td><p>SIPAR</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>AL</p></td><td><p>Marechal Deodoro</p></td><td><p>270470</p></td><td><p>7372116</p></td><td><p>Opção III</p></td><td><p>82.01</p></td><td><p>25000.031276/2014-74</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td><td><p>35713</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Código de Incentivo | SIPAR | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | Marechal Deodoro | 270470 | 7372116 | Opção III | 82.01 | 25000.031276/2014-74 | R$ 840.000,00 | Municipal | 35713 |

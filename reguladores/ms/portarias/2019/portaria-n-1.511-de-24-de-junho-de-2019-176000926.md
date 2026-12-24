@@ -29,7 +29,9 @@ Considerando as documentações apresentadas pelo Estado do Rio Grande do Sul na
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Terapia Intensiva - UTI Adulto, Tipo II, do estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>Nº DE LEITOS EXISTENTES</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>250000</p></td><td><p>RS</p></td><td><p>Frederico Westphalen</p></td><td><p>Hospital Divina Providência Fredwest</p></td><td><p>2228602</p></td><td><p>Estadual</p></td><td><p>89.974</p></td><td><p>26.01 - UTI II Adulto</p></td><td><p>8</p></td><td><p>0</p></td><td><p>8</p></td><td><p>1.118.289,92</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | Nº DE LEITOS EXISTENTES | TOTAL DE Nº LEITOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 250000 | RS | Frederico Westphalen | Hospital Divina Providência Fredwest | 2228602 | Estadual | 89.974 | 26.01 - UTI II Adulto | 8 | 0 | 8 | 1.118.289,92 |
 
 **Parágrafo único.** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

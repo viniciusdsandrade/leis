@@ -29,7 +29,10 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>UF<br> CREDENCIADORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>UFs ANUENTES</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>PE</p> </td> <td> <p>41777706000737</p> </td> <td> <p>103174060</p> </td> <td> <p>REFINARIA DE MATARIPE S.A</p> </td> <td> <p>PE, RS</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>RJ</p> </td> <td> <p>41777706001202</p> </td> <td> <p>14072039</p> </td> <td> <p>REFINARIA DE MATARIPE S.A</p> </td> <td> <p>RS</p> </td> </tr></tbody></table>
+| ITEM | UF<br>CREDENCIADORA | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL | UFs ANUENTES |
+| --- | --- | --- | --- | --- | --- |
+| 40 | PE | 41777706000737 | 103174060 | REFINARIA DE MATARIPE S.A | PE, RS |
+| 41 | RJ | 41777706001202 | 14072039 | REFINARIA DE MATARIPE S.A | RS |
 
 ”.
 

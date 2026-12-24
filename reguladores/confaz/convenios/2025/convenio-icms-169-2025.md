@@ -33,7 +33,13 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="3"> <p>100</p> </td> <td rowspan="3"> <p>Topiramato</p> </td> <td rowspan="3"> <p>2935.00.99</p> </td> <td> <p>Topiramato 100 mg - por comprimido</p> </td> <td rowspan="3"> <p>3004.90.59</p> </td> </tr><tr><td> <p>Topiramato 25 mg - por comprimido</p> </td> </tr><tr><td> <p>Topiramato 50 mg - por comprimido</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="3">100</td><td rowspan="3">Topiramato</td><td rowspan="3">2935.00.99</td><td>Topiramato 100 mg - por comprimido</td><td rowspan="3">3004.90.59</td></tr>
+<tr><td>Topiramato 25 mg - por comprimido</td></tr>
+<tr><td>Topiramato 50 mg - por comprimido</td></tr>
+</table>
 
 ”.
 

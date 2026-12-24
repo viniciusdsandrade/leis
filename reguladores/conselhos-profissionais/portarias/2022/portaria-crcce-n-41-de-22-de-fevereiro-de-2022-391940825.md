@@ -23,11 +23,20 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 284.500,00 (duzentos e oitenta e quatro mil e quinhentos reais) para as seguintes dotações orçamentárias em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS TECNOL. DA INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>9.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.018</p></td>      <td rowspan="1" colspan="1"><p>SERV. DE DIVULG. INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>75.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>MANUT. E CONS. DOS BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>284.500,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.02.01.005 | SERVIÇOS TECNOL. DA INFORMAÇÃO | 9.500,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.01.018 | SERV. DE DIVULG. INSTITUCIONAL | 75.000,00 |
+| 6.3.1.3.02.01.030 | MANUT. E CONS. DOS BENS IMÓVEIS | 200.000,00 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 284.500,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.040</p></td>      <td rowspan="1" colspan="1"><p>PUBLICAÇÕES TÉCNICAS</p></td>      <td rowspan="1" colspan="1"><p>28.812,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>DESP. MIÚDAS PRONTO PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>JUROS SOBRE EMPRÉSTIMOS</p></td>      <td rowspan="1" colspan="1"><p>50.130,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.3.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>AQUISIÇÃO, REFORMA E CONSTRUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>190.557,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL ANULAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>284.500,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.02.01.040 | PUBLICAÇÕES TÉCNICAS | 28.812,04 |
+| --- | --- | --- |
+| 6.3.1.9.01.01.004 | DESP. MIÚDAS PRONTO PAGAMENTO | 15.000,00 |
+| 6.3.1.4.01.01.001 | JUROS SOBRE EMPRÉSTIMOS | 50.130,12 |
+| 6.3.2.3.01.01.002 | AQUISIÇÃO, REFORMA E CONSTRUÇÃO | 190.557,84 |
+|  | **TOTAL ANULAÇÃO** | 284.500,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

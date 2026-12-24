@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65429/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65429/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65429"
-sha256_texto: "c37c87e75300dd25d879c68e73bf8c6e48b825103ef8cb58b7bf0323b3fb00af"
+sha256_texto: "c412901134e99412724d9f284f5e94689a08529ff58b5a62e7480664b56d94c5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 7, de 22 de junho de 2015
@@ -39,4 +39,7 @@ ANEXO ÚNICO
 
 Enquadramento de Bebidas para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.587.541/0001-20</p>  		</td>  		<td>  			<p>SELENE  			- VINHO BRANCO FINO SECO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.587.541/0001-20</p>  		</td>  		<td>  			<p>HELIOS  			VINHO BRANCO ESPUMANTE NATURAL BRUT</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 01.587.541/0001-20 | SELENE - VINHO BRANCO FINO SECO | De 671ml até 1000ml | 2204.21.00 | J |
+| 01.587.541/0001-20 | HELIOS VINHO BRANCO ESPUMANTE NATURAL BRUT | De 671ml até 1000ml | 2204.10.10 | L |

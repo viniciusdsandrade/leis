@@ -37,7 +37,9 @@ RIM: 24.08
 
 MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 01 19 MS 07</p></td></tr><tr><td rowspan="1" colspan="1"><p>VIII - membro: Celso Augusto Prudencio Pimenteira, cirurgião geral e urologista, CRM 9845.</p></td></tr></table>
+Nº do SNT 1 01 19 MS 07
+
+VIII - membro: Celso Augusto Prudencio Pimenteira, cirurgião geral e urologista, CRM 9845.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 5° da Portaria nº 145/SAS/MS, de 29 de janeiro de 2018, publicada no Diário Oficial da União nº 25, de 5 de fevereiro de 2018, Seção 1, página 71, o membro a seguir:
 
@@ -45,7 +47,9 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 01 18 RJ 01</p></td></tr><tr><td rowspan="1" colspan="1"><p>VI - membro: Renato Torres Gonçalves, nefrologista, CRM 52410450.</p></td></tr></table>
+Nº do SNT 1 01 18 RJ 01
+
+VI - membro: Renato Torres Gonçalves, nefrologista, CRM 52410450.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

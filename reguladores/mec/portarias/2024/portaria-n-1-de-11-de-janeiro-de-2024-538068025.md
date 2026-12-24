@@ -23,11 +23,13 @@ O SECRETÁRIO DE EDUCAÇÃO BÁSICA SUBSTITUTO, no uso das atribuições que lhe
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>0336 P24 03 01 000 000</p></td>      <td rowspan="1" colspan="1"><p>Categoria 1</p></td>      <td rowspan="1" colspan="1"><p>Reprovada</p></td>     </tr>    </tbody>   </table>
+| 79 | 0336 P24 03 01 000 000 | Categoria 1 | Reprovada |
+| --- | --- | --- | --- |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>0336 P24 03 01 000 000</p></td>      <td rowspan="1" colspan="1"><p>Categoria 1</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>    </tbody>   </table>
+| 79 | 0336 P24 03 01 000 000 | Categoria 1 | Aprovada |
+| --- | --- | --- | --- |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

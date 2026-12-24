@@ -25,7 +25,15 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art 1º** Ficam acrescidos ao Anexo Único do Ato COTEPE/ICMS 50/13 , de 21 de novembro 2013, as seguintes pessoas beneficiadas:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>TAITTINGER CCVC</p> </td> <td> <p>19.978.357/0001-77</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>FIFA TRAVEL GMBH</p> </td> <td> <p>18.039.858/0001-25</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>ALL RUSSIAN PUBLIC ORGANIZATION – FOOTBALL UNION OF RUSSIA</p> </td> <td> <p>20.069.071/0001-58</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>PODIUM GLOBAL SPORTS LOGISTICS S.A.</p> </td> <td> <p>14.853.880/0001-53</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>FEDERACION MEXICANA DE FUTBOL ASOCIACION, A.C.</p> </td> <td> <p>20.256.888/0001-35</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>UNION ROYALE BELGE DES SOCIÉTÉS DE FOOTBALL</p> </td> <td> <p>20.078.715/0001-74</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>FOOTBALL FEDERATION OF BOSNIA AND HERZEGOVINA</p> </td> <td> <p>19.958.455/0001-42</p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 36 | TAITTINGER CCVC | 19.978.357/0001-77 |
+| 37 | FIFA TRAVEL GMBH | 18.039.858/0001-25 |
+| 38 | ALL RUSSIAN PUBLIC ORGANIZATION – FOOTBALL UNION OF RUSSIA | 20.069.071/0001-58 |
+| 39 | PODIUM GLOBAL SPORTS LOGISTICS S.A. | 14.853.880/0001-53 |
+| 40 | FEDERACION MEXICANA DE FUTBOL ASOCIACION, A.C. | 20.256.888/0001-35 |
+| 41 | UNION ROYALE BELGE DES SOCIÉTÉS DE FOOTBALL | 20.078.715/0001-74 |
+| 42 | FOOTBALL FEDERATION OF BOSNIA AND HERZEGOVINA | 19.958.455/0001-42 |
 
 **Art 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

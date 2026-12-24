@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59442/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59442/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59442"
-sha256_texto: "0cbfec73612fe64b50a5883e1ed2ff9f5642de691976b992aa7ad9d0bf4bdcdd"
+sha256_texto: "60f49cb639e43b2b324706f15b2e078522d664fe6b3effcde82ba8934ce86d46"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/LIM nº 95, de 3 de dezembro de 2014
@@ -25,7 +25,12 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM LIMEIRA/SP, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 – por pagamento irrisório nos termos do Parecer PGFN/CDA nº 1.206/2013 –, as pessoas jurídicas relacionadas no quadro abaixo, com efeito a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p> DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.768.943/0001-34</p>  		</td>  		<td>  			<p>SUPERMERCADOS  			MIRIM LTDA – ME</p>  		</td>  		<td>  			<p>10865.722998/2014-94</p>  		</td>  		<td>  			<p>01/01/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.241.295/0001-54</p>  		</td>  		<td>  			<p>TIRADENTES  			INFORMATICA LTDA – ME</p>  		</td>  		<td>  			<p>10865.723000/2014-79  			  			</p>  		</td>  		<td>  			<p>01/01/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>58.605.775/0001-70</p>  		</td>  		<td>  			<p>D  			J FORMENTI &amp; CIA LTDA – ME</p>  		</td>  		<td>  			<p>10865.722999/2014-39</p>  		</td>  		<td>  			<p>01/01/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>66.580.135/0001-81</p>  		</td>  		<td>  			<p>VAREJÃO  			C. HORTI.FRUTIS COSMÓPOLIS LTDA – ME</p>  		</td>  		<td>  			<p>10865.723001/2014-13</p>  		</td>  		<td>  			<p>01/01/2015</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 44.768.943/0001-34 | SUPERMERCADOS MIRIM LTDA – ME | 10865.722998/2014-94 | 01/01/2015 |
+| 53.241.295/0001-54 | TIRADENTES INFORMATICA LTDA – ME | 10865.723000/2014-79 | 01/01/2015 |
+| 58.605.775/0001-70 | D J FORMENTI &amp; CIA LTDA – ME | 10865.722999/2014-39 | 01/01/2015 |
+| 66.580.135/0001-81 | VAREJÃO C. HORTI.FRUTIS COSMÓPOLIS LTDA – ME | 10865.723001/2014-13 | 01/01/2015 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

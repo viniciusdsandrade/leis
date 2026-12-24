@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54064/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54064/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54064"
-sha256_texto: "5439b8e214213257e507703f2d9aad3c8aac2b1eb4bf3e349f69cf1293ee7d42"
+sha256_texto: "d619ef500c15420ebad870c09efa48d9e2bbd7009d343a3f1816ba1cf41e60c4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 27, de 11 de julho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO-SP, no uso da atribui
 
 Art.1º: Declarar o cancelamento da inscrição do Cadastro da Pessoa Física, abaixo relacionada, de Ofício, em conformidade com os dados constantes do respectivo processo administrativo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF  			Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>146.880.058-22</p>  		</td>  		<td>  			<p>CARMEM  			LUCIA CAMARGO</p>  		</td>  		<td>  			<p>10840.721060/2014-35</p>  		</td>  	</tr>  </table>
+| CPF Nº | CONTRIBUINTE | PROCESSO Nº |
+| --- | --- | --- |
+| 146.880.058-22 | CARMEM LUCIA CAMARGO | 10840.721060/2014-35 |
 
 Art. 2º: Este Ato Declaratório entra em vigor na data de sua publicação.
 

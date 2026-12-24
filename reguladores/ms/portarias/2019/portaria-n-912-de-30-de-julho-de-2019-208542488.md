@@ -33,7 +33,13 @@ NÍVEL C: 24.28
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Monte Sinai</p></td></tr><tr><td><p>II - CNPJ: 25.415.993/0001-93</p></td></tr><tr><td><p>III - CNES: 3013588</p></td></tr><tr><td><p>IV - endereço: Rua Vicente Beghelli, n° 315, Bairro: Dom Bosco, Juiz de Fora/MG, CEP: 36.025-550.</p></td></tr></table>
+I - denominação: Hospital Monte Sinai
+
+II - CNPJ: 25.415.993/0001-93
+
+III - CNES: 3013588
+
+IV - endereço: Rua Vicente Beghelli, n° 315, Bairro: Dom Bosco, Juiz de Fora/MG, CEP: 36.025-550.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

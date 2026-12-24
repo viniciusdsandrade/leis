@@ -29,6 +29,12 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Vivian Garrido Moreira da Silva</p></td>      <td rowspan="1" colspan="1"><p>9,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Daniel da Cunda Corrêa da Silva</p></td>      <td rowspan="1" colspan="1"><p>8,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Mikael Jhordan Lacerda Cordeiro</p></td>      <td rowspan="1" colspan="1"><p>8,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Camila Scacchetti</p></td>      <td rowspan="1" colspan="1"><p>8,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Felipe Segateli Köhle Paulino</p></td>      <td rowspan="1" colspan="1"><p>8,07</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Vivian Garrido Moreira da Silva | 9,66 |
+| 2º | Daniel da Cunda Corrêa da Silva | 8,90 |
+| 3º | Mikael Jhordan Lacerda Cordeiro | 8,23 |
+| 4º | Camila Scacchetti | 8,10 |
+| 5º | Felipe Segateli Köhle Paulino | 8,07 |
 
 CARLA CERDOTE DA SILVA

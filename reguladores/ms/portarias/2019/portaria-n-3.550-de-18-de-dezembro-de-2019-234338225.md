@@ -59,4 +59,9 @@ LUIZ HENRIQUE MANDETTA
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>TO</p></td><td><p>ARAGUACU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000287880201900</p></td><td><p>71280007</p></td><td><p>270.000,00</p></td><td><p>270.000,00</p></td><td><p>1030120152E890017</p></td></tr><tr><td><p>TO</p></td><td><p>CACHOEIRINHA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000287551201900</p></td><td><p>71280007</p></td><td><p>64.000,00</p></td><td><p>64.000,00</p></td><td><p>1030120152E890017</p></td></tr><tr><td><p>TO</p></td><td><p>LAGOA DA CONFUSAO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE LAGOA DA CONFUSAO</p></td><td><p>36000287611201900</p></td><td><p>71280007</p></td><td><p>194.000,00</p></td><td><p>194.000,00</p></td><td><p>1030120152E890017</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>528.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | ARAGUACU | FUNDO MUNICIPAL DE SAUDE | 36000287880201900 | 71280007 | 270.000,00 | 270.000,00 | 1030120152E890017 |
+| TO | CACHOEIRINHA | FUNDO MUNICIPAL DE SAUDE | 36000287551201900 | 71280007 | 64.000,00 | 64.000,00 | 1030120152E890017 |
+| TO | LAGOA DA CONFUSAO | FUNDO MUNICIPAL DE SAUDE DE LAGOA DA CONFUSAO | 36000287611201900 | 71280007 | 194.000,00 | 194.000,00 | 1030120152E890017 |
+| TOTAL | 3 PROPOSTAS |  | 528.000,00 |  |  |  |  |

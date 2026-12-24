@@ -33,12 +33,37 @@ DAMARES REGINA ALVES
 
 ## ANEXO I — Estrutura Atual
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OUVIDORIA NACIONAL DE DIREITOS HUMANOS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Ouvidor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p><em>3</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>CCE 1.10</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p><em>3</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>FCE 1.10</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| OUVIDORIA NACIONAL DE DIREITOS HUMANOS | 1 | Ouvidor | CCE 1.15 |
+| --- | --- | --- | --- |
+| Coordenação-Geral | 3 | Coordenador-Geral | FCE 1.13 |
+|  | 1 | Coordenador-Geral | CCE 1.13 |
+| Coordenação | *3* | *Coordenador* | *CCE 1.10* |
+| Coordenação | *3* | *Coordenador* | *FCE 1.10* |
+|  | 1 | Assistente | CCE 2.07 |
+| Divisão | 1 | Chefe | FCE 1.07 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL DE ASSUNTOS INTERNACIONAIS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Assessoria Especial</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p><em>3</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>CCE 1.10</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.05</p></td>     </tr>    </tbody>   </table>
+| ASSESSORIA ESPECIAL DE ASSUNTOS INTERNACIONAIS | 1 | Chefe de Assessoria Especial | CCE 1.15 |
+| --- | --- | --- | --- |
+| Coordenação-Geral | 1 | Coordenador-Geral | CCE 1.13 |
+|  | 1 | Assessor | CCE 2.13 |
+| Coordenação | *3* | *Coordenador* | *CCE 1.10* |
+|  | 1 | Assistente Técnico | CCE 2.05 |
 
 ## ANEXO II — Estrutura Proposta
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OUVIDORIA NACIONAL DE DIREITOS HUMANOS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Ouvidor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p><em>4</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>CCE 1.10</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p><em>2</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>FCE 1.10</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| OUVIDORIA NACIONAL DE DIREITOS HUMANOS | 1 | Ouvidor | CCE 1.15 |
+| --- | --- | --- | --- |
+| Coordenação-Geral | 3 | Coordenador-Geral | FCE 1.13 |
+|  | 1 | Coordenador-Geral | CCE 1.13 |
+| Coordenação | *4* | *Coordenador* | *CCE 1.10* |
+| Coordenação | *2* | *Coordenador* | *FCE 1.10* |
+|  | 1 | Assistente | CCE 2.07 |
+| Divisão | 1 | Chefe | FCE 1.07 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL DE ASSUNTOS INTERNACIONAIS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Assessoria Especial</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p><em>2</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>CCE 1.10</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p><em>1</em></p></td>      <td rowspan="1" colspan="1"><p><em>Coordenador</em></p></td>      <td rowspan="1" colspan="1"><p><em>FCE 1.10</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.05</p></td>     </tr>    </tbody>   </table>
+| ASSESSORIA ESPECIAL DE ASSUNTOS INTERNACIONAIS | 1 | Chefe de Assessoria Especial | CCE 1.15 |
+| --- | --- | --- | --- |
+| Coordenação-Geral | 1 | Coordenador-Geral | CCE 1.13 |
+|  | 1 | Assessor | CCE 2.13 |
+| Coordenação | *2* | *Coordenador* | *CCE 1.10* |
+|  | *1* | *Coordenador* | *FCE 1.10* |
+|  | 1 | Assistente Técnico | CCE 2.05 |

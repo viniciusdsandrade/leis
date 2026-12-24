@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44261/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44261/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44261"
-sha256_texto: "b12de53d428c12bf32b4c9825768f5add6f75c7f1811305002d3a391fb34bcda"
+sha256_texto: "446bfa7a3fa60468fdac2ebc6bce5c4027492b9402cf0460c27cf89336cf2952"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 8, de 25 de julho de 2013
@@ -27,7 +27,14 @@ O Delegado da Receita Federal do Brasil em Natal-RN, no uso da atribuição que 
 
 TOMAR COMÉRCIO DE VINHOS E AZEITES LTDA ME, CNPJ nº 17.558.257/0001-66
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>VALE DO ARMO ESPUMANTE (recipiente    não retornável) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.02 </p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>VALE DO ARMO RESERVA TINTO (recipiente    não retornável) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.02 J</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>VILA JARDIM BRANCO (recipiente não    retornável) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.02 </p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>VILA JARDIM TINTO (recipiente não    retornável) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.02 </p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>VILA JARDIM TINTO ESCOLHA (recipiente    não retornável)</p>    </td>    <td>    <p> De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.02 </p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>VILA    JARDIM TINTO TOURINGA NACIONAL (recipiente não retornável) </p>    </td>    <td>    <p>De    671ml até 1000ml </p>    </td>    <td>    <p>2204.21.02</p>    </td>    <td>    <p>J</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- |
+| VALE DO ARMO ESPUMANTE (recipiente não retornável) | De 671ml até 1000ml | 2204.21.02 | J |
+| VALE DO ARMO RESERVA TINTO (recipiente não retornável) | De 671ml até 1000ml | 2204.21.02 J |  |
+| VILA JARDIM BRANCO (recipiente não retornável) | De 671ml até 1000ml | 2204.21.02 | J |
+| VILA JARDIM TINTO (recipiente não retornável) | De 671ml até 1000ml | 2204.21.02 | J |
+| VILA JARDIM TINTO ESCOLHA (recipiente não retornável) | De 671ml até 1000ml | 2204.21.02 | J |
+| VILA JARDIM TINTO TOURINGA NACIONAL (recipiente não retornável) | De 671ml até 1000ml | 2204.21.02 | J |
 
 **Art. 2º** As classes de enquadramentos previstas neste ADE, salvo nos casos expressamente definidos, referem-se aos produtos comercializados somente em vasilhame do tipo retornável.
 

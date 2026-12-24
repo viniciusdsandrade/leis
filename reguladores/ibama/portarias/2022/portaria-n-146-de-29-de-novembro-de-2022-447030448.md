@@ -557,10 +557,19 @@ EDUARDO FORTUNATO BIM
 
 ## ANEXO I — SOLICITAÇÃO DE CADASTRO DE SERVIDOR NO SCDP
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>Dados para cadastro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-mail institucional</p></td>      <td rowspan="1" colspan="1"><p>Telefone</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Lotação</p></td>      <td rowspan="1" colspan="1"><p>Perfil de acesso</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">Dados para cadastro</td></tr>
+<tr><td>Nome completo</td><td>CPF</td></tr>
+<tr><td>E-mail institucional</td><td>Telefone</td></tr>
+<tr><td>Unidade de Lotação</td><td>Perfil de acesso</td></tr>
+</table>
 
 ## ANEXO II — CADASTRO/ALTERAÇÃO DE DOMICÍLIO BANCÁRIO COLABORADOR EVENTUAL, MILITAR, SERVIDOR CIVIL DE ESTADO OU MUNICÍPIO
 
 Dados para cadastro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Completo</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banco/Instituição Financeira</p></td>      <td rowspan="1" colspan="1"><p>Agência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta Bancária</p></td>      <td rowspan="1" colspan="1"><p>Telefone</p></td>     </tr>    </tbody>   </table>
+| Nome Completo | CPF |
+| --- | --- |
+| Endereço | Cidade/UF |
+| Banco/Instituição Financeira | Agência |
+| Conta Bancária | Telefone |

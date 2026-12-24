@@ -23,11 +23,18 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1204 - SP</p></td>      <td rowspan="1" colspan="1"><p>Ana Paula Leati</p></td>      <td rowspan="1" colspan="1"><p>48.326</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1205 - SP</p></td>      <td rowspan="1" colspan="1"><p>Eder Bez Assmann</p></td>      <td rowspan="1" colspan="1"><p>54.590</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1206 - SP</p></td>      <td rowspan="1" colspan="1"><p>Jaqueline Fernanda Bombassaro</p></td>      <td rowspan="1" colspan="1"><p>50.760</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1207 - SP</p></td>      <td rowspan="1" colspan="1"><p>Julianna Santos Bastitioli de Barros</p></td>      <td rowspan="1" colspan="1"><p>40.914</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1204 - SP | Ana Paula Leati | 48.326 |
+| 1205 - SP | Eder Bez Assmann | 54.590 |
+| 1206 - SP | Jaqueline Fernanda Bombassaro | 50.760 |
+| 1207 - SP | Julianna Santos Bastitioli de Barros | 40.914 |
 
 ANIMAIS E AVES SILVESTRES:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1208 - SP</p></td>      <td rowspan="1" colspan="1"><p>Carolina Aparecida Ramos</p></td>      <td rowspan="1" colspan="1"><p>49.577</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1208 - SP | Carolina Aparecida Ramos | 49.577 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2022 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69146/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69146/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69146"
-sha256_texto: "d0bcf596604eee94cf13f113ef6083d0031c9cb935b5c082960aa13cb612e456"
+sha256_texto: "03934b1bd498e7969eca946dc7913ae5af33724081d3f19b1e1de40727721260"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/BLU nº 31, de 2 de maio de 2012
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BLUMENAU-SC com delegação de compet
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>FUNDISUL  				– FUNDIÇÃO RIOSUL LTDA EPP (incorporadora de  				FUNDISUL FUNDIÇÃO RIOSUL LTDA. EPP)   				</p>  			</td>  			<td>  				<p>CNPJ  				02.139.976/0001-75 (CNPJ incorporada 83.534.990/0001-75)   				</p>  			</td>  			<td>  				<p>13971.000668/2012-63  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>JATOCAT  				JATEAMENTO CATARINENSE LTDA   				</p>  			</td>  			<td>  				<p>CNPJ  				76.871.755/0001-23   				</p>  			</td>  			<td>  				<p>13971.000667/2012-19  				  				</p>  			</td>  		</tr>  	</table>
+| FUNDISUL – FUNDIÇÃO RIOSUL LTDA EPP (incorporadora de FUNDISUL FUNDIÇÃO RIOSUL LTDA. EPP) | CNPJ 02.139.976/0001-75 (CNPJ incorporada 83.534.990/0001-75) | 13971.000668/2012-63 |
+| --- | --- | --- |
+| JATOCAT JATEAMENTO CATARINENSE LTDA | CNPJ 76.871.755/0001-23 | 13971.000667/2012-19 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

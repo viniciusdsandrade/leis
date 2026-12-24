@@ -21,7 +21,9 @@ O Presidente da Comissão de Financiamentos Externos - Cofiex, no uso de suas at
 
 Autorizar, com as ressalvas estipuladas, a preparação do projeto, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Nome:</p></td>      <td rowspan="1" colspan="1"><p>PROJETO DE MELHORIA DA INFRAESTRUTURA RODOVIÁRIA, HÍDRICA E SANITÁRIA DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PERNAMBUCO - PROMIRHIS - PE</p></td>     </tr>    </tbody>   </table>
+| 1. Nome: | PROJETO DE MELHORIA DA INFRAESTRUTURA RODOVIÁRIA, HÍDRICA E SANITÁRIA DE |
+| --- | --- |
+|  | PERNAMBUCO - PROMIRHIS - PE |
 
 2\. Mutuário: Estado de Pernambuco
 

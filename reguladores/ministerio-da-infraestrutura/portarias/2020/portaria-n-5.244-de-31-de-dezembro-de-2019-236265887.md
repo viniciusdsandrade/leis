@@ -25,7 +25,12 @@ O MINISTRO DE ESTADO DA INFRAESTRUTURA, SUBSTITUTO, no uso das atribuições que
 
 **Art. 2°** O quantitativo de vagas por cargo e classe de cada carreira, destinadas à promoção de que trata o art. 1° desta portaria, são os constantes do quadro a seguir:
 
-<table><tr></tr><tr><td><p>Cargo</p></td><td><p>Classe</p></td><td><p>Vagas Disponíveis</p></td></tr><tr><td><p>Analista em Infraestrutura de Transportes</p></td><td><p>ESPECIAL</p><p>B</p></td><td><p>128</p><p>55</p></td></tr><tr><td><p>Analista Administrativo</p></td><td><p>ESPECIAL</p><p>B</p></td><td><p>45</p><p>74</p></td></tr><tr><td><p>Técnico de Suporte em Infraestrutura de Transportes</p></td><td><p>ESPECIAL</p><p>B</p></td><td><p>355</p><p>670</p></td></tr><tr><td><p>Técnico Administrativo</p></td><td><p>ESPECIAL</p><p>B</p></td><td><p>19</p><p>59</p></td></tr></table>
+| Cargo | Classe | Vagas Disponíveis |
+| --- | --- | --- |
+| Analista em Infraestrutura de Transportes | ESPECIAL<br>B | 128<br>55 |
+| Analista Administrativo | ESPECIAL<br>B | 45<br>74 |
+| Técnico de Suporte em Infraestrutura de Transportes | ESPECIAL<br>B | 355<br>670 |
+| Técnico Administrativo | ESPECIAL<br>B | 19<br>59 |
 
 Art. 30Esta Portaria entra em vigor na data de sua publicação.
 

@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 MA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Isa Maria Bastos Mendes Silva Jordão, oftalmologista, CRM 9879 - MA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 MA 02
+
+VII - membro: Isa Maria Bastos Mendes Silva Jordão, oftalmologista, CRM 9879 - MA.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada no art. 4º da Portaria nº 949/SAES/MS, de 29 de setembro de 2020, publicada no Diário Oficial da União nº 192, de 6 de outubro de 2020, Seção 1, páginas 50 e 51, os membros a seguir:
 
@@ -45,7 +47,11 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 18 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Mariana Vitoria Gasperin, cirurgiã do aparelho digestivo, CRM 43778 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Sidney Rodrigues Proença, cirurgião geral e cirurgião vascular, CRM 29197 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 18 PR 01
+
+IX - membro: Mariana Vitoria Gasperin, cirurgiã do aparelho digestivo, CRM 43778 - PR;
+
+X - membro: Sidney Rodrigues Proença, cirurgião geral e cirurgião vascular, CRM 29197 - PR.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada no art. 13 da Portaria nº 791/SAES/MS, de 25 de junho de 2019, publicada no Diário Oficial da União nº 122, de 27 de junho de 2019, Seção 1, páginas 77 e 78, os membros a seguir:
 
@@ -53,7 +59,15 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 17 SP 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Amanda Pinter Carvalheiro da Silva Boteon, cirurgiã do aparelho digestivo, CRM 144598 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Igor Lepski Calil, cirurgião do aparelho digestivo, CRM 130079 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Yuri Longatto Boteon, cirurgião do aparelho digestivo, CRM 144829 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Rafael Antonio Arruda Pecora, cirurgião do aparelho digestivo, CRM 93933 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 17 SP 15
+
+X - membro: Amanda Pinter Carvalheiro da Silva Boteon, cirurgiã do aparelho digestivo, CRM 144598 - SP;
+
+XI - membro: Igor Lepski Calil, cirurgião do aparelho digestivo, CRM 130079 - SP;
+
+XII - membro: Yuri Longatto Boteon, cirurgião do aparelho digestivo, CRM 144829 - SP;
+
+XIII - membro: Rafael Antonio Arruda Pecora, cirurgião do aparelho digestivo, CRM 93933 - SP.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 6° da Portaria nº 681/SAES/MS, de 6 de junho de 2019, publicada no Diário Oficial da União nº 111, de 11 de junho de 2019, Seção 1, páginas 60 e 61, o membro a seguir:
 
@@ -61,7 +75,9 @@ RIM: 24.08
 
 MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 99 MA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVII - membro: José Hidelbland Cavalcante de Farias, urologista, CRM 5753 - MA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 99 MA 01
+
+XXVII - membro: José Hidelbland Cavalcante de Farias, urologista, CRM 5753 - MA.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada no art. 8° da Portaria nº 252/SAS/MS, de 27 de fevereiro de 2018, publicada no Diário Oficial da União nº 43, de 5 de março de 2018, Seção 1, páginas 54 e 55, o membro a seguir:
 
@@ -69,7 +85,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 07 SC 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Alberto Ramos Gomes, ortopedista e traumatologista, CRM 15348 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 07 SC 02
+
+V - membro: Alberto Ramos Gomes, ortopedista e traumatologista, CRM 15348 - SC.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada no art. 10 da Portaria nº 949/SAES/MS, de 8 de agosto de 2019, publicada no Diário Oficial da União nº 156, de 14 de agosto de 2019, Seção 1, páginas 77 e 78, o membro a seguir:
 
@@ -77,7 +95,9 @@ RIM: 24.08
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 13 PA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Arlisson Macedo Rodrigues, nefrologista, CRM 12220 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 13 PA 01
+
+X - membro: Arlisson Macedo Rodrigues, nefrologista, CRM 12220 - PA.
 
 **Art. 7º** Esta Portaria entra em vigor na data de sua publicação.
 

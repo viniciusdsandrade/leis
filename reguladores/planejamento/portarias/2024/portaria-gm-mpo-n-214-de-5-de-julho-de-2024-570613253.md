@@ -35,4 +35,10 @@ SIMONE TEBET
 
 QUANTITATIVO MÁXIMO DE SERVIDORES AOS QUAIS PODERÁ SER CONCEDIDA GSISTE DO SISTEMA DE PLANEJAMENTO E DE ORÇAMENTO FEDERAL NO MINISTÉRIO DO PLANEJAMENTO E ORÇAMENTO
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO</p></td>      <td rowspan="1" colspan="3"><p>QUANTITATIVO DE GSISTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>NÍVEL SUPERIOR</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL INTERMEDIÁRIO</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão Central</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos Setoriais e Seccionais</p></td>      <td rowspan="1" colspan="1"><p>210</p></td>      <td rowspan="1" colspan="1"><p>147</p></td>      <td rowspan="1" colspan="1"><p>357</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>240</p></td>      <td rowspan="1" colspan="1"><p>180</p></td>      <td rowspan="1" colspan="1"><p>420</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td>ÓRGÃO</td><td colspan="3">QUANTITATIVO DE GSISTE</td></tr>
+<tr><td></td><td>NÍVEL SUPERIOR</td><td>NÍVEL INTERMEDIÁRIO</td><td>TOTAL</td></tr>
+<tr><td>Órgão Central</td><td>30</td><td>33</td><td>63</td></tr>
+<tr><td>Órgãos Setoriais e Seccionais</td><td>210</td><td>147</td><td>357</td></tr>
+<tr><td>TOTAL</td><td>240</td><td>180</td><td>420</td></tr>
+</table>

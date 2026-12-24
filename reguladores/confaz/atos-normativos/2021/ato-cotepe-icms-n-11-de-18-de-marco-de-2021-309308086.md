@@ -31,7 +31,12 @@ CONSIDERANDO que as empresas abaixo relacionadas receberam manifestação favor�
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA: IACIT SOLUÇÕES TECNOLÓGICAS S/A</p><p>CNPJ: 56.035.876/0001-28 IE: 645.101.283.117</p><p>END: Rod. Presidente Dutra, KM 154,7 no CEV - Centro Empresarial do Vale, Prédio 04 ala A, bairro Jardim das Indústrias</p><p>São José dos Campos - SP, CEP: 12.240-240.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA: IACIT SOLUÇÕES TECNOLÓGICAS S/A</p><p>CNPJ: 56.035.876/0003-90 IE: 645.526.708.115</p><p>END: Rod. Presidente Dutra, KM 154,7 no CEV - Centro Empresarial do Vale, Prédio 04 ala A</p><p>São José dos Campos - SP, CEP: 12.240-420.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>15</td><td>EMPRESA: IACIT SOLUÇÕES TECNOLÓGICAS S/A<br>CNPJ: 56.035.876/0001-28 IE: 645.101.283.117<br>END: Rod. Presidente Dutra, KM 154,7 no CEV - Centro Empresarial do Vale, Prédio 04 ala A, bairro Jardim das Indústrias<br>São José dos Campos - SP, CEP: 12.240-240.</td></tr>
+<tr><td>16</td><td>EMPRESA: IACIT SOLUÇÕES TECNOLÓGICAS S/A<br>CNPJ: 56.035.876/0003-90 IE: 645.526.708.115<br>END: Rod. Presidente Dutra, KM 154,7 no CEV - Centro Empresarial do Vale, Prédio 04 ala A<br>São José dos Campos - SP, CEP: 12.240-420.</td></tr>
+</table>
 
 ".
 
@@ -39,7 +44,11 @@ CONSIDERANDO que as empresas abaixo relacionadas receberam manifestação favor�
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA: RETESP INDÚSTRIA DE VEDANTES LTDA</p><p>CNPJ: 62.125.836/0001-70 IE: 521.025.586.113</p><p>END: Rua Moacyr Amorim da Silva, nº 132.</p><p>Penápolis - SP, CEP: 16.306-504.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>23</td><td>EMPRESA: RETESP INDÚSTRIA DE VEDANTES LTDA<br>CNPJ: 62.125.836/0001-70 IE: 521.025.586.113<br>END: Rua Moacyr Amorim da Silva, nº 132.<br>Penápolis - SP, CEP: 16.306-504.</td></tr>
+</table>
 
 ".
 

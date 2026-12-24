@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70266/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70266/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70266"
-sha256_texto: "9d21963d8424666aa2a29647f98e280c204b31a859b792808025aa3806907397"
+sha256_texto: "eafe22b5d8a23e6f2c018e5e368713e25b754ab2eb14f8af67a755c5757036b8"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 71, de 9 de dezembro de 2015
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>RAZÃO  				SOCIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>08.711.781/0001-34</p>  			</td>  			<td>  				<p>ENFASE  				COMERCIAL LTDA- ME</p>  			</td>  			<td>  				<p>10580.729392/2015-57</p>  			</td>  		</tr>  	</table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 08.711.781/0001-34 | ENFASE COMERCIAL LTDA- ME | 10580.729392/2015-57 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -31,11 +31,17 @@ Considerando as alterações promovidas pelos gestores Municipais de Japeri/RJ q
 
 **Art. 1º** Fica desabilitado o Centro de Especialidades Odontológicas (CEO), a seguir relacionado:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td></tr><tr><td><p>330227</p></td><td><p>RJ</p></td><td><p>JAPERI</p></td><td><p>2281481</p></td><td><p>Municipal</p></td><td><p>II</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | CEO TIPO |
+| 330227 | RJ | JAPERI | 2281481 | Municipal | II |
 
 **Art. 2º** Fica habilitado o Centro de Especialidades Odontológicas (CEO), a seguir relacionado:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td></tr><tr><td><p>330227</p></td><td><p>RJ</p></td><td><p>JAPERI</p></td><td><p>9596569</p></td><td><p>Municipal</p></td><td><p>II</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | CEO TIPO |
+| 330227 | RJ | JAPERI | 9596569 | Municipal | II |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -37,7 +37,9 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 10 SC 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Jayme Pichler Von Tennenberg Wendhausen, oftalmologista, CRM 18778 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 10 SC 08
+
+I - responsável técnico: Jayme Pichler Von Tennenberg Wendhausen, oftalmologista, CRM 18778 - CE.
 
 **Parágrafo único.** Ricardo Alexandre Stock, oftalmologista, CRM 9540 - SC, passa a atuar como membro da referida equipe de transplante.
 
@@ -45,7 +47,9 @@ SANTA CATARINA
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 BA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnica: Suéllen Riccio Simões, hematologista e hepatologista, CRM 25291 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 BA 02
+
+I - responsável técnica: Suéllen Riccio Simões, hematologista e hepatologista, CRM 25291 - BA.
 
 **Parágrafo único.** Jairo José do Nascimento Sobrinho, hematologista e hemoterapeuta, CRM 11529 - BA, passa a atuar como membro da referida equipe de transplante.
 
@@ -53,7 +57,9 @@ BAHIA
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 10 SC 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Jayme Pichler Von Tennenberg Wendhausen, oftalmologista, CRM 18778 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 10 SC 08
+
+I - responsável técnico: Jayme Pichler Von Tennenberg Wendhausen, oftalmologista, CRM 18778 - SC.
 
 **Parágrafo único.** Ricardo Alexandre Stock, oftalmologista, CRM 9540 - SC, passa a atuar como membro da referida equipe de transplante.
 

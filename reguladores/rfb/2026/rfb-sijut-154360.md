@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154360
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154360/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154360"
-sha256_texto: "19023ce2bca1002e7eeee42d2f7dfae206da39c0e79b888285f70f8816707588"
+sha256_texto: "458143b2d8b84c070d628301dfbdbe9fd45e50e7ab8ef841098b3a2d8089d180"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/RJO nº 59, de 29 de outubro de 2026
@@ -27,7 +27,9 @@ O DELEGADO-ADJUNTO DA ALFÂNDEGA NO PORTO DO RIO DE JANEIRO, no uso das atribui�
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>YASMIM DE    LIMA FURTADO</p>    </td>    <td>    <p>146.XXX.XXX-28</p>    </td>    <td>    <p>13113.321562/2026-14</p>    </td>   </tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| YASMIM DE LIMA FURTADO | 146.XXX.XXX-28 | 13113.321562/2026-14 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

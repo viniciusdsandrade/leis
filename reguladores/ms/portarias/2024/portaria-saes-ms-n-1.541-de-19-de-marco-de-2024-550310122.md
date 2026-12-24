@@ -35,11 +35,15 @@ Considerando a documentação apresentada pelo Estado da Bahia na Proposta SAIPS
 
 **Art. 1º** Fica desabilitado o estabelecimento descrito a seguir, como Laboratório de Exame Citopatológico do Colo do Útero, Tipo I - código 32.02.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laboratório Antunes/ Teixeira de Freitas/BA</p></td>      <td rowspan="1" colspan="1"><p>2301474</p></td>      <td rowspan="1" colspan="1"><p>14.647.580/0001-18</p></td>      <td rowspan="1" colspan="1"><p>Laboratório de Exame Citopatológico do Colo do Útero - Tipo I.</p></td>      <td rowspan="1" colspan="1"><p>32.02</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| Laboratório Antunes/ Teixeira de Freitas/BA | 2301474 | 14.647.580/0001-18 | Laboratório de Exame Citopatológico do Colo do Útero - Tipo I. | 32.02 |
 
 **Art. 2º** Fica habilitado o seguinte estabelecimento como Laboratório de Exame Citopatológico do Colo do Útero, Tipo I - código 32.02.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laboratório de Anatomia Patológica e Citopatologia - LABCEL/ Teixeira de Freitas/BA</p></td>      <td rowspan="1" colspan="1"><p>5094461</p></td>      <td rowspan="1" colspan="1"><p>08.151.379/0001-42</p></td>      <td rowspan="1" colspan="1"><p>Laboratório de Exame Citopatológico do Colo do Útero - Tipo I.</p></td>      <td rowspan="1" colspan="1"><p>32.02</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| Laboratório de Anatomia Patológica e Citopatologia - LABCEL/ Teixeira de Freitas/BA | 5094461 | 08.151.379/0001-42 | Laboratório de Exame Citopatológico do Colo do Útero - Tipo I. | 32.02 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais nos sistemas de informações do SUS a partir da competência seguinte da sua publicação.
 

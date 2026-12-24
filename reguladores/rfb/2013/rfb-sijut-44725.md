@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44725/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44725/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44725"
-sha256_texto: "dcc92be1f2bc00b0685d6a169709339ba7f20928ee9f2cadef6fda8c3dcb5847"
+sha256_texto: "82c3ca6a01495bcfc9bfb3a2f357a6173b15ee3b2dad8a6483b230a2f1cc117d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 47, de 12 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SOROCABA/SP, no uso de sua competênc
 
 1\. Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO    Nº</p>    </td>   </tr>   <tr>    <td>    <p>EVERTON    GUILHERME</p>    </td>    <td>    <p>344.369.278-81</p>    </td>    <td>    <p>10855.721152/2013-75</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| EVERTON GUILHERME | 344.369.278-81 | 10855.721152/2013-75 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

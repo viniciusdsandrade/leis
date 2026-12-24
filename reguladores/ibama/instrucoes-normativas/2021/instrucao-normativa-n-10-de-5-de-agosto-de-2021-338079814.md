@@ -29,7 +29,20 @@ JÔNATAS SOUZA DA TRINDADE
 
 Dimensões:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Diâmetro Interno</p></td>      <td rowspan="1" colspan="1"><p>Diâmetro Externo</p></td>      <td rowspan="1" colspan="1"><p>Parede</p></td>      <td rowspan="1" colspan="1"><p>Comprimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>+/- 0,1 mm</p></td>      <td rowspan="1" colspan="1"><p>+/- 0,1 mm</p></td>      <td rowspan="1" colspan="1"><p>+/- 0,1 mm</p></td>      <td rowspan="1" colspan="1"><p>+/- 0,1 mm</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3,4</p></td>      <td rowspan="1" colspan="1"><p>0,7</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,2</p></td>      <td rowspan="1" colspan="1"><p>3,6</p></td>      <td rowspan="1" colspan="1"><p>0,7</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,4</p></td>      <td rowspan="1" colspan="1"><p>3,8</p></td>      <td rowspan="1" colspan="1"><p>0,7</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,5</p></td>      <td rowspan="1" colspan="1"><p>3,9</p></td>      <td rowspan="1" colspan="1"><p>0,7</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,6</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>0,7</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,8</p></td>      <td rowspan="1" colspan="1"><p>4,2</p></td>      <td rowspan="1" colspan="1"><p>0,7</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4,4</p></td>      <td rowspan="1" colspan="1"><p>0,7</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3,2</p></td>      <td rowspan="1" colspan="1"><p>4,6</p></td>      <td rowspan="1" colspan="1"><p>0,7</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3,5</p></td>      <td rowspan="1" colspan="1"><p>4,9</p></td>      <td rowspan="1" colspan="1"><p>0,7</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3,8</p></td>      <td rowspan="1" colspan="1"><p>5,2</p></td>      <td rowspan="1" colspan="1"><p>0,7</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5,4</p></td>      <td rowspan="1" colspan="1"><p>0,7</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>    </tbody>   </table>
+| Diâmetro Interno | Diâmetro Externo | Parede | Comprimento |
+| --- | --- | --- | --- |
+| +/- 0,1 mm | +/- 0,1 mm | +/- 0,1 mm | +/- 0,1 mm |
+| 2 | 3,4 | 0,7 | 5 |
+| 2,2 | 3,6 | 0,7 | 5 |
+| 2,4 | 3,8 | 0,7 | 5 |
+| 2,5 | 3,9 | 0,7 | 5 |
+| 2,6 | 4 | 0,7 | 5 |
+| 2,8 | 4,2 | 0,7 | 5 |
+| 3 | 4,4 | 0,7 | 5 |
+| 3,2 | 4,6 | 0,7 | 5 |
+| 3,5 | 4,9 | 0,7 | 5 |
+| 3,8 | 5,2 | 0,7 | 5 |
+| 4 | 5,4 | 0,7 | 5 |
 
 Mecanismo de Inutilização: A anilha deverá ter a sua borda interna abaulada e deve possuir um mecanismo autodestrutivo, que cause a sua inutilização, impedindo o seu uso após tentativa de abertura ou alargamento de seu diâmetro interno em mais de 0,2 mm.
 
@@ -49,10 +62,14 @@ Qualidade mínima das imagens: 21 megapixels. Extensão: JPEG.
 
 Propriedades Mecânicas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Dureza Vickers (HV 0,1)</p></td>      <td rowspan="1" colspan="1"><p>Limite máximo de alargamento do diâmetro interno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>235 a 265</p></td>      <td rowspan="1" colspan="1"><p>0,3</p></td>     </tr>    </tbody>   </table>
+| Dureza Vickers (HV 0,1) | Limite máximo de alargamento do diâmetro interno |
+| --- | --- |
+| 235 a 265 | 0,3 |
 
 Material: Aço Inox
 
 Composição Química: Conforme AISI 316
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p><p>(% máx.)</p></td>      <td rowspan="1" colspan="1"><p>Mn</p><p>(% máx.)</p></td>      <td rowspan="1" colspan="1"><p>P</p><p>(% máx.)</p></td>      <td rowspan="1" colspan="1"><p>S</p><p>(% máx.)</p></td>      <td rowspan="1" colspan="1"><p>Si</p><p>(% máx.)</p></td>      <td rowspan="1" colspan="1"><p>Cr</p><p>(% máx.)</p></td>      <td rowspan="1" colspan="1"><p>Ni</p><p>(% máx.)</p></td>      <td rowspan="1" colspan="1"><p>Molibdênio (% máx.)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0,08</p></td>      <td rowspan="1" colspan="1"><p>2,00</p></td>      <td rowspan="1" colspan="1"><p>0,04</p></td>      <td rowspan="1" colspan="1"><p>0,03</p></td>      <td rowspan="1" colspan="1"><p>0,75</p></td>      <td rowspan="1" colspan="1"><p>16,0 a 18,0</p></td>      <td rowspan="1" colspan="1"><p>10,0 a 14,0</p></td>      <td rowspan="1" colspan="1"><p>2,0 a 3,0</p></td>     </tr>    </tbody>   </table>
+| C<br>(% máx.) | Mn<br>(% máx.) | P<br>(% máx.) | S<br>(% máx.) | Si<br>(% máx.) | Cr<br>(% máx.) | Ni<br>(% máx.) | Molibdênio (% máx.) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 0,08 | 2,00 | 0,04 | 0,03 | 0,75 | 16,0 a 18,0 | 10,0 a 14,0 | 2,0 a 3,0 |

@@ -29,7 +29,14 @@ Anexo D - Quadro de distribuição de vagas
 
 Total: 10 vagas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPECIALIDADE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE VAGAS</p></td>      <td rowspan="1" colspan="1"><p>VAGAS AMPLA CONCORRÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>VAGAS RESERVADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração (ADM)</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise de Sistemas (ANS)</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedagogia (PED)</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Psicologia (PSC)</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços Jurídicos (SJU)</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Social (SSO)</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>    </tbody>   </table>
+| ESPECIALIDADE | TOTAL DE VAGAS | VAGAS AMPLA CONCORRÊNCIA | VAGAS RESERVADAS |
+| --- | --- | --- | --- |
+| Administração (ADM) | 02 | 02 | 00 |
+| Análise de Sistemas (ANS) | 01 | 01 | 00 |
+| Pedagogia (PED) | 02 | 02 | 00 |
+| Psicologia (PSC) | 01 | 01 | 00 |
+| Serviços Jurídicos (SJU) | 03 | 02 | 01 |
+| Serviço Social (SSO) | 01 | 01 | 00 |
 
 Leia-se:
 
@@ -37,7 +44,14 @@ Anexo D - Quadro de distribuição de vagas
 
 Total: 15 vagas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPECIALIDADE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE VAGAS</p></td>      <td rowspan="1" colspan="1"><p>VAGAS AMPLA CONCORRÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>VAGAS RESERVADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração (ADM)</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise de Sistemas (ANS)</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedagogia (PED)</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Psicologia (PSC)</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços Jurídicos (SJU)</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Social (SSO)</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>    </tbody>   </table>
+| ESPECIALIDADE | TOTAL DE VAGAS | VAGAS AMPLA CONCORRÊNCIA | VAGAS RESERVADAS |
+| --- | --- | --- | --- |
+| Administração (ADM) | 02 | 02 | 00 |
+| Análise de Sistemas (ANS) | 02 | 02 | 00 |
+| Pedagogia (PED) | 02 | 02 | 00 |
+| Psicologia (PSC) | 02 | 02 | 00 |
+| Serviços Jurídicos (SJU) | 05 | 04 | 01 |
+| Serviço Social (SSO) | 02 | 02 | 00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

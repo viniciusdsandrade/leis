@@ -25,4 +25,6 @@ CRISTIANE RODRIGUES BRITTO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REQUERENTE</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO SEI/MMFDH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R.A.C.</p></td>      <td rowspan="1" colspan="1"><p>00135.214923/2022-35</p></td>     </tr>    </tbody>   </table>
+| REQUERENTE | PROCESSO SEI/MMFDH |
+| --- | --- |
+| R.A.C. | 00135.214923/2022-35 |

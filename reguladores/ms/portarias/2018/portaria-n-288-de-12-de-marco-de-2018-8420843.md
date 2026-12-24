@@ -55,7 +55,11 @@ CENTRAL DE REGULAÇÃO DAS URGÊNCIAS
 
 **Art. 3º** Fica estabelecido que as CRU devem ser cadastradas no CNES com a indicação do tipo e subtipo de estabelecimento de acordo com a abrangência de atuação da central, conforme se segue:
 
-<table><tr></tr><tr><td><p>CÓD.</p></td><td><p>TIPO DE ESTABELECIMENTO</p></td><td><p>CÓD.</p></td><td><p>SUBTIPO DE ESTABELECIMENTO</p></td></tr><tr><td><p>76</p></td><td><p>CENTRAL DE REGULAÇÃO DAS URGÊNCIAS</p></td><td><p>76.01</p></td><td><p>ESTADUAL</p></td></tr><tr><td></td><td></td><td><p>76.02</p></td><td><p>REGIONAL</p></td></tr><tr><td></td><td></td><td><p>76.03</p></td><td><p>MUNICIPAL</p></td></tr></table>
+| CÓD. | TIPO DE ESTABELECIMENTO | CÓD. | SUBTIPO DE ESTABELECIMENTO |
+| --- | --- | --- | --- |
+| 76 | CENTRAL DE REGULAÇÃO DAS URGÊNCIAS | 76.01 | ESTADUAL |
+|  |  | 76.02 | REGIONAL |
+|  |  | 76.03 | MUNICIPAL |
 
 **§1º** O subtipo de estabelecimento 01 - Estadual deve ser utilizado para o caso da CRU ser de Gestão Estadual, tendo como abrangência de atendimento diversos municípios que não tem CRU dentro do Estado;
 
@@ -129,11 +133,25 @@ Artº 11 Caberá à Coordenação Geral de Urgência e Emergência do Departamen
 
 **Art. 13º** O monitoramento da produção das CRU será realizada por meio do quantitativo de atendimentos identificados pelos procedimentos ambulatoriais abaixo relacionados:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>PROCEDIMENTO</p></td></tr><tr><td><p>03.01.03.001-4</p></td><td><p>SAMU 192: Atendimento das chamadas recebidas pela Central de Regulação das Urgências.</p></td></tr><tr><td><p>03.01.03.012-0</p></td><td><p>SAMU 192: Central de Regulação das Urgências: Envio de unidade de suporte avançado de vida terrestre (USA) e/ou Aquático (Equipe de Embarcação) e/ou Equipe de Aeromédico.</p></td></tr><tr><td><p>03.01.03.013-8</p></td><td><p>SAMU 192: Envio de unidade de suporte básico de vida terrestre (USB) e/ou Aquático (Equipe de Embarcação) e/ou Motolância.</p></td></tr><tr><td><p>03.01.03.014-6</p></td><td><p>SAMU 192: Atendimento das chamadas recebidas pela Central de Regulação das urgências com Orientação.</p></td></tr></table>
+| CÓDIGO | PROCEDIMENTO |
+| --- | --- |
+| 03.01.03.001-4 | SAMU 192: Atendimento das chamadas recebidas pela Central de Regulação das Urgências. |
+| 03.01.03.012-0 | SAMU 192: Central de Regulação das Urgências: Envio de unidade de suporte avançado de vida terrestre (USA) e/ou Aquático (Equipe de Embarcação) e/ou Equipe de Aeromédico. |
+| 03.01.03.013-8 | SAMU 192: Envio de unidade de suporte básico de vida terrestre (USB) e/ou Aquático (Equipe de Embarcação) e/ou Motolância. |
+| 03.01.03.014-6 | SAMU 192: Atendimento das chamadas recebidas pela Central de Regulação das urgências com Orientação. |
 
 **Art. 14º** O monitoramento da produção da Unidade Móvel de Nível Pré-Hospitalar na Área de Urgência será realizado por meio do quantitativo de atendimento identificados pelos procedimentos ambulatoriais abaixo relacionados:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>PROCEDIMENTO</p></td></tr><tr><td><p>03.01.03.002-2</p></td><td><p>Atendimento pré-hospitalar móvel (Veiculo de Intervenção Rápida)</p></td></tr><tr><td><p>03.01.03.004-9</p></td><td><p>SAMU 192: Atendimento pré-hospitalar móvel realizado por Aeromédico</p></td></tr><tr><td><p>03.01.03.005-7</p></td><td><p>SAMU 192: Atendimento pré-hospitalar móvel realizado por Embarcação</p></td></tr><tr><td><p>03.01.03.009-0</p></td><td><p>SAMU 192: Atendimento pré-hospitalar móvel realizado pela equipe da Unidade de Suporte Avançado de Vida Terrestre (USA)</p></td></tr><tr><td><p>03.01.03.010-3</p></td><td><p>SAMU 192: Atendimento pré-hospitalar móvel realizado pela equipe da Unidade de Suporte Básico de Vida Terrestre (USB)</p></td></tr><tr><td><p>03.01.03.017-0</p></td><td><p>SAMU 192: Transporte inter-hospitalar pela Unidade de suporte Avançado de vida Terrestre (USA)</p></td></tr><tr><td><p>03.01.03.018-9</p></td><td><p>SAMU 192: Transporte inter-hospitalar pela Unidade de suporte Básico de vida Terrestre (USB)</p></td></tr><tr><td><p>03.01.03.019-7</p></td><td><p>Atendimento Pré-Hospitalar Móvel (Motolância)</p></td></tr></table>
+| CÓDIGO | PROCEDIMENTO |
+| --- | --- |
+| 03.01.03.002-2 | Atendimento pré-hospitalar móvel (Veiculo de Intervenção Rápida) |
+| 03.01.03.004-9 | SAMU 192: Atendimento pré-hospitalar móvel realizado por Aeromédico |
+| 03.01.03.005-7 | SAMU 192: Atendimento pré-hospitalar móvel realizado por Embarcação |
+| 03.01.03.009-0 | SAMU 192: Atendimento pré-hospitalar móvel realizado pela equipe da Unidade de Suporte Avançado de Vida Terrestre (USA) |
+| 03.01.03.010-3 | SAMU 192: Atendimento pré-hospitalar móvel realizado pela equipe da Unidade de Suporte Básico de Vida Terrestre (USB) |
+| 03.01.03.017-0 | SAMU 192: Transporte inter-hospitalar pela Unidade de suporte Avançado de vida Terrestre (USA) |
+| 03.01.03.018-9 | SAMU 192: Transporte inter-hospitalar pela Unidade de suporte Básico de vida Terrestre (USB) |
+| 03.01.03.019-7 | Atendimento Pré-Hospitalar Móvel (Motolância) |
 
 **Art. 15º** Os gestores poderão solicitar a habilitação de Unidades de Suporte de Vida Avançado do SAMU 192 para o uso do medicamento trombolítico Tenecteplase, conforme definido pela Portaria nº 2.777/GM/MS, de 18 de dezembro de 2014.
 
@@ -161,7 +179,11 @@ FRANCISCO FIGUEIREDO DE ASSIS
 
 ## ANEXO I — SERVIÇO ESPECIALIZADO 104 REGULAÇÃO ASSISTENCIAL DOS SERVIÇOS DE SAÚDE
 
-<table><tr></tr><tr><td><p>SERVIÇO</p></td><td><p>CLASSIFICAÇÃO</p></td><td><p>OCUPAÇÕES**</p></td></tr><tr><td><p>104 Regulação Assistencial dos Serviços de Saúde</p></td><td><p>003 Regulação das Urgências</p></td><td><p>2251* Médicos Clínicos ou 2253* Médicos em medicina diagnóstica e terapêutica</p></td></tr><tr><td></td><td></td><td><p>4222-05 Telefonista</p></td></tr><tr><td></td><td></td><td><p>4222-20 Operador de Rádio-chamada</p></td></tr></table>
+| SERVIÇO | CLASSIFICAÇÃO | OCUPAÇÕES\*\* |
+| --- | --- | --- |
+| 104 Regulação Assistencial dos Serviços de Saúde | 003 Regulação das Urgências | 2251\* Médicos Clínicos ou 2253\* Médicos em medicina diagnóstica e terapêutica |
+|  |  | 4222-05 Telefonista |
+|  |  | 4222-20 Operador de Rádio-chamada |
 
 \* Podem ser utilizados profissionais com qualquer ocupação desta família de CBO.
 
@@ -169,7 +191,27 @@ FRANCISCO FIGUEIREDO DE ASSIS
 
 ## ANEXO II — SERVIÇO ESPECIALIZADO 103 ATENDIMENTO MÓVEL DE URGÊNCIAS
 
-<table><tr></tr><tr><td><p>SERVIÇO</p></td><td><p>CLASSIFICAÇÃO</p></td><td><p>OCUPAÇÕES</p></td></tr><tr><td><p>103 Atendimento Móvel de Urgências</p></td><td><p>001 Ambulância de Transporte</p></td><td><p>7823-20 Condutor de Ambulância</p></td></tr><tr><td></td><td></td><td><p>2235* Enfermeiros e afins ou 3222-05 Técnico de Enfermagem** ou 3222-30 Auxiliar de Enfermagem**</p></td></tr><tr><td></td><td><p>002 Unidade de Suporte Básico de Vida Terrestre (USB)</p></td><td><p>7823-20 Condutor de Ambulância</p></td></tr><tr><td></td><td></td><td><p>2235* Enfermeiros e afins ou 3222-05 Técnico de Enfermagem** ou 3222-30 Auxiliar de Enfermagem**</p></td></tr><tr><td></td><td><p>003 Unidade de Suporte Avançado de Vida Terrestre (USA)</p></td><td><p>7823-20 Condutor de Ambulância</p></td></tr><tr><td></td><td></td><td><p>2251-25 Médico clínico geral</p></td></tr><tr><td></td><td></td><td><p>2235* Enfermeiros e afins</p></td></tr><tr><td></td><td><p>005 Unidade de Suporte Básico de Vida: Equipe Embarcação</p></td><td><p>7823-20 Condutor de Ambulância</p></td></tr><tr><td></td><td></td><td><p>2235* Enfermeiros e afins ou 3222-05 Técnico de Enfermagem** ou 3222-30 Auxiliar de Enfermagem**</p></td></tr><tr><td></td><td><p>006 Veículos de Intervenção Rápida</p></td><td><p>7823-20 Condutor de Ambulância</p></td></tr><tr><td></td><td></td><td><p>2251* Médicos Clínicos</p></td></tr><tr><td></td><td></td><td><p>2235* Enfermeiros e afins</p></td></tr><tr><td></td><td><p>008 Ambulância de Resgate</p></td><td><p>5151-35 Socorrista (exceto médicos e enfermeiros)</p></td></tr><tr><td></td><td><p>010 Motolância</p></td><td><p>2235* Enfermeiros e afins ou 3222-05 Técnico de Enfermagem** ou 3222-30 Auxiliar de Enfermagem**</p></td></tr><tr><td></td><td><p>011 Unidade de Suporte Avançado de Vida: Equipe Embarcação</p></td><td><p>3412-30 Piloto fluvial</p></td></tr><tr><td></td><td></td><td><p>2251* Médicos Clínicos</p></td></tr><tr><td></td><td></td><td><p>2235* Enfermeiros e afins</p></td></tr><tr><td></td><td><p>012 Suporte Avançado de Vida: Equipe Aeromédica</p></td><td><p>2251* Médicos Clínicos</p></td></tr><tr><td></td><td></td><td><p>2235* Enfermeiros e afins</p></td></tr></table>
+| SERVIÇO | CLASSIFICAÇÃO | OCUPAÇÕES |
+| --- | --- | --- |
+| 103 Atendimento Móvel de Urgências | 001 Ambulância de Transporte | 7823-20 Condutor de Ambulância |
+|  |  | 2235\* Enfermeiros e afins ou 3222-05 Técnico de Enfermagem\*\* ou 3222-30 Auxiliar de Enfermagem\*\* |
+|  | 002 Unidade de Suporte Básico de Vida Terrestre (USB) | 7823-20 Condutor de Ambulância |
+|  |  | 2235\* Enfermeiros e afins ou 3222-05 Técnico de Enfermagem\*\* ou 3222-30 Auxiliar de Enfermagem\*\* |
+|  | 003 Unidade de Suporte Avançado de Vida Terrestre (USA) | 7823-20 Condutor de Ambulância |
+|  |  | 2251-25 Médico clínico geral |
+|  |  | 2235\* Enfermeiros e afins |
+|  | 005 Unidade de Suporte Básico de Vida: Equipe Embarcação | 7823-20 Condutor de Ambulância |
+|  |  | 2235\* Enfermeiros e afins ou 3222-05 Técnico de Enfermagem\*\* ou 3222-30 Auxiliar de Enfermagem\*\* |
+|  | 006 Veículos de Intervenção Rápida | 7823-20 Condutor de Ambulância |
+|  |  | 2251\* Médicos Clínicos |
+|  |  | 2235\* Enfermeiros e afins |
+|  | 008 Ambulância de Resgate | 5151-35 Socorrista (exceto médicos e enfermeiros) |
+|  | 010 Motolância | 2235\* Enfermeiros e afins ou 3222-05 Técnico de Enfermagem\*\* ou 3222-30 Auxiliar de Enfermagem\*\* |
+|  | 011 Unidade de Suporte Avançado de Vida: Equipe Embarcação | 3412-30 Piloto fluvial |
+|  |  | 2251\* Médicos Clínicos |
+|  |  | 2235\* Enfermeiros e afins |
+|  | 012 Suporte Avançado de Vida: Equipe Aeromédica | 2251\* Médicos Clínicos |
+|  |  | 2235\* Enfermeiros e afins |
 
 \* Podem ser utilizados profissionais com qualquer ocupação desta família de CBO.
 
@@ -177,4 +219,27 @@ FRANCISCO FIGUEIREDO DE ASSIS
 
 ## ANEXO III — INCENTIVOS RELACIONADOS AO SAMU 192
 
-<table><tr></tr><tr><td><p>INCENTIVO</p></td><td><p>CONCEITO</p></td><td><p>RESPONSABILIDADE</p></td></tr><tr><td><p>82.45 Central de Regulação das Urgências SAMU 192</p></td><td><p>Incentivo financeiro com valor fixo, repassado fundo a fundo para custeio das ações realizadas pela</p></td><td><p>Centralizada</p></td></tr><tr><td></td><td><p>Central de Regulação das Urgências do SAMU 192. A produção deverá ser registrada, porém não gera crédito.</p></td><td></td></tr><tr><td><p>82.46 Unidade Móvel de Atendimento Pré-hospitalar Aeromédico</p><p>SAMU 192</p></td><td><p>Incentivo financeiro com valor fixo, repassado fundo a fundo para custeio</p></td><td><p>Centralizada</p></td></tr><tr><td></td><td><p>das ações realizadas pela Unidade Móvel Aérea de Atendimento Pré-</p></td><td></td></tr><tr><td></td><td><p>Hospitalar Tipo Helicóptero ou Aeromédico do SAMU 192. A produção deverá ser registrada, porém não gera crédito.</p></td><td></td></tr><tr><td><p>82.47 Unidade Móvel de Atendimento Pré-hospitalar Ambulancha</p><p>SAMU 192</p></td><td><p>Incentivo financeiro com valor fixo, repassado fundo a fundo para custeio das ações realizadas pela</p></td><td><p>Centralizada</p></td></tr><tr><td></td><td><p>Unidade Móvel Fluvial de Atendimento Pré-Hospitalar tipo Lancha -</p></td><td></td></tr><tr><td></td><td><p>Ambulancha do SAMU 192. A produção deverá ser registrada, porém não gera crédito.</p></td><td></td></tr><tr><td><p>82.48 Unidade Móvel de Atendimento Pré-hospitalar Motolância</p><p>SAMU 192</p></td><td><p>Incentivo financeiro com valor fixo, repassado fundo a fundo para custeio das ações realizadas pela</p></td><td><p>Centralizada</p></td></tr><tr><td></td><td><p>Unidade Móvel Terrestre de Atendimento Pré-Hospitalar Tipo Motocicleta - Motolância</p></td><td></td></tr><tr><td></td><td><p>do SAMU 192. A produção deverá ser registrada, porém não gera crédito.</p></td><td></td></tr><tr><td></td><td><p>Incentivo financeiro com valor fixo, repassado fundo a fundo para custeio</p></td><td></td></tr><tr><td></td><td><p>das ações realizadas pela Unidade Móvel Terrestre de Atendimento Pré-</p></td><td></td></tr><tr><td></td><td><p>Hospitalar Tipo Ambulância, com Suporte Avançado de Vida - USA</p></td><td></td></tr><tr><td></td><td><p>do SAMU 192. A produção deverá ser registrada, porém não gera crédito.</p></td><td></td></tr><tr><td><p>82.49 Unidade Móvel de Atendimento Pré-hospitalar USA SAMU 192</p></td><td><p>Incentivo financeiro com valor fixo, repassado fundo a fundo para custeio</p></td><td><p>Centralizada</p></td></tr><tr><td></td><td><p>das ações realizadas pela Unidade Móvel de Atendimento Pré-Hospitalar Tipo</p></td><td></td></tr><tr><td></td><td><p>Ambulância, com Suporte Básico de Vida - USB do SAMU 192. A produção deverá ser registrada, porém não gera crédito.</p></td><td></td></tr><tr><td><p>82.50 Unidade Móvel de Atendimento Pré-hospitalar USB</p><p>SAMU 192</p></td><td><p>Incentivo financeiro com valor fixo, repassado fundo a fundo para qualificação das ações</p></td><td><p>Centralizada</p></td></tr><tr><td></td><td><p>realizadas pela Central de Regulação de Urgências e Unidades Móveis de Atendimento Pré-</p></td><td></td></tr><tr><td></td><td><p>Hospitalar do SAMU 192 submetidas e aprovadas em processo de qualificação pelo Ministério da Saúde.</p></td><td></td></tr><tr><td><p>82.51 Central de Regulação das Urgências SAMU 192 Qualificada</p></td><td></td><td><p>Centralizada</p></td></tr></table>
+| INCENTIVO | CONCEITO | RESPONSABILIDADE |
+| --- | --- | --- |
+| 82.45 Central de Regulação das Urgências SAMU 192 | Incentivo financeiro com valor fixo, repassado fundo a fundo para custeio das ações realizadas pela | Centralizada |
+|  | Central de Regulação das Urgências do SAMU 192. A produção deverá ser registrada, porém não gera crédito. |  |
+| 82.46 Unidade Móvel de Atendimento Pré-hospitalar Aeromédico<br>SAMU 192 | Incentivo financeiro com valor fixo, repassado fundo a fundo para custeio | Centralizada |
+|  | das ações realizadas pela Unidade Móvel Aérea de Atendimento Pré- |  |
+|  | Hospitalar Tipo Helicóptero ou Aeromédico do SAMU 192. A produção deverá ser registrada, porém não gera crédito. |  |
+| 82.47 Unidade Móvel de Atendimento Pré-hospitalar Ambulancha<br>SAMU 192 | Incentivo financeiro com valor fixo, repassado fundo a fundo para custeio das ações realizadas pela | Centralizada |
+|  | Unidade Móvel Fluvial de Atendimento Pré-Hospitalar tipo Lancha - |  |
+|  | Ambulancha do SAMU 192. A produção deverá ser registrada, porém não gera crédito. |  |
+| 82.48 Unidade Móvel de Atendimento Pré-hospitalar Motolância<br>SAMU 192 | Incentivo financeiro com valor fixo, repassado fundo a fundo para custeio das ações realizadas pela | Centralizada |
+|  | Unidade Móvel Terrestre de Atendimento Pré-Hospitalar Tipo Motocicleta - Motolância |  |
+|  | do SAMU 192. A produção deverá ser registrada, porém não gera crédito. |  |
+|  | Incentivo financeiro com valor fixo, repassado fundo a fundo para custeio |  |
+|  | das ações realizadas pela Unidade Móvel Terrestre de Atendimento Pré- |  |
+|  | Hospitalar Tipo Ambulância, com Suporte Avançado de Vida - USA |  |
+|  | do SAMU 192. A produção deverá ser registrada, porém não gera crédito. |  |
+| 82.49 Unidade Móvel de Atendimento Pré-hospitalar USA SAMU 192 | Incentivo financeiro com valor fixo, repassado fundo a fundo para custeio | Centralizada |
+|  | das ações realizadas pela Unidade Móvel de Atendimento Pré-Hospitalar Tipo |  |
+|  | Ambulância, com Suporte Básico de Vida - USB do SAMU 192. A produção deverá ser registrada, porém não gera crédito. |  |
+| 82.50 Unidade Móvel de Atendimento Pré-hospitalar USB<br>SAMU 192 | Incentivo financeiro com valor fixo, repassado fundo a fundo para qualificação das ações | Centralizada |
+|  | realizadas pela Central de Regulação de Urgências e Unidades Móveis de Atendimento Pré- |  |
+|  | Hospitalar do SAMU 192 submetidas e aprovadas em processo de qualificação pelo Ministério da Saúde. |  |
+| 82.51 Central de Regulação das Urgências SAMU 192 Qualificada |  | Centralizada |

@@ -727,12 +727,108 @@ NOTA 3 - O custo dos reparos, ou perda estimada, tal como disposto pelas companh
 
 Anexo C - CADEIA DE COMANDO DE INVESTIGAÇÃO - CCI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OPERADOR</p></td>      <td rowspan="1" colspan="1"><p>COMANDO INVESTIGADOR</p></td>      <td rowspan="1" colspan="1"><p>ELO SUPERIOR</p></td>      <td rowspan="1" colspan="1"><p>ELO FINAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º ETA</p></td>      <td rowspan="1" colspan="1"><p>ALA 1</p></td>      <td rowspan="1" colspan="1"><p>COMPREP</p></td>      <td rowspan="1" colspan="1"><p>CENIPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º GDA</p></td>      <td rowspan="1" colspan="1"><p>ALA 2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/6º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º GTT</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/6º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/14º GAV</p></td>      <td rowspan="1" colspan="1"><p>ALA 3</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/7º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º ETA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/10º GAV</p></td>      <td rowspan="1" colspan="1"><p>ALA 4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/12º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º/10º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º/8º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/15º GAV</p></td>      <td rowspan="1" colspan="1"><p>BACG</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/10º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º/3º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/3º GAV</p></td>      <td rowspan="1" colspan="1"><p>ALA 6</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/8º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 6</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/3º GAV</p></td>      <td rowspan="1" colspan="1"><p>ALA 7</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 7</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/4º GAV</p></td>      <td rowspan="1" colspan="1"><p>ALA 8</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/9º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º ETA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º/8º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º ETA</p></td>      <td rowspan="1" colspan="1"><p>ALA 9</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º/7º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/5º GAV</p></td>      <td rowspan="1" colspan="1"><p>ALA 10</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/8º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/11º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/5º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º ETA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| OPERADOR | COMANDO INVESTIGADOR | ELO SUPERIOR | ELO FINAL |
+| --- | --- | --- | --- |
+| 6º ETA | ALA 1 | COMPREP | CENIPA |
+| 1º GDA | ALA 2 |  |  |
+| 1º/6º GAV |  |  |  |
+| 1º GTT |  |  |  |
+| 2º/6º GAV |  |  |  |
+| 1º/14º GAV | ALA 3 |  |  |
+| 2º/7º GAV |  |  |  |
+| 5º ETA |  |  |  |
+| 1º/10º GAV | ALA 4 |  |  |
+| 1º/12º GAV |  |  |  |
+| 3º/10º GAV |  |  |  |
+| 5º/8º GAV |  |  |  |
+| ALA 4 |  |  |  |
+| 1º/15º GAV | BACG |  |  |
+| 2º/10º GAV |  |  |  |
+| 3º/3º GAV |  |  |  |
+| 2º/3º GAV | ALA 6 |  |  |
+| 2º/8º GAV |  |  |  |
+| ALA 6 |  |  |  |
+| 1º/3º GAV | ALA 7 |  |  |
+| ALA 7 |  |  |  |
+| 1º/4º GAV | ALA 8 |  |  |
+| 1º/9º GAV |  |  |  |
+| 7º ETA |  |  |  |
+| 7º/8º GAV |  |  |  |
+| 1º ETA | ALA 9 |  |  |
+| 3º/7º GAV |  |  |  |
+| 1º/5º GAV | ALA 10 |  |  |
+| 1º/8º GAV |  |  |  |
+| 1º/11º GAV |  |  |  |
+| 2º/5º GAV |  |  |  |
+| 2º ETA |  |  |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OPERADOR</p></td>      <td rowspan="1" colspan="1"><p>COMANDO INVESTIGADOR</p></td>      <td rowspan="1" colspan="1"><p>ELO SUPERIOR</p></td>      <td rowspan="1" colspan="1"><p>ELO FINAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/1º GT</p></td>      <td rowspan="1" colspan="1"><p>ALA 11</p></td>      <td rowspan="1" colspan="1"><p>COMPREP</p></td>      <td rowspan="1" colspan="1"><p>CENIPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/2º GT</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/2º GT</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º GAVCA</p></td>      <td rowspan="1" colspan="1"><p>ALA 12</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/7º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º/8º GAV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º ETA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º EIA</p></td>      <td rowspan="1" colspan="1"><p>AFA</p></td>      <td rowspan="1" colspan="1"><p>DIRENS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º EIA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EVV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AFA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CINDACTA II</p></td>      <td rowspan="1" colspan="1"><p>CINDACTA II</p></td>      <td rowspan="1" colspan="1"><p>DECEA</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GEIV</p></td>      <td rowspan="1" colspan="1"><p>GEIV</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLA</p></td>      <td rowspan="1" colspan="1"><p>CLA</p></td>      <td rowspan="1" colspan="1"><p>DCTA</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IPEV</p></td>      <td rowspan="1" colspan="1"><p>DCTA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAMA-GL</p></td>      <td rowspan="1" colspan="1"><p>PAMA-GL</p></td>      <td rowspan="1" colspan="1"><p>DIRMAB</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAMA-LS</p></td>      <td rowspan="1" colspan="1"><p>PAMA-LS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAMA-SP</p></td>      <td rowspan="1" colspan="1"><p>PAMA-SP</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDA</p></td>      <td rowspan="1" colspan="1"><p>AFA</p></td>      <td rowspan="1" colspan="1"><p>GABAER</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GTE</p></td>      <td rowspan="1" colspan="1"><p>ALA 1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| OPERADOR | COMANDO INVESTIGADOR | ELO SUPERIOR | ELO FINAL |
+| --- | --- | --- | --- |
+| 1º/1º GT | ALA 11 | COMPREP | CENIPA |
+| 1º/2º GT |  |  |  |
+| 2º/2º GT |  |  |  |
+| 1º GAVCA | ALA 12 |  |  |
+| 1º/7º GAV |  |  |  |
+| 3º/8º GAV |  |  |  |
+| 3º ETA |  |  |  |
+| 1º EIA | AFA | DIRENS |  |
+| 2º EIA |  |  |  |
+| EVV |  |  |  |
+| AFA |  |  |  |
+| CINDACTA II | CINDACTA II | DECEA |  |
+| GEIV | GEIV |  |  |
+| CLA | CLA | DCTA |  |
+| IPEV | DCTA |  |  |
+| PAMA-GL | PAMA-GL | DIRMAB |  |
+| PAMA-LS | PAMA-LS |  |  |
+| PAMA-SP | PAMA-SP |  |  |
+| EDA | AFA | GABAER |  |
+| GTE | ALA 1 |  |  |
 
 Anexo D - TABELA DE CONSULTORIA TÉCNICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COMANDO INVESTIGADOR</p></td>      <td rowspan="1" colspan="1"><p>CONSULTORIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AFA</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 4 / CENIPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 1</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 6 / CENIPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 2</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 3</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 4</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BACG</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 6</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 7</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 8</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 9</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 10</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 11</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 12</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CINDACTA II</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLA</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DCTA</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GEIV</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAMA-GL</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAMA-LS</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAMA-SP</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 4</p></td>     </tr>    </tbody>   </table>
+| COMANDO INVESTIGADOR | CONSULTORIA |
+| --- | --- |
+| AFA | SERIPA 4 / CENIPA |
+| ALA 1 | SERIPA 6 / CENIPA |
+| ALA 2 | SERIPA 6 |
+| ALA 3 | SERIPA 5 |
+| ALA 4 | SERIPA 5 |
+| BACG | SERIPA 4 |
+| ALA 6 | SERIPA 7 |
+| ALA 7 | SERIPA 7 |
+| ALA 8 | SERIPA 7 |
+| ALA 9 | SERIPA 1 |
+| ALA 10 | SERIPA 2 |
+| ALA 11 | SERIPA 3 |
+| ALA 12 | SERIPA 3 |
+| CINDACTA II | SERIPA 5 |
+| CLA | SERIPA 1 |
+| DCTA | SERIPA 4 |
+| GEIV | SERIPA 3 |
+| PAMA-GL | SERIPA 3 |
+| PAMA-LS | SERIPA 3 |
+| PAMA-SP | SERIPA 4 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COMANDO INVESTIGADOR</p></td>      <td rowspan="1" colspan="1"><p>CONSULTORIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AFA</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 4 / CENIPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 1</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 6 / CENIPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 2</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 3</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 4</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BACG</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 6</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 7</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 8</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 9</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 10</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 11</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALA 12</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CINDACTA II</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLA</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DCTA</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GEIV</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAMA-GL</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAMA-LS</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAMA-SP</p></td>      <td rowspan="1" colspan="1"><p>SERIPA 4</p></td>     </tr>    </tbody>   </table>
+| COMANDO INVESTIGADOR | CONSULTORIA |
+| --- | --- |
+| AFA | SERIPA 4 / CENIPA |
+| ALA 1 | SERIPA 6 / CENIPA |
+| ALA 2 | SERIPA 6 |
+| ALA 3 | SERIPA 5 |
+| ALA 4 | SERIPA 5 |
+| BACG | SERIPA 4 |
+| ALA 6 | SERIPA 7 |
+| ALA 7 | SERIPA 7 |
+| ALA 8 | SERIPA 7 |
+| ALA 9 | SERIPA 1 |
+| ALA 10 | SERIPA 2 |
+| ALA 11 | SERIPA 3 |
+| ALA 12 | SERIPA 3 |
+| CINDACTA II | SERIPA 5 |
+| CLA | SERIPA 1 |
+| DCTA | SERIPA 4 |
+| GEIV | SERIPA 3 |
+| PAMA-GL | SERIPA 3 |
+| PAMA-LS | SERIPA 3 |
+| PAMA-SP | SERIPA 4 |

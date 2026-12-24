@@ -29,4 +29,7 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td></tr><tr><td><p>RO</p></td><td><p>NOVO HORIZONTE</p><p>DO OESTE</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000192671201800</p></td><td><p>28180014</p></td><td><p>300.000,00</p></td><td><p>300.000,00</p></td><td><p>10122201545253744</p></td><td><p>PT Nº 888/GM/MS, de 04/04/2018</p></td></tr><tr><td><p>CE</p></td><td><p>CHOROZINHO</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE CHOROZINHO</p></td><td><p>36000195647201800</p></td><td><p>37780010</p></td><td><p>1.000.000,00</p></td><td><p>1.000.000,00</p></td><td><p>10122201545251088</p></td><td><p>PT Nº 1.095/GM/MS, de 20/04/2018</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA | PORTARIA DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RO | NOVO HORIZONTE<br>DO OESTE | FUNDO MUNICIPAL DE SAÚDE | 36000192671201800 | 28180014 | 300.000,00 | 300.000,00 | 10122201545253744 | PT Nº 888/GM/MS, de 04/04/2018 |
+| CE | CHOROZINHO | FUNDO MUNICIPAL DE SAÚDE DE CHOROZINHO | 36000195647201800 | 37780010 | 1.000.000,00 | 1.000.000,00 | 10122201545251088 | PT Nº 1.095/GM/MS, de 20/04/2018 |

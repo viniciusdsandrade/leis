@@ -23,7 +23,14 @@ A COMISSÃO ESPECIAL DE RECURSOS DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUÁ
 
 **Art. 1º** Dar provimento aos pedidos de revisão, por unanimidade na votação, dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc.</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref. Bac.</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.019828/2022-61</p></td>      <td rowspan="1" colspan="1"><p>Antonio Luiz Kogut</p></td>      <td rowspan="1" colspan="1"><p>20211215659</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.020926/2022-41</p></td>      <td rowspan="1" colspan="1"><p>Carolyna Aparecida Rotta Schlickmann Fontana</p></td>      <td rowspan="1" colspan="1"><p>20220208044</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.014532/2021-72</p></td>      <td rowspan="1" colspan="1"><p>Evandro Brugnera</p></td>      <td rowspan="1" colspan="1"><p>20200858077</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.020242/2022-49</p></td>      <td rowspan="1" colspan="1"><p>Joao Da Gama Campos</p></td>      <td rowspan="1" colspan="1"><p>20210986276</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>21066.019910/2022-95</p></td>      <td rowspan="1" colspan="1"><p>Marcus Garcia</p></td>      <td rowspan="1" colspan="1"><p>20211234449</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>21066.012628/2021-04</p></td>      <td rowspan="1" colspan="1"><p>Mauricio Mendes Junior</p></td>      <td rowspan="1" colspan="1"><p>20191004496</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| Item | Proc. | Mutuário | Ref. Bac. | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.019828/2022-61 | Antonio Luiz Kogut | 20211215659 | Mais |
+| 2 | 21066.020926/2022-41 | Carolyna Aparecida Rotta Schlickmann Fontana | 20220208044 | Mais |
+| 3 | 21066.014532/2021-72 | Evandro Brugnera | 20200858077 | Mais |
+| 4 | 21066.020242/2022-49 | Joao Da Gama Campos | 20210986276 | Tradicional |
+| 5 | 21066.019910/2022-95 | Marcus Garcia | 20211234449 | Mais |
+| 6 | 21066.012628/2021-04 | Mauricio Mendes Junior | 20191004496 | Tradicional |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -35,7 +35,11 @@ FÍGADO: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 17 PR 04</p></td></tr><tr><td><p>II - membro: Leonardo Augusto Cândido Seyboth, cirurgia geral, CRM 29511.</p><p>II - membro: Gabriel Bonometti Margraf, cirurgia geral, CRM 31788.</p></td></tr></table>
+I - Nº do SNT 1 02 17 PR 04
+
+II - membro: Leonardo Augusto Cândido Seyboth, cirurgia geral, CRM 29511.
+
+II - membro: Gabriel Bonometti Margraf, cirurgia geral, CRM 31788.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.605/SAS/MS, de 13 de outubro de 2017, publicada no Diário Oficial da União nº 202, de 20 de outubro de 2017, Seção 1, página 174, o membro a seguir:
 
@@ -43,7 +47,9 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 01 PR 20</p></td></tr><tr><td><p>II - membro: Rafael de Souza Piné, nefrologista, CRM 34555.</p></td></tr></table>
+I - Nº do SNT 1 01 01 PR 20
+
+II - membro: Rafael de Souza Piné, nefrologista, CRM 34555.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 5/SAS/MS, de 2 de janeiro de 2017, publicada no Diário Oficial da União nº 5, de 6 de janeiro de 2017, Seção 1, página 33, os membros a seguir:
 
@@ -51,7 +57,11 @@ RETIRADA DE ÓRGÃOS E TECIDOS: 24.20
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 71 16 RJ 52</p><p>II - membro: Graça Kirie Silva, cirurgia geral, CRM 52621056;</p><p>III - membro: Moacyr Simas Moreira, urologia, CRM 52848182.</p></td></tr></table>
+I - Nº do SNT 1 71 16 RJ 52
+
+II - membro: Graça Kirie Silva, cirurgia geral, CRM 52621056;
+
+III - membro: Moacyr Simas Moreira, urologia, CRM 52848182.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

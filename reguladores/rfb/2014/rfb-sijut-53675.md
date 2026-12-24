@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53675/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53675/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53675"
-sha256_texto: "0ed5fe9c380b958a9b4598a3b6484356201db46bb6b3f8d359640c88afc4a181"
+sha256_texto: "faba7fa5fbb010973a4655ac88480c1b43b7e316c8a664d3ae776476b4adc293"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 99, de 26 de junho de 2014
@@ -25,7 +25,9 @@ A INSPETORA-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM CÁCERES-MT, no 
 
 **Art. 1°** Suspender, a pedido do interessado, do Registro de Despachante Aduaneiro a seguinte inscrição, por prazo indeterminado:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>N°  			de inscrição</p>  		</td>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1D.00.057</p>  		</td>  		<td>  			<p>Salvador  			Laureano de Assunção</p>  		</td>  		<td>  			<p>073.998.121-87</p>  		</td>  		<td>  			<p>13150.000048/00-47</p>  		</td>  	</tr>  </table>
+| N° de inscrição | Nome | CPF | Processo |
+| --- | --- | --- | --- |
+| 1D.00.057 | Salvador Laureano de Assunção | 073.998.121-87 | 13150.000048/00-47 |
 
 **Art. 2°** Este Ato entra em vigor na data de sua publicação.
 

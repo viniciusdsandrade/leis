@@ -27,11 +27,23 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 I - os itens 3, 4 e 5, no campo referente ao Estado de Alagoas:
 
-<table><tr></tr><tr><td rowspan="1" colspan="5"><p>Unidade Federada: ALAGOAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>ITEM</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>CNPJ</p></td><td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td><td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>AL</p></td><td rowspan="1" colspan="1"><p>69.983.484/0001-32</p></td><td rowspan="1" colspan="1"><p>24084153-0</p></td><td rowspan="1" colspan="1"><p>GÁS DE ALAGOAS S/A - ALGÁS</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>AL</p></td><td rowspan="1" colspan="1"><p>06.248.349/0014-48</p></td><td rowspan="1" colspan="1"><p>24209792-8</p></td><td rowspan="1" colspan="1"><p>TRANSPORTADORA ASSOCIADA DE GÁS S/A - TAG</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>AL</p></td><td rowspan="1" colspan="1"><p>06.248.349/0024-10</p></td><td rowspan="1" colspan="1"><p>24211710-4</p></td><td rowspan="1" colspan="1"><p>TRANSPORTADORA ASSOCIADA DE GÁS S/A - TAG</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: ALAGOAS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>3</td><td>AL</td><td>69.983.484/0001-32</td><td>24084153-0</td><td>GÁS DE ALAGOAS S/A - ALGÁS</td></tr>
+<tr><td>4</td><td>AL</td><td>06.248.349/0014-48</td><td>24209792-8</td><td>TRANSPORTADORA ASSOCIADA DE GÁS S/A - TAG</td></tr>
+<tr><td>5</td><td>AL</td><td>06.248.349/0024-10</td><td>24211710-4</td><td>TRANSPORTADORA ASSOCIADA DE GÁS S/A - TAG</td></tr>
+</table>
 
 II - o item 15, no campo referente ao Estado de São Paulo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="5"><p>Unidade Federada: SÃO PAULO</p></td></tr><tr><td rowspan="1" colspan="1"><p>ITEM</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>CNPJ</p></td><td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td><td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>19.046.324/0001-99</p></td><td rowspan="1" colspan="1"><p>142.895.540.111</p></td><td rowspan="1" colspan="1"><p>COMPASS COMERCIALIZAÇÃO S.A.</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>15</td><td>SP</td><td>19.046.324/0001-99</td><td>142.895.540.111</td><td>COMPASS COMERCIALIZAÇÃO S.A.</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

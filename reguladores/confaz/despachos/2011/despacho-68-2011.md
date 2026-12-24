@@ -25,6 +25,8 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 68 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que está habilitado a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) oseguinte estabelecimento:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      FLASHCRED PRODUTOS E SERVIÇOS LTDA     </p>     <p>      ME     </p>    </td>    <td>     <p>      01.647.481/0001-94     </p>    </td>    <td>     <p>      Rua argentina, 26 – Centro     </p>     <p>      Águas de Lindóia - SP     </p>     <p>      CEP: 13.940-000     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| FLASHCRED PRODUTOS E SERVIÇOS LTDA<br>ME | 01.647.481/0001-94 | Rua argentina, 26 – Centro<br>Águas de Lindóia - SP<br>CEP: 13.940-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

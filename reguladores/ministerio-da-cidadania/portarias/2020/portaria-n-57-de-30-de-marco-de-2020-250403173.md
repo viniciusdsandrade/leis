@@ -29,4 +29,7 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>147066</p></td><td><p>Comida de Afeto: Lembranças Embaladas Para Viagem</p></td><td><p>CGC-CSA Consultoria e Assessoria LTDA - ME</p></td><td><p>Produção, edição e publicação de um livro e de um vídeo documentário acerca de lembranças despertadas pela culinária brasileira.</p></td><td><p>286.602,24</p></td></tr><tr><td><p>136931</p></td><td><p>Choro entre Amigos</p></td><td><p>Diego Coelho Vieira</p></td><td><p>Lançamento do CD instrumental Choro entre Amigos do duo Entre Amigos</p></td><td><p>32.065,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 147066 | Comida de Afeto: Lembranças Embaladas Para Viagem | CGC-CSA Consultoria e Assessoria LTDA - ME | Produção, edição e publicação de um livro e de um vídeo documentário acerca de lembranças despertadas pela culinária brasileira. | 286.602,24 |
+| 136931 | Choro entre Amigos | Diego Coelho Vieira | Lançamento do CD instrumental Choro entre Amigos do duo Entre Amigos | 32.065,00 |

@@ -25,6 +25,9 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. EscolaPolitécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     TK2000 SISTEMAS EVOLUIDOS LTDA           </p><p></p>            </td>   <td>    <p>     08.318.199/0001-02    </p>   </td>   <td>    <p>           Laudo de Análise Funcional de PAF-ECF número: POL0062014, nome:,  IMPERIUM, versão: 2014.1, código MD-5:      </p><p></p>             <p>           24E88F3241282DDC9AD2465F6E8C51BE *IMPERIUM      </p><p></p>            </td>  </tr><tr><td>    <p>     Autocom Informática Sistemas &amp; Automação -  EIRELI - EPP    </p>   </td>   <td>    <p>     80.449.374/0001-28    </p>   </td>   <td>    <p>           Laudo de Análise Funcional de PAF-ECF número: POL0072014, nome:, ALL  COMMERCE ECF, versão: 04.00.00, código MD-5:      </p><p></p>             <p>           4D895E2500F8F1F9BB5538548A3AF1BB *PAFECF      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TK2000 SISTEMAS EVOLUIDOS LTDA | 08.318.199/0001-02 | Laudo de Análise Funcional de PAF-ECF número: POL0062014, nome:, IMPERIUM, versão: 2014.1, código MD-5:<br>24E88F3241282DDC9AD2465F6E8C51BE \*IMPERIUM |
+| Autocom Informática Sistemas &amp; Automação - EIRELI - EPP | 80.449.374/0001-28 | Laudo de Análise Funcional de PAF-ECF número: POL0072014, nome:, ALL COMMERCE ECF, versão: 04.00.00, código MD-5:<br>4D895E2500F8F1F9BB5538548A3AF1BB \*PAFECF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

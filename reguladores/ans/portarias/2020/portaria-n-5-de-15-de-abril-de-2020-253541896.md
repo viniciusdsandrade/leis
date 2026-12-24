@@ -43,20 +43,49 @@ Planos de trabalho
 
 I - Coordenadoria de Ajustamento de Conduta - COAJU/ASSNT/DIRAD/DIFIS
 
-<table><tr></tr><tr><td><p>PERIODO DO TELETRABALHO:</p></td><td><p>01/2020 a 03/2020</p></td></tr><tr><td><p>Nº DO PLANO DE TRABALHO</p></td><td><p>UNIDADE ADMNISTRATIVA</p></td><td><p>Nº DE SERVIDORES PARTICIPANTES</p></td><td><p>RESULTADO ALCANÇADO</p></td></tr><tr><td><p>1</p></td><td><p>COAJU</p></td><td><p>2</p></td><td><p>116,56%</p></td></tr></table>
+| PERIODO DO TELETRABALHO: | 01/2020 a 03/2020 |  |  |
+| --- | --- | --- | --- |
+| Nº DO PLANO DE TRABALHO | UNIDADE ADMNISTRATIVA | Nº DE SERVIDORES PARTICIPANTES | RESULTADO ALCANÇADO |
+| 1 | COAJU | 2 | 116,56% |
 
 II - Coordenadoria de Assuntos Normativos e Institucionais - COANI/ASSNT/DIRAD/DIFIS
 
-<table><tr></tr><tr><td><p>PERIODO DO TELETRABALHO:</p></td><td><p>01/2020 a 03/2020</p></td></tr><tr><td><p>Nº DO PLANO DE TRABALHO</p></td><td><p>UNIDADE ADMNISTRATIVA</p></td><td><p>Nº DE SERVIDORES PARTICIPANTES</p></td><td><p>RESULTADO ALCANÇADO</p></td></tr><tr><td><p>1</p></td><td><p>COANI</p></td><td><p>1</p></td><td><p>108,33%</p></td></tr></table>
+| PERIODO DO TELETRABALHO: | 01/2020 a 03/2020 |  |  |
+| --- | --- | --- | --- |
+| Nº DO PLANO DE TRABALHO | UNIDADE ADMNISTRATIVA | Nº DE SERVIDORES PARTICIPANTES | RESULTADO ALCANÇADO |
+| 1 | COANI | 1 | 108,33% |
 
 1.2. Assessoria de Informação - ASSIF/DIRAD/DIFIS
 
-<table><tr></tr><tr><td><p>PERIODO DO TELETRABALHO:</p></td><td><p>01/2020 a 03/2020</p></td></tr><tr><td><p>Nº DO PLANO DE TRABALHO</p></td><td><p>UNIDADE ADMNISTRATIVA</p></td><td><p>Nº DE SERVIDORES PARTICIPANTES</p></td><td><p>RESULTADO ALCANÇADO</p></td></tr><tr><td><p>1</p></td><td><p>ASSIF</p></td><td><p>1</p></td><td><p>117,19%</p><p></p></td></tr></table>
+| PERIODO DO TELETRABALHO: | 01/2020 a 03/2020 |  |  |
+| --- | --- | --- | --- |
+| Nº DO PLANO DE TRABALHO | UNIDADE ADMNISTRATIVA | Nº DE SERVIDORES PARTICIPANTES | RESULTADO ALCANÇADO |
+| 1 | ASSIF | 1 | 117,19% |
 
 1.3 - Assessoria de Sistemas - ASSIS/DIRAD/DIFIS
 
-<table><tr></tr><tr><td><p>PERIODO DO TELETRABALHO:</p></td><td><p>01/2020 a 03/2020</p></td></tr><tr><td><p>Nº DO PLANO DE TRABALHO</p></td><td><p>UNIDADE ADMNISTRATIVA</p></td><td><p>Nº DE SERVIDORES PARTICIPANTES</p></td><td><p>RESULTADO ALCANÇADO</p></td></tr><tr><td><p>1</p></td><td><p>ASSIS</p></td><td><p>1</p></td><td><p>124,03%</p></td></tr></table>
+| PERIODO DO TELETRABALHO: | 01/2020 a 03/2020 |  |  |
+| --- | --- | --- | --- |
+| Nº DO PLANO DE TRABALHO | UNIDADE ADMNISTRATIVA | Nº DE SERVIDORES PARTICIPANTES | RESULTADO ALCANÇADO |
+| 1 | ASSIS | 1 | 124,03% |
 
 1.4 - Gerência-Geral de Operações Fiscalizatórias - GGOFI/DIRAD/DIFIS
 
-<table><tr></tr><tr><td><p>PERIODO DO TELETRABALHO:</p></td><td><p>01/2020 a 03/2020</p></td></tr><tr><td><p>Nº DO PLANO DE TRABALHO</p></td><td><p>UNIDADE ADMNISTRATIVA</p></td><td><p>Nº DE SERVIDORES PARTICIPANTES</p></td><td><p>RESULTADO ALCANÇADO</p></td></tr><tr><td><p>1</p></td><td><p>GEPJI</p></td><td><p>13</p></td><td><p>119,51%</p></td></tr><tr><td><p>2</p></td><td><p>NÚCLEO - BA</p></td><td><p>7</p></td><td><p>140,45%</p></td></tr><tr><td><p>3</p></td><td><p>NÚCLEO - CE</p></td><td><p>2</p></td><td><p>133,31%</p></td></tr><tr><td><p>4</p></td><td><p>NÚCLEO - DF</p></td><td><p>5</p></td><td><p>140,22%</p></td></tr><tr><td><p>5</p></td><td><p>NÚCLEO - MT</p></td><td><p>1</p></td><td><p>164,14%</p></td></tr><tr><td><p>6</p></td><td><p>NÚCLEO - PA</p></td><td><p>4</p></td><td><p>134,67%</p></td></tr><tr><td><p>7</p></td><td><p>NÚCLEO - PE</p></td><td><p>10</p></td><td><p>137,64%</p></td></tr><tr><td><p>8</p></td><td><p>NÚCLEO - PR</p></td><td><p>3</p></td><td><p>147,62%</p></td></tr><tr><td><p>9</p></td><td><p>NÚCLEO - RJ</p></td><td><p>3</p></td><td><p>181,89%</p></td></tr><tr><td><p>10</p></td><td><p>NÚCLEO - RP</p></td><td><p>3</p></td><td><p>132,06%</p></td></tr><tr><td><p>11</p></td><td><p>NÚCLEO - RS</p></td><td><p>2</p></td><td><p>138,41%</p></td></tr><tr><td><p>12</p></td><td><p>NÚCLEO - SP</p></td><td><p>8</p></td><td><p>149,91%</p></td></tr><tr><td><p>13</p></td><td><p>COMEA</p></td><td><p>21</p></td><td><p>103,19%</p></td></tr><tr><td><p>14</p></td><td><p>COTNA</p></td><td><p>21</p></td><td><p>102,80%</p></td></tr><tr><td><p>15</p></td><td><p>COCEN</p></td><td><p>5</p></td><td><p>109,64%</p></td></tr></table>
+| PERIODO DO TELETRABALHO: | 01/2020 a 03/2020 |  |  |
+| --- | --- | --- | --- |
+| Nº DO PLANO DE TRABALHO | UNIDADE ADMNISTRATIVA | Nº DE SERVIDORES PARTICIPANTES | RESULTADO ALCANÇADO |
+| 1 | GEPJI | 13 | 119,51% |
+| 2 | NÚCLEO - BA | 7 | 140,45% |
+| 3 | NÚCLEO - CE | 2 | 133,31% |
+| 4 | NÚCLEO - DF | 5 | 140,22% |
+| 5 | NÚCLEO - MT | 1 | 164,14% |
+| 6 | NÚCLEO - PA | 4 | 134,67% |
+| 7 | NÚCLEO - PE | 10 | 137,64% |
+| 8 | NÚCLEO - PR | 3 | 147,62% |
+| 9 | NÚCLEO - RJ | 3 | 181,89% |
+| 10 | NÚCLEO - RP | 3 | 132,06% |
+| 11 | NÚCLEO - RS | 2 | 138,41% |
+| 12 | NÚCLEO - SP | 8 | 149,91% |
+| 13 | COMEA | 21 | 103,19% |
+| 14 | COTNA | 21 | 102,80% |
+| 15 | COCEN | 5 | 109,64% |

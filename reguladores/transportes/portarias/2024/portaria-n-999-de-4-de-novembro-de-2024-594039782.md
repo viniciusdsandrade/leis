@@ -35,14 +35,27 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Acre</p><p>Processo nº 50000.031376/2023-39</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Acre
+
+Processo nº 50000.031376/2023-39
 
 2ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação do Empreendimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Conservação, Manutenção e Recuperação de Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Proposta Aprovada da 2ª Alteração 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conservação, Manutenção e Recuperação de Rodovias</p></td>      <td rowspan="1" colspan="1"><p>2.677.911,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>2.677.911,50</p></td>     </tr>    </tbody>   </table>
+| Programa de Conservação, Manutenção e Recuperação de Rodovias | Proposta Aprovada da 2ª Alteração 2024 |
+| --- | --- |
+| Investimento | Valor R$ |
+| Conservação, Manutenção e Recuperação de Rodovias | 2.677.911,50 |
+| Total do Programa | 2.677.911,50 |
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Programa de Conservação, Manutenção e Recuperação de Rodovias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação / Programa</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total Programa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conservação, Manutenção e Recuperação de Rodovias</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>2.677.911,50</p></td>      <td rowspan="1" colspan="1"><p>2.677.911,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>2.677.911,50</p></td>      <td rowspan="1" colspan="1"><p>2.677.911,50</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Programa de Conservação, Manutenção e Recuperação de Rodovias</td></tr>
+<tr><td>Discriminação / Programa</td><td colspan="4">Trimestre</td><td>Total Programa</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Conservação, Manutenção e Recuperação de Rodovias</td><td>-</td><td>-</td><td>-</td><td>2.677.911,50</td><td>2.677.911,50</td></tr>
+<tr><td>Total do Programa</td><td>-</td><td>-</td><td>-</td><td>2.677.911,50</td><td>2.677.911,50</td></tr>
+</table>

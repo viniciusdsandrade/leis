@@ -23,11 +23,17 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional especial no valor de R$ 30.000,00 (trinta mil reais) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>SUPLEMENTAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.012</p></td>      <td rowspan="1" colspan="1"><p>MATERIAIS MANUT. DE BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>30.0<strong>00,00</strong></p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | **DESCRIÇÃO** | **SUPLEMENTAÇÃO** |
+| --- | --- | --- |
+| 6.3.1.3.01.01.012 | MATERIAIS MANUT. DE BENS IMÓVEIS | 30.000,00 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 30.0**00,00** |
 
 **Art. 2º** - Os recursos para cobertura deste crédito especial é com fonte de recursos proveniente da anulação/suplementação de dotação orçamentária.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULAÇÃ<strong>O</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>EQUIPAMENTOS PROCES DE DADOS</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL<strong>ANULAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>30.000,00</strong></p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃ**O** |
+| --- | --- | --- |
+| 6.3.2.1.03.01.006 | EQUIPAMENTOS PROCES DE DADOS | 30.000,00 |
+|  | TOTAL**ANULAÇÃO** | **30.000,00** |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

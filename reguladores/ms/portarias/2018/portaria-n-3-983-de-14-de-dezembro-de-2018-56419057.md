@@ -27,7 +27,13 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitada a Unidade de Internação em Cuidados Prolongados-UCP, com um módulo de 25 leitos, no estabelecimento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>09.08 - Unidade de Internação em Cuidados Prolongados - UCP</p></td></tr><tr><td><p>Estado / Município</p></td><td><p>SP / Marília</p></td></tr><tr><td><p>Hospital</p></td><td><p>Associação Beneficente Hospital Universitário de Marília</p></td></tr><tr><td><p>Nº leitos</p></td><td><p>25</p></td></tr><tr><td><p>CNES</p></td><td><p>5860490</p></td></tr><tr><td><p>CNPJ</p></td><td><p>09.528.436/0001-22</p></td></tr></table>
+| Código | 09.08 - Unidade de Internação em Cuidados Prolongados - UCP |
+| --- | --- |
+| Estado / Município | SP / Marília |
+| Hospital | Associação Beneficente Hospital Universitário de Marília |
+| Nº leitos | 25 |
+| CNES | 5860490 |
+| CNPJ | 09.528.436/0001-22 |
 
 **Parágrafo único.** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/SAS/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação n° 6/GM/MS, de 28 de setembro de 2017, Capítulo II, Seção XI, art. 948 a 966, terão suspensos os efeitos de seu cadastramento.
 

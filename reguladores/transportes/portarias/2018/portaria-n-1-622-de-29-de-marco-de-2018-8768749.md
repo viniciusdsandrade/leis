@@ -21,7 +21,13 @@ A DIRETORIA COLEGIADA DO DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES 
 
 **Art. 1º.** APROVAR o Cronograma para Elaboração da Proposta Orçamentária do DNIT para o exercício de 2019, conforme Relato n.º 27/2018/DPP/DNIT SEDE, referente à 11ª Reunião da Diretoria Colegiada, realizada no dia 21/03/2018, segundo quadro abaixo:
 
-<table><tr></tr><tr><td><p>Etapa</p></td><td><p>Descrição</p></td><td><p>Prazo</p></td></tr><tr><td><p>I</p></td><td><p>Consolidação das Propostas das SR´s pela CGPLAN/DPP através do Fórum 2018</p></td><td><p>29/03/2018</p></td></tr><tr><td><p>II</p></td><td><p>Envio da Proposta das Diretorias à CGPLAN/DPP para consolidação</p></td><td><p>06/04/2018</p></td></tr><tr><td><p>III</p></td><td><p>Encaminhamento da Proposta Consolidada, em sequência, à Diretoria Colegiada e ao Ministério dos Transportes (MT)</p></td><td><p>10/04/2018</p></td></tr><tr><td><p>IV</p></td><td><p>Readequação da Proposta ao limite orçamentário definido pelo MT com submissão: Diretoria Colegiada, Conselho de Administração e MT</p></td><td><p>24/07/2018</p></td></tr><tr><td><p>V</p></td><td><p>Encaminhamento da Proposta adequada ao limite ao MT para elaboração do PLOA 2019</p></td><td><p>26/07/2018</p></td></tr></table>
+| Etapa | Descrição | Prazo |
+| --- | --- | --- |
+| I | Consolidação das Propostas das SR´s pela CGPLAN/DPP através do Fórum 2018 | 29/03/2018 |
+| II | Envio da Proposta das Diretorias à CGPLAN/DPP para consolidação | 06/04/2018 |
+| III | Encaminhamento da Proposta Consolidada, em sequência, à Diretoria Colegiada e ao Ministério dos Transportes (MT) | 10/04/2018 |
+| IV | Readequação da Proposta ao limite orçamentário definido pelo MT com submissão: Diretoria Colegiada, Conselho de Administração e MT | 24/07/2018 |
+| V | Encaminhamento da Proposta adequada ao limite ao MT para elaboração do PLOA 2019 | 26/07/2018 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

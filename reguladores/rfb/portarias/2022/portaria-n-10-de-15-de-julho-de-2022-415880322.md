@@ -23,7 +23,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL/RS, no uso d
 
 **Art. 1o** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5o da Lei no 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme proposta formalizada constante nos processos administrativos de representação a seguir indicados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>DT. EFEITO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>94.660.883/0001-00</p></td>      <td rowspan="1" colspan="1"><p>ELIETE DO CARMO GRETHE NEGRI</p></td>      <td rowspan="1" colspan="1"><p>11070.731533/2022-43</p></td>      <td rowspan="1" colspan="1"><p>01/08/2022</p></td>     </tr>    </tbody>   </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 94.660.883/0001-00 | ELIETE DO CARMO GRETHE NEGRI | 11070.731533/2022-43 | 01/08/2022 |
 
 **Art. 2o** Esta Portaria entra em vigor na data de sua publicação.
 

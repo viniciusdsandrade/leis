@@ -21,7 +21,9 @@ A Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuiç�
 
 **Art. 1º** Fica reconhecido pela Agência Nacional de Vigilância Sanitária (Anvisa), para realização de Auditorias Regulatórias em estabelecimentos fabris de produtos para saúde, o seguinte Organismo Auditor:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da empresa: Intertek Testing Services NA Inc.</p><p></p></td>      <td rowspan="1" colspan="1"><p> Número de identificação DUNS:  827032272</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço: 900 Chelmsford St Suite 301-3, Lowell, MA 01851, Estados Unidos da América</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo:  25351.907540/2021-08</p><p></p></td>     </tr>    </tbody>   </table>
+| Nome da empresa: Intertek Testing Services NA Inc. | Número de identificação DUNS: 827032272 |
+| --- | --- |
+| Endereço: 900 Chelmsford St Suite 301-3, Lowell, MA 01851, Estados Unidos da América | Nº do Processo: 25351.907540/2021-08 |
 
 **Art. 2º** O Organismo Auditor reconhecido deve assegurar livre acesso aos técnicos da Anvisa às suas dependências, documentos e registros para realização de avaliações, quando assim for necessário, para averiguar a devida observância aos requisitos regulatórios aplicáveis ao escopo de sua atuação. Art. 3º Este reconhecimento é condicionado ao cumprimento dos requisitos estabelecidos no Programa MDSAP e tem validade até 23 de fevereiro de 2025, podendo ser revogado ou renovado a critério da Anvisa. Art. 4º Esta Resolução entra em vigor na data de sua publicação, com efeitos retroativos a contar de 4 de janeiro de 2021.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46885/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46885/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46885"
-sha256_texto: "6441ad904cb3a634666a2c81db16c18d0690189570428010567b31c7ed7ad855"
+sha256_texto: "1435c7cb58946c527b2fad5667664b1e9f1529d52b3163942e85ff2506822507"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 192, de 9 de outubro de 2013
@@ -25,6 +25,8 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituto da Seção de Programação, Avalia�
 
 Autorizar o fornecimento de 1.440 (mil, quatrocentos e quarenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de  Unidades </p>    </td>   </tr>   <tr>    <td>    <p>WHISKY CHIVAS RE-GAL 25 YO </p>    </td>    <td>    <p>Caixas de 3 garrafas de 700    ml, 40 %, idade 25 anos. </p>    </td>    <td>    <p>30 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| WHISKY CHIVAS RE-GAL 25 YO | Caixas de 3 garrafas de 700 ml, 40 %, idade 25 anos. | 30 |
 
 DANIEL DE SOUZA TRIGUEIRO

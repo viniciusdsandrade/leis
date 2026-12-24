@@ -17,4 +17,251 @@ baixado_em: 2026-10-27
 
 UF: Goiás
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>ORDEM</p> 			</td> 			<td> 			<p>MUNICÍPIOS</p> 			</td> 			<td> 			<p>POPULAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>0001</p> 			</td> 			<td> 			<p>Abadia de Goiás</p> 			</td> 			<td> 			<p>8.773</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0002</p> 			</td> 			<td> 			<p>Abadiânia</p> 			</td> 			<td> 			<p>20.042</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0003</p> 			</td> 			<td> 			<p>Acreúna</p> 			</td> 			<td> 			<p>22.366</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0004</p> 			</td> 			<td> 			<p>Adelândia</p> 			</td> 			<td> 			<p>2.516</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0005</p> 			</td> 			<td> 			<p>Água Fria de Goiás</p> 			</td> 			<td> 			<p>5.735</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0006</p> 			</td> 			<td> 			<p>Água Limpa</p> 			</td> 			<td> 			<p>1.850</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0007</p> 			</td> 			<td> 			<p>Águas Lindas de Goiás</p> 			</td> 			<td> 			<p>212.440</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0008</p> 			</td> 			<td> 			<p>Alexânia</p> 			</td> 			<td> 			<p>27.653</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0009</p> 			</td> 			<td> 			<p>Aloândia</p> 			</td> 			<td> 			<p>1.995</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0010</p> 			</td> 			<td> 			<p>Alto Horizonte</p> 			</td> 			<td> 			<p>6.414</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0011</p> 			</td> 			<td> 			<p>Alto Paraíso de Goiás</p> 			</td> 			<td> 			<p>7.624</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0012</p> 			</td> 			<td> 			<p>Alvorada do Norte</p> 			</td> 			<td> 			<p>8.660</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0013</p> 			</td> 			<td> 			<p>Amaralina</p> 			</td> 			<td> 			<p>3.812</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0014</p> 			</td> 			<td> 			<p>Americano do Brasil</p> 			</td> 			<td> 			<p>6.111</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0015</p> 			</td> 			<td> 			<p>Amorinópolis</p> 			</td> 			<td> 			<p>3.126</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0016</p> 			</td> 			<td> 			<p>Anápolis</p> 			</td> 			<td> 			<p>386.923</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0017</p> 			</td> 			<td> 			<p>Anhanguera</p> 			</td> 			<td> 			<p>1.149</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0018</p> 			</td> 			<td> 			<p>Anicuns</p> 			</td> 			<td> 			<p>21.850</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0019</p> 			</td> 			<td> 			<p>Aparecida de Goiânia</p> 			</td> 			<td> 			<p>578.179</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0020</p> 			</td> 			<td> 			<p>Aparecida do Rio Doce</p> 			</td> 			<td> 			<p>2.474</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0021</p> 			</td> 			<td> 			<p>Aporé</p> 			</td> 			<td> 			<p>4.198</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0022</p> 			</td> 			<td> 			<p>Araçu</p> 			</td> 			<td> 			<p>3.522</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0023</p> 			</td> 			<td> 			<p>Aragarças</p> 			</td> 			<td> 			<p>20.118</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0024</p> 			</td> 			<td> 			<p>Aragoiânia</p> 			</td> 			<td> 			<p>10.308</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0025</p> 			</td> 			<td> 			<p>Araguapaz</p> 			</td> 			<td> 			<p>7.770</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0026</p> 			</td> 			<td> 			<p>Arenópolis</p> 			</td> 			<td> 			<p>2.612</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0027</p> 			</td> 			<td> 			<p>Aruanã</p> 			</td> 			<td> 			<p>9.875</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0028</p> 			</td> 			<td> 			<p>Aurilândia</p> 			</td> 			<td> 			<p>3.120</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0029</p> 			</td> 			<td> 			<p>Avelinópolis</p> 			</td> 			<td> 			<p>2.417</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0030</p> 			</td> 			<td> 			<p>Baliza</p> 			</td> 			<td> 			<p>5.138</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0031</p> 			</td> 			<td> 			<p>Barro Alto</p> 			</td> 			<td> 			<p>11.167</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0032</p> 			</td> 			<td> 			<p>Bela Vista de Goiás</p> 			</td> 			<td> 			<p>29.975</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0033</p> 			</td> 			<td> 			<p>Bom Jardim de Goiás</p> 			</td> 			<td> 			<p>8.841</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0034</p> 			</td> 			<td> 			<p>Bom Jesus de Goiás</p> 			</td> 			<td> 			<p>25.216</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0035</p> 			</td> 			<td> 			<p>Bonfinópolis</p> 			</td> 			<td> 			<p>9.706</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0036</p> 			</td> 			<td> 			<p>Bonópolis</p> 			</td> 			<td> 			<p>4.405</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0037</p> 			</td> 			<td> 			<p>Brazabrantes</p> 			</td> 			<td> 			<p>3.703</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0038</p> 			</td> 			<td> 			<p>Britânia</p> 			</td> 			<td> 			<p>5.779</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0039</p> 			</td> 			<td> 			<p>Buriti Alegre</p> 			</td> 			<td> 			<p>9.459</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0040</p> 			</td> 			<td> 			<p>Buriti de Goiás</p> 			</td> 			<td> 			<p>2.488</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0041</p> 			</td> 			<td> 			<p>Buritinópolis</p> 			</td> 			<td> 			<p>3.292</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0042</p> 			</td> 			<td> 			<p>Cabeceiras</p> 			</td> 			<td> 			<p>7.993</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0043</p> 			</td> 			<td> 			<p>Cachoeira Alta</p> 			</td> 			<td> 			<p>12.484</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0044</p> 			</td> 			<td> 			<p>Cachoeira de Goiás</p> 			</td> 			<td> 			<p>1.351</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0045</p> 			</td> 			<td> 			<p>Cachoeira Dourada</p> 			</td> 			<td> 			<p>8.067</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0046</p> 			</td> 			<td> 			<p>Caçu</p> 			</td> 			<td> 			<p>16.009</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0047</p> 			</td> 			<td> 			<p>Caiapônia</p> 			</td> 			<td> 			<p>18.913</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0048</p> 			</td> 			<td> 			<p>Caldas Novas</p> 			</td> 			<td> 			<p>91.162</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0049</p> 			</td> 			<td> 			<p>Caldazinha</p> 			</td> 			<td> 			<p>3.804</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0050</p> 			</td> 			<td> 			<p>Campestre de Goiás</p> 			</td> 			<td> 			<p>3.630</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0051</p> 			</td> 			<td> 			<p>Campinaçu</p> 			</td> 			<td> 			<p>3.640</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0052</p> 			</td> 			<td> 			<p>Campinorte</p> 			</td> 			<td> 			<p>12.626</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0053</p> 			</td> 			<td> 			<p>Campo Alegre de Goiás</p> 			</td> 			<td> 			<p>7.589</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0054</p> 			</td> 			<td> 			<p>Campo Limpo de Goiás</p> 			</td> 			<td> 			<p>7.789</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0055</p> 			</td> 			<td> 			<p>Campos Belos</p> 			</td> 			<td> 			<p>19.887</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0056</p> 			</td> 			<td> 			<p>Campos Verdes</p> 			</td> 			<td> 			<p>2.141</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0057</p> 			</td> 			<td> 			<p>Carmo do Rio Verde</p> 			</td> 			<td> 			<p>10.082</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0058</p> 			</td> 			<td> 			<p>Castelândia</p> 			</td> 			<td> 			<p>3.435</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0059</p> 			</td> 			<td> 			<p>Catalão</p> 			</td> 			<td> 			<p>108.823</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0060</p> 			</td> 			<td> 			<p>Caturaí</p> 			</td> 			<td> 			<p>5.070</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0061</p> 			</td> 			<td> 			<p>Cavalcante</p> 			</td> 			<td> 			<p>9.709</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0062</p> 			</td> 			<td> 			<p>Ceres</p> 			</td> 			<td> 			<p>22.191</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0063</p> 			</td> 			<td> 			<p>Cezarina</p> 			</td> 			<td> 			<p>8.606</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0064</p> 			</td> 			<td> 			<p>Chapadão do Céu</p> 			</td> 			<td> 			<p>10.167</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0065</p> 			</td> 			<td> 			<p>Cidade Ocidental</p> 			</td> 			<td> 			<p>71.376</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0066</p> 			</td> 			<td> 			<p>Cocalzinho de Goiás</p> 			</td> 			<td> 			<p>20.240</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0067</p> 			</td> 			<td> 			<p>Colinas do Sul</p> 			</td> 			<td> 			<p>3.382</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0068</p> 			</td> 			<td> 			<p>Córrego do Ouro</p> 			</td> 			<td> 			<p>2.327</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0069</p> 			</td> 			<td> 			<p>Corumbá de Goiás</p> 			</td> 			<td> 			<p>11.110</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0070</p> 			</td> 			<td> 			<p>Corumbaíba</p> 			</td> 			<td> 			<p>9.723</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0071</p> 			</td> 			<td> 			<p>Cristalina</p> 			</td> 			<td> 			<p>58.997</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0072</p> 			</td> 			<td> 			<p>Cristianópolis</p> 			</td> 			<td> 			<p>2.966</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0073</p> 			</td> 			<td> 			<p>Crixás</p> 			</td> 			<td> 			<p>16.949</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0074</p> 			</td> 			<td> 			<p>Cromínia</p> 			</td> 			<td> 			<p>3.486</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0075</p> 			</td> 			<td> 			<p>Cumari</p> 			</td> 			<td> 			<p>2.854</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0076</p> 			</td> 			<td> 			<p>Damianópolis</p> 			</td> 			<td> 			<p>3.311</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0077</p> 			</td> 			<td> 			<p>Damolândia</p> 			</td> 			<td> 			<p>2.938</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0078</p> 			</td> 			<td> 			<p>Davinópolis</p> 			</td> 			<td> 			<p>2.094</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0079</p> 			</td> 			<td> 			<p>Diorama</p> 			</td> 			<td> 			<p>2.484</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0080</p> 			</td> 			<td> 			<p>Divinópolis de Goiás</p> 			</td> 			<td> 			<p>4.804</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0081</p> 			</td> 			<td> 			<p>Doverlândia</p> 			</td> 			<td> 			<p>7.322</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0082</p> 			</td> 			<td> 			<p>Edealina</p> 			</td> 			<td> 			<p>3.699</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0083</p> 			</td> 			<td> 			<p>Edéia</p> 			</td> 			<td> 			<p>12.372</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0084</p> 			</td> 			<td> 			<p>Estrela do Norte</p> 			</td> 			<td> 			<p>3.275</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0085</p> 			</td> 			<td> 			<p>Faina</p> 			</td> 			<td> 			<p>6.627</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0086</p> 			</td> 			<td> 			<p>Fazenda Nova</p> 			</td> 			<td> 			<p>5.637</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0087</p> 			</td> 			<td> 			<p>Firminópolis</p> 			</td> 			<td> 			<p>13.292</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0088</p> 			</td> 			<td> 			<p>Flores de Goiás</p> 			</td> 			<td> 			<p>16.557</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0089</p> 			</td> 			<td> 			<p>Formosa</p> 			</td> 			<td> 			<p>121.617</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0090</p> 			</td> 			<td> 			<p>Formoso</p> 			</td> 			<td> 			<p>4.248</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0091</p> 			</td> 			<td> 			<p>Gameleira de Goiás</p> 			</td> 			<td> 			<p>3.818</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0092</p> 			</td> 			<td> 			<p>Goianápolis</p> 			</td> 			<td> 			<p>11.231</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0093</p> 			</td> 			<td> 			<p>Goiandira</p> 			</td> 			<td> 			<p>5.600</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0094</p> 			</td> 			<td> 			<p>Goianésia</p> 			</td> 			<td> 			<p>70.084</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0095</p> 			</td> 			<td> 			<p>Goiânia</p> 			</td> 			<td> 			<p>1.516.113</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0096</p> 			</td> 			<td> 			<p>Goianira</p> 			</td> 			<td> 			<p>44.289</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0097</p> 			</td> 			<td> 			<p>Goiás</p> 			</td> 			<td> 			<p>22.645</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0098</p> 			</td> 			<td> 			<p>Goiatuba</p> 			</td> 			<td> 			<p>34.095</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0099</p> 			</td> 			<td> 			<p>Gouvelândia</p> 			</td> 			<td> 			<p>5.898</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0100</p> 			</td> 			<td> 			<p>Guapó</p> 			</td> 			<td> 			<p>14.209</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0101</p> 			</td> 			<td> 			<p>Guaraíta</p> 			</td> 			<td> 			<p>1.996</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0102</p> 			</td> 			<td> 			<p>Guarani de Goiás</p> 			</td> 			<td> 			<p>3.893</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0103</p> 			</td> 			<td> 			<p>Guarinos</p> 			</td> 			<td> 			<p>1.794</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0104</p> 			</td> 			<td> 			<p>Heitoraí</p> 			</td> 			<td> 			<p>3.724</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0105</p> 			</td> 			<td> 			<p>Hidrolândia</p> 			</td> 			<td> 			<p>21.706</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0106</p> 			</td> 			<td> 			<p>Hidrolina</p> 			</td> 			<td> 			<p>3.564</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0107</p> 			</td> 			<td> 			<p>Iaciara</p> 			</td> 			<td> 			<p>13.947</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0108</p> 			</td> 			<td> 			<p>Inaciolândia</p> 			</td> 			<td> 			<p>6.194</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0109</p> 			</td> 			<td> 			<p>Indiara</p> 			</td> 			<td> 			<p>15.611</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0110</p> 			</td> 			<td> 			<p>Inhumas</p> 			</td> 			<td> 			<p>52.866</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0111</p> 			</td> 			<td> 			<p>Ipameri</p> 			</td> 			<td> 			<p>26.985</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0112</p> 			</td> 			<td> 			<p>Ipiranga de Goiás</p> 			</td> 			<td> 			<p>2.893</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0113</p> 			</td> 			<td> 			<p>Iporá</p> 			</td> 			<td> 			<p>31.531</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0114</p> 			</td> 			<td> 			<p>Israelândia</p> 			</td> 			<td> 			<p>2.800</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0115</p> 			</td> 			<td> 			<p>Itaberaí</p> 			</td> 			<td> 			<p>42.900</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0116</p> 			</td> 			<td> 			<p>Itaguari</p> 			</td> 			<td> 			<p>4.676</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0117</p> 			</td> 			<td> 			<p>Itaguaru</p> 			</td> 			<td> 			<p>5.237</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0118</p> 			</td> 			<td> 			<p>Itajá</p> 			</td> 			<td> 			<p>4.539</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0119</p> 			</td> 			<td> 			<p>Itapaci</p> 			</td> 			<td> 			<p>22.981</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0120</p> 			</td> 			<td> 			<p>Itapirapuã</p> 			</td> 			<td> 			<p>4.997</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0121</p> 			</td> 			<td> 			<p>Itapuranga</p> 			</td> 			<td> 			<p>25.768</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0122</p> 			</td> 			<td> 			<p>Itarumã</p> 			</td> 			<td> 			<p>7.178</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0123</p> 			</td> 			<td> 			<p>Itauçu</p> 			</td> 			<td> 			<p>8.938</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0124</p> 			</td> 			<td> 			<p>Itumbiara</p> 			</td> 			<td> 			<p>104.742</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0125</p> 			</td> 			<td> 			<p>Ivolândia</p> 			</td> 			<td> 			<p>2.370</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0126</p> 			</td> 			<td> 			<p>Jandaia</p> 			</td> 			<td> 			<p>6.048</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0127</p> 			</td> 			<td> 			<p>Jaraguá</p> 			</td> 			<td> 			<p>50.511</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0128</p> 			</td> 			<td> 			<p>Jataí</p> 			</td> 			<td> 			<p>100.882</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0129</p> 			</td> 			<td> 			<p>Jaupaci</p> 			</td> 			<td> 			<p>2.879</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0130</p> 			</td> 			<td> 			<p>Jesúpolis</p> 			</td> 			<td> 			<p>2.490</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0131</p> 			</td> 			<td> 			<p>Joviânia</p> 			</td> 			<td> 			<p>7.387</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0132</p> 			</td> 			<td> 			<p>Jussara</p> 			</td> 			<td> 			<p>18.478</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0133</p> 			</td> 			<td> 			<p>Lagoa Santa</p> 			</td> 			<td> 			<p>1.588</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0134</p> 			</td> 			<td> 			<p>Leopoldo de Bulhões</p> 			</td> 			<td> 			<p>7.647</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0135</p> 			</td> 			<td> 			<p>Luziânia</p> 			</td> 			<td> 			<p>208.299</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0136</p> 			</td> 			<td> 			<p>Mairipotaba</p> 			</td> 			<td> 			<p>2.368</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0137</p> 			</td> 			<td> 			<p>Mambaí</p> 			</td> 			<td> 			<p>8.882</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0138</p> 			</td> 			<td> 			<p>Mara Rosa</p> 			</td> 			<td> 			<p>9.503</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0139</p> 			</td> 			<td> 			<p>Marzagão</p> 			</td> 			<td> 			<p>2.236</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0140</p> 			</td> 			<td> 			<p>Matrinchã</p> 			</td> 			<td> 			<p>4.351</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0141</p> 			</td> 			<td> 			<p>Maurilândia</p> 			</td> 			<td> 			<p>14.080</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0142</p> 			</td> 			<td> 			<p>Mimoso de Goiás</p> 			</td> 			<td> 			<p>2.597</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0143</p> 			</td> 			<td> 			<p>Minaçu</p> 			</td> 			<td> 			<p>29.070</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0144</p> 			</td> 			<td> 			<p>Mineiros</p> 			</td> 			<td> 			<p>66.801</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0145</p> 			</td> 			<td> 			<p>Moiporá</p> 			</td> 			<td> 			<p>1.529</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0146</p> 			</td> 			<td> 			<p>Monte Alegre de Goiás</p> 			</td> 			<td> 			<p>8.606</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0147</p> 			</td> 			<td> 			<p>Montes Claros de Goiás</p> 			</td> 			<td> 			<p>8.055</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0148</p> 			</td> 			<td> 			<p>Montividiu</p> 			</td> 			<td> 			<p>13.396</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0149</p> 			</td> 			<td> 			<p>Montividiu do Norte</p> 			</td> 			<td> 			<p>4.479</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0150</p> 			</td> 			<td> 			<p>Morrinhos</p> 			</td> 			<td> 			<p>46.136</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0151</p> 			</td> 			<td> 			<p>Morro Agudo de Goiás</p> 			</td> 			<td> 			<p>2.248</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0152</p> 			</td> 			<td> 			<p>Mossâmedes</p> 			</td> 			<td> 			<p>4.290</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0153</p> 			</td> 			<td> 			<p>Mozarlândia</p> 			</td> 			<td> 			<p>15.659</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0154</p> 			</td> 			<td> 			<p>Mundo Novo</p> 			</td> 			<td> 			<p>4.887</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0155</p> 			</td> 			<td> 			<p>Mutunópolis</p> 			</td> 			<td> 			<p>3.778</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0156</p> 			</td> 			<td> 			<p>Nazário</p> 			</td> 			<td> 			<p>9.142</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0157</p> 			</td> 			<td> 			<p>Nerópolis</p> 			</td> 			<td> 			<p>29.850</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0158</p> 			</td> 			<td> 			<p>Niquelândia</p> 			</td> 			<td> 			<p>46.388</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0159</p> 			</td> 			<td> 			<p>Nova América</p> 			</td> 			<td> 			<p>2.352</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0160</p> 			</td> 			<td> 			<p>Nova Aurora</p> 			</td> 			<td> 			<p>2.210</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0161</p> 			</td> 			<td> 			<p>Nova Crixás</p> 			</td> 			<td> 			<p>12.869</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0162</p> 			</td> 			<td> 			<p>Nova Glória</p> 			</td> 			<td> 			<p>8.164</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0163</p> 			</td> 			<td> 			<p>Nova Iguaçu de Goiás</p> 			</td> 			<td> 			<p>2.929</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0164</p> 			</td> 			<td> 			<p>Nova Roma</p> 			</td> 			<td> 			<p>3.264</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0165</p> 			</td> 			<td> 			<p>Nova Veneza</p> 			</td> 			<td> 			<p>9.853</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0166</p> 			</td> 			<td> 			<p>Novo Brasil</p> 			</td> 			<td> 			<p>2.913</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0167</p> 			</td> 			<td> 			<p>Novo Gama</p> 			</td> 			<td> 			<p>115.711</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0168</p> 			</td> 			<td> 			<p>Novo Planalto</p> 			</td> 			<td> 			<p>4.495</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0169</p> 			</td> 			<td> 			<p>Orizona</p> 			</td> 			<td> 			<p>15.615</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0170</p> 			</td> 			<td> 			<p>Ouro Verde de Goiás</p> 			</td> 			<td> 			<p>3.759</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0171</p> 			</td> 			<td> 			<p>Ouvidor</p> 			</td> 			<td> 			<p>6.667</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0172</p> 			</td> 			<td> 			<p>Padre Bernardo</p> 			</td> 			<td> 			<p>33.835</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0173</p> 			</td> 			<td> 			<p>Palestina de Goiás</p> 			</td> 			<td> 			<p>3.464</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0174</p> 			</td> 			<td> 			<p>Palmeiras de Goiás</p> 			</td> 			<td> 			<p>28.858</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0175</p> 			</td> 			<td> 			<p>Palmelo</p> 			</td> 			<td> 			<p>2.381</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0176</p> 			</td> 			<td> 			<p>Palminópolis</p> 			</td> 			<td> 			<p>3.585</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0177</p> 			</td> 			<td> 			<p>Panamá</p> 			</td> 			<td> 			<p>2.615</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0178</p> 			</td> 			<td> 			<p>Paranaiguara</p> 			</td> 			<td> 			<p>10.057</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0179</p> 			</td> 			<td> 			<p>Paraúna</p> 			</td> 			<td> 			<p>10.988</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0180</p> 			</td> 			<td> 			<p>Perolândia</p> 			</td> 			<td> 			<p>3.129</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0181</p> 			</td> 			<td> 			<p>Petrolina de Goiás</p> 			</td> 			<td> 			<p>10.281</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0182</p> 			</td> 			<td> 			<p>Pilar de Goiás</p> 			</td> 			<td> 			<p>2.253</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0183</p> 			</td> 			<td> 			<p>Piracanjuba</p> 			</td> 			<td> 			<p>24.524</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0184</p> 			</td> 			<td> 			<p>Piranhas</p> 			</td> 			<td> 			<p>10.385</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0185</p> 			</td> 			<td> 			<p>Pirenópolis</p> 			</td> 			<td> 			<p>24.908</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0186</p> 			</td> 			<td> 			<p>Pires do Rio</p> 			</td> 			<td> 			<p>31.458</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0187</p> 			</td> 			<td> 			<p>Planaltina</p> 			</td> 			<td> 			<p>89.918</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0188</p> 			</td> 			<td> 			<p>Pontalina</p> 			</td> 			<td> 			<p>17.819</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0189</p> 			</td> 			<td> 			<p>Porangatu</p> 			</td> 			<td> 			<p>45.394</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0190</p> 			</td> 			<td> 			<p>Porteirão</p> 			</td> 			<td> 			<p>3.881</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0191</p> 			</td> 			<td> 			<p>Portelândia</p> 			</td> 			<td> 			<p>4.011</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0192</p> 			</td> 			<td> 			<p>Posse</p> 			</td> 			<td> 			<p>36.900</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0193</p> 			</td> 			<td> 			<p>Professor Jamil</p> 			</td> 			<td> 			<p>3.223</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0194</p> 			</td> 			<td> 			<p>Quirinópolis</p> 			</td> 			<td> 			<p>50.065</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0195</p> 			</td> 			<td> 			<p>Rialma</p> 			</td> 			<td> 			<p>10.918</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0196</p> 			</td> 			<td> 			<p>Rianápolis</p> 			</td> 			<td> 			<p>4.801</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0197</p> 			</td> 			<td> 			<p>Rio Quente</p> 			</td> 			<td> 			<p>4.493</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0198</p> 			</td> 			<td> 			<p>Rio Verde</p> 			</td> 			<td> 			<p>235.647</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0199</p> 			</td> 			<td> 			<p>Rubiataba</p> 			</td> 			<td> 			<p>19.882</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0200</p> 			</td> 			<td> 			<p>Sanclerlândia</p> 			</td> 			<td> 			<p>7.637</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0201</p> 			</td> 			<td> 			<p>Santa Bárbara de Goiás</p> 			</td> 			<td> 			<p>6.560</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0202</p> 			</td> 			<td> 			<p>Santa Cruz de Goiás</p> 			</td> 			<td> 			<p>2.855</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0203</p> 			</td> 			<td> 			<p>Santa Fé de Goiás</p> 			</td> 			<td> 			<p>5.459</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0204</p> 			</td> 			<td> 			<p>Santa Helena de Goiás</p> 			</td> 			<td> 			<p>38.648</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0205</p> 			</td> 			<td> 			<p>Santa Isabel</p> 			</td> 			<td> 			<p>3.809</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0206</p> 			</td> 			<td> 			<p>Santa Rita do Araguaia</p> 			</td> 			<td> 			<p>8.756</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0207</p> 			</td> 			<td> 			<p>Santa Rita do Novo Destino</p> 			</td> 			<td> 			<p>3.343</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0208</p> 			</td> 			<td> 			<p>Santa Rosa de Goiás</p> 			</td> 			<td> 			<p>2.319</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0209</p> 			</td> 			<td> 			<p>Santa Tereza de Goiás</p> 			</td> 			<td> 			<p>3.355</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0210</p> 			</td> 			<td> 			<p>Santa Terezinha de Goiás</p> 			</td> 			<td> 			<p>8.744</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0211</p> 			</td> 			<td> 			<p>Santo Antônio da Barra</p> 			</td> 			<td> 			<p>4.821</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0212</p> 			</td> 			<td> 			<p>Santo Antônio de Goiás</p> 			</td> 			<td> 			<p>6.283</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0213</p> 			</td> 			<td> 			<p>Santo Antônio do Descoberto</p> 			</td> 			<td> 			<p>74.744</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0214</p> 			</td> 			<td> 			<p>São Domingos</p> 			</td> 			<td> 			<p>12.949</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0215</p> 			</td> 			<td> 			<p>São Francisco de Goiás</p> 			</td> 			<td> 			<p>6.264</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0216</p> 			</td> 			<td> 			<p>São João da Paraúna</p> 			</td> 			<td> 			<p>1.381</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0217</p> 			</td> 			<td> 			<p>São João d'Aliança</p> 			</td> 			<td> 			<p>13.740</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0218</p> 			</td> 			<td> 			<p>São Luís de Montes Belos</p> 			</td> 			<td> 			<p>33.817</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0219</p> 			</td> 			<td> 			<p>São Luiz do Norte</p> 			</td> 			<td> 			<p>5.167</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0220</p> 			</td> 			<td> 			<p>São Miguel do Araguaia</p> 			</td> 			<td> 			<p>21.993</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0221</p> 			</td> 			<td> 			<p>São Miguel do Passa Quatro</p> 			</td> 			<td> 			<p>4.057</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0222</p> 			</td> 			<td> 			<p>São Patrício</p> 			</td> 			<td> 			<p>2.036</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0223</p> 			</td> 			<td> 			<p>São Simão</p> 			</td> 			<td> 			<p>20.645</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0224</p> 			</td> 			<td> 			<p>Senador Canedo</p> 			</td> 			<td> 			<p>115.371</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0225</p> 			</td> 			<td> 			<p>Serranópolis</p> 			</td> 			<td> 			<p>8.544</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0226</p> 			</td> 			<td> 			<p>Silvânia</p> 			</td> 			<td> 			<p>20.695</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0227</p> 			</td> 			<td> 			<p>Simolândia</p> 			</td> 			<td> 			<p>6.856</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0228</p> 			</td> 			<td> 			<p>Sítio d'Abadia</p> 			</td> 			<td> 			<p>2.989</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0229</p> 			</td> 			<td> 			<p>Taquaral de Goiás</p> 			</td> 			<td> 			<p>3.529</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0230</p> 			</td> 			<td> 			<p>Teresina de Goiás</p> 			</td> 			<td> 			<p>3.458</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0231</p> 			</td> 			<td> 			<p>Terezópolis de Goiás</p> 			</td> 			<td> 			<p>8.043</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0232</p> 			</td> 			<td> 			<p>Três Ranchos</p> 			</td> 			<td> 			<p>2.833</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0233</p> 			</td> 			<td> 			<p>Trindade</p> 			</td> 			<td> 			<p>127.599</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0234</p> 			</td> 			<td> 			<p>Trombas</p> 			</td> 			<td> 			<p>3.500</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0235</p> 			</td> 			<td> 			<p>Turvânia</p> 			</td> 			<td> 			<p>4.598</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0236</p> 			</td> 			<td> 			<p>Turvelândia</p> 			</td> 			<td> 			<p>5.281</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0237</p> 			</td> 			<td> 			<p>Uirapuru</p> 			</td> 			<td> 			<p>2.854</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0238</p> 			</td> 			<td> 			<p>Uruaçu</p> 			</td> 			<td> 			<p>40.532</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0239</p> 			</td> 			<td> 			<p>Uruana</p> 			</td> 			<td> 			<p>13.843</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0240</p> 			</td> 			<td> 			<p>Urutaí</p> 			</td> 			<td> 			<p>3.072</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0241</p> 			</td> 			<td> 			<p>Valparaíso de Goiás</p> 			</td> 			<td> 			<p>168.468</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0242</p> 			</td> 			<td> 			<p>Varjão</p> 			</td> 			<td> 			<p>3.827</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0243</p> 			</td> 			<td> 			<p>Vianópolis</p> 			</td> 			<td> 			<p>13.863</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0244</p> 			</td> 			<td> 			<p>Vicentinópolis</p> 			</td> 			<td> 			<p>8.743</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0245</p> 			</td> 			<td> 			<p>Vila Boa</p> 			</td> 			<td> 			<p>6.171</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0246</p> 			</td> 			<td> 			<p>Vila Propício</p> 			</td> 			<td> 			<p>5.821</p> 			</td> 		</tr> 	</tbody> </table>
+| ORDEM | MUNICÍPIOS | POPULAÇÃO |
+| --- | --- | --- |
+| 0001 | Abadia de Goiás | 8.773 |
+| 0002 | Abadiânia | 20.042 |
+| 0003 | Acreúna | 22.366 |
+| 0004 | Adelândia | 2.516 |
+| 0005 | Água Fria de Goiás | 5.735 |
+| 0006 | Água Limpa | 1.850 |
+| 0007 | Águas Lindas de Goiás | 212.440 |
+| 0008 | Alexânia | 27.653 |
+| 0009 | Aloândia | 1.995 |
+| 0010 | Alto Horizonte | 6.414 |
+| 0011 | Alto Paraíso de Goiás | 7.624 |
+| 0012 | Alvorada do Norte | 8.660 |
+| 0013 | Amaralina | 3.812 |
+| 0014 | Americano do Brasil | 6.111 |
+| 0015 | Amorinópolis | 3.126 |
+| 0016 | Anápolis | 386.923 |
+| 0017 | Anhanguera | 1.149 |
+| 0018 | Anicuns | 21.850 |
+| 0019 | Aparecida de Goiânia | 578.179 |
+| 0020 | Aparecida do Rio Doce | 2.474 |
+| 0021 | Aporé | 4.198 |
+| 0022 | Araçu | 3.522 |
+| 0023 | Aragarças | 20.118 |
+| 0024 | Aragoiânia | 10.308 |
+| 0025 | Araguapaz | 7.770 |
+| 0026 | Arenópolis | 2.612 |
+| 0027 | Aruanã | 9.875 |
+| 0028 | Aurilândia | 3.120 |
+| 0029 | Avelinópolis | 2.417 |
+| 0030 | Baliza | 5.138 |
+| 0031 | Barro Alto | 11.167 |
+| 0032 | Bela Vista de Goiás | 29.975 |
+| 0033 | Bom Jardim de Goiás | 8.841 |
+| 0034 | Bom Jesus de Goiás | 25.216 |
+| 0035 | Bonfinópolis | 9.706 |
+| 0036 | Bonópolis | 4.405 |
+| 0037 | Brazabrantes | 3.703 |
+| 0038 | Britânia | 5.779 |
+| 0039 | Buriti Alegre | 9.459 |
+| 0040 | Buriti de Goiás | 2.488 |
+| 0041 | Buritinópolis | 3.292 |
+| 0042 | Cabeceiras | 7.993 |
+| 0043 | Cachoeira Alta | 12.484 |
+| 0044 | Cachoeira de Goiás | 1.351 |
+| 0045 | Cachoeira Dourada | 8.067 |
+| 0046 | Caçu | 16.009 |
+| 0047 | Caiapônia | 18.913 |
+| 0048 | Caldas Novas | 91.162 |
+| 0049 | Caldazinha | 3.804 |
+| 0050 | Campestre de Goiás | 3.630 |
+| 0051 | Campinaçu | 3.640 |
+| 0052 | Campinorte | 12.626 |
+| 0053 | Campo Alegre de Goiás | 7.589 |
+| 0054 | Campo Limpo de Goiás | 7.789 |
+| 0055 | Campos Belos | 19.887 |
+| 0056 | Campos Verdes | 2.141 |
+| 0057 | Carmo do Rio Verde | 10.082 |
+| 0058 | Castelândia | 3.435 |
+| 0059 | Catalão | 108.823 |
+| 0060 | Caturaí | 5.070 |
+| 0061 | Cavalcante | 9.709 |
+| 0062 | Ceres | 22.191 |
+| 0063 | Cezarina | 8.606 |
+| 0064 | Chapadão do Céu | 10.167 |
+| 0065 | Cidade Ocidental | 71.376 |
+| 0066 | Cocalzinho de Goiás | 20.240 |
+| 0067 | Colinas do Sul | 3.382 |
+| 0068 | Córrego do Ouro | 2.327 |
+| 0069 | Corumbá de Goiás | 11.110 |
+| 0070 | Corumbaíba | 9.723 |
+| 0071 | Cristalina | 58.997 |
+| 0072 | Cristianópolis | 2.966 |
+| 0073 | Crixás | 16.949 |
+| 0074 | Cromínia | 3.486 |
+| 0075 | Cumari | 2.854 |
+| 0076 | Damianópolis | 3.311 |
+| 0077 | Damolândia | 2.938 |
+| 0078 | Davinópolis | 2.094 |
+| 0079 | Diorama | 2.484 |
+| 0080 | Divinópolis de Goiás | 4.804 |
+| 0081 | Doverlândia | 7.322 |
+| 0082 | Edealina | 3.699 |
+| 0083 | Edéia | 12.372 |
+| 0084 | Estrela do Norte | 3.275 |
+| 0085 | Faina | 6.627 |
+| 0086 | Fazenda Nova | 5.637 |
+| 0087 | Firminópolis | 13.292 |
+| 0088 | Flores de Goiás | 16.557 |
+| 0089 | Formosa | 121.617 |
+| 0090 | Formoso | 4.248 |
+| 0091 | Gameleira de Goiás | 3.818 |
+| 0092 | Goianápolis | 11.231 |
+| 0093 | Goiandira | 5.600 |
+| 0094 | Goianésia | 70.084 |
+| 0095 | Goiânia | 1.516.113 |
+| 0096 | Goianira | 44.289 |
+| 0097 | Goiás | 22.645 |
+| 0098 | Goiatuba | 34.095 |
+| 0099 | Gouvelândia | 5.898 |
+| 0100 | Guapó | 14.209 |
+| 0101 | Guaraíta | 1.996 |
+| 0102 | Guarani de Goiás | 3.893 |
+| 0103 | Guarinos | 1.794 |
+| 0104 | Heitoraí | 3.724 |
+| 0105 | Hidrolândia | 21.706 |
+| 0106 | Hidrolina | 3.564 |
+| 0107 | Iaciara | 13.947 |
+| 0108 | Inaciolândia | 6.194 |
+| 0109 | Indiara | 15.611 |
+| 0110 | Inhumas | 52.866 |
+| 0111 | Ipameri | 26.985 |
+| 0112 | Ipiranga de Goiás | 2.893 |
+| 0113 | Iporá | 31.531 |
+| 0114 | Israelândia | 2.800 |
+| 0115 | Itaberaí | 42.900 |
+| 0116 | Itaguari | 4.676 |
+| 0117 | Itaguaru | 5.237 |
+| 0118 | Itajá | 4.539 |
+| 0119 | Itapaci | 22.981 |
+| 0120 | Itapirapuã | 4.997 |
+| 0121 | Itapuranga | 25.768 |
+| 0122 | Itarumã | 7.178 |
+| 0123 | Itauçu | 8.938 |
+| 0124 | Itumbiara | 104.742 |
+| 0125 | Ivolândia | 2.370 |
+| 0126 | Jandaia | 6.048 |
+| 0127 | Jaraguá | 50.511 |
+| 0128 | Jataí | 100.882 |
+| 0129 | Jaupaci | 2.879 |
+| 0130 | Jesúpolis | 2.490 |
+| 0131 | Joviânia | 7.387 |
+| 0132 | Jussara | 18.478 |
+| 0133 | Lagoa Santa | 1.588 |
+| 0134 | Leopoldo de Bulhões | 7.647 |
+| 0135 | Luziânia | 208.299 |
+| 0136 | Mairipotaba | 2.368 |
+| 0137 | Mambaí | 8.882 |
+| 0138 | Mara Rosa | 9.503 |
+| 0139 | Marzagão | 2.236 |
+| 0140 | Matrinchã | 4.351 |
+| 0141 | Maurilândia | 14.080 |
+| 0142 | Mimoso de Goiás | 2.597 |
+| 0143 | Minaçu | 29.070 |
+| 0144 | Mineiros | 66.801 |
+| 0145 | Moiporá | 1.529 |
+| 0146 | Monte Alegre de Goiás | 8.606 |
+| 0147 | Montes Claros de Goiás | 8.055 |
+| 0148 | Montividiu | 13.396 |
+| 0149 | Montividiu do Norte | 4.479 |
+| 0150 | Morrinhos | 46.136 |
+| 0151 | Morro Agudo de Goiás | 2.248 |
+| 0152 | Mossâmedes | 4.290 |
+| 0153 | Mozarlândia | 15.659 |
+| 0154 | Mundo Novo | 4.887 |
+| 0155 | Mutunópolis | 3.778 |
+| 0156 | Nazário | 9.142 |
+| 0157 | Nerópolis | 29.850 |
+| 0158 | Niquelândia | 46.388 |
+| 0159 | Nova América | 2.352 |
+| 0160 | Nova Aurora | 2.210 |
+| 0161 | Nova Crixás | 12.869 |
+| 0162 | Nova Glória | 8.164 |
+| 0163 | Nova Iguaçu de Goiás | 2.929 |
+| 0164 | Nova Roma | 3.264 |
+| 0165 | Nova Veneza | 9.853 |
+| 0166 | Novo Brasil | 2.913 |
+| 0167 | Novo Gama | 115.711 |
+| 0168 | Novo Planalto | 4.495 |
+| 0169 | Orizona | 15.615 |
+| 0170 | Ouro Verde de Goiás | 3.759 |
+| 0171 | Ouvidor | 6.667 |
+| 0172 | Padre Bernardo | 33.835 |
+| 0173 | Palestina de Goiás | 3.464 |
+| 0174 | Palmeiras de Goiás | 28.858 |
+| 0175 | Palmelo | 2.381 |
+| 0176 | Palminópolis | 3.585 |
+| 0177 | Panamá | 2.615 |
+| 0178 | Paranaiguara | 10.057 |
+| 0179 | Paraúna | 10.988 |
+| 0180 | Perolândia | 3.129 |
+| 0181 | Petrolina de Goiás | 10.281 |
+| 0182 | Pilar de Goiás | 2.253 |
+| 0183 | Piracanjuba | 24.524 |
+| 0184 | Piranhas | 10.385 |
+| 0185 | Pirenópolis | 24.908 |
+| 0186 | Pires do Rio | 31.458 |
+| 0187 | Planaltina | 89.918 |
+| 0188 | Pontalina | 17.819 |
+| 0189 | Porangatu | 45.394 |
+| 0190 | Porteirão | 3.881 |
+| 0191 | Portelândia | 4.011 |
+| 0192 | Posse | 36.900 |
+| 0193 | Professor Jamil | 3.223 |
+| 0194 | Quirinópolis | 50.065 |
+| 0195 | Rialma | 10.918 |
+| 0196 | Rianápolis | 4.801 |
+| 0197 | Rio Quente | 4.493 |
+| 0198 | Rio Verde | 235.647 |
+| 0199 | Rubiataba | 19.882 |
+| 0200 | Sanclerlândia | 7.637 |
+| 0201 | Santa Bárbara de Goiás | 6.560 |
+| 0202 | Santa Cruz de Goiás | 2.855 |
+| 0203 | Santa Fé de Goiás | 5.459 |
+| 0204 | Santa Helena de Goiás | 38.648 |
+| 0205 | Santa Isabel | 3.809 |
+| 0206 | Santa Rita do Araguaia | 8.756 |
+| 0207 | Santa Rita do Novo Destino | 3.343 |
+| 0208 | Santa Rosa de Goiás | 2.319 |
+| 0209 | Santa Tereza de Goiás | 3.355 |
+| 0210 | Santa Terezinha de Goiás | 8.744 |
+| 0211 | Santo Antônio da Barra | 4.821 |
+| 0212 | Santo Antônio de Goiás | 6.283 |
+| 0213 | Santo Antônio do Descoberto | 74.744 |
+| 0214 | São Domingos | 12.949 |
+| 0215 | São Francisco de Goiás | 6.264 |
+| 0216 | São João da Paraúna | 1.381 |
+| 0217 | São João d'Aliança | 13.740 |
+| 0218 | São Luís de Montes Belos | 33.817 |
+| 0219 | São Luiz do Norte | 5.167 |
+| 0220 | São Miguel do Araguaia | 21.993 |
+| 0221 | São Miguel do Passa Quatro | 4.057 |
+| 0222 | São Patrício | 2.036 |
+| 0223 | São Simão | 20.645 |
+| 0224 | Senador Canedo | 115.371 |
+| 0225 | Serranópolis | 8.544 |
+| 0226 | Silvânia | 20.695 |
+| 0227 | Simolândia | 6.856 |
+| 0228 | Sítio d'Abadia | 2.989 |
+| 0229 | Taquaral de Goiás | 3.529 |
+| 0230 | Teresina de Goiás | 3.458 |
+| 0231 | Terezópolis de Goiás | 8.043 |
+| 0232 | Três Ranchos | 2.833 |
+| 0233 | Trindade | 127.599 |
+| 0234 | Trombas | 3.500 |
+| 0235 | Turvânia | 4.598 |
+| 0236 | Turvelândia | 5.281 |
+| 0237 | Uirapuru | 2.854 |
+| 0238 | Uruaçu | 40.532 |
+| 0239 | Uruana | 13.843 |
+| 0240 | Urutaí | 3.072 |
+| 0241 | Valparaíso de Goiás | 168.468 |
+| 0242 | Varjão | 3.827 |
+| 0243 | Vianópolis | 13.863 |
+| 0244 | Vicentinópolis | 8.743 |
+| 0245 | Vila Boa | 6.171 |
+| 0246 | Vila Propício | 5.821 |

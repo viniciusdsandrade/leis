@@ -23,10 +23,18 @@ Retificar a Portaria 578/2024/DDP que homologou o resultado do Processo Seletivo
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Miguel Pedro Guerra</p></td>      <td rowspan="1" colspan="1"><p>9,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Lin Chau Ming</p></td>      <td rowspan="1" colspan="1"><p>9,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Marie Luise Caroline Bartz</p></td>      <td rowspan="1" colspan="1"><p>8,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Miguel Pedro Guerra | 9,80 |
+| 2º | Lin Chau Ming | 9,80 |
+| 3º | Marie Luise Caroline Bartz | 8,60 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Fábio Araújo Marques de Almeida</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Diego Itibere Cunha Vasconcelos</p></td>      <td rowspan="1" colspan="1"><p>8,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Giana Zarbatto Longo</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Fábio Araújo Marques de Almeida | 10 |
+| 2º | Diego Itibere Cunha Vasconcelos | 8,60 |
+| 3º | Giana Zarbatto Longo | 8,40 |
 
 CARLA CERDOTE DA SILVA

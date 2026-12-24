@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61433/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61433/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61433"
-sha256_texto: "cecdca079b3d4451584a9a7ab4254363ac3e9c6fce3209e90fb588feeec39afc"
+sha256_texto: "f606fe95d76723b5801cc3ed3c00ce9f98d56bb5f055bea60a85729fa1d80d40"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 13, de 24 de fevereiro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 – Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço informado no CNPJ:
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>CNPJ</p>  							</td>  							<td>  								<p>RAZÃO  								SOCIAL</p>  							</td>  							<td>  								<p>PROCESSO</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>04.329.875/0001-92</p>  							</td>  							<td>  								<p>TENASA  								– TECNICA NACIONAL DE SERVIÇOS AUXILIARES LTDA</p>  							</td>  							<td>  								<p>10580.720.803/2015-49</p>  							</td>  						</tr>  					</table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 04.329.875/0001-92 | TENASA – TECNICA NACIONAL DE SERVIÇOS AUXILIARES LTDA | 10580.720.803/2015-49 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

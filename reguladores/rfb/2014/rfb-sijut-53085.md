@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53085/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53085/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53085"
-sha256_texto: "53a5c54687553d279738c10d9934a76a3af21fc13a2bb29e5f23c21b489250ab"
+sha256_texto: "5d031a9fe976ca067208b9ec8642aad8922927f369b39b2463b93f849c0d4897"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 167, de 21 de maio de 2014
@@ -25,7 +25,9 @@ A DELEGADA SUBSTITUTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOVA  			SUPRI DISTRIBUIDORA DE PRODUTOS DE INFORMÁTICA LTDA</p>  		</td>  		<td>  			<p>09.256.990/0001-06</p>  		</td>  		<td>  			<p>19515.720339/2014-68</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| NOVA SUPRI DISTRIBUIDORA DE PRODUTOS DE INFORMÁTICA LTDA | 09.256.990/0001-06 | 19515.720339/2014-68 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 19, de 25 de março de 2014, publicado no DOU nº 64, de 03 de abril de 2014, pág. 120, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

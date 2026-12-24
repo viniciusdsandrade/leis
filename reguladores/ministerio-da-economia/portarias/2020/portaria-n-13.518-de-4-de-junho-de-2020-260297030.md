@@ -21,7 +21,14 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar as Superintendências do Patrimônio da União do Rio Grande no Norte e em São Paulo a realizarem os procedimentos para alienação onerosa dos bens a seguir discriminados, mediante venda precedida de licitação na modalidade concorrência pública, nos termos das Leis nos 8.666, de 21 de junho de 1993, e Lei nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Logradouro</p></td><td><p>Matrícula</p></td><td><p>Cartório</p></td><td><p>Descrição</p></td><td><p>Metragem</p></td></tr><tr><td><p>RN</p></td><td><p>Macaíba</p></td><td><p>BR 304, S/N, Loteamento Canaã, Lote 01 da Quadra 04</p></td><td><p>16.363</p></td><td><p>1º Ofício de Notas</p></td><td><p>Terreno</p></td><td><p>6.521,60 m²</p></td></tr><tr><td><p>RN</p></td><td><p>Macaíba</p></td><td><p>BR 304, S/N, Loteamento Canaã, Lote 02 da Quadra 04</p></td><td><p>16.364</p></td><td><p>1º Ofício de Notas</p></td><td><p>Terreno</p></td><td><p>2.500,00 m²</p></td></tr><tr><td><p>RN</p></td><td><p>Macaíba</p></td><td><p>BR 304, S/N, Loteamento Canaã, Lote 03 da Quadra 04</p></td><td><p>16.365</p></td><td><p>1º Ofício de Notas</p></td><td><p>Terreno</p></td><td><p>2.500,00 m²</p></td></tr><tr><td><p>RN</p></td><td><p>Macaíba</p></td><td><p>BR 304, S/N, Loteamento Canaã, Lote 04 da Quadra 04</p></td><td><p>16.366</p></td><td><p>1º Ofício de Notas</p></td><td><p>Terreno</p></td><td><p>2.500,00 m²</p></td></tr><tr><td><p>RN</p></td><td><p>Macaíba</p></td><td><p>BR 304, S/N, Loteamento Canaã, Lote 05 da Quadra 04</p></td><td><p>16.367</p></td><td><p>1º Ofício de Notas</p></td><td><p>Terreno</p></td><td><p>2.500,00 m²</p></td></tr><tr><td><p>SP</p></td><td><p>São Paulo</p></td><td><p>Rua Pamplona nº 936/944 - Cerqueira Cesar</p></td><td><p>21.796</p></td><td><p>4º Cartório de Registro Geral de Imóveis</p></td><td><p>Terreno</p></td><td><p>725,20 m²</p></td></tr></table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- |
+| RN | Macaíba | BR 304, S/N, Loteamento Canaã, Lote 01 da Quadra 04 | 16.363 | 1º Ofício de Notas | Terreno | 6.521,60 m² |
+| RN | Macaíba | BR 304, S/N, Loteamento Canaã, Lote 02 da Quadra 04 | 16.364 | 1º Ofício de Notas | Terreno | 2.500,00 m² |
+| RN | Macaíba | BR 304, S/N, Loteamento Canaã, Lote 03 da Quadra 04 | 16.365 | 1º Ofício de Notas | Terreno | 2.500,00 m² |
+| RN | Macaíba | BR 304, S/N, Loteamento Canaã, Lote 04 da Quadra 04 | 16.366 | 1º Ofício de Notas | Terreno | 2.500,00 m² |
+| RN | Macaíba | BR 304, S/N, Loteamento Canaã, Lote 05 da Quadra 04 | 16.367 | 1º Ofício de Notas | Terreno | 2.500,00 m² |
+| SP | São Paulo | Rua Pamplona nº 936/944 - Cerqueira Cesar | 21.796 | 4º Cartório de Registro Geral de Imóveis | Terreno | 725,20 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

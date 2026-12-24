@@ -215,25 +215,46 @@ CONFORME RESOLUÇÃO GMC Nº 16/19
 
 O presente Certificado Veterinário Internacional para a Exportação de Embriões de Ovinos Coletados In Vivo aos Estados Partes do MERCOSUL terá validade de trinta (30) dias corridos a partir da data de sua emissão.
 
-<table><tr></tr><tr><td><p>Nº do Certificado:</p></td><td><p></p></td></tr><tr><td><p>N° da autorização de importação*:</p></td><td><p></p></td></tr><tr><td><p>Data de emissão:</p></td><td><p></p></td></tr></table>
+Nº do Certificado:
+
+N° da autorização de importação\*:
+
+Data de emissão:
 
 \*Se necessário
 
 I. PROCEDÊNCIA:
 
-<table><tr></tr><tr><td><p>País de origem dos embriões:</p></td><td><p></p></td></tr><tr><td><p>Nome e endereço do exportador:</p></td><td><p></p></td></tr><tr><td><p>Nome e endereço do centro ou equipe de coleta dos embriões:</p></td><td></td></tr><tr><td><p>Número de registro do centro ou equipe de coleta de embriões:</p></td><td></td></tr><tr><td><p>Quantidade de botijões (em números e letras):</p></td><td></td></tr><tr><td><p>Número do(os) lacre(s) do(os) botijões:</p></td><td></td></tr></table>
+País de origem dos embriões:
+
+Nome e endereço do exportador:
+
+Nome e endereço do centro ou equipe de coleta dos embriões:
+
+Número de registro do centro ou equipe de coleta de embriões:
+
+Quantidade de botijões (em números e letras):
+
+Número do(os) lacre(s) do(os) botijões:
 
 II. DESTINO:
 
-<table><tr></tr><tr><td><p>Estado Parte de destino:</p></td><td></td></tr><tr><td><p>Nome do importador:</p></td><td></td></tr><tr><td><p>Endereço do importador:</p></td><td></td></tr></table>
+Estado Parte de destino:
+
+Nome do importador:
+
+Endereço do importador:
 
 III. TRANSPORTE:
 
-<table><tr></tr><tr><td><p>Meio de Transporte:</p></td><td></td></tr><tr><td><p>Local de saída:</p></td><td></td></tr></table>
+Meio de Transporte:
+
+Local de saída:
 
 IV. INFORMAÇÕES RELACIONADAS AOS EMBRIÕES DE CADA DOADORA:
 
-<table><tr></tr><tr><td><p>Nome / Nº de registro da fêmea doadora</p></td><td><p>Nome/ No de registro do macho doador</p></td><td><p>Raça</p></td><td><p>Data de coleta</p></td><td><p>Quantidade de embriões</p></td><td><p>Identificação das palhetas**</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| Nome / Nº de registro da fêmea doadora | Nome/ No de registro do macho doador | Raça | Data de coleta | Quantidade de embriões | Identificação das palhetas\*\* |
+| --- | --- | --- | --- | --- | --- |
 
 \*\*As palhetas contêm unicamente embriões procedentes de uma mesma coleta.
 
@@ -245,7 +266,15 @@ VI. PROVAS DE DIAGNÓSTICO:
 
 Deverão ser detalhadas as informações que constam no Capítulo VI da referida Resolução sobre "Requisitos Zoossanitários dos Estados Partes para a Importação de Embriões Ovinos Coletados in vivo".
 
-<table><tr></tr><tr><td><p>DOENÇA</p></td><td><p>TIPO DE PROVA***</p></td><td><p>DATA</p></td><td><p>RESULTADO</p></td></tr><tr><td><p>Febre Aftosa</p></td><td></td><td></td><td></td></tr><tr><td><p>Maedi-Visna</p></td><td><p>ELISA/IDGA</p></td><td></td><td></td></tr><tr><td><p>Febre do Vale do Rift</p></td><td><p>VN</p></td><td></td><td></td></tr><tr><td><p>Aborto Enzoótico das Ovelhas</p></td><td><p>FC/ELISA</p></td><td></td><td></td></tr><tr><td><p>Brucelose</p></td><td><p>AAT/Rosa de Bengala/ELISA</p><p>(FC/2 - mercaptoetanol)</p></td><td></td><td></td></tr><tr><td><p>Epididimite Ovina</p></td><td><p>FC/ELISA/IDGA</p></td><td></td><td></td></tr><tr><td><p>Língua Azul</p></td><td><p>IDGA/ELISA/PCR/Isolamento Viral</p></td><td></td><td></td></tr></table>
+| DOENÇA | TIPO DE PROVA\*\*\* | DATA | RESULTADO |
+| --- | --- | --- | --- |
+| Febre Aftosa |  |  |  |
+| Maedi-Visna | ELISA/IDGA |  |  |
+| Febre do Vale do Rift | VN |  |  |
+| Aborto Enzoótico das Ovelhas | FC/ELISA |  |  |
+| Brucelose | AAT/Rosa de Bengala/ELISA<br>(FC/2 - mercaptoetanol) |  |  |
+| Epididimite Ovina | FC/ELISA/IDGA |  |  |
+| Língua Azul | IDGA/ELISA/PCR/Isolamento Viral |  |  |
 
 \*\*\*Tachar o que não corresponda
 
@@ -257,7 +286,7 @@ VIII. DO LACRE:
 
 Deverão ser incluídas as informações que constam no Capítulo VIII da referida Resolução sobre "Requisitos Zoossanitários dos Estados Partes para a Importação de Embriões Ovinos Coletados in vivo".
 
-<table><tr></tr><tr><td><p>Nº do Lacre:</p></td><td></td></tr></table>
+Nº do Lacre:
 
 Local de Emissão: Data:
 

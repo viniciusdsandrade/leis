@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43885/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43885/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43885"
-sha256_texto: "b47bdec1822bd089d6f430a30a954e15ba39a414365cf44eba3a0aefd8d225f9"
+sha256_texto: "69627acaad610db56c974372e06d684e0270c8b560cb635cc371259e39c67dc6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 35, de 12 de julho de 2013
@@ -25,7 +25,11 @@ O CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DRF/SJC/SP, no u
 
 **Art. 1º** Declarar o CANCELAMENTO de ofício das inscrições abaixo relacionadas no Cadastro de Pessoas Físicas, por haver sido atribuído mais de um número de inscrição para a mesma pessoa física:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>TITULAR </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>109.740.028-01 </p>    </td>    <td>    <p>MARIA DE LOURDES CURSINO    GONCALVES</p>    </td>    <td>    <p>16063.000001/2007-34 </p>    </td>   </tr>   <tr>    <td>    <p>004.652.144-52 </p>    </td>    <td>    <p>ADMILSON RUFINO </p>    </td>    <td>    <p>16063.000003/2007-23 </p>    </td>   </tr>   <tr>    <td>    <p>789.524.928-20 </p>    </td>    <td>    <p>JOSE GERALDO DOS SANTOS </p>    </td>    <td>    <p>16063.000004/2007-78 </p>    </td>   </tr>  </table>
+| CPF | TITULAR | PROCESSO |
+| --- | --- | --- |
+| 109.740.028-01 | MARIA DE LOURDES CURSINO GONCALVES | 16063.000001/2007-34 |
+| 004.652.144-52 | ADMILSON RUFINO | 16063.000003/2007-23 |
+| 789.524.928-20 | JOSE GERALDO DOS SANTOS | 16063.000004/2007-78 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

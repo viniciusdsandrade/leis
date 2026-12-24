@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71981/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71981/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71981"
-sha256_texto: "0bc813919599ccc3c0d28380247f120bc8c9ca65e9fc675436fac8f28bba3cc4"
+sha256_texto: "c7ef22c094dafbaa9612a239be307ce6fe0f1149ca8afbc3a1feddaf60ffe12f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/POA nº 2, de 3 de março de 2016
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no uso das atribu
 
 **Art. 1º** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>030.959.470-70</p>  			</td>  			<td>  				<p>TALES  				BORBA AGUIR</p>  			</td>  			<td>  				<p>10521.720010/2016-13</p>  			</td>  		</tr>  	</table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 030.959.470-70 | TALES BORBA AGUIR | 10521.720010/2016-13 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

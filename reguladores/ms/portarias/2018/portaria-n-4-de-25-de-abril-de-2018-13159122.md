@@ -33,33 +33,55 @@ Considerando o constante dos autos do processo nº 25000.072154/2018-61, resolve
 
 Cooperativa de Trabalho Médico do Planalto Norte de Santa Catarina- ANS 317012
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Marcus Maluf</p></td><td><p>940.318.008-00</p></td><td><p>CRM-SC 5074</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Marcus Maluf | 940.318.008-00 | CRM-SC 5074 |
 
 Unimed de Manaus Cooperativa de Trabalho Médico LTDA - ANS 311961
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Jorge Alberto de Souza Simões</p></td><td><p>088.973.574-31</p></td><td><p>CRM-AM 009201</p></td></tr><tr><td><p>André Lobato da Silva</p></td><td><p>866.107.082-15</p></td><td><p>CRM-AM 007847</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Jorge Alberto de Souza Simões | 088.973.574-31 | CRM-AM 009201 |
+| André Lobato da Silva | 866.107.082-15 | CRM-AM 007847 |
 
 Serviço Social da Indústria do Papel, Papelão e Cortiça do Estado de São Paulo - Sepaco -ANS 42.007-7
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Amaury Santiago</p></td><td><p>808.472.428-20</p></td><td><p>CRM-SP 54794</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Amaury Santiago | 808.472.428-20 | CRM-SP 54794 |
 
 Unimed Pato Branco Cooperativa de Trabalho Médido - ANS 370681
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Ildefonso Amoedo Canto</p></td><td><p>005.808.729-04</p></td><td><p>CRM- PR 1429</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Ildefonso Amoedo Canto | 005.808.729-04 | CRM- PR 1429 |
 
 **Art. 2º** - Descadastrar os profissionais de saúde, como auditores das Operadoras de Planos e Seguros de Saúde.
 
 Cooperativa de Trabalho Médico do Planalto Norte de Santa Catarina- ANS 317012
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Carla Cristina Jung</p></td><td><p>710.659.709-00</p></td><td><p>CRM-SC 8088</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Carla Cristina Jung | 710.659.709-00 | CRM-SC 8088 |
 
 Unimed de Manaus Cooperativa de Trabalho Médico LTDA - ANS 311961
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Aldemir Araújo Oliveira</p></td><td><p>135.136.132-53</p></td><td><p>CRM-AM 2091</p></td></tr><tr><td><p>Aparecido Maurício de Carvalho</p></td><td><p>027.677.752-20</p></td><td><p>CRM-AM 1296</p></td></tr><tr><td><p>Gerssey da Silva Oliveira</p></td><td><p>053.054.702-34</p></td><td><p>CRM-AM 1073</p></td></tr><tr><td><p>Hebert Johnson MC Combat</p></td><td><p>034.568.032-49</p></td><td><p>CRM-AM 1330</p></td></tr><tr><td><p>Lênia Elane Cintra Lemos</p></td><td><p>369.742.777-68</p></td><td><p>CRM-AM 1820</p></td></tr><tr><td><p>Nelson Barbosa da Silva</p></td><td><p>127.722.402-15</p></td><td><p>CRM-AM 2500</p></td></tr><tr><td><p>Roberto Alves Pereira</p></td><td><p>215.424.902-78</p></td><td><p>CRN-AM 2163</p></td></tr><tr><td><p>Ruth Maria Cezar Batista</p></td><td><p>625.221.167-20</p></td><td><p>CRM-AM 1821</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Aldemir Araújo Oliveira | 135.136.132-53 | CRM-AM 2091 |
+| Aparecido Maurício de Carvalho | 027.677.752-20 | CRM-AM 1296 |
+| Gerssey da Silva Oliveira | 053.054.702-34 | CRM-AM 1073 |
+| Hebert Johnson MC Combat | 034.568.032-49 | CRM-AM 1330 |
+| Lênia Elane Cintra Lemos | 369.742.777-68 | CRM-AM 1820 |
+| Nelson Barbosa da Silva | 127.722.402-15 | CRM-AM 2500 |
+| Roberto Alves Pereira | 215.424.902-78 | CRN-AM 2163 |
+| Ruth Maria Cezar Batista | 625.221.167-20 | CRM-AM 1821 |
 
 Serviço Social da Indústria do Papel, Papelão e Cortiça do Estado de São Paulo - Sepaco -ANS 42.007-7
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Valker da Graça Cruz</p></td><td><p>807.117.665-68</p></td><td><p>CRM-SP 158374</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Valker da Graça Cruz | 807.117.665-68 | CRM-SP 158374 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

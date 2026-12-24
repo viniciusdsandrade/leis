@@ -61,4 +61,7 @@ ADEILSON CAVALCANTE
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PA</p></td><td><p>ORIXIMINA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE ORIXIMINA</p></td><td><p>14153138000118007</p></td><td><p>1.889.450,00</p></td><td><p>0000</p></td><td><p>10301201585810001</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td><p>1.889.450,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| PA | ORIXIMINA | FUNDO MUNICIPAL DE SAUDE DE ORIXIMINA | 14153138000118007 | 1.889.450,00 | 0000 | 10301201585810001 |
+| TOTAL | 1 PROPOSTAS | 1.889.450,00 |  |  |  |  |

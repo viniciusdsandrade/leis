@@ -33,7 +33,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 50.949,00 (cinquenta mil novecentos e quarenta e nove reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC), do Estado de Santa Catarina e Município de Abelardo Luz, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>NATUREZA JURÍDICA</p></td><td><p>CNES</p></td><td><p>NOME DO ESTABELECIMENTO</p></td><td><p>DSEI</p></td><td><p>VALOR ANUAL (R$)</p></td><td><p>12 PARCELAS MENSAIS DE (R$)</p></td></tr><tr><td><p>SC</p></td><td><p>ABELARDO LUZ</p></td><td><p>420010</p></td><td><p>PÚBLICO</p></td><td><p>3629368</p></td><td><p>CAPS REVIVER</p></td><td><p>INTERIOR SUL</p></td><td><p>50.949,00</p></td><td><p>4.245,75</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | NATUREZA JURÍDICA | CNES | NOME DO ESTABELECIMENTO | DSEI | VALOR ANUAL (R$) | 12 PARCELAS MENSAIS DE (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | ABELARDO LUZ | 420010 | PÚBLICO | 3629368 | CAPS REVIVER | INTERIOR SUL | 50.949,00 | 4.245,75 |
 
 **Art. 3º** Em caso de atraso ou interrupção do repasse dos recursos do Incentivo de Atenção Especializada aos Povos Indígenas (IAE-PI), por parte do Gestor local do SUS para o estabelecimento de saúde habilitado nesta Portaria, o Ministério da Saúde suspenderá a transferência dos valores ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar do Município de Abelardo Luz/SC, fazendo também o desconto dos valores eventualmente não repassados em competências anteriores.
 

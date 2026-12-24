@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53378/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53378/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53378"
-sha256_texto: "eaf4c72a4e68a273a8a71f39f17048adacc345b0b4508c6673ac7c27b97ccf10"
+sha256_texto: "a38881e28ec3281d24f83aeb8cfa292be6a6a9d799ea73da106f70dae2bbf804"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 11, de 13 de junho de 2014
@@ -27,7 +27,9 @@ RESOLVE:
 
 **Art. 1º** Conceder Registro de Despachante Aduaneiro, em razão da solicitação da interessada:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			000.063.389-50  		</td>  		<td>  			<p>Cleuza  			Lucia da Cunha</p>  		</td>  		<td>  			<p>12719.720462/2014-43</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 000.063.389-50 | Cleuza Lucia da Cunha | 12719.720462/2014-43 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64694/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64694/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64694"
-sha256_texto: "5b20e4747ce7e923cc3fa87c69dd0afe69e7e2afe02fe5084118d4550390cd88"
+sha256_texto: "05c832a8cc08ed4708332f11a319b417d76ae929a2a757c86fed1f191399b009"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 13, de 27 de maio de 2015
@@ -33,4 +33,10 @@ DANIEL OLIVEIRA RIBEIRO
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.730.137/0001-31</p>  		</td>  		<td>  			<p>BEINHA  			COM MEL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.138.140/0006-38</p>  		</td>  		<td>  			<p>MARIA  			MARIA SYRAH</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.138.140/0006-38</p>  		</td>  		<td>  			<p>MARIA  			MARIA SYRAH ROSE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.138.140/0006-38</p>  		</td>  		<td>  			<p>MARIA  			MARIA SAUVIGNON BLANC</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>26.189.951/0001-44</p>  		</td>  		<td>  			<p>ALBAROV  			AÇAI</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 16.730.137/0001-31 | BEINHA COM MEL | De 671ml até 1000ml | 2206.00.90 | D |
+| 17.138.140/0006-38 | MARIA MARIA SYRAH | De 671ml até 1000ml | 2204.21.00 | J |
+| 17.138.140/0006-38 | MARIA MARIA SYRAH ROSE | De 671ml até 1000ml | 2204.21.00 | J |
+| 17.138.140/0006-38 | MARIA MARIA SAUVIGNON BLANC | De 671ml até 1000ml | 2204.21.00 | J |
+| 26.189.951/0001-44 | ALBAROV AÇAI | De 671ml até 1000ml | 2206.00.90 | D |

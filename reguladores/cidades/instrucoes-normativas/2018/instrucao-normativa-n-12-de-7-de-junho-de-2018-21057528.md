@@ -303,7 +303,12 @@ b) Limite de unidades habitacionais em execução simultânea pela EO de acordo 
 
 c) Número máximo de unidades habitacionais por empreendimento, de acordo com o porte populacional do município, conforme o quadro abaixo:
 
-<table><tr></tr><tr><td><p>População do município</p></td><td><p>Quantidade de Unidades</p><p>Empreendimento isolado</p></td><td><p>Quantidade de Unidades</p><p>Agrupamento</p></td></tr><tr><td><p>até 20.000 habitantes</p></td><td><p>50</p></td><td><p>200</p></td></tr><tr><td><p>de 20.001 a 50.000 habitantes</p></td><td><p>100</p></td><td><p>400</p></td></tr><tr><td><p>de 50.001 a 100.000 habitantes</p></td><td><p>300</p></td><td><p>1.200</p></td></tr><tr><td><p>mais de 100.000 habitantes</p></td><td><p>500</p></td><td><p>2.000</p></td></tr></table>
+| População do município | Quantidade de Unidades<br>Empreendimento isolado | Quantidade de Unidades<br>Agrupamento |
+| --- | --- | --- |
+| até 20.000 habitantes | 50 | 200 |
+| de 20.001 a 50.000 habitantes | 100 | 400 |
+| de 50.001 a 100.000 habitantes | 300 | 1.200 |
+| mais de 100.000 habitantes | 500 | 2.000 |
 
 d) Valor da operação, conforme Anexo II, item 8.
 
@@ -323,13 +328,38 @@ d) Valor da operação, conforme Anexo II, item 8.
 
 8.1. Para operações contratadas na modalidade Construção de Unidades Habitacionais Urbanas conforme especificações mínimas vigentes, estabelecidas em normativo específico, os valores máximos por unidade habitacional são especificados a seguir:
 
-<table><tr></tr><tr><td><p>LOCALIDADE</p></td><td><p>TIPOLOGIA</p></td><td><p>Valor Máximo (R$ 1,00)</p></td></tr><tr><td></td><td></td><td><p>DF, RJ, SP</p></td><td><p>SUL, ES, MG</p></td><td><p>CENTRO OESTE</p><p>(Exceto DF)</p></td><td><p>NORTE, NORDESTE</p></td></tr><tr><td><p>Capitais classificadas pelo IBGE como metrópoles</p></td><td><p>Apartamento e casa sobreposta</p></td><td><p>96.000</p></td><td><p>88.000</p></td><td><p>82.000</p></td><td><p>82.000</p></td></tr><tr><td></td><td><p>Casa</p></td><td><p>93.000</p></td><td><p>85.000</p></td><td><p>79.000</p></td><td><p>79.000</p></td></tr><tr><td><p>Demais capitais estaduais, municípios das RM das capitais estaduais, de Campinas, da Baixada Santista e RIDE de Capital</p></td><td><p>Apartamento e casa sobreposta</p></td><td><p>95.000</p></td><td><p>82.000</p></td><td><p>80.000</p></td><td><p>80.000</p></td></tr><tr><td><p>com população maior ou igual a 100 mil habitantes, capitais regionais, classificadas pelo IBGE, com população maior ou igual a 250 mil habitantes</p></td><td><p>Casa</p></td><td><p>92.000</p></td><td><p>79.000</p></td><td><p>77.000</p></td><td><p>77.000</p></td></tr><tr><td><p>Municípios com população igual ou maior que 250 mil habitantes e municípios das RM das capitais estaduais, de Campinas, da Baixada Santista</p></td><td><p>Apartamento e casa sobreposta</p></td><td><p>88.000</p></td><td><p>80.000</p></td><td><p>78.000</p></td><td><p>78.000</p></td></tr><tr><td></td><td><p>Casa</p></td><td><p>85.000</p></td><td><p>77.000</p></td><td><p>75.000</p></td><td><p>75.000</p></td></tr><tr><td><p>e das RIDE de Capital com população menor que 100 mil habitantes e capitais regionais, classificadas pelo IBGE, com população menor que 250 mil habitantes</p></td></tr><tr><td><p>Municípios com população maior ou igual a 50 mil habitantes e menor que 250 mil habitantes</p></td><td><p>Apartamento e casa sobreposta</p></td><td><p>84.000</p></td><td><p>75.000</p></td><td><p>73.000</p></td><td><p>73.000</p></td></tr><tr><td></td><td><p>Casa</p></td><td><p>81.000</p></td><td><p>72.000</p></td><td><p>70.000</p></td><td><p>70.000</p></td></tr><tr><td><p>Municípios com população entre 20 e 50 mil habitantes</p></td><td><p>Apartamento e casa sobreposta</p></td><td><p>73.000</p></td><td><p>70.000</p></td><td><p>68.000</p></td><td><p>68.000</p></td></tr><tr><td></td><td><p>Casa</p></td><td><p>70.000</p></td><td><p>67.000</p></td><td><p>65.000</p></td><td><p>65.000</p></td></tr><tr><td><p>Demais municípios</p></td><td><p>Apartamento e casa sobreposta</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td></td><td><p>Casa</p></td><td><p>64.500</p></td><td><p>63.500</p></td><td><p>62.500</p></td><td><p>62.500</p></td></tr></table>
+| LOCALIDADE | TIPOLOGIA | Valor Máximo (R$ 1,00) |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | DF, RJ, SP | SUL, ES, MG | CENTRO OESTE<br>(Exceto DF) | NORTE, NORDESTE |
+| Capitais classificadas pelo IBGE como metrópoles | Apartamento e casa sobreposta | 96.000 | 88.000 | 82.000 | 82.000 |
+|  | Casa | 93.000 | 85.000 | 79.000 | 79.000 |
+| Demais capitais estaduais, municípios das RM das capitais estaduais, de Campinas, da Baixada Santista e RIDE de Capital | Apartamento e casa sobreposta | 95.000 | 82.000 | 80.000 | 80.000 |
+| com população maior ou igual a 100 mil habitantes, capitais regionais, classificadas pelo IBGE, com população maior ou igual a 250 mil habitantes | Casa | 92.000 | 79.000 | 77.000 | 77.000 |
+| Municípios com população igual ou maior que 250 mil habitantes e municípios das RM das capitais estaduais, de Campinas, da Baixada Santista | Apartamento e casa sobreposta | 88.000 | 80.000 | 78.000 | 78.000 |
+|  | Casa | 85.000 | 77.000 | 75.000 | 75.000 |
+| e das RIDE de Capital com população menor que 100 mil habitantes e capitais regionais, classificadas pelo IBGE, com população menor que 250 mil habitantes |  |  |  |  |  |
+| Municípios com população maior ou igual a 50 mil habitantes e menor que 250 mil habitantes | Apartamento e casa sobreposta | 84.000 | 75.000 | 73.000 | 73.000 |
+|  | Casa | 81.000 | 72.000 | 70.000 | 70.000 |
+| Municípios com população entre 20 e 50 mil habitantes | Apartamento e casa sobreposta | 73.000 | 70.000 | 68.000 | 68.000 |
+|  | Casa | 70.000 | 67.000 | 65.000 | 65.000 |
+| Demais municípios | Apartamento e casa sobreposta | - | - | - | - |
+|  | Casa | 64.500 | 63.500 | 62.500 | 62.500 |
 
 8.2. As condições gerais para provisão de sistemas alternativos de geração de energia para empreendimentos contratados no âmbito do PMCMV-E serão estabelecidas em normativo específico do MCidades.
 
 8.3. Nas operações contratadas na modalidade Requalificação de Imóveis Urbanos, os valores máximos por unidade habitacional poderão ser os que seguem:
 
-<table><tr></tr><tr><td><p>RECORTE TERRITORIAL</p></td><td><p>Valor Máximo (R$ 1,00)</p></td></tr><tr><td></td><td><p>DF, RJ e SP</p></td><td><p>SUL, ES E MG</p></td><td><p>CENTRO-OESTE, EXCETO DF</p></td><td><p>NORTE e NORDESTE</p></td></tr><tr><td><p>Capitais classificadas pelo IBGE como metrópoles</p></td><td><p>135.000</p></td><td><p>125.000</p></td><td><p>120.000</p></td><td><p>120.000</p></td></tr><tr><td><p>Demais capitais estaduais, municípios das RM das capitais estaduais, de Campinas, da Baixada Santista e RIDE de Capital com população maior</p></td><td><p>125.000</p></td><td><p>120.000</p></td><td><p>115.000</p></td><td><p>115.000</p></td></tr><tr><td><p>ou igual a 100 mil habitantes, capitais regionais, classificadas pelo IBGE, com população maior ou igual a 250 mil habitantes</p></td></tr><tr><td><p>Municípios com população igual ou maior que 250 mil habitantes e municípios das RM das capitais estaduais, de Campinas, da Baixada Santista</p></td><td><p>115.000</p></td><td><p>110.000</p></td><td><p>105.000</p></td><td><p>100.000</p></td></tr><tr><td><p>e das RIDE de Capital com população menor que 100 mil habitantes e capitais regionais, classificadas pelo IBGE, com população menor que 250 mil habitantes</p></td></tr><tr><td><p>Municípios com população maior ou igual a 50 mil habitantes e menor que 250 mil habitantes</p></td><td><p>100.000</p></td><td><p>95.000</p></td><td><p>90.000</p></td><td><p>85.000</p></td></tr><tr><td><p>Municípios com população entre 20 e 50 mil habitantes</p></td><td><p>80.000</p></td><td><p>75.000</p></td><td><p>75.000</p></td><td><p>70.000</p></td></tr><tr><td><p>Demais municípios</p></td><td><p>70.000</p></td><td><p>70.000</p></td><td><p>70.000</p></td><td><p>70.000</p></td></tr></table>
+| RECORTE TERRITORIAL | Valor Máximo (R$ 1,00) |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | DF, RJ e SP | SUL, ES E MG | CENTRO-OESTE, EXCETO DF | NORTE e NORDESTE |
+| Capitais classificadas pelo IBGE como metrópoles | 135.000 | 125.000 | 120.000 | 120.000 |
+| Demais capitais estaduais, municípios das RM das capitais estaduais, de Campinas, da Baixada Santista e RIDE de Capital com população maior | 125.000 | 120.000 | 115.000 | 115.000 |
+| ou igual a 100 mil habitantes, capitais regionais, classificadas pelo IBGE, com população maior ou igual a 250 mil habitantes |  |  |  |  |
+| Municípios com população igual ou maior que 250 mil habitantes e municípios das RM das capitais estaduais, de Campinas, da Baixada Santista | 115.000 | 110.000 | 105.000 | 100.000 |
+| e das RIDE de Capital com população menor que 100 mil habitantes e capitais regionais, classificadas pelo IBGE, com população menor que 250 mil habitantes |  |  |  |  |
+| Municípios com população maior ou igual a 50 mil habitantes e menor que 250 mil habitantes | 100.000 | 95.000 | 90.000 | 85.000 |
+| Municípios com população entre 20 e 50 mil habitantes | 80.000 | 75.000 | 75.000 | 70.000 |
+| Demais municípios | 70.000 | 70.000 | 70.000 | 70.000 |
 
 9\. MONITORAMENTO E AVALIAÇÃO
 

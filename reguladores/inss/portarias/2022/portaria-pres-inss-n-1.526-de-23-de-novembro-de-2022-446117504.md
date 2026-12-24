@@ -117,9 +117,32 @@ GUILHERME GASTALDELLO PINHEIRO SERRANO
 
 PORTARIA PRES/INSS Nº 1.526, DE 23 DE NOVEMBRO DE 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FORMULÁRIO DE PACTUAÇÃO DE TRABALHO POR META DE PRODUTIVIDADE</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de exercício:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DETALHAMENTO DO PACTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de trabalho presencial (6h):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de trabalho remoto (1,22 pontos), quando o servidor não for participante da Central de Análise de Benefício - Ceab*:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela de aferição de produtividade utilizada como referência**:</p><p>Área vinculada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade (s) pactuadas (s)***:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Assinaturas</p></td>     </tr>    </tbody>   </table>
+FORMULÁRIO DE PACTUAÇÃO DE TRABALHO POR META DE PRODUTIVIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p>__________________________</p><p>Profissional</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p>_____________________________________</p><p>Chefia Imediata</p></td>     </tr>    </tbody>   </table>
+Nome completo:
+
+CPF nº:
+
+Matrícula nº:
+
+Unidade de exercício:
+
+DETALHAMENTO DO PACTO
+
+Período de trabalho presencial (6h):
+
+Período de trabalho remoto (1,22 pontos), quando o servidor não for participante da Central de Análise de Benefício - Ceab\*:
+
+Tabela de aferição de produtividade utilizada como referência\*\*:
+
+Área vinculada
+
+Atividade (s) pactuadas (s)\*\*\*:
+
+Assinaturas
+
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Profissional | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Chefia Imediata |
+| --- | --- |
 
 \*Servidor da Ceab não precisa fazer o trabalho remoto.
 

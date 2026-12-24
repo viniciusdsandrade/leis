@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40371/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40371/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40371"
-sha256_texto: "6256d2df916178bf06af0f76ec71295d97a9f11b2c141b2d8e601498013a68c3"
+sha256_texto: "7ed1c912421cd4492dd9742a3b91cfd902cba8ef644be0f2703f426dec9b252c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 31, de 19 de março de 2013
@@ -35,4 +35,13 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>04.154.503/0001-72 </p>    </td>    <td>    <p>KAYMAN SABOR CHOCOLATE COM    BANANA (BATIDAS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>04.154.503/0001-72 </p>    </td>    <td>    <p>KAYMAN SABOR MARULA    (BATIDAS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>04.154.503/0001-72 </p>    </td>    <td>    <p>KAYMAN SABOR CHOCOLATE COM    MORANGO (BATIDAS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>04.154.503/0001-72 </p>    </td>    <td>    <p>KAYMAN SABOR CHOCOLATE    BRANCO (BATIDAS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>04.154.503/0001-72 </p>    </td>    <td>    <p>KAYMAN SABOR BANANA    (BATIDAS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>04.154.503/0001-72 </p>    </td>    <td>    <p>KAYMAN SABOR CHOCOLATE COM    MENTA (BATIDAS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>04.154.503/0001-72 </p>    </td>    <td>    <p>KAYMAN SABOR CANELA    (BATIDAS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>04.154.503/0001-72 </p>    </td>    <td>    <p>KAYMAN TINTO </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2205.10.00 </p>    </td>    <td>    <p>I </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 04.154.503/0001-72 | KAYMAN SABOR CHOCOLATE COM BANANA (BATIDAS) | De 671ml até 1000ml | 2208.90.00 | N |
+| 04.154.503/0001-72 | KAYMAN SABOR MARULA (BATIDAS) | De 671ml até 1000ml | 2208.90.00 | N |
+| 04.154.503/0001-72 | KAYMAN SABOR CHOCOLATE COM MORANGO (BATIDAS) | De 671ml até 1000ml | 2208.90.00 | N |
+| 04.154.503/0001-72 | KAYMAN SABOR CHOCOLATE BRANCO (BATIDAS) | De 671ml até 1000ml | 2208.90.00 | N |
+| 04.154.503/0001-72 | KAYMAN SABOR BANANA (BATIDAS) | De 671ml até 1000ml | 2208.90.00 | N |
+| 04.154.503/0001-72 | KAYMAN SABOR CHOCOLATE COM MENTA (BATIDAS) | De 671ml até 1000ml | 2208.90.00 | N |
+| 04.154.503/0001-72 | KAYMAN SABOR CANELA (BATIDAS) | De 671ml até 1000ml | 2208.90.00 | N |
+| 04.154.503/0001-72 | KAYMAN TINTO | De 671ml até 1000ml | 2205.10.00 | I |

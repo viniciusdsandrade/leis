@@ -25,13 +25,18 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "XVII - Resolução CAMEX nº 27, de 24 de abril de 2018, publicada no D.O.U. de 25 de abril de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>1513.29.10</p></td><td><p>De amêndoa de palma (palmiste) (coconote)</p></td><td><p>2%</p></td><td><p>224.785 toneladas</p></td><td><p>11/05/2018 a 10/05/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 1513.29.10 | De amêndoa de palma (palmiste) (coconote) | 2% | 224.785 toneladas | 11/05/2018 a 10/05/2019 |
 
 ................................." (NR)
 
 "CVIII - Resolução CAMEX nº 27, de 24 de abril de 2018, publicada no D.O.U. de 25 de abril de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>8535.90.00</p></td><td><p>Outros</p></td><td><p>2%</p></td><td><p>500 unidades</p></td><td><p>11/05/2018 a 10/05/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Comutador de tensão com derivações sob carga, com ampolas à vácuo, para tensão nominal de 15 kV até 362 kV e corrente de 250 A até 3.000 A</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 8535.90.00 | Outros | 2% | 500 unidades | 11/05/2018 a 10/05/2019 |
+|  | Ex 001 - Comutador de tensão com derivações sob carga, com ampolas à vácuo, para tensão nominal de 15 kV até 362 kV e corrente de 250 A até 3.000 A |  |  |  |
 
 ................................." (NR)
 

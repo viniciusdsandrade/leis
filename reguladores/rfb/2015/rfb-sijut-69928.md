@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69928/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69928/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69928"
-sha256_texto: "e09b322b97865cdec03ed3872a9e374e23dbc96ccef8e2b5f1e2a37f878b3092"
+sha256_texto: "114c0cbf2c9c1442d9e44856f1528d44ee910b4f13731b56e05c56375a1b1a69"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 351, de 27 de novembro de 2015
@@ -27,7 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Unidade</p>  			</td>  			<td>  				<p>Caixa</p>  			</td>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do Produto</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.800</p>  			</td>  			<td>  				<p>900</p>  			</td>  			<td>  				<p>Jack  				Daniel´s   				</p>  			</td>  			<td>  				<p>Uísque  				americano, em caixas de 12 garrafas de 1000 ml, 40% GL idade até  				8 anos.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>300</p>  			</td>  			<td>  				<p>50</p>  			</td>  			<td>  				<p> Jack  				Daniel´s Single Barrel</p>  			</td>  			<td>  				<p>Uísque  				americano, em caixas de 6 garrafas de 750 ml, 47% GL idade até  				8 anos.</p>  			</td>  		</tr>  	</table>
+| Unidade | Caixa | Marca Comercial | Características do Produto |
+| --- | --- | --- | --- |
+| 10.800 | 900 | Jack Daniel´s | Uísque americano, em caixas de 12 garrafas de 1000 ml, 40% GL idade até 8 anos. |
+| 300 | 50 | Jack Daniel´s Single Barrel | Uísque americano, em caixas de 6 garrafas de 750 ml, 47% GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

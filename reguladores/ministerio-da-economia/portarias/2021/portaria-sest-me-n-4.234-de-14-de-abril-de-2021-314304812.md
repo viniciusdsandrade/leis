@@ -23,7 +23,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS - SEST, consi
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Telecomunicações Brasileiras S.A. - Telebras conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Permanente (quantitativo de empregados)</p></td>      <td rowspan="1" colspan="1"><p>Quadro Transitório de empregados cedidos</p></td>      <td rowspan="1" colspan="1"><p>Quadro Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>371</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>      <td rowspan="1" colspan="1"><p>423</p></td>     </tr>    </tbody>   </table>
+| Quadro Permanente (quantitativo de empregados) | Quadro Transitório de empregados cedidos | Quadro Total |
+| --- | --- | --- |
+| 371 | 52 | 423 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal da empresa pública federal são considerados:
 

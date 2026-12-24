@@ -191,7 +191,15 @@ III - o percentual de cumprimento das metas intermediárias corresponde ao somat
 
 **Art. 13.** À avaliação de desempenho institucional deste Ministério aplicar-se-á a seguinte correlação para obtenção da pontuação institucional que comporá as gratificações de desempenho citadas no art. 1º:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual alcançado na Avaliação de Desempenho Institucional</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Institucional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A partir de 75%</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 65% a 74%</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 55% a 64%</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 45% a 54%</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 35% a 44%</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 25% a 34%</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inferior a 25%</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>    </tbody>   </table>
+| Percentual alcançado na Avaliação de Desempenho Institucional | Pontuação Institucional |
+| --- | --- |
+| A partir de 75% | 80 |
+| De 65% a 74% | 70 |
+| De 55% a 64% | 61 |
+| De 45% a 54% | 52 |
+| De 35% a 44% | 43 |
+| De 25% a 34% | 34 |
+| Inferior a 25% | 25 |
 
 #### CAPÍTULO III — DO PLANO DE TRABALHO
 
@@ -307,7 +315,17 @@ II - até 50% (cinquenta por cento) referente à avaliação dos fatores que ref
 
 **§ 3º** Ao valor do somatório das notas atribuídas nos termos do § 2º deste artigo, será aplicada a correlação abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual de Atingimento das Metas de Desempenho Individual</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final no Quesito Metas de Desempenho Individual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A partir de 80%</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 70% a 79%</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 60% a 69%</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 50% a 59%</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 40% a 49%</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 30% a 39%</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 20% a 29%</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 10% a 19%</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 0% a 09%</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| Percentual de Atingimento das Metas de Desempenho Individual | Pontuação Final no Quesito Metas de Desempenho Individual |
+| --- | --- |
+| A partir de 80% | 10 |
+| De 70% a 79% | 9 |
+| De 60% a 69% | 8 |
+| De 50% a 59% | 7 |
+| De 40% a 49% | 6 |
+| De 30% a 39% | 5 |
+| De 20% a 29% | 4 |
+| De 10% a 19% | 3 |
+| De 0% a 09% | 2 |
 
 **Art. 24.** Na avaliação dos fatores de desempenho individual deverão ser consideradas as seguintes competências:
 
@@ -327,7 +345,16 @@ V - cumprimento das normas de procedimentos e de conduta no desempenho das atrib
 
 **§ 3º** Ao valor do somatório das notas atribuídas nos termos do § 2º deste artigo, será aplicada a seguinte correlação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado da Avaliação De Fatores de Desempenho Individual</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final no Quesito Fatores de Desempenho Individual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 40 a 50 pontos</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 36 a 39 pontos</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 32 a 35 pontos</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 28 a 31 pontos</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 24 a 27 pontos</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 20 a 23 pontos</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 16 a 19 pontos</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 0 a 15 pontos</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>    </tbody>   </table>
+| Resultado da Avaliação De Fatores de Desempenho Individual | Pontuação Final no Quesito Fatores de Desempenho Individual |
+| --- | --- |
+| De 40 a 50 pontos | 10 |
+| De 36 a 39 pontos | 9 |
+| De 32 a 35 pontos | 8 |
+| De 28 a 31 pontos | 7 |
+| De 24 a 27 pontos | 6 |
+| De 20 a 23 pontos | 5 |
+| De 16 a 19 pontos | 4 |
+| De 0 a 15 pontos | 3 |
 
 **Art. 25.** Os servidores não ocupantes de cargos de Natureza Especial, DAS ou FCPE, serão avaliados na dimensão individual, a partir:
 
@@ -429,13 +456,31 @@ d) cumprimento das normas e procedimentos e de conduta.
 
 **Art. 32.** Para fins de cálculo da produtividade citada no art. 31, inciso I, será considerada a média aritmética dos percentuais de cumprimento de cada meta pactuada, aplicando-se sobre a referida média a correlação estabelecida pela tabela a seguir, para indicar a pontuação do avaliado no quesito produtividade:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual de Atingimento das Metas de Desempenho Individual</p></td>      <td rowspan="1" colspan="1"><p>Pontuação individual no quesito Produtividade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 80%</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 71% a 80%</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 61% a 70%</p></td>      <td rowspan="1" colspan="1"><p>08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 51% a 60%</p></td>      <td rowspan="1" colspan="1"><p>06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 41% a 50%</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 31% a 40%</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 00% a 30%</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>    </tbody>   </table>
+| Percentual de Atingimento das Metas de Desempenho Individual | Pontuação individual no quesito Produtividade |
+| --- | --- |
+| Acima de 80% | 12 |
+| De 71% a 80% | 10 |
+| De 61% a 70% | 08 |
+| De 51% a 60% | 06 |
+| De 41% a 50% | 04 |
+| De 31% a 40% | 02 |
+| De 00% a 30% | 00 |
 
 **Art. 33.** Para cada um dos fatores citados no art. 31, inciso II, será atribuída uma nota entre zero e oito e ao valor do somatório das notas atribuídas aos fatores de desempenho será aplicado o percentual de 27,5% (vinte e sete e meio por cento) para a autoavaliação e 72,5% (setenta e dois e meio por cento) para a nota atribuída pela chefia imediata do servidor.
 
 **Art. 34.** À soma dos resultados de que trata o art. 33, será realizada a correlação estabelecida pela tabela abaixo, para indicar a pontuação final do avaliado nos fatores de desempenho:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Somatório das notas atribuídas aos Fatores de Desempenho</p></td>      <td rowspan="1" colspan="1"><p>Pontuação individual no quesito Fatores de Desempenho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 32 a 40</p></td>      <td rowspan="1" colspan="1"><p>08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 28 a 31</p></td>      <td rowspan="1" colspan="1"><p>07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 24 a 27</p></td>      <td rowspan="1" colspan="1"><p>06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 20 a 23</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 16 a 19</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 12 a 15</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 08 a 11</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 04 a 07</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 00 a 03</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>    </tbody>   </table>
+| Somatório das notas atribuídas aos Fatores de Desempenho | Pontuação individual no quesito Fatores de Desempenho |
+| --- | --- |
+| De 32 a 40 | 08 |
+| De 28 a 31 | 07 |
+| De 24 a 27 | 06 |
+| De 20 a 23 | 05 |
+| De 16 a 19 | 04 |
+| De 12 a 15 | 03 |
+| De 08 a 11 | 02 |
+| De 04 a 07 | 01 |
+| De 00 a 03 | 00 |
 
 **Art. 35.** Os titulares de cargos efetivos de Analista de Infraestrutura e Especialista em Infraestrutura Sênior em exercício neste Ministério, ocupantes de cargos de Natureza Especial, DAS ou FCPE, níveis 6, 5, 4, 3, 2, 1, ou equivalente, quando no exercício de atividades relacionadas aos artigos 2º a 5º do Decreto nº 8.107, de 6 de setembro de 2013, perceberão a GDAIE conforme os seguintes critérios:
 

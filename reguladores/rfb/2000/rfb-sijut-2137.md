@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2137/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2137/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2137"
-sha256_texto: "463006caa93e69b881fe4bfac2c260356ad206aea68f46c9e7c3a0778e65e374"
+sha256_texto: "4e96342d5ef4818d77917128dce328b026fd543f362c2e81da9ca5c276a8dc44"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 61, de 8 de agosto de 2000
@@ -29,7 +29,7 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso da competência prevista no § 1o do ar
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Produto Classificação Qtde. possível dentro do regime Em mil m³ Em mil barris \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ petróleo 2709.00.10 1.511 9.500 gasolina 2710.00.29 260 1.635 óleo diesel 2710.00.41 30 189 óleos leves de reciclo 2710.00.49\* 40 252 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \* somente se aplica no caso de óleo combustível.
 
-<table>      <tbody>        <tr>          <td>            ______________________________________________________________  Produto      Classificação   Qtde. possível dentro do regime                               Em mil m³     Em mil barris  ______________________________________________________________  petróleo      2709.00.10       1.511          9.500  gasolina      2710.00.29         260          1.635  óleo diesel   2710.00.41          30            189  óleos leves  de reciclo    2710.00.49*         40            252  ______________________________________________________________  * somente se aplica no caso de óleo combustível.          </td>        </tr>      </tbody>    </table>
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Produto Classificação Qtde. possível dentro do regime Em mil m³ Em mil barris \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ petróleo 2709.00.10 1.511 9.500 gasolina 2710.00.29 260 1.635 óleo diesel 2710.00.41 30 189 óleos leves de reciclo 2710.00.49\* 40 252 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \* somente se aplica no caso de óleo combustível.
 
 3\. Sem prejuízo da aplicação de penalidade específica, a habilitação para operar no REPEX é concedida a título precário, podendo ser cancelada ou suspensa a qualquer tempo, nos casos de descumprimento das condições estabelecidas ou de infringência de disposições legais ou regulamentares.
 

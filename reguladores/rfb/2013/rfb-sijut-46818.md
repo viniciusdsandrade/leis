@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46818/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46818/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46818"
-sha256_texto: "d0d95f5d5be3bff0c081c472f64d69a5d91b428a1c1dbea34539c4608bbe31b6"
+sha256_texto: "bf296044fc1960ad79c47926f69102d109e872bdb2fbb891847b38ce1d279d8b"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 59, de 8 de outubro de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por incidência na hipótese prevista no inciso II, do art.5º, da Lei 9.964/2000, as pessoas jurídicas relacionadas no quadro abaixo.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DE EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>60.047.032/0001-74</p>    </td>    <td>    <p>FRANCISCO RAIMUNDO DE BESSA – ME</p>    </td>    <td>    <p>12915.000577/2013-11</p>    </td>    <td>    <p>01/11/2013</p>    </td>   </tr>   <tr>    <td>    <p>52.508.298/0001-49</p>    </td>    <td>    <p>ARF PLÁSTICOS LTDA - ME</p>    </td>    <td>    <p>10840.208.725/96-21</p>    </td>    <td>    <p>01/11/2013</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 60.047.032/0001-74 | FRANCISCO RAIMUNDO DE BESSA – ME | 12915.000577/2013-11 | 01/11/2013 |
+| 52.508.298/0001-49 | ARF PLÁSTICOS LTDA - ME | 10840.208.725/96-21 | 01/11/2013 |
 
 Parágrafo Único – As exclusões de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com § 2º, art. 5º da Lei 9964/2000.
 

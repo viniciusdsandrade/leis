@@ -25,7 +25,14 @@ CONSIDERANDO a decisão do Plenário do Conselho Federal de Psicologia, do dia 1
 
 **Art. 1º** - Aprovar a primeira Reformulação Orçamentária do Conselho Regional de Psicologia - 14ª Região, para o exercício de 2024, conforme o que segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>3.460.706,55</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>3.239.762,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.794.055,49</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>2.015.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total das Receitas</p></td>      <td rowspan="1" colspan="1"><p>5.254.762,04</p></td>      <td rowspan="1" colspan="1"><p>Total das Despesas</p></td>      <td rowspan="1" colspan="1"><p>5.254.762,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Crédito Adicional por Fonte (Superávit Financeiro)</p></td>      <td rowspan="1" colspan="1"><p>2.833.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Orçamento Bruto</p></td>      <td rowspan="1" colspan="1"><p>8.087.762,04</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Receita Corrente</td><td>3.460.706,55</td><td>Despesa Corrente</td><td>3.239.762,04</td></tr>
+<tr><td>Receita de Capital</td><td>1.794.055,49</td><td>Despesa de Capital</td><td>2.015.000,00</td></tr>
+<tr><td>Total das Receitas</td><td>5.254.762,04</td><td>Total das Despesas</td><td>5.254.762,04</td></tr>
+<tr><td colspan="3">Crédito Adicional por Fonte (Superávit Financeiro)</td><td>2.833.000,00</td></tr>
+<tr><td colspan="3">Orçamento Bruto</td><td>8.087.762,04</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

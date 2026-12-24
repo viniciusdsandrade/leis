@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42020/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42020/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42020"
-sha256_texto: "c0a39093a0bc4bbf6f43bbcf9281866a45cd803fe63cfbad064cdbceb8eea667"
+sha256_texto: "4552534333fd3fb05b9500c4c988ce589bc67891f932eac0b0ec3f853e6aa6e0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/SPO nº 9, de 15 de maio de 2013
@@ -25,7 +25,10 @@ MARIA ASCENÇÃO VILELA DIMA, Auditora-Fiscal da Receita Federal do Brasil, matr
 
 **Art. 1º** Fica habilitada, em caráter precário, a utilizar os procedimentos simplificados para aplicação do regime aduaneiro especial de admissão temporária a empresa TOYOTA MATERIAL HANDLING MERCOSUR IND COM DE EQUIPAMENTOS LTDA. , estabelecida na Av Prestes Maia, 1587, Diadema, SP, , inscrita no CNPJ sob o nº 06.053.214/0001-02, para as mercadorias abaixo relacionadas:
 
-<table>   <tr>    <td>    <p>DESCRIÇÃO    </p>    </td>    <td>    <p>NCM </p>    </td>    <td>    <p>VALOR    aproximado(USD) </p>    </td>    <td>    <p>SALDO    TOTAL </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>unidades </p>    </td>   </tr>   <tr>    <td>    <p>PALLET DE    AÇO </p>    </td>    <td>    <p>7326.90.90    </p>    </td>    <td>    <p>450.00 </p>    </td>    <td>    <p>4500 </p>    </td>   </tr>  </table>
+| DESCRIÇÃO | NCM | VALOR aproximado(USD) | SALDO TOTAL |
+| --- | --- | --- | --- |
+|  |  |  | unidades |
+| PALLET DE AÇO | 7326.90.90 | 450.00 | 4500 |
 
 **Art. 2º** Este Ato entra em vigor na data da sua publicação.
 

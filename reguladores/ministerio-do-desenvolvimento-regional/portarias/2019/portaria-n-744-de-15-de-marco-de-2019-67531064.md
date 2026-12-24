@@ -21,7 +21,16 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>PE</p></td><td><p>Pombos</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>003</p></td><td><p>24/01/2019</p></td><td><p>59051.006513/2019-90</p></td></tr><tr><td><p>BA</p></td><td><p>Caraíbas</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>12</p></td><td><p>24/01/2019</p></td><td><p>59051.006658/2019-91</p></td></tr><tr><td><p>MG</p></td><td><p>Gameleiras</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>03</p></td><td><p>24/01/2019</p></td><td><p>59051.006555/2019-21</p></td></tr><tr><td><p>SE</p></td><td><p>Nossa Senhora de Lourdes</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>03</p></td><td><p>29/01/2019</p></td><td><p>59051.006525/2019-14</p></td></tr><tr><td><p>SC</p></td><td><p>Cocal do Sul</p></td><td><p>Alagamento - 1.2.3.0.0</p></td><td><p>29</p></td><td><p>04/02/2019</p></td><td><p>59051.006570/2019-79</p></td></tr><tr><td><p>SE</p></td><td><p>São Francisco</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>14</p></td><td><p>08/02/2019</p></td><td><p>59051.006578/2019-35</p></td></tr><tr><td><p>SE</p></td><td><p>Simão Dias</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>2760</p></td><td><p>20/02/2019</p></td><td><p>59051.006631/2019-06</p></td></tr><tr><td><p>MT</p></td><td><p>Nova Marilândia</p></td><td><p>Tempestade Local Convectiva - 1.3.2.1.4</p></td><td><p>11</p></td><td><p>26/02/2019</p></td><td><p>59051.006567/2019-55</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PE | Pombos | Estiagem - 1.4.1.1.0 | 003 | 24/01/2019 | 59051.006513/2019-90 |
+| BA | Caraíbas | Estiagem - 1.4.1.1.0 | 12 | 24/01/2019 | 59051.006658/2019-91 |
+| MG | Gameleiras | Estiagem - 1.4.1.1.0 | 03 | 24/01/2019 | 59051.006555/2019-21 |
+| SE | Nossa Senhora de Lourdes | Seca - 1.4.1.2.0 | 03 | 29/01/2019 | 59051.006525/2019-14 |
+| SC | Cocal do Sul | Alagamento - 1.2.3.0.0 | 29 | 04/02/2019 | 59051.006570/2019-79 |
+| SE | São Francisco | Estiagem - 1.4.1.1.0 | 14 | 08/02/2019 | 59051.006578/2019-35 |
+| SE | Simão Dias | Seca - 1.4.1.2.0 | 2760 | 20/02/2019 | 59051.006631/2019-06 |
+| MT | Nova Marilândia | Tempestade Local Convectiva - 1.3.2.1.4 | 11 | 26/02/2019 | 59051.006567/2019-55 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

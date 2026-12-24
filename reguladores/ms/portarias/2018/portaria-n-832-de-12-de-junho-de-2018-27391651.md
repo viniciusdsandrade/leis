@@ -31,7 +31,12 @@ Considerando a Deliberação nº 2.665, de 16 de fevereiro de 2018, e a Delibera
 
 **Art. 1º** Fica remanejado recurso do limite financeiro anual do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação- FAEC, no Estado de Minas Gerais, destinado ao custeio da Nefrologia, conforme discriminado no quadro a seguir:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Estado/Município</p></td><td><p>Valor alterado anual (R$)</p></td></tr><tr><td></td><td></td><td><p>Competência. Maio/18</p></td><td><p>Competência junho/18</p></td></tr><tr><td><p>310000</p></td><td><p>Gestão Estadual</p></td><td><p>(9.385.311,12)</p></td><td><p>(3.481.431,48)</p></td></tr><tr><td><p>314330</p></td><td><p>Montes Claros</p></td><td><p>9.385.311,12</p></td><td><p>0,00</p></td></tr><tr><td><p>312870</p></td><td><p>Guaxupé</p></td><td><p>0,00</p></td><td><p>3.481.431,48</p></td></tr></table>
+| Código | Estado/Município | Valor alterado anual (R$) |  |
+| --- | --- | --- | --- |
+|  |  | Competência. Maio/18 | Competência junho/18 |
+| 310000 | Gestão Estadual | (9.385.311,12) | (3.481.431,48) |
+| 314330 | Montes Claros | 9.385.311,12 | 0,00 |
+| 312870 | Guaxupé | 0,00 | 3.481.431,48 |
 
 **Art. 2º** O remanejamento não acarretará impacto financeiro para o Ministério da Saúde.
 

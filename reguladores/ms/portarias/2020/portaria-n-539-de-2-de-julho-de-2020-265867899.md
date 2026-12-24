@@ -39,7 +39,15 @@ BANCO DE TECIDO MÚSCULO ESQUELÉTICO: 24.15
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT 3 52 17 PR 01</p></td></tr><tr><td><p>I - Denominação: PUC PR Campus Curitiba/Associação Paranaense de Cultura APC</p></td></tr><tr><td><p>II - CNPJ: 76.659.820/0003-13</p></td></tr><tr><td><p>III - CNES: 0015482</p></td></tr><tr><td><p>IV - Endereço: Rua Imaculada Conceição, n° 1155, Bairro: Prado Velho, Curitiba/PR, CEP: 80.215-901.</p></td></tr></table>
+Nº do SNT 3 52 17 PR 01
+
+I - Denominação: PUC PR Campus Curitiba/Associação Paranaense de Cultura APC
+
+II - CNPJ: 76.659.820/0003-13
+
+III - CNES: 0015482
+
+IV - Endereço: Rua Imaculada Conceição, n° 1155, Bairro: Prado Velho, Curitiba/PR, CEP: 80.215-901.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de um ano.
 

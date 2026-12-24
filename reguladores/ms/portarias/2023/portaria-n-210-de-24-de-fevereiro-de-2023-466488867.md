@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 PIAUI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 51 12 PI 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Denominação: Hospital Getúlio Vargas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 06.553.564/0104-43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2726971</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Avenida Frei Serafim, nº 2.352, Bairro: Centro, Teresina/PI, CEP: 64.001-020.</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 51 12 PI 01
+
+II - Denominação: Hospital Getúlio Vargas
+
+III - CNPJ: 06.553.564/0104-43
+
+IV - CNES: 2726971
+
+V - Endereço: Avenida Frei Serafim, nº 2.352, Bairro: Centro, Teresina/PI, CEP: 64.001-020.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos.
 

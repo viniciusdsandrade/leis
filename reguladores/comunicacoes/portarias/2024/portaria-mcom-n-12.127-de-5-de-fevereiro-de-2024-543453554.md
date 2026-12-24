@@ -33,4 +33,15 @@ JUSCELINO FILHO
 
 ANEXO I Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CASTANHAL/PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO EDUCATIVA E CULTURAL AMAZÔNIA VIVA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO CULTURAL DE RADIODIFUSÃO EDUCATIVA COSTA DOURADA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CIDADE MORENA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO PROVÍNCIA FM STEREO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO GUAJARÁ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>BELÉM RADIODIFUSÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>R C RADIODIFUSÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CASTANHAL/PA</td></tr>
+<tr><td>Classificação</td><td>Nome da Pessoa Jurídica</td><td>Situação</td></tr>
+<tr><td>1º LUGAR</td><td>FUNDAÇÃO EDUCATIVA E CULTURAL AMAZÔNIA VIVA</td><td>HABILITADA</td></tr>
+<tr><td>2º LUGAR<br>(EMPATE)</td><td>FUNDAÇÃO CULTURAL DE RADIODIFUSÃO EDUCATIVA COSTA DOURADA</td><td>HABILITADA</td></tr>
+<tr><td>2º LUGAR<br>(EMPATE)</td><td>RÁDIO CIDADE MORENA FM LTDA.</td><td>HABILITADA</td></tr>
+<tr><td>2º LUGAR<br>(EMPATE)</td><td>RÁDIO PROVÍNCIA FM STEREO LTDA.</td><td>HABILITADA</td></tr>
+<tr><td>2º LUGAR<br>(EMPATE)</td><td>RÁDIO GUAJARÁ LTDA.</td><td>HABILITADA</td></tr>
+<tr><td>2º LUGAR<br>(EMPATE)</td><td>BELÉM RADIODIFUSÃO LTDA.</td><td>HABILITADA</td></tr>
+<tr><td>7º LUGAR</td><td>R C RADIODIFUSÃO LTDA.</td><td>HABILITADA</td></tr>
+</table>

@@ -27,4 +27,7 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>00.071.117/0001-66</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIACAO DE APOIO A CRIANCA E AO ADOLESCENTE</p></td>      <td rowspan="1" colspan="1"><p>Recife/PE</p></td>      <td rowspan="1" colspan="1"><p>23000.017941/2021-11</p></td>      <td rowspan="1" colspan="1"><p>368/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>72.154.347/0001-08</p></td>      <td rowspan="1" colspan="1"><p>ASS DE PAIS E AMIGOS DOS EXCEP APAE DE POUSO REDONDO</p></td>      <td rowspan="1" colspan="1"><p>Pouso Redondo/SC</p></td>      <td rowspan="1" colspan="1"><p>23000.022527/2021-23</p></td>      <td rowspan="1" colspan="1"><p>392/2022</p></td>     </tr>    </tbody>   </table>
+|  | CNPJ | Nome da Entidade | Local | Nº do Processo | Nota Técnica |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 00.071.117/0001-66 | ASSOCIACAO DE APOIO A CRIANCA E AO ADOLESCENTE | Recife/PE | 23000.017941/2021-11 | 368/2022 |
+| 2 | 72.154.347/0001-08 | ASS DE PAIS E AMIGOS DOS EXCEP APAE DE POUSO REDONDO | Pouso Redondo/SC | 23000.022527/2021-23 | 392/2022 |

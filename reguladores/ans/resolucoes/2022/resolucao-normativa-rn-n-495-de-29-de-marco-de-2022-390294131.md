@@ -127,7 +127,9 @@ Diretor-Presidente
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REQUERIMENTO PARA COMUNICAÇÃO DE DEPÓSITO JUDICIAL (DJ)</p><p>DE TSS</p></td>     </tr>    </tbody>   </table>
+REQUERIMENTO PARA COMUNICAÇÃO DE DEPÓSITO JUDICIAL (DJ)
+
+DE TSS
 
 (Utilizar apenas um requerimento para cada Processo Administrativo)
 
@@ -141,19 +143,48 @@ Diretor-Presidente
 
 ( ) NÃO. (Este requerimento e a documentação deverão ser encaminhadas para a GEFIN - Gerência de Finanças)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro ANS (nº)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Email p/ contato</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Razão Social
+
+Registro ANS (nº)
+
+CNPJ
+
+Email p/ contato
 
 A operadora acima identificada vem requerer, nos termos da RN nº 351/2014, o reconhecimento, perante a Agência Nacional de Saúde Suplementar, da integralidade do(s) depósito(s) judicial(ais) abaixo relacionados:
 
 Preencher em caso de TPS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº Processo Adm.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº NFLD (se houver)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº CDA (se houver)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Nº Processo Adm.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>VENCIMENTO DA TPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>GRU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Nº NFLD (se houver)
+
+Nº CDA (se houver)
+
+<table>
+<tr></tr>
+<tr><td colspan="3">VENCIMENTO DA TPS</td></tr>
+<tr><td>Mês</td><td>Ano</td><td>GRU</td></tr>
+<tr><td>Março</td><td></td><td></td></tr>
+<tr><td>Junho</td><td></td><td></td></tr>
+<tr><td>Setembro</td><td></td><td></td></tr>
+<tr><td>Dezembro</td><td></td><td></td></tr>
+</table>
 
 Preencher em caso de TAO / TAP / TRP / TRO / TRC:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº Processo Adm</p></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº GRU</p></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº NFLD (se houver)</p></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº CDA (se houver)</p></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data(s) de protocolização</p><p>(Máximo de 5 datas por</p><p>requerimento)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(1)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(2)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(3)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(4)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(5)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nº Processo Adm</td><td colspan="2"></td></tr>
+<tr><td>Nº GRU</td><td colspan="2"></td></tr>
+<tr><td>Nº NFLD (se houver)</td><td colspan="2"></td></tr>
+<tr><td>Nº CDA (se houver)</td><td colspan="2"></td></tr>
+<tr><td>Data(s) de protocolização<br>(Máximo de 5 datas por<br>requerimento)</td><td></td><td>(1)</td></tr>
+<tr><td></td><td></td><td>(2)</td></tr>
+<tr><td></td><td></td><td>(3)</td></tr>
+<tr><td></td><td></td><td>(4)</td></tr>
+<tr><td></td><td></td><td>(5)</td></tr>
+</table>
 
 Taxa de Saúde Suplementar (TSS) - TIPOS:
 
@@ -161,7 +192,9 @@ TPS - Taxa por Plano de Assistência à Saúde / TAO - Taxa por Alteração de D
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REQUERIMENTO PARA COMUNICAÇÃO DE DEPÓSITO JUDICIAL</p><p>(DJ) DE RESSARCIMENTO AO SUS</p></td>     </tr>    </tbody>   </table>
+REQUERIMENTO PARA COMUNICAÇÃO DE DEPÓSITO JUDICIAL
+
+(DJ) DE RESSARCIMENTO AO SUS
 
 (Utilizar apenas um requerimento para cada Processo Administrativo)
 
@@ -177,7 +210,13 @@ TPS - Taxa por Plano de Assistência à Saúde / TAO - Taxa por Alteração de D
 
 3) Dados da Operadora:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro ANS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Email p/ contato</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Razão Social
+
+Registro ANS
+
+CNPJ
+
+Email p/ contato
 
 A operadora acima identificada vem requerer, nos termos da RN nº 351/2014, o reconhecimento, perante a Agência Nacional de Saúde Suplementar, da integralidade do(s) depósito(s) judicial(s) abaixo
 
@@ -185,6 +224,16 @@ relacionados.
 
 4) Dados da GRU (se houver):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº Processo administrativo</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº ABI</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº CDA (se houver)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Nº Processo administrativo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número da GRU</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor original - R$</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vencimento</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor da multa - R$</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Nº ABI
+
+Nº CDA (se houver)
+
+Número da GRU
+
+Valor original - R$
+
+Vencimento
+
+Valor da multa - R$

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69786/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69786/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69786"
-sha256_texto: "ead976c6778fbcc6afa1d1240c99144ea31e0bef0c10f092e607a71d0b92e89f"
+sha256_texto: "e0e99211c14e06b3ef0851c0bfb8bc076ac3529a1fdd146f031dc4faf2724817"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 83, de 23 de novembro de 2015
@@ -41,4 +41,6 @@ Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				(mililitros)</p>  			</td>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>ENQUADRAMENTO  				(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.408.722/0001-78</p>  			</td>  			<td>  				<p>JURUTUDO</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2206.00.90</p>  			</td>  			<td>  				<p>D</p>  			</td>  		</tr>  	</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.408.722/0001-78 | JURUTUDO | De 671ml até 1000ml | 2206.00.90 | D |

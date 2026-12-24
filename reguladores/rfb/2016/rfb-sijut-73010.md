@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73010/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73010/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73010"
-sha256_texto: "accd3231b929abf042863019cf9d6fe19888a7cb14e7224d683e8fea677c87a7"
+sha256_texto: "970c316f4320778917f311f45777a73e355c2aced6a6dd5aecc9bb8b9a5ae376"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/FNS nº 42, de 12 de abril de 2016
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS/SC, tendo em vista a c
 
 Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5~~º~~, inciso XI, da Lei n~~º~~ 9.964, de 10 de abril de 2000 - suspensão de suas atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de maio de 2016, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>85.186.567/0001-57</p>  		</td>  		<td>  			<p>JURANDIR  			TEOBALDO FERNANDES-ME</p>  		</td>  		<td>  			<p>11516.720789/2016-09</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>75.786.020/0001-39</p>  		</td>  		<td>  			<p>TRANSPORTES  			TOMIO LTDA-ME</p>  		</td>  		<td>  			<p>11516.720790/2016-25</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>78.881.695/0001-55</p>  		</td>  		<td>  			<p>JOALHERIA  			E ÓTICA SILVESTRE LTDA-ME</p>  		</td>  		<td>  			<p>11516.720791/2016-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>85.268.258/0001-26</p>  		</td>  		<td>  			<p>MG  			GUEDERT IND. E COM. DE MALHAS E CONFECÇÕES  			LTDA-ME</p>  		</td>  		<td>  			<p>11516.720792/2016-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>75.487.991/0001-88</p>  		</td>  		<td>  			<p>ADELCIO  			VITAL PINHEIRO-ME</p>  		</td>  		<td>  			<p>11516.720788/2016-56</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 85.186.567/0001-57 | JURANDIR TEOBALDO FERNANDES-ME | 11516.720789/2016-09 |
+| 75.786.020/0001-39 | TRANSPORTES TOMIO LTDA-ME | 11516.720790/2016-25 |
+| 78.881.695/0001-55 | JOALHERIA E ÓTICA SILVESTRE LTDA-ME | 11516.720791/2016-70 |
+| 85.268.258/0001-26 | MG GUEDERT IND. E COM. DE MALHAS E CONFECÇÕES LTDA-ME | 11516.720792/2016-14 |
+| 75.487.991/0001-88 | ADELCIO VITAL PINHEIRO-ME | 11516.720788/2016-56 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

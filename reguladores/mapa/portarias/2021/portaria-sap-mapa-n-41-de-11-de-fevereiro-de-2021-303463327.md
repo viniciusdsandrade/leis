@@ -23,7 +23,9 @@ O SECRETÁRIO DE AQUICULTURA E PESCA DO MINISTÉRIO DA AGRICULTURA, PECUÁRIA E 
 
 **Art. 1º** Fica suspensa a Licença do Pescador Profissional inscrito no Registro Geral da Atividade Pesqueira, efetivado no Estado de São Paulo de acordo com o disposto no art. 16 da Instrução Normativa MPA nº 6, de 29 de junho de 2012.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>RGP</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MOTIVO DA SUSPENSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDGARD LUIS VERONEZ</p></td>      <td rowspan="1" colspan="1"><p>323.467.908-85</p></td>      <td rowspan="1" colspan="1"><p>21000.004877/2021-82</p></td>      <td rowspan="1" colspan="1"><p>SP-P1111866-6</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Inciso IV do Artigo 16 da Instrução Normativa MPA nº 06, de 29 de junho de 2012</p></td>     </tr>    </tbody>   </table>
+| Nome | CPF | PROCESSO | RGP | UF | MOTIVO DA SUSPENSÃO |
+| --- | --- | --- | --- | --- | --- |
+| EDGARD LUIS VERONEZ | 323.467.908-85 | 21000.004877/2021-82 | SP-P1111866-6 | SP | Inciso IV do Artigo 16 da Instrução Normativa MPA nº 06, de 29 de junho de 2012 |
 
 **Art. 2º** A licença permanecerá suspensa por até 60 (sessenta) dias para averiguação do Departamento de Registro e Monitoramento de Aquicultura e Pesca da Secretaria de Aquicultura e Pesca.
 

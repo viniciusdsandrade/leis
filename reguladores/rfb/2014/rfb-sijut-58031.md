@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58031/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58031/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58031"
-sha256_texto: "f1ad954352d19cd7bcc7b66182e6593473099ba1a65cfcd842b1e92d7cc1a833"
+sha256_texto: "3fa7ba9d3395d893b0d2aa0094b0688dde36000105b5366b6d1fb4b5cae5dd8b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MAC nº 20, de 29 de outubro de 2014
@@ -25,6 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MACEIÓ/AL, no uso das atribuições 
 
 Declarar CANCELADA, de ofício, a inscrição no Cadastro de Pessoas Físicas (CPF) da pessoa física abaixo identificada, com base no inciso I do art. 30 da IN RFB n. 1.042/2010, pelos motivos expostos no processo administrativo mencionado:
 
-<table>  	<col>  	<tr>  		<td>  			<p>Interessado:  			Patricia Leite Costa Lima</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF:  			035.350.314-27</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Efeitos  			a partir da publicação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo  			n:  10410.720263/2013-93</p>  		</td>  	</tr>  </table>
+Interessado: Patricia Leite Costa Lima
+
+CPF: 035.350.314-27
+
+Efeitos a partir da publicação
+
+Processo n: 10410.720263/2013-93
 
 PLÍNIO ALVES FEITOSA FILHO

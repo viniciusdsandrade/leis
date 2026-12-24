@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63136/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63136/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63136"
-sha256_texto: "4cfe1ec3584fb59502b99e18eb042ad2bc3884cd8cf32e127f14bec9bb50c0d5"
+sha256_texto: "6791de506ceaede4b75cd20a9b8aff5d0c260d96295838b1b8c48eef721f2ed2"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 33, de 2 de abril de 2015
@@ -33,4 +33,22 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 Anexo Único
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Número  			da Família</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Origem</p>  		</td>  		<td>  			<p>CNPJ  			básico (8 posições)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>328202925529091112031011</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>02863655</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>151441468930101417028799</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>49656192</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>176293464024101412021175</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>02863655</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>242701661030061113020948</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>69026144</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>234489017724051212038057</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>61782769</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>380266421112091417033305</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>02777131</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>333210353727041217029029</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>61360574</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>317127715522071317038888</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>06127582</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>325949142120111217031246</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>61360574</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>370391887421051217030146</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>60822079</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>289944159714111317035694</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>11025005</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>188266221212121112025930</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>00731020</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>072259729829061213034627</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>69026144</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>129348930205091417024132</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>60210515</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>283984774929041417020089</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>49363468</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>300909427223121313023999</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>44246635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>415354313115081217022520</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>01009681</p>  		</td>  	</tr>  </table>
+| Número da Família | Delegacia da Receita Federal do Brasil de Origem | CNPJ básico (8 posições) |
+| --- | --- | --- |
+| 328202925529091112031011 | DRF - Osasco | 02863655 |
+| 151441468930101417028799 | DRF - Osasco | 49656192 |
+| 176293464024101412021175 | DRF - Osasco | 02863655 |
+| 242701661030061113020948 | DRF - Osasco | 69026144 |
+| 234489017724051212038057 | DRF - Osasco | 61782769 |
+| 380266421112091417033305 | DRF - Osasco | 02777131 |
+| 333210353727041217029029 | DRF - Osasco | 61360574 |
+| 317127715522071317038888 | DRF - Osasco | 06127582 |
+| 325949142120111217031246 | DRF - Osasco | 61360574 |
+| 370391887421051217030146 | DRF - Osasco | 60822079 |
+| 289944159714111317035694 | DRF - Osasco | 11025005 |
+| 188266221212121112025930 | DRF - Osasco | 00731020 |
+| 072259729829061213034627 | DRF - Osasco | 69026144 |
+| 129348930205091417024132 | DRF - Osasco | 60210515 |
+| 283984774929041417020089 | DRF - Osasco | 49363468 |
+| 300909427223121313023999 | DRF - Osasco | 44246635 |
+| 415354313115081217022520 | DRF - Osasco | 01009681 |

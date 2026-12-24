@@ -23,7 +23,9 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO 
 
 **Art. 2º** As atividades de coleta de dados empíricos estão autorizadas para a pesquisadora estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Michaela Meurer</p></td>      <td rowspan="1" colspan="1"><p>Alemã</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Marburg, Alemanha.</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Michaela Meurer | Alemã | Universidade de Marburg, Alemanha. |
 
 **Art. 3º** As atividades de coleta com finalidade científica têm autorização da Comissão Nacional de Ética em Pesquisa - CONEP nº. 6.798.586, para as seguintes localidades do estado do Pará (município; latitude/longitude):
 

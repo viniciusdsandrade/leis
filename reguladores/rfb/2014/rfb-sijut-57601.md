@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57601/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57601/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57601"
-sha256_texto: "53acc2bffb64fb7ca2837b858e0f4fa7cf3568a7551313acad44da9aadafdead"
+sha256_texto: "abfaf6e3ac48ac03005153a1bbe7cebd472bc5ee858edd32d61f697b1be004ad"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 7, de 21 de outubro de 2014
@@ -43,4 +43,7 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>07.  			355.126/0001-28</p>  		</td>  		<td>  			<p>SOCIEDADE  			MEDICO CIRURGICA SÃO SEBASTIÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06.088.744/0001-96</p>  		</td>  		<td>  			<p>COLEGIO  			SALOME BASTOS ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>63.465.777/0001-41</p>  		</td>  		<td>  			<p>FORT  			SEGURANÇA LTDA</p>  		</td>  	</tr>  </table>
+| 07. 355.126/0001-28 | SOCIEDADE MEDICO CIRURGICA SÃO SEBASTIÃO |
+| --- | --- |
+| 06.088.744/0001-96 | COLEGIO SALOME BASTOS ME |
+| 63.465.777/0001-41 | FORT SEGURANÇA LTDA |

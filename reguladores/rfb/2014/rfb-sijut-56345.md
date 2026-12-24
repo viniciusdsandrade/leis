@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56345/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56345/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56345"
-sha256_texto: "b34dd87251d4049f5cb322cfa65280f6aaa7a3b7002d2abb78546913f709b3a1"
+sha256_texto: "5b60aca4a44f93a4a20a9d73a293bece6346bfea436ce2a6479e967ee4385443"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 113, de 15 de setembro de 2014
@@ -25,7 +25,19 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações, nos termos da Portaria nº 164, de 24 de abril de 2014, do Ministério dos Transportes, publicada no D.O.U de 25 de abril de 2014.
 
-<table>  			<col>  			<tbody>  				<tr>  					<td>  						<p>EMPRESA:  						CONSTRUTORA TRIUNFO S/A.</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>CNPJ:  						77.955.532/0001-07</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>CEI:  						51.223.80485/72   						</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>NOME  						DO PROJETO: Projeto na área de transporte abrangendo a  						recuperação, manutenção,  						monitoramento, conservação, operação,  						ampliação e outras melhorias em trechos das  						Rodovias BR-060, BR-153, BR-262, DF/GO/MG, com extensão  						de 1.176,5 km, nos termos da Portaria nº 164, de 24 de  						abril de 2014, de titularidade da empresa Concessionária  						as Rodovias Centrais do Brasil S/A CONCEBRA.,   						</p>  					</td>  				</tr>  				<tr>  					<td>  						<p>CNPJ  						18.572.225/0001-88, habilitada ao REIDI pelo Ato Declaratório  						Executivo da Delegacia da Receita Federal do Brasil em  						Brasília, nº 67, de 25 de junho de 2014, publicado  						no DOU de 27 de junho de 2014. A coabilitação se  						vincula ao Contrato de Empreitada Integral, a Preço  						Global, firmado entre a habilitada e a coabilitada.</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>PRAZO  						ESTIMADO DE EXECUÇÃO: término previsto  						para fevereiro/2019, conforme Anexo IV, Marcos Contratuais, do  						Contrato de Empreitada Integral, a Preço Global.   						</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>SETOR  						DE INFRAESTRUTURA: Transportes.</p>  					</td>  				</tr>  			</tbody>  		</table>
+EMPRESA: CONSTRUTORA TRIUNFO S/A.
+
+CNPJ: 77.955.532/0001-07
+
+CEI: 51.223.80485/72
+
+NOME DO PROJETO: Projeto na área de transporte abrangendo a recuperação, manutenção, monitoramento, conservação, operação, ampliação e outras melhorias em trechos das Rodovias BR-060, BR-153, BR-262, DF/GO/MG, com extensão de 1.176,5 km, nos termos da Portaria nº 164, de 24 de abril de 2014, de titularidade da empresa Concessionária as Rodovias Centrais do Brasil S/A CONCEBRA.,
+
+CNPJ 18.572.225/0001-88, habilitada ao REIDI pelo Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil em Brasília, nº 67, de 25 de junho de 2014, publicado no DOU de 27 de junho de 2014. A coabilitação se vincula ao Contrato de Empreitada Integral, a Preço Global, firmado entre a habilitada e a coabilitada.
+
+PRAZO ESTIMADO DE EXECUÇÃO: término previsto para fevereiro/2019, conforme Anexo IV, Marcos Contratuais, do Contrato de Empreitada Integral, a Preço Global.
+
+SETOR DE INFRAESTRUTURA: Transportes.
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

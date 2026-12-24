@@ -21,7 +21,12 @@ PORTARIA SGCS/AGU Nº 217, DE 20 DE DEZEMBRO DE 2021
 
 **Art. 1º** Destinar, para fins de reversão voluntária, vaga de Procurador Federal, Categoria Especial, com as seguintes especificações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>Procuradoria Federal</p><p>no Estado de Sergipe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantitativo de vagas para reversão voluntária</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código da vaga</p></td>      <td rowspan="1" colspan="1"><p>0060619</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Procurador Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Escolaridade</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | Procuradoria Federal<br>no Estado de Sergipe |
+| --- | --- |
+| Quantitativo de vagas para reversão voluntária | 01 |
+| Código da vaga | 0060619 |
+| Cargo | Procurador Federal |
+| Escolaridade | NS |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

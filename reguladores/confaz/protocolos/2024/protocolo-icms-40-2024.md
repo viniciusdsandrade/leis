@@ -29,7 +29,10 @@ PROTOCOLO
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>EQUINOR BRASIL ENERGIA LTDA.</p> </td> <td> <p>04.028.583/0011-91</p> </td> <td> <p>633.908.187.116</p> </td> </tr><tr><td> <p>PETROCHINA INTERNATIONAL (BRAZIL) TRADING LTDA.</p> </td> <td> <p>21.082.216/0001-13</p> </td> <td> <p>11.119.026</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| EQUINOR BRASIL ENERGIA LTDA. | 04.028.583/0011-91 | 633.908.187.116 |
+| PETROCHINA INTERNATIONAL (BRAZIL) TRADING LTDA. | 21.082.216/0001-13 | 11.119.026 |
 
 ”.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48154/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48154/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48154"
-sha256_texto: "847533450855cbd59ce2340e73e721399bdb21a8aaf43d836994fd3152121a77"
+sha256_texto: "f795986ed4218f710bd686f6f87ffd4129463e85d275c99ad520984c00060739"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 260, de 26 de novembro de 2013
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ/CPF das pessoas jurídicas/físicas excluídas
 
-<table>   <tr>    <td>    <p>00.867.292/0001-64 </p>    </td>    <td>    <p>43.825.736/0001-01 </p>    </td>   </tr>   <tr>    <td>    <p>00.892.184/0001-41 </p>    </td>    <td>    <p>48.116.669/0001-70 </p>    </td>   </tr>   <tr>    <td>    <p>03.961.838/0001-30 </p>    </td>    <td>    <p>61.095.048/0001-15 </p>    </td>   </tr>   <tr>    <td>    <p>38.756.730/0001-90 </p>    </td>    <td>    <p>075.582.528-49 </p>    </td>   </tr>  </table>
+| 00.867.292/0001-64 | 43.825.736/0001-01 |
+| --- | --- |
+| 00.892.184/0001-41 | 48.116.669/0001-70 |
+| 03.961.838/0001-30 | 61.095.048/0001-15 |
+| 38.756.730/0001-90 | 075.582.528-49 |

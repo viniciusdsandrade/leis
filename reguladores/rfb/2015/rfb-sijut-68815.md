@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68815/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68815/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68815"
-sha256_texto: "7fae0e6a10037c8ea52637926791ddffceca85899520c9b2f82c3e2bf9f9ed21"
+sha256_texto: "b97cc8fb2f2f1881699115fcf667af13be22f682458c5d517578630885f12a67"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SCS nº 60, de 21 de outubro de 2015
@@ -43,4 +43,7 @@ Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.019.265/0001-55</p>  		</td>  		<td>  			<p>WOSKAYA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.019.265/0001-55</p>  		</td>  		<td>  			<p>LUBIANCA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.019.265/0001-55 | WOSKAYA | De 671ml até 1000ml | 2208.60.00 | N |
+| 05.019.265/0001-55 | LUBIANCA | De 671ml até 1000ml | 2208.60.00 | N |

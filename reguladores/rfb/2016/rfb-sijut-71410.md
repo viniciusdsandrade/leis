@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71410/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71410/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71410"
-sha256_texto: "33eae2d5379db5ed52cabd8b6fd8bf5e196898502a747daf453720b2f560ee93"
+sha256_texto: "1d20bc27a19d3d2233d41ed0aac12c72fe2937ee7a72ecc01fa72d963810c311"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/PGA nº 2, de 3 de fevereiro de 2016
@@ -29,7 +29,9 @@ DECLARA:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>364.149.088-00</p>  		</td>  		<td>  			<p>JANAINA  			QUEIRÓS ARANA</p>  		</td>  		<td>  			<p>10907.722068/2015-88</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 364.149.088-00 | JANAINA QUEIRÓS ARANA | 10907.722068/2015-88 |
 
 **Art. 2º** - O número de registro do Despachante Aduaneiro corresponderá ao mesmo número do seu Cadastro de Pessoa Física (CPF) na Receita Federal do Brasil, conforme dispõe o § 2º do art. 9º da Instrução Normativa RFB nº 1.273, de 06 de junho de 2012.
 

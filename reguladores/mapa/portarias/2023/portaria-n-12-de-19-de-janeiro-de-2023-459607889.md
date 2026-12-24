@@ -27,4 +27,15 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FELIPE DE AZEREDO JARDIM SIQUEIRA</p></td>      <td rowspan="1" colspan="1"><p>13436</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JENIFFER RUTKOSKI SCHULZ</p></td>      <td rowspan="1" colspan="1"><p>20793</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIAGO PEREIRA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>18009</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NAIANA PIAIA ESPANHOL</p></td>      <td rowspan="1" colspan="1"><p>18790</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KAHENA GOULART</p></td>      <td rowspan="1" colspan="1"><p>20978</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIEL JOHANN BALDISSERA</p></td>      <td rowspan="1" colspan="1"><p>20889</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOSE ITAMAR DE ARRUDA BRIZOLLA</p></td>      <td rowspan="1" colspan="1"><p>20648</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATHEUS MENDES PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>21079</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTONIO MORAIS DOS SANTOS JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>20863</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LARISSA TITON LAZZAROTTO</p></td>      <td rowspan="1" colspan="1"><p>19541</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| FELIPE DE AZEREDO JARDIM SIQUEIRA | 13436 | RS |
+| JENIFFER RUTKOSKI SCHULZ | 20793 | RS |
+| TIAGO PEREIRA DE SOUZA | 18009 | RS |
+| NAIANA PIAIA ESPANHOL | 18790 | RS |
+| KAHENA GOULART | 20978 | RS |
+| GABRIEL JOHANN BALDISSERA | 20889 | RS |
+| JOSE ITAMAR DE ARRUDA BRIZOLLA | 20648 | RS |
+| MATHEUS MENDES PEREIRA | 21079 | RS |
+| ANTONIO MORAIS DOS SANTOS JUNIOR | 20863 | RS |
+| LARISSA TITON LAZZAROTTO | 19541 | RS |

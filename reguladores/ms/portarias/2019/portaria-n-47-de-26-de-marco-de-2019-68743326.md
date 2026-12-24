@@ -29,4 +29,10 @@ MAYRA ISABEL CORREIA PINHEIRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.002571/2019-28</p></td><td><p>Aluisio Alves Cavalcantes</p></td><td><p>3503945</p></td><td><p>SP</p></td><td><p>Salesopolis</p></td></tr><tr><td><p>25000.002414/2019-12</p></td><td><p>Aneli Juliana Fandinho de Castro</p></td><td><p>3503946</p></td><td><p>SP</p></td><td><p>Peruibe</p></td></tr><tr><td><p>25000.217699/2018-11</p></td><td><p>Cristian Tillmann Franzoi</p></td><td><p>2101252</p></td><td><p>MA</p></td><td><p>Distrito Sanitário Especial Indigena Maranhão</p></td></tr><tr><td><p>25000.225089/2018-83</p></td><td><p>Jehovah Chaves Neto</p></td><td><p>3503947</p></td><td><p>SP</p></td><td><p>São Paulo</p></td></tr><tr><td><p>25000.219834/2018-55</p></td><td><p>Reukler Fraga dos Santos</p></td><td><p>5100423</p></td><td><p>MT</p></td><td><p>Distrito Sanitário Especial Indigena</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.002571/2019-28 | Aluisio Alves Cavalcantes | 3503945 | SP | Salesopolis |
+| 25000.002414/2019-12 | Aneli Juliana Fandinho de Castro | 3503946 | SP | Peruibe |
+| 25000.217699/2018-11 | Cristian Tillmann Franzoi | 2101252 | MA | Distrito Sanitário Especial Indigena Maranhão |
+| 25000.225089/2018-83 | Jehovah Chaves Neto | 3503947 | SP | São Paulo |
+| 25000.219834/2018-55 | Reukler Fraga dos Santos | 5100423 | MT | Distrito Sanitário Especial Indigena |

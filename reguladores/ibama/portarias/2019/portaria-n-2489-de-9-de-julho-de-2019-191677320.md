@@ -31,4 +31,156 @@ EDUARDO FORTUNATO BIM
 
 ## ANEXO I — LISTA DE ESPÉCIES ISENTAS DE CONTROLE PARA FINS DE OPERACIONALIZAÇÃO DO IBAMA
 
-<table><tr></tr><tr><td><p>AVES</p></td></tr><tr><td><p>ANSERIFORMES</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Aix galericulata</p></td><td><p>pato-mandarim</p></td><td><p></p></td></tr><tr><td><p>Aix sponsa</p></td><td><p>pato-carolina</p></td><td><p></p></td></tr><tr><td><p>Alopochen aegypticus</p></td><td><p>ganso-do-nilo</p></td><td><p></p></td></tr><tr><td><p>Anas americana</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas capensis</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas castanea</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas clypeata</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas crecca</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas eatoni</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas erythrorhuncha</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas falcata</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas fulvigula</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas gibberifrons</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas gracilis</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas hottentota</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas luzonica</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas melleri</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas penelope</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas platyrhynchos</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas poecilorhyncha</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas puna</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas querquedula</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas rhynchotis</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas rubripes</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas smithii</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas sparsa</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas streptera</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas superciliosa</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas undulata</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anas wyvilliana</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Anser albifrons</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Anser anser</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Anser brachyrhynchus</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Anser cygnoides</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Anser erythropus</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Anser fabalis</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Anser hutchinsii</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Anser hyperboreus</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Anser indicus</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Anser rossii</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Aythya nyroca</p></td><td><p>marreco</p></td><td><p></p></td></tr><tr><td><p>Branta canadensis</p></td><td><p>ganso-canadense</p></td><td><p></p></td></tr><tr><td><p>Chen caerulescens</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Chen canagica</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Chen rossii</p></td><td><p>ganso</p></td><td><p></p></td></tr><tr><td><p>Cygnus atratus</p></td><td><p>cisne-negro</p></td><td><p></p></td></tr><tr><td><p>Cygnus columbianus</p></td><td><p>cisne-da-tundra</p></td><td><p></p></td></tr><tr><td><p>Cygnus cygnus</p></td><td><p>cisne-bravo</p></td><td><p></p></td></tr><tr><td><p>Tadorna cana</p></td><td><p>tadorna-sulafricana</p></td><td><p></p></td></tr><tr><td><p>Tadorna cristata</p></td><td><p>pato-de-crista-da-coreia</p></td><td><p></p></td></tr><tr><td><p>Tadorna ferruginea</p></td><td><p>pato-das-bahamas</p></td><td><p></p></td></tr><tr><td><p>Tadorna radjah</p></td><td><p>tadorna-rajá</p></td><td><p></p></td></tr><tr><td><p>Tadorna tadorna</p></td><td><p>tadorna, pato-branco</p></td><td><p></p></td></tr><tr><td><p>Tadorna tadornoides</p></td><td><p>pato-australiano</p></td><td><p></p></td></tr><tr><td><p>Tadorna variegata</p></td><td><p>pato-paraíso</p></td><td><p></p></td></tr><tr><td><p>AVES</p></td></tr><tr><td><p>COLUMBIFORMES</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Columba livia</p></td><td><p>pombo-domestico</p></td><td><p>e suas diferentes raças selecionadas</p></td></tr><tr><td><p>Geopelia cuneta</p></td><td><p>pomba-diamante</p></td><td><p></p></td></tr><tr><td><p>AVES</p></td></tr><tr><td><p>GALLIFORMES</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Alectoris chukar</p></td><td><p>perdiz-chucar</p></td><td><p></p></td></tr><tr><td><p>Alectoris philbyi</p></td><td><p>perdiz-chucar</p></td><td><p></p></td></tr><tr><td><p>Coturnix chinensis</p></td><td><p>codorna</p></td><td><p></p></td></tr><tr><td><p>Coturnix japonica (Coturnix coturnix)</p></td><td><p>codorna</p></td><td><p></p></td></tr><tr><td><p>Gallus gallus (Gallus domesticus)</p></td><td><p>galinha</p></td><td><p>e suas mutações</p></td></tr><tr><td><p>Meleagris gallopavo</p></td><td><p>peru</p></td><td><p>e suas diferentes raças selecionadas</p></td></tr><tr><td><p>Numida meleagris</p></td><td><p>galinha-d'angola</p></td><td><p>reproduzidas em cativeiro</p></td></tr><tr><td><p>Pavo cristatus</p></td><td><p>pavão</p></td><td><p>e suas diferentes raças selecionadas</p></td></tr><tr><td><p>Perdix perdix</p></td><td><p>perdiz-cinza</p></td><td><p></p></td></tr><tr><td><p>Phasianus colchicus</p></td><td><p>faisão-de-coleira</p></td><td><p></p></td></tr><tr><td><p>Tragopan temminckii</p></td><td><p>faisão-de-temminck</p></td><td><p></p></td></tr><tr><td><p>AVES</p></td></tr><tr><td><p>PASSERIFORMES</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Amadina erythrocephala</p></td><td><p>amandine</p></td><td><p></p></td></tr><tr><td><p>Erythrura gouldiae (Chloebia)</p></td><td><p>diamante-de-gould</p></td><td><p>e suas mutações</p></td></tr><tr><td><p>Erythrura hyperythra</p></td><td><p>diamante-de-peito-bege</p></td><td><p></p></td></tr><tr><td><p>Lonchura fuscata (Padda)</p></td><td><p>calafate-timor</p></td><td><p></p></td></tr><tr><td><p>Lonchura striata</p></td><td><p>manon</p></td><td><p>e suas mutações</p></td></tr><tr><td><p>Neochmia modesta (Aidemosyne)</p></td><td><p>tentilhão-cabeça-de-ameixa</p></td><td><p></p></td></tr><tr><td><p>Poephila personata</p></td><td><p>bavete-masque</p></td><td><p></p></td></tr><tr><td><p>Serinus canarius</p></td><td><p>canário-do-reino</p></td><td><p>e suas mutações</p></td></tr><tr><td><p>Stagonopleura guttata</p></td><td><p>sparrow</p></td><td><p></p></td></tr><tr><td><p>Taeniopygia guttata</p></td><td><p>diamante-mandarim</p></td><td><p>e suas mutações</p></td></tr><tr><td><p>Uraeginthus angolensis</p></td><td><p>cordon-bleu</p></td><td><p></p></td></tr><tr><td><p>Uraeginthus cyanocephalus</p></td><td><p>peito-celeste, menister</p></td><td><p></p></td></tr><tr><td><p>Uraeginthus granatinus (Granatina)</p></td><td><p>granatina-violeta</p></td><td><p></p></td></tr><tr><td><p>Uraeginthus ianthinogaster (Granatina)</p></td><td><p>granatina-púrpura</p></td><td><p></p></td></tr><tr><td><p>AVES</p></td></tr><tr><td><p>PSITTACIFORMES</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Melopsittacus undulatus</p></td><td><p>periquito-australiano</p></td><td><p>e suas diferentes raças selecionadas</p></td></tr><tr><td><p>Nymphicus hollandicus</p></td><td><p>calopsita</p></td><td><p>e sua mutações</p></td></tr><tr><td><p>AVES</p></td></tr><tr><td><p>STRUTHIONIFORMES</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Struthio camelus</p></td><td><p>avestruz-africana</p></td><td><p>Incluída pela Portaria IBAMA nº 36 de 15 de março de 2002.</p></td></tr><tr><td><p>INVERTEBRADOS</p></td></tr><tr><td><p>ANNELIDA</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p></p></td><td><p>minhoca</p></td><td><p>todas as espécies/raças e variedades exóticas objeto da minhocultura</p></td></tr><tr><td><p>INVERTEBRADOS</p></td></tr><tr><td><p>INSECTA</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Apis mellifera</p></td><td><p>abelhas</p></td><td><p>todas as raças/variedades, objeto da apicultura</p></td></tr><tr><td><p>Bombyx sp.</p></td><td><p>bicho-da-seda</p></td><td><p>todas as raças/variedades objeto da sericicultura</p></td></tr><tr><td><p>INVERTEBRADOS</p></td></tr><tr><td><p>MOLLUSCA</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Helix pomatia</p></td><td><p>escargot-verdadeiro</p></td><td><p></p></td></tr><tr><td><p>MAMÍFEROS</p></td></tr><tr><td><p>ARTIODACTYLA</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Bos indicus</p></td><td><p>gado-zebuíno</p></td><td><p>e suas diferentes raças selecionadas</p></td></tr><tr><td><p>Bos taurus</p></td><td><p>gado-bovino</p></td><td><p>e suas diferentes raças selecionadas</p></td></tr><tr><td><p>Bubalus bubalis</p></td><td><p>búfalo</p></td><td><p></p></td></tr><tr><td><p>Camelus bactrianus</p></td><td><p>camelo</p></td><td><p></p></td></tr><tr><td><p>Camelus dromedarius</p></td><td><p>dromedário</p></td><td><p></p></td></tr><tr><td><p>Capra hircus</p></td><td><p>cabra</p></td><td><p></p></td></tr><tr><td><p>Lama glama</p></td><td><p>lhama</p></td><td><p></p></td></tr><tr><td><p>Lama pacos</p></td><td><p>alpaca</p></td><td><p></p></td></tr><tr><td><p>Ovis aries</p></td><td><p>ovelha</p></td><td><p>e suas diferentes raças selecionadas</p></td></tr><tr><td><p>Sus scrofa</p></td><td><p>porco</p></td><td><p>e suas diferentes raças - exceto o javali-europeu, Sus scrofa scrofa.</p></td></tr><tr><td><p>MAMÍFEROS</p></td></tr><tr><td><p>CARNIVORA</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Canis familiaris</p></td><td><p>cachorro</p></td><td><p>e suas diferentes raças selecionadas</p></td></tr><tr><td><p>Felis catus</p></td><td><p>gato</p></td><td><p>e suas diferentes raças selecionadas</p></td></tr><tr><td><p>MAMÍFEROS</p></td></tr><tr><td><p>LAGOMORPHA</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Oryctolagus cuniculus</p></td><td><p>coelho</p></td><td><p>e suas diferentes raças selecionadas</p></td></tr><tr><td><p>MAMÍFEROS</p></td></tr><tr><td><p>PERISSODACTYLA</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Equus asinus</p></td><td><p>jumento</p></td><td><p></p></td></tr><tr><td><p>Equus caballus</p></td><td><p>cavalo</p></td><td><p>e suas diferentes raças selecionadas</p></td></tr><tr><td><p>MAMÍFEROS</p></td></tr><tr><td><p>RODENTIA</p></td></tr><tr><td><p>Nome científico</p></td><td><p>Nome comum</p></td><td><p>Observações</p></td></tr><tr><td><p>Cavia porcellus</p></td><td><p>cobaia</p></td><td><p></p></td></tr><tr><td><p>Chinchilla lanigera</p></td><td><p>chinchila</p></td><td><p>somente se reproduzidas em cativeiro</p></td></tr><tr><td><p>Cricetus cricetus</p></td><td><p>hamster</p></td><td><p>proibida a importação a partir da data da publicação desta Portaria.</p></td></tr><tr><td><p>Mus musculus</p></td><td><p>camundongo</p></td><td><p></p></td></tr><tr><td><p>Rattus norvegicus</p></td><td><p>rato</p></td><td><p></p></td></tr><tr><td><p>Rattus rattus</p></td><td><p>rato</p></td><td><p></p></td></tr></table>
+| AVES |  |  |
+| --- | --- | --- |
+| ANSERIFORMES |  |  |
+| Nome científico | Nome comum | Observações |
+| Aix galericulata | pato-mandarim |  |
+| Aix sponsa | pato-carolina |  |
+| Alopochen aegypticus | ganso-do-nilo |  |
+| Anas americana | marreco |  |
+| Anas capensis | marreco |  |
+| Anas castanea | marreco |  |
+| Anas clypeata | marreco |  |
+| Anas crecca | marreco |  |
+| Anas eatoni | marreco |  |
+| Anas erythrorhuncha | marreco |  |
+| Anas falcata | marreco |  |
+| Anas fulvigula | marreco |  |
+| Anas gibberifrons | marreco |  |
+| Anas gracilis | marreco |  |
+| Anas hottentota | marreco |  |
+| Anas luzonica | marreco |  |
+| Anas melleri | marreco |  |
+| Anas penelope | marreco |  |
+| Anas platyrhynchos | marreco |  |
+| Anas poecilorhyncha | marreco |  |
+| Anas puna | marreco |  |
+| Anas querquedula | marreco |  |
+| Anas rhynchotis | marreco |  |
+| Anas rubripes | marreco |  |
+| Anas smithii | marreco |  |
+| Anas sparsa | marreco |  |
+| Anas streptera | marreco |  |
+| Anas superciliosa | marreco |  |
+| Anas undulata | marreco |  |
+| Anas wyvilliana | marreco |  |
+| Anser albifrons | ganso |  |
+| Anser anser | ganso |  |
+| Anser brachyrhynchus | ganso |  |
+| Anser cygnoides | ganso |  |
+| Anser erythropus | ganso |  |
+| Anser fabalis | ganso |  |
+| Anser hutchinsii | ganso |  |
+| Anser hyperboreus | ganso |  |
+| Anser indicus | ganso |  |
+| Anser rossii | ganso |  |
+| Aythya nyroca | marreco |  |
+| Branta canadensis | ganso-canadense |  |
+| Chen caerulescens | ganso |  |
+| Chen canagica | ganso |  |
+| Chen rossii | ganso |  |
+| Cygnus atratus | cisne-negro |  |
+| Cygnus columbianus | cisne-da-tundra |  |
+| Cygnus cygnus | cisne-bravo |  |
+| Tadorna cana | tadorna-sulafricana |  |
+| Tadorna cristata | pato-de-crista-da-coreia |  |
+| Tadorna ferruginea | pato-das-bahamas |  |
+| Tadorna radjah | tadorna-rajá |  |
+| Tadorna tadorna | tadorna, pato-branco |  |
+| Tadorna tadornoides | pato-australiano |  |
+| Tadorna variegata | pato-paraíso |  |
+| AVES |  |  |
+| COLUMBIFORMES |  |  |
+| Nome científico | Nome comum | Observações |
+| Columba livia | pombo-domestico | e suas diferentes raças selecionadas |
+| Geopelia cuneta | pomba-diamante |  |
+| AVES |  |  |
+| GALLIFORMES |  |  |
+| Nome científico | Nome comum | Observações |
+| Alectoris chukar | perdiz-chucar |  |
+| Alectoris philbyi | perdiz-chucar |  |
+| Coturnix chinensis | codorna |  |
+| Coturnix japonica (Coturnix coturnix) | codorna |  |
+| Gallus gallus (Gallus domesticus) | galinha | e suas mutações |
+| Meleagris gallopavo | peru | e suas diferentes raças selecionadas |
+| Numida meleagris | galinha-d'angola | reproduzidas em cativeiro |
+| Pavo cristatus | pavão | e suas diferentes raças selecionadas |
+| Perdix perdix | perdiz-cinza |  |
+| Phasianus colchicus | faisão-de-coleira |  |
+| Tragopan temminckii | faisão-de-temminck |  |
+| AVES |  |  |
+| PASSERIFORMES |  |  |
+| Nome científico | Nome comum | Observações |
+| Amadina erythrocephala | amandine |  |
+| Erythrura gouldiae (Chloebia) | diamante-de-gould | e suas mutações |
+| Erythrura hyperythra | diamante-de-peito-bege |  |
+| Lonchura fuscata (Padda) | calafate-timor |  |
+| Lonchura striata | manon | e suas mutações |
+| Neochmia modesta (Aidemosyne) | tentilhão-cabeça-de-ameixa |  |
+| Poephila personata | bavete-masque |  |
+| Serinus canarius | canário-do-reino | e suas mutações |
+| Stagonopleura guttata | sparrow |  |
+| Taeniopygia guttata | diamante-mandarim | e suas mutações |
+| Uraeginthus angolensis | cordon-bleu |  |
+| Uraeginthus cyanocephalus | peito-celeste, menister |  |
+| Uraeginthus granatinus (Granatina) | granatina-violeta |  |
+| Uraeginthus ianthinogaster (Granatina) | granatina-púrpura |  |
+| AVES |  |  |
+| PSITTACIFORMES |  |  |
+| Nome científico | Nome comum | Observações |
+| Melopsittacus undulatus | periquito-australiano | e suas diferentes raças selecionadas |
+| Nymphicus hollandicus | calopsita | e sua mutações |
+| AVES |  |  |
+| STRUTHIONIFORMES |  |  |
+| Nome científico | Nome comum | Observações |
+| Struthio camelus | avestruz-africana | Incluída pela Portaria IBAMA nº 36 de 15 de março de 2002. |
+| INVERTEBRADOS |  |  |
+| ANNELIDA |  |  |
+| Nome científico | Nome comum | Observações |
+|  | minhoca | todas as espécies/raças e variedades exóticas objeto da minhocultura |
+| INVERTEBRADOS |  |  |
+| INSECTA |  |  |
+| Nome científico | Nome comum | Observações |
+| Apis mellifera | abelhas | todas as raças/variedades, objeto da apicultura |
+| Bombyx sp. | bicho-da-seda | todas as raças/variedades objeto da sericicultura |
+| INVERTEBRADOS |  |  |
+| MOLLUSCA |  |  |
+| Nome científico | Nome comum | Observações |
+| Helix pomatia | escargot-verdadeiro |  |
+| MAMÍFEROS |  |  |
+| ARTIODACTYLA |  |  |
+| Nome científico | Nome comum | Observações |
+| Bos indicus | gado-zebuíno | e suas diferentes raças selecionadas |
+| Bos taurus | gado-bovino | e suas diferentes raças selecionadas |
+| Bubalus bubalis | búfalo |  |
+| Camelus bactrianus | camelo |  |
+| Camelus dromedarius | dromedário |  |
+| Capra hircus | cabra |  |
+| Lama glama | lhama |  |
+| Lama pacos | alpaca |  |
+| Ovis aries | ovelha | e suas diferentes raças selecionadas |
+| Sus scrofa | porco | e suas diferentes raças - exceto o javali-europeu, Sus scrofa scrofa. |
+| MAMÍFEROS |  |  |
+| CARNIVORA |  |  |
+| Nome científico | Nome comum | Observações |
+| Canis familiaris | cachorro | e suas diferentes raças selecionadas |
+| Felis catus | gato | e suas diferentes raças selecionadas |
+| MAMÍFEROS |  |  |
+| LAGOMORPHA |  |  |
+| Nome científico | Nome comum | Observações |
+| Oryctolagus cuniculus | coelho | e suas diferentes raças selecionadas |
+| MAMÍFEROS |  |  |
+| PERISSODACTYLA |  |  |
+| Nome científico | Nome comum | Observações |
+| Equus asinus | jumento |  |
+| Equus caballus | cavalo | e suas diferentes raças selecionadas |
+| MAMÍFEROS |  |  |
+| RODENTIA |  |  |
+| Nome científico | Nome comum | Observações |
+| Cavia porcellus | cobaia |  |
+| Chinchilla lanigera | chinchila | somente se reproduzidas em cativeiro |
+| Cricetus cricetus | hamster | proibida a importação a partir da data da publicação desta Portaria. |
+| Mus musculus | camundongo |  |
+| Rattus norvegicus | rato |  |
+| Rattus rattus | rato |  |

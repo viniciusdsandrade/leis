@@ -33,7 +33,11 @@ CONSIDERANDO o constante dos autos do Processo nº 53500.014187/2022-78, resolve
 
 **Art. 2º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto no Anexo I da Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade após a</strong></p><p><strong>Resolução Interna nº 74/2021</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade proposta</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-III</p></td>      <td rowspan="1" colspan="1"><p>98</p></td>      <td rowspan="1" colspan="1"><p>97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-IV</p></td>      <td rowspan="1" colspan="1"><p>268</p></td>      <td rowspan="1" colspan="1"><p>267</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-V</p></td>      <td rowspan="1" colspan="1"><p>69</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>    </tbody>   </table>
+| **Código** | **Quantidade após a**<br>**Resolução Interna nº 74/2021** | **Quantidade proposta** |
+| --- | --- | --- |
+| CCT-III | 98 | 97 |
+| CCT-IV | 268 | 267 |
+| CCT-V | 69 | 70 |
 
 **Art. 3º** Esta Resolução Interna entrará em vigor na data da sua publicação no Diário Oficial da União, nos termos do art. 23 da Lei nº 9.986, de 18 de julho de 2000.
 

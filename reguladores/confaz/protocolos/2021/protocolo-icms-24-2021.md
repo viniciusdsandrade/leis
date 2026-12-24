@@ -33,7 +33,10 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME DA EMPRESA </p> </td> <td> <p>CNPJ/ME E CCE/GO</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>BRENCO Companhia Brasileira de Energia Renovável</p> </td> <td> <p>08.070.566/0012-54</p> <p>10.432.191-1</p> </td> <td> <p>Rodovia GO 341, Km 67, Direita 13K, S/N, Zona Rural, Município Mineiros (GO)</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>BRENCO Companhia Brasileira de Energia Renovável</p> </td> <td> <p>08.070.566/0011-73</p> <p>10.504.403-2</p> </td> <td> <p>Rodovia BR 364, Km 256, S/N, Zona Rural, Município Perolândia (GO)</p> </td> </tr></tbody></table>
+| ITEM | NOME DA EMPRESA | CNPJ/ME E CCE/GO | ENDEREÇO |
+| --- | --- | --- | --- |
+| 3 | BRENCO Companhia Brasileira de Energia Renovável | 08.070.566/0012-54<br>10.432.191-1 | Rodovia GO 341, Km 67, Direita 13K, S/N, Zona Rural, Município Mineiros (GO) |
+| 4 | BRENCO Companhia Brasileira de Energia Renovável | 08.070.566/0011-73<br>10.504.403-2 | Rodovia BR 364, Km 256, S/N, Zona Rural, Município Perolândia (GO) |
 
 ”.
 

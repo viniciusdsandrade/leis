@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45029/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45029/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45029"
-sha256_texto: "7db0d193d12ec6a1847fff3085a09b94c81320c41340e63c7e30fb0b5b5f5548"
+sha256_texto: "61db73366df9dc45d0e8b75a2b421c28868c5543b217c39e6056c62ef2b206a4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJR nº 28, de 19 de agosto de 2013
@@ -41,4 +41,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ da pessoa jurídica excluída
 
-<table>   <tr>    <td>    <p>59.850.438/0001-01 </p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>   </tr>  </table>
+| 59.850.438/0001-01 | - | - |
+| --- | --- | --- |

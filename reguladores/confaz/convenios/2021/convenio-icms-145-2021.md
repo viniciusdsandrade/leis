@@ -89,6 +89,16 @@ V - outros critérios que considerar necessário para controle do parcelamento.
 
 **Cláusula oitava** Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
 
-<table><tbody><tr><td colspan="3"> <p>ANEXO I - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS</p> <p>COMPOSTOS DE IMPOSTO E MULTA</p> </td> </tr><tr><td colspan="3"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p>À VISTA OU ATÉ 3 PARCELAS</p> </td> <td> <p>DE 4 A 36 PARCELAS</p> </td> <td> <p>DE 37 A 60 PARCELAS</p> </td> </tr><tr><td> <p>100%</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">ANEXO I - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS<br>COMPOSTOS DE IMPOSTO E MULTA</td></tr>
+<tr><td colspan="3">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA OU ATÉ 3 PARCELAS</td><td>DE 4 A 36 PARCELAS</td><td>DE 37 A 60 PARCELAS</td></tr>
+<tr><td>100%</td><td>95%</td><td>90%</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="3"> <p>ANEXO II - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS</p> <p>COMPOSTOS APENAS DE MULTA</p> </td> </tr><tr><td colspan="3"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p>À VISTA OU ATÉ 3 PARCELAS</p> </td> <td> <p>DE 4 A 36 PARCELAS</p> </td> <td> <p>DE 37 A 60 PARCELAS</p> </td> </tr><tr><td> <p>90%</p> </td> <td> <p>80%</p> </td> <td> <p>70%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">ANEXO II - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS<br>COMPOSTOS APENAS DE MULTA</td></tr>
+<tr><td colspan="3">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA OU ATÉ 3 PARCELAS</td><td>DE 4 A 36 PARCELAS</td><td>DE 37 A 60 PARCELAS</td></tr>
+<tr><td>90%</td><td>80%</td><td>70%</td></tr>
+</table>

@@ -29,17 +29,31 @@ O CAPITÃO DOS PORTOS DO PANTANAL, no uso das atribuições que lhe são conferi
 
 I - Comboio com Dimensão entre 290 m x 50,01 m e 290 m x 53,35 m:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Régua Fluviométrica de Ladário (valor mínimo)</p></td>      <td rowspan="1" colspan="1"><p>Calado Máximo das Barcaças e R/E</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,79 m</p></td>      <td rowspan="1" colspan="1"><p>11 e 9,6 pés</p></td>     </tr>    </tbody>   </table>
+| Régua Fluviométrica de Ladário (valor mínimo) | Calado Máximo das Barcaças e R/E |
+| --- | --- |
+| 1,79 m | 11 e 9,6 pés |
 
 II - Comboio com Dimensão entre 290 m x 53,35 m e 290 m x 65 m:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Régua Fluviométrica de Ladário (valor mínimo)</p></td>      <td rowspan="1" colspan="1"><p>Calado Máximo das Barcaças e R/E</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,92 m</p></td>      <td rowspan="1" colspan="1"><p>8,5 e 8,6 pés</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,33 m</p></td>      <td rowspan="1" colspan="1"><p>11 e 9,6 pés</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3,73 m</p></td>      <td rowspan="1" colspan="1"><p>11,7 e 9,6 pés</p></td>     </tr>    </tbody>   </table>
+| Régua Fluviométrica de Ladário (valor mínimo) | Calado Máximo das Barcaças e R/E |
+| --- | --- |
+| 1,92 m | 8,5 e 8,6 pés |
+| 2,33 m | 11 e 9,6 pés |
+| 3,73 m | 11,7 e 9,6 pés |
 
 **§2º** Embarcações dotadas de propulsão azimutal - condições fluviométricas da hidrovia:
 
 I - Comboio com Dimensão entre 290 m x 65 m:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Régua Fluviométrica de Ladário (valor mínimo)</p></td>      <td rowspan="1" colspan="1"><p>Calado Máximo das Barcaças e R/E</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,79 m</p></td>      <td rowspan="1" colspan="1"><p>8,9 e 8,6 pés</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,00 m</p></td>      <td rowspan="1" colspan="1"><p>9,7 e 8,6 pés</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,33 m</p></td>      <td rowspan="1" colspan="1"><p>11,0 e 8,6 pés</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3,00 m</p></td>      <td rowspan="1" colspan="1"><p>11,4 e 8,6 pés</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3,70 m</p></td>      <td rowspan="1" colspan="1"><p>11,8 e 8,6 pés</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4,40 m</p></td>      <td rowspan="1" colspan="1"><p>12,3 e 8,6 pés</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5,10 m</p></td>      <td rowspan="1" colspan="1"><p>12,8 e 8,6 pés</p></td>     </tr>    </tbody>   </table>
+| Régua Fluviométrica de Ladário (valor mínimo) | Calado Máximo das Barcaças e R/E |
+| --- | --- |
+| 1,79 m | 8,9 e 8,6 pés |
+| 2,00 m | 9,7 e 8,6 pés |
+| 2,33 m | 11,0 e 8,6 pés |
+| 3,00 m | 11,4 e 8,6 pés |
+| 3,70 m | 11,8 e 8,6 pés |
+| 4,40 m | 12,3 e 8,6 pés |
+| 5,10 m | 12,8 e 8,6 pés |
 
 Conduzir uma embarcação com um determinado calado, em local com uma dada profundidade é, fundamentalmente, um problema de navegação, cuja resolução cabe ao Comandante. Para tal, deve munir-se de todas as informações e auxílios possíveis, bem como adotar os procedimentos que a boa técnica recomenda.
 
@@ -53,7 +67,19 @@ Em virtude do exposto, cabe ao Comandante do comboio a responsabilidade por nave
 
 I - Dois motores propulsores, que atendam a seguinte relação entre deslocamento/carga e potência mínima instalada:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Deslocamento total</p><p>(t)</p></td>      <td rowspan="1" colspan="1"><p>Carga transportada</p><p>(t)</p></td>      <td rowspan="1" colspan="1"><p>Potência instalada</p><p>(HP)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42.160</p></td>      <td rowspan="1" colspan="1"><p>35.760</p></td>      <td rowspan="1" colspan="1"><p>4.300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43.137</p></td>      <td rowspan="1" colspan="1"><p>36.737</p></td>      <td rowspan="1" colspan="1"><p>4.400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44.118</p></td>      <td rowspan="1" colspan="1"><p>37.718</p></td>      <td rowspan="1" colspan="1"><p>4.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44.660</p></td>      <td rowspan="1" colspan="1"><p>38.260</p></td>      <td rowspan="1" colspan="1"><p>4.600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45.631</p></td>      <td rowspan="1" colspan="1"><p>39.231</p></td>      <td rowspan="1" colspan="1"><p>4.700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46.602</p></td>      <td rowspan="1" colspan="1"><p>40.202</p></td>      <td rowspan="1" colspan="1"><p>4.800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47.115</p></td>      <td rowspan="1" colspan="1"><p>40.715</p></td>      <td rowspan="1" colspan="1"><p>4.900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48.077</p></td>      <td rowspan="1" colspan="1"><p>41.667</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56.100</p></td>      <td rowspan="1" colspan="1"><p>49.700</p></td>      <td rowspan="1" colspan="1"><p>5.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61.200</p></td>      <td rowspan="1" colspan="1"><p>54.800</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>62.560</p></td>      <td rowspan="1" colspan="1"><p>56.160</p></td>      <td rowspan="1" colspan="1"><p>6.500</p></td>     </tr>    </tbody>   </table>
+| Deslocamento total<br>(t) | Carga transportada<br>(t) | Potência instalada<br>(HP) |
+| --- | --- | --- |
+| 42.160 | 35.760 | 4.300 |
+| 43.137 | 36.737 | 4.400 |
+| 44.118 | 37.718 | 4.500 |
+| 44.660 | 38.260 | 4.600 |
+| 45.631 | 39.231 | 4.700 |
+| 46.602 | 40.202 | 4.800 |
+| 47.115 | 40.715 | 4.900 |
+| 48.077 | 41.667 | 5.000 |
+| 56.100 | 49.700 | 5.500 |
+| 61.200 | 54.800 | 6.000 |
+| 62.560 | 56.160 | 6.500 |
 
 II - Dois grupos geradores, individualmente dotados de capacidade para suporte ao funcionamento de todos os equipamentos da embarcação;
 

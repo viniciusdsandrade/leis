@@ -53,6 +53,11 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota interna ou 
 
 “ANEXO ÚNICO
 
-<table><tr><td rowspan="2">     <p>      Código NCM/SH     </p>    </td>    <td rowspan="2">     <p>      Descrição     </p>    </td>    <td>    </td>   </tr><tr>        <td>    </td>   </tr><tr><td rowspan="2">     <p>      9503.00     </p>    </td>    <td rowspan="2">     <p>      Triciclos, patinetes, carros de pedais e outros    brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros    brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo    animados; quebra-cabeças (“puzzles”) de qualquer tipo     </p>    </td>    <td>    </td>   </tr><tr>        <td>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">Código NCM/SH</td><td rowspan="2">Descrição</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="2">9503.00</td><td rowspan="2">Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo</td><td></td></tr>
+<tr><td></td></tr>
+</table>
 
 **Cláusula quinta** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de outubro de 2012.

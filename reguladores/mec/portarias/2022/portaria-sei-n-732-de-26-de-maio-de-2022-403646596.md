@@ -31,7 +31,15 @@ A - CAMPUS JUIZ DE FORA
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ROBERTA TEIXEIRA PRADO</p></td>      <td rowspan="1" colspan="1"><p>8,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANDRE LUIZ SILVA ALVIM</p></td>      <td rowspan="1" colspan="1"><p>8,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>DENISE ROCHA RAIMUNDO LEONE</p></td>      <td rowspan="1" colspan="1"><p>8,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>LAÉRCIO DELEON DE MELO</p></td>      <td rowspan="1" colspan="1"><p>7,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>THALYTA CÁSSIA DE FREITAS MARTINS</p></td>      <td rowspan="1" colspan="1"><p>7,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>ANA LÍVIA CASTELO BRANCO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>CAMILA QUINETTI PAES PITTELLA</p></td>      <td rowspan="1" colspan="1"><p>6,16</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | ROBERTA TEIXEIRA PRADO | 8,95 |
+| 2º | ANDRE LUIZ SILVA ALVIM | 8,41 |
+| 3º | DENISE ROCHA RAIMUNDO LEONE | 8,39 |
+| 4º | LAÉRCIO DELEON DE MELO | 7,56 |
+| 5º | THALYTA CÁSSIA DE FREITAS MARTINS | 7,54 |
+| 6º | ANA LÍVIA CASTELO BRANCO DE OLIVEIRA | 7,49 |
+| 7º | CAMILA QUINETTI PAES PITTELLA | 6,16 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44102/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44102/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44102"
-sha256_texto: "47707daa155fc9643ca706a275ba3f5d70a56b41456bbb63f57622fafd3162d7"
+sha256_texto: "e85d8b0b72c4b163691a1133fdde93e15fff762a77dae06d3bf83cc9d428b99f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJR nº 24, de 22 de julho de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ da pessoa jurídica excluída
 
-<table>   <tr>    <td>    <p>65.900.508-/0001-91 </p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>   </tr>  </table>
+| 65.900.508-/0001-91 | - | - |
+| --- | --- | --- |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59809/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59809/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59809"
-sha256_texto: "50c28219f43a5f73ab14fce3c66704dd5e7a2253638cb66cfb8913bd93215f32"
+sha256_texto: "0955886064683cb7e65fc75dc0c4679c8474ca3501835573f9d5be106f4bbe6f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/GRU nº 45, de 19 de dezembro de 2014
@@ -27,7 +27,9 @@ DECLARA:
 
 **Art. 1º** - Cancelar no Registro de Perito de Assistência Técnica, na área de “Eletrônica e Telecomunicação”, A PEDIDO, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MIGUEL  			MOLINA JUNIOR</p>  		</td>  		<td>  			<p>043.247.488-96</p>  		</td>  		<td>  			<p>10814.729478/2013-27</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MIGUEL MOLINA JUNIOR | 043.247.488-96 | 10814.729478/2013-27 |
 
 **Art. 2º** - Este Ato entra em vigor na data de sua publicação no Diário Oficial da União
 

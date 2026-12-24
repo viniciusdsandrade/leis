@@ -33,4 +33,9 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>TIPO DE REPASSE</p></td><td><p>TIPO</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>ANO</p></td><td><p>VALOR</p></td></tr><tr><td><p>PATU</p></td><td><p>240930</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>Portaria 1.558, ,30/072014</p></td><td><p>2014</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>SALGUEIRO</p></td><td><p>261220</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>Portaria 469, de 26/03/2013</p></td><td><p>2013</p></td><td><p>R$ 75.000,00</p></td></tr><tr><td><p>SANTO AMARO</p></td><td><p>292860</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>Portaria 584, 28/03/2011</p></td><td><p>2011</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>UMBUZEIRO</p></td><td><p>251700</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>Portaria 1195, 30/05/2014</p></td><td><p>2014</p></td><td><p>R$ 60.000,00</p></td></tr></table>
+| MUNICÍPIO | IBGE | TIPO DE REPASSE | TIPO | PORTARIA DE HABILITAÇÃO | ANO | VALOR |
+| --- | --- | --- | --- | --- | --- | --- |
+| PATU | 240930 | MUNICIPAL | 1 | Portaria 1.558, ,30/072014 | 2014 | R$ 60.000,00 |
+| SALGUEIRO | 261220 | MUNICIPAL | 2 | Portaria 469, de 26/03/2013 | 2013 | R$ 75.000,00 |
+| SANTO AMARO | 292860 | MUNICIPAL | 1 | Portaria 584, 28/03/2011 | 2011 | R$ 50.000,00 |
+| UMBUZEIRO | 251700 | MUNICIPAL | 1 | Portaria 1195, 30/05/2014 | 2014 | R$ 60.000,00 |

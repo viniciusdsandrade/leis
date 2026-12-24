@@ -39,7 +39,9 @@ O Anexo Único do Convênio ICMS 87/02 , de 28 de junho de 2002, fica acrescido 
 
 "
 
-<table><tr><td>                  <p>       Item      </p>     </td>     <td>                  <p>       Fármacos      </p>     </td>     <td>                  <p>       NBM/SH-NCM       <br>       Fármacos      </p>     </td>     <td>                  <p>       Medicamentos      </p>     </td>     <td>                  <p>       NBM/SH-NCM       <br>       Medicamentos      </p>     </td>    </tr><tr><td>                  <p>       122      </p>     </td>     <td>                  <p>       Deferasirox      </p>     </td>     <td>                  <p>       2933.99.69      </p>     </td>     <td>                  <p>       Deferasirox 125 mg - por comprimido       <br>       Deferasirox 250 mg - por comprimido       <br>       Deferasirox 500 mg - por comprimido       </p>     </td>     <td>                  <p>       3003.90.79      </p>      <p>       /3004.90.69      </p>     </td>    </tr></table>
+| Item | Fármacos | NBM/SH-NCM<br>Fármacos | Medicamentos | NBM/SH-NCM<br>Medicamentos |
+| --- | --- | --- | --- | --- |
+| 122 | Deferasirox | 2933.99.69 | Deferasirox 125 mg - por comprimido<br>Deferasirox 250 mg - por comprimido<br>Deferasirox 500 mg - por comprimido | 3003.90.79<br>/3004.90.69 |
 
 "
 

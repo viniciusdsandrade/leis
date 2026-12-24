@@ -33,7 +33,28 @@ Considerando a análise da execução orçamentária, em que foi verificada a ne
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>9.819.217,39</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>661.217,39</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>661.217,39</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>300.377,39</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>300.377,39</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>360.840,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>254.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>DIÁRIAS</p></td><td><p>38.840,00</p></td></tr><tr><td><p>6.3.1.3.02.04</p></td><td><p>PASSAGENS</p></td><td><p>68.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>9.158.000,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>INVESTIMENTOS</p></td><td><p>400.000,00</p></td></tr><tr><td><p>6.3.2.1.05</p></td><td><p>INTANGÍVEL</p></td><td><p>400.000,00</p></td></tr><tr><td><p>6.3.2.1.05.01</p></td><td><p>INTANGÍVEL</p></td><td><p>400.000,00</p></td></tr><tr><td><p><strong>6.3.2.2</strong></p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>7.500.000,00</p></td></tr><tr><td><p>6.3.2.2.01</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>7.500.000,00</p></td></tr><tr><td><p>6.3.2.2.01.01</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>7.500.000,00</p></td></tr><tr><td><p>6.3.2.4</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>1.258.000,00</p></td></tr><tr><td><p>6.3.2.4.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>1.258.000,00</p></td></tr><tr><td><p>6.3.2.4.01.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>1.258.000,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>9.819.217,39</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 9.819.217,39 |
+| 6.3.1 | DESPESAS CORRENTES | 661.217,39 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 661.217,39 |
+| 6.3.1.3.01 | MATERIAL DE CONSUMO | 300.377,39 |
+| 6.3.1.3.01.01 | MATERIAL DE CONSUMO | 300.377,39 |
+| 6.3.1.3.02 | SERVIÇOS | 360.840,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 254.000,00 |
+| 6.3.1.3.02.03 | DIÁRIAS | 38.840,00 |
+| 6.3.1.3.02.04 | PASSAGENS | 68.000,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 9.158.000,00 |
+| 6.3.2.1 | INVESTIMENTOS | 400.000,00 |
+| 6.3.2.1.05 | INTANGÍVEL | 400.000,00 |
+| 6.3.2.1.05.01 | INTANGÍVEL | 400.000,00 |
+| **6.3.2.2** | EMPRÉSTIMOS CONCEDIDOS | 7.500.000,00 |
+| 6.3.2.2.01 | EMPRÉSTIMOS CONCEDIDOS | 7.500.000,00 |
+| 6.3.2.2.01.01 | EMPRÉSTIMOS CONCEDIDOS | 7.500.000,00 |
+| 6.3.2.4 | TRANSFERÊNCIAS DE CAPITAL | 1.258.000,00 |
+| 6.3.2.4.01 | TRANSFERÊNCIAS DE CAPITAL | 1.258.000,00 |
+| 6.3.2.4.01.01 | TRANSFERÊNCIAS DE CAPITAL | 1.258.000,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 9.819.217,39 |  |
 
 **Art. 2º** Será utilizado como fonte de recurso o Superávit Financeiro de Exercício Anterior.
 

@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.058678/2017-69</p></td><td><p>JOAO FIGUEIREDO ALVES NETTO DE ALBUQUERQUE</p></td><td><p>3200563</p></td><td><p>ES</p></td><td><p>AFONSO CLAUDIO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.058678/2017-69 | JOAO FIGUEIREDO ALVES NETTO DE ALBUQUERQUE | 3200563 | ES | AFONSO CLAUDIO |

@@ -29,6 +29,9 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Adriana Alves da Silva</p></td>      <td rowspan="1" colspan="1"><p>9,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Taiana Valencio da Silva</p></td>      <td rowspan="1" colspan="1"><p>7,47</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Adriana Alves da Silva | 9,77 |
+| 2º | Taiana Valencio da Silva | 7,47 |
 
 CARLA CERDOTE DA SILVA

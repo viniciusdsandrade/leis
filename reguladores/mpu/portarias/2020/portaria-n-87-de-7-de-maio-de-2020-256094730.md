@@ -29,4 +29,19 @@ ANTÔNIO AUGUSTO BRANDÃO DE ARAS
 
 ## ANEXO
 
-<table><tr><td><p>34000 - MINISTÉRIO PÚBLICO DA UNIÃO</p></td></tr><tr><td><p>CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2020</p></td></tr><tr><td><p>PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL</p></td></tr><tr><td></td><td></td><td><p>R$1,00</p></td></tr><tr><td><p>MÊS</p></td><td><p>PESSOAL E ENCARGOS SOCIAIS</p></td><td><p>OUTRAS DESPESAS CORRENTES E DE CAPITAL</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>ATÉ ABRIL</p></td><td><p>2.197.803.491</p></td><td><p>399.395.763</p></td></tr><tr><td><p>ATÉ MAIO</p></td><td><p>2.667.803.491</p></td><td><p>510.044.440</p></td></tr><tr><td><p>ATÉ JUNHO</p></td><td><p>3.137.803.491</p></td><td><p>620.693.118</p></td></tr><tr><td><p>ATÉ JULHO</p></td><td><p>3.607.803.491</p></td><td><p>731.341.796</p></td></tr><tr><td><p>ATÉ AGOSTO</p></td><td><p>4.077.803.491</p></td><td><p>841.990.474</p></td></tr><tr><td><p>ATÉ SETEMBRO</p></td><td><p>4.547.803.491</p></td><td><p>952.639.152</p></td></tr><tr><td><p>ATÉ OUTUBRO</p></td><td><p>5.017.803.491</p></td><td><p>1.063.287.829</p></td></tr><tr><td><p>ATÉ NOVEMBRO</p></td><td><p>5.707.803.491</p></td><td><p>1.173.936.507</p></td></tr><tr><td><p>ATÉ DEZEMBRO</p></td><td><p>5.891.186.287</p></td><td><p>1.284.585.185</p></td></tr><tr><td><p>Nota: Esta programação não contém créditos especiais reabertos, e poderá sofrer alterações em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação de empenho ou créditos adicionais.</p></td></tr></table>
+| 34000 - MINISTÉRIO PÚBLICO DA UNIÃO |  |  |
+| --- | --- | --- |
+| CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2020 |  |  |
+| PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL |  |  |
+|  |  | R$1,00 |
+| MÊS | PESSOAL E ENCARGOS SOCIAIS | OUTRAS DESPESAS CORRENTES E DE CAPITAL |
+| ATÉ ABRIL | 2.197.803.491 | 399.395.763 |
+| ATÉ MAIO | 2.667.803.491 | 510.044.440 |
+| ATÉ JUNHO | 3.137.803.491 | 620.693.118 |
+| ATÉ JULHO | 3.607.803.491 | 731.341.796 |
+| ATÉ AGOSTO | 4.077.803.491 | 841.990.474 |
+| ATÉ SETEMBRO | 4.547.803.491 | 952.639.152 |
+| ATÉ OUTUBRO | 5.017.803.491 | 1.063.287.829 |
+| ATÉ NOVEMBRO | 5.707.803.491 | 1.173.936.507 |
+| ATÉ DEZEMBRO | 5.891.186.287 | 1.284.585.185 |
+| Nota: Esta programação não contém créditos especiais reabertos, e poderá sofrer alterações em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação de empenho ou créditos adicionais. |  |  |

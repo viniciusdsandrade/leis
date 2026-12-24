@@ -27,7 +27,11 @@ Altera o Anexo Único do Ato COTEPE/ICMS 10/08, que relaciona as empresas presta
 
 “
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      112     </p>    </td>    <td>     <p>      BT COMMUNICATIONS DO BRASIL LTDA.     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      Todo o Território Nacional     </p>     <p>      (STFC local, LDN e LDI)             </p><p></p>               </td>   </tr><tr><td>     <p>      113     </p>    </td>    <td>     <p>      LOCAWEB TELECOM TELECOMUNICAÇÕES LTDA.     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      Todo o Território Nacional     </p>     <p>      (STFC local, LDN e LDI)             </p><p></p>               </td>   </tr><tr><td>     <p>      114     </p>    </td>    <td>     <p>      SCIENTIA INFORMÁTICA LTDA.     </p>    </td>    <td>     <p>      Rio de Janeiro - RJ     </p>    </td>    <td>     <p>      Todo o Território Nacional     </p>     <p>      (STFC local, LDN e LDI)             </p><p></p>               </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 112 | BT COMMUNICATIONS DO BRASIL LTDA. | São Paulo - SP | Todo o Território Nacional<br>(STFC local, LDN e LDI) |
+| 113 | LOCAWEB TELECOM TELECOMUNICAÇÕES LTDA. | São Paulo - SP | Todo o Território Nacional<br>(STFC local, LDN e LDI) |
+| 114 | SCIENTIA INFORMÁTICA LTDA. | Rio de Janeiro - RJ | Todo o Território Nacional<br>(STFC local, LDN e LDI) |
 
 ”.
 

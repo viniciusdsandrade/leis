@@ -29,15 +29,22 @@ Considerando o constante dos autos do processo nº 25000.012275/2021-50, resolve
 
 Unimed de Dracena - Cooperativa de Trabalho Médico - ANS nº 31.478-1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cassio Edvan Paulino da Silva</p></td>      <td rowspan="1" colspan="1"><p>164.088.068-21</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 87073</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Cassio Edvan Paulino da Silva | 164.088.068-21 | CRM - SP 87073 |
 
 Associação Dr. Bartholomeu Tacchini - ANS nº 34.255-6
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Greyce Berton</p></td>      <td rowspan="1" colspan="1"><p>005.270.530-74</p></td>      <td rowspan="1" colspan="1"><p>CRM - RS 33277</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciana Azevedo Callefi</p></td>      <td rowspan="1" colspan="1"><p>803.163.873-04</p></td>      <td rowspan="1" colspan="1"><p>CRM - RS 48212</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Greyce Berton | 005.270.530-74 | CRM - RS 33277 |
+| Luciana Azevedo Callefi | 803.163.873-04 | CRM - RS 48212 |
 
 Unimed Juiz de Fora Cooperativa de Trabalho Médico LTDa. - ANS nº 306886
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adriana Moreira de Carvalho Barcelos</p></td>      <td rowspan="1" colspan="1"><p>080.450.567-54</p></td>      <td rowspan="1" colspan="1"><p>COREN - MG 000.094.698</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Adriana Moreira de Carvalho Barcelos | 080.450.567-54 | COREN - MG 000.094.698 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

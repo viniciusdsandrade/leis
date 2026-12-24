@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/20404/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20404/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "20404"
-sha256_texto: "0b57f18e2cb61d0a73b2e519793bc5fef032a65276079917d94195ccd720e5c1"
+sha256_texto: "8192e566ad43e42e0296b417ad4293759784a973c562668b41de49a0b3b792c8"
 baixado_em: "2026-10-21"
 ---
 # Portaria Conjunta RFB / INSS / MRE nº 2, de 25 de novembro de 2010
@@ -91,10 +91,57 @@ II - DEMONSTRATIVO ANALÍTICO DE SALÁRIOS DE CONTRIBUIÇÃO
 
 REQUERIMENTO PARA REGULARIZAÇÃO DE SITUAÇÃO PREVIDENCIÁRIA (Lei nº 9.528, de 1997, art. 9º) 1. Identificação do órgão ou entidade requerente Nome: CNPJ: País de localização do posto ou repartição: 2. Identificação do auxiliar local Nome: Estado civil: RG nº: Órgão expedidor: Data expedição: Passaporte nº: Data expedição: CPF nº: Título Eleitoral nº: Zona/Seção: Pis/Pasep: Data de nascimento: Cidade/Estado: Nome da mãe: Local de trabalho: Endereço residencial: 3. Dados relativos ao contrato de trabalho Data de admissão: Cargo ou função: Remuneração inicial (R$): Remuneração final (R$): 4. Histórico de recolhimentos em nome do segurado Quantidade total de contribuições (inclusive períodos descontínuos): Período 1: / / a / / Período 2: / / a / / Período 3: / / a / / Período 4: / / a / / 5. Assinaturas Nome do representante do órgão ou entidade: Local e data: Assinatura: Abono da assinatura pela autoridade brasileira:
 
-<table>   <tbody><tr>    <td colspan="12">    <p>REQUERIMENTO PARA    REGULARIZAÇÃO DE SITUAÇÃO PREVIDENCIÁRIA (Lei n<del>º</del> 9.528, de 1997, art.    9<del>º</del>) </p>     </td>    </tr>   <tr>    <td colspan="12">    <p>1.    Identificação do órgão ou entidade requerente </p>    </td>    </tr>   <tr>     <td colspan="9">    <p>Nome: </p>    </td>    <td colspan="3">    <p>CNPJ: </p>    </td>    </tr>   <tr>     <td colspan="12">    <p>País de    localização do posto ou repartição: </p>    </td>    </tr>   <tr>    <td colspan="12">    <p>2. Identificação do auxiliar local </p>    </td>     </tr>   <tr>    <td colspan="7">    <p>Nome: </p>    </td>    <td colspan="5">    <p>Estado    civil: </p>    </td>     </tr>   <tr>    <td>    <p>RG n<del>º</del>: </p>    </td>    <td colspan="10">    <p>Órgão expedidor: </p>     </td>    <td>    <p>Data expedição: </p>    </td>    </tr>   <tr>    <td colspan="2">    <p>Passaporte    n<del>º</del>: </p>     </td>    <td colspan="6">    <p>Data    expedição: </p>    </td>    <td colspan="4">    <p>CPF n<del>º</del>:    </p>    </td>     </tr>   <tr>    <td colspan="3">    <p>Título Eleitoral n<del>º</del>: </p>    </td>    <td colspan="7">    <p>Zona/Seção: </p>     </td>    <td colspan="2">    <p>Pis/Pasep: </p>    </td>    </tr>   <tr>    <td colspan="4">    <p>Data de    nascimento: </p>     </td>    <td colspan="8">    <p>Cidade/Estado:    </p>    </td>    </tr>   <tr>    <td colspan="12">    <p>Nome da    mãe: </p>     </td>    </tr>   <tr>    <td colspan="12">    <p>Local de trabalho: </p>    </td>    </tr>   <tr>     <td colspan="12">    <p>Endereço    residencial: </p>    </td>    </tr>   <tr>    <td colspan="12">    <p>3. Dados relativos ao contrato de trabalho </p>    </td>     </tr>   <tr>    <td colspan="5">    <p>Data de    admissão: </p>    </td>    <td colspan="7">    <p>Cargo ou    função: </p>    </td>     </tr>   <tr>    <td colspan="6">    <p>Remuneração inicial (R$): </p>    </td>    <td colspan="6">    <p>Remuneração final (R$): </p>    </td>     </tr>   <tr>    <td colspan="12">    <p>4.    Histórico de recolhimentos em nome do segurado </p>    </td>    </tr>   <tr>    <td colspan="12">     <p>Quantidade total de contribuições (inclusive períodos descontínuos): </p>    </td>    </tr>   <tr>    <td colspan="6">    <p>Período    1: / / a / / </p>    </td>    <td colspan="6">     <p>Período    2: / / a / / </p>    </td>    </tr>   <tr>    <td colspan="6">    <p>Período    3: / / a / / </p>    </td>    <td colspan="6">     <p>Período    4: / / a / / </p>    </td>    </tr>   <tr>    <td colspan="12">    <p>5. Assinaturas </p>    </td>    </tr>    <tr>    <td colspan="12">    <p>Nome do    representante do órgão ou entidade: </p>    </td>    </tr>   <tr>    <td colspan="12">    <p>Local e data: </p>     </td>    </tr>   <tr>    <td colspan="12">    <p>Assinatura:    </p>    </td>    </tr>   <tr>     <td colspan="12">    <p>Abono da assinatura pela autoridade brasileira: </p>    </td>    </tr>      <tr>    <td></td>    <td></td>     <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>     <td></td>   </tr>     </tbody></table>
+<table>
+<tr><td colspan="12">REQUERIMENTO PARA REGULARIZAÇÃO DE SITUAÇÃO PREVIDENCIÁRIA (Lei n<del>º</del> 9.528, de 1997, art. 9<del>º</del>)</td></tr>
+<tr><td colspan="12">1. Identificação do órgão ou entidade requerente</td></tr>
+<tr><td colspan="9">Nome:</td><td colspan="3">CNPJ:</td></tr>
+<tr><td colspan="12">País de localização do posto ou repartição:</td></tr>
+<tr><td colspan="12">2. Identificação do auxiliar local</td></tr>
+<tr><td colspan="7">Nome:</td><td colspan="5">Estado civil:</td></tr>
+<tr><td>RG n<del>º</del>:</td><td colspan="10">Órgão expedidor:</td><td>Data expedição:</td></tr>
+<tr><td colspan="2">Passaporte n<del>º</del>:</td><td colspan="6">Data expedição:</td><td colspan="4">CPF n<del>º</del>:</td></tr>
+<tr><td colspan="3">Título Eleitoral n<del>º</del>:</td><td colspan="7">Zona/Seção:</td><td colspan="2">Pis/Pasep:</td></tr>
+<tr><td colspan="4">Data de nascimento:</td><td colspan="8">Cidade/Estado:</td></tr>
+<tr><td colspan="12">Nome da mãe:</td></tr>
+<tr><td colspan="12">Local de trabalho:</td></tr>
+<tr><td colspan="12">Endereço residencial:</td></tr>
+<tr><td colspan="12">3. Dados relativos ao contrato de trabalho</td></tr>
+<tr><td colspan="5">Data de admissão:</td><td colspan="7">Cargo ou função:</td></tr>
+<tr><td colspan="6">Remuneração inicial (R$):</td><td colspan="6">Remuneração final (R$):</td></tr>
+<tr><td colspan="12">4. Histórico de recolhimentos em nome do segurado</td></tr>
+<tr><td colspan="12">Quantidade total de contribuições (inclusive períodos descontínuos):</td></tr>
+<tr><td colspan="6">Período 1: / / a / /</td><td colspan="6">Período 2: / / a / /</td></tr>
+<tr><td colspan="6">Período 3: / / a / /</td><td colspan="6">Período 4: / / a / /</td></tr>
+<tr><td colspan="12">5. Assinaturas</td></tr>
+<tr><td colspan="12">Nome do representante do órgão ou entidade:</td></tr>
+<tr><td colspan="12">Local e data:</td></tr>
+<tr><td colspan="12">Assinatura:</td></tr>
+<tr><td colspan="12">Abono da assinatura pela autoridade brasileira:</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO II
 
 DEMONSTRATIVO ANALÍTICO DE SALÁRIOS DE CONTRIBUIÇÃO Competência Mês/Ano Valor em moeda estrangeira Valor convertido Moeda nacional Equivalência em Real (R$)
 
-<table>   <tbody><tr>    <td colspan="4">    <p>DEMONSTRATIVO    ANALÍTICO DE SALÁRIOS DE CONTRIBUIÇÃO </p>     </td>    </tr>   <tr>    <td>    <p>Competência<br>    Mês/Ano </p>    </td>    <td>     <p>Valor em    moeda estrangeira </p>    </td>    <td>    <p>Valor    convertido<br>    Moeda nacional </p>    </td>    <td>     <p>Equivalência    em<br>    Real (R$) </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>     </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>     <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>     <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    </tr>   </tbody></table>
+<table>
+<tr><td colspan="4">DEMONSTRATIVO ANALÍTICO DE SALÁRIOS DE CONTRIBUIÇÃO</td></tr>
+<tr><td>Competência<br>Mês/Ano</td><td>Valor em moeda estrangeira</td><td>Valor convertido<br>Moeda nacional</td><td>Equivalência em<br>Real (R$)</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>

@@ -51,7 +51,9 @@ Considerando a Nota Técnica nº 48/2020-CGURG/DAHU/SAES/MS, constante do NUP-SE
 
 **Art. 5º** O Anexo da Portaria nº 2.795/GM/MS, de 24 de outubro de 2019, publicada no Diário Oficial da União nº 208, de 25 de outubro de 2019, Seção 1, página 75, passa a vigorar da seguinte forma:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Nº Proposta SAIPS</p></td><td><p>Opção</p></td><td><p>Código e Descrição do Incentivo</p></td><td><p>Valor Anual R$</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>Curitiba</p></td><td><p>5323495</p></td><td><p>Municipal</p></td><td><p>102571</p></td><td><p>Opção VIII</p></td><td><p>82.06 - UPA 24h Ampliada Opção VIII</p></td><td><p>3.600.000,00</p></td></tr></table>
+| UF | IBGE | Município | CNES | Gestão | Nº Proposta SAIPS | Opção | Código e Descrição do Incentivo | Valor Anual R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 410690 | Curitiba | 5323495 | Municipal | 102571 | Opção VIII | 82.06 - UPA 24h Ampliada Opção VIII | 3.600.000,00 |
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

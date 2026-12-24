@@ -31,6 +31,9 @@ RESULTADO FINAL
 
 CURSO/DISCIPLINA: ATENDIMENTO EDUCACIONAL ESPECIALIZADO - 40H
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PROVA DE TÍTULOS</p><p>(PESO 4)</p></td>      <td rowspan="1" colspan="1"><p>PROVA DE DESEMPENHO DIDÁTICO (PESO 6)</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO TOTAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04/2022</p></td>      <td rowspan="1" colspan="1"><p>BERNARDINO GALDINO DE SENA</p></td>      <td rowspan="1" colspan="1"><p>44,25</p></td>      <td rowspan="1" colspan="1"><p>85,00</p></td>      <td rowspan="1" colspan="1"><p>68,70</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05/2022</p></td>      <td rowspan="1" colspan="1"><p>ADRIANA DA PENHA LIEBMANN SILVA</p></td>      <td rowspan="1" colspan="1"><p>50,75</p></td>      <td rowspan="1" colspan="1"><p>60,33</p></td>      <td rowspan="1" colspan="1"><p>56,50</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | CANDIDATO | PROVA DE TÍTULOS<br>(PESO 4) | PROVA DE DESEMPENHO DIDÁTICO (PESO 6) | PONTUAÇÃO TOTAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| 04/2022 | BERNARDINO GALDINO DE SENA | 44,25 | 85,00 | 68,70 | 1º |
+| 05/2022 | ADRIANA DA PENHA LIEBMANN SILVA | 50,75 | 60,33 | 56,50 | 2º |
 
 RENATO CHAVES OLIVEIRA

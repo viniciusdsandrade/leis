@@ -29,7 +29,9 @@ DANIELLE CHRISTINE DE SOUZA FILADELPHO
 
 ## ANEXO
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>Razão Social (Titularidade)</p><p></p></td><td rowspan="1" colspan="1"><p>Produto</p><p></p></td><td rowspan="1" colspan="1"><p>Código de assunto</p><p></p></td><td rowspan="1" colspan="1"><p>Processo Datavisa</p><p></p></td><td rowspan="1" colspan="1"><p>Expediente</p><p></p></td><td rowspan="1" colspan="1"><p>Classificação Toxicológica</p><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>CROPCHEM LTDA</p><p></p></td><td rowspan="1" colspan="1"><p>ABAMECTINA 72 EC CROPCHEM</p><p></p></td><td rowspan="1" colspan="1"><p>5065 - Produto Formulado com base em Produto Técnico Equivalente</p><p></p></td><td rowspan="1" colspan="1"><p>25351.309207/2015-89</p><p></p></td><td rowspan="1" colspan="1"><p>0443543/15-5</p><p></p></td><td rowspan="1" colspan="1"><p>Categoria 3 - Produto Moderadamente Tóxico - faixa amarela</p><p></p></td></tr></tbody></table>
+| Razão Social (Titularidade) | Produto | Código de assunto | Processo Datavisa | Expediente | Classificação Toxicológica |
+| --- | --- | --- | --- | --- | --- |
+| CROPCHEM LTDA | ABAMECTINA 72 EC CROPCHEM | 5065 - Produto Formulado com base em Produto Técnico Equivalente | 25351.309207/2015-89 | 0443543/15-5 | Categoria 3 - Produto Moderadamente Tóxico - faixa amarela |
 
 RAZÃO SOCIAL/CNPJ
 

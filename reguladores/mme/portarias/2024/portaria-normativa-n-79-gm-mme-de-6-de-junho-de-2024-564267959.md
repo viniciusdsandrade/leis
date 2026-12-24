@@ -43,4 +43,11 @@ ALEXANDRE SILVEIRA
 
 VALORES DE REFERÊNCIA POR TIPO DE EMPREENDIMENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FONTE</p></td>      <td rowspan="1" colspan="1"><p>REFERÊNCIA [R$/kW]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Biomassa - Bagaço de Cana</p></td>      <td rowspan="1" colspan="1"><p>3.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Biomassa - Cavaco de Madeira</p></td>      <td rowspan="1" colspan="1"><p>7.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Biogás (Biodigestão resíduos agroindustriais)</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eólica</p></td>      <td rowspan="1" colspan="1"><p>4.300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fotovoltaica</p></td>      <td rowspan="1" colspan="1"><p>3.300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequena Central Hidrelétrica</p></td>      <td rowspan="1" colspan="1"><p>7.000</p></td>     </tr>    </tbody>   </table>
+| FONTE | REFERÊNCIA [R$/kW] |
+| --- | --- |
+| Biomassa - Bagaço de Cana | 3.500 |
+| Biomassa - Cavaco de Madeira | 7.500 |
+| Biogás (Biodigestão resíduos agroindustriais) | 10.000 |
+| Eólica | 4.300 |
+| Fotovoltaica | 3.300 |
+| Pequena Central Hidrelétrica | 7.000 |

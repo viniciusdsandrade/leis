@@ -23,6 +23,10 @@ Homologar a 1ª REFORMULAÇÃO ORÇAMENTÁRIA do Conselho Regional de Nutricioni
 
 CRN-4 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2018
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 5.926.658,00</p></td><td><p>Despesa Corrente: 5.926.658,00</p></td></tr><tr><td><p>Receita Capital: 1.300.000,00</p></td><td><p>Despesa Capital: 1.300.000,00</p></td></tr><tr><td><p>TOTAL: 7.226.658,00</p></td><td><p>TOTAL: 7.226.658,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 5.926.658,00 | Despesa Corrente: 5.926.658,00 |
+| Receita Capital: 1.300.000,00 | Despesa Capital: 1.300.000,00 |
+| TOTAL: 7.226.658,00 | TOTAL: 7.226.658,00 |
 
 ALBANEIDE MARIA LIMA PEIXINHO

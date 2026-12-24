@@ -37,7 +37,18 @@ PRONUNCIAMENTO TÉCNICO CPC 44
 
 Demonstrações Combinadas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO E ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES, FORMA E CONTEÚDO DAS DEMONSTRAÇÕES COMBINADAS</p></td>      <td rowspan="1" colspan="1"><p>2 - 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demonstrações combinadas</p></td>      <td rowspan="1" colspan="1"><p>2 - 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objetivo das demonstrações combinadas</p></td>      <td rowspan="1" colspan="1"><p>4 - 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Controle comum</p></td>      <td rowspan="1" colspan="1"><p>7 - 8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Forma e conteúdo</p></td>      <td rowspan="1" colspan="1"><p>9 - 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CIRCUNSTÂNCIAS EM QUE SÃO APRESENTADAS AS DEMONSTRAÇÕES COMBINADAS</p></td>      <td rowspan="1" colspan="1"><p>13 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTRUÇÕES PARA ELABORAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>15 - 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEMONSTRAÇÕES COMBINADAS QUANDO EXISTEM ENTIDADES COM CONTROLE COMPARTILHADO</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEMONSTRAÇÕES COMBINADAS<strong><em>PRO FORMA</em></strong></p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO E ALCANCE | 1 |
+| DEFINIÇÕES, FORMA E CONTEÚDO DAS DEMONSTRAÇÕES COMBINADAS | 2 - 12 |
+| Demonstrações combinadas | 2 - 3 |
+| Objetivo das demonstrações combinadas | 4 - 6 |
+| Controle comum | 7 - 8 |
+| Forma e conteúdo | 9 - 12 |
+| CIRCUNSTÂNCIAS EM QUE SÃO APRESENTADAS AS DEMONSTRAÇÕES COMBINADAS | 13 - 14 |
+| INSTRUÇÕES PARA ELABORAÇÃO | 15 - 17 |
+| DEMONSTRAÇÕES COMBINADAS QUANDO EXISTEM ENTIDADES COM CONTROLE COMPARTILHADO | 18 |
+| DEMONSTRAÇÕES COMBINADAS***PRO FORMA*** | 19 |
 
 Objetivo e alcance
 

@@ -25,7 +25,9 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF/ME nº 5.118, de 4 de maio de 2021, a seguinte natureza de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.1.1.14.0.0</p></td>      <td rowspan="1" colspan="1"><p>Multas Previstas no Código de Trânsito Brasileiro - CTB</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.1.1.14.0.0 | Multas Previstas no Código de Trânsito Brasileiro - CTB |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se seus efeitos a partir do exercício financeiro de 2022, inclusive no que se refere à elaboração do respectivo Projeto de Lei Orçamentária.
 

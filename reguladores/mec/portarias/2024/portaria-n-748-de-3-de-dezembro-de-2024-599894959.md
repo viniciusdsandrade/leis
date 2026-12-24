@@ -23,9 +23,28 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 01/2024, publicado no Diário Oficial da União de 02/01/2024, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Letras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Coordenação Acadêmica de Ensino de Letras</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Língua Inglesa e Práticas Pedagógicas de Língua Inglesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.043861/2024-07</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Denise Silva Paes Landim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Thais Regina Santos Borges</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Instituto de Letras |
+| --- | --- |
+| Departamento: Coordenação Acadêmica de Ensino de Letras | Área de Conhecimento: Língua Inglesa e Práticas Pedagógicas de Língua Inglesa |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto / A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.043861/2024-07 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Denise Silva Paes Landim |
+| 2º | Thais Regina Santos Borges |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Letras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Coordenação Acadêmica de Ensino de Letras</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Linguística com ênfase em Línguas Africanas Autóctones</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Assistente / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.043858/2024-85</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Wânia Miranda Araújo da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ramon Arend Paranhos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Eudes Barletta Mattos</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Campus: Salvador</td><td>Unidade Universitária: Instituto de Letras</td></tr>
+<tr><td colspan="2">Departamento: Coordenação Acadêmica de Ensino de Letras</td><td>Área de Conhecimento: Linguística com ênfase em Línguas Africanas Autóctones</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Assistente / A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Processo: 23066.043858/2024-85</td><td>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2024</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro</td><td>Nome:</td></tr>
+<tr><td>1º</td><td>1º</td><td>Wânia Miranda Araújo da Silva</td></tr>
+<tr><td>2º</td><td></td><td>Ramon Arend Paranhos</td></tr>
+<tr><td>3º</td><td></td><td>Eudes Barletta Mattos</td></tr>
+</table>
 
 JEILSON BARRETO ANDRADE
 

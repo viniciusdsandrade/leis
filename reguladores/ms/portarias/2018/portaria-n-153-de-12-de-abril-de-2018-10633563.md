@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.066149/2014-96</p></td><td><p>YOHANDRI ISIDORO ORTIZ HERNANDEZ</p></td><td><p>1400107</p></td><td><p>RR</p></td><td><p>DISTRITO SANITARIO ESPECIAL INDIGENA LESTE RORAIMA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.066149/2014-96 | YOHANDRI ISIDORO ORTIZ HERNANDEZ | 1400107 | RR | DISTRITO SANITARIO ESPECIAL INDIGENA LESTE RORAIMA |

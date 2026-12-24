@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.044649/2014-77</p></td><td><p>LEONARDO RAMON SANCHEZ RUIZ</p></td><td><p>5100086</p></td><td><p>MT</p></td><td><p>DISTRITO SANITARIO ESPECIAL INDIGENA XAVANTE</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.044649/2014-77 | LEONARDO RAMON SANCHEZ RUIZ | 5100086 | MT | DISTRITO SANITARIO ESPECIAL INDIGENA XAVANTE |

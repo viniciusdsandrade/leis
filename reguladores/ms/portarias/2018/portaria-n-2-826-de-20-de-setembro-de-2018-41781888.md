@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Terapia Intensiva Adulto, do estabelecimento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS 15.673</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES 5610044</p></td><td><p>Hospital da Vida - Fundação de Serviços de Saúde de Dourados - Dourados/MS</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>20</p></td></tr></table>
+| Proposta SAIPS 15.673 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES 5610044 | Hospital da Vida - Fundação de Serviços de Saúde de Dourados - Dourados/MS |  |
+| Leito: 26.01 Adulto |  | 20 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/SAS/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

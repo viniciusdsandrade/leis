@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55731/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55731/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55731"
-sha256_texto: "4fef5297ac7aabe409779621d1711835bda51c77eec1b80ba96d2723c946a186"
+sha256_texto: "0cfaa82e34f062018a6cecf894c04309810bb40efe45fd34948bf4a08a9bedb8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 4, de 1º de setembro de 2014
@@ -25,7 +25,17 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANÁLISE TRIBUTÁRIA DA DELEGACIA DA RECEI
 
 **Art. 1°** - Inscrito o contribuinte aqui relacionado no Registro Especial de que trata a Instrução Normativa SRF nº 976, de 07/12/2009, que disciplina procedimentos referentes à análise de pedidos de Regime para estabelecimento que realize operações com papel destinado à impressão de livros, jornais e periódicos, instituído pelo art. 1º, da Lei n. º 11.945, de 04/06/2009, com as alterações efetuadas pela Instrução Normativa SRF nº 1.011, de 23/02/2010 (D.O.U DE 24/02/2010), Instrução Normativa SRF n.º 1048 de 29/06/2010, e Instrução Normativa SRF n.º 1153 de 11/05/2011. em face do que consta do processo administrativo n.º10830.723240/2014-71, para o desenvolvimento das atividades específicas abaixo discriminadas:
 
-<table>  		<col>  		<tr>  			<td>  				<p>Nome  				Empresarial: CFM SANTOS EDITORA-ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				: 20.321.331/0001-30</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Processo:  				10830.723240/2014-71</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Endereço:  				Rua Tucum n.º 80 – Casa 09 – Bairro das  				Palmeiras,  CAMPINAS-SP – CEP: 13092-590</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Atividade:  				USUARIO (UP)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Número  				do Registro Especial: GP-8104/00271</p>  			</td>  		</tr>  	</table>
+Nome Empresarial: CFM SANTOS EDITORA-ME
+
+CNPJ : 20.321.331/0001-30
+
+Processo: 10830.723240/2014-71
+
+Endereço: Rua Tucum n.º 80 – Casa 09 – Bairro das Palmeiras, CAMPINAS-SP – CEP: 13092-590
+
+Atividade: USUARIO (UP)
+
+Número do Registro Especial: GP-8104/00271
 
 **Art. 2°** - A presente autorização será cassada em caso de descumprimento das normas de controle relativas à matéria, e somente terá validade após a necessária publicação no Diário Oficial da União.
 

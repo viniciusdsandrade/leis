@@ -25,7 +25,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Fazenda do Cear
 
 **Art. 1º** O item 11 fica acrescido ao campo referente ao Estado do Ceará do Anexo Único do Ato COTEPE/ICMS nº 2, de 3 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: CEARÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>41.704.775/0001-25</p></td>      <td rowspan="1" colspan="1"><p>07.002.985-7</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MUCURIPE S.A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: CEARÁ</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>11</td><td>CE</td><td>41.704.775/0001-25</td><td>07.002.985-7</td><td>REFINARIA DE MUCURIPE S.A</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

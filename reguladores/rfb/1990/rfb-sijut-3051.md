@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3051/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3051/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3051"
-sha256_texto: "afee9f53ebf0e810ef62473ee6cafa30656e67f8744bc8c81db1ee0135354f34"
+sha256_texto: "727277a4bd1f46333b68c418facfe3f8a55d54fe6de025150140e42051784bbc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 203, de 23 de novembro de 1990
@@ -27,7 +27,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO EM EXERCÍCIO, no uso de suas atribuiç
 
 DECLARA que o valor do BTN Fiscal, no período de 20 a 26 de novembro de 1990 é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR Cr$</p>    </td>   </tr>   <tr>    <td>    <p>20/11/90</p>    </td>    <td>    <p>81,4756</p>    </td>   </tr>   <tr>    <td>    <p>21/11/90</p>    </td>    <td>    <p>82,0478</p>    </td>   </tr>   <tr>    <td>    <p>22/11/90</p>    </td>    <td>    <p>82,6690</p>    </td>   </tr>   <tr>    <td>    <p>23/11/90</p>    </td>    <td>    <p>83,2950</p>    </td>   </tr>   <tr>    <td>    <p>24/11/90</p>    </td>    <td>    <p>83,9863</p>    </td>   </tr>   <tr>    <td>    <p>25/11/90</p>    </td>    <td>    <p>83,9863</p>    </td>   </tr>   <tr>    <td>    <p>26/11/90</p>    </td>    <td>    <p>83,9863</p>    </td>   </tr>  </table>
+| DIA | VALOR Cr$ |
+| --- | --- |
+| 20/11/90 | 81,4756 |
+| 21/11/90 | 82,0478 |
+| 22/11/90 | 82,6690 |
+| 23/11/90 | 83,2950 |
+| 24/11/90 | 83,9863 |
+| 25/11/90 | 83,9863 |
+| 26/11/90 | 83,9863 |
 
 JACKSON GUEDES FERREIRA
 

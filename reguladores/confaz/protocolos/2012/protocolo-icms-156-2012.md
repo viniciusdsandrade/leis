@@ -33,6 +33,10 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tr><td>     <p>             ITEM           </p>    </td>    <td>     <p>             DESCRIÇÃO    DAS MERCADORIAS           </p>    </td>    <td>     <p>             NCM/SH           </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      Suportes elásticos para cama     </p>    </td>    <td>     <p>      9404.10.00     </p>    </td>   </tr><tr><td>     <p>      2     </p>    </td>    <td>     <p>      Colchões, inclusive Box     </p>    </td>    <td>     <p>      9404.2     </p>    </td>   </tr><tr><td>     <p>      3     </p>    </td>    <td>     <p>      Travesseiros e pillow     </p>    </td>    <td>     <p>      9404.90.00     </p>    </td>   </tr></table>
+| ITEM | DESCRIÇÃO DAS MERCADORIAS | NCM/SH |
+| --- | --- | --- |
+| 1 | Suportes elásticos para cama | 9404.10.00 |
+| 2 | Colchões, inclusive Box | 9404.2 |
+| 3 | Travesseiros e pillow | 9404.90.00 |
 
 **Cláusula terceira** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União.

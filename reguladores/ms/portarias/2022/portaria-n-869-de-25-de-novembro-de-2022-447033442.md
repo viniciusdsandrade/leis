@@ -39,11 +39,19 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laboratório de Imunologia e Transplantes de Uberlândia</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 03.922.013/0001-06</p><p>CNES: 2152975</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Laboratório de Imunologia e Transplantes de Uberlândia</td><td>CNPJ: 03.922.013/0001-06<br>CNES: 2152975</td></tr>
+</table>
 
 RONDÔNIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nativida Núcleo de Atendimento em Triagem Neonatal LTDA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 22.883.086/0001-80</p><p>CNES: 2807203</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Nativida Núcleo de Atendimento em Triagem Neonatal LTDA</td><td>CNPJ: 22.883.086/0001-80<br>CNES: 2807203</td></tr>
+</table>
 
 **Art. 2º** As renovações de autorização e a habilitação concedidas por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

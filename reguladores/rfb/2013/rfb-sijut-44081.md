@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44081/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44081/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44081"
-sha256_texto: "c796a49805353b1d84f3e1280e570f03d1c5af61250dd913bc4840caa3597a77"
+sha256_texto: "15843a3127322d5c133b46d7a0787dfaa91cc446b11f4e814d448ee2fae957d2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 8, de 22 de julho de 2013
@@ -25,7 +25,9 @@ O Inspetor - Chefe Substituto da Alfândega da Receita Federal do Brasil do Port
 
 **Art. 1º** Incluída no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>EDILEUDA GONÇALVES MORAIS </p>    </td>    <td>    <p>036.319.703-66 </p>    </td>    <td>    <p>11131.720857/2013-01 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| EDILEUDA GONÇALVES MORAIS | 036.319.703-66 | 11131.720857/2013-01 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro retromencionada deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para fins da sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012.
 

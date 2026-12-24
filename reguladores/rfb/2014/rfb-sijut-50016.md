@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50016/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50016/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50016"
-sha256_texto: "ee0745173be4ef3150d02c5199b61499d11f098f241fcc7a6cc125dd4c0cd69e"
+sha256_texto: "19d3a3266cc7fa5f0f61bf639ad5b87adbd2a6b0dbf3ad47828ecf3b4c1b35d6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 32, de 14 de fevereiro de 2014
@@ -25,6 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar as nulidades das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, tendo em vista a constatação de vício no ato de inscrição praticado perante o CNPJ, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DE    EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>JOÃO    ALBERTO DE SOUZA SILVEIRA 45121990049</p>    </td>    <td>    <p>11.965.545/0001-59</p>    </td>    <td>    <p>10980.727993/2013-51</p>    </td>    <td>    <p>19/05/2010</p>    </td>   </tr>   <tr>    <td>    <p>LUCIANE    ALVES PEREIRA – ME</p>    </td>    <td>    <p>14.045.446/0002-28</p>    </td>    <td>    <p>11089.720004/2014-13</p>    </td>    <td>    <p>04/11/2013</p>    </td>   </tr>   <tr>    <td>    <p>SOLENA RAMOS    DE FREITAS 02197639927</p>    </td>    <td>    <p>19.301.468/0001-44</p>    </td>    <td>    <p>19985.720259/2014-76</p>    </td>    <td>    <p>22/11/2013</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| JOÃO ALBERTO DE SOUZA SILVEIRA 45121990049 | 11.965.545/0001-59 | 10980.727993/2013-51 | 19/05/2010 |
+| LUCIANE ALVES PEREIRA – ME | 14.045.446/0002-28 | 11089.720004/2014-13 | 04/11/2013 |
+| SOLENA RAMOS DE FREITAS 02197639927 | 19.301.468/0001-44 | 19985.720259/2014-76 | 22/11/2013 |
 
 ARTHUR CEZAR ROCHA CAZELLA

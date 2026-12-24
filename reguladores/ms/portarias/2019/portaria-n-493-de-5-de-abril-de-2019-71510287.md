@@ -47,4 +47,7 @@ LUIZ HENRIQUE MANDETTA
 
 UNIDADE MÓVEL
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Código de incentivo</p></td><td><p>Número Proposta</p></td><td><p>Valor anual de qualificação</p></td></tr><tr><td><p>SP</p></td><td><p>Icém</p></td><td><p>351980</p></td><td><p>351980</p></td><td><p>01 USB</p><p>SAMU 192</p></td><td><p>25000.074557/2015-01</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>85075</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>SP</p></td><td><p>Neves Paulista</p></td><td><p>353250</p></td><td><p>7373007</p></td><td><p>01 USB</p><p>SAMU 192</p></td><td><p>25000.074557/2015-01</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>71734</p></td><td><p>R$ 105.528,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | SIPAR | Gestão | Código de incentivo | Número Proposta | Valor anual de qualificação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Icém | 351980 | 351980 | 01 USB<br>SAMU 192 | 25000.074557/2015-01 | Municipal | 82.51 | 85075 | R$ 105.528,00 |
+| SP | Neves Paulista | 353250 | 7373007 | 01 USB<br>SAMU 192 | 25000.074557/2015-01 | Municipal | 82.51 | 71734 | R$ 105.528,00 |

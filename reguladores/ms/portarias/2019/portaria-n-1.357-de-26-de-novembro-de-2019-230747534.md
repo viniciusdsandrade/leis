@@ -25,7 +25,9 @@ Considerando a Portaria nº 20/SCTIE/MS, de 17 de abril de 2019, que torna públ
 
 **Art. 1º** Fica excluído o código CID-10 M88.0 - Doença de Paget do crânio e M88.8 - Doença de Paget de outros ossos, para o seguinte medicamento:
 
-<table><tr></tr><tr><td><p>CÓDIGO/NOME</p></td></tr><tr><td><p>06.04.16.001-1 - PAMIDRONATO 30 MG INJETÁVEL (POR FRASCO AMPOLA)</p></td></tr></table>
+CÓDIGO/NOME
+
+06.04.16.001-1 - PAMIDRONATO 30 MG INJETÁVEL (POR FRASCO AMPOLA)
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS, a partir da competência dezembro/2019.
 

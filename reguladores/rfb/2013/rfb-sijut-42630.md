@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42630/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42630/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42630"
-sha256_texto: "f2ed7d8552542dad04d0858f43b0e196c7c3a3a9ee9ecf0fce21cb0607d96c99"
+sha256_texto: "d716477ab8946b999b57c269fb725da85f37b28f4dc7dbe79244ecd6df55400f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 6, de 5 de junho de 2013
@@ -25,7 +25,9 @@ O Inspetor-Chefe da Alfândega da Receita Federal do Brasil no Aeroporto Interna
 
 1\. Cancelado, no Registro de Despachantes Aduaneiros, em razão de extinção sem julgamento do mérito do Mandado de Segurança nº 96.0026383-3 da 17ª Vara São Paulo, transitado em julgado em 27/06/2011, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>INSCR </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>8D-01.989 </p>    </td>    <td>    <p>EDUARDO AUGUSTO CERQUEIRA BURCKAUSER</p>    </td>    <td>    <p>866.550.438-91 </p>    </td>    <td>    <p>10830.722731/2013-13 </p>    </td>   </tr>  </table>
+| INSCR | NOME | CPF | PROCESSO Nº |
+| --- | --- | --- | --- |
+| 8D-01.989 | EDUARDO AUGUSTO CERQUEIRA BURCKAUSER | 866.550.438-91 | 10830.722731/2013-13 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -37,4 +37,19 @@ ELY HARASAWA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>DATA PREENCHIMENTO GESTÃO</p></td><td><p>QUANTIDADE MENSAL DE METAS ACEITAS</p></td></tr><tr><td><p>1</p></td><td><p>BA</p></td><td><p>Candeias</p></td><td><p>18/03/2020</p></td><td><p>300</p></td></tr><tr><td><p>2</p></td><td><p>BA</p></td><td><p>Serrolândia</p></td><td><p>13/03/2020</p></td><td><p>100</p></td></tr><tr><td><p>3</p></td><td><p>PR</p></td><td><p>Cornélio Procópio</p></td><td><p>12/03/2020</p></td><td><p>150</p></td></tr><tr><td><p>4</p></td><td><p>PR</p></td><td><p>Coronel Vivida</p></td><td><p>26/03/2020</p></td><td><p>150</p></td></tr><tr><td><p>5</p></td><td><p>PR</p></td><td><p>Itaperuçu</p></td><td><p>07/04/2020</p></td><td><p>150</p></td></tr><tr><td><p>6</p></td><td><p>PR</p></td><td><p>Rio Branco do Ivaí</p></td><td><p>20/03/2020</p></td><td><p>100</p></td></tr><tr><td><p>7</p></td><td><p>RO</p></td><td><p>Nova Mamoré</p></td><td><p>03/03/2020</p></td><td><p>150</p></td></tr><tr><td><p>8</p></td><td><p>RO</p></td><td><p>Alvorada Doeste</p></td><td><p>26/03/2020</p></td><td><p>100</p></td></tr><tr><td><p>9</p></td><td><p>RO</p></td><td><p>Buritis</p></td><td><p>09/03/2020</p></td><td><p>150</p></td></tr><tr><td><p>10</p></td><td><p>RO</p></td><td><p>Monte Negro</p></td><td><p>11/03/2020</p></td><td><p>100</p></td></tr><tr><td><p>11</p></td><td><p>SC</p></td><td><p>Mafra</p></td><td><p>16/03/2020</p></td><td><p>100</p></td></tr><tr><td><p>12</p></td><td><p>SE</p></td><td><p>São Miguel do Aleixo</p></td><td><p>10/03/2020</p></td><td><p>100</p></td></tr><tr><td><p>13</p></td><td><p>TO</p></td><td><p>Bom Jesus do Tocantins</p></td><td><p>10/03/2020</p></td><td><p>100</p></td></tr><tr><td><p>14</p></td><td><p>TO</p></td><td><p>Dois Irmãos do Tocantins</p></td><td><p>07/04/2020</p></td><td><p>100</p></td></tr></table>
+| Nº | UF | MUNICÍPIO | DATA PREENCHIMENTO GESTÃO | QUANTIDADE MENSAL DE METAS ACEITAS |
+| --- | --- | --- | --- | --- |
+| 1 | BA | Candeias | 18/03/2020 | 300 |
+| 2 | BA | Serrolândia | 13/03/2020 | 100 |
+| 3 | PR | Cornélio Procópio | 12/03/2020 | 150 |
+| 4 | PR | Coronel Vivida | 26/03/2020 | 150 |
+| 5 | PR | Itaperuçu | 07/04/2020 | 150 |
+| 6 | PR | Rio Branco do Ivaí | 20/03/2020 | 100 |
+| 7 | RO | Nova Mamoré | 03/03/2020 | 150 |
+| 8 | RO | Alvorada Doeste | 26/03/2020 | 100 |
+| 9 | RO | Buritis | 09/03/2020 | 150 |
+| 10 | RO | Monte Negro | 11/03/2020 | 100 |
+| 11 | SC | Mafra | 16/03/2020 | 100 |
+| 12 | SE | São Miguel do Aleixo | 10/03/2020 | 100 |
+| 13 | TO | Bom Jesus do Tocantins | 10/03/2020 | 100 |
+| 14 | TO | Dois Irmãos do Tocantins | 07/04/2020 | 100 |

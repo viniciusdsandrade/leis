@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154180
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154180/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154180"
-sha256_texto: "366549fbcb5ad9dd066fc11d365a2c3c2e0d083db9133bdcdf29048cff6cabc8"
+sha256_texto: "a67d8008adffd2bdfdf60a5ee122a7f8e8ff7e985fd30589431a0c47bc0b94e5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 32, de 19 de outubro de 2026
@@ -25,7 +25,9 @@ A DELEGADA DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA, no e
 
 **Art. 1º** Incluída no Registro de Ajudante de Despachantes Aduaneiros a seguinte inscrição:
 
-<table><tr></tr><tr><td colspan="1" rowspan="1">NOME</td><td colspan="1" rowspan="1">CPF</td><td colspan="1" rowspan="1">PROCESSO</td></tr><tr><td colspan="1" rowspan="1">JÚLIA HÉLEN DE OLIVEIRA</td><td colspan="1" rowspan="1">XXX.884.037-XX</td><td colspan="1" rowspan="1">13113.290519/2026-91</td></tr></table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JÚLIA HÉLEN DE OLIVEIRA | XXX.884.037-XX | 13113.290519/2026-91 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61408/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61408/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61408"
-sha256_texto: "65bd306bd7c48cd7b1803cb701a3615f2e588e57cd8fdd2645ff72e322909cb0"
+sha256_texto: "45c3a804ac5711546502a40a0e4f7f8bdf1d878bdbf00da97b522e1961dedc29"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CVL nº 2, de 24 de fevereiro de 2015
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ/CEI das pessoas jurídicas excluídas
 
-<table>  	<col>  	<tr>  		<td>  			<p>82.358.698/0001-86</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>34.470.01368/01</p>  		</td>  	</tr>  </table>
+82.358.698/0001-86
+
+34.470.01368/01

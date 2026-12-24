@@ -21,7 +21,11 @@ A Diretora do Instituto Nacional de Cardiologia do Ministério da Saúde, no uso
 
 **Art. 1º.** Tornar pública a listagem dos alunos concluintes dos cursos de pós-graduação para o prosseguimento das atividades de validação de registros acadêmicos e certificação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CONSELHO</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>ANO DE CONCLUSAO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Danilo Rufino Cavalcante de Souza</p></td>      <td rowspan="1" colspan="1"><p>CREFITO 330049-F</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Pós-Graduação em Fisioterapia em Terapia Intensiva Cardiopediátrica e Neonatal</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alana Ripardo Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>CRM 1162705-RJ</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Pós-Graduação em Anestesia Cardiovascular</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Frederico Durão Meira</p></td>      <td rowspan="1" colspan="1"><p>CRM 993689-RJ</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Pós-Graduação em Anestesia Cardiovascular</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>    </tbody>   </table>
+| NOME | CONSELHO | Estado | CURSO | ANO DE CONCLUSAO |
+| --- | --- | --- | --- | --- |
+| Danilo Rufino Cavalcante de Souza | CREFITO 330049-F | RJ | Pós-Graduação em Fisioterapia em Terapia Intensiva Cardiopediátrica e Neonatal | 2024 |
+| Alana Ripardo Rodrigues | CRM 1162705-RJ | RJ | Pós-Graduação em Anestesia Cardiovascular | 2024 |
+| Frederico Durão Meira | CRM 993689-RJ | RJ | Pós-Graduação em Anestesia Cardiovascular | 2024 |
 
 **Art.2º.** Esta Portaria entra em vigor na data de sua publicação.
 

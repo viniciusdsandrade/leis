@@ -39,4 +39,14 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Mês sem cadastro no SCNES: Março de 2018
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>Proponente</p></td><td><p>EMAD I</p></td><td><p>EMAP</p></td><td><p>Valor EMAD I</p></td><td><p>Valor EMAP</p></td><td><p>Valor total suspenso</p></td></tr><tr><td><p>GO</p></td><td><p>521523</p></td><td><p>NOVO GAMA</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 50.000,00</p></td><td><p>R$ 6.000,00</p></td><td><p>R$ 56.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521880</p></td><td><p>RIO VERDE</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>0</p></td><td><p>R$ 50.000,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310620</p></td><td><p>BELO HORIZONTE</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>0</p></td><td><p>R$ 50.000,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150795</p></td><td><p>TAILANDIA</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 50.000,00</p></td><td><p>R$ 6.000,00</p></td><td><p>R$ 56.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>250370</p></td><td><p>CAJAZEIRAS</p></td><td><p>Municipal</p></td><td><p>0</p></td><td><p>1</p></td><td><p>R$ 0,00</p></td><td><p>R$ 6.000,00</p></td><td><p>R$ 6.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330240</p></td><td><p>MACAE</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 50.000,00</p></td><td><p>R$ 6.000,00</p></td><td><p>R$ 56.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351880</p></td><td><p>GUARULHOS</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>0</p></td><td><p>R$ 50.000,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353440</p></td><td><p>OSASCO</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 50.000,00</p></td><td><p>R$ 6.000,00</p></td><td><p>R$ 56.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>7</p></td><td><p>5</p></td><td><p>R$ 350.000,00</p></td><td><p>R$ 30.000,00</p></td><td><p>R$ 380.000,00</p></td></tr></table>
+| UF | IBGE | MUNICIPIO | Proponente | EMAD I | EMAP | Valor EMAD I | Valor EMAP | Valor total suspenso |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 521523 | NOVO GAMA | Municipal | 1 | 1 | R$ 50.000,00 | R$ 6.000,00 | R$ 56.000,00 |
+| GO | 521880 | RIO VERDE | Municipal | 1 | 0 | R$ 50.000,00 | R$ 0,00 | R$ 50.000,00 |
+| MG | 310620 | BELO HORIZONTE | Municipal | 1 | 0 | R$ 50.000,00 | R$ 0,00 | R$ 50.000,00 |
+| PA | 150795 | TAILANDIA | Municipal | 1 | 1 | R$ 50.000,00 | R$ 6.000,00 | R$ 56.000,00 |
+| PB | 250370 | CAJAZEIRAS | Municipal | 0 | 1 | R$ 0,00 | R$ 6.000,00 | R$ 6.000,00 |
+| RJ | 330240 | MACAE | Municipal | 1 | 1 | R$ 50.000,00 | R$ 6.000,00 | R$ 56.000,00 |
+| SP | 351880 | GUARULHOS | Municipal | 1 | 0 | R$ 50.000,00 | R$ 0,00 | R$ 50.000,00 |
+| SP | 353440 | OSASCO | Municipal | 1 | 1 | R$ 50.000,00 | R$ 6.000,00 | R$ 56.000,00 |
+| TOTAL | 7 | 5 | R$ 350.000,00 | R$ 30.000,00 | R$ 380.000,00 |  |  |  |

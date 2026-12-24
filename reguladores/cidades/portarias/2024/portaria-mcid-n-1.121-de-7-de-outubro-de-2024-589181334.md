@@ -31,4 +31,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 EMPREENDIMENTO SELECIONADO NO PROCESSO SELETIVO - Instrução Normativa nº 30, de 2022, do Ministério do Desenvolvimento Regional
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Carta-consulta</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Nova Esperança</p></td>      <td rowspan="1" colspan="1"><p>2764.2.2612/2022</p></td>      <td rowspan="1" colspan="1"><p>Companhia de Saneamento do Paraná - SANEPAR</p></td>      <td rowspan="1" colspan="1"><p>Esgotamento Sanitário</p></td>      <td rowspan="1" colspan="1"><p>Ampliação do SES na sede municipal</p></td>     </tr>    </tbody>   </table>
+| UF | Município Beneficiado | Carta-consulta | Proponente | Modalidade | Empreendimento |
+| --- | --- | --- | --- | --- | --- |
+| PR | Nova Esperança | 2764.2.2612/2022 | Companhia de Saneamento do Paraná - SANEPAR | Esgotamento Sanitário | Ampliação do SES na sede municipal |

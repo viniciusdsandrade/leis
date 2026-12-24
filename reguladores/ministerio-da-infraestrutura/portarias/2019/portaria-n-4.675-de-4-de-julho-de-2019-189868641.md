@@ -69,25 +69,73 @@ Diretor-Geral
 
 (Nos Quadros 1 e 2 devem ser especificadas as informações que caracterizam o objeto para a delegação)
 
-<table><tr><td><p>Quadro 1 - Objeto</p></td></tr><tr><td><p>Objeto:</p></td></tr><tr><td><p></p></td></tr></table>
+Quadro 1 - Objeto
 
-<table><tr></tr><tr><td><p>Dados:</p></td></tr><tr><td><p>Tipo</p><p>(marcar x):</p></td><td><p></p></td><td><p>EVTEA</p></td></tr><tr><td></td><td><p></p></td><td><p>Anteprojeto</p></td></tr><tr><td></td><td><p></p></td><td><p>Projeto</p></td></tr><tr><td></td><td><p></p></td><td><p>Estudos</p></td></tr><tr><td></td><td><p></p></td><td><p>Outros (especificar a seguir):</p></td></tr><tr><td><p>Edital:</p></td><td><p></p></td></tr><tr><td><p>Contrato:</p></td><td><p></p></td></tr><tr><td><p>Valor (R$):</p></td><td><p></p></td></tr></table>
+Objeto:
 
-<table><tr><td><p>Quadro 2 - Rodovias</p></td></tr><tr><td><p>Dados:</p></td></tr><tr><td><p>UF</p></td><td><p></p></td></tr><tr><td><p>BR:</p></td><td><p></p></td></tr><tr><td><p>SNV:</p></td><td><p></p></td></tr><tr><td><p>Subtrecho:</p></td><td><p></p></td></tr><tr><td><p>km i:</p></td><td><p></p></td></tr><tr><td><p>km f:</p></td><td><p></p></td></tr><tr><td><p>Extensão (km):</p></td><td><p></p></td></tr></table>
+| Dados: |  |
+| --- | --- |
+| Tipo<br>(marcar x): | EVTEA |
+|  | Anteprojeto |
+|  | Projeto |
+|  | Estudos |
+|  | Outros (especificar a seguir): |
+| Edital: |  |
+| Contrato: |  |
+| Valor (R$): |  |
+
+Quadro 2 - Rodovias
+
+Dados:
+
+UF
+
+BR:
+
+SNV:
+
+Subtrecho:
+
+km i:
+
+km f:
+
+Extensão (km):
 
 2.Equipe responsável pela análise:
 
 (Nos Quadros 3 e 4 devem ser especificados os responsáveis pela análise do objeto da delegação)
 
-<table><tr><td><p>Quadro 3 - Equipe responsável pela análise</p></td></tr><tr><td><p>Disciplinas/Temáticas</p></td><td><p>Responsável pela análise</p></td><td><p>Especialidade</p></td><td><p>Cargo</p></td></tr><tr><td><p>Disciplina 1</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina 2</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina 3</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina 4</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>...</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina x</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Quadro 3 - Equipe responsável pela análise |  |  |  |
+| --- | --- | --- | --- |
+| Disciplinas/Temáticas | Responsável pela análise | Especialidade | Cargo |
+| Disciplina 1 |  |  |  |
+| Disciplina 2 |  |  |  |
+| Disciplina 3 |  |  |  |
+| Disciplina 4 |  |  |  |
+| ... |  |  |  |
+| Disciplina x |  |  |  |
 
-<table><tr><td><p>Quadro 4 - Cronograma físico planejado de análise</p></td></tr><tr><td><p>Disciplinas/Temáticas</p></td><td><p>Início Planejado</p></td><td><p>Término Planejado</p></td><td><p>Duração (dias)</p></td></tr><tr><td><p>Disciplina 1</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina 2</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina 3</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina 4</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>...</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina x</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Quadro 4 - Cronograma físico planejado de análise |  |  |  |
+| --- | --- | --- | --- |
+| Disciplinas/Temáticas | Início Planejado | Término Planejado | Duração (dias) |
+| Disciplina 1 |  |  |  |
+| Disciplina 2 |  |  |  |
+| Disciplina 3 |  |  |  |
+| Disciplina 4 |  |  |  |
+| ... |  |  |  |
+| Disciplina x |  |  |  |
 
 3.Delegações sob responsabilidade da SR:
 
 (No Quadro 5 devem ser listadas as delegações atuais a cargo da SR e os envolvidos nas análises)
 
-<table><tr><td><p>Quadro 5 - Demandas atuais de delegação</p></td></tr><tr><td><p>Empreendimento</p></td><td><p>Tipo</p></td><td><p>Analistas envolvidos</p></td><td><p>Término Previsto</p></td></tr><tr><td><p>-</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>-</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>-</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Quadro 5 - Demandas atuais de delegação |  |  |  |
+| --- | --- | --- | --- |
+| Empreendimento | Tipo | Analistas envolvidos | Término Previsto |
+| - |  |  |  |
+| - |  |  |  |
+| - |  |  |  |
 
 4.Observações:
 
@@ -99,25 +147,52 @@ Superintendência
 
 ## ANEXO II — RELATÓRIO MENSAL DE ACOMPANHAMENTO DAS ATIVIDADES
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Mês</p></td><td><p>Ano</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UF | Mês | Ano |
+| --- | --- | --- |
 
 5.Identificação do objeto:
 
 (No Quadro 1 devem ser especificadas as informações que caracterizam o objeto para a delegação)
 
-<table><tr><td><p>Quadro 1 - Objeto</p></td></tr><tr><td><p>Objeto:</p></td></tr><tr><td><p></p></td></tr></table>
+Quadro 1 - Objeto
 
-<table><tr></tr><tr><td><p>Dados:</p></td></tr><tr><td><p>Tipo</p><p>(marcar x):</p></td><td><p></p></td><td><p>Estudos</p></td></tr><tr><td></td><td><p></p></td><td><p>Outros (especificar a seguir):</p></td></tr><tr><td><p>Edital:</p></td><td><p></p></td></tr><tr><td><p>Contrato:</p></td><td><p></p></td></tr><tr><td><p>Valor (R$):</p></td><td><p></p></td></tr><tr><td><p>Portaria de Delegação:</p></td><td><p></p></td></tr><tr><td><p>Processo SEI:</p></td><td><p></p></td></tr></table>
+Objeto:
+
+| Dados: |  |
+| --- | --- |
+| Tipo<br>(marcar x): | Estudos |
+|  | Outros (especificar a seguir): |
+| Edital: |  |
+| Contrato: |  |
+| Valor (R$): |  |
+| Portaria de Delegação: |  |
+| Processo SEI: |  |
 
 6.Status do projeto:
 
 (Nos Quadros 2 e 3 devem ser especificados os status de movimentação e cronograma físico do projeto)
 
-<table><tr><td><p>Quadro 2 - Movimentação das disciplinas</p></td></tr><tr><td><p>Disciplinas/Temáticas</p></td><td><p>Status</p></td><td><p>Analista</p></td><td><p>Data da última movimentação</p></td><td><p>Data de Aprovação</p></td><td><p>Documento de movimentação/aprovação¹</p></td></tr><tr><td><p>Disciplina 1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina 2</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina 3</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina 4</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>...</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina x</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Quadro 2 - Movimentação das disciplinas |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Disciplinas/Temáticas | Status | Analista | Data da última movimentação | Data de Aprovação | Documento de movimentação/aprovação¹ |
+| Disciplina 1 |  |  |  |  |  |
+| Disciplina 2 |  |  |  |  |  |
+| Disciplina 3 |  |  |  |  |  |
+| Disciplina 4 |  |  |  |  |  |
+| ... |  |  |  |  |  |
+| Disciplina x |  |  |  |  |  |
 
 ¹ Anexar o documento no presente processo
 
-<table><tr><td><p>Quadro 3 - Cronograma planejado x executado</p></td></tr><tr><td><p>Disciplinas/Temáticas</p></td><td><p>Início planejado</p></td><td><p>Término planejado</p></td><td><p>Início real</p></td><td><p>Término real</p></td><td><p>Duração real (dias)</p></td></tr><tr><td><p>Disciplina 1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina 2</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina 3</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina 4</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>...</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Disciplina x</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Quadro 3 - Cronograma planejado x executado |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Disciplinas/Temáticas | Início planejado | Término planejado | Início real | Término real | Duração real (dias) |
+| Disciplina 1 |  |  |  |  |  |
+| Disciplina 2 |  |  |  |  |  |
+| Disciplina 3 |  |  |  |  |  |
+| Disciplina 4 |  |  |  |  |  |
+| ... |  |  |  |  |  |
+| Disciplina x |  |  |  |  |  |
 
 7.Pendências
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69473/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69473/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69473"
-sha256_texto: "fbd1cf454dee00438546fa9a0c0301b622dd3a3d63383a42dbdfd43f15e5a4d1"
+sha256_texto: "bb9a24c730b8c116904b02bc28c4b76fe37c8c0d8101357b0376ec3665504ae9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 64, de 12 de novembro de 2015
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 **Art. 1º** INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) das empresas abaixo identificadas, em virtude de não terem sido localizadas no endereço constante do CNPJ.
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>CNPJ</p>  							</td>  							<td>  								<p>RAZÃO  								SOCIAL</p>  							</td>  							<td>  								<p>PROCESSO</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>03.427.588/0001-52</p>  							</td>  							<td>  								<p>GEO  								- INDUSTRIA COMERCIO E SER- VIÇOS EIRELI -  EPP</p>  							</td>  							<td>  								<p>10580.728933/2015-20</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>10.665.496/0001-76</p>  							</td>  							<td>  								<p>ORLANDO  								SILVA  SANTOS -  ME</p>  							</td>  							<td>  								<p>10580.729029/2015-31</p>  							</td>  						</tr>  					</table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 03.427.588/0001-52 | GEO - INDUSTRIA COMERCIO E SER- VIÇOS EIRELI - EPP | 10580.728933/2015-20 |
+| 10.665.496/0001-76 | ORLANDO SILVA SANTOS - ME | 10580.729029/2015-31 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

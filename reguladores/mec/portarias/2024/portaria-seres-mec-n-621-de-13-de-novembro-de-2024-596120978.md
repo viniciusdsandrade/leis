@@ -31,4 +31,7 @@ MARTA ABRAMO
 
 ANEXO (Autorização de Cursos EaD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202123630</p></td>      <td rowspan="1" colspan="1"><p>TEOLOGIA (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>1000</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE IBE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO BIBLICO EBENEZER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>202013658</p></td>      <td rowspan="1" colspan="1"><p>PEDAGOGIA (Licenciatura)</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE SIQUEIRA E COSTA</p></td>      <td rowspan="1" colspan="1"><p>IFAPE INSTITUTO FUTURO DO AMANHECER PEDAGOGICO EDUCACIONAL LTDA</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 202123630 | TEOLOGIA (Bacharelado) | 1000 | FACULDADE IBE | INSTITUTO BIBLICO EBENEZER |
+| 2 | 202013658 | PEDAGOGIA (Licenciatura) | 500 | FACULDADE SIQUEIRA E COSTA | IFAPE INSTITUTO FUTURO DO AMANHECER PEDAGOGICO EDUCACIONAL LTDA |

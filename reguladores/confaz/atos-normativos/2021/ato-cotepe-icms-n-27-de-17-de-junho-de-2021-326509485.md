@@ -29,7 +29,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado do Espírito San
 
 ## ANEXO II — ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>COLHEITA IMPORTAÇÃO E EXPORTAÇÃO DE CAFÉ LTDA</p></td>      <td rowspan="1" colspan="1"><p>03.848.303/0001-57</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 32 | COLHEITA IMPORTAÇÃO E EXPORTAÇÃO DE CAFÉ LTDA | 03.848.303/0001-57 |
 
 ".
 

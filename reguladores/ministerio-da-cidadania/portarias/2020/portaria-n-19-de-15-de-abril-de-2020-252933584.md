@@ -43,4 +43,8 @@ resolve:
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>Município</p></td><td><p>Número da Emenda Parlamentar</p></td><td><p>Código do IBGE</p></td><td><p>METAS DE EXECUÇÃO</p></td><td><p>Valor total da Emenda Parlamentar</p></td><td><p>Limite financeiro de pagamentos a fornecedores pelo Governo Federal (R$)</p></td><td><p>PARÂMETROS ADICIONAIS DE EXECUÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Número Mínimo de Beneficiários Fornecedores</p></td><td></td><td></td><td><p>Percentual mínimo de Beneficiários Fornecedores Prioritários</p></td><td><p>Percentual mínimo de Beneficiárias Fornecedoras mulheres</p></td><td><p>Percentual mínimo de Beneficiários Fornecedores de produtos orgânicos ou agroecológicos</p></td></tr><tr><td><p>MG</p></td><td><p>SÃO JOÃO DA PONTE</p></td><td><p>41670005-2020</p></td><td><p>3162401</p><p></p></td><td><p>31</p></td><td><p>R$ 200.000,00</p></td><td><p>R$ 200.000,00</p></td><td><p>40%</p></td><td><p>40%</p></td><td><p>5%</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Estado | Município | Número da Emenda Parlamentar | Código do IBGE | METAS DE EXECUÇÃO | Valor total da Emenda Parlamentar | Limite financeiro de pagamentos a fornecedores pelo Governo Federal (R$) | PARÂMETROS ADICIONAIS DE EXECUÇÃO |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Número Mínimo de Beneficiários Fornecedores |  |  | Percentual mínimo de Beneficiários Fornecedores Prioritários | Percentual mínimo de Beneficiárias Fornecedoras mulheres | Percentual mínimo de Beneficiários Fornecedores de produtos orgânicos ou agroecológicos |
+| MG | SÃO JOÃO DA PONTE | 41670005-2020 | 3162401 | 31 | R$ 200.000,00 | R$ 200.000,00 | 40% | 40% | 5% |
+|  | 1 |  |  |  |  |  |  |  |  |

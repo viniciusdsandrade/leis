@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61722/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61722/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61722"
-sha256_texto: "03e6d7c38b4b075862880fa87dc1741877d97ce80e8f1bd12ff2076f41d619cc"
+sha256_texto: "b508fdb231f9dbbc58a6f981dca096fa682968ed844c568e5e47a3ffb073e23c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 8, de 26 de fevereiro de 2015
@@ -45,4 +45,10 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<tr>  		<td>  			<p>21.997.788/0001-22</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>23.159.148/0001-79</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>21.325.907/0001-09</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>64.341.308/0001-83</p>  		</td>  	</tr>  </table>
+21.997.788/0001-22
+
+23.159.148/0001-79
+
+21.325.907/0001-09
+
+64.341.308/0001-83

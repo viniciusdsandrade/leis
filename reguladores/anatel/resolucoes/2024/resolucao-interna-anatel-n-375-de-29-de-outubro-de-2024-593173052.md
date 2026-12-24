@@ -33,7 +33,11 @@ CONSIDERANDO o constante dos autos do processo nº 53500.086856/2024-75, resolve
 
 **Art. 2º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto no Anexo I da Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Quantidade após a</p><p>Resolução Interna nº 363/2024</p></td>      <td rowspan="1" colspan="1"><p>Quantidade proposta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE-IV</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-V</p></td>      <td rowspan="1" colspan="1"><p>76</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-III</p></td>      <td rowspan="1" colspan="1"><p>89</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>     </tr>    </tbody>   </table>
+| Código | Quantidade após a<br>Resolução Interna nº 363/2024 | Quantidade proposta |
+| --- | --- | --- |
+| CGE-IV | 2 | 3 |
+| CCT-V | 76 | 73 |
+| CCT-III | 89 | 90 |
 
 **Art. 3º** Esta Resolução Interna entrará em vigor na data da sua publicação, nos termos do art. 23 da Lei nº 9.986, de 18 de julho de 2000.
 

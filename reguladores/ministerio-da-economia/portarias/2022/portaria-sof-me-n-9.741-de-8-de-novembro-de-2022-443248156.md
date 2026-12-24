@@ -25,7 +25,10 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, os seguintes Códigos de Fonte/Destinação de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>139</p></td>      <td rowspan="1" colspan="1"><p>Recursos da Instituição Científica, Tecnológica e de Inovação - ICT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>288</p></td>      <td rowspan="1" colspan="1"><p>Transferência de Bônus de Assinatura de Contrato de Partilha de Produção</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 139 | Recursos da Instituição Científica, Tecnológica e de Inovação - ICT |
+| 288 | Transferência de Bônus de Assinatura de Contrato de Partilha de Produção |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se seus efeitos a partir de 1º de janeiro de 2023.
 

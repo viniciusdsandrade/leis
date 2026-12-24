@@ -25,7 +25,9 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 Art. 1oIncluir, no Anexo da Portaria SOF no45, de 26 de agosto de 2015, a seguinte natureza de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.3.4.5.03.3.0</p></td><td><p>Utilização de Recursos Hídricos - Demais Empresas - Prorrogação de Outorga</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.3.4.5.03.3.0 | Utilização de Recursos Hídricos - Demais Empresas - Prorrogação de Outorga |
 
 Art. 2oEsta Portaria entra em vigor na data de sua publicação.
 

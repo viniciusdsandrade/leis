@@ -109,4 +109,35 @@ ANEXO I À CIRCULAR Nº 3.883, DE 7 DE MARÇO DE 2018
 
 Códigos de classificação de operações relativos a capitais estrangeiros
 
-<table><tr><td><p>NATUREZA DA OPERAÇÃO</p></td><td><p>Nº CÓDIGO</p></td><td></td></tr><tr><td><p>Mercado financeiro e de capitais</p></td><td></td><td></td></tr><tr><td><p>Ações</p></td><td><p>72007</p></td><td></td></tr><tr><td><p>Fundos de investimento</p></td><td><p>72045</p></td><td></td></tr><tr><td><p><strong>Depositary Receipts</strong>(DR)</p></td><td></td><td></td></tr><tr><td><p>- ações</p></td><td><p>72076</p></td><td></td></tr><tr><td><p>- outros valores mobiliários</p></td><td><p>72083</p></td><td></td></tr><tr><td><p>Títulos no País</p></td><td><p>72100</p></td><td></td></tr><tr><td><p>Títulos privados de dívida - mercado externo</p><p>- curto prazo</p><p>- longo prazo</p></td><td><p>72148</p><p>72155</p></td><td></td></tr><tr><td><p>Títulos públicos de dívida - mercado externo</p><p>- curto prazo</p><p>- longo prazo</p></td><td><p>72162</p><p>72179</p></td><td></td></tr><tr><td><p>Títulos e valores mobiliários (arts. 1º e 3º da Lei nº 12.431)</p></td><td><p>72193</p></td><td></td></tr><tr><td><p>Derivativos</p><p>- prêmios de opções e ajustes periódicos</p><p>- depósito e resgate de margens, garantias e colaterais</p><p>- prêmios de opções e ajustes ao amparo da Res. 2.687</p></td><td><p>72203</p><p>72210</p><p>72234</p></td><td></td></tr><tr><td><p>Outros</p></td><td><p>72296</p></td><td></td></tr><tr><td><p>Empréstimos e financiamentos</p></td><td></td><td></td></tr><tr><td><p>Empréstimos diretos</p><p>- curto prazo</p><p>- longo prazo</p></td><td><p>72344</p><p>72351</p></td><td></td></tr><tr><td><p>Debêntures de colocação privada</p></td><td><p>72360</p></td><td></td></tr><tr><td><p>Financiamentos</p><p>- importação e gastos locais vinculados à importação - longo prazo</p><p>- gastos locais vinculados à importação - curto prazo</p><p>- demais financiamentos</p></td><td><p>72368</p><p>72375</p><p>72382</p></td><td></td></tr><tr><td><p>Arrendamento mercantil financeiro</p></td><td><p>72399</p></td><td></td></tr><tr><td><p>Investimento direto</p></td><td></td><td></td></tr><tr><td><p>Aumento/redução de capital</p></td><td><p>72409</p></td><td></td></tr><tr><td><p>Aquisição/transferência de titularidade</p></td><td><p>72416</p></td><td></td></tr><tr><td><p>Depósitos e disponibilidades</p></td><td></td><td></td></tr><tr><td><p>Disponibilidades no País</p></td><td><p>72502</p></td><td></td></tr><tr><td><p>Disponibilidades no País em moeda estrangeira</p></td><td><p>72519</p></td><td></td></tr><tr><td><p>Depósitos judiciais, cauções, garantias e outros recursos de terceiros</p></td><td><p>72526</p></td><td></td></tr><tr><td><p>Movimentações no País em contas de domiciliados no exterior</p></td><td></td><td></td></tr><tr><td><p>Aplicações financeiras e resgates na própria instituição</p></td><td><p>72605</p></td><td></td></tr><tr><td><p>Em contrapartida a operações de câmbio</p></td><td><p>72612</p></td><td></td></tr><tr><td><p>Outros</p></td><td></td><td></td></tr><tr><td><p>Aquisição de mercadorias entregues no País</p></td><td><p>72904</p></td><td></td></tr><tr><td><p>Compra e venda de imóveis no País</p></td><td><p>72911"</p></td><td><p>(NR)</p></td></tr></table>
+| NATUREZA DA OPERAÇÃO | Nº CÓDIGO |  |
+| --- | --- | --- |
+| Mercado financeiro e de capitais |  |  |
+| Ações | 72007 |  |
+| Fundos de investimento | 72045 |  |
+| **Depositary Receipts**(DR) |  |  |
+| - ações | 72076 |  |
+| - outros valores mobiliários | 72083 |  |
+| Títulos no País | 72100 |  |
+| Títulos privados de dívida - mercado externo<br>- curto prazo<br>- longo prazo | 72148<br>72155 |  |
+| Títulos públicos de dívida - mercado externo<br>- curto prazo<br>- longo prazo | 72162<br>72179 |  |
+| Títulos e valores mobiliários (arts. 1º e 3º da Lei nº 12.431) | 72193 |  |
+| Derivativos<br>- prêmios de opções e ajustes periódicos<br>- depósito e resgate de margens, garantias e colaterais<br>- prêmios de opções e ajustes ao amparo da Res. 2.687 | 72203<br>72210<br>72234 |  |
+| Outros | 72296 |  |
+| Empréstimos e financiamentos |  |  |
+| Empréstimos diretos<br>- curto prazo<br>- longo prazo | 72344<br>72351 |  |
+| Debêntures de colocação privada | 72360 |  |
+| Financiamentos<br>- importação e gastos locais vinculados à importação - longo prazo<br>- gastos locais vinculados à importação - curto prazo<br>- demais financiamentos | 72368<br>72375<br>72382 |  |
+| Arrendamento mercantil financeiro | 72399 |  |
+| Investimento direto |  |  |
+| Aumento/redução de capital | 72409 |  |
+| Aquisição/transferência de titularidade | 72416 |  |
+| Depósitos e disponibilidades |  |  |
+| Disponibilidades no País | 72502 |  |
+| Disponibilidades no País em moeda estrangeira | 72519 |  |
+| Depósitos judiciais, cauções, garantias e outros recursos de terceiros | 72526 |  |
+| Movimentações no País em contas de domiciliados no exterior |  |  |
+| Aplicações financeiras e resgates na própria instituição | 72605 |  |
+| Em contrapartida a operações de câmbio | 72612 |  |
+| Outros |  |  |
+| Aquisição de mercadorias entregues no País | 72904 |  |
+| Compra e venda de imóveis no País | 72911" | (NR) |

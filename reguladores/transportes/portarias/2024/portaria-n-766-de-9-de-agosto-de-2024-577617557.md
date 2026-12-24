@@ -35,7 +35,9 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Estado do Maranhão</p><p>Processo nº 50000.031679/2023-51</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Estado do Maranhão
+
+Processo nº 50000.031679/2023-51
 
 2ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
@@ -43,8 +45,17 @@ Proposta SINFRA/MA para a 2ª Alteração 2024
 
 Programa de Conservação/Manutenção de Rodovias
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Valor do Investimento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Regional Barreirinhas</p></td>      <td rowspan="1" colspan="1"><p>3.778.847,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Regional Lençóis</p></td>      <td rowspan="1" colspan="1"><p>1.335.352,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>5.114.200,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Rodovias</td><td>Trecho</td><td>Valor do Investimento (R$)</td></tr>
+<tr><td>1</td><td>-</td><td>Regional Barreirinhas</td><td>3.778.847,84</td></tr>
+<tr><td>2</td><td>-</td><td>Regional Lençóis</td><td>1.335.352,16</td></tr>
+<tr><td colspan="3">Total</td><td>5.114.200,00</td></tr>
+</table>
 
 Cronograma Físico-Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Conservação de Rodovias</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5.114.200,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5.114.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5.114.200,00</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>5.114.200,00</p></td>     </tr>    </tbody>   </table>
+| Discriminação | 1º | 2º | 3º | 4º | Total |
+| --- | --- | --- | --- | --- | --- |
+| Programa de Conservação de Rodovias | - | - | 5.114.200,00 | - | 5.114.200,00 |
+| Total Geral | - | - | 5.114.200,00 |  | 5.114.200,00 |

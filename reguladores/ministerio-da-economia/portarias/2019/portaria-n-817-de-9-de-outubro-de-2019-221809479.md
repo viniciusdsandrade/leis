@@ -41,8 +41,17 @@ ALFREDO ALEXANDRE DE MENEZES JÚNIOR
 
 QUADRO I - PRAZOS DE ATENDIMENTO DAS ANÁLISES - ANOS-CALENDÁRIO 2015 A 2018
 
-<table><tr></tr><tr><td><p>ANO-CALENDÁRIO DOS RD'S</p></td><td><p>PRAZO DE ENTREGA DOS RD'S</p></td><td><p>PRAZO PARA ANÁLISE DOS RD'S</p></td><td><p>PRAZO PARA ANÁLISE DA CONTESTAÇÃO</p></td></tr><tr><td><p>2015</p></td><td><p>31/07/2016</p></td><td><p>31/10/2019</p></td><td><p>31/12/2019</p></td></tr><tr><td><p>2016</p></td><td><p>31/07/2017</p></td><td><p>31/12/2019</p></td><td><p>30/06/2020</p></td></tr><tr><td><p>2017</p></td><td><p>31/07/2018</p></td><td><p>30/06/2020</p></td><td><p>31/12/2020</p></td></tr><tr><td><p>2018</p></td><td><p>31/07/2019</p></td><td><p>31/12/2020</p></td><td><p>30/06/2021</p></td></tr></table>
+| ANO-CALENDÁRIO DOS RD'S | PRAZO DE ENTREGA DOS RD'S | PRAZO PARA ANÁLISE DOS RD'S | PRAZO PARA ANÁLISE DA CONTESTAÇÃO |
+| --- | --- | --- | --- |
+| 2015 | 31/07/2016 | 31/10/2019 | 31/12/2019 |
+| 2016 | 31/07/2017 | 31/12/2019 | 30/06/2020 |
+| 2017 | 31/07/2018 | 30/06/2020 | 31/12/2020 |
+| 2018 | 31/07/2019 | 31/12/2020 | 30/06/2021 |
 
 QUADRO II - QUADRO MÍNIMO DE SERVIDORES
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>CGTEC</p></td></tr><tr><td><p>Gerenciamento</p></td><td><p>1 Coordenador-Geral e 1 Cooordenador</p></td></tr><tr><td><p>Apoio</p></td><td><p>2 Agentes Administrativos</p></td></tr><tr><td><p>Análise Técnica</p></td><td><p>16 (Engenheiros, Analistas Técnicos Administrativos, Economistas, Contadores ou Administradores)</p></td></tr></table>
+| Atividade | CGTEC |
+| --- | --- |
+| Gerenciamento | 1 Coordenador-Geral e 1 Cooordenador |
+| Apoio | 2 Agentes Administrativos |
+| Análise Técnica | 16 (Engenheiros, Analistas Técnicos Administrativos, Economistas, Contadores ou Administradores) |

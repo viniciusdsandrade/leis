@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica excluída, do Anexo da Portaria nº 2.932/GM/MS, de 11 de setembro de 2018, a seguinte proposta:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>SÃO SEBASTIÃO DO PASSE</p></td><td><p>FUNDO MUNICIPAL DE SAUDE - FMS</p></td><td><p>13167503000118004</p></td><td><p>34870009</p></td><td><p>199.048,00</p></td><td><p>199.048,00</p></td><td><p>10301201585810029</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | SÃO SEBASTIÃO DO PASSE | FUNDO MUNICIPAL DE SAUDE - FMS | 13167503000118004 | 34870009 | 199.048,00 | 199.048,00 | 10301201585810029 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

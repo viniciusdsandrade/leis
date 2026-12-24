@@ -21,7 +21,18 @@ O Conselho Regional de Farmácia do estado de Sergipe, torna público a resoluç
 
 **Art.1º** - Fixar os valores de anuidades devidas pelas pessoas Físicas, Jurídicas seja matriz ou filial, sob a jurisdição do Conselho Regional de Farmácia do Estado de Sergipe, na forma da Tabela abaixo estabelecida.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOA</p></td>      <td rowspan="1" colspan="1"><p>CAPITAL SOCIAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA ANUIDADE (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FISICA - NIVEL SUPERIOR</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>543,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FISICA - NIVEL MÉDIO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>271,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECÉM - FORMADO</p><p>(1ª INSCRIÇÃO)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>50% dos respectivos valores para nível superior e para nível médio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JURIDICA</p></td>      <td rowspan="1" colspan="1"><p>Até 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>754,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 50.000,00 até 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.508,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 200.000,00 até 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.262,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 500.000,00 até 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>3.017,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 1.000.000,00 até 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>3.771,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 2.000.000,00 até 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>4.525,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>6.034,41</p></td>     </tr>    </tbody>   </table>
+| PESSOA | CAPITAL SOCIAL (R$) | VALOR DA ANUIDADE (R$) |
+| --- | --- | --- |
+| FISICA - NIVEL SUPERIOR |  | 543,08 |
+| FISICA - NIVEL MÉDIO |  | 271,53 |
+| RECÉM - FORMADO<br>(1ª INSCRIÇÃO) |  | 50% dos respectivos valores para nível superior e para nível médio |
+| JURIDICA | Até 50.000,00 | 754,29 |
+|  | Acima de 50.000,00 até 200.000,00 | 1.508,61 |
+|  | Acima de 200.000,00 até 500.000,00 | 2.262,90 |
+|  | Acima de 500.000,00 até 1.000.000,00 | 3.017,20 |
+|  | Acima de 1.000.000,00 até 2.000.000,00 | 3.771,53 |
+|  | Acima de 2.000.000,00 até 10.000.000,00 | 4.525,82 |
+|  | Acima de 10.000.000,00 | 6.034,41 |
 
 **Art.2º** - O pagamento da anuidade será efetuado ao Conselho Regional de Farmácia do Estado de Sergipe, até o dia 31 de março de cada exercício, com desconto de 15% (quinze por cento) se efetivado até o 5º (quinto) dia útil de fevereiro, de 10% (dez por centro) se efetivado até o 5º (quinto) dia útil de março, ou em 6 (seis) vezes mensais, sem desconto, iniciando-se em janeiro e com vencimento até o 5º (quinto) dia útil do mês subsequente.
 

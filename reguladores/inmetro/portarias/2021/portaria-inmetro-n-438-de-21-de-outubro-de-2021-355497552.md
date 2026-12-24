@@ -27,7 +27,10 @@ Considerando o que consta no processo Sei nº 0052600.008894/2021-53, resolve:
 
 **Art. 1º** Tornar pública a concessão de 02 (duas) bolsas, na modalidade Encomenda, em consonância com os critérios descritos na Portaria Inmetro nº 244, de 01 de junho de 2021, publicada no DOU de 14/06/2021, seção nº 01, página nº 17, por um período de 12 (doze) meses, a contar de 01/11/2021, conforme quadro abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p><p></p></td>      <td rowspan="1" colspan="1"><p>Unidade Responsável</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guilherme Pereira Patrício</p><p></p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p><p></p></td>      <td rowspan="1" colspan="1"><p>DIMCI</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Wellington Brandão de Mello</p><p></p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p><p></p></td>      <td rowspan="1" colspan="1"><p>DIMCI</p><p></p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Unidade Responsável |
+| --- | --- | --- |
+| Guilherme Pereira Patrício | DCT-7A 100% | DIMCI |
+| Wellington Brandão de Mello | DCT-7A 100% | DIMCI |
 
 **Art. 2º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União.
 

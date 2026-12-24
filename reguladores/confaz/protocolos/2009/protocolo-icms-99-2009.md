@@ -44,15 +44,33 @@ III – na hipótese de saída interestadual promovida com destino a contribuint
 
 1\. Produtos classificados nas posições 3002 (soros e vacinas), exceto nos itens 3002.30 e 3002.90, 3003 (medicamentos), exceto no código 3003.90.56, e 3004 (medicamentos), exceto no código 3004.90.46, nos itens 3306.10 (dentifrícios), 3306.20 (fios dentais), 3306.90 (enxaguatórios bucais) e nos códigos 3005.10.10 (ataduras, esparadrapos, gazes, sinapismos, pensos, etc.), 3006.60.00 (preparações químicas contraceptivas à base de hormônios) e 9603.21.00 (escovas dentifrícias), todos da NBM/SH (LISTA NEGATIVA):
 
-<table><tbody><tr><td rowspan="2"> <p> Estados de origem </p> </td> <td> <p> Alíquota interna da </p> </td> <td> <p> Alíquota interna da </p> </td> </tr><tr><td> <p> UF de destino 12% </p> </td> <td> <p> UF de destino 17% </p> </td> </tr><tr><td> <p> Operação interna </p> </td> <td> <p> 33,35% </p> </td> <td> <p> 33,05% </p> </td> </tr><tr><td> <p> Aliq interestadual 7% </p> </td> <td> <p> 40,93% </p> </td> <td> <p> 49,08% </p> </td> </tr><tr><td> <p> Aliq interestadual 12% </p> </td> <td> <p> 33,35% </p> </td> <td> <p> 41,06% </p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Estados de origem</td><td>Alíquota interna da</td><td>Alíquota interna da</td></tr>
+<tr><td>UF de destino 12%</td><td>UF de destino 17%</td></tr>
+<tr><td>Operação interna</td><td>33,35%</td><td>33,05%</td></tr>
+<tr><td>Aliq interestadual 7%</td><td>40,93%</td><td>49,08%</td></tr>
+<tr><td>Aliq interestadual 12%</td><td>33,35%</td><td>41,06%</td></tr>
+</table>
 
 2\. Produtos classificados nas posições 3002 (soros e vacinas), exceto nos itens 3002.30 e 3002.90, 3003 (medicamentos), exceto no código 3003.90.56, e 3004 (medicamentos), exceto no código 3004.90.46, e nos códigos 3005.10.10 (ataduras, esparadrapos, gazes, sinapismos, pensos, etc.) e 3006.60.00 (preparações químicas contraceptivas à base de hormônios), todos da NBM/SH, quando beneficiados com a outorga do crédito para o PIS/PASEP e COFINS previsto no art. 3° da Lei Federal 10.147/00 (LISTA POSITIVA):
 
-<table><tbody><tr><td rowspan="2"> <p> Estados de origem </p> </td> <td> <p> Alíquota interna da </p> </td> <td> <p> Alíquota interna da </p> </td> </tr><tr><td> <p> UF de destino 12% </p> </td> <td> <p> UF de destino 17% </p> </td> </tr><tr><td> <p> Operação interna </p> </td> <td> <p> 38,24% </p> </td> <td> <p> 38,24% </p> </td> </tr><tr><td> <p> Aliq interestadual 7% </p> </td> <td> <p> 46,09% </p> </td> <td> <p> 54,89% </p> </td> </tr><tr><td> <p> Aliq interestadual 12% </p> </td> <td> <p> 38,24% </p> </td> <td> <p> 46,56% </p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Estados de origem</td><td>Alíquota interna da</td><td>Alíquota interna da</td></tr>
+<tr><td>UF de destino 12%</td><td>UF de destino 17%</td></tr>
+<tr><td>Operação interna</td><td>38,24%</td><td>38,24%</td></tr>
+<tr><td>Aliq interestadual 7%</td><td>46,09%</td><td>54,89%</td></tr>
+<tr><td>Aliq interestadual 12%</td><td>38,24%</td><td>46,56%</td></tr>
+</table>
 
 3\. Produtos classificados nos códigos e posições relacionados na cláusula primeira, exceto aqueles de que tratam os itens anteriores desde que não tenham sido excluídos da incidência das contribuições previstas no inciso I do *caput* do art. 1° da Lei 10.147/2000, na forma do § 2° desse mesmo artigo (LISTA NEUTRA):
 
-<table><tbody><tr><td rowspan="2"> <p> Estados de origem </p> </td> <td> <p> Alíquota interna da </p> </td> <td> <p> Alíquota interna da </p> </td> </tr><tr><td> <p> UF de destino 12% </p> </td> <td> <p> UF de destino 17% </p> </td> </tr><tr><td> <p> Operação interna </p> </td> <td> <p> 41,16% </p> </td> <td> <p> 41,34% </p> </td> </tr><tr><td> <p> Aliq interestadual 7% </p> </td> <td> <p> 49,18% </p> </td> <td> <p> 58,37% </p> </td> </tr><tr><td> <p> Aliq interestadual 12% </p> </td> <td> <p> 41,16% </p> </td> <td> <p> 49,86% </p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Estados de origem</td><td>Alíquota interna da</td><td>Alíquota interna da</td></tr>
+<tr><td>UF de destino 12%</td><td>UF de destino 17%</td></tr>
+<tr><td>Operação interna</td><td>41,16%</td><td>41,34%</td></tr>
+<tr><td>Aliq interestadual 7%</td><td>49,18%</td><td>58,37%</td></tr>
+<tr><td>Aliq interestadual 12%</td><td>41,16%</td><td>49,86%</td></tr>
+</table>
 
 **§ 2º** O valor inicial para o cálculo mencionado no § 1º será o preço praticado pelo distribuidor ou atacadista, quando o estabelecimento industrial não realizar operações diretamente com o comércio varejista.
 
@@ -74,4 +92,23 @@ III – na hipótese de saída interestadual promovida com destino a contribuint
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p> Item </p> </td> <td> <p> Descrição </p> </td> <td> <p> Código </p> </td> </tr><tr><td> <p> I </p> </td> <td> <p> Soros e vacinas, exceto para uso veterinário </p> </td> <td> <p> 3002 </p> </td> </tr><tr><td> <p> II </p> </td> <td> <p> Medicamentos, exceto para uso veterinário </p> </td> <td> <p> 3003 e 3004 </p> </td> </tr><tr><td> <p> III </p> </td> <td> <p> Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários </p> </td> <td> <p> 3005 </p> </td> </tr><tr><td> <p> IV </p> </td> <td> <p> Mamadeiras de borracha vulcanizada, vidro e plástico </p> </td> <td> <p> 4014.90.90 </p> <p> 7013.3 </p> <p> 39.24.10.00 </p> </td> </tr><tr><td> <p> V </p> </td> <td> <p> Chupetas e bicos para mamadeiras e chupetas </p> </td> <td> <p> 4014.90.90 </p> </td> </tr><tr><td> <p> VI </p> </td> <td> <p> Absorventes higiênicos, de uso interno ou externo </p> </td> <td> <p> 5601.10.00 </p> <p> 4818.40. </p> </td> </tr><tr><td> <p> VII </p> </td> <td> <p> Preservativos </p> </td> <td> <p> 4014.10.00 </p> </td> </tr><tr><td> <p> VIII </p> </td> <td> <p> Seringas </p> </td> <td> <p> 9018.31 </p> </td> </tr><tr><td> <p> IX </p> </td> <td> <p> Agulhas para seringas </p> </td> <td> <p> 9018.32.1 </p> </td> </tr><tr><td> <p> X </p> </td> <td> <p> Pastas dentifrícias </p> </td> <td> <p> 3306.10.00 </p> </td> </tr><tr><td> <p> XI </p> </td> <td> <p> Escovas dentifrícias </p> </td> <td> <p> 9603.21.00 </p> </td> </tr><tr><td> <p> XII </p> </td> <td> <p> Provitaminas e vitaminas </p> </td> <td> <p> 2936 </p> </td> </tr><tr><td> <p> XIII </p> </td> <td> <p> Contraceptivos (dispositivos intra-uterinos - DIU) </p> </td> <td> <p> 3926.90.90 </p> </td> </tr><tr><td> <p> XIII </p> </td> <td> <p> Contraceptivos (dispositivos intra-uterinos - DIU) </p> </td> <td> <p> 9018.90.99 </p> </td> </tr><tr><td> <p> XIV </p> </td> <td> <p> Fio dental / fita dental </p> </td> <td> <p> 3306.20.00 </p> </td> </tr><tr><td> <p> XV </p> </td> <td> <p> Preparação para higiene bucal e dentária </p> </td> <td> <p> 3306.90.00 </p> </td> </tr><tr><td> <p> XVI </p> </td> <td> <p> Fraldas descartáveis ou não </p> </td> <td> <p> 4818.40.10 </p> <p> 5601.10.00 </p> <p> 6111 </p> <p> 6209 </p> </td> </tr><tr><td> <p> XVII </p> </td> <td> <p> Preparações químicas contraceptivas à base de hormônios ou de espermicidas </p> </td> <td> <p> 3006.60 </p> </td> </tr></tbody></table>
+| Item | Descrição | Código |
+| --- | --- | --- |
+| I | Soros e vacinas, exceto para uso veterinário | 3002 |
+| II | Medicamentos, exceto para uso veterinário | 3003 e 3004 |
+| III | Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários | 3005 |
+| IV | Mamadeiras de borracha vulcanizada, vidro e plástico | 4014.90.90<br>7013.3<br>39.24.10.00 |
+| V | Chupetas e bicos para mamadeiras e chupetas | 4014.90.90 |
+| VI | Absorventes higiênicos, de uso interno ou externo | 5601.10.00<br>4818.40. |
+| VII | Preservativos | 4014.10.00 |
+| VIII | Seringas | 9018.31 |
+| IX | Agulhas para seringas | 9018.32.1 |
+| X | Pastas dentifrícias | 3306.10.00 |
+| XI | Escovas dentifrícias | 9603.21.00 |
+| XII | Provitaminas e vitaminas | 2936 |
+| XIII | Contraceptivos (dispositivos intra-uterinos - DIU) | 3926.90.90 |
+| XIII | Contraceptivos (dispositivos intra-uterinos - DIU) | 9018.90.99 |
+| XIV | Fio dental / fita dental | 3306.20.00 |
+| XV | Preparação para higiene bucal e dentária | 3306.90.00 |
+| XVI | Fraldas descartáveis ou não | 4818.40.10<br>5601.10.00<br>6111<br>6209 |
+| XVII | Preparações químicas contraceptivas à base de hormônios ou de espermicidas | 3006.60 |

@@ -35,16 +35,29 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Mato Grosso do Sul</p><p>Processo nº 50000.0 39394/2022-88</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Mato Grosso do Sul
+
+Processo nº 50000.0 39394/2022-88
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2023
 
 Relação do Empreendimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pavimentação Asfáltica de Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Proposta Original</p><p>Programa de Trabalho 2023</p></td>      <td rowspan="1" colspan="1"><p>Proposta da 1ª Alteração para 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>MS-166 - Entr. MS-460 - Entr. BR-267 - Município de Maracaju</p><p></p></td>      <td rowspan="1" colspan="1"><p>3.349.343,00</p></td>      <td rowspan="1" colspan="1"><p>18.946.395,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>3.349.343,00</p></td>      <td rowspan="1" colspan="1"><p>18.946.395,54</p></td>     </tr>    </tbody>   </table>
+| Programa de Pavimentação Asfáltica de Rodovias | Proposta Original<br>Programa de Trabalho 2023 | Proposta da 1ª Alteração para 2023 |
+| --- | --- | --- |
+| Investimento | Valor R$ | Valor R$ |
+| MS-166 - Entr. MS-460 - Entr. BR-267 - Município de Maracaju | 3.349.343,00 | 18.946.395,54 |
+| Total do Programa | 3.349.343,00 | 18.946.395,54 |
 
 Cronograma Físico-Financeiro
 
 (Em 1 R$)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Programa de Pavimentação Asfáltica de Rodovias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total Programa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS-166 - Entr. MS-460 - Entr. BR-267 - Município de Maracaju</p><p></p></td>      <td rowspan="1" colspan="1"><p>9.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>5.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>4.946.395,54</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>18.946.395,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>9.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>5.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>4.946.395,54</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>18.946.395,54</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Programa de Pavimentação Asfáltica de Rodovias</td></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestre</td><td>Total Programa</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>MS-166 - Entr. MS-460 - Entr. BR-267 - Município de Maracaju</td><td>9.000.000,00</td><td>5.000.000,00</td><td>4.946.395,54</td><td>0,00</td><td>18.946.395,54</td></tr>
+<tr><td>Total do Programa</td><td>9.000.000,00</td><td>5.000.000,00</td><td>4.946.395,54</td><td>0,00</td><td>18.946.395,54</td></tr>
+</table>

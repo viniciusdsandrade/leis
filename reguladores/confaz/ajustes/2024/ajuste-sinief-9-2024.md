@@ -39,6 +39,31 @@ II – seja destinada ao Governo do Estado do Rio Grande do Sul, Defesa Civil do
 
 Ponto de Coleta: Anexo I – Declaração de Conteúdo
 
-<table><tbody><tr><td colspan="18"> <p><strong>DECLARAÇÃO DE CONTEÚDO</strong></p> </td> </tr><tr><td colspan="10"> <p> </p> </td> <td> <p> </p> </td> <td colspan="7"> <p> </p> </td> </tr><tr><td colspan="10"> <p>REMETENTE</p> </td> <td> <p> </p> </td> <td colspan="7"> <p>DESTINATÁRIO</p> </td> </tr><tr><td colspan="10"> <p>NOME:</p> </td> <td> <p> </p> </td> <td colspan="7"> <p>NOME:</p> </td> </tr><tr><td colspan="10"> <p>ENDEREÇO:</p> </td> <td> <p> </p> </td> <td colspan="7"> <p>ENDEREÇO:</p> </td> </tr><tr><td colspan="10"> <p> </p> </td> <td> <p> </p> </td> <td colspan="7"> <p> </p> </td> </tr><tr><td colspan="6"> <p>CIDADE:</p> </td> <td colspan="4"> <p>UF:</p> </td> <td> <p> </p> </td> <td colspan="5"> <p>CIDADE:</p> </td> <td colspan="2"> <p>UF:</p> </td> </tr><tr><td> <p>CEP:</p> </td> <td colspan="9"> <p>CPF/CNPJ/DOC.ESTRANGEIRO:</p> </td> <td> <p> </p> </td> <td colspan="2"> <p>CEP:</p> </td> <td colspan="5"> <p>CPF/CNPJ/DOC.ESTRANGEIRO:</p> </td> </tr><tr><td colspan="18"> <p> </p> </td> </tr><tr><td colspan="18"> <p>IDENTIFICAÇÃO DOS BENS</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td colspan="10"> <p>CONTEÚDO</p> </td> <td colspan="2"> <p>QUANT.</p> </td> <td colspan="5"> <p>VALOR</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="10"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="5"> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="10"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="5"> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="10"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="5"> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="10"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="5"> <p> </p> </td> </tr><tr><td colspan="11"> <p>TOTAIS</p> </td> <td colspan="2"> <p> </p> </td> <td colspan="5"> <p> </p> </td> </tr><tr><td colspan="11"> <p>PESO TOTAL (kg)</p> </td> <td colspan="7"> <p> </p> </td> </tr><tr><td colspan="18"> <p> </p> </td> </tr><tr><td colspan="18"> <p>DECLARAÇÃO</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="17"> <p>Declaro que trata-se de remessa para doações conforme Ajuste SINIEF 9/2024.</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="3"> <p> </p> </td> <td colspan="2"> <p>de</p> </td> <td> <p> </p> </td> <td colspan="2"> <p>de</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="3"> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="3"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="5"> <p>Assinatura do Declarante/Remetente</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="18"><strong>DECLARAÇÃO DE CONTEÚDO</strong></td></tr>
+<tr><td colspan="10"></td><td></td><td colspan="7"></td></tr>
+<tr><td colspan="10">REMETENTE</td><td></td><td colspan="7">DESTINATÁRIO</td></tr>
+<tr><td colspan="10">NOME:</td><td></td><td colspan="7">NOME:</td></tr>
+<tr><td colspan="10">ENDEREÇO:</td><td></td><td colspan="7">ENDEREÇO:</td></tr>
+<tr><td colspan="10"></td><td></td><td colspan="7"></td></tr>
+<tr><td colspan="6">CIDADE:</td><td colspan="4">UF:</td><td></td><td colspan="5">CIDADE:</td><td colspan="2">UF:</td></tr>
+<tr><td>CEP:</td><td colspan="9">CPF/CNPJ/DOC.ESTRANGEIRO:</td><td></td><td colspan="2">CEP:</td><td colspan="5">CPF/CNPJ/DOC.ESTRANGEIRO:</td></tr>
+<tr><td colspan="18"></td></tr>
+<tr><td colspan="18">IDENTIFICAÇÃO DOS BENS</td></tr>
+<tr><td>ITEM</td><td colspan="10">CONTEÚDO</td><td colspan="2">QUANT.</td><td colspan="5">VALOR</td></tr>
+<tr><td></td><td colspan="10"></td><td colspan="2"></td><td colspan="5"></td></tr>
+<tr><td></td><td colspan="10"></td><td colspan="2"></td><td colspan="5"></td></tr>
+<tr><td></td><td colspan="10"></td><td colspan="2"></td><td colspan="5"></td></tr>
+<tr><td></td><td colspan="10"></td><td colspan="2"></td><td colspan="5"></td></tr>
+<tr><td colspan="11">TOTAIS</td><td colspan="2"></td><td colspan="5"></td></tr>
+<tr><td colspan="11">PESO TOTAL (kg)</td><td colspan="7"></td></tr>
+<tr><td colspan="18"></td></tr>
+<tr><td colspan="18">DECLARAÇÃO</td></tr>
+<tr><td></td><td colspan="17">Declaro que trata-se de remessa para doações conforme Ajuste SINIEF 9/2024.</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2"></td><td colspan="3"></td><td colspan="2">de</td><td></td><td colspan="2">de</td><td></td><td></td><td colspan="3"></td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2"></td><td colspan="3"></td><td colspan="2"></td><td></td><td colspan="2"></td><td colspan="5">Assinatura do Declarante/Remetente</td></tr>
+<tr><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td><td colspan="2"></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Pontos de Entrega (Lista de Destinatários):

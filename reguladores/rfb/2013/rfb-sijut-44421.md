@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44421/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44421/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44421"
-sha256_texto: "14de6b2377e04157b71f67ed050282db0be2d2ce0576f3ae90f403580d45d40d"
+sha256_texto: "96e58a8b4ce7ab193a082f731bdb05337f27807aaca1a74cdb5f49ca2de6ca7b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 1, de 2 de agosto de 2013
@@ -43,8 +43,31 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.155.868/0001-60    </p>    </td>    <td>    <p>VERTICE    CONTADORES ASSOCIADOS SC LTDA </p>    </td>   </tr>   <tr>    <td>    <p>00.393.391/0001-51    </p>    </td>    <td>    <p>M.M. RHEMA    OPERADORA DE TURISMO LTDA </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>-</p>    </td>   </tr>   <tr>    <td>    <p>00.590.777/0001-53    </p>    </td>    <td>    <p>ADR    ENGENHARIA LTDA </p>    </td>   </tr>   <tr>    <td>    <p>00.778.036/0001-09    </p>    </td>    <td>    <p>LOK-AR    REFRIGERACAO LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>00.955.979/0001-51    </p>    </td>    <td>    <p>NLINK    COMERCIO E SERVICOS LTDA - EPP </p>    </td>   </tr>   <tr>    <td>    <p>04.136.225/0001-20    </p>    </td>    <td>    <p>GRUPO    GCOSTA COMERCIO LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>08.014.789/0001-41    </p>    </td>    <td>    <p>CONVISTA    COMERCIAL LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>10.827.509/0001-66    </p>    </td>    <td>    <p>REPRESENTACOES    INDUSTRIAIS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>10.894.376/0001-40    </p>    </td>    <td>    <p>PROESC-PROJETOS    ESTRUTURAIS E CONSTRUC </p>    </td>   </tr>   <tr>    <td>    <p>11.443.025/0001-86    </p>    </td>    <td>    <p>TRANSPORTADORA    EPP ROCHA BRASIL LTDA -</p>    </td>   </tr>   <tr>    <td>    <p>11.481.496/0001-89    </p>    </td>    <td>    <p>EMPRESA DE    URBANIZACAO DE IGARASSU </p>    </td>   </tr>   <tr>    <td>    <p>11.545.266/0001-36    </p>    </td>    <td>    <p>CLINICA    RADIOLOGICA WALTER BRAGA LTDA </p>    </td>   </tr>   <tr>    <td>    <p>35.315.449/0001-23    </p>    </td>    <td>    <p>PRESTASERV    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>35.389.733/0001-44    </p>    </td>    <td>    <p>MARRON    AUTO PECAS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>40.863.573/0001-63    </p>    </td>    <td>    <p>AUTO    DIRECAO LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>41.051.327/0001-70    </p>    </td>    <td>    <p>ALMEIDA E    MAGALHAES LTDA - EPP </p>    </td>   </tr>   <tr>    <td>    <p>69.954.089/0001-21    </p>    </td>    <td>    <p>SIMOES    &amp; ASSOCIADOS - CONSULTORIA, PLA </p>    </td>   </tr>   <tr>    <td>    <p>70.058.680/0001-80    </p>    </td>    <td>    <p>GUARARAPES    MANUFATURA DE GESSO LTDA </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>-</p>    </td>   </tr>  </table>
+| 00.155.868/0001-60 | VERTICE CONTADORES ASSOCIADOS SC LTDA |
+| --- | --- |
+| 00.393.391/0001-51 | M.M. RHEMA OPERADORA DE TURISMO LTDA |
+|  | - |
+| 00.590.777/0001-53 | ADR ENGENHARIA LTDA |
+| 00.778.036/0001-09 | LOK-AR REFRIGERACAO LTDA - ME |
+| 00.955.979/0001-51 | NLINK COMERCIO E SERVICOS LTDA - EPP |
+| 04.136.225/0001-20 | GRUPO GCOSTA COMERCIO LTDA - ME |
+| 08.014.789/0001-41 | CONVISTA COMERCIAL LTDA - ME |
+| 10.827.509/0001-66 | REPRESENTACOES INDUSTRIAIS LTDA - ME |
+| 10.894.376/0001-40 | PROESC-PROJETOS ESTRUTURAIS E CONSTRUC |
+| 11.443.025/0001-86 | TRANSPORTADORA EPP ROCHA BRASIL LTDA - |
+| 11.481.496/0001-89 | EMPRESA DE URBANIZACAO DE IGARASSU |
+| 11.545.266/0001-36 | CLINICA RADIOLOGICA WALTER BRAGA LTDA |
+| 35.315.449/0001-23 | PRESTASERV LTDA - ME |
+| 35.389.733/0001-44 | MARRON AUTO PECAS LTDA - ME |
+| 40.863.573/0001-63 | AUTO DIRECAO LTDA - ME |
+| 41.051.327/0001-70 | ALMEIDA E MAGALHAES LTDA - EPP |
+| 69.954.089/0001-21 | SIMOES &amp; ASSOCIADOS - CONSULTORIA, PLA |
+| 70.058.680/0001-80 | GUARARAPES MANUFATURA DE GESSO LTDA |
+|  | - |
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>005.206.084-53    </p>    </td>    <td>    <p>ANTONIO    CARLOS CAVALCANTI DE ARAUJO </p>    </td>   </tr>   <tr>    <td>    <p>066.844.674-91    </p>    </td>    <td>    <p>AMAURI    ANTONIO BEZERRA DA PAZ </p>    </td>   </tr>   <tr>    <td>    <p>947.714.134-87    </p>    </td>    <td>    <p>ILZA    VALENCA SELVA </p>    </td>   </tr>  </table>
+| 005.206.084-53 | ANTONIO CARLOS CAVALCANTI DE ARAUJO |
+| --- | --- |
+| 066.844.674-91 | AMAURI ANTONIO BEZERRA DA PAZ |
+| 947.714.134-87 | ILZA VALENCA SELVA |

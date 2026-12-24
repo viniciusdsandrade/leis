@@ -27,4 +27,6 @@ CARLOS EDUARDO MORENO SAMPAIO
 
 ## ANEXO I — RESULTADOS FINAIS - PARTICIPANTE APROVADO SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CO_INSCRICAO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nome</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>211120210401460</p></td>      <td rowspan="1" colspan="1"><p>REBECA PEREIRA RODRIGUES DOS SANTOS</p></td>     </tr>    </tbody>   </table>
+| **Nº** | **CO\_INSCRICAO** | **Nome** |
+| --- | --- | --- |
+| 1 | 211120210401460 | REBECA PEREIRA RODRIGUES DOS SANTOS |

@@ -39,7 +39,15 @@ PELE: 24.24
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 13 19 RJ 18</p></td></tr><tr><td><p>I - denominação: Ms Inst. Nacional de Traumatologia e Ortopedia Jamil Haddad</p></td></tr><tr><td><p>II - CNPJ: 00.394.544/0212-63</p></td></tr><tr><td><p>III - CNES: 2273276</p></td></tr><tr><td><p>IV - endereço: Avenida Brasil, nº 500, Bairro: São Cristovão, Rio de Janeiro/RJ, CEP: 20.940-070.</p></td></tr></table>
+Nº do SNT: 2 13 19 RJ 18
+
+I - denominação: Ms Inst. Nacional de Traumatologia e Ortopedia Jamil Haddad
+
+II - CNPJ: 00.394.544/0212-63
+
+III - CNES: 2273276
+
+IV - endereço: Avenida Brasil, nº 500, Bairro: São Cristovão, Rio de Janeiro/RJ, CEP: 20.940-070.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de rim ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +55,15 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 01 14 SP 11</p></td></tr><tr><td><p>I - denominação: Hospital Paulistano/ESHO Empresa de Serviços Hospitalares SA</p></td></tr><tr><td><p>II - CNPJ: 29.435.005/0026-87</p></td></tr><tr><td><p>III - CNES: 2084376</p></td></tr><tr><td><p>IV - endereço: Rua Martiniano de Carvalho, nº 741, Bairro: Bela Vista/SP, CEP: 01.321-001.</p></td></tr></table>
+Nº do SNT: 2 01 14 SP 11
+
+I - denominação: Hospital Paulistano/ESHO Empresa de Serviços Hospitalares SA
+
+II - CNPJ: 29.435.005/0026-87
+
+III - CNES: 2084376
+
+IV - endereço: Rua Martiniano de Carvalho, nº 741, Bairro: Bela Vista/SP, CEP: 01.321-001.
 
 **Art. 3°** Fica concedida autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -55,7 +71,17 @@ CORAÇÃO: 24.11
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 03 19 AL 01</p></td></tr><tr><td><p>I - responsável técnico: Eolo Ribeiro de Alencar Neto, cirurgião cardiovascular, CRM 3365;</p></td></tr><tr><td><p>II - membro: Artur Gomes Neto, cirurgião torácico, CRM 2503;</p></td></tr><tr><td><p>III - membro: Carlos Emídio da Mota Araújo, cardiologista, CRM 4590;</p></td></tr><tr><td><p>IV - membro: Bruno Coutinho de Melo, anestesiologista, CRM 5390;</p></td></tr><tr><td><p>V - membro: Giulliano Peixoto Gonçalves, anestesiologista, CRM 5589.</p></td></tr></table>
+Nº do SNT: 1 03 19 AL 01
+
+I - responsável técnico: Eolo Ribeiro de Alencar Neto, cirurgião cardiovascular, CRM 3365;
+
+II - membro: Artur Gomes Neto, cirurgião torácico, CRM 2503;
+
+III - membro: Carlos Emídio da Mota Araújo, cardiologista, CRM 4590;
+
+IV - membro: Bruno Coutinho de Melo, anestesiologista, CRM 5390;
+
+V - membro: Giulliano Peixoto Gonçalves, anestesiologista, CRM 5589.
 
 **Art. 4°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -63,7 +89,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 19 RJ 44</p></td></tr><tr><td><p>I - responsável técnico: Ana Carolina Vieira Medina Coeli, oftalmologista, CRM 52739588.</p></td></tr></table>
+Nº do SNT: 1 11 19 RJ 44
+
+I - responsável técnico: Ana Carolina Vieira Medina Coeli, oftalmologista, CRM 52739588.
 
 **Art. 5°** Fica concedida autorização para realizar retirada e transplante de pele à equipe de saúde a seguir identificada:
 
@@ -71,7 +99,9 @@ PELE: 24.24
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 13 19 RJ 43</p></td></tr><tr><td><p>I - responsável técnico: André da Silveira Braune, cirurgião plástico, CRM 52627380.</p></td></tr></table>
+Nº do SNT: 1 13 19 RJ 43
+
+I - responsável técnico: André da Silveira Braune, cirurgião plástico, CRM 52627380.
 
 **Art. 6°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -79,7 +109,21 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 14 SP 38</p></td></tr><tr><td><p>I - responsável técnico: Riberto Garcia da Silva, nefrologista, CRM 77583;.</p></td></tr><tr><td><p>II - membro: Saurus Mayer Coutinho, nefrologista, CRM 131720;</p></td></tr><tr><td><p>III - membro: Tércio Genzini, cirurgião geral, CRM 66125;</p></td></tr><tr><td><p>IV - membro: Marcelo Perosa de Miranda, cirurgião geral, CRM 65380;</p></td></tr><tr><td><p>V - membro: Marcos Joaquim de Castro, urologista, CRM 56073;</p></td></tr><tr><td><p>VI - membro: Juan Rafael Brañez Pereira, cirurgião geral, CRM 131363;</p></td></tr><tr><td><p>VII - membro: Leonardo Toledo Mota, cirurgião geral, CRM 103122.</p></td></tr></table>
+Nº do SNT: 1 01 14 SP 38
+
+I - responsável técnico: Riberto Garcia da Silva, nefrologista, CRM 77583;.
+
+II - membro: Saurus Mayer Coutinho, nefrologista, CRM 131720;
+
+III - membro: Tércio Genzini, cirurgião geral, CRM 66125;
+
+IV - membro: Marcelo Perosa de Miranda, cirurgião geral, CRM 65380;
+
+V - membro: Marcos Joaquim de Castro, urologista, CRM 56073;
+
+VI - membro: Juan Rafael Brañez Pereira, cirurgião geral, CRM 131363;
+
+VII - membro: Leonardo Toledo Mota, cirurgião geral, CRM 103122.
 
 **Art. 7º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

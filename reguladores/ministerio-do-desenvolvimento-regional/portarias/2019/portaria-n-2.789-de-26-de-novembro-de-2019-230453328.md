@@ -37,4 +37,6 @@ RICARDO CAIADO DE ALVARENGA
 
 SELEÇÃO DE PROPOSTA REFROTA17 - PRÓ-TRANSPORTE - SETOR PRIVADO
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIO BENEFICIADO</p></td><td><p>Processo SEI</p></td></tr><tr><td><p>Transporte Mageli LTDA</p></td><td><p>Aquisição de 25 ônibus</p></td><td><p>Banco Mercedes Benz Brasil S.A</p></td><td><p>R$ 9.155.625,00</p></td><td><p>São João do Meriti/ RJ .</p></td><td><p>59000.028000/2019-35</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIO BENEFICIADO | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Transporte Mageli LTDA | Aquisição de 25 ônibus | Banco Mercedes Benz Brasil S.A | R$ 9.155.625,00 | São João do Meriti/ RJ . | 59000.028000/2019-35 |

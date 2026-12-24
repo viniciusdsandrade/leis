@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54995/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54995/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54995"
-sha256_texto: "f6c7cd4f2c852c9926907ff954d3ea9bca16b557d056d4ebb07e3e1a1cbaf224"
+sha256_texto: "5d8f39f280d5e9d8f69e588a2066f8ed85e1dad063c6791453feefc3a3ce0427"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/BAU nº 84, de 7 de agosto de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BAURU/SP, tendo em vista a competênc
 
 **Art. 1°** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 2º, § 4º e art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000, inadimplência em razão de pagamento de valores irrisórios a título de prestação mensal, de acordo com o entendimento disposto no Parecer PGFN/CDA nº 1.206/2013, as pessoas jurídicas relacionadas no quadro abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>49.902.711/0001-40</p>  		</td>  		<td>  			<p>PREV  			ASSESSORIA E SERVIÇOS S/C LTDA. - EPP</p>  		</td>  		<td>  			<p>13827.720505/2014-26</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 49.902.711/0001-40 | PREV ASSESSORIA E SERVIÇOS S/C LTDA. - EPP | 13827.720505/2014-26 |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

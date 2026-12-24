@@ -31,7 +31,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>NATÁLIA UEDA YAMAGUCHI</p></td>      <td rowspan="1" colspan="1"><p>9,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>AFONSO HENRIQUE DA SILVA JÚNIOR</p></td>      <td rowspan="1" colspan="1"><p>8,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MARIA ALICE PRADO CECHINEL</p></td>      <td rowspan="1" colspan="1"><p>8,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>LETÍCIA TORETI SCARABELOT</p></td>      <td rowspan="1" colspan="1"><p>8,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>EMILIA SAVIOLI LOPES</p></td>      <td rowspan="1" colspan="1"><p>8,36</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | NATÁLIA UEDA YAMAGUCHI | 9,53 |
+| 2º | AFONSO HENRIQUE DA SILVA JÚNIOR | 8,94 |
+| 3º | MARIA ALICE PRADO CECHINEL | 8,87 |
+| 4º | LETÍCIA TORETI SCARABELOT | 8,57 |
+| 5º | EMILIA SAVIOLI LOPES | 8,36 |
 
 Lista de Pessoas com Deficiência:
 

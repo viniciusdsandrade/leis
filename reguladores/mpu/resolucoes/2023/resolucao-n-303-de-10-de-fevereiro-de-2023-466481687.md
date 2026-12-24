@@ -51,16 +51,32 @@ ANEXO I UNIDADE: DISTRITO FEDERAL
 
 #### CAPÍTULO I — DAS PROMOTORIAS DE JUSTIÇA DE ENTORPECENTES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROMOTORIA DE JUSTIÇA</p></td>      <td rowspan="1" colspan="1"><p>ATRIBUIÇÕES/</p><p>DISTRIBUIÇÃO DE FEITOS</p></td>      <td rowspan="1" colspan="1"><p>AUDIÊNCIAS</p></td>      <td rowspan="1" colspan="1"><p>CONTROLE EXTERNO/ FISCALIZAÇÃO/ INSPEÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª PJ DE ENTORPECENTES</p></td>      <td rowspan="1" colspan="1"><p>- 1ª Vara de Entorpecentes</p></td>      <td rowspan="1" colspan="1"><p>- Semanas alternadas.</p><p></p></td>      <td rowspan="1" colspan="1"><p>- Visita técnica à unidade indicada em ato da Procuradoria-Geral de Justiça.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª PJ DE ENTORPECENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª PJ DE ENTORPECENTES</p></td>      <td rowspan="1" colspan="1"><p>- 2ª Vara de Entorpecentes</p></td>      <td rowspan="1" colspan="1"><p>- Semanas alternadas.</p><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª PJ DE ENTORPECENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª PJ DE ENTORPECENTES</p></td>      <td rowspan="1" colspan="1"><p>- 3ª Vara de Entorpecentes</p></td>      <td rowspan="1" colspan="1"><p>- Semanas alternadas.</p><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª PJ DE ENTORPECENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª PJ DE ENTORPECENTES</p></td>      <td rowspan="1" colspan="1"><p>- 4ª Vara de Entorpecentes</p></td>      <td rowspan="1" colspan="1"><p>- Semanas alternadas.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8ª PJ DE ENTORPECENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9ª PJ DE ENTORPECENTES</p></td>      <td rowspan="1" colspan="1"><p>- 5ª Vara de Entorpecentes</p></td>      <td rowspan="1" colspan="1"><p>- Semanas alternadas.</p><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10ª PJ DE ENTORPECENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| PROMOTORIA DE JUSTIÇA | ATRIBUIÇÕES/<br>DISTRIBUIÇÃO DE FEITOS | AUDIÊNCIAS | CONTROLE EXTERNO/ FISCALIZAÇÃO/ INSPEÇÃO |
+| --- | --- | --- | --- |
+| 1ª PJ DE ENTORPECENTES | - 1ª Vara de Entorpecentes | - Semanas alternadas. | - Visita técnica à unidade indicada em ato da Procuradoria-Geral de Justiça. |
+| 2ª PJ DE ENTORPECENTES |  |  |  |
+| 3ª PJ DE ENTORPECENTES | - 2ª Vara de Entorpecentes | - Semanas alternadas. |  |
+| 4ª PJ DE ENTORPECENTES |  |  |  |
+| 5ª PJ DE ENTORPECENTES | - 3ª Vara de Entorpecentes | - Semanas alternadas. |  |
+| 6ª PJ DE ENTORPECENTES |  |  |  |
+| 7ª PJ DE ENTORPECENTES | - 4ª Vara de Entorpecentes | - Semanas alternadas. |  |
+| 8ª PJ DE ENTORPECENTES |  |  |  |
+| 9ª PJ DE ENTORPECENTES | - 5ª Vara de Entorpecentes | - Semanas alternadas. |  |
+| 10ª PJ DE ENTORPECENTES |  |  |  |
 
 (...)
 
 #### CAPÍTULO V — DA PROMOTORIA DE JUSTIÇA DE FAZENDA PÚBLICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROMOTORIA DE JUSTIÇA</p></td>      <td rowspan="1" colspan="1"><p>ATRIBUIÇÕES/ DISTRIBUIÇÃO DE FEITOS</p></td>      <td rowspan="1" colspan="1"><p>AUDIÊNCIAS</p></td>      <td rowspan="1" colspan="1"><p>CONTROLE EXTERNO/ FISCALIZAÇÃO/ INSPEÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª PROMOTORIA DE JUSTIÇA DE FAZENDA PÚBLICA</p></td>      <td rowspan="1" colspan="1"><p>- Feitos em curso nas Varas da Fazenda Pública e Juizados Especiais da Fazenda Pública, ressalvadas as atribuições das Promotorias de Justiça Especializadas.</p></td>      <td rowspan="1" colspan="1"><p>- Audiências nos feitos de suas atribuições.</p></td>      <td rowspan="1" colspan="1"><p>- - - -</p></td>     </tr>    </tbody>   </table>
+| PROMOTORIA DE JUSTIÇA | ATRIBUIÇÕES/ DISTRIBUIÇÃO DE FEITOS | AUDIÊNCIAS | CONTROLE EXTERNO/ FISCALIZAÇÃO/ INSPEÇÃO |
+| --- | --- | --- | --- |
+| 1ª PROMOTORIA DE JUSTIÇA DE FAZENDA PÚBLICA | - Feitos em curso nas Varas da Fazenda Pública e Juizados Especiais da Fazenda Pública, ressalvadas as atribuições das Promotorias de Justiça Especializadas. | - Audiências nos feitos de suas atribuições. | - - - - |
 
 (...)
 
 #### CAPÍTULO XXI — DAS PROMOTORIAS DE JUSTIÇA DE APOIO OPERACIONAL
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>PROMOTORIA DE JUSTIÇA</p></td>      <td rowspan="1" colspan="1"><p>ATRIBUIÇÕES/ DISTRIBUIÇÃO DE FEITOS</p></td>      <td rowspan="1" colspan="1"><p>AUDIÊNCIAS</p></td>      <td rowspan="1" colspan="1"><p>CONTROLE EXTERNO/ FISCALIZAÇÃO/ INSPEÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª A 79ª PJ DE APOIO OPERACIONAL</p></td>      <td rowspan="1" colspan="1"><p>- Exercer substituição simples ou auxílio, atuar em mutirão ou força-tarefa, oficiar em feitos ou praticar atos específicos, em qualquer unidade do MPDFT,</p></td>      <td rowspan="1" colspan="1"><p>- Audiências do local da designação.</p></td>      <td rowspan="1" colspan="1"><p>- Visita técnica à unidade policial indicada em ato da Procuradoria-Geral de Justiça.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>conforme designação, observados os critérios de antiguidade e impessoalidade.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| PROMOTORIA DE JUSTIÇA | ATRIBUIÇÕES/ DISTRIBUIÇÃO DE FEITOS | AUDIÊNCIAS | CONTROLE EXTERNO/ FISCALIZAÇÃO/ INSPEÇÃO |
+| --- | --- | --- | --- |
+| 1ª A 79ª PJ DE APOIO OPERACIONAL | - Exercer substituição simples ou auxílio, atuar em mutirão ou força-tarefa, oficiar em feitos ou praticar atos específicos, em qualquer unidade do MPDFT, | - Audiências do local da designação. | - Visita técnica à unidade policial indicada em ato da Procuradoria-Geral de Justiça. |
+|  | conforme designação, observados os critérios de antiguidade e impessoalidade. |  |  |

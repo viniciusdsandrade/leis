@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48928/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48928/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48928"
-sha256_texto: "a1d6f5c849c89a2185500b38689415608a9f1410da549dbb84c4e5fc1967b730"
+sha256_texto: "3f5f92365a9a8efc806356312f7c7d3122416eb86e1a91cfac4b7d356a7ebb93"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 423, de 26 de dezembro de 2013
@@ -25,7 +25,9 @@ A INSPETORA-CHEFE ADJUNTA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>JOSIVAN DE CARVALHO    PEREIRA DO NASCIMENTO</p>    </td>    <td>    <p>109.354.297-78</p>    </td>    <td>    <p>10074.723654/2013-28</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| JOSIVAN DE CARVALHO PEREIRA DO NASCIMENTO | 109.354.297-78 | 10074.723654/2013-28 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

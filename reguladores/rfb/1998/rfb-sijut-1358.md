@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1358/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1358/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1358"
-sha256_texto: "bd7472c4a38678ed35db3c8a3e0c9bd41d7cef0ecd9f6e89dcfe207f5caa7870"
+sha256_texto: "48e56b2e2a28293155e5c6f46d4b997212809e6e879f53426a4b1cd146136fe9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 25, de 12 de março de 1998
@@ -27,6 +27,6 @@ Declara que os produtos relacionados neste Ato Declaratório, para efeito de cá
 
 ------------------------------------------------------------ CGC MARCA CÓDIGO CAPA- LE- COMERCIAL TIPI/NCM CIDADE TRA ------------------------------------------------------------ 01.315.243/0001-81 Jurubeba do 2205.10.00 900 ml E Norte 56.010.739/0001-39 Rosberg 2208.90.00 ex 09 900 ml H 56.010.739/0001-39 Davys's 2208.30.00 970 ml N 33.856.394/0001-33 Montilla Carta Cristal 2208.40.00 1000 ml L ------------------------------------------------------------
 
-<table>        <tbody>          <tr>            <td>              ------------------------------------------------------------              CGC                 MARCA           CÓDIGO     CAPA-    LE-                                    COMERCIAL       TIPI/NCM   CIDADE   TRA                ------------------------------------------------------------              01.315.243/0001-81  Jurubeba do     2205.10.00   900 ml   E                                     Norte              56.010.739/0001-39  Rosberg         2208.90.00                                                   ex 09       900 ml   H              56.010.739/0001-39  Davys's         2208.30.00   970 ml   N                33.856.394/0001-33  Montilla Carta                                   Cristal        2208.40.00  1000 ml   L                ------------------------------------------------------------            </td>          </tr>        </tbody>      </table>
+------------------------------------------------------------ CGC MARCA CÓDIGO CAPA- LE- COMERCIAL TIPI/NCM CIDADE TRA ------------------------------------------------------------ 01.315.243/0001-81 Jurubeba do 2205.10.00 900 ml E Norte 56.010.739/0001-39 Rosberg 2208.90.00 ex 09 900 ml H 56.010.739/0001-39 Davys's 2208.30.00 970 ml N 33.856.394/0001-33 Montilla Carta Cristal 2208.40.00 1000 ml L ------------------------------------------------------------
 
 EVERARDO MACIEL

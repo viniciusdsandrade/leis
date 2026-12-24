@@ -31,7 +31,9 @@ I - o item 11.0 do Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>11.0</p> </td> <td> <p>17.011.00</p> </td> <td> <p>2009.89.2</p> </td> <td> <p>Água de coco</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 11.0 | 17.011.00 | 2009.89.2 | Água de coco |
 
 ”;
 
@@ -39,7 +41,9 @@ II - o item 2 em “PREPARAÇÕES DE PRODUTOS VEGETAIS CONSTANTES DO ANEXO XVII�
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>17.011.00</p> </td> <td> <p>2009.89.2</p> </td> <td> <p>Água de coco</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 2 | 17.011.00 | 2009.89.2 | Água de coco |
 
 ”.
 

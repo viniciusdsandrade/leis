@@ -31,7 +31,12 @@ I - os itens 12 e 14 do campo referente ao Estado da Bahia:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.</p></td>      <td rowspan="1" colspan="1"><p>LABORTEC IMPORTACAO COMERCIO DE AERONAVES LTDA.</p><p>CNPJ: 03.150.856/0001-31</p><p>IE: 52.288.087</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14.</p></td>      <td rowspan="1" colspan="1"><p>OESTE MANUTENCAO E REPARACAO DE AERONAVES LTDA</p><p>CNPJ: 16.595.709/0001-17</p><p>IE: 104.240.180</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BAHIA</td></tr>
+<tr><td>12.</td><td>LABORTEC IMPORTACAO COMERCIO DE AERONAVES LTDA.<br>CNPJ: 03.150.856/0001-31<br>IE: 52.288.087</td></tr>
+<tr><td>14.</td><td>OESTE MANUTENCAO E REPARACAO DE AERONAVES LTDA<br>CNPJ: 16.595.709/0001-17<br>IE: 104.240.180</td></tr>
+</table>
 
 ";
 
@@ -39,7 +44,11 @@ II - o item 56 do campo referente ao Estado de Goiás:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56.</p></td>      <td rowspan="1" colspan="1"><p>TRADIÇÃO AERO AGRÍCOLA LTDA</p><p>CNPJ: 30.964.103/0001-32</p><p>IE: 10.737.069-7</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">GOIÁS</td></tr>
+<tr><td>56.</td><td>TRADIÇÃO AERO AGRÍCOLA LTDA<br>CNPJ: 30.964.103/0001-32<br>IE: 10.737.069-7</td></tr>
+</table>
 
 ";
 
@@ -47,7 +56,11 @@ III - o item 67 do campo referente ao Estado de Minas Gerais:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67.</p></td>      <td rowspan="1" colspan="1"><p>AEROMOT S/A</p><p>CNPJ: 92.833.110/0004-03</p><p>IE: 002588551.00-08</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MINAS GERAIS</td></tr>
+<tr><td>67.</td><td>AEROMOT S/A<br>CNPJ: 92.833.110/0004-03<br>IE: 002588551.00-08</td></tr>
+</table>
 
 ";
 
@@ -55,7 +68,11 @@ IV - o item 52 do campo referente ao Estado do Rio Grande do Sul:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RIO GRANDE DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52.</p></td>      <td rowspan="1" colspan="1"><p>AEROMOT S/A</p><p>CNPJ: 92.833.110/0007-48</p><p>IE: 096/3828525</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RIO GRANDE DO SUL</td></tr>
+<tr><td>52.</td><td>AEROMOT S/A<br>CNPJ: 92.833.110/0007-48<br>IE: 096/3828525</td></tr>
+</table>
 
 ";
 
@@ -63,7 +80,14 @@ V - os itens 64, 190, 411 e 434 do campo referente ao Estado de São Paulo:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>64.</p></td>      <td rowspan="1" colspan="1"><p>ARISTEK COMERCIO AERONAUTICO LTDA</p><p>CNPJ: 51.753.887/0001-20</p><p>IE: 135.785.478.119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>190.</p></td>      <td rowspan="1" colspan="1"><p>GESPI INDUSTRIA E COMERCIO DE EQUIPAMENTOS AERONAUTICOS LTDA</p><p>CNPJ: 45.218.484/0001-88</p><p>IE: 645.042.310.117</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>411.</p></td>      <td rowspan="1" colspan="1"><p>SIATT - ENGENHARIA, INDUSTRIA E COMERCIO S.A</p><p>CNPJ: 23.483.206/0001-15</p><p>IE: 645.865.567.115</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>434.</p></td>      <td rowspan="1" colspan="1"><p>TAM LINHAS AEREAS S/A.</p><p>CNPJ: 02.012.862/0219-14</p><p>IE: 112.347.127.116</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>64.</td><td>ARISTEK COMERCIO AERONAUTICO LTDA<br>CNPJ: 51.753.887/0001-20<br>IE: 135.785.478.119</td></tr>
+<tr><td>190.</td><td>GESPI INDUSTRIA E COMERCIO DE EQUIPAMENTOS AERONAUTICOS LTDA<br>CNPJ: 45.218.484/0001-88<br>IE: 645.042.310.117</td></tr>
+<tr><td>411.</td><td>SIATT - ENGENHARIA, INDUSTRIA E COMERCIO S.A<br>CNPJ: 23.483.206/0001-15<br>IE: 645.865.567.115</td></tr>
+<tr><td>434.</td><td>TAM LINHAS AEREAS S/A.<br>CNPJ: 02.012.862/0219-14<br>IE: 112.347.127.116</td></tr>
+</table>
 
 ".
 
@@ -89,4 +113,36 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ALAGOAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.</p></td>      <td rowspan="1" colspan="1"><p>KOMPORT COMERCIAL IMPORTADORA S.A.</p><p>CNPJ: 07.409.820/0008-57</p><p>IE: 24056193-7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25.</p></td>      <td rowspan="1" colspan="1"><p>STANDBYTE INFORMATICA LTDA</p><p>CNPJ: 04.127.630/0001-82</p><p>IE: 54.141.979</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26.</p></td>      <td rowspan="1" colspan="1"><p>TAM LINHAS AÉREAS S/A</p><p>CNPJ: 02.012.862/0240-00</p><p>IE: 185.040.796</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CEARÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19.</p></td>      <td rowspan="1" colspan="1"><p>TAM LINHAS AEREAS S/A.</p><p>CNPJ: 02.012.862/0241-82</p><p>IE: 70.179.530</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>87.</p></td>      <td rowspan="1" colspan="1"><p>AEROPREST COMÉRCIO DE DERIVADOS DE PETRÓLEO LTDA</p><p>CNPJ: 02.532.141/0001-80</p><p>IE: 10.047.860-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>MATO GROSSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44.</p></td>      <td rowspan="1" colspan="1"><p>BOM FUTURO AGRICOLA LTDA</p><p>CNPJ: 10.425.282/0080-26</p><p>IE: 14.031.589-6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45.</p></td>      <td rowspan="1" colspan="1"><p>RAMBO AVIAÇÃO AGRÍCOLA LTDA</p><p>CNPJ: 12.967.567/0001-10</p><p>IE: 13.409.647-9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>98.</p></td>      <td rowspan="1" colspan="1"><p>TAM LINHAS AEREAS S/A.</p><p>CNPJ: 02.012.862/0244-25</p><p>IE: 062706071.00-34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>99.</p></td>      <td rowspan="1" colspan="1"><p>TAM LINHAS AEREAS S/A.</p><p>CNPJ: 02.012.862/0243-44</p><p>IE: 62706071.00-34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PARANÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>76.</p></td>      <td rowspan="1" colspan="1"><p>TAM LINHAS AEREAS S/A.</p><p>CNPJ: 02.012.862/0245-06</p><p>IE: 90941060-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PERNAMBUCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26.</p></td>      <td rowspan="1" colspan="1"><p>TAM LINHAS AÉREAS S/A</p><p>CNPJ: 02.012.862/0242-63</p><p>IE: 0990772-64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>90.</p></td>      <td rowspan="1" colspan="1"><p>WALTER DO BRASIL LTDA</p><p>CNPJ: 01.117.095/0004-33</p><p>IE: 262416832</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>719.</p></td>      <td rowspan="1" colspan="1"><p>AGROSKY SERVICOS AEREOS ESPECIALIZADOS LTDA</p><p>CNPJ: 52.718.766/0001-00</p><p>IE: 692.119.413.116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>720.</p></td>      <td rowspan="1" colspan="1"><p>BIZU TECNOLOGIAS AEROESPACIAIS E SERVICOS LTDA</p><p>CNPJ: 45.320.792/0001-10</p><p>IE: 132.643.706.119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>721.</p></td>      <td rowspan="1" colspan="1"><p>EMBRATOP GEO TECNOLOGIAS LTDA</p><p>CNPJ: 03.497.158/0001-07</p><p>IE: 115.349.593.115</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>722.</p></td>      <td rowspan="1" colspan="1"><p>EVE SOLUCOES DE MOBILIDADE AEREA URBANA LTDA</p><p>CNPJ: 42.128.214/0001-98</p><p>IE: 125.268.452.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>723.</p></td>      <td rowspan="1" colspan="1"><p>EVE SOLUCOES DE MOBILIDADE AEREA URBANA LTDA</p><p>CNPJ: 42.128.214/0002-79</p><p>IE: 787.012.448.111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>724.</p></td>      <td rowspan="1" colspan="1"><p>SAIPHER ATC LTDA</p><p>CNPJ: 00.628.447/0001-00</p><p>IE: 645.278.388.114</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>725.</p></td>      <td rowspan="1" colspan="1"><p>SENTRY - AERONAVES, MOTORES E PEÇAS LTDA</p><p>CNPJ: 54.915.467/0001-90</p><p>IE: 204.236.863.115</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>726.</p></td>      <td rowspan="1" colspan="1"><p>TECNO TOOLS FERRAMENTAS E ABRASIVOS LTDA</p><p>CNPJ: 55.297.253/0001-60</p><p>IE: 387.035.329.113</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ALAGOAS</td></tr>
+<tr><td>10.</td><td>KOMPORT COMERCIAL IMPORTADORA S.A.<br>CNPJ: 07.409.820/0008-57<br>IE: 24056193-7</td></tr>
+<tr><td colspan="2">BAHIA</td></tr>
+<tr><td>25.</td><td>STANDBYTE INFORMATICA LTDA<br>CNPJ: 04.127.630/0001-82<br>IE: 54.141.979</td></tr>
+<tr><td>26.</td><td>TAM LINHAS AÉREAS S/A<br>CNPJ: 02.012.862/0240-00<br>IE: 185.040.796</td></tr>
+<tr><td colspan="2">CEARÁ</td></tr>
+<tr><td>19.</td><td>TAM LINHAS AEREAS S/A.<br>CNPJ: 02.012.862/0241-82<br>IE: 70.179.530</td></tr>
+<tr><td colspan="2">GOIÁS</td></tr>
+<tr><td>87.</td><td>AEROPREST COMÉRCIO DE DERIVADOS DE PETRÓLEO LTDA<br>CNPJ: 02.532.141/0001-80<br>IE: 10.047.860-3</td></tr>
+<tr><td colspan="2">MATO GROSSO</td></tr>
+<tr><td>44.</td><td>BOM FUTURO AGRICOLA LTDA<br>CNPJ: 10.425.282/0080-26<br>IE: 14.031.589-6</td></tr>
+<tr><td>45.</td><td>RAMBO AVIAÇÃO AGRÍCOLA LTDA<br>CNPJ: 12.967.567/0001-10<br>IE: 13.409.647-9</td></tr>
+<tr><td colspan="2">MINAS GERAIS</td></tr>
+<tr><td>98.</td><td>TAM LINHAS AEREAS S/A.<br>CNPJ: 02.012.862/0244-25<br>IE: 062706071.00-34</td></tr>
+<tr><td>99.</td><td>TAM LINHAS AEREAS S/A.<br>CNPJ: 02.012.862/0243-44<br>IE: 62706071.00-34</td></tr>
+<tr><td colspan="2">PARANÁ</td></tr>
+<tr><td>76.</td><td>TAM LINHAS AEREAS S/A.<br>CNPJ: 02.012.862/0245-06<br>IE: 90941060-68</td></tr>
+<tr><td colspan="2">PERNAMBUCO</td></tr>
+<tr><td>26.</td><td>TAM LINHAS AÉREAS S/A<br>CNPJ: 02.012.862/0242-63<br>IE: 0990772-64</td></tr>
+<tr><td colspan="2">SANTA CATARINA</td></tr>
+<tr><td>90.</td><td>WALTER DO BRASIL LTDA<br>CNPJ: 01.117.095/0004-33<br>IE: 262416832</td></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>719.</td><td>AGROSKY SERVICOS AEREOS ESPECIALIZADOS LTDA<br>CNPJ: 52.718.766/0001-00<br>IE: 692.119.413.116</td></tr>
+<tr><td>720.</td><td>BIZU TECNOLOGIAS AEROESPACIAIS E SERVICOS LTDA<br>CNPJ: 45.320.792/0001-10<br>IE: 132.643.706.119</td></tr>
+<tr><td>721.</td><td>EMBRATOP GEO TECNOLOGIAS LTDA<br>CNPJ: 03.497.158/0001-07<br>IE: 115.349.593.115</td></tr>
+<tr><td>722.</td><td>EVE SOLUCOES DE MOBILIDADE AEREA URBANA LTDA<br>CNPJ: 42.128.214/0001-98<br>IE: 125.268.452.110</td></tr>
+<tr><td>723.</td><td>EVE SOLUCOES DE MOBILIDADE AEREA URBANA LTDA<br>CNPJ: 42.128.214/0002-79<br>IE: 787.012.448.111</td></tr>
+<tr><td>724.</td><td>SAIPHER ATC LTDA<br>CNPJ: 00.628.447/0001-00<br>IE: 645.278.388.114</td></tr>
+<tr><td>725.</td><td>SENTRY - AERONAVES, MOTORES E PEÇAS LTDA<br>CNPJ: 54.915.467/0001-90<br>IE: 204.236.863.115</td></tr>
+<tr><td>726.</td><td>TECNO TOOLS FERRAMENTAS E ABRASIVOS LTDA<br>CNPJ: 55.297.253/0001-60<br>IE: 387.035.329.113</td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59525/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59525/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59525"
-sha256_texto: "58f77fd1cb1af84817706db38542101c4f701ef0aa60eb0d5e430c87ef7cb71e"
+sha256_texto: "887dab46a2cf9bb6438fa3bd5a12a036a02e7caea3ee01acd45aafbda7a631b5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 245, de 17 de dezembro de 2014
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 **Art. 1º** Fica autorizado o fornecimento de 4.920 (quatro mil novecentos e vinte) selos de controle de Vinho Amarelo ao estabelecimento importador Layoanny Importadora Ltda, inscrito no CNPJ sob nº 15.803.934/0001-39 e Registro Especial de Importador nº 10106/417, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Starry Night Wineri, localizado em Hijuela , nº 3, Esperanza de Loleo, La Palma Ibache, Maria Pinto Melipilla Camino – Chile:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tino de Mesa Seco Fino Pinot Noir Emocion</p>  		</td>  		<td>  			<p>Starry  			Night</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2012</p>  		</td>  		<td>  			<p>14%</p>  		</td>  		<td>  			<p>780</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tino de Mesa Seco Fino Syrah Emocion</p>  		</td>  		<td>  			<p>Starry  			Night</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2008</p>  		</td>  		<td>  			<p>14,5%</p>  		</td>  		<td>  			<p>1.140</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tino de Mesa Seco Fino Syrah Emocion</p>  		</td>  		<td>  			<p>Starry  			Night</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2012</p>  		</td>  		<td>  			<p>14,5%</p>  		</td>  		<td>  			<p>2.520</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tino de Mesa Seco Fino Syrah Gran Reserve</p>  		</td>  		<td>  			<p>Starry  			Night</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2011</p>  		</td>  		<td>  			<p>14%</p>  		</td>  		<td>  			<p>480</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Tino de Mesa Seco Fino Pinot Noir Emocion | Starry Night | 750 ml | 2012 | 14% | 780 |
+| Vinho Tino de Mesa Seco Fino Syrah Emocion | Starry Night | 750 ml | 2008 | 14,5% | 1.140 |
+| Vinho Tino de Mesa Seco Fino Syrah Emocion | Starry Night | 750 ml | 2012 | 14,5% | 2.520 |
+| Vinho Tino de Mesa Seco Fino Syrah Gran Reserve | Starry Night | 750 ml | 2011 | 14% | 480 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

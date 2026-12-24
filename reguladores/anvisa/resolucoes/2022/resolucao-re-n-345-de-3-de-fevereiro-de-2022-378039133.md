@@ -27,4 +27,6 @@ GUSTAVO MENDES LIMA SANTOS
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Cancelamento</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13.312.817/0001-47</p></td>      <td rowspan="1" colspan="1"><p>25351.011400/2019-18</p></td>      <td rowspan="1" colspan="1"><p>0017004/19-6</p></td>      <td rowspan="1" colspan="1"><p>0250519/22-3</p></td>      <td rowspan="1" colspan="1"><p>10483 - ENSAIOS CLÍNICOS - Anuência em Processo de Pesquisa Clínica de ORPC's - Medicamentos Sintéticos</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Cancelamento** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| 13.312.817/0001-47 | 25351.011400/2019-18 | 0017004/19-6 | 0250519/22-3 | 10483 - ENSAIOS CLÍNICOS - Anuência em Processo de Pesquisa Clínica de ORPC's - Medicamentos Sintéticos |

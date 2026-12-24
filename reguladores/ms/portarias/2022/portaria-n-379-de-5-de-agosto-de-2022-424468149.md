@@ -41,7 +41,13 @@ NÍVEL A: 24.26
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Natal Hospital Center S A - Hospital Rio Grande</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 02.109.397/0001-80</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2656930</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Afonso Pena, nº 754, Bairro: Tirol, Natal/RN, CEP: 59.020-100.</p></td></tr></table>
+I - denominação: Natal Hospital Center S A - Hospital Rio Grande
+
+II - CNPJ: 02.109.397/0001-80
+
+III - CNES: 2656930
+
+IV - endereço: Afonso Pena, nº 754, Bairro: Tirol, Natal/RN, CEP: 59.020-100.
 
 **Art. 2º** Fica concedida a renovação da classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +55,13 @@ NÍVEL D: 24.29
 
 PARÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Regional do Baixo Amazonas do PA Dr. Waldemar Penna</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 050.549.290/001-17</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 5585422</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Avenida Sérgio Henn, nº 1.100, Bairro: Diamantino, Santarém/PA, CEP: 68.020-000.</p></td></tr></table>
+I - denominação: Hospital Regional do Baixo Amazonas do PA Dr. Waldemar Penna
+
+II - CNPJ: 050.549.290/001-17
+
+III - CNES: 5585422
+
+IV - endereço: Avenida Sérgio Henn, nº 1.100, Bairro: Diamantino, Santarém/PA, CEP: 68.020-000.
 
 **Art. 3º** As renovações das classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, terão validade pelo período de 2 (dois) anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

@@ -23,7 +23,9 @@ O SECRETÁRIO EXECUTIVO DO MINISTÉRIO DA CIDADANIA, no uso das atribuições qu
 
 **Art. 1º** Art. 1º Fica autorizado o parceiro mencionado abaixo a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Plataforma +Brasil) no instrumento de ajuste firmado com a União, por intermédio do Ministério da Cidadania, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONVENENTE</p></td>      <td rowspan="1" colspan="1"><p>Nº PLATAFORMA +BRASIL</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>VALOR OBTV AO CONVENENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIÃO NACIONAL DAS COOPERATIVAS DA AGRICULTURA FAMILIAR E ECONOMIA SOLIDARIA/UNICAFES</p></td>      <td rowspan="1" colspan="1"><p>895503/2019</p></td>      <td rowspan="1" colspan="1"><p>71000.051564/2019-77</p></td>      <td rowspan="1" colspan="1"><p>125.670,00</p></td>     </tr>    </tbody>   </table>
+| CONVENENTE | Nº PLATAFORMA +BRASIL | PROCESSO | VALOR OBTV AO CONVENENTE |
+| --- | --- | --- | --- |
+| UNIÃO NACIONAL DAS COOPERATIVAS DA AGRICULTURA FAMILIAR E ECONOMIA SOLIDARIA/UNICAFES | 895503/2019 | 71000.051564/2019-77 | 125.670,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

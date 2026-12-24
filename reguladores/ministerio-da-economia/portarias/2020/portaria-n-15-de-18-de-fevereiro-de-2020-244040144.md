@@ -55,7 +55,10 @@ II. Da Instauração do Procedimento Especial de Verificação de Origem Não Pr
 
 13\. Uma bobina é resultado da fusão de materiais químicos em um forno (com temperaturas acima dos 1.500º C), resultando na liga que se pretende obter. No caso da liga de aço inoxidável AISI/ABNT 430, a seguinte composição química (em percentual) é:
 
-<table><tr></tr><tr><td><p>AISI/ ABNT</p></td><td><p>Carbono</p></td><td><p>Silício</p></td><td><p>Manganésio</p></td><td><p>Fósforo</p></td><td><p>Enxofre</p></td><td><p>Cromo</p></td><td><p>Níquel</p></td><td><p>Outros</p></td></tr><tr><td><p>430</p></td><td><p>0,08</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0,04</p></td><td><p>0,015</p></td><td><p>16 ~ 18</p></td><td><p>0,75</p></td><td><p>-</p></td></tr><tr><td><p>Fonte: (ABNT)</p></td></tr></table>
+| AISI/ ABNT | Carbono | Silício | Manganésio | Fósforo | Enxofre | Cromo | Níquel | Outros |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 430 | 0,08 | 1 | 1 | 0,04 | 0,015 | 16 \~ 18 | 0,75 | - |
+| Fonte: (ABNT) |  |  |  |  |  |  |  |  |
 
 14\. O produto que sai da aciaria é uma chapa bruta e grossa. Essa chapa, passa na sequência por um processo de laminação, em que é esticada "com rolos" até formar as bobinas.
 

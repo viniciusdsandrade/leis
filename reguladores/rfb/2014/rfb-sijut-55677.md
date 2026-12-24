@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55677/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55677/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55677"
-sha256_texto: "017ca06a58c7750d4ddcc74c6145e66825626b7e95e6b2e4f67ea363750f05c5"
+sha256_texto: "f71af300dc94625667dbfba34cd26882a96ac3fd6d1511842b95099bd95badc0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 26, de 29 de agosto de 2014
@@ -25,7 +25,9 @@ O Chefe do Serviço de Controle e Acompanhamento Tributário da Delegacia da Rec
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 27, II, “a”, da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  							<col>  							<col>  							<col>  							<tr>  								<td>  									<p>Empresa:</p>  								</td>  								<td>  									<p>CNPJ  									nº:</p>  								</td>  								<td>  									<p>Processo</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>Soterra  									Terraplenagem e Locação de Equipamentos Ltda.  									- ME</p>  								</td>  								<td>  									<p>10.447.939/0001-52  									  									</p>  								</td>  								<td>  									<p>13896.721.782/2013-51</p>  								</td>  							</tr>  						</table>
+| Empresa: | CNPJ nº: | Processo |
+| --- | --- | --- |
+| Soterra Terraplenagem e Locação de Equipamentos Ltda. - ME | 10.447.939/0001-52 | 13896.721.782/2013-51 |
 
 **Art. 2º** A baixa cadastral tem efeitos a partir de 01/01/2009.
 

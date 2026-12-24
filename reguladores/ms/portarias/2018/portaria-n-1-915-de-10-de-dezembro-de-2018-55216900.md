@@ -35,15 +35,33 @@ NÍVEL C: 24.28
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital São Carlos Ltda</p></td></tr><tr><td><p>II - CNPJ: 11.794.674/0001-21</p></td></tr><tr><td><p>III - CNES: 3189546</p></td></tr><tr><td><p>IV - endereço: Avenida Pontes Vieira, n° 2.551, Bairro: Dionisio Torres, Fortaleza/CE, CEP: 60.135-237.</p></td></tr></table>
+I - denominação: Hospital São Carlos Ltda
+
+II - CNPJ: 11.794.674/0001-21
+
+III - CNES: 3189546
+
+IV - endereço: Avenida Pontes Vieira, n° 2.551, Bairro: Dionisio Torres, Fortaleza/CE, CEP: 60.135-237.
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital São José do Avaí</p></td></tr><tr><td><p>II - CNPJ: 29.640.612/0001-20</p></td></tr><tr><td><p>III - CNES: 2278855</p></td></tr><tr><td><p>IV - endereço: Rua Coronel Luiz Ferraz, n° 397, Bairro: Centro, Itaperuna/RJ, CEP: 28.300-000.</p></td></tr></table>
+I - denominação: Hospital São José do Avaí
+
+II - CNPJ: 29.640.612/0001-20
+
+III - CNES: 2278855
+
+IV - endereço: Rua Coronel Luiz Ferraz, n° 397, Bairro: Centro, Itaperuna/RJ, CEP: 28.300-000.
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Municipal São José</p></td></tr><tr><td><p>II - CNPJ: 84.703.248/0001-09</p></td></tr><tr><td><p>III - CNES: 2436469</p></td></tr><tr><td><p>IV - endereço: Avenida Getulio Vargas, n° 238, Bairro: Centro, Joinville/SC, CEP: 89.202-000.</p></td></tr></table>
+I - denominação: Hospital Municipal São José
+
+II - CNPJ: 84.703.248/0001-09
+
+III - CNES: 2436469
+
+IV - endereço: Avenida Getulio Vargas, n° 238, Bairro: Centro, Joinville/SC, CEP: 89.202-000.
 
 **Art. 2º** As classificações concedidas para estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

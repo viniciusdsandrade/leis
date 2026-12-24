@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57449/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57449/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57449"
-sha256_texto: "9d4a9fea9ebb7e5b6044d1437b988f30fb911d8c471a50ab8cfdb8421b9386fc"
+sha256_texto: "be36b82e5080a5c5d516e65ba97ea3024ca6b54e3379fffc85afd2e9882f2b5f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 44, de 15 de outubro de 2014
@@ -27,7 +27,9 @@ A DELEGADA SUBSTITUTA DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ/SP, usando da atr
 
 **Art. 2°** O estabelecimento supracitado está autorizado a produzir o produto abaixo discriminado:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto  			– Atividade Produtor</p>  		</td>  		<td>  			<p>Marca  			Comercial   			</p>  		</td>  		<td>  			<p>Tipo  			de Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente Autorizada por este Ato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			composta com gengibre</p>  		</td>  		<td>  			<p>Conhaque  			Presidente</p>  		</td>  		<td>  			<p>Garrafa  			de vidro</p>  		</td>  		<td>  			<p>1  			L</p>  		</td>  	</tr>  </table>
+| Produto – Atividade Produtor | Marca Comercial | Tipo de Recipiente | Capacidade do Recipiente Autorizada por este Ato |
+| --- | --- | --- | --- |
+| Aguardente composta com gengibre | Conhaque Presidente | Garrafa de vidro | 1 L |
 
 **Art. 3º** O estabelecimento inscrito fica obrigado ao cumprimento das normas previstas na Instrução Normativa RFB nº 1.432, de 26 de dezembro de 2013, e demais atos normativos que regem a matéria, sob pena de cancelamento do registro especial nos termos do art. 8° da referida instrução normativa.
 

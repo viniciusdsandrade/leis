@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Cachoeira do Sul</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>108</p></td>      <td rowspan="1" colspan="1"><p>23/12/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026587/2024-18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Paraí</p></td>      <td rowspan="1" colspan="1"><p>Enxurradas - 1.2.2.0.0</p></td>      <td rowspan="1" colspan="1"><p>227</p></td>      <td rowspan="1" colspan="1"><p>24/11/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026607/2024-42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Progresso</p></td>      <td rowspan="1" colspan="1"><p>Enxurradas - 1.2.2.0.0</p></td>      <td rowspan="1" colspan="1"><p>2.518.09</p></td>      <td rowspan="1" colspan="1"><p>20/11/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026589/2024-07</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Cachoeira do Sul | Chuvas Intensas - 1.3.2.1.4 | 108 | 23/12/2023 | 59051.026587/2024-18 |
+| RS | Paraí | Enxurradas - 1.2.2.0.0 | 227 | 24/11/2023 | 59051.026607/2024-42 |
+| RS | Progresso | Enxurradas - 1.2.2.0.0 | 2.518.09 | 20/11/2023 | 59051.026589/2024-07 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

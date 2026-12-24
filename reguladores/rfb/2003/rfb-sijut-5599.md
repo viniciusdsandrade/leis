@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5599/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5599/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5599"
-sha256_texto: "703891b6441b9b5eb54a1635a9820dac52f9f61492b199ed624cf5df830f127d"
+sha256_texto: "2841fecfe7ad26ce743b144d59b812734fd88a4415aeb8ae0725f0ded7438459"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Interpretativo Coana nº 6, de 14 de março de 2003
@@ -27,6 +27,8 @@ Artigo único. O regime aduaneiro especial de exportação e importação de ben
 
 BEM NCM Motocompressor hermético do tipo recíproco, com capacidade de 60.010 frigorias/horas a 3500 RPM, para uso em sistema de refrigeração da sala de distribuição de energia de embarcações destinadas à atividade de lançamento de tubos, denominados comercialmente "linhas flexíveis", que interligam a cabeça do poço de petróleo ao ponto de entrega do hidrocarboneto (gás natural ou petróleo). 8414.30.19
 
-<table>    <tbody><tr>     <td>     <p>BEM</p>     </td>          <td>     <p>NCM</p>     </td>           </tr>    <tr>     <td>     <p>Motocompressor hermético do tipo recíproco, com capacidade de 60.010     frigorias/horas a 3500 RPM, para uso em sistema de refrigeração da sala de     distribuição de energia de embarcações destinadas à atividade de lançamento     de tubos, denominados comercialmente "linhas flexíveis", que     interligam a cabeça do poço de petróleo ao ponto de entrega do hidrocarboneto     (gás natural ou petróleo).</p>     </td>          <td>     <p>8414.30.19</p>     </td>           </tr>   </tbody></table>
+| BEM | NCM |
+| --- | --- |
+| Motocompressor hermético do tipo recíproco, com capacidade de 60.010 frigorias/horas a 3500 RPM, para uso em sistema de refrigeração da sala de distribuição de energia de embarcações destinadas à atividade de lançamento de tubos, denominados comercialmente "linhas flexíveis", que interligam a cabeça do poço de petróleo ao ponto de entrega do hidrocarboneto (gás natural ou petróleo). | 8414.30.19 |
 
 TEREZA CRISTINA GUIMARÃES FERREIRA

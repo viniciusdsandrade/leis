@@ -37,7 +37,9 @@ Considerando a correspondente avaliação da Coordenação Geral de Saúde do Tr
 
 **Art. 1º** Fica desabilitado o Centro de Referência Regional em Saúde do Trabalhador - CEREST do Município de Passo Fundo (RS), conforme descrito a seguir.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO DA HABILITAÇÃO</p></td><td><p>VALOR A SER DEDUZIDO</p></td></tr><tr><td><p>RS</p></td><td><p>431410</p></td><td><p>PASSO FUNDO</p></td><td><p>6054390</p></td><td><p>MUNICIPAL</p></td><td><p>CEREST</p></td><td><p>82.40 - CEREST REGIONAL</p></td><td><p>R$ 360.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | CÓDIGO DA HABILITAÇÃO | VALOR A SER DEDUZIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431410 | PASSO FUNDO | 6054390 | MUNICIPAL | CEREST | 82.40 - CEREST REGIONAL | R$ 360.000,00 |
 
 **Art. 2º** Fica estabelecida a dedução de recurso do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, no montante anual de R$ 360.000,00 (trezentos e sessenta mil reais), incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Rio Grande do Sul e Município de Passo Fundo.
 

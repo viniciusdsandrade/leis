@@ -23,7 +23,9 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA E PECUÁRIA NO ESTADO DE SÃO PAULO, no
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV - SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº do processo SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1320-SP</p></td>      <td rowspan="1" colspan="1"><p>Leandro Alves Pereira</p></td>      <td rowspan="1" colspan="1"><p>64.019</p></td>      <td rowspan="1" colspan="1"><p>21052.004350/2024-95</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV - SP nº | Nº do processo SEI |
+| --- | --- | --- | --- |
+| 1320-SP | Leandro Alves Pereira | 64.019 | 21052.004350/2024-95 |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2.013.
 

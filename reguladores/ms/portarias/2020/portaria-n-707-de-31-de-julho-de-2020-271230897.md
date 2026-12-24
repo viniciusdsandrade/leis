@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 11 19 CE 02</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - membro: Marcus Emmanuel Teixeira Maia, oftalmologista, CRM 6614.</p></td></tr></table>
+Nº do SNT 1 11 19 CE 02
+
+III - membro: Marcus Emmanuel Teixeira Maia, oftalmologista, CRM 6614.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada no art. 24 da Portaria nº 704/SAS/MS, de 20 de julho de 2012, publicada no Diário Oficial da União nº 142, de 24 de julho de 2012, Seção 1, página 39, o membro a seguir:
 
@@ -45,7 +47,9 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 11 06 CE 03</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Marcus Emmanuel Teixeira Maia, oftalmologista, CRM 6614.</p></td></tr></table>
+Nº do SNT 1 11 06 CE 03
+
+I - responsável técnico: Marcus Emmanuel Teixeira Maia, oftalmologista, CRM 6614.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62170/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62170/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62170"
-sha256_texto: "8d22e063719d200d1b65c1f43b71e613450e6b3706af9b2d4f373a01526cc952"
+sha256_texto: "e18ce95f4ed823467debf2810094330df378a20cf9d7881d57836a90167420c6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 1, de 10 de março de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no us
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>099.710.999-85</p>  		</td>  		<td>  			<p>HENRIQUE RAMOS PAES E LIMA</p>  		</td>  		<td>  			<p>12719.720098/2015-01</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 099.710.999-85 | HENRIQUE RAMOS PAES E LIMA | 12719.720098/2015-01 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

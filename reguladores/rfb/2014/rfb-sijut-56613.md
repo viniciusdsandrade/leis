@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56613/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56613/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56613"
-sha256_texto: "c958d77d06215f041505f37a3f5667231b45212831082867a82ebdc71787fa17"
+sha256_texto: "9fa9f61af1430fa4b4cf9828bb10b889f4b5cf942e3f0df0b4babc9777bf6201"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 48, de 25 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das at
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionada , por não ter sido localizada no endereço constante do CNPJ.
 
-<table>  			<col>  			<col>  			<tr>  				<td>  					<p>CNPJ</p>  				</td>  				<td>  					<p>RAZÃO  					SOCIAL</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>11.338.130/0001-55</p>  				</td>  				<td>  					<p>PROJECT  					INDUSTRIA DE PLASTICOS LTDA. - EPP</p>  				</td>  			</tr>  		</table>
+| CNPJ | RAZÃO SOCIAL |
+| --- | --- |
+| 11.338.130/0001-55 | PROJECT INDUSTRIA DE PLASTICOS LTDA. - EPP |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

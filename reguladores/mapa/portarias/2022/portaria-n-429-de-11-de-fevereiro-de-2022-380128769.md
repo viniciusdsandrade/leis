@@ -23,11 +23,18 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1215 - SP</p></td>      <td rowspan="1" colspan="1"><p>Ana Laura Tochetti</p></td>      <td rowspan="1" colspan="1"><p>53.269</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1216 - SP</p></td>      <td rowspan="1" colspan="1"><p>José Francisco de Souza Junior</p></td>      <td rowspan="1" colspan="1"><p>30.584</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1217 - SP</p></td>      <td rowspan="1" colspan="1"><p>Milton Geraldo Lucas Junior</p></td>      <td rowspan="1" colspan="1"><p>39.527</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1215 - SP | Ana Laura Tochetti | 53.269 |
+| 1216 - SP | José Francisco de Souza Junior | 30.584 |
+| 1217 - SP | Milton Geraldo Lucas Junior | 39.527 |
 
 EQUÍDEOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1218 - SP</p></td>      <td rowspan="1" colspan="1"><p>Maria Julia Teodoro Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>49.272</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1219 - SP</p></td>      <td rowspan="1" colspan="1"><p>Marília Alves Ferreira</p></td>      <td rowspan="1" colspan="1"><p>38.481</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1218 - SP | Maria Julia Teodoro Ribeiro | 49.272 |
+| 1219 - SP | Marília Alves Ferreira | 38.481 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2022 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

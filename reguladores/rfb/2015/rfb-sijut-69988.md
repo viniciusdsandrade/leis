@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69988/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69988/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69988"
-sha256_texto: "aa44c4f6438b4d290c7b44253185af3952103705664cb2c8c826b1eb6e382fb2"
+sha256_texto: "adce6f0d74945b83e8042ec94b531a77b4215f47d6cd34ffa81dba409b2ebfea"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 33, de 2 de dezembro de 2015
@@ -29,7 +29,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE-MS, no uso das atribuiç
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>CONTRIBUINTE</p>  			</td>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.386.760/0001-32</p>  			</td>  			<td>  				<p>PELZL  				E CIA LTDA – ME</p>  			</td>  			<td>  				<p>10140.721829/2015-93</p>  			</td>  		</tr>  	</table>
+| CNPJ | CONTRIBUINTE | PROCESSO ADMINISTRATIVO |
+| --- | --- | --- |
+| 10.386.760/0001-32 | PELZL E CIA LTDA – ME | 10140.721829/2015-93 |
 
 **Art. 3º.** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

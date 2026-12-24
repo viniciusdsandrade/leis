@@ -33,4 +33,6 @@ HELENA MARIA SANTANA SAMPAIO ANDERY
 
 (Autorização de Cursos EaD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202024272</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO PÚBLICA (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>2000</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE BRASILEIRA DIGITAL</p></td>      <td rowspan="1" colspan="1"><p>DOM NEGOCIOS FVF TREINAMENTO E PREPARACAO PARA CONCURSOS LTDA</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 202024272 | GESTÃO PÚBLICA (Tecnológico) | 2000 | FACULDADE BRASILEIRA DIGITAL | DOM NEGOCIOS FVF TREINAMENTO E PREPARACAO PARA CONCURSOS LTDA |

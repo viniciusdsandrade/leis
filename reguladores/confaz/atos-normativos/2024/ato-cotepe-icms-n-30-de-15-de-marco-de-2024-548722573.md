@@ -29,7 +29,12 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejamento do Estado 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>703.</p></td>      <td rowspan="1" colspan="1"><p>SONACA BRASIL LTDA</p><p>CNPJ: 04.059.223/0003-47</p><p>IE: 125.394.068.119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>704.</p></td>      <td rowspan="1" colspan="1"><p>SONACA BRASIL LTDA</p><p>CNPJ: 04.059.223/0004-28</p><p>IE: 125.394.077.110</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>703.</td><td>SONACA BRASIL LTDA<br>CNPJ: 04.059.223/0003-47<br>IE: 125.394.068.119</td></tr>
+<tr><td>704.</td><td>SONACA BRASIL LTDA<br>CNPJ: 04.059.223/0004-28<br>IE: 125.394.077.110</td></tr>
+</table>
 
 ".
 

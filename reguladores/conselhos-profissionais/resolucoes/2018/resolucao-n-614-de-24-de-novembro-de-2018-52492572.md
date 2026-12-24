@@ -23,10 +23,18 @@ Homologar a 1ª REFORMULAÇÃO ORÇAMENTÁRIA dos Conselhos Regionais de Nutrici
 
 CRN-7 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2018
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 2.418.040,54</p></td><td><p>Despesa Corrente: 2.075.040,54</p></td></tr><tr><td><p>Receita de Capital: --</p></td><td><p>Despesa de Capital: 343.000,00</p></td></tr><tr><td><p>TOTAL: 2.418.040,54</p></td><td><p>TOTAL: 2.418.040,54</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 2.418.040,54 | Despesa Corrente: 2.075.040,54 |
+| Receita de Capital: -- | Despesa de Capital: 343.000,00 |
+| TOTAL: 2.418.040,54 | TOTAL: 2.418.040,54 |
 
 CRN-8 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2018
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 2.672.900,00</p></td><td><p>Despesa Corrente: 2.619.900,00</p></td></tr><tr><td><p>Receita de Capital: 247.000,00</p></td><td><p>Despesa de Capital: 300.000,00</p></td></tr><tr><td><p>TOTAL: 2.919.900,00</p></td><td><p>TOTAL: 2.919.900,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 2.672.900,00 | Despesa Corrente: 2.619.900,00 |
+| Receita de Capital: 247.000,00 | Despesa de Capital: 300.000,00 |
+| TOTAL: 2.919.900,00 | TOTAL: 2.919.900,00 |
 
 ALBANEIDE MARIA LIMA PEIXINHO

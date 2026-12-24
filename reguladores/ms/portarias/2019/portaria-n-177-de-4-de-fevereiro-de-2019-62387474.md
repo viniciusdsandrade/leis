@@ -35,7 +35,13 @@ NÍVEL D: 24.29
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital e Maternidade Maria Auxiliadora</p></td></tr><tr><td><p>II - CNPJ: 79.115.762/0001-93</p></td></tr><tr><td><p>III - CNES: 2594714</p></td></tr><tr><td><p>IV - endereço: Rua Santos Dumont, n° 555, Bairro: Zona 3, Maringá/PR, CEP: 87.050-100.</p></td></tr></table>
+I - denominação: Hospital e Maternidade Maria Auxiliadora
+
+II - CNPJ: 79.115.762/0001-93
+
+III - CNES: 2594714
+
+IV - endereço: Rua Santos Dumont, n° 555, Bairro: Zona 3, Maringá/PR, CEP: 87.050-100.
 
 **Art. 2º** A classificação concedida para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

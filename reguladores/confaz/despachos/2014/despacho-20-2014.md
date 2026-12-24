@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Fundação Educacional Serra dos Órgãos - FESO
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA             </p><p></p>               </td>    <td>     <p>      CNPJ             </p><p></p>               </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO             </p><p></p>               </td>   </tr><tr><td>     <p>      CRIASOFT TECNOLOGIA LTDA - ME             </p><p></p>               </td>    <td>     <p>             04.645.320/0001-50       </p><p></p>               </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número:  FSO0312013, nome: PAF-ECF PRATICO, versão: 13.1.1, código: MD-5:             </p><p></p>                <p>      d309366c54ea1bdfb63a23120e8b1e69             </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CRIASOFT TECNOLOGIA LTDA - ME | 04.645.320/0001-50 | Laudo de Análise Funcional de PAF-ECF número: FSO0312013, nome: PAF-ECF PRATICO, versão: 13.1.1, código: MD-5:<br>d309366c54ea1bdfb63a23120e8b1e69 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

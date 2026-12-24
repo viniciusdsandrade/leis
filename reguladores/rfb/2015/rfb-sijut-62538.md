@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62538/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62538/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62538"
-sha256_texto: "559b6e6c288680109d9324d15a545f2a7690f22f769f2aa240d32f563a7a4f3a"
+sha256_texto: "8e729b56a6d64c57c90a2e0afe89b79a86a9b862f5969c058d134d486e4ed0d4"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/JOA nº 17, de 2 de março de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA/SC, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estarem configuradas as hipóteses de exclusão previstas nos incisos I e II do art.5º, da Lei n° 9.964, de 10 de abril de 2000 – Ausência de informações indiciárias de receitas e inadimplência de parcelas REFIS, com efeitos a partir de 01 de abril de 2015, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.073.026/0001-22</p>  		</td>  		<td>  			<p>LUIZ  			DE OLIVEIRA INDUSTRIAL-ME</p>  		</td>  		<td>  			<p>10925.720.342/2015-66</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | Processo |
+| --- | --- | --- |
+| 01.073.026/0001-22 | LUIZ DE OLIVEIRA INDUSTRIAL-ME | 10925.720.342/2015-66 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

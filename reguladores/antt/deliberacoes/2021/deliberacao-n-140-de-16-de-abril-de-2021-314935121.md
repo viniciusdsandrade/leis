@@ -29,4 +29,9 @@ Diretor-Geral Em exercício
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Tabela</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direito de Passagem Exigível da Rumo Malha Central S/A</p></td>      <td rowspan="1" colspan="1"><p>Tarifa</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>33,07</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Tabela</td></tr>
+<tr><td>Direito de Passagem Exigível da Rumo Malha Central S/A</td><td>Tarifa</td><td>Unidade</td></tr>
+<tr><td></td><td>33,07</td><td>R$/t</td></tr>
+</table>

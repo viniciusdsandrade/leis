@@ -31,7 +31,67 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>1211.90.90</p> </td> <td> <p>Henna (embalagens de conteúdo igual ou inferior a 200g)</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>2712.10.00</p> </td> <td> <p>Vaselina</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>2814.20.00</p> </td> <td> <p>Amoníaco em solução aquosa (amônia)</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>2847.00.00</p> </td> <td> <p>Peróxido de hidrogênio (embalagens de conteúdo igual ou inferior a 500 ml</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>2914.1</p> </td> <td> <p>Soluções à base de acetona, em embalagens de conteúdo igual ou inferior a 500 ml</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>3006.70.00</p> </td> <td> <p>Lubrificação íntima</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>3301</p> </td> <td> <p>Óleos essenciais (desterpenados ou não), incluídos os chamados "concretos" ou "absolutos"; resinóides; oleorresinas de extração; soluções concentradas de óleos essenciais em gorduras, em óleos fixos, em ceras ou em matérias análogas, obtidas por tratamento de flores através de substâncias gordas ou por maceração; subprodutos terpênicos residuais da desterpenação dos óleos essenciais; águas destiladas aromáticas e soluções aquosas de óleos essenciais, em embalagens de conteúdo igual ou inferior a 500 ml</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>3303.00.10</p> </td> <td> <p>Perfumes (extratos)</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>3303.00.20</p> </td> <td> <p>Águas-de-colônia</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>3304.10.00</p> </td> <td> <p>Produtos de maquilagem para os lábios</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>3304.20.10</p> </td> <td> <p>Sombra, delineador, lápis para sobrancelhas e rímel</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>3304.20.90</p> </td> <td> <p>Outros produtos de maquilagem para os olhos</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>3304.30.00</p> </td> <td> <p>Preparações para manicuros e pedicuros</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>3304.91.00</p> </td> <td> <p>Pós, incluídos os compactos, para maquilagem</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>3304.99.10</p> </td> <td> <p>Cremes de beleza, cremes nutritivos e loções tônicas</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>3304.99.90</p> </td> <td> <p>Outros produtos de beleza ou de maquilagem preparados e preparações para conservação ou cuidados da pele</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>3305.10.00</p> </td> <td> <p>Xampus para o cabelo</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>3305.20.00</p> </td> <td> <p>Preparações para ondulação ou alisamento, permanentes, dos cabelos</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>3305.30.00</p> </td> <td> <p>Laquês para o cabelo</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>3305.90.00</p> </td> <td> <p>Outras preparações capilares</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>3305.90.00</p> </td> <td> <p>Tintura para o cabelo</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>3306.10.00</p> </td> <td> <p>Dentifrícios</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>3306.20.00</p> </td> <td> <p>Fios utilizados para limpar os espaços interdentais (fio dental)</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>3306.90.00</p> </td> <td> <p>Outras preparações para higiene bucal ou dentária</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>3307.10.00</p> </td> <td> <p>Preparações para barbear (antes, durante ou após)</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>3307.20.10</p> </td> <td> <p>Desodorantes corporais e antiperspirantes, líquidos</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>3307.20.90</p> </td> <td> <p>Outros desodorantes corporais e antiperspirantes</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>3307.30.00</p> </td> <td> <p>Sais perfumados e outras preparações para banhos</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>3307.90.00</p> </td> <td> <p>Outros produtos de perfumaria ou de toucador preparados</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>3307.90.00</p> </td> <td> <p>Soluções para lentes de contato ou para olhos artificiais</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>3401.11.90</p> </td> <td> <p>Sabões de toucador em barras, pedaços ou figuras moldados</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>3401.19.00</p> </td> <td> <p>Outros sabões, produtos e preparações, em barras, pedaços ou figuras moldados, inclusive lenços umedecidos</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>3401.20.10</p> </td> <td> <p>Sabões de toucador sob outras formas</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>3401.30.00</p> </td> <td> <p>Produtos e preparações orgânicos tensoativos para lavagem da pele, na forma de líquido ou de creme, acondicionados para venda a retalho, mesmo contendo sabão</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>4014.90.10</p> </td> <td> <p>Bolsa para gelo ou para água quente</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>4014.90.90</p> </td> <td> <p>Chupetas e bicos para mamadeiras e chupetas</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>4202.1</p> </td> <td> <p>Malas e maletas de toucador</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>4818.10.00</p> </td> <td> <p>Papel higiênico - folha simples</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>4818.10.00</p> </td> <td> <p>Papel higiênico - folha dupla e tripla</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>4818.20.00</p> </td> <td> <p>Lenços (incluídos os de maquilagem) e toalhas de mão</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>4818.20.00</p> </td> <td> <p>Papel toalha de uso institucional do tipo comercializado em rolos igual ou superior a 80 metros e do tipo comercializado em folhas intercaladas</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>4818.30.00</p> </td> <td> <p>Toalhas e guardanapos de mesa</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>4818.90.90</p> </td> <td> <p>Toalhas de cozinha</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>9619.00.00</p> </td> <td> <p>Fraldas</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>9619.00.00</p> </td> <td> <p>Tampões higiênicos</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>9619.00.00</p> </td> <td> <p>Absorventes higiênicos externos</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>5601.21.90</p> </td> <td> <p>Hastes flexíveis (uso não medicinal)</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>5603.92.90</p> </td> <td> <p>Sutiã descartável, assemelhados e papel para depilação</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>8203.20.90</p> </td> <td> <p>Pinças para sobrancelhas</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>8214.10.00</p> </td> <td> <p>Espátulas (artigos de cutelaria)</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>8214.20.00</p> </td> <td> <p>Utensílios e sortidos de utensílios de manicuros ou de pedicuros (incluídas as limas para unhas)</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>9025.11.10 <br> 9025.19.90</p> </td> <td> <p>Termômetros, inclusive o digital</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>9603.2</p> </td> <td> <p>Escovas e pincéis de barba, escovas para cabelos, para cílios ou para unhas e outras escovas de toucador de pessoas, incluídas as que sejam partes de aparelhos, exceto escovas de dentes</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>9603.21.00</p> </td> <td> <p>Escovas de dentes, incluídas as escovas para dentaduras</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>9603.30.00</p> </td> <td> <p>Pincéis para aplicação de produtos cosméticos</p> </td> </tr><tr><td> <p>56</p> </td> <td> <p>9605.00.00</p> </td> <td> <p>Sortidos de viagem, para toucador de pessoas para costura ou para limpeza de calçado ou de roupas</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>9615</p> </td> <td> <p>Pentes, travessas para cabelo e artigos semelhantes; grampos (alfinetes) para cabelo; pinças (pinceguiches), onduladores, bobes (rolos) e artefatos semelhantes para penteados, e suas partes, exceto os da posição 8516 e suas partes</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>9616.20.00</p> </td> <td> <p>Borlas ou esponjas para pós ou para aplicação de outros cosméticos ou de produtos de toucador</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>3923.30.00 <br> 3924.90.00 <br> 3924.10.00 <br> 4014.90.90 <br> 7010.20.00</p> </td> <td> <p>Mamadeiras</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 1211.90.90 | Henna (embalagens de conteúdo igual ou inferior a 200g) |
+| 2 | 2712.10.00 | Vaselina |
+| 3 | 2814.20.00 | Amoníaco em solução aquosa (amônia) |
+| 4 | 2847.00.00 | Peróxido de hidrogênio (embalagens de conteúdo igual ou inferior a 500 ml |
+| 5 | 2914.1 | Soluções à base de acetona, em embalagens de conteúdo igual ou inferior a 500 ml |
+| 6 | 3006.70.00 | Lubrificação íntima |
+| 7 | 3301 | Óleos essenciais (desterpenados ou não), incluídos os chamados "concretos" ou "absolutos"; resinóides; oleorresinas de extração; soluções concentradas de óleos essenciais em gorduras, em óleos fixos, em ceras ou em matérias análogas, obtidas por tratamento de flores através de substâncias gordas ou por maceração; subprodutos terpênicos residuais da desterpenação dos óleos essenciais; águas destiladas aromáticas e soluções aquosas de óleos essenciais, em embalagens de conteúdo igual ou inferior a 500 ml |
+| 8 | 3303.00.10 | Perfumes (extratos) |
+| 9 | 3303.00.20 | Águas-de-colônia |
+| 10 | 3304.10.00 | Produtos de maquilagem para os lábios |
+| 11 | 3304.20.10 | Sombra, delineador, lápis para sobrancelhas e rímel |
+| 12 | 3304.20.90 | Outros produtos de maquilagem para os olhos |
+| 13 | 3304.30.00 | Preparações para manicuros e pedicuros |
+| 14 | 3304.91.00 | Pós, incluídos os compactos, para maquilagem |
+| 15 | 3304.99.10 | Cremes de beleza, cremes nutritivos e loções tônicas |
+| 16 | 3304.99.90 | Outros produtos de beleza ou de maquilagem preparados e preparações para conservação ou cuidados da pele |
+| 17 | 3305.10.00 | Xampus para o cabelo |
+| 18 | 3305.20.00 | Preparações para ondulação ou alisamento, permanentes, dos cabelos |
+| 19 | 3305.30.00 | Laquês para o cabelo |
+| 20 | 3305.90.00 | Outras preparações capilares |
+| 21 | 3305.90.00 | Tintura para o cabelo |
+| 22 | 3306.10.00 | Dentifrícios |
+| 23 | 3306.20.00 | Fios utilizados para limpar os espaços interdentais (fio dental) |
+| 24 | 3306.90.00 | Outras preparações para higiene bucal ou dentária |
+| 25 | 3307.10.00 | Preparações para barbear (antes, durante ou após) |
+| 26 | 3307.20.10 | Desodorantes corporais e antiperspirantes, líquidos |
+| 27 | 3307.20.90 | Outros desodorantes corporais e antiperspirantes |
+| 28 | 3307.30.00 | Sais perfumados e outras preparações para banhos |
+| 29 | 3307.90.00 | Outros produtos de perfumaria ou de toucador preparados |
+| 30 | 3307.90.00 | Soluções para lentes de contato ou para olhos artificiais |
+| 31 | 3401.11.90 | Sabões de toucador em barras, pedaços ou figuras moldados |
+| 32 | 3401.19.00 | Outros sabões, produtos e preparações, em barras, pedaços ou figuras moldados, inclusive lenços umedecidos |
+| 33 | 3401.20.10 | Sabões de toucador sob outras formas |
+| 34 | 3401.30.00 | Produtos e preparações orgânicos tensoativos para lavagem da pele, na forma de líquido ou de creme, acondicionados para venda a retalho, mesmo contendo sabão |
+| 35 | 4014.90.10 | Bolsa para gelo ou para água quente |
+| 36 | 4014.90.90 | Chupetas e bicos para mamadeiras e chupetas |
+| 37 | 4202.1 | Malas e maletas de toucador |
+| 38 | 4818.10.00 | Papel higiênico - folha simples |
+| 39 | 4818.10.00 | Papel higiênico - folha dupla e tripla |
+| 40 | 4818.20.00 | Lenços (incluídos os de maquilagem) e toalhas de mão |
+| 41 | 4818.20.00 | Papel toalha de uso institucional do tipo comercializado em rolos igual ou superior a 80 metros e do tipo comercializado em folhas intercaladas |
+| 42 | 4818.30.00 | Toalhas e guardanapos de mesa |
+| 43 | 4818.90.90 | Toalhas de cozinha |
+| 44 | 9619.00.00 | Fraldas |
+| 45 | 9619.00.00 | Tampões higiênicos |
+| 46 | 9619.00.00 | Absorventes higiênicos externos |
+| 47 | 5601.21.90 | Hastes flexíveis (uso não medicinal) |
+| 48 | 5603.92.90 | Sutiã descartável, assemelhados e papel para depilação |
+| 49 | 8203.20.90 | Pinças para sobrancelhas |
+| 50 | 8214.10.00 | Espátulas (artigos de cutelaria) |
+| 51 | 8214.20.00 | Utensílios e sortidos de utensílios de manicuros ou de pedicuros (incluídas as limas para unhas) |
+| 52 | 9025.11.10<br>9025.19.90 | Termômetros, inclusive o digital |
+| 53 | 9603.2 | Escovas e pincéis de barba, escovas para cabelos, para cílios ou para unhas e outras escovas de toucador de pessoas, incluídas as que sejam partes de aparelhos, exceto escovas de dentes |
+| 54 | 9603.21.00 | Escovas de dentes, incluídas as escovas para dentaduras |
+| 55 | 9603.30.00 | Pincéis para aplicação de produtos cosméticos |
+| 56 | 9605.00.00 | Sortidos de viagem, para toucador de pessoas para costura ou para limpeza de calçado ou de roupas |
+| 57 | 9615 | Pentes, travessas para cabelo e artigos semelhantes; grampos (alfinetes) para cabelo; pinças (pinceguiches), onduladores, bobes (rolos) e artefatos semelhantes para penteados, e suas partes, exceto os da posição 8516 e suas partes |
+| 58 | 9616.20.00 | Borlas ou esponjas para pós ou para aplicação de outros cosméticos ou de produtos de toucador |
+| 59 | 3923.30.00<br>3924.90.00<br>3924.10.00<br>4014.90.90<br>7010.20.00 | Mamadeiras |
 
 .”
 

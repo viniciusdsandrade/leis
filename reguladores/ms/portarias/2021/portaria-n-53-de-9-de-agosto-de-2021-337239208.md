@@ -145,7 +145,15 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPECIALISTAS/PESQUISADORES</p></td>      <td rowspan="1" colspan="1"><p>ESPECIALIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benício Oton de Lima</p></td>      <td rowspan="1" colspan="1"><p>Neurocirurgia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cleisson Fábio Andrioli Peralta</p></td>      <td rowspan="1" colspan="1"><p>Obstetrícia e Ginecologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denise Araujo Lapa</p></td>      <td rowspan="1" colspan="1"><p>Obstetrícia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>David Pares</p></td>      <td rowspan="1" colspan="1"><p>Obstetrícia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Francisco Edson de Lucena Feitosa</p></td>      <td rowspan="1" colspan="1"><p>Obstetrícia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Roberto de Moraes Ramos</p></td>      <td rowspan="1" colspan="1"><p>Neonatologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renato Augusto Moreira de Sá</p></td>      <td rowspan="1" colspan="1"><p>Obstetrícia e Ginecologia</p></td>     </tr>    </tbody>   </table>
+| ESPECIALISTAS/PESQUISADORES | ESPECIALIDADE |
+| --- | --- |
+| Benício Oton de Lima | Neurocirurgia |
+| Cleisson Fábio Andrioli Peralta | Obstetrícia e Ginecologia |
+| Denise Araujo Lapa | Obstetrícia |
+| David Pares | Obstetrícia |
+| Francisco Edson de Lucena Feitosa | Obstetrícia |
+| José Roberto de Moraes Ramos | Neonatologista |
+| Renato Augusto Moreira de Sá | Obstetrícia e Ginecologia |
 
 ## ANEXO II — DECLARAÇÃO DE AUSÊNCIA DE CONFLITO DE INTERESSES
 

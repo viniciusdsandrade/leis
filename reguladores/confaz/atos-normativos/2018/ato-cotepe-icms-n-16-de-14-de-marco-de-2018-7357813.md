@@ -25,7 +25,8 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 "
 
-<table><tr></tr><tr><td><p>"-18</p></td><td><p>CPL - Serviços de gerenciamento de cadeia de suprimento sustentável S.A</p></td><td><p>Rodovia Geraldo Scavone nº 2080, sala 07, Jd. Califórnia, Jacareí/SP. CEP: 12305-490</p></td><td><p>Inscrição Estadual: 392.189.250.115</p></td><td><p>CNPJ: 20.944.917/0002-32</p></td><td><p>Cor dos "paletes" e "contentores": Azul, cinza ou preto</p></td><td><p>Marca Distintiva: "CARTONPLAST" ou "CPL"</p></td></tr></table>
+| "-18 | CPL - Serviços de gerenciamento de cadeia de suprimento sustentável S.A | Rodovia Geraldo Scavone nº 2080, sala 07, Jd. Califórnia, Jacareí/SP. CEP: 12305-490 | Inscrição Estadual: 392.189.250.115 | CNPJ: 20.944.917/0002-32 | Cor dos "paletes" e "contentores": Azul, cinza ou preto | Marca Distintiva: "CARTONPLAST" ou "CPL" |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ".
 

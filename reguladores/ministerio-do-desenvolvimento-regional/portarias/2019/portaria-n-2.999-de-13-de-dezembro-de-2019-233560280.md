@@ -21,7 +21,15 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>CE</p></td><td><p>Itapiúna</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>30</p></td><td><p>24/09/2019</p></td><td><p>59051.007587/2019-43</p></td></tr><tr><td><p>ES</p></td><td><p>Viana</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>222</p></td><td><p>14/11/2019</p></td><td><p>59051.007654/2019-20</p></td></tr><tr><td><p>PA</p></td><td><p>Monte Alegre</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>435</p></td><td><p>19/11/2019</p></td><td><p>59051.007588/2019-98</p></td></tr><tr><td><p>PI</p></td><td><p>Parnaguá</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>21</p></td><td><p>14/10/2019</p></td><td><p>59051.007632/2019-60</p></td></tr><tr><td><p>RS</p></td><td><p>Bagé</p></td><td><p>Tempestade Local Convectiva/Vendaval - 1.3.2.1.5</p></td><td><p>185</p></td><td><p>30/10/2019</p></td><td><p>59051.007633/2019-12</p></td></tr><tr><td><p>RS</p></td><td><p>Hulha Negra</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>2.336</p></td><td><p>08/11/2019</p></td><td><p>59051.007589/2019-32</p></td></tr><tr><td><p>SE</p></td><td><p>Pinhão</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>063</p></td><td><p>08/11/2019</p></td><td><p>59051.007651/2019-96</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Itapiúna | Estiagem - 1.4.1.1.0 | 30 | 24/09/2019 | 59051.007587/2019-43 |
+| ES | Viana | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 222 | 14/11/2019 | 59051.007654/2019-20 |
+| PA | Monte Alegre | Enxurradas - 1.2.2.0.0 | 435 | 19/11/2019 | 59051.007588/2019-98 |
+| PI | Parnaguá | Estiagem - 1.4.1.1.0 | 21 | 14/10/2019 | 59051.007632/2019-60 |
+| RS | Bagé | Tempestade Local Convectiva/Vendaval - 1.3.2.1.5 | 185 | 30/10/2019 | 59051.007633/2019-12 |
+| RS | Hulha Negra | Enxurradas - 1.2.2.0.0 | 2.336 | 08/11/2019 | 59051.007589/2019-32 |
+| SE | Pinhão | Estiagem - 1.4.1.1.0 | 063 | 08/11/2019 | 59051.007651/2019-96 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

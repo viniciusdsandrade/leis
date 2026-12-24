@@ -35,4 +35,4 @@ ANEXO ÚNICO
 
 PER/DCOMP transferido e compartilhado da DRF/Lauro de Freitas/BA para a DRF/Vitória da Conquista/BA.
 
-<table><tr></tr><tr><td><p>40403.71687.120615.1.3.03-3656</p></td></tr></table>
+40403.71687.120615.1.3.03-3656

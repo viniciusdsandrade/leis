@@ -31,7 +31,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda e Planejamento do
 
 “
 
-<table><tbody><tr><td colspan="7"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td rowspan="2"> <p>ITEM</p> </td> <td rowspan="2"> <p>UF</p> </td> <td colspan="2"> <p>TIPO DE ETANOL</p> </td> <td rowspan="2"> <p>CNPJ</p> </td> <td rowspan="2"> <p>INSCRIÇÃO ESTADUAL</p> </td> <td rowspan="2"> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>EAC</p> </td> <td> <p>EHC</p> </td> </tr><tr><td> <p>371</p> </td> <td> <p>SP</p> </td> <td> <p>SIM</p> </td> <td> <p>SIM</p> </td> <td> <p>61149589026900</p> </td> <td> <p>422049186118</p> </td> <td> <p>COOPERATIVA DE PRODUTORES DE CANA DE AÇÚCAR, AÇÚCAR E ÁLCOOL DO ESTADO DE SÃO PAULO</p> </td> </tr><tr><td> <p>372</p> </td> <td> <p>SP</p> </td> <td> <p>SIM</p> </td> <td> <p>SIM</p> </td> <td> <p>61149589026811</p> </td> <td> <p>512022240115</p> </td> <td> <p>COOPERATIVA DE PRODUTORES DE CANA DE AÇÚCAR, AÇÚCAR E ÁLCOOL DO ESTADO DE SÃO PAULO</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="7"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">UF</td><td colspan="2">TIPO DE ETANOL</td><td rowspan="2">CNPJ</td><td rowspan="2">INSCRIÇÃO ESTADUAL</td><td rowspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>EAC</td><td>EHC</td></tr>
+<tr><td>371</td><td>SP</td><td>SIM</td><td>SIM</td><td>61149589026900</td><td>422049186118</td><td>COOPERATIVA DE PRODUTORES DE CANA DE AÇÚCAR, AÇÚCAR E ÁLCOOL DO ESTADO DE SÃO PAULO</td></tr>
+<tr><td>372</td><td>SP</td><td>SIM</td><td>SIM</td><td>61149589026811</td><td>512022240115</td><td>COOPERATIVA DE PRODUTORES DE CANA DE AÇÚCAR, AÇÚCAR E ÁLCOOL DO ESTADO DE SÃO PAULO</td></tr>
+</table>
 
 ”.
 

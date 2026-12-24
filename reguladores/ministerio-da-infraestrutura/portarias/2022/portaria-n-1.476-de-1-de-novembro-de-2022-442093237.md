@@ -35,7 +35,9 @@ FELIPE FERNANDES QUEIROZ
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Goiás</p><p>Processo nº 50000.027 497/2021-14</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Goiás
+
+Processo nº 50000.027 497/2021-14
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2022
 
@@ -43,10 +45,35 @@ Relação de Empreendimentos
 
 Programa de Manutenção Rodoviária
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Região</p></td>      <td rowspan="1" colspan="1"><p>Extensão (km)</p></td>      <td rowspan="1" colspan="1"><p>Custo (R$ 1,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>1.066,17</p></td>      <td rowspan="1" colspan="1"><p>22.722.606,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>1.173,77</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>1.157,03</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>870,29</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>1.209,58</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>1.060,90</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>998,55</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>964,69</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>1.076,75</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>992,46</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>901,02</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>1.099,95</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>1.097,41</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>1.081,48</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>1.046,89</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>1.229,38</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>1.201,32</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>913,71</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>881,14</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>1.056,22</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>21.078,71</p></td>      <td rowspan="1" colspan="1"><p>22.722.606,53</p></td>     </tr>    </tbody>   </table>
+| Região | Extensão (km) | Custo (R$ 1,00) |
+| --- | --- | --- |
+| 01 | 1.066,17 | 22.722.606,53 |
+| 02 | 1.173,77 |  |
+| 03 | 1.157,03 |  |
+| 04 | 870,29 |  |
+| 05 | 1.209,58 |  |
+| 06 | 1.060,90 |  |
+| 07 | 998,55 |  |
+| 08 | 964,69 |  |
+| 09 | 1.076,75 |  |
+| 10 | 992,46 |  |
+| 11 | 901,02 |  |
+| 12 | 1.099,95 |  |
+| 13 | 1.097,41 |  |
+| 14 | 1.081,48 |  |
+| 15 | 1.046,89 |  |
+| 16 | 1.229,38 |  |
+| 17 | 1.201,32 |  |
+| 18 | 913,71 |  |
+| 19 | 881,14 |  |
+| 20 | 1.056,22 |  |
+| TOTAL | 21.078,71 | 22.722.606,53 |
 
 Cronograma Financeiro Trimestral
 
 (Valores em R$ 1,00)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>REGIÃO</p></td>      <td rowspan="1" colspan="1"><p>1º Trimestre</p></td>      <td rowspan="1" colspan="1"><p>2º Trimestre</p></td>      <td rowspan="1" colspan="1"><p>3º Trimestre</p></td>      <td rowspan="1" colspan="1"><p>4º Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01 a 20</p></td>      <td rowspan="1" colspan="1"><p>3.564.392,25</p></td>      <td rowspan="1" colspan="1"><p>3.564.392,25</p></td>      <td rowspan="1" colspan="1"><p>3.564.392,25</p></td>      <td rowspan="1" colspan="1"><p>12.029.429,78</p></td>      <td rowspan="1" colspan="1"><p>22.722.606,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>3.564.392,25</p></td>      <td rowspan="1" colspan="1"><p>3.564.392,25</p></td>      <td rowspan="1" colspan="1"><p>3.564.392,25</p></td>      <td rowspan="1" colspan="1"><p>12.029.429,78</p></td>      <td rowspan="1" colspan="1"><p>22.722.606,53</p></td>     </tr>    </tbody>   </table>
+| REGIÃO | 1º Trimestre | 2º Trimestre | 3º Trimestre | 4º Trimestre | Total (R$) |
+| --- | --- | --- | --- | --- | --- |
+| 01 a 20 | 3.564.392,25 | 3.564.392,25 | 3.564.392,25 | 12.029.429,78 | 22.722.606,53 |
+| Total | 3.564.392,25 | 3.564.392,25 | 3.564.392,25 | 12.029.429,78 | 22.722.606,53 |

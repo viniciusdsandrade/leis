@@ -39,4 +39,10 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Leilão</p></td><td><p>Sessão Pública</p></td><td><p>Prazo para Celebração do CUST</p></td></tr><tr><td><p>1º/2020</p></td><td><p>Dezembro/2020</p></td><td><p>Julho/2020</p></td></tr><tr><td><p>1º/2021</p></td><td><p>Junho/2021</p></td><td><p>Janeiro/2021</p></td></tr><tr><td><p>2º/2021</p></td><td><p>Dezembro/2021</p></td><td><p>Julho/2021</p></td></tr><tr><td><p>1º/2022</p></td><td><p>Junho/2022</p></td><td><p>Janeiro/2022</p></td></tr><tr><td><p>2º/2022</p></td><td><p>Dezembro/2022</p></td><td><p>Julho/2022</p></td></tr></table>
+| Leilão | Sessão Pública | Prazo para Celebração do CUST |
+| --- | --- | --- |
+| 1º/2020 | Dezembro/2020 | Julho/2020 |
+| 1º/2021 | Junho/2021 | Janeiro/2021 |
+| 2º/2021 | Dezembro/2021 | Julho/2021 |
+| 1º/2022 | Junho/2022 | Janeiro/2022 |
+| 2º/2022 | Dezembro/2022 | Julho/2022 |

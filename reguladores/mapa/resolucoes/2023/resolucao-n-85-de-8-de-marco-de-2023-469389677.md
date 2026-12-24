@@ -23,7 +23,15 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º Acatar, por maioria na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.013342/2021-38</p></td>      <td rowspan="1" colspan="1"><p>Claudio Wojcik</p></td>      <td rowspan="1" colspan="1"><p>20210002959</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.013246/2021-90</p></td>      <td rowspan="1" colspan="1"><p>Cristiano Caron</p></td>      <td rowspan="1" colspan="1"><p>20200879861</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.013292/2021-99</p></td>      <td rowspan="1" colspan="1"><p>Édina Paula Galeti</p></td>      <td rowspan="1" colspan="1"><p>20201557211</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.013476/2021-59</p></td>      <td rowspan="1" colspan="1"><p>Elho Souza Pardini</p></td>      <td rowspan="1" colspan="1"><p>20210368317</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>21066.013136/2021-28</p></td>      <td rowspan="1" colspan="1"><p>Ildo Bevilaqua</p></td>      <td rowspan="1" colspan="1"><p>20200807710</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>21066.013252/2021-47</p></td>      <td rowspan="1" colspan="1"><p>Ivanildo Pelozato</p></td>      <td rowspan="1" colspan="1"><p>20200920999</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>21066.013232/2021-76</p></td>      <td rowspan="1" colspan="1"><p>Leonir Gilberto Weber</p></td>      <td rowspan="1" colspan="1"><p>20200728692</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.013342/2021-38 | Claudio Wojcik | 20210002959 | Mais |
+| 2 | 21066.013246/2021-90 | Cristiano Caron | 20200879861 | Mais |
+| 3 | 21066.013292/2021-99 | Édina Paula Galeti | 20201557211 | Tradicional |
+| 4 | 21066.013476/2021-59 | Elho Souza Pardini | 20210368317 | Tradicional |
+| 5 | 21066.013136/2021-28 | Ildo Bevilaqua | 20200807710 | Tradicional |
+| 6 | 21066.013252/2021-47 | Ivanildo Pelozato | 20200920999 | Mais |
+| 7 | 21066.013232/2021-76 | Leonir Gilberto Weber | 20200728692 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

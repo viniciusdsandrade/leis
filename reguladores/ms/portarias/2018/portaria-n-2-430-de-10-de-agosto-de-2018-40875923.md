@@ -47,4 +47,8 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROPONENTE</p></td><td><p>Nº</p><p>EMAD I</p></td><td><p>Nº</p><p>EMAD II</p></td><td><p>Nº EMAP</p></td><td><p>VALOR ANUAL EMAD I</p></td><td><p>VALOR ANUAL EMAD II</p></td><td><p>VALOR ANUAL EMAP</p></td><td><p>VALOR ANUAL TOTAL</p></td><td><p>N SAIPS EMAD</p></td><td><p>N SAIPS EMAP</p></td></tr><tr><td><p>CE</p></td><td><p>Iguatu</p></td><td><p>230550</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>R$ 600.000,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 672.000,00</p></td><td><p>14611</p></td><td><p>15024</p></td></tr><tr><td><p>CE</p></td><td><p>Tabuleiro do Norte</p></td><td><p>231310</p></td><td><p>Municipal</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 0,00</p></td><td><p>R$ 408.000,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 480.000,00</p></td><td><p>38013</p></td><td><p>43913</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 600.000,00</p></td><td><p>R$ 408.000,00</p></td><td><p>R$ 144.000,00</p></td><td><p>R$ 1.152.000,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | Nº<br>EMAD I | Nº<br>EMAD II | Nº EMAP | VALOR ANUAL EMAD I | VALOR ANUAL EMAD II | VALOR ANUAL EMAP | VALOR ANUAL TOTAL | N SAIPS EMAD | N SAIPS EMAP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Iguatu | 230550 | Municipal | 1 | 0 | 1 | R$ 600.000,00 | R$ 0,00 | R$ 72.000,00 | R$ 672.000,00 | 14611 | 15024 |
+| CE | Tabuleiro do Norte | 231310 | Municipal | 0 | 1 | 1 | R$ 0,00 | R$ 408.000,00 | R$ 72.000,00 | R$ 480.000,00 | 38013 | 43913 |
+| TOTAL | R$ 600.000,00 | R$ 408.000,00 | R$ 144.000,00 | R$ 1.152.000,00 |  |  |  |  |  |  |  |  |

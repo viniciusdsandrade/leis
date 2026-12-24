@@ -55,43 +55,4258 @@ RICARDO BARROS
 
 ## ANEXO I — Limite MAC Brasil (Total; UF; Gestão Estadual; Gestão Municipal)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ESTADO/MUNICIPIO</p></td><td><p>GESTÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>AC</p></td><td><p>120000</p></td><td><p>ACRE</p></td><td><p>TOTAL UF</p></td><td><p>202.923.554,12</p></td></tr><tr><td><p>AC</p></td><td><p>120000</p></td><td><p>ACRE</p></td><td><p>ESTADUAL</p></td><td><p>198.195.231,69</p></td></tr><tr><td><p>AC</p></td><td><p>120001</p></td><td><p>ACRELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>33.176,91</p></td></tr><tr><td><p>AC</p></td><td><p>120010</p></td><td><p>BRASILÉIA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>AC</p></td><td><p>120017</p></td><td><p>CAPIXABA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>AC</p></td><td><p>120020</p></td><td><p>CRUZEIRO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>1.525.204,61</p></td></tr><tr><td><p>AC</p></td><td><p>120025</p></td><td><p>EPITACIOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>AC</p></td><td><p>120032</p></td><td><p>JORDÃO</p></td><td><p>MUNICIPAL</p></td><td><p>3.045,50</p></td></tr><tr><td><p>AC</p></td><td><p>120033</p></td><td><p>MÂNCIO LIMA</p></td><td><p>MUNICIPAL</p></td><td><p>342.150,21</p></td></tr><tr><td><p>AC</p></td><td><p>120035</p></td><td><p>MARECHAL THAUMATURGO</p></td><td><p>MUNICIPAL</p></td><td><p>331,98</p></td></tr><tr><td><p>AC</p></td><td><p>120038</p></td><td><p>PLÁCIDO DE CASTRO</p></td><td><p>MUNICIPAL</p></td><td><p>6.320,23</p></td></tr><tr><td><p>AC</p></td><td><p>120039</p></td><td><p>PORTO WALTER</p></td><td><p>MUNICIPAL</p></td><td><p>634,25</p></td></tr><tr><td><p>AC</p></td><td><p>120040</p></td><td><p>RIO BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>1.798.478,74</p></td></tr><tr><td><p>AL</p></td><td><p>270000</p></td><td><p>ALAGOAS</p></td><td><p>TOTAL UF</p></td><td><p>802.771.999,83</p></td></tr><tr><td><p>AL</p></td><td><p>270000</p></td><td><p>ALAGOAS</p></td><td><p>ESTADUAL</p></td><td><p>204.509.725,77</p></td></tr><tr><td><p>AL</p></td><td><p>270010</p></td><td><p>ÁGUA BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>492.498,20</p></td></tr><tr><td><p>AL</p></td><td><p>270020</p></td><td><p>ANADIA</p></td><td><p>MUNICIPAL</p></td><td><p>982.628,15</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>MUNICIPAL</p></td><td><p>98.924.310,90</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>MUNICIPAL</p></td><td><p>3.587.584,44</p></td></tr><tr><td><p>AL</p></td><td><p>270050</p></td><td><p>BARRA DE SANTO ANTÔNIO</p></td><td><p>MUNICIPAL</p></td><td><p>398.881,35</p></td></tr><tr><td><p>AL</p></td><td><p>270060</p></td><td><p>BARRA DE SÃO MIGUEL</p></td><td><p>MUNICIPAL</p></td><td><p>165.591,80</p></td></tr><tr><td><p>AL</p></td><td><p>270070</p></td><td><p>BATALHA</p></td><td><p>MUNICIPAL</p></td><td><p>1.844.181,02</p></td></tr><tr><td><p>AL</p></td><td><p>270080</p></td><td><p>BELÉM</p></td><td><p>MUNICIPAL</p></td><td><p>106.139,92</p></td></tr><tr><td><p>AL</p></td><td><p>270090</p></td><td><p>BELO MONTE</p></td><td><p>MUNICIPAL</p></td><td><p>186.473,08</p></td></tr><tr><td><p>AL</p></td><td><p>270100</p></td><td><p>BOCA DA MATA</p></td><td><p>MUNICIPAL</p></td><td><p>1.468.633,73</p></td></tr><tr><td><p>AL</p></td><td><p>270110</p></td><td><p>BRANQUINHA</p></td><td><p>MUNICIPAL</p></td><td><p>189.024,34</p></td></tr><tr><td><p>AL</p></td><td><p>270120</p></td><td><p>CACIMBINHAS</p></td><td><p>MUNICIPAL</p></td><td><p>467.617,70</p></td></tr><tr><td><p>AL</p></td><td><p>270130</p></td><td><p>CAJUEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>856.066,93</p></td></tr><tr><td><p>AL</p></td><td><p>270135</p></td><td><p>CAMPESTRE</p></td><td><p>MUNICIPAL</p></td><td><p>99.384,17</p></td></tr><tr><td><p>AL</p></td><td><p>270140</p></td><td><p>CAMPO ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>3.344.024,60</p></td></tr><tr><td><p>AL</p></td><td><p>270150</p></td><td><p>CAMPO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>86.853,40</p></td></tr><tr><td><p>AL</p></td><td><p>270160</p></td><td><p>CANAPI</p></td><td><p>MUNICIPAL</p></td><td><p>691.374,77</p></td></tr><tr><td><p>AL</p></td><td><p>270170</p></td><td><p>CAPELA</p></td><td><p>MUNICIPAL</p></td><td><p>1.468.607,33</p></td></tr><tr><td><p>AL</p></td><td><p>270180</p></td><td><p>CARNEIROS</p></td><td><p>MUNICIPAL</p></td><td><p>105.716,54</p></td></tr><tr><td><p>AL</p></td><td><p>270190</p></td><td><p>CHÃ PRETA</p></td><td><p>MUNICIPAL</p></td><td><p>197.069,11</p></td></tr><tr><td><p>AL</p></td><td><p>270200</p></td><td><p>COITÉ DO NÓIA</p></td><td><p>MUNICIPAL</p></td><td><p>207.525,51</p></td></tr><tr><td><p>AL</p></td><td><p>270210</p></td><td><p>COLÔNIA LEOPOLDINA</p></td><td><p>MUNICIPAL</p></td><td><p>2.124.881,75</p></td></tr><tr><td><p>AL</p></td><td><p>270220</p></td><td><p>COQUEIRO SECO</p></td><td><p>MUNICIPAL</p></td><td><p>66.740,25</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>MUNICIPAL</p></td><td><p>18.914.299,60</p></td></tr><tr><td><p>AL</p></td><td><p>270235</p></td><td><p>CRAÍBAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.010.924,31</p></td></tr><tr><td><p>AL</p></td><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td><p>MUNICIPAL</p></td><td><p>7.269.221,51</p></td></tr><tr><td><p>AL</p></td><td><p>270250</p></td><td><p>DOIS RIACHOS</p></td><td><p>MUNICIPAL</p></td><td><p>153.964,98</p></td></tr><tr><td><p>AL</p></td><td><p>270255</p></td><td><p>ESTRELA DE ALAGOAS</p></td><td><p>MUNICIPAL</p></td><td><p>370.203,91</p></td></tr><tr><td><p>AL</p></td><td><p>270260</p></td><td><p>FEIRA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>965.995,75</p></td></tr><tr><td><p>AL</p></td><td><p>270270</p></td><td><p>FELIZ DESERTO</p></td><td><p>MUNICIPAL</p></td><td><p>52.620,22</p></td></tr><tr><td><p>AL</p></td><td><p>270280</p></td><td><p>FLEXEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>487.815,50</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>MUNICIPAL</p></td><td><p>2.212.613,45</p></td></tr><tr><td><p>AL</p></td><td><p>270300</p></td><td><p>IBATEGUARA</p></td><td><p>MUNICIPAL</p></td><td><p>1.555.476,07</p></td></tr><tr><td><p>AL</p></td><td><p>270310</p></td><td><p>IGACI</p></td><td><p>MUNICIPAL</p></td><td><p>418.224,51</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>981.013,50</p></td></tr><tr><td><p>AL</p></td><td><p>270330</p></td><td><p>INHAPI</p></td><td><p>MUNICIPAL</p></td><td><p>1.215.099,58</p></td></tr><tr><td><p>AL</p></td><td><p>270340</p></td><td><p>JACARÉ DOS HOMENS</p></td><td><p>MUNICIPAL</p></td><td><p>148.806,71</p></td></tr><tr><td><p>AL</p></td><td><p>270350</p></td><td><p>JACUÍPE</p></td><td><p>MUNICIPAL</p></td><td><p>73.025,56</p></td></tr><tr><td><p>AL</p></td><td><p>270360</p></td><td><p>JAPARATINGA</p></td><td><p>MUNICIPAL</p></td><td><p>122.703,83</p></td></tr><tr><td><p>AL</p></td><td><p>270370</p></td><td><p>JARAMATAIA</p></td><td><p>MUNICIPAL</p></td><td><p>51.414,38</p></td></tr><tr><td><p>AL</p></td><td><p>270375</p></td><td><p>JEQUIÁ DA PRAIA</p></td><td><p>MUNICIPAL</p></td><td><p>461.952,22</p></td></tr><tr><td><p>AL</p></td><td><p>270380</p></td><td><p>JOAQUIM GOMES</p></td><td><p>MUNICIPAL</p></td><td><p>1.449.498,54</p></td></tr><tr><td><p>AL</p></td><td><p>270390</p></td><td><p>JUNDIÁ</p></td><td><p>MUNICIPAL</p></td><td><p>112.312,78</p></td></tr><tr><td><p>AL</p></td><td><p>270400</p></td><td><p>JUNQUEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>2.542.024,63</p></td></tr><tr><td><p>AL</p></td><td><p>270410</p></td><td><p>LAGOA DA CANOA</p></td><td><p>MUNICIPAL</p></td><td><p>1.795.251,62</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.125.138,19</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>MUNICIPAL</p></td><td><p>279.769.345,22</p></td></tr><tr><td><p>AL</p></td><td><p>270440</p></td><td><p>MAJOR ISIDORO</p></td><td><p>MUNICIPAL</p></td><td><p>1.238.707,03</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>MARAGOGI</p></td><td><p>MUNICIPAL</p></td><td><p>3.808.329,56</p></td></tr><tr><td><p>AL</p></td><td><p>270460</p></td><td><p>MARAVILHA</p></td><td><p>MUNICIPAL</p></td><td><p>209.181,04</p></td></tr><tr><td><p>AL</p></td><td><p>270470</p></td><td><p>MARECHAL DEODORO</p></td><td><p>MUNICIPAL</p></td><td><p>4.308.829,47</p></td></tr><tr><td><p>AL</p></td><td><p>270480</p></td><td><p>MARIBONDO</p></td><td><p>MUNICIPAL</p></td><td><p>217.346,84</p></td></tr><tr><td><p>AL</p></td><td><p>270490</p></td><td><p>MAR VERMELHO</p></td><td><p>MUNICIPAL</p></td><td><p>26.709,03</p></td></tr><tr><td><p>AL</p></td><td><p>270500</p></td><td><p>MATA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>1.634.220,00</p></td></tr><tr><td><p>AL</p></td><td><p>270510</p></td><td><p>MATRIZ DE CAMARAGIBE</p></td><td><p>MUNICIPAL</p></td><td><p>1.464.692,04</p></td></tr><tr><td><p>AL</p></td><td><p>270520</p></td><td><p>MESSIAS</p></td><td><p>MUNICIPAL</p></td><td><p>559.334,02</p></td></tr><tr><td><p>AL</p></td><td><p>270530</p></td><td><p>MINADOR DO NEGRÃO</p></td><td><p>MUNICIPAL</p></td><td><p>59.680,23</p></td></tr><tr><td><p>AL</p></td><td><p>270540</p></td><td><p>MONTEIRÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>97.752,61</p></td></tr><tr><td><p>AL</p></td><td><p>270550</p></td><td><p>MURICI</p></td><td><p>MUNICIPAL</p></td><td><p>2.367.453,49</p></td></tr><tr><td><p>AL</p></td><td><p>270560</p></td><td><p>NOVO LINO</p></td><td><p>MUNICIPAL</p></td><td><p>439.170,02</p></td></tr><tr><td><p>AL</p></td><td><p>270570</p></td><td><p>OLHO D'ÁGUA DAS FLORES</p></td><td><p>MUNICIPAL</p></td><td><p>1.048.654,96</p></td></tr><tr><td><p>AL</p></td><td><p>270580</p></td><td><p>OLHO D'ÁGUA DO CASADO</p></td><td><p>MUNICIPAL</p></td><td><p>67.751,24</p></td></tr><tr><td><p>AL</p></td><td><p>270590</p></td><td><p>OLHO D'ÁGUA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>93.868,72</p></td></tr><tr><td><p>AL</p></td><td><p>270600</p></td><td><p>OLIVENÇA</p></td><td><p>MUNICIPAL</p></td><td><p>121.395,01</p></td></tr><tr><td><p>AL</p></td><td><p>270610</p></td><td><p>OURO BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>443.290,81</p></td></tr><tr><td><p>AL</p></td><td><p>270620</p></td><td><p>PALESTINA</p></td><td><p>MUNICIPAL</p></td><td><p>68.883,81</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>MUNICIPAL</p></td><td><p>27.869.350,92</p></td></tr><tr><td><p>AL</p></td><td><p>270640</p></td><td><p>PÃO DE AÇÚCAR</p></td><td><p>MUNICIPAL</p></td><td><p>1.755.662,68</p></td></tr><tr><td><p>AL</p></td><td><p>270642</p></td><td><p>PARICONHA</p></td><td><p>MUNICIPAL</p></td><td><p>131.661,16</p></td></tr><tr><td><p>AL</p></td><td><p>270644</p></td><td><p>PARIPUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>216.997,02</p></td></tr><tr><td><p>AL</p></td><td><p>270650</p></td><td><p>PASSO DE CAMARAGIBE</p></td><td><p>MUNICIPAL</p></td><td><p>669.424,83</p></td></tr><tr><td><p>AL</p></td><td><p>270660</p></td><td><p>PAULO JACINTO</p></td><td><p>MUNICIPAL</p></td><td><p>316.731,46</p></td></tr><tr><td><p>AL</p></td><td><p>270670</p></td><td><p>PENEDO</p></td><td><p>MUNICIPAL</p></td><td><p>18.073.667,12</p></td></tr><tr><td><p>AL</p></td><td><p>270680</p></td><td><p>PIAÇABUÇU</p></td><td><p>MUNICIPAL</p></td><td><p>716.311,22</p></td></tr><tr><td><p>AL</p></td><td><p>270690</p></td><td><p>PILAR</p></td><td><p>MUNICIPAL</p></td><td><p>1.895.972,23</p></td></tr><tr><td><p>AL</p></td><td><p>270700</p></td><td><p>PINDOBA</p></td><td><p>MUNICIPAL</p></td><td><p>69.230,87</p></td></tr><tr><td><p>AL</p></td><td><p>270710</p></td><td><p>PIRANHAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.397.026,22</p></td></tr><tr><td><p>AL</p></td><td><p>270720</p></td><td><p>POÇO DAS TRINCHEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>136.528,62</p></td></tr><tr><td><p>AL</p></td><td><p>270730</p></td><td><p>PORTO CALVO</p></td><td><p>MUNICIPAL</p></td><td><p>2.321.755,15</p></td></tr><tr><td><p>AL</p></td><td><p>270740</p></td><td><p>PORTO DE PEDRAS</p></td><td><p>MUNICIPAL</p></td><td><p>258.175,61</p></td></tr><tr><td><p>AL</p></td><td><p>270750</p></td><td><p>PORTO REAL DO COLÉGIO</p></td><td><p>MUNICIPAL</p></td><td><p>1.200.321,20</p></td></tr><tr><td><p>AL</p></td><td><p>270760</p></td><td><p>QUEBRANGULO</p></td><td><p>MUNICIPAL</p></td><td><p>991.630,28</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>MUNICIPAL</p></td><td><p>2.845.444,14</p></td></tr><tr><td><p>AL</p></td><td><p>270780</p></td><td><p>ROTEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>84.053,29</p></td></tr><tr><td><p>AL</p></td><td><p>270790</p></td><td><p>SANTA LUZIA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>60.778,20</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>MUNICIPAL</p></td><td><p>31.945.142,57</p></td></tr><tr><td><p>AL</p></td><td><p>270810</p></td><td><p>SANTANA DO MUNDAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>146.604,93</p></td></tr><tr><td><p>AL</p></td><td><p>270820</p></td><td><p>SÃO BRÁS</p></td><td><p>MUNICIPAL</p></td><td><p>410.959,61</p></td></tr><tr><td><p>AL</p></td><td><p>270830</p></td><td><p>SÃO JOSÉ DA LAJE</p></td><td><p>MUNICIPAL</p></td><td><p>1.461.643,68</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>MUNICIPAL</p></td><td><p>1.638.154,76</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>SÃO LUÍS DO QUITUNDE</p></td><td><p>MUNICIPAL</p></td><td><p>1.779.635,10</p></td></tr><tr><td><p>AL</p></td><td><p>270860</p></td><td><p>SÃO MIGUEL DOS CAMPOS</p></td><td><p>MUNICIPAL</p></td><td><p>18.831.313,83</p></td></tr><tr><td><p>AL</p></td><td><p>270870</p></td><td><p>SÃO MIGUEL DOS MILAGRES</p></td><td><p>MUNICIPAL</p></td><td><p>137.674,93</p></td></tr><tr><td><p>AL</p></td><td><p>270880</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>MUNICIPAL</p></td><td><p>1.910.778,62</p></td></tr><tr><td><p>AL</p></td><td><p>270890</p></td><td><p>SATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>474.880,47</p></td></tr><tr><td><p>AL</p></td><td><p>270895</p></td><td><p>SENADOR RUI PALMEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>321.570,06</p></td></tr><tr><td><p>AL</p></td><td><p>270900</p></td><td><p>TANQUE D'ARCA</p></td><td><p>MUNICIPAL</p></td><td><p>98.332,40</p></td></tr><tr><td><p>AL</p></td><td><p>270910</p></td><td><p>TAQUARANA</p></td><td><p>MUNICIPAL</p></td><td><p>766.543,10</p></td></tr><tr><td><p>AL</p></td><td><p>270915</p></td><td><p>TEOTÔNIO VILELA</p></td><td><p>MUNICIPAL</p></td><td><p>3.336.466,07</p></td></tr><tr><td><p>AL</p></td><td><p>270920</p></td><td><p>TRAIPU</p></td><td><p>MUNICIPAL</p></td><td><p>851.088,44</p></td></tr><tr><td><p>AL</p></td><td><p>270930</p></td><td><p>UNIÃO DOS PALMARES</p></td><td><p>MUNICIPAL</p></td><td><p>8.568.047,85</p></td></tr><tr><td><p>AL</p></td><td><p>270940</p></td><td><p>VIÇOSA</p></td><td><p>MUNICIPAL</p></td><td><p>4.976.709,93</p></td></tr><tr><td><p>AM</p></td><td><p>130000</p></td><td><p>AMAZONAS</p></td><td><p>TOTAL UF</p></td><td><p>565.884.738,85</p></td></tr><tr><td><p>AM</p></td><td><p>130000</p></td><td><p>AMAZONAS</p></td><td><p>ESTADUAL</p></td><td><p>429.849.821,74</p></td></tr><tr><td><p>AM</p></td><td><p>130014</p></td><td><p>APUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>AM</p></td><td><p>130030</p></td><td><p>AUTAZES</p></td><td><p>MUNICIPAL</p></td><td><p>78.012,00</p></td></tr><tr><td><p>AM</p></td><td><p>130060</p></td><td><p>BENJAMIN CONSTANT</p></td><td><p>MUNICIPAL</p></td><td><p>4.375.167,52</p></td></tr><tr><td><p>AM</p></td><td><p>130080</p></td><td><p>BORBA</p></td><td><p>MUNICIPAL</p></td><td><p>4.202.054,53</p></td></tr><tr><td><p>AM</p></td><td><p>130120</p></td><td><p>COARI</p></td><td><p>MUNICIPAL</p></td><td><p>6.319.584,10</p></td></tr><tr><td><p>AM</p></td><td><p>130130</p></td><td><p>CODAJÁS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>AM</p></td><td><p>130140</p></td><td><p>EIRUNEPÉ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>AM</p></td><td><p>130160</p></td><td><p>FONTE BOA</p></td><td><p>MUNICIPAL</p></td><td><p>3.435.134,87</p></td></tr><tr><td><p>AM</p></td><td><p>130165</p></td><td><p>GUAJARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>AM</p></td><td><p>130170</p></td><td><p>HUMAITÁ</p></td><td><p>MUNICIPAL</p></td><td><p>8.374.290,90</p></td></tr><tr><td><p>AM</p></td><td><p>130185</p></td><td><p>IRANDUBA</p></td><td><p>MUNICIPAL</p></td><td><p>750.012,00</p></td></tr><tr><td><p>AM</p></td><td><p>130190</p></td><td><p>ITACOATIARA</p></td><td><p>MUNICIPAL</p></td><td><p>13.403.182,48</p></td></tr><tr><td><p>AM</p></td><td><p>130250</p></td><td><p>MANACAPURU</p></td><td><p>MUNICIPAL</p></td><td><p>13.555.070,90</p></td></tr><tr><td><p>AM</p></td><td><p>130255</p></td><td><p>MANAQUIRI</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>MUNICIPAL</p></td><td><p>35.154.881,62</p></td></tr><tr><td><p>AM</p></td><td><p>130270</p></td><td><p>MANICORÉ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>AM</p></td><td><p>130290</p></td><td><p>MAUÉS</p></td><td><p>MUNICIPAL</p></td><td><p>9.714.765,56</p></td></tr><tr><td><p>AM</p></td><td><p>130310</p></td><td><p>NOVA OLINDA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>AM</p></td><td><p>130340</p></td><td><p>PARINTINS</p></td><td><p>MUNICIPAL</p></td><td><p>14.470.639,30</p></td></tr><tr><td><p>AM</p></td><td><p>130353</p></td><td><p>PRESIDENTE FIGUEIREDO</p></td><td><p>MUNICIPAL</p></td><td><p>3.456.975,33</p></td></tr><tr><td><p>AM</p></td><td><p>130356</p></td><td><p>RIO PRETO DA EVA</p></td><td><p>MUNICIPAL</p></td><td><p>282.762,00</p></td></tr><tr><td><p>AM</p></td><td><p>130370</p></td><td><p>SANTO ANTÔNIO DO IÇÁ</p></td><td><p>MUNICIPAL</p></td><td><p>906.750,00</p></td></tr><tr><td><p>AM</p></td><td><p>130390</p></td><td><p>SÃO PAULO DE OLIVENÇA</p></td><td><p>MUNICIPAL</p></td><td><p>906.750,00</p></td></tr><tr><td><p>AM</p></td><td><p>130406</p></td><td><p>TABATINGA</p></td><td><p>MUNICIPAL</p></td><td><p>1.578.750,00</p></td></tr><tr><td><p>AM</p></td><td><p>130420</p></td><td><p>TEFÉ</p></td><td><p>MUNICIPAL</p></td><td><p>11.785.764,00</p></td></tr><tr><td><p>AM</p></td><td><p>130423</p></td><td><p>TONANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>906.750,00</p></td></tr><tr><td><p>AP</p></td><td><p>160000</p></td><td><p>AMAPÁ</p></td><td><p>TOTAL UF</p></td><td><p>119.011.513,13</p></td></tr><tr><td><p>AP</p></td><td><p>160000</p></td><td><p>AMAPÁ</p></td><td><p>ESTADUAL</p></td><td><p>108.718.263,54</p></td></tr><tr><td><p>AP</p></td><td><p>160005</p></td><td><p>SERRA DO NAVIO</p></td><td><p>MUNICIPAL</p></td><td><p>9.044,02</p></td></tr><tr><td><p>AP</p></td><td><p>160010</p></td><td><p>AMAPÁ</p></td><td><p>MUNICIPAL</p></td><td><p>17.021,34</p></td></tr><tr><td><p>AP</p></td><td><p>160015</p></td><td><p>PEDRA BRANCA DO AMAPARI</p></td><td><p>MUNICIPAL</p></td><td><p>24.157,93</p></td></tr><tr><td><p>AP</p></td><td><p>160020</p></td><td><p>CALÇOENE</p></td><td><p>MUNICIPAL</p></td><td><p>17.192,36</p></td></tr><tr><td><p>AP</p></td><td><p>160021</p></td><td><p>CUTIAS</p></td><td><p>MUNICIPAL</p></td><td><p>10.572,46</p></td></tr><tr><td><p>AP</p></td><td><p>160023</p></td><td><p>FERREIRA GOMES</p></td><td><p>MUNICIPAL</p></td><td><p>12.480,61</p></td></tr><tr><td><p>AP</p></td><td><p>160025</p></td><td><p>ITAUBAL</p></td><td><p>MUNICIPAL</p></td><td><p>9.631,49</p></td></tr><tr><td><p>AP</p></td><td><p>160027</p></td><td><p>LARANJAL DO JARI</p></td><td><p>MUNICIPAL</p></td><td><p>644.423,72</p></td></tr><tr><td><p>AP</p></td><td><p>160030</p></td><td><p>MACAPÁ</p></td><td><p>MUNICIPAL</p></td><td><p>6.306.033,84</p></td></tr><tr><td><p>AP</p></td><td><p>160050</p></td><td><p>OIAPOQUE</p></td><td><p>MUNICIPAL</p></td><td><p>43.978,45</p></td></tr><tr><td><p>AP</p></td><td><p>160053</p></td><td><p>PORTO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>857.386,56</p></td></tr><tr><td><p>AP</p></td><td><p>160055</p></td><td><p>PRACUÚBA</p></td><td><p>MUNICIPAL</p></td><td><p>8.658,22</p></td></tr><tr><td><p>AP</p></td><td><p>160060</p></td><td><p>SANTANA</p></td><td><p>MUNICIPAL</p></td><td><p>2.201.331,70</p></td></tr><tr><td><p>AP</p></td><td><p>160070</p></td><td><p>TARTARUGALZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>27.583,75</p></td></tr><tr><td><p>AP</p></td><td><p>160080</p></td><td><p>VITÓRIA DO JARI</p></td><td><p>MUNICIPAL</p></td><td><p>103.753,14</p></td></tr><tr><td><p>BA</p></td><td><p>290000</p></td><td><p>BAHIA</p></td><td><p>TOTAL UF</p></td><td><p>2.894.019.283,60</p></td></tr><tr><td><p>BA</p></td><td><p>290000</p></td><td><p>BAHIA</p></td><td><p>ESTADUAL</p></td><td><p>1.359.137.109,08</p></td></tr><tr><td><p>BA</p></td><td><p>290010</p></td><td><p>ABAÍRA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>290020</p></td><td><p>ABARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290060</p></td><td><p>AIQUARA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290070</p></td><td><p>ALAGOINHAS</p></td><td><p>MUNICIPAL</p></td><td><p>14.764.917,08</p></td></tr><tr><td><p>BA</p></td><td><p>290080</p></td><td><p>ALCOBAÇA</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>290100</p></td><td><p>AMARGOSA</p></td><td><p>MUNICIPAL</p></td><td><p>2.764.142,45</p></td></tr><tr><td><p>BA</p></td><td><p>290110</p></td><td><p>AMÉLIA RODRIGUES</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>290115</p></td><td><p>AMÉRICA DOURADA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290120</p></td><td><p>ANAGÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.082.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>290135</p></td><td><p>ANDORINHA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290140</p></td><td><p>ANGICAL</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290190</p></td><td><p>APORÁ</p></td><td><p>MUNICIPAL</p></td><td><p>507.432,56</p></td></tr><tr><td><p>BA</p></td><td><p>290195</p></td><td><p>APUAREMA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290200</p></td><td><p>ARACATU</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>290205</p></td><td><p>ARAÇAS</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290210</p></td><td><p>ARACI</p></td><td><p>MUNICIPAL</p></td><td><p>2.893.952,70</p></td></tr><tr><td><p>BA</p></td><td><p>290220</p></td><td><p>ARAMARI</p></td><td><p>MUNICIPAL</p></td><td><p>214.671,88</p></td></tr><tr><td><p>BA</p></td><td><p>290225</p></td><td><p>ARATACA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290230</p></td><td><p>ARATUÍPE</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290250</p></td><td><p>BAIANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>290270</p></td><td><p>BARRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.181.340,00</p></td></tr><tr><td><p>BA</p></td><td><p>290280</p></td><td><p>BARRA DA ESTIVA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>290290</p></td><td><p>BARRA DO CHOÇA</p></td><td><p>MUNICIPAL</p></td><td><p>2.868.843,13</p></td></tr><tr><td><p>BA</p></td><td><p>290300</p></td><td><p>BARRA DO MENDES</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290310</p></td><td><p>BARRA DO ROCHA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290320</p></td><td><p>BARREIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>48.917.505,14</p></td></tr><tr><td><p>BA</p></td><td><p>290323</p></td><td><p>BARRO ALTO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290327</p></td><td><p>BARROCAS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>290340</p></td><td><p>BELMONTE</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>290350</p></td><td><p>BELO CAMPO</p></td><td><p>MUNICIPAL</p></td><td><p>2.172.431,56</p></td></tr><tr><td><p>BA</p></td><td><p>290390</p></td><td><p>BOM JESUS DA LAPA</p></td><td><p>MUNICIPAL</p></td><td><p>13.278.367,73</p></td></tr><tr><td><p>BA</p></td><td><p>290400</p></td><td><p>BONINAL</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>290410</p></td><td><p>BOQUIRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.195.193,51</p></td></tr><tr><td><p>BA</p></td><td><p>290420</p></td><td><p>BOTUPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>290430</p></td><td><p>BREJÕES</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290440</p></td><td><p>BREJOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>290450</p></td><td><p>BROTAS DE MACAÚBAS</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>290460</p></td><td><p>BRUMADO</p></td><td><p>MUNICIPAL</p></td><td><p>9.067.044,10</p></td></tr><tr><td><p>BA</p></td><td><p>290475</p></td><td><p>BURITIRAMA</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>290485</p></td><td><p>CABACEIRAS DO PARAGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>290490</p></td><td><p>CACHOEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>290500</p></td><td><p>CACULÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.573.795,21</p></td></tr><tr><td><p>BA</p></td><td><p>290520</p></td><td><p>CAETITÉ</p></td><td><p>MUNICIPAL</p></td><td><p>8.647.487,82</p></td></tr><tr><td><p>BA</p></td><td><p>290530</p></td><td><p>CAFARNAUM</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290560</p></td><td><p>CAMACAN</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>290570</p></td><td><p>CAMAÇARI</p></td><td><p>MUNICIPAL</p></td><td><p>16.230.310,75</p></td></tr><tr><td><p>BA</p></td><td><p>290580</p></td><td><p>CAMAMU</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>290590</p></td><td><p>CAMPO ALEGRE DE LOURDES</p></td><td><p>MUNICIPAL</p></td><td><p>1.082.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>290600</p></td><td><p>CAMPO FORMOSO</p></td><td><p>MUNICIPAL</p></td><td><p>1.749.856,19</p></td></tr><tr><td><p>BA</p></td><td><p>290620</p></td><td><p>CANARANA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290630</p></td><td><p>CANAVIEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>2.544.026,08</p></td></tr><tr><td><p>BA</p></td><td><p>290650</p></td><td><p>CANDEIAS</p></td><td><p>MUNICIPAL</p></td><td><p>5.710.693,88</p></td></tr><tr><td><p>BA</p></td><td><p>290660</p></td><td><p>CANDIBA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290670</p></td><td><p>CÂNDIDO SALES</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>290680</p></td><td><p>CANSANÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>1.360.643,32</p></td></tr><tr><td><p>BA</p></td><td><p>290682</p></td><td><p>CANUDOS</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>290685</p></td><td><p>CAPELA DO ALTO ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>763.022,04</p></td></tr><tr><td><p>BA</p></td><td><p>290687</p></td><td><p>CAPIM GROSSO</p></td><td><p>MUNICIPAL</p></td><td><p>4.967.685,19</p></td></tr><tr><td><p>BA</p></td><td><p>290690</p></td><td><p>CARAVELAS</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>290710</p></td><td><p>CARINHANHA</p></td><td><p>MUNICIPAL</p></td><td><p>1.672.274,51</p></td></tr></table>
+| UF | IBGE | ESTADO/MUNICIPIO | GESTÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- |
+| AC | 120000 | ACRE | TOTAL UF | 202.923.554,12 |
+| AC | 120000 | ACRE | ESTADUAL | 198.195.231,69 |
+| AC | 120001 | ACRELÂNDIA | MUNICIPAL | 33.176,91 |
+| AC | 120010 | BRASILÉIA | MUNICIPAL | 339.660,00 |
+| AC | 120017 | CAPIXABA | MUNICIPAL | 339.660,00 |
+| AC | 120020 | CRUZEIRO DO SUL | MUNICIPAL | 1.525.204,61 |
+| AC | 120025 | EPITACIOLÂNDIA | MUNICIPAL | 339.660,00 |
+| AC | 120032 | JORDÃO | MUNICIPAL | 3.045,50 |
+| AC | 120033 | MÂNCIO LIMA | MUNICIPAL | 342.150,21 |
+| AC | 120035 | MARECHAL THAUMATURGO | MUNICIPAL | 331,98 |
+| AC | 120038 | PLÁCIDO DE CASTRO | MUNICIPAL | 6.320,23 |
+| AC | 120039 | PORTO WALTER | MUNICIPAL | 634,25 |
+| AC | 120040 | RIO BRANCO | MUNICIPAL | 1.798.478,74 |
+| AL | 270000 | ALAGOAS | TOTAL UF | 802.771.999,83 |
+| AL | 270000 | ALAGOAS | ESTADUAL | 204.509.725,77 |
+| AL | 270010 | ÁGUA BRANCA | MUNICIPAL | 492.498,20 |
+| AL | 270020 | ANADIA | MUNICIPAL | 982.628,15 |
+| AL | 270030 | ARAPIRACA | MUNICIPAL | 98.924.310,90 |
+| AL | 270040 | ATALAIA | MUNICIPAL | 3.587.584,44 |
+| AL | 270050 | BARRA DE SANTO ANTÔNIO | MUNICIPAL | 398.881,35 |
+| AL | 270060 | BARRA DE SÃO MIGUEL | MUNICIPAL | 165.591,80 |
+| AL | 270070 | BATALHA | MUNICIPAL | 1.844.181,02 |
+| AL | 270080 | BELÉM | MUNICIPAL | 106.139,92 |
+| AL | 270090 | BELO MONTE | MUNICIPAL | 186.473,08 |
+| AL | 270100 | BOCA DA MATA | MUNICIPAL | 1.468.633,73 |
+| AL | 270110 | BRANQUINHA | MUNICIPAL | 189.024,34 |
+| AL | 270120 | CACIMBINHAS | MUNICIPAL | 467.617,70 |
+| AL | 270130 | CAJUEIRO | MUNICIPAL | 856.066,93 |
+| AL | 270135 | CAMPESTRE | MUNICIPAL | 99.384,17 |
+| AL | 270140 | CAMPO ALEGRE | MUNICIPAL | 3.344.024,60 |
+| AL | 270150 | CAMPO GRANDE | MUNICIPAL | 86.853,40 |
+| AL | 270160 | CANAPI | MUNICIPAL | 691.374,77 |
+| AL | 270170 | CAPELA | MUNICIPAL | 1.468.607,33 |
+| AL | 270180 | CARNEIROS | MUNICIPAL | 105.716,54 |
+| AL | 270190 | CHÃ PRETA | MUNICIPAL | 197.069,11 |
+| AL | 270200 | COITÉ DO NÓIA | MUNICIPAL | 207.525,51 |
+| AL | 270210 | COLÔNIA LEOPOLDINA | MUNICIPAL | 2.124.881,75 |
+| AL | 270220 | COQUEIRO SECO | MUNICIPAL | 66.740,25 |
+| AL | 270230 | CORURIPE | MUNICIPAL | 18.914.299,60 |
+| AL | 270235 | CRAÍBAS | MUNICIPAL | 1.010.924,31 |
+| AL | 270240 | DELMIRO GOUVEIA | MUNICIPAL | 7.269.221,51 |
+| AL | 270250 | DOIS RIACHOS | MUNICIPAL | 153.964,98 |
+| AL | 270255 | ESTRELA DE ALAGOAS | MUNICIPAL | 370.203,91 |
+| AL | 270260 | FEIRA GRANDE | MUNICIPAL | 965.995,75 |
+| AL | 270270 | FELIZ DESERTO | MUNICIPAL | 52.620,22 |
+| AL | 270280 | FLEXEIRAS | MUNICIPAL | 487.815,50 |
+| AL | 270290 | GIRAU DO PONCIANO | MUNICIPAL | 2.212.613,45 |
+| AL | 270300 | IBATEGUARA | MUNICIPAL | 1.555.476,07 |
+| AL | 270310 | IGACI | MUNICIPAL | 418.224,51 |
+| AL | 270320 | IGREJA NOVA | MUNICIPAL | 981.013,50 |
+| AL | 270330 | INHAPI | MUNICIPAL | 1.215.099,58 |
+| AL | 270340 | JACARÉ DOS HOMENS | MUNICIPAL | 148.806,71 |
+| AL | 270350 | JACUÍPE | MUNICIPAL | 73.025,56 |
+| AL | 270360 | JAPARATINGA | MUNICIPAL | 122.703,83 |
+| AL | 270370 | JARAMATAIA | MUNICIPAL | 51.414,38 |
+| AL | 270375 | JEQUIÁ DA PRAIA | MUNICIPAL | 461.952,22 |
+| AL | 270380 | JOAQUIM GOMES | MUNICIPAL | 1.449.498,54 |
+| AL | 270390 | JUNDIÁ | MUNICIPAL | 112.312,78 |
+| AL | 270400 | JUNQUEIRO | MUNICIPAL | 2.542.024,63 |
+| AL | 270410 | LAGOA DA CANOA | MUNICIPAL | 1.795.251,62 |
+| AL | 270420 | LIMOEIRO DE ANADIA | MUNICIPAL | 1.125.138,19 |
+| AL | 270430 | MACEIÓ | MUNICIPAL | 279.769.345,22 |
+| AL | 270440 | MAJOR ISIDORO | MUNICIPAL | 1.238.707,03 |
+| AL | 270450 | MARAGOGI | MUNICIPAL | 3.808.329,56 |
+| AL | 270460 | MARAVILHA | MUNICIPAL | 209.181,04 |
+| AL | 270470 | MARECHAL DEODORO | MUNICIPAL | 4.308.829,47 |
+| AL | 270480 | MARIBONDO | MUNICIPAL | 217.346,84 |
+| AL | 270490 | MAR VERMELHO | MUNICIPAL | 26.709,03 |
+| AL | 270500 | MATA GRANDE | MUNICIPAL | 1.634.220,00 |
+| AL | 270510 | MATRIZ DE CAMARAGIBE | MUNICIPAL | 1.464.692,04 |
+| AL | 270520 | MESSIAS | MUNICIPAL | 559.334,02 |
+| AL | 270530 | MINADOR DO NEGRÃO | MUNICIPAL | 59.680,23 |
+| AL | 270540 | MONTEIRÓPOLIS | MUNICIPAL | 97.752,61 |
+| AL | 270550 | MURICI | MUNICIPAL | 2.367.453,49 |
+| AL | 270560 | NOVO LINO | MUNICIPAL | 439.170,02 |
+| AL | 270570 | OLHO D'ÁGUA DAS FLORES | MUNICIPAL | 1.048.654,96 |
+| AL | 270580 | OLHO D'ÁGUA DO CASADO | MUNICIPAL | 67.751,24 |
+| AL | 270590 | OLHO D'ÁGUA GRANDE | MUNICIPAL | 93.868,72 |
+| AL | 270600 | OLIVENÇA | MUNICIPAL | 121.395,01 |
+| AL | 270610 | OURO BRANCO | MUNICIPAL | 443.290,81 |
+| AL | 270620 | PALESTINA | MUNICIPAL | 68.883,81 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | MUNICIPAL | 27.869.350,92 |
+| AL | 270640 | PÃO DE AÇÚCAR | MUNICIPAL | 1.755.662,68 |
+| AL | 270642 | PARICONHA | MUNICIPAL | 131.661,16 |
+| AL | 270644 | PARIPUEIRA | MUNICIPAL | 216.997,02 |
+| AL | 270650 | PASSO DE CAMARAGIBE | MUNICIPAL | 669.424,83 |
+| AL | 270660 | PAULO JACINTO | MUNICIPAL | 316.731,46 |
+| AL | 270670 | PENEDO | MUNICIPAL | 18.073.667,12 |
+| AL | 270680 | PIAÇABUÇU | MUNICIPAL | 716.311,22 |
+| AL | 270690 | PILAR | MUNICIPAL | 1.895.972,23 |
+| AL | 270700 | PINDOBA | MUNICIPAL | 69.230,87 |
+| AL | 270710 | PIRANHAS | MUNICIPAL | 1.397.026,22 |
+| AL | 270720 | POÇO DAS TRINCHEIRAS | MUNICIPAL | 136.528,62 |
+| AL | 270730 | PORTO CALVO | MUNICIPAL | 2.321.755,15 |
+| AL | 270740 | PORTO DE PEDRAS | MUNICIPAL | 258.175,61 |
+| AL | 270750 | PORTO REAL DO COLÉGIO | MUNICIPAL | 1.200.321,20 |
+| AL | 270760 | QUEBRANGULO | MUNICIPAL | 991.630,28 |
+| AL | 270770 | RIO LARGO | MUNICIPAL | 2.845.444,14 |
+| AL | 270780 | ROTEIRO | MUNICIPAL | 84.053,29 |
+| AL | 270790 | SANTA LUZIA DO NORTE | MUNICIPAL | 60.778,20 |
+| AL | 270800 | SANTANA DO IPANEMA | MUNICIPAL | 31.945.142,57 |
+| AL | 270810 | SANTANA DO MUNDAÚ | MUNICIPAL | 146.604,93 |
+| AL | 270820 | SÃO BRÁS | MUNICIPAL | 410.959,61 |
+| AL | 270830 | SÃO JOSÉ DA LAJE | MUNICIPAL | 1.461.643,68 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | MUNICIPAL | 1.638.154,76 |
+| AL | 270850 | SÃO LUÍS DO QUITUNDE | MUNICIPAL | 1.779.635,10 |
+| AL | 270860 | SÃO MIGUEL DOS CAMPOS | MUNICIPAL | 18.831.313,83 |
+| AL | 270870 | SÃO MIGUEL DOS MILAGRES | MUNICIPAL | 137.674,93 |
+| AL | 270880 | SÃO SEBASTIÃO | MUNICIPAL | 1.910.778,62 |
+| AL | 270890 | SATUBA | MUNICIPAL | 474.880,47 |
+| AL | 270895 | SENADOR RUI PALMEIRA | MUNICIPAL | 321.570,06 |
+| AL | 270900 | TANQUE D'ARCA | MUNICIPAL | 98.332,40 |
+| AL | 270910 | TAQUARANA | MUNICIPAL | 766.543,10 |
+| AL | 270915 | TEOTÔNIO VILELA | MUNICIPAL | 3.336.466,07 |
+| AL | 270920 | TRAIPU | MUNICIPAL | 851.088,44 |
+| AL | 270930 | UNIÃO DOS PALMARES | MUNICIPAL | 8.568.047,85 |
+| AL | 270940 | VIÇOSA | MUNICIPAL | 4.976.709,93 |
+| AM | 130000 | AMAZONAS | TOTAL UF | 565.884.738,85 |
+| AM | 130000 | AMAZONAS | ESTADUAL | 429.849.821,74 |
+| AM | 130014 | APUÍ | MUNICIPAL | 339.660,00 |
+| AM | 130030 | AUTAZES | MUNICIPAL | 78.012,00 |
+| AM | 130060 | BENJAMIN CONSTANT | MUNICIPAL | 4.375.167,52 |
+| AM | 130080 | BORBA | MUNICIPAL | 4.202.054,53 |
+| AM | 130120 | COARI | MUNICIPAL | 6.319.584,10 |
+| AM | 130130 | CODAJÁS | MUNICIPAL | 339.660,00 |
+| AM | 130140 | EIRUNEPÉ | MUNICIPAL | 339.660,00 |
+| AM | 130160 | FONTE BOA | MUNICIPAL | 3.435.134,87 |
+| AM | 130165 | GUAJARÁ | MUNICIPAL | 339.660,00 |
+| AM | 130170 | HUMAITÁ | MUNICIPAL | 8.374.290,90 |
+| AM | 130185 | IRANDUBA | MUNICIPAL | 750.012,00 |
+| AM | 130190 | ITACOATIARA | MUNICIPAL | 13.403.182,48 |
+| AM | 130250 | MANACAPURU | MUNICIPAL | 13.555.070,90 |
+| AM | 130255 | MANAQUIRI | MUNICIPAL | 339.660,00 |
+| AM | 130260 | MANAUS | MUNICIPAL | 35.154.881,62 |
+| AM | 130270 | MANICORÉ | MUNICIPAL | 339.660,00 |
+| AM | 130290 | MAUÉS | MUNICIPAL | 9.714.765,56 |
+| AM | 130310 | NOVA OLINDA DO NORTE | MUNICIPAL | 339.660,00 |
+| AM | 130340 | PARINTINS | MUNICIPAL | 14.470.639,30 |
+| AM | 130353 | PRESIDENTE FIGUEIREDO | MUNICIPAL | 3.456.975,33 |
+| AM | 130356 | RIO PRETO DA EVA | MUNICIPAL | 282.762,00 |
+| AM | 130370 | SANTO ANTÔNIO DO IÇÁ | MUNICIPAL | 906.750,00 |
+| AM | 130390 | SÃO PAULO DE OLIVENÇA | MUNICIPAL | 906.750,00 |
+| AM | 130406 | TABATINGA | MUNICIPAL | 1.578.750,00 |
+| AM | 130420 | TEFÉ | MUNICIPAL | 11.785.764,00 |
+| AM | 130423 | TONANTINS | MUNICIPAL | 906.750,00 |
+| AP | 160000 | AMAPÁ | TOTAL UF | 119.011.513,13 |
+| AP | 160000 | AMAPÁ | ESTADUAL | 108.718.263,54 |
+| AP | 160005 | SERRA DO NAVIO | MUNICIPAL | 9.044,02 |
+| AP | 160010 | AMAPÁ | MUNICIPAL | 17.021,34 |
+| AP | 160015 | PEDRA BRANCA DO AMAPARI | MUNICIPAL | 24.157,93 |
+| AP | 160020 | CALÇOENE | MUNICIPAL | 17.192,36 |
+| AP | 160021 | CUTIAS | MUNICIPAL | 10.572,46 |
+| AP | 160023 | FERREIRA GOMES | MUNICIPAL | 12.480,61 |
+| AP | 160025 | ITAUBAL | MUNICIPAL | 9.631,49 |
+| AP | 160027 | LARANJAL DO JARI | MUNICIPAL | 644.423,72 |
+| AP | 160030 | MACAPÁ | MUNICIPAL | 6.306.033,84 |
+| AP | 160050 | OIAPOQUE | MUNICIPAL | 43.978,45 |
+| AP | 160053 | PORTO GRANDE | MUNICIPAL | 857.386,56 |
+| AP | 160055 | PRACUÚBA | MUNICIPAL | 8.658,22 |
+| AP | 160060 | SANTANA | MUNICIPAL | 2.201.331,70 |
+| AP | 160070 | TARTARUGALZINHO | MUNICIPAL | 27.583,75 |
+| AP | 160080 | VITÓRIA DO JARI | MUNICIPAL | 103.753,14 |
+| BA | 290000 | BAHIA | TOTAL UF | 2.894.019.283,60 |
+| BA | 290000 | BAHIA | ESTADUAL | 1.359.137.109,08 |
+| BA | 290010 | ABAÍRA | MUNICIPAL | 339.660,00 |
+| BA | 290020 | ABARÉ | MUNICIPAL | 157.500,00 |
+| BA | 290060 | AIQUARA | MUNICIPAL | 157.500,00 |
+| BA | 290070 | ALAGOINHAS | MUNICIPAL | 14.764.917,08 |
+| BA | 290080 | ALCOBAÇA | MUNICIPAL | 497.160,00 |
+| BA | 290100 | AMARGOSA | MUNICIPAL | 2.764.142,45 |
+| BA | 290110 | AMÉLIA RODRIGUES | MUNICIPAL | 339.660,00 |
+| BA | 290115 | AMÉRICA DOURADA | MUNICIPAL | 157.500,00 |
+| BA | 290120 | ANAGÉ | MUNICIPAL | 1.082.688,00 |
+| BA | 290135 | ANDORINHA | MUNICIPAL | 157.500,00 |
+| BA | 290140 | ANGICAL | MUNICIPAL | 157.500,00 |
+| BA | 290190 | APORÁ | MUNICIPAL | 507.432,56 |
+| BA | 290195 | APUAREMA | MUNICIPAL | 157.500,00 |
+| BA | 290200 | ARACATU | MUNICIPAL | 339.660,00 |
+| BA | 290205 | ARAÇAS | MUNICIPAL | 157.500,00 |
+| BA | 290210 | ARACI | MUNICIPAL | 2.893.952,70 |
+| BA | 290220 | ARAMARI | MUNICIPAL | 214.671,88 |
+| BA | 290225 | ARATACA | MUNICIPAL | 157.500,00 |
+| BA | 290230 | ARATUÍPE | MUNICIPAL | 157.500,00 |
+| BA | 290250 | BAIANÓPOLIS | MUNICIPAL | 263.028,00 |
+| BA | 290270 | BARRA | MUNICIPAL | 1.181.340,00 |
+| BA | 290280 | BARRA DA ESTIVA | MUNICIPAL | 339.660,00 |
+| BA | 290290 | BARRA DO CHOÇA | MUNICIPAL | 2.868.843,13 |
+| BA | 290300 | BARRA DO MENDES | MUNICIPAL | 157.500,00 |
+| BA | 290310 | BARRA DO ROCHA | MUNICIPAL | 157.500,00 |
+| BA | 290320 | BARREIRAS | MUNICIPAL | 48.917.505,14 |
+| BA | 290323 | BARRO ALTO | MUNICIPAL | 157.500,00 |
+| BA | 290327 | BARROCAS | MUNICIPAL | 339.660,00 |
+| BA | 290340 | BELMONTE | MUNICIPAL | 497.160,00 |
+| BA | 290350 | BELO CAMPO | MUNICIPAL | 2.172.431,56 |
+| BA | 290390 | BOM JESUS DA LAPA | MUNICIPAL | 13.278.367,73 |
+| BA | 290400 | BONINAL | MUNICIPAL | 339.660,00 |
+| BA | 290410 | BOQUIRA | MUNICIPAL | 1.195.193,51 |
+| BA | 290420 | BOTUPORÃ | MUNICIPAL | 497.160,00 |
+| BA | 290430 | BREJÕES | MUNICIPAL | 157.500,00 |
+| BA | 290440 | BREJOLÂNDIA | MUNICIPAL | 263.028,00 |
+| BA | 290450 | BROTAS DE MACAÚBAS | MUNICIPAL | 263.028,00 |
+| BA | 290460 | BRUMADO | MUNICIPAL | 9.067.044,10 |
+| BA | 290475 | BURITIRAMA | MUNICIPAL | 263.028,00 |
+| BA | 290485 | CABACEIRAS DO PARAGUAÇU | MUNICIPAL | 497.160,00 |
+| BA | 290490 | CACHOEIRA | MUNICIPAL | 497.160,00 |
+| BA | 290500 | CACULÉ | MUNICIPAL | 1.573.795,21 |
+| BA | 290520 | CAETITÉ | MUNICIPAL | 8.647.487,82 |
+| BA | 290530 | CAFARNAUM | MUNICIPAL | 157.500,00 |
+| BA | 290560 | CAMACAN | MUNICIPAL | 339.660,00 |
+| BA | 290570 | CAMAÇARI | MUNICIPAL | 16.230.310,75 |
+| BA | 290580 | CAMAMU | MUNICIPAL | 339.660,00 |
+| BA | 290590 | CAMPO ALEGRE DE LOURDES | MUNICIPAL | 1.082.688,00 |
+| BA | 290600 | CAMPO FORMOSO | MUNICIPAL | 1.749.856,19 |
+| BA | 290620 | CANARANA | MUNICIPAL | 157.500,00 |
+| BA | 290630 | CANAVIEIRAS | MUNICIPAL | 2.544.026,08 |
+| BA | 290650 | CANDEIAS | MUNICIPAL | 5.710.693,88 |
+| BA | 290660 | CANDIBA | MUNICIPAL | 157.500,00 |
+| BA | 290670 | CÂNDIDO SALES | MUNICIPAL | 602.688,00 |
+| BA | 290680 | CANSANÇÃO | MUNICIPAL | 1.360.643,32 |
+| BA | 290682 | CANUDOS | MUNICIPAL | 497.160,00 |
+| BA | 290685 | CAPELA DO ALTO ALEGRE | MUNICIPAL | 763.022,04 |
+| BA | 290687 | CAPIM GROSSO | MUNICIPAL | 4.967.685,19 |
+| BA | 290690 | CARAVELAS | MUNICIPAL | 497.160,00 |
+| BA | 290710 | CARINHANHA | MUNICIPAL | 1.672.274,51 |
 
-<table><tr></tr><tr><td><p>BA</p></td><td><p>290720</p></td><td><p>CASA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>290730</p></td><td><p>CASTRO ALVES</p></td><td><p>MUNICIPAL</p></td><td><p>496.860,00</p></td></tr><tr><td><p>BA</p></td><td><p>290750</p></td><td><p>CATU</p></td><td><p>MUNICIPAL</p></td><td><p>3.994.830,26</p></td></tr><tr><td><p>BA</p></td><td><p>290760</p></td><td><p>CENTRAL</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290770</p></td><td><p>CHORROCHÓ</p></td><td><p>MUNICIPAL</p></td><td><p>619.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290780</p></td><td><p>CÍCERO DANTAS</p></td><td><p>MUNICIPAL</p></td><td><p>2.251.522,24</p></td></tr><tr><td><p>BA</p></td><td><p>290790</p></td><td><p>CIPÓ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>290800</p></td><td><p>COARACI</p></td><td><p>MUNICIPAL</p></td><td><p>2.619.965,09</p></td></tr><tr><td><p>BA</p></td><td><p>290810</p></td><td><p>COCOS</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>290820</p></td><td><p>CONCEIÇÃO DA FEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.045.708,23</p></td></tr><tr><td><p>BA</p></td><td><p>290830</p></td><td><p>CONCEIÇÃO DO ALMEIDA</p></td><td><p>MUNICIPAL</p></td><td><p>1.998.764,47</p></td></tr><tr><td><p>BA</p></td><td><p>290840</p></td><td><p>CONCEIÇÃO DO COITÉ</p></td><td><p>MUNICIPAL</p></td><td><p>699.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>290850</p></td><td><p>CONCEIÇÃO DO JACUÍPE</p></td><td><p>MUNICIPAL</p></td><td><p>2.365.047,74</p></td></tr><tr><td><p>BA</p></td><td><p>290860</p></td><td><p>CONDE</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>290870</p></td><td><p>CONDEÚBA</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>290890</p></td><td><p>CORAÇÃO DE MARIA</p></td><td><p>MUNICIPAL</p></td><td><p>483.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>290910</p></td><td><p>CORIBE</p></td><td><p>MUNICIPAL</p></td><td><p>931.372,01</p></td></tr><tr><td><p>BA</p></td><td><p>290920</p></td><td><p>CORONEL JOÃO SÁ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>290930</p></td><td><p>CORRENTINA</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>290940</p></td><td><p>COTEGIPE</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>290960</p></td><td><p>CRISÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>1.349.963,56</p></td></tr><tr><td><p>BA</p></td><td><p>290970</p></td><td><p>CRISTÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>290980</p></td><td><p>CRUZ DAS ALMAS</p></td><td><p>MUNICIPAL</p></td><td><p>7.814.880,83</p></td></tr><tr><td><p>BA</p></td><td><p>290990</p></td><td><p>CURAÇÁ</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>291000</p></td><td><p>DÁRIO MEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291005</p></td><td><p>DIAS D'ÁVILA</p></td><td><p>MUNICIPAL</p></td><td><p>6.088.743,47</p></td></tr><tr><td><p>BA</p></td><td><p>291010</p></td><td><p>DOM BASÍLIO</p></td><td><p>MUNICIPAL</p></td><td><p>637.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291040</p></td><td><p>ENCRUZILHADA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>291050</p></td><td><p>ENTRE RIOS</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>291060</p></td><td><p>ESPLANADA</p></td><td><p>MUNICIPAL</p></td><td><p>959.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>291070</p></td><td><p>EUCLIDES DA CUNHA</p></td><td><p>MUNICIPAL</p></td><td><p>5.725.471,76</p></td></tr><tr><td><p>BA</p></td><td><p>291072</p></td><td><p>EUNÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>15.406.847,17</p></td></tr><tr><td><p>BA</p></td><td><p>291077</p></td><td><p>FEIRA DA MATA</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>291080</p></td><td><p>FEIRA DE SANTANA</p></td><td><p>MUNICIPAL</p></td><td><p>95.676.944,05</p></td></tr><tr><td><p>BA</p></td><td><p>291085</p></td><td><p>FILADÉLFIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.030.768,63</p></td></tr><tr><td><p>BA</p></td><td><p>291110</p></td><td><p>FORMOSA DO RIO PRETO</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>291120</p></td><td><p>GANDU</p></td><td><p>MUNICIPAL</p></td><td><p>3.688.078,81</p></td></tr><tr><td><p>BA</p></td><td><p>291140</p></td><td><p>GLÓRIA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291160</p></td><td><p>GOVERNADOR MANGABEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.419.046,08</p></td></tr><tr><td><p>BA</p></td><td><p>291165</p></td><td><p>GUAJERU</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291170</p></td><td><p>GUANAMBI</p></td><td><p>MUNICIPAL</p></td><td><p>13.790.530,91</p></td></tr><tr><td><p>BA</p></td><td><p>291180</p></td><td><p>GUARATINGA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291190</p></td><td><p>IAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>1.876.259,56</p></td></tr><tr><td><p>BA</p></td><td><p>291200</p></td><td><p>IBIASSUCÊ</p></td><td><p>MUNICIPAL</p></td><td><p>1.255.444,44</p></td></tr><tr><td><p>BA</p></td><td><p>291210</p></td><td><p>IBICARAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>1.886.015,91</p></td></tr><tr><td><p>BA</p></td><td><p>291220</p></td><td><p>IBICOARA</p></td><td><p>MUNICIPAL</p></td><td><p>497.100,00</p></td></tr><tr><td><p>BA</p></td><td><p>291240</p></td><td><p>IBIPEBA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291250</p></td><td><p>IBIPITANGA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291270</p></td><td><p>IBIRAPITANGA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>291280</p></td><td><p>IBIRAPUÃ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291290</p></td><td><p>IBIRATAIA</p></td><td><p>MUNICIPAL</p></td><td><p>4.043.993,27</p></td></tr><tr><td><p>BA</p></td><td><p>291310</p></td><td><p>IBITITÁ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291320</p></td><td><p>IBOTIRAMA</p></td><td><p>MUNICIPAL</p></td><td><p>3.004.960,61</p></td></tr><tr><td><p>BA</p></td><td><p>291340</p></td><td><p>IGAPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>291350</p></td><td><p>IGUAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>291360</p></td><td><p>ILHÉUS</p></td><td><p>MUNICIPAL</p></td><td><p>34.369.369,91</p></td></tr><tr><td><p>BA</p></td><td><p>291370</p></td><td><p>INHAMBUPE</p></td><td><p>MUNICIPAL</p></td><td><p>2.105.827,51</p></td></tr><tr><td><p>BA</p></td><td><p>291380</p></td><td><p>IPECAETÁ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>291390</p></td><td><p>IPIAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>959.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>291400</p></td><td><p>IPIRÁ</p></td><td><p>MUNICIPAL</p></td><td><p>5.374.889,88</p></td></tr><tr><td><p>BA</p></td><td><p>291410</p></td><td><p>IPUPIARA</p></td><td><p>MUNICIPAL</p></td><td><p>841.680,00</p></td></tr><tr><td><p>BA</p></td><td><p>291420</p></td><td><p>IRAJUBA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>291430</p></td><td><p>IRAMAIA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291440</p></td><td><p>IRAQUARA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>291450</p></td><td><p>IRARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1.364.450,45</p></td></tr><tr><td><p>BA</p></td><td><p>291460</p></td><td><p>IRECÊ</p></td><td><p>MUNICIPAL</p></td><td><p>11.410.578,00</p></td></tr><tr><td><p>BA</p></td><td><p>291465</p></td><td><p>ITABELA</p></td><td><p>MUNICIPAL</p></td><td><p>3.033.292,94</p></td></tr><tr><td><p>BA</p></td><td><p>291470</p></td><td><p>ITABERABA</p></td><td><p>MUNICIPAL</p></td><td><p>13.853.174,86</p></td></tr><tr><td><p>BA</p></td><td><p>291480</p></td><td><p>ITABUNA</p></td><td><p>MUNICIPAL</p></td><td><p>104.879.797,50</p></td></tr><tr><td><p>BA</p></td><td><p>291490</p></td><td><p>ITACARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.389.141,60</p></td></tr><tr><td><p>BA</p></td><td><p>291500</p></td><td><p>ITAETÉ</p></td><td><p>MUNICIPAL</p></td><td><p>339.600,00</p></td></tr><tr><td><p>BA</p></td><td><p>291530</p></td><td><p>ITAGIMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291535</p></td><td><p>ITAGUAÇU DA BAHIA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291550</p></td><td><p>ITAJUÍPE</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>291560</p></td><td><p>ITAMARAJU</p></td><td><p>MUNICIPAL</p></td><td><p>10.117.221,97</p></td></tr><tr><td><p>BA</p></td><td><p>291580</p></td><td><p>ITAMBÉ</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>291590</p></td><td><p>ITANAGRA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291600</p></td><td><p>ITANHÉM</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>291610</p></td><td><p>ITAPARICA</p></td><td><p>MUNICIPAL</p></td><td><p>819.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>291630</p></td><td><p>ITAPEBI</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291640</p></td><td><p>ITAPETINGA</p></td><td><p>MUNICIPAL</p></td><td><p>15.348.705,22</p></td></tr><tr><td><p>BA</p></td><td><p>291650</p></td><td><p>ITAPICURU</p></td><td><p>MUNICIPAL</p></td><td><p>1.935.118,12</p></td></tr><tr><td><p>BA</p></td><td><p>291685</p></td><td><p>ITATIM</p></td><td><p>MUNICIPAL</p></td><td><p>628.969,66</p></td></tr><tr><td><p>BA</p></td><td><p>291700</p></td><td><p>ITIÚBA</p></td><td><p>MUNICIPAL</p></td><td><p>2.901.480,93</p></td></tr><tr><td><p>BA</p></td><td><p>291710</p></td><td><p>ITORORÓ</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>291720</p></td><td><p>ITUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291730</p></td><td><p>ITUBERÁ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>291733</p></td><td><p>IUIÚ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291735</p></td><td><p>JABORANDI</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>291740</p></td><td><p>JACARACI</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291750</p></td><td><p>JACOBINA</p></td><td><p>MUNICIPAL</p></td><td><p>14.671.391,68</p></td></tr><tr><td><p>BA</p></td><td><p>291760</p></td><td><p>JAGUAQUARA</p></td><td><p>MUNICIPAL</p></td><td><p>3.792.668,50</p></td></tr><tr><td><p>BA</p></td><td><p>291770</p></td><td><p>JAGUARARI</p></td><td><p>MUNICIPAL</p></td><td><p>1.737.373,79</p></td></tr><tr><td><p>BA</p></td><td><p>291780</p></td><td><p>JAGUARIPE</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291800</p></td><td><p>JEQUIÉ</p></td><td><p>MUNICIPAL</p></td><td><p>16.082.055,11</p></td></tr><tr><td><p>BA</p></td><td><p>291810</p></td><td><p>JEREMOABO</p></td><td><p>MUNICIPAL</p></td><td><p>6.278.593,08</p></td></tr><tr><td><p>BA</p></td><td><p>291820</p></td><td><p>JIQUIRIÇÁ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291835</p></td><td><p>JOÃO DOURADO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291840</p></td><td><p>JUAZEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>65.030.977,27</p></td></tr><tr><td><p>BA</p></td><td><p>291850</p></td><td><p>JUSSARA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291860</p></td><td><p>JUSSIAPE</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291870</p></td><td><p>LAFAIETE COUTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291880</p></td><td><p>LAJE</p></td><td><p>MUNICIPAL</p></td><td><p>2.695.759,62</p></td></tr><tr><td><p>BA</p></td><td><p>291890</p></td><td><p>LAJEDÃO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291915</p></td><td><p>LAPÃO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291920</p></td><td><p>LAURO DE FREITAS</p></td><td><p>MUNICIPAL</p></td><td><p>11.299.485,65</p></td></tr><tr><td><p>BA</p></td><td><p>291950</p></td><td><p>LIVRAMENTO DE NOSSA SENHORA</p></td><td><p>MUNICIPAL</p></td><td><p>5.187.232,02</p></td></tr><tr><td><p>BA</p></td><td><p>291955</p></td><td><p>LUÍS EDUARDO MAGALHÃES</p></td><td><p>MUNICIPAL</p></td><td><p>5.789.836,99</p></td></tr><tr><td><p>BA</p></td><td><p>291970</p></td><td><p>MACARANI</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>291980</p></td><td><p>MACAÚBAS</p></td><td><p>MUNICIPAL</p></td><td><p>7.322.778,30</p></td></tr><tr><td><p>BA</p></td><td><p>291990</p></td><td><p>MACURURÉ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>291992</p></td><td><p>MADRE DE DEUS</p></td><td><p>MUNICIPAL</p></td><td><p>3.107.297,34</p></td></tr><tr><td><p>BA</p></td><td><p>291995</p></td><td><p>MAETINGA</p></td><td><p>MUNICIPAL</p></td><td><p>817.713,89</p></td></tr><tr><td><p>BA</p></td><td><p>292010</p></td><td><p>MAIRI</p></td><td><p>MUNICIPAL</p></td><td><p>905.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>292020</p></td><td><p>MALHADA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292030</p></td><td><p>MALHADA DE PEDRAS</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292040</p></td><td><p>MANOEL VITORINO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292045</p></td><td><p>MANSIDÃO</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>292050</p></td><td><p>MARACÁS</p></td><td><p>MUNICIPAL</p></td><td><p>2.240.641,67</p></td></tr><tr><td><p>BA</p></td><td><p>292060</p></td><td><p>MARAGOGIPE</p></td><td><p>MUNICIPAL</p></td><td><p>2.208.510,31</p></td></tr><tr><td><p>BA</p></td><td><p>292100</p></td><td><p>MATA DE SÃO JOÃO</p></td><td><p>MUNICIPAL</p></td><td><p>3.008.453,06</p></td></tr><tr><td><p>BA</p></td><td><p>292105</p></td><td><p>MATINA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292110</p></td><td><p>MEDEIROS NETO</p></td><td><p>MUNICIPAL</p></td><td><p>2.287.152,96</p></td></tr><tr><td><p>BA</p></td><td><p>292120</p></td><td><p>MIGUEL CALMON</p></td><td><p>MUNICIPAL</p></td><td><p>747.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292130</p></td><td><p>MILAGRES</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292140</p></td><td><p>MIRANGABA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292150</p></td><td><p>MONTE SANTO</p></td><td><p>MUNICIPAL</p></td><td><p>2.881.331,08</p></td></tr><tr><td><p>BA</p></td><td><p>292160</p></td><td><p>MORPARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>292170</p></td><td><p>MORRO DO CHAPÉU</p></td><td><p>MUNICIPAL</p></td><td><p>5.207.063,03</p></td></tr><tr><td><p>BA</p></td><td><p>292190</p></td><td><p>MUCUGÊ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292200</p></td><td><p>MUCURI</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>292205</p></td><td><p>MULUNGU DO MORRO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292225</p></td><td><p>MUQUÉM DE SÃO FRANCISCO</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>292230</p></td><td><p>MURITIBA</p></td><td><p>MUNICIPAL</p></td><td><p>2.551.118,27</p></td></tr><tr><td><p>BA</p></td><td><p>292240</p></td><td><p>MUTUÍPE</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292250</p></td><td><p>NAZARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>292265</p></td><td><p>NORDESTINA</p></td><td><p>MUNICIPAL</p></td><td><p>420.650,86</p></td></tr><tr><td><p>BA</p></td><td><p>292280</p></td><td><p>NOVA ITARANA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292290</p></td><td><p>NOVA SOURE</p></td><td><p>MUNICIPAL</p></td><td><p>852.440,61</p></td></tr><tr><td><p>BA</p></td><td><p>292300</p></td><td><p>NOVA VIÇOSA</p></td><td><p>MUNICIPAL</p></td><td><p>2.647.223,69</p></td></tr><tr><td><p>BA</p></td><td><p>292310</p></td><td><p>OLINDINA</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>292320</p></td><td><p>OLIVEIRA DOS BREJINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>292340</p></td><td><p>PALMAS DE MONTE ALTO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292350</p></td><td><p>PALMEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292360</p></td><td><p>PARAMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>7.423.375,53</p></td></tr><tr><td><p>BA</p></td><td><p>292370</p></td><td><p>PARATINGA</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>292380</p></td><td><p>PARIPIRANGA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292400</p></td><td><p>PAULO AFONSO</p></td><td><p>MUNICIPAL</p></td><td><p>16.871.430,50</p></td></tr><tr><td><p>BA</p></td><td><p>292420</p></td><td><p>PEDRO ALEXANDRE</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292430</p></td><td><p>PIATÃ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292440</p></td><td><p>PILÃO ARCADO</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>292450</p></td><td><p>PINDAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292460</p></td><td><p>PINDOBAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>1.916.507,93</p></td></tr><tr><td><p>BA</p></td><td><p>292490</p></td><td><p>PLANALTINO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292500</p></td><td><p>PLANALTO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292510</p></td><td><p>POÇÕES</p></td><td><p>MUNICIPAL</p></td><td><p>3.314.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>292520</p></td><td><p>POJUCA</p></td><td><p>MUNICIPAL</p></td><td><p>3.305.418,04</p></td></tr><tr><td><p>BA</p></td><td><p>292525</p></td><td><p>PONTO NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>292530</p></td><td><p>PORTO SEGURO</p></td><td><p>MUNICIPAL</p></td><td><p>17.281.124,00</p></td></tr><tr><td><p>BA</p></td><td><p>292550</p></td><td><p>PRADO</p></td><td><p>MUNICIPAL</p></td><td><p>3.983.260,35</p></td></tr><tr><td><p>BA</p></td><td><p>292560</p></td><td><p>PRESIDENTE DUTRA</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>292570</p></td><td><p>PRESIDENTE JÂNIO QUADROS</p></td><td><p>MUNICIPAL</p></td><td><p>636.097,54</p></td></tr><tr><td><p>BA</p></td><td><p>292575</p></td><td><p>PRESIDENTE TANCREDO NEVES</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292580</p></td><td><p>QUEIMADAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.594.785,24</p></td></tr><tr><td><p>BA</p></td><td><p>292590</p></td><td><p>QUIJINGUE</p></td><td><p>MUNICIPAL</p></td><td><p>1.389.698,04</p></td></tr><tr><td><p>BA</p></td><td><p>292595</p></td><td><p>RAFAEL JAMBEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292600</p></td><td><p>REMANSO</p></td><td><p>MUNICIPAL</p></td><td><p>1.064.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>292620</p></td><td><p>RIACHÃO DAS NEVES</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>292630</p></td><td><p>RIACHÃO DO JACUÍPE</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292640</p></td><td><p>RIACHO DE SANTANA</p></td><td><p>MUNICIPAL</p></td><td><p>977.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>292670</p></td><td><p>RIO DE CONTAS</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292680</p></td><td><p>RIO DO ANTÔNIO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292690</p></td><td><p>RIO DO PIRES</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292700</p></td><td><p>RIO REAL</p></td><td><p>MUNICIPAL</p></td><td><p>2.532.399,06</p></td></tr><tr><td><p>BA</p></td><td><p>292710</p></td><td><p>RODELAS</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292720</p></td><td><p>RUY BARBOSA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292730</p></td><td><p>SALINAS DA MARGARIDA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>MUNICIPAL</p></td><td><p>470.090.817,66</p></td></tr><tr><td><p>BA</p></td><td><p>292750</p></td><td><p>SANTA BÁRBARA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292760</p></td><td><p>SANTA BRÍGIDA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292770</p></td><td><p>SANTA CRUZ CABRÁLIA</p></td><td><p>MUNICIPAL</p></td><td><p>2.107.570,11</p></td></tr><tr><td><p>BA</p></td><td><p>292790</p></td><td><p>SANTA INÊS</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292800</p></td><td><p>SANTALUZ</p></td><td><p>MUNICIPAL</p></td><td><p>4.524.964,74</p></td></tr><tr><td><p>BA</p></td><td><p>292810</p></td><td><p>SANTA MARIA DA VITÓRIA</p></td><td><p>MUNICIPAL</p></td><td><p>8.056.349,39</p></td></tr><tr><td><p>BA</p></td><td><p>292820</p></td><td><p>SANTANA</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>292840</p></td><td><p>SANTA RITA DE CÁSSIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.661.340,00</p></td></tr><tr><td><p>BA</p></td><td><p>292850</p></td><td><p>SANTA TERESINHA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>292860</p></td><td><p>SANTO AMARO</p></td><td><p>MUNICIPAL</p></td><td><p>6.207.689,15</p></td></tr><tr><td><p>BA</p></td><td><p>292870</p></td><td><p>SANTO ANTÔNIO DE JESUS</p></td><td><p>MUNICIPAL</p></td><td><p>7.921.120,88</p></td></tr><tr><td><p>BA</p></td><td><p>292880</p></td><td><p>SANTO ESTÊVÃO</p></td><td><p>MUNICIPAL</p></td><td><p>2.424.998,96</p></td></tr><tr><td><p>BA</p></td><td><p>292890</p></td><td><p>SÃO DESIDÉRIO</p></td><td><p>MUNICIPAL</p></td><td><p>1.112.447,78</p></td></tr><tr><td><p>BA</p></td><td><p>292895</p></td><td><p>SÃO DOMINGOS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292900</p></td><td><p>SÃO FÉLIX</p></td><td><p>MUNICIPAL</p></td><td><p>12.032.091,49</p></td></tr><tr><td><p>BA</p></td><td><p>292905</p></td><td><p>SÃO FÉLIX DO CORIBE</p></td><td><p>MUNICIPAL</p></td><td><p>1.185.659,79</p></td></tr><tr><td><p>BA</p></td><td><p>292910</p></td><td><p>SÃO FELIPE</p></td><td><p>MUNICIPAL</p></td><td><p>1.604.653,72</p></td></tr><tr><td><p>BA</p></td><td><p>292920</p></td><td><p>SÃO FRANCISCO DO CONDE</p></td><td><p>MUNICIPAL</p></td><td><p>1.013.705,99</p></td></tr><tr><td><p>BA</p></td><td><p>292930</p></td><td><p>SÃO GONÇALO DOS CAMPOS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292950</p></td><td><p>SÃO SEBASTIÃO DO PASSÉ</p></td><td><p>MUNICIPAL</p></td><td><p>3.436.471,00</p></td></tr><tr><td><p>BA</p></td><td><p>292960</p></td><td><p>SAPEAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>2.171.860,13</p></td></tr><tr><td><p>BA</p></td><td><p>292970</p></td><td><p>SÁTIRO DIAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.083.212,34</p></td></tr><tr><td><p>BA</p></td><td><p>292980</p></td><td><p>SAÚDE</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>292990</p></td><td><p>SEABRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.539.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>293000</p></td><td><p>SEBASTIÃO LARANJEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>485.000,11</p></td></tr><tr><td><p>BA</p></td><td><p>293010</p></td><td><p>SENHOR DO BONFIM</p></td><td><p>MUNICIPAL</p></td><td><p>10.854.058,64</p></td></tr><tr><td><p>BA</p></td><td><p>293015</p></td><td><p>SERRA DO RAMALHO</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>293020</p></td><td><p>SENTO SÉ</p></td><td><p>MUNICIPAL</p></td><td><p>2.047.179,45</p></td></tr><tr><td><p>BA</p></td><td><p>293030</p></td><td><p>SERRA DOURADA</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>293050</p></td><td><p>SERRINHA</p></td><td><p>MUNICIPAL</p></td><td><p>9.811.978,44</p></td></tr><tr><td><p>BA</p></td><td><p>293060</p></td><td><p>SERROLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>293070</p></td><td><p>SIMÕES FILHO</p></td><td><p>MUNICIPAL</p></td><td><p>9.237.168,58</p></td></tr><tr><td><p>BA</p></td><td><p>293075</p></td><td><p>SÍTIO DO MATO</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>293077</p></td><td><p>SOBRADINHO</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>BA</p></td><td><p>293080</p></td><td><p>SOUTO SOARES</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>293090</p></td><td><p>TABOCAS DO BREJO VELHO</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>293100</p></td><td><p>TANHAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>293105</p></td><td><p>TANQUE NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>293130</p></td><td><p>TAPIRAMUTÁ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>293135</p></td><td><p>TEIXEIRA DE FREITAS</p></td><td><p>MUNICIPAL</p></td><td><p>46.977.120,67</p></td></tr><tr><td><p>BA</p></td><td><p>293150</p></td><td><p>TEOFILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>293160</p></td><td><p>TEOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>293180</p></td><td><p>TREMEDAL</p></td><td><p>MUNICIPAL</p></td><td><p>339.663,00</p></td></tr><tr><td><p>BA</p></td><td><p>293190</p></td><td><p>TUCANO</p></td><td><p>MUNICIPAL</p></td><td><p>2.345.665,50</p></td></tr><tr><td><p>BA</p></td><td><p>293200</p></td><td><p>UAUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr></table>
+| BA | 290720 | CASA NOVA | MUNICIPAL | 602.688,00 |
+| --- | --- | --- | --- | --- |
+| BA | 290730 | CASTRO ALVES | MUNICIPAL | 496.860,00 |
+| BA | 290750 | CATU | MUNICIPAL | 3.994.830,26 |
+| BA | 290760 | CENTRAL | MUNICIPAL | 157.500,00 |
+| BA | 290770 | CHORROCHÓ | MUNICIPAL | 619.500,00 |
+| BA | 290780 | CÍCERO DANTAS | MUNICIPAL | 2.251.522,24 |
+| BA | 290790 | CIPÓ | MUNICIPAL | 339.660,00 |
+| BA | 290800 | COARACI | MUNICIPAL | 2.619.965,09 |
+| BA | 290810 | COCOS | MUNICIPAL | 602.688,00 |
+| BA | 290820 | CONCEIÇÃO DA FEIRA | MUNICIPAL | 1.045.708,23 |
+| BA | 290830 | CONCEIÇÃO DO ALMEIDA | MUNICIPAL | 1.998.764,47 |
+| BA | 290840 | CONCEIÇÃO DO COITÉ | MUNICIPAL | 699.660,00 |
+| BA | 290850 | CONCEIÇÃO DO JACUÍPE | MUNICIPAL | 2.365.047,74 |
+| BA | 290860 | CONDE | MUNICIPAL | 157.500,00 |
+| BA | 290870 | CONDEÚBA | MUNICIPAL | 602.688,00 |
+| BA | 290890 | CORAÇÃO DE MARIA | MUNICIPAL | 483.660,00 |
+| BA | 290910 | CORIBE | MUNICIPAL | 931.372,01 |
+| BA | 290920 | CORONEL JOÃO SÁ | MUNICIPAL | 339.660,00 |
+| BA | 290930 | CORRENTINA | MUNICIPAL | 263.028,00 |
+| BA | 290940 | COTEGIPE | MUNICIPAL | 263.028,00 |
+| BA | 290960 | CRISÓPOLIS | MUNICIPAL | 1.349.963,56 |
+| BA | 290970 | CRISTÓPOLIS | MUNICIPAL | 263.028,00 |
+| BA | 290980 | CRUZ DAS ALMAS | MUNICIPAL | 7.814.880,83 |
+| BA | 290990 | CURAÇÁ | MUNICIPAL | 602.688,00 |
+| BA | 291000 | DÁRIO MEIRA | MUNICIPAL | 157.500,00 |
+| BA | 291005 | DIAS D'ÁVILA | MUNICIPAL | 6.088.743,47 |
+| BA | 291010 | DOM BASÍLIO | MUNICIPAL | 637.500,00 |
+| BA | 291040 | ENCRUZILHADA | MUNICIPAL | 339.660,00 |
+| BA | 291050 | ENTRE RIOS | MUNICIPAL | 497.160,00 |
+| BA | 291060 | ESPLANADA | MUNICIPAL | 959.160,00 |
+| BA | 291070 | EUCLIDES DA CUNHA | MUNICIPAL | 5.725.471,76 |
+| BA | 291072 | EUNÁPOLIS | MUNICIPAL | 15.406.847,17 |
+| BA | 291077 | FEIRA DA MATA | MUNICIPAL | 263.028,00 |
+| BA | 291080 | FEIRA DE SANTANA | MUNICIPAL | 95.676.944,05 |
+| BA | 291085 | FILADÉLFIA | MUNICIPAL | 1.030.768,63 |
+| BA | 291110 | FORMOSA DO RIO PRETO | MUNICIPAL | 263.028,00 |
+| BA | 291120 | GANDU | MUNICIPAL | 3.688.078,81 |
+| BA | 291140 | GLÓRIA | MUNICIPAL | 157.500,00 |
+| BA | 291160 | GOVERNADOR MANGABEIRA | MUNICIPAL | 1.419.046,08 |
+| BA | 291165 | GUAJERU | MUNICIPAL | 157.500,00 |
+| BA | 291170 | GUANAMBI | MUNICIPAL | 13.790.530,91 |
+| BA | 291180 | GUARATINGA | MUNICIPAL | 157.500,00 |
+| BA | 291190 | IAÇU | MUNICIPAL | 1.876.259,56 |
+| BA | 291200 | IBIASSUCÊ | MUNICIPAL | 1.255.444,44 |
+| BA | 291210 | IBICARAÍ | MUNICIPAL | 1.886.015,91 |
+| BA | 291220 | IBICOARA | MUNICIPAL | 497.100,00 |
+| BA | 291240 | IBIPEBA | MUNICIPAL | 157.500,00 |
+| BA | 291250 | IBIPITANGA | MUNICIPAL | 157.500,00 |
+| BA | 291270 | IBIRAPITANGA | MUNICIPAL | 339.660,00 |
+| BA | 291280 | IBIRAPUÃ | MUNICIPAL | 157.500,00 |
+| BA | 291290 | IBIRATAIA | MUNICIPAL | 4.043.993,27 |
+| BA | 291310 | IBITITÁ | MUNICIPAL | 157.500,00 |
+| BA | 291320 | IBOTIRAMA | MUNICIPAL | 3.004.960,61 |
+| BA | 291340 | IGAPORÃ | MUNICIPAL | 497.160,00 |
+| BA | 291350 | IGUAÍ | MUNICIPAL | 339.660,00 |
+| BA | 291360 | ILHÉUS | MUNICIPAL | 34.369.369,91 |
+| BA | 291370 | INHAMBUPE | MUNICIPAL | 2.105.827,51 |
+| BA | 291380 | IPECAETÁ | MUNICIPAL | 339.660,00 |
+| BA | 291390 | IPIAÚ | MUNICIPAL | 959.160,00 |
+| BA | 291400 | IPIRÁ | MUNICIPAL | 5.374.889,88 |
+| BA | 291410 | IPUPIARA | MUNICIPAL | 841.680,00 |
+| BA | 291420 | IRAJUBA | MUNICIPAL | 339.660,00 |
+| BA | 291430 | IRAMAIA | MUNICIPAL | 157.500,00 |
+| BA | 291440 | IRAQUARA | MUNICIPAL | 339.660,00 |
+| BA | 291450 | IRARÁ | MUNICIPAL | 1.364.450,45 |
+| BA | 291460 | IRECÊ | MUNICIPAL | 11.410.578,00 |
+| BA | 291465 | ITABELA | MUNICIPAL | 3.033.292,94 |
+| BA | 291470 | ITABERABA | MUNICIPAL | 13.853.174,86 |
+| BA | 291480 | ITABUNA | MUNICIPAL | 104.879.797,50 |
+| BA | 291490 | ITACARÉ | MUNICIPAL | 1.389.141,60 |
+| BA | 291500 | ITAETÉ | MUNICIPAL | 339.600,00 |
+| BA | 291530 | ITAGIMIRIM | MUNICIPAL | 157.500,00 |
+| BA | 291535 | ITAGUAÇU DA BAHIA | MUNICIPAL | 157.500,00 |
+| BA | 291550 | ITAJUÍPE | MUNICIPAL | 339.660,00 |
+| BA | 291560 | ITAMARAJU | MUNICIPAL | 10.117.221,97 |
+| BA | 291580 | ITAMBÉ | MUNICIPAL | 602.688,00 |
+| BA | 291590 | ITANAGRA | MUNICIPAL | 157.500,00 |
+| BA | 291600 | ITANHÉM | MUNICIPAL | 497.160,00 |
+| BA | 291610 | ITAPARICA | MUNICIPAL | 819.660,00 |
+| BA | 291630 | ITAPEBI | MUNICIPAL | 157.500,00 |
+| BA | 291640 | ITAPETINGA | MUNICIPAL | 15.348.705,22 |
+| BA | 291650 | ITAPICURU | MUNICIPAL | 1.935.118,12 |
+| BA | 291685 | ITATIM | MUNICIPAL | 628.969,66 |
+| BA | 291700 | ITIÚBA | MUNICIPAL | 2.901.480,93 |
+| BA | 291710 | ITORORÓ | MUNICIPAL | 602.688,00 |
+| BA | 291720 | ITUAÇU | MUNICIPAL | 157.500,00 |
+| BA | 291730 | ITUBERÁ | MUNICIPAL | 339.660,00 |
+| BA | 291733 | IUIÚ | MUNICIPAL | 157.500,00 |
+| BA | 291735 | JABORANDI | MUNICIPAL | 263.028,00 |
+| BA | 291740 | JACARACI | MUNICIPAL | 157.500,00 |
+| BA | 291750 | JACOBINA | MUNICIPAL | 14.671.391,68 |
+| BA | 291760 | JAGUAQUARA | MUNICIPAL | 3.792.668,50 |
+| BA | 291770 | JAGUARARI | MUNICIPAL | 1.737.373,79 |
+| BA | 291780 | JAGUARIPE | MUNICIPAL | 157.500,00 |
+| BA | 291800 | JEQUIÉ | MUNICIPAL | 16.082.055,11 |
+| BA | 291810 | JEREMOABO | MUNICIPAL | 6.278.593,08 |
+| BA | 291820 | JIQUIRIÇÁ | MUNICIPAL | 157.500,00 |
+| BA | 291835 | JOÃO DOURADO | MUNICIPAL | 157.500,00 |
+| BA | 291840 | JUAZEIRO | MUNICIPAL | 65.030.977,27 |
+| BA | 291850 | JUSSARA | MUNICIPAL | 157.500,00 |
+| BA | 291860 | JUSSIAPE | MUNICIPAL | 157.500,00 |
+| BA | 291870 | LAFAIETE COUTINHO | MUNICIPAL | 157.500,00 |
+| BA | 291880 | LAJE | MUNICIPAL | 2.695.759,62 |
+| BA | 291890 | LAJEDÃO | MUNICIPAL | 157.500,00 |
+| BA | 291915 | LAPÃO | MUNICIPAL | 157.500,00 |
+| BA | 291920 | LAURO DE FREITAS | MUNICIPAL | 11.299.485,65 |
+| BA | 291950 | LIVRAMENTO DE NOSSA SENHORA | MUNICIPAL | 5.187.232,02 |
+| BA | 291955 | LUÍS EDUARDO MAGALHÃES | MUNICIPAL | 5.789.836,99 |
+| BA | 291970 | MACARANI | MUNICIPAL | 602.688,00 |
+| BA | 291980 | MACAÚBAS | MUNICIPAL | 7.322.778,30 |
+| BA | 291990 | MACURURÉ | MUNICIPAL | 157.500,00 |
+| BA | 291992 | MADRE DE DEUS | MUNICIPAL | 3.107.297,34 |
+| BA | 291995 | MAETINGA | MUNICIPAL | 817.713,89 |
+| BA | 292010 | MAIRI | MUNICIPAL | 905.160,00 |
+| BA | 292020 | MALHADA | MUNICIPAL | 157.500,00 |
+| BA | 292030 | MALHADA DE PEDRAS | MUNICIPAL | 157.500,00 |
+| BA | 292040 | MANOEL VITORINO | MUNICIPAL | 157.500,00 |
+| BA | 292045 | MANSIDÃO | MUNICIPAL | 263.028,00 |
+| BA | 292050 | MARACÁS | MUNICIPAL | 2.240.641,67 |
+| BA | 292060 | MARAGOGIPE | MUNICIPAL | 2.208.510,31 |
+| BA | 292100 | MATA DE SÃO JOÃO | MUNICIPAL | 3.008.453,06 |
+| BA | 292105 | MATINA | MUNICIPAL | 157.500,00 |
+| BA | 292110 | MEDEIROS NETO | MUNICIPAL | 2.287.152,96 |
+| BA | 292120 | MIGUEL CALMON | MUNICIPAL | 747.660,00 |
+| BA | 292130 | MILAGRES | MUNICIPAL | 157.500,00 |
+| BA | 292140 | MIRANGABA | MUNICIPAL | 339.660,00 |
+| BA | 292150 | MONTE SANTO | MUNICIPAL | 2.881.331,08 |
+| BA | 292160 | MORPARÁ | MUNICIPAL | 263.028,00 |
+| BA | 292170 | MORRO DO CHAPÉU | MUNICIPAL | 5.207.063,03 |
+| BA | 292190 | MUCUGÊ | MUNICIPAL | 339.660,00 |
+| BA | 292200 | MUCURI | MUNICIPAL | 497.160,00 |
+| BA | 292205 | MULUNGU DO MORRO | MUNICIPAL | 157.500,00 |
+| BA | 292225 | MUQUÉM DE SÃO FRANCISCO | MUNICIPAL | 263.028,00 |
+| BA | 292230 | MURITIBA | MUNICIPAL | 2.551.118,27 |
+| BA | 292240 | MUTUÍPE | MUNICIPAL | 157.500,00 |
+| BA | 292250 | NAZARÉ | MUNICIPAL | 497.160,00 |
+| BA | 292265 | NORDESTINA | MUNICIPAL | 420.650,86 |
+| BA | 292280 | NOVA ITARANA | MUNICIPAL | 157.500,00 |
+| BA | 292290 | NOVA SOURE | MUNICIPAL | 852.440,61 |
+| BA | 292300 | NOVA VIÇOSA | MUNICIPAL | 2.647.223,69 |
+| BA | 292310 | OLINDINA | MUNICIPAL | 497.160,00 |
+| BA | 292320 | OLIVEIRA DOS BREJINHOS | MUNICIPAL | 602.688,00 |
+| BA | 292340 | PALMAS DE MONTE ALTO | MUNICIPAL | 157.500,00 |
+| BA | 292350 | PALMEIRAS | MUNICIPAL | 339.660,00 |
+| BA | 292360 | PARAMIRIM | MUNICIPAL | 7.423.375,53 |
+| BA | 292370 | PARATINGA | MUNICIPAL | 602.688,00 |
+| BA | 292380 | PARIPIRANGA | MUNICIPAL | 339.660,00 |
+| BA | 292400 | PAULO AFONSO | MUNICIPAL | 16.871.430,50 |
+| BA | 292420 | PEDRO ALEXANDRE | MUNICIPAL | 157.500,00 |
+| BA | 292430 | PIATÃ | MUNICIPAL | 339.660,00 |
+| BA | 292440 | PILÃO ARCADO | MUNICIPAL | 263.028,00 |
+| BA | 292450 | PINDAÍ | MUNICIPAL | 157.500,00 |
+| BA | 292460 | PINDOBAÇU | MUNICIPAL | 1.916.507,93 |
+| BA | 292490 | PLANALTINO | MUNICIPAL | 157.500,00 |
+| BA | 292500 | PLANALTO | MUNICIPAL | 339.660,00 |
+| BA | 292510 | POÇÕES | MUNICIPAL | 3.314.688,00 |
+| BA | 292520 | POJUCA | MUNICIPAL | 3.305.418,04 |
+| BA | 292525 | PONTO NOVO | MUNICIPAL | 497.160,00 |
+| BA | 292530 | PORTO SEGURO | MUNICIPAL | 17.281.124,00 |
+| BA | 292550 | PRADO | MUNICIPAL | 3.983.260,35 |
+| BA | 292560 | PRESIDENTE DUTRA | MUNICIPAL | 497.160,00 |
+| BA | 292570 | PRESIDENTE JÂNIO QUADROS | MUNICIPAL | 636.097,54 |
+| BA | 292575 | PRESIDENTE TANCREDO NEVES | MUNICIPAL | 157.500,00 |
+| BA | 292580 | QUEIMADAS | MUNICIPAL | 1.594.785,24 |
+| BA | 292590 | QUIJINGUE | MUNICIPAL | 1.389.698,04 |
+| BA | 292595 | RAFAEL JAMBEIRO | MUNICIPAL | 339.660,00 |
+| BA | 292600 | REMANSO | MUNICIPAL | 1.064.688,00 |
+| BA | 292620 | RIACHÃO DAS NEVES | MUNICIPAL | 263.028,00 |
+| BA | 292630 | RIACHÃO DO JACUÍPE | MUNICIPAL | 339.660,00 |
+| BA | 292640 | RIACHO DE SANTANA | MUNICIPAL | 977.160,00 |
+| BA | 292670 | RIO DE CONTAS | MUNICIPAL | 157.500,00 |
+| BA | 292680 | RIO DO ANTÔNIO | MUNICIPAL | 339.660,00 |
+| BA | 292690 | RIO DO PIRES | MUNICIPAL | 157.500,00 |
+| BA | 292700 | RIO REAL | MUNICIPAL | 2.532.399,06 |
+| BA | 292710 | RODELAS | MUNICIPAL | 157.500,00 |
+| BA | 292720 | RUY BARBOSA | MUNICIPAL | 339.660,00 |
+| BA | 292730 | SALINAS DA MARGARIDA | MUNICIPAL | 157.500,00 |
+| BA | 292740 | SALVADOR | MUNICIPAL | 470.090.817,66 |
+| BA | 292750 | SANTA BÁRBARA | MUNICIPAL | 339.660,00 |
+| BA | 292760 | SANTA BRÍGIDA | MUNICIPAL | 157.500,00 |
+| BA | 292770 | SANTA CRUZ CABRÁLIA | MUNICIPAL | 2.107.570,11 |
+| BA | 292790 | SANTA INÊS | MUNICIPAL | 157.500,00 |
+| BA | 292800 | SANTALUZ | MUNICIPAL | 4.524.964,74 |
+| BA | 292810 | SANTA MARIA DA VITÓRIA | MUNICIPAL | 8.056.349,39 |
+| BA | 292820 | SANTANA | MUNICIPAL | 602.688,00 |
+| BA | 292840 | SANTA RITA DE CÁSSIA | MUNICIPAL | 1.661.340,00 |
+| BA | 292850 | SANTA TERESINHA | MUNICIPAL | 157.500,00 |
+| BA | 292860 | SANTO AMARO | MUNICIPAL | 6.207.689,15 |
+| BA | 292870 | SANTO ANTÔNIO DE JESUS | MUNICIPAL | 7.921.120,88 |
+| BA | 292880 | SANTO ESTÊVÃO | MUNICIPAL | 2.424.998,96 |
+| BA | 292890 | SÃO DESIDÉRIO | MUNICIPAL | 1.112.447,78 |
+| BA | 292895 | SÃO DOMINGOS | MUNICIPAL | 339.660,00 |
+| BA | 292900 | SÃO FÉLIX | MUNICIPAL | 12.032.091,49 |
+| BA | 292905 | SÃO FÉLIX DO CORIBE | MUNICIPAL | 1.185.659,79 |
+| BA | 292910 | SÃO FELIPE | MUNICIPAL | 1.604.653,72 |
+| BA | 292920 | SÃO FRANCISCO DO CONDE | MUNICIPAL | 1.013.705,99 |
+| BA | 292930 | SÃO GONÇALO DOS CAMPOS | MUNICIPAL | 339.660,00 |
+| BA | 292950 | SÃO SEBASTIÃO DO PASSÉ | MUNICIPAL | 3.436.471,00 |
+| BA | 292960 | SAPEAÇU | MUNICIPAL | 2.171.860,13 |
+| BA | 292970 | SÁTIRO DIAS | MUNICIPAL | 1.083.212,34 |
+| BA | 292980 | SAÚDE | MUNICIPAL | 339.660,00 |
+| BA | 292990 | SEABRA | MUNICIPAL | 1.539.660,00 |
+| BA | 293000 | SEBASTIÃO LARANJEIRAS | MUNICIPAL | 485.000,11 |
+| BA | 293010 | SENHOR DO BONFIM | MUNICIPAL | 10.854.058,64 |
+| BA | 293015 | SERRA DO RAMALHO | MUNICIPAL | 602.688,00 |
+| BA | 293020 | SENTO SÉ | MUNICIPAL | 2.047.179,45 |
+| BA | 293030 | SERRA DOURADA | MUNICIPAL | 602.688,00 |
+| BA | 293050 | SERRINHA | MUNICIPAL | 9.811.978,44 |
+| BA | 293060 | SERROLÂNDIA | MUNICIPAL | 339.660,00 |
+| BA | 293070 | SIMÕES FILHO | MUNICIPAL | 9.237.168,58 |
+| BA | 293075 | SÍTIO DO MATO | MUNICIPAL | 263.028,00 |
+| BA | 293077 | SOBRADINHO | MUNICIPAL | 602.688,00 |
+| BA | 293080 | SOUTO SOARES | MUNICIPAL | 339.660,00 |
+| BA | 293090 | TABOCAS DO BREJO VELHO | MUNICIPAL | 263.028,00 |
+| BA | 293100 | TANHAÇU | MUNICIPAL | 497.160,00 |
+| BA | 293105 | TANQUE NOVO | MUNICIPAL | 497.160,00 |
+| BA | 293130 | TAPIRAMUTÁ | MUNICIPAL | 339.660,00 |
+| BA | 293135 | TEIXEIRA DE FREITAS | MUNICIPAL | 46.977.120,67 |
+| BA | 293150 | TEOFILÂNDIA | MUNICIPAL | 339.660,00 |
+| BA | 293160 | TEOLÂNDIA | MUNICIPAL | 157.500,00 |
+| BA | 293180 | TREMEDAL | MUNICIPAL | 339.663,00 |
+| BA | 293190 | TUCANO | MUNICIPAL | 2.345.665,50 |
+| BA | 293200 | UAUÁ | MUNICIPAL | 602.688,00 |
 
-<table><tr></tr><tr><td><p>BA</p></td><td><p>293210</p></td><td><p>UBAÍRA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>293220</p></td><td><p>UBAITABA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>293230</p></td><td><p>UBATÃ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>293250</p></td><td><p>UNA</p></td><td><p>MUNICIPAL</p></td><td><p>977.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>293260</p></td><td><p>URANDI</p></td><td><p>MUNICIPAL</p></td><td><p>778.545,95</p></td></tr><tr><td><p>BA</p></td><td><p>293270</p></td><td><p>URUÇUCA</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>BA</p></td><td><p>293280</p></td><td><p>UTINGA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>293290</p></td><td><p>VALENÇA</p></td><td><p>MUNICIPAL</p></td><td><p>554.535,00</p></td></tr><tr><td><p>BA</p></td><td><p>293300</p></td><td><p>VALENTE</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>BA</p></td><td><p>293317</p></td><td><p>VARZEDO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>293320</p></td><td><p>VERA CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>7.082.391,12</p></td></tr><tr><td><p>BA</p></td><td><p>293330</p></td><td><p>VITÓRIA DA CONQUISTA</p></td><td><p>MUNICIPAL</p></td><td><p>88.576.803,25</p></td></tr><tr><td><p>BA</p></td><td><p>293345</p></td><td><p>WANDERLEY</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>BA</p></td><td><p>293360</p></td><td><p>XIQUE-XIQUE</p></td><td><p>MUNICIPAL</p></td><td><p>5.332.256,19</p></td></tr><tr><td><p>CE</p></td><td><p>230000</p></td><td><p>CEARÁ</p></td><td><p>TOTAL UF</p></td><td><p>1.906.624.457,14</p></td></tr><tr><td><p>CE</p></td><td><p>230000</p></td><td><p>CEARÁ</p></td><td><p>ESTADUAL</p></td><td><p>466.853.072,39</p></td></tr><tr><td><p>CE</p></td><td><p>230010</p></td><td><p>ABAIARA</p></td><td><p>MUNICIPAL</p></td><td><p>203.082,00</p></td></tr><tr><td><p>CE</p></td><td><p>230015</p></td><td><p>ACARAPE</p></td><td><p>MUNICIPAL</p></td><td><p>151.205,00</p></td></tr><tr><td><p>CE</p></td><td><p>230020</p></td><td><p>ACARAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>5.023.079,00</p></td></tr><tr><td><p>CE</p></td><td><p>230030</p></td><td><p>ACOPIARA</p></td><td><p>MUNICIPAL</p></td><td><p>3.394.119,00</p></td></tr><tr><td><p>CE</p></td><td><p>230040</p></td><td><p>AIUABA</p></td><td><p>MUNICIPAL</p></td><td><p>509.576,00</p></td></tr><tr><td><p>CE</p></td><td><p>230050</p></td><td><p>ALCÂNTARAS</p></td><td><p>MUNICIPAL</p></td><td><p>68.846,00</p></td></tr><tr><td><p>CE</p></td><td><p>230060</p></td><td><p>ALTANEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>139.789,00</p></td></tr><tr><td><p>CE</p></td><td><p>230070</p></td><td><p>ALTO SANTO</p></td><td><p>MUNICIPAL</p></td><td><p>640.396,00</p></td></tr><tr><td><p>CE</p></td><td><p>230075</p></td><td><p>AMONTADA</p></td><td><p>MUNICIPAL</p></td><td><p>1.333.993,00</p></td></tr><tr><td><p>CE</p></td><td><p>230080</p></td><td><p>ANTONINA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>137.216,00</p></td></tr><tr><td><p>CE</p></td><td><p>230090</p></td><td><p>APUIARÉS</p></td><td><p>MUNICIPAL</p></td><td><p>420.129,00</p></td></tr><tr><td><p>CE</p></td><td><p>230100</p></td><td><p>AQUIRAZ</p></td><td><p>MUNICIPAL</p></td><td><p>3.177.728,00</p></td></tr><tr><td><p>CE</p></td><td><p>230110</p></td><td><p>ARACATI</p></td><td><p>MUNICIPAL</p></td><td><p>8.670.199,00</p></td></tr><tr><td><p>CE</p></td><td><p>230120</p></td><td><p>ARACOIABA</p></td><td><p>MUNICIPAL</p></td><td><p>5.340.406,00</p></td></tr><tr><td><p>CE</p></td><td><p>230125</p></td><td><p>ARARENDÁ</p></td><td><p>MUNICIPAL</p></td><td><p>325.182,00</p></td></tr><tr><td><p>CE</p></td><td><p>230130</p></td><td><p>ARARIPE</p></td><td><p>MUNICIPAL</p></td><td><p>1.207.334,00</p></td></tr><tr><td><p>CE</p></td><td><p>230140</p></td><td><p>ARATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>385.870,00</p></td></tr><tr><td><p>CE</p></td><td><p>230150</p></td><td><p>ARNEIROZ</p></td><td><p>MUNICIPAL</p></td><td><p>258.732,00</p></td></tr><tr><td><p>CE</p></td><td><p>230160</p></td><td><p>ASSARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.071.580,00</p></td></tr><tr><td><p>CE</p></td><td><p>230170</p></td><td><p>AURORA</p></td><td><p>MUNICIPAL</p></td><td><p>2.225.205,32</p></td></tr><tr><td><p>CE</p></td><td><p>230180</p></td><td><p>BAIXIO</p></td><td><p>MUNICIPAL</p></td><td><p>303.626,00</p></td></tr><tr><td><p>CE</p></td><td><p>230185</p></td><td><p>BANABUIÚ</p></td><td><p>MUNICIPAL</p></td><td><p>440.789,00</p></td></tr><tr><td><p>CE</p></td><td><p>230190</p></td><td><p>BARBALHA</p></td><td><p>MUNICIPAL</p></td><td><p>69.459.152,97</p></td></tr><tr><td><p>CE</p></td><td><p>230195</p></td><td><p>BARREIRA</p></td><td><p>MUNICIPAL</p></td><td><p>449.327,00</p></td></tr><tr><td><p>CE</p></td><td><p>230200</p></td><td><p>BARRO</p></td><td><p>MUNICIPAL</p></td><td><p>625.519,00</p></td></tr><tr><td><p>CE</p></td><td><p>230205</p></td><td><p>BARROQUINHA</p></td><td><p>MUNICIPAL</p></td><td><p>442.446,00</p></td></tr><tr><td><p>CE</p></td><td><p>230210</p></td><td><p>BATURITÉ</p></td><td><p>MUNICIPAL</p></td><td><p>5.153.231,00</p></td></tr><tr><td><p>CE</p></td><td><p>230220</p></td><td><p>BEBERIBE</p></td><td><p>MUNICIPAL</p></td><td><p>2.128.348,00</p></td></tr><tr><td><p>CE</p></td><td><p>230230</p></td><td><p>BELA CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>1.274.770,00</p></td></tr><tr><td><p>CE</p></td><td><p>230240</p></td><td><p>BOA VIAGEM</p></td><td><p>MUNICIPAL</p></td><td><p>2.472.518,00</p></td></tr><tr><td><p>CE</p></td><td><p>230250</p></td><td><p>BREJO SANTO</p></td><td><p>MUNICIPAL</p></td><td><p>15.249.074,70</p></td></tr><tr><td><p>CE</p></td><td><p>230260</p></td><td><p>CAMOCIM</p></td><td><p>MUNICIPAL</p></td><td><p>7.136.158,44</p></td></tr><tr><td><p>CE</p></td><td><p>230270</p></td><td><p>CAMPOS SALES</p></td><td><p>MUNICIPAL</p></td><td><p>903.291,00</p></td></tr><tr><td><p>CE</p></td><td><p>230280</p></td><td><p>CANINDÉ</p></td><td><p>MUNICIPAL</p></td><td><p>12.212.069,94</p></td></tr><tr><td><p>CE</p></td><td><p>230290</p></td><td><p>CAPISTRANO</p></td><td><p>MUNICIPAL</p></td><td><p>874.901,00</p></td></tr><tr><td><p>CE</p></td><td><p>230300</p></td><td><p>CARIDADE</p></td><td><p>MUNICIPAL</p></td><td><p>617.391,00</p></td></tr><tr><td><p>CE</p></td><td><p>230310</p></td><td><p>CARIRÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.002.519,00</p></td></tr><tr><td><p>CE</p></td><td><p>230320</p></td><td><p>CARIRIAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>1.265.116,00</p></td></tr><tr><td><p>CE</p></td><td><p>230330</p></td><td><p>CARIÚS</p></td><td><p>MUNICIPAL</p></td><td><p>775.671,00</p></td></tr><tr><td><p>CE</p></td><td><p>230340</p></td><td><p>CARNAUBAL</p></td><td><p>MUNICIPAL</p></td><td><p>945.352,00</p></td></tr><tr><td><p>CE</p></td><td><p>230350</p></td><td><p>CASCAVEL</p></td><td><p>MUNICIPAL</p></td><td><p>6.990.067,46</p></td></tr><tr><td><p>CE</p></td><td><p>230360</p></td><td><p>CATARINA</p></td><td><p>MUNICIPAL</p></td><td><p>1.045.988,00</p></td></tr><tr><td><p>CE</p></td><td><p>230365</p></td><td><p>CATUNDA</p></td><td><p>MUNICIPAL</p></td><td><p>367.839,00</p></td></tr><tr><td><p>CE</p></td><td><p>230370</p></td><td><p>CAUCAIA</p></td><td><p>MUNICIPAL</p></td><td><p>20.358.362,00</p></td></tr><tr><td><p>CE</p></td><td><p>230380</p></td><td><p>CEDRO</p></td><td><p>MUNICIPAL</p></td><td><p>2.153.029,44</p></td></tr><tr><td><p>CE</p></td><td><p>230390</p></td><td><p>CHAVAL</p></td><td><p>MUNICIPAL</p></td><td><p>579.613,00</p></td></tr><tr><td><p>CE</p></td><td><p>230393</p></td><td><p>CHORÓ</p></td><td><p>MUNICIPAL</p></td><td><p>409.848,00</p></td></tr><tr><td><p>CE</p></td><td><p>230395</p></td><td><p>CHOROZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>665.567,00</p></td></tr><tr><td><p>CE</p></td><td><p>230400</p></td><td><p>COREAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>980.276,08</p></td></tr><tr><td><p>CE</p></td><td><p>230410</p></td><td><p>CRATEÚS</p></td><td><p>MUNICIPAL</p></td><td><p>16.918.492,70</p></td></tr><tr><td><p>CE</p></td><td><p>230420</p></td><td><p>CRATO</p></td><td><p>MUNICIPAL</p></td><td><p>32.515.309,56</p></td></tr><tr><td><p>CE</p></td><td><p>230423</p></td><td><p>CROATÁ</p></td><td><p>MUNICIPAL</p></td><td><p>510.504,00</p></td></tr><tr><td><p>CE</p></td><td><p>230425</p></td><td><p>CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>1.683.568,81</p></td></tr><tr><td><p>CE</p></td><td><p>230426</p></td><td><p>DEPUTADO IRAPUAN PINHEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>375.168,00</p></td></tr><tr><td><p>CE</p></td><td><p>230427</p></td><td><p>ERERÊ</p></td><td><p>MUNICIPAL</p></td><td><p>193.392,00</p></td></tr><tr><td><p>CE</p></td><td><p>230428</p></td><td><p>EUSÉBIO</p></td><td><p>MUNICIPAL</p></td><td><p>7.692.648,00</p></td></tr><tr><td><p>CE</p></td><td><p>230430</p></td><td><p>FARIAS BRITO</p></td><td><p>MUNICIPAL</p></td><td><p>1.014.678,00</p></td></tr><tr><td><p>CE</p></td><td><p>230435</p></td><td><p>FORQUILHA</p></td><td><p>MUNICIPAL</p></td><td><p>640.156,00</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>MUNICIPAL</p></td><td><p>716.033.673,73</p></td></tr><tr><td><p>CE</p></td><td><p>230445</p></td><td><p>FORTIM</p></td><td><p>MUNICIPAL</p></td><td><p>494.213,00</p></td></tr><tr><td><p>CE</p></td><td><p>230450</p></td><td><p>FRECHEIRINHA</p></td><td><p>MUNICIPAL</p></td><td><p>401.131,00</p></td></tr><tr><td><p>CE</p></td><td><p>230460</p></td><td><p>GENERAL SAMPAIO</p></td><td><p>MUNICIPAL</p></td><td><p>167.305,00</p></td></tr><tr><td><p>CE</p></td><td><p>230465</p></td><td><p>GRAÇA</p></td><td><p>MUNICIPAL</p></td><td><p>409.413,00</p></td></tr><tr><td><p>CE</p></td><td><p>230470</p></td><td><p>GRANJA</p></td><td><p>MUNICIPAL</p></td><td><p>4.401.075,00</p></td></tr><tr><td><p>CE</p></td><td><p>230480</p></td><td><p>GRANJEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>158.405,00</p></td></tr><tr><td><p>CE</p></td><td><p>230490</p></td><td><p>GROAÍRAS</p></td><td><p>MUNICIPAL</p></td><td><p>204.693,00</p></td></tr><tr><td><p>CE</p></td><td><p>230495</p></td><td><p>GUAIÚBA</p></td><td><p>MUNICIPAL</p></td><td><p>1.249.443,00</p></td></tr><tr><td><p>CE</p></td><td><p>230500</p></td><td><p>GUARACIABA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.630.988,00</p></td></tr><tr><td><p>CE</p></td><td><p>230510</p></td><td><p>GUARAMIRANGA</p></td><td><p>MUNICIPAL</p></td><td><p>147.313,00</p></td></tr><tr><td><p>CE</p></td><td><p>230520</p></td><td><p>HIDROLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>501.105,00</p></td></tr><tr><td><p>CE</p></td><td><p>230523</p></td><td><p>HORIZONTE</p></td><td><p>MUNICIPAL</p></td><td><p>8.212.951,00</p></td></tr><tr><td><p>CE</p></td><td><p>230526</p></td><td><p>IBARETAMA</p></td><td><p>MUNICIPAL</p></td><td><p>484.969,00</p></td></tr><tr><td><p>CE</p></td><td><p>230530</p></td><td><p>IBIAPINA</p></td><td><p>MUNICIPAL</p></td><td><p>1.162.324,00</p></td></tr><tr><td><p>CE</p></td><td><p>230533</p></td><td><p>IBICUITINGA</p></td><td><p>MUNICIPAL</p></td><td><p>279.088,00</p></td></tr><tr><td><p>CE</p></td><td><p>230535</p></td><td><p>ICAPUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>887.659,00</p></td></tr><tr><td><p>CE</p></td><td><p>230540</p></td><td><p>ICÓ</p></td><td><p>MUNICIPAL</p></td><td><p>5.926.664,50</p></td></tr><tr><td><p>CE</p></td><td><p>230550</p></td><td><p>IGUATU</p></td><td><p>MUNICIPAL</p></td><td><p>15.059.606,00</p></td></tr><tr><td><p>CE</p></td><td><p>230560</p></td><td><p>INDEPENDÊNCIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.003.439,00</p></td></tr><tr><td><p>CE</p></td><td><p>230565</p></td><td><p>IPAPORANGA</p></td><td><p>MUNICIPAL</p></td><td><p>385.106,00</p></td></tr><tr><td><p>CE</p></td><td><p>230570</p></td><td><p>IPAUMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>348.741,00</p></td></tr><tr><td><p>CE</p></td><td><p>230580</p></td><td><p>IPU</p></td><td><p>MUNICIPAL</p></td><td><p>4.642.005,00</p></td></tr><tr><td><p>CE</p></td><td><p>230590</p></td><td><p>IPUEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.879.705,00</p></td></tr><tr><td><p>CE</p></td><td><p>230600</p></td><td><p>IRACEMA</p></td><td><p>MUNICIPAL</p></td><td><p>727.866,35</p></td></tr><tr><td><p>CE</p></td><td><p>230610</p></td><td><p>IRAUÇUBA</p></td><td><p>MUNICIPAL</p></td><td><p>988.910,00</p></td></tr><tr><td><p>CE</p></td><td><p>230620</p></td><td><p>ITAIÇABA</p></td><td><p>MUNICIPAL</p></td><td><p>219.781,00</p></td></tr><tr><td><p>CE</p></td><td><p>230625</p></td><td><p>ITAITINGA</p></td><td><p>MUNICIPAL</p></td><td><p>1.480.187,00</p></td></tr><tr><td><p>CE</p></td><td><p>230630</p></td><td><p>ITAPAGÉ</p></td><td><p>MUNICIPAL</p></td><td><p>3.003.433,00</p></td></tr><tr><td><p>CE</p></td><td><p>230640</p></td><td><p>ITAPIPOCA</p></td><td><p>MUNICIPAL</p></td><td><p>21.732.480,60</p></td></tr><tr><td><p>CE</p></td><td><p>230650</p></td><td><p>ITAPIÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>987.280,00</p></td></tr><tr><td><p>CE</p></td><td><p>230655</p></td><td><p>ITAREMA</p></td><td><p>MUNICIPAL</p></td><td><p>1.629.696,00</p></td></tr><tr><td><p>CE</p></td><td><p>230660</p></td><td><p>ITATIRA</p></td><td><p>MUNICIPAL</p></td><td><p>284.748,00</p></td></tr><tr><td><p>CE</p></td><td><p>230670</p></td><td><p>JAGUARETAMA</p></td><td><p>MUNICIPAL</p></td><td><p>1.034.211,00</p></td></tr><tr><td><p>CE</p></td><td><p>230680</p></td><td><p>JAGUARIBARA</p></td><td><p>MUNICIPAL</p></td><td><p>268.411,00</p></td></tr><tr><td><p>CE</p></td><td><p>230690</p></td><td><p>JAGUARIBE</p></td><td><p>MUNICIPAL</p></td><td><p>2.510.221,00</p></td></tr><tr><td><p>CE</p></td><td><p>230700</p></td><td><p>JAGUARUANA</p></td><td><p>MUNICIPAL</p></td><td><p>1.356.875,00</p></td></tr><tr><td><p>CE</p></td><td><p>230710</p></td><td><p>JARDIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.618.148,00</p></td></tr><tr><td><p>CE</p></td><td><p>230720</p></td><td><p>JATI</p></td><td><p>MUNICIPAL</p></td><td><p>453.053,00</p></td></tr><tr><td><p>CE</p></td><td><p>230725</p></td><td><p>JIJOCA DE JERICOACOARA</p></td><td><p>MUNICIPAL</p></td><td><p>492.154,00</p></td></tr><tr><td><p>CE</p></td><td><p>230730</p></td><td><p>JUAZEIRO DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>29.512.966,23</p></td></tr><tr><td><p>CE</p></td><td><p>230740</p></td><td><p>JUCÁS</p></td><td><p>MUNICIPAL</p></td><td><p>1.631.459,00</p></td></tr><tr><td><p>CE</p></td><td><p>230750</p></td><td><p>LAVRAS DA MANGABEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>2.686.843,00</p></td></tr><tr><td><p>CE</p></td><td><p>230760</p></td><td><p>LIMOEIRO DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>6.572.987,00</p></td></tr><tr><td><p>CE</p></td><td><p>230763</p></td><td><p>MADALENA</p></td><td><p>MUNICIPAL</p></td><td><p>504.133,00</p></td></tr><tr><td><p>CE</p></td><td><p>230765</p></td><td><p>MARACANAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>54.764.000,13</p></td></tr><tr><td><p>CE</p></td><td><p>230770</p></td><td><p>MARANGUAPE</p></td><td><p>MUNICIPAL</p></td><td><p>10.734.466,13</p></td></tr><tr><td><p>CE</p></td><td><p>230780</p></td><td><p>MARCO</p></td><td><p>MUNICIPAL</p></td><td><p>1.417.218,00</p></td></tr><tr><td><p>CE</p></td><td><p>230790</p></td><td><p>MARTINÓPOLE</p></td><td><p>MUNICIPAL</p></td><td><p>252.362,00</p></td></tr><tr><td><p>CE</p></td><td><p>230800</p></td><td><p>MASSAPÊ</p></td><td><p>MUNICIPAL</p></td><td><p>800.183,00</p></td></tr><tr><td><p>CE</p></td><td><p>230810</p></td><td><p>MAURITI</p></td><td><p>MUNICIPAL</p></td><td><p>3.268.931,98</p></td></tr><tr><td><p>CE</p></td><td><p>230820</p></td><td><p>MERUOCA</p></td><td><p>MUNICIPAL</p></td><td><p>371.796,00</p></td></tr><tr><td><p>CE</p></td><td><p>230830</p></td><td><p>MILAGRES</p></td><td><p>MUNICIPAL</p></td><td><p>1.226.597,00</p></td></tr><tr><td><p>CE</p></td><td><p>230835</p></td><td><p>MILHÃ</p></td><td><p>MUNICIPAL</p></td><td><p>463.159,00</p></td></tr><tr><td><p>CE</p></td><td><p>230837</p></td><td><p>MIRAÍMA</p></td><td><p>MUNICIPAL</p></td><td><p>244.427,00</p></td></tr><tr><td><p>CE</p></td><td><p>230840</p></td><td><p>MISSÃO VELHA</p></td><td><p>MUNICIPAL</p></td><td><p>1.673.759,00</p></td></tr><tr><td><p>CE</p></td><td><p>230850</p></td><td><p>MOMBAÇA</p></td><td><p>MUNICIPAL</p></td><td><p>1.702.362,52</p></td></tr><tr><td><p>CE</p></td><td><p>230860</p></td><td><p>MONSENHOR TABOSA</p></td><td><p>MUNICIPAL</p></td><td><p>952.432,00</p></td></tr><tr><td><p>CE</p></td><td><p>230870</p></td><td><p>MORADA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>4.122.332,00</p></td></tr><tr><td><p>CE</p></td><td><p>230880</p></td><td><p>MORAÚJO</p></td><td><p>MUNICIPAL</p></td><td><p>244.134,00</p></td></tr><tr><td><p>CE</p></td><td><p>230890</p></td><td><p>MORRINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>601.207,00</p></td></tr><tr><td><p>CE</p></td><td><p>230900</p></td><td><p>MUCAMBO</p></td><td><p>MUNICIPAL</p></td><td><p>1.033.081,00</p></td></tr><tr><td><p>CE</p></td><td><p>230910</p></td><td><p>MULUNGU</p></td><td><p>MUNICIPAL</p></td><td><p>635.943,00</p></td></tr><tr><td><p>CE</p></td><td><p>230920</p></td><td><p>NOVA OLINDA</p></td><td><p>MUNICIPAL</p></td><td><p>401.413,00</p></td></tr><tr><td><p>CE</p></td><td><p>230930</p></td><td><p>NOVA RUSSAS</p></td><td><p>MUNICIPAL</p></td><td><p>2.082.052,00</p></td></tr><tr><td><p>CE</p></td><td><p>230940</p></td><td><p>NOVO ORIENTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.059.291,00</p></td></tr><tr><td><p>CE</p></td><td><p>230945</p></td><td><p>OCARA</p></td><td><p>MUNICIPAL</p></td><td><p>1.021.475,00</p></td></tr><tr><td><p>CE</p></td><td><p>230950</p></td><td><p>ORÓS</p></td><td><p>MUNICIPAL</p></td><td><p>1.425.295,00</p></td></tr><tr><td><p>CE</p></td><td><p>230960</p></td><td><p>PACAJUS</p></td><td><p>MUNICIPAL</p></td><td><p>2.862.352,58</p></td></tr><tr><td><p>CE</p></td><td><p>230970</p></td><td><p>PACATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>2.824.163,00</p></td></tr><tr><td><p>CE</p></td><td><p>230980</p></td><td><p>PACOTI</p></td><td><p>MUNICIPAL</p></td><td><p>740.137,00</p></td></tr><tr><td><p>CE</p></td><td><p>230990</p></td><td><p>PACUJÁ</p></td><td><p>MUNICIPAL</p></td><td><p>34.104,00</p></td></tr><tr><td><p>CE</p></td><td><p>231000</p></td><td><p>PALHANO</p></td><td><p>MUNICIPAL</p></td><td><p>266.637,00</p></td></tr><tr><td><p>CE</p></td><td><p>231010</p></td><td><p>PALMÁCIA</p></td><td><p>MUNICIPAL</p></td><td><p>319.583,00</p></td></tr><tr><td><p>CE</p></td><td><p>231020</p></td><td><p>PARACURU</p></td><td><p>MUNICIPAL</p></td><td><p>2.463.513,00</p></td></tr><tr><td><p>CE</p></td><td><p>231025</p></td><td><p>PARAIPABA</p></td><td><p>MUNICIPAL</p></td><td><p>2.090.513,00</p></td></tr><tr><td><p>CE</p></td><td><p>231030</p></td><td><p>PARAMBU</p></td><td><p>MUNICIPAL</p></td><td><p>2.705.308,00</p></td></tr><tr><td><p>CE</p></td><td><p>231040</p></td><td><p>PARAMOTI</p></td><td><p>MUNICIPAL</p></td><td><p>340.532,00</p></td></tr><tr><td><p>CE</p></td><td><p>231050</p></td><td><p>PEDRA BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>2.431.140,00</p></td></tr><tr><td><p>CE</p></td><td><p>231060</p></td><td><p>PENAFORTE</p></td><td><p>MUNICIPAL</p></td><td><p>238.967,00</p></td></tr><tr><td><p>CE</p></td><td><p>231070</p></td><td><p>PENTECOSTE</p></td><td><p>MUNICIPAL</p></td><td><p>6.460.490,00</p></td></tr><tr><td><p>CE</p></td><td><p>231080</p></td><td><p>PEREIRO</p></td><td><p>MUNICIPAL</p></td><td><p>666.681,00</p></td></tr><tr><td><p>CE</p></td><td><p>231085</p></td><td><p>PINDORETAMA</p></td><td><p>MUNICIPAL</p></td><td><p>581.352,00</p></td></tr><tr><td><p>CE</p></td><td><p>231090</p></td><td><p>PIQUET CARNEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>839.132,69</p></td></tr><tr><td><p>CE</p></td><td><p>231095</p></td><td><p>PIRES FERREIRA</p></td><td><p>MUNICIPAL</p></td><td><p>99.061,00</p></td></tr><tr><td><p>CE</p></td><td><p>231100</p></td><td><p>PORANGA</p></td><td><p>MUNICIPAL</p></td><td><p>533.649,00</p></td></tr><tr><td><p>CE</p></td><td><p>231110</p></td><td><p>PORTEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>474.097,00</p></td></tr><tr><td><p>CE</p></td><td><p>231120</p></td><td><p>POTENGI</p></td><td><p>MUNICIPAL</p></td><td><p>265.409,00</p></td></tr><tr><td><p>CE</p></td><td><p>231123</p></td><td><p>POTIRETAMA</p></td><td><p>MUNICIPAL</p></td><td><p>181.491,00</p></td></tr><tr><td><p>CE</p></td><td><p>231126</p></td><td><p>QUITERIANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>551.784,00</p></td></tr><tr><td><p>CE</p></td><td><p>231130</p></td><td><p>QUIXADÁ</p></td><td><p>MUNICIPAL</p></td><td><p>17.774.534,51</p></td></tr><tr><td><p>CE</p></td><td><p>231135</p></td><td><p>QUIXELÔ</p></td><td><p>MUNICIPAL</p></td><td><p>902.399,00</p></td></tr><tr><td><p>CE</p></td><td><p>231140</p></td><td><p>QUIXERAMOBIM</p></td><td><p>MUNICIPAL</p></td><td><p>7.467.722,00</p></td></tr><tr><td><p>CE</p></td><td><p>231150</p></td><td><p>QUIXERÉ</p></td><td><p>MUNICIPAL</p></td><td><p>564.120,00</p></td></tr><tr><td><p>CE</p></td><td><p>231160</p></td><td><p>REDENÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>3.999.840,00</p></td></tr><tr><td><p>CE</p></td><td><p>231170</p></td><td><p>RERIUTABA</p></td><td><p>MUNICIPAL</p></td><td><p>562.786,00</p></td></tr><tr><td><p>CE</p></td><td><p>231180</p></td><td><p>RUSSAS</p></td><td><p>MUNICIPAL</p></td><td><p>10.383.747,32</p></td></tr><tr><td><p>CE</p></td><td><p>231190</p></td><td><p>SABOEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>586.892,00</p></td></tr><tr><td><p>CE</p></td><td><p>231195</p></td><td><p>SALITRE</p></td><td><p>MUNICIPAL</p></td><td><p>575.180,00</p></td></tr><tr><td><p>CE</p></td><td><p>231200</p></td><td><p>SANTANA DO ACARAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>1.866.075,00</p></td></tr><tr><td><p>CE</p></td><td><p>231210</p></td><td><p>SANTANA DO CARIRI</p></td><td><p>MUNICIPAL</p></td><td><p>301.764,00</p></td></tr><tr><td><p>CE</p></td><td><p>231220</p></td><td><p>SANTA QUITÉRIA</p></td><td><p>MUNICIPAL</p></td><td><p>2.425.039,00</p></td></tr><tr><td><p>CE</p></td><td><p>231230</p></td><td><p>SÃO BENEDITO</p></td><td><p>MUNICIPAL</p></td><td><p>4.945.160,33</p></td></tr><tr><td><p>CE</p></td><td><p>231240</p></td><td><p>SÃO GONÇALO DO AMARANTE</p></td><td><p>MUNICIPAL</p></td><td><p>6.149.989,00</p></td></tr><tr><td><p>CE</p></td><td><p>231250</p></td><td><p>SÃO JOÃO DO JAGUARIBE</p></td><td><p>MUNICIPAL</p></td><td><p>155.135,00</p></td></tr><tr><td><p>CE</p></td><td><p>231260</p></td><td><p>SÃO LUÍS DO CURU</p></td><td><p>MUNICIPAL</p></td><td><p>471.229,00</p></td></tr><tr><td><p>CE</p></td><td><p>231270</p></td><td><p>SENADOR POMPEU</p></td><td><p>MUNICIPAL</p></td><td><p>2.740.700,00</p></td></tr><tr><td><p>CE</p></td><td><p>231280</p></td><td><p>SENADOR SÁ</p></td><td><p>MUNICIPAL</p></td><td><p>7.491,00</p></td></tr><tr><td><p>CE</p></td><td><p>231290</p></td><td><p>SOBRAL</p></td><td><p>MUNICIPAL</p></td><td><p>121.300.644,93</p></td></tr><tr><td><p>CE</p></td><td><p>231300</p></td><td><p>SOLONÓPOLE</p></td><td><p>MUNICIPAL</p></td><td><p>998.319,00</p></td></tr><tr><td><p>CE</p></td><td><p>231310</p></td><td><p>TABULEIRO DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.795.245,58</p></td></tr><tr><td><p>CE</p></td><td><p>231320</p></td><td><p>TAMBORIL</p></td><td><p>MUNICIPAL</p></td><td><p>2.469.135,00</p></td></tr><tr><td><p>CE</p></td><td><p>231325</p></td><td><p>TARRAFAS</p></td><td><p>MUNICIPAL</p></td><td><p>243.220,00</p></td></tr><tr><td><p>CE</p></td><td><p>231330</p></td><td><p>TAUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>8.885.249,00</p></td></tr><tr><td><p>CE</p></td><td><p>231335</p></td><td><p>TEJUÇUOCA</p></td><td><p>MUNICIPAL</p></td><td><p>519.752,00</p></td></tr><tr><td><p>CE</p></td><td><p>231340</p></td><td><p>TIANGUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>9.914.148,70</p></td></tr><tr><td><p>CE</p></td><td><p>231350</p></td><td><p>TRAIRI</p></td><td><p>MUNICIPAL</p></td><td><p>1.798.659,00</p></td></tr><tr><td><p>CE</p></td><td><p>231355</p></td><td><p>TURURU</p></td><td><p>MUNICIPAL</p></td><td><p>426.471,00</p></td></tr><tr><td><p>CE</p></td><td><p>231360</p></td><td><p>UBAJARA</p></td><td><p>MUNICIPAL</p></td><td><p>1.836.451,00</p></td></tr><tr><td><p>CE</p></td><td><p>231370</p></td><td><p>UMARI</p></td><td><p>MUNICIPAL</p></td><td><p>323.190,00</p></td></tr><tr><td><p>CE</p></td><td><p>231375</p></td><td><p>UMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>443.309,00</p></td></tr><tr><td><p>CE</p></td><td><p>231380</p></td><td><p>URUBURETAMA</p></td><td><p>MUNICIPAL</p></td><td><p>931.321,00</p></td></tr><tr><td><p>CE</p></td><td><p>231390</p></td><td><p>URUOCA</p></td><td><p>MUNICIPAL</p></td><td><p>306.846,00</p></td></tr><tr><td><p>CE</p></td><td><p>231395</p></td><td><p>VARJOTA</p></td><td><p>MUNICIPAL</p></td><td><p>831.391,00</p></td></tr><tr><td><p>CE</p></td><td><p>231400</p></td><td><p>VÁRZEA ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>3.691.517,00</p></td></tr><tr><td><p>CE</p></td><td><p>231410</p></td><td><p>VIÇOSA DO CEARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>3.432.396,52</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>DISTRITO FEDERAL</p></td><td><p>TOTAL UF</p></td><td><p>482.383.171,42</p></td></tr><tr><td><p>ES</p></td><td><p>320000</p></td><td><p>ESPÍRITO SANTO</p></td><td><p>TOTAL UF</p></td><td><p>777.009.221,60</p></td></tr><tr><td><p>ES</p></td><td><p>320000</p></td><td><p>ESPÍRITO SANTO</p></td><td><p>ESTADUAL</p></td><td><p>540.492.918,79</p></td></tr><tr><td><p>ES</p></td><td><p>320010</p></td><td><p>AFONSO CLÁUDIO</p></td><td><p>MUNICIPAL</p></td><td><p>3.971.088,24</p></td></tr><tr><td><p>ES</p></td><td><p>320013</p></td><td><p>ÁGUIA BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>391.751,89</p></td></tr><tr><td><p>ES</p></td><td><p>320016</p></td><td><p>ÁGUA DOCE DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>468.677,24</p></td></tr><tr><td><p>ES</p></td><td><p>320020</p></td><td><p>ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>2.772.502,98</p></td></tr><tr><td><p>ES</p></td><td><p>320030</p></td><td><p>ALFREDO CHAVES</p></td><td><p>MUNICIPAL</p></td><td><p>521.131,84</p></td></tr><tr><td><p>ES</p></td><td><p>320035</p></td><td><p>ALTO RIO NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>67.337,40</p></td></tr><tr><td><p>ES</p></td><td><p>320040</p></td><td><p>ANCHIETA</p></td><td><p>MUNICIPAL</p></td><td><p>2.475.215,67</p></td></tr><tr><td><p>ES</p></td><td><p>320050</p></td><td><p>APIACÁ</p></td><td><p>MUNICIPAL</p></td><td><p>280.294,19</p></td></tr><tr><td><p>ES</p></td><td><p>320060</p></td><td><p>ARACRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>11.583.257,33</p></td></tr><tr><td><p>ES</p></td><td><p>320070</p></td><td><p>ATILIO VIVACQUA</p></td><td><p>MUNICIPAL</p></td><td><p>446.465,95</p></td></tr><tr><td><p>ES</p></td><td><p>320080</p></td><td><p>BAIXO GUANDU</p></td><td><p>MUNICIPAL</p></td><td><p>642.262,56</p></td></tr><tr><td><p>ES</p></td><td><p>320090</p></td><td><p>BARRA DE SÃO FRANCISCO</p></td><td><p>MUNICIPAL</p></td><td><p>1.361.027,81</p></td></tr><tr><td><p>ES</p></td><td><p>320100</p></td><td><p>BOA ESPERANÇA</p></td><td><p>MUNICIPAL</p></td><td><p>685.255,95</p></td></tr><tr><td><p>ES</p></td><td><p>320110</p></td><td><p>BOM JESUS DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>322.208,39</p></td></tr><tr><td><p>ES</p></td><td><p>320120</p></td><td><p>CACHOEIRO DE ITAPEMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>788.074,15</p></td></tr><tr><td><p>ES</p></td><td><p>320130</p></td><td><p>CARIACICA</p></td><td><p>MUNICIPAL</p></td><td><p>5.878.716,74</p></td></tr><tr><td><p>ES</p></td><td><p>320140</p></td><td><p>CASTELO</p></td><td><p>MUNICIPAL</p></td><td><p>3.506.911,74</p></td></tr><tr><td><p>ES</p></td><td><p>320150</p></td><td><p>COLATINA</p></td><td><p>MUNICIPAL</p></td><td><p>45.306.572,32</p></td></tr><tr><td><p>ES</p></td><td><p>320160</p></td><td><p>CONCEIÇÃO DA BARRA</p></td><td><p>MUNICIPAL</p></td><td><p>958.080,93</p></td></tr><tr><td><p>ES</p></td><td><p>320170</p></td><td><p>CONCEIÇÃO DO CASTELO</p></td><td><p>MUNICIPAL</p></td><td><p>14.372,56</p></td></tr></table>
+| BA | 293210 | UBAÍRA | MUNICIPAL | 157.500,00 |
+| --- | --- | --- | --- | --- |
+| BA | 293220 | UBAITABA | MUNICIPAL | 339.660,00 |
+| BA | 293230 | UBATÃ | MUNICIPAL | 339.660,00 |
+| BA | 293250 | UNA | MUNICIPAL | 977.160,00 |
+| BA | 293260 | URANDI | MUNICIPAL | 778.545,95 |
+| BA | 293270 | URUÇUCA | MUNICIPAL | 497.160,00 |
+| BA | 293280 | UTINGA | MUNICIPAL | 339.660,00 |
+| BA | 293290 | VALENÇA | MUNICIPAL | 554.535,00 |
+| BA | 293300 | VALENTE | MUNICIPAL | 339.660,00 |
+| BA | 293317 | VARZEDO | MUNICIPAL | 157.500,00 |
+| BA | 293320 | VERA CRUZ | MUNICIPAL | 7.082.391,12 |
+| BA | 293330 | VITÓRIA DA CONQUISTA | MUNICIPAL | 88.576.803,25 |
+| BA | 293345 | WANDERLEY | MUNICIPAL | 263.028,00 |
+| BA | 293360 | XIQUE-XIQUE | MUNICIPAL | 5.332.256,19 |
+| CE | 230000 | CEARÁ | TOTAL UF | 1.906.624.457,14 |
+| CE | 230000 | CEARÁ | ESTADUAL | 466.853.072,39 |
+| CE | 230010 | ABAIARA | MUNICIPAL | 203.082,00 |
+| CE | 230015 | ACARAPE | MUNICIPAL | 151.205,00 |
+| CE | 230020 | ACARAÚ | MUNICIPAL | 5.023.079,00 |
+| CE | 230030 | ACOPIARA | MUNICIPAL | 3.394.119,00 |
+| CE | 230040 | AIUABA | MUNICIPAL | 509.576,00 |
+| CE | 230050 | ALCÂNTARAS | MUNICIPAL | 68.846,00 |
+| CE | 230060 | ALTANEIRA | MUNICIPAL | 139.789,00 |
+| CE | 230070 | ALTO SANTO | MUNICIPAL | 640.396,00 |
+| CE | 230075 | AMONTADA | MUNICIPAL | 1.333.993,00 |
+| CE | 230080 | ANTONINA DO NORTE | MUNICIPAL | 137.216,00 |
+| CE | 230090 | APUIARÉS | MUNICIPAL | 420.129,00 |
+| CE | 230100 | AQUIRAZ | MUNICIPAL | 3.177.728,00 |
+| CE | 230110 | ARACATI | MUNICIPAL | 8.670.199,00 |
+| CE | 230120 | ARACOIABA | MUNICIPAL | 5.340.406,00 |
+| CE | 230125 | ARARENDÁ | MUNICIPAL | 325.182,00 |
+| CE | 230130 | ARARIPE | MUNICIPAL | 1.207.334,00 |
+| CE | 230140 | ARATUBA | MUNICIPAL | 385.870,00 |
+| CE | 230150 | ARNEIROZ | MUNICIPAL | 258.732,00 |
+| CE | 230160 | ASSARÉ | MUNICIPAL | 1.071.580,00 |
+| CE | 230170 | AURORA | MUNICIPAL | 2.225.205,32 |
+| CE | 230180 | BAIXIO | MUNICIPAL | 303.626,00 |
+| CE | 230185 | BANABUIÚ | MUNICIPAL | 440.789,00 |
+| CE | 230190 | BARBALHA | MUNICIPAL | 69.459.152,97 |
+| CE | 230195 | BARREIRA | MUNICIPAL | 449.327,00 |
+| CE | 230200 | BARRO | MUNICIPAL | 625.519,00 |
+| CE | 230205 | BARROQUINHA | MUNICIPAL | 442.446,00 |
+| CE | 230210 | BATURITÉ | MUNICIPAL | 5.153.231,00 |
+| CE | 230220 | BEBERIBE | MUNICIPAL | 2.128.348,00 |
+| CE | 230230 | BELA CRUZ | MUNICIPAL | 1.274.770,00 |
+| CE | 230240 | BOA VIAGEM | MUNICIPAL | 2.472.518,00 |
+| CE | 230250 | BREJO SANTO | MUNICIPAL | 15.249.074,70 |
+| CE | 230260 | CAMOCIM | MUNICIPAL | 7.136.158,44 |
+| CE | 230270 | CAMPOS SALES | MUNICIPAL | 903.291,00 |
+| CE | 230280 | CANINDÉ | MUNICIPAL | 12.212.069,94 |
+| CE | 230290 | CAPISTRANO | MUNICIPAL | 874.901,00 |
+| CE | 230300 | CARIDADE | MUNICIPAL | 617.391,00 |
+| CE | 230310 | CARIRÉ | MUNICIPAL | 1.002.519,00 |
+| CE | 230320 | CARIRIAÇU | MUNICIPAL | 1.265.116,00 |
+| CE | 230330 | CARIÚS | MUNICIPAL | 775.671,00 |
+| CE | 230340 | CARNAUBAL | MUNICIPAL | 945.352,00 |
+| CE | 230350 | CASCAVEL | MUNICIPAL | 6.990.067,46 |
+| CE | 230360 | CATARINA | MUNICIPAL | 1.045.988,00 |
+| CE | 230365 | CATUNDA | MUNICIPAL | 367.839,00 |
+| CE | 230370 | CAUCAIA | MUNICIPAL | 20.358.362,00 |
+| CE | 230380 | CEDRO | MUNICIPAL | 2.153.029,44 |
+| CE | 230390 | CHAVAL | MUNICIPAL | 579.613,00 |
+| CE | 230393 | CHORÓ | MUNICIPAL | 409.848,00 |
+| CE | 230395 | CHOROZINHO | MUNICIPAL | 665.567,00 |
+| CE | 230400 | COREAÚ | MUNICIPAL | 980.276,08 |
+| CE | 230410 | CRATEÚS | MUNICIPAL | 16.918.492,70 |
+| CE | 230420 | CRATO | MUNICIPAL | 32.515.309,56 |
+| CE | 230423 | CROATÁ | MUNICIPAL | 510.504,00 |
+| CE | 230425 | CRUZ | MUNICIPAL | 1.683.568,81 |
+| CE | 230426 | DEPUTADO IRAPUAN PINHEIRO | MUNICIPAL | 375.168,00 |
+| CE | 230427 | ERERÊ | MUNICIPAL | 193.392,00 |
+| CE | 230428 | EUSÉBIO | MUNICIPAL | 7.692.648,00 |
+| CE | 230430 | FARIAS BRITO | MUNICIPAL | 1.014.678,00 |
+| CE | 230435 | FORQUILHA | MUNICIPAL | 640.156,00 |
+| CE | 230440 | FORTALEZA | MUNICIPAL | 716.033.673,73 |
+| CE | 230445 | FORTIM | MUNICIPAL | 494.213,00 |
+| CE | 230450 | FRECHEIRINHA | MUNICIPAL | 401.131,00 |
+| CE | 230460 | GENERAL SAMPAIO | MUNICIPAL | 167.305,00 |
+| CE | 230465 | GRAÇA | MUNICIPAL | 409.413,00 |
+| CE | 230470 | GRANJA | MUNICIPAL | 4.401.075,00 |
+| CE | 230480 | GRANJEIRO | MUNICIPAL | 158.405,00 |
+| CE | 230490 | GROAÍRAS | MUNICIPAL | 204.693,00 |
+| CE | 230495 | GUAIÚBA | MUNICIPAL | 1.249.443,00 |
+| CE | 230500 | GUARACIABA DO NORTE | MUNICIPAL | 1.630.988,00 |
+| CE | 230510 | GUARAMIRANGA | MUNICIPAL | 147.313,00 |
+| CE | 230520 | HIDROLÂNDIA | MUNICIPAL | 501.105,00 |
+| CE | 230523 | HORIZONTE | MUNICIPAL | 8.212.951,00 |
+| CE | 230526 | IBARETAMA | MUNICIPAL | 484.969,00 |
+| CE | 230530 | IBIAPINA | MUNICIPAL | 1.162.324,00 |
+| CE | 230533 | IBICUITINGA | MUNICIPAL | 279.088,00 |
+| CE | 230535 | ICAPUÍ | MUNICIPAL | 887.659,00 |
+| CE | 230540 | ICÓ | MUNICIPAL | 5.926.664,50 |
+| CE | 230550 | IGUATU | MUNICIPAL | 15.059.606,00 |
+| CE | 230560 | INDEPENDÊNCIA | MUNICIPAL | 1.003.439,00 |
+| CE | 230565 | IPAPORANGA | MUNICIPAL | 385.106,00 |
+| CE | 230570 | IPAUMIRIM | MUNICIPAL | 348.741,00 |
+| CE | 230580 | IPU | MUNICIPAL | 4.642.005,00 |
+| CE | 230590 | IPUEIRAS | MUNICIPAL | 1.879.705,00 |
+| CE | 230600 | IRACEMA | MUNICIPAL | 727.866,35 |
+| CE | 230610 | IRAUÇUBA | MUNICIPAL | 988.910,00 |
+| CE | 230620 | ITAIÇABA | MUNICIPAL | 219.781,00 |
+| CE | 230625 | ITAITINGA | MUNICIPAL | 1.480.187,00 |
+| CE | 230630 | ITAPAGÉ | MUNICIPAL | 3.003.433,00 |
+| CE | 230640 | ITAPIPOCA | MUNICIPAL | 21.732.480,60 |
+| CE | 230650 | ITAPIÚNA | MUNICIPAL | 987.280,00 |
+| CE | 230655 | ITAREMA | MUNICIPAL | 1.629.696,00 |
+| CE | 230660 | ITATIRA | MUNICIPAL | 284.748,00 |
+| CE | 230670 | JAGUARETAMA | MUNICIPAL | 1.034.211,00 |
+| CE | 230680 | JAGUARIBARA | MUNICIPAL | 268.411,00 |
+| CE | 230690 | JAGUARIBE | MUNICIPAL | 2.510.221,00 |
+| CE | 230700 | JAGUARUANA | MUNICIPAL | 1.356.875,00 |
+| CE | 230710 | JARDIM | MUNICIPAL | 1.618.148,00 |
+| CE | 230720 | JATI | MUNICIPAL | 453.053,00 |
+| CE | 230725 | JIJOCA DE JERICOACOARA | MUNICIPAL | 492.154,00 |
+| CE | 230730 | JUAZEIRO DO NORTE | MUNICIPAL | 29.512.966,23 |
+| CE | 230740 | JUCÁS | MUNICIPAL | 1.631.459,00 |
+| CE | 230750 | LAVRAS DA MANGABEIRA | MUNICIPAL | 2.686.843,00 |
+| CE | 230760 | LIMOEIRO DO NORTE | MUNICIPAL | 6.572.987,00 |
+| CE | 230763 | MADALENA | MUNICIPAL | 504.133,00 |
+| CE | 230765 | MARACANAÚ | MUNICIPAL | 54.764.000,13 |
+| CE | 230770 | MARANGUAPE | MUNICIPAL | 10.734.466,13 |
+| CE | 230780 | MARCO | MUNICIPAL | 1.417.218,00 |
+| CE | 230790 | MARTINÓPOLE | MUNICIPAL | 252.362,00 |
+| CE | 230800 | MASSAPÊ | MUNICIPAL | 800.183,00 |
+| CE | 230810 | MAURITI | MUNICIPAL | 3.268.931,98 |
+| CE | 230820 | MERUOCA | MUNICIPAL | 371.796,00 |
+| CE | 230830 | MILAGRES | MUNICIPAL | 1.226.597,00 |
+| CE | 230835 | MILHÃ | MUNICIPAL | 463.159,00 |
+| CE | 230837 | MIRAÍMA | MUNICIPAL | 244.427,00 |
+| CE | 230840 | MISSÃO VELHA | MUNICIPAL | 1.673.759,00 |
+| CE | 230850 | MOMBAÇA | MUNICIPAL | 1.702.362,52 |
+| CE | 230860 | MONSENHOR TABOSA | MUNICIPAL | 952.432,00 |
+| CE | 230870 | MORADA NOVA | MUNICIPAL | 4.122.332,00 |
+| CE | 230880 | MORAÚJO | MUNICIPAL | 244.134,00 |
+| CE | 230890 | MORRINHOS | MUNICIPAL | 601.207,00 |
+| CE | 230900 | MUCAMBO | MUNICIPAL | 1.033.081,00 |
+| CE | 230910 | MULUNGU | MUNICIPAL | 635.943,00 |
+| CE | 230920 | NOVA OLINDA | MUNICIPAL | 401.413,00 |
+| CE | 230930 | NOVA RUSSAS | MUNICIPAL | 2.082.052,00 |
+| CE | 230940 | NOVO ORIENTE | MUNICIPAL | 1.059.291,00 |
+| CE | 230945 | OCARA | MUNICIPAL | 1.021.475,00 |
+| CE | 230950 | ORÓS | MUNICIPAL | 1.425.295,00 |
+| CE | 230960 | PACAJUS | MUNICIPAL | 2.862.352,58 |
+| CE | 230970 | PACATUBA | MUNICIPAL | 2.824.163,00 |
+| CE | 230980 | PACOTI | MUNICIPAL | 740.137,00 |
+| CE | 230990 | PACUJÁ | MUNICIPAL | 34.104,00 |
+| CE | 231000 | PALHANO | MUNICIPAL | 266.637,00 |
+| CE | 231010 | PALMÁCIA | MUNICIPAL | 319.583,00 |
+| CE | 231020 | PARACURU | MUNICIPAL | 2.463.513,00 |
+| CE | 231025 | PARAIPABA | MUNICIPAL | 2.090.513,00 |
+| CE | 231030 | PARAMBU | MUNICIPAL | 2.705.308,00 |
+| CE | 231040 | PARAMOTI | MUNICIPAL | 340.532,00 |
+| CE | 231050 | PEDRA BRANCA | MUNICIPAL | 2.431.140,00 |
+| CE | 231060 | PENAFORTE | MUNICIPAL | 238.967,00 |
+| CE | 231070 | PENTECOSTE | MUNICIPAL | 6.460.490,00 |
+| CE | 231080 | PEREIRO | MUNICIPAL | 666.681,00 |
+| CE | 231085 | PINDORETAMA | MUNICIPAL | 581.352,00 |
+| CE | 231090 | PIQUET CARNEIRO | MUNICIPAL | 839.132,69 |
+| CE | 231095 | PIRES FERREIRA | MUNICIPAL | 99.061,00 |
+| CE | 231100 | PORANGA | MUNICIPAL | 533.649,00 |
+| CE | 231110 | PORTEIRAS | MUNICIPAL | 474.097,00 |
+| CE | 231120 | POTENGI | MUNICIPAL | 265.409,00 |
+| CE | 231123 | POTIRETAMA | MUNICIPAL | 181.491,00 |
+| CE | 231126 | QUITERIANÓPOLIS | MUNICIPAL | 551.784,00 |
+| CE | 231130 | QUIXADÁ | MUNICIPAL | 17.774.534,51 |
+| CE | 231135 | QUIXELÔ | MUNICIPAL | 902.399,00 |
+| CE | 231140 | QUIXERAMOBIM | MUNICIPAL | 7.467.722,00 |
+| CE | 231150 | QUIXERÉ | MUNICIPAL | 564.120,00 |
+| CE | 231160 | REDENÇÃO | MUNICIPAL | 3.999.840,00 |
+| CE | 231170 | RERIUTABA | MUNICIPAL | 562.786,00 |
+| CE | 231180 | RUSSAS | MUNICIPAL | 10.383.747,32 |
+| CE | 231190 | SABOEIRO | MUNICIPAL | 586.892,00 |
+| CE | 231195 | SALITRE | MUNICIPAL | 575.180,00 |
+| CE | 231200 | SANTANA DO ACARAÚ | MUNICIPAL | 1.866.075,00 |
+| CE | 231210 | SANTANA DO CARIRI | MUNICIPAL | 301.764,00 |
+| CE | 231220 | SANTA QUITÉRIA | MUNICIPAL | 2.425.039,00 |
+| CE | 231230 | SÃO BENEDITO | MUNICIPAL | 4.945.160,33 |
+| CE | 231240 | SÃO GONÇALO DO AMARANTE | MUNICIPAL | 6.149.989,00 |
+| CE | 231250 | SÃO JOÃO DO JAGUARIBE | MUNICIPAL | 155.135,00 |
+| CE | 231260 | SÃO LUÍS DO CURU | MUNICIPAL | 471.229,00 |
+| CE | 231270 | SENADOR POMPEU | MUNICIPAL | 2.740.700,00 |
+| CE | 231280 | SENADOR SÁ | MUNICIPAL | 7.491,00 |
+| CE | 231290 | SOBRAL | MUNICIPAL | 121.300.644,93 |
+| CE | 231300 | SOLONÓPOLE | MUNICIPAL | 998.319,00 |
+| CE | 231310 | TABULEIRO DO NORTE | MUNICIPAL | 1.795.245,58 |
+| CE | 231320 | TAMBORIL | MUNICIPAL | 2.469.135,00 |
+| CE | 231325 | TARRAFAS | MUNICIPAL | 243.220,00 |
+| CE | 231330 | TAUÁ | MUNICIPAL | 8.885.249,00 |
+| CE | 231335 | TEJUÇUOCA | MUNICIPAL | 519.752,00 |
+| CE | 231340 | TIANGUÁ | MUNICIPAL | 9.914.148,70 |
+| CE | 231350 | TRAIRI | MUNICIPAL | 1.798.659,00 |
+| CE | 231355 | TURURU | MUNICIPAL | 426.471,00 |
+| CE | 231360 | UBAJARA | MUNICIPAL | 1.836.451,00 |
+| CE | 231370 | UMARI | MUNICIPAL | 323.190,00 |
+| CE | 231375 | UMIRIM | MUNICIPAL | 443.309,00 |
+| CE | 231380 | URUBURETAMA | MUNICIPAL | 931.321,00 |
+| CE | 231390 | URUOCA | MUNICIPAL | 306.846,00 |
+| CE | 231395 | VARJOTA | MUNICIPAL | 831.391,00 |
+| CE | 231400 | VÁRZEA ALEGRE | MUNICIPAL | 3.691.517,00 |
+| CE | 231410 | VIÇOSA DO CEARÁ | MUNICIPAL | 3.432.396,52 |
+| DF | 530000 | DISTRITO FEDERAL | TOTAL UF | 482.383.171,42 |
+| ES | 320000 | ESPÍRITO SANTO | TOTAL UF | 777.009.221,60 |
+| ES | 320000 | ESPÍRITO SANTO | ESTADUAL | 540.492.918,79 |
+| ES | 320010 | AFONSO CLÁUDIO | MUNICIPAL | 3.971.088,24 |
+| ES | 320013 | ÁGUIA BRANCA | MUNICIPAL | 391.751,89 |
+| ES | 320016 | ÁGUA DOCE DO NORTE | MUNICIPAL | 468.677,24 |
+| ES | 320020 | ALEGRE | MUNICIPAL | 2.772.502,98 |
+| ES | 320030 | ALFREDO CHAVES | MUNICIPAL | 521.131,84 |
+| ES | 320035 | ALTO RIO NOVO | MUNICIPAL | 67.337,40 |
+| ES | 320040 | ANCHIETA | MUNICIPAL | 2.475.215,67 |
+| ES | 320050 | APIACÁ | MUNICIPAL | 280.294,19 |
+| ES | 320060 | ARACRUZ | MUNICIPAL | 11.583.257,33 |
+| ES | 320070 | ATILIO VIVACQUA | MUNICIPAL | 446.465,95 |
+| ES | 320080 | BAIXO GUANDU | MUNICIPAL | 642.262,56 |
+| ES | 320090 | BARRA DE SÃO FRANCISCO | MUNICIPAL | 1.361.027,81 |
+| ES | 320100 | BOA ESPERANÇA | MUNICIPAL | 685.255,95 |
+| ES | 320110 | BOM JESUS DO NORTE | MUNICIPAL | 322.208,39 |
+| ES | 320120 | CACHOEIRO DE ITAPEMIRIM | MUNICIPAL | 788.074,15 |
+| ES | 320130 | CARIACICA | MUNICIPAL | 5.878.716,74 |
+| ES | 320140 | CASTELO | MUNICIPAL | 3.506.911,74 |
+| ES | 320150 | COLATINA | MUNICIPAL | 45.306.572,32 |
+| ES | 320160 | CONCEIÇÃO DA BARRA | MUNICIPAL | 958.080,93 |
+| ES | 320170 | CONCEIÇÃO DO CASTELO | MUNICIPAL | 14.372,56 |
 
-<table><tr></tr><tr><td><p>ES</p></td><td><p>320180</p></td><td><p>DIVINO DE SÃO LOURENÇO</p></td><td><p>MUNICIPAL</p></td><td><p>40.000,44</p></td></tr><tr><td><p>ES</p></td><td><p>320190</p></td><td><p>DOMINGOS MARTINS</p></td><td><p>MUNICIPAL</p></td><td><p>8.682.669,94</p></td></tr><tr><td><p>ES</p></td><td><p>320200</p></td><td><p>DORES DO RIO PRETO</p></td><td><p>MUNICIPAL</p></td><td><p>13.708,04</p></td></tr><tr><td><p>ES</p></td><td><p>320210</p></td><td><p>ECOPORANGA</p></td><td><p>MUNICIPAL</p></td><td><p>1.263.975,82</p></td></tr><tr><td><p>ES</p></td><td><p>320220</p></td><td><p>FUNDÃO</p></td><td><p>MUNICIPAL</p></td><td><p>408.420,67</p></td></tr><tr><td><p>ES</p></td><td><p>320225</p></td><td><p>GOVERNADOR LINDENBERG</p></td><td><p>MUNICIPAL</p></td><td><p>313.199,27</p></td></tr><tr><td><p>ES</p></td><td><p>320230</p></td><td><p>GUAÇUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>368.729,49</p></td></tr><tr><td><p>ES</p></td><td><p>320240</p></td><td><p>GUARAPARI</p></td><td><p>MUNICIPAL</p></td><td><p>2.080.018,77</p></td></tr><tr><td><p>ES</p></td><td><p>320245</p></td><td><p>IBATIBA</p></td><td><p>MUNICIPAL</p></td><td><p>1.274.415,80</p></td></tr><tr><td><p>ES</p></td><td><p>320250</p></td><td><p>IBIRAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>14.077,64</p></td></tr><tr><td><p>ES</p></td><td><p>320260</p></td><td><p>ICONHA</p></td><td><p>MUNICIPAL</p></td><td><p>283.387,12</p></td></tr><tr><td><p>ES</p></td><td><p>320265</p></td><td><p>IRUPI</p></td><td><p>MUNICIPAL</p></td><td><p>397.528,14</p></td></tr><tr><td><p>ES</p></td><td><p>320270</p></td><td><p>ITAGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>618.584,74</p></td></tr><tr><td><p>ES</p></td><td><p>320280</p></td><td><p>ITAPEMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.629.401,89</p></td></tr><tr><td><p>ES</p></td><td><p>320290</p></td><td><p>ITARANA</p></td><td><p>MUNICIPAL</p></td><td><p>414.553,32</p></td></tr><tr><td><p>ES</p></td><td><p>320300</p></td><td><p>IÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>16.988,50</p></td></tr><tr><td><p>ES</p></td><td><p>320305</p></td><td><p>JAGUARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.134.660,62</p></td></tr><tr><td><p>ES</p></td><td><p>320310</p></td><td><p>JERÔNIMO MONTEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>13.401,88</p></td></tr><tr><td><p>ES</p></td><td><p>320313</p></td><td><p>JOÃO NEIVA</p></td><td><p>MUNICIPAL</p></td><td><p>1.570.777,43</p></td></tr><tr><td><p>ES</p></td><td><p>320316</p></td><td><p>LARANJA DA TERRA</p></td><td><p>MUNICIPAL</p></td><td><p>384.138,02</p></td></tr><tr><td><p>ES</p></td><td><p>320320</p></td><td><p>LINHARES</p></td><td><p>MUNICIPAL</p></td><td><p>30.527.187,80</p></td></tr><tr><td><p>ES</p></td><td><p>320330</p></td><td><p>MANTENÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>582.660,89</p></td></tr><tr><td><p>ES</p></td><td><p>320332</p></td><td><p>MARATAÍZES</p></td><td><p>MUNICIPAL</p></td><td><p>20.257,41</p></td></tr><tr><td><p>ES</p></td><td><p>320334</p></td><td><p>MARECHAL FLORIANO</p></td><td><p>MUNICIPAL</p></td><td><p>16.220,29</p></td></tr><tr><td><p>ES</p></td><td><p>320335</p></td><td><p>MARILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>443.466,56</p></td></tr><tr><td><p>ES</p></td><td><p>320340</p></td><td><p>MIMOSO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>2.113.969,42</p></td></tr><tr><td><p>ES</p></td><td><p>320350</p></td><td><p>MONTANHA</p></td><td><p>MUNICIPAL</p></td><td><p>5.401,83</p></td></tr><tr><td><p>ES</p></td><td><p>320360</p></td><td><p>MUCURICI</p></td><td><p>MUNICIPAL</p></td><td><p>15.592,23</p></td></tr><tr><td><p>ES</p></td><td><p>320370</p></td><td><p>MUNIZ FREIRE</p></td><td><p>MUNICIPAL</p></td><td><p>937.858,53</p></td></tr><tr><td><p>ES</p></td><td><p>320380</p></td><td><p>MUQUI</p></td><td><p>MUNICIPAL</p></td><td><p>555.822,19</p></td></tr><tr><td><p>ES</p></td><td><p>320390</p></td><td><p>NOVA VENÉCIA</p></td><td><p>MUNICIPAL</p></td><td><p>7.368.354,69</p></td></tr><tr><td><p>ES</p></td><td><p>320400</p></td><td><p>PANCAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.194.560,53</p></td></tr><tr><td><p>ES</p></td><td><p>320405</p></td><td><p>PEDRO CANÁRIO</p></td><td><p>MUNICIPAL</p></td><td><p>1.661.389,85</p></td></tr><tr><td><p>ES</p></td><td><p>320410</p></td><td><p>PINHEIROS</p></td><td><p>MUNICIPAL</p></td><td><p>1.280.016,17</p></td></tr><tr><td><p>ES</p></td><td><p>320420</p></td><td><p>PIÚMA</p></td><td><p>MUNICIPAL</p></td><td><p>711.076,65</p></td></tr><tr><td><p>ES</p></td><td><p>320425</p></td><td><p>PONTO BELO</p></td><td><p>MUNICIPAL</p></td><td><p>21.923,83</p></td></tr><tr><td><p>ES</p></td><td><p>320430</p></td><td><p>PRESIDENTE KENNEDY</p></td><td><p>MUNICIPAL</p></td><td><p>10.211,75</p></td></tr><tr><td><p>ES</p></td><td><p>320435</p></td><td><p>RIO BANANAL</p></td><td><p>MUNICIPAL</p></td><td><p>763.853,88</p></td></tr><tr><td><p>ES</p></td><td><p>320440</p></td><td><p>RIO NOVO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>29.851,97</p></td></tr><tr><td><p>ES</p></td><td><p>320450</p></td><td><p>SANTA LEOPOLDINA</p></td><td><p>MUNICIPAL</p></td><td><p>12.127,02</p></td></tr><tr><td><p>ES</p></td><td><p>320455</p></td><td><p>SANTA MARIA DE JETIBÁ</p></td><td><p>MUNICIPAL</p></td><td><p>3.655.414,18</p></td></tr><tr><td><p>ES</p></td><td><p>320460</p></td><td><p>SANTA TERESA</p></td><td><p>MUNICIPAL</p></td><td><p>6.884.648,80</p></td></tr><tr><td><p>ES</p></td><td><p>320465</p></td><td><p>SÃO DOMINGOS DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>22.386,39</p></td></tr><tr><td><p>ES</p></td><td><p>320470</p></td><td><p>SÃO GABRIEL DA PALHA</p></td><td><p>MUNICIPAL</p></td><td><p>1.646.644,53</p></td></tr><tr><td><p>ES</p></td><td><p>320480</p></td><td><p>SÃO JOSÉ DO CALÇADO</p></td><td><p>MUNICIPAL</p></td><td><p>846.554,83</p></td></tr><tr><td><p>ES</p></td><td><p>320490</p></td><td><p>SÃO MATEUS</p></td><td><p>MUNICIPAL</p></td><td><p>3.916.560,33</p></td></tr><tr><td><p>ES</p></td><td><p>320495</p></td><td><p>SÃO ROQUE DO CANAÃ</p></td><td><p>MUNICIPAL</p></td><td><p>472.342,95</p></td></tr><tr><td><p>ES</p></td><td><p>320500</p></td><td><p>SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>26.807.451,48</p></td></tr><tr><td><p>ES</p></td><td><p>320501</p></td><td><p>SOORETAMA</p></td><td><p>MUNICIPAL</p></td><td><p>136.268,83</p></td></tr><tr><td><p>ES</p></td><td><p>320503</p></td><td><p>VARGEM ALTA</p></td><td><p>MUNICIPAL</p></td><td><p>1.173.688,95</p></td></tr><tr><td><p>ES</p></td><td><p>320506</p></td><td><p>VENDA NOVA DO IMIGRANTE</p></td><td><p>MUNICIPAL</p></td><td><p>3.701.154,18</p></td></tr><tr><td><p>ES</p></td><td><p>320510</p></td><td><p>VIANA</p></td><td><p>MUNICIPAL</p></td><td><p>2.612.563,47</p></td></tr><tr><td><p>ES</p></td><td><p>320515</p></td><td><p>VILA PAVÃO</p></td><td><p>MUNICIPAL</p></td><td><p>25.353,13</p></td></tr><tr><td><p>ES</p></td><td><p>320517</p></td><td><p>VILA VALÉRIO</p></td><td><p>MUNICIPAL</p></td><td><p>21.389,02</p></td></tr><tr><td><p>ES</p></td><td><p>320520</p></td><td><p>VILA VELHA</p></td><td><p>MUNICIPAL</p></td><td><p>10.518.760,18</p></td></tr><tr><td><p>ES</p></td><td><p>320530</p></td><td><p>VITÓRIA</p></td><td><p>MUNICIPAL</p></td><td><p>22.439.474,65</p></td></tr><tr><td><p>GO</p></td><td><p>520000</p></td><td><p>GOIÁS</p></td><td><p>TOTAL UF</p></td><td><p>1.229.807.127,26</p></td></tr><tr><td><p>GO</p></td><td><p>520000</p></td><td><p>GOIÁS</p></td><td><p>ESTADUAL</p></td><td><p>87.202.627,14</p></td></tr><tr><td><p>GO</p></td><td><p>520005</p></td><td><p>ABADIA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>199.421,39</p></td></tr><tr><td><p>GO</p></td><td><p>520010</p></td><td><p>ABADIÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>686.145,69</p></td></tr><tr><td><p>GO</p></td><td><p>520013</p></td><td><p>ACREÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>1.026.181,84</p></td></tr><tr><td><p>GO</p></td><td><p>520015</p></td><td><p>ADELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>34.372,03</p></td></tr><tr><td><p>GO</p></td><td><p>520017</p></td><td><p>ÁGUA FRIA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>170.445,88</p></td></tr><tr><td><p>GO</p></td><td><p>520020</p></td><td><p>ÁGUA LIMPA</p></td><td><p>MUNICIPAL</p></td><td><p>28.229,06</p></td></tr><tr><td><p>GO</p></td><td><p>520025</p></td><td><p>ÁGUAS LINDAS DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>7.341.697,75</p></td></tr><tr><td><p>GO</p></td><td><p>520030</p></td><td><p>ALEXÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.981.630,55</p></td></tr><tr><td><p>GO</p></td><td><p>520050</p></td><td><p>ALOÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>67.092,73</p></td></tr><tr><td><p>GO</p></td><td><p>520055</p></td><td><p>ALTO HORIZONTE</p></td><td><p>MUNICIPAL</p></td><td><p>41.178,90</p></td></tr><tr><td><p>GO</p></td><td><p>520060</p></td><td><p>ALTO PARAÍSO DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>438.154,20</p></td></tr><tr><td><p>GO</p></td><td><p>520080</p></td><td><p>ALVORADA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>651.934,87</p></td></tr><tr><td><p>GO</p></td><td><p>520082</p></td><td><p>AMARALINA</p></td><td><p>MUNICIPAL</p></td><td><p>19.176,13</p></td></tr><tr><td><p>GO</p></td><td><p>520085</p></td><td><p>AMERICANO DO BRASIL</p></td><td><p>MUNICIPAL</p></td><td><p>239.731,08</p></td></tr><tr><td><p>GO</p></td><td><p>520090</p></td><td><p>AMORINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>137.198,52</p></td></tr><tr><td><p>GO</p></td><td><p>520110</p></td><td><p>ANÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>99.835.561,96</p></td></tr><tr><td><p>GO</p></td><td><p>520130</p></td><td><p>ANICUNS</p></td><td><p>MUNICIPAL</p></td><td><p>1.214.844,11</p></td></tr><tr><td><p>GO</p></td><td><p>520140</p></td><td><p>APARECIDA DE GOIÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>112.274.185,83</p></td></tr><tr><td><p>GO</p></td><td><p>520145</p></td><td><p>APARECIDA DO RIO DOCE</p></td><td><p>MUNICIPAL</p></td><td><p>45.270,45</p></td></tr><tr><td><p>GO</p></td><td><p>520150</p></td><td><p>APORÉ</p></td><td><p>MUNICIPAL</p></td><td><p>184.005,19</p></td></tr><tr><td><p>GO</p></td><td><p>520160</p></td><td><p>ARAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>143.277,28</p></td></tr><tr><td><p>GO</p></td><td><p>520170</p></td><td><p>ARAGARÇAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.523.258,89</p></td></tr><tr><td><p>GO</p></td><td><p>520180</p></td><td><p>ARAGOIÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>290.017,83</p></td></tr><tr><td><p>GO</p></td><td><p>520215</p></td><td><p>ARAGUAPAZ</p></td><td><p>MUNICIPAL</p></td><td><p>258.425,24</p></td></tr><tr><td><p>GO</p></td><td><p>520235</p></td><td><p>ARENÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>143.453,99</p></td></tr><tr><td><p>GO</p></td><td><p>520250</p></td><td><p>ARUANÃ</p></td><td><p>MUNICIPAL</p></td><td><p>442.473,99</p></td></tr><tr><td><p>GO</p></td><td><p>520260</p></td><td><p>AURILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>40.302,92</p></td></tr><tr><td><p>GO</p></td><td><p>520280</p></td><td><p>AVELINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>84.926,35</p></td></tr><tr><td><p>GO</p></td><td><p>520320</p></td><td><p>BARRO ALTO</p></td><td><p>MUNICIPAL</p></td><td><p>320.953,99</p></td></tr><tr><td><p>GO</p></td><td><p>520330</p></td><td><p>BELA VISTA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>1.390.295,96</p></td></tr><tr><td><p>GO</p></td><td><p>520340</p></td><td><p>BOM JARDIM DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>385.482,74</p></td></tr><tr><td><p>GO</p></td><td><p>520350</p></td><td><p>BOM JESUS DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>1.325.661,94</p></td></tr><tr><td><p>GO</p></td><td><p>520355</p></td><td><p>BONFINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>137.623,28</p></td></tr><tr><td><p>GO</p></td><td><p>520357</p></td><td><p>BONÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>65.652,75</p></td></tr><tr><td><p>GO</p></td><td><p>520360</p></td><td><p>BRAZABRANTES</p></td><td><p>MUNICIPAL</p></td><td><p>22.727,91</p></td></tr><tr><td><p>GO</p></td><td><p>520380</p></td><td><p>BRITÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>247.884,03</p></td></tr><tr><td><p>GO</p></td><td><p>520390</p></td><td><p>BURITI ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>382.894,73</p></td></tr><tr><td><p>GO</p></td><td><p>520393</p></td><td><p>BURITI DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>250.108,05</p></td></tr><tr><td><p>GO</p></td><td><p>520396</p></td><td><p>BURITINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>100.649,01</p></td></tr><tr><td><p>GO</p></td><td><p>520400</p></td><td><p>CABECEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>326.139,14</p></td></tr><tr><td><p>GO</p></td><td><p>520410</p></td><td><p>CACHOEIRA ALTA</p></td><td><p>MUNICIPAL</p></td><td><p>391.989,34</p></td></tr><tr><td><p>GO</p></td><td><p>520420</p></td><td><p>CACHOEIRA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>9.236,10</p></td></tr><tr><td><p>GO</p></td><td><p>520425</p></td><td><p>CACHOEIRA DOURADA</p></td><td><p>MUNICIPAL</p></td><td><p>319.792,21</p></td></tr><tr><td><p>GO</p></td><td><p>520430</p></td><td><p>CAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>1.069.396,81</p></td></tr><tr><td><p>GO</p></td><td><p>520440</p></td><td><p>CAIAPÔNIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.112.896,36</p></td></tr><tr><td><p>GO</p></td><td><p>520450</p></td><td><p>CALDAS NOVAS</p></td><td><p>MUNICIPAL</p></td><td><p>12.869.632,90</p></td></tr><tr><td><p>GO</p></td><td><p>520455</p></td><td><p>CALDAZINHA</p></td><td><p>MUNICIPAL</p></td><td><p>4.984,72</p></td></tr><tr><td><p>GO</p></td><td><p>520460</p></td><td><p>CAMPESTRE DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>40.097,25</p></td></tr><tr><td><p>GO</p></td><td><p>520465</p></td><td><p>CAMPINAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>113.905,12</p></td></tr><tr><td><p>GO</p></td><td><p>520470</p></td><td><p>CAMPINORTE</p></td><td><p>MUNICIPAL</p></td><td><p>343.609,39</p></td></tr><tr><td><p>GO</p></td><td><p>520480</p></td><td><p>CAMPO ALEGRE DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>223.195,74</p></td></tr><tr><td><p>GO</p></td><td><p>520485</p></td><td><p>CAMPO LIMPO DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>70.368,31</p></td></tr><tr><td><p>GO</p></td><td><p>520490</p></td><td><p>CAMPOS BELOS</p></td><td><p>MUNICIPAL</p></td><td><p>1.514.031,36</p></td></tr><tr><td><p>GO</p></td><td><p>520495</p></td><td><p>CAMPOS VERDES</p></td><td><p>MUNICIPAL</p></td><td><p>144.740,17</p></td></tr><tr><td><p>GO</p></td><td><p>520500</p></td><td><p>CARMO DO RIO VERDE</p></td><td><p>MUNICIPAL</p></td><td><p>212.829,70</p></td></tr><tr><td><p>GO</p></td><td><p>520505</p></td><td><p>CASTELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>180.373,97</p></td></tr><tr><td><p>GO</p></td><td><p>520510</p></td><td><p>CATALÃO</p></td><td><p>MUNICIPAL</p></td><td><p>16.187.509,07</p></td></tr><tr><td><p>GO</p></td><td><p>520520</p></td><td><p>CATURAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>130.877,31</p></td></tr><tr><td><p>GO</p></td><td><p>520530</p></td><td><p>CAVALCANTE</p></td><td><p>MUNICIPAL</p></td><td><p>352.581,49</p></td></tr><tr><td><p>GO</p></td><td><p>520540</p></td><td><p>CERES</p></td><td><p>MUNICIPAL</p></td><td><p>19.192.080,72</p></td></tr><tr><td><p>GO</p></td><td><p>520545</p></td><td><p>CEZARINA</p></td><td><p>MUNICIPAL</p></td><td><p>612.813,62</p></td></tr><tr><td><p>GO</p></td><td><p>520547</p></td><td><p>CHAPADÃO DO CÉU</p></td><td><p>MUNICIPAL</p></td><td><p>253.394,27</p></td></tr><tr><td><p>GO</p></td><td><p>520549</p></td><td><p>CIDADE OCIDENTAL</p></td><td><p>MUNICIPAL</p></td><td><p>3.513.397,17</p></td></tr><tr><td><p>GO</p></td><td><p>520551</p></td><td><p>COCALZINHO DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>769.803,09</p></td></tr><tr><td><p>GO</p></td><td><p>520552</p></td><td><p>COLINAS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>128.042,77</p></td></tr><tr><td><p>GO</p></td><td><p>520570</p></td><td><p>CÓRREGO DO OURO</p></td><td><p>MUNICIPAL</p></td><td><p>95.891,34</p></td></tr><tr><td><p>GO</p></td><td><p>520580</p></td><td><p>CORUMBÁ DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>247.939,63</p></td></tr><tr><td><p>GO</p></td><td><p>520590</p></td><td><p>CORUMBAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>509.179,78</p></td></tr><tr><td><p>GO</p></td><td><p>520620</p></td><td><p>CRISTALINA</p></td><td><p>MUNICIPAL</p></td><td><p>5.325.236,69</p></td></tr><tr><td><p>GO</p></td><td><p>520630</p></td><td><p>CRISTIANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>49.637,01</p></td></tr><tr><td><p>GO</p></td><td><p>520640</p></td><td><p>CRIXÁS</p></td><td><p>MUNICIPAL</p></td><td><p>1.474.909,33</p></td></tr><tr><td><p>GO</p></td><td><p>520650</p></td><td><p>CROMÍNIA</p></td><td><p>MUNICIPAL</p></td><td><p>89.458,16</p></td></tr><tr><td><p>GO</p></td><td><p>520660</p></td><td><p>CUMARI</p></td><td><p>MUNICIPAL</p></td><td><p>79.889,62</p></td></tr><tr><td><p>GO</p></td><td><p>520670</p></td><td><p>DAMIANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>162.384,80</p></td></tr><tr><td><p>GO</p></td><td><p>520680</p></td><td><p>DAMOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>88.123,78</p></td></tr><tr><td><p>GO</p></td><td><p>520690</p></td><td><p>DAVINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>7.291,91</p></td></tr><tr><td><p>GO</p></td><td><p>520710</p></td><td><p>DIORAMA</p></td><td><p>MUNICIPAL</p></td><td><p>72.627,87</p></td></tr><tr><td><p>GO</p></td><td><p>520725</p></td><td><p>DOVERLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>490.809,77</p></td></tr><tr><td><p>GO</p></td><td><p>520735</p></td><td><p>EDEALINA</p></td><td><p>MUNICIPAL</p></td><td><p>51.567,93</p></td></tr><tr><td><p>GO</p></td><td><p>520740</p></td><td><p>EDÉIA</p></td><td><p>MUNICIPAL</p></td><td><p>457.956,30</p></td></tr><tr><td><p>GO</p></td><td><p>520750</p></td><td><p>ESTRELA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>89.074,01</p></td></tr><tr><td><p>GO</p></td><td><p>520753</p></td><td><p>FAINA</p></td><td><p>MUNICIPAL</p></td><td><p>207.853,82</p></td></tr><tr><td><p>GO</p></td><td><p>520760</p></td><td><p>FAZENDA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>197.405,86</p></td></tr><tr><td><p>GO</p></td><td><p>520780</p></td><td><p>FIRMINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>511.630,80</p></td></tr><tr><td><p>GO</p></td><td><p>520790</p></td><td><p>FLORES DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>722.090,26</p></td></tr><tr><td><p>GO</p></td><td><p>520800</p></td><td><p>FORMOSA</p></td><td><p>MUNICIPAL</p></td><td><p>13.254.081,88</p></td></tr><tr><td><p>GO</p></td><td><p>520810</p></td><td><p>FORMOSO</p></td><td><p>MUNICIPAL</p></td><td><p>187.975,14</p></td></tr><tr><td><p>GO</p></td><td><p>520815</p></td><td><p>GAMELEIRA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>75.111,82</p></td></tr><tr><td><p>GO</p></td><td><p>520830</p></td><td><p>DIVINÓPOLIS DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>110.524,01</p></td></tr><tr><td><p>GO</p></td><td><p>520840</p></td><td><p>GOIANÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>677.567,03</p></td></tr><tr><td><p>GO</p></td><td><p>520850</p></td><td><p>GOIANDIRA</p></td><td><p>MUNICIPAL</p></td><td><p>620.286,03</p></td></tr><tr><td><p>GO</p></td><td><p>520860</p></td><td><p>GOIANÉSIA</p></td><td><p>MUNICIPAL</p></td><td><p>8.917.859,25</p></td></tr><tr><td><p>GO</p></td><td><p>520870</p></td><td><p>GOIÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>556.977.188,39</p></td></tr><tr><td><p>GO</p></td><td><p>520880</p></td><td><p>GOIANIRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.785.972,56</p></td></tr><tr><td><p>GO</p></td><td><p>520890</p></td><td><p>GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>7.893.985,08</p></td></tr><tr><td><p>GO</p></td><td><p>520910</p></td><td><p>GOIATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>2.177.510,54</p></td></tr><tr><td><p>GO</p></td><td><p>520915</p></td><td><p>GOUVELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>149.153,74</p></td></tr><tr><td><p>GO</p></td><td><p>520920</p></td><td><p>GUAPÓ</p></td><td><p>MUNICIPAL</p></td><td><p>919.952,31</p></td></tr><tr><td><p>GO</p></td><td><p>520929</p></td><td><p>GUARAÍTA</p></td><td><p>MUNICIPAL</p></td><td><p>33.550,05</p></td></tr><tr><td><p>GO</p></td><td><p>520940</p></td><td><p>GUARANI DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>131.343,18</p></td></tr><tr><td><p>GO</p></td><td><p>520945</p></td><td><p>GUARINOS</p></td><td><p>MUNICIPAL</p></td><td><p>17.707,22</p></td></tr><tr><td><p>GO</p></td><td><p>520960</p></td><td><p>HEITORAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>138.039,18</p></td></tr><tr><td><p>GO</p></td><td><p>520970</p></td><td><p>HIDROLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>722.507,66</p></td></tr><tr><td><p>GO</p></td><td><p>520980</p></td><td><p>HIDROLINA</p></td><td><p>MUNICIPAL</p></td><td><p>182.054,31</p></td></tr><tr><td><p>GO</p></td><td><p>520990</p></td><td><p>IACIARA</p></td><td><p>MUNICIPAL</p></td><td><p>692.871,46</p></td></tr><tr><td><p>GO</p></td><td><p>520993</p></td><td><p>INACIOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>151.826,21</p></td></tr><tr><td><p>GO</p></td><td><p>520995</p></td><td><p>INDIARA</p></td><td><p>MUNICIPAL</p></td><td><p>983.431,27</p></td></tr><tr><td><p>GO</p></td><td><p>521000</p></td><td><p>INHUMAS</p></td><td><p>MUNICIPAL</p></td><td><p>9.208.012,51</p></td></tr><tr><td><p>GO</p></td><td><p>521010</p></td><td><p>IPAMERI</p></td><td><p>MUNICIPAL</p></td><td><p>3.179.681,57</p></td></tr><tr><td><p>GO</p></td><td><p>521015</p></td><td><p>IPIRANGA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>11.379,24</p></td></tr><tr><td><p>GO</p></td><td><p>521020</p></td><td><p>IPORÁ</p></td><td><p>MUNICIPAL</p></td><td><p>3.893.522,60</p></td></tr><tr><td><p>GO</p></td><td><p>521030</p></td><td><p>ISRAELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>43.975,07</p></td></tr><tr><td><p>GO</p></td><td><p>521040</p></td><td><p>ITABERAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>1.602.680,63</p></td></tr><tr><td><p>GO</p></td><td><p>521056</p></td><td><p>ITAGUARI</p></td><td><p>MUNICIPAL</p></td><td><p>77.888,43</p></td></tr><tr><td><p>GO</p></td><td><p>521060</p></td><td><p>ITAGUARU</p></td><td><p>MUNICIPAL</p></td><td><p>314.657,44</p></td></tr><tr><td><p>GO</p></td><td><p>521080</p></td><td><p>ITAJÁ</p></td><td><p>MUNICIPAL</p></td><td><p>240.766,11</p></td></tr><tr><td><p>GO</p></td><td><p>521090</p></td><td><p>ITAPACI</p></td><td><p>MUNICIPAL</p></td><td><p>1.915.454,05</p></td></tr><tr><td><p>GO</p></td><td><p>521100</p></td><td><p>ITAPIRAPUÃ</p></td><td><p>MUNICIPAL</p></td><td><p>565.977,18</p></td></tr><tr><td><p>GO</p></td><td><p>521120</p></td><td><p>ITAPURANGA</p></td><td><p>MUNICIPAL</p></td><td><p>2.093.520,85</p></td></tr><tr><td><p>GO</p></td><td><p>521130</p></td><td><p>ITARUMÃ</p></td><td><p>MUNICIPAL</p></td><td><p>346.891,68</p></td></tr><tr><td><p>GO</p></td><td><p>521140</p></td><td><p>ITAUÇU</p></td><td><p>MUNICIPAL</p></td><td><p>437.607,15</p></td></tr><tr><td><p>GO</p></td><td><p>521150</p></td><td><p>ITUMBIARA</p></td><td><p>MUNICIPAL</p></td><td><p>13.491.342,60</p></td></tr><tr><td><p>GO</p></td><td><p>521160</p></td><td><p>IVOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>135.164,25</p></td></tr><tr><td><p>GO</p></td><td><p>521170</p></td><td><p>JANDAIA</p></td><td><p>MUNICIPAL</p></td><td><p>214.086,73</p></td></tr><tr><td><p>GO</p></td><td><p>521180</p></td><td><p>JARAGUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2.940.244,15</p></td></tr><tr><td><p>GO</p></td><td><p>521190</p></td><td><p>JATAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>15.365.537,65</p></td></tr><tr><td><p>GO</p></td><td><p>521200</p></td><td><p>JAUPACI</p></td><td><p>MUNICIPAL</p></td><td><p>78.448,95</p></td></tr><tr><td><p>GO</p></td><td><p>521205</p></td><td><p>JESÚPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>15.101,75</p></td></tr><tr><td><p>GO</p></td><td><p>521210</p></td><td><p>JOVIÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>188.431,35</p></td></tr><tr><td><p>GO</p></td><td><p>521220</p></td><td><p>JUSSARA</p></td><td><p>MUNICIPAL</p></td><td><p>1.103.468,82</p></td></tr><tr><td><p>GO</p></td><td><p>521225</p></td><td><p>LAGOA SANTA</p></td><td><p>MUNICIPAL</p></td><td><p>22.023,83</p></td></tr><tr><td><p>GO</p></td><td><p>521230</p></td><td><p>LEOPOLDO DE BULHÕES</p></td><td><p>MUNICIPAL</p></td><td><p>240.567,28</p></td></tr><tr><td><p>GO</p></td><td><p>521250</p></td><td><p>LUZIÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>17.921.268,48</p></td></tr><tr><td><p>GO</p></td><td><p>521260</p></td><td><p>MAIRIPOTABA</p></td><td><p>MUNICIPAL</p></td><td><p>85.107,25</p></td></tr><tr><td><p>GO</p></td><td><p>521270</p></td><td><p>MAMBAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>310.094,03</p></td></tr><tr><td><p>GO</p></td><td><p>521280</p></td><td><p>MARA ROSA</p></td><td><p>MUNICIPAL</p></td><td><p>622.182,75</p></td></tr><tr><td><p>GO</p></td><td><p>521290</p></td><td><p>MARZAGÃO</p></td><td><p>MUNICIPAL</p></td><td><p>89.762,38</p></td></tr><tr><td><p>GO</p></td><td><p>521295</p></td><td><p>MATRINCHÃ</p></td><td><p>MUNICIPAL</p></td><td><p>121.610,90</p></td></tr><tr><td><p>GO</p></td><td><p>521300</p></td><td><p>MAURILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>644.394,91</p></td></tr><tr><td><p>GO</p></td><td><p>521305</p></td><td><p>MIMOSO DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>17.846,53</p></td></tr><tr><td><p>GO</p></td><td><p>521308</p></td><td><p>MINAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>2.500.813,31</p></td></tr><tr><td><p>GO</p></td><td><p>521310</p></td><td><p>MINEIROS</p></td><td><p>MUNICIPAL</p></td><td><p>5.828.386,93</p></td></tr><tr><td><p>GO</p></td><td><p>521340</p></td><td><p>MOIPORÁ</p></td><td><p>MUNICIPAL</p></td><td><p>21.327,50</p></td></tr><tr><td><p>GO</p></td><td><p>521350</p></td><td><p>MONTE ALEGRE DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>151.108,38</p></td></tr><tr><td><p>GO</p></td><td><p>521370</p></td><td><p>MONTES CLAROS DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>421.661,19</p></td></tr><tr><td><p>GO</p></td><td><p>521375</p></td><td><p>MONTIVIDIU</p></td><td><p>MUNICIPAL</p></td><td><p>407.602,08</p></td></tr><tr><td><p>GO</p></td><td><p>521377</p></td><td><p>MONTIVIDIU DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>118.730,99</p></td></tr><tr><td><p>GO</p></td><td><p>521380</p></td><td><p>MORRINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>3.964.331,41</p></td></tr><tr><td><p>GO</p></td><td><p>521385</p></td><td><p>MORRO AGUDO DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>71.249,91</p></td></tr><tr><td><p>GO</p></td><td><p>521390</p></td><td><p>MOSSÂMEDES</p></td><td><p>MUNICIPAL</p></td><td><p>217.778,49</p></td></tr><tr><td><p>GO</p></td><td><p>521400</p></td><td><p>MOZARLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>474.042,27</p></td></tr><tr><td><p>GO</p></td><td><p>521405</p></td><td><p>MUNDO NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>365.294,57</p></td></tr><tr><td><p>GO</p></td><td><p>521410</p></td><td><p>MUTUNÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>142.816,88</p></td></tr><tr><td><p>GO</p></td><td><p>521440</p></td><td><p>NAZÁRIO</p></td><td><p>MUNICIPAL</p></td><td><p>129.196,51</p></td></tr><tr><td><p>GO</p></td><td><p>521450</p></td><td><p>NERÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>10.224.568,94</p></td></tr><tr><td><p>GO</p></td><td><p>521460</p></td><td><p>NIQUELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>2.485.716,43</p></td></tr><tr><td><p>GO</p></td><td><p>521470</p></td><td><p>NOVA AMÉRICA</p></td><td><p>MUNICIPAL</p></td><td><p>18.073,50</p></td></tr><tr><td><p>GO</p></td><td><p>521480</p></td><td><p>NOVA AURORA</p></td><td><p>MUNICIPAL</p></td><td><p>10.915,85</p></td></tr><tr><td><p>GO</p></td><td><p>521483</p></td><td><p>NOVA CRIXÁS</p></td><td><p>MUNICIPAL</p></td><td><p>503.519,30</p></td></tr><tr><td><p>GO</p></td><td><p>521486</p></td><td><p>NOVA GLÓRIA</p></td><td><p>MUNICIPAL</p></td><td><p>106.713,15</p></td></tr><tr><td><p>GO</p></td><td><p>521487</p></td><td><p>NOVA IGUAÇU DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>17.644,28</p></td></tr><tr><td><p>GO</p></td><td><p>521490</p></td><td><p>NOVA ROMA</p></td><td><p>MUNICIPAL</p></td><td><p>93.572,48</p></td></tr><tr><td><p>GO</p></td><td><p>521500</p></td><td><p>NOVA VENEZA</p></td><td><p>MUNICIPAL</p></td><td><p>105.045,15</p></td></tr><tr><td><p>GO</p></td><td><p>521520</p></td><td><p>NOVO BRASIL</p></td><td><p>MUNICIPAL</p></td><td><p>113.980,44</p></td></tr><tr><td><p>GO</p></td><td><p>521523</p></td><td><p>NOVO GAMA</p></td><td><p>MUNICIPAL</p></td><td><p>2.946.091,99</p></td></tr></table>
+| ES | 320180 | DIVINO DE SÃO LOURENÇO | MUNICIPAL | 40.000,44 |
+| --- | --- | --- | --- | --- |
+| ES | 320190 | DOMINGOS MARTINS | MUNICIPAL | 8.682.669,94 |
+| ES | 320200 | DORES DO RIO PRETO | MUNICIPAL | 13.708,04 |
+| ES | 320210 | ECOPORANGA | MUNICIPAL | 1.263.975,82 |
+| ES | 320220 | FUNDÃO | MUNICIPAL | 408.420,67 |
+| ES | 320225 | GOVERNADOR LINDENBERG | MUNICIPAL | 313.199,27 |
+| ES | 320230 | GUAÇUÍ | MUNICIPAL | 368.729,49 |
+| ES | 320240 | GUARAPARI | MUNICIPAL | 2.080.018,77 |
+| ES | 320245 | IBATIBA | MUNICIPAL | 1.274.415,80 |
+| ES | 320250 | IBIRAÇU | MUNICIPAL | 14.077,64 |
+| ES | 320260 | ICONHA | MUNICIPAL | 283.387,12 |
+| ES | 320265 | IRUPI | MUNICIPAL | 397.528,14 |
+| ES | 320270 | ITAGUAÇU | MUNICIPAL | 618.584,74 |
+| ES | 320280 | ITAPEMIRIM | MUNICIPAL | 1.629.401,89 |
+| ES | 320290 | ITARANA | MUNICIPAL | 414.553,32 |
+| ES | 320300 | IÚNA | MUNICIPAL | 16.988,50 |
+| ES | 320305 | JAGUARÉ | MUNICIPAL | 1.134.660,62 |
+| ES | 320310 | JERÔNIMO MONTEIRO | MUNICIPAL | 13.401,88 |
+| ES | 320313 | JOÃO NEIVA | MUNICIPAL | 1.570.777,43 |
+| ES | 320316 | LARANJA DA TERRA | MUNICIPAL | 384.138,02 |
+| ES | 320320 | LINHARES | MUNICIPAL | 30.527.187,80 |
+| ES | 320330 | MANTENÓPOLIS | MUNICIPAL | 582.660,89 |
+| ES | 320332 | MARATAÍZES | MUNICIPAL | 20.257,41 |
+| ES | 320334 | MARECHAL FLORIANO | MUNICIPAL | 16.220,29 |
+| ES | 320335 | MARILÂNDIA | MUNICIPAL | 443.466,56 |
+| ES | 320340 | MIMOSO DO SUL | MUNICIPAL | 2.113.969,42 |
+| ES | 320350 | MONTANHA | MUNICIPAL | 5.401,83 |
+| ES | 320360 | MUCURICI | MUNICIPAL | 15.592,23 |
+| ES | 320370 | MUNIZ FREIRE | MUNICIPAL | 937.858,53 |
+| ES | 320380 | MUQUI | MUNICIPAL | 555.822,19 |
+| ES | 320390 | NOVA VENÉCIA | MUNICIPAL | 7.368.354,69 |
+| ES | 320400 | PANCAS | MUNICIPAL | 1.194.560,53 |
+| ES | 320405 | PEDRO CANÁRIO | MUNICIPAL | 1.661.389,85 |
+| ES | 320410 | PINHEIROS | MUNICIPAL | 1.280.016,17 |
+| ES | 320420 | PIÚMA | MUNICIPAL | 711.076,65 |
+| ES | 320425 | PONTO BELO | MUNICIPAL | 21.923,83 |
+| ES | 320430 | PRESIDENTE KENNEDY | MUNICIPAL | 10.211,75 |
+| ES | 320435 | RIO BANANAL | MUNICIPAL | 763.853,88 |
+| ES | 320440 | RIO NOVO DO SUL | MUNICIPAL | 29.851,97 |
+| ES | 320450 | SANTA LEOPOLDINA | MUNICIPAL | 12.127,02 |
+| ES | 320455 | SANTA MARIA DE JETIBÁ | MUNICIPAL | 3.655.414,18 |
+| ES | 320460 | SANTA TERESA | MUNICIPAL | 6.884.648,80 |
+| ES | 320465 | SÃO DOMINGOS DO NORTE | MUNICIPAL | 22.386,39 |
+| ES | 320470 | SÃO GABRIEL DA PALHA | MUNICIPAL | 1.646.644,53 |
+| ES | 320480 | SÃO JOSÉ DO CALÇADO | MUNICIPAL | 846.554,83 |
+| ES | 320490 | SÃO MATEUS | MUNICIPAL | 3.916.560,33 |
+| ES | 320495 | SÃO ROQUE DO CANAÃ | MUNICIPAL | 472.342,95 |
+| ES | 320500 | SERRA | MUNICIPAL | 26.807.451,48 |
+| ES | 320501 | SOORETAMA | MUNICIPAL | 136.268,83 |
+| ES | 320503 | VARGEM ALTA | MUNICIPAL | 1.173.688,95 |
+| ES | 320506 | VENDA NOVA DO IMIGRANTE | MUNICIPAL | 3.701.154,18 |
+| ES | 320510 | VIANA | MUNICIPAL | 2.612.563,47 |
+| ES | 320515 | VILA PAVÃO | MUNICIPAL | 25.353,13 |
+| ES | 320517 | VILA VALÉRIO | MUNICIPAL | 21.389,02 |
+| ES | 320520 | VILA VELHA | MUNICIPAL | 10.518.760,18 |
+| ES | 320530 | VITÓRIA | MUNICIPAL | 22.439.474,65 |
+| GO | 520000 | GOIÁS | TOTAL UF | 1.229.807.127,26 |
+| GO | 520000 | GOIÁS | ESTADUAL | 87.202.627,14 |
+| GO | 520005 | ABADIA DE GOIÁS | MUNICIPAL | 199.421,39 |
+| GO | 520010 | ABADIÂNIA | MUNICIPAL | 686.145,69 |
+| GO | 520013 | ACREÚNA | MUNICIPAL | 1.026.181,84 |
+| GO | 520015 | ADELÂNDIA | MUNICIPAL | 34.372,03 |
+| GO | 520017 | ÁGUA FRIA DE GOIÁS | MUNICIPAL | 170.445,88 |
+| GO | 520020 | ÁGUA LIMPA | MUNICIPAL | 28.229,06 |
+| GO | 520025 | ÁGUAS LINDAS DE GOIÁS | MUNICIPAL | 7.341.697,75 |
+| GO | 520030 | ALEXÂNIA | MUNICIPAL | 1.981.630,55 |
+| GO | 520050 | ALOÂNDIA | MUNICIPAL | 67.092,73 |
+| GO | 520055 | ALTO HORIZONTE | MUNICIPAL | 41.178,90 |
+| GO | 520060 | ALTO PARAÍSO DE GOIÁS | MUNICIPAL | 438.154,20 |
+| GO | 520080 | ALVORADA DO NORTE | MUNICIPAL | 651.934,87 |
+| GO | 520082 | AMARALINA | MUNICIPAL | 19.176,13 |
+| GO | 520085 | AMERICANO DO BRASIL | MUNICIPAL | 239.731,08 |
+| GO | 520090 | AMORINÓPOLIS | MUNICIPAL | 137.198,52 |
+| GO | 520110 | ANÁPOLIS | MUNICIPAL | 99.835.561,96 |
+| GO | 520130 | ANICUNS | MUNICIPAL | 1.214.844,11 |
+| GO | 520140 | APARECIDA DE GOIÂNIA | MUNICIPAL | 112.274.185,83 |
+| GO | 520145 | APARECIDA DO RIO DOCE | MUNICIPAL | 45.270,45 |
+| GO | 520150 | APORÉ | MUNICIPAL | 184.005,19 |
+| GO | 520160 | ARAÇU | MUNICIPAL | 143.277,28 |
+| GO | 520170 | ARAGARÇAS | MUNICIPAL | 1.523.258,89 |
+| GO | 520180 | ARAGOIÂNIA | MUNICIPAL | 290.017,83 |
+| GO | 520215 | ARAGUAPAZ | MUNICIPAL | 258.425,24 |
+| GO | 520235 | ARENÓPOLIS | MUNICIPAL | 143.453,99 |
+| GO | 520250 | ARUANÃ | MUNICIPAL | 442.473,99 |
+| GO | 520260 | AURILÂNDIA | MUNICIPAL | 40.302,92 |
+| GO | 520280 | AVELINÓPOLIS | MUNICIPAL | 84.926,35 |
+| GO | 520320 | BARRO ALTO | MUNICIPAL | 320.953,99 |
+| GO | 520330 | BELA VISTA DE GOIÁS | MUNICIPAL | 1.390.295,96 |
+| GO | 520340 | BOM JARDIM DE GOIÁS | MUNICIPAL | 385.482,74 |
+| GO | 520350 | BOM JESUS DE GOIÁS | MUNICIPAL | 1.325.661,94 |
+| GO | 520355 | BONFINÓPOLIS | MUNICIPAL | 137.623,28 |
+| GO | 520357 | BONÓPOLIS | MUNICIPAL | 65.652,75 |
+| GO | 520360 | BRAZABRANTES | MUNICIPAL | 22.727,91 |
+| GO | 520380 | BRITÂNIA | MUNICIPAL | 247.884,03 |
+| GO | 520390 | BURITI ALEGRE | MUNICIPAL | 382.894,73 |
+| GO | 520393 | BURITI DE GOIÁS | MUNICIPAL | 250.108,05 |
+| GO | 520396 | BURITINÓPOLIS | MUNICIPAL | 100.649,01 |
+| GO | 520400 | CABECEIRAS | MUNICIPAL | 326.139,14 |
+| GO | 520410 | CACHOEIRA ALTA | MUNICIPAL | 391.989,34 |
+| GO | 520420 | CACHOEIRA DE GOIÁS | MUNICIPAL | 9.236,10 |
+| GO | 520425 | CACHOEIRA DOURADA | MUNICIPAL | 319.792,21 |
+| GO | 520430 | CAÇU | MUNICIPAL | 1.069.396,81 |
+| GO | 520440 | CAIAPÔNIA | MUNICIPAL | 1.112.896,36 |
+| GO | 520450 | CALDAS NOVAS | MUNICIPAL | 12.869.632,90 |
+| GO | 520455 | CALDAZINHA | MUNICIPAL | 4.984,72 |
+| GO | 520460 | CAMPESTRE DE GOIÁS | MUNICIPAL | 40.097,25 |
+| GO | 520465 | CAMPINAÇU | MUNICIPAL | 113.905,12 |
+| GO | 520470 | CAMPINORTE | MUNICIPAL | 343.609,39 |
+| GO | 520480 | CAMPO ALEGRE DE GOIÁS | MUNICIPAL | 223.195,74 |
+| GO | 520485 | CAMPO LIMPO DE GOIÁS | MUNICIPAL | 70.368,31 |
+| GO | 520490 | CAMPOS BELOS | MUNICIPAL | 1.514.031,36 |
+| GO | 520495 | CAMPOS VERDES | MUNICIPAL | 144.740,17 |
+| GO | 520500 | CARMO DO RIO VERDE | MUNICIPAL | 212.829,70 |
+| GO | 520505 | CASTELÂNDIA | MUNICIPAL | 180.373,97 |
+| GO | 520510 | CATALÃO | MUNICIPAL | 16.187.509,07 |
+| GO | 520520 | CATURAÍ | MUNICIPAL | 130.877,31 |
+| GO | 520530 | CAVALCANTE | MUNICIPAL | 352.581,49 |
+| GO | 520540 | CERES | MUNICIPAL | 19.192.080,72 |
+| GO | 520545 | CEZARINA | MUNICIPAL | 612.813,62 |
+| GO | 520547 | CHAPADÃO DO CÉU | MUNICIPAL | 253.394,27 |
+| GO | 520549 | CIDADE OCIDENTAL | MUNICIPAL | 3.513.397,17 |
+| GO | 520551 | COCALZINHO DE GOIÁS | MUNICIPAL | 769.803,09 |
+| GO | 520552 | COLINAS DO SUL | MUNICIPAL | 128.042,77 |
+| GO | 520570 | CÓRREGO DO OURO | MUNICIPAL | 95.891,34 |
+| GO | 520580 | CORUMBÁ DE GOIÁS | MUNICIPAL | 247.939,63 |
+| GO | 520590 | CORUMBAÍBA | MUNICIPAL | 509.179,78 |
+| GO | 520620 | CRISTALINA | MUNICIPAL | 5.325.236,69 |
+| GO | 520630 | CRISTIANÓPOLIS | MUNICIPAL | 49.637,01 |
+| GO | 520640 | CRIXÁS | MUNICIPAL | 1.474.909,33 |
+| GO | 520650 | CROMÍNIA | MUNICIPAL | 89.458,16 |
+| GO | 520660 | CUMARI | MUNICIPAL | 79.889,62 |
+| GO | 520670 | DAMIANÓPOLIS | MUNICIPAL | 162.384,80 |
+| GO | 520680 | DAMOLÂNDIA | MUNICIPAL | 88.123,78 |
+| GO | 520690 | DAVINÓPOLIS | MUNICIPAL | 7.291,91 |
+| GO | 520710 | DIORAMA | MUNICIPAL | 72.627,87 |
+| GO | 520725 | DOVERLÂNDIA | MUNICIPAL | 490.809,77 |
+| GO | 520735 | EDEALINA | MUNICIPAL | 51.567,93 |
+| GO | 520740 | EDÉIA | MUNICIPAL | 457.956,30 |
+| GO | 520750 | ESTRELA DO NORTE | MUNICIPAL | 89.074,01 |
+| GO | 520753 | FAINA | MUNICIPAL | 207.853,82 |
+| GO | 520760 | FAZENDA NOVA | MUNICIPAL | 197.405,86 |
+| GO | 520780 | FIRMINÓPOLIS | MUNICIPAL | 511.630,80 |
+| GO | 520790 | FLORES DE GOIÁS | MUNICIPAL | 722.090,26 |
+| GO | 520800 | FORMOSA | MUNICIPAL | 13.254.081,88 |
+| GO | 520810 | FORMOSO | MUNICIPAL | 187.975,14 |
+| GO | 520815 | GAMELEIRA DE GOIÁS | MUNICIPAL | 75.111,82 |
+| GO | 520830 | DIVINÓPOLIS DE GOIÁS | MUNICIPAL | 110.524,01 |
+| GO | 520840 | GOIANÁPOLIS | MUNICIPAL | 677.567,03 |
+| GO | 520850 | GOIANDIRA | MUNICIPAL | 620.286,03 |
+| GO | 520860 | GOIANÉSIA | MUNICIPAL | 8.917.859,25 |
+| GO | 520870 | GOIÂNIA | MUNICIPAL | 556.977.188,39 |
+| GO | 520880 | GOIANIRA | MUNICIPAL | 1.785.972,56 |
+| GO | 520890 | GOIÁS | MUNICIPAL | 7.893.985,08 |
+| GO | 520910 | GOIATUBA | MUNICIPAL | 2.177.510,54 |
+| GO | 520915 | GOUVELÂNDIA | MUNICIPAL | 149.153,74 |
+| GO | 520920 | GUAPÓ | MUNICIPAL | 919.952,31 |
+| GO | 520929 | GUARAÍTA | MUNICIPAL | 33.550,05 |
+| GO | 520940 | GUARANI DE GOIÁS | MUNICIPAL | 131.343,18 |
+| GO | 520945 | GUARINOS | MUNICIPAL | 17.707,22 |
+| GO | 520960 | HEITORAÍ | MUNICIPAL | 138.039,18 |
+| GO | 520970 | HIDROLÂNDIA | MUNICIPAL | 722.507,66 |
+| GO | 520980 | HIDROLINA | MUNICIPAL | 182.054,31 |
+| GO | 520990 | IACIARA | MUNICIPAL | 692.871,46 |
+| GO | 520993 | INACIOLÂNDIA | MUNICIPAL | 151.826,21 |
+| GO | 520995 | INDIARA | MUNICIPAL | 983.431,27 |
+| GO | 521000 | INHUMAS | MUNICIPAL | 9.208.012,51 |
+| GO | 521010 | IPAMERI | MUNICIPAL | 3.179.681,57 |
+| GO | 521015 | IPIRANGA DE GOIÁS | MUNICIPAL | 11.379,24 |
+| GO | 521020 | IPORÁ | MUNICIPAL | 3.893.522,60 |
+| GO | 521030 | ISRAELÂNDIA | MUNICIPAL | 43.975,07 |
+| GO | 521040 | ITABERAÍ | MUNICIPAL | 1.602.680,63 |
+| GO | 521056 | ITAGUARI | MUNICIPAL | 77.888,43 |
+| GO | 521060 | ITAGUARU | MUNICIPAL | 314.657,44 |
+| GO | 521080 | ITAJÁ | MUNICIPAL | 240.766,11 |
+| GO | 521090 | ITAPACI | MUNICIPAL | 1.915.454,05 |
+| GO | 521100 | ITAPIRAPUÃ | MUNICIPAL | 565.977,18 |
+| GO | 521120 | ITAPURANGA | MUNICIPAL | 2.093.520,85 |
+| GO | 521130 | ITARUMÃ | MUNICIPAL | 346.891,68 |
+| GO | 521140 | ITAUÇU | MUNICIPAL | 437.607,15 |
+| GO | 521150 | ITUMBIARA | MUNICIPAL | 13.491.342,60 |
+| GO | 521160 | IVOLÂNDIA | MUNICIPAL | 135.164,25 |
+| GO | 521170 | JANDAIA | MUNICIPAL | 214.086,73 |
+| GO | 521180 | JARAGUÁ | MUNICIPAL | 2.940.244,15 |
+| GO | 521190 | JATAÍ | MUNICIPAL | 15.365.537,65 |
+| GO | 521200 | JAUPACI | MUNICIPAL | 78.448,95 |
+| GO | 521205 | JESÚPOLIS | MUNICIPAL | 15.101,75 |
+| GO | 521210 | JOVIÂNIA | MUNICIPAL | 188.431,35 |
+| GO | 521220 | JUSSARA | MUNICIPAL | 1.103.468,82 |
+| GO | 521225 | LAGOA SANTA | MUNICIPAL | 22.023,83 |
+| GO | 521230 | LEOPOLDO DE BULHÕES | MUNICIPAL | 240.567,28 |
+| GO | 521250 | LUZIÂNIA | MUNICIPAL | 17.921.268,48 |
+| GO | 521260 | MAIRIPOTABA | MUNICIPAL | 85.107,25 |
+| GO | 521270 | MAMBAÍ | MUNICIPAL | 310.094,03 |
+| GO | 521280 | MARA ROSA | MUNICIPAL | 622.182,75 |
+| GO | 521290 | MARZAGÃO | MUNICIPAL | 89.762,38 |
+| GO | 521295 | MATRINCHÃ | MUNICIPAL | 121.610,90 |
+| GO | 521300 | MAURILÂNDIA | MUNICIPAL | 644.394,91 |
+| GO | 521305 | MIMOSO DE GOIÁS | MUNICIPAL | 17.846,53 |
+| GO | 521308 | MINAÇU | MUNICIPAL | 2.500.813,31 |
+| GO | 521310 | MINEIROS | MUNICIPAL | 5.828.386,93 |
+| GO | 521340 | MOIPORÁ | MUNICIPAL | 21.327,50 |
+| GO | 521350 | MONTE ALEGRE DE GOIÁS | MUNICIPAL | 151.108,38 |
+| GO | 521370 | MONTES CLAROS DE GOIÁS | MUNICIPAL | 421.661,19 |
+| GO | 521375 | MONTIVIDIU | MUNICIPAL | 407.602,08 |
+| GO | 521377 | MONTIVIDIU DO NORTE | MUNICIPAL | 118.730,99 |
+| GO | 521380 | MORRINHOS | MUNICIPAL | 3.964.331,41 |
+| GO | 521385 | MORRO AGUDO DE GOIÁS | MUNICIPAL | 71.249,91 |
+| GO | 521390 | MOSSÂMEDES | MUNICIPAL | 217.778,49 |
+| GO | 521400 | MOZARLÂNDIA | MUNICIPAL | 474.042,27 |
+| GO | 521405 | MUNDO NOVO | MUNICIPAL | 365.294,57 |
+| GO | 521410 | MUTUNÓPOLIS | MUNICIPAL | 142.816,88 |
+| GO | 521440 | NAZÁRIO | MUNICIPAL | 129.196,51 |
+| GO | 521450 | NERÓPOLIS | MUNICIPAL | 10.224.568,94 |
+| GO | 521460 | NIQUELÂNDIA | MUNICIPAL | 2.485.716,43 |
+| GO | 521470 | NOVA AMÉRICA | MUNICIPAL | 18.073,50 |
+| GO | 521480 | NOVA AURORA | MUNICIPAL | 10.915,85 |
+| GO | 521483 | NOVA CRIXÁS | MUNICIPAL | 503.519,30 |
+| GO | 521486 | NOVA GLÓRIA | MUNICIPAL | 106.713,15 |
+| GO | 521487 | NOVA IGUAÇU DE GOIÁS | MUNICIPAL | 17.644,28 |
+| GO | 521490 | NOVA ROMA | MUNICIPAL | 93.572,48 |
+| GO | 521500 | NOVA VENEZA | MUNICIPAL | 105.045,15 |
+| GO | 521520 | NOVO BRASIL | MUNICIPAL | 113.980,44 |
+| GO | 521523 | NOVO GAMA | MUNICIPAL | 2.946.091,99 |
 
-<table><tr></tr><tr><td><p>GO</p></td><td><p>521530</p></td><td><p>ORIZONA</p></td><td><p>MUNICIPAL</p></td><td><p>653.894,61</p></td></tr><tr><td><p>GO</p></td><td><p>521540</p></td><td><p>OURO VERDE DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>72.323,42</p></td></tr><tr><td><p>GO</p></td><td><p>521550</p></td><td><p>OUVIDOR</p></td><td><p>MUNICIPAL</p></td><td><p>159.276,31</p></td></tr><tr><td><p>GO</p></td><td><p>521560</p></td><td><p>PADRE BERNARDO</p></td><td><p>MUNICIPAL</p></td><td><p>2.326.926,17</p></td></tr><tr><td><p>GO</p></td><td><p>521565</p></td><td><p>PALESTINA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>184.188,90</p></td></tr><tr><td><p>GO</p></td><td><p>521570</p></td><td><p>PALMEIRAS DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>1.106.235,42</p></td></tr><tr><td><p>GO</p></td><td><p>521580</p></td><td><p>PALMELO</p></td><td><p>MUNICIPAL</p></td><td><p>891.687,48</p></td></tr><tr><td><p>GO</p></td><td><p>521590</p></td><td><p>PALMINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>130.171,12</p></td></tr><tr><td><p>GO</p></td><td><p>521600</p></td><td><p>PANAMÁ</p></td><td><p>MUNICIPAL</p></td><td><p>69.477,31</p></td></tr><tr><td><p>GO</p></td><td><p>521630</p></td><td><p>PARANAIGUARA</p></td><td><p>MUNICIPAL</p></td><td><p>295.405,93</p></td></tr><tr><td><p>GO</p></td><td><p>521640</p></td><td><p>PARAÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>438.125,73</p></td></tr><tr><td><p>GO</p></td><td><p>521680</p></td><td><p>PETROLINA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>572.596,37</p></td></tr><tr><td><p>GO</p></td><td><p>521690</p></td><td><p>PILAR DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>13.217,65</p></td></tr><tr><td><p>GO</p></td><td><p>521710</p></td><td><p>PIRACANJUBA</p></td><td><p>MUNICIPAL</p></td><td><p>2.134.598,18</p></td></tr><tr><td><p>GO</p></td><td><p>521720</p></td><td><p>PIRANHAS</p></td><td><p>MUNICIPAL</p></td><td><p>547.559,31</p></td></tr><tr><td><p>GO</p></td><td><p>521730</p></td><td><p>PIRENÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>GO</p></td><td><p>521740</p></td><td><p>PIRES DO RIO</p></td><td><p>MUNICIPAL</p></td><td><p>2.546.663,51</p></td></tr><tr><td><p>GO</p></td><td><p>521760</p></td><td><p>PLANALTINA</p></td><td><p>MUNICIPAL</p></td><td><p>5.790.904,87</p></td></tr><tr><td><p>GO</p></td><td><p>521770</p></td><td><p>PONTALINA</p></td><td><p>MUNICIPAL</p></td><td><p>1.413.775,62</p></td></tr><tr><td><p>GO</p></td><td><p>521800</p></td><td><p>PORANGATU</p></td><td><p>MUNICIPAL</p></td><td><p>6.351.414,88</p></td></tr><tr><td><p>GO</p></td><td><p>521805</p></td><td><p>PORTEIRÃO</p></td><td><p>MUNICIPAL</p></td><td><p>103.670,45</p></td></tr><tr><td><p>GO</p></td><td><p>521810</p></td><td><p>PORTELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>168.370,41</p></td></tr><tr><td><p>GO</p></td><td><p>521830</p></td><td><p>POSSE</p></td><td><p>MUNICIPAL</p></td><td><p>2.327.648,92</p></td></tr><tr><td><p>GO</p></td><td><p>521839</p></td><td><p>PROFESSOR JAMIL</p></td><td><p>MUNICIPAL</p></td><td><p>22.915,42</p></td></tr><tr><td><p>GO</p></td><td><p>521850</p></td><td><p>QUIRINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>3.298.854,47</p></td></tr><tr><td><p>GO</p></td><td><p>521860</p></td><td><p>RIALMA</p></td><td><p>MUNICIPAL</p></td><td><p>405.185,04</p></td></tr><tr><td><p>GO</p></td><td><p>521870</p></td><td><p>RIANÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>54.753,96</p></td></tr><tr><td><p>GO</p></td><td><p>521878</p></td><td><p>RIO QUENTE</p></td><td><p>MUNICIPAL</p></td><td><p>315.622,33</p></td></tr><tr><td><p>GO</p></td><td><p>521880</p></td><td><p>RIO VERDE</p></td><td><p>MUNICIPAL</p></td><td><p>32.097.081,06</p></td></tr><tr><td><p>GO</p></td><td><p>521890</p></td><td><p>RUBIATABA</p></td><td><p>MUNICIPAL</p></td><td><p>1.981.309,58</p></td></tr><tr><td><p>GO</p></td><td><p>521900</p></td><td><p>SANCLERLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>470.365,68</p></td></tr><tr><td><p>GO</p></td><td><p>521910</p></td><td><p>SANTA BÁRBARA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>90.119,33</p></td></tr><tr><td><p>GO</p></td><td><p>521920</p></td><td><p>SANTA CRUZ DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>141.553,24</p></td></tr><tr><td><p>GO</p></td><td><p>521925</p></td><td><p>SANTA FÉ DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>130.469,00</p></td></tr><tr><td><p>GO</p></td><td><p>521930</p></td><td><p>SANTA HELENA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>2.973.930,83</p></td></tr><tr><td><p>GO</p></td><td><p>521940</p></td><td><p>SANTA RITA DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>79.330,55</p></td></tr><tr><td><p>GO</p></td><td><p>521945</p></td><td><p>SANTA RITA DO NOVO DESTINO</p></td><td><p>MUNICIPAL</p></td><td><p>51.192,36</p></td></tr><tr><td><p>GO</p></td><td><p>521950</p></td><td><p>SANTA ROSA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>77.948,53</p></td></tr><tr><td><p>GO</p></td><td><p>521960</p></td><td><p>SANTA TEREZA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>166.786,21</p></td></tr><tr><td><p>GO</p></td><td><p>521970</p></td><td><p>SANTA TEREZINHA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>269.629,11</p></td></tr><tr><td><p>GO</p></td><td><p>521971</p></td><td><p>SANTO ANTÔNIO DA BARRA</p></td><td><p>MUNICIPAL</p></td><td><p>30.560,68</p></td></tr><tr><td><p>GO</p></td><td><p>521973</p></td><td><p>SANTO ANTÔNIO DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>116.916,34</p></td></tr><tr><td><p>GO</p></td><td><p>521975</p></td><td><p>SANTO ANTÔNIO DO DESCOBERTO</p></td><td><p>MUNICIPAL</p></td><td><p>3.324.460,12</p></td></tr><tr><td><p>GO</p></td><td><p>521980</p></td><td><p>SÃO DOMINGOS</p></td><td><p>MUNICIPAL</p></td><td><p>319.619,12</p></td></tr><tr><td><p>GO</p></td><td><p>521990</p></td><td><p>SÃO FRANCISCO DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>88.015,75</p></td></tr><tr><td><p>GO</p></td><td><p>522000</p></td><td><p>SÃO JOÃO D'ALIANÇA</p></td><td><p>MUNICIPAL</p></td><td><p>821.548,48</p></td></tr><tr><td><p>GO</p></td><td><p>522005</p></td><td><p>SÃO JOÃO DA PARAÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>26.271,15</p></td></tr><tr><td><p>GO</p></td><td><p>522010</p></td><td><p>SÃO LUÍS DE MONTES BELOS</p></td><td><p>MUNICIPAL</p></td><td><p>4.478.525,64</p></td></tr><tr><td><p>GO</p></td><td><p>522015</p></td><td><p>SÃO LUÍZ DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>47.831,62</p></td></tr><tr><td><p>GO</p></td><td><p>522020</p></td><td><p>SÃO MIGUEL DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>2.412.943,90</p></td></tr><tr><td><p>GO</p></td><td><p>522026</p></td><td><p>SÃO MIGUEL DO PASSA QUATRO</p></td><td><p>MUNICIPAL</p></td><td><p>111.700,87</p></td></tr><tr><td><p>GO</p></td><td><p>522028</p></td><td><p>SÃO PATRÍCIO</p></td><td><p>MUNICIPAL</p></td><td><p>10.567,70</p></td></tr><tr><td><p>GO</p></td><td><p>522040</p></td><td><p>SÃO SIMÃO</p></td><td><p>MUNICIPAL</p></td><td><p>1.458.934,00</p></td></tr><tr><td><p>GO</p></td><td><p>522045</p></td><td><p>SENADOR CANEDO</p></td><td><p>MUNICIPAL</p></td><td><p>17.639.457,91</p></td></tr><tr><td><p>GO</p></td><td><p>522050</p></td><td><p>SERRANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>181.734,44</p></td></tr><tr><td><p>GO</p></td><td><p>522060</p></td><td><p>SILVÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.200.956,52</p></td></tr><tr><td><p>GO</p></td><td><p>522068</p></td><td><p>SIMOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>352.562,50</p></td></tr><tr><td><p>GO</p></td><td><p>522070</p></td><td><p>SÍTIO D'ABADIA</p></td><td><p>MUNICIPAL</p></td><td><p>87.903,63</p></td></tr><tr><td><p>GO</p></td><td><p>522100</p></td><td><p>TAQUARAL DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>99.540,09</p></td></tr><tr><td><p>GO</p></td><td><p>522108</p></td><td><p>TERESINA DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>15.742,20</p></td></tr><tr><td><p>GO</p></td><td><p>522119</p></td><td><p>TEREZÓPOLIS DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>128.500,90</p></td></tr><tr><td><p>GO</p></td><td><p>522130</p></td><td><p>TRÊS RANCHOS</p></td><td><p>MUNICIPAL</p></td><td><p>362.532,66</p></td></tr><tr><td><p>GO</p></td><td><p>522140</p></td><td><p>TRINDADE</p></td><td><p>MUNICIPAL</p></td><td><p>11.781.213,88</p></td></tr><tr><td><p>GO</p></td><td><p>522145</p></td><td><p>TROMBAS</p></td><td><p>MUNICIPAL</p></td><td><p>90.030,23</p></td></tr><tr><td><p>GO</p></td><td><p>522150</p></td><td><p>TURVÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>178.608,35</p></td></tr><tr><td><p>GO</p></td><td><p>522155</p></td><td><p>TURVELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>187.758,42</p></td></tr><tr><td><p>GO</p></td><td><p>522157</p></td><td><p>UIRAPURU</p></td><td><p>MUNICIPAL</p></td><td><p>38.742,28</p></td></tr><tr><td><p>GO</p></td><td><p>522160</p></td><td><p>URUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>2.909.022,70</p></td></tr><tr><td><p>GO</p></td><td><p>522170</p></td><td><p>URUANA</p></td><td><p>MUNICIPAL</p></td><td><p>373.860,22</p></td></tr><tr><td><p>GO</p></td><td><p>522180</p></td><td><p>URUTAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>40.505,55</p></td></tr><tr><td><p>GO</p></td><td><p>522185</p></td><td><p>VALPARAÍSO DE GOIÁS</p></td><td><p>MUNICIPAL</p></td><td><p>10.248.371,02</p></td></tr><tr><td><p>GO</p></td><td><p>522190</p></td><td><p>VARJÃO</p></td><td><p>MUNICIPAL</p></td><td><p>34.704,10</p></td></tr><tr><td><p>GO</p></td><td><p>522200</p></td><td><p>VIANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>437.018,29</p></td></tr><tr><td><p>GO</p></td><td><p>522205</p></td><td><p>VICENTINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>376.818,60</p></td></tr><tr><td><p>GO</p></td><td><p>522220</p></td><td><p>VILA BOA</p></td><td><p>MUNICIPAL</p></td><td><p>347.957,48</p></td></tr><tr><td><p>GO</p></td><td><p>522230</p></td><td><p>VILA PROPÍCIO</p></td><td><p>MUNICIPAL</p></td><td><p>84.270,35</p></td></tr><tr><td><p>MA</p></td><td><p>210000</p></td><td><p>MARANHÃO</p></td><td><p>TOTAL UF</p></td><td><p>1.102.860.426,80</p></td></tr><tr><td><p>MA</p></td><td><p>210000</p></td><td><p>MARANHÃO</p></td><td><p>ESTADUAL</p></td><td><p>320.768.543,13</p></td></tr><tr><td><p>MA</p></td><td><p>210005</p></td><td><p>AÇAILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>12.012.640,35</p></td></tr><tr><td><p>MA</p></td><td><p>210010</p></td><td><p>AFONSO CUNHA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210015</p></td><td><p>ÁGUA DOCE DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>110.084,00</p></td></tr><tr><td><p>MA</p></td><td><p>210020</p></td><td><p>ALCÂNTARA</p></td><td><p>MUNICIPAL</p></td><td><p>643.178,91</p></td></tr><tr><td><p>MA</p></td><td><p>210030</p></td><td><p>ALDEIAS ALTAS</p></td><td><p>MUNICIPAL</p></td><td><p>497.100,00</p></td></tr><tr><td><p>MA</p></td><td><p>210040</p></td><td><p>ALTAMIRA DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>20.428,40</p></td></tr><tr><td><p>MA</p></td><td><p>210043</p></td><td><p>ALTO ALEGRE DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>283.298,08</p></td></tr><tr><td><p>MA</p></td><td><p>210047</p></td><td><p>ALTO ALEGRE DO PINDARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.473.570,30</p></td></tr><tr><td><p>MA</p></td><td><p>210050</p></td><td><p>ALTO PARNAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>222.629,80</p></td></tr><tr><td><p>MA</p></td><td><p>210055</p></td><td><p>AMAPÁ DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>10.560,80</p></td></tr><tr><td><p>MA</p></td><td><p>210060</p></td><td><p>AMARANTE DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>4.479.717,99</p></td></tr><tr><td><p>MA</p></td><td><p>210070</p></td><td><p>ANAJATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>642.076,77</p></td></tr><tr><td><p>MA</p></td><td><p>210080</p></td><td><p>ANAPURUS</p></td><td><p>MUNICIPAL</p></td><td><p>341.750,95</p></td></tr><tr><td><p>MA</p></td><td><p>210083</p></td><td><p>APICUM-AÇU</p></td><td><p>MUNICIPAL</p></td><td><p>328.332,52</p></td></tr><tr><td><p>MA</p></td><td><p>210087</p></td><td><p>ARAGUANÃ</p></td><td><p>MUNICIPAL</p></td><td><p>24.769,20</p></td></tr><tr><td><p>MA</p></td><td><p>210090</p></td><td><p>ARAIOSES</p></td><td><p>MUNICIPAL</p></td><td><p>75.385,00</p></td></tr><tr><td><p>MA</p></td><td><p>210095</p></td><td><p>ARAME</p></td><td><p>MUNICIPAL</p></td><td><p>1.146.585,22</p></td></tr><tr><td><p>MA</p></td><td><p>210100</p></td><td><p>ARARI</p></td><td><p>MUNICIPAL</p></td><td><p>1.065.414,37</p></td></tr><tr><td><p>MA</p></td><td><p>210110</p></td><td><p>AXIXÁ</p></td><td><p>MUNICIPAL</p></td><td><p>526.232,77</p></td></tr><tr><td><p>MA</p></td><td><p>210120</p></td><td><p>BACABAL</p></td><td><p>MUNICIPAL</p></td><td><p>22.787.375,80</p></td></tr><tr><td><p>MA</p></td><td><p>210125</p></td><td><p>BACABEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>397.286,77</p></td></tr><tr><td><p>MA</p></td><td><p>210130</p></td><td><p>BACURI</p></td><td><p>MUNICIPAL</p></td><td><p>482.435,58</p></td></tr><tr><td><p>MA</p></td><td><p>210135</p></td><td><p>BACURITUBA</p></td><td><p>MUNICIPAL</p></td><td><p>9.395,00</p></td></tr><tr><td><p>MA</p></td><td><p>210140</p></td><td><p>BALSAS</p></td><td><p>MUNICIPAL</p></td><td><p>10.149.306,70</p></td></tr><tr><td><p>MA</p></td><td><p>210150</p></td><td><p>BARÃO DE GRAJAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>431.493,16</p></td></tr><tr><td><p>MA</p></td><td><p>210160</p></td><td><p>BARRA DO CORDA</p></td><td><p>MUNICIPAL</p></td><td><p>10.924.617,97</p></td></tr><tr><td><p>MA</p></td><td><p>210170</p></td><td><p>BARREIRINHAS</p></td><td><p>MUNICIPAL</p></td><td><p>2.057.259,94</p></td></tr><tr><td><p>MA</p></td><td><p>210173</p></td><td><p>BELÁGUA</p></td><td><p>MUNICIPAL</p></td><td><p>28.695,29</p></td></tr><tr><td><p>MA</p></td><td><p>210177</p></td><td><p>BELA VISTA DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>20.012,20</p></td></tr><tr><td><p>MA</p></td><td><p>210190</p></td><td><p>BEQUIMÃO</p></td><td><p>MUNICIPAL</p></td><td><p>393.656,11</p></td></tr><tr><td><p>MA</p></td><td><p>210193</p></td><td><p>BERNARDO DO MEARIM</p></td><td><p>MUNICIPAL</p></td><td><p>29.621,57</p></td></tr><tr><td><p>MA</p></td><td><p>210197</p></td><td><p>BOA VISTA DO GURUPI</p></td><td><p>MUNICIPAL</p></td><td><p>13.381,80</p></td></tr><tr><td><p>MA</p></td><td><p>210200</p></td><td><p>BOM JARDIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.518.348,34</p></td></tr><tr><td><p>MA</p></td><td><p>210203</p></td><td><p>BOM JESUS DAS SELVAS</p></td><td><p>MUNICIPAL</p></td><td><p>830.601,99</p></td></tr><tr><td><p>MA</p></td><td><p>210207</p></td><td><p>BOM LUGAR</p></td><td><p>MUNICIPAL</p></td><td><p>65.608,62</p></td></tr><tr><td><p>MA</p></td><td><p>210210</p></td><td><p>BREJO</p></td><td><p>MUNICIPAL</p></td><td><p>1.151.075,26</p></td></tr><tr><td><p>MA</p></td><td><p>210215</p></td><td><p>BREJO DE AREIA</p></td><td><p>MUNICIPAL</p></td><td><p>119.795,40</p></td></tr><tr><td><p>MA</p></td><td><p>210220</p></td><td><p>BURITI</p></td><td><p>MUNICIPAL</p></td><td><p>429.067,60</p></td></tr><tr><td><p>MA</p></td><td><p>210230</p></td><td><p>BURITI BRAVO</p></td><td><p>MUNICIPAL</p></td><td><p>997.208,42</p></td></tr><tr><td><p>MA</p></td><td><p>210232</p></td><td><p>BURITICUPU</p></td><td><p>MUNICIPAL</p></td><td><p>8.610.771,48</p></td></tr><tr><td><p>MA</p></td><td><p>210237</p></td><td><p>CACHOEIRA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>80.553,35</p></td></tr><tr><td><p>MA</p></td><td><p>210240</p></td><td><p>CAJAPIÓ</p></td><td><p>MUNICIPAL</p></td><td><p>173.875,49</p></td></tr><tr><td><p>MA</p></td><td><p>210250</p></td><td><p>CAJARI</p></td><td><p>MUNICIPAL</p></td><td><p>112.590,07</p></td></tr><tr><td><p>MA</p></td><td><p>210260</p></td><td><p>CÂNDIDO MENDES</p></td><td><p>MUNICIPAL</p></td><td><p>262.581,51</p></td></tr><tr><td><p>MA</p></td><td><p>210270</p></td><td><p>CANTANHEDE</p></td><td><p>MUNICIPAL</p></td><td><p>888.339,64</p></td></tr><tr><td><p>MA</p></td><td><p>210275</p></td><td><p>CAPINZAL DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>719.664,80</p></td></tr><tr><td><p>MA</p></td><td><p>210280</p></td><td><p>CAROLINA</p></td><td><p>MUNICIPAL</p></td><td><p>1.131.845,26</p></td></tr><tr><td><p>MA</p></td><td><p>210290</p></td><td><p>CARUTAPERA</p></td><td><p>MUNICIPAL</p></td><td><p>572.793,66</p></td></tr><tr><td><p>MA</p></td><td><p>210300</p></td><td><p>CAXIAS</p></td><td><p>MUNICIPAL</p></td><td><p>49.574.662,27</p></td></tr><tr><td><p>MA</p></td><td><p>210310</p></td><td><p>CEDRAL</p></td><td><p>MUNICIPAL</p></td><td><p>384.060,36</p></td></tr><tr><td><p>MA</p></td><td><p>210315</p></td><td><p>CENTRO DO GUILHERME</p></td><td><p>MUNICIPAL</p></td><td><p>330.983,02</p></td></tr><tr><td><p>MA</p></td><td><p>210317</p></td><td><p>CENTRO NOVO DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>74.365,60</p></td></tr><tr><td><p>MA</p></td><td><p>210320</p></td><td><p>CHAPADINHA</p></td><td><p>MUNICIPAL</p></td><td><p>11.818.545,18</p></td></tr><tr><td><p>MA</p></td><td><p>210325</p></td><td><p>CIDELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>594.706,15</p></td></tr><tr><td><p>MA</p></td><td><p>210330</p></td><td><p>CODÓ</p></td><td><p>MUNICIPAL</p></td><td><p>12.726.623,41</p></td></tr><tr><td><p>MA</p></td><td><p>210340</p></td><td><p>COELHO NETO</p></td><td><p>MUNICIPAL</p></td><td><p>8.817.448,86</p></td></tr><tr><td><p>MA</p></td><td><p>210350</p></td><td><p>COLINAS</p></td><td><p>MUNICIPAL</p></td><td><p>7.794.360,19</p></td></tr><tr><td><p>MA</p></td><td><p>210355</p></td><td><p>CONCEIÇÃO DO LAGO-AÇU</p></td><td><p>MUNICIPAL</p></td><td><p>40.005,54</p></td></tr><tr><td><p>MA</p></td><td><p>210360</p></td><td><p>COROATÁ</p></td><td><p>MUNICIPAL</p></td><td><p>10.910.729,26</p></td></tr><tr><td><p>MA</p></td><td><p>210370</p></td><td><p>CURURUPU</p></td><td><p>MUNICIPAL</p></td><td><p>1.359.157,73</p></td></tr><tr><td><p>MA</p></td><td><p>210380</p></td><td><p>DOM PEDRO</p></td><td><p>MUNICIPAL</p></td><td><p>2.053.081,83</p></td></tr><tr><td><p>MA</p></td><td><p>210390</p></td><td><p>DUQUE BACELAR</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210400</p></td><td><p>ESPERANTINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>1.935.187,44</p></td></tr><tr><td><p>MA</p></td><td><p>210405</p></td><td><p>ESTREITO</p></td><td><p>MUNICIPAL</p></td><td><p>1.443.333,87</p></td></tr><tr><td><p>MA</p></td><td><p>210407</p></td><td><p>FEIRA NOVA DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>198.446,22</p></td></tr><tr><td><p>MA</p></td><td><p>210408</p></td><td><p>FERNANDO FALCÃO</p></td><td><p>MUNICIPAL</p></td><td><p>118.169,44</p></td></tr><tr><td><p>MA</p></td><td><p>210409</p></td><td><p>FORMOSA DA SERRA NEGRA</p></td><td><p>MUNICIPAL</p></td><td><p>715.332,19</p></td></tr><tr><td><p>MA</p></td><td><p>210410</p></td><td><p>FORTALEZA DOS NOGUEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>395.853,94</p></td></tr><tr><td><p>MA</p></td><td><p>210420</p></td><td><p>FORTUNA</p></td><td><p>MUNICIPAL</p></td><td><p>342.118,02</p></td></tr><tr><td><p>MA</p></td><td><p>210440</p></td><td><p>GONÇALVES DIAS</p></td><td><p>MUNICIPAL</p></td><td><p>680.415,65</p></td></tr><tr><td><p>MA</p></td><td><p>210450</p></td><td><p>GOVERNADOR ARCHER</p></td><td><p>MUNICIPAL</p></td><td><p>328.220,79</p></td></tr><tr><td><p>MA</p></td><td><p>210455</p></td><td><p>GOVERNADOR EDISON LOBÃO</p></td><td><p>MUNICIPAL</p></td><td><p>171.277,01</p></td></tr><tr><td><p>MA</p></td><td><p>210460</p></td><td><p>GOVERNADOR EUGÊNIO BARROS</p></td><td><p>MUNICIPAL</p></td><td><p>522.266,81</p></td></tr><tr><td><p>MA</p></td><td><p>210462</p></td><td><p>GOVERNADOR LUIZ ROCHA</p></td><td><p>MUNICIPAL</p></td><td><p>214.351,28</p></td></tr><tr><td><p>MA</p></td><td><p>210465</p></td><td><p>GOVERNADOR NEWTON BELLO</p></td><td><p>MUNICIPAL</p></td><td><p>1.050.127,62</p></td></tr><tr><td><p>MA</p></td><td><p>210467</p></td><td><p>GOVERNADOR NUNES FREIRE</p></td><td><p>MUNICIPAL</p></td><td><p>5.325.092,93</p></td></tr><tr><td><p>MA</p></td><td><p>210470</p></td><td><p>GRAÇA ARANHA</p></td><td><p>MUNICIPAL</p></td><td><p>243.222,48</p></td></tr><tr><td><p>MA</p></td><td><p>210480</p></td><td><p>GRAJAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>10.137.723,35</p></td></tr><tr><td><p>MA</p></td><td><p>210490</p></td><td><p>GUIMARÃES</p></td><td><p>MUNICIPAL</p></td><td><p>694.677,27</p></td></tr><tr><td><p>MA</p></td><td><p>210500</p></td><td><p>HUMBERTO DE CAMPOS</p></td><td><p>MUNICIPAL</p></td><td><p>646.307,75</p></td></tr><tr><td><p>MA</p></td><td><p>210510</p></td><td><p>ICATU</p></td><td><p>MUNICIPAL</p></td><td><p>833.204,18</p></td></tr><tr><td><p>MA</p></td><td><p>210515</p></td><td><p>IGARAPÉ DO MEIO</p></td><td><p>MUNICIPAL</p></td><td><p>112.085,12</p></td></tr><tr><td><p>MA</p></td><td><p>210520</p></td><td><p>IGARAPÉ GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>385.385,22</p></td></tr><tr><td><p>MA</p></td><td><p>210530</p></td><td><p>IMPERATRIZ</p></td><td><p>MUNICIPAL</p></td><td><p>71.943.094,78</p></td></tr><tr><td><p>MA</p></td><td><p>210535</p></td><td><p>ITAIPAVA DO GRAJAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>541.164,08</p></td></tr><tr><td><p>MA</p></td><td><p>210540</p></td><td><p>ITAPECURU MIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>3.610.622,87</p></td></tr><tr><td><p>MA</p></td><td><p>210542</p></td><td><p>ITINGA DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>1.161.733,97</p></td></tr><tr><td><p>MA</p></td><td><p>210547</p></td><td><p>JENIPAPO DOS VIEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>201.707,71</p></td></tr><tr><td><p>MA</p></td><td><p>210550</p></td><td><p>JOÃO LISBOA</p></td><td><p>MUNICIPAL</p></td><td><p>1.829.809,31</p></td></tr><tr><td><p>MA</p></td><td><p>210560</p></td><td><p>JOSELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>461.299,53</p></td></tr><tr><td><p>MA</p></td><td><p>210565</p></td><td><p>JUNCO DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>37.493,03</p></td></tr><tr><td><p>MA</p></td><td><p>210570</p></td><td><p>LAGO DA PEDRA</p></td><td><p>MUNICIPAL</p></td><td><p>4.372.144,87</p></td></tr><tr><td><p>MA</p></td><td><p>210580</p></td><td><p>LAGO DO JUNCO</p></td><td><p>MUNICIPAL</p></td><td><p>379.767,82</p></td></tr><tr><td><p>MA</p></td><td><p>210590</p></td><td><p>LAGO VERDE</p></td><td><p>MUNICIPAL</p></td><td><p>26.559,50</p></td></tr><tr><td><p>MA</p></td><td><p>210592</p></td><td><p>LAGOA DO MATO</p></td><td><p>MUNICIPAL</p></td><td><p>32.558,40</p></td></tr><tr><td><p>MA</p></td><td><p>210594</p></td><td><p>LAGO DOS RODRIGUES</p></td><td><p>MUNICIPAL</p></td><td><p>15.121,07</p></td></tr><tr><td><p>MA</p></td><td><p>210596</p></td><td><p>LAGOA GRANDE DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>99.358,75</p></td></tr><tr><td><p>MA</p></td><td><p>210600</p></td><td><p>LIMA CAMPOS</p></td><td><p>MUNICIPAL</p></td><td><p>512.061,95</p></td></tr><tr><td><p>MA</p></td><td><p>210610</p></td><td><p>LORETO</p></td><td><p>MUNICIPAL</p></td><td><p>382.631,57</p></td></tr><tr><td><p>MA</p></td><td><p>210620</p></td><td><p>LUÍS DOMINGUES</p></td><td><p>MUNICIPAL</p></td><td><p>18.049,95</p></td></tr><tr><td><p>MA</p></td><td><p>210630</p></td><td><p>MAGALHÃES DE ALMEIDA</p></td><td><p>MUNICIPAL</p></td><td><p>402.236,50</p></td></tr><tr><td><p>MA</p></td><td><p>210632</p></td><td><p>MARACAÇUMÉ</p></td><td><p>MUNICIPAL</p></td><td><p>301.570,41</p></td></tr><tr><td><p>MA</p></td><td><p>210635</p></td><td><p>MARAJÁ DO SENA</p></td><td><p>MUNICIPAL</p></td><td><p>13.680,00</p></td></tr><tr><td><p>MA</p></td><td><p>210637</p></td><td><p>MARANHÃOZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>228.213,43</p></td></tr><tr><td><p>MA</p></td><td><p>210640</p></td><td><p>MATA ROMA</p></td><td><p>MUNICIPAL</p></td><td><p>962.156,22</p></td></tr><tr><td><p>MA</p></td><td><p>210650</p></td><td><p>MATINHA</p></td><td><p>MUNICIPAL</p></td><td><p>1.047.725,29</p></td></tr><tr><td><p>MA</p></td><td><p>210660</p></td><td><p>MATÕES</p></td><td><p>MUNICIPAL</p></td><td><p>878.166,18</p></td></tr><tr><td><p>MA</p></td><td><p>210663</p></td><td><p>MATÕES DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>215.700,74</p></td></tr><tr><td><p>MA</p></td><td><p>210667</p></td><td><p>MILAGRES DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>280.530,76</p></td></tr><tr><td><p>MA</p></td><td><p>210670</p></td><td><p>MIRADOR</p></td><td><p>MUNICIPAL</p></td><td><p>1.048.510,03</p></td></tr><tr><td><p>MA</p></td><td><p>210675</p></td><td><p>MIRANDA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>973.986,72</p></td></tr><tr><td><p>MA</p></td><td><p>210690</p></td><td><p>MONÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>584.549,22</p></td></tr><tr><td><p>MA</p></td><td><p>210700</p></td><td><p>MONTES ALTOS</p></td><td><p>MUNICIPAL</p></td><td><p>15.118,00</p></td></tr><tr><td><p>MA</p></td><td><p>210710</p></td><td><p>MORROS</p></td><td><p>MUNICIPAL</p></td><td><p>360.134,60</p></td></tr><tr><td><p>MA</p></td><td><p>210720</p></td><td><p>NINA RODRIGUES</p></td><td><p>MUNICIPAL</p></td><td><p>374.282,55</p></td></tr><tr><td><p>MA</p></td><td><p>210730</p></td><td><p>NOVA IORQUE</p></td><td><p>MUNICIPAL</p></td><td><p>17.074,51</p></td></tr><tr><td><p>MA</p></td><td><p>210735</p></td><td><p>NOVA OLINDA DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>290.164,41</p></td></tr><tr><td><p>MA</p></td><td><p>210745</p></td><td><p>OLINDA NOVA DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>769.637,90</p></td></tr><tr><td><p>MA</p></td><td><p>210750</p></td><td><p>PAÇO DO LUMIAR</p></td><td><p>MUNICIPAL</p></td><td><p>4.722.827,40</p></td></tr><tr><td><p>MA</p></td><td><p>210760</p></td><td><p>PALMEIRÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>975.674,92</p></td></tr><tr><td><p>MA</p></td><td><p>210770</p></td><td><p>PARAIBANO</p></td><td><p>MUNICIPAL</p></td><td><p>704.093,07</p></td></tr><tr><td><p>MA</p></td><td><p>210780</p></td><td><p>PARNARAMA</p></td><td><p>MUNICIPAL</p></td><td><p>2.489.291,76</p></td></tr><tr><td><p>MA</p></td><td><p>210790</p></td><td><p>PASSAGEM FRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>709.017,33</p></td></tr><tr><td><p>MA</p></td><td><p>210800</p></td><td><p>PASTOS BONS</p></td><td><p>MUNICIPAL</p></td><td><p>1.006.660,66</p></td></tr><tr><td><p>MA</p></td><td><p>210810</p></td><td><p>PAULO RAMOS</p></td><td><p>MUNICIPAL</p></td><td><p>778.210,45</p></td></tr><tr><td><p>MA</p></td><td><p>210820</p></td><td><p>PEDREIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>6.381.920,10</p></td></tr><tr><td><p>MA</p></td><td><p>210825</p></td><td><p>PEDRO DO ROSÁRIO</p></td><td><p>MUNICIPAL</p></td><td><p>587.368,70</p></td></tr><tr><td><p>MA</p></td><td><p>210830</p></td><td><p>PENALVA</p></td><td><p>MUNICIPAL</p></td><td><p>967.647,94</p></td></tr><tr><td><p>MA</p></td><td><p>210840</p></td><td><p>PERI MIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>227.679,44</p></td></tr><tr><td><p>MA</p></td><td><p>210845</p></td><td><p>PERITORÓ</p></td><td><p>MUNICIPAL</p></td><td><p>495.237,84</p></td></tr><tr><td><p>MA</p></td><td><p>210850</p></td><td><p>PINDARÉ-MIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>964.042,70</p></td></tr><tr><td><p>MA</p></td><td><p>210860</p></td><td><p>PINHEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>12.391.985,79</p></td></tr><tr><td><p>MA</p></td><td><p>210870</p></td><td><p>PIO XII</p></td><td><p>MUNICIPAL</p></td><td><p>1.327.910,20</p></td></tr><tr><td><p>MA</p></td><td><p>210880</p></td><td><p>PIRAPEMAS</p></td><td><p>MUNICIPAL</p></td><td><p>547.283,82</p></td></tr><tr><td><p>MA</p></td><td><p>210890</p></td><td><p>POÇÃO DE PEDRAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.950.341,86</p></td></tr><tr><td><p>MA</p></td><td><p>210900</p></td><td><p>PORTO FRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>10.631.629,43</p></td></tr><tr><td><p>MA</p></td><td><p>210905</p></td><td><p>PORTO RICO DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>13.194,25</p></td></tr><tr><td><p>MA</p></td><td><p>210910</p></td><td><p>PRESIDENTE DUTRA</p></td><td><p>MUNICIPAL</p></td><td><p>7.480.765,53</p></td></tr><tr><td><p>MA</p></td><td><p>210920</p></td><td><p>PRESIDENTE JUSCELINO</p></td><td><p>MUNICIPAL</p></td><td><p>397.536,44</p></td></tr><tr><td><p>MA</p></td><td><p>210923</p></td><td><p>PRESIDENTE MÉDICI</p></td><td><p>MUNICIPAL</p></td><td><p>94.814,09</p></td></tr><tr><td><p>MA</p></td><td><p>210930</p></td><td><p>PRESIDENTE VARGAS</p></td><td><p>MUNICIPAL</p></td><td><p>268.016,71</p></td></tr><tr><td><p>MA</p></td><td><p>210940</p></td><td><p>PRIMEIRA CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>403.409,28</p></td></tr><tr><td><p>MA</p></td><td><p>210945</p></td><td><p>RAPOSA</p></td><td><p>MUNICIPAL</p></td><td><p>1.202.866,24</p></td></tr><tr><td><p>MA</p></td><td><p>210950</p></td><td><p>RIACHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>1.205.378,62</p></td></tr><tr><td><p>MA</p></td><td><p>210960</p></td><td><p>ROSÁRIO</p></td><td><p>MUNICIPAL</p></td><td><p>1.315.871,18</p></td></tr></table>
+| GO | 521530 | ORIZONA | MUNICIPAL | 653.894,61 |
+| --- | --- | --- | --- | --- |
+| GO | 521540 | OURO VERDE DE GOIÁS | MUNICIPAL | 72.323,42 |
+| GO | 521550 | OUVIDOR | MUNICIPAL | 159.276,31 |
+| GO | 521560 | PADRE BERNARDO | MUNICIPAL | 2.326.926,17 |
+| GO | 521565 | PALESTINA DE GOIÁS | MUNICIPAL | 184.188,90 |
+| GO | 521570 | PALMEIRAS DE GOIÁS | MUNICIPAL | 1.106.235,42 |
+| GO | 521580 | PALMELO | MUNICIPAL | 891.687,48 |
+| GO | 521590 | PALMINÓPOLIS | MUNICIPAL | 130.171,12 |
+| GO | 521600 | PANAMÁ | MUNICIPAL | 69.477,31 |
+| GO | 521630 | PARANAIGUARA | MUNICIPAL | 295.405,93 |
+| GO | 521640 | PARAÚNA | MUNICIPAL | 438.125,73 |
+| GO | 521680 | PETROLINA DE GOIÁS | MUNICIPAL | 572.596,37 |
+| GO | 521690 | PILAR DE GOIÁS | MUNICIPAL | 13.217,65 |
+| GO | 521710 | PIRACANJUBA | MUNICIPAL | 2.134.598,18 |
+| GO | 521720 | PIRANHAS | MUNICIPAL | 547.559,31 |
+| GO | 521730 | PIRENÓPOLIS | MUNICIPAL | 263.028,00 |
+| GO | 521740 | PIRES DO RIO | MUNICIPAL | 2.546.663,51 |
+| GO | 521760 | PLANALTINA | MUNICIPAL | 5.790.904,87 |
+| GO | 521770 | PONTALINA | MUNICIPAL | 1.413.775,62 |
+| GO | 521800 | PORANGATU | MUNICIPAL | 6.351.414,88 |
+| GO | 521805 | PORTEIRÃO | MUNICIPAL | 103.670,45 |
+| GO | 521810 | PORTELÂNDIA | MUNICIPAL | 168.370,41 |
+| GO | 521830 | POSSE | MUNICIPAL | 2.327.648,92 |
+| GO | 521839 | PROFESSOR JAMIL | MUNICIPAL | 22.915,42 |
+| GO | 521850 | QUIRINÓPOLIS | MUNICIPAL | 3.298.854,47 |
+| GO | 521860 | RIALMA | MUNICIPAL | 405.185,04 |
+| GO | 521870 | RIANÁPOLIS | MUNICIPAL | 54.753,96 |
+| GO | 521878 | RIO QUENTE | MUNICIPAL | 315.622,33 |
+| GO | 521880 | RIO VERDE | MUNICIPAL | 32.097.081,06 |
+| GO | 521890 | RUBIATABA | MUNICIPAL | 1.981.309,58 |
+| GO | 521900 | SANCLERLÂNDIA | MUNICIPAL | 470.365,68 |
+| GO | 521910 | SANTA BÁRBARA DE GOIÁS | MUNICIPAL | 90.119,33 |
+| GO | 521920 | SANTA CRUZ DE GOIÁS | MUNICIPAL | 141.553,24 |
+| GO | 521925 | SANTA FÉ DE GOIÁS | MUNICIPAL | 130.469,00 |
+| GO | 521930 | SANTA HELENA DE GOIÁS | MUNICIPAL | 2.973.930,83 |
+| GO | 521940 | SANTA RITA DO ARAGUAIA | MUNICIPAL | 79.330,55 |
+| GO | 521945 | SANTA RITA DO NOVO DESTINO | MUNICIPAL | 51.192,36 |
+| GO | 521950 | SANTA ROSA DE GOIÁS | MUNICIPAL | 77.948,53 |
+| GO | 521960 | SANTA TEREZA DE GOIÁS | MUNICIPAL | 166.786,21 |
+| GO | 521970 | SANTA TEREZINHA DE GOIÁS | MUNICIPAL | 269.629,11 |
+| GO | 521971 | SANTO ANTÔNIO DA BARRA | MUNICIPAL | 30.560,68 |
+| GO | 521973 | SANTO ANTÔNIO DE GOIÁS | MUNICIPAL | 116.916,34 |
+| GO | 521975 | SANTO ANTÔNIO DO DESCOBERTO | MUNICIPAL | 3.324.460,12 |
+| GO | 521980 | SÃO DOMINGOS | MUNICIPAL | 319.619,12 |
+| GO | 521990 | SÃO FRANCISCO DE GOIÁS | MUNICIPAL | 88.015,75 |
+| GO | 522000 | SÃO JOÃO D'ALIANÇA | MUNICIPAL | 821.548,48 |
+| GO | 522005 | SÃO JOÃO DA PARAÚNA | MUNICIPAL | 26.271,15 |
+| GO | 522010 | SÃO LUÍS DE MONTES BELOS | MUNICIPAL | 4.478.525,64 |
+| GO | 522015 | SÃO LUÍZ DO NORTE | MUNICIPAL | 47.831,62 |
+| GO | 522020 | SÃO MIGUEL DO ARAGUAIA | MUNICIPAL | 2.412.943,90 |
+| GO | 522026 | SÃO MIGUEL DO PASSA QUATRO | MUNICIPAL | 111.700,87 |
+| GO | 522028 | SÃO PATRÍCIO | MUNICIPAL | 10.567,70 |
+| GO | 522040 | SÃO SIMÃO | MUNICIPAL | 1.458.934,00 |
+| GO | 522045 | SENADOR CANEDO | MUNICIPAL | 17.639.457,91 |
+| GO | 522050 | SERRANÓPOLIS | MUNICIPAL | 181.734,44 |
+| GO | 522060 | SILVÂNIA | MUNICIPAL | 1.200.956,52 |
+| GO | 522068 | SIMOLÂNDIA | MUNICIPAL | 352.562,50 |
+| GO | 522070 | SÍTIO D'ABADIA | MUNICIPAL | 87.903,63 |
+| GO | 522100 | TAQUARAL DE GOIÁS | MUNICIPAL | 99.540,09 |
+| GO | 522108 | TERESINA DE GOIÁS | MUNICIPAL | 15.742,20 |
+| GO | 522119 | TEREZÓPOLIS DE GOIÁS | MUNICIPAL | 128.500,90 |
+| GO | 522130 | TRÊS RANCHOS | MUNICIPAL | 362.532,66 |
+| GO | 522140 | TRINDADE | MUNICIPAL | 11.781.213,88 |
+| GO | 522145 | TROMBAS | MUNICIPAL | 90.030,23 |
+| GO | 522150 | TURVÂNIA | MUNICIPAL | 178.608,35 |
+| GO | 522155 | TURVELÂNDIA | MUNICIPAL | 187.758,42 |
+| GO | 522157 | UIRAPURU | MUNICIPAL | 38.742,28 |
+| GO | 522160 | URUAÇU | MUNICIPAL | 2.909.022,70 |
+| GO | 522170 | URUANA | MUNICIPAL | 373.860,22 |
+| GO | 522180 | URUTAÍ | MUNICIPAL | 40.505,55 |
+| GO | 522185 | VALPARAÍSO DE GOIÁS | MUNICIPAL | 10.248.371,02 |
+| GO | 522190 | VARJÃO | MUNICIPAL | 34.704,10 |
+| GO | 522200 | VIANÓPOLIS | MUNICIPAL | 437.018,29 |
+| GO | 522205 | VICENTINÓPOLIS | MUNICIPAL | 376.818,60 |
+| GO | 522220 | VILA BOA | MUNICIPAL | 347.957,48 |
+| GO | 522230 | VILA PROPÍCIO | MUNICIPAL | 84.270,35 |
+| MA | 210000 | MARANHÃO | TOTAL UF | 1.102.860.426,80 |
+| MA | 210000 | MARANHÃO | ESTADUAL | 320.768.543,13 |
+| MA | 210005 | AÇAILÂNDIA | MUNICIPAL | 12.012.640,35 |
+| MA | 210010 | AFONSO CUNHA | MUNICIPAL | 157.500,00 |
+| MA | 210015 | ÁGUA DOCE DO MARANHÃO | MUNICIPAL | 110.084,00 |
+| MA | 210020 | ALCÂNTARA | MUNICIPAL | 643.178,91 |
+| MA | 210030 | ALDEIAS ALTAS | MUNICIPAL | 497.100,00 |
+| MA | 210040 | ALTAMIRA DO MARANHÃO | MUNICIPAL | 20.428,40 |
+| MA | 210043 | ALTO ALEGRE DO MARANHÃO | MUNICIPAL | 283.298,08 |
+| MA | 210047 | ALTO ALEGRE DO PINDARÉ | MUNICIPAL | 1.473.570,30 |
+| MA | 210050 | ALTO PARNAÍBA | MUNICIPAL | 222.629,80 |
+| MA | 210055 | AMAPÁ DO MARANHÃO | MUNICIPAL | 10.560,80 |
+| MA | 210060 | AMARANTE DO MARANHÃO | MUNICIPAL | 4.479.717,99 |
+| MA | 210070 | ANAJATUBA | MUNICIPAL | 642.076,77 |
+| MA | 210080 | ANAPURUS | MUNICIPAL | 341.750,95 |
+| MA | 210083 | APICUM-AÇU | MUNICIPAL | 328.332,52 |
+| MA | 210087 | ARAGUANÃ | MUNICIPAL | 24.769,20 |
+| MA | 210090 | ARAIOSES | MUNICIPAL | 75.385,00 |
+| MA | 210095 | ARAME | MUNICIPAL | 1.146.585,22 |
+| MA | 210100 | ARARI | MUNICIPAL | 1.065.414,37 |
+| MA | 210110 | AXIXÁ | MUNICIPAL | 526.232,77 |
+| MA | 210120 | BACABAL | MUNICIPAL | 22.787.375,80 |
+| MA | 210125 | BACABEIRA | MUNICIPAL | 397.286,77 |
+| MA | 210130 | BACURI | MUNICIPAL | 482.435,58 |
+| MA | 210135 | BACURITUBA | MUNICIPAL | 9.395,00 |
+| MA | 210140 | BALSAS | MUNICIPAL | 10.149.306,70 |
+| MA | 210150 | BARÃO DE GRAJAÚ | MUNICIPAL | 431.493,16 |
+| MA | 210160 | BARRA DO CORDA | MUNICIPAL | 10.924.617,97 |
+| MA | 210170 | BARREIRINHAS | MUNICIPAL | 2.057.259,94 |
+| MA | 210173 | BELÁGUA | MUNICIPAL | 28.695,29 |
+| MA | 210177 | BELA VISTA DO MARANHÃO | MUNICIPAL | 20.012,20 |
+| MA | 210190 | BEQUIMÃO | MUNICIPAL | 393.656,11 |
+| MA | 210193 | BERNARDO DO MEARIM | MUNICIPAL | 29.621,57 |
+| MA | 210197 | BOA VISTA DO GURUPI | MUNICIPAL | 13.381,80 |
+| MA | 210200 | BOM JARDIM | MUNICIPAL | 1.518.348,34 |
+| MA | 210203 | BOM JESUS DAS SELVAS | MUNICIPAL | 830.601,99 |
+| MA | 210207 | BOM LUGAR | MUNICIPAL | 65.608,62 |
+| MA | 210210 | BREJO | MUNICIPAL | 1.151.075,26 |
+| MA | 210215 | BREJO DE AREIA | MUNICIPAL | 119.795,40 |
+| MA | 210220 | BURITI | MUNICIPAL | 429.067,60 |
+| MA | 210230 | BURITI BRAVO | MUNICIPAL | 997.208,42 |
+| MA | 210232 | BURITICUPU | MUNICIPAL | 8.610.771,48 |
+| MA | 210237 | CACHOEIRA GRANDE | MUNICIPAL | 80.553,35 |
+| MA | 210240 | CAJAPIÓ | MUNICIPAL | 173.875,49 |
+| MA | 210250 | CAJARI | MUNICIPAL | 112.590,07 |
+| MA | 210260 | CÂNDIDO MENDES | MUNICIPAL | 262.581,51 |
+| MA | 210270 | CANTANHEDE | MUNICIPAL | 888.339,64 |
+| MA | 210275 | CAPINZAL DO NORTE | MUNICIPAL | 719.664,80 |
+| MA | 210280 | CAROLINA | MUNICIPAL | 1.131.845,26 |
+| MA | 210290 | CARUTAPERA | MUNICIPAL | 572.793,66 |
+| MA | 210300 | CAXIAS | MUNICIPAL | 49.574.662,27 |
+| MA | 210310 | CEDRAL | MUNICIPAL | 384.060,36 |
+| MA | 210315 | CENTRO DO GUILHERME | MUNICIPAL | 330.983,02 |
+| MA | 210317 | CENTRO NOVO DO MARANHÃO | MUNICIPAL | 74.365,60 |
+| MA | 210320 | CHAPADINHA | MUNICIPAL | 11.818.545,18 |
+| MA | 210325 | CIDELÂNDIA | MUNICIPAL | 594.706,15 |
+| MA | 210330 | CODÓ | MUNICIPAL | 12.726.623,41 |
+| MA | 210340 | COELHO NETO | MUNICIPAL | 8.817.448,86 |
+| MA | 210350 | COLINAS | MUNICIPAL | 7.794.360,19 |
+| MA | 210355 | CONCEIÇÃO DO LAGO-AÇU | MUNICIPAL | 40.005,54 |
+| MA | 210360 | COROATÁ | MUNICIPAL | 10.910.729,26 |
+| MA | 210370 | CURURUPU | MUNICIPAL | 1.359.157,73 |
+| MA | 210380 | DOM PEDRO | MUNICIPAL | 2.053.081,83 |
+| MA | 210390 | DUQUE BACELAR | MUNICIPAL | 157.500,00 |
+| MA | 210400 | ESPERANTINÓPOLIS | MUNICIPAL | 1.935.187,44 |
+| MA | 210405 | ESTREITO | MUNICIPAL | 1.443.333,87 |
+| MA | 210407 | FEIRA NOVA DO MARANHÃO | MUNICIPAL | 198.446,22 |
+| MA | 210408 | FERNANDO FALCÃO | MUNICIPAL | 118.169,44 |
+| MA | 210409 | FORMOSA DA SERRA NEGRA | MUNICIPAL | 715.332,19 |
+| MA | 210410 | FORTALEZA DOS NOGUEIRAS | MUNICIPAL | 395.853,94 |
+| MA | 210420 | FORTUNA | MUNICIPAL | 342.118,02 |
+| MA | 210440 | GONÇALVES DIAS | MUNICIPAL | 680.415,65 |
+| MA | 210450 | GOVERNADOR ARCHER | MUNICIPAL | 328.220,79 |
+| MA | 210455 | GOVERNADOR EDISON LOBÃO | MUNICIPAL | 171.277,01 |
+| MA | 210460 | GOVERNADOR EUGÊNIO BARROS | MUNICIPAL | 522.266,81 |
+| MA | 210462 | GOVERNADOR LUIZ ROCHA | MUNICIPAL | 214.351,28 |
+| MA | 210465 | GOVERNADOR NEWTON BELLO | MUNICIPAL | 1.050.127,62 |
+| MA | 210467 | GOVERNADOR NUNES FREIRE | MUNICIPAL | 5.325.092,93 |
+| MA | 210470 | GRAÇA ARANHA | MUNICIPAL | 243.222,48 |
+| MA | 210480 | GRAJAÚ | MUNICIPAL | 10.137.723,35 |
+| MA | 210490 | GUIMARÃES | MUNICIPAL | 694.677,27 |
+| MA | 210500 | HUMBERTO DE CAMPOS | MUNICIPAL | 646.307,75 |
+| MA | 210510 | ICATU | MUNICIPAL | 833.204,18 |
+| MA | 210515 | IGARAPÉ DO MEIO | MUNICIPAL | 112.085,12 |
+| MA | 210520 | IGARAPÉ GRANDE | MUNICIPAL | 385.385,22 |
+| MA | 210530 | IMPERATRIZ | MUNICIPAL | 71.943.094,78 |
+| MA | 210535 | ITAIPAVA DO GRAJAÚ | MUNICIPAL | 541.164,08 |
+| MA | 210540 | ITAPECURU MIRIM | MUNICIPAL | 3.610.622,87 |
+| MA | 210542 | ITINGA DO MARANHÃO | MUNICIPAL | 1.161.733,97 |
+| MA | 210547 | JENIPAPO DOS VIEIRAS | MUNICIPAL | 201.707,71 |
+| MA | 210550 | JOÃO LISBOA | MUNICIPAL | 1.829.809,31 |
+| MA | 210560 | JOSELÂNDIA | MUNICIPAL | 461.299,53 |
+| MA | 210565 | JUNCO DO MARANHÃO | MUNICIPAL | 37.493,03 |
+| MA | 210570 | LAGO DA PEDRA | MUNICIPAL | 4.372.144,87 |
+| MA | 210580 | LAGO DO JUNCO | MUNICIPAL | 379.767,82 |
+| MA | 210590 | LAGO VERDE | MUNICIPAL | 26.559,50 |
+| MA | 210592 | LAGOA DO MATO | MUNICIPAL | 32.558,40 |
+| MA | 210594 | LAGO DOS RODRIGUES | MUNICIPAL | 15.121,07 |
+| MA | 210596 | LAGOA GRANDE DO MARANHÃO | MUNICIPAL | 99.358,75 |
+| MA | 210600 | LIMA CAMPOS | MUNICIPAL | 512.061,95 |
+| MA | 210610 | LORETO | MUNICIPAL | 382.631,57 |
+| MA | 210620 | LUÍS DOMINGUES | MUNICIPAL | 18.049,95 |
+| MA | 210630 | MAGALHÃES DE ALMEIDA | MUNICIPAL | 402.236,50 |
+| MA | 210632 | MARACAÇUMÉ | MUNICIPAL | 301.570,41 |
+| MA | 210635 | MARAJÁ DO SENA | MUNICIPAL | 13.680,00 |
+| MA | 210637 | MARANHÃOZINHO | MUNICIPAL | 228.213,43 |
+| MA | 210640 | MATA ROMA | MUNICIPAL | 962.156,22 |
+| MA | 210650 | MATINHA | MUNICIPAL | 1.047.725,29 |
+| MA | 210660 | MATÕES | MUNICIPAL | 878.166,18 |
+| MA | 210663 | MATÕES DO NORTE | MUNICIPAL | 215.700,74 |
+| MA | 210667 | MILAGRES DO MARANHÃO | MUNICIPAL | 280.530,76 |
+| MA | 210670 | MIRADOR | MUNICIPAL | 1.048.510,03 |
+| MA | 210675 | MIRANDA DO NORTE | MUNICIPAL | 973.986,72 |
+| MA | 210690 | MONÇÃO | MUNICIPAL | 584.549,22 |
+| MA | 210700 | MONTES ALTOS | MUNICIPAL | 15.118,00 |
+| MA | 210710 | MORROS | MUNICIPAL | 360.134,60 |
+| MA | 210720 | NINA RODRIGUES | MUNICIPAL | 374.282,55 |
+| MA | 210730 | NOVA IORQUE | MUNICIPAL | 17.074,51 |
+| MA | 210735 | NOVA OLINDA DO MARANHÃO | MUNICIPAL | 290.164,41 |
+| MA | 210745 | OLINDA NOVA DO MARANHÃO | MUNICIPAL | 769.637,90 |
+| MA | 210750 | PAÇO DO LUMIAR | MUNICIPAL | 4.722.827,40 |
+| MA | 210760 | PALMEIRÂNDIA | MUNICIPAL | 975.674,92 |
+| MA | 210770 | PARAIBANO | MUNICIPAL | 704.093,07 |
+| MA | 210780 | PARNARAMA | MUNICIPAL | 2.489.291,76 |
+| MA | 210790 | PASSAGEM FRANCA | MUNICIPAL | 709.017,33 |
+| MA | 210800 | PASTOS BONS | MUNICIPAL | 1.006.660,66 |
+| MA | 210810 | PAULO RAMOS | MUNICIPAL | 778.210,45 |
+| MA | 210820 | PEDREIRAS | MUNICIPAL | 6.381.920,10 |
+| MA | 210825 | PEDRO DO ROSÁRIO | MUNICIPAL | 587.368,70 |
+| MA | 210830 | PENALVA | MUNICIPAL | 967.647,94 |
+| MA | 210840 | PERI MIRIM | MUNICIPAL | 227.679,44 |
+| MA | 210845 | PERITORÓ | MUNICIPAL | 495.237,84 |
+| MA | 210850 | PINDARÉ-MIRIM | MUNICIPAL | 964.042,70 |
+| MA | 210860 | PINHEIRO | MUNICIPAL | 12.391.985,79 |
+| MA | 210870 | PIO XII | MUNICIPAL | 1.327.910,20 |
+| MA | 210880 | PIRAPEMAS | MUNICIPAL | 547.283,82 |
+| MA | 210890 | POÇÃO DE PEDRAS | MUNICIPAL | 1.950.341,86 |
+| MA | 210900 | PORTO FRANCO | MUNICIPAL | 10.631.629,43 |
+| MA | 210905 | PORTO RICO DO MARANHÃO | MUNICIPAL | 13.194,25 |
+| MA | 210910 | PRESIDENTE DUTRA | MUNICIPAL | 7.480.765,53 |
+| MA | 210920 | PRESIDENTE JUSCELINO | MUNICIPAL | 397.536,44 |
+| MA | 210923 | PRESIDENTE MÉDICI | MUNICIPAL | 94.814,09 |
+| MA | 210930 | PRESIDENTE VARGAS | MUNICIPAL | 268.016,71 |
+| MA | 210940 | PRIMEIRA CRUZ | MUNICIPAL | 403.409,28 |
+| MA | 210945 | RAPOSA | MUNICIPAL | 1.202.866,24 |
+| MA | 210950 | RIACHÃO | MUNICIPAL | 1.205.378,62 |
+| MA | 210960 | ROSÁRIO | MUNICIPAL | 1.315.871,18 |
 
-<table><tr></tr><tr><td><p>MA</p></td><td><p>210970</p></td><td><p>SAMBAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>183.509,66</p></td></tr><tr><td><p>MA</p></td><td><p>210975</p></td><td><p>SANTA FILOMENA DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>211.232,50</p></td></tr><tr><td><p>MA</p></td><td><p>210980</p></td><td><p>SANTA HELENA</p></td><td><p>MUNICIPAL</p></td><td><p>1.758.244,91</p></td></tr><tr><td><p>MA</p></td><td><p>210990</p></td><td><p>SANTA INÊS</p></td><td><p>MUNICIPAL</p></td><td><p>14.764.975,70</p></td></tr><tr><td><p>MA</p></td><td><p>211000</p></td><td><p>SANTA LUZIA</p></td><td><p>MUNICIPAL</p></td><td><p>5.837.572,76</p></td></tr><tr><td><p>MA</p></td><td><p>211003</p></td><td><p>SANTA LUZIA DO PARUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>918.484,24</p></td></tr><tr><td><p>MA</p></td><td><p>211010</p></td><td><p>SANTA QUITÉRIA DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>994.415,55</p></td></tr><tr><td><p>MA</p></td><td><p>211020</p></td><td><p>SANTA RITA</p></td><td><p>MUNICIPAL</p></td><td><p>1.148.971,11</p></td></tr><tr><td><p>MA</p></td><td><p>211023</p></td><td><p>SANTANA DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>294.938,10</p></td></tr><tr><td><p>MA</p></td><td><p>211027</p></td><td><p>SANTO AMARO DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>373.878,56</p></td></tr><tr><td><p>MA</p></td><td><p>211030</p></td><td><p>SANTO ANTÔNIO DOS LOPES</p></td><td><p>MUNICIPAL</p></td><td><p>822.244,89</p></td></tr><tr><td><p>MA</p></td><td><p>211040</p></td><td><p>SÃO BENEDITO DO RIO PRETO</p></td><td><p>MUNICIPAL</p></td><td><p>397.618,11</p></td></tr><tr><td><p>MA</p></td><td><p>211050</p></td><td><p>SÃO BENTO</p></td><td><p>MUNICIPAL</p></td><td><p>1.434.819,37</p></td></tr><tr><td><p>MA</p></td><td><p>211060</p></td><td><p>SÃO BERNARDO</p></td><td><p>MUNICIPAL</p></td><td><p>961.999,47</p></td></tr><tr><td><p>MA</p></td><td><p>211065</p></td><td><p>SÃO DOMINGOS DO AZEITÃO</p></td><td><p>MUNICIPAL</p></td><td><p>121.895,39</p></td></tr><tr><td><p>MA</p></td><td><p>211070</p></td><td><p>SÃO DOMINGOS DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>1.664.966,24</p></td></tr><tr><td><p>MA</p></td><td><p>211080</p></td><td><p>SÃO FÉLIX DE BALSAS</p></td><td><p>MUNICIPAL</p></td><td><p>175.980,28</p></td></tr><tr><td><p>MA</p></td><td><p>211085</p></td><td><p>SÃO FRANCISCO DO BREJÃO</p></td><td><p>MUNICIPAL</p></td><td><p>225.699,75</p></td></tr><tr><td><p>MA</p></td><td><p>211090</p></td><td><p>SÃO FRANCISCO DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>305.356,51</p></td></tr><tr><td><p>MA</p></td><td><p>211100</p></td><td><p>SÃO JOÃO BATISTA</p></td><td><p>MUNICIPAL</p></td><td><p>986.781,29</p></td></tr><tr><td><p>MA</p></td><td><p>211102</p></td><td><p>SÃO JOÃO DO CARÚ</p></td><td><p>MUNICIPAL</p></td><td><p>490.319,66</p></td></tr><tr><td><p>MA</p></td><td><p>211105</p></td><td><p>SÃO JOÃO DO PARAÍSO</p></td><td><p>MUNICIPAL</p></td><td><p>28.456,90</p></td></tr><tr><td><p>MA</p></td><td><p>211107</p></td><td><p>SÃO JOÃO DO SOTER</p></td><td><p>MUNICIPAL</p></td><td><p>1.060.783,48</p></td></tr><tr><td><p>MA</p></td><td><p>211110</p></td><td><p>SÃO JOÃO DOS PATOS</p></td><td><p>MUNICIPAL</p></td><td><p>2.443.610,42</p></td></tr><tr><td><p>MA</p></td><td><p>211120</p></td><td><p>SÃO JOSÉ DE RIBAMAR</p></td><td><p>MUNICIPAL</p></td><td><p>8.507.756,36</p></td></tr><tr><td><p>MA</p></td><td><p>211125</p></td><td><p>SÃO JOSÉ DOS BASÍLIOS</p></td><td><p>MUNICIPAL</p></td><td><p>217.738,75</p></td></tr><tr><td><p>MA</p></td><td><p>211130</p></td><td><p>SÃO LUÍS</p></td><td><p>MUNICIPAL</p></td><td><p>305.172.527,30</p></td></tr><tr><td><p>MA</p></td><td><p>211140</p></td><td><p>SÃO LUÍS GONZAGA DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>812.274,45</p></td></tr><tr><td><p>MA</p></td><td><p>211150</p></td><td><p>SÃO MATEUS DO MARANHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>2.467.935,70</p></td></tr><tr><td><p>MA</p></td><td><p>211153</p></td><td><p>SÃO PEDRO DA ÁGUA BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>MA</p></td><td><p>211157</p></td><td><p>SÃO PEDRO DOS CRENTES</p></td><td><p>MUNICIPAL</p></td><td><p>115.254,57</p></td></tr><tr><td><p>MA</p></td><td><p>211160</p></td><td><p>SÃO RAIMUNDO DAS MANGABEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>409.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>211163</p></td><td><p>SÃO RAIMUNDO DO DOCA BEZERRA</p></td><td><p>MUNICIPAL</p></td><td><p>113.430,67</p></td></tr><tr><td><p>MA</p></td><td><p>211167</p></td><td><p>SÃO ROBERTO</p></td><td><p>MUNICIPAL</p></td><td><p>31.129,42</p></td></tr><tr><td><p>MA</p></td><td><p>211170</p></td><td><p>SÃO VICENTE FERRER</p></td><td><p>MUNICIPAL</p></td><td><p>1.747.122,22</p></td></tr><tr><td><p>MA</p></td><td><p>211172</p></td><td><p>SATUBINHA</p></td><td><p>MUNICIPAL</p></td><td><p>264.811,38</p></td></tr><tr><td><p>MA</p></td><td><p>211174</p></td><td><p>SENADOR ALEXANDRE COSTA</p></td><td><p>MUNICIPAL</p></td><td><p>240.439,66</p></td></tr><tr><td><p>MA</p></td><td><p>211180</p></td><td><p>SÍTIO NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>893.976,75</p></td></tr><tr><td><p>MA</p></td><td><p>211190</p></td><td><p>SUCUPIRA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>259.877,90</p></td></tr><tr><td><p>MA</p></td><td><p>211195</p></td><td><p>SUCUPIRA DO RIACHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>147.526,53</p></td></tr><tr><td><p>MA</p></td><td><p>211200</p></td><td><p>TASSO FRAGOSO</p></td><td><p>MUNICIPAL</p></td><td><p>83.574,46</p></td></tr><tr><td><p>MA</p></td><td><p>211210</p></td><td><p>TIMBIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>966.560,68</p></td></tr><tr><td><p>MA</p></td><td><p>211220</p></td><td><p>TIMON</p></td><td><p>MUNICIPAL</p></td><td><p>16.075.085,84</p></td></tr><tr><td><p>MA</p></td><td><p>211223</p></td><td><p>TRIZIDELA DO VALE</p></td><td><p>MUNICIPAL</p></td><td><p>592.685,45</p></td></tr><tr><td><p>MA</p></td><td><p>211227</p></td><td><p>TUFILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.041.780,57</p></td></tr><tr><td><p>MA</p></td><td><p>211230</p></td><td><p>TUNTUM</p></td><td><p>MUNICIPAL</p></td><td><p>9.627.137,75</p></td></tr><tr><td><p>MA</p></td><td><p>211240</p></td><td><p>TURIAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>1.268.731,26</p></td></tr><tr><td><p>MA</p></td><td><p>211250</p></td><td><p>TUTÓIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.686.698,61</p></td></tr><tr><td><p>MA</p></td><td><p>211260</p></td><td><p>URBANO SANTOS</p></td><td><p>MUNICIPAL</p></td><td><p>510.489,16</p></td></tr><tr><td><p>MA</p></td><td><p>211270</p></td><td><p>VARGEM GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>1.892.235,47</p></td></tr><tr><td><p>MA</p></td><td><p>211280</p></td><td><p>VIANA</p></td><td><p>MUNICIPAL</p></td><td><p>4.248.367,14</p></td></tr><tr><td><p>MA</p></td><td><p>211285</p></td><td><p>VILA NOVA DOS MARTÍRIOS</p></td><td><p>MUNICIPAL</p></td><td><p>463.408,31</p></td></tr><tr><td><p>MA</p></td><td><p>211290</p></td><td><p>VITÓRIA DO MEARIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.226.660,51</p></td></tr><tr><td><p>MA</p></td><td><p>211300</p></td><td><p>VITORINO FREIRE</p></td><td><p>MUNICIPAL</p></td><td><p>2.824.272,65</p></td></tr><tr><td><p>MA</p></td><td><p>211400</p></td><td><p>ZÉ DOCA</p></td><td><p>MUNICIPAL</p></td><td><p>3.162.554,73</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>MINAS GERAIS</p></td><td><p>TOTAL UF</p></td><td><p>4.509.432.792,08</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>MINAS GERAIS</p></td><td><p>ESTADUAL</p></td><td><p>827.232.675,97</p></td></tr><tr><td><p>MG</p></td><td><p>310030</p></td><td><p>ABRE CAMPO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>310090</p></td><td><p>ÁGUAS FORMOSAS</p></td><td><p>MUNICIPAL</p></td><td><p>3.346.773,35</p></td></tr><tr><td><p>MG</p></td><td><p>310100</p></td><td><p>ÁGUAS VERMELHAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.007.136,66</p></td></tr><tr><td><p>MG</p></td><td><p>310110</p></td><td><p>AIMORÉS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>310150</p></td><td><p>ALÉM PARAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>424.850,04</p></td></tr><tr><td><p>MG</p></td><td><p>310160</p></td><td><p>ALFENAS</p></td><td><p>MUNICIPAL</p></td><td><p>64.362.263,67</p></td></tr><tr><td><p>MG</p></td><td><p>310170</p></td><td><p>ALMENARA</p></td><td><p>MUNICIPAL</p></td><td><p>4.995.925,17</p></td></tr><tr><td><p>MG</p></td><td><p>310190</p></td><td><p>ALPINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>310260</p></td><td><p>ANDRADAS</p></td><td><p>MUNICIPAL</p></td><td><p>699.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>310270</p></td><td><p>CACHOEIRA DE PAJEÚ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>310280</p></td><td><p>ANDRELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>554.067,94</p></td></tr><tr><td><p>MG</p></td><td><p>310290</p></td><td><p>ANTÔNIO CARLOS</p></td><td><p>MUNICIPAL</p></td><td><p>243.791,57</p></td></tr><tr><td><p>MG</p></td><td><p>310340</p></td><td><p>ARAÇUAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>6.793.833,99</p></td></tr><tr><td><p>MG</p></td><td><p>310350</p></td><td><p>ARAGUARI</p></td><td><p>MUNICIPAL</p></td><td><p>14.783.393,79</p></td></tr><tr><td><p>MG</p></td><td><p>310400</p></td><td><p>ARAXÁ</p></td><td><p>MUNICIPAL</p></td><td><p>15.526.860,18</p></td></tr><tr><td><p>MG</p></td><td><p>310420</p></td><td><p>ARCOS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>310450</p></td><td><p>ARINOS</p></td><td><p>MUNICIPAL</p></td><td><p>892.132,84</p></td></tr><tr><td><p>MG</p></td><td><p>310460</p></td><td><p>ASTOLFO DUTRA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>310510</p></td><td><p>BAMBUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>310530</p></td><td><p>BANDEIRA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>72.542,93</p></td></tr><tr><td><p>MG</p></td><td><p>310540</p></td><td><p>BARÃO DE COCAIS</p></td><td><p>MUNICIPAL</p></td><td><p>1.530.550,48</p></td></tr><tr><td><p>MG</p></td><td><p>310560</p></td><td><p>BARBACENA</p></td><td><p>MUNICIPAL</p></td><td><p>56.236.904,85</p></td></tr><tr><td><p>MG</p></td><td><p>310600</p></td><td><p>BELA VISTA DE MINAS</p></td><td><p>MUNICIPAL</p></td><td><p>73.492,77</p></td></tr><tr><td><p>MG</p></td><td><p>310620</p></td><td><p>BELO HORIZONTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.250.324.793,93</p></td></tr><tr><td><p>MG</p></td><td><p>310630</p></td><td><p>BELO ORIENTE</p></td><td><p>MUNICIPAL</p></td><td><p>917.787,53</p></td></tr><tr><td><p>MG</p></td><td><p>310650</p></td><td><p>BERILO</p></td><td><p>MUNICIPAL</p></td><td><p>711.803,18</p></td></tr><tr><td><p>MG</p></td><td><p>310665</p></td><td><p>BERIZAL</p></td><td><p>MUNICIPAL</p></td><td><p>38.598,15</p></td></tr><tr><td><p>MG</p></td><td><p>310670</p></td><td><p>BETIM</p></td><td><p>MUNICIPAL</p></td><td><p>78.003.385,23</p></td></tr><tr><td><p>MG</p></td><td><p>310690</p></td><td><p>BICAS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>310710</p></td><td><p>BOA ESPERANÇA</p></td><td><p>MUNICIPAL</p></td><td><p>2.973.145,22</p></td></tr><tr><td><p>MG</p></td><td><p>310730</p></td><td><p>BOCAIÚVA</p></td><td><p>MUNICIPAL</p></td><td><p>817.020,00</p></td></tr><tr><td><p>MG</p></td><td><p>310740</p></td><td><p>BOM DESPACHO</p></td><td><p>MUNICIPAL</p></td><td><p>4.665.699,36</p></td></tr><tr><td><p>MG</p></td><td><p>310800</p></td><td><p>BOM SUCESSO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>310860</p></td><td><p>BRASÍLIA DE MINAS</p></td><td><p>MUNICIPAL</p></td><td><p>13.704.639,38</p></td></tr><tr><td><p>MG</p></td><td><p>310900</p></td><td><p>BRUMADINHO</p></td><td><p>MUNICIPAL</p></td><td><p>4.131.963,27</p></td></tr><tr><td><p>MG</p></td><td><p>310930</p></td><td><p>BURITIS</p></td><td><p>MUNICIPAL</p></td><td><p>1.538.331,56</p></td></tr><tr><td><p>MG</p></td><td><p>310940</p></td><td><p>BURITIZEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>874.335,89</p></td></tr><tr><td><p>MG</p></td><td><p>311000</p></td><td><p>CAETÉ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>311050</p></td><td><p>CAMANDUCAIA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>311060</p></td><td><p>CAMBUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>311090</p></td><td><p>CAMPANHA</p></td><td><p>MUNICIPAL</p></td><td><p>1.124.272,18</p></td></tr><tr><td><p>MG</p></td><td><p>311100</p></td><td><p>CAMPESTRE</p></td><td><p>MUNICIPAL</p></td><td><p>1.044.250,11</p></td></tr><tr><td><p>MG</p></td><td><p>311120</p></td><td><p>CAMPO BELO</p></td><td><p>MUNICIPAL</p></td><td><p>10.814.739,52</p></td></tr><tr><td><p>MG</p></td><td><p>311150</p></td><td><p>CAMPOS ALTOS</p></td><td><p>MUNICIPAL</p></td><td><p>436.037,06</p></td></tr><tr><td><p>MG</p></td><td><p>311160</p></td><td><p>CAMPOS GERAIS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>311200</p></td><td><p>CANDEIAS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>311230</p></td><td><p>CAPELINHA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>311270</p></td><td><p>CAPITÃO ENÉAS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>311300</p></td><td><p>CARAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>1.168.283,29</p></td></tr><tr><td><p>MG</p></td><td><p>311320</p></td><td><p>CARANDAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>1.057.786,41</p></td></tr><tr><td><p>MG</p></td><td><p>311330</p></td><td><p>CARANGOLA</p></td><td><p>MUNICIPAL</p></td><td><p>1.442.580,00</p></td></tr><tr><td><p>MG</p></td><td><p>311340</p></td><td><p>CARATINGA</p></td><td><p>MUNICIPAL</p></td><td><p>15.131.351,64</p></td></tr><tr><td><p>MG</p></td><td><p>311370</p></td><td><p>CARLOS CHAGAS</p></td><td><p>MUNICIPAL</p></td><td><p>836.164,11</p></td></tr><tr><td><p>MG</p></td><td><p>311410</p></td><td><p>CARMO DE MINAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.731.968,81</p></td></tr><tr><td><p>MG</p></td><td><p>311420</p></td><td><p>CARMO DO CAJURU</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>311430</p></td><td><p>CARMO DO PARANAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>3.908.537,30</p></td></tr><tr><td><p>MG</p></td><td><p>311510</p></td><td><p>CÁSSIA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>311530</p></td><td><p>CATAGUASES</p></td><td><p>MUNICIPAL</p></td><td><p>13.462.297,45</p></td></tr><tr><td><p>MG</p></td><td><p>311615</p></td><td><p>CHAPADA GAÚCHA</p></td><td><p>MUNICIPAL</p></td><td><p>235.105,97</p></td></tr><tr><td><p>MG</p></td><td><p>311660</p></td><td><p>CLÁUDIO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>311730</p></td><td><p>CONCEIÇÃO DAS ALAGOAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.367.486,54</p></td></tr><tr><td><p>MG</p></td><td><p>311750</p></td><td><p>CONCEIÇÃO DO MATO DENTRO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>311790</p></td><td><p>CONGONHAL</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>311800</p></td><td><p>CONGONHAS</p></td><td><p>MUNICIPAL</p></td><td><p>7.680.369,23</p></td></tr><tr><td><p>MG</p></td><td><p>311830</p></td><td><p>CONSELHEIRO LAFAIETE</p></td><td><p>MUNICIPAL</p></td><td><p>18.746.586,84</p></td></tr><tr><td><p>MG</p></td><td><p>311840</p></td><td><p>CONSELHEIRO PENA</p></td><td><p>MUNICIPAL</p></td><td><p>1.347.497,38</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>CONTAGEM</p></td><td><p>MUNICIPAL</p></td><td><p>84.224.425,83</p></td></tr><tr><td><p>MG</p></td><td><p>311880</p></td><td><p>CORAÇÃO DE JESUS</p></td><td><p>MUNICIPAL</p></td><td><p>2.780.072,76</p></td></tr><tr><td><p>MG</p></td><td><p>311930</p></td><td><p>COROMANDEL</p></td><td><p>MUNICIPAL</p></td><td><p>1.798.429,59</p></td></tr><tr><td><p>MG</p></td><td><p>311940</p></td><td><p>CORONEL FABRICIANO</p></td><td><p>MUNICIPAL</p></td><td><p>14.154.716,51</p></td></tr><tr><td><p>MG</p></td><td><p>312015</p></td><td><p>CRISÓLITA</p></td><td><p>MUNICIPAL</p></td><td><p>6.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312080</p></td><td><p>CRUZÍLIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.685.811,71</p></td></tr><tr><td><p>MG</p></td><td><p>312090</p></td><td><p>CURVELO</p></td><td><p>MUNICIPAL</p></td><td><p>17.972.826,56</p></td></tr><tr><td><p>MG</p></td><td><p>312160</p></td><td><p>DIAMANTINA</p></td><td><p>MUNICIPAL</p></td><td><p>41.175.586,50</p></td></tr><tr><td><p>MG</p></td><td><p>312200</p></td><td><p>DIVINO</p></td><td><p>MUNICIPAL</p></td><td><p>279.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>312220</p></td><td><p>DIVINOLÂNDIA DE MINAS</p></td><td><p>MUNICIPAL</p></td><td><p>63.139,66</p></td></tr><tr><td><p>MG</p></td><td><p>312230</p></td><td><p>DIVINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>65.820.768,00</p></td></tr><tr><td><p>MG</p></td><td><p>312245</p></td><td><p>DIVISÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>312360</p></td><td><p>ELÓI MENDES</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>312400</p></td><td><p>ERVÁLIA</p></td><td><p>MUNICIPAL</p></td><td><p>819.218,18</p></td></tr><tr><td><p>MG</p></td><td><p>312410</p></td><td><p>ESMERALDAS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>312420</p></td><td><p>ESPERA FELIZ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>312430</p></td><td><p>ESPINOSA</p></td><td><p>MUNICIPAL</p></td><td><p>1.455.925,81</p></td></tr><tr><td><p>MG</p></td><td><p>312490</p></td><td><p>EUGENÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>312510</p></td><td><p>EXTREMA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>312570</p></td><td><p>FELIXLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>312610</p></td><td><p>FORMIGA</p></td><td><p>MUNICIPAL</p></td><td><p>2.437.035,00</p></td></tr><tr><td><p>MG</p></td><td><p>312670</p></td><td><p>FRANCISCO SÁ</p></td><td><p>MUNICIPAL</p></td><td><p>3.988.462,40</p></td></tr><tr><td><p>MG</p></td><td><p>312690</p></td><td><p>FREI INOCÊNCIO</p></td><td><p>MUNICIPAL</p></td><td><p>318.761,62</p></td></tr><tr><td><p>MG</p></td><td><p>312705</p></td><td><p>FRONTEIRA DOS VALES</p></td><td><p>MUNICIPAL</p></td><td><p>5.900,00</p></td></tr><tr><td><p>MG</p></td><td><p>312710</p></td><td><p>FRUTAL</p></td><td><p>MUNICIPAL</p></td><td><p>4.190.240,28</p></td></tr><tr><td><p>MG</p></td><td><p>312750</p></td><td><p>GONZAGA</p></td><td><p>MUNICIPAL</p></td><td><p>650,04</p></td></tr><tr><td><p>MG</p></td><td><p>312770</p></td><td><p>GOVERNADOR VALADARES</p></td><td><p>MUNICIPAL</p></td><td><p>99.549.538,92</p></td></tr><tr><td><p>MG</p></td><td><p>312780</p></td><td><p>GRÃO MOGOL</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>312800</p></td><td><p>GUANHÃES</p></td><td><p>MUNICIPAL</p></td><td><p>5.045.067,76</p></td></tr><tr><td><p>MG</p></td><td><p>312870</p></td><td><p>GUAXUPÉ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>312940</p></td><td><p>IBERTIOGA</p></td><td><p>MUNICIPAL</p></td><td><p>813.886,91</p></td></tr><tr><td><p>MG</p></td><td><p>312950</p></td><td><p>IBIÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1.449.974,98</p></td></tr><tr><td><p>MG</p></td><td><p>312980</p></td><td><p>IBIRITÉ</p></td><td><p>MUNICIPAL</p></td><td><p>15.691.214,75</p></td></tr><tr><td><p>MG</p></td><td><p>313010</p></td><td><p>IGARAPÉ</p></td><td><p>MUNICIPAL</p></td><td><p>2.379.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313090</p></td><td><p>INHAPIM</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313115</p></td><td><p>IPABA</p></td><td><p>MUNICIPAL</p></td><td><p>478.069,28</p></td></tr><tr><td><p>MG</p></td><td><p>313120</p></td><td><p>IPANEMA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>IPATINGA</p></td><td><p>MUNICIPAL</p></td><td><p>96.554.711,66</p></td></tr><tr><td><p>MG</p></td><td><p>313150</p></td><td><p>IPUIÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>228.709,55</p></td></tr><tr><td><p>MG</p></td><td><p>313170</p></td><td><p>ITABIRA</p></td><td><p>MUNICIPAL</p></td><td><p>24.919.376,26</p></td></tr><tr><td><p>MG</p></td><td><p>313180</p></td><td><p>ITABIRINHA</p></td><td><p>MUNICIPAL</p></td><td><p>477.360,00</p></td></tr><tr><td><p>MG</p></td><td><p>313190</p></td><td><p>ITABIRITO</p></td><td><p>MUNICIPAL</p></td><td><p>2.765.220,00</p></td></tr><tr><td><p>MG</p></td><td><p>313210</p></td><td><p>ITACARAMBI</p></td><td><p>MUNICIPAL</p></td><td><p>1.114.135,14</p></td></tr><tr><td><p>MG</p></td><td><p>313220</p></td><td><p>ITAGUARA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313240</p></td><td><p>ITAJUBÁ</p></td><td><p>MUNICIPAL</p></td><td><p>31.176.136,81</p></td></tr><tr><td><p>MG</p></td><td><p>313250</p></td><td><p>ITAMARANDIBA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313270</p></td><td><p>ITAMBACURI</p></td><td><p>MUNICIPAL</p></td><td><p>4.066.806,06</p></td></tr><tr><td><p>MG</p></td><td><p>313300</p></td><td><p>ITAMONTE</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313310</p></td><td><p>ITANHANDU</p></td><td><p>MUNICIPAL</p></td><td><p>7.409.270,03</p></td></tr><tr><td><p>MG</p></td><td><p>313330</p></td><td><p>ITAOBIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.682.580,00</p></td></tr><tr><td><p>MG</p></td><td><p>313380</p></td><td><p>ITAÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>11.154.066,36</p></td></tr><tr><td><p>MG</p></td><td><p>313420</p></td><td><p>ITUIUTABA</p></td><td><p>MUNICIPAL</p></td><td><p>12.368.264,20</p></td></tr><tr><td><p>MG</p></td><td><p>313440</p></td><td><p>ITURAMA</p></td><td><p>MUNICIPAL</p></td><td><p>2.621.627,99</p></td></tr><tr><td><p>MG</p></td><td><p>313460</p></td><td><p>JABOTICATUBAS</p></td><td><p>MUNICIPAL</p></td><td><p>417.888,30</p></td></tr><tr><td><p>MG</p></td><td><p>313470</p></td><td><p>JACINTO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313500</p></td><td><p>JAGUARAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313505</p></td><td><p>JAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>819.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313507</p></td><td><p>JAMPRUCA</p></td><td><p>MUNICIPAL</p></td><td><p>5.656,58</p></td></tr><tr><td><p>MG</p></td><td><p>313510</p></td><td><p>JANAÚBA</p></td><td><p>MUNICIPAL</p></td><td><p>24.820.466,43</p></td></tr><tr><td><p>MG</p></td><td><p>313520</p></td><td><p>JANUÁRIA</p></td><td><p>MUNICIPAL</p></td><td><p>5.660.722,59</p></td></tr><tr><td><p>MG</p></td><td><p>313580</p></td><td><p>JEQUITINHONHA</p></td><td><p>MUNICIPAL</p></td><td><p>3.544.436,01</p></td></tr><tr><td><p>MG</p></td><td><p>313600</p></td><td><p>JOAÍMA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313620</p></td><td><p>JOÃO MONLEVADE</p></td><td><p>MUNICIPAL</p></td><td><p>10.351.751,28</p></td></tr><tr><td><p>MG</p></td><td><p>313630</p></td><td><p>JOÃO PINHEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>2.894.647,54</p></td></tr><tr><td><p>MG</p></td><td><p>313670</p></td><td><p>JUIZ DE FORA</p></td><td><p>MUNICIPAL</p></td><td><p>225.072.422,43</p></td></tr><tr><td><p>MG</p></td><td><p>313720</p></td><td><p>LAGOA DA PRATA</p></td><td><p>MUNICIPAL</p></td><td><p>2.406.366,36</p></td></tr><tr><td><p>MG</p></td><td><p>313750</p></td><td><p>LAGOA FORMOSA</p></td><td><p>MUNICIPAL</p></td><td><p>930.817,09</p></td></tr><tr><td><p>MG</p></td><td><p>313760</p></td><td><p>LAGOA SANTA</p></td><td><p>MUNICIPAL</p></td><td><p>3.933.720,54</p></td></tr><tr><td><p>MG</p></td><td><p>313770</p></td><td><p>LAJINHA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313810</p></td><td><p>LASSANCE</p></td><td><p>MUNICIPAL</p></td><td><p>55.510,39</p></td></tr><tr><td><p>MG</p></td><td><p>313820</p></td><td><p>LAVRAS</p></td><td><p>MUNICIPAL</p></td><td><p>24.538.679,96</p></td></tr><tr><td><p>MG</p></td><td><p>313840</p></td><td><p>LEOPOLDINA</p></td><td><p>MUNICIPAL</p></td><td><p>1.199.589,82</p></td></tr><tr><td><p>MG</p></td><td><p>313860</p></td><td><p>LIMA DUARTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.057.333,40</p></td></tr><tr><td><p>MG</p></td><td><p>313880</p></td><td><p>LUZ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313890</p></td><td><p>MACHACALIS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313900</p></td><td><p>MACHADO</p></td><td><p>MUNICIPAL</p></td><td><p>2.575.511,41</p></td></tr><tr><td><p>MG</p></td><td><p>313920</p></td><td><p>MALACACHETA</p></td><td><p>MUNICIPAL</p></td><td><p>341.709,96</p></td></tr><tr><td><p>MG</p></td><td><p>313925</p></td><td><p>MAMONAS</p></td><td><p>MUNICIPAL</p></td><td><p>80.257,60</p></td></tr><tr><td><p>MG</p></td><td><p>313930</p></td><td><p>MANGA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>313940</p></td><td><p>MANHUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>23.623.716,53</p></td></tr><tr><td><p>MG</p></td><td><p>313950</p></td><td><p>MANHUMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314000</p></td><td><p>MARIANA</p></td><td><p>MUNICIPAL</p></td><td><p>882.720,00</p></td></tr><tr><td><p>MG</p></td><td><p>314070</p></td><td><p>MATEUS LEME</p></td><td><p>MUNICIPAL</p></td><td><p>2.040.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314080</p></td><td><p>MATIAS BARBOSA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314090</p></td><td><p>MATIPÓ</p></td><td><p>MUNICIPAL</p></td><td><p>385.560,00</p></td></tr><tr><td><p>MG</p></td><td><p>314110</p></td><td><p>MATOZINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>2.118.889,51</p></td></tr><tr><td><p>MG</p></td><td><p>314140</p></td><td><p>MEDINA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314180</p></td><td><p>MINAS NOVAS</p></td><td><p>MUNICIPAL</p></td><td><p>817.020,00</p></td></tr><tr><td><p>MG</p></td><td><p>314200</p></td><td><p>MIRABELA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314280</p></td><td><p>MONTE ALEGRE DE MINAS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314290</p></td><td><p>MONTE AZUL</p></td><td><p>MUNICIPAL</p></td><td><p>3.124.237,56</p></td></tr><tr><td><p>MG</p></td><td><p>314310</p></td><td><p>MONTE CARMELO</p></td><td><p>MUNICIPAL</p></td><td><p>4.329.101,18</p></td></tr><tr><td><p>MG</p></td><td><p>314320</p></td><td><p>MONTE SANTO DE MINAS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314330</p></td><td><p>MONTES CLAROS</p></td><td><p>MUNICIPAL</p></td><td><p>15.900.144,17</p></td></tr><tr><td><p>MG</p></td><td><p>314390</p></td><td><p>MURIAÉ</p></td><td><p>MUNICIPAL</p></td><td><p>874.395,00</p></td></tr><tr><td><p>MG</p></td><td><p>314400</p></td><td><p>MUTUM</p></td><td><p>MUNICIPAL</p></td><td><p>399.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314430</p></td><td><p>NANUQUE</p></td><td><p>MUNICIPAL</p></td><td><p>2.283.594,50</p></td></tr><tr><td><p>MG</p></td><td><p>314480</p></td><td><p>NOVA LIMA</p></td><td><p>MUNICIPAL</p></td><td><p>3.646.395,00</p></td></tr><tr><td><p>MG</p></td><td><p>314510</p></td><td><p>NOVA RESENDE</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314520</p></td><td><p>NOVA SERRANA</p></td><td><p>MUNICIPAL</p></td><td><p>3.031.715,00</p></td></tr></table>
+| MA | 210970 | SAMBAÍBA | MUNICIPAL | 183.509,66 |
+| --- | --- | --- | --- | --- |
+| MA | 210975 | SANTA FILOMENA DO MARANHÃO | MUNICIPAL | 211.232,50 |
+| MA | 210980 | SANTA HELENA | MUNICIPAL | 1.758.244,91 |
+| MA | 210990 | SANTA INÊS | MUNICIPAL | 14.764.975,70 |
+| MA | 211000 | SANTA LUZIA | MUNICIPAL | 5.837.572,76 |
+| MA | 211003 | SANTA LUZIA DO PARUÁ | MUNICIPAL | 918.484,24 |
+| MA | 211010 | SANTA QUITÉRIA DO MARANHÃO | MUNICIPAL | 994.415,55 |
+| MA | 211020 | SANTA RITA | MUNICIPAL | 1.148.971,11 |
+| MA | 211023 | SANTANA DO MARANHÃO | MUNICIPAL | 294.938,10 |
+| MA | 211027 | SANTO AMARO DO MARANHÃO | MUNICIPAL | 373.878,56 |
+| MA | 211030 | SANTO ANTÔNIO DOS LOPES | MUNICIPAL | 822.244,89 |
+| MA | 211040 | SÃO BENEDITO DO RIO PRETO | MUNICIPAL | 397.618,11 |
+| MA | 211050 | SÃO BENTO | MUNICIPAL | 1.434.819,37 |
+| MA | 211060 | SÃO BERNARDO | MUNICIPAL | 961.999,47 |
+| MA | 211065 | SÃO DOMINGOS DO AZEITÃO | MUNICIPAL | 121.895,39 |
+| MA | 211070 | SÃO DOMINGOS DO MARANHÃO | MUNICIPAL | 1.664.966,24 |
+| MA | 211080 | SÃO FÉLIX DE BALSAS | MUNICIPAL | 175.980,28 |
+| MA | 211085 | SÃO FRANCISCO DO BREJÃO | MUNICIPAL | 225.699,75 |
+| MA | 211090 | SÃO FRANCISCO DO MARANHÃO | MUNICIPAL | 305.356,51 |
+| MA | 211100 | SÃO JOÃO BATISTA | MUNICIPAL | 986.781,29 |
+| MA | 211102 | SÃO JOÃO DO CARÚ | MUNICIPAL | 490.319,66 |
+| MA | 211105 | SÃO JOÃO DO PARAÍSO | MUNICIPAL | 28.456,90 |
+| MA | 211107 | SÃO JOÃO DO SOTER | MUNICIPAL | 1.060.783,48 |
+| MA | 211110 | SÃO JOÃO DOS PATOS | MUNICIPAL | 2.443.610,42 |
+| MA | 211120 | SÃO JOSÉ DE RIBAMAR | MUNICIPAL | 8.507.756,36 |
+| MA | 211125 | SÃO JOSÉ DOS BASÍLIOS | MUNICIPAL | 217.738,75 |
+| MA | 211130 | SÃO LUÍS | MUNICIPAL | 305.172.527,30 |
+| MA | 211140 | SÃO LUÍS GONZAGA DO MARANHÃO | MUNICIPAL | 812.274,45 |
+| MA | 211150 | SÃO MATEUS DO MARANHÃO | MUNICIPAL | 2.467.935,70 |
+| MA | 211153 | SÃO PEDRO DA ÁGUA BRANCA | MUNICIPAL | 204.750,00 |
+| MA | 211157 | SÃO PEDRO DOS CRENTES | MUNICIPAL | 115.254,57 |
+| MA | 211160 | SÃO RAIMUNDO DAS MANGABEIRAS | MUNICIPAL | 409.500,00 |
+| MA | 211163 | SÃO RAIMUNDO DO DOCA BEZERRA | MUNICIPAL | 113.430,67 |
+| MA | 211167 | SÃO ROBERTO | MUNICIPAL | 31.129,42 |
+| MA | 211170 | SÃO VICENTE FERRER | MUNICIPAL | 1.747.122,22 |
+| MA | 211172 | SATUBINHA | MUNICIPAL | 264.811,38 |
+| MA | 211174 | SENADOR ALEXANDRE COSTA | MUNICIPAL | 240.439,66 |
+| MA | 211180 | SÍTIO NOVO | MUNICIPAL | 893.976,75 |
+| MA | 211190 | SUCUPIRA DO NORTE | MUNICIPAL | 259.877,90 |
+| MA | 211195 | SUCUPIRA DO RIACHÃO | MUNICIPAL | 147.526,53 |
+| MA | 211200 | TASSO FRAGOSO | MUNICIPAL | 83.574,46 |
+| MA | 211210 | TIMBIRAS | MUNICIPAL | 966.560,68 |
+| MA | 211220 | TIMON | MUNICIPAL | 16.075.085,84 |
+| MA | 211223 | TRIZIDELA DO VALE | MUNICIPAL | 592.685,45 |
+| MA | 211227 | TUFILÂNDIA | MUNICIPAL | 1.041.780,57 |
+| MA | 211230 | TUNTUM | MUNICIPAL | 9.627.137,75 |
+| MA | 211240 | TURIAÇU | MUNICIPAL | 1.268.731,26 |
+| MA | 211250 | TUTÓIA | MUNICIPAL | 1.686.698,61 |
+| MA | 211260 | URBANO SANTOS | MUNICIPAL | 510.489,16 |
+| MA | 211270 | VARGEM GRANDE | MUNICIPAL | 1.892.235,47 |
+| MA | 211280 | VIANA | MUNICIPAL | 4.248.367,14 |
+| MA | 211285 | VILA NOVA DOS MARTÍRIOS | MUNICIPAL | 463.408,31 |
+| MA | 211290 | VITÓRIA DO MEARIM | MUNICIPAL | 1.226.660,51 |
+| MA | 211300 | VITORINO FREIRE | MUNICIPAL | 2.824.272,65 |
+| MA | 211400 | ZÉ DOCA | MUNICIPAL | 3.162.554,73 |
+| MG | 310000 | MINAS GERAIS | TOTAL UF | 4.509.432.792,08 |
+| MG | 310000 | MINAS GERAIS | ESTADUAL | 827.232.675,97 |
+| MG | 310030 | ABRE CAMPO | MUNICIPAL | 339.660,00 |
+| MG | 310090 | ÁGUAS FORMOSAS | MUNICIPAL | 3.346.773,35 |
+| MG | 310100 | ÁGUAS VERMELHAS | MUNICIPAL | 1.007.136,66 |
+| MG | 310110 | AIMORÉS | MUNICIPAL | 339.660,00 |
+| MG | 310150 | ALÉM PARAÍBA | MUNICIPAL | 424.850,04 |
+| MG | 310160 | ALFENAS | MUNICIPAL | 64.362.263,67 |
+| MG | 310170 | ALMENARA | MUNICIPAL | 4.995.925,17 |
+| MG | 310190 | ALPINÓPOLIS | MUNICIPAL | 339.660,00 |
+| MG | 310260 | ANDRADAS | MUNICIPAL | 699.660,00 |
+| MG | 310270 | CACHOEIRA DE PAJEÚ | MUNICIPAL | 339.660,00 |
+| MG | 310280 | ANDRELÂNDIA | MUNICIPAL | 554.067,94 |
+| MG | 310290 | ANTÔNIO CARLOS | MUNICIPAL | 243.791,57 |
+| MG | 310340 | ARAÇUAÍ | MUNICIPAL | 6.793.833,99 |
+| MG | 310350 | ARAGUARI | MUNICIPAL | 14.783.393,79 |
+| MG | 310400 | ARAXÁ | MUNICIPAL | 15.526.860,18 |
+| MG | 310420 | ARCOS | MUNICIPAL | 339.660,00 |
+| MG | 310450 | ARINOS | MUNICIPAL | 892.132,84 |
+| MG | 310460 | ASTOLFO DUTRA | MUNICIPAL | 339.660,00 |
+| MG | 310510 | BAMBUÍ | MUNICIPAL | 339.660,00 |
+| MG | 310530 | BANDEIRA DO SUL | MUNICIPAL | 72.542,93 |
+| MG | 310540 | BARÃO DE COCAIS | MUNICIPAL | 1.530.550,48 |
+| MG | 310560 | BARBACENA | MUNICIPAL | 56.236.904,85 |
+| MG | 310600 | BELA VISTA DE MINAS | MUNICIPAL | 73.492,77 |
+| MG | 310620 | BELO HORIZONTE | MUNICIPAL | 1.250.324.793,93 |
+| MG | 310630 | BELO ORIENTE | MUNICIPAL | 917.787,53 |
+| MG | 310650 | BERILO | MUNICIPAL | 711.803,18 |
+| MG | 310665 | BERIZAL | MUNICIPAL | 38.598,15 |
+| MG | 310670 | BETIM | MUNICIPAL | 78.003.385,23 |
+| MG | 310690 | BICAS | MUNICIPAL | 339.660,00 |
+| MG | 310710 | BOA ESPERANÇA | MUNICIPAL | 2.973.145,22 |
+| MG | 310730 | BOCAIÚVA | MUNICIPAL | 817.020,00 |
+| MG | 310740 | BOM DESPACHO | MUNICIPAL | 4.665.699,36 |
+| MG | 310800 | BOM SUCESSO | MUNICIPAL | 339.660,00 |
+| MG | 310860 | BRASÍLIA DE MINAS | MUNICIPAL | 13.704.639,38 |
+| MG | 310900 | BRUMADINHO | MUNICIPAL | 4.131.963,27 |
+| MG | 310930 | BURITIS | MUNICIPAL | 1.538.331,56 |
+| MG | 310940 | BURITIZEIRO | MUNICIPAL | 874.335,89 |
+| MG | 311000 | CAETÉ | MUNICIPAL | 339.660,00 |
+| MG | 311050 | CAMANDUCAIA | MUNICIPAL | 339.660,00 |
+| MG | 311060 | CAMBUÍ | MUNICIPAL | 339.660,00 |
+| MG | 311090 | CAMPANHA | MUNICIPAL | 1.124.272,18 |
+| MG | 311100 | CAMPESTRE | MUNICIPAL | 1.044.250,11 |
+| MG | 311120 | CAMPO BELO | MUNICIPAL | 10.814.739,52 |
+| MG | 311150 | CAMPOS ALTOS | MUNICIPAL | 436.037,06 |
+| MG | 311160 | CAMPOS GERAIS | MUNICIPAL | 339.660,00 |
+| MG | 311200 | CANDEIAS | MUNICIPAL | 339.660,00 |
+| MG | 311230 | CAPELINHA | MUNICIPAL | 339.660,00 |
+| MG | 311270 | CAPITÃO ENÉAS | MUNICIPAL | 339.660,00 |
+| MG | 311300 | CARAÍ | MUNICIPAL | 1.168.283,29 |
+| MG | 311320 | CARANDAÍ | MUNICIPAL | 1.057.786,41 |
+| MG | 311330 | CARANGOLA | MUNICIPAL | 1.442.580,00 |
+| MG | 311340 | CARATINGA | MUNICIPAL | 15.131.351,64 |
+| MG | 311370 | CARLOS CHAGAS | MUNICIPAL | 836.164,11 |
+| MG | 311410 | CARMO DE MINAS | MUNICIPAL | 1.731.968,81 |
+| MG | 311420 | CARMO DO CAJURU | MUNICIPAL | 339.660,00 |
+| MG | 311430 | CARMO DO PARANAÍBA | MUNICIPAL | 3.908.537,30 |
+| MG | 311510 | CÁSSIA | MUNICIPAL | 339.660,00 |
+| MG | 311530 | CATAGUASES | MUNICIPAL | 13.462.297,45 |
+| MG | 311615 | CHAPADA GAÚCHA | MUNICIPAL | 235.105,97 |
+| MG | 311660 | CLÁUDIO | MUNICIPAL | 339.660,00 |
+| MG | 311730 | CONCEIÇÃO DAS ALAGOAS | MUNICIPAL | 1.367.486,54 |
+| MG | 311750 | CONCEIÇÃO DO MATO DENTRO | MUNICIPAL | 339.660,00 |
+| MG | 311790 | CONGONHAL | MUNICIPAL | 339.660,00 |
+| MG | 311800 | CONGONHAS | MUNICIPAL | 7.680.369,23 |
+| MG | 311830 | CONSELHEIRO LAFAIETE | MUNICIPAL | 18.746.586,84 |
+| MG | 311840 | CONSELHEIRO PENA | MUNICIPAL | 1.347.497,38 |
+| MG | 311860 | CONTAGEM | MUNICIPAL | 84.224.425,83 |
+| MG | 311880 | CORAÇÃO DE JESUS | MUNICIPAL | 2.780.072,76 |
+| MG | 311930 | COROMANDEL | MUNICIPAL | 1.798.429,59 |
+| MG | 311940 | CORONEL FABRICIANO | MUNICIPAL | 14.154.716,51 |
+| MG | 312015 | CRISÓLITA | MUNICIPAL | 6.000,00 |
+| MG | 312080 | CRUZÍLIA | MUNICIPAL | 1.685.811,71 |
+| MG | 312090 | CURVELO | MUNICIPAL | 17.972.826,56 |
+| MG | 312160 | DIAMANTINA | MUNICIPAL | 41.175.586,50 |
+| MG | 312200 | DIVINO | MUNICIPAL | 279.660,00 |
+| MG | 312220 | DIVINOLÂNDIA DE MINAS | MUNICIPAL | 63.139,66 |
+| MG | 312230 | DIVINÓPOLIS | MUNICIPAL | 65.820.768,00 |
+| MG | 312245 | DIVISÓPOLIS | MUNICIPAL | 339.660,00 |
+| MG | 312360 | ELÓI MENDES | MUNICIPAL | 339.660,00 |
+| MG | 312400 | ERVÁLIA | MUNICIPAL | 819.218,18 |
+| MG | 312410 | ESMERALDAS | MUNICIPAL | 339.660,00 |
+| MG | 312420 | ESPERA FELIZ | MUNICIPAL | 339.660,00 |
+| MG | 312430 | ESPINOSA | MUNICIPAL | 1.455.925,81 |
+| MG | 312490 | EUGENÓPOLIS | MUNICIPAL | 339.660,00 |
+| MG | 312510 | EXTREMA | MUNICIPAL | 339.660,00 |
+| MG | 312570 | FELIXLÂNDIA | MUNICIPAL | 339.660,00 |
+| MG | 312610 | FORMIGA | MUNICIPAL | 2.437.035,00 |
+| MG | 312670 | FRANCISCO SÁ | MUNICIPAL | 3.988.462,40 |
+| MG | 312690 | FREI INOCÊNCIO | MUNICIPAL | 318.761,62 |
+| MG | 312705 | FRONTEIRA DOS VALES | MUNICIPAL | 5.900,00 |
+| MG | 312710 | FRUTAL | MUNICIPAL | 4.190.240,28 |
+| MG | 312750 | GONZAGA | MUNICIPAL | 650,04 |
+| MG | 312770 | GOVERNADOR VALADARES | MUNICIPAL | 99.549.538,92 |
+| MG | 312780 | GRÃO MOGOL | MUNICIPAL | 339.660,00 |
+| MG | 312800 | GUANHÃES | MUNICIPAL | 5.045.067,76 |
+| MG | 312870 | GUAXUPÉ | MUNICIPAL | 339.660,00 |
+| MG | 312940 | IBERTIOGA | MUNICIPAL | 813.886,91 |
+| MG | 312950 | IBIÁ | MUNICIPAL | 1.449.974,98 |
+| MG | 312980 | IBIRITÉ | MUNICIPAL | 15.691.214,75 |
+| MG | 313010 | IGARAPÉ | MUNICIPAL | 2.379.660,00 |
+| MG | 313090 | INHAPIM | MUNICIPAL | 339.660,00 |
+| MG | 313115 | IPABA | MUNICIPAL | 478.069,28 |
+| MG | 313120 | IPANEMA | MUNICIPAL | 339.660,00 |
+| MG | 313130 | IPATINGA | MUNICIPAL | 96.554.711,66 |
+| MG | 313150 | IPUIÚNA | MUNICIPAL | 228.709,55 |
+| MG | 313170 | ITABIRA | MUNICIPAL | 24.919.376,26 |
+| MG | 313180 | ITABIRINHA | MUNICIPAL | 477.360,00 |
+| MG | 313190 | ITABIRITO | MUNICIPAL | 2.765.220,00 |
+| MG | 313210 | ITACARAMBI | MUNICIPAL | 1.114.135,14 |
+| MG | 313220 | ITAGUARA | MUNICIPAL | 339.660,00 |
+| MG | 313240 | ITAJUBÁ | MUNICIPAL | 31.176.136,81 |
+| MG | 313250 | ITAMARANDIBA | MUNICIPAL | 339.660,00 |
+| MG | 313270 | ITAMBACURI | MUNICIPAL | 4.066.806,06 |
+| MG | 313300 | ITAMONTE | MUNICIPAL | 339.660,00 |
+| MG | 313310 | ITANHANDU | MUNICIPAL | 7.409.270,03 |
+| MG | 313330 | ITAOBIM | MUNICIPAL | 1.682.580,00 |
+| MG | 313380 | ITAÚNA | MUNICIPAL | 11.154.066,36 |
+| MG | 313420 | ITUIUTABA | MUNICIPAL | 12.368.264,20 |
+| MG | 313440 | ITURAMA | MUNICIPAL | 2.621.627,99 |
+| MG | 313460 | JABOTICATUBAS | MUNICIPAL | 417.888,30 |
+| MG | 313470 | JACINTO | MUNICIPAL | 339.660,00 |
+| MG | 313500 | JAGUARAÇU | MUNICIPAL | 339.660,00 |
+| MG | 313505 | JAÍBA | MUNICIPAL | 819.660,00 |
+| MG | 313507 | JAMPRUCA | MUNICIPAL | 5.656,58 |
+| MG | 313510 | JANAÚBA | MUNICIPAL | 24.820.466,43 |
+| MG | 313520 | JANUÁRIA | MUNICIPAL | 5.660.722,59 |
+| MG | 313580 | JEQUITINHONHA | MUNICIPAL | 3.544.436,01 |
+| MG | 313600 | JOAÍMA | MUNICIPAL | 339.660,00 |
+| MG | 313620 | JOÃO MONLEVADE | MUNICIPAL | 10.351.751,28 |
+| MG | 313630 | JOÃO PINHEIRO | MUNICIPAL | 2.894.647,54 |
+| MG | 313670 | JUIZ DE FORA | MUNICIPAL | 225.072.422,43 |
+| MG | 313720 | LAGOA DA PRATA | MUNICIPAL | 2.406.366,36 |
+| MG | 313750 | LAGOA FORMOSA | MUNICIPAL | 930.817,09 |
+| MG | 313760 | LAGOA SANTA | MUNICIPAL | 3.933.720,54 |
+| MG | 313770 | LAJINHA | MUNICIPAL | 339.660,00 |
+| MG | 313810 | LASSANCE | MUNICIPAL | 55.510,39 |
+| MG | 313820 | LAVRAS | MUNICIPAL | 24.538.679,96 |
+| MG | 313840 | LEOPOLDINA | MUNICIPAL | 1.199.589,82 |
+| MG | 313860 | LIMA DUARTE | MUNICIPAL | 1.057.333,40 |
+| MG | 313880 | LUZ | MUNICIPAL | 339.660,00 |
+| MG | 313890 | MACHACALIS | MUNICIPAL | 339.660,00 |
+| MG | 313900 | MACHADO | MUNICIPAL | 2.575.511,41 |
+| MG | 313920 | MALACACHETA | MUNICIPAL | 341.709,96 |
+| MG | 313925 | MAMONAS | MUNICIPAL | 80.257,60 |
+| MG | 313930 | MANGA | MUNICIPAL | 339.660,00 |
+| MG | 313940 | MANHUAÇU | MUNICIPAL | 23.623.716,53 |
+| MG | 313950 | MANHUMIRIM | MUNICIPAL | 339.660,00 |
+| MG | 314000 | MARIANA | MUNICIPAL | 882.720,00 |
+| MG | 314070 | MATEUS LEME | MUNICIPAL | 2.040.000,00 |
+| MG | 314080 | MATIAS BARBOSA | MUNICIPAL | 339.660,00 |
+| MG | 314090 | MATIPÓ | MUNICIPAL | 385.560,00 |
+| MG | 314110 | MATOZINHOS | MUNICIPAL | 2.118.889,51 |
+| MG | 314140 | MEDINA | MUNICIPAL | 339.660,00 |
+| MG | 314180 | MINAS NOVAS | MUNICIPAL | 817.020,00 |
+| MG | 314200 | MIRABELA | MUNICIPAL | 339.660,00 |
+| MG | 314280 | MONTE ALEGRE DE MINAS | MUNICIPAL | 339.660,00 |
+| MG | 314290 | MONTE AZUL | MUNICIPAL | 3.124.237,56 |
+| MG | 314310 | MONTE CARMELO | MUNICIPAL | 4.329.101,18 |
+| MG | 314320 | MONTE SANTO DE MINAS | MUNICIPAL | 339.660,00 |
+| MG | 314330 | MONTES CLAROS | MUNICIPAL | 15.900.144,17 |
+| MG | 314390 | MURIAÉ | MUNICIPAL | 874.395,00 |
+| MG | 314400 | MUTUM | MUNICIPAL | 399.660,00 |
+| MG | 314430 | NANUQUE | MUNICIPAL | 2.283.594,50 |
+| MG | 314480 | NOVA LIMA | MUNICIPAL | 3.646.395,00 |
+| MG | 314510 | NOVA RESENDE | MUNICIPAL | 339.660,00 |
+| MG | 314520 | NOVA SERRANA | MUNICIPAL | 3.031.715,00 |
 
-<table><tr></tr><tr><td><p>MG</p></td><td><p>314530</p></td><td><p>NOVO CRUZEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314560</p></td><td><p>OLIVEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.985.220,00</p></td></tr><tr><td><p>MG</p></td><td><p>314590</p></td><td><p>OURO BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>1.637.327,50</p></td></tr><tr><td><p>MG</p></td><td><p>314610</p></td><td><p>OURO PRETO</p></td><td><p>MUNICIPAL</p></td><td><p>11.241.850,62</p></td></tr><tr><td><p>MG</p></td><td><p>314630</p></td><td><p>PADRE PARAÍSO</p></td><td><p>MUNICIPAL</p></td><td><p>2.225.538,70</p></td></tr><tr><td><p>MG</p></td><td><p>314670</p></td><td><p>PALMA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314700</p></td><td><p>PARACATU</p></td><td><p>MUNICIPAL</p></td><td><p>6.005.063,52</p></td></tr><tr><td><p>MG</p></td><td><p>314710</p></td><td><p>PARÁ DE MINAS</p></td><td><p>MUNICIPAL</p></td><td><p>16.938.292,10</p></td></tr><tr><td><p>MG</p></td><td><p>314720</p></td><td><p>PARAGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>732.355,89</p></td></tr><tr><td><p>MG</p></td><td><p>314760</p></td><td><p>PASSA QUATRO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314790</p></td><td><p>PASSOS</p></td><td><p>MUNICIPAL</p></td><td><p>5.626.395,00</p></td></tr><tr><td><p>MG</p></td><td><p>314800</p></td><td><p>PATOS DE MINAS</p></td><td><p>MUNICIPAL</p></td><td><p>44.867.862,62</p></td></tr><tr><td><p>MG</p></td><td><p>314810</p></td><td><p>PATROCÍNIO</p></td><td><p>MUNICIPAL</p></td><td><p>17.272.867,06</p></td></tr><tr><td><p>MG</p></td><td><p>314830</p></td><td><p>PAULA CÂNDIDO</p></td><td><p>MUNICIPAL</p></td><td><p>79.790,04</p></td></tr><tr><td><p>MG</p></td><td><p>314850</p></td><td><p>PAVÃO</p></td><td><p>MUNICIPAL</p></td><td><p>1.250,04</p></td></tr><tr><td><p>MG</p></td><td><p>314860</p></td><td><p>PEÇANHA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314870</p></td><td><p>PEDRA AZUL</p></td><td><p>MUNICIPAL</p></td><td><p>637.020,00</p></td></tr><tr><td><p>MG</p></td><td><p>314880</p></td><td><p>PEDRA DO ANTA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>314900</p></td><td><p>PEDRA DOURADA</p></td><td><p>MUNICIPAL</p></td><td><p>7.599,96</p></td></tr><tr><td><p>MG</p></td><td><p>314930</p></td><td><p>PEDRO LEOPOLDO</p></td><td><p>MUNICIPAL</p></td><td><p>4.518.861,58</p></td></tr><tr><td><p>MG</p></td><td><p>314990</p></td><td><p>PERDÕES</p></td><td><p>MUNICIPAL</p></td><td><p>1.856.030,22</p></td></tr><tr><td><p>MG</p></td><td><p>315050</p></td><td><p>PIMENTA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315060</p></td><td><p>PIRACEMA</p></td><td><p>MUNICIPAL</p></td><td><p>67.810,04</p></td></tr><tr><td><p>MG</p></td><td><p>315080</p></td><td><p>PIRANGA</p></td><td><p>MUNICIPAL</p></td><td><p>279.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315120</p></td><td><p>PIRAPORA</p></td><td><p>MUNICIPAL</p></td><td><p>16.475.182,50</p></td></tr><tr><td><p>MG</p></td><td><p>315140</p></td><td><p>PITANGUI</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315150</p></td><td><p>PIUMHI</p></td><td><p>MUNICIPAL</p></td><td><p>875.795,04</p></td></tr><tr><td><p>MG</p></td><td><p>315170</p></td><td><p>POÇO FUNDO</p></td><td><p>MUNICIPAL</p></td><td><p>716.990,00</p></td></tr><tr><td><p>MG</p></td><td><p>315180</p></td><td><p>POÇOS DE CALDAS</p></td><td><p>MUNICIPAL</p></td><td><p>65.622.610,01</p></td></tr><tr><td><p>MG</p></td><td><p>315200</p></td><td><p>POMPÉU</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315210</p></td><td><p>PONTE NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>32.048.558,38</p></td></tr><tr><td><p>MG</p></td><td><p>315220</p></td><td><p>PORTEIRINHA</p></td><td><p>MUNICIPAL</p></td><td><p>3.154.906,29</p></td></tr><tr><td><p>MG</p></td><td><p>315240</p></td><td><p>POTÉ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315250</p></td><td><p>POUSO ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>66.563.077,91</p></td></tr><tr><td><p>MG</p></td><td><p>315260</p></td><td><p>POUSO ALTO</p></td><td><p>MUNICIPAL</p></td><td><p>563.417,57</p></td></tr><tr><td><p>MG</p></td><td><p>315280</p></td><td><p>PRATA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315340</p></td><td><p>PRESIDENTE OLEGÁRIO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315400</p></td><td><p>RAUL SOARES</p></td><td><p>MUNICIPAL</p></td><td><p>1.721.528,69</p></td></tr><tr><td><p>MG</p></td><td><p>315430</p></td><td><p>RESPLENDOR</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315460</p></td><td><p>RIBEIRÃO DAS NEVES</p></td><td><p>MUNICIPAL</p></td><td><p>37.308.742,70</p></td></tr><tr><td><p>MG</p></td><td><p>315540</p></td><td><p>RIO NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>683.325,49</p></td></tr><tr><td><p>MG</p></td><td><p>315560</p></td><td><p>RIO PARDO DE MINAS</p></td><td><p>MUNICIPAL</p></td><td><p>322.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>315580</p></td><td><p>RIO POMBA</p></td><td><p>MUNICIPAL</p></td><td><p>429.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315600</p></td><td><p>RIO VERMELHO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315630</p></td><td><p>RODEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>61.989,96</p></td></tr><tr><td><p>MG</p></td><td><p>315650</p></td><td><p>RUBELITA</p></td><td><p>MUNICIPAL</p></td><td><p>84.742,99</p></td></tr><tr><td><p>MG</p></td><td><p>315660</p></td><td><p>RUBIM</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315670</p></td><td><p>SABARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>13.218.120,81</p></td></tr><tr><td><p>MG</p></td><td><p>315690</p></td><td><p>SACRAMENTO</p></td><td><p>MUNICIPAL</p></td><td><p>1.686.415,40</p></td></tr><tr><td><p>MG</p></td><td><p>315700</p></td><td><p>SALINAS</p></td><td><p>MUNICIPAL</p></td><td><p>7.248.717,83</p></td></tr><tr><td><p>MG</p></td><td><p>315720</p></td><td><p>SANTA BÁRBARA</p></td><td><p>MUNICIPAL</p></td><td><p>2.083.646,93</p></td></tr><tr><td><p>MG</p></td><td><p>315780</p></td><td><p>SANTA LUZIA</p></td><td><p>MUNICIPAL</p></td><td><p>20.456.050,95</p></td></tr><tr><td><p>MG</p></td><td><p>315790</p></td><td><p>SANTA MARGARIDA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315820</p></td><td><p>SANTA MARIA DO SUAÇUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315895</p></td><td><p>SANTANA DO PARAÍSO</p></td><td><p>MUNICIPAL</p></td><td><p>590.839,27</p></td></tr><tr><td><p>MG</p></td><td><p>315960</p></td><td><p>SANTA RITA DO SAPUCAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315980</p></td><td><p>SANTA VITÓRIA</p></td><td><p>MUNICIPAL</p></td><td><p>346.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>315990</p></td><td><p>SANTO ANTÔNIO DO AMPARO</p></td><td><p>MUNICIPAL</p></td><td><p>4.781.097,84</p></td></tr><tr><td><p>MG</p></td><td><p>316040</p></td><td><p>SANTO ANTÔNIO DO MONTE</p></td><td><p>MUNICIPAL</p></td><td><p>2.379.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>316070</p></td><td><p>SANTOS DUMONT</p></td><td><p>MUNICIPAL</p></td><td><p>5.380.227,72</p></td></tr><tr><td><p>MG</p></td><td><p>316100</p></td><td><p>SÃO DOMINGOS DO PRATA</p></td><td><p>MUNICIPAL</p></td><td><p>1.451.325,34</p></td></tr><tr><td><p>MG</p></td><td><p>316105</p></td><td><p>SÃO FÉLIX DE MINAS</p></td><td><p>MUNICIPAL</p></td><td><p>704.586,91</p></td></tr><tr><td><p>MG</p></td><td><p>316110</p></td><td><p>SÃO FRANCISCO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>316140</p></td><td><p>SÃO FRANCISCO DO GLÓRIA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>316190</p></td><td><p>SÃO GONÇALO DO RIO ABAIXO</p></td><td><p>MUNICIPAL</p></td><td><p>339.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>316200</p></td><td><p>SÃO GONÇALO DO SAPUCAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>316210</p></td><td><p>SÃO GOTARDO</p></td><td><p>MUNICIPAL</p></td><td><p>1.830.712,90</p></td></tr><tr><td><p>MG</p></td><td><p>316240</p></td><td><p>SÃO JOÃO DA PONTE</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>316250</p></td><td><p>SÃO JOÃO DEL REI</p></td><td><p>MUNICIPAL</p></td><td><p>25.669.521,66</p></td></tr><tr><td><p>MG</p></td><td><p>316280</p></td><td><p>SÃO JOÃO EVANGELISTA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>316290</p></td><td><p>SÃO JOÃO NEPOMUCENO</p></td><td><p>MUNICIPAL</p></td><td><p>2.529.355,00</p></td></tr><tr><td><p>MG</p></td><td><p>316292</p></td><td><p>SÃO JOAQUIM DE BICAS</p></td><td><p>MUNICIPAL</p></td><td><p>2.388.630,00</p></td></tr><tr><td><p>MG</p></td><td><p>316370</p></td><td><p>SÃO LOURENÇO</p></td><td><p>MUNICIPAL</p></td><td><p>22.307.151,33</p></td></tr><tr><td><p>MG</p></td><td><p>316380</p></td><td><p>SÃO MIGUEL DO ANTA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>316470</p></td><td><p>SÃO SEBASTIÃO DO PARAÍSO</p></td><td><p>MUNICIPAL</p></td><td><p>38.099.093,29</p></td></tr><tr><td><p>MG</p></td><td><p>316530</p></td><td><p>SÃO VICENTE DE MINAS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>316553</p></td><td><p>SARZEDO</p></td><td><p>MUNICIPAL</p></td><td><p>925.188,00</p></td></tr><tr><td><p>MG</p></td><td><p>316570</p></td><td><p>SENADOR FIRMINO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>316690</p></td><td><p>SERRANIA</p></td><td><p>MUNICIPAL</p></td><td><p>164.186,85</p></td></tr><tr><td><p>MG</p></td><td><p>316720</p></td><td><p>SETE LAGOAS</p></td><td><p>MUNICIPAL</p></td><td><p>50.064.666,46</p></td></tr><tr><td><p>MG</p></td><td><p>316760</p></td><td><p>SIMONÉSIA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>316800</p></td><td><p>TAIOBEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>12.304.447,65</p></td></tr><tr><td><p>MG</p></td><td><p>316860</p></td><td><p>TEÓFILO OTONI</p></td><td><p>MUNICIPAL</p></td><td><p>65.195.817,70</p></td></tr><tr><td><p>MG</p></td><td><p>316870</p></td><td><p>TIMÓTEO</p></td><td><p>MUNICIPAL</p></td><td><p>2.880,00</p></td></tr><tr><td><p>MG</p></td><td><p>316920</p></td><td><p>TOMBOS</p></td><td><p>MUNICIPAL</p></td><td><p>741.615,63</p></td></tr><tr><td><p>MG</p></td><td><p>316930</p></td><td><p>TRÊS CORAÇÕES</p></td><td><p>MUNICIPAL</p></td><td><p>874.395,00</p></td></tr><tr><td><p>MG</p></td><td><p>316935</p></td><td><p>TRÊS MARIAS</p></td><td><p>MUNICIPAL</p></td><td><p>2.157.681,69</p></td></tr><tr><td><p>MG</p></td><td><p>316940</p></td><td><p>TRÊS PONTAS</p></td><td><p>MUNICIPAL</p></td><td><p>10.929.399,99</p></td></tr><tr><td><p>MG</p></td><td><p>316960</p></td><td><p>TUPACIGUARA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>316970</p></td><td><p>TURMALINA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>316990</p></td><td><p>UBÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2.017.035,00</p></td></tr><tr><td><p>MG</p></td><td><p>317010</p></td><td><p>UBERABA</p></td><td><p>MUNICIPAL</p></td><td><p>131.855.225,35</p></td></tr><tr><td><p>MG</p></td><td><p>317020</p></td><td><p>UBERLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>229.042.409,45</p></td></tr><tr><td><p>MG</p></td><td><p>317040</p></td><td><p>UNAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>317052</p></td><td><p>URUCUIA</p></td><td><p>MUNICIPAL</p></td><td><p>692.174,60</p></td></tr><tr><td><p>MG</p></td><td><p>317070</p></td><td><p>VARGINHA</p></td><td><p>MUNICIPAL</p></td><td><p>63.190.550,02</p></td></tr><tr><td><p>MG</p></td><td><p>317080</p></td><td><p>VÁRZEA DA PALMA</p></td><td><p>MUNICIPAL</p></td><td><p>1.940.079,35</p></td></tr><tr><td><p>MG</p></td><td><p>317090</p></td><td><p>VARZELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MG</p></td><td><p>317100</p></td><td><p>VAZANTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.048.539,54</p></td></tr><tr><td><p>MG</p></td><td><p>317120</p></td><td><p>VESPASIANO</p></td><td><p>MUNICIPAL</p></td><td><p>12.059.526,38</p></td></tr><tr><td><p>MG</p></td><td><p>317130</p></td><td><p>VIÇOSA</p></td><td><p>MUNICIPAL</p></td><td><p>21.598.288,10</p></td></tr><tr><td><p>MG</p></td><td><p>317150</p></td><td><p>MATHIAS LOBATO</p></td><td><p>MUNICIPAL</p></td><td><p>7.764,63</p></td></tr><tr><td><p>MG</p></td><td><p>317160</p></td><td><p>VIRGEM DA LAPA</p></td><td><p>MUNICIPAL</p></td><td><p>1.041.909,06</p></td></tr><tr><td><p>MG</p></td><td><p>317200</p></td><td><p>VISCONDE DO RIO BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>MS</p></td><td><p>500000</p></td><td><p>MATO GROSSO DO SUL</p></td><td><p>TOTAL UF</p></td><td><p>658.772.875,01</p></td></tr><tr><td><p>MS</p></td><td><p>500000</p></td><td><p>MATO GROSSO DO SUL</p></td><td><p>ESTADUAL</p></td><td><p>138.965.055,20</p></td></tr><tr><td><p>MS</p></td><td><p>500020</p></td><td><p>ÁGUA CLARA</p></td><td><p>MUNICIPAL</p></td><td><p>65.966,00</p></td></tr><tr><td><p>MS</p></td><td><p>500025</p></td><td><p>ALCINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>52.906,60</p></td></tr><tr><td><p>MS</p></td><td><p>500060</p></td><td><p>AMAMBAI</p></td><td><p>MUNICIPAL</p></td><td><p>2.334.652,20</p></td></tr><tr><td><p>MS</p></td><td><p>500070</p></td><td><p>ANASTÁCIO</p></td><td><p>MUNICIPAL</p></td><td><p>204.755,00</p></td></tr><tr><td><p>MS</p></td><td><p>500080</p></td><td><p>ANAURILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>63.759,99</p></td></tr><tr><td><p>MS</p></td><td><p>500085</p></td><td><p>ANGÉLICA</p></td><td><p>MUNICIPAL</p></td><td><p>37.470,00</p></td></tr><tr><td><p>MS</p></td><td><p>500090</p></td><td><p>ANTÔNIO JOÃO</p></td><td><p>MUNICIPAL</p></td><td><p>80.193,31</p></td></tr><tr><td><p>MS</p></td><td><p>500100</p></td><td><p>APARECIDA DO TABOADO</p></td><td><p>MUNICIPAL</p></td><td><p>1.472.303,53</p></td></tr><tr><td><p>MS</p></td><td><p>500110</p></td><td><p>AQUIDAUANA</p></td><td><p>MUNICIPAL</p></td><td><p>13.271.658,55</p></td></tr><tr><td><p>MS</p></td><td><p>500124</p></td><td><p>ARAL MOREIRA</p></td><td><p>MUNICIPAL</p></td><td><p>118.918,00</p></td></tr><tr><td><p>MS</p></td><td><p>500150</p></td><td><p>BANDEIRANTES</p></td><td><p>MUNICIPAL</p></td><td><p>208.204,37</p></td></tr><tr><td><p>MS</p></td><td><p>500190</p></td><td><p>BATAGUASSU</p></td><td><p>MUNICIPAL</p></td><td><p>219.497,35</p></td></tr><tr><td><p>MS</p></td><td><p>500200</p></td><td><p>BATAYPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>99.667,00</p></td></tr><tr><td><p>MS</p></td><td><p>500210</p></td><td><p>BELA VISTA</p></td><td><p>MUNICIPAL</p></td><td><p>495.683,34</p></td></tr><tr><td><p>MS</p></td><td><p>500215</p></td><td><p>BODOQUENA</p></td><td><p>MUNICIPAL</p></td><td><p>68.439,62</p></td></tr><tr><td><p>MS</p></td><td><p>500220</p></td><td><p>BONITO</p></td><td><p>MUNICIPAL</p></td><td><p>461.672,25</p></td></tr><tr><td><p>MS</p></td><td><p>500230</p></td><td><p>BRASILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>99.590,32</p></td></tr><tr><td><p>MS</p></td><td><p>500240</p></td><td><p>CAARAPÓ</p></td><td><p>MUNICIPAL</p></td><td><p>212.519,75</p></td></tr><tr><td><p>MS</p></td><td><p>500260</p></td><td><p>CAMAPUÃ</p></td><td><p>MUNICIPAL</p></td><td><p>734.972,92</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>314.767.179,25</p></td></tr><tr><td><p>MS</p></td><td><p>500280</p></td><td><p>CARACOL</p></td><td><p>MUNICIPAL</p></td><td><p>3.566,17</p></td></tr><tr><td><p>MS</p></td><td><p>500290</p></td><td><p>CASSILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.886.174,28</p></td></tr><tr><td><p>MS</p></td><td><p>500295</p></td><td><p>CHAPADÃO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>762.573,07</p></td></tr><tr><td><p>MS</p></td><td><p>500310</p></td><td><p>CORGUINHO</p></td><td><p>MUNICIPAL</p></td><td><p>331,86</p></td></tr><tr><td><p>MS</p></td><td><p>500315</p></td><td><p>CORONEL SAPUCAIA</p></td><td><p>MUNICIPAL</p></td><td><p>15.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500320</p></td><td><p>CORUMBÁ</p></td><td><p>MUNICIPAL</p></td><td><p>24.610.875,89</p></td></tr><tr><td><p>MS</p></td><td><p>500325</p></td><td><p>COSTA RICA</p></td><td><p>MUNICIPAL</p></td><td><p>1.456.539,96</p></td></tr><tr><td><p>MS</p></td><td><p>500330</p></td><td><p>COXIM</p></td><td><p>MUNICIPAL</p></td><td><p>4.890.714,97</p></td></tr><tr><td><p>MS</p></td><td><p>500345</p></td><td><p>DEODÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>30.910,00</p></td></tr><tr><td><p>MS</p></td><td><p>500348</p></td><td><p>DOIS IRMÃOS DO BURITI</p></td><td><p>MUNICIPAL</p></td><td><p>9.395,12</p></td></tr><tr><td><p>MS</p></td><td><p>500350</p></td><td><p>DOURADINA</p></td><td><p>MUNICIPAL</p></td><td><p>26.320,39</p></td></tr><tr><td><p>MS</p></td><td><p>500370</p></td><td><p>DOURADOS</p></td><td><p>MUNICIPAL</p></td><td><p>77.103.471,87</p></td></tr><tr><td><p>MS</p></td><td><p>500375</p></td><td><p>ELDORADO</p></td><td><p>MUNICIPAL</p></td><td><p>96.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500380</p></td><td><p>FÁTIMA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>969.859,43</p></td></tr><tr><td><p>MS</p></td><td><p>500390</p></td><td><p>FIGUEIRÃO</p></td><td><p>MUNICIPAL</p></td><td><p>28.776,31</p></td></tr><tr><td><p>MS</p></td><td><p>500400</p></td><td><p>GLÓRIA DE DOURADOS</p></td><td><p>MUNICIPAL</p></td><td><p>67.961,72</p></td></tr><tr><td><p>MS</p></td><td><p>500410</p></td><td><p>GUIA LOPES DA LAGUNA</p></td><td><p>MUNICIPAL</p></td><td><p>68.962,02</p></td></tr><tr><td><p>MS</p></td><td><p>500430</p></td><td><p>IGUATEMI</p></td><td><p>MUNICIPAL</p></td><td><p>220.933,00</p></td></tr><tr><td><p>MS</p></td><td><p>500440</p></td><td><p>INOCÊNCIA</p></td><td><p>MUNICIPAL</p></td><td><p>12.128,99</p></td></tr><tr><td><p>MS</p></td><td><p>500450</p></td><td><p>ITAPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>185.494,62</p></td></tr><tr><td><p>MS</p></td><td><p>500460</p></td><td><p>ITAQUIRAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>43.796,00</p></td></tr><tr><td><p>MS</p></td><td><p>500470</p></td><td><p>IVINHEMA</p></td><td><p>MUNICIPAL</p></td><td><p>1.483.872,55</p></td></tr><tr><td><p>MS</p></td><td><p>500480</p></td><td><p>JAPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>14.501,00</p></td></tr><tr><td><p>MS</p></td><td><p>500490</p></td><td><p>JARAGUARI</p></td><td><p>MUNICIPAL</p></td><td><p>25.280,89</p></td></tr><tr><td><p>MS</p></td><td><p>500500</p></td><td><p>JARDIM</p></td><td><p>MUNICIPAL</p></td><td><p>2.228.824,82</p></td></tr><tr><td><p>MS</p></td><td><p>500510</p></td><td><p>JATEÍ</p></td><td><p>MUNICIPAL</p></td><td><p>30.860,76</p></td></tr><tr><td><p>MS</p></td><td><p>500520</p></td><td><p>LADÁRIO</p></td><td><p>MUNICIPAL</p></td><td><p>201.366,38</p></td></tr><tr><td><p>MS</p></td><td><p>500525</p></td><td><p>LAGUNA CARAPÃ</p></td><td><p>MUNICIPAL</p></td><td><p>18.790,00</p></td></tr><tr><td><p>MS</p></td><td><p>500540</p></td><td><p>MARACAJU</p></td><td><p>MUNICIPAL</p></td><td><p>1.777.373,54</p></td></tr><tr><td><p>MS</p></td><td><p>500560</p></td><td><p>MIRANDA</p></td><td><p>MUNICIPAL</p></td><td><p>151.228,63</p></td></tr><tr><td><p>MS</p></td><td><p>500568</p></td><td><p>MUNDO NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>130.434,58</p></td></tr><tr><td><p>MS</p></td><td><p>500570</p></td><td><p>NAVIRAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>6.929.486,74</p></td></tr><tr><td><p>MS</p></td><td><p>500580</p></td><td><p>NIOAQUE</p></td><td><p>MUNICIPAL</p></td><td><p>221.729,93</p></td></tr><tr><td><p>MS</p></td><td><p>500600</p></td><td><p>NOVA ALVORADA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>88.811,90</p></td></tr><tr><td><p>MS</p></td><td><p>500620</p></td><td><p>NOVA ANDRADINA</p></td><td><p>MUNICIPAL</p></td><td><p>5.600.515,25</p></td></tr><tr><td><p>MS</p></td><td><p>500625</p></td><td><p>NOVO HORIZONTE DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>13.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500630</p></td><td><p>PARANAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>7.614.060,98</p></td></tr><tr><td><p>MS</p></td><td><p>500635</p></td><td><p>PARANHOS</p></td><td><p>MUNICIPAL</p></td><td><p>16.171,00</p></td></tr><tr><td><p>MS</p></td><td><p>500640</p></td><td><p>PEDRO GOMES</p></td><td><p>MUNICIPAL</p></td><td><p>53.635,80</p></td></tr><tr><td><p>MS</p></td><td><p>500660</p></td><td><p>PONTA PORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>3.064.909,65</p></td></tr><tr><td><p>MS</p></td><td><p>500690</p></td><td><p>PORTO MURTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>37.860,68</p></td></tr><tr><td><p>MS</p></td><td><p>500710</p></td><td><p>RIBAS DO RIO PARDO</p></td><td><p>MUNICIPAL</p></td><td><p>378.720,00</p></td></tr><tr><td><p>MS</p></td><td><p>500720</p></td><td><p>RIO BRILHANTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.590.295,44</p></td></tr><tr><td><p>MS</p></td><td><p>500730</p></td><td><p>RIO NEGRO</p></td><td><p>MUNICIPAL</p></td><td><p>59.510,03</p></td></tr><tr><td><p>MS</p></td><td><p>500740</p></td><td><p>RIO VERDE DE MATO GROSSO</p></td><td><p>MUNICIPAL</p></td><td><p>708.138,70</p></td></tr><tr><td><p>MS</p></td><td><p>500750</p></td><td><p>ROCHEDO</p></td><td><p>MUNICIPAL</p></td><td><p>56.947,59</p></td></tr><tr><td><p>MS</p></td><td><p>500755</p></td><td><p>SANTA RITA DO PARDO</p></td><td><p>MUNICIPAL</p></td><td><p>14.428,00</p></td></tr><tr><td><p>MS</p></td><td><p>500769</p></td><td><p>SÃO GABRIEL DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>4.468.842,67</p></td></tr><tr><td><p>MS</p></td><td><p>500770</p></td><td><p>SETE QUEDAS</p></td><td><p>MUNICIPAL</p></td><td><p>12.769,00</p></td></tr><tr><td><p>MS</p></td><td><p>500780</p></td><td><p>SELVÍRIA</p></td><td><p>MUNICIPAL</p></td><td><p>234.651,88</p></td></tr><tr><td><p>MS</p></td><td><p>500790</p></td><td><p>SIDROLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>4.505.591,99</p></td></tr><tr><td><p>MS</p></td><td><p>500793</p></td><td><p>SONORA</p></td><td><p>MUNICIPAL</p></td><td><p>25.342,77</p></td></tr><tr><td><p>MS</p></td><td><p>500795</p></td><td><p>TACURU</p></td><td><p>MUNICIPAL</p></td><td><p>19.827,90</p></td></tr><tr><td><p>MS</p></td><td><p>500797</p></td><td><p>TAQUARUSSU</p></td><td><p>MUNICIPAL</p></td><td><p>20.919,00</p></td></tr><tr><td><p>MS</p></td><td><p>500800</p></td><td><p>TERENOS</p></td><td><p>MUNICIPAL</p></td><td><p>560.946,74</p></td></tr><tr><td><p>MS</p></td><td><p>500830</p></td><td><p>TRÊS LAGOAS</p></td><td><p>MUNICIPAL</p></td><td><p>29.808.750,29</p></td></tr><tr><td><p>MS</p></td><td><p>500840</p></td><td><p>VICENTINA</p></td><td><p>MUNICIPAL</p></td><td><p>79.627,71</p></td></tr><tr><td><p>MT</p></td><td><p>510000</p></td><td><p>MATO GROSSO</p></td><td><p>TOTAL UF</p></td><td><p>632.272.279,15</p></td></tr><tr><td><p>MT</p></td><td><p>510000</p></td><td><p>MATO GROSSO</p></td><td><p>ESTADUAL</p></td><td><p>176.856.791,76</p></td></tr><tr><td><p>MT</p></td><td><p>510010</p></td><td><p>ACORIZAL</p></td><td><p>MUNICIPAL</p></td><td><p>126.587,82</p></td></tr><tr><td><p>MT</p></td><td><p>510020</p></td><td><p>ÁGUA BOA</p></td><td><p>MUNICIPAL</p></td><td><p>2.246.852,37</p></td></tr><tr><td><p>MT</p></td><td><p>510025</p></td><td><p>ALTA FLORESTA</p></td><td><p>MUNICIPAL</p></td><td><p>2.021.474,10</p></td></tr><tr><td><p>MT</p></td><td><p>510030</p></td><td><p>ALTO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>623.517,01</p></td></tr><tr><td><p>MT</p></td><td><p>510035</p></td><td><p>ALTO BOA VISTA</p></td><td><p>MUNICIPAL</p></td><td><p>120.128,06</p></td></tr><tr><td><p>MT</p></td><td><p>510040</p></td><td><p>ALTO GARÇAS</p></td><td><p>MUNICIPAL</p></td><td><p>161.308,02</p></td></tr><tr><td><p>MT</p></td><td><p>510050</p></td><td><p>ALTO PARAGUAI</p></td><td><p>MUNICIPAL</p></td><td><p>157.753,47</p></td></tr><tr><td><p>MT</p></td><td><p>510060</p></td><td><p>ALTO TAQUARI</p></td><td><p>MUNICIPAL</p></td><td><p>247.672,30</p></td></tr><tr><td><p>MT</p></td><td><p>510080</p></td><td><p>APIACÁS</p></td><td><p>MUNICIPAL</p></td><td><p>399.039,89</p></td></tr><tr><td><p>MT</p></td><td><p>510100</p></td><td><p>ARAGUAIANA</p></td><td><p>MUNICIPAL</p></td><td><p>22.103,15</p></td></tr><tr><td><p>MT</p></td><td><p>510120</p></td><td><p>ARAGUAINHA</p></td><td><p>MUNICIPAL</p></td><td><p>11.571,53</p></td></tr><tr><td><p>MT</p></td><td><p>510125</p></td><td><p>ARAPUTANGA</p></td><td><p>MUNICIPAL</p></td><td><p>656.439,12</p></td></tr><tr><td><p>MT</p></td><td><p>510130</p></td><td><p>ARENÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>448.597,06</p></td></tr><tr><td><p>MT</p></td><td><p>510140</p></td><td><p>ARIPUANÃ</p></td><td><p>MUNICIPAL</p></td><td><p>1.111.706,95</p></td></tr><tr><td><p>MT</p></td><td><p>510160</p></td><td><p>BARÃO DE MELGAÇO</p></td><td><p>MUNICIPAL</p></td><td><p>101.396,18</p></td></tr><tr><td><p>MT</p></td><td><p>510170</p></td><td><p>BARRA DO BUGRES</p></td><td><p>MUNICIPAL</p></td><td><p>2.978.884,36</p></td></tr><tr><td><p>MT</p></td><td><p>510180</p></td><td><p>BARRA DO GARÇAS</p></td><td><p>MUNICIPAL</p></td><td><p>8.771.764,52</p></td></tr><tr><td><p>MT</p></td><td><p>510185</p></td><td><p>BOM JESUS DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>98.767,03</p></td></tr><tr><td><p>MT</p></td><td><p>510190</p></td><td><p>BRASNORTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.043.435,52</p></td></tr><tr><td><p>MT</p></td><td><p>510250</p></td><td><p>CÁCERES</p></td><td><p>MUNICIPAL</p></td><td><p>4.012.687,45</p></td></tr><tr><td><p>MT</p></td><td><p>510260</p></td><td><p>CAMPINÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>1.085.214,05</p></td></tr><tr><td><p>MT</p></td><td><p>510263</p></td><td><p>CAMPO NOVO DO PARECIS</p></td><td><p>MUNICIPAL</p></td><td><p>2.481.225,90</p></td></tr><tr><td><p>MT</p></td><td><p>510267</p></td><td><p>CAMPO VERDE</p></td><td><p>MUNICIPAL</p></td><td><p>2.483.916,62</p></td></tr><tr><td><p>MT</p></td><td><p>510268</p></td><td><p>CAMPOS DE JÚLIO</p></td><td><p>MUNICIPAL</p></td><td><p>183.402,60</p></td></tr><tr><td><p>MT</p></td><td><p>510269</p></td><td><p>CANABRAVA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>139.268,27</p></td></tr><tr><td><p>MT</p></td><td><p>510270</p></td><td><p>CANARANA</p></td><td><p>MUNICIPAL</p></td><td><p>959.995,25</p></td></tr><tr><td><p>MT</p></td><td><p>510279</p></td><td><p>CARLINDA</p></td><td><p>MUNICIPAL</p></td><td><p>321.179,22</p></td></tr><tr><td><p>MT</p></td><td><p>510285</p></td><td><p>CASTANHEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>185.602,05</p></td></tr><tr><td><p>MT</p></td><td><p>510300</p></td><td><p>CHAPADA DOS GUIMARÃES</p></td><td><p>MUNICIPAL</p></td><td><p>577.443,25</p></td></tr><tr><td><p>MT</p></td><td><p>510305</p></td><td><p>CLÁUDIA</p></td><td><p>MUNICIPAL</p></td><td><p>491.616,92</p></td></tr><tr><td><p>MT</p></td><td><p>510310</p></td><td><p>COCALINHO</p></td><td><p>MUNICIPAL</p></td><td><p>266.567,61</p></td></tr><tr><td><p>MT</p></td><td><p>510320</p></td><td><p>COLÍDER</p></td><td><p>MUNICIPAL</p></td><td><p>1.416.069,35</p></td></tr><tr><td><p>MT</p></td><td><p>510325</p></td><td><p>COLNIZA</p></td><td><p>MUNICIPAL</p></td><td><p>1.593.594,60</p></td></tr><tr><td><p>MT</p></td><td><p>510330</p></td><td><p>COMODORO</p></td><td><p>MUNICIPAL</p></td><td><p>1.124.499,79</p></td></tr><tr><td><p>MT</p></td><td><p>510335</p></td><td><p>CONFRESA</p></td><td><p>MUNICIPAL</p></td><td><p>2.345.973,14</p></td></tr><tr><td><p>MT</p></td><td><p>510336</p></td><td><p>CONQUISTA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>54.300,83</p></td></tr><tr><td><p>MT</p></td><td><p>510337</p></td><td><p>COTRIGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>961.238,15</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>CUIABÁ</p></td><td><p>MUNICIPAL</p></td><td><p>249.401.079,62</p></td></tr></table>
+| MG | 314530 | NOVO CRUZEIRO | MUNICIPAL | 339.660,00 |
+| --- | --- | --- | --- | --- |
+| MG | 314560 | OLIVEIRA | MUNICIPAL | 1.985.220,00 |
+| MG | 314590 | OURO BRANCO | MUNICIPAL | 1.637.327,50 |
+| MG | 314610 | OURO PRETO | MUNICIPAL | 11.241.850,62 |
+| MG | 314630 | PADRE PARAÍSO | MUNICIPAL | 2.225.538,70 |
+| MG | 314670 | PALMA | MUNICIPAL | 339.660,00 |
+| MG | 314700 | PARACATU | MUNICIPAL | 6.005.063,52 |
+| MG | 314710 | PARÁ DE MINAS | MUNICIPAL | 16.938.292,10 |
+| MG | 314720 | PARAGUAÇU | MUNICIPAL | 732.355,89 |
+| MG | 314760 | PASSA QUATRO | MUNICIPAL | 339.660,00 |
+| MG | 314790 | PASSOS | MUNICIPAL | 5.626.395,00 |
+| MG | 314800 | PATOS DE MINAS | MUNICIPAL | 44.867.862,62 |
+| MG | 314810 | PATROCÍNIO | MUNICIPAL | 17.272.867,06 |
+| MG | 314830 | PAULA CÂNDIDO | MUNICIPAL | 79.790,04 |
+| MG | 314850 | PAVÃO | MUNICIPAL | 1.250,04 |
+| MG | 314860 | PEÇANHA | MUNICIPAL | 339.660,00 |
+| MG | 314870 | PEDRA AZUL | MUNICIPAL | 637.020,00 |
+| MG | 314880 | PEDRA DO ANTA | MUNICIPAL | 339.660,00 |
+| MG | 314900 | PEDRA DOURADA | MUNICIPAL | 7.599,96 |
+| MG | 314930 | PEDRO LEOPOLDO | MUNICIPAL | 4.518.861,58 |
+| MG | 314990 | PERDÕES | MUNICIPAL | 1.856.030,22 |
+| MG | 315050 | PIMENTA | MUNICIPAL | 339.660,00 |
+| MG | 315060 | PIRACEMA | MUNICIPAL | 67.810,04 |
+| MG | 315080 | PIRANGA | MUNICIPAL | 279.660,00 |
+| MG | 315120 | PIRAPORA | MUNICIPAL | 16.475.182,50 |
+| MG | 315140 | PITANGUI | MUNICIPAL | 339.660,00 |
+| MG | 315150 | PIUMHI | MUNICIPAL | 875.795,04 |
+| MG | 315170 | POÇO FUNDO | MUNICIPAL | 716.990,00 |
+| MG | 315180 | POÇOS DE CALDAS | MUNICIPAL | 65.622.610,01 |
+| MG | 315200 | POMPÉU | MUNICIPAL | 339.660,00 |
+| MG | 315210 | PONTE NOVA | MUNICIPAL | 32.048.558,38 |
+| MG | 315220 | PORTEIRINHA | MUNICIPAL | 3.154.906,29 |
+| MG | 315240 | POTÉ | MUNICIPAL | 339.660,00 |
+| MG | 315250 | POUSO ALEGRE | MUNICIPAL | 66.563.077,91 |
+| MG | 315260 | POUSO ALTO | MUNICIPAL | 563.417,57 |
+| MG | 315280 | PRATA | MUNICIPAL | 339.660,00 |
+| MG | 315340 | PRESIDENTE OLEGÁRIO | MUNICIPAL | 339.660,00 |
+| MG | 315400 | RAUL SOARES | MUNICIPAL | 1.721.528,69 |
+| MG | 315430 | RESPLENDOR | MUNICIPAL | 339.660,00 |
+| MG | 315460 | RIBEIRÃO DAS NEVES | MUNICIPAL | 37.308.742,70 |
+| MG | 315540 | RIO NOVO | MUNICIPAL | 683.325,49 |
+| MG | 315560 | RIO PARDO DE MINAS | MUNICIPAL | 322.200,00 |
+| MG | 315580 | RIO POMBA | MUNICIPAL | 429.660,00 |
+| MG | 315600 | RIO VERMELHO | MUNICIPAL | 339.660,00 |
+| MG | 315630 | RODEIRO | MUNICIPAL | 61.989,96 |
+| MG | 315650 | RUBELITA | MUNICIPAL | 84.742,99 |
+| MG | 315660 | RUBIM | MUNICIPAL | 339.660,00 |
+| MG | 315670 | SABARÁ | MUNICIPAL | 13.218.120,81 |
+| MG | 315690 | SACRAMENTO | MUNICIPAL | 1.686.415,40 |
+| MG | 315700 | SALINAS | MUNICIPAL | 7.248.717,83 |
+| MG | 315720 | SANTA BÁRBARA | MUNICIPAL | 2.083.646,93 |
+| MG | 315780 | SANTA LUZIA | MUNICIPAL | 20.456.050,95 |
+| MG | 315790 | SANTA MARGARIDA | MUNICIPAL | 339.660,00 |
+| MG | 315820 | SANTA MARIA DO SUAÇUÍ | MUNICIPAL | 339.660,00 |
+| MG | 315895 | SANTANA DO PARAÍSO | MUNICIPAL | 590.839,27 |
+| MG | 315960 | SANTA RITA DO SAPUCAÍ | MUNICIPAL | 339.660,00 |
+| MG | 315980 | SANTA VITÓRIA | MUNICIPAL | 346.660,00 |
+| MG | 315990 | SANTO ANTÔNIO DO AMPARO | MUNICIPAL | 4.781.097,84 |
+| MG | 316040 | SANTO ANTÔNIO DO MONTE | MUNICIPAL | 2.379.660,00 |
+| MG | 316070 | SANTOS DUMONT | MUNICIPAL | 5.380.227,72 |
+| MG | 316100 | SÃO DOMINGOS DO PRATA | MUNICIPAL | 1.451.325,34 |
+| MG | 316105 | SÃO FÉLIX DE MINAS | MUNICIPAL | 704.586,91 |
+| MG | 316110 | SÃO FRANCISCO | MUNICIPAL | 339.660,00 |
+| MG | 316140 | SÃO FRANCISCO DO GLÓRIA | MUNICIPAL | 339.660,00 |
+| MG | 316190 | SÃO GONÇALO DO RIO ABAIXO | MUNICIPAL | 339.600,00 |
+| MG | 316200 | SÃO GONÇALO DO SAPUCAÍ | MUNICIPAL | 339.660,00 |
+| MG | 316210 | SÃO GOTARDO | MUNICIPAL | 1.830.712,90 |
+| MG | 316240 | SÃO JOÃO DA PONTE | MUNICIPAL | 339.660,00 |
+| MG | 316250 | SÃO JOÃO DEL REI | MUNICIPAL | 25.669.521,66 |
+| MG | 316280 | SÃO JOÃO EVANGELISTA | MUNICIPAL | 339.660,00 |
+| MG | 316290 | SÃO JOÃO NEPOMUCENO | MUNICIPAL | 2.529.355,00 |
+| MG | 316292 | SÃO JOAQUIM DE BICAS | MUNICIPAL | 2.388.630,00 |
+| MG | 316370 | SÃO LOURENÇO | MUNICIPAL | 22.307.151,33 |
+| MG | 316380 | SÃO MIGUEL DO ANTA | MUNICIPAL | 339.660,00 |
+| MG | 316470 | SÃO SEBASTIÃO DO PARAÍSO | MUNICIPAL | 38.099.093,29 |
+| MG | 316530 | SÃO VICENTE DE MINAS | MUNICIPAL | 339.660,00 |
+| MG | 316553 | SARZEDO | MUNICIPAL | 925.188,00 |
+| MG | 316570 | SENADOR FIRMINO | MUNICIPAL | 339.660,00 |
+| MG | 316690 | SERRANIA | MUNICIPAL | 164.186,85 |
+| MG | 316720 | SETE LAGOAS | MUNICIPAL | 50.064.666,46 |
+| MG | 316760 | SIMONÉSIA | MUNICIPAL | 339.660,00 |
+| MG | 316800 | TAIOBEIRAS | MUNICIPAL | 12.304.447,65 |
+| MG | 316860 | TEÓFILO OTONI | MUNICIPAL | 65.195.817,70 |
+| MG | 316870 | TIMÓTEO | MUNICIPAL | 2.880,00 |
+| MG | 316920 | TOMBOS | MUNICIPAL | 741.615,63 |
+| MG | 316930 | TRÊS CORAÇÕES | MUNICIPAL | 874.395,00 |
+| MG | 316935 | TRÊS MARIAS | MUNICIPAL | 2.157.681,69 |
+| MG | 316940 | TRÊS PONTAS | MUNICIPAL | 10.929.399,99 |
+| MG | 316960 | TUPACIGUARA | MUNICIPAL | 339.660,00 |
+| MG | 316970 | TURMALINA | MUNICIPAL | 339.660,00 |
+| MG | 316990 | UBÁ | MUNICIPAL | 2.017.035,00 |
+| MG | 317010 | UBERABA | MUNICIPAL | 131.855.225,35 |
+| MG | 317020 | UBERLÂNDIA | MUNICIPAL | 229.042.409,45 |
+| MG | 317040 | UNAÍ | MUNICIPAL | 339.660,00 |
+| MG | 317052 | URUCUIA | MUNICIPAL | 692.174,60 |
+| MG | 317070 | VARGINHA | MUNICIPAL | 63.190.550,02 |
+| MG | 317080 | VÁRZEA DA PALMA | MUNICIPAL | 1.940.079,35 |
+| MG | 317090 | VARZELÂNDIA | MUNICIPAL | 339.660,00 |
+| MG | 317100 | VAZANTE | MUNICIPAL | 1.048.539,54 |
+| MG | 317120 | VESPASIANO | MUNICIPAL | 12.059.526,38 |
+| MG | 317130 | VIÇOSA | MUNICIPAL | 21.598.288,10 |
+| MG | 317150 | MATHIAS LOBATO | MUNICIPAL | 7.764,63 |
+| MG | 317160 | VIRGEM DA LAPA | MUNICIPAL | 1.041.909,06 |
+| MG | 317200 | VISCONDE DO RIO BRANCO | MUNICIPAL | 339.660,00 |
+| MS | 500000 | MATO GROSSO DO SUL | TOTAL UF | 658.772.875,01 |
+| MS | 500000 | MATO GROSSO DO SUL | ESTADUAL | 138.965.055,20 |
+| MS | 500020 | ÁGUA CLARA | MUNICIPAL | 65.966,00 |
+| MS | 500025 | ALCINÓPOLIS | MUNICIPAL | 52.906,60 |
+| MS | 500060 | AMAMBAI | MUNICIPAL | 2.334.652,20 |
+| MS | 500070 | ANASTÁCIO | MUNICIPAL | 204.755,00 |
+| MS | 500080 | ANAURILÂNDIA | MUNICIPAL | 63.759,99 |
+| MS | 500085 | ANGÉLICA | MUNICIPAL | 37.470,00 |
+| MS | 500090 | ANTÔNIO JOÃO | MUNICIPAL | 80.193,31 |
+| MS | 500100 | APARECIDA DO TABOADO | MUNICIPAL | 1.472.303,53 |
+| MS | 500110 | AQUIDAUANA | MUNICIPAL | 13.271.658,55 |
+| MS | 500124 | ARAL MOREIRA | MUNICIPAL | 118.918,00 |
+| MS | 500150 | BANDEIRANTES | MUNICIPAL | 208.204,37 |
+| MS | 500190 | BATAGUASSU | MUNICIPAL | 219.497,35 |
+| MS | 500200 | BATAYPORÃ | MUNICIPAL | 99.667,00 |
+| MS | 500210 | BELA VISTA | MUNICIPAL | 495.683,34 |
+| MS | 500215 | BODOQUENA | MUNICIPAL | 68.439,62 |
+| MS | 500220 | BONITO | MUNICIPAL | 461.672,25 |
+| MS | 500230 | BRASILÂNDIA | MUNICIPAL | 99.590,32 |
+| MS | 500240 | CAARAPÓ | MUNICIPAL | 212.519,75 |
+| MS | 500260 | CAMAPUÃ | MUNICIPAL | 734.972,92 |
+| MS | 500270 | CAMPO GRANDE | MUNICIPAL | 314.767.179,25 |
+| MS | 500280 | CARACOL | MUNICIPAL | 3.566,17 |
+| MS | 500290 | CASSILÂNDIA | MUNICIPAL | 1.886.174,28 |
+| MS | 500295 | CHAPADÃO DO SUL | MUNICIPAL | 762.573,07 |
+| MS | 500310 | CORGUINHO | MUNICIPAL | 331,86 |
+| MS | 500315 | CORONEL SAPUCAIA | MUNICIPAL | 15.000,00 |
+| MS | 500320 | CORUMBÁ | MUNICIPAL | 24.610.875,89 |
+| MS | 500325 | COSTA RICA | MUNICIPAL | 1.456.539,96 |
+| MS | 500330 | COXIM | MUNICIPAL | 4.890.714,97 |
+| MS | 500345 | DEODÁPOLIS | MUNICIPAL | 30.910,00 |
+| MS | 500348 | DOIS IRMÃOS DO BURITI | MUNICIPAL | 9.395,12 |
+| MS | 500350 | DOURADINA | MUNICIPAL | 26.320,39 |
+| MS | 500370 | DOURADOS | MUNICIPAL | 77.103.471,87 |
+| MS | 500375 | ELDORADO | MUNICIPAL | 96.000,00 |
+| MS | 500380 | FÁTIMA DO SUL | MUNICIPAL | 969.859,43 |
+| MS | 500390 | FIGUEIRÃO | MUNICIPAL | 28.776,31 |
+| MS | 500400 | GLÓRIA DE DOURADOS | MUNICIPAL | 67.961,72 |
+| MS | 500410 | GUIA LOPES DA LAGUNA | MUNICIPAL | 68.962,02 |
+| MS | 500430 | IGUATEMI | MUNICIPAL | 220.933,00 |
+| MS | 500440 | INOCÊNCIA | MUNICIPAL | 12.128,99 |
+| MS | 500450 | ITAPORÃ | MUNICIPAL | 185.494,62 |
+| MS | 500460 | ITAQUIRAÍ | MUNICIPAL | 43.796,00 |
+| MS | 500470 | IVINHEMA | MUNICIPAL | 1.483.872,55 |
+| MS | 500480 | JAPORÃ | MUNICIPAL | 14.501,00 |
+| MS | 500490 | JARAGUARI | MUNICIPAL | 25.280,89 |
+| MS | 500500 | JARDIM | MUNICIPAL | 2.228.824,82 |
+| MS | 500510 | JATEÍ | MUNICIPAL | 30.860,76 |
+| MS | 500520 | LADÁRIO | MUNICIPAL | 201.366,38 |
+| MS | 500525 | LAGUNA CARAPÃ | MUNICIPAL | 18.790,00 |
+| MS | 500540 | MARACAJU | MUNICIPAL | 1.777.373,54 |
+| MS | 500560 | MIRANDA | MUNICIPAL | 151.228,63 |
+| MS | 500568 | MUNDO NOVO | MUNICIPAL | 130.434,58 |
+| MS | 500570 | NAVIRAÍ | MUNICIPAL | 6.929.486,74 |
+| MS | 500580 | NIOAQUE | MUNICIPAL | 221.729,93 |
+| MS | 500600 | NOVA ALVORADA DO SUL | MUNICIPAL | 88.811,90 |
+| MS | 500620 | NOVA ANDRADINA | MUNICIPAL | 5.600.515,25 |
+| MS | 500625 | NOVO HORIZONTE DO SUL | MUNICIPAL | 13.000,00 |
+| MS | 500630 | PARANAÍBA | MUNICIPAL | 7.614.060,98 |
+| MS | 500635 | PARANHOS | MUNICIPAL | 16.171,00 |
+| MS | 500640 | PEDRO GOMES | MUNICIPAL | 53.635,80 |
+| MS | 500660 | PONTA PORÃ | MUNICIPAL | 3.064.909,65 |
+| MS | 500690 | PORTO MURTINHO | MUNICIPAL | 37.860,68 |
+| MS | 500710 | RIBAS DO RIO PARDO | MUNICIPAL | 378.720,00 |
+| MS | 500720 | RIO BRILHANTE | MUNICIPAL | 1.590.295,44 |
+| MS | 500730 | RIO NEGRO | MUNICIPAL | 59.510,03 |
+| MS | 500740 | RIO VERDE DE MATO GROSSO | MUNICIPAL | 708.138,70 |
+| MS | 500750 | ROCHEDO | MUNICIPAL | 56.947,59 |
+| MS | 500755 | SANTA RITA DO PARDO | MUNICIPAL | 14.428,00 |
+| MS | 500769 | SÃO GABRIEL DO OESTE | MUNICIPAL | 4.468.842,67 |
+| MS | 500770 | SETE QUEDAS | MUNICIPAL | 12.769,00 |
+| MS | 500780 | SELVÍRIA | MUNICIPAL | 234.651,88 |
+| MS | 500790 | SIDROLÂNDIA | MUNICIPAL | 4.505.591,99 |
+| MS | 500793 | SONORA | MUNICIPAL | 25.342,77 |
+| MS | 500795 | TACURU | MUNICIPAL | 19.827,90 |
+| MS | 500797 | TAQUARUSSU | MUNICIPAL | 20.919,00 |
+| MS | 500800 | TERENOS | MUNICIPAL | 560.946,74 |
+| MS | 500830 | TRÊS LAGOAS | MUNICIPAL | 29.808.750,29 |
+| MS | 500840 | VICENTINA | MUNICIPAL | 79.627,71 |
+| MT | 510000 | MATO GROSSO | TOTAL UF | 632.272.279,15 |
+| MT | 510000 | MATO GROSSO | ESTADUAL | 176.856.791,76 |
+| MT | 510010 | ACORIZAL | MUNICIPAL | 126.587,82 |
+| MT | 510020 | ÁGUA BOA | MUNICIPAL | 2.246.852,37 |
+| MT | 510025 | ALTA FLORESTA | MUNICIPAL | 2.021.474,10 |
+| MT | 510030 | ALTO ARAGUAIA | MUNICIPAL | 623.517,01 |
+| MT | 510035 | ALTO BOA VISTA | MUNICIPAL | 120.128,06 |
+| MT | 510040 | ALTO GARÇAS | MUNICIPAL | 161.308,02 |
+| MT | 510050 | ALTO PARAGUAI | MUNICIPAL | 157.753,47 |
+| MT | 510060 | ALTO TAQUARI | MUNICIPAL | 247.672,30 |
+| MT | 510080 | APIACÁS | MUNICIPAL | 399.039,89 |
+| MT | 510100 | ARAGUAIANA | MUNICIPAL | 22.103,15 |
+| MT | 510120 | ARAGUAINHA | MUNICIPAL | 11.571,53 |
+| MT | 510125 | ARAPUTANGA | MUNICIPAL | 656.439,12 |
+| MT | 510130 | ARENÁPOLIS | MUNICIPAL | 448.597,06 |
+| MT | 510140 | ARIPUANÃ | MUNICIPAL | 1.111.706,95 |
+| MT | 510160 | BARÃO DE MELGAÇO | MUNICIPAL | 101.396,18 |
+| MT | 510170 | BARRA DO BUGRES | MUNICIPAL | 2.978.884,36 |
+| MT | 510180 | BARRA DO GARÇAS | MUNICIPAL | 8.771.764,52 |
+| MT | 510185 | BOM JESUS DO ARAGUAIA | MUNICIPAL | 98.767,03 |
+| MT | 510190 | BRASNORTE | MUNICIPAL | 1.043.435,52 |
+| MT | 510250 | CÁCERES | MUNICIPAL | 4.012.687,45 |
+| MT | 510260 | CAMPINÁPOLIS | MUNICIPAL | 1.085.214,05 |
+| MT | 510263 | CAMPO NOVO DO PARECIS | MUNICIPAL | 2.481.225,90 |
+| MT | 510267 | CAMPO VERDE | MUNICIPAL | 2.483.916,62 |
+| MT | 510268 | CAMPOS DE JÚLIO | MUNICIPAL | 183.402,60 |
+| MT | 510269 | CANABRAVA DO NORTE | MUNICIPAL | 139.268,27 |
+| MT | 510270 | CANARANA | MUNICIPAL | 959.995,25 |
+| MT | 510279 | CARLINDA | MUNICIPAL | 321.179,22 |
+| MT | 510285 | CASTANHEIRA | MUNICIPAL | 185.602,05 |
+| MT | 510300 | CHAPADA DOS GUIMARÃES | MUNICIPAL | 577.443,25 |
+| MT | 510305 | CLÁUDIA | MUNICIPAL | 491.616,92 |
+| MT | 510310 | COCALINHO | MUNICIPAL | 266.567,61 |
+| MT | 510320 | COLÍDER | MUNICIPAL | 1.416.069,35 |
+| MT | 510325 | COLNIZA | MUNICIPAL | 1.593.594,60 |
+| MT | 510330 | COMODORO | MUNICIPAL | 1.124.499,79 |
+| MT | 510335 | CONFRESA | MUNICIPAL | 2.345.973,14 |
+| MT | 510336 | CONQUISTA D'OESTE | MUNICIPAL | 54.300,83 |
+| MT | 510337 | COTRIGUAÇU | MUNICIPAL | 961.238,15 |
+| MT | 510340 | CUIABÁ | MUNICIPAL | 249.401.079,62 |
 
-<table><tr></tr><tr><td><p>MT</p></td><td><p>510343</p></td><td><p>CURVELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>17.152,24</p></td></tr><tr><td><p>MT</p></td><td><p>510345</p></td><td><p>DENISE</p></td><td><p>MUNICIPAL</p></td><td><p>466.206,64</p></td></tr><tr><td><p>MT</p></td><td><p>510350</p></td><td><p>DIAMANTINO</p></td><td><p>MUNICIPAL</p></td><td><p>2.172.207,54</p></td></tr><tr><td><p>MT</p></td><td><p>510360</p></td><td><p>DOM AQUINO</p></td><td><p>MUNICIPAL</p></td><td><p>301.338,43</p></td></tr><tr><td><p>MT</p></td><td><p>510370</p></td><td><p>FELIZ NATAL</p></td><td><p>MUNICIPAL</p></td><td><p>261.189,73</p></td></tr><tr><td><p>MT</p></td><td><p>510380</p></td><td><p>FIGUEIRÓPOLIS D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>67.130,28</p></td></tr><tr><td><p>MT</p></td><td><p>510385</p></td><td><p>GAÚCHA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>197.282,59</p></td></tr><tr><td><p>MT</p></td><td><p>510390</p></td><td><p>GENERAL CARNEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>118.151,86</p></td></tr><tr><td><p>MT</p></td><td><p>510395</p></td><td><p>GLÓRIA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>42.468,35</p></td></tr><tr><td><p>MT</p></td><td><p>510410</p></td><td><p>GUARANTÃ DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>2.172.736,35</p></td></tr><tr><td><p>MT</p></td><td><p>510420</p></td><td><p>GUIRATINGA</p></td><td><p>MUNICIPAL</p></td><td><p>982.774,93</p></td></tr><tr><td><p>MT</p></td><td><p>510450</p></td><td><p>INDIAVAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>9.204,63</p></td></tr><tr><td><p>MT</p></td><td><p>510452</p></td><td><p>IPIRANGA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>95.340,94</p></td></tr><tr><td><p>MT</p></td><td><p>510454</p></td><td><p>ITANHANGÁ</p></td><td><p>MUNICIPAL</p></td><td><p>87.664,86</p></td></tr><tr><td><p>MT</p></td><td><p>510455</p></td><td><p>ITAÚBA</p></td><td><p>MUNICIPAL</p></td><td><p>336.529,22</p></td></tr><tr><td><p>MT</p></td><td><p>510460</p></td><td><p>ITIQUIRA</p></td><td><p>MUNICIPAL</p></td><td><p>466.678,03</p></td></tr><tr><td><p>MT</p></td><td><p>510480</p></td><td><p>JACIARA</p></td><td><p>MUNICIPAL</p></td><td><p>1.940.242,95</p></td></tr><tr><td><p>MT</p></td><td><p>510490</p></td><td><p>JANGADA</p></td><td><p>MUNICIPAL</p></td><td><p>101.604,94</p></td></tr><tr><td><p>MT</p></td><td><p>510500</p></td><td><p>JAURU</p></td><td><p>MUNICIPAL</p></td><td><p>525.254,90</p></td></tr><tr><td><p>MT</p></td><td><p>510510</p></td><td><p>JUARA</p></td><td><p>MUNICIPAL</p></td><td><p>2.584.409,08</p></td></tr><tr><td><p>MT</p></td><td><p>510515</p></td><td><p>JUÍNA</p></td><td><p>MUNICIPAL</p></td><td><p>6.104.867,58</p></td></tr><tr><td><p>MT</p></td><td><p>510517</p></td><td><p>JURUENA</p></td><td><p>MUNICIPAL</p></td><td><p>418.198,11</p></td></tr><tr><td><p>MT</p></td><td><p>510520</p></td><td><p>JUSCIMEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>321.716,98</p></td></tr><tr><td><p>MT</p></td><td><p>510523</p></td><td><p>LAMBARI D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>69.646,13</p></td></tr><tr><td><p>MT</p></td><td><p>510525</p></td><td><p>LUCAS DO RIO VERDE</p></td><td><p>MUNICIPAL</p></td><td><p>2.001.818,04</p></td></tr><tr><td><p>MT</p></td><td><p>510530</p></td><td><p>LUCIARA</p></td><td><p>MUNICIPAL</p></td><td><p>43.798,46</p></td></tr><tr><td><p>MT</p></td><td><p>510550</p></td><td><p>VILA BELA DA SANTÍSSIMA TRINDADE</p></td><td><p>MUNICIPAL</p></td><td><p>619.495,84</p></td></tr><tr><td><p>MT</p></td><td><p>510558</p></td><td><p>MARCELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>637.395,80</p></td></tr><tr><td><p>MT</p></td><td><p>510560</p></td><td><p>MATUPÁ</p></td><td><p>MUNICIPAL</p></td><td><p>660.236,78</p></td></tr><tr><td><p>MT</p></td><td><p>510562</p></td><td><p>MIRASSOL D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.554.631,58</p></td></tr><tr><td><p>MT</p></td><td><p>510590</p></td><td><p>NOBRES</p></td><td><p>MUNICIPAL</p></td><td><p>822.942,69</p></td></tr><tr><td><p>MT</p></td><td><p>510600</p></td><td><p>NORTELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>522.459,99</p></td></tr><tr><td><p>MT</p></td><td><p>510610</p></td><td><p>NOSSA SENHORA DO LIVRAMENTO</p></td><td><p>MUNICIPAL</p></td><td><p>389.215,73</p></td></tr><tr><td><p>MT</p></td><td><p>510615</p></td><td><p>NOVA BANDEIRANTES</p></td><td><p>MUNICIPAL</p></td><td><p>399.677,34</p></td></tr><tr><td><p>MT</p></td><td><p>510617</p></td><td><p>NOVA NAZARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>58.851,79</p></td></tr><tr><td><p>MT</p></td><td><p>510618</p></td><td><p>NOVA LACERDA</p></td><td><p>MUNICIPAL</p></td><td><p>100.729,94</p></td></tr><tr><td><p>MT</p></td><td><p>510619</p></td><td><p>NOVA SANTA HELENA</p></td><td><p>MUNICIPAL</p></td><td><p>59.761,67</p></td></tr><tr><td><p>MT</p></td><td><p>510620</p></td><td><p>NOVA BRASILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>67.738,45</p></td></tr><tr><td><p>MT</p></td><td><p>510621</p></td><td><p>NOVA CANAÃ DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>413.117,62</p></td></tr><tr><td><p>MT</p></td><td><p>510622</p></td><td><p>NOVA MUTUM</p></td><td><p>MUNICIPAL</p></td><td><p>1.343.499,96</p></td></tr><tr><td><p>MT</p></td><td><p>510623</p></td><td><p>NOVA OLÍMPIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.095.826,32</p></td></tr><tr><td><p>MT</p></td><td><p>510624</p></td><td><p>NOVA UBIRATÃ</p></td><td><p>MUNICIPAL</p></td><td><p>205.055,91</p></td></tr><tr><td><p>MT</p></td><td><p>510625</p></td><td><p>NOVA XAVANTINA</p></td><td><p>MUNICIPAL</p></td><td><p>1.173.795,74</p></td></tr><tr><td><p>MT</p></td><td><p>510626</p></td><td><p>NOVO MUNDO</p></td><td><p>MUNICIPAL</p></td><td><p>231.118,50</p></td></tr><tr><td><p>MT</p></td><td><p>510627</p></td><td><p>NOVO HORIZONTE DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>185.054,85</p></td></tr><tr><td><p>MT</p></td><td><p>510628</p></td><td><p>NOVO SÃO JOAQUIM</p></td><td><p>MUNICIPAL</p></td><td><p>347.106,99</p></td></tr><tr><td><p>MT</p></td><td><p>510629</p></td><td><p>PARANAÍTA</p></td><td><p>MUNICIPAL</p></td><td><p>600.000,53</p></td></tr><tr><td><p>MT</p></td><td><p>510630</p></td><td><p>PARANATINGA</p></td><td><p>MUNICIPAL</p></td><td><p>934.941,80</p></td></tr><tr><td><p>MT</p></td><td><p>510631</p></td><td><p>NOVO SANTO ANTÔNIO</p></td><td><p>MUNICIPAL</p></td><td><p>47.592,96</p></td></tr><tr><td><p>MT</p></td><td><p>510637</p></td><td><p>PEDRA PRETA</p></td><td><p>MUNICIPAL</p></td><td><p>369.727,43</p></td></tr><tr><td><p>MT</p></td><td><p>510642</p></td><td><p>PEIXOTO DE AZEVEDO</p></td><td><p>MUNICIPAL</p></td><td><p>2.858.372,79</p></td></tr><tr><td><p>MT</p></td><td><p>510645</p></td><td><p>PLANALTO DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>27.019,54</p></td></tr><tr><td><p>MT</p></td><td><p>510650</p></td><td><p>POCONÉ</p></td><td><p>MUNICIPAL</p></td><td><p>2.480.524,66</p></td></tr><tr><td><p>MT</p></td><td><p>510665</p></td><td><p>PONTAL DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>83.800,57</p></td></tr><tr><td><p>MT</p></td><td><p>510670</p></td><td><p>PONTE BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>87.865,51</p></td></tr><tr><td><p>MT</p></td><td><p>510675</p></td><td><p>PONTES E LACERDA</p></td><td><p>MUNICIPAL</p></td><td><p>2.614.936,22</p></td></tr><tr><td><p>MT</p></td><td><p>510677</p></td><td><p>PORTO ALEGRE DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>276.790,17</p></td></tr><tr><td><p>MT</p></td><td><p>510680</p></td><td><p>PORTO DOS GAÚCHOS</p></td><td><p>MUNICIPAL</p></td><td><p>281.296,54</p></td></tr><tr><td><p>MT</p></td><td><p>510682</p></td><td><p>PORTO ESPERIDIÃO</p></td><td><p>MUNICIPAL</p></td><td><p>155.852,90</p></td></tr><tr><td><p>MT</p></td><td><p>510685</p></td><td><p>PORTO ESTRELA</p></td><td><p>MUNICIPAL</p></td><td><p>46.120,40</p></td></tr><tr><td><p>MT</p></td><td><p>510700</p></td><td><p>POXORÉO</p></td><td><p>MUNICIPAL</p></td><td><p>1.443.703,06</p></td></tr><tr><td><p>MT</p></td><td><p>510704</p></td><td><p>PRIMAVERA DO LESTE</p></td><td><p>MUNICIPAL</p></td><td><p>8.525.946,01</p></td></tr><tr><td><p>MT</p></td><td><p>510706</p></td><td><p>QUERÊNCIA</p></td><td><p>MUNICIPAL</p></td><td><p>654.712,86</p></td></tr><tr><td><p>MT</p></td><td><p>510710</p></td><td><p>SÃO JOSÉ DOS QUATRO MARCOS</p></td><td><p>MUNICIPAL</p></td><td><p>1.189.570,58</p></td></tr><tr><td><p>MT</p></td><td><p>510715</p></td><td><p>RESERVA DO CABAÇAL</p></td><td><p>MUNICIPAL</p></td><td><p>49.516,84</p></td></tr><tr><td><p>MT</p></td><td><p>510718</p></td><td><p>RIBEIRÃO CASCALHEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>451.050,68</p></td></tr><tr><td><p>MT</p></td><td><p>510719</p></td><td><p>RIBEIRÃOZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>119.385,40</p></td></tr><tr><td><p>MT</p></td><td><p>510720</p></td><td><p>RIO BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>238.152,49</p></td></tr><tr><td><p>MT</p></td><td><p>510724</p></td><td><p>SANTA CARMEM</p></td><td><p>MUNICIPAL</p></td><td><p>97.316,49</p></td></tr><tr><td><p>MT</p></td><td><p>510726</p></td><td><p>SANTO AFONSO</p></td><td><p>MUNICIPAL</p></td><td><p>60.421,69</p></td></tr><tr><td><p>MT</p></td><td><p>510729</p></td><td><p>SÃO JOSÉ DO POVO</p></td><td><p>MUNICIPAL</p></td><td><p>37.401,48</p></td></tr><tr><td><p>MT</p></td><td><p>510730</p></td><td><p>SÃO JOSÉ DO RIO CLARO</p></td><td><p>MUNICIPAL</p></td><td><p>1.045.182,09</p></td></tr><tr><td><p>MT</p></td><td><p>510735</p></td><td><p>SÃO JOSÉ DO XINGU</p></td><td><p>MUNICIPAL</p></td><td><p>208.803,41</p></td></tr><tr><td><p>MT</p></td><td><p>510740</p></td><td><p>SÃO PEDRO DA CIPA</p></td><td><p>MUNICIPAL</p></td><td><p>61.791,77</p></td></tr><tr><td><p>MT</p></td><td><p>510757</p></td><td><p>RONDOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>75.578,18</p></td></tr><tr><td><p>MT</p></td><td><p>510760</p></td><td><p>RONDONÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>42.911.371,09</p></td></tr><tr><td><p>MT</p></td><td><p>510770</p></td><td><p>ROSÁRIO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.114.854,99</p></td></tr><tr><td><p>MT</p></td><td><p>510774</p></td><td><p>SANTA CRUZ DO XINGU</p></td><td><p>MUNICIPAL</p></td><td><p>44.127,02</p></td></tr><tr><td><p>MT</p></td><td><p>510775</p></td><td><p>SALTO DO CÉU</p></td><td><p>MUNICIPAL</p></td><td><p>156.054,28</p></td></tr><tr><td><p>MT</p></td><td><p>510776</p></td><td><p>SANTA RITA DO TRIVELATO</p></td><td><p>MUNICIPAL</p></td><td><p>55.372,52</p></td></tr><tr><td><p>MT</p></td><td><p>510777</p></td><td><p>SANTA TEREZINHA</p></td><td><p>MUNICIPAL</p></td><td><p>309.214,85</p></td></tr><tr><td><p>MT</p></td><td><p>510779</p></td><td><p>SANTO ANTÔNIO DO LESTE</p></td><td><p>MUNICIPAL</p></td><td><p>49.456,99</p></td></tr><tr><td><p>MT</p></td><td><p>510780</p></td><td><p>SANTO ANTÔNIO DO LEVERGER</p></td><td><p>MUNICIPAL</p></td><td><p>527.197,83</p></td></tr><tr><td><p>MT</p></td><td><p>510785</p></td><td><p>SÃO FÉLIX DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.152.929,23</p></td></tr><tr><td><p>MT</p></td><td><p>510787</p></td><td><p>SAPEZAL</p></td><td><p>MUNICIPAL</p></td><td><p>722.899,86</p></td></tr><tr><td><p>MT</p></td><td><p>510788</p></td><td><p>SERRA NOVA DOURADA</p></td><td><p>MUNICIPAL</p></td><td><p>63.489,67</p></td></tr><tr><td><p>MT</p></td><td><p>510790</p></td><td><p>SINOP</p></td><td><p>MUNICIPAL</p></td><td><p>8.034.086,54</p></td></tr><tr><td><p>MT</p></td><td><p>510792</p></td><td><p>SORRISO</p></td><td><p>MUNICIPAL</p></td><td><p>4.055.132,85</p></td></tr><tr><td><p>MT</p></td><td><p>510794</p></td><td><p>TABAPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>644.854,15</p></td></tr><tr><td><p>MT</p></td><td><p>510795</p></td><td><p>TANGARÁ DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>8.894.672,07</p></td></tr><tr><td><p>MT</p></td><td><p>510800</p></td><td><p>TAPURAH</p></td><td><p>MUNICIPAL</p></td><td><p>536.972,82</p></td></tr><tr><td><p>MT</p></td><td><p>510805</p></td><td><p>TERRA NOVA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>633.271,48</p></td></tr><tr><td><p>MT</p></td><td><p>510810</p></td><td><p>TESOURO</p></td><td><p>MUNICIPAL</p></td><td><p>79.279,83</p></td></tr><tr><td><p>MT</p></td><td><p>510820</p></td><td><p>TORIXORÉU</p></td><td><p>MUNICIPAL</p></td><td><p>280.059,26</p></td></tr><tr><td><p>MT</p></td><td><p>510830</p></td><td><p>UNIÃO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>93.778,81</p></td></tr><tr><td><p>MT</p></td><td><p>510835</p></td><td><p>VALE DE SÃO DOMINGOS</p></td><td><p>MUNICIPAL</p></td><td><p>46.348,80</p></td></tr><tr><td><p>MT</p></td><td><p>510840</p></td><td><p>VÁRZEA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>33.885.453,35</p></td></tr><tr><td><p>MT</p></td><td><p>510850</p></td><td><p>VERA</p></td><td><p>MUNICIPAL</p></td><td><p>220.029,65</p></td></tr><tr><td><p>MT</p></td><td><p>510860</p></td><td><p>VILA RICA</p></td><td><p>MUNICIPAL</p></td><td><p>1.002.572,97</p></td></tr><tr><td><p>MT</p></td><td><p>510880</p></td><td><p>NOVA GUARITA</p></td><td><p>MUNICIPAL</p></td><td><p>132.891,35</p></td></tr><tr><td><p>MT</p></td><td><p>510885</p></td><td><p>NOVA MARILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>60.854,40</p></td></tr><tr><td><p>MT</p></td><td><p>510890</p></td><td><p>NOVA MARINGÁ</p></td><td><p>MUNICIPAL</p></td><td><p>130.565,45</p></td></tr><tr><td><p>MT</p></td><td><p>510895</p></td><td><p>NOVA MONTE VERDE</p></td><td><p>MUNICIPAL</p></td><td><p>227.119,82</p></td></tr><tr><td><p>PA</p></td><td><p>150000</p></td><td><p>PARÁ</p></td><td><p>TOTAL UF</p></td><td><p>1.171.430.432,19</p></td></tr><tr><td><p>PA</p></td><td><p>150000</p></td><td><p>PARÁ</p></td><td><p>ESTADUAL</p></td><td><p>331.980.380,04</p></td></tr><tr><td><p>PA</p></td><td><p>150010</p></td><td><p>ABAETETUBA</p></td><td><p>MUNICIPAL</p></td><td><p>11.616.936,36</p></td></tr><tr><td><p>PA</p></td><td><p>150013</p></td><td><p>ABEL FIGUEIREDO</p></td><td><p>MUNICIPAL</p></td><td><p>779.814,49</p></td></tr><tr><td><p>PA</p></td><td><p>150020</p></td><td><p>ACARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2.765.590,92</p></td></tr><tr><td><p>PA</p></td><td><p>150034</p></td><td><p>ÁGUA AZUL DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>2.276.948,94</p></td></tr><tr><td><p>PA</p></td><td><p>150040</p></td><td><p>ALENQUER</p></td><td><p>MUNICIPAL</p></td><td><p>790.042,31</p></td></tr><tr><td><p>PA</p></td><td><p>150050</p></td><td><p>ALMEIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>3.320.332,61</p></td></tr><tr><td><p>PA</p></td><td><p>150060</p></td><td><p>ALTAMIRA</p></td><td><p>MUNICIPAL</p></td><td><p>4.396.214,30</p></td></tr><tr><td><p>PA</p></td><td><p>150080</p></td><td><p>ANANINDEUA</p></td><td><p>MUNICIPAL</p></td><td><p>88.988.418,53</p></td></tr><tr><td><p>PA</p></td><td><p>150085</p></td><td><p>ANAPU</p></td><td><p>MUNICIPAL</p></td><td><p>1.201.660,06</p></td></tr><tr><td><p>PA</p></td><td><p>150095</p></td><td><p>AURORA DO PARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1.590.364,13</p></td></tr><tr><td><p>PA</p></td><td><p>150120</p></td><td><p>BAIÃO</p></td><td><p>MUNICIPAL</p></td><td><p>2.390.281,82</p></td></tr><tr><td><p>PA</p></td><td><p>150125</p></td><td><p>BANNACH</p></td><td><p>MUNICIPAL</p></td><td><p>943.232,26</p></td></tr><tr><td><p>PA</p></td><td><p>150130</p></td><td><p>BARCARENA</p></td><td><p>MUNICIPAL</p></td><td><p>8.942.249,63</p></td></tr><tr><td><p>PA</p></td><td><p>150140</p></td><td><p>BELÉM</p></td><td><p>MUNICIPAL</p></td><td><p>295.776.039,97</p></td></tr><tr><td><p>PA</p></td><td><p>150145</p></td><td><p>BELTERRA</p></td><td><p>MUNICIPAL</p></td><td><p>852.724,37</p></td></tr><tr><td><p>PA</p></td><td><p>150150</p></td><td><p>BENEVIDES</p></td><td><p>MUNICIPAL</p></td><td><p>3.389.351,95</p></td></tr><tr><td><p>PA</p></td><td><p>150157</p></td><td><p>BOM JESUS DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>1.128.639,59</p></td></tr><tr><td><p>PA</p></td><td><p>150160</p></td><td><p>BONITO</p></td><td><p>MUNICIPAL</p></td><td><p>226.144,18</p></td></tr><tr><td><p>PA</p></td><td><p>150170</p></td><td><p>BRAGANÇA</p></td><td><p>MUNICIPAL</p></td><td><p>1.679.745,00</p></td></tr><tr><td><p>PA</p></td><td><p>150172</p></td><td><p>BRASIL NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>2.212.714,49</p></td></tr><tr><td><p>PA</p></td><td><p>150175</p></td><td><p>BREJO GRANDE DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>757.440,36</p></td></tr><tr><td><p>PA</p></td><td><p>150178</p></td><td><p>BREU BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>5.151.149,78</p></td></tr><tr><td><p>PA</p></td><td><p>150180</p></td><td><p>BREVES</p></td><td><p>MUNICIPAL</p></td><td><p>9.401.712,81</p></td></tr><tr><td><p>PA</p></td><td><p>150190</p></td><td><p>BUJARU</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>PA</p></td><td><p>150210</p></td><td><p>CAMETÁ</p></td><td><p>MUNICIPAL</p></td><td><p>11.037.027,44</p></td></tr><tr><td><p>PA</p></td><td><p>150215</p></td><td><p>CANAÃ DOS CARAJÁS</p></td><td><p>MUNICIPAL</p></td><td><p>1.932.350,48</p></td></tr><tr><td><p>PA</p></td><td><p>150220</p></td><td><p>CAPANEMA</p></td><td><p>MUNICIPAL</p></td><td><p>14.517.160,17</p></td></tr><tr><td><p>PA</p></td><td><p>150230</p></td><td><p>CAPITÃO POÇO</p></td><td><p>MUNICIPAL</p></td><td><p>3.425.847,78</p></td></tr><tr><td><p>PA</p></td><td><p>150240</p></td><td><p>CASTANHAL</p></td><td><p>MUNICIPAL</p></td><td><p>37.815.464,66</p></td></tr><tr><td><p>PA</p></td><td><p>150250</p></td><td><p>CHAVES</p></td><td><p>MUNICIPAL</p></td><td><p>721.978,38</p></td></tr><tr><td><p>PA</p></td><td><p>150260</p></td><td><p>COLARES</p></td><td><p>MUNICIPAL</p></td><td><p>841.022,75</p></td></tr><tr><td><p>PA</p></td><td><p>150270</p></td><td><p>CONCEIÇÃO DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>5.720.458,33</p></td></tr><tr><td><p>PA</p></td><td><p>150275</p></td><td><p>CONCÓRDIA DO PARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1.307.794,62</p></td></tr><tr><td><p>PA</p></td><td><p>150276</p></td><td><p>CUMARU DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.173.677,01</p></td></tr><tr><td><p>PA</p></td><td><p>150277</p></td><td><p>CURIONÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>1.234.932,82</p></td></tr><tr><td><p>PA</p></td><td><p>150280</p></td><td><p>CURRALINHO</p></td><td><p>MUNICIPAL</p></td><td><p>1.862.049,87</p></td></tr><tr><td><p>PA</p></td><td><p>150290</p></td><td><p>CURUÇÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2.416.198,59</p></td></tr><tr><td><p>PA</p></td><td><p>150293</p></td><td><p>DOM ELISEU</p></td><td><p>MUNICIPAL</p></td><td><p>3.446.282,98</p></td></tr><tr><td><p>PA</p></td><td><p>150295</p></td><td><p>ELDORADO DOS CARAJÁS</p></td><td><p>MUNICIPAL</p></td><td><p>2.795.441,89</p></td></tr><tr><td><p>PA</p></td><td><p>150304</p></td><td><p>FLORESTA DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.276.888,37</p></td></tr><tr><td><p>PA</p></td><td><p>150307</p></td><td><p>GARRAFÃO DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>743.553,87</p></td></tr><tr><td><p>PA</p></td><td><p>150309</p></td><td><p>GOIANÉSIA DO PARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>3.066.953,48</p></td></tr><tr><td><p>PA</p></td><td><p>150310</p></td><td><p>GURUPÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1.363.281,67</p></td></tr><tr><td><p>PA</p></td><td><p>150320</p></td><td><p>IGARAPÉ-AÇU</p></td><td><p>MUNICIPAL</p></td><td><p>3.204.386,88</p></td></tr><tr><td><p>PA</p></td><td><p>150330</p></td><td><p>IGARAPÉ-MIRI</p></td><td><p>MUNICIPAL</p></td><td><p>4.491.972,79</p></td></tr><tr><td><p>PA</p></td><td><p>150340</p></td><td><p>INHANGAPI</p></td><td><p>MUNICIPAL</p></td><td><p>1.137.701,64</p></td></tr><tr><td><p>PA</p></td><td><p>150345</p></td><td><p>IPIXUNA DO PARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2.644.376,23</p></td></tr><tr><td><p>PA</p></td><td><p>150350</p></td><td><p>IRITUIA</p></td><td><p>MUNICIPAL</p></td><td><p>974.217,43</p></td></tr><tr><td><p>PA</p></td><td><p>150360</p></td><td><p>ITAITUBA</p></td><td><p>MUNICIPAL</p></td><td><p>8.356.700,99</p></td></tr><tr><td><p>PA</p></td><td><p>150370</p></td><td><p>ITUPIRANGA</p></td><td><p>MUNICIPAL</p></td><td><p>3.105.880,26</p></td></tr><tr><td><p>PA</p></td><td><p>150380</p></td><td><p>JACUNDÁ</p></td><td><p>MUNICIPAL</p></td><td><p>3.829.977,56</p></td></tr><tr><td><p>PA</p></td><td><p>150390</p></td><td><p>JURUTI</p></td><td><p>MUNICIPAL</p></td><td><p>2.342.974,86</p></td></tr><tr><td><p>PA</p></td><td><p>150405</p></td><td><p>MÃE DO RIO</p></td><td><p>MUNICIPAL</p></td><td><p>2.853.436,29</p></td></tr><tr><td><p>PA</p></td><td><p>150420</p></td><td><p>MARABÁ</p></td><td><p>MUNICIPAL</p></td><td><p>24.164.253,13</p></td></tr><tr><td><p>PA</p></td><td><p>150430</p></td><td><p>MARACANÃ</p></td><td><p>MUNICIPAL</p></td><td><p>1.790.668,33</p></td></tr><tr><td><p>PA</p></td><td><p>150440</p></td><td><p>MARAPANIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.403.610,53</p></td></tr><tr><td><p>PA</p></td><td><p>150442</p></td><td><p>MARITUBA</p></td><td><p>MUNICIPAL</p></td><td><p>15.465.056,11</p></td></tr><tr><td><p>PA</p></td><td><p>150445</p></td><td><p>MEDICILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>2.209.999,19</p></td></tr><tr><td><p>PA</p></td><td><p>150450</p></td><td><p>MELGAÇO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PA</p></td><td><p>150460</p></td><td><p>MOCAJUBA</p></td><td><p>MUNICIPAL</p></td><td><p>1.990.614,76</p></td></tr><tr><td><p>PA</p></td><td><p>150470</p></td><td><p>MOJU</p></td><td><p>MUNICIPAL</p></td><td><p>4.426.318,02</p></td></tr><tr><td><p>PA</p></td><td><p>150480</p></td><td><p>MONTE ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>3.848.569,86</p></td></tr><tr><td><p>PA</p></td><td><p>150490</p></td><td><p>MUANÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2.142.537,19</p></td></tr><tr><td><p>PA</p></td><td><p>150495</p></td><td><p>NOVA ESPERANÇA DO PIRIÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1.428.382,21</p></td></tr><tr><td><p>PA</p></td><td><p>150497</p></td><td><p>NOVA IPIXUNA</p></td><td><p>MUNICIPAL</p></td><td><p>800.165,13</p></td></tr><tr><td><p>PA</p></td><td><p>150500</p></td><td><p>NOVA TIMBOTEUA</p></td><td><p>MUNICIPAL</p></td><td><p>155.345,08</p></td></tr><tr><td><p>PA</p></td><td><p>150503</p></td><td><p>NOVO PROGRESSO</p></td><td><p>MUNICIPAL</p></td><td><p>1.865.744,42</p></td></tr><tr><td><p>PA</p></td><td><p>150506</p></td><td><p>NOVO REPARTIMENTO</p></td><td><p>MUNICIPAL</p></td><td><p>2.462.288,95</p></td></tr><tr><td><p>PA</p></td><td><p>150510</p></td><td><p>ÓBIDOS</p></td><td><p>MUNICIPAL</p></td><td><p>2.924.541,99</p></td></tr><tr><td><p>PA</p></td><td><p>150530</p></td><td><p>ORIXIMINÁ</p></td><td><p>MUNICIPAL</p></td><td><p>3.611.041,20</p></td></tr><tr><td><p>PA</p></td><td><p>150540</p></td><td><p>OURÉM</p></td><td><p>MUNICIPAL</p></td><td><p>1.924.582,81</p></td></tr><tr><td><p>PA</p></td><td><p>150543</p></td><td><p>OURILÂNDIA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>3.083.451,40</p></td></tr><tr><td><p>PA</p></td><td><p>150548</p></td><td><p>PACAJÁ</p></td><td><p>MUNICIPAL</p></td><td><p>3.048.698,92</p></td></tr><tr><td><p>PA</p></td><td><p>150549</p></td><td><p>PALESTINA DO PARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>738.161,48</p></td></tr><tr><td><p>PA</p></td><td><p>150550</p></td><td><p>PARAGOMINAS</p></td><td><p>MUNICIPAL</p></td><td><p>9.590.848,69</p></td></tr><tr><td><p>PA</p></td><td><p>150553</p></td><td><p>PARAUAPEBAS</p></td><td><p>MUNICIPAL</p></td><td><p>16.254.215,01</p></td></tr><tr><td><p>PA</p></td><td><p>150555</p></td><td><p>PAU D'ARCO</p></td><td><p>MUNICIPAL</p></td><td><p>1.236.733,44</p></td></tr><tr><td><p>PA</p></td><td><p>150560</p></td><td><p>PEIXE-BOI</p></td><td><p>MUNICIPAL</p></td><td><p>143.117,17</p></td></tr><tr><td><p>PA</p></td><td><p>150563</p></td><td><p>PIÇARRA</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>PA</p></td><td><p>150565</p></td><td><p>PLACAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.205.759,59</p></td></tr><tr><td><p>PA</p></td><td><p>150580</p></td><td><p>PORTEL</p></td><td><p>MUNICIPAL</p></td><td><p>2.952.710,37</p></td></tr><tr><td><p>PA</p></td><td><p>150590</p></td><td><p>PORTO DE MOZ</p></td><td><p>MUNICIPAL</p></td><td><p>2.415.482,70</p></td></tr><tr><td><p>PA</p></td><td><p>150600</p></td><td><p>PRAINHA</p></td><td><p>MUNICIPAL</p></td><td><p>1.303.686,48</p></td></tr><tr><td><p>PA</p></td><td><p>150613</p></td><td><p>REDENÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>10.014.195,03</p></td></tr><tr><td><p>PA</p></td><td><p>150616</p></td><td><p>RIO MARIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.482.299,26</p></td></tr><tr><td><p>PA</p></td><td><p>150618</p></td><td><p>RONDON DO PARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>544.410,00</p></td></tr><tr><td><p>PA</p></td><td><p>150619</p></td><td><p>RURÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>2.052.097,76</p></td></tr><tr><td><p>PA</p></td><td><p>150620</p></td><td><p>SALINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>2.746.319,38</p></td></tr><tr><td><p>PA</p></td><td><p>150630</p></td><td><p>SALVATERRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.019.633,38</p></td></tr><tr><td><p>PA</p></td><td><p>150635</p></td><td><p>SANTA BÁRBARA DO PARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>PA</p></td><td><p>150650</p></td><td><p>SANTA IZABEL DO PARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2.948.620,90</p></td></tr><tr><td><p>PA</p></td><td><p>150655</p></td><td><p>SANTA LUZIA DO PARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>253.823,56</p></td></tr><tr><td><p>PA</p></td><td><p>150658</p></td><td><p>SANTA MARIA DAS BARREIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.508.639,07</p></td></tr><tr><td><p>PA</p></td><td><p>150660</p></td><td><p>SANTA MARIA DO PARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2.393.367,18</p></td></tr><tr><td><p>PA</p></td><td><p>150670</p></td><td><p>SANTANA DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>4.598.069,47</p></td></tr><tr><td><p>PA</p></td><td><p>150680</p></td><td><p>SANTARÉM</p></td><td><p>MUNICIPAL</p></td><td><p>38.499.622,59</p></td></tr><tr><td><p>PA</p></td><td><p>150690</p></td><td><p>SANTARÉM NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>PA</p></td><td><p>150700</p></td><td><p>SANTO ANTÔNIO DO TAUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PA</p></td><td><p>150710</p></td><td><p>SÃO CAETANO DE ODIVELAS</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>PA</p></td><td><p>150715</p></td><td><p>SÃO DOMINGOS DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.754.836,77</p></td></tr><tr><td><p>PA</p></td><td><p>150720</p></td><td><p>SÃO DOMINGOS DO CAPIM</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>PA</p></td><td><p>150730</p></td><td><p>SÃO FÉLIX DO XINGU</p></td><td><p>MUNICIPAL</p></td><td><p>6.005.741,78</p></td></tr><tr><td><p>PA</p></td><td><p>150745</p></td><td><p>SÃO GERALDO DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>2.639.358,35</p></td></tr><tr><td><p>PA</p></td><td><p>150747</p></td><td><p>SÃO JOÃO DE PIRABAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.374.287,75</p></td></tr><tr><td><p>PA</p></td><td><p>150750</p></td><td><p>SÃO JOÃO DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>821.677,12</p></td></tr><tr><td><p>PA</p></td><td><p>150760</p></td><td><p>SÃO MIGUEL DO GUAMÁ</p></td><td><p>MUNICIPAL</p></td><td><p>3.515.442,63</p></td></tr><tr><td><p>PA</p></td><td><p>150780</p></td><td><p>SENADOR JOSÉ PORFÍRIO</p></td><td><p>MUNICIPAL</p></td><td><p>917.098,84</p></td></tr><tr><td><p>PA</p></td><td><p>150790</p></td><td><p>SOURE</p></td><td><p>MUNICIPAL</p></td><td><p>1.625.045,87</p></td></tr><tr><td><p>PA</p></td><td><p>150795</p></td><td><p>TAILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>3.865.637,01</p></td></tr><tr><td><p>PA</p></td><td><p>150797</p></td><td><p>TERRA SANTA</p></td><td><p>MUNICIPAL</p></td><td><p>911.794,95</p></td></tr><tr><td><p>PA</p></td><td><p>150800</p></td><td><p>TOMÉ-AÇU</p></td><td><p>MUNICIPAL</p></td><td><p>3.480.190,22</p></td></tr><tr><td><p>PA</p></td><td><p>150803</p></td><td><p>TRACUATEUA</p></td><td><p>MUNICIPAL</p></td><td><p>120.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150805</p></td><td><p>TRAIRÃO</p></td><td><p>MUNICIPAL</p></td><td><p>877.249,68</p></td></tr><tr><td><p>PA</p></td><td><p>150808</p></td><td><p>TUCUMÃ</p></td><td><p>MUNICIPAL</p></td><td><p>3.294.487,02</p></td></tr><tr><td><p>PA</p></td><td><p>150810</p></td><td><p>TUCURUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>21.280.572,83</p></td></tr><tr><td><p>PA</p></td><td><p>150812</p></td><td><p>ULIANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>3.519.441,46</p></td></tr><tr><td><p>PA</p></td><td><p>150815</p></td><td><p>URUARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>4.069.712,01</p></td></tr><tr><td><p>PA</p></td><td><p>150820</p></td><td><p>VIGIA</p></td><td><p>MUNICIPAL</p></td><td><p>2.320.474,47</p></td></tr></table>
+| MT | 510343 | CURVELÂNDIA | MUNICIPAL | 17.152,24 |
+| --- | --- | --- | --- | --- |
+| MT | 510345 | DENISE | MUNICIPAL | 466.206,64 |
+| MT | 510350 | DIAMANTINO | MUNICIPAL | 2.172.207,54 |
+| MT | 510360 | DOM AQUINO | MUNICIPAL | 301.338,43 |
+| MT | 510370 | FELIZ NATAL | MUNICIPAL | 261.189,73 |
+| MT | 510380 | FIGUEIRÓPOLIS D'OESTE | MUNICIPAL | 67.130,28 |
+| MT | 510385 | GAÚCHA DO NORTE | MUNICIPAL | 197.282,59 |
+| MT | 510390 | GENERAL CARNEIRO | MUNICIPAL | 118.151,86 |
+| MT | 510395 | GLÓRIA D'OESTE | MUNICIPAL | 42.468,35 |
+| MT | 510410 | GUARANTÃ DO NORTE | MUNICIPAL | 2.172.736,35 |
+| MT | 510420 | GUIRATINGA | MUNICIPAL | 982.774,93 |
+| MT | 510450 | INDIAVAÍ | MUNICIPAL | 9.204,63 |
+| MT | 510452 | IPIRANGA DO NORTE | MUNICIPAL | 95.340,94 |
+| MT | 510454 | ITANHANGÁ | MUNICIPAL | 87.664,86 |
+| MT | 510455 | ITAÚBA | MUNICIPAL | 336.529,22 |
+| MT | 510460 | ITIQUIRA | MUNICIPAL | 466.678,03 |
+| MT | 510480 | JACIARA | MUNICIPAL | 1.940.242,95 |
+| MT | 510490 | JANGADA | MUNICIPAL | 101.604,94 |
+| MT | 510500 | JAURU | MUNICIPAL | 525.254,90 |
+| MT | 510510 | JUARA | MUNICIPAL | 2.584.409,08 |
+| MT | 510515 | JUÍNA | MUNICIPAL | 6.104.867,58 |
+| MT | 510517 | JURUENA | MUNICIPAL | 418.198,11 |
+| MT | 510520 | JUSCIMEIRA | MUNICIPAL | 321.716,98 |
+| MT | 510523 | LAMBARI D'OESTE | MUNICIPAL | 69.646,13 |
+| MT | 510525 | LUCAS DO RIO VERDE | MUNICIPAL | 2.001.818,04 |
+| MT | 510530 | LUCIARA | MUNICIPAL | 43.798,46 |
+| MT | 510550 | VILA BELA DA SANTÍSSIMA TRINDADE | MUNICIPAL | 619.495,84 |
+| MT | 510558 | MARCELÂNDIA | MUNICIPAL | 637.395,80 |
+| MT | 510560 | MATUPÁ | MUNICIPAL | 660.236,78 |
+| MT | 510562 | MIRASSOL D'OESTE | MUNICIPAL | 1.554.631,58 |
+| MT | 510590 | NOBRES | MUNICIPAL | 822.942,69 |
+| MT | 510600 | NORTELÂNDIA | MUNICIPAL | 522.459,99 |
+| MT | 510610 | NOSSA SENHORA DO LIVRAMENTO | MUNICIPAL | 389.215,73 |
+| MT | 510615 | NOVA BANDEIRANTES | MUNICIPAL | 399.677,34 |
+| MT | 510617 | NOVA NAZARÉ | MUNICIPAL | 58.851,79 |
+| MT | 510618 | NOVA LACERDA | MUNICIPAL | 100.729,94 |
+| MT | 510619 | NOVA SANTA HELENA | MUNICIPAL | 59.761,67 |
+| MT | 510620 | NOVA BRASILÂNDIA | MUNICIPAL | 67.738,45 |
+| MT | 510621 | NOVA CANAÃ DO NORTE | MUNICIPAL | 413.117,62 |
+| MT | 510622 | NOVA MUTUM | MUNICIPAL | 1.343.499,96 |
+| MT | 510623 | NOVA OLÍMPIA | MUNICIPAL | 1.095.826,32 |
+| MT | 510624 | NOVA UBIRATÃ | MUNICIPAL | 205.055,91 |
+| MT | 510625 | NOVA XAVANTINA | MUNICIPAL | 1.173.795,74 |
+| MT | 510626 | NOVO MUNDO | MUNICIPAL | 231.118,50 |
+| MT | 510627 | NOVO HORIZONTE DO NORTE | MUNICIPAL | 185.054,85 |
+| MT | 510628 | NOVO SÃO JOAQUIM | MUNICIPAL | 347.106,99 |
+| MT | 510629 | PARANAÍTA | MUNICIPAL | 600.000,53 |
+| MT | 510630 | PARANATINGA | MUNICIPAL | 934.941,80 |
+| MT | 510631 | NOVO SANTO ANTÔNIO | MUNICIPAL | 47.592,96 |
+| MT | 510637 | PEDRA PRETA | MUNICIPAL | 369.727,43 |
+| MT | 510642 | PEIXOTO DE AZEVEDO | MUNICIPAL | 2.858.372,79 |
+| MT | 510645 | PLANALTO DA SERRA | MUNICIPAL | 27.019,54 |
+| MT | 510650 | POCONÉ | MUNICIPAL | 2.480.524,66 |
+| MT | 510665 | PONTAL DO ARAGUAIA | MUNICIPAL | 83.800,57 |
+| MT | 510670 | PONTE BRANCA | MUNICIPAL | 87.865,51 |
+| MT | 510675 | PONTES E LACERDA | MUNICIPAL | 2.614.936,22 |
+| MT | 510677 | PORTO ALEGRE DO NORTE | MUNICIPAL | 276.790,17 |
+| MT | 510680 | PORTO DOS GAÚCHOS | MUNICIPAL | 281.296,54 |
+| MT | 510682 | PORTO ESPERIDIÃO | MUNICIPAL | 155.852,90 |
+| MT | 510685 | PORTO ESTRELA | MUNICIPAL | 46.120,40 |
+| MT | 510700 | POXORÉO | MUNICIPAL | 1.443.703,06 |
+| MT | 510704 | PRIMAVERA DO LESTE | MUNICIPAL | 8.525.946,01 |
+| MT | 510706 | QUERÊNCIA | MUNICIPAL | 654.712,86 |
+| MT | 510710 | SÃO JOSÉ DOS QUATRO MARCOS | MUNICIPAL | 1.189.570,58 |
+| MT | 510715 | RESERVA DO CABAÇAL | MUNICIPAL | 49.516,84 |
+| MT | 510718 | RIBEIRÃO CASCALHEIRA | MUNICIPAL | 451.050,68 |
+| MT | 510719 | RIBEIRÃOZINHO | MUNICIPAL | 119.385,40 |
+| MT | 510720 | RIO BRANCO | MUNICIPAL | 238.152,49 |
+| MT | 510724 | SANTA CARMEM | MUNICIPAL | 97.316,49 |
+| MT | 510726 | SANTO AFONSO | MUNICIPAL | 60.421,69 |
+| MT | 510729 | SÃO JOSÉ DO POVO | MUNICIPAL | 37.401,48 |
+| MT | 510730 | SÃO JOSÉ DO RIO CLARO | MUNICIPAL | 1.045.182,09 |
+| MT | 510735 | SÃO JOSÉ DO XINGU | MUNICIPAL | 208.803,41 |
+| MT | 510740 | SÃO PEDRO DA CIPA | MUNICIPAL | 61.791,77 |
+| MT | 510757 | RONDOLÂNDIA | MUNICIPAL | 75.578,18 |
+| MT | 510760 | RONDONÓPOLIS | MUNICIPAL | 42.911.371,09 |
+| MT | 510770 | ROSÁRIO OESTE | MUNICIPAL | 1.114.854,99 |
+| MT | 510774 | SANTA CRUZ DO XINGU | MUNICIPAL | 44.127,02 |
+| MT | 510775 | SALTO DO CÉU | MUNICIPAL | 156.054,28 |
+| MT | 510776 | SANTA RITA DO TRIVELATO | MUNICIPAL | 55.372,52 |
+| MT | 510777 | SANTA TEREZINHA | MUNICIPAL | 309.214,85 |
+| MT | 510779 | SANTO ANTÔNIO DO LESTE | MUNICIPAL | 49.456,99 |
+| MT | 510780 | SANTO ANTÔNIO DO LEVERGER | MUNICIPAL | 527.197,83 |
+| MT | 510785 | SÃO FÉLIX DO ARAGUAIA | MUNICIPAL | 1.152.929,23 |
+| MT | 510787 | SAPEZAL | MUNICIPAL | 722.899,86 |
+| MT | 510788 | SERRA NOVA DOURADA | MUNICIPAL | 63.489,67 |
+| MT | 510790 | SINOP | MUNICIPAL | 8.034.086,54 |
+| MT | 510792 | SORRISO | MUNICIPAL | 4.055.132,85 |
+| MT | 510794 | TABAPORÃ | MUNICIPAL | 644.854,15 |
+| MT | 510795 | TANGARÁ DA SERRA | MUNICIPAL | 8.894.672,07 |
+| MT | 510800 | TAPURAH | MUNICIPAL | 536.972,82 |
+| MT | 510805 | TERRA NOVA DO NORTE | MUNICIPAL | 633.271,48 |
+| MT | 510810 | TESOURO | MUNICIPAL | 79.279,83 |
+| MT | 510820 | TORIXORÉU | MUNICIPAL | 280.059,26 |
+| MT | 510830 | UNIÃO DO SUL | MUNICIPAL | 93.778,81 |
+| MT | 510835 | VALE DE SÃO DOMINGOS | MUNICIPAL | 46.348,80 |
+| MT | 510840 | VÁRZEA GRANDE | MUNICIPAL | 33.885.453,35 |
+| MT | 510850 | VERA | MUNICIPAL | 220.029,65 |
+| MT | 510860 | VILA RICA | MUNICIPAL | 1.002.572,97 |
+| MT | 510880 | NOVA GUARITA | MUNICIPAL | 132.891,35 |
+| MT | 510885 | NOVA MARILÂNDIA | MUNICIPAL | 60.854,40 |
+| MT | 510890 | NOVA MARINGÁ | MUNICIPAL | 130.565,45 |
+| MT | 510895 | NOVA MONTE VERDE | MUNICIPAL | 227.119,82 |
+| PA | 150000 | PARÁ | TOTAL UF | 1.171.430.432,19 |
+| PA | 150000 | PARÁ | ESTADUAL | 331.980.380,04 |
+| PA | 150010 | ABAETETUBA | MUNICIPAL | 11.616.936,36 |
+| PA | 150013 | ABEL FIGUEIREDO | MUNICIPAL | 779.814,49 |
+| PA | 150020 | ACARÁ | MUNICIPAL | 2.765.590,92 |
+| PA | 150034 | ÁGUA AZUL DO NORTE | MUNICIPAL | 2.276.948,94 |
+| PA | 150040 | ALENQUER | MUNICIPAL | 790.042,31 |
+| PA | 150050 | ALMEIRIM | MUNICIPAL | 3.320.332,61 |
+| PA | 150060 | ALTAMIRA | MUNICIPAL | 4.396.214,30 |
+| PA | 150080 | ANANINDEUA | MUNICIPAL | 88.988.418,53 |
+| PA | 150085 | ANAPU | MUNICIPAL | 1.201.660,06 |
+| PA | 150095 | AURORA DO PARÁ | MUNICIPAL | 1.590.364,13 |
+| PA | 150120 | BAIÃO | MUNICIPAL | 2.390.281,82 |
+| PA | 150125 | BANNACH | MUNICIPAL | 943.232,26 |
+| PA | 150130 | BARCARENA | MUNICIPAL | 8.942.249,63 |
+| PA | 150140 | BELÉM | MUNICIPAL | 295.776.039,97 |
+| PA | 150145 | BELTERRA | MUNICIPAL | 852.724,37 |
+| PA | 150150 | BENEVIDES | MUNICIPAL | 3.389.351,95 |
+| PA | 150157 | BOM JESUS DO TOCANTINS | MUNICIPAL | 1.128.639,59 |
+| PA | 150160 | BONITO | MUNICIPAL | 226.144,18 |
+| PA | 150170 | BRAGANÇA | MUNICIPAL | 1.679.745,00 |
+| PA | 150172 | BRASIL NOVO | MUNICIPAL | 2.212.714,49 |
+| PA | 150175 | BREJO GRANDE DO ARAGUAIA | MUNICIPAL | 757.440,36 |
+| PA | 150178 | BREU BRANCO | MUNICIPAL | 5.151.149,78 |
+| PA | 150180 | BREVES | MUNICIPAL | 9.401.712,81 |
+| PA | 150190 | BUJARU | MUNICIPAL | 204.750,00 |
+| PA | 150210 | CAMETÁ | MUNICIPAL | 11.037.027,44 |
+| PA | 150215 | CANAÃ DOS CARAJÁS | MUNICIPAL | 1.932.350,48 |
+| PA | 150220 | CAPANEMA | MUNICIPAL | 14.517.160,17 |
+| PA | 150230 | CAPITÃO POÇO | MUNICIPAL | 3.425.847,78 |
+| PA | 150240 | CASTANHAL | MUNICIPAL | 37.815.464,66 |
+| PA | 150250 | CHAVES | MUNICIPAL | 721.978,38 |
+| PA | 150260 | COLARES | MUNICIPAL | 841.022,75 |
+| PA | 150270 | CONCEIÇÃO DO ARAGUAIA | MUNICIPAL | 5.720.458,33 |
+| PA | 150275 | CONCÓRDIA DO PARÁ | MUNICIPAL | 1.307.794,62 |
+| PA | 150276 | CUMARU DO NORTE | MUNICIPAL | 1.173.677,01 |
+| PA | 150277 | CURIONÓPOLIS | MUNICIPAL | 1.234.932,82 |
+| PA | 150280 | CURRALINHO | MUNICIPAL | 1.862.049,87 |
+| PA | 150290 | CURUÇÁ | MUNICIPAL | 2.416.198,59 |
+| PA | 150293 | DOM ELISEU | MUNICIPAL | 3.446.282,98 |
+| PA | 150295 | ELDORADO DOS CARAJÁS | MUNICIPAL | 2.795.441,89 |
+| PA | 150304 | FLORESTA DO ARAGUAIA | MUNICIPAL | 1.276.888,37 |
+| PA | 150307 | GARRAFÃO DO NORTE | MUNICIPAL | 743.553,87 |
+| PA | 150309 | GOIANÉSIA DO PARÁ | MUNICIPAL | 3.066.953,48 |
+| PA | 150310 | GURUPÁ | MUNICIPAL | 1.363.281,67 |
+| PA | 150320 | IGARAPÉ-AÇU | MUNICIPAL | 3.204.386,88 |
+| PA | 150330 | IGARAPÉ-MIRI | MUNICIPAL | 4.491.972,79 |
+| PA | 150340 | INHANGAPI | MUNICIPAL | 1.137.701,64 |
+| PA | 150345 | IPIXUNA DO PARÁ | MUNICIPAL | 2.644.376,23 |
+| PA | 150350 | IRITUIA | MUNICIPAL | 974.217,43 |
+| PA | 150360 | ITAITUBA | MUNICIPAL | 8.356.700,99 |
+| PA | 150370 | ITUPIRANGA | MUNICIPAL | 3.105.880,26 |
+| PA | 150380 | JACUNDÁ | MUNICIPAL | 3.829.977,56 |
+| PA | 150390 | JURUTI | MUNICIPAL | 2.342.974,86 |
+| PA | 150405 | MÃE DO RIO | MUNICIPAL | 2.853.436,29 |
+| PA | 150420 | MARABÁ | MUNICIPAL | 24.164.253,13 |
+| PA | 150430 | MARACANÃ | MUNICIPAL | 1.790.668,33 |
+| PA | 150440 | MARAPANIM | MUNICIPAL | 1.403.610,53 |
+| PA | 150442 | MARITUBA | MUNICIPAL | 15.465.056,11 |
+| PA | 150445 | MEDICILÂNDIA | MUNICIPAL | 2.209.999,19 |
+| PA | 150450 | MELGAÇO | MUNICIPAL | 339.660,00 |
+| PA | 150460 | MOCAJUBA | MUNICIPAL | 1.990.614,76 |
+| PA | 150470 | MOJU | MUNICIPAL | 4.426.318,02 |
+| PA | 150480 | MONTE ALEGRE | MUNICIPAL | 3.848.569,86 |
+| PA | 150490 | MUANÁ | MUNICIPAL | 2.142.537,19 |
+| PA | 150495 | NOVA ESPERANÇA DO PIRIÁ | MUNICIPAL | 1.428.382,21 |
+| PA | 150497 | NOVA IPIXUNA | MUNICIPAL | 800.165,13 |
+| PA | 150500 | NOVA TIMBOTEUA | MUNICIPAL | 155.345,08 |
+| PA | 150503 | NOVO PROGRESSO | MUNICIPAL | 1.865.744,42 |
+| PA | 150506 | NOVO REPARTIMENTO | MUNICIPAL | 2.462.288,95 |
+| PA | 150510 | ÓBIDOS | MUNICIPAL | 2.924.541,99 |
+| PA | 150530 | ORIXIMINÁ | MUNICIPAL | 3.611.041,20 |
+| PA | 150540 | OURÉM | MUNICIPAL | 1.924.582,81 |
+| PA | 150543 | OURILÂNDIA DO NORTE | MUNICIPAL | 3.083.451,40 |
+| PA | 150548 | PACAJÁ | MUNICIPAL | 3.048.698,92 |
+| PA | 150549 | PALESTINA DO PARÁ | MUNICIPAL | 738.161,48 |
+| PA | 150550 | PARAGOMINAS | MUNICIPAL | 9.590.848,69 |
+| PA | 150553 | PARAUAPEBAS | MUNICIPAL | 16.254.215,01 |
+| PA | 150555 | PAU D'ARCO | MUNICIPAL | 1.236.733,44 |
+| PA | 150560 | PEIXE-BOI | MUNICIPAL | 143.117,17 |
+| PA | 150563 | PIÇARRA | MUNICIPAL | 204.750,00 |
+| PA | 150565 | PLACAS | MUNICIPAL | 1.205.759,59 |
+| PA | 150580 | PORTEL | MUNICIPAL | 2.952.710,37 |
+| PA | 150590 | PORTO DE MOZ | MUNICIPAL | 2.415.482,70 |
+| PA | 150600 | PRAINHA | MUNICIPAL | 1.303.686,48 |
+| PA | 150613 | REDENÇÃO | MUNICIPAL | 10.014.195,03 |
+| PA | 150616 | RIO MARIA | MUNICIPAL | 1.482.299,26 |
+| PA | 150618 | RONDON DO PARÁ | MUNICIPAL | 544.410,00 |
+| PA | 150619 | RURÓPOLIS | MUNICIPAL | 2.052.097,76 |
+| PA | 150620 | SALINÓPOLIS | MUNICIPAL | 2.746.319,38 |
+| PA | 150630 | SALVATERRA | MUNICIPAL | 1.019.633,38 |
+| PA | 150635 | SANTA BÁRBARA DO PARÁ | MUNICIPAL | 204.750,00 |
+| PA | 150650 | SANTA IZABEL DO PARÁ | MUNICIPAL | 2.948.620,90 |
+| PA | 150655 | SANTA LUZIA DO PARÁ | MUNICIPAL | 253.823,56 |
+| PA | 150658 | SANTA MARIA DAS BARREIRAS | MUNICIPAL | 1.508.639,07 |
+| PA | 150660 | SANTA MARIA DO PARÁ | MUNICIPAL | 2.393.367,18 |
+| PA | 150670 | SANTANA DO ARAGUAIA | MUNICIPAL | 4.598.069,47 |
+| PA | 150680 | SANTARÉM | MUNICIPAL | 38.499.622,59 |
+| PA | 150690 | SANTARÉM NOVO | MUNICIPAL | 204.750,00 |
+| PA | 150700 | SANTO ANTÔNIO DO TAUÁ | MUNICIPAL | 339.660,00 |
+| PA | 150710 | SÃO CAETANO DE ODIVELAS | MUNICIPAL | 204.750,00 |
+| PA | 150715 | SÃO DOMINGOS DO ARAGUAIA | MUNICIPAL | 1.754.836,77 |
+| PA | 150720 | SÃO DOMINGOS DO CAPIM | MUNICIPAL | 204.750,00 |
+| PA | 150730 | SÃO FÉLIX DO XINGU | MUNICIPAL | 6.005.741,78 |
+| PA | 150745 | SÃO GERALDO DO ARAGUAIA | MUNICIPAL | 2.639.358,35 |
+| PA | 150747 | SÃO JOÃO DE PIRABAS | MUNICIPAL | 1.374.287,75 |
+| PA | 150750 | SÃO JOÃO DO ARAGUAIA | MUNICIPAL | 821.677,12 |
+| PA | 150760 | SÃO MIGUEL DO GUAMÁ | MUNICIPAL | 3.515.442,63 |
+| PA | 150780 | SENADOR JOSÉ PORFÍRIO | MUNICIPAL | 917.098,84 |
+| PA | 150790 | SOURE | MUNICIPAL | 1.625.045,87 |
+| PA | 150795 | TAILÂNDIA | MUNICIPAL | 3.865.637,01 |
+| PA | 150797 | TERRA SANTA | MUNICIPAL | 911.794,95 |
+| PA | 150800 | TOMÉ-AÇU | MUNICIPAL | 3.480.190,22 |
+| PA | 150803 | TRACUATEUA | MUNICIPAL | 120.000,00 |
+| PA | 150805 | TRAIRÃO | MUNICIPAL | 877.249,68 |
+| PA | 150808 | TUCUMÃ | MUNICIPAL | 3.294.487,02 |
+| PA | 150810 | TUCURUÍ | MUNICIPAL | 21.280.572,83 |
+| PA | 150812 | ULIANÓPOLIS | MUNICIPAL | 3.519.441,46 |
+| PA | 150815 | URUARÁ | MUNICIPAL | 4.069.712,01 |
+| PA | 150820 | VIGIA | MUNICIPAL | 2.320.474,47 |
 
-<table><tr></tr><tr><td><p>PA</p></td><td><p>150830</p></td><td><p>VISEU</p></td><td><p>MUNICIPAL</p></td><td><p>4.560.923,45</p></td></tr><tr><td><p>PA</p></td><td><p>150835</p></td><td><p>VITÓRIA DO XINGU</p></td><td><p>MUNICIPAL</p></td><td><p>721.009,31</p></td></tr><tr><td><p>PA</p></td><td><p>150840</p></td><td><p>XINGUARA</p></td><td><p>MUNICIPAL</p></td><td><p>7.001.829,94</p></td></tr><tr><td><p>PB</p></td><td><p>250000</p></td><td><p>PARAÍBA</p></td><td><p>TOTAL UF</p></td><td><p>763.267.596,50</p></td></tr><tr><td><p>PB</p></td><td><p>250000</p></td><td><p>PARAÍBA</p></td><td><p>ESTADUAL</p></td><td><p>74.139.540,45</p></td></tr><tr><td><p>PB</p></td><td><p>250010</p></td><td><p>ÁGUA BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>891.133,27</p></td></tr><tr><td><p>PB</p></td><td><p>250020</p></td><td><p>AGUIAR</p></td><td><p>MUNICIPAL</p></td><td><p>506.596,53</p></td></tr><tr><td><p>PB</p></td><td><p>250030</p></td><td><p>ALAGOA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>2.234.514,49</p></td></tr><tr><td><p>PB</p></td><td><p>250040</p></td><td><p>ALAGOA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>774.290,49</p></td></tr><tr><td><p>PB</p></td><td><p>250050</p></td><td><p>ALAGOINHA</p></td><td><p>MUNICIPAL</p></td><td><p>176.918,34</p></td></tr><tr><td><p>PB</p></td><td><p>250053</p></td><td><p>ALCANTIL</p></td><td><p>MUNICIPAL</p></td><td><p>647.685,13</p></td></tr><tr><td><p>PB</p></td><td><p>250057</p></td><td><p>ALGODÃO DE JANDAÍRA</p></td><td><p>MUNICIPAL</p></td><td><p>4.668,88</p></td></tr><tr><td><p>PB</p></td><td><p>250060</p></td><td><p>ALHANDRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.026.506,76</p></td></tr><tr><td><p>PB</p></td><td><p>250070</p></td><td><p>SÃO JOÃO DO RIO DO PEIXE</p></td><td><p>MUNICIPAL</p></td><td><p>1.088.287,30</p></td></tr><tr><td><p>PB</p></td><td><p>250073</p></td><td><p>AMPARO</p></td><td><p>MUNICIPAL</p></td><td><p>2.437,42</p></td></tr><tr><td><p>PB</p></td><td><p>250077</p></td><td><p>APARECIDA</p></td><td><p>MUNICIPAL</p></td><td><p>19.546,44</p></td></tr><tr><td><p>PB</p></td><td><p>250080</p></td><td><p>ARAÇAGI</p></td><td><p>MUNICIPAL</p></td><td><p>492.365,79</p></td></tr><tr><td><p>PB</p></td><td><p>250090</p></td><td><p>ARARA</p></td><td><p>MUNICIPAL</p></td><td><p>416.648,96</p></td></tr><tr><td><p>PB</p></td><td><p>250100</p></td><td><p>ARARUNA</p></td><td><p>MUNICIPAL</p></td><td><p>3.094.960,10</p></td></tr><tr><td><p>PB</p></td><td><p>250110</p></td><td><p>AREIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.488.027,85</p></td></tr><tr><td><p>PB</p></td><td><p>250115</p></td><td><p>AREIA DE BARAÚNAS</p></td><td><p>MUNICIPAL</p></td><td><p>4.868,82</p></td></tr><tr><td><p>PB</p></td><td><p>250120</p></td><td><p>AREIAL</p></td><td><p>MUNICIPAL</p></td><td><p>112.166,80</p></td></tr><tr><td><p>PB</p></td><td><p>250130</p></td><td><p>AROEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.534.004,12</p></td></tr><tr><td><p>PB</p></td><td><p>250135</p></td><td><p>ASSUNÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>90.025,47</p></td></tr><tr><td><p>PB</p></td><td><p>250140</p></td><td><p>BAÍA DA TRAIÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>2.520,00</p></td></tr><tr><td><p>PB</p></td><td><p>250150</p></td><td><p>BANANEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.978.003,73</p></td></tr><tr><td><p>PB</p></td><td><p>250153</p></td><td><p>BARAÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>26.467,75</p></td></tr><tr><td><p>PB</p></td><td><p>250157</p></td><td><p>BARRA DE SANTANA</p></td><td><p>MUNICIPAL</p></td><td><p>825.121,81</p></td></tr><tr><td><p>PB</p></td><td><p>250160</p></td><td><p>BARRA DE SANTA ROSA</p></td><td><p>MUNICIPAL</p></td><td><p>512.269,60</p></td></tr><tr><td><p>PB</p></td><td><p>250170</p></td><td><p>BARRA DE SÃO MIGUEL</p></td><td><p>MUNICIPAL</p></td><td><p>45.626,93</p></td></tr><tr><td><p>PB</p></td><td><p>250180</p></td><td><p>BAYEUX</p></td><td><p>MUNICIPAL</p></td><td><p>4.736.855,78</p></td></tr><tr><td><p>PB</p></td><td><p>250190</p></td><td><p>BELÉM</p></td><td><p>MUNICIPAL</p></td><td><p>877.361,72</p></td></tr><tr><td><p>PB</p></td><td><p>250200</p></td><td><p>BELÉM DO BREJO DO CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>504.271,22</p></td></tr><tr><td><p>PB</p></td><td><p>250205</p></td><td><p>BERNARDINO BATISTA</p></td><td><p>MUNICIPAL</p></td><td><p>166.175,33</p></td></tr><tr><td><p>PB</p></td><td><p>250210</p></td><td><p>BOA VENTURA</p></td><td><p>MUNICIPAL</p></td><td><p>4.867,26</p></td></tr><tr><td><p>PB</p></td><td><p>250215</p></td><td><p>BOA VISTA</p></td><td><p>MUNICIPAL</p></td><td><p>13.703,51</p></td></tr><tr><td><p>PB</p></td><td><p>250220</p></td><td><p>BOM JESUS</p></td><td><p>MUNICIPAL</p></td><td><p>26.649,59</p></td></tr><tr><td><p>PB</p></td><td><p>250230</p></td><td><p>BOM SUCESSO</p></td><td><p>MUNICIPAL</p></td><td><p>658.285,51</p></td></tr><tr><td><p>PB</p></td><td><p>250240</p></td><td><p>BONITO DE SANTA FÉ</p></td><td><p>MUNICIPAL</p></td><td><p>440.473,35</p></td></tr><tr><td><p>PB</p></td><td><p>250250</p></td><td><p>BOQUEIRÃO</p></td><td><p>MUNICIPAL</p></td><td><p>1.923.262,43</p></td></tr><tr><td><p>PB</p></td><td><p>250260</p></td><td><p>IGARACY</p></td><td><p>MUNICIPAL</p></td><td><p>364.279,29</p></td></tr><tr><td><p>PB</p></td><td><p>250270</p></td><td><p>BORBOREMA</p></td><td><p>MUNICIPAL</p></td><td><p>13.051,07</p></td></tr><tr><td><p>PB</p></td><td><p>250280</p></td><td><p>BREJO DO CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>1.001.940,49</p></td></tr><tr><td><p>PB</p></td><td><p>250290</p></td><td><p>BREJO DOS SANTOS</p></td><td><p>MUNICIPAL</p></td><td><p>330.238,67</p></td></tr><tr><td><p>PB</p></td><td><p>250300</p></td><td><p>CAAPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>2.187.823,66</p></td></tr><tr><td><p>PB</p></td><td><p>250310</p></td><td><p>CABACEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>296.292,24</p></td></tr><tr><td><p>PB</p></td><td><p>250320</p></td><td><p>CABEDELO</p></td><td><p>MUNICIPAL</p></td><td><p>4.212.729,61</p></td></tr><tr><td><p>PB</p></td><td><p>250330</p></td><td><p>CACHOEIRA DOS ÍNDIOS</p></td><td><p>MUNICIPAL</p></td><td><p>73.262,61</p></td></tr><tr><td><p>PB</p></td><td><p>250340</p></td><td><p>CACIMBA DE AREIA</p></td><td><p>MUNICIPAL</p></td><td><p>5.286,84</p></td></tr><tr><td><p>PB</p></td><td><p>250350</p></td><td><p>CACIMBA DE DENTRO</p></td><td><p>MUNICIPAL</p></td><td><p>304.285,04</p></td></tr><tr><td><p>PB</p></td><td><p>250355</p></td><td><p>CACIMBAS</p></td><td><p>MUNICIPAL</p></td><td><p>23.993,51</p></td></tr><tr><td><p>PB</p></td><td><p>250360</p></td><td><p>CAIÇARA</p></td><td><p>MUNICIPAL</p></td><td><p>318.920,60</p></td></tr><tr><td><p>PB</p></td><td><p>250370</p></td><td><p>CAJAZEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>7.362.438,31</p></td></tr><tr><td><p>PB</p></td><td><p>250375</p></td><td><p>CAJAZEIRINHAS</p></td><td><p>MUNICIPAL</p></td><td><p>161.104,71</p></td></tr><tr><td><p>PB</p></td><td><p>250380</p></td><td><p>CALDAS BRANDÃO</p></td><td><p>MUNICIPAL</p></td><td><p>22.056,21</p></td></tr><tr><td><p>PB</p></td><td><p>250390</p></td><td><p>CAMALAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>7.667,62</p></td></tr><tr><td><p>PB</p></td><td><p>250400</p></td><td><p>CAMPINA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>150.202.318,87</p></td></tr><tr><td><p>PB</p></td><td><p>250403</p></td><td><p>CAPIM</p></td><td><p>MUNICIPAL</p></td><td><p>43.816,30</p></td></tr><tr><td><p>PB</p></td><td><p>250407</p></td><td><p>CARAÚBAS</p></td><td><p>MUNICIPAL</p></td><td><p>28.949,42</p></td></tr><tr><td><p>PB</p></td><td><p>250410</p></td><td><p>CARRAPATEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>4.833,04</p></td></tr><tr><td><p>PB</p></td><td><p>250415</p></td><td><p>CASSERENGUE</p></td><td><p>MUNICIPAL</p></td><td><p>88.100,34</p></td></tr><tr><td><p>PB</p></td><td><p>250420</p></td><td><p>CATINGUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>264.213,38</p></td></tr><tr><td><p>PB</p></td><td><p>250430</p></td><td><p>CATOLÉ DO ROCHA</p></td><td><p>MUNICIPAL</p></td><td><p>4.792.922,33</p></td></tr><tr><td><p>PB</p></td><td><p>250435</p></td><td><p>CATURITÉ</p></td><td><p>MUNICIPAL</p></td><td><p>328.579,89</p></td></tr><tr><td><p>PB</p></td><td><p>250440</p></td><td><p>CONCEIÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>2.818.101,74</p></td></tr><tr><td><p>PB</p></td><td><p>250450</p></td><td><p>CONDADO</p></td><td><p>MUNICIPAL</p></td><td><p>40.836,95</p></td></tr><tr><td><p>PB</p></td><td><p>250460</p></td><td><p>CONDE</p></td><td><p>MUNICIPAL</p></td><td><p>2.619.858,40</p></td></tr><tr><td><p>PB</p></td><td><p>250470</p></td><td><p>CONGO</p></td><td><p>MUNICIPAL</p></td><td><p>17.814,56</p></td></tr><tr><td><p>PB</p></td><td><p>250480</p></td><td><p>COREMAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.714.361,23</p></td></tr><tr><td><p>PB</p></td><td><p>250485</p></td><td><p>COXIXOLA</p></td><td><p>MUNICIPAL</p></td><td><p>12.420,79</p></td></tr><tr><td><p>PB</p></td><td><p>250490</p></td><td><p>CRUZ DO ESPÍRITO SANTO</p></td><td><p>MUNICIPAL</p></td><td><p>159.262,33</p></td></tr><tr><td><p>PB</p></td><td><p>250500</p></td><td><p>CUBATI</p></td><td><p>MUNICIPAL</p></td><td><p>184.441,91</p></td></tr><tr><td><p>PB</p></td><td><p>250510</p></td><td><p>CUITÉ</p></td><td><p>MUNICIPAL</p></td><td><p>2.893.371,74</p></td></tr><tr><td><p>PB</p></td><td><p>250520</p></td><td><p>CUITEGI</p></td><td><p>MUNICIPAL</p></td><td><p>49.803,74</p></td></tr><tr><td><p>PB</p></td><td><p>250523</p></td><td><p>CUITÉ DE MAMANGUAPE</p></td><td><p>MUNICIPAL</p></td><td><p>3.373,00</p></td></tr><tr><td><p>PB</p></td><td><p>250527</p></td><td><p>CURRAL DE CIMA</p></td><td><p>MUNICIPAL</p></td><td><p>24.141,42</p></td></tr><tr><td><p>PB</p></td><td><p>250530</p></td><td><p>CURRAL VELHO</p></td><td><p>MUNICIPAL</p></td><td><p>4.734,29</p></td></tr><tr><td><p>PB</p></td><td><p>250535</p></td><td><p>DAMIÃO</p></td><td><p>MUNICIPAL</p></td><td><p>2.644,13</p></td></tr><tr><td><p>PB</p></td><td><p>250540</p></td><td><p>DESTERRO</p></td><td><p>MUNICIPAL</p></td><td><p>216.914,66</p></td></tr><tr><td><p>PB</p></td><td><p>250550</p></td><td><p>VISTA SERRANA</p></td><td><p>MUNICIPAL</p></td><td><p>23.691,28</p></td></tr><tr><td><p>PB</p></td><td><p>250560</p></td><td><p>DIAMANTE</p></td><td><p>MUNICIPAL</p></td><td><p>264.726,09</p></td></tr><tr><td><p>PB</p></td><td><p>250570</p></td><td><p>DONA INÊS</p></td><td><p>MUNICIPAL</p></td><td><p>210.541,59</p></td></tr><tr><td><p>PB</p></td><td><p>250580</p></td><td><p>DUAS ESTRADAS</p></td><td><p>MUNICIPAL</p></td><td><p>5.140,14</p></td></tr><tr><td><p>PB</p></td><td><p>250590</p></td><td><p>EMAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.070,80</p></td></tr><tr><td><p>PB</p></td><td><p>250600</p></td><td><p>ESPERANÇA</p></td><td><p>MUNICIPAL</p></td><td><p>3.881.611,22</p></td></tr><tr><td><p>PB</p></td><td><p>250610</p></td><td><p>FAGUNDES</p></td><td><p>MUNICIPAL</p></td><td><p>2.515,28</p></td></tr><tr><td><p>PB</p></td><td><p>250620</p></td><td><p>FREI MARTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>72.340,21</p></td></tr><tr><td><p>PB</p></td><td><p>250625</p></td><td><p>GADO BRAVO</p></td><td><p>MUNICIPAL</p></td><td><p>104.755,92</p></td></tr><tr><td><p>PB</p></td><td><p>250630</p></td><td><p>GUARABIRA</p></td><td><p>MUNICIPAL</p></td><td><p>11.405.421,50</p></td></tr><tr><td><p>PB</p></td><td><p>250640</p></td><td><p>GURINHÉM</p></td><td><p>MUNICIPAL</p></td><td><p>552.111,28</p></td></tr><tr><td><p>PB</p></td><td><p>250650</p></td><td><p>GURJÃO</p></td><td><p>MUNICIPAL</p></td><td><p>13.659,12</p></td></tr><tr><td><p>PB</p></td><td><p>250660</p></td><td><p>IBIARA</p></td><td><p>MUNICIPAL</p></td><td><p>267.898,28</p></td></tr><tr><td><p>PB</p></td><td><p>250670</p></td><td><p>IMACULADA</p></td><td><p>MUNICIPAL</p></td><td><p>50.789,01</p></td></tr><tr><td><p>PB</p></td><td><p>250680</p></td><td><p>INGÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1.602.939,07</p></td></tr><tr><td><p>PB</p></td><td><p>250690</p></td><td><p>ITABAIANA</p></td><td><p>MUNICIPAL</p></td><td><p>3.026.773,55</p></td></tr><tr><td><p>PB</p></td><td><p>250700</p></td><td><p>ITAPORANGA</p></td><td><p>MUNICIPAL</p></td><td><p>2.755.054,70</p></td></tr><tr><td><p>PB</p></td><td><p>250710</p></td><td><p>ITAPOROROCA</p></td><td><p>MUNICIPAL</p></td><td><p>586.311,83</p></td></tr><tr><td><p>PB</p></td><td><p>250720</p></td><td><p>ITATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>49.849,51</p></td></tr><tr><td><p>PB</p></td><td><p>250730</p></td><td><p>JACARAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>633.060,49</p></td></tr><tr><td><p>PB</p></td><td><p>250740</p></td><td><p>JERICÓ</p></td><td><p>MUNICIPAL</p></td><td><p>104.774,34</p></td></tr><tr><td><p>PB</p></td><td><p>250750</p></td><td><p>JOÃO PESSOA</p></td><td><p>MUNICIPAL</p></td><td><p>302.695.123,90</p></td></tr><tr><td><p>PB</p></td><td><p>250760</p></td><td><p>JUAREZ TÁVORA</p></td><td><p>MUNICIPAL</p></td><td><p>41.365,19</p></td></tr><tr><td><p>PB</p></td><td><p>250770</p></td><td><p>JUAZEIRINHO</p></td><td><p>MUNICIPAL</p></td><td><p>1.568.580,60</p></td></tr><tr><td><p>PB</p></td><td><p>250780</p></td><td><p>JUNCO DO SERIDÓ</p></td><td><p>MUNICIPAL</p></td><td><p>1.025,88</p></td></tr><tr><td><p>PB</p></td><td><p>250790</p></td><td><p>JURIPIRANGA</p></td><td><p>MUNICIPAL</p></td><td><p>383.842,73</p></td></tr><tr><td><p>PB</p></td><td><p>250800</p></td><td><p>JURU</p></td><td><p>MUNICIPAL</p></td><td><p>615.320,65</p></td></tr><tr><td><p>PB</p></td><td><p>250810</p></td><td><p>LAGOA</p></td><td><p>MUNICIPAL</p></td><td><p>7.246,95</p></td></tr><tr><td><p>PB</p></td><td><p>250820</p></td><td><p>LAGOA DE DENTRO</p></td><td><p>MUNICIPAL</p></td><td><p>183.320,25</p></td></tr><tr><td><p>PB</p></td><td><p>250830</p></td><td><p>LAGOA SECA</p></td><td><p>MUNICIPAL</p></td><td><p>1.186.676,71</p></td></tr><tr><td><p>PB</p></td><td><p>250840</p></td><td><p>LASTRO</p></td><td><p>MUNICIPAL</p></td><td><p>134.179,98</p></td></tr><tr><td><p>PB</p></td><td><p>250850</p></td><td><p>LIVRAMENTO</p></td><td><p>MUNICIPAL</p></td><td><p>223.966,65</p></td></tr><tr><td><p>PB</p></td><td><p>250855</p></td><td><p>LOGRADOURO</p></td><td><p>MUNICIPAL</p></td><td><p>26.756,73</p></td></tr><tr><td><p>PB</p></td><td><p>250860</p></td><td><p>LUCENA</p></td><td><p>MUNICIPAL</p></td><td><p>271.590,21</p></td></tr><tr><td><p>PB</p></td><td><p>250870</p></td><td><p>MÃE D'ÁGUA</p></td><td><p>MUNICIPAL</p></td><td><p>22.920,81</p></td></tr><tr><td><p>PB</p></td><td><p>250880</p></td><td><p>MALTA</p></td><td><p>MUNICIPAL</p></td><td><p>8.914,06</p></td></tr><tr><td><p>PB</p></td><td><p>250890</p></td><td><p>MAMANGUAPE</p></td><td><p>MUNICIPAL</p></td><td><p>3.724.189,41</p></td></tr><tr><td><p>PB</p></td><td><p>250900</p></td><td><p>MANAÍRA</p></td><td><p>MUNICIPAL</p></td><td><p>323.578,38</p></td></tr><tr><td><p>PB</p></td><td><p>250905</p></td><td><p>MARCAÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>7.866,65</p></td></tr><tr><td><p>PB</p></td><td><p>250910</p></td><td><p>MARI</p></td><td><p>MUNICIPAL</p></td><td><p>820.888,74</p></td></tr><tr><td><p>PB</p></td><td><p>250915</p></td><td><p>MARIZÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>155.186,03</p></td></tr><tr><td><p>PB</p></td><td><p>250920</p></td><td><p>MASSARANDUBA</p></td><td><p>MUNICIPAL</p></td><td><p>511.995,05</p></td></tr><tr><td><p>PB</p></td><td><p>250930</p></td><td><p>MATARACA</p></td><td><p>MUNICIPAL</p></td><td><p>586.956,93</p></td></tr><tr><td><p>PB</p></td><td><p>250933</p></td><td><p>MATINHAS</p></td><td><p>MUNICIPAL</p></td><td><p>35.302,13</p></td></tr><tr><td><p>PB</p></td><td><p>250937</p></td><td><p>MATO GROSSO</p></td><td><p>MUNICIPAL</p></td><td><p>1.320,79</p></td></tr><tr><td><p>PB</p></td><td><p>250939</p></td><td><p>MATURÉIA</p></td><td><p>MUNICIPAL</p></td><td><p>589,85</p></td></tr><tr><td><p>PB</p></td><td><p>250940</p></td><td><p>MOGEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>505.028,79</p></td></tr><tr><td><p>PB</p></td><td><p>250950</p></td><td><p>MONTADAS</p></td><td><p>MUNICIPAL</p></td><td><p>16.291,72</p></td></tr><tr><td><p>PB</p></td><td><p>250960</p></td><td><p>MONTE HOREBE</p></td><td><p>MUNICIPAL</p></td><td><p>24.753,76</p></td></tr><tr><td><p>PB</p></td><td><p>250970</p></td><td><p>MONTEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>11.738.343,89</p></td></tr><tr><td><p>PB</p></td><td><p>250980</p></td><td><p>MULUNGU</p></td><td><p>MUNICIPAL</p></td><td><p>390.528,03</p></td></tr><tr><td><p>PB</p></td><td><p>250990</p></td><td><p>NATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>415.391,87</p></td></tr><tr><td><p>PB</p></td><td><p>251000</p></td><td><p>NAZAREZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>1.234,81</p></td></tr><tr><td><p>PB</p></td><td><p>251010</p></td><td><p>NOVA FLORESTA</p></td><td><p>MUNICIPAL</p></td><td><p>170.898,60</p></td></tr><tr><td><p>PB</p></td><td><p>251020</p></td><td><p>NOVA OLINDA</p></td><td><p>MUNICIPAL</p></td><td><p>353.647,34</p></td></tr><tr><td><p>PB</p></td><td><p>251030</p></td><td><p>NOVA PALMEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>6.479,84</p></td></tr><tr><td><p>PB</p></td><td><p>251050</p></td><td><p>OLIVEDOS</p></td><td><p>MUNICIPAL</p></td><td><p>53.820,26</p></td></tr><tr><td><p>PB</p></td><td><p>251060</p></td><td><p>OURO VELHO</p></td><td><p>MUNICIPAL</p></td><td><p>36.432,56</p></td></tr><tr><td><p>PB</p></td><td><p>251065</p></td><td><p>PARARI</p></td><td><p>MUNICIPAL</p></td><td><p>2.769,77</p></td></tr><tr><td><p>PB</p></td><td><p>251070</p></td><td><p>PASSAGEM</p></td><td><p>MUNICIPAL</p></td><td><p>90.833,19</p></td></tr><tr><td><p>PB</p></td><td><p>251080</p></td><td><p>PATOS</p></td><td><p>MUNICIPAL</p></td><td><p>22.870.735,18</p></td></tr><tr><td><p>PB</p></td><td><p>251090</p></td><td><p>PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>519.840,02</p></td></tr><tr><td><p>PB</p></td><td><p>251100</p></td><td><p>PEDRA BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>28.077,64</p></td></tr><tr><td><p>PB</p></td><td><p>251110</p></td><td><p>PEDRA LAVRADA</p></td><td><p>MUNICIPAL</p></td><td><p>516.910,44</p></td></tr><tr><td><p>PB</p></td><td><p>251120</p></td><td><p>PEDRAS DE FOGO</p></td><td><p>MUNICIPAL</p></td><td><p>2.714.343,15</p></td></tr><tr><td><p>PB</p></td><td><p>251130</p></td><td><p>PIANCÓ</p></td><td><p>MUNICIPAL</p></td><td><p>15.913.863,19</p></td></tr><tr><td><p>PB</p></td><td><p>251140</p></td><td><p>PICUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>1.865.200,94</p></td></tr><tr><td><p>PB</p></td><td><p>251150</p></td><td><p>PILAR</p></td><td><p>MUNICIPAL</p></td><td><p>525.502,83</p></td></tr><tr><td><p>PB</p></td><td><p>251160</p></td><td><p>PILÕES</p></td><td><p>MUNICIPAL</p></td><td><p>68.007,86</p></td></tr><tr><td><p>PB</p></td><td><p>251170</p></td><td><p>PILÕEZINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>18.447,28</p></td></tr><tr><td><p>PB</p></td><td><p>251180</p></td><td><p>PIRPIRITUBA</p></td><td><p>MUNICIPAL</p></td><td><p>23.281,41</p></td></tr><tr><td><p>PB</p></td><td><p>251190</p></td><td><p>PITIMBU</p></td><td><p>MUNICIPAL</p></td><td><p>343.125,42</p></td></tr><tr><td><p>PB</p></td><td><p>251200</p></td><td><p>POCINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>1.193.352,99</p></td></tr><tr><td><p>PB</p></td><td><p>251203</p></td><td><p>POÇO DANTAS</p></td><td><p>MUNICIPAL</p></td><td><p>2.022,29</p></td></tr><tr><td><p>PB</p></td><td><p>251207</p></td><td><p>POÇO DE JOSÉ DE MOURA</p></td><td><p>MUNICIPAL</p></td><td><p>94.115,74</p></td></tr><tr><td><p>PB</p></td><td><p>251210</p></td><td><p>POMBAL</p></td><td><p>MUNICIPAL</p></td><td><p>8.664.575,29</p></td></tr><tr><td><p>PB</p></td><td><p>251220</p></td><td><p>PRATA</p></td><td><p>MUNICIPAL</p></td><td><p>370.205,52</p></td></tr><tr><td><p>PB</p></td><td><p>251230</p></td><td><p>PRINCESA ISABEL</p></td><td><p>MUNICIPAL</p></td><td><p>4.775.957,76</p></td></tr><tr><td><p>PB</p></td><td><p>251240</p></td><td><p>PUXINANÃ</p></td><td><p>MUNICIPAL</p></td><td><p>90.772,52</p></td></tr><tr><td><p>PB</p></td><td><p>251250</p></td><td><p>QUEIMADAS</p></td><td><p>MUNICIPAL</p></td><td><p>3.215.925,55</p></td></tr><tr><td><p>PB</p></td><td><p>251260</p></td><td><p>QUIXABÁ</p></td><td><p>MUNICIPAL</p></td><td><p>574,18</p></td></tr><tr><td><p>PB</p></td><td><p>251270</p></td><td><p>REMÍGIO</p></td><td><p>MUNICIPAL</p></td><td><p>522.920,73</p></td></tr><tr><td><p>PB</p></td><td><p>251272</p></td><td><p>PEDRO RÉGIS</p></td><td><p>MUNICIPAL</p></td><td><p>16.499,69</p></td></tr><tr><td><p>PB</p></td><td><p>251274</p></td><td><p>RIACHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>4.004,82</p></td></tr><tr><td><p>PB</p></td><td><p>251275</p></td><td><p>RIACHÃO DO BACAMARTE</p></td><td><p>MUNICIPAL</p></td><td><p>14.880,39</p></td></tr><tr><td><p>PB</p></td><td><p>251276</p></td><td><p>RIACHÃO DO POÇO</p></td><td><p>MUNICIPAL</p></td><td><p>1.375,42</p></td></tr><tr><td><p>PB</p></td><td><p>251278</p></td><td><p>RIACHO DE SANTO ANTÔNIO</p></td><td><p>MUNICIPAL</p></td><td><p>177.376,85</p></td></tr><tr><td><p>PB</p></td><td><p>251280</p></td><td><p>RIACHO DOS CAVALOS</p></td><td><p>MUNICIPAL</p></td><td><p>441.650,56</p></td></tr><tr><td><p>PB</p></td><td><p>251290</p></td><td><p>RIO TINTO</p></td><td><p>MUNICIPAL</p></td><td><p>1.130.372,71</p></td></tr><tr><td><p>PB</p></td><td><p>251300</p></td><td><p>SALGADINHO</p></td><td><p>MUNICIPAL</p></td><td><p>30.772,30</p></td></tr><tr><td><p>PB</p></td><td><p>251310</p></td><td><p>SALGADO DE SÃO FÉLIX</p></td><td><p>MUNICIPAL</p></td><td><p>52.592,70</p></td></tr><tr><td><p>PB</p></td><td><p>251315</p></td><td><p>SANTA CECÍLIA</p></td><td><p>MUNICIPAL</p></td><td><p>4.408,00</p></td></tr><tr><td><p>PB</p></td><td><p>251320</p></td><td><p>SANTA CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>463.010,34</p></td></tr><tr><td><p>PB</p></td><td><p>251330</p></td><td><p>SANTA HELENA</p></td><td><p>MUNICIPAL</p></td><td><p>92.979,09</p></td></tr><tr><td><p>PB</p></td><td><p>251335</p></td><td><p>SANTA INÊS</p></td><td><p>MUNICIPAL</p></td><td><p>1.978,67</p></td></tr><tr><td><p>PB</p></td><td><p>251340</p></td><td><p>SANTA LUZIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.841.005,16</p></td></tr><tr><td><p>PB</p></td><td><p>251350</p></td><td><p>SANTANA DE MANGUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>5.942,65</p></td></tr><tr><td><p>PB</p></td><td><p>251360</p></td><td><p>SANTANA DOS GARROTES</p></td><td><p>MUNICIPAL</p></td><td><p>349.501,67</p></td></tr><tr><td><p>PB</p></td><td><p>251365</p></td><td><p>JOCA CLAUDINO</p></td><td><p>MUNICIPAL</p></td><td><p>4.883,18</p></td></tr><tr><td><p>PB</p></td><td><p>251370</p></td><td><p>SANTA RITA</p></td><td><p>MUNICIPAL</p></td><td><p>11.423.282,31</p></td></tr><tr><td><p>PB</p></td><td><p>251380</p></td><td><p>SANTA TERESINHA</p></td><td><p>MUNICIPAL</p></td><td><p>263.756,18</p></td></tr><tr><td><p>PB</p></td><td><p>251385</p></td><td><p>SANTO ANDRÉ</p></td><td><p>MUNICIPAL</p></td><td><p>30.253,54</p></td></tr><tr><td><p>PB</p></td><td><p>251390</p></td><td><p>SÃO BENTO</p></td><td><p>MUNICIPAL</p></td><td><p>1.997.396,31</p></td></tr><tr><td><p>PB</p></td><td><p>251392</p></td><td><p>SÃO BENTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>38.364,08</p></td></tr><tr><td><p>PB</p></td><td><p>251394</p></td><td><p>SÃO DOMINGOS DO CARIRI</p></td><td><p>MUNICIPAL</p></td><td><p>4.731,57</p></td></tr><tr><td><p>PB</p></td><td><p>251396</p></td><td><p>SÃO DOMINGOS</p></td><td><p>MUNICIPAL</p></td><td><p>11.473,81</p></td></tr><tr><td><p>PB</p></td><td><p>251398</p></td><td><p>SÃO FRANCISCO</p></td><td><p>MUNICIPAL</p></td><td><p>31.406,20</p></td></tr><tr><td><p>PB</p></td><td><p>251400</p></td><td><p>SÃO JOÃO DO CARIRI</p></td><td><p>MUNICIPAL</p></td><td><p>612.910,93</p></td></tr><tr><td><p>PB</p></td><td><p>251410</p></td><td><p>SÃO JOÃO DO TIGRE</p></td><td><p>MUNICIPAL</p></td><td><p>9.927,24</p></td></tr><tr><td><p>PB</p></td><td><p>251420</p></td><td><p>SÃO JOSÉ DA LAGOA TAPADA</p></td><td><p>MUNICIPAL</p></td><td><p>185.707,02</p></td></tr><tr><td><p>PB</p></td><td><p>251430</p></td><td><p>SÃO JOSÉ DE CAIANA</p></td><td><p>MUNICIPAL</p></td><td><p>146.990,42</p></td></tr><tr><td><p>PB</p></td><td><p>251440</p></td><td><p>SÃO JOSÉ DE ESPINHARAS</p></td><td><p>MUNICIPAL</p></td><td><p>10.756,17</p></td></tr><tr><td><p>PB</p></td><td><p>251445</p></td><td><p>SÃO JOSÉ DOS RAMOS</p></td><td><p>MUNICIPAL</p></td><td><p>32.371,73</p></td></tr><tr><td><p>PB</p></td><td><p>251450</p></td><td><p>SÃO JOSÉ DE PIRANHAS</p></td><td><p>MUNICIPAL</p></td><td><p>855.118,56</p></td></tr><tr><td><p>PB</p></td><td><p>251455</p></td><td><p>SÃO JOSÉ DE PRINCESA</p></td><td><p>MUNICIPAL</p></td><td><p>4.179,91</p></td></tr><tr><td><p>PB</p></td><td><p>251460</p></td><td><p>SÃO JOSÉ DO BONFIM</p></td><td><p>MUNICIPAL</p></td><td><p>566,74</p></td></tr><tr><td><p>PB</p></td><td><p>251465</p></td><td><p>SÃO JOSÉ DO BREJO DO CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>9.806,24</p></td></tr><tr><td><p>PB</p></td><td><p>251470</p></td><td><p>SÃO JOSÉ DO SABUGI</p></td><td><p>MUNICIPAL</p></td><td><p>1.831,50</p></td></tr><tr><td><p>PB</p></td><td><p>251480</p></td><td><p>SÃO JOSÉ DOS CORDEIROS</p></td><td><p>MUNICIPAL</p></td><td><p>4.221,87</p></td></tr><tr><td><p>PB</p></td><td><p>251490</p></td><td><p>SÃO MAMEDE</p></td><td><p>MUNICIPAL</p></td><td><p>270.747,25</p></td></tr><tr><td><p>PB</p></td><td><p>251510</p></td><td><p>SÃO SEBASTIÃO DE LAGOA DE ROÇA</p></td><td><p>MUNICIPAL</p></td><td><p>731.968,60</p></td></tr><tr><td><p>PB</p></td><td><p>251520</p></td><td><p>SÃO SEBASTIÃO DO UMBUZEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>6.377,59</p></td></tr><tr><td><p>PB</p></td><td><p>251530</p></td><td><p>SAPÉ</p></td><td><p>MUNICIPAL</p></td><td><p>5.719.767,78</p></td></tr><tr><td><p>PB</p></td><td><p>251540</p></td><td><p>SÃO VICENTE DO SERIDÓ</p></td><td><p>MUNICIPAL</p></td><td><p>533.070,65</p></td></tr><tr><td><p>PB</p></td><td><p>251550</p></td><td><p>SERRA BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>1.172.260,59</p></td></tr><tr><td><p>PB</p></td><td><p>251560</p></td><td><p>SERRA DA RAIZ</p></td><td><p>MUNICIPAL</p></td><td><p>4.767,84</p></td></tr><tr><td><p>PB</p></td><td><p>251570</p></td><td><p>SERRA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>178.098,62</p></td></tr><tr><td><p>PB</p></td><td><p>251580</p></td><td><p>SERRA REDONDA</p></td><td><p>MUNICIPAL</p></td><td><p>32.872,82</p></td></tr><tr><td><p>PB</p></td><td><p>251590</p></td><td><p>SERRARIA</p></td><td><p>MUNICIPAL</p></td><td><p>168.614,44</p></td></tr><tr><td><p>PB</p></td><td><p>251593</p></td><td><p>SERTÃOZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>11.792,19</p></td></tr><tr><td><p>PB</p></td><td><p>251597</p></td><td><p>SOBRADO</p></td><td><p>MUNICIPAL</p></td><td><p>813,87</p></td></tr><tr><td><p>PB</p></td><td><p>251600</p></td><td><p>SOLÂNEA</p></td><td><p>MUNICIPAL</p></td><td><p>2.625.143,81</p></td></tr><tr><td><p>PB</p></td><td><p>251610</p></td><td><p>SOLEDADE</p></td><td><p>MUNICIPAL</p></td><td><p>2.020.919,07</p></td></tr><tr><td><p>PB</p></td><td><p>251615</p></td><td><p>SOSSÊGO</p></td><td><p>MUNICIPAL</p></td><td><p>11.176,02</p></td></tr><tr><td><p>PB</p></td><td><p>251620</p></td><td><p>SOUSA</p></td><td><p>MUNICIPAL</p></td><td><p>17.332.042,51</p></td></tr><tr><td><p>PB</p></td><td><p>251630</p></td><td><p>SUMÉ</p></td><td><p>MUNICIPAL</p></td><td><p>5.624.367,77</p></td></tr><tr><td><p>PB</p></td><td><p>251640</p></td><td><p>TACIMA</p></td><td><p>MUNICIPAL</p></td><td><p>16.997,81</p></td></tr><tr><td><p>PB</p></td><td><p>251650</p></td><td><p>TAPEROÁ</p></td><td><p>MUNICIPAL</p></td><td><p>742.164,01</p></td></tr><tr><td><p>PB</p></td><td><p>251660</p></td><td><p>TAVARES</p></td><td><p>MUNICIPAL</p></td><td><p>391.351,34</p></td></tr><tr><td><p>PB</p></td><td><p>251670</p></td><td><p>TEIXEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>664.633,82</p></td></tr><tr><td><p>PB</p></td><td><p>251675</p></td><td><p>TENÓRIO</p></td><td><p>MUNICIPAL</p></td><td><p>12.494,59</p></td></tr><tr><td><p>PB</p></td><td><p>251680</p></td><td><p>TRIUNFO</p></td><td><p>MUNICIPAL</p></td><td><p>166.530,70</p></td></tr><tr><td><p>PB</p></td><td><p>251690</p></td><td><p>UIRAÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>1.792.148,12</p></td></tr><tr><td><p>PB</p></td><td><p>251700</p></td><td><p>UMBUZEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>730.115,13</p></td></tr></table>
+| PA | 150830 | VISEU | MUNICIPAL | 4.560.923,45 |
+| --- | --- | --- | --- | --- |
+| PA | 150835 | VITÓRIA DO XINGU | MUNICIPAL | 721.009,31 |
+| PA | 150840 | XINGUARA | MUNICIPAL | 7.001.829,94 |
+| PB | 250000 | PARAÍBA | TOTAL UF | 763.267.596,50 |
+| PB | 250000 | PARAÍBA | ESTADUAL | 74.139.540,45 |
+| PB | 250010 | ÁGUA BRANCA | MUNICIPAL | 891.133,27 |
+| PB | 250020 | AGUIAR | MUNICIPAL | 506.596,53 |
+| PB | 250030 | ALAGOA GRANDE | MUNICIPAL | 2.234.514,49 |
+| PB | 250040 | ALAGOA NOVA | MUNICIPAL | 774.290,49 |
+| PB | 250050 | ALAGOINHA | MUNICIPAL | 176.918,34 |
+| PB | 250053 | ALCANTIL | MUNICIPAL | 647.685,13 |
+| PB | 250057 | ALGODÃO DE JANDAÍRA | MUNICIPAL | 4.668,88 |
+| PB | 250060 | ALHANDRA | MUNICIPAL | 1.026.506,76 |
+| PB | 250070 | SÃO JOÃO DO RIO DO PEIXE | MUNICIPAL | 1.088.287,30 |
+| PB | 250073 | AMPARO | MUNICIPAL | 2.437,42 |
+| PB | 250077 | APARECIDA | MUNICIPAL | 19.546,44 |
+| PB | 250080 | ARAÇAGI | MUNICIPAL | 492.365,79 |
+| PB | 250090 | ARARA | MUNICIPAL | 416.648,96 |
+| PB | 250100 | ARARUNA | MUNICIPAL | 3.094.960,10 |
+| PB | 250110 | AREIA | MUNICIPAL | 1.488.027,85 |
+| PB | 250115 | AREIA DE BARAÚNAS | MUNICIPAL | 4.868,82 |
+| PB | 250120 | AREIAL | MUNICIPAL | 112.166,80 |
+| PB | 250130 | AROEIRAS | MUNICIPAL | 1.534.004,12 |
+| PB | 250135 | ASSUNÇÃO | MUNICIPAL | 90.025,47 |
+| PB | 250140 | BAÍA DA TRAIÇÃO | MUNICIPAL | 2.520,00 |
+| PB | 250150 | BANANEIRAS | MUNICIPAL | 1.978.003,73 |
+| PB | 250153 | BARAÚNA | MUNICIPAL | 26.467,75 |
+| PB | 250157 | BARRA DE SANTANA | MUNICIPAL | 825.121,81 |
+| PB | 250160 | BARRA DE SANTA ROSA | MUNICIPAL | 512.269,60 |
+| PB | 250170 | BARRA DE SÃO MIGUEL | MUNICIPAL | 45.626,93 |
+| PB | 250180 | BAYEUX | MUNICIPAL | 4.736.855,78 |
+| PB | 250190 | BELÉM | MUNICIPAL | 877.361,72 |
+| PB | 250200 | BELÉM DO BREJO DO CRUZ | MUNICIPAL | 504.271,22 |
+| PB | 250205 | BERNARDINO BATISTA | MUNICIPAL | 166.175,33 |
+| PB | 250210 | BOA VENTURA | MUNICIPAL | 4.867,26 |
+| PB | 250215 | BOA VISTA | MUNICIPAL | 13.703,51 |
+| PB | 250220 | BOM JESUS | MUNICIPAL | 26.649,59 |
+| PB | 250230 | BOM SUCESSO | MUNICIPAL | 658.285,51 |
+| PB | 250240 | BONITO DE SANTA FÉ | MUNICIPAL | 440.473,35 |
+| PB | 250250 | BOQUEIRÃO | MUNICIPAL | 1.923.262,43 |
+| PB | 250260 | IGARACY | MUNICIPAL | 364.279,29 |
+| PB | 250270 | BORBOREMA | MUNICIPAL | 13.051,07 |
+| PB | 250280 | BREJO DO CRUZ | MUNICIPAL | 1.001.940,49 |
+| PB | 250290 | BREJO DOS SANTOS | MUNICIPAL | 330.238,67 |
+| PB | 250300 | CAAPORÃ | MUNICIPAL | 2.187.823,66 |
+| PB | 250310 | CABACEIRAS | MUNICIPAL | 296.292,24 |
+| PB | 250320 | CABEDELO | MUNICIPAL | 4.212.729,61 |
+| PB | 250330 | CACHOEIRA DOS ÍNDIOS | MUNICIPAL | 73.262,61 |
+| PB | 250340 | CACIMBA DE AREIA | MUNICIPAL | 5.286,84 |
+| PB | 250350 | CACIMBA DE DENTRO | MUNICIPAL | 304.285,04 |
+| PB | 250355 | CACIMBAS | MUNICIPAL | 23.993,51 |
+| PB | 250360 | CAIÇARA | MUNICIPAL | 318.920,60 |
+| PB | 250370 | CAJAZEIRAS | MUNICIPAL | 7.362.438,31 |
+| PB | 250375 | CAJAZEIRINHAS | MUNICIPAL | 161.104,71 |
+| PB | 250380 | CALDAS BRANDÃO | MUNICIPAL | 22.056,21 |
+| PB | 250390 | CAMALAÚ | MUNICIPAL | 7.667,62 |
+| PB | 250400 | CAMPINA GRANDE | MUNICIPAL | 150.202.318,87 |
+| PB | 250403 | CAPIM | MUNICIPAL | 43.816,30 |
+| PB | 250407 | CARAÚBAS | MUNICIPAL | 28.949,42 |
+| PB | 250410 | CARRAPATEIRA | MUNICIPAL | 4.833,04 |
+| PB | 250415 | CASSERENGUE | MUNICIPAL | 88.100,34 |
+| PB | 250420 | CATINGUEIRA | MUNICIPAL | 264.213,38 |
+| PB | 250430 | CATOLÉ DO ROCHA | MUNICIPAL | 4.792.922,33 |
+| PB | 250435 | CATURITÉ | MUNICIPAL | 328.579,89 |
+| PB | 250440 | CONCEIÇÃO | MUNICIPAL | 2.818.101,74 |
+| PB | 250450 | CONDADO | MUNICIPAL | 40.836,95 |
+| PB | 250460 | CONDE | MUNICIPAL | 2.619.858,40 |
+| PB | 250470 | CONGO | MUNICIPAL | 17.814,56 |
+| PB | 250480 | COREMAS | MUNICIPAL | 1.714.361,23 |
+| PB | 250485 | COXIXOLA | MUNICIPAL | 12.420,79 |
+| PB | 250490 | CRUZ DO ESPÍRITO SANTO | MUNICIPAL | 159.262,33 |
+| PB | 250500 | CUBATI | MUNICIPAL | 184.441,91 |
+| PB | 250510 | CUITÉ | MUNICIPAL | 2.893.371,74 |
+| PB | 250520 | CUITEGI | MUNICIPAL | 49.803,74 |
+| PB | 250523 | CUITÉ DE MAMANGUAPE | MUNICIPAL | 3.373,00 |
+| PB | 250527 | CURRAL DE CIMA | MUNICIPAL | 24.141,42 |
+| PB | 250530 | CURRAL VELHO | MUNICIPAL | 4.734,29 |
+| PB | 250535 | DAMIÃO | MUNICIPAL | 2.644,13 |
+| PB | 250540 | DESTERRO | MUNICIPAL | 216.914,66 |
+| PB | 250550 | VISTA SERRANA | MUNICIPAL | 23.691,28 |
+| PB | 250560 | DIAMANTE | MUNICIPAL | 264.726,09 |
+| PB | 250570 | DONA INÊS | MUNICIPAL | 210.541,59 |
+| PB | 250580 | DUAS ESTRADAS | MUNICIPAL | 5.140,14 |
+| PB | 250590 | EMAS | MUNICIPAL | 1.070,80 |
+| PB | 250600 | ESPERANÇA | MUNICIPAL | 3.881.611,22 |
+| PB | 250610 | FAGUNDES | MUNICIPAL | 2.515,28 |
+| PB | 250620 | FREI MARTINHO | MUNICIPAL | 72.340,21 |
+| PB | 250625 | GADO BRAVO | MUNICIPAL | 104.755,92 |
+| PB | 250630 | GUARABIRA | MUNICIPAL | 11.405.421,50 |
+| PB | 250640 | GURINHÉM | MUNICIPAL | 552.111,28 |
+| PB | 250650 | GURJÃO | MUNICIPAL | 13.659,12 |
+| PB | 250660 | IBIARA | MUNICIPAL | 267.898,28 |
+| PB | 250670 | IMACULADA | MUNICIPAL | 50.789,01 |
+| PB | 250680 | INGÁ | MUNICIPAL | 1.602.939,07 |
+| PB | 250690 | ITABAIANA | MUNICIPAL | 3.026.773,55 |
+| PB | 250700 | ITAPORANGA | MUNICIPAL | 2.755.054,70 |
+| PB | 250710 | ITAPOROROCA | MUNICIPAL | 586.311,83 |
+| PB | 250720 | ITATUBA | MUNICIPAL | 49.849,51 |
+| PB | 250730 | JACARAÚ | MUNICIPAL | 633.060,49 |
+| PB | 250740 | JERICÓ | MUNICIPAL | 104.774,34 |
+| PB | 250750 | JOÃO PESSOA | MUNICIPAL | 302.695.123,90 |
+| PB | 250760 | JUAREZ TÁVORA | MUNICIPAL | 41.365,19 |
+| PB | 250770 | JUAZEIRINHO | MUNICIPAL | 1.568.580,60 |
+| PB | 250780 | JUNCO DO SERIDÓ | MUNICIPAL | 1.025,88 |
+| PB | 250790 | JURIPIRANGA | MUNICIPAL | 383.842,73 |
+| PB | 250800 | JURU | MUNICIPAL | 615.320,65 |
+| PB | 250810 | LAGOA | MUNICIPAL | 7.246,95 |
+| PB | 250820 | LAGOA DE DENTRO | MUNICIPAL | 183.320,25 |
+| PB | 250830 | LAGOA SECA | MUNICIPAL | 1.186.676,71 |
+| PB | 250840 | LASTRO | MUNICIPAL | 134.179,98 |
+| PB | 250850 | LIVRAMENTO | MUNICIPAL | 223.966,65 |
+| PB | 250855 | LOGRADOURO | MUNICIPAL | 26.756,73 |
+| PB | 250860 | LUCENA | MUNICIPAL | 271.590,21 |
+| PB | 250870 | MÃE D'ÁGUA | MUNICIPAL | 22.920,81 |
+| PB | 250880 | MALTA | MUNICIPAL | 8.914,06 |
+| PB | 250890 | MAMANGUAPE | MUNICIPAL | 3.724.189,41 |
+| PB | 250900 | MANAÍRA | MUNICIPAL | 323.578,38 |
+| PB | 250905 | MARCAÇÃO | MUNICIPAL | 7.866,65 |
+| PB | 250910 | MARI | MUNICIPAL | 820.888,74 |
+| PB | 250915 | MARIZÓPOLIS | MUNICIPAL | 155.186,03 |
+| PB | 250920 | MASSARANDUBA | MUNICIPAL | 511.995,05 |
+| PB | 250930 | MATARACA | MUNICIPAL | 586.956,93 |
+| PB | 250933 | MATINHAS | MUNICIPAL | 35.302,13 |
+| PB | 250937 | MATO GROSSO | MUNICIPAL | 1.320,79 |
+| PB | 250939 | MATURÉIA | MUNICIPAL | 589,85 |
+| PB | 250940 | MOGEIRO | MUNICIPAL | 505.028,79 |
+| PB | 250950 | MONTADAS | MUNICIPAL | 16.291,72 |
+| PB | 250960 | MONTE HOREBE | MUNICIPAL | 24.753,76 |
+| PB | 250970 | MONTEIRO | MUNICIPAL | 11.738.343,89 |
+| PB | 250980 | MULUNGU | MUNICIPAL | 390.528,03 |
+| PB | 250990 | NATUBA | MUNICIPAL | 415.391,87 |
+| PB | 251000 | NAZAREZINHO | MUNICIPAL | 1.234,81 |
+| PB | 251010 | NOVA FLORESTA | MUNICIPAL | 170.898,60 |
+| PB | 251020 | NOVA OLINDA | MUNICIPAL | 353.647,34 |
+| PB | 251030 | NOVA PALMEIRA | MUNICIPAL | 6.479,84 |
+| PB | 251050 | OLIVEDOS | MUNICIPAL | 53.820,26 |
+| PB | 251060 | OURO VELHO | MUNICIPAL | 36.432,56 |
+| PB | 251065 | PARARI | MUNICIPAL | 2.769,77 |
+| PB | 251070 | PASSAGEM | MUNICIPAL | 90.833,19 |
+| PB | 251080 | PATOS | MUNICIPAL | 22.870.735,18 |
+| PB | 251090 | PAULISTA | MUNICIPAL | 519.840,02 |
+| PB | 251100 | PEDRA BRANCA | MUNICIPAL | 28.077,64 |
+| PB | 251110 | PEDRA LAVRADA | MUNICIPAL | 516.910,44 |
+| PB | 251120 | PEDRAS DE FOGO | MUNICIPAL | 2.714.343,15 |
+| PB | 251130 | PIANCÓ | MUNICIPAL | 15.913.863,19 |
+| PB | 251140 | PICUÍ | MUNICIPAL | 1.865.200,94 |
+| PB | 251150 | PILAR | MUNICIPAL | 525.502,83 |
+| PB | 251160 | PILÕES | MUNICIPAL | 68.007,86 |
+| PB | 251170 | PILÕEZINHOS | MUNICIPAL | 18.447,28 |
+| PB | 251180 | PIRPIRITUBA | MUNICIPAL | 23.281,41 |
+| PB | 251190 | PITIMBU | MUNICIPAL | 343.125,42 |
+| PB | 251200 | POCINHOS | MUNICIPAL | 1.193.352,99 |
+| PB | 251203 | POÇO DANTAS | MUNICIPAL | 2.022,29 |
+| PB | 251207 | POÇO DE JOSÉ DE MOURA | MUNICIPAL | 94.115,74 |
+| PB | 251210 | POMBAL | MUNICIPAL | 8.664.575,29 |
+| PB | 251220 | PRATA | MUNICIPAL | 370.205,52 |
+| PB | 251230 | PRINCESA ISABEL | MUNICIPAL | 4.775.957,76 |
+| PB | 251240 | PUXINANÃ | MUNICIPAL | 90.772,52 |
+| PB | 251250 | QUEIMADAS | MUNICIPAL | 3.215.925,55 |
+| PB | 251260 | QUIXABÁ | MUNICIPAL | 574,18 |
+| PB | 251270 | REMÍGIO | MUNICIPAL | 522.920,73 |
+| PB | 251272 | PEDRO RÉGIS | MUNICIPAL | 16.499,69 |
+| PB | 251274 | RIACHÃO | MUNICIPAL | 4.004,82 |
+| PB | 251275 | RIACHÃO DO BACAMARTE | MUNICIPAL | 14.880,39 |
+| PB | 251276 | RIACHÃO DO POÇO | MUNICIPAL | 1.375,42 |
+| PB | 251278 | RIACHO DE SANTO ANTÔNIO | MUNICIPAL | 177.376,85 |
+| PB | 251280 | RIACHO DOS CAVALOS | MUNICIPAL | 441.650,56 |
+| PB | 251290 | RIO TINTO | MUNICIPAL | 1.130.372,71 |
+| PB | 251300 | SALGADINHO | MUNICIPAL | 30.772,30 |
+| PB | 251310 | SALGADO DE SÃO FÉLIX | MUNICIPAL | 52.592,70 |
+| PB | 251315 | SANTA CECÍLIA | MUNICIPAL | 4.408,00 |
+| PB | 251320 | SANTA CRUZ | MUNICIPAL | 463.010,34 |
+| PB | 251330 | SANTA HELENA | MUNICIPAL | 92.979,09 |
+| PB | 251335 | SANTA INÊS | MUNICIPAL | 1.978,67 |
+| PB | 251340 | SANTA LUZIA | MUNICIPAL | 1.841.005,16 |
+| PB | 251350 | SANTANA DE MANGUEIRA | MUNICIPAL | 5.942,65 |
+| PB | 251360 | SANTANA DOS GARROTES | MUNICIPAL | 349.501,67 |
+| PB | 251365 | JOCA CLAUDINO | MUNICIPAL | 4.883,18 |
+| PB | 251370 | SANTA RITA | MUNICIPAL | 11.423.282,31 |
+| PB | 251380 | SANTA TERESINHA | MUNICIPAL | 263.756,18 |
+| PB | 251385 | SANTO ANDRÉ | MUNICIPAL | 30.253,54 |
+| PB | 251390 | SÃO BENTO | MUNICIPAL | 1.997.396,31 |
+| PB | 251392 | SÃO BENTINHO | MUNICIPAL | 38.364,08 |
+| PB | 251394 | SÃO DOMINGOS DO CARIRI | MUNICIPAL | 4.731,57 |
+| PB | 251396 | SÃO DOMINGOS | MUNICIPAL | 11.473,81 |
+| PB | 251398 | SÃO FRANCISCO | MUNICIPAL | 31.406,20 |
+| PB | 251400 | SÃO JOÃO DO CARIRI | MUNICIPAL | 612.910,93 |
+| PB | 251410 | SÃO JOÃO DO TIGRE | MUNICIPAL | 9.927,24 |
+| PB | 251420 | SÃO JOSÉ DA LAGOA TAPADA | MUNICIPAL | 185.707,02 |
+| PB | 251430 | SÃO JOSÉ DE CAIANA | MUNICIPAL | 146.990,42 |
+| PB | 251440 | SÃO JOSÉ DE ESPINHARAS | MUNICIPAL | 10.756,17 |
+| PB | 251445 | SÃO JOSÉ DOS RAMOS | MUNICIPAL | 32.371,73 |
+| PB | 251450 | SÃO JOSÉ DE PIRANHAS | MUNICIPAL | 855.118,56 |
+| PB | 251455 | SÃO JOSÉ DE PRINCESA | MUNICIPAL | 4.179,91 |
+| PB | 251460 | SÃO JOSÉ DO BONFIM | MUNICIPAL | 566,74 |
+| PB | 251465 | SÃO JOSÉ DO BREJO DO CRUZ | MUNICIPAL | 9.806,24 |
+| PB | 251470 | SÃO JOSÉ DO SABUGI | MUNICIPAL | 1.831,50 |
+| PB | 251480 | SÃO JOSÉ DOS CORDEIROS | MUNICIPAL | 4.221,87 |
+| PB | 251490 | SÃO MAMEDE | MUNICIPAL | 270.747,25 |
+| PB | 251510 | SÃO SEBASTIÃO DE LAGOA DE ROÇA | MUNICIPAL | 731.968,60 |
+| PB | 251520 | SÃO SEBASTIÃO DO UMBUZEIRO | MUNICIPAL | 6.377,59 |
+| PB | 251530 | SAPÉ | MUNICIPAL | 5.719.767,78 |
+| PB | 251540 | SÃO VICENTE DO SERIDÓ | MUNICIPAL | 533.070,65 |
+| PB | 251550 | SERRA BRANCA | MUNICIPAL | 1.172.260,59 |
+| PB | 251560 | SERRA DA RAIZ | MUNICIPAL | 4.767,84 |
+| PB | 251570 | SERRA GRANDE | MUNICIPAL | 178.098,62 |
+| PB | 251580 | SERRA REDONDA | MUNICIPAL | 32.872,82 |
+| PB | 251590 | SERRARIA | MUNICIPAL | 168.614,44 |
+| PB | 251593 | SERTÃOZINHO | MUNICIPAL | 11.792,19 |
+| PB | 251597 | SOBRADO | MUNICIPAL | 813,87 |
+| PB | 251600 | SOLÂNEA | MUNICIPAL | 2.625.143,81 |
+| PB | 251610 | SOLEDADE | MUNICIPAL | 2.020.919,07 |
+| PB | 251615 | SOSSÊGO | MUNICIPAL | 11.176,02 |
+| PB | 251620 | SOUSA | MUNICIPAL | 17.332.042,51 |
+| PB | 251630 | SUMÉ | MUNICIPAL | 5.624.367,77 |
+| PB | 251640 | TACIMA | MUNICIPAL | 16.997,81 |
+| PB | 251650 | TAPEROÁ | MUNICIPAL | 742.164,01 |
+| PB | 251660 | TAVARES | MUNICIPAL | 391.351,34 |
+| PB | 251670 | TEIXEIRA | MUNICIPAL | 664.633,82 |
+| PB | 251675 | TENÓRIO | MUNICIPAL | 12.494,59 |
+| PB | 251680 | TRIUNFO | MUNICIPAL | 166.530,70 |
+| PB | 251690 | UIRAÚNA | MUNICIPAL | 1.792.148,12 |
+| PB | 251700 | UMBUZEIRO | MUNICIPAL | 730.115,13 |
 
-<table><tr></tr><tr><td><p>PB</p></td><td><p>251710</p></td><td><p>VÁRZEA</p></td><td><p>MUNICIPAL</p></td><td><p>336,53</p></td></tr><tr><td><p>PB</p></td><td><p>251720</p></td><td><p>VIEIRÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>9.180,16</p></td></tr><tr><td><p>PB</p></td><td><p>251740</p></td><td><p>ZABELÊ</p></td><td><p>MUNICIPAL</p></td><td><p>2.309,60</p></td></tr><tr><td><p>PE</p></td><td><p>260000</p></td><td><p>PERNAMBUCO</p></td><td><p>TOTAL UF</p></td><td><p>2.163.702.256,39</p></td></tr><tr><td><p>PE</p></td><td><p>260000</p></td><td><p>PERNAMBUCO</p></td><td><p>ESTADUAL</p></td><td><p>1.243.472.753,61</p></td></tr><tr><td><p>PE</p></td><td><p>260005</p></td><td><p>ABREU E LIMA</p></td><td><p>MUNICIPAL</p></td><td><p>8.960.194,21</p></td></tr><tr><td><p>PE</p></td><td><p>260010</p></td><td><p>AFOGADOS DA INGAZEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>4.445.721,48</p></td></tr><tr><td><p>PE</p></td><td><p>260020</p></td><td><p>AFRÂNIO</p></td><td><p>MUNICIPAL</p></td><td><p>1.273.683,77</p></td></tr><tr><td><p>PE</p></td><td><p>260030</p></td><td><p>AGRESTINA</p></td><td><p>MUNICIPAL</p></td><td><p>3.661.583,85</p></td></tr><tr><td><p>PE</p></td><td><p>260040</p></td><td><p>ÁGUA PRETA</p></td><td><p>MUNICIPAL</p></td><td><p>5.253.893,42</p></td></tr><tr><td><p>PE</p></td><td><p>260050</p></td><td><p>ÁGUAS BELAS</p></td><td><p>MUNICIPAL</p></td><td><p>3.180.938,19</p></td></tr><tr><td><p>PE</p></td><td><p>260060</p></td><td><p>ALAGOINHA</p></td><td><p>MUNICIPAL</p></td><td><p>690.411,77</p></td></tr><tr><td><p>PE</p></td><td><p>260070</p></td><td><p>ALIANÇA</p></td><td><p>MUNICIPAL</p></td><td><p>1.327.718,86</p></td></tr><tr><td><p>PE</p></td><td><p>260080</p></td><td><p>ALTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>661.060,48</p></td></tr><tr><td><p>PE</p></td><td><p>260090</p></td><td><p>AMARAJI</p></td><td><p>MUNICIPAL</p></td><td><p>775.821,42</p></td></tr><tr><td><p>PE</p></td><td><p>260100</p></td><td><p>ANGELIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.265.676,32</p></td></tr><tr><td><p>PE</p></td><td><p>260105</p></td><td><p>ARAÇOIABA</p></td><td><p>MUNICIPAL</p></td><td><p>749.557,32</p></td></tr><tr><td><p>PE</p></td><td><p>260110</p></td><td><p>ARARIPINA</p></td><td><p>MUNICIPAL</p></td><td><p>11.171.578,29</p></td></tr><tr><td><p>PE</p></td><td><p>260120</p></td><td><p>ARCOVERDE</p></td><td><p>MUNICIPAL</p></td><td><p>9.142.748,56</p></td></tr><tr><td><p>PE</p></td><td><p>260130</p></td><td><p>BARRA DE GUABIRABA</p></td><td><p>MUNICIPAL</p></td><td><p>224.557,58</p></td></tr><tr><td><p>PE</p></td><td><p>260140</p></td><td><p>BARREIROS</p></td><td><p>MUNICIPAL</p></td><td><p>10.760.988,66</p></td></tr><tr><td><p>PE</p></td><td><p>260150</p></td><td><p>BELÉM DE MARIA</p></td><td><p>MUNICIPAL</p></td><td><p>616.032,33</p></td></tr><tr><td><p>PE</p></td><td><p>260160</p></td><td><p>BELÉM DO SÃO FRANCISCO</p></td><td><p>MUNICIPAL</p></td><td><p>1.018.190,19</p></td></tr><tr><td><p>PE</p></td><td><p>260170</p></td><td><p>BELO JARDIM</p></td><td><p>MUNICIPAL</p></td><td><p>5.468.568,11</p></td></tr><tr><td><p>PE</p></td><td><p>260180</p></td><td><p>BETÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>371.712,54</p></td></tr><tr><td><p>PE</p></td><td><p>260190</p></td><td><p>BEZERROS</p></td><td><p>MUNICIPAL</p></td><td><p>14.829.875,62</p></td></tr><tr><td><p>PE</p></td><td><p>260200</p></td><td><p>BODOCÓ</p></td><td><p>MUNICIPAL</p></td><td><p>1.928.328,00</p></td></tr><tr><td><p>PE</p></td><td><p>260210</p></td><td><p>BOM CONSELHO</p></td><td><p>MUNICIPAL</p></td><td><p>3.951.446,60</p></td></tr><tr><td><p>PE</p></td><td><p>260220</p></td><td><p>BOM JARDIM</p></td><td><p>MUNICIPAL</p></td><td><p>997.447,44</p></td></tr><tr><td><p>PE</p></td><td><p>260230</p></td><td><p>BONITO</p></td><td><p>MUNICIPAL</p></td><td><p>1.690.272,30</p></td></tr><tr><td><p>PE</p></td><td><p>260240</p></td><td><p>BREJÃO</p></td><td><p>MUNICIPAL</p></td><td><p>979.631,59</p></td></tr><tr><td><p>PE</p></td><td><p>260250</p></td><td><p>BREJINHO</p></td><td><p>MUNICIPAL</p></td><td><p>213.688,03</p></td></tr><tr><td><p>PE</p></td><td><p>260260</p></td><td><p>BREJO DA MADRE DE DEUS</p></td><td><p>MUNICIPAL</p></td><td><p>3.179.859,96</p></td></tr><tr><td><p>PE</p></td><td><p>260270</p></td><td><p>BUENOS AIRES</p></td><td><p>MUNICIPAL</p></td><td><p>362.987,08</p></td></tr><tr><td><p>PE</p></td><td><p>260290</p></td><td><p>CABO DE SANTO AGOSTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>13.595.084,58</p></td></tr><tr><td><p>PE</p></td><td><p>260300</p></td><td><p>CABROBÓ</p></td><td><p>MUNICIPAL</p></td><td><p>1.372.823,14</p></td></tr><tr><td><p>PE</p></td><td><p>260310</p></td><td><p>CACHOEIRINHA</p></td><td><p>MUNICIPAL</p></td><td><p>551.845,24</p></td></tr><tr><td><p>PE</p></td><td><p>260320</p></td><td><p>CAETÉS</p></td><td><p>MUNICIPAL</p></td><td><p>1.426.545,73</p></td></tr><tr><td><p>PE</p></td><td><p>260330</p></td><td><p>CALÇADO</p></td><td><p>MUNICIPAL</p></td><td><p>554.325,50</p></td></tr><tr><td><p>PE</p></td><td><p>260340</p></td><td><p>CALUMBI</p></td><td><p>MUNICIPAL</p></td><td><p>112.625,02</p></td></tr><tr><td><p>PE</p></td><td><p>260345</p></td><td><p>CAMARAGIBE</p></td><td><p>MUNICIPAL</p></td><td><p>26.597.642,71</p></td></tr><tr><td><p>PE</p></td><td><p>260350</p></td><td><p>CAMOCIM DE SÃO FÉLIX</p></td><td><p>MUNICIPAL</p></td><td><p>509.780,97</p></td></tr><tr><td><p>PE</p></td><td><p>260360</p></td><td><p>CAMUTANGA</p></td><td><p>MUNICIPAL</p></td><td><p>340.922,29</p></td></tr><tr><td><p>PE</p></td><td><p>260370</p></td><td><p>CANHOTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>2.157.696,49</p></td></tr><tr><td><p>PE</p></td><td><p>260380</p></td><td><p>CAPOEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.698.236,70</p></td></tr><tr><td><p>PE</p></td><td><p>260390</p></td><td><p>CARNAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>488.122,44</p></td></tr><tr><td><p>PE</p></td><td><p>260392</p></td><td><p>CARNAUBEIRA DA PENHA</p></td><td><p>MUNICIPAL</p></td><td><p>177.617,13</p></td></tr><tr><td><p>PE</p></td><td><p>260400</p></td><td><p>CARPINA</p></td><td><p>MUNICIPAL</p></td><td><p>4.291.223,44</p></td></tr><tr><td><p>PE</p></td><td><p>260410</p></td><td><p>CARUARU</p></td><td><p>MUNICIPAL</p></td><td><p>42.601.135,69</p></td></tr><tr><td><p>PE</p></td><td><p>260415</p></td><td><p>CASINHAS</p></td><td><p>MUNICIPAL</p></td><td><p>437.027,03</p></td></tr><tr><td><p>PE</p></td><td><p>260420</p></td><td><p>CATENDE</p></td><td><p>MUNICIPAL</p></td><td><p>1.286.233,17</p></td></tr><tr><td><p>PE</p></td><td><p>260430</p></td><td><p>CEDRO</p></td><td><p>MUNICIPAL</p></td><td><p>284.565,38</p></td></tr><tr><td><p>PE</p></td><td><p>260440</p></td><td><p>CHÃ DE ALEGRIA</p></td><td><p>MUNICIPAL</p></td><td><p>409.574,60</p></td></tr><tr><td><p>PE</p></td><td><p>260450</p></td><td><p>CHÃ GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>1.947.495,79</p></td></tr><tr><td><p>PE</p></td><td><p>260460</p></td><td><p>CONDADO</p></td><td><p>MUNICIPAL</p></td><td><p>928.673,83</p></td></tr><tr><td><p>PE</p></td><td><p>260470</p></td><td><p>CORRENTES</p></td><td><p>MUNICIPAL</p></td><td><p>1.648.906,01</p></td></tr><tr><td><p>PE</p></td><td><p>260480</p></td><td><p>CORTÊS</p></td><td><p>MUNICIPAL</p></td><td><p>5.058.882,23</p></td></tr><tr><td><p>PE</p></td><td><p>260490</p></td><td><p>CUMARU</p></td><td><p>MUNICIPAL</p></td><td><p>514.588,75</p></td></tr><tr><td><p>PE</p></td><td><p>260500</p></td><td><p>CUPIRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.325.993,23</p></td></tr><tr><td><p>PE</p></td><td><p>260510</p></td><td><p>CUSTÓDIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.193.851,18</p></td></tr><tr><td><p>PE</p></td><td><p>260515</p></td><td><p>DORMENTES</p></td><td><p>MUNICIPAL</p></td><td><p>1.075.755,07</p></td></tr><tr><td><p>PE</p></td><td><p>260520</p></td><td><p>ESCADA</p></td><td><p>MUNICIPAL</p></td><td><p>2.839.658,95</p></td></tr><tr><td><p>PE</p></td><td><p>260530</p></td><td><p>EXU</p></td><td><p>MUNICIPAL</p></td><td><p>2.033.948,48</p></td></tr><tr><td><p>PE</p></td><td><p>260540</p></td><td><p>FEIRA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>567.692,34</p></td></tr><tr><td><p>PE</p></td><td><p>260550</p></td><td><p>FERREIROS</p></td><td><p>MUNICIPAL</p></td><td><p>118.729,22</p></td></tr><tr><td><p>PE</p></td><td><p>260560</p></td><td><p>FLORES</p></td><td><p>MUNICIPAL</p></td><td><p>572.940,18</p></td></tr><tr><td><p>PE</p></td><td><p>260570</p></td><td><p>FLORESTA</p></td><td><p>MUNICIPAL</p></td><td><p>2.133.969,45</p></td></tr><tr><td><p>PE</p></td><td><p>260580</p></td><td><p>FREI MIGUELINHO</p></td><td><p>MUNICIPAL</p></td><td><p>489.977,59</p></td></tr><tr><td><p>PE</p></td><td><p>260590</p></td><td><p>GAMELEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.113.170,64</p></td></tr><tr><td><p>PE</p></td><td><p>260600</p></td><td><p>GARANHUNS</p></td><td><p>MUNICIPAL</p></td><td><p>13.108.535,54</p></td></tr><tr><td><p>PE</p></td><td><p>260610</p></td><td><p>GLÓRIA DO GOITÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1.094.820,25</p></td></tr><tr><td><p>PE</p></td><td><p>260620</p></td><td><p>GOIANA</p></td><td><p>MUNICIPAL</p></td><td><p>3.559.982,51</p></td></tr><tr><td><p>PE</p></td><td><p>260630</p></td><td><p>GRANITO</p></td><td><p>MUNICIPAL</p></td><td><p>193.136,25</p></td></tr><tr><td><p>PE</p></td><td><p>260640</p></td><td><p>GRAVATÁ</p></td><td><p>MUNICIPAL</p></td><td><p>4.144.416,54</p></td></tr><tr><td><p>PE</p></td><td><p>260650</p></td><td><p>IATI</p></td><td><p>MUNICIPAL</p></td><td><p>1.583.260,05</p></td></tr><tr><td><p>PE</p></td><td><p>260660</p></td><td><p>IBIMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.547.254,21</p></td></tr><tr><td><p>PE</p></td><td><p>260670</p></td><td><p>IBIRAJUBA</p></td><td><p>MUNICIPAL</p></td><td><p>374.581,02</p></td></tr><tr><td><p>PE</p></td><td><p>260680</p></td><td><p>IGARASSU</p></td><td><p>MUNICIPAL</p></td><td><p>5.602.928,60</p></td></tr><tr><td><p>PE</p></td><td><p>260690</p></td><td><p>IGUARACY</p></td><td><p>MUNICIPAL</p></td><td><p>183.182,22</p></td></tr><tr><td><p>PE</p></td><td><p>260700</p></td><td><p>INAJÁ</p></td><td><p>MUNICIPAL</p></td><td><p>395.077,07</p></td></tr><tr><td><p>PE</p></td><td><p>260710</p></td><td><p>INGAZEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>117.111,29</p></td></tr><tr><td><p>PE</p></td><td><p>260720</p></td><td><p>IPOJUCA</p></td><td><p>MUNICIPAL</p></td><td><p>4.439.738,40</p></td></tr><tr><td><p>PE</p></td><td><p>260730</p></td><td><p>IPUBI</p></td><td><p>MUNICIPAL</p></td><td><p>1.303.504,24</p></td></tr><tr><td><p>PE</p></td><td><p>260740</p></td><td><p>ITACURUBA</p></td><td><p>MUNICIPAL</p></td><td><p>131.622,74</p></td></tr><tr><td><p>PE</p></td><td><p>260750</p></td><td><p>ITAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>2.159.936,91</p></td></tr><tr><td><p>PE</p></td><td><p>260760</p></td><td><p>ILHA DE ITAMARACÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1.390.595,37</p></td></tr><tr><td><p>PE</p></td><td><p>260765</p></td><td><p>ITAMBÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.873.488,49</p></td></tr><tr><td><p>PE</p></td><td><p>260770</p></td><td><p>ITAPETIM</p></td><td><p>MUNICIPAL</p></td><td><p>558.058,71</p></td></tr><tr><td><p>PE</p></td><td><p>260775</p></td><td><p>ITAPISSUMA</p></td><td><p>MUNICIPAL</p></td><td><p>2.113.123,62</p></td></tr><tr><td><p>PE</p></td><td><p>260780</p></td><td><p>ITAQUITINGA</p></td><td><p>MUNICIPAL</p></td><td><p>682.833,59</p></td></tr><tr><td><p>PE</p></td><td><p>260790</p></td><td><p>JABOATÃO DOS GUARARAPES</p></td><td><p>MUNICIPAL</p></td><td><p>86.435.419,37</p></td></tr><tr><td><p>PE</p></td><td><p>260795</p></td><td><p>JAQUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>4.605.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260800</p></td><td><p>JATAÚBA</p></td><td><p>MUNICIPAL</p></td><td><p>1.044.902,82</p></td></tr><tr><td><p>PE</p></td><td><p>260805</p></td><td><p>JATOBÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2.567.122,60</p></td></tr><tr><td><p>PE</p></td><td><p>260810</p></td><td><p>JOÃO ALFREDO</p></td><td><p>MUNICIPAL</p></td><td><p>1.060.829,11</p></td></tr><tr><td><p>PE</p></td><td><p>260820</p></td><td><p>JOAQUIM NABUCO</p></td><td><p>MUNICIPAL</p></td><td><p>351.632,53</p></td></tr><tr><td><p>PE</p></td><td><p>260825</p></td><td><p>JUCATI</p></td><td><p>MUNICIPAL</p></td><td><p>79.890,79</p></td></tr><tr><td><p>PE</p></td><td><p>260830</p></td><td><p>JUPI</p></td><td><p>MUNICIPAL</p></td><td><p>1.146.777,45</p></td></tr><tr><td><p>PE</p></td><td><p>260840</p></td><td><p>JUREMA</p></td><td><p>MUNICIPAL</p></td><td><p>595.522,22</p></td></tr><tr><td><p>PE</p></td><td><p>260845</p></td><td><p>LAGOA DO CARRO</p></td><td><p>MUNICIPAL</p></td><td><p>1.033.604,50</p></td></tr><tr><td><p>PE</p></td><td><p>260850</p></td><td><p>LAGOA DE ITAENGA</p></td><td><p>MUNICIPAL</p></td><td><p>1.207.450,26</p></td></tr><tr><td><p>PE</p></td><td><p>260860</p></td><td><p>LAGOA DO OURO</p></td><td><p>MUNICIPAL</p></td><td><p>2.060.393,58</p></td></tr><tr><td><p>PE</p></td><td><p>260870</p></td><td><p>LAGOA DOS GATOS</p></td><td><p>MUNICIPAL</p></td><td><p>533.975,55</p></td></tr><tr><td><p>PE</p></td><td><p>260875</p></td><td><p>LAGOA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>1.869.685,44</p></td></tr><tr><td><p>PE</p></td><td><p>260880</p></td><td><p>LAJEDO</p></td><td><p>MUNICIPAL</p></td><td><p>2.776.090,16</p></td></tr><tr><td><p>PE</p></td><td><p>260890</p></td><td><p>LIMOEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>8.754.796,03</p></td></tr><tr><td><p>PE</p></td><td><p>260900</p></td><td><p>MACAPARANA</p></td><td><p>MUNICIPAL</p></td><td><p>1.001.282,30</p></td></tr><tr><td><p>PE</p></td><td><p>260910</p></td><td><p>MACHADOS</p></td><td><p>MUNICIPAL</p></td><td><p>348.088,56</p></td></tr><tr><td><p>PE</p></td><td><p>260915</p></td><td><p>MANARI</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PE</p></td><td><p>260930</p></td><td><p>MIRANDIBA</p></td><td><p>MUNICIPAL</p></td><td><p>908.785,97</p></td></tr><tr><td><p>PE</p></td><td><p>260940</p></td><td><p>MORENO</p></td><td><p>MUNICIPAL</p></td><td><p>6.183.190,79</p></td></tr><tr><td><p>PE</p></td><td><p>260950</p></td><td><p>NAZARÉ DA MATA</p></td><td><p>MUNICIPAL</p></td><td><p>346.190,07</p></td></tr><tr><td><p>PE</p></td><td><p>260960</p></td><td><p>OLINDA</p></td><td><p>MUNICIPAL</p></td><td><p>42.344.802,46</p></td></tr><tr><td><p>PE</p></td><td><p>260970</p></td><td><p>OROBÓ</p></td><td><p>MUNICIPAL</p></td><td><p>1.119.967,82</p></td></tr><tr><td><p>PE</p></td><td><p>260990</p></td><td><p>OURICURI</p></td><td><p>MUNICIPAL</p></td><td><p>2.408.391,38</p></td></tr><tr><td><p>PE</p></td><td><p>261000</p></td><td><p>PALMARES</p></td><td><p>MUNICIPAL</p></td><td><p>10.242.300,68</p></td></tr><tr><td><p>PE</p></td><td><p>261010</p></td><td><p>PALMEIRINA</p></td><td><p>MUNICIPAL</p></td><td><p>776.889,32</p></td></tr><tr><td><p>PE</p></td><td><p>261020</p></td><td><p>PANELAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.297.316,39</p></td></tr><tr><td><p>PE</p></td><td><p>261030</p></td><td><p>PARANATAMA</p></td><td><p>MUNICIPAL</p></td><td><p>1.765.945,63</p></td></tr><tr><td><p>PE</p></td><td><p>261040</p></td><td><p>PARNAMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.096.625,15</p></td></tr><tr><td><p>PE</p></td><td><p>261050</p></td><td><p>PASSIRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.090.892,83</p></td></tr><tr><td><p>PE</p></td><td><p>261060</p></td><td><p>PAUDALHO</p></td><td><p>MUNICIPAL</p></td><td><p>4.045.551,59</p></td></tr><tr><td><p>PE</p></td><td><p>261070</p></td><td><p>PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>18.241.866,46</p></td></tr><tr><td><p>PE</p></td><td><p>261080</p></td><td><p>PEDRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.379.437,18</p></td></tr><tr><td><p>PE</p></td><td><p>261090</p></td><td><p>PESQUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>6.080.731,55</p></td></tr><tr><td><p>PE</p></td><td><p>261100</p></td><td><p>PETROLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.534.573,81</p></td></tr><tr><td><p>PE</p></td><td><p>261110</p></td><td><p>PETROLINA</p></td><td><p>MUNICIPAL</p></td><td><p>48.885.262,80</p></td></tr><tr><td><p>PE</p></td><td><p>261120</p></td><td><p>POÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>326.139,42</p></td></tr><tr><td><p>PE</p></td><td><p>261130</p></td><td><p>POMBOS</p></td><td><p>MUNICIPAL</p></td><td><p>1.071.976,00</p></td></tr><tr><td><p>PE</p></td><td><p>261140</p></td><td><p>PRIMAVERA</p></td><td><p>MUNICIPAL</p></td><td><p>371.048,88</p></td></tr><tr><td><p>PE</p></td><td><p>261150</p></td><td><p>QUIPAPÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1.172.340,59</p></td></tr><tr><td><p>PE</p></td><td><p>261153</p></td><td><p>QUIXABA</p></td><td><p>MUNICIPAL</p></td><td><p>12.497,11</p></td></tr><tr><td><p>PE</p></td><td><p>261160</p></td><td><p>RECIFE</p></td><td><p>MUNICIPAL</p></td><td><p>268.607.879,18</p></td></tr><tr><td><p>PE</p></td><td><p>261170</p></td><td><p>RIACHO DAS ALMAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.163.305,53</p></td></tr><tr><td><p>PE</p></td><td><p>261180</p></td><td><p>RIBEIRÃO</p></td><td><p>MUNICIPAL</p></td><td><p>2.321.973,85</p></td></tr><tr><td><p>PE</p></td><td><p>261190</p></td><td><p>RIO FORMOSO</p></td><td><p>MUNICIPAL</p></td><td><p>999.973,36</p></td></tr><tr><td><p>PE</p></td><td><p>261200</p></td><td><p>SAIRÉ</p></td><td><p>MUNICIPAL</p></td><td><p>524.225,13</p></td></tr><tr><td><p>PE</p></td><td><p>261210</p></td><td><p>SALGADINHO</p></td><td><p>MUNICIPAL</p></td><td><p>93.971,10</p></td></tr><tr><td><p>PE</p></td><td><p>261220</p></td><td><p>SALGUEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>2.694.604,47</p></td></tr><tr><td><p>PE</p></td><td><p>261230</p></td><td><p>SALOÁ</p></td><td><p>MUNICIPAL</p></td><td><p>934.332,51</p></td></tr><tr><td><p>PE</p></td><td><p>261240</p></td><td><p>SANHARÓ</p></td><td><p>MUNICIPAL</p></td><td><p>702.406,00</p></td></tr><tr><td><p>PE</p></td><td><p>261245</p></td><td><p>SANTA CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>353.107,21</p></td></tr><tr><td><p>PE</p></td><td><p>261247</p></td><td><p>SANTA CRUZ DA BAIXA VERDE</p></td><td><p>MUNICIPAL</p></td><td><p>362.503,16</p></td></tr><tr><td><p>PE</p></td><td><p>261250</p></td><td><p>SANTA CRUZ DO CAPIBARIBE</p></td><td><p>MUNICIPAL</p></td><td><p>4.542.549,73</p></td></tr><tr><td><p>PE</p></td><td><p>261255</p></td><td><p>SANTA FILOMENA</p></td><td><p>MUNICIPAL</p></td><td><p>129.709,44</p></td></tr><tr><td><p>PE</p></td><td><p>261260</p></td><td><p>SANTA MARIA DA BOA VISTA</p></td><td><p>MUNICIPAL</p></td><td><p>1.843.239,19</p></td></tr><tr><td><p>PE</p></td><td><p>261270</p></td><td><p>SANTA MARIA DO CAMBUCÁ</p></td><td><p>MUNICIPAL</p></td><td><p>153.660,50</p></td></tr><tr><td><p>PE</p></td><td><p>261280</p></td><td><p>SANTA TEREZINHA</p></td><td><p>MUNICIPAL</p></td><td><p>169.798,64</p></td></tr><tr><td><p>PE</p></td><td><p>261290</p></td><td><p>SÃO BENEDITO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>298.731,42</p></td></tr><tr><td><p>PE</p></td><td><p>261300</p></td><td><p>SÃO BENTO DO UNA</p></td><td><p>MUNICIPAL</p></td><td><p>1.772.397,02</p></td></tr><tr><td><p>PE</p></td><td><p>261310</p></td><td><p>SÃO CAITANO</p></td><td><p>MUNICIPAL</p></td><td><p>1.662.320,54</p></td></tr><tr><td><p>PE</p></td><td><p>261320</p></td><td><p>SÃO JOÃO</p></td><td><p>MUNICIPAL</p></td><td><p>1.876.365,12</p></td></tr><tr><td><p>PE</p></td><td><p>261330</p></td><td><p>SÃO JOAQUIM DO MONTE</p></td><td><p>MUNICIPAL</p></td><td><p>3.000.736,31</p></td></tr><tr><td><p>PE</p></td><td><p>261340</p></td><td><p>SÃO JOSÉ DA COROA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>620.007,40</p></td></tr><tr><td><p>PE</p></td><td><p>261350</p></td><td><p>SÃO JOSÉ DO BELMONTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.466.122,27</p></td></tr><tr><td><p>PE</p></td><td><p>261360</p></td><td><p>SÃO JOSÉ DO EGITO</p></td><td><p>MUNICIPAL</p></td><td><p>3.397.823,77</p></td></tr><tr><td><p>PE</p></td><td><p>261370</p></td><td><p>SÃO LOURENÇO DA MATA</p></td><td><p>MUNICIPAL</p></td><td><p>11.129.393,04</p></td></tr><tr><td><p>PE</p></td><td><p>261380</p></td><td><p>SÃO VICENTE FERRER</p></td><td><p>MUNICIPAL</p></td><td><p>678.753,91</p></td></tr><tr><td><p>PE</p></td><td><p>261390</p></td><td><p>SERRA TALHADA</p></td><td><p>MUNICIPAL</p></td><td><p>11.355.563,08</p></td></tr><tr><td><p>PE</p></td><td><p>261400</p></td><td><p>SERRITA</p></td><td><p>MUNICIPAL</p></td><td><p>1.753.353,02</p></td></tr><tr><td><p>PE</p></td><td><p>261410</p></td><td><p>SERTÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.479.423,00</p></td></tr><tr><td><p>PE</p></td><td><p>261420</p></td><td><p>SIRINHAÉM</p></td><td><p>MUNICIPAL</p></td><td><p>1.371.871,77</p></td></tr><tr><td><p>PE</p></td><td><p>261430</p></td><td><p>MOREILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.329.333,73</p></td></tr><tr><td><p>PE</p></td><td><p>261440</p></td><td><p>SOLIDÃO</p></td><td><p>MUNICIPAL</p></td><td><p>143.699,44</p></td></tr><tr><td><p>PE</p></td><td><p>261450</p></td><td><p>SURUBIM</p></td><td><p>MUNICIPAL</p></td><td><p>10.591.628,96</p></td></tr><tr><td><p>PE</p></td><td><p>261460</p></td><td><p>TABIRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.412.279,26</p></td></tr><tr><td><p>PE</p></td><td><p>261470</p></td><td><p>TACAIMBÓ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PE</p></td><td><p>261485</p></td><td><p>TAMANDARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.065.912,57</p></td></tr><tr><td><p>PE</p></td><td><p>261500</p></td><td><p>TAQUARITINGA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.248.451,12</p></td></tr><tr><td><p>PE</p></td><td><p>261510</p></td><td><p>TEREZINHA</p></td><td><p>MUNICIPAL</p></td><td><p>764.297,69</p></td></tr><tr><td><p>PE</p></td><td><p>261520</p></td><td><p>TERRA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>269.044,40</p></td></tr><tr><td><p>PE</p></td><td><p>261530</p></td><td><p>TIMBAÚBA</p></td><td><p>MUNICIPAL</p></td><td><p>8.035.385,95</p></td></tr><tr><td><p>PE</p></td><td><p>261540</p></td><td><p>TORITAMA</p></td><td><p>MUNICIPAL</p></td><td><p>1.377.920,57</p></td></tr><tr><td><p>PE</p></td><td><p>261550</p></td><td><p>TRACUNHAÉM</p></td><td><p>MUNICIPAL</p></td><td><p>179.214,40</p></td></tr><tr><td><p>PE</p></td><td><p>261560</p></td><td><p>TRINDADE</p></td><td><p>MUNICIPAL</p></td><td><p>1.385.810,65</p></td></tr><tr><td><p>PE</p></td><td><p>261570</p></td><td><p>TRIUNFO</p></td><td><p>MUNICIPAL</p></td><td><p>382.775,51</p></td></tr><tr><td><p>PE</p></td><td><p>261580</p></td><td><p>TUPANATINGA</p></td><td><p>MUNICIPAL</p></td><td><p>353.591,07</p></td></tr><tr><td><p>PE</p></td><td><p>261590</p></td><td><p>TUPARETAMA</p></td><td><p>MUNICIPAL</p></td><td><p>457.150,04</p></td></tr><tr><td><p>PE</p></td><td><p>261600</p></td><td><p>VENTUROSA</p></td><td><p>MUNICIPAL</p></td><td><p>587.146,86</p></td></tr><tr><td><p>PE</p></td><td><p>261610</p></td><td><p>VERDEJANTE</p></td><td><p>MUNICIPAL</p></td><td><p>283.278,82</p></td></tr><tr><td><p>PE</p></td><td><p>261618</p></td><td><p>VERTENTE DO LÉRIO</p></td><td><p>MUNICIPAL</p></td><td><p>94.064,97</p></td></tr><tr><td><p>PE</p></td><td><p>261620</p></td><td><p>VERTENTES</p></td><td><p>MUNICIPAL</p></td><td><p>3.299.487,43</p></td></tr><tr><td><p>PE</p></td><td><p>261630</p></td><td><p>VICÊNCIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.124.938,74</p></td></tr><tr><td><p>PE</p></td><td><p>261640</p></td><td><p>VITÓRIA DE SANTO ANTÃO</p></td><td><p>MUNICIPAL</p></td><td><p>19.086.316,49</p></td></tr><tr><td><p>PE</p></td><td><p>261650</p></td><td><p>XEXÉU</p></td><td><p>MUNICIPAL</p></td><td><p>456.704,51</p></td></tr><tr><td><p>PI</p></td><td><p>220000</p></td><td><p>PIAUÍ</p></td><td><p>TOTAL UF</p></td><td><p>721.448.792,93</p></td></tr><tr><td><p>PI</p></td><td><p>220000</p></td><td><p>PIAUÍ</p></td><td><p>ESTADUAL</p></td><td><p>217.665.370,79</p></td></tr><tr><td><p>PI</p></td><td><p>220020</p></td><td><p>ÁGUA BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>3.877.754,98</p></td></tr><tr><td><p>PI</p></td><td><p>220040</p></td><td><p>ALTOS</p></td><td><p>MUNICIPAL</p></td><td><p>619.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220050</p></td><td><p>AMARANTE</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220060</p></td><td><p>ANGICAL DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220070</p></td><td><p>ANÍSIO DE ABREU</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220120</p></td><td><p>BARRAS</p></td><td><p>MUNICIPAL</p></td><td><p>3.944.256,98</p></td></tr><tr><td><p>PI</p></td><td><p>220140</p></td><td><p>BARRO DURO</p></td><td><p>MUNICIPAL</p></td><td><p>273.763,98</p></td></tr><tr><td><p>PI</p></td><td><p>220170</p></td><td><p>BERTOLÍNIA</p></td><td><p>MUNICIPAL</p></td><td><p>315.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220180</p></td><td><p>BOCAINA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220190</p></td><td><p>BOM JESUS</p></td><td><p>MUNICIPAL</p></td><td><p>1.257.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220191</p></td><td><p>BOM PRINCÍPIO DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220200</p></td><td><p>BURITI DOS LOPES</p></td><td><p>MUNICIPAL</p></td><td><p>955.850,21</p></td></tr><tr><td><p>PI</p></td><td><p>220207</p></td><td><p>CAJAZEIRAS DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220208</p></td><td><p>CAJUEIRO DA PRAIA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220220</p></td><td><p>CAMPO MAIOR</p></td><td><p>MUNICIPAL</p></td><td><p>4.324.131,17</p></td></tr><tr><td><p>PI</p></td><td><p>220230</p></td><td><p>CANTO DO BURITI</p></td><td><p>MUNICIPAL</p></td><td><p>795.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220250</p></td><td><p>CARACOL</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220270</p></td><td><p>COCAL</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220280</p></td><td><p>CONCEIÇÃO DO CANINDÉ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220290</p></td><td><p>CORRENTE</p></td><td><p>MUNICIPAL</p></td><td><p>891.739,53</p></td></tr><tr><td><p>PI</p></td><td><p>220300</p></td><td><p>CRISTALÂNDIA DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220310</p></td><td><p>CRISTINO CASTRO</p></td><td><p>MUNICIPAL</p></td><td><p>637.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220320</p></td><td><p>CURIMATÁ</p></td><td><p>MUNICIPAL</p></td><td><p>315.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220323</p></td><td><p>CURRAIS</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220330</p></td><td><p>DEMERVAL LOBÃO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220345</p></td><td><p>DOM INOCÊNCIO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220350</p></td><td><p>ELESBÃO VELOSO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220360</p></td><td><p>ELISEU MARTINS</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220370</p></td><td><p>ESPERANTINA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220380</p></td><td><p>FLORES DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220390</p></td><td><p>FLORIANO</p></td><td><p>MUNICIPAL</p></td><td><p>8.372.377,25</p></td></tr><tr><td><p>PI</p></td><td><p>220440</p></td><td><p>GILBUÉS</p></td><td><p>MUNICIPAL</p></td><td><p>315.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220450</p></td><td><p>GUADALUPE</p></td><td><p>MUNICIPAL</p></td><td><p>315.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220480</p></td><td><p>IPIRANGA DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220500</p></td><td><p>ITAINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>161.948,76</p></td></tr><tr><td><p>PI</p></td><td><p>220510</p></td><td><p>ITAUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>777.000,00</p></td></tr></table>
+| PB | 251710 | VÁRZEA | MUNICIPAL | 336,53 |
+| --- | --- | --- | --- | --- |
+| PB | 251720 | VIEIRÓPOLIS | MUNICIPAL | 9.180,16 |
+| PB | 251740 | ZABELÊ | MUNICIPAL | 2.309,60 |
+| PE | 260000 | PERNAMBUCO | TOTAL UF | 2.163.702.256,39 |
+| PE | 260000 | PERNAMBUCO | ESTADUAL | 1.243.472.753,61 |
+| PE | 260005 | ABREU E LIMA | MUNICIPAL | 8.960.194,21 |
+| PE | 260010 | AFOGADOS DA INGAZEIRA | MUNICIPAL | 4.445.721,48 |
+| PE | 260020 | AFRÂNIO | MUNICIPAL | 1.273.683,77 |
+| PE | 260030 | AGRESTINA | MUNICIPAL | 3.661.583,85 |
+| PE | 260040 | ÁGUA PRETA | MUNICIPAL | 5.253.893,42 |
+| PE | 260050 | ÁGUAS BELAS | MUNICIPAL | 3.180.938,19 |
+| PE | 260060 | ALAGOINHA | MUNICIPAL | 690.411,77 |
+| PE | 260070 | ALIANÇA | MUNICIPAL | 1.327.718,86 |
+| PE | 260080 | ALTINHO | MUNICIPAL | 661.060,48 |
+| PE | 260090 | AMARAJI | MUNICIPAL | 775.821,42 |
+| PE | 260100 | ANGELIM | MUNICIPAL | 1.265.676,32 |
+| PE | 260105 | ARAÇOIABA | MUNICIPAL | 749.557,32 |
+| PE | 260110 | ARARIPINA | MUNICIPAL | 11.171.578,29 |
+| PE | 260120 | ARCOVERDE | MUNICIPAL | 9.142.748,56 |
+| PE | 260130 | BARRA DE GUABIRABA | MUNICIPAL | 224.557,58 |
+| PE | 260140 | BARREIROS | MUNICIPAL | 10.760.988,66 |
+| PE | 260150 | BELÉM DE MARIA | MUNICIPAL | 616.032,33 |
+| PE | 260160 | BELÉM DO SÃO FRANCISCO | MUNICIPAL | 1.018.190,19 |
+| PE | 260170 | BELO JARDIM | MUNICIPAL | 5.468.568,11 |
+| PE | 260180 | BETÂNIA | MUNICIPAL | 371.712,54 |
+| PE | 260190 | BEZERROS | MUNICIPAL | 14.829.875,62 |
+| PE | 260200 | BODOCÓ | MUNICIPAL | 1.928.328,00 |
+| PE | 260210 | BOM CONSELHO | MUNICIPAL | 3.951.446,60 |
+| PE | 260220 | BOM JARDIM | MUNICIPAL | 997.447,44 |
+| PE | 260230 | BONITO | MUNICIPAL | 1.690.272,30 |
+| PE | 260240 | BREJÃO | MUNICIPAL | 979.631,59 |
+| PE | 260250 | BREJINHO | MUNICIPAL | 213.688,03 |
+| PE | 260260 | BREJO DA MADRE DE DEUS | MUNICIPAL | 3.179.859,96 |
+| PE | 260270 | BUENOS AIRES | MUNICIPAL | 362.987,08 |
+| PE | 260290 | CABO DE SANTO AGOSTINHO | MUNICIPAL | 13.595.084,58 |
+| PE | 260300 | CABROBÓ | MUNICIPAL | 1.372.823,14 |
+| PE | 260310 | CACHOEIRINHA | MUNICIPAL | 551.845,24 |
+| PE | 260320 | CAETÉS | MUNICIPAL | 1.426.545,73 |
+| PE | 260330 | CALÇADO | MUNICIPAL | 554.325,50 |
+| PE | 260340 | CALUMBI | MUNICIPAL | 112.625,02 |
+| PE | 260345 | CAMARAGIBE | MUNICIPAL | 26.597.642,71 |
+| PE | 260350 | CAMOCIM DE SÃO FÉLIX | MUNICIPAL | 509.780,97 |
+| PE | 260360 | CAMUTANGA | MUNICIPAL | 340.922,29 |
+| PE | 260370 | CANHOTINHO | MUNICIPAL | 2.157.696,49 |
+| PE | 260380 | CAPOEIRAS | MUNICIPAL | 1.698.236,70 |
+| PE | 260390 | CARNAÍBA | MUNICIPAL | 488.122,44 |
+| PE | 260392 | CARNAUBEIRA DA PENHA | MUNICIPAL | 177.617,13 |
+| PE | 260400 | CARPINA | MUNICIPAL | 4.291.223,44 |
+| PE | 260410 | CARUARU | MUNICIPAL | 42.601.135,69 |
+| PE | 260415 | CASINHAS | MUNICIPAL | 437.027,03 |
+| PE | 260420 | CATENDE | MUNICIPAL | 1.286.233,17 |
+| PE | 260430 | CEDRO | MUNICIPAL | 284.565,38 |
+| PE | 260440 | CHÃ DE ALEGRIA | MUNICIPAL | 409.574,60 |
+| PE | 260450 | CHÃ GRANDE | MUNICIPAL | 1.947.495,79 |
+| PE | 260460 | CONDADO | MUNICIPAL | 928.673,83 |
+| PE | 260470 | CORRENTES | MUNICIPAL | 1.648.906,01 |
+| PE | 260480 | CORTÊS | MUNICIPAL | 5.058.882,23 |
+| PE | 260490 | CUMARU | MUNICIPAL | 514.588,75 |
+| PE | 260500 | CUPIRA | MUNICIPAL | 1.325.993,23 |
+| PE | 260510 | CUSTÓDIA | MUNICIPAL | 1.193.851,18 |
+| PE | 260515 | DORMENTES | MUNICIPAL | 1.075.755,07 |
+| PE | 260520 | ESCADA | MUNICIPAL | 2.839.658,95 |
+| PE | 260530 | EXU | MUNICIPAL | 2.033.948,48 |
+| PE | 260540 | FEIRA NOVA | MUNICIPAL | 567.692,34 |
+| PE | 260550 | FERREIROS | MUNICIPAL | 118.729,22 |
+| PE | 260560 | FLORES | MUNICIPAL | 572.940,18 |
+| PE | 260570 | FLORESTA | MUNICIPAL | 2.133.969,45 |
+| PE | 260580 | FREI MIGUELINHO | MUNICIPAL | 489.977,59 |
+| PE | 260590 | GAMELEIRA | MUNICIPAL | 1.113.170,64 |
+| PE | 260600 | GARANHUNS | MUNICIPAL | 13.108.535,54 |
+| PE | 260610 | GLÓRIA DO GOITÁ | MUNICIPAL | 1.094.820,25 |
+| PE | 260620 | GOIANA | MUNICIPAL | 3.559.982,51 |
+| PE | 260630 | GRANITO | MUNICIPAL | 193.136,25 |
+| PE | 260640 | GRAVATÁ | MUNICIPAL | 4.144.416,54 |
+| PE | 260650 | IATI | MUNICIPAL | 1.583.260,05 |
+| PE | 260660 | IBIMIRIM | MUNICIPAL | 1.547.254,21 |
+| PE | 260670 | IBIRAJUBA | MUNICIPAL | 374.581,02 |
+| PE | 260680 | IGARASSU | MUNICIPAL | 5.602.928,60 |
+| PE | 260690 | IGUARACY | MUNICIPAL | 183.182,22 |
+| PE | 260700 | INAJÁ | MUNICIPAL | 395.077,07 |
+| PE | 260710 | INGAZEIRA | MUNICIPAL | 117.111,29 |
+| PE | 260720 | IPOJUCA | MUNICIPAL | 4.439.738,40 |
+| PE | 260730 | IPUBI | MUNICIPAL | 1.303.504,24 |
+| PE | 260740 | ITACURUBA | MUNICIPAL | 131.622,74 |
+| PE | 260750 | ITAÍBA | MUNICIPAL | 2.159.936,91 |
+| PE | 260760 | ILHA DE ITAMARACÁ | MUNICIPAL | 1.390.595,37 |
+| PE | 260765 | ITAMBÉ | MUNICIPAL | 1.873.488,49 |
+| PE | 260770 | ITAPETIM | MUNICIPAL | 558.058,71 |
+| PE | 260775 | ITAPISSUMA | MUNICIPAL | 2.113.123,62 |
+| PE | 260780 | ITAQUITINGA | MUNICIPAL | 682.833,59 |
+| PE | 260790 | JABOATÃO DOS GUARARAPES | MUNICIPAL | 86.435.419,37 |
+| PE | 260795 | JAQUEIRA | MUNICIPAL | 4.605.000,00 |
+| PE | 260800 | JATAÚBA | MUNICIPAL | 1.044.902,82 |
+| PE | 260805 | JATOBÁ | MUNICIPAL | 2.567.122,60 |
+| PE | 260810 | JOÃO ALFREDO | MUNICIPAL | 1.060.829,11 |
+| PE | 260820 | JOAQUIM NABUCO | MUNICIPAL | 351.632,53 |
+| PE | 260825 | JUCATI | MUNICIPAL | 79.890,79 |
+| PE | 260830 | JUPI | MUNICIPAL | 1.146.777,45 |
+| PE | 260840 | JUREMA | MUNICIPAL | 595.522,22 |
+| PE | 260845 | LAGOA DO CARRO | MUNICIPAL | 1.033.604,50 |
+| PE | 260850 | LAGOA DE ITAENGA | MUNICIPAL | 1.207.450,26 |
+| PE | 260860 | LAGOA DO OURO | MUNICIPAL | 2.060.393,58 |
+| PE | 260870 | LAGOA DOS GATOS | MUNICIPAL | 533.975,55 |
+| PE | 260875 | LAGOA GRANDE | MUNICIPAL | 1.869.685,44 |
+| PE | 260880 | LAJEDO | MUNICIPAL | 2.776.090,16 |
+| PE | 260890 | LIMOEIRO | MUNICIPAL | 8.754.796,03 |
+| PE | 260900 | MACAPARANA | MUNICIPAL | 1.001.282,30 |
+| PE | 260910 | MACHADOS | MUNICIPAL | 348.088,56 |
+| PE | 260915 | MANARI | MUNICIPAL | 339.660,00 |
+| PE | 260930 | MIRANDIBA | MUNICIPAL | 908.785,97 |
+| PE | 260940 | MORENO | MUNICIPAL | 6.183.190,79 |
+| PE | 260950 | NAZARÉ DA MATA | MUNICIPAL | 346.190,07 |
+| PE | 260960 | OLINDA | MUNICIPAL | 42.344.802,46 |
+| PE | 260970 | OROBÓ | MUNICIPAL | 1.119.967,82 |
+| PE | 260990 | OURICURI | MUNICIPAL | 2.408.391,38 |
+| PE | 261000 | PALMARES | MUNICIPAL | 10.242.300,68 |
+| PE | 261010 | PALMEIRINA | MUNICIPAL | 776.889,32 |
+| PE | 261020 | PANELAS | MUNICIPAL | 1.297.316,39 |
+| PE | 261030 | PARANATAMA | MUNICIPAL | 1.765.945,63 |
+| PE | 261040 | PARNAMIRIM | MUNICIPAL | 1.096.625,15 |
+| PE | 261050 | PASSIRA | MUNICIPAL | 1.090.892,83 |
+| PE | 261060 | PAUDALHO | MUNICIPAL | 4.045.551,59 |
+| PE | 261070 | PAULISTA | MUNICIPAL | 18.241.866,46 |
+| PE | 261080 | PEDRA | MUNICIPAL | 1.379.437,18 |
+| PE | 261090 | PESQUEIRA | MUNICIPAL | 6.080.731,55 |
+| PE | 261100 | PETROLÂNDIA | MUNICIPAL | 1.534.573,81 |
+| PE | 261110 | PETROLINA | MUNICIPAL | 48.885.262,80 |
+| PE | 261120 | POÇÃO | MUNICIPAL | 326.139,42 |
+| PE | 261130 | POMBOS | MUNICIPAL | 1.071.976,00 |
+| PE | 261140 | PRIMAVERA | MUNICIPAL | 371.048,88 |
+| PE | 261150 | QUIPAPÁ | MUNICIPAL | 1.172.340,59 |
+| PE | 261153 | QUIXABA | MUNICIPAL | 12.497,11 |
+| PE | 261160 | RECIFE | MUNICIPAL | 268.607.879,18 |
+| PE | 261170 | RIACHO DAS ALMAS | MUNICIPAL | 1.163.305,53 |
+| PE | 261180 | RIBEIRÃO | MUNICIPAL | 2.321.973,85 |
+| PE | 261190 | RIO FORMOSO | MUNICIPAL | 999.973,36 |
+| PE | 261200 | SAIRÉ | MUNICIPAL | 524.225,13 |
+| PE | 261210 | SALGADINHO | MUNICIPAL | 93.971,10 |
+| PE | 261220 | SALGUEIRO | MUNICIPAL | 2.694.604,47 |
+| PE | 261230 | SALOÁ | MUNICIPAL | 934.332,51 |
+| PE | 261240 | SANHARÓ | MUNICIPAL | 702.406,00 |
+| PE | 261245 | SANTA CRUZ | MUNICIPAL | 353.107,21 |
+| PE | 261247 | SANTA CRUZ DA BAIXA VERDE | MUNICIPAL | 362.503,16 |
+| PE | 261250 | SANTA CRUZ DO CAPIBARIBE | MUNICIPAL | 4.542.549,73 |
+| PE | 261255 | SANTA FILOMENA | MUNICIPAL | 129.709,44 |
+| PE | 261260 | SANTA MARIA DA BOA VISTA | MUNICIPAL | 1.843.239,19 |
+| PE | 261270 | SANTA MARIA DO CAMBUCÁ | MUNICIPAL | 153.660,50 |
+| PE | 261280 | SANTA TEREZINHA | MUNICIPAL | 169.798,64 |
+| PE | 261290 | SÃO BENEDITO DO SUL | MUNICIPAL | 298.731,42 |
+| PE | 261300 | SÃO BENTO DO UNA | MUNICIPAL | 1.772.397,02 |
+| PE | 261310 | SÃO CAITANO | MUNICIPAL | 1.662.320,54 |
+| PE | 261320 | SÃO JOÃO | MUNICIPAL | 1.876.365,12 |
+| PE | 261330 | SÃO JOAQUIM DO MONTE | MUNICIPAL | 3.000.736,31 |
+| PE | 261340 | SÃO JOSÉ DA COROA GRANDE | MUNICIPAL | 620.007,40 |
+| PE | 261350 | SÃO JOSÉ DO BELMONTE | MUNICIPAL | 1.466.122,27 |
+| PE | 261360 | SÃO JOSÉ DO EGITO | MUNICIPAL | 3.397.823,77 |
+| PE | 261370 | SÃO LOURENÇO DA MATA | MUNICIPAL | 11.129.393,04 |
+| PE | 261380 | SÃO VICENTE FERRER | MUNICIPAL | 678.753,91 |
+| PE | 261390 | SERRA TALHADA | MUNICIPAL | 11.355.563,08 |
+| PE | 261400 | SERRITA | MUNICIPAL | 1.753.353,02 |
+| PE | 261410 | SERTÂNIA | MUNICIPAL | 1.479.423,00 |
+| PE | 261420 | SIRINHAÉM | MUNICIPAL | 1.371.871,77 |
+| PE | 261430 | MOREILÂNDIA | MUNICIPAL | 1.329.333,73 |
+| PE | 261440 | SOLIDÃO | MUNICIPAL | 143.699,44 |
+| PE | 261450 | SURUBIM | MUNICIPAL | 10.591.628,96 |
+| PE | 261460 | TABIRA | MUNICIPAL | 1.412.279,26 |
+| PE | 261470 | TACAIMBÓ | MUNICIPAL | 157.500,00 |
+| PE | 261485 | TAMANDARÉ | MUNICIPAL | 1.065.912,57 |
+| PE | 261500 | TAQUARITINGA DO NORTE | MUNICIPAL | 1.248.451,12 |
+| PE | 261510 | TEREZINHA | MUNICIPAL | 764.297,69 |
+| PE | 261520 | TERRA NOVA | MUNICIPAL | 269.044,40 |
+| PE | 261530 | TIMBAÚBA | MUNICIPAL | 8.035.385,95 |
+| PE | 261540 | TORITAMA | MUNICIPAL | 1.377.920,57 |
+| PE | 261550 | TRACUNHAÉM | MUNICIPAL | 179.214,40 |
+| PE | 261560 | TRINDADE | MUNICIPAL | 1.385.810,65 |
+| PE | 261570 | TRIUNFO | MUNICIPAL | 382.775,51 |
+| PE | 261580 | TUPANATINGA | MUNICIPAL | 353.591,07 |
+| PE | 261590 | TUPARETAMA | MUNICIPAL | 457.150,04 |
+| PE | 261600 | VENTUROSA | MUNICIPAL | 587.146,86 |
+| PE | 261610 | VERDEJANTE | MUNICIPAL | 283.278,82 |
+| PE | 261618 | VERTENTE DO LÉRIO | MUNICIPAL | 94.064,97 |
+| PE | 261620 | VERTENTES | MUNICIPAL | 3.299.487,43 |
+| PE | 261630 | VICÊNCIA | MUNICIPAL | 1.124.938,74 |
+| PE | 261640 | VITÓRIA DE SANTO ANTÃO | MUNICIPAL | 19.086.316,49 |
+| PE | 261650 | XEXÉU | MUNICIPAL | 456.704,51 |
+| PI | 220000 | PIAUÍ | TOTAL UF | 721.448.792,93 |
+| PI | 220000 | PIAUÍ | ESTADUAL | 217.665.370,79 |
+| PI | 220020 | ÁGUA BRANCA | MUNICIPAL | 3.877.754,98 |
+| PI | 220040 | ALTOS | MUNICIPAL | 619.500,00 |
+| PI | 220050 | AMARANTE | MUNICIPAL | 157.500,00 |
+| PI | 220060 | ANGICAL DO PIAUÍ | MUNICIPAL | 157.500,00 |
+| PI | 220070 | ANÍSIO DE ABREU | MUNICIPAL | 157.500,00 |
+| PI | 220120 | BARRAS | MUNICIPAL | 3.944.256,98 |
+| PI | 220140 | BARRO DURO | MUNICIPAL | 273.763,98 |
+| PI | 220170 | BERTOLÍNIA | MUNICIPAL | 315.000,00 |
+| PI | 220180 | BOCAINA | MUNICIPAL | 157.500,00 |
+| PI | 220190 | BOM JESUS | MUNICIPAL | 1.257.000,00 |
+| PI | 220191 | BOM PRINCÍPIO DO PIAUÍ | MUNICIPAL | 157.500,00 |
+| PI | 220200 | BURITI DOS LOPES | MUNICIPAL | 955.850,21 |
+| PI | 220207 | CAJAZEIRAS DO PIAUÍ | MUNICIPAL | 157.500,00 |
+| PI | 220208 | CAJUEIRO DA PRAIA | MUNICIPAL | 157.500,00 |
+| PI | 220220 | CAMPO MAIOR | MUNICIPAL | 4.324.131,17 |
+| PI | 220230 | CANTO DO BURITI | MUNICIPAL | 795.000,00 |
+| PI | 220250 | CARACOL | MUNICIPAL | 157.500,00 |
+| PI | 220270 | COCAL | MUNICIPAL | 157.500,00 |
+| PI | 220280 | CONCEIÇÃO DO CANINDÉ | MUNICIPAL | 157.500,00 |
+| PI | 220290 | CORRENTE | MUNICIPAL | 891.739,53 |
+| PI | 220300 | CRISTALÂNDIA DO PIAUÍ | MUNICIPAL | 157.500,00 |
+| PI | 220310 | CRISTINO CASTRO | MUNICIPAL | 637.500,00 |
+| PI | 220320 | CURIMATÁ | MUNICIPAL | 315.000,00 |
+| PI | 220323 | CURRAIS | MUNICIPAL | 157.500,00 |
+| PI | 220330 | DEMERVAL LOBÃO | MUNICIPAL | 157.500,00 |
+| PI | 220345 | DOM INOCÊNCIO | MUNICIPAL | 157.500,00 |
+| PI | 220350 | ELESBÃO VELOSO | MUNICIPAL | 157.500,00 |
+| PI | 220360 | ELISEU MARTINS | MUNICIPAL | 157.500,00 |
+| PI | 220370 | ESPERANTINA | MUNICIPAL | 157.500,00 |
+| PI | 220380 | FLORES DO PIAUÍ | MUNICIPAL | 157.500,00 |
+| PI | 220390 | FLORIANO | MUNICIPAL | 8.372.377,25 |
+| PI | 220440 | GILBUÉS | MUNICIPAL | 315.000,00 |
+| PI | 220450 | GUADALUPE | MUNICIPAL | 315.000,00 |
+| PI | 220480 | IPIRANGA DO PIAUÍ | MUNICIPAL | 157.500,00 |
+| PI | 220500 | ITAINÓPOLIS | MUNICIPAL | 161.948,76 |
+| PI | 220510 | ITAUEIRA | MUNICIPAL | 777.000,00 |
 
-<table><tr></tr><tr><td><p>PI</p></td><td><p>220520</p></td><td><p>JAICÓS</p></td><td><p>MUNICIPAL</p></td><td><p>1.641.542,54</p></td></tr><tr><td><p>PI</p></td><td><p>220550</p></td><td><p>JOSÉ DE FREITAS</p></td><td><p>MUNICIPAL</p></td><td><p>637.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220552</p></td><td><p>JÚLIO BORGES</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220570</p></td><td><p>LUÍS CORREIA</p></td><td><p>MUNICIPAL</p></td><td><p>2.126.700,00</p></td></tr><tr><td><p>PI</p></td><td><p>220590</p></td><td><p>MANOEL EMÍDIO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220620</p></td><td><p>MIGUEL ALVES</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220660</p></td><td><p>MONTE ALEGRE DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220700</p></td><td><p>OEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>3.832.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220730</p></td><td><p>PAES LANDIM</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220750</p></td><td><p>PALMEIRAIS</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220770</p></td><td><p>PARNAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>36.647.884,37</p></td></tr><tr><td><p>PI</p></td><td><p>220780</p></td><td><p>PAULISTANA</p></td><td><p>MUNICIPAL</p></td><td><p>4.622.965,64</p></td></tr><tr><td><p>PI</p></td><td><p>220790</p></td><td><p>PEDRO II</p></td><td><p>MUNICIPAL</p></td><td><p>637.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220800</p></td><td><p>PICOS</p></td><td><p>MUNICIPAL</p></td><td><p>26.767.947,10</p></td></tr><tr><td><p>PI</p></td><td><p>220830</p></td><td><p>PIRACURUCA</p></td><td><p>MUNICIPAL</p></td><td><p>2.911.809,06</p></td></tr><tr><td><p>PI</p></td><td><p>220840</p></td><td><p>PIRIPIRI</p></td><td><p>MUNICIPAL</p></td><td><p>10.351.445,63</p></td></tr><tr><td><p>PI</p></td><td><p>220865</p></td><td><p>QUEIMADA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220870</p></td><td><p>REDENÇÃO DO GURGUÉIA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220880</p></td><td><p>REGENERAÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220885</p></td><td><p>RIACHO FRIO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220890</p></td><td><p>RIBEIRO GONÇALVES</p></td><td><p>MUNICIPAL</p></td><td><p>315.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220900</p></td><td><p>RIO GRANDE DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220910</p></td><td><p>SANTA CRUZ DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220920</p></td><td><p>SANTA FILOMENA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>220970</p></td><td><p>SÃO FRANCISCO DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>315.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>221000</p></td><td><p>SÃO JOÃO DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>4.065.119,93</p></td></tr><tr><td><p>PI</p></td><td><p>221050</p></td><td><p>SÃO PEDRO DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>1.433.478,63</p></td></tr><tr><td><p>PI</p></td><td><p>221060</p></td><td><p>SÃO RAIMUNDO NONATO</p></td><td><p>MUNICIPAL</p></td><td><p>1.254.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>221070</p></td><td><p>SIMÕES</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>221080</p></td><td><p>SIMPLÍCIO MENDES</p></td><td><p>MUNICIPAL</p></td><td><p>2.945.326,62</p></td></tr><tr><td><p>PI</p></td><td><p>221097</p></td><td><p>TANQUE DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>MUNICIPAL</p></td><td><p>368.919.879,76</p></td></tr><tr><td><p>PI</p></td><td><p>221110</p></td><td><p>UNIÃO</p></td><td><p>MUNICIPAL</p></td><td><p>217.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>221130</p></td><td><p>VALENÇA DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>637.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>PARANÁ</p></td><td><p>TOTAL UF</p></td><td><p>2.702.808.097,42</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>PARANÁ</p></td><td><p>ESTADUAL</p></td><td><p>1.051.578.910,32</p></td></tr><tr><td><p>PR</p></td><td><p>410030</p></td><td><p>AGUDOS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>410040</p></td><td><p>ALMIRANTE TAMANDARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>397.035,00</p></td></tr><tr><td><p>PR</p></td><td><p>410045</p></td><td><p>ALTAMIRA DO PARANÁ</p></td><td><p>MUNICIPAL</p></td><td><p>232.808,88</p></td></tr><tr><td><p>PR</p></td><td><p>410050</p></td><td><p>ALTÔNIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.362.149,44</p></td></tr><tr><td><p>PR</p></td><td><p>410070</p></td><td><p>ALTO PIQUIRI</p></td><td><p>MUNICIPAL</p></td><td><p>266.939,16</p></td></tr><tr><td><p>PR</p></td><td><p>410100</p></td><td><p>AMPÉRE</p></td><td><p>MUNICIPAL</p></td><td><p>380.789,99</p></td></tr><tr><td><p>PR</p></td><td><p>410110</p></td><td><p>ANDIRÁ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>410120</p></td><td><p>ANTONINA</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>410140</p></td><td><p>APUCARANA</p></td><td><p>MUNICIPAL</p></td><td><p>44.515.263,50</p></td></tr><tr><td><p>PR</p></td><td><p>410150</p></td><td><p>ARAPONGAS</p></td><td><p>MUNICIPAL</p></td><td><p>5.492.702,99</p></td></tr><tr><td><p>PR</p></td><td><p>410160</p></td><td><p>ARAPOTI</p></td><td><p>MUNICIPAL</p></td><td><p>400.860,00</p></td></tr><tr><td><p>PR</p></td><td><p>410180</p></td><td><p>ARAUCÁRIA</p></td><td><p>MUNICIPAL</p></td><td><p>22.244.079,98</p></td></tr><tr><td><p>PR</p></td><td><p>410190</p></td><td><p>ASSAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>410200</p></td><td><p>ASSIS CHATEAUBRIAND</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>410210</p></td><td><p>ASTORGA</p></td><td><p>MUNICIPAL</p></td><td><p>558.360,00</p></td></tr><tr><td><p>PR</p></td><td><p>410240</p></td><td><p>BANDEIRANTES</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>410250</p></td><td><p>BARBOSA FERRAZ</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>410260</p></td><td><p>BARRACÃO</p></td><td><p>MUNICIPAL</p></td><td><p>503.688,92</p></td></tr><tr><td><p>PR</p></td><td><p>410275</p></td><td><p>BELA VISTA DA CAROBA</p></td><td><p>MUNICIPAL</p></td><td><p>169.762,43</p></td></tr><tr><td><p>PR</p></td><td><p>410280</p></td><td><p>BELA VISTA DO PARAÍSO</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>PR</p></td><td><p>410302</p></td><td><p>BOA ESPERANÇA DO IGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>63.466,92</p></td></tr><tr><td><p>PR</p></td><td><p>410305</p></td><td><p>BOA VISTA DA APARECIDA</p></td><td><p>MUNICIPAL</p></td><td><p>39.399,96</p></td></tr><tr><td><p>PR</p></td><td><p>410310</p></td><td><p>BOCAIÚVA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410315</p></td><td><p>BOM JESUS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>21.577,08</p></td></tr><tr><td><p>PR</p></td><td><p>410320</p></td><td><p>BOM SUCESSO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>410337</p></td><td><p>BRASILÂNDIA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>498.268,20</p></td></tr><tr><td><p>PR</p></td><td><p>410347</p></td><td><p>CAFEZAL DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>292.018,56</p></td></tr><tr><td><p>PR</p></td><td><p>410360</p></td><td><p>CAMBARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>410370</p></td><td><p>CAMBÉ</p></td><td><p>MUNICIPAL</p></td><td><p>5.439.530,89</p></td></tr><tr><td><p>PR</p></td><td><p>410380</p></td><td><p>CAMBIRA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>410400</p></td><td><p>CAMPINA GRANDE DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>879.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>410420</p></td><td><p>CAMPO LARGO</p></td><td><p>MUNICIPAL</p></td><td><p>1.651.395,00</p></td></tr><tr><td><p>PR</p></td><td><p>410425</p></td><td><p>CAMPO MAGRO</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>PR</p></td><td><p>410430</p></td><td><p>CAMPO MOURÃO</p></td><td><p>MUNICIPAL</p></td><td><p>41.971.627,20</p></td></tr><tr><td><p>PR</p></td><td><p>410442</p></td><td><p>CANDÓI</p></td><td><p>MUNICIPAL</p></td><td><p>61.200,00</p></td></tr><tr><td><p>PR</p></td><td><p>410450</p></td><td><p>CAPANEMA</p></td><td><p>MUNICIPAL</p></td><td><p>338.056,10</p></td></tr><tr><td><p>PR</p></td><td><p>410480</p></td><td><p>CASCAVEL</p></td><td><p>MUNICIPAL</p></td><td><p>19.746.760,44</p></td></tr><tr><td><p>PR</p></td><td><p>410490</p></td><td><p>CASTRO</p></td><td><p>MUNICIPAL</p></td><td><p>4.068.360,13</p></td></tr><tr><td><p>PR</p></td><td><p>410510</p></td><td><p>CENTENÁRIO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>410540</p></td><td><p>CHOPINZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>3.726.037,68</p></td></tr><tr><td><p>PR</p></td><td><p>410550</p></td><td><p>CIANORTE</p></td><td><p>MUNICIPAL</p></td><td><p>20.292.047,51</p></td></tr><tr><td><p>PR</p></td><td><p>410570</p></td><td><p>CLEVELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>410580</p></td><td><p>COLOMBO</p></td><td><p>MUNICIPAL</p></td><td><p>1.189.395,00</p></td></tr><tr><td><p>PR</p></td><td><p>410590</p></td><td><p>COLORADO</p></td><td><p>MUNICIPAL</p></td><td><p>5.246.819,04</p></td></tr><tr><td><p>PR</p></td><td><p>410600</p></td><td><p>CONGONHINHAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.560.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410620</p></td><td><p>CONTENDA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>410640</p></td><td><p>CORNÉLIO PROCÓPIO</p></td><td><p>MUNICIPAL</p></td><td><p>5.855.529,00</p></td></tr><tr><td><p>PR</p></td><td><p>410650</p></td><td><p>CORONEL VIVIDA</p></td><td><p>MUNICIPAL</p></td><td><p>3.549.600,82</p></td></tr><tr><td><p>PR</p></td><td><p>410655</p></td><td><p>CORUMBATAÍ DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>19.400,04</p></td></tr><tr><td><p>PR</p></td><td><p>410657</p></td><td><p>CRUZEIRO DO IGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>33.951,00</p></td></tr><tr><td><p>PR</p></td><td><p>410660</p></td><td><p>CRUZEIRO DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>2.371.876,31</p></td></tr><tr><td><p>PR</p></td><td><p>410670</p></td><td><p>CRUZEIRO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>MUNICIPAL</p></td><td><p>691.311.473,61</p></td></tr><tr><td><p>PR</p></td><td><p>410720</p></td><td><p>DOIS VIZINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>3.700.007,50</p></td></tr><tr><td><p>PR</p></td><td><p>410725</p></td><td><p>DOURADINA</p></td><td><p>MUNICIPAL</p></td><td><p>221.987,06</p></td></tr><tr><td><p>PR</p></td><td><p>410740</p></td><td><p>ENÉAS MARQUES</p></td><td><p>MUNICIPAL</p></td><td><p>84.213,65</p></td></tr><tr><td><p>PR</p></td><td><p>410752</p></td><td><p>ESPERANÇA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>6.249,84</p></td></tr><tr><td><p>PR</p></td><td><p>410760</p></td><td><p>FAXINAL</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>410765</p></td><td><p>FAZENDA RIO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>2.654.535,00</p></td></tr><tr><td><p>PR</p></td><td><p>410785</p></td><td><p>FLOR DA SERRA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>44.876,64</p></td></tr><tr><td><p>PR</p></td><td><p>410800</p></td><td><p>FLORESTÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>410830</p></td><td><p>FOZ DO IGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>48.540.970,84</p></td></tr><tr><td><p>PR</p></td><td><p>410832</p></td><td><p>FRANCISCO ALVES</p></td><td><p>MUNICIPAL</p></td><td><p>230.652,48</p></td></tr><tr><td><p>PR</p></td><td><p>410840</p></td><td><p>FRANCISCO BELTRÃO</p></td><td><p>MUNICIPAL</p></td><td><p>41.474.216,39</p></td></tr><tr><td><p>PR</p></td><td><p>410860</p></td><td><p>GOIOERÊ</p></td><td><p>MUNICIPAL</p></td><td><p>3.802.280,38</p></td></tr><tr><td><p>PR</p></td><td><p>410880</p></td><td><p>GUAÍRA</p></td><td><p>MUNICIPAL</p></td><td><p>4.418.770,57</p></td></tr><tr><td><p>PR</p></td><td><p>410940</p></td><td><p>GUARAPUAVA</p></td><td><p>MUNICIPAL</p></td><td><p>6.847.815,00</p></td></tr><tr><td><p>PR</p></td><td><p>410960</p></td><td><p>GUARATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>PR</p></td><td><p>410980</p></td><td><p>IBIPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>3.175.128,00</p></td></tr><tr><td><p>PR</p></td><td><p>410990</p></td><td><p>ICARAÍMA</p></td><td><p>MUNICIPAL</p></td><td><p>1.365.966,18</p></td></tr><tr><td><p>PR</p></td><td><p>411060</p></td><td><p>IPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>778.523,51</p></td></tr><tr><td><p>PR</p></td><td><p>411070</p></td><td><p>IRATI</p></td><td><p>MUNICIPAL</p></td><td><p>397.035,00</p></td></tr><tr><td><p>PR</p></td><td><p>411080</p></td><td><p>IRETAMA</p></td><td><p>MUNICIPAL</p></td><td><p>519.321,96</p></td></tr><tr><td><p>PR</p></td><td><p>411095</p></td><td><p>ITAIPULÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>411120</p></td><td><p>ITAPEJARA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>125.125,02</p></td></tr><tr><td><p>PR</p></td><td><p>411125</p></td><td><p>ITAPERUÇU</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>411150</p></td><td><p>IVAIPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>959.160,00</p></td></tr><tr><td><p>PR</p></td><td><p>411155</p></td><td><p>IVATÉ</p></td><td><p>MUNICIPAL</p></td><td><p>60.931,77</p></td></tr><tr><td><p>PR</p></td><td><p>411180</p></td><td><p>JACAREZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>874.395,00</p></td></tr><tr><td><p>PR</p></td><td><p>411200</p></td><td><p>JAGUARIAÍVA</p></td><td><p>MUNICIPAL</p></td><td><p>293.580,00</p></td></tr><tr><td><p>PR</p></td><td><p>411210</p></td><td><p>JANDAIA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>411220</p></td><td><p>JANIÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>216.458,64</p></td></tr><tr><td><p>PR</p></td><td><p>411295</p></td><td><p>JURANDA</p></td><td><p>MUNICIPAL</p></td><td><p>61.200,00</p></td></tr><tr><td><p>PR</p></td><td><p>411310</p></td><td><p>KALORÉ</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>411320</p></td><td><p>LAPA</p></td><td><p>MUNICIPAL</p></td><td><p>1.697.160,00</p></td></tr><tr><td><p>PR</p></td><td><p>411330</p></td><td><p>LARANJEIRAS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>411350</p></td><td><p>LOANDA</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>PR</p></td><td><p>411370</p></td><td><p>LONDRINA</p></td><td><p>MUNICIPAL</p></td><td><p>258.349.647,81</p></td></tr><tr><td><p>PR</p></td><td><p>411400</p></td><td><p>MAMBORÊ</p></td><td><p>MUNICIPAL</p></td><td><p>771.971,59</p></td></tr><tr><td><p>PR</p></td><td><p>411420</p></td><td><p>MANDAGUARI</p></td><td><p>MUNICIPAL</p></td><td><p>3.720.346,48</p></td></tr><tr><td><p>PR</p></td><td><p>411430</p></td><td><p>MANDIRITUBA</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>PR</p></td><td><p>411435</p></td><td><p>MANFRINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>18.290,52</p></td></tr><tr><td><p>PR</p></td><td><p>411440</p></td><td><p>MANGUEIRINHA</p></td><td><p>MUNICIPAL</p></td><td><p>1.002.378,82</p></td></tr><tr><td><p>PR</p></td><td><p>411450</p></td><td><p>MANOEL RIBAS</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>411470</p></td><td><p>MARIA HELENA</p></td><td><p>MUNICIPAL</p></td><td><p>137.637,30</p></td></tr><tr><td><p>PR</p></td><td><p>411480</p></td><td><p>MARIALVA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>411490</p></td><td><p>MARILÂNDIA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>411500</p></td><td><p>MARILENA</p></td><td><p>MUNICIPAL</p></td><td><p>61.200,00</p></td></tr><tr><td><p>PR</p></td><td><p>411510</p></td><td><p>MARILUZ</p></td><td><p>MUNICIPAL</p></td><td><p>277.397,64</p></td></tr><tr><td><p>PR</p></td><td><p>411520</p></td><td><p>MARINGÁ</p></td><td><p>MUNICIPAL</p></td><td><p>173.630.357,77</p></td></tr><tr><td><p>PR</p></td><td><p>411540</p></td><td><p>MARMELEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>2.673.193,80</p></td></tr><tr><td><p>PR</p></td><td><p>411560</p></td><td><p>MATELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>411570</p></td><td><p>MATINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>411580</p></td><td><p>MEDIANEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>2.381.340,00</p></td></tr><tr><td><p>PR</p></td><td><p>411605</p></td><td><p>MISSAL</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>411620</p></td><td><p>MORRETES</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>411690</p></td><td><p>NOVA ESPERANÇA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>411695</p></td><td><p>NOVA ESPERANÇA DO SUDOESTE</p></td><td><p>MUNICIPAL</p></td><td><p>134.517,91</p></td></tr><tr><td><p>PR</p></td><td><p>411710</p></td><td><p>NOVA LONDRINA</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>411720</p></td><td><p>NOVA OLÍMPIA</p></td><td><p>MUNICIPAL</p></td><td><p>141.860,32</p></td></tr><tr><td><p>PR</p></td><td><p>411725</p></td><td><p>NOVA PRATA DO IGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>218.123,43</p></td></tr><tr><td><p>PR</p></td><td><p>411730</p></td><td><p>ORTIGUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>411750</p></td><td><p>PAIÇANDU</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>PR</p></td><td><p>411760</p></td><td><p>PALMAS</p></td><td><p>MUNICIPAL</p></td><td><p>4.681.594,83</p></td></tr><tr><td><p>PR</p></td><td><p>411770</p></td><td><p>PALMEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>411790</p></td><td><p>PALOTINA</p></td><td><p>MUNICIPAL</p></td><td><p>819.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>411820</p></td><td><p>PARANAGUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2.075.628,00</p></td></tr><tr><td><p>PR</p></td><td><p>411840</p></td><td><p>PARANAVAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>2.964.663,00</p></td></tr><tr><td><p>PR</p></td><td><p>411850</p></td><td><p>PATO BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>43.054.408,65</p></td></tr><tr><td><p>PR</p></td><td><p>411885</p></td><td><p>PEROBAL</p></td><td><p>MUNICIPAL</p></td><td><p>30.728,64</p></td></tr><tr><td><p>PR</p></td><td><p>411890</p></td><td><p>PÉROLA</p></td><td><p>MUNICIPAL</p></td><td><p>441.049,29</p></td></tr><tr><td><p>PR</p></td><td><p>411900</p></td><td><p>PÉROLA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>153.200,00</p></td></tr><tr><td><p>PR</p></td><td><p>411910</p></td><td><p>PIÊN</p></td><td><p>MUNICIPAL</p></td><td><p>673.391,88</p></td></tr><tr><td><p>PR</p></td><td><p>411915</p></td><td><p>PINHAIS</p></td><td><p>MUNICIPAL</p></td><td><p>3.593.895,00</p></td></tr><tr><td><p>PR</p></td><td><p>411925</p></td><td><p>PINHAL DE SÃO BENTO</p></td><td><p>MUNICIPAL</p></td><td><p>108.172,56</p></td></tr><tr><td><p>PR</p></td><td><p>411930</p></td><td><p>PINHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>411940</p></td><td><p>PIRAÍ DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>411950</p></td><td><p>PIRAQUARA</p></td><td><p>MUNICIPAL</p></td><td><p>1.031.895,00</p></td></tr><tr><td><p>PR</p></td><td><p>411960</p></td><td><p>PITANGA</p></td><td><p>MUNICIPAL</p></td><td><p>270.540,00</p></td></tr><tr><td><p>PR</p></td><td><p>411980</p></td><td><p>PLANALTO</p></td><td><p>MUNICIPAL</p></td><td><p>410.732,91</p></td></tr><tr><td><p>PR</p></td><td><p>411990</p></td><td><p>PONTA GROSSA</p></td><td><p>MUNICIPAL</p></td><td><p>9.078.819,00</p></td></tr><tr><td><p>PR</p></td><td><p>411995</p></td><td><p>PONTAL DO PARANÁ</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>412035</p></td><td><p>PRANCHITA</p></td><td><p>MUNICIPAL</p></td><td><p>209.833,47</p></td></tr><tr><td><p>PR</p></td><td><p>412050</p></td><td><p>PRIMEIRO DE MAIO</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>412060</p></td><td><p>PRUDENTÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>817.020,00</p></td></tr><tr><td><p>PR</p></td><td><p>412080</p></td><td><p>QUATRO BARRAS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>412090</p></td><td><p>QUEDAS DO IGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>116.652,00</p></td></tr><tr><td><p>PR</p></td><td><p>412120</p></td><td><p>QUITANDINHA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>412140</p></td><td><p>REALEZA</p></td><td><p>MUNICIPAL</p></td><td><p>1.454.668,50</p></td></tr><tr><td><p>PR</p></td><td><p>412160</p></td><td><p>RENASCENÇA</p></td><td><p>MUNICIPAL</p></td><td><p>232.816,51</p></td></tr><tr><td><p>PR</p></td><td><p>412220</p></td><td><p>RIO BRANCO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>412230</p></td><td><p>RIO NEGRO</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>PR</p></td><td><p>412240</p></td><td><p>ROLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>2.248.515,00</p></td></tr><tr><td><p>PR</p></td><td><p>412260</p></td><td><p>RONDON</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>412280</p></td><td><p>SALGADO FILHO</p></td><td><p>MUNICIPAL</p></td><td><p>122.784,06</p></td></tr><tr><td><p>PR</p></td><td><p>412300</p></td><td><p>SALTO DO LONTRA</p></td><td><p>MUNICIPAL</p></td><td><p>221.793,12</p></td></tr><tr><td><p>PR</p></td><td><p>412330</p></td><td><p>SANTA CRUZ DE MONTE CASTELO</p></td><td><p>MUNICIPAL</p></td><td><p>61.200,00</p></td></tr><tr><td><p>PR</p></td><td><p>412380</p></td><td><p>SANTA IZABEL DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>772.711,80</p></td></tr><tr><td><p>PR</p></td><td><p>412385</p></td><td><p>SANTA MARIA DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>412405</p></td><td><p>SANTA TEREZINHA DE ITAIPU</p></td><td><p>MUNICIPAL</p></td><td><p>2.282.688,00</p></td></tr><tr><td><p>PR</p></td><td><p>412410</p></td><td><p>SANTO ANTÔNIO DA PLATINA</p></td><td><p>MUNICIPAL</p></td><td><p>400.860,00</p></td></tr><tr><td><p>PR</p></td><td><p>412440</p></td><td><p>SANTO ANTÔNIO DO SUDOESTE</p></td><td><p>MUNICIPAL</p></td><td><p>979.183,30</p></td></tr><tr><td><p>PR</p></td><td><p>412500</p></td><td><p>SÃO JOÃO DO IVAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>412520</p></td><td><p>SÃO JORGE D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>232.265,64</p></td></tr><tr><td><p>PR</p></td><td><p>412535</p></td><td><p>SÃO JORGE DO PATROCÍNIO</p></td><td><p>MUNICIPAL</p></td><td><p>525.568,63</p></td></tr><tr><td><p>PR</p></td><td><p>412550</p></td><td><p>SÃO JOSÉ DOS PINHAIS</p></td><td><p>MUNICIPAL</p></td><td><p>37.766.088,65</p></td></tr><tr><td><p>PR</p></td><td><p>412560</p></td><td><p>SÃO MATEUS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>412570</p></td><td><p>SÃO MIGUEL DO IGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>602.688,00</p></td></tr><tr><td><p>PR</p></td><td><p>412625</p></td><td><p>SARANDI</p></td><td><p>MUNICIPAL</p></td><td><p>1.754.535,00</p></td></tr><tr><td><p>PR</p></td><td><p>412650</p></td><td><p>SERTANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>412667</p></td><td><p>TAMARANA</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>412690</p></td><td><p>TAPIRA</p></td><td><p>MUNICIPAL</p></td><td><p>288.540,06</p></td></tr><tr><td><p>PR</p></td><td><p>412710</p></td><td><p>TELÊMACO BORBA</p></td><td><p>MUNICIPAL</p></td><td><p>1.539.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>412720</p></td><td><p>TERRA BOA</p></td><td><p>MUNICIPAL</p></td><td><p>2.574.270,55</p></td></tr><tr><td><p>PR</p></td><td><p>412730</p></td><td><p>TERRA RICA</p></td><td><p>MUNICIPAL</p></td><td><p>263.028,00</p></td></tr><tr><td><p>PR</p></td><td><p>412760</p></td><td><p>TIJUCAS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>PR</p></td><td><p>412770</p></td><td><p>TOLEDO</p></td><td><p>MUNICIPAL</p></td><td><p>5.736.749,57</p></td></tr><tr><td><p>PR</p></td><td><p>412800</p></td><td><p>UBIRATÃ</p></td><td><p>MUNICIPAL</p></td><td><p>3.456.485,38</p></td></tr><tr><td><p>PR</p></td><td><p>412810</p></td><td><p>UMUARAMA</p></td><td><p>MUNICIPAL</p></td><td><p>45.837.450,60</p></td></tr><tr><td><p>PR</p></td><td><p>412820</p></td><td><p>UNIÃO DA VITÓRIA</p></td><td><p>MUNICIPAL</p></td><td><p>939.660,00</p></td></tr><tr><td><p>PR</p></td><td><p>412860</p></td><td><p>VERÊ</p></td><td><p>MUNICIPAL</p></td><td><p>209.219,04</p></td></tr><tr><td><p>PR</p></td><td><p>412862</p></td><td><p>ALTO PARAÍSO</p></td><td><p>MUNICIPAL</p></td><td><p>162.457,78</p></td></tr><tr><td><p>PR</p></td><td><p>412880</p></td><td><p>XAMBRÊ</p></td><td><p>MUNICIPAL</p></td><td><p>75.577,08</p></td></tr><tr><td><p>RJ</p></td><td><p>330000</p></td><td><p>RIO DE JANEIRO</p></td><td><p>TOTAL UF</p></td><td><p>3.550.166.037,72</p></td></tr><tr><td><p>RJ</p></td><td><p>330000</p></td><td><p>RIO DE JANEIRO</p></td><td><p>ESTADUAL</p></td><td><p>619.097.435,81</p></td></tr><tr><td><p>RJ</p></td><td><p>330010</p></td><td><p>ANGRA DOS REIS</p></td><td><p>MUNICIPAL</p></td><td><p>64.575.713,68</p></td></tr><tr><td><p>RJ</p></td><td><p>330015</p></td><td><p>APERIBÉ</p></td><td><p>MUNICIPAL</p></td><td><p>949.017,72</p></td></tr><tr><td><p>RJ</p></td><td><p>330020</p></td><td><p>ARARUAMA</p></td><td><p>MUNICIPAL</p></td><td><p>16.234.178,51</p></td></tr><tr><td><p>RJ</p></td><td><p>330022</p></td><td><p>AREAL</p></td><td><p>MUNICIPAL</p></td><td><p>958.848,03</p></td></tr><tr><td><p>RJ</p></td><td><p>330023</p></td><td><p>ARMAÇÃO DOS BÚZIOS</p></td><td><p>MUNICIPAL</p></td><td><p>2.331.404,72</p></td></tr><tr><td><p>RJ</p></td><td><p>330025</p></td><td><p>ARRAIAL DO CABO</p></td><td><p>MUNICIPAL</p></td><td><p>2.152.143,48</p></td></tr><tr><td><p>RJ</p></td><td><p>330030</p></td><td><p>BARRA DO PIRAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>20.167.796,38</p></td></tr><tr><td><p>RJ</p></td><td><p>330040</p></td><td><p>BARRA MANSA</p></td><td><p>MUNICIPAL</p></td><td><p>58.686.531,18</p></td></tr><tr><td><p>RJ</p></td><td><p>330045</p></td><td><p>BELFORD ROXO</p></td><td><p>MUNICIPAL</p></td><td><p>50.051.136,59</p></td></tr><tr><td><p>RJ</p></td><td><p>330050</p></td><td><p>BOM JARDIM</p></td><td><p>MUNICIPAL</p></td><td><p>2.567.559,12</p></td></tr><tr><td><p>RJ</p></td><td><p>330060</p></td><td><p>BOM JESUS DO ITABAPOANA</p></td><td><p>MUNICIPAL</p></td><td><p>10.971.784,62</p></td></tr><tr><td><p>RJ</p></td><td><p>330070</p></td><td><p>CABO FRIO</p></td><td><p>MUNICIPAL</p></td><td><p>44.001.478,39</p></td></tr></table>
+| PI | 220520 | JAICÓS | MUNICIPAL | 1.641.542,54 |
+| --- | --- | --- | --- | --- |
+| PI | 220550 | JOSÉ DE FREITAS | MUNICIPAL | 637.500,00 |
+| PI | 220552 | JÚLIO BORGES | MUNICIPAL | 157.500,00 |
+| PI | 220570 | LUÍS CORREIA | MUNICIPAL | 2.126.700,00 |
+| PI | 220590 | MANOEL EMÍDIO | MUNICIPAL | 157.500,00 |
+| PI | 220620 | MIGUEL ALVES | MUNICIPAL | 157.500,00 |
+| PI | 220660 | MONTE ALEGRE DO PIAUÍ | MUNICIPAL | 157.500,00 |
+| PI | 220700 | OEIRAS | MUNICIPAL | 3.832.500,00 |
+| PI | 220730 | PAES LANDIM | MUNICIPAL | 157.500,00 |
+| PI | 220750 | PALMEIRAIS | MUNICIPAL | 157.500,00 |
+| PI | 220770 | PARNAÍBA | MUNICIPAL | 36.647.884,37 |
+| PI | 220780 | PAULISTANA | MUNICIPAL | 4.622.965,64 |
+| PI | 220790 | PEDRO II | MUNICIPAL | 637.500,00 |
+| PI | 220800 | PICOS | MUNICIPAL | 26.767.947,10 |
+| PI | 220830 | PIRACURUCA | MUNICIPAL | 2.911.809,06 |
+| PI | 220840 | PIRIPIRI | MUNICIPAL | 10.351.445,63 |
+| PI | 220865 | QUEIMADA NOVA | MUNICIPAL | 157.500,00 |
+| PI | 220870 | REDENÇÃO DO GURGUÉIA | MUNICIPAL | 157.500,00 |
+| PI | 220880 | REGENERAÇÃO | MUNICIPAL | 157.500,00 |
+| PI | 220885 | RIACHO FRIO | MUNICIPAL | 157.500,00 |
+| PI | 220890 | RIBEIRO GONÇALVES | MUNICIPAL | 315.000,00 |
+| PI | 220900 | RIO GRANDE DO PIAUÍ | MUNICIPAL | 157.500,00 |
+| PI | 220910 | SANTA CRUZ DO PIAUÍ | MUNICIPAL | 157.500,00 |
+| PI | 220920 | SANTA FILOMENA | MUNICIPAL | 157.500,00 |
+| PI | 220970 | SÃO FRANCISCO DO PIAUÍ | MUNICIPAL | 315.000,00 |
+| PI | 221000 | SÃO JOÃO DO PIAUÍ | MUNICIPAL | 4.065.119,93 |
+| PI | 221050 | SÃO PEDRO DO PIAUÍ | MUNICIPAL | 1.433.478,63 |
+| PI | 221060 | SÃO RAIMUNDO NONATO | MUNICIPAL | 1.254.000,00 |
+| PI | 221070 | SIMÕES | MUNICIPAL | 157.500,00 |
+| PI | 221080 | SIMPLÍCIO MENDES | MUNICIPAL | 2.945.326,62 |
+| PI | 221097 | TANQUE DO PIAUÍ | MUNICIPAL | 157.500,00 |
+| PI | 221100 | TERESINA | MUNICIPAL | 368.919.879,76 |
+| PI | 221110 | UNIÃO | MUNICIPAL | 217.500,00 |
+| PI | 221130 | VALENÇA DO PIAUÍ | MUNICIPAL | 637.500,00 |
+| PR | 410000 | PARANÁ | TOTAL UF | 2.702.808.097,42 |
+| PR | 410000 | PARANÁ | ESTADUAL | 1.051.578.910,32 |
+| PR | 410030 | AGUDOS DO SUL | MUNICIPAL | 263.028,00 |
+| PR | 410040 | ALMIRANTE TAMANDARÉ | MUNICIPAL | 397.035,00 |
+| PR | 410045 | ALTAMIRA DO PARANÁ | MUNICIPAL | 232.808,88 |
+| PR | 410050 | ALTÔNIA | MUNICIPAL | 1.362.149,44 |
+| PR | 410070 | ALTO PIQUIRI | MUNICIPAL | 266.939,16 |
+| PR | 410100 | AMPÉRE | MUNICIPAL | 380.789,99 |
+| PR | 410110 | ANDIRÁ | MUNICIPAL | 339.660,00 |
+| PR | 410120 | ANTONINA | MUNICIPAL | 263.028,00 |
+| PR | 410140 | APUCARANA | MUNICIPAL | 44.515.263,50 |
+| PR | 410150 | ARAPONGAS | MUNICIPAL | 5.492.702,99 |
+| PR | 410160 | ARAPOTI | MUNICIPAL | 400.860,00 |
+| PR | 410180 | ARAUCÁRIA | MUNICIPAL | 22.244.079,98 |
+| PR | 410190 | ASSAÍ | MUNICIPAL | 263.028,00 |
+| PR | 410200 | ASSIS CHATEAUBRIAND | MUNICIPAL | 339.660,00 |
+| PR | 410210 | ASTORGA | MUNICIPAL | 558.360,00 |
+| PR | 410240 | BANDEIRANTES | MUNICIPAL | 339.660,00 |
+| PR | 410250 | BARBOSA FERRAZ | MUNICIPAL | 263.028,00 |
+| PR | 410260 | BARRACÃO | MUNICIPAL | 503.688,92 |
+| PR | 410275 | BELA VISTA DA CAROBA | MUNICIPAL | 169.762,43 |
+| PR | 410280 | BELA VISTA DO PARAÍSO | MUNICIPAL | 602.688,00 |
+| PR | 410302 | BOA ESPERANÇA DO IGUAÇU | MUNICIPAL | 63.466,92 |
+| PR | 410305 | BOA VISTA DA APARECIDA | MUNICIPAL | 39.399,96 |
+| PR | 410310 | BOCAIÚVA DO SUL | MUNICIPAL | 157.500,00 |
+| PR | 410315 | BOM JESUS DO SUL | MUNICIPAL | 21.577,08 |
+| PR | 410320 | BOM SUCESSO | MUNICIPAL | 339.660,00 |
+| PR | 410337 | BRASILÂNDIA DO SUL | MUNICIPAL | 498.268,20 |
+| PR | 410347 | CAFEZAL DO SUL | MUNICIPAL | 292.018,56 |
+| PR | 410360 | CAMBARÁ | MUNICIPAL | 157.500,00 |
+| PR | 410370 | CAMBÉ | MUNICIPAL | 5.439.530,89 |
+| PR | 410380 | CAMBIRA | MUNICIPAL | 339.660,00 |
+| PR | 410400 | CAMPINA GRANDE DO SUL | MUNICIPAL | 879.660,00 |
+| PR | 410420 | CAMPO LARGO | MUNICIPAL | 1.651.395,00 |
+| PR | 410425 | CAMPO MAGRO | MUNICIPAL | 497.160,00 |
+| PR | 410430 | CAMPO MOURÃO | MUNICIPAL | 41.971.627,20 |
+| PR | 410442 | CANDÓI | MUNICIPAL | 61.200,00 |
+| PR | 410450 | CAPANEMA | MUNICIPAL | 338.056,10 |
+| PR | 410480 | CASCAVEL | MUNICIPAL | 19.746.760,44 |
+| PR | 410490 | CASTRO | MUNICIPAL | 4.068.360,13 |
+| PR | 410510 | CENTENÁRIO DO SUL | MUNICIPAL | 263.028,00 |
+| PR | 410540 | CHOPINZINHO | MUNICIPAL | 3.726.037,68 |
+| PR | 410550 | CIANORTE | MUNICIPAL | 20.292.047,51 |
+| PR | 410570 | CLEVELÂNDIA | MUNICIPAL | 263.028,00 |
+| PR | 410580 | COLOMBO | MUNICIPAL | 1.189.395,00 |
+| PR | 410590 | COLORADO | MUNICIPAL | 5.246.819,04 |
+| PR | 410600 | CONGONHINHAS | MUNICIPAL | 1.560.000,00 |
+| PR | 410620 | CONTENDA | MUNICIPAL | 339.660,00 |
+| PR | 410640 | CORNÉLIO PROCÓPIO | MUNICIPAL | 5.855.529,00 |
+| PR | 410650 | CORONEL VIVIDA | MUNICIPAL | 3.549.600,82 |
+| PR | 410655 | CORUMBATAÍ DO SUL | MUNICIPAL | 19.400,04 |
+| PR | 410657 | CRUZEIRO DO IGUAÇU | MUNICIPAL | 33.951,00 |
+| PR | 410660 | CRUZEIRO DO OESTE | MUNICIPAL | 2.371.876,31 |
+| PR | 410670 | CRUZEIRO DO SUL | MUNICIPAL | 263.028,00 |
+| PR | 410690 | CURITIBA | MUNICIPAL | 691.311.473,61 |
+| PR | 410720 | DOIS VIZINHOS | MUNICIPAL | 3.700.007,50 |
+| PR | 410725 | DOURADINA | MUNICIPAL | 221.987,06 |
+| PR | 410740 | ENÉAS MARQUES | MUNICIPAL | 84.213,65 |
+| PR | 410752 | ESPERANÇA NOVA | MUNICIPAL | 6.249,84 |
+| PR | 410760 | FAXINAL | MUNICIPAL | 263.028,00 |
+| PR | 410765 | FAZENDA RIO GRANDE | MUNICIPAL | 2.654.535,00 |
+| PR | 410785 | FLOR DA SERRA DO SUL | MUNICIPAL | 44.876,64 |
+| PR | 410800 | FLORESTÓPOLIS | MUNICIPAL | 339.660,00 |
+| PR | 410830 | FOZ DO IGUAÇU | MUNICIPAL | 48.540.970,84 |
+| PR | 410832 | FRANCISCO ALVES | MUNICIPAL | 230.652,48 |
+| PR | 410840 | FRANCISCO BELTRÃO | MUNICIPAL | 41.474.216,39 |
+| PR | 410860 | GOIOERÊ | MUNICIPAL | 3.802.280,38 |
+| PR | 410880 | GUAÍRA | MUNICIPAL | 4.418.770,57 |
+| PR | 410940 | GUARAPUAVA | MUNICIPAL | 6.847.815,00 |
+| PR | 410960 | GUARATUBA | MUNICIPAL | 602.688,00 |
+| PR | 410980 | IBIPORÃ | MUNICIPAL | 3.175.128,00 |
+| PR | 410990 | ICARAÍMA | MUNICIPAL | 1.365.966,18 |
+| PR | 411060 | IPORÃ | MUNICIPAL | 778.523,51 |
+| PR | 411070 | IRATI | MUNICIPAL | 397.035,00 |
+| PR | 411080 | IRETAMA | MUNICIPAL | 519.321,96 |
+| PR | 411095 | ITAIPULÂNDIA | MUNICIPAL | 157.500,00 |
+| PR | 411120 | ITAPEJARA D'OESTE | MUNICIPAL | 125.125,02 |
+| PR | 411125 | ITAPERUÇU | MUNICIPAL | 339.660,00 |
+| PR | 411150 | IVAIPORÃ | MUNICIPAL | 959.160,00 |
+| PR | 411155 | IVATÉ | MUNICIPAL | 60.931,77 |
+| PR | 411180 | JACAREZINHO | MUNICIPAL | 874.395,00 |
+| PR | 411200 | JAGUARIAÍVA | MUNICIPAL | 293.580,00 |
+| PR | 411210 | JANDAIA DO SUL | MUNICIPAL | 263.028,00 |
+| PR | 411220 | JANIÓPOLIS | MUNICIPAL | 216.458,64 |
+| PR | 411295 | JURANDA | MUNICIPAL | 61.200,00 |
+| PR | 411310 | KALORÉ | MUNICIPAL | 339.660,00 |
+| PR | 411320 | LAPA | MUNICIPAL | 1.697.160,00 |
+| PR | 411330 | LARANJEIRAS DO SUL | MUNICIPAL | 339.660,00 |
+| PR | 411350 | LOANDA | MUNICIPAL | 602.688,00 |
+| PR | 411370 | LONDRINA | MUNICIPAL | 258.349.647,81 |
+| PR | 411400 | MAMBORÊ | MUNICIPAL | 771.971,59 |
+| PR | 411420 | MANDAGUARI | MUNICIPAL | 3.720.346,48 |
+| PR | 411430 | MANDIRITUBA | MUNICIPAL | 497.160,00 |
+| PR | 411435 | MANFRINÓPOLIS | MUNICIPAL | 18.290,52 |
+| PR | 411440 | MANGUEIRINHA | MUNICIPAL | 1.002.378,82 |
+| PR | 411450 | MANOEL RIBAS | MUNICIPAL | 157.500,00 |
+| PR | 411470 | MARIA HELENA | MUNICIPAL | 137.637,30 |
+| PR | 411480 | MARIALVA | MUNICIPAL | 339.660,00 |
+| PR | 411490 | MARILÂNDIA DO SUL | MUNICIPAL | 339.660,00 |
+| PR | 411500 | MARILENA | MUNICIPAL | 61.200,00 |
+| PR | 411510 | MARILUZ | MUNICIPAL | 277.397,64 |
+| PR | 411520 | MARINGÁ | MUNICIPAL | 173.630.357,77 |
+| PR | 411540 | MARMELEIRO | MUNICIPAL | 2.673.193,80 |
+| PR | 411560 | MATELÂNDIA | MUNICIPAL | 263.028,00 |
+| PR | 411570 | MATINHOS | MUNICIPAL | 263.028,00 |
+| PR | 411580 | MEDIANEIRA | MUNICIPAL | 2.381.340,00 |
+| PR | 411605 | MISSAL | MUNICIPAL | 263.028,00 |
+| PR | 411620 | MORRETES | MUNICIPAL | 263.028,00 |
+| PR | 411690 | NOVA ESPERANÇA | MUNICIPAL | 339.660,00 |
+| PR | 411695 | NOVA ESPERANÇA DO SUDOESTE | MUNICIPAL | 134.517,91 |
+| PR | 411710 | NOVA LONDRINA | MUNICIPAL | 263.028,00 |
+| PR | 411720 | NOVA OLÍMPIA | MUNICIPAL | 141.860,32 |
+| PR | 411725 | NOVA PRATA DO IGUAÇU | MUNICIPAL | 218.123,43 |
+| PR | 411730 | ORTIGUEIRA | MUNICIPAL | 339.660,00 |
+| PR | 411750 | PAIÇANDU | MUNICIPAL | 497.160,00 |
+| PR | 411760 | PALMAS | MUNICIPAL | 4.681.594,83 |
+| PR | 411770 | PALMEIRA | MUNICIPAL | 339.660,00 |
+| PR | 411790 | PALOTINA | MUNICIPAL | 819.660,00 |
+| PR | 411820 | PARANAGUÁ | MUNICIPAL | 2.075.628,00 |
+| PR | 411840 | PARANAVAÍ | MUNICIPAL | 2.964.663,00 |
+| PR | 411850 | PATO BRANCO | MUNICIPAL | 43.054.408,65 |
+| PR | 411885 | PEROBAL | MUNICIPAL | 30.728,64 |
+| PR | 411890 | PÉROLA | MUNICIPAL | 441.049,29 |
+| PR | 411900 | PÉROLA D'OESTE | MUNICIPAL | 153.200,00 |
+| PR | 411910 | PIÊN | MUNICIPAL | 673.391,88 |
+| PR | 411915 | PINHAIS | MUNICIPAL | 3.593.895,00 |
+| PR | 411925 | PINHAL DE SÃO BENTO | MUNICIPAL | 108.172,56 |
+| PR | 411930 | PINHÃO | MUNICIPAL | 339.660,00 |
+| PR | 411940 | PIRAÍ DO SUL | MUNICIPAL | 339.660,00 |
+| PR | 411950 | PIRAQUARA | MUNICIPAL | 1.031.895,00 |
+| PR | 411960 | PITANGA | MUNICIPAL | 270.540,00 |
+| PR | 411980 | PLANALTO | MUNICIPAL | 410.732,91 |
+| PR | 411990 | PONTA GROSSA | MUNICIPAL | 9.078.819,00 |
+| PR | 411995 | PONTAL DO PARANÁ | MUNICIPAL | 263.028,00 |
+| PR | 412035 | PRANCHITA | MUNICIPAL | 209.833,47 |
+| PR | 412050 | PRIMEIRO DE MAIO | MUNICIPAL | 263.028,00 |
+| PR | 412060 | PRUDENTÓPOLIS | MUNICIPAL | 817.020,00 |
+| PR | 412080 | QUATRO BARRAS | MUNICIPAL | 339.660,00 |
+| PR | 412090 | QUEDAS DO IGUAÇU | MUNICIPAL | 116.652,00 |
+| PR | 412120 | QUITANDINHA | MUNICIPAL | 157.500,00 |
+| PR | 412140 | REALEZA | MUNICIPAL | 1.454.668,50 |
+| PR | 412160 | RENASCENÇA | MUNICIPAL | 232.816,51 |
+| PR | 412220 | RIO BRANCO DO SUL | MUNICIPAL | 339.660,00 |
+| PR | 412230 | RIO NEGRO | MUNICIPAL | 602.688,00 |
+| PR | 412240 | ROLÂNDIA | MUNICIPAL | 2.248.515,00 |
+| PR | 412260 | RONDON | MUNICIPAL | 263.028,00 |
+| PR | 412280 | SALGADO FILHO | MUNICIPAL | 122.784,06 |
+| PR | 412300 | SALTO DO LONTRA | MUNICIPAL | 221.793,12 |
+| PR | 412330 | SANTA CRUZ DE MONTE CASTELO | MUNICIPAL | 61.200,00 |
+| PR | 412380 | SANTA IZABEL DO OESTE | MUNICIPAL | 772.711,80 |
+| PR | 412385 | SANTA MARIA DO OESTE | MUNICIPAL | 339.660,00 |
+| PR | 412405 | SANTA TEREZINHA DE ITAIPU | MUNICIPAL | 2.282.688,00 |
+| PR | 412410 | SANTO ANTÔNIO DA PLATINA | MUNICIPAL | 400.860,00 |
+| PR | 412440 | SANTO ANTÔNIO DO SUDOESTE | MUNICIPAL | 979.183,30 |
+| PR | 412500 | SÃO JOÃO DO IVAÍ | MUNICIPAL | 157.500,00 |
+| PR | 412520 | SÃO JORGE D'OESTE | MUNICIPAL | 232.265,64 |
+| PR | 412535 | SÃO JORGE DO PATROCÍNIO | MUNICIPAL | 525.568,63 |
+| PR | 412550 | SÃO JOSÉ DOS PINHAIS | MUNICIPAL | 37.766.088,65 |
+| PR | 412560 | SÃO MATEUS DO SUL | MUNICIPAL | 339.660,00 |
+| PR | 412570 | SÃO MIGUEL DO IGUAÇU | MUNICIPAL | 602.688,00 |
+| PR | 412625 | SARANDI | MUNICIPAL | 1.754.535,00 |
+| PR | 412650 | SERTANÓPOLIS | MUNICIPAL | 263.028,00 |
+| PR | 412667 | TAMARANA | MUNICIPAL | 263.028,00 |
+| PR | 412690 | TAPIRA | MUNICIPAL | 288.540,06 |
+| PR | 412710 | TELÊMACO BORBA | MUNICIPAL | 1.539.660,00 |
+| PR | 412720 | TERRA BOA | MUNICIPAL | 2.574.270,55 |
+| PR | 412730 | TERRA RICA | MUNICIPAL | 263.028,00 |
+| PR | 412760 | TIJUCAS DO SUL | MUNICIPAL | 157.500,00 |
+| PR | 412770 | TOLEDO | MUNICIPAL | 5.736.749,57 |
+| PR | 412800 | UBIRATÃ | MUNICIPAL | 3.456.485,38 |
+| PR | 412810 | UMUARAMA | MUNICIPAL | 45.837.450,60 |
+| PR | 412820 | UNIÃO DA VITÓRIA | MUNICIPAL | 939.660,00 |
+| PR | 412860 | VERÊ | MUNICIPAL | 209.219,04 |
+| PR | 412862 | ALTO PARAÍSO | MUNICIPAL | 162.457,78 |
+| PR | 412880 | XAMBRÊ | MUNICIPAL | 75.577,08 |
+| RJ | 330000 | RIO DE JANEIRO | TOTAL UF | 3.550.166.037,72 |
+| RJ | 330000 | RIO DE JANEIRO | ESTADUAL | 619.097.435,81 |
+| RJ | 330010 | ANGRA DOS REIS | MUNICIPAL | 64.575.713,68 |
+| RJ | 330015 | APERIBÉ | MUNICIPAL | 949.017,72 |
+| RJ | 330020 | ARARUAMA | MUNICIPAL | 16.234.178,51 |
+| RJ | 330022 | AREAL | MUNICIPAL | 958.848,03 |
+| RJ | 330023 | ARMAÇÃO DOS BÚZIOS | MUNICIPAL | 2.331.404,72 |
+| RJ | 330025 | ARRAIAL DO CABO | MUNICIPAL | 2.152.143,48 |
+| RJ | 330030 | BARRA DO PIRAÍ | MUNICIPAL | 20.167.796,38 |
+| RJ | 330040 | BARRA MANSA | MUNICIPAL | 58.686.531,18 |
+| RJ | 330045 | BELFORD ROXO | MUNICIPAL | 50.051.136,59 |
+| RJ | 330050 | BOM JARDIM | MUNICIPAL | 2.567.559,12 |
+| RJ | 330060 | BOM JESUS DO ITABAPOANA | MUNICIPAL | 10.971.784,62 |
+| RJ | 330070 | CABO FRIO | MUNICIPAL | 44.001.478,39 |
 
-<table><tr></tr><tr><td><p>RJ</p></td><td><p>330080</p></td><td><p>CACHOEIRAS DE MACACU</p></td><td><p>MUNICIPAL</p></td><td><p>5.664.397,68</p></td></tr><tr><td><p>RJ</p></td><td><p>330090</p></td><td><p>CAMBUCI</p></td><td><p>MUNICIPAL</p></td><td><p>2.639.474,34</p></td></tr><tr><td><p>RJ</p></td><td><p>330093</p></td><td><p>CARAPEBUS</p></td><td><p>MUNICIPAL</p></td><td><p>571.320,12</p></td></tr><tr><td><p>RJ</p></td><td><p>330095</p></td><td><p>COMENDADOR LEVY GASPARIAN</p></td><td><p>MUNICIPAL</p></td><td><p>1.122.012,67</p></td></tr><tr><td><p>RJ</p></td><td><p>330100</p></td><td><p>CAMPOS DOS GOYTACAZES</p></td><td><p>MUNICIPAL</p></td><td><p>127.663.433,98</p></td></tr><tr><td><p>RJ</p></td><td><p>330110</p></td><td><p>CANTAGALO</p></td><td><p>MUNICIPAL</p></td><td><p>2.799.835,93</p></td></tr><tr><td><p>RJ</p></td><td><p>330115</p></td><td><p>CARDOSO MOREIRA</p></td><td><p>MUNICIPAL</p></td><td><p>789.974,94</p></td></tr><tr><td><p>RJ</p></td><td><p>330120</p></td><td><p>CARMO</p></td><td><p>MUNICIPAL</p></td><td><p>4.788.997,34</p></td></tr><tr><td><p>RJ</p></td><td><p>330130</p></td><td><p>CASIMIRO DE ABREU</p></td><td><p>MUNICIPAL</p></td><td><p>3.773.461,45</p></td></tr><tr><td><p>RJ</p></td><td><p>330140</p></td><td><p>CONCEIÇÃO DE MACABU</p></td><td><p>MUNICIPAL</p></td><td><p>2.709.187,12</p></td></tr><tr><td><p>RJ</p></td><td><p>330150</p></td><td><p>CORDEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>2.637.626,99</p></td></tr><tr><td><p>RJ</p></td><td><p>330160</p></td><td><p>DUAS BARRAS</p></td><td><p>MUNICIPAL</p></td><td><p>737.753,53</p></td></tr><tr><td><p>RJ</p></td><td><p>330170</p></td><td><p>DUQUE DE CAXIAS</p></td><td><p>MUNICIPAL</p></td><td><p>143.166.541,96</p></td></tr><tr><td><p>RJ</p></td><td><p>330180</p></td><td><p>ENGENHEIRO PAULO DE FRONTIN</p></td><td><p>MUNICIPAL</p></td><td><p>3.185.934,59</p></td></tr><tr><td><p>RJ</p></td><td><p>330185</p></td><td><p>GUAPIMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>2.917.932,43</p></td></tr><tr><td><p>RJ</p></td><td><p>330187</p></td><td><p>IGUABA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>1.620.616,78</p></td></tr><tr><td><p>RJ</p></td><td><p>330190</p></td><td><p>ITABORAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>23.527.815,54</p></td></tr><tr><td><p>RJ</p></td><td><p>330200</p></td><td><p>ITAGUAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>16.632.492,09</p></td></tr><tr><td><p>RJ</p></td><td><p>330205</p></td><td><p>ITALVA</p></td><td><p>MUNICIPAL</p></td><td><p>1.845.256,81</p></td></tr><tr><td><p>RJ</p></td><td><p>330210</p></td><td><p>ITAOCARA</p></td><td><p>MUNICIPAL</p></td><td><p>3.210.500,40</p></td></tr><tr><td><p>RJ</p></td><td><p>330220</p></td><td><p>ITAPERUNA</p></td><td><p>MUNICIPAL</p></td><td><p>81.690.619,39</p></td></tr><tr><td><p>RJ</p></td><td><p>330225</p></td><td><p>ITATIAIA</p></td><td><p>MUNICIPAL</p></td><td><p>3.484.138,48</p></td></tr><tr><td><p>RJ</p></td><td><p>330227</p></td><td><p>JAPERI</p></td><td><p>MUNICIPAL</p></td><td><p>8.822.684,88</p></td></tr><tr><td><p>RJ</p></td><td><p>330230</p></td><td><p>LAJE DO MURIAÉ</p></td><td><p>MUNICIPAL</p></td><td><p>554.160,79</p></td></tr><tr><td><p>RJ</p></td><td><p>330240</p></td><td><p>MACAÉ</p></td><td><p>MUNICIPAL</p></td><td><p>27.436.286,67</p></td></tr><tr><td><p>RJ</p></td><td><p>330245</p></td><td><p>MACUCO</p></td><td><p>MUNICIPAL</p></td><td><p>721.469,38</p></td></tr><tr><td><p>RJ</p></td><td><p>330250</p></td><td><p>MAGÉ</p></td><td><p>MUNICIPAL</p></td><td><p>19.490.123,21</p></td></tr><tr><td><p>RJ</p></td><td><p>330260</p></td><td><p>MANGARATIBA</p></td><td><p>MUNICIPAL</p></td><td><p>3.844.555,72</p></td></tr><tr><td><p>RJ</p></td><td><p>330270</p></td><td><p>MARICÁ</p></td><td><p>MUNICIPAL</p></td><td><p>15.054.500,98</p></td></tr><tr><td><p>RJ</p></td><td><p>330280</p></td><td><p>MENDES</p></td><td><p>MUNICIPAL</p></td><td><p>2.034.420,39</p></td></tr><tr><td><p>RJ</p></td><td><p>330285</p></td><td><p>MESQUITA</p></td><td><p>MUNICIPAL</p></td><td><p>11.550.475,74</p></td></tr><tr><td><p>RJ</p></td><td><p>330290</p></td><td><p>MIGUEL PEREIRA</p></td><td><p>MUNICIPAL</p></td><td><p>5.641.193,45</p></td></tr><tr><td><p>RJ</p></td><td><p>330300</p></td><td><p>MIRACEMA</p></td><td><p>MUNICIPAL</p></td><td><p>3.399.395,77</p></td></tr><tr><td><p>RJ</p></td><td><p>330310</p></td><td><p>NATIVIDADE</p></td><td><p>MUNICIPAL</p></td><td><p>6.302.965,84</p></td></tr><tr><td><p>RJ</p></td><td><p>330320</p></td><td><p>NILÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>20.592.291,75</p></td></tr><tr><td><p>RJ</p></td><td><p>330330</p></td><td><p>NITERÓI</p></td><td><p>MUNICIPAL</p></td><td><p>141.395.151,58</p></td></tr><tr><td><p>RJ</p></td><td><p>330340</p></td><td><p>NOVA FRIBURGO</p></td><td><p>MUNICIPAL</p></td><td><p>41.819.748,74</p></td></tr><tr><td><p>RJ</p></td><td><p>330350</p></td><td><p>NOVA IGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>201.054.325,87</p></td></tr><tr><td><p>RJ</p></td><td><p>330360</p></td><td><p>PARACAMBI</p></td><td><p>MUNICIPAL</p></td><td><p>17.971.353,40</p></td></tr><tr><td><p>RJ</p></td><td><p>330370</p></td><td><p>PARAÍBA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>4.273.612,87</p></td></tr><tr><td><p>RJ</p></td><td><p>330380</p></td><td><p>PARATY</p></td><td><p>MUNICIPAL</p></td><td><p>2.710.838,89</p></td></tr><tr><td><p>RJ</p></td><td><p>330385</p></td><td><p>PATY DO ALFERES</p></td><td><p>MUNICIPAL</p></td><td><p>1.938.885,40</p></td></tr><tr><td><p>RJ</p></td><td><p>330390</p></td><td><p>PETRÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>106.328.059,33</p></td></tr><tr><td><p>RJ</p></td><td><p>330395</p></td><td><p>PINHEIRAL</p></td><td><p>MUNICIPAL</p></td><td><p>2.794.760,60</p></td></tr><tr><td><p>RJ</p></td><td><p>330400</p></td><td><p>PIRAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>6.941.773,89</p></td></tr><tr><td><p>RJ</p></td><td><p>330410</p></td><td><p>PORCIÚNCULA</p></td><td><p>MUNICIPAL</p></td><td><p>1.742.186,30</p></td></tr><tr><td><p>RJ</p></td><td><p>330411</p></td><td><p>PORTO REAL</p></td><td><p>MUNICIPAL</p></td><td><p>3.540.367,39</p></td></tr><tr><td><p>RJ</p></td><td><p>330412</p></td><td><p>QUATIS</p></td><td><p>MUNICIPAL</p></td><td><p>5.448.655,09</p></td></tr><tr><td><p>RJ</p></td><td><p>330414</p></td><td><p>QUEIMADOS</p></td><td><p>MUNICIPAL</p></td><td><p>28.302.702,65</p></td></tr><tr><td><p>RJ</p></td><td><p>330415</p></td><td><p>QUISSAMÃ</p></td><td><p>MUNICIPAL</p></td><td><p>3.761.447,80</p></td></tr><tr><td><p>RJ</p></td><td><p>330420</p></td><td><p>RESENDE</p></td><td><p>MUNICIPAL</p></td><td><p>29.628.620,37</p></td></tr><tr><td><p>RJ</p></td><td><p>330430</p></td><td><p>RIO BONITO</p></td><td><p>MUNICIPAL</p></td><td><p>28.183.834,66</p></td></tr><tr><td><p>RJ</p></td><td><p>330440</p></td><td><p>RIO CLARO</p></td><td><p>MUNICIPAL</p></td><td><p>3.018.558,44</p></td></tr><tr><td><p>RJ</p></td><td><p>330450</p></td><td><p>RIO DAS FLORES</p></td><td><p>MUNICIPAL</p></td><td><p>703.588,17</p></td></tr><tr><td><p>RJ</p></td><td><p>330452</p></td><td><p>RIO DAS OSTRAS</p></td><td><p>MUNICIPAL</p></td><td><p>7.337.759,10</p></td></tr><tr><td><p>RJ</p></td><td><p>330455</p></td><td><p>RIO DE JANEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>1.030.073.381,17</p></td></tr><tr><td><p>RJ</p></td><td><p>330460</p></td><td><p>SANTA MARIA MADALENA</p></td><td><p>MUNICIPAL</p></td><td><p>1.111.562,67</p></td></tr><tr><td><p>RJ</p></td><td><p>330470</p></td><td><p>SANTO ANTÔNIO DE PÁDUA</p></td><td><p>MUNICIPAL</p></td><td><p>4.238.341,79</p></td></tr><tr><td><p>RJ</p></td><td><p>330475</p></td><td><p>SÃO FRANCISCO DE ITABAPOANA</p></td><td><p>MUNICIPAL</p></td><td><p>3.296.463,03</p></td></tr><tr><td><p>RJ</p></td><td><p>330480</p></td><td><p>SÃO FIDÉLIS</p></td><td><p>MUNICIPAL</p></td><td><p>6.103.224,22</p></td></tr><tr><td><p>RJ</p></td><td><p>330490</p></td><td><p>SÃO GONÇALO</p></td><td><p>MUNICIPAL</p></td><td><p>119.942.862,37</p></td></tr><tr><td><p>RJ</p></td><td><p>330500</p></td><td><p>SÃO JOÃO DA BARRA</p></td><td><p>MUNICIPAL</p></td><td><p>2.321.786,81</p></td></tr><tr><td><p>RJ</p></td><td><p>330510</p></td><td><p>SÃO JOÃO DE MERITI</p></td><td><p>MUNICIPAL</p></td><td><p>39.704.669,61</p></td></tr><tr><td><p>RJ</p></td><td><p>330513</p></td><td><p>SÃO JOSÉ DE UBÁ</p></td><td><p>MUNICIPAL</p></td><td><p>516.173,57</p></td></tr><tr><td><p>RJ</p></td><td><p>330515</p></td><td><p>SÃO JOSÉ DO VALE DO RIO PRETO</p></td><td><p>MUNICIPAL</p></td><td><p>1.813.152,11</p></td></tr><tr><td><p>RJ</p></td><td><p>330520</p></td><td><p>SÃO PEDRO DA ALDEIA</p></td><td><p>MUNICIPAL</p></td><td><p>8.096.703,92</p></td></tr><tr><td><p>RJ</p></td><td><p>330530</p></td><td><p>SÃO SEBASTIÃO DO ALTO</p></td><td><p>MUNICIPAL</p></td><td><p>2.194.234,87</p></td></tr><tr><td><p>RJ</p></td><td><p>330540</p></td><td><p>SAPUCAIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.121.384,22</p></td></tr><tr><td><p>RJ</p></td><td><p>330550</p></td><td><p>SAQUAREMA</p></td><td><p>MUNICIPAL</p></td><td><p>5.914.956,91</p></td></tr><tr><td><p>RJ</p></td><td><p>330555</p></td><td><p>SEROPÉDICA</p></td><td><p>MUNICIPAL</p></td><td><p>7.183.822,26</p></td></tr><tr><td><p>RJ</p></td><td><p>330560</p></td><td><p>SILVA JARDIM</p></td><td><p>MUNICIPAL</p></td><td><p>4.766.253,75</p></td></tr><tr><td><p>RJ</p></td><td><p>330570</p></td><td><p>SUMIDOURO</p></td><td><p>MUNICIPAL</p></td><td><p>1.490.160,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330575</p></td><td><p>TANGUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>5.058.472,78</p></td></tr><tr><td><p>RJ</p></td><td><p>330580</p></td><td><p>TERESÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>48.514.449,07</p></td></tr><tr><td><p>RJ</p></td><td><p>330590</p></td><td><p>TRAJANO DE MORAES</p></td><td><p>MUNICIPAL</p></td><td><p>1.168.461,76</p></td></tr><tr><td><p>RJ</p></td><td><p>330600</p></td><td><p>TRÊS RIOS</p></td><td><p>MUNICIPAL</p></td><td><p>30.592.842,43</p></td></tr><tr><td><p>RJ</p></td><td><p>330610</p></td><td><p>VALENÇA</p></td><td><p>MUNICIPAL</p></td><td><p>20.362.465,71</p></td></tr><tr><td><p>RJ</p></td><td><p>330615</p></td><td><p>VARRE-SAI</p></td><td><p>MUNICIPAL</p></td><td><p>508.829,90</p></td></tr><tr><td><p>RJ</p></td><td><p>330620</p></td><td><p>VASSOURAS</p></td><td><p>MUNICIPAL</p></td><td><p>37.646.475,27</p></td></tr><tr><td><p>RJ</p></td><td><p>330630</p></td><td><p>VOLTA REDONDA</p></td><td><p>MUNICIPAL</p></td><td><p>72.159.799,62</p></td></tr><tr><td><p>RN</p></td><td><p>240000</p></td><td><p>RIO GRANDE DO NORTE</p></td><td><p>TOTAL UF</p></td><td><p>631.950.784,38</p></td></tr><tr><td><p>RN</p></td><td><p>240000</p></td><td><p>RIO GRANDE DO NORTE</p></td><td><p>ESTADUAL</p></td><td><p>205.222.635,86</p></td></tr><tr><td><p>RN</p></td><td><p>240010</p></td><td><p>ACARI</p></td><td><p>MUNICIPAL</p></td><td><p>354.916,73</p></td></tr><tr><td><p>RN</p></td><td><p>240020</p></td><td><p>AÇU</p></td><td><p>MUNICIPAL</p></td><td><p>4.169.509,66</p></td></tr><tr><td><p>RN</p></td><td><p>240030</p></td><td><p>AFONSO BEZERRA</p></td><td><p>MUNICIPAL</p></td><td><p>329.003,31</p></td></tr><tr><td><p>RN</p></td><td><p>240040</p></td><td><p>ÁGUA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>56.741,92</p></td></tr><tr><td><p>RN</p></td><td><p>240050</p></td><td><p>ALEXANDRIA</p></td><td><p>MUNICIPAL</p></td><td><p>7.334.542,05</p></td></tr><tr><td><p>RN</p></td><td><p>240060</p></td><td><p>ALMINO AFONSO</p></td><td><p>MUNICIPAL</p></td><td><p>2.814.869,58</p></td></tr><tr><td><p>RN</p></td><td><p>240070</p></td><td><p>ALTO DO RODRIGUES</p></td><td><p>MUNICIPAL</p></td><td><p>337.765,84</p></td></tr><tr><td><p>RN</p></td><td><p>240080</p></td><td><p>ANGICOS</p></td><td><p>MUNICIPAL</p></td><td><p>657.280,23</p></td></tr><tr><td><p>RN</p></td><td><p>240090</p></td><td><p>ANTÔNIO MARTINS</p></td><td><p>MUNICIPAL</p></td><td><p>281.405,84</p></td></tr><tr><td><p>RN</p></td><td><p>240100</p></td><td><p>APODI</p></td><td><p>MUNICIPAL</p></td><td><p>2.126.394,74</p></td></tr><tr><td><p>RN</p></td><td><p>240110</p></td><td><p>AREIA BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>2.688.503,20</p></td></tr><tr><td><p>RN</p></td><td><p>240120</p></td><td><p>ARÊS</p></td><td><p>MUNICIPAL</p></td><td><p>319.765,01</p></td></tr><tr><td><p>RN</p></td><td><p>240130</p></td><td><p>AUGUSTO SEVERO</p></td><td><p>MUNICIPAL</p></td><td><p>162.296,21</p></td></tr><tr><td><p>RN</p></td><td><p>240140</p></td><td><p>BAÍA FORMOSA</p></td><td><p>MUNICIPAL</p></td><td><p>112.946,60</p></td></tr><tr><td><p>RN</p></td><td><p>240145</p></td><td><p>BARAÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>1.067.508,23</p></td></tr><tr><td><p>RN</p></td><td><p>240150</p></td><td><p>BARCELONA</p></td><td><p>MUNICIPAL</p></td><td><p>55.819,51</p></td></tr><tr><td><p>RN</p></td><td><p>240160</p></td><td><p>BENTO FERNANDES</p></td><td><p>MUNICIPAL</p></td><td><p>64.738,83</p></td></tr><tr><td><p>RN</p></td><td><p>240165</p></td><td><p>BODÓ</p></td><td><p>MUNICIPAL</p></td><td><p>42.308,35</p></td></tr><tr><td><p>RN</p></td><td><p>240170</p></td><td><p>BOM JESUS</p></td><td><p>MUNICIPAL</p></td><td><p>129.516,30</p></td></tr><tr><td><p>RN</p></td><td><p>240180</p></td><td><p>BREJINHO</p></td><td><p>MUNICIPAL</p></td><td><p>277.423,51</p></td></tr><tr><td><p>RN</p></td><td><p>240185</p></td><td><p>CAIÇARA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>51.189,73</p></td></tr><tr><td><p>RN</p></td><td><p>240190</p></td><td><p>CAIÇARA DO RIO DO VENTO</p></td><td><p>MUNICIPAL</p></td><td><p>50.525,38</p></td></tr><tr><td><p>RN</p></td><td><p>240200</p></td><td><p>CAICÓ</p></td><td><p>MUNICIPAL</p></td><td><p>14.108.073,97</p></td></tr><tr><td><p>RN</p></td><td><p>240210</p></td><td><p>CAMPO REDONDO</p></td><td><p>MUNICIPAL</p></td><td><p>219.030,14</p></td></tr><tr><td><p>RN</p></td><td><p>240220</p></td><td><p>CANGUARETAMA</p></td><td><p>MUNICIPAL</p></td><td><p>1.070.715,85</p></td></tr><tr><td><p>RN</p></td><td><p>240230</p></td><td><p>CARAÚBAS</p></td><td><p>MUNICIPAL</p></td><td><p>682.795,59</p></td></tr><tr><td><p>RN</p></td><td><p>240240</p></td><td><p>CARNAÚBA DOS DANTAS</p></td><td><p>MUNICIPAL</p></td><td><p>272.590,65</p></td></tr><tr><td><p>RN</p></td><td><p>240250</p></td><td><p>CARNAUBAIS</p></td><td><p>MUNICIPAL</p></td><td><p>212.054,29</p></td></tr><tr><td><p>RN</p></td><td><p>240260</p></td><td><p>CEARÁ-MIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>3.959.432,80</p></td></tr><tr><td><p>RN</p></td><td><p>240270</p></td><td><p>CERRO CORÁ</p></td><td><p>MUNICIPAL</p></td><td><p>348.589,79</p></td></tr><tr><td><p>RN</p></td><td><p>240280</p></td><td><p>CORONEL EZEQUIEL</p></td><td><p>MUNICIPAL</p></td><td><p>115.978,56</p></td></tr><tr><td><p>RN</p></td><td><p>240290</p></td><td><p>CORONEL JOÃO PESSOA</p></td><td><p>MUNICIPAL</p></td><td><p>172.050,91</p></td></tr><tr><td><p>RN</p></td><td><p>240300</p></td><td><p>CRUZETA</p></td><td><p>MUNICIPAL</p></td><td><p>266.313,85</p></td></tr><tr><td><p>RN</p></td><td><p>240310</p></td><td><p>CURRAIS NOVOS</p></td><td><p>MUNICIPAL</p></td><td><p>4.028.553,99</p></td></tr><tr><td><p>RN</p></td><td><p>240320</p></td><td><p>DOUTOR SEVERIANO</p></td><td><p>MUNICIPAL</p></td><td><p>205.140,22</p></td></tr><tr><td><p>RN</p></td><td><p>240325</p></td><td><p>PARNAMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>14.520.545,11</p></td></tr><tr><td><p>RN</p></td><td><p>240330</p></td><td><p>ENCANTO</p></td><td><p>MUNICIPAL</p></td><td><p>120.062,14</p></td></tr><tr><td><p>RN</p></td><td><p>240340</p></td><td><p>EQUADOR</p></td><td><p>MUNICIPAL</p></td><td><p>169.672,51</p></td></tr><tr><td><p>RN</p></td><td><p>240350</p></td><td><p>ESPÍRITO SANTO</p></td><td><p>MUNICIPAL</p></td><td><p>156.566,94</p></td></tr><tr><td><p>RN</p></td><td><p>240360</p></td><td><p>EXTREMOZ</p></td><td><p>MUNICIPAL</p></td><td><p>895.405,99</p></td></tr><tr><td><p>RN</p></td><td><p>240370</p></td><td><p>FELIPE GUERRA</p></td><td><p>MUNICIPAL</p></td><td><p>122.585,89</p></td></tr><tr><td><p>RN</p></td><td><p>240375</p></td><td><p>FERNANDO PEDROZA</p></td><td><p>MUNICIPAL</p></td><td><p>48.864,28</p></td></tr><tr><td><p>RN</p></td><td><p>240380</p></td><td><p>FLORÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>196.212,24</p></td></tr><tr><td><p>RN</p></td><td><p>240390</p></td><td><p>FRANCISCO DANTAS</p></td><td><p>MUNICIPAL</p></td><td><p>79.598,05</p></td></tr><tr><td><p>RN</p></td><td><p>240400</p></td><td><p>FRUTUOSO GOMES</p></td><td><p>MUNICIPAL</p></td><td><p>215.172,67</p></td></tr><tr><td><p>RN</p></td><td><p>240410</p></td><td><p>GALINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>32.526,21</p></td></tr><tr><td><p>RN</p></td><td><p>240420</p></td><td><p>GOIANINHA</p></td><td><p>MUNICIPAL</p></td><td><p>3.413.487,04</p></td></tr><tr><td><p>RN</p></td><td><p>240430</p></td><td><p>GOVERNADOR DIX-SEPT ROSADO</p></td><td><p>MUNICIPAL</p></td><td><p>284.167,36</p></td></tr><tr><td><p>RN</p></td><td><p>240440</p></td><td><p>GROSSOS</p></td><td><p>MUNICIPAL</p></td><td><p>249.746,43</p></td></tr><tr><td><p>RN</p></td><td><p>240450</p></td><td><p>GUAMARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>2.163.341,99</p></td></tr><tr><td><p>RN</p></td><td><p>240460</p></td><td><p>IELMO MARINHO</p></td><td><p>MUNICIPAL</p></td><td><p>246.364,35</p></td></tr><tr><td><p>RN</p></td><td><p>240470</p></td><td><p>IPANGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>311.718,75</p></td></tr><tr><td><p>RN</p></td><td><p>240480</p></td><td><p>IPUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>18.051,26</p></td></tr><tr><td><p>RN</p></td><td><p>240485</p></td><td><p>ITAJÁ</p></td><td><p>MUNICIPAL</p></td><td><p>132.301,89</p></td></tr><tr><td><p>RN</p></td><td><p>240490</p></td><td><p>ITAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>188.542,79</p></td></tr><tr><td><p>RN</p></td><td><p>240500</p></td><td><p>JAÇANÃ</p></td><td><p>MUNICIPAL</p></td><td><p>183.667,57</p></td></tr><tr><td><p>RN</p></td><td><p>240510</p></td><td><p>JANDAÍRA</p></td><td><p>MUNICIPAL</p></td><td><p>145.208,83</p></td></tr><tr><td><p>RN</p></td><td><p>240520</p></td><td><p>JANDUÍS</p></td><td><p>MUNICIPAL</p></td><td><p>146.811,05</p></td></tr><tr><td><p>RN</p></td><td><p>240530</p></td><td><p>JANUÁRIO CICCO</p></td><td><p>MUNICIPAL</p></td><td><p>205.190,15</p></td></tr><tr><td><p>RN</p></td><td><p>240540</p></td><td><p>JAPI</p></td><td><p>MUNICIPAL</p></td><td><p>61.109,58</p></td></tr><tr><td><p>RN</p></td><td><p>240550</p></td><td><p>JARDIM DE ANGICOS</p></td><td><p>MUNICIPAL</p></td><td><p>56.776,13</p></td></tr><tr><td><p>RN</p></td><td><p>240560</p></td><td><p>JARDIM DE PIRANHAS</p></td><td><p>MUNICIPAL</p></td><td><p>373.608,67</p></td></tr><tr><td><p>RN</p></td><td><p>240570</p></td><td><p>JARDIM DO SERIDÓ</p></td><td><p>MUNICIPAL</p></td><td><p>371.388,19</p></td></tr><tr><td><p>RN</p></td><td><p>240580</p></td><td><p>JOÃO CÂMARA</p></td><td><p>MUNICIPAL</p></td><td><p>2.960.813,23</p></td></tr><tr><td><p>RN</p></td><td><p>240590</p></td><td><p>JOÃO DIAS</p></td><td><p>MUNICIPAL</p></td><td><p>29.209,55</p></td></tr><tr><td><p>RN</p></td><td><p>240600</p></td><td><p>JOSÉ DA PENHA</p></td><td><p>MUNICIPAL</p></td><td><p>256.848,06</p></td></tr><tr><td><p>RN</p></td><td><p>240610</p></td><td><p>JUCURUTU</p></td><td><p>MUNICIPAL</p></td><td><p>1.190.479,94</p></td></tr><tr><td><p>RN</p></td><td><p>240615</p></td><td><p>JUNDIÁ</p></td><td><p>MUNICIPAL</p></td><td><p>30.031,82</p></td></tr><tr><td><p>RN</p></td><td><p>240620</p></td><td><p>LAGOA D'ANTA</p></td><td><p>MUNICIPAL</p></td><td><p>172.559,22</p></td></tr><tr><td><p>RN</p></td><td><p>240630</p></td><td><p>LAGOA DE PEDRAS</p></td><td><p>MUNICIPAL</p></td><td><p>116.626,70</p></td></tr><tr><td><p>RN</p></td><td><p>240640</p></td><td><p>LAGOA DE VELHOS</p></td><td><p>MUNICIPAL</p></td><td><p>41.077,30</p></td></tr><tr><td><p>RN</p></td><td><p>240650</p></td><td><p>LAGOA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>444.673,17</p></td></tr><tr><td><p>RN</p></td><td><p>240660</p></td><td><p>LAGOA SALGADA</p></td><td><p>MUNICIPAL</p></td><td><p>114.269,97</p></td></tr><tr><td><p>RN</p></td><td><p>240670</p></td><td><p>LAJES</p></td><td><p>MUNICIPAL</p></td><td><p>787.249,86</p></td></tr><tr><td><p>RN</p></td><td><p>240680</p></td><td><p>LAJES PINTADAS</p></td><td><p>MUNICIPAL</p></td><td><p>43.798,60</p></td></tr><tr><td><p>RN</p></td><td><p>240690</p></td><td><p>LUCRÉCIA</p></td><td><p>MUNICIPAL</p></td><td><p>127.098,35</p></td></tr><tr><td><p>RN</p></td><td><p>240700</p></td><td><p>LUÍS GOMES</p></td><td><p>MUNICIPAL</p></td><td><p>408.366,57</p></td></tr><tr><td><p>RN</p></td><td><p>240710</p></td><td><p>MACAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>9.300.273,82</p></td></tr><tr><td><p>RN</p></td><td><p>240720</p></td><td><p>MACAU</p></td><td><p>MUNICIPAL</p></td><td><p>1.686.125,60</p></td></tr><tr><td><p>RN</p></td><td><p>240725</p></td><td><p>MAJOR SALES</p></td><td><p>MUNICIPAL</p></td><td><p>127.116,14</p></td></tr><tr><td><p>RN</p></td><td><p>240730</p></td><td><p>MARCELINO VIEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>223.209,95</p></td></tr><tr><td><p>RN</p></td><td><p>240740</p></td><td><p>MARTINS</p></td><td><p>MUNICIPAL</p></td><td><p>341.156,78</p></td></tr><tr><td><p>RN</p></td><td><p>240750</p></td><td><p>MAXARANGUAPE</p></td><td><p>MUNICIPAL</p></td><td><p>194.789,14</p></td></tr><tr><td><p>RN</p></td><td><p>240760</p></td><td><p>MESSIAS TARGINO</p></td><td><p>MUNICIPAL</p></td><td><p>146.061,55</p></td></tr><tr><td><p>RN</p></td><td><p>240770</p></td><td><p>MONTANHAS</p></td><td><p>MUNICIPAL</p></td><td><p>220.721,25</p></td></tr><tr><td><p>RN</p></td><td><p>240780</p></td><td><p>MONTE ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>876.416,00</p></td></tr><tr><td><p>RN</p></td><td><p>240790</p></td><td><p>MONTE DAS GAMELEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>53.592,41</p></td></tr><tr><td><p>RN</p></td><td><p>240800</p></td><td><p>MOSSORÓ</p></td><td><p>MUNICIPAL</p></td><td><p>64.533.939,80</p></td></tr><tr><td><p>RN</p></td><td><p>240810</p></td><td><p>NATAL</p></td><td><p>MUNICIPAL</p></td><td><p>206.546.034,69</p></td></tr><tr><td><p>RN</p></td><td><p>240820</p></td><td><p>NÍSIA FLORESTA</p></td><td><p>MUNICIPAL</p></td><td><p>388.211,44</p></td></tr><tr><td><p>RN</p></td><td><p>240830</p></td><td><p>NOVA CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>2.673.681,27</p></td></tr><tr><td><p>RN</p></td><td><p>240840</p></td><td><p>OLHO-D'ÁGUA DO BORGES</p></td><td><p>MUNICIPAL</p></td><td><p>117.530,61</p></td></tr><tr><td><p>RN</p></td><td><p>240850</p></td><td><p>OURO BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>125.107,27</p></td></tr><tr><td><p>RN</p></td><td><p>240860</p></td><td><p>PARANÁ</p></td><td><p>MUNICIPAL</p></td><td><p>122.212,72</p></td></tr><tr><td><p>RN</p></td><td><p>240870</p></td><td><p>PARAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>31.797,80</p></td></tr><tr><td><p>RN</p></td><td><p>240880</p></td><td><p>PARAZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>467.667,27</p></td></tr><tr><td><p>RN</p></td><td><p>240890</p></td><td><p>PARELHAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.690.178,01</p></td></tr><tr><td><p>RN</p></td><td><p>240895</p></td><td><p>RIO DO FOGO</p></td><td><p>MUNICIPAL</p></td><td><p>230.804,42</p></td></tr><tr><td><p>RN</p></td><td><p>240910</p></td><td><p>PASSA E FICA</p></td><td><p>MUNICIPAL</p></td><td><p>555.263,95</p></td></tr><tr><td><p>RN</p></td><td><p>240920</p></td><td><p>PASSAGEM</p></td><td><p>MUNICIPAL</p></td><td><p>30.191,79</p></td></tr><tr><td><p>RN</p></td><td><p>240930</p></td><td><p>PATU</p></td><td><p>MUNICIPAL</p></td><td><p>793.490,07</p></td></tr><tr><td><p>RN</p></td><td><p>240933</p></td><td><p>SANTA MARIA</p></td><td><p>MUNICIPAL</p></td><td><p>69.341,14</p></td></tr><tr><td><p>RN</p></td><td><p>240940</p></td><td><p>PAU DOS FERROS</p></td><td><p>MUNICIPAL</p></td><td><p>11.269.628,47</p></td></tr><tr><td><p>RN</p></td><td><p>240950</p></td><td><p>PEDRA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>59.865,55</p></td></tr><tr><td><p>RN</p></td><td><p>240960</p></td><td><p>PEDRA PRETA</p></td><td><p>MUNICIPAL</p></td><td><p>37.140,11</p></td></tr><tr><td><p>RN</p></td><td><p>240970</p></td><td><p>PEDRO AVELINO</p></td><td><p>MUNICIPAL</p></td><td><p>99.703,22</p></td></tr><tr><td><p>RN</p></td><td><p>240980</p></td><td><p>PEDRO VELHO</p></td><td><p>MUNICIPAL</p></td><td><p>263.531,91</p></td></tr><tr><td><p>RN</p></td><td><p>240990</p></td><td><p>PENDÊNCIAS</p></td><td><p>MUNICIPAL</p></td><td><p>391.438,39</p></td></tr><tr><td><p>RN</p></td><td><p>241000</p></td><td><p>PILÕES</p></td><td><p>MUNICIPAL</p></td><td><p>152.641,96</p></td></tr><tr><td><p>RN</p></td><td><p>241010</p></td><td><p>POÇO BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>185.290,03</p></td></tr><tr><td><p>RN</p></td><td><p>241020</p></td><td><p>PORTALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>182.964,50</p></td></tr><tr><td><p>RN</p></td><td><p>241025</p></td><td><p>PORTO DO MANGUE</p></td><td><p>MUNICIPAL</p></td><td><p>122.505,57</p></td></tr><tr><td><p>RN</p></td><td><p>241030</p></td><td><p>SERRA CAIADA</p></td><td><p>MUNICIPAL</p></td><td><p>182.191,06</p></td></tr><tr><td><p>RN</p></td><td><p>241040</p></td><td><p>PUREZA</p></td><td><p>MUNICIPAL</p></td><td><p>117.893,25</p></td></tr><tr><td><p>RN</p></td><td><p>241050</p></td><td><p>RAFAEL FERNANDES</p></td><td><p>MUNICIPAL</p></td><td><p>170.935,96</p></td></tr><tr><td><p>RN</p></td><td><p>241060</p></td><td><p>RAFAEL GODEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>788.655,81</p></td></tr><tr><td><p>RN</p></td><td><p>241070</p></td><td><p>RIACHO DA CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>119.055,95</p></td></tr><tr><td><p>RN</p></td><td><p>241080</p></td><td><p>RIACHO DE SANTANA</p></td><td><p>MUNICIPAL</p></td><td><p>132.416,13</p></td></tr><tr><td><p>RN</p></td><td><p>241090</p></td><td><p>RIACHUELO</p></td><td><p>MUNICIPAL</p></td><td><p>113.058,72</p></td></tr><tr><td><p>RN</p></td><td><p>241100</p></td><td><p>RODOLFO FERNANDES</p></td><td><p>MUNICIPAL</p></td><td><p>169.140,45</p></td></tr><tr><td><p>RN</p></td><td><p>241105</p></td><td><p>TIBAU</p></td><td><p>MUNICIPAL</p></td><td><p>44.856,37</p></td></tr><tr><td><p>RN</p></td><td><p>241110</p></td><td><p>RUY BARBOSA</p></td><td><p>MUNICIPAL</p></td><td><p>133.426,75</p></td></tr><tr><td><p>RN</p></td><td><p>241120</p></td><td><p>SANTA CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>12.487.889,86</p></td></tr><tr><td><p>RN</p></td><td><p>241140</p></td><td><p>SANTANA DO MATOS</p></td><td><p>MUNICIPAL</p></td><td><p>333.988,71</p></td></tr><tr><td><p>RN</p></td><td><p>241142</p></td><td><p>SANTANA DO SERIDÓ</p></td><td><p>MUNICIPAL</p></td><td><p>108.092,71</p></td></tr><tr><td><p>RN</p></td><td><p>241150</p></td><td><p>SANTO ANTÔNIO</p></td><td><p>MUNICIPAL</p></td><td><p>1.909.180,77</p></td></tr><tr><td><p>RN</p></td><td><p>241160</p></td><td><p>SÃO BENTO DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>59.596,70</p></td></tr><tr><td><p>RN</p></td><td><p>241170</p></td><td><p>SÃO BENTO DO TRAIRÍ</p></td><td><p>MUNICIPAL</p></td><td><p>52.064,19</p></td></tr><tr><td><p>RN</p></td><td><p>241180</p></td><td><p>SÃO FERNANDO</p></td><td><p>MUNICIPAL</p></td><td><p>100.548,89</p></td></tr><tr><td><p>RN</p></td><td><p>241190</p></td><td><p>SÃO FRANCISCO DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>31.252,22</p></td></tr><tr><td><p>RN</p></td><td><p>241200</p></td><td><p>SÃO GONÇALO DO AMARANTE</p></td><td><p>MUNICIPAL</p></td><td><p>6.919.458,16</p></td></tr><tr><td><p>RN</p></td><td><p>241210</p></td><td><p>SÃO JOÃO DO SABUGI</p></td><td><p>MUNICIPAL</p></td><td><p>112.136,96</p></td></tr><tr><td><p>RN</p></td><td><p>241220</p></td><td><p>SÃO JOSÉ DE MIPIBU</p></td><td><p>MUNICIPAL</p></td><td><p>7.691.479,18</p></td></tr><tr><td><p>RN</p></td><td><p>241230</p></td><td><p>SÃO JOSÉ DO CAMPESTRE</p></td><td><p>MUNICIPAL</p></td><td><p>648.095,36</p></td></tr><tr><td><p>RN</p></td><td><p>241240</p></td><td><p>SÃO JOSÉ DO SERIDÓ</p></td><td><p>MUNICIPAL</p></td><td><p>149.758,15</p></td></tr><tr><td><p>RN</p></td><td><p>241250</p></td><td><p>SÃO MIGUEL</p></td><td><p>MUNICIPAL</p></td><td><p>1.207.053,29</p></td></tr><tr><td><p>RN</p></td><td><p>241255</p></td><td><p>SÃO MIGUEL DO GOSTOSO</p></td><td><p>MUNICIPAL</p></td><td><p>218.489,63</p></td></tr><tr><td><p>RN</p></td><td><p>241260</p></td><td><p>SÃO PAULO DO POTENGI</p></td><td><p>MUNICIPAL</p></td><td><p>1.219.704,91</p></td></tr><tr><td><p>RN</p></td><td><p>241270</p></td><td><p>SÃO PEDRO</p></td><td><p>MUNICIPAL</p></td><td><p>61.325,77</p></td></tr><tr><td><p>RN</p></td><td><p>241280</p></td><td><p>SÃO RAFAEL</p></td><td><p>MUNICIPAL</p></td><td><p>316.175,43</p></td></tr><tr><td><p>RN</p></td><td><p>241290</p></td><td><p>SÃO TOMÉ</p></td><td><p>MUNICIPAL</p></td><td><p>227.354,45</p></td></tr></table>
+| RJ | 330080 | CACHOEIRAS DE MACACU | MUNICIPAL | 5.664.397,68 |
+| --- | --- | --- | --- | --- |
+| RJ | 330090 | CAMBUCI | MUNICIPAL | 2.639.474,34 |
+| RJ | 330093 | CARAPEBUS | MUNICIPAL | 571.320,12 |
+| RJ | 330095 | COMENDADOR LEVY GASPARIAN | MUNICIPAL | 1.122.012,67 |
+| RJ | 330100 | CAMPOS DOS GOYTACAZES | MUNICIPAL | 127.663.433,98 |
+| RJ | 330110 | CANTAGALO | MUNICIPAL | 2.799.835,93 |
+| RJ | 330115 | CARDOSO MOREIRA | MUNICIPAL | 789.974,94 |
+| RJ | 330120 | CARMO | MUNICIPAL | 4.788.997,34 |
+| RJ | 330130 | CASIMIRO DE ABREU | MUNICIPAL | 3.773.461,45 |
+| RJ | 330140 | CONCEIÇÃO DE MACABU | MUNICIPAL | 2.709.187,12 |
+| RJ | 330150 | CORDEIRO | MUNICIPAL | 2.637.626,99 |
+| RJ | 330160 | DUAS BARRAS | MUNICIPAL | 737.753,53 |
+| RJ | 330170 | DUQUE DE CAXIAS | MUNICIPAL | 143.166.541,96 |
+| RJ | 330180 | ENGENHEIRO PAULO DE FRONTIN | MUNICIPAL | 3.185.934,59 |
+| RJ | 330185 | GUAPIMIRIM | MUNICIPAL | 2.917.932,43 |
+| RJ | 330187 | IGUABA GRANDE | MUNICIPAL | 1.620.616,78 |
+| RJ | 330190 | ITABORAÍ | MUNICIPAL | 23.527.815,54 |
+| RJ | 330200 | ITAGUAÍ | MUNICIPAL | 16.632.492,09 |
+| RJ | 330205 | ITALVA | MUNICIPAL | 1.845.256,81 |
+| RJ | 330210 | ITAOCARA | MUNICIPAL | 3.210.500,40 |
+| RJ | 330220 | ITAPERUNA | MUNICIPAL | 81.690.619,39 |
+| RJ | 330225 | ITATIAIA | MUNICIPAL | 3.484.138,48 |
+| RJ | 330227 | JAPERI | MUNICIPAL | 8.822.684,88 |
+| RJ | 330230 | LAJE DO MURIAÉ | MUNICIPAL | 554.160,79 |
+| RJ | 330240 | MACAÉ | MUNICIPAL | 27.436.286,67 |
+| RJ | 330245 | MACUCO | MUNICIPAL | 721.469,38 |
+| RJ | 330250 | MAGÉ | MUNICIPAL | 19.490.123,21 |
+| RJ | 330260 | MANGARATIBA | MUNICIPAL | 3.844.555,72 |
+| RJ | 330270 | MARICÁ | MUNICIPAL | 15.054.500,98 |
+| RJ | 330280 | MENDES | MUNICIPAL | 2.034.420,39 |
+| RJ | 330285 | MESQUITA | MUNICIPAL | 11.550.475,74 |
+| RJ | 330290 | MIGUEL PEREIRA | MUNICIPAL | 5.641.193,45 |
+| RJ | 330300 | MIRACEMA | MUNICIPAL | 3.399.395,77 |
+| RJ | 330310 | NATIVIDADE | MUNICIPAL | 6.302.965,84 |
+| RJ | 330320 | NILÓPOLIS | MUNICIPAL | 20.592.291,75 |
+| RJ | 330330 | NITERÓI | MUNICIPAL | 141.395.151,58 |
+| RJ | 330340 | NOVA FRIBURGO | MUNICIPAL | 41.819.748,74 |
+| RJ | 330350 | NOVA IGUAÇU | MUNICIPAL | 201.054.325,87 |
+| RJ | 330360 | PARACAMBI | MUNICIPAL | 17.971.353,40 |
+| RJ | 330370 | PARAÍBA DO SUL | MUNICIPAL | 4.273.612,87 |
+| RJ | 330380 | PARATY | MUNICIPAL | 2.710.838,89 |
+| RJ | 330385 | PATY DO ALFERES | MUNICIPAL | 1.938.885,40 |
+| RJ | 330390 | PETRÓPOLIS | MUNICIPAL | 106.328.059,33 |
+| RJ | 330395 | PINHEIRAL | MUNICIPAL | 2.794.760,60 |
+| RJ | 330400 | PIRAÍ | MUNICIPAL | 6.941.773,89 |
+| RJ | 330410 | PORCIÚNCULA | MUNICIPAL | 1.742.186,30 |
+| RJ | 330411 | PORTO REAL | MUNICIPAL | 3.540.367,39 |
+| RJ | 330412 | QUATIS | MUNICIPAL | 5.448.655,09 |
+| RJ | 330414 | QUEIMADOS | MUNICIPAL | 28.302.702,65 |
+| RJ | 330415 | QUISSAMÃ | MUNICIPAL | 3.761.447,80 |
+| RJ | 330420 | RESENDE | MUNICIPAL | 29.628.620,37 |
+| RJ | 330430 | RIO BONITO | MUNICIPAL | 28.183.834,66 |
+| RJ | 330440 | RIO CLARO | MUNICIPAL | 3.018.558,44 |
+| RJ | 330450 | RIO DAS FLORES | MUNICIPAL | 703.588,17 |
+| RJ | 330452 | RIO DAS OSTRAS | MUNICIPAL | 7.337.759,10 |
+| RJ | 330455 | RIO DE JANEIRO | MUNICIPAL | 1.030.073.381,17 |
+| RJ | 330460 | SANTA MARIA MADALENA | MUNICIPAL | 1.111.562,67 |
+| RJ | 330470 | SANTO ANTÔNIO DE PÁDUA | MUNICIPAL | 4.238.341,79 |
+| RJ | 330475 | SÃO FRANCISCO DE ITABAPOANA | MUNICIPAL | 3.296.463,03 |
+| RJ | 330480 | SÃO FIDÉLIS | MUNICIPAL | 6.103.224,22 |
+| RJ | 330490 | SÃO GONÇALO | MUNICIPAL | 119.942.862,37 |
+| RJ | 330500 | SÃO JOÃO DA BARRA | MUNICIPAL | 2.321.786,81 |
+| RJ | 330510 | SÃO JOÃO DE MERITI | MUNICIPAL | 39.704.669,61 |
+| RJ | 330513 | SÃO JOSÉ DE UBÁ | MUNICIPAL | 516.173,57 |
+| RJ | 330515 | SÃO JOSÉ DO VALE DO RIO PRETO | MUNICIPAL | 1.813.152,11 |
+| RJ | 330520 | SÃO PEDRO DA ALDEIA | MUNICIPAL | 8.096.703,92 |
+| RJ | 330530 | SÃO SEBASTIÃO DO ALTO | MUNICIPAL | 2.194.234,87 |
+| RJ | 330540 | SAPUCAIA | MUNICIPAL | 1.121.384,22 |
+| RJ | 330550 | SAQUAREMA | MUNICIPAL | 5.914.956,91 |
+| RJ | 330555 | SEROPÉDICA | MUNICIPAL | 7.183.822,26 |
+| RJ | 330560 | SILVA JARDIM | MUNICIPAL | 4.766.253,75 |
+| RJ | 330570 | SUMIDOURO | MUNICIPAL | 1.490.160,00 |
+| RJ | 330575 | TANGUÁ | MUNICIPAL | 5.058.472,78 |
+| RJ | 330580 | TERESÓPOLIS | MUNICIPAL | 48.514.449,07 |
+| RJ | 330590 | TRAJANO DE MORAES | MUNICIPAL | 1.168.461,76 |
+| RJ | 330600 | TRÊS RIOS | MUNICIPAL | 30.592.842,43 |
+| RJ | 330610 | VALENÇA | MUNICIPAL | 20.362.465,71 |
+| RJ | 330615 | VARRE-SAI | MUNICIPAL | 508.829,90 |
+| RJ | 330620 | VASSOURAS | MUNICIPAL | 37.646.475,27 |
+| RJ | 330630 | VOLTA REDONDA | MUNICIPAL | 72.159.799,62 |
+| RN | 240000 | RIO GRANDE DO NORTE | TOTAL UF | 631.950.784,38 |
+| RN | 240000 | RIO GRANDE DO NORTE | ESTADUAL | 205.222.635,86 |
+| RN | 240010 | ACARI | MUNICIPAL | 354.916,73 |
+| RN | 240020 | AÇU | MUNICIPAL | 4.169.509,66 |
+| RN | 240030 | AFONSO BEZERRA | MUNICIPAL | 329.003,31 |
+| RN | 240040 | ÁGUA NOVA | MUNICIPAL | 56.741,92 |
+| RN | 240050 | ALEXANDRIA | MUNICIPAL | 7.334.542,05 |
+| RN | 240060 | ALMINO AFONSO | MUNICIPAL | 2.814.869,58 |
+| RN | 240070 | ALTO DO RODRIGUES | MUNICIPAL | 337.765,84 |
+| RN | 240080 | ANGICOS | MUNICIPAL | 657.280,23 |
+| RN | 240090 | ANTÔNIO MARTINS | MUNICIPAL | 281.405,84 |
+| RN | 240100 | APODI | MUNICIPAL | 2.126.394,74 |
+| RN | 240110 | AREIA BRANCA | MUNICIPAL | 2.688.503,20 |
+| RN | 240120 | ARÊS | MUNICIPAL | 319.765,01 |
+| RN | 240130 | AUGUSTO SEVERO | MUNICIPAL | 162.296,21 |
+| RN | 240140 | BAÍA FORMOSA | MUNICIPAL | 112.946,60 |
+| RN | 240145 | BARAÚNA | MUNICIPAL | 1.067.508,23 |
+| RN | 240150 | BARCELONA | MUNICIPAL | 55.819,51 |
+| RN | 240160 | BENTO FERNANDES | MUNICIPAL | 64.738,83 |
+| RN | 240165 | BODÓ | MUNICIPAL | 42.308,35 |
+| RN | 240170 | BOM JESUS | MUNICIPAL | 129.516,30 |
+| RN | 240180 | BREJINHO | MUNICIPAL | 277.423,51 |
+| RN | 240185 | CAIÇARA DO NORTE | MUNICIPAL | 51.189,73 |
+| RN | 240190 | CAIÇARA DO RIO DO VENTO | MUNICIPAL | 50.525,38 |
+| RN | 240200 | CAICÓ | MUNICIPAL | 14.108.073,97 |
+| RN | 240210 | CAMPO REDONDO | MUNICIPAL | 219.030,14 |
+| RN | 240220 | CANGUARETAMA | MUNICIPAL | 1.070.715,85 |
+| RN | 240230 | CARAÚBAS | MUNICIPAL | 682.795,59 |
+| RN | 240240 | CARNAÚBA DOS DANTAS | MUNICIPAL | 272.590,65 |
+| RN | 240250 | CARNAUBAIS | MUNICIPAL | 212.054,29 |
+| RN | 240260 | CEARÁ-MIRIM | MUNICIPAL | 3.959.432,80 |
+| RN | 240270 | CERRO CORÁ | MUNICIPAL | 348.589,79 |
+| RN | 240280 | CORONEL EZEQUIEL | MUNICIPAL | 115.978,56 |
+| RN | 240290 | CORONEL JOÃO PESSOA | MUNICIPAL | 172.050,91 |
+| RN | 240300 | CRUZETA | MUNICIPAL | 266.313,85 |
+| RN | 240310 | CURRAIS NOVOS | MUNICIPAL | 4.028.553,99 |
+| RN | 240320 | DOUTOR SEVERIANO | MUNICIPAL | 205.140,22 |
+| RN | 240325 | PARNAMIRIM | MUNICIPAL | 14.520.545,11 |
+| RN | 240330 | ENCANTO | MUNICIPAL | 120.062,14 |
+| RN | 240340 | EQUADOR | MUNICIPAL | 169.672,51 |
+| RN | 240350 | ESPÍRITO SANTO | MUNICIPAL | 156.566,94 |
+| RN | 240360 | EXTREMOZ | MUNICIPAL | 895.405,99 |
+| RN | 240370 | FELIPE GUERRA | MUNICIPAL | 122.585,89 |
+| RN | 240375 | FERNANDO PEDROZA | MUNICIPAL | 48.864,28 |
+| RN | 240380 | FLORÂNIA | MUNICIPAL | 196.212,24 |
+| RN | 240390 | FRANCISCO DANTAS | MUNICIPAL | 79.598,05 |
+| RN | 240400 | FRUTUOSO GOMES | MUNICIPAL | 215.172,67 |
+| RN | 240410 | GALINHOS | MUNICIPAL | 32.526,21 |
+| RN | 240420 | GOIANINHA | MUNICIPAL | 3.413.487,04 |
+| RN | 240430 | GOVERNADOR DIX-SEPT ROSADO | MUNICIPAL | 284.167,36 |
+| RN | 240440 | GROSSOS | MUNICIPAL | 249.746,43 |
+| RN | 240450 | GUAMARÉ | MUNICIPAL | 2.163.341,99 |
+| RN | 240460 | IELMO MARINHO | MUNICIPAL | 246.364,35 |
+| RN | 240470 | IPANGUAÇU | MUNICIPAL | 311.718,75 |
+| RN | 240480 | IPUEIRA | MUNICIPAL | 18.051,26 |
+| RN | 240485 | ITAJÁ | MUNICIPAL | 132.301,89 |
+| RN | 240490 | ITAÚ | MUNICIPAL | 188.542,79 |
+| RN | 240500 | JAÇANÃ | MUNICIPAL | 183.667,57 |
+| RN | 240510 | JANDAÍRA | MUNICIPAL | 145.208,83 |
+| RN | 240520 | JANDUÍS | MUNICIPAL | 146.811,05 |
+| RN | 240530 | JANUÁRIO CICCO | MUNICIPAL | 205.190,15 |
+| RN | 240540 | JAPI | MUNICIPAL | 61.109,58 |
+| RN | 240550 | JARDIM DE ANGICOS | MUNICIPAL | 56.776,13 |
+| RN | 240560 | JARDIM DE PIRANHAS | MUNICIPAL | 373.608,67 |
+| RN | 240570 | JARDIM DO SERIDÓ | MUNICIPAL | 371.388,19 |
+| RN | 240580 | JOÃO CÂMARA | MUNICIPAL | 2.960.813,23 |
+| RN | 240590 | JOÃO DIAS | MUNICIPAL | 29.209,55 |
+| RN | 240600 | JOSÉ DA PENHA | MUNICIPAL | 256.848,06 |
+| RN | 240610 | JUCURUTU | MUNICIPAL | 1.190.479,94 |
+| RN | 240615 | JUNDIÁ | MUNICIPAL | 30.031,82 |
+| RN | 240620 | LAGOA D'ANTA | MUNICIPAL | 172.559,22 |
+| RN | 240630 | LAGOA DE PEDRAS | MUNICIPAL | 116.626,70 |
+| RN | 240640 | LAGOA DE VELHOS | MUNICIPAL | 41.077,30 |
+| RN | 240650 | LAGOA NOVA | MUNICIPAL | 444.673,17 |
+| RN | 240660 | LAGOA SALGADA | MUNICIPAL | 114.269,97 |
+| RN | 240670 | LAJES | MUNICIPAL | 787.249,86 |
+| RN | 240680 | LAJES PINTADAS | MUNICIPAL | 43.798,60 |
+| RN | 240690 | LUCRÉCIA | MUNICIPAL | 127.098,35 |
+| RN | 240700 | LUÍS GOMES | MUNICIPAL | 408.366,57 |
+| RN | 240710 | MACAÍBA | MUNICIPAL | 9.300.273,82 |
+| RN | 240720 | MACAU | MUNICIPAL | 1.686.125,60 |
+| RN | 240725 | MAJOR SALES | MUNICIPAL | 127.116,14 |
+| RN | 240730 | MARCELINO VIEIRA | MUNICIPAL | 223.209,95 |
+| RN | 240740 | MARTINS | MUNICIPAL | 341.156,78 |
+| RN | 240750 | MAXARANGUAPE | MUNICIPAL | 194.789,14 |
+| RN | 240760 | MESSIAS TARGINO | MUNICIPAL | 146.061,55 |
+| RN | 240770 | MONTANHAS | MUNICIPAL | 220.721,25 |
+| RN | 240780 | MONTE ALEGRE | MUNICIPAL | 876.416,00 |
+| RN | 240790 | MONTE DAS GAMELEIRAS | MUNICIPAL | 53.592,41 |
+| RN | 240800 | MOSSORÓ | MUNICIPAL | 64.533.939,80 |
+| RN | 240810 | NATAL | MUNICIPAL | 206.546.034,69 |
+| RN | 240820 | NÍSIA FLORESTA | MUNICIPAL | 388.211,44 |
+| RN | 240830 | NOVA CRUZ | MUNICIPAL | 2.673.681,27 |
+| RN | 240840 | OLHO-D'ÁGUA DO BORGES | MUNICIPAL | 117.530,61 |
+| RN | 240850 | OURO BRANCO | MUNICIPAL | 125.107,27 |
+| RN | 240860 | PARANÁ | MUNICIPAL | 122.212,72 |
+| RN | 240870 | PARAÚ | MUNICIPAL | 31.797,80 |
+| RN | 240880 | PARAZINHO | MUNICIPAL | 467.667,27 |
+| RN | 240890 | PARELHAS | MUNICIPAL | 1.690.178,01 |
+| RN | 240895 | RIO DO FOGO | MUNICIPAL | 230.804,42 |
+| RN | 240910 | PASSA E FICA | MUNICIPAL | 555.263,95 |
+| RN | 240920 | PASSAGEM | MUNICIPAL | 30.191,79 |
+| RN | 240930 | PATU | MUNICIPAL | 793.490,07 |
+| RN | 240933 | SANTA MARIA | MUNICIPAL | 69.341,14 |
+| RN | 240940 | PAU DOS FERROS | MUNICIPAL | 11.269.628,47 |
+| RN | 240950 | PEDRA GRANDE | MUNICIPAL | 59.865,55 |
+| RN | 240960 | PEDRA PRETA | MUNICIPAL | 37.140,11 |
+| RN | 240970 | PEDRO AVELINO | MUNICIPAL | 99.703,22 |
+| RN | 240980 | PEDRO VELHO | MUNICIPAL | 263.531,91 |
+| RN | 240990 | PENDÊNCIAS | MUNICIPAL | 391.438,39 |
+| RN | 241000 | PILÕES | MUNICIPAL | 152.641,96 |
+| RN | 241010 | POÇO BRANCO | MUNICIPAL | 185.290,03 |
+| RN | 241020 | PORTALEGRE | MUNICIPAL | 182.964,50 |
+| RN | 241025 | PORTO DO MANGUE | MUNICIPAL | 122.505,57 |
+| RN | 241030 | SERRA CAIADA | MUNICIPAL | 182.191,06 |
+| RN | 241040 | PUREZA | MUNICIPAL | 117.893,25 |
+| RN | 241050 | RAFAEL FERNANDES | MUNICIPAL | 170.935,96 |
+| RN | 241060 | RAFAEL GODEIRO | MUNICIPAL | 788.655,81 |
+| RN | 241070 | RIACHO DA CRUZ | MUNICIPAL | 119.055,95 |
+| RN | 241080 | RIACHO DE SANTANA | MUNICIPAL | 132.416,13 |
+| RN | 241090 | RIACHUELO | MUNICIPAL | 113.058,72 |
+| RN | 241100 | RODOLFO FERNANDES | MUNICIPAL | 169.140,45 |
+| RN | 241105 | TIBAU | MUNICIPAL | 44.856,37 |
+| RN | 241110 | RUY BARBOSA | MUNICIPAL | 133.426,75 |
+| RN | 241120 | SANTA CRUZ | MUNICIPAL | 12.487.889,86 |
+| RN | 241140 | SANTANA DO MATOS | MUNICIPAL | 333.988,71 |
+| RN | 241142 | SANTANA DO SERIDÓ | MUNICIPAL | 108.092,71 |
+| RN | 241150 | SANTO ANTÔNIO | MUNICIPAL | 1.909.180,77 |
+| RN | 241160 | SÃO BENTO DO NORTE | MUNICIPAL | 59.596,70 |
+| RN | 241170 | SÃO BENTO DO TRAIRÍ | MUNICIPAL | 52.064,19 |
+| RN | 241180 | SÃO FERNANDO | MUNICIPAL | 100.548,89 |
+| RN | 241190 | SÃO FRANCISCO DO OESTE | MUNICIPAL | 31.252,22 |
+| RN | 241200 | SÃO GONÇALO DO AMARANTE | MUNICIPAL | 6.919.458,16 |
+| RN | 241210 | SÃO JOÃO DO SABUGI | MUNICIPAL | 112.136,96 |
+| RN | 241220 | SÃO JOSÉ DE MIPIBU | MUNICIPAL | 7.691.479,18 |
+| RN | 241230 | SÃO JOSÉ DO CAMPESTRE | MUNICIPAL | 648.095,36 |
+| RN | 241240 | SÃO JOSÉ DO SERIDÓ | MUNICIPAL | 149.758,15 |
+| RN | 241250 | SÃO MIGUEL | MUNICIPAL | 1.207.053,29 |
+| RN | 241255 | SÃO MIGUEL DO GOSTOSO | MUNICIPAL | 218.489,63 |
+| RN | 241260 | SÃO PAULO DO POTENGI | MUNICIPAL | 1.219.704,91 |
+| RN | 241270 | SÃO PEDRO | MUNICIPAL | 61.325,77 |
+| RN | 241280 | SÃO RAFAEL | MUNICIPAL | 316.175,43 |
+| RN | 241290 | SÃO TOMÉ | MUNICIPAL | 227.354,45 |
 
-<table><tr></tr><tr><td><p>RN</p></td><td><p>241300</p></td><td><p>SÃO VICENTE</p></td><td><p>MUNICIPAL</p></td><td><p>167.718,19</p></td></tr><tr><td><p>RN</p></td><td><p>241310</p></td><td><p>SENADOR ELÓI DE SOUZA</p></td><td><p>MUNICIPAL</p></td><td><p>75.413,02</p></td></tr><tr><td><p>RN</p></td><td><p>241320</p></td><td><p>SENADOR GEORGINO AVELINO</p></td><td><p>MUNICIPAL</p></td><td><p>55.820,84</p></td></tr><tr><td><p>RN</p></td><td><p>241330</p></td><td><p>SERRA DE SÃO BENTO</p></td><td><p>MUNICIPAL</p></td><td><p>191.881,32</p></td></tr><tr><td><p>RN</p></td><td><p>241335</p></td><td><p>SERRA DO MEL</p></td><td><p>MUNICIPAL</p></td><td><p>153.383,96</p></td></tr><tr><td><p>RN</p></td><td><p>241340</p></td><td><p>SERRA NEGRA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>225.845,72</p></td></tr><tr><td><p>RN</p></td><td><p>241350</p></td><td><p>SERRINHA</p></td><td><p>MUNICIPAL</p></td><td><p>85.724,97</p></td></tr><tr><td><p>RN</p></td><td><p>241355</p></td><td><p>SERRINHA DOS PINTOS</p></td><td><p>MUNICIPAL</p></td><td><p>168.669,53</p></td></tr><tr><td><p>RN</p></td><td><p>241360</p></td><td><p>SEVERIANO MELO</p></td><td><p>MUNICIPAL</p></td><td><p>255.612,67</p></td></tr><tr><td><p>RN</p></td><td><p>241370</p></td><td><p>SÍTIO NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>163.048,79</p></td></tr><tr><td><p>RN</p></td><td><p>241380</p></td><td><p>TABOLEIRO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>122.281,43</p></td></tr><tr><td><p>RN</p></td><td><p>241390</p></td><td><p>TAIPU</p></td><td><p>MUNICIPAL</p></td><td><p>223.819,14</p></td></tr><tr><td><p>RN</p></td><td><p>241400</p></td><td><p>TANGARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>308.428,24</p></td></tr><tr><td><p>RN</p></td><td><p>241410</p></td><td><p>TENENTE ANANIAS</p></td><td><p>MUNICIPAL</p></td><td><p>429.928,10</p></td></tr><tr><td><p>RN</p></td><td><p>241415</p></td><td><p>TENENTE LAURENTINO CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>88.337,08</p></td></tr><tr><td><p>RN</p></td><td><p>241420</p></td><td><p>TIBAU DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>307.894,23</p></td></tr><tr><td><p>RN</p></td><td><p>241430</p></td><td><p>TIMBAÚBA DOS BATISTAS</p></td><td><p>MUNICIPAL</p></td><td><p>34.195,65</p></td></tr><tr><td><p>RN</p></td><td><p>241440</p></td><td><p>TOUROS</p></td><td><p>MUNICIPAL</p></td><td><p>1.437.848,72</p></td></tr><tr><td><p>RN</p></td><td><p>241445</p></td><td><p>TRIUNFO POTIGUAR</p></td><td><p>MUNICIPAL</p></td><td><p>73.769,73</p></td></tr><tr><td><p>RN</p></td><td><p>241450</p></td><td><p>UMARIZAL</p></td><td><p>MUNICIPAL</p></td><td><p>134.031,43</p></td></tr><tr><td><p>RN</p></td><td><p>241460</p></td><td><p>UPANEMA</p></td><td><p>MUNICIPAL</p></td><td><p>252.212,88</p></td></tr><tr><td><p>RN</p></td><td><p>241470</p></td><td><p>VÁRZEA</p></td><td><p>MUNICIPAL</p></td><td><p>55.240,85</p></td></tr><tr><td><p>RN</p></td><td><p>241475</p></td><td><p>VENHA-VER</p></td><td><p>MUNICIPAL</p></td><td><p>81.232,85</p></td></tr><tr><td><p>RN</p></td><td><p>241480</p></td><td><p>VERA CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>311.397,60</p></td></tr><tr><td><p>RN</p></td><td><p>241490</p></td><td><p>VIÇOSA</p></td><td><p>MUNICIPAL</p></td><td><p>90.474,28</p></td></tr><tr><td><p>RN</p></td><td><p>241500</p></td><td><p>VILA FLOR</p></td><td><p>MUNICIPAL</p></td><td><p>120.949,14</p></td></tr><tr><td><p>RO</p></td><td><p>110000</p></td><td><p>RONDÔNIA</p></td><td><p>TOTAL UF</p></td><td><p>371.262.202,07</p></td></tr><tr><td><p>RO</p></td><td><p>110000</p></td><td><p>RONDÔNIA</p></td><td><p>ESTADUAL</p></td><td><p>216.017.885,63</p></td></tr><tr><td><p>RO</p></td><td><p>110001</p></td><td><p>ALTA FLORESTA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>2.013.038,84</p></td></tr><tr><td><p>RO</p></td><td><p>110002</p></td><td><p>ARIQUEMES</p></td><td><p>MUNICIPAL</p></td><td><p>18.413.453,05</p></td></tr><tr><td><p>RO</p></td><td><p>110003</p></td><td><p>CABIXI</p></td><td><p>MUNICIPAL</p></td><td><p>142.432,81</p></td></tr><tr><td><p>RO</p></td><td><p>110004</p></td><td><p>CACOAL</p></td><td><p>MUNICIPAL</p></td><td><p>4.926.770,50</p></td></tr><tr><td><p>RO</p></td><td><p>110005</p></td><td><p>CEREJEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.574.445,31</p></td></tr><tr><td><p>RO</p></td><td><p>110006</p></td><td><p>COLORADO DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.178.875,98</p></td></tr><tr><td><p>RO</p></td><td><p>110007</p></td><td><p>CORUMBIARA</p></td><td><p>MUNICIPAL</p></td><td><p>28.336,16</p></td></tr><tr><td><p>RO</p></td><td><p>110008</p></td><td><p>COSTA MARQUES</p></td><td><p>MUNICIPAL</p></td><td><p>435.955,69</p></td></tr><tr><td><p>RO</p></td><td><p>110009</p></td><td><p>ESPIGÃO D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.541.263,54</p></td></tr><tr><td><p>RO</p></td><td><p>110010</p></td><td><p>GUAJARÁ-MIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>4.613.159,93</p></td></tr><tr><td><p>RO</p></td><td><p>110011</p></td><td><p>JARU</p></td><td><p>MUNICIPAL</p></td><td><p>5.333.489,63</p></td></tr><tr><td><p>RO</p></td><td><p>110012</p></td><td><p>JI-PARANÁ</p></td><td><p>MUNICIPAL</p></td><td><p>22.535.090,90</p></td></tr><tr><td><p>RO</p></td><td><p>110013</p></td><td><p>MACHADINHO D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>2.657.713,14</p></td></tr><tr><td><p>RO</p></td><td><p>110014</p></td><td><p>NOVA BRASILÂNDIA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.042.672,68</p></td></tr><tr><td><p>RO</p></td><td><p>110015</p></td><td><p>OURO PRETO DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>3.073.440,03</p></td></tr><tr><td><p>RO</p></td><td><p>110018</p></td><td><p>PIMENTA BUENO</p></td><td><p>MUNICIPAL</p></td><td><p>2.002.466,48</p></td></tr><tr><td><p>RO</p></td><td><p>110020</p></td><td><p>PORTO VELHO</p></td><td><p>MUNICIPAL</p></td><td><p>40.381.520,65</p></td></tr><tr><td><p>RO</p></td><td><p>110025</p></td><td><p>PRESIDENTE MÉDICI</p></td><td><p>MUNICIPAL</p></td><td><p>1.547.270,64</p></td></tr><tr><td><p>RO</p></td><td><p>110026</p></td><td><p>RIO CRESPO</p></td><td><p>MUNICIPAL</p></td><td><p>18.671,68</p></td></tr><tr><td><p>RO</p></td><td><p>110028</p></td><td><p>ROLIM DE MOURA</p></td><td><p>MUNICIPAL</p></td><td><p>6.022.684,63</p></td></tr><tr><td><p>RO</p></td><td><p>110029</p></td><td><p>SANTA LUZIA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>423.618,50</p></td></tr><tr><td><p>RO</p></td><td><p>110030</p></td><td><p>VILHENA</p></td><td><p>MUNICIPAL</p></td><td><p>21.332.361,95</p></td></tr><tr><td><p>RO</p></td><td><p>110032</p></td><td><p>SÃO MIGUEL DO GUAPORÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.220.371,78</p></td></tr><tr><td><p>RO</p></td><td><p>110033</p></td><td><p>NOVA MAMORÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.140.915,11</p></td></tr><tr><td><p>RO</p></td><td><p>110034</p></td><td><p>ALVORADA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>751.533,67</p></td></tr><tr><td><p>RO</p></td><td><p>110037</p></td><td><p>ALTO ALEGRE DOS PARECIS</p></td><td><p>MUNICIPAL</p></td><td><p>244.914,49</p></td></tr><tr><td><p>RO</p></td><td><p>110040</p></td><td><p>ALTO PARAÍSO</p></td><td><p>MUNICIPAL</p></td><td><p>263.549,86</p></td></tr><tr><td><p>RO</p></td><td><p>110045</p></td><td><p>BURITIS</p></td><td><p>MUNICIPAL</p></td><td><p>2.000.184,80</p></td></tr><tr><td><p>RO</p></td><td><p>110050</p></td><td><p>NOVO HORIZONTE DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>421.733,40</p></td></tr><tr><td><p>RO</p></td><td><p>110060</p></td><td><p>CACAULÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>180.943,12</p></td></tr><tr><td><p>RO</p></td><td><p>110070</p></td><td><p>CAMPO NOVO DE RONDÔNIA</p></td><td><p>MUNICIPAL</p></td><td><p>670.491,96</p></td></tr><tr><td><p>RO</p></td><td><p>110080</p></td><td><p>CANDEIAS DO JAMARI</p></td><td><p>MUNICIPAL</p></td><td><p>530.895,63</p></td></tr><tr><td><p>RO</p></td><td><p>110090</p></td><td><p>CASTANHEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>27.877,65</p></td></tr><tr><td><p>RO</p></td><td><p>110092</p></td><td><p>CHUPINGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>25.452,14</p></td></tr><tr><td><p>RO</p></td><td><p>110094</p></td><td><p>CUJUBIM</p></td><td><p>MUNICIPAL</p></td><td><p>626.382,84</p></td></tr><tr><td><p>RO</p></td><td><p>110100</p></td><td><p>GOVERNADOR JORGE TEIXEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>542.855,13</p></td></tr><tr><td><p>RO</p></td><td><p>110110</p></td><td><p>ITAPUÃ DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>146.125,21</p></td></tr><tr><td><p>RO</p></td><td><p>110120</p></td><td><p>MINISTRO ANDREAZZA</p></td><td><p>MUNICIPAL</p></td><td><p>259.215,35</p></td></tr><tr><td><p>RO</p></td><td><p>110130</p></td><td><p>MIRANTE DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>788.210,86</p></td></tr><tr><td><p>RO</p></td><td><p>110140</p></td><td><p>MONTE NEGRO</p></td><td><p>MUNICIPAL</p></td><td><p>1.468.641,60</p></td></tr><tr><td><p>RO</p></td><td><p>110143</p></td><td><p>NOVA UNIÃO</p></td><td><p>MUNICIPAL</p></td><td><p>128.888,15</p></td></tr><tr><td><p>RO</p></td><td><p>110145</p></td><td><p>PARECIS</p></td><td><p>MUNICIPAL</p></td><td><p>73.590,28</p></td></tr><tr><td><p>RO</p></td><td><p>110146</p></td><td><p>PIMENTEIRAS DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>66.552,12</p></td></tr><tr><td><p>RO</p></td><td><p>110147</p></td><td><p>PRIMAVERA DE RONDÔNIA</p></td><td><p>MUNICIPAL</p></td><td><p>78.916,14</p></td></tr><tr><td><p>RO</p></td><td><p>110148</p></td><td><p>SÃO FELIPE D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>91.813,04</p></td></tr><tr><td><p>RO</p></td><td><p>110149</p></td><td><p>SÃO FRANCISCO DO GUAPORÉ</p></td><td><p>MUNICIPAL</p></td><td><p>615.083,83</p></td></tr><tr><td><p>RO</p></td><td><p>110150</p></td><td><p>SERINGUEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>655.331,95</p></td></tr><tr><td><p>RO</p></td><td><p>110155</p></td><td><p>TEIXEIRÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>119.369,20</p></td></tr><tr><td><p>RO</p></td><td><p>110160</p></td><td><p>THEOBROMA</p></td><td><p>MUNICIPAL</p></td><td><p>187.791,30</p></td></tr><tr><td><p>RO</p></td><td><p>110170</p></td><td><p>URUPÁ</p></td><td><p>MUNICIPAL</p></td><td><p>267.024,39</p></td></tr><tr><td><p>RO</p></td><td><p>110175</p></td><td><p>VALE DO ANARI</p></td><td><p>MUNICIPAL</p></td><td><p>235.036,12</p></td></tr><tr><td><p>RO</p></td><td><p>110180</p></td><td><p>VALE DO PARAÍSO</p></td><td><p>MUNICIPAL</p></td><td><p>175.892,60</p></td></tr><tr><td><p>RR</p></td><td><p>140000</p></td><td><p>RORAIMA</p></td><td><p>TOTAL UF</p></td><td><p>122.904.754,25</p></td></tr><tr><td><p>RR</p></td><td><p>140000</p></td><td><p>RORAIMA</p></td><td><p>ESTADUAL</p></td><td><p>82.346.114,63</p></td></tr><tr><td><p>RR</p></td><td><p>140002</p></td><td><p>AMAJARI</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>RR</p></td><td><p>140005</p></td><td><p>ALTO ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>409.500,00</p></td></tr><tr><td><p>RR</p></td><td><p>140010</p></td><td><p>BOA VISTA</p></td><td><p>MUNICIPAL</p></td><td><p>36.787.729,62</p></td></tr><tr><td><p>RR</p></td><td><p>140015</p></td><td><p>BONFIM</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>RR</p></td><td><p>140017</p></td><td><p>CANTÁ</p></td><td><p>MUNICIPAL</p></td><td><p>544.410,00</p></td></tr><tr><td><p>RR</p></td><td><p>140020</p></td><td><p>CARACARAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>RR</p></td><td><p>140023</p></td><td><p>CAROEBE</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>RR</p></td><td><p>140028</p></td><td><p>IRACEMA</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>RR</p></td><td><p>140030</p></td><td><p>MUCAJAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>RR</p></td><td><p>140040</p></td><td><p>NORMANDIA</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>RR</p></td><td><p>140045</p></td><td><p>PACARAIMA</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>RR</p></td><td><p>140047</p></td><td><p>RORAINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>564.750,00</p></td></tr><tr><td><p>RR</p></td><td><p>140050</p></td><td><p>SÃO JOÃO DA BALIZA</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>RR</p></td><td><p>140060</p></td><td><p>SÃO LUIZ</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>RR</p></td><td><p>140070</p></td><td><p>UIRAMUTÃ</p></td><td><p>MUNICIPAL</p></td><td><p>204.750,00</p></td></tr><tr><td><p>RS</p></td><td><p>430000</p></td><td><p>RIO GRANDE DO SUL</p></td><td><p>TOTAL UF</p></td><td><p>2.618.264.862,40</p></td></tr><tr><td><p>RS</p></td><td><p>430000</p></td><td><p>RIO GRANDE DO SUL</p></td><td><p>ESTADUAL</p></td><td><p>820.739.070,03</p></td></tr><tr><td><p>RS</p></td><td><p>430003</p></td><td><p>ACEGUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430005</p></td><td><p>ÁGUA SANTA</p></td><td><p>MUNICIPAL</p></td><td><p>38.546,28</p></td></tr><tr><td><p>RS</p></td><td><p>430010</p></td><td><p>AGUDO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430020</p></td><td><p>AJURICABA</p></td><td><p>MUNICIPAL</p></td><td><p>151.892,10</p></td></tr><tr><td><p>RS</p></td><td><p>430030</p></td><td><p>ALECRIM</p></td><td><p>MUNICIPAL</p></td><td><p>57.286,80</p></td></tr><tr><td><p>RS</p></td><td><p>430040</p></td><td><p>ALEGRETE</p></td><td><p>MUNICIPAL</p></td><td><p>6.924.774,28</p></td></tr><tr><td><p>RS</p></td><td><p>430047</p></td><td><p>ALMIRANTE TAMANDARÉ DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>22.921,56</p></td></tr><tr><td><p>RS</p></td><td><p>430050</p></td><td><p>ALPESTRE</p></td><td><p>MUNICIPAL</p></td><td><p>54.594,00</p></td></tr><tr><td><p>RS</p></td><td><p>430055</p></td><td><p>ALTO ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>20.081,16</p></td></tr><tr><td><p>RS</p></td><td><p>430057</p></td><td><p>ALTO FELIZ</p></td><td><p>MUNICIPAL</p></td><td><p>6.187,91</p></td></tr><tr><td><p>RS</p></td><td><p>430060</p></td><td><p>ALVORADA</p></td><td><p>MUNICIPAL</p></td><td><p>1.879.455,00</p></td></tr><tr><td><p>RS</p></td><td><p>430064</p></td><td><p>AMETISTA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>53.298,00</p></td></tr><tr><td><p>RS</p></td><td><p>430066</p></td><td><p>ANDRÉ DA ROCHA</p></td><td><p>MUNICIPAL</p></td><td><p>11.427,12</p></td></tr><tr><td><p>RS</p></td><td><p>430070</p></td><td><p>ANTA GORDA</p></td><td><p>MUNICIPAL</p></td><td><p>227.773,20</p></td></tr><tr><td><p>RS</p></td><td><p>430080</p></td><td><p>ANTÔNIO PRADO</p></td><td><p>MUNICIPAL</p></td><td><p>1.934.968,82</p></td></tr><tr><td><p>RS</p></td><td><p>430090</p></td><td><p>ARATIBA</p></td><td><p>MUNICIPAL</p></td><td><p>8.751,60</p></td></tr><tr><td><p>RS</p></td><td><p>430105</p></td><td><p>ARROIO DO SAL</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430120</p></td><td><p>ARROIO DO TIGRE</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430130</p></td><td><p>ARROIO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>430140</p></td><td><p>ARVOREZINHA</p></td><td><p>MUNICIPAL</p></td><td><p>246.021,30</p></td></tr><tr><td><p>RS</p></td><td><p>430150</p></td><td><p>AUGUSTO PESTANA</p></td><td><p>MUNICIPAL</p></td><td><p>1.260.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430160</p></td><td><p>BAGÉ</p></td><td><p>MUNICIPAL</p></td><td><p>6.895.923,00</p></td></tr><tr><td><p>RS</p></td><td><p>430163</p></td><td><p>BALNEÁRIO PINHAL</p></td><td><p>MUNICIPAL</p></td><td><p>619.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430170</p></td><td><p>BARÃO DE COTEGIPE</p></td><td><p>MUNICIPAL</p></td><td><p>58.482,00</p></td></tr><tr><td><p>RS</p></td><td><p>430175</p></td><td><p>BARÃO DO TRIUNFO</p></td><td><p>MUNICIPAL</p></td><td><p>51.889,50</p></td></tr><tr><td><p>RS</p></td><td><p>430180</p></td><td><p>BARRACÃO</p></td><td><p>MUNICIPAL</p></td><td><p>7.238,70</p></td></tr><tr><td><p>RS</p></td><td><p>430187</p></td><td><p>BARRA DO QUARAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>23.454,76</p></td></tr><tr><td><p>RS</p></td><td><p>430195</p></td><td><p>BARRA FUNDA</p></td><td><p>MUNICIPAL</p></td><td><p>17.550,00</p></td></tr><tr><td><p>RS</p></td><td><p>430200</p></td><td><p>BARROS CASSAL</p></td><td><p>MUNICIPAL</p></td><td><p>248.239,98</p></td></tr><tr><td><p>RS</p></td><td><p>430210</p></td><td><p>BENTO GONÇALVES</p></td><td><p>MUNICIPAL</p></td><td><p>35.892.990,56</p></td></tr><tr><td><p>RS</p></td><td><p>430215</p></td><td><p>BOA VISTA DAS MISSÕES</p></td><td><p>MUNICIPAL</p></td><td><p>17.909,64</p></td></tr><tr><td><p>RS</p></td><td><p>430220</p></td><td><p>BOA VISTA DO BURICÁ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430222</p></td><td><p>BOA VISTA DO CADEADO</p></td><td><p>MUNICIPAL</p></td><td><p>352.285,00</p></td></tr><tr><td><p>RS</p></td><td><p>430225</p></td><td><p>BOA VISTA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>5.079,26</p></td></tr><tr><td><p>RS</p></td><td><p>430230</p></td><td><p>BOM JESUS</p></td><td><p>MUNICIPAL</p></td><td><p>1.089.793,61</p></td></tr><tr><td><p>RS</p></td><td><p>430235</p></td><td><p>BOM PRINCÍPIO</p></td><td><p>MUNICIPAL</p></td><td><p>2.761.239,90</p></td></tr><tr><td><p>RS</p></td><td><p>430240</p></td><td><p>BOM RETIRO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>76.965,12</p></td></tr><tr><td><p>RS</p></td><td><p>430245</p></td><td><p>BOQUEIRÃO DO LEÃO</p></td><td><p>MUNICIPAL</p></td><td><p>551.783,64</p></td></tr><tr><td><p>RS</p></td><td><p>430260</p></td><td><p>BRAGA</p></td><td><p>MUNICIPAL</p></td><td><p>26.082,00</p></td></tr><tr><td><p>RS</p></td><td><p>430265</p></td><td><p>BROCHIER</p></td><td><p>MUNICIPAL</p></td><td><p>6.521,40</p></td></tr><tr><td><p>RS</p></td><td><p>430270</p></td><td><p>BUTIÁ</p></td><td><p>MUNICIPAL</p></td><td><p>498.780,00</p></td></tr><tr><td><p>RS</p></td><td><p>430280</p></td><td><p>CAÇAPAVA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>430290</p></td><td><p>CACEQUI</p></td><td><p>MUNICIPAL</p></td><td><p>351.493,77</p></td></tr><tr><td><p>RS</p></td><td><p>430300</p></td><td><p>CACHOEIRA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>25.051.587,96</p></td></tr><tr><td><p>RS</p></td><td><p>430310</p></td><td><p>CACHOEIRINHA</p></td><td><p>MUNICIPAL</p></td><td><p>554.535,00</p></td></tr><tr><td><p>RS</p></td><td><p>430320</p></td><td><p>CACIQUE DOBLE</p></td><td><p>MUNICIPAL</p></td><td><p>44.610,48</p></td></tr><tr><td><p>RS</p></td><td><p>430330</p></td><td><p>CAIBATÉ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430340</p></td><td><p>CAIÇARA</p></td><td><p>MUNICIPAL</p></td><td><p>102.834,60</p></td></tr><tr><td><p>RS</p></td><td><p>430350</p></td><td><p>CAMAQUÃ</p></td><td><p>MUNICIPAL</p></td><td><p>1.697.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>430355</p></td><td><p>CAMARGO</p></td><td><p>MUNICIPAL</p></td><td><p>24.114,60</p></td></tr><tr><td><p>RS</p></td><td><p>430360</p></td><td><p>CAMBARÁ DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430367</p></td><td><p>CAMPESTRE DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>5.120,60</p></td></tr><tr><td><p>RS</p></td><td><p>430380</p></td><td><p>CAMPINAS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430390</p></td><td><p>CAMPO BOM</p></td><td><p>MUNICIPAL</p></td><td><p>8.696.114,83</p></td></tr><tr><td><p>RS</p></td><td><p>430410</p></td><td><p>CAMPOS BORGES</p></td><td><p>MUNICIPAL</p></td><td><p>35.482,32</p></td></tr><tr><td><p>RS</p></td><td><p>430420</p></td><td><p>CANDELÁRIA</p></td><td><p>MUNICIPAL</p></td><td><p>5.478.928,94</p></td></tr><tr><td><p>RS</p></td><td><p>430430</p></td><td><p>CÂNDIDO GODÓI</p></td><td><p>MUNICIPAL</p></td><td><p>212.799,60</p></td></tr><tr><td><p>RS</p></td><td><p>430435</p></td><td><p>CANDIOTA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430440</p></td><td><p>CANELA</p></td><td><p>MUNICIPAL</p></td><td><p>6.323.171,86</p></td></tr><tr><td><p>RS</p></td><td><p>430450</p></td><td><p>CANGUÇU</p></td><td><p>MUNICIPAL</p></td><td><p>974.520,00</p></td></tr><tr><td><p>RS</p></td><td><p>430460</p></td><td><p>CANOAS</p></td><td><p>MUNICIPAL</p></td><td><p>145.248.526,34</p></td></tr><tr><td><p>RS</p></td><td><p>430462</p></td><td><p>CAPÃO BONITO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>2.302,20</p></td></tr><tr><td><p>RS</p></td><td><p>430463</p></td><td><p>CAPÃO DA CANOA</p></td><td><p>MUNICIPAL</p></td><td><p>1.559.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>430466</p></td><td><p>CAPÃO DO LEÃO</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>430470</p></td><td><p>CARAZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>11.440.264,67</p></td></tr><tr><td><p>RS</p></td><td><p>430480</p></td><td><p>CARLOS BARBOSA</p></td><td><p>MUNICIPAL</p></td><td><p>1.628.594,53</p></td></tr><tr><td><p>RS</p></td><td><p>430490</p></td><td><p>CASCA</p></td><td><p>MUNICIPAL</p></td><td><p>89.291,52</p></td></tr><tr><td><p>RS</p></td><td><p>430495</p></td><td><p>CASEIROS</p></td><td><p>MUNICIPAL</p></td><td><p>28.125,54</p></td></tr><tr><td><p>RS</p></td><td><p>430510</p></td><td><p>CAXIAS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>108.420.262,99</p></td></tr><tr><td><p>RS</p></td><td><p>430515</p></td><td><p>CERRO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>20.410,20</p></td></tr><tr><td><p>RS</p></td><td><p>430520</p></td><td><p>CERRO LARGO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430530</p></td><td><p>CHAPADA</p></td><td><p>MUNICIPAL</p></td><td><p>249.974,28</p></td></tr><tr><td><p>RS</p></td><td><p>430535</p></td><td><p>CHARQUEADAS</p></td><td><p>MUNICIPAL</p></td><td><p>905.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>430550</p></td><td><p>CIRÍACO</p></td><td><p>MUNICIPAL</p></td><td><p>45.846,90</p></td></tr><tr><td><p>RS</p></td><td><p>430570</p></td><td><p>CONDOR</p></td><td><p>MUNICIPAL</p></td><td><p>146.992,50</p></td></tr><tr><td><p>RS</p></td><td><p>430580</p></td><td><p>CONSTANTINA</p></td><td><p>MUNICIPAL</p></td><td><p>264.606,30</p></td></tr><tr><td><p>RS</p></td><td><p>430585</p></td><td><p>COQUEIROS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>24.217,38</p></td></tr><tr><td><p>RS</p></td><td><p>430587</p></td><td><p>CORONEL BARROS</p></td><td><p>MUNICIPAL</p></td><td><p>17.928,00</p></td></tr><tr><td><p>RS</p></td><td><p>430590</p></td><td><p>CORONEL BICACO</p></td><td><p>MUNICIPAL</p></td><td><p>75.630,60</p></td></tr><tr><td><p>RS</p></td><td><p>430593</p></td><td><p>CORONEL PILAR</p></td><td><p>MUNICIPAL</p></td><td><p>3.120,52</p></td></tr><tr><td><p>RS</p></td><td><p>430595</p></td><td><p>COTIPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>9.011,72</p></td></tr><tr><td><p>RS</p></td><td><p>430600</p></td><td><p>CRISSIUMAL</p></td><td><p>MUNICIPAL</p></td><td><p>440.424,00</p></td></tr><tr><td><p>RS</p></td><td><p>430605</p></td><td><p>CRISTAL</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430607</p></td><td><p>CRISTAL DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>20.520,00</p></td></tr><tr><td><p>RS</p></td><td><p>430610</p></td><td><p>CRUZ ALTA</p></td><td><p>MUNICIPAL</p></td><td><p>5.303.911,49</p></td></tr><tr><td><p>RS</p></td><td><p>430620</p></td><td><p>CRUZEIRO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>536.134,92</p></td></tr><tr><td><p>RS</p></td><td><p>430630</p></td><td><p>DAVID CANABARRO</p></td><td><p>MUNICIPAL</p></td><td><p>163.943,10</p></td></tr><tr><td><p>RS</p></td><td><p>430632</p></td><td><p>DERRUBADAS</p></td><td><p>MUNICIPAL</p></td><td><p>94.134,60</p></td></tr><tr><td><p>RS</p></td><td><p>430640</p></td><td><p>DOIS IRMÃOS</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>430650</p></td><td><p>DOM FELICIANO</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430655</p></td><td><p>DOM PEDRO DE ALCÂNTARA</p></td><td><p>MUNICIPAL</p></td><td><p>11.798,76</p></td></tr><tr><td><p>RS</p></td><td><p>430660</p></td><td><p>DOM PEDRITO</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>430670</p></td><td><p>DONA FRANCISCA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430680</p></td><td><p>ENCANTADO</p></td><td><p>MUNICIPAL</p></td><td><p>5.143.916,32</p></td></tr><tr><td><p>RS</p></td><td><p>430690</p></td><td><p>ENCRUZILHADA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>430692</p></td><td><p>ENGENHO VELHO</p></td><td><p>MUNICIPAL</p></td><td><p>1.826,10</p></td></tr><tr><td><p>RS</p></td><td><p>430693</p></td><td><p>ENTRE-IJUÍS</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>430695</p></td><td><p>ENTRE RIOS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>4.056,30</p></td></tr><tr><td><p>RS</p></td><td><p>430700</p></td><td><p>ERECHIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.391.895,00</p></td></tr><tr><td><p>RS</p></td><td><p>430705</p></td><td><p>ERNESTINA</p></td><td><p>MUNICIPAL</p></td><td><p>30.017,16</p></td></tr><tr><td><p>RS</p></td><td><p>430720</p></td><td><p>ERVAL GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>198.398,88</p></td></tr><tr><td><p>RS</p></td><td><p>430730</p></td><td><p>ERVAL SECO</p></td><td><p>MUNICIPAL</p></td><td><p>70.578,00</p></td></tr><tr><td><p>RS</p></td><td><p>430740</p></td><td><p>ESMERALDA</p></td><td><p>MUNICIPAL</p></td><td><p>42.389,70</p></td></tr><tr><td><p>RS</p></td><td><p>430750</p></td><td><p>ESPUMOSO</p></td><td><p>MUNICIPAL</p></td><td><p>299.151,18</p></td></tr><tr><td><p>RS</p></td><td><p>430760</p></td><td><p>ESTÂNCIA VELHA</p></td><td><p>MUNICIPAL</p></td><td><p>1.011.660,00</p></td></tr><tr><td><p>RS</p></td><td><p>430770</p></td><td><p>ESTEIO</p></td><td><p>MUNICIPAL</p></td><td><p>15.762.999,51</p></td></tr><tr><td><p>RS</p></td><td><p>430780</p></td><td><p>ESTRELA</p></td><td><p>MUNICIPAL</p></td><td><p>9.203.834,73</p></td></tr><tr><td><p>RS</p></td><td><p>430786</p></td><td><p>FAGUNDES VARELA</p></td><td><p>MUNICIPAL</p></td><td><p>7.094,01</p></td></tr><tr><td><p>RS</p></td><td><p>430790</p></td><td><p>FARROUPILHA</p></td><td><p>MUNICIPAL</p></td><td><p>9.903.420,99</p></td></tr><tr><td><p>RS</p></td><td><p>430800</p></td><td><p>FAXINAL DO SOTURNO</p></td><td><p>MUNICIPAL</p></td><td><p>205.830,00</p></td></tr><tr><td><p>RS</p></td><td><p>430807</p></td><td><p>FAZENDA VILANOVA</p></td><td><p>MUNICIPAL</p></td><td><p>90.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430810</p></td><td><p>FELIZ</p></td><td><p>MUNICIPAL</p></td><td><p>1.272.958,05</p></td></tr><tr><td><p>RS</p></td><td><p>430820</p></td><td><p>FLORES DA CUNHA</p></td><td><p>MUNICIPAL</p></td><td><p>2.242.076,84</p></td></tr><tr><td><p>RS</p></td><td><p>430830</p></td><td><p>FONTOURA XAVIER</p></td><td><p>MUNICIPAL</p></td><td><p>103.152,42</p></td></tr><tr><td><p>RS</p></td><td><p>430843</p></td><td><p>FORQUETINHA</p></td><td><p>MUNICIPAL</p></td><td><p>90.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430850</p></td><td><p>FREDERICO WESTPHALEN</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>430860</p></td><td><p>GARIBALDI</p></td><td><p>MUNICIPAL</p></td><td><p>2.538.492,95</p></td></tr><tr><td><p>RS</p></td><td><p>430880</p></td><td><p>GENERAL CÂMARA</p></td><td><p>MUNICIPAL</p></td><td><p>12.006,00</p></td></tr><tr><td><p>RS</p></td><td><p>430885</p></td><td><p>GENTIL</p></td><td><p>MUNICIPAL</p></td><td><p>2.223,90</p></td></tr><tr><td><p>RS</p></td><td><p>430890</p></td><td><p>GETÚLIO VARGAS</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430900</p></td><td><p>GIRUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>7.929.627,68</p></td></tr><tr><td><p>RS</p></td><td><p>430910</p></td><td><p>GRAMADO</p></td><td><p>MUNICIPAL</p></td><td><p>5.914.691,99</p></td></tr><tr><td><p>RS</p></td><td><p>430915</p></td><td><p>GRAMADO XAVIER</p></td><td><p>MUNICIPAL</p></td><td><p>5.569,20</p></td></tr><tr><td><p>RS</p></td><td><p>430920</p></td><td><p>GRAVATAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>41.804.548,27</p></td></tr></table>
+| RN | 241300 | SÃO VICENTE | MUNICIPAL | 167.718,19 |
+| --- | --- | --- | --- | --- |
+| RN | 241310 | SENADOR ELÓI DE SOUZA | MUNICIPAL | 75.413,02 |
+| RN | 241320 | SENADOR GEORGINO AVELINO | MUNICIPAL | 55.820,84 |
+| RN | 241330 | SERRA DE SÃO BENTO | MUNICIPAL | 191.881,32 |
+| RN | 241335 | SERRA DO MEL | MUNICIPAL | 153.383,96 |
+| RN | 241340 | SERRA NEGRA DO NORTE | MUNICIPAL | 225.845,72 |
+| RN | 241350 | SERRINHA | MUNICIPAL | 85.724,97 |
+| RN | 241355 | SERRINHA DOS PINTOS | MUNICIPAL | 168.669,53 |
+| RN | 241360 | SEVERIANO MELO | MUNICIPAL | 255.612,67 |
+| RN | 241370 | SÍTIO NOVO | MUNICIPAL | 163.048,79 |
+| RN | 241380 | TABOLEIRO GRANDE | MUNICIPAL | 122.281,43 |
+| RN | 241390 | TAIPU | MUNICIPAL | 223.819,14 |
+| RN | 241400 | TANGARÁ | MUNICIPAL | 308.428,24 |
+| RN | 241410 | TENENTE ANANIAS | MUNICIPAL | 429.928,10 |
+| RN | 241415 | TENENTE LAURENTINO CRUZ | MUNICIPAL | 88.337,08 |
+| RN | 241420 | TIBAU DO SUL | MUNICIPAL | 307.894,23 |
+| RN | 241430 | TIMBAÚBA DOS BATISTAS | MUNICIPAL | 34.195,65 |
+| RN | 241440 | TOUROS | MUNICIPAL | 1.437.848,72 |
+| RN | 241445 | TRIUNFO POTIGUAR | MUNICIPAL | 73.769,73 |
+| RN | 241450 | UMARIZAL | MUNICIPAL | 134.031,43 |
+| RN | 241460 | UPANEMA | MUNICIPAL | 252.212,88 |
+| RN | 241470 | VÁRZEA | MUNICIPAL | 55.240,85 |
+| RN | 241475 | VENHA-VER | MUNICIPAL | 81.232,85 |
+| RN | 241480 | VERA CRUZ | MUNICIPAL | 311.397,60 |
+| RN | 241490 | VIÇOSA | MUNICIPAL | 90.474,28 |
+| RN | 241500 | VILA FLOR | MUNICIPAL | 120.949,14 |
+| RO | 110000 | RONDÔNIA | TOTAL UF | 371.262.202,07 |
+| RO | 110000 | RONDÔNIA | ESTADUAL | 216.017.885,63 |
+| RO | 110001 | ALTA FLORESTA D'OESTE | MUNICIPAL | 2.013.038,84 |
+| RO | 110002 | ARIQUEMES | MUNICIPAL | 18.413.453,05 |
+| RO | 110003 | CABIXI | MUNICIPAL | 142.432,81 |
+| RO | 110004 | CACOAL | MUNICIPAL | 4.926.770,50 |
+| RO | 110005 | CEREJEIRAS | MUNICIPAL | 1.574.445,31 |
+| RO | 110006 | COLORADO DO OESTE | MUNICIPAL | 1.178.875,98 |
+| RO | 110007 | CORUMBIARA | MUNICIPAL | 28.336,16 |
+| RO | 110008 | COSTA MARQUES | MUNICIPAL | 435.955,69 |
+| RO | 110009 | ESPIGÃO D'OESTE | MUNICIPAL | 1.541.263,54 |
+| RO | 110010 | GUAJARÁ-MIRIM | MUNICIPAL | 4.613.159,93 |
+| RO | 110011 | JARU | MUNICIPAL | 5.333.489,63 |
+| RO | 110012 | JI-PARANÁ | MUNICIPAL | 22.535.090,90 |
+| RO | 110013 | MACHADINHO D'OESTE | MUNICIPAL | 2.657.713,14 |
+| RO | 110014 | NOVA BRASILÂNDIA D'OESTE | MUNICIPAL | 1.042.672,68 |
+| RO | 110015 | OURO PRETO DO OESTE | MUNICIPAL | 3.073.440,03 |
+| RO | 110018 | PIMENTA BUENO | MUNICIPAL | 2.002.466,48 |
+| RO | 110020 | PORTO VELHO | MUNICIPAL | 40.381.520,65 |
+| RO | 110025 | PRESIDENTE MÉDICI | MUNICIPAL | 1.547.270,64 |
+| RO | 110026 | RIO CRESPO | MUNICIPAL | 18.671,68 |
+| RO | 110028 | ROLIM DE MOURA | MUNICIPAL | 6.022.684,63 |
+| RO | 110029 | SANTA LUZIA D'OESTE | MUNICIPAL | 423.618,50 |
+| RO | 110030 | VILHENA | MUNICIPAL | 21.332.361,95 |
+| RO | 110032 | SÃO MIGUEL DO GUAPORÉ | MUNICIPAL | 1.220.371,78 |
+| RO | 110033 | NOVA MAMORÉ | MUNICIPAL | 1.140.915,11 |
+| RO | 110034 | ALVORADA D'OESTE | MUNICIPAL | 751.533,67 |
+| RO | 110037 | ALTO ALEGRE DOS PARECIS | MUNICIPAL | 244.914,49 |
+| RO | 110040 | ALTO PARAÍSO | MUNICIPAL | 263.549,86 |
+| RO | 110045 | BURITIS | MUNICIPAL | 2.000.184,80 |
+| RO | 110050 | NOVO HORIZONTE DO OESTE | MUNICIPAL | 421.733,40 |
+| RO | 110060 | CACAULÂNDIA | MUNICIPAL | 180.943,12 |
+| RO | 110070 | CAMPO NOVO DE RONDÔNIA | MUNICIPAL | 670.491,96 |
+| RO | 110080 | CANDEIAS DO JAMARI | MUNICIPAL | 530.895,63 |
+| RO | 110090 | CASTANHEIRAS | MUNICIPAL | 27.877,65 |
+| RO | 110092 | CHUPINGUAIA | MUNICIPAL | 25.452,14 |
+| RO | 110094 | CUJUBIM | MUNICIPAL | 626.382,84 |
+| RO | 110100 | GOVERNADOR JORGE TEIXEIRA | MUNICIPAL | 542.855,13 |
+| RO | 110110 | ITAPUÃ DO OESTE | MUNICIPAL | 146.125,21 |
+| RO | 110120 | MINISTRO ANDREAZZA | MUNICIPAL | 259.215,35 |
+| RO | 110130 | MIRANTE DA SERRA | MUNICIPAL | 788.210,86 |
+| RO | 110140 | MONTE NEGRO | MUNICIPAL | 1.468.641,60 |
+| RO | 110143 | NOVA UNIÃO | MUNICIPAL | 128.888,15 |
+| RO | 110145 | PARECIS | MUNICIPAL | 73.590,28 |
+| RO | 110146 | PIMENTEIRAS DO OESTE | MUNICIPAL | 66.552,12 |
+| RO | 110147 | PRIMAVERA DE RONDÔNIA | MUNICIPAL | 78.916,14 |
+| RO | 110148 | SÃO FELIPE D'OESTE | MUNICIPAL | 91.813,04 |
+| RO | 110149 | SÃO FRANCISCO DO GUAPORÉ | MUNICIPAL | 615.083,83 |
+| RO | 110150 | SERINGUEIRAS | MUNICIPAL | 655.331,95 |
+| RO | 110155 | TEIXEIRÓPOLIS | MUNICIPAL | 119.369,20 |
+| RO | 110160 | THEOBROMA | MUNICIPAL | 187.791,30 |
+| RO | 110170 | URUPÁ | MUNICIPAL | 267.024,39 |
+| RO | 110175 | VALE DO ANARI | MUNICIPAL | 235.036,12 |
+| RO | 110180 | VALE DO PARAÍSO | MUNICIPAL | 175.892,60 |
+| RR | 140000 | RORAIMA | TOTAL UF | 122.904.754,25 |
+| RR | 140000 | RORAIMA | ESTADUAL | 82.346.114,63 |
+| RR | 140002 | AMAJARI | MUNICIPAL | 204.750,00 |
+| RR | 140005 | ALTO ALEGRE | MUNICIPAL | 409.500,00 |
+| RR | 140010 | BOA VISTA | MUNICIPAL | 36.787.729,62 |
+| RR | 140015 | BONFIM | MUNICIPAL | 204.750,00 |
+| RR | 140017 | CANTÁ | MUNICIPAL | 544.410,00 |
+| RR | 140020 | CARACARAÍ | MUNICIPAL | 204.750,00 |
+| RR | 140023 | CAROEBE | MUNICIPAL | 204.750,00 |
+| RR | 140028 | IRACEMA | MUNICIPAL | 204.750,00 |
+| RR | 140030 | MUCAJAÍ | MUNICIPAL | 204.750,00 |
+| RR | 140040 | NORMANDIA | MUNICIPAL | 204.750,00 |
+| RR | 140045 | PACARAIMA | MUNICIPAL | 204.750,00 |
+| RR | 140047 | RORAINÓPOLIS | MUNICIPAL | 564.750,00 |
+| RR | 140050 | SÃO JOÃO DA BALIZA | MUNICIPAL | 204.750,00 |
+| RR | 140060 | SÃO LUIZ | MUNICIPAL | 204.750,00 |
+| RR | 140070 | UIRAMUTÃ | MUNICIPAL | 204.750,00 |
+| RS | 430000 | RIO GRANDE DO SUL | TOTAL UF | 2.618.264.862,40 |
+| RS | 430000 | RIO GRANDE DO SUL | ESTADUAL | 820.739.070,03 |
+| RS | 430003 | ACEGUÁ | MUNICIPAL | 157.500,00 |
+| RS | 430005 | ÁGUA SANTA | MUNICIPAL | 38.546,28 |
+| RS | 430010 | AGUDO | MUNICIPAL | 157.500,00 |
+| RS | 430020 | AJURICABA | MUNICIPAL | 151.892,10 |
+| RS | 430030 | ALECRIM | MUNICIPAL | 57.286,80 |
+| RS | 430040 | ALEGRETE | MUNICIPAL | 6.924.774,28 |
+| RS | 430047 | ALMIRANTE TAMANDARÉ DO SUL | MUNICIPAL | 22.921,56 |
+| RS | 430050 | ALPESTRE | MUNICIPAL | 54.594,00 |
+| RS | 430055 | ALTO ALEGRE | MUNICIPAL | 20.081,16 |
+| RS | 430057 | ALTO FELIZ | MUNICIPAL | 6.187,91 |
+| RS | 430060 | ALVORADA | MUNICIPAL | 1.879.455,00 |
+| RS | 430064 | AMETISTA DO SUL | MUNICIPAL | 53.298,00 |
+| RS | 430066 | ANDRÉ DA ROCHA | MUNICIPAL | 11.427,12 |
+| RS | 430070 | ANTA GORDA | MUNICIPAL | 227.773,20 |
+| RS | 430080 | ANTÔNIO PRADO | MUNICIPAL | 1.934.968,82 |
+| RS | 430090 | ARATIBA | MUNICIPAL | 8.751,60 |
+| RS | 430105 | ARROIO DO SAL | MUNICIPAL | 157.500,00 |
+| RS | 430120 | ARROIO DO TIGRE | MUNICIPAL | 157.500,00 |
+| RS | 430130 | ARROIO GRANDE | MUNICIPAL | 497.160,00 |
+| RS | 430140 | ARVOREZINHA | MUNICIPAL | 246.021,30 |
+| RS | 430150 | AUGUSTO PESTANA | MUNICIPAL | 1.260.000,00 |
+| RS | 430160 | BAGÉ | MUNICIPAL | 6.895.923,00 |
+| RS | 430163 | BALNEÁRIO PINHAL | MUNICIPAL | 619.500,00 |
+| RS | 430170 | BARÃO DE COTEGIPE | MUNICIPAL | 58.482,00 |
+| RS | 430175 | BARÃO DO TRIUNFO | MUNICIPAL | 51.889,50 |
+| RS | 430180 | BARRACÃO | MUNICIPAL | 7.238,70 |
+| RS | 430187 | BARRA DO QUARAÍ | MUNICIPAL | 23.454,76 |
+| RS | 430195 | BARRA FUNDA | MUNICIPAL | 17.550,00 |
+| RS | 430200 | BARROS CASSAL | MUNICIPAL | 248.239,98 |
+| RS | 430210 | BENTO GONÇALVES | MUNICIPAL | 35.892.990,56 |
+| RS | 430215 | BOA VISTA DAS MISSÕES | MUNICIPAL | 17.909,64 |
+| RS | 430220 | BOA VISTA DO BURICÁ | MUNICIPAL | 157.500,00 |
+| RS | 430222 | BOA VISTA DO CADEADO | MUNICIPAL | 352.285,00 |
+| RS | 430225 | BOA VISTA DO SUL | MUNICIPAL | 5.079,26 |
+| RS | 430230 | BOM JESUS | MUNICIPAL | 1.089.793,61 |
+| RS | 430235 | BOM PRINCÍPIO | MUNICIPAL | 2.761.239,90 |
+| RS | 430240 | BOM RETIRO DO SUL | MUNICIPAL | 76.965,12 |
+| RS | 430245 | BOQUEIRÃO DO LEÃO | MUNICIPAL | 551.783,64 |
+| RS | 430260 | BRAGA | MUNICIPAL | 26.082,00 |
+| RS | 430265 | BROCHIER | MUNICIPAL | 6.521,40 |
+| RS | 430270 | BUTIÁ | MUNICIPAL | 498.780,00 |
+| RS | 430280 | CAÇAPAVA DO SUL | MUNICIPAL | 497.160,00 |
+| RS | 430290 | CACEQUI | MUNICIPAL | 351.493,77 |
+| RS | 430300 | CACHOEIRA DO SUL | MUNICIPAL | 25.051.587,96 |
+| RS | 430310 | CACHOEIRINHA | MUNICIPAL | 554.535,00 |
+| RS | 430320 | CACIQUE DOBLE | MUNICIPAL | 44.610,48 |
+| RS | 430330 | CAIBATÉ | MUNICIPAL | 157.500,00 |
+| RS | 430340 | CAIÇARA | MUNICIPAL | 102.834,60 |
+| RS | 430350 | CAMAQUÃ | MUNICIPAL | 1.697.160,00 |
+| RS | 430355 | CAMARGO | MUNICIPAL | 24.114,60 |
+| RS | 430360 | CAMBARÁ DO SUL | MUNICIPAL | 157.500,00 |
+| RS | 430367 | CAMPESTRE DA SERRA | MUNICIPAL | 5.120,60 |
+| RS | 430380 | CAMPINAS DO SUL | MUNICIPAL | 157.500,00 |
+| RS | 430390 | CAMPO BOM | MUNICIPAL | 8.696.114,83 |
+| RS | 430410 | CAMPOS BORGES | MUNICIPAL | 35.482,32 |
+| RS | 430420 | CANDELÁRIA | MUNICIPAL | 5.478.928,94 |
+| RS | 430430 | CÂNDIDO GODÓI | MUNICIPAL | 212.799,60 |
+| RS | 430435 | CANDIOTA | MUNICIPAL | 157.500,00 |
+| RS | 430440 | CANELA | MUNICIPAL | 6.323.171,86 |
+| RS | 430450 | CANGUÇU | MUNICIPAL | 974.520,00 |
+| RS | 430460 | CANOAS | MUNICIPAL | 145.248.526,34 |
+| RS | 430462 | CAPÃO BONITO DO SUL | MUNICIPAL | 2.302,20 |
+| RS | 430463 | CAPÃO DA CANOA | MUNICIPAL | 1.559.160,00 |
+| RS | 430466 | CAPÃO DO LEÃO | MUNICIPAL | 497.160,00 |
+| RS | 430470 | CARAZINHO | MUNICIPAL | 11.440.264,67 |
+| RS | 430480 | CARLOS BARBOSA | MUNICIPAL | 1.628.594,53 |
+| RS | 430490 | CASCA | MUNICIPAL | 89.291,52 |
+| RS | 430495 | CASEIROS | MUNICIPAL | 28.125,54 |
+| RS | 430510 | CAXIAS DO SUL | MUNICIPAL | 108.420.262,99 |
+| RS | 430515 | CERRO GRANDE | MUNICIPAL | 20.410,20 |
+| RS | 430520 | CERRO LARGO | MUNICIPAL | 157.500,00 |
+| RS | 430530 | CHAPADA | MUNICIPAL | 249.974,28 |
+| RS | 430535 | CHARQUEADAS | MUNICIPAL | 905.160,00 |
+| RS | 430550 | CIRÍACO | MUNICIPAL | 45.846,90 |
+| RS | 430570 | CONDOR | MUNICIPAL | 146.992,50 |
+| RS | 430580 | CONSTANTINA | MUNICIPAL | 264.606,30 |
+| RS | 430585 | COQUEIROS DO SUL | MUNICIPAL | 24.217,38 |
+| RS | 430587 | CORONEL BARROS | MUNICIPAL | 17.928,00 |
+| RS | 430590 | CORONEL BICACO | MUNICIPAL | 75.630,60 |
+| RS | 430593 | CORONEL PILAR | MUNICIPAL | 3.120,52 |
+| RS | 430595 | COTIPORÃ | MUNICIPAL | 9.011,72 |
+| RS | 430600 | CRISSIUMAL | MUNICIPAL | 440.424,00 |
+| RS | 430605 | CRISTAL | MUNICIPAL | 157.500,00 |
+| RS | 430607 | CRISTAL DO SUL | MUNICIPAL | 20.520,00 |
+| RS | 430610 | CRUZ ALTA | MUNICIPAL | 5.303.911,49 |
+| RS | 430620 | CRUZEIRO DO SUL | MUNICIPAL | 536.134,92 |
+| RS | 430630 | DAVID CANABARRO | MUNICIPAL | 163.943,10 |
+| RS | 430632 | DERRUBADAS | MUNICIPAL | 94.134,60 |
+| RS | 430640 | DOIS IRMÃOS | MUNICIPAL | 497.160,00 |
+| RS | 430650 | DOM FELICIANO | MUNICIPAL | 157.500,00 |
+| RS | 430655 | DOM PEDRO DE ALCÂNTARA | MUNICIPAL | 11.798,76 |
+| RS | 430660 | DOM PEDRITO | MUNICIPAL | 497.160,00 |
+| RS | 430670 | DONA FRANCISCA | MUNICIPAL | 157.500,00 |
+| RS | 430680 | ENCANTADO | MUNICIPAL | 5.143.916,32 |
+| RS | 430690 | ENCRUZILHADA DO SUL | MUNICIPAL | 497.160,00 |
+| RS | 430692 | ENGENHO VELHO | MUNICIPAL | 1.826,10 |
+| RS | 430693 | ENTRE-IJUÍS | MUNICIPAL | 497.160,00 |
+| RS | 430695 | ENTRE RIOS DO SUL | MUNICIPAL | 4.056,30 |
+| RS | 430700 | ERECHIM | MUNICIPAL | 1.391.895,00 |
+| RS | 430705 | ERNESTINA | MUNICIPAL | 30.017,16 |
+| RS | 430720 | ERVAL GRANDE | MUNICIPAL | 198.398,88 |
+| RS | 430730 | ERVAL SECO | MUNICIPAL | 70.578,00 |
+| RS | 430740 | ESMERALDA | MUNICIPAL | 42.389,70 |
+| RS | 430750 | ESPUMOSO | MUNICIPAL | 299.151,18 |
+| RS | 430760 | ESTÂNCIA VELHA | MUNICIPAL | 1.011.660,00 |
+| RS | 430770 | ESTEIO | MUNICIPAL | 15.762.999,51 |
+| RS | 430780 | ESTRELA | MUNICIPAL | 9.203.834,73 |
+| RS | 430786 | FAGUNDES VARELA | MUNICIPAL | 7.094,01 |
+| RS | 430790 | FARROUPILHA | MUNICIPAL | 9.903.420,99 |
+| RS | 430800 | FAXINAL DO SOTURNO | MUNICIPAL | 205.830,00 |
+| RS | 430807 | FAZENDA VILANOVA | MUNICIPAL | 90.000,00 |
+| RS | 430810 | FELIZ | MUNICIPAL | 1.272.958,05 |
+| RS | 430820 | FLORES DA CUNHA | MUNICIPAL | 2.242.076,84 |
+| RS | 430830 | FONTOURA XAVIER | MUNICIPAL | 103.152,42 |
+| RS | 430843 | FORQUETINHA | MUNICIPAL | 90.000,00 |
+| RS | 430850 | FREDERICO WESTPHALEN | MUNICIPAL | 497.160,00 |
+| RS | 430860 | GARIBALDI | MUNICIPAL | 2.538.492,95 |
+| RS | 430880 | GENERAL CÂMARA | MUNICIPAL | 12.006,00 |
+| RS | 430885 | GENTIL | MUNICIPAL | 2.223,90 |
+| RS | 430890 | GETÚLIO VARGAS | MUNICIPAL | 157.500,00 |
+| RS | 430900 | GIRUÁ | MUNICIPAL | 7.929.627,68 |
+| RS | 430910 | GRAMADO | MUNICIPAL | 5.914.691,99 |
+| RS | 430915 | GRAMADO XAVIER | MUNICIPAL | 5.569,20 |
+| RS | 430920 | GRAVATAÍ | MUNICIPAL | 41.804.548,27 |
 
-<table><tr></tr><tr><td><p>RS</p></td><td><p>430925</p></td><td><p>GUABIJU</p></td><td><p>MUNICIPAL</p></td><td><p>135.006,66</p></td></tr><tr><td><p>RS</p></td><td><p>430930</p></td><td><p>GUAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>1.493.895,00</p></td></tr><tr><td><p>RS</p></td><td><p>430940</p></td><td><p>GUAPORÉ</p></td><td><p>MUNICIPAL</p></td><td><p>3.393.850,54</p></td></tr><tr><td><p>RS</p></td><td><p>430950</p></td><td><p>GUARANI DAS MISSÕES</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>430960</p></td><td><p>HORIZONTINA</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>430970</p></td><td><p>HUMAITÁ</p></td><td><p>MUNICIPAL</p></td><td><p>35.370,00</p></td></tr><tr><td><p>RS</p></td><td><p>430980</p></td><td><p>IBIAÇÁ</p></td><td><p>MUNICIPAL</p></td><td><p>42.187,86</p></td></tr><tr><td><p>RS</p></td><td><p>430990</p></td><td><p>IBIRAIARAS</p></td><td><p>MUNICIPAL</p></td><td><p>67.671,36</p></td></tr><tr><td><p>RS</p></td><td><p>430995</p></td><td><p>IBIRAPUITÃ</p></td><td><p>MUNICIPAL</p></td><td><p>37.056,24</p></td></tr><tr><td><p>RS</p></td><td><p>431000</p></td><td><p>IBIRUBÁ</p></td><td><p>MUNICIPAL</p></td><td><p>279.876,06</p></td></tr><tr><td><p>RS</p></td><td><p>431010</p></td><td><p>IGREJINHA</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>RS</p></td><td><p>431020</p></td><td><p>IJUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>2.898.795,00</p></td></tr><tr><td><p>RS</p></td><td><p>431030</p></td><td><p>ILÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>332.482,44</p></td></tr><tr><td><p>RS</p></td><td><p>431036</p></td><td><p>IMIGRANTE</p></td><td><p>MUNICIPAL</p></td><td><p>72.275,84</p></td></tr><tr><td><p>RS</p></td><td><p>431043</p></td><td><p>IPÊ</p></td><td><p>MUNICIPAL</p></td><td><p>12.456,16</p></td></tr><tr><td><p>RS</p></td><td><p>431050</p></td><td><p>IRAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>56.808,00</p></td></tr><tr><td><p>RS</p></td><td><p>431057</p></td><td><p>ITAPUCA</p></td><td><p>MUNICIPAL</p></td><td><p>16.470,00</p></td></tr><tr><td><p>RS</p></td><td><p>431060</p></td><td><p>ITAQUI</p></td><td><p>MUNICIPAL</p></td><td><p>1.409.954,12</p></td></tr><tr><td><p>RS</p></td><td><p>431080</p></td><td><p>IVOTI</p></td><td><p>MUNICIPAL</p></td><td><p>259.020,00</p></td></tr><tr><td><p>RS</p></td><td><p>431085</p></td><td><p>JABOTICABA</p></td><td><p>MUNICIPAL</p></td><td><p>34.411,68</p></td></tr><tr><td><p>RS</p></td><td><p>431100</p></td><td><p>JAGUARÃO</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>431110</p></td><td><p>JAGUARI</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431112</p></td><td><p>JAQUIRANA</p></td><td><p>MUNICIPAL</p></td><td><p>171.644,51</p></td></tr><tr><td><p>RS</p></td><td><p>431115</p></td><td><p>JÓIA</p></td><td><p>MUNICIPAL</p></td><td><p>403.954,80</p></td></tr><tr><td><p>RS</p></td><td><p>431120</p></td><td><p>JÚLIO DE CASTILHOS</p></td><td><p>MUNICIPAL</p></td><td><p>638.262,00</p></td></tr><tr><td><p>RS</p></td><td><p>431125</p></td><td><p>LAGOÃO</p></td><td><p>MUNICIPAL</p></td><td><p>59.518,98</p></td></tr><tr><td><p>RS</p></td><td><p>431127</p></td><td><p>LAGOA DOS TRÊS CANTOS</p></td><td><p>MUNICIPAL</p></td><td><p>2.145,60</p></td></tr><tr><td><p>RS</p></td><td><p>431130</p></td><td><p>LAGOA VERMELHA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431140</p></td><td><p>LAJEADO</p></td><td><p>MUNICIPAL</p></td><td><p>41.362.037,41</p></td></tr><tr><td><p>RS</p></td><td><p>431150</p></td><td><p>LAVRAS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431160</p></td><td><p>LIBERATO SALZANO</p></td><td><p>MUNICIPAL</p></td><td><p>40.770,00</p></td></tr><tr><td><p>RS</p></td><td><p>431164</p></td><td><p>LINHA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>4.956,94</p></td></tr><tr><td><p>RS</p></td><td><p>431170</p></td><td><p>MACHADINHO</p></td><td><p>MUNICIPAL</p></td><td><p>43.549,56</p></td></tr><tr><td><p>RS</p></td><td><p>431175</p></td><td><p>MANOEL VIANA</p></td><td><p>MUNICIPAL</p></td><td><p>9.782,10</p></td></tr><tr><td><p>RS</p></td><td><p>431179</p></td><td><p>MARATÁ</p></td><td><p>MUNICIPAL</p></td><td><p>3.495,60</p></td></tr><tr><td><p>RS</p></td><td><p>431180</p></td><td><p>MARAU</p></td><td><p>MUNICIPAL</p></td><td><p>981.925,00</p></td></tr><tr><td><p>RS</p></td><td><p>431190</p></td><td><p>MARCELINO RAMOS</p></td><td><p>MUNICIPAL</p></td><td><p>193.248,00</p></td></tr><tr><td><p>RS</p></td><td><p>431205</p></td><td><p>MARQUES DE SOUZA</p></td><td><p>MUNICIPAL</p></td><td><p>1.174.918,94</p></td></tr><tr><td><p>RS</p></td><td><p>431213</p></td><td><p>MATO CASTELHANO</p></td><td><p>MUNICIPAL</p></td><td><p>6.353,10</p></td></tr><tr><td><p>RS</p></td><td><p>431215</p></td><td><p>MATO LEITÃO</p></td><td><p>MUNICIPAL</p></td><td><p>34.806,60</p></td></tr><tr><td><p>RS</p></td><td><p>431220</p></td><td><p>MAXIMILIANO DE ALMEIDA</p></td><td><p>MUNICIPAL</p></td><td><p>46.241,27</p></td></tr><tr><td><p>RS</p></td><td><p>431230</p></td><td><p>MIRAGUAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>47.916,90</p></td></tr><tr><td><p>RS</p></td><td><p>431235</p></td><td><p>MONTAURI</p></td><td><p>MUNICIPAL</p></td><td><p>2.067,30</p></td></tr><tr><td><p>RS</p></td><td><p>431237</p></td><td><p>MONTE ALEGRE DOS CAMPOS</p></td><td><p>MUNICIPAL</p></td><td><p>2.736,36</p></td></tr><tr><td><p>RS</p></td><td><p>431238</p></td><td><p>MONTE BELO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>20.354,76</p></td></tr><tr><td><p>RS</p></td><td><p>431240</p></td><td><p>MONTENEGRO</p></td><td><p>MUNICIPAL</p></td><td><p>1.631.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>431242</p></td><td><p>MORMAÇO</p></td><td><p>MUNICIPAL</p></td><td><p>24.146,28</p></td></tr><tr><td><p>RS</p></td><td><p>431260</p></td><td><p>MUÇUM</p></td><td><p>MUNICIPAL</p></td><td><p>422.106,24</p></td></tr><tr><td><p>RS</p></td><td><p>431261</p></td><td><p>MUITOS CAPÕES</p></td><td><p>MUNICIPAL</p></td><td><p>6.464,28</p></td></tr><tr><td><p>RS</p></td><td><p>431262</p></td><td><p>MULITERNO</p></td><td><p>MUNICIPAL</p></td><td><p>2.543,40</p></td></tr><tr><td><p>RS</p></td><td><p>431267</p></td><td><p>NICOLAU VERGUEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>2.302,20</p></td></tr><tr><td><p>RS</p></td><td><p>431270</p></td><td><p>NONOAI</p></td><td><p>MUNICIPAL</p></td><td><p>173.725,20</p></td></tr><tr><td><p>RS</p></td><td><p>431275</p></td><td><p>NOVA ALVORADA</p></td><td><p>MUNICIPAL</p></td><td><p>28.105,56</p></td></tr><tr><td><p>RS</p></td><td><p>431280</p></td><td><p>NOVA ARAÇÁ</p></td><td><p>MUNICIPAL</p></td><td><p>33.118,83</p></td></tr><tr><td><p>RS</p></td><td><p>431290</p></td><td><p>NOVA BASSANO</p></td><td><p>MUNICIPAL</p></td><td><p>325.086,34</p></td></tr><tr><td><p>RS</p></td><td><p>431295</p></td><td><p>NOVA BOA VISTA</p></td><td><p>MUNICIPAL</p></td><td><p>13.878,00</p></td></tr><tr><td><p>RS</p></td><td><p>431300</p></td><td><p>NOVA BRÉSCIA</p></td><td><p>MUNICIPAL</p></td><td><p>293.805,96</p></td></tr><tr><td><p>RS</p></td><td><p>431301</p></td><td><p>NOVA CANDELÁRIA</p></td><td><p>MUNICIPAL</p></td><td><p>26.470,80</p></td></tr><tr><td><p>RS</p></td><td><p>431308</p></td><td><p>NOVA PÁDUA</p></td><td><p>MUNICIPAL</p></td><td><p>5.686,58</p></td></tr><tr><td><p>RS</p></td><td><p>431310</p></td><td><p>NOVA PALMA</p></td><td><p>MUNICIPAL</p></td><td><p>549.505,51</p></td></tr><tr><td><p>RS</p></td><td><p>431320</p></td><td><p>NOVA PETRÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>2.224.003,42</p></td></tr><tr><td><p>RS</p></td><td><p>431330</p></td><td><p>NOVA PRATA</p></td><td><p>MUNICIPAL</p></td><td><p>3.547.632,36</p></td></tr><tr><td><p>RS</p></td><td><p>431335</p></td><td><p>NOVA ROMA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>9.564,12</p></td></tr><tr><td><p>RS</p></td><td><p>431337</p></td><td><p>NOVA SANTA RITA</p></td><td><p>MUNICIPAL</p></td><td><p>517.752,00</p></td></tr><tr><td><p>RS</p></td><td><p>431340</p></td><td><p>NOVO HAMBURGO</p></td><td><p>MUNICIPAL</p></td><td><p>57.464.373,09</p></td></tr><tr><td><p>RS</p></td><td><p>431344</p></td><td><p>NOVO TIRADENTES</p></td><td><p>MUNICIPAL</p></td><td><p>16.362,00</p></td></tr><tr><td><p>RS</p></td><td><p>431349</p></td><td><p>NOVO BARREIRO</p></td><td><p>MUNICIPAL</p></td><td><p>34.263,00</p></td></tr><tr><td><p>RS</p></td><td><p>431350</p></td><td><p>OSÓRIO</p></td><td><p>MUNICIPAL</p></td><td><p>1.669.430,88</p></td></tr><tr><td><p>RS</p></td><td><p>431360</p></td><td><p>PAIM FILHO</p></td><td><p>MUNICIPAL</p></td><td><p>41.578,92</p></td></tr><tr><td><p>RS</p></td><td><p>431365</p></td><td><p>PALMARES DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431370</p></td><td><p>PALMEIRA DAS MISSÕES</p></td><td><p>MUNICIPAL</p></td><td><p>1.754.470,50</p></td></tr><tr><td><p>RS</p></td><td><p>431380</p></td><td><p>PALMITINHO</p></td><td><p>MUNICIPAL</p></td><td><p>207.936,00</p></td></tr><tr><td><p>RS</p></td><td><p>431390</p></td><td><p>PANAMBI</p></td><td><p>MUNICIPAL</p></td><td><p>4.253.137,81</p></td></tr><tr><td><p>RS</p></td><td><p>431395</p></td><td><p>PANTANO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>83.466,00</p></td></tr><tr><td><p>RS</p></td><td><p>431400</p></td><td><p>PARAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>417.411,35</p></td></tr><tr><td><p>RS</p></td><td><p>431405</p></td><td><p>PAROBÉ</p></td><td><p>MUNICIPAL</p></td><td><p>939.660,00</p></td></tr><tr><td><p>RS</p></td><td><p>431407</p></td><td><p>PASSO DO SOBRADO</p></td><td><p>MUNICIPAL</p></td><td><p>69.066,00</p></td></tr><tr><td><p>RS</p></td><td><p>431410</p></td><td><p>PASSO FUNDO</p></td><td><p>MUNICIPAL</p></td><td><p>3.361.455,00</p></td></tr><tr><td><p>RS</p></td><td><p>431415</p></td><td><p>PAVERAMA</p></td><td><p>MUNICIPAL</p></td><td><p>50.037,12</p></td></tr><tr><td><p>RS</p></td><td><p>431440</p></td><td><p>PELOTAS</p></td><td><p>MUNICIPAL</p></td><td><p>147.605.027,40</p></td></tr><tr><td><p>RS</p></td><td><p>431442</p></td><td><p>PICADA CAFÉ</p></td><td><p>MUNICIPAL</p></td><td><p>146.177,51</p></td></tr><tr><td><p>RS</p></td><td><p>431445</p></td><td><p>PINHAL</p></td><td><p>MUNICIPAL</p></td><td><p>18.360,00</p></td></tr><tr><td><p>RS</p></td><td><p>431446</p></td><td><p>PINHAL DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>6.000,12</p></td></tr><tr><td><p>RS</p></td><td><p>431449</p></td><td><p>PINHEIRINHO DO VALE</p></td><td><p>MUNICIPAL</p></td><td><p>39.736,80</p></td></tr><tr><td><p>RS</p></td><td><p>431450</p></td><td><p>PINHEIRO MACHADO</p></td><td><p>MUNICIPAL</p></td><td><p>905.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>431460</p></td><td><p>PIRATINI</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>431470</p></td><td><p>PLANALTO</p></td><td><p>MUNICIPAL</p></td><td><p>336.963,60</p></td></tr><tr><td><p>RS</p></td><td><p>431475</p></td><td><p>POÇO DAS ANTAS</p></td><td><p>MUNICIPAL</p></td><td><p>3.260,39</p></td></tr><tr><td><p>RS</p></td><td><p>431477</p></td><td><p>PONTÃO</p></td><td><p>MUNICIPAL</p></td><td><p>33.625,26</p></td></tr><tr><td><p>RS</p></td><td><p>431490</p></td><td><p>PORTO ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>711.310.584,36</p></td></tr><tr><td><p>RS</p></td><td><p>431510</p></td><td><p>PORTO XAVIER</p></td><td><p>MUNICIPAL</p></td><td><p>669.525,89</p></td></tr><tr><td><p>RS</p></td><td><p>431513</p></td><td><p>POUSO NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>2.465,10</p></td></tr><tr><td><p>RS</p></td><td><p>431515</p></td><td><p>PROGRESSO</p></td><td><p>MUNICIPAL</p></td><td><p>779.889,00</p></td></tr><tr><td><p>RS</p></td><td><p>431517</p></td><td><p>PROTÁSIO ALVES</p></td><td><p>MUNICIPAL</p></td><td><p>12.490,73</p></td></tr><tr><td><p>RS</p></td><td><p>431520</p></td><td><p>PUTINGA</p></td><td><p>MUNICIPAL</p></td><td><p>121.851,72</p></td></tr><tr><td><p>RS</p></td><td><p>431530</p></td><td><p>QUARAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>2.425.439,56</p></td></tr><tr><td><p>RS</p></td><td><p>431540</p></td><td><p>REDENTORA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431545</p></td><td><p>RELVADO</p></td><td><p>MUNICIPAL</p></td><td><p>15.887,17</p></td></tr><tr><td><p>RS</p></td><td><p>431550</p></td><td><p>RESTINGA SECA</p></td><td><p>MUNICIPAL</p></td><td><p>1.352.269,95</p></td></tr><tr><td><p>RS</p></td><td><p>431555</p></td><td><p>RIO DOS ÍNDIOS</p></td><td><p>MUNICIPAL</p></td><td><p>4.454,10</p></td></tr><tr><td><p>RS</p></td><td><p>431560</p></td><td><p>RIO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>2.047.455,00</p></td></tr><tr><td><p>RS</p></td><td><p>431570</p></td><td><p>RIO PARDO</p></td><td><p>MUNICIPAL</p></td><td><p>6.564.609,25</p></td></tr><tr><td><p>RS</p></td><td><p>431590</p></td><td><p>RODEIO BONITO</p></td><td><p>MUNICIPAL</p></td><td><p>199.404,00</p></td></tr><tr><td><p>RS</p></td><td><p>431600</p></td><td><p>ROLANTE</p></td><td><p>MUNICIPAL</p></td><td><p>391.873,17</p></td></tr><tr><td><p>RS</p></td><td><p>431610</p></td><td><p>RONDA ALTA</p></td><td><p>MUNICIPAL</p></td><td><p>246.501,90</p></td></tr><tr><td><p>RS</p></td><td><p>431640</p></td><td><p>ROSÁRIO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>953.440,06</p></td></tr><tr><td><p>RS</p></td><td><p>431642</p></td><td><p>SAGRADA FAMÍLIA</p></td><td><p>MUNICIPAL</p></td><td><p>22.149,00</p></td></tr><tr><td><p>RS</p></td><td><p>431650</p></td><td><p>SALVADOR DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>9.703,80</p></td></tr><tr><td><p>RS</p></td><td><p>431660</p></td><td><p>SANANDUVA</p></td><td><p>MUNICIPAL</p></td><td><p>303.055,20</p></td></tr><tr><td><p>RS</p></td><td><p>431673</p></td><td><p>SANTA CECÍLIA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>10.395,90</p></td></tr><tr><td><p>RS</p></td><td><p>431675</p></td><td><p>SANTA CLARA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>101.322,50</p></td></tr><tr><td><p>RS</p></td><td><p>431680</p></td><td><p>SANTA CRUZ DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>51.652.577,01</p></td></tr><tr><td><p>RS</p></td><td><p>431690</p></td><td><p>SANTA MARIA</p></td><td><p>MUNICIPAL</p></td><td><p>9.031.815,00</p></td></tr><tr><td><p>RS</p></td><td><p>431700</p></td><td><p>SANTANA DA BOA VISTA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431710</p></td><td><p>SANT'ANA DO LIVRAMENTO</p></td><td><p>MUNICIPAL</p></td><td><p>13.175.809,27</p></td></tr><tr><td><p>RS</p></td><td><p>431720</p></td><td><p>SANTA ROSA</p></td><td><p>MUNICIPAL</p></td><td><p>40.006.967,93</p></td></tr><tr><td><p>RS</p></td><td><p>431725</p></td><td><p>SANTA TEREZA</p></td><td><p>MUNICIPAL</p></td><td><p>14.132,38</p></td></tr><tr><td><p>RS</p></td><td><p>431730</p></td><td><p>SANTA VITÓRIA DO PALMAR</p></td><td><p>MUNICIPAL</p></td><td><p>554.535,00</p></td></tr><tr><td><p>RS</p></td><td><p>431740</p></td><td><p>SANTIAGO</p></td><td><p>MUNICIPAL</p></td><td><p>1.515.261,86</p></td></tr><tr><td><p>RS</p></td><td><p>431750</p></td><td><p>SANTO ÂNGELO</p></td><td><p>MUNICIPAL</p></td><td><p>1.879.455,00</p></td></tr><tr><td><p>RS</p></td><td><p>431755</p></td><td><p>SANTO ANTÔNIO DO PALMA</p></td><td><p>MUNICIPAL</p></td><td><p>2.941,20</p></td></tr><tr><td><p>RS</p></td><td><p>431760</p></td><td><p>SANTO ANTÔNIO DA PATRULHA</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>431770</p></td><td><p>SANTO ANTÔNIO DAS MISSÕES</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431775</p></td><td><p>SANTO ANTÔNIO DO PLANALTO</p></td><td><p>MUNICIPAL</p></td><td><p>2.700,00</p></td></tr><tr><td><p>RS</p></td><td><p>431780</p></td><td><p>SANTO AUGUSTO</p></td><td><p>MUNICIPAL</p></td><td><p>150.903,55</p></td></tr><tr><td><p>RS</p></td><td><p>431790</p></td><td><p>SANTO CRISTO</p></td><td><p>MUNICIPAL</p></td><td><p>177.070,50</p></td></tr><tr><td><p>RS</p></td><td><p>431795</p></td><td><p>SANTO EXPEDITO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>35.220,06</p></td></tr><tr><td><p>RS</p></td><td><p>431800</p></td><td><p>SÃO BORJA</p></td><td><p>MUNICIPAL</p></td><td><p>14.550.830,80</p></td></tr><tr><td><p>RS</p></td><td><p>431805</p></td><td><p>SÃO DOMINGOS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>4.056,30</p></td></tr><tr><td><p>RS</p></td><td><p>431810</p></td><td><p>SÃO FRANCISCO DE ASSIS</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>431820</p></td><td><p>SÃO FRANCISCO DE PAULA</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>431830</p></td><td><p>SÃO GABRIEL</p></td><td><p>MUNICIPAL</p></td><td><p>1.258.151,79</p></td></tr><tr><td><p>RS</p></td><td><p>431840</p></td><td><p>SÃO JERÔNIMO</p></td><td><p>MUNICIPAL</p></td><td><p>376.390,19</p></td></tr><tr><td><p>RS</p></td><td><p>431842</p></td><td><p>SÃO JOÃO DA URTIGA</p></td><td><p>MUNICIPAL</p></td><td><p>38.816,64</p></td></tr><tr><td><p>RS</p></td><td><p>431844</p></td><td><p>SÃO JORGE</p></td><td><p>MUNICIPAL</p></td><td><p>22.439,25</p></td></tr><tr><td><p>RS</p></td><td><p>431846</p></td><td><p>SÃO JOSÉ DO HERVAL</p></td><td><p>MUNICIPAL</p></td><td><p>29.131,20</p></td></tr><tr><td><p>RS</p></td><td><p>431849</p></td><td><p>SÃO JOSÉ DO INHACORÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2.941,20</p></td></tr><tr><td><p>RS</p></td><td><p>431850</p></td><td><p>SÃO JOSÉ DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>2.688.831,20</p></td></tr><tr><td><p>RS</p></td><td><p>431860</p></td><td><p>SÃO JOSÉ DO OURO</p></td><td><p>MUNICIPAL</p></td><td><p>215.526,24</p></td></tr><tr><td><p>RS</p></td><td><p>431862</p></td><td><p>SÃO JOSÉ DOS AUSENTES</p></td><td><p>MUNICIPAL</p></td><td><p>32.721,53</p></td></tr><tr><td><p>RS</p></td><td><p>431870</p></td><td><p>SÃO LEOPOLDO</p></td><td><p>MUNICIPAL</p></td><td><p>37.388.664,63</p></td></tr><tr><td><p>RS</p></td><td><p>431880</p></td><td><p>SÃO LOURENÇO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>2.502.720,00</p></td></tr><tr><td><p>RS</p></td><td><p>431890</p></td><td><p>SÃO LUIZ GONZAGA</p></td><td><p>MUNICIPAL</p></td><td><p>1.031.895,00</p></td></tr><tr><td><p>RS</p></td><td><p>431900</p></td><td><p>SÃO MARCOS</p></td><td><p>MUNICIPAL</p></td><td><p>2.055.248,81</p></td></tr><tr><td><p>RS</p></td><td><p>431910</p></td><td><p>SÃO MARTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>106.898,10</p></td></tr><tr><td><p>RS</p></td><td><p>431920</p></td><td><p>SÃO NICOLAU</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>431935</p></td><td><p>SÃO PEDRO DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>4.773,60</p></td></tr><tr><td><p>RS</p></td><td><p>431940</p></td><td><p>SÃO PEDRO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>431950</p></td><td><p>SÃO SEBASTIÃO DO CAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>669.744,00</p></td></tr><tr><td><p>RS</p></td><td><p>431960</p></td><td><p>SÃO SEPÉ</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>431975</p></td><td><p>SÃO VENDELINO</p></td><td><p>MUNICIPAL</p></td><td><p>3.825,77</p></td></tr><tr><td><p>RS</p></td><td><p>431980</p></td><td><p>SÃO VICENTE DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>98.118,00</p></td></tr><tr><td><p>RS</p></td><td><p>431990</p></td><td><p>SAPIRANGA</p></td><td><p>MUNICIPAL</p></td><td><p>3.105.421,60</p></td></tr><tr><td><p>RS</p></td><td><p>432000</p></td><td><p>SAPUCAIA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>29.144.838,22</p></td></tr><tr><td><p>RS</p></td><td><p>432010</p></td><td><p>SARANDI</p></td><td><p>MUNICIPAL</p></td><td><p>318.312,00</p></td></tr><tr><td><p>RS</p></td><td><p>432020</p></td><td><p>SEBERI</p></td><td><p>MUNICIPAL</p></td><td><p>698.178,00</p></td></tr><tr><td><p>RS</p></td><td><p>432023</p></td><td><p>SEDE NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>94.056,30</p></td></tr><tr><td><p>RS</p></td><td><p>432040</p></td><td><p>SERAFINA CORRÊA</p></td><td><p>MUNICIPAL</p></td><td><p>1.351.761,19</p></td></tr><tr><td><p>RS</p></td><td><p>432045</p></td><td><p>SÉRIO</p></td><td><p>MUNICIPAL</p></td><td><p>180.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>432050</p></td><td><p>SERTÃO</p></td><td><p>MUNICIPAL</p></td><td><p>55.997,64</p></td></tr><tr><td><p>RS</p></td><td><p>432060</p></td><td><p>SEVERIANO DE ALMEIDA</p></td><td><p>MUNICIPAL</p></td><td><p>43.146,00</p></td></tr><tr><td><p>RS</p></td><td><p>432067</p></td><td><p>SINIMBU</p></td><td><p>MUNICIPAL</p></td><td><p>874.297,68</p></td></tr><tr><td><p>RS</p></td><td><p>432080</p></td><td><p>SOLEDADE</p></td><td><p>MUNICIPAL</p></td><td><p>597.555,48</p></td></tr><tr><td><p>RS</p></td><td><p>432090</p></td><td><p>TAPEJARA</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>432100</p></td><td><p>TAPERA</p></td><td><p>MUNICIPAL</p></td><td><p>49.585,56</p></td></tr><tr><td><p>RS</p></td><td><p>432110</p></td><td><p>TAPES</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>432120</p></td><td><p>TAQUARA</p></td><td><p>MUNICIPAL</p></td><td><p>2.162.280,00</p></td></tr><tr><td><p>RS</p></td><td><p>432130</p></td><td><p>TAQUARI</p></td><td><p>MUNICIPAL</p></td><td><p>2.448.140,78</p></td></tr><tr><td><p>RS</p></td><td><p>432135</p></td><td><p>TAVARES</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>432140</p></td><td><p>TENENTE PORTELA</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>432143</p></td><td><p>TERRA DE AREIA</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>432145</p></td><td><p>TEUTÔNIA</p></td><td><p>MUNICIPAL</p></td><td><p>6.458.660,42</p></td></tr><tr><td><p>RS</p></td><td><p>432146</p></td><td><p>TIO HUGO</p></td><td><p>MUNICIPAL</p></td><td><p>23.521,50</p></td></tr><tr><td><p>RS</p></td><td><p>432147</p></td><td><p>TIRADENTES DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>45.252,00</p></td></tr><tr><td><p>RS</p></td><td><p>432150</p></td><td><p>TORRES</p></td><td><p>MUNICIPAL</p></td><td><p>1.043.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>432160</p></td><td><p>TRAMANDAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>5.300.535,00</p></td></tr><tr><td><p>RS</p></td><td><p>432163</p></td><td><p>TRÊS ARROIOS</p></td><td><p>MUNICIPAL</p></td><td><p>20.304,00</p></td></tr><tr><td><p>RS</p></td><td><p>432166</p></td><td><p>TRÊS CACHOEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>432170</p></td><td><p>TRÊS COROAS</p></td><td><p>MUNICIPAL</p></td><td><p>339.660,00</p></td></tr><tr><td><p>RS</p></td><td><p>432180</p></td><td><p>TRÊS DE MAIO</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>432185</p></td><td><p>TRÊS PALMEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>31.536,00</p></td></tr><tr><td><p>RS</p></td><td><p>432190</p></td><td><p>TRÊS PASSOS</p></td><td><p>MUNICIPAL</p></td><td><p>709.866,00</p></td></tr><tr><td><p>RS</p></td><td><p>432195</p></td><td><p>TRINDADE DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>215.692,09</p></td></tr><tr><td><p>RS</p></td><td><p>432200</p></td><td><p>TRIUNFO</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>432215</p></td><td><p>TUNAS</p></td><td><p>MUNICIPAL</p></td><td><p>41.169,06</p></td></tr><tr><td><p>RS</p></td><td><p>432218</p></td><td><p>TUPANCI DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>2.067,30</p></td></tr><tr><td><p>RS</p></td><td><p>432220</p></td><td><p>TUPANCIRETÃ</p></td><td><p>MUNICIPAL</p></td><td><p>497.160,00</p></td></tr><tr><td><p>RS</p></td><td><p>432230</p></td><td><p>TUPARENDI</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p>432235</p></td><td><p>UNIÃO DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>3.472,59</p></td></tr><tr><td><p>RS</p></td><td><p>432240</p></td><td><p>URUGUAIANA</p></td><td><p>MUNICIPAL</p></td><td><p>6.043.312,96</p></td></tr><tr><td><p>RS</p></td><td><p>432250</p></td><td><p>VACARIA</p></td><td><p>MUNICIPAL</p></td><td><p>10.952.559,45</p></td></tr><tr><td><p>RS</p></td><td><p>432253</p></td><td><p>VALE DO SOL</p></td><td><p>MUNICIPAL</p></td><td><p>97.113,60</p></td></tr><tr><td><p>RS</p></td><td><p>432254</p></td><td><p>VALE REAL</p></td><td><p>MUNICIPAL</p></td><td><p>21.004,30</p></td></tr><tr><td><p>RS</p></td><td><p>432255</p></td><td><p>VANINI</p></td><td><p>MUNICIPAL</p></td><td><p>2.784,60</p></td></tr><tr><td><p>RS</p></td><td><p>432260</p></td><td><p>VENÂNCIO AIRES</p></td><td><p>MUNICIPAL</p></td><td><p>12.926.011,84</p></td></tr><tr><td><p>RS</p></td><td><p>432270</p></td><td><p>VERA CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>807.330,96</p></td></tr><tr><td><p>RS</p></td><td><p>432280</p></td><td><p>VERANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>3.375.291,28</p></td></tr><tr><td><p>RS</p></td><td><p>432285</p></td><td><p>VESPASIANO CORREA</p></td><td><p>MUNICIPAL</p></td><td><p>17.560,57</p></td></tr><tr><td><p>RS</p></td><td><p>432300</p></td><td><p>VIAMÃO</p></td><td><p>MUNICIPAL</p></td><td><p>4.814.490,00</p></td></tr><tr><td><p>RS</p></td><td><p>432310</p></td><td><p>VICENTE DUTRA</p></td><td><p>MUNICIPAL</p></td><td><p>37.044,00</p></td></tr><tr><td><p>RS</p></td><td><p>432320</p></td><td><p>VICTOR GRAEFF</p></td><td><p>MUNICIPAL</p></td><td><p>4.056,30</p></td></tr><tr><td><p>RS</p></td><td><p>432330</p></td><td><p>VILA FLORES</p></td><td><p>MUNICIPAL</p></td><td><p>19.835,88</p></td></tr><tr><td><p>RS</p></td><td><p>432340</p></td><td><p>VILA MARIA</p></td><td><p>MUNICIPAL</p></td><td><p>35.363,88</p></td></tr><tr><td><p>RS</p></td><td><p>432350</p></td><td><p>VISTA ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>20.412,00</p></td></tr><tr><td><p>RS</p></td><td><p>432360</p></td><td><p>VISTA ALEGRE DO PRATA</p></td><td><p>MUNICIPAL</p></td><td><p>973,11</p></td></tr><tr><td><p>RS</p></td><td><p>432375</p></td><td><p>VITÓRIA DAS MISSÕES</p></td><td><p>MUNICIPAL</p></td><td><p>4.463,00</p></td></tr><tr><td><p>RS</p></td><td><p>432377</p></td><td><p>WESTFALIA</p></td><td><p>MUNICIPAL</p></td><td><p>7.159,34</p></td></tr><tr><td><p>RS</p></td><td><p>432380</p></td><td><p>XANGRI-LÁ</p></td><td><p>MUNICIPAL</p></td><td><p>157.500,00</p></td></tr><tr><td><p>SC</p></td><td><p>420000</p></td><td><p>SANTA CATARINA</p></td><td><p>TOTAL UF</p></td><td><p>1.394.846.825,25</p></td></tr><tr><td><p>SC</p></td><td><p>420000</p></td><td><p>SANTA CATARINA</p></td><td><p>ESTADUAL</p></td><td><p>422.816.686,32</p></td></tr><tr><td><p>SC</p></td><td><p>420005</p></td><td><p>ABDON BATISTA</p></td><td><p>MUNICIPAL</p></td><td><p>35.685,37</p></td></tr><tr><td><p>SC</p></td><td><p>420010</p></td><td><p>ABELARDO LUZ</p></td><td><p>MUNICIPAL</p></td><td><p>852.258,95</p></td></tr><tr><td><p>SC</p></td><td><p>420020</p></td><td><p>AGROLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>274.363,67</p></td></tr><tr><td><p>SC</p></td><td><p>420030</p></td><td><p>AGRONÔMICA</p></td><td><p>MUNICIPAL</p></td><td><p>84.130,10</p></td></tr><tr><td><p>SC</p></td><td><p>420040</p></td><td><p>ÁGUA DOCE</p></td><td><p>MUNICIPAL</p></td><td><p>512.920,03</p></td></tr><tr><td><p>SC</p></td><td><p>420050</p></td><td><p>ÁGUAS DE CHAPECÓ</p></td><td><p>MUNICIPAL</p></td><td><p>240.971,14</p></td></tr><tr><td><p>SC</p></td><td><p>420055</p></td><td><p>ÁGUAS FRIAS</p></td><td><p>MUNICIPAL</p></td><td><p>43.602,56</p></td></tr><tr><td><p>SC</p></td><td><p>420060</p></td><td><p>ÁGUAS MORNAS</p></td><td><p>MUNICIPAL</p></td><td><p>306.167,18</p></td></tr><tr><td><p>SC</p></td><td><p>420070</p></td><td><p>ALFREDO WAGNER</p></td><td><p>MUNICIPAL</p></td><td><p>355.727,18</p></td></tr><tr><td><p>SC</p></td><td><p>420075</p></td><td><p>ALTO BELA VISTA</p></td><td><p>MUNICIPAL</p></td><td><p>33.918,20</p></td></tr><tr><td><p>SC</p></td><td><p>420080</p></td><td><p>ANCHIETA</p></td><td><p>MUNICIPAL</p></td><td><p>267.213,13</p></td></tr><tr><td><p>SC</p></td><td><p>420090</p></td><td><p>ANGELINA</p></td><td><p>MUNICIPAL</p></td><td><p>13.290,86</p></td></tr><tr><td><p>SC</p></td><td><p>420100</p></td><td><p>ANITA GARIBALDI</p></td><td><p>MUNICIPAL</p></td><td><p>334.837,55</p></td></tr></table>
+| RS | 430925 | GUABIJU | MUNICIPAL | 135.006,66 |
+| --- | --- | --- | --- | --- |
+| RS | 430930 | GUAÍBA | MUNICIPAL | 1.493.895,00 |
+| RS | 430940 | GUAPORÉ | MUNICIPAL | 3.393.850,54 |
+| RS | 430950 | GUARANI DAS MISSÕES | MUNICIPAL | 157.500,00 |
+| RS | 430960 | HORIZONTINA | MUNICIPAL | 497.160,00 |
+| RS | 430970 | HUMAITÁ | MUNICIPAL | 35.370,00 |
+| RS | 430980 | IBIAÇÁ | MUNICIPAL | 42.187,86 |
+| RS | 430990 | IBIRAIARAS | MUNICIPAL | 67.671,36 |
+| RS | 430995 | IBIRAPUITÃ | MUNICIPAL | 37.056,24 |
+| RS | 431000 | IBIRUBÁ | MUNICIPAL | 279.876,06 |
+| RS | 431010 | IGREJINHA | MUNICIPAL | 339.660,00 |
+| RS | 431020 | IJUÍ | MUNICIPAL | 2.898.795,00 |
+| RS | 431030 | ILÓPOLIS | MUNICIPAL | 332.482,44 |
+| RS | 431036 | IMIGRANTE | MUNICIPAL | 72.275,84 |
+| RS | 431043 | IPÊ | MUNICIPAL | 12.456,16 |
+| RS | 431050 | IRAÍ | MUNICIPAL | 56.808,00 |
+| RS | 431057 | ITAPUCA | MUNICIPAL | 16.470,00 |
+| RS | 431060 | ITAQUI | MUNICIPAL | 1.409.954,12 |
+| RS | 431080 | IVOTI | MUNICIPAL | 259.020,00 |
+| RS | 431085 | JABOTICABA | MUNICIPAL | 34.411,68 |
+| RS | 431100 | JAGUARÃO | MUNICIPAL | 497.160,00 |
+| RS | 431110 | JAGUARI | MUNICIPAL | 157.500,00 |
+| RS | 431112 | JAQUIRANA | MUNICIPAL | 171.644,51 |
+| RS | 431115 | JÓIA | MUNICIPAL | 403.954,80 |
+| RS | 431120 | JÚLIO DE CASTILHOS | MUNICIPAL | 638.262,00 |
+| RS | 431125 | LAGOÃO | MUNICIPAL | 59.518,98 |
+| RS | 431127 | LAGOA DOS TRÊS CANTOS | MUNICIPAL | 2.145,60 |
+| RS | 431130 | LAGOA VERMELHA | MUNICIPAL | 157.500,00 |
+| RS | 431140 | LAJEADO | MUNICIPAL | 41.362.037,41 |
+| RS | 431150 | LAVRAS DO SUL | MUNICIPAL | 157.500,00 |
+| RS | 431160 | LIBERATO SALZANO | MUNICIPAL | 40.770,00 |
+| RS | 431164 | LINHA NOVA | MUNICIPAL | 4.956,94 |
+| RS | 431170 | MACHADINHO | MUNICIPAL | 43.549,56 |
+| RS | 431175 | MANOEL VIANA | MUNICIPAL | 9.782,10 |
+| RS | 431179 | MARATÁ | MUNICIPAL | 3.495,60 |
+| RS | 431180 | MARAU | MUNICIPAL | 981.925,00 |
+| RS | 431190 | MARCELINO RAMOS | MUNICIPAL | 193.248,00 |
+| RS | 431205 | MARQUES DE SOUZA | MUNICIPAL | 1.174.918,94 |
+| RS | 431213 | MATO CASTELHANO | MUNICIPAL | 6.353,10 |
+| RS | 431215 | MATO LEITÃO | MUNICIPAL | 34.806,60 |
+| RS | 431220 | MAXIMILIANO DE ALMEIDA | MUNICIPAL | 46.241,27 |
+| RS | 431230 | MIRAGUAÍ | MUNICIPAL | 47.916,90 |
+| RS | 431235 | MONTAURI | MUNICIPAL | 2.067,30 |
+| RS | 431237 | MONTE ALEGRE DOS CAMPOS | MUNICIPAL | 2.736,36 |
+| RS | 431238 | MONTE BELO DO SUL | MUNICIPAL | 20.354,76 |
+| RS | 431240 | MONTENEGRO | MUNICIPAL | 1.631.160,00 |
+| RS | 431242 | MORMAÇO | MUNICIPAL | 24.146,28 |
+| RS | 431260 | MUÇUM | MUNICIPAL | 422.106,24 |
+| RS | 431261 | MUITOS CAPÕES | MUNICIPAL | 6.464,28 |
+| RS | 431262 | MULITERNO | MUNICIPAL | 2.543,40 |
+| RS | 431267 | NICOLAU VERGUEIRO | MUNICIPAL | 2.302,20 |
+| RS | 431270 | NONOAI | MUNICIPAL | 173.725,20 |
+| RS | 431275 | NOVA ALVORADA | MUNICIPAL | 28.105,56 |
+| RS | 431280 | NOVA ARAÇÁ | MUNICIPAL | 33.118,83 |
+| RS | 431290 | NOVA BASSANO | MUNICIPAL | 325.086,34 |
+| RS | 431295 | NOVA BOA VISTA | MUNICIPAL | 13.878,00 |
+| RS | 431300 | NOVA BRÉSCIA | MUNICIPAL | 293.805,96 |
+| RS | 431301 | NOVA CANDELÁRIA | MUNICIPAL | 26.470,80 |
+| RS | 431308 | NOVA PÁDUA | MUNICIPAL | 5.686,58 |
+| RS | 431310 | NOVA PALMA | MUNICIPAL | 549.505,51 |
+| RS | 431320 | NOVA PETRÓPOLIS | MUNICIPAL | 2.224.003,42 |
+| RS | 431330 | NOVA PRATA | MUNICIPAL | 3.547.632,36 |
+| RS | 431335 | NOVA ROMA DO SUL | MUNICIPAL | 9.564,12 |
+| RS | 431337 | NOVA SANTA RITA | MUNICIPAL | 517.752,00 |
+| RS | 431340 | NOVO HAMBURGO | MUNICIPAL | 57.464.373,09 |
+| RS | 431344 | NOVO TIRADENTES | MUNICIPAL | 16.362,00 |
+| RS | 431349 | NOVO BARREIRO | MUNICIPAL | 34.263,00 |
+| RS | 431350 | OSÓRIO | MUNICIPAL | 1.669.430,88 |
+| RS | 431360 | PAIM FILHO | MUNICIPAL | 41.578,92 |
+| RS | 431365 | PALMARES DO SUL | MUNICIPAL | 157.500,00 |
+| RS | 431370 | PALMEIRA DAS MISSÕES | MUNICIPAL | 1.754.470,50 |
+| RS | 431380 | PALMITINHO | MUNICIPAL | 207.936,00 |
+| RS | 431390 | PANAMBI | MUNICIPAL | 4.253.137,81 |
+| RS | 431395 | PANTANO GRANDE | MUNICIPAL | 83.466,00 |
+| RS | 431400 | PARAÍ | MUNICIPAL | 417.411,35 |
+| RS | 431405 | PAROBÉ | MUNICIPAL | 939.660,00 |
+| RS | 431407 | PASSO DO SOBRADO | MUNICIPAL | 69.066,00 |
+| RS | 431410 | PASSO FUNDO | MUNICIPAL | 3.361.455,00 |
+| RS | 431415 | PAVERAMA | MUNICIPAL | 50.037,12 |
+| RS | 431440 | PELOTAS | MUNICIPAL | 147.605.027,40 |
+| RS | 431442 | PICADA CAFÉ | MUNICIPAL | 146.177,51 |
+| RS | 431445 | PINHAL | MUNICIPAL | 18.360,00 |
+| RS | 431446 | PINHAL DA SERRA | MUNICIPAL | 6.000,12 |
+| RS | 431449 | PINHEIRINHO DO VALE | MUNICIPAL | 39.736,80 |
+| RS | 431450 | PINHEIRO MACHADO | MUNICIPAL | 905.160,00 |
+| RS | 431460 | PIRATINI | MUNICIPAL | 497.160,00 |
+| RS | 431470 | PLANALTO | MUNICIPAL | 336.963,60 |
+| RS | 431475 | POÇO DAS ANTAS | MUNICIPAL | 3.260,39 |
+| RS | 431477 | PONTÃO | MUNICIPAL | 33.625,26 |
+| RS | 431490 | PORTO ALEGRE | MUNICIPAL | 711.310.584,36 |
+| RS | 431510 | PORTO XAVIER | MUNICIPAL | 669.525,89 |
+| RS | 431513 | POUSO NOVO | MUNICIPAL | 2.465,10 |
+| RS | 431515 | PROGRESSO | MUNICIPAL | 779.889,00 |
+| RS | 431517 | PROTÁSIO ALVES | MUNICIPAL | 12.490,73 |
+| RS | 431520 | PUTINGA | MUNICIPAL | 121.851,72 |
+| RS | 431530 | QUARAÍ | MUNICIPAL | 2.425.439,56 |
+| RS | 431540 | REDENTORA | MUNICIPAL | 157.500,00 |
+| RS | 431545 | RELVADO | MUNICIPAL | 15.887,17 |
+| RS | 431550 | RESTINGA SECA | MUNICIPAL | 1.352.269,95 |
+| RS | 431555 | RIO DOS ÍNDIOS | MUNICIPAL | 4.454,10 |
+| RS | 431560 | RIO GRANDE | MUNICIPAL | 2.047.455,00 |
+| RS | 431570 | RIO PARDO | MUNICIPAL | 6.564.609,25 |
+| RS | 431590 | RODEIO BONITO | MUNICIPAL | 199.404,00 |
+| RS | 431600 | ROLANTE | MUNICIPAL | 391.873,17 |
+| RS | 431610 | RONDA ALTA | MUNICIPAL | 246.501,90 |
+| RS | 431640 | ROSÁRIO DO SUL | MUNICIPAL | 953.440,06 |
+| RS | 431642 | SAGRADA FAMÍLIA | MUNICIPAL | 22.149,00 |
+| RS | 431650 | SALVADOR DO SUL | MUNICIPAL | 9.703,80 |
+| RS | 431660 | SANANDUVA | MUNICIPAL | 303.055,20 |
+| RS | 431673 | SANTA CECÍLIA DO SUL | MUNICIPAL | 10.395,90 |
+| RS | 431675 | SANTA CLARA DO SUL | MUNICIPAL | 101.322,50 |
+| RS | 431680 | SANTA CRUZ DO SUL | MUNICIPAL | 51.652.577,01 |
+| RS | 431690 | SANTA MARIA | MUNICIPAL | 9.031.815,00 |
+| RS | 431700 | SANTANA DA BOA VISTA | MUNICIPAL | 157.500,00 |
+| RS | 431710 | SANT'ANA DO LIVRAMENTO | MUNICIPAL | 13.175.809,27 |
+| RS | 431720 | SANTA ROSA | MUNICIPAL | 40.006.967,93 |
+| RS | 431725 | SANTA TEREZA | MUNICIPAL | 14.132,38 |
+| RS | 431730 | SANTA VITÓRIA DO PALMAR | MUNICIPAL | 554.535,00 |
+| RS | 431740 | SANTIAGO | MUNICIPAL | 1.515.261,86 |
+| RS | 431750 | SANTO ÂNGELO | MUNICIPAL | 1.879.455,00 |
+| RS | 431755 | SANTO ANTÔNIO DO PALMA | MUNICIPAL | 2.941,20 |
+| RS | 431760 | SANTO ANTÔNIO DA PATRULHA | MUNICIPAL | 497.160,00 |
+| RS | 431770 | SANTO ANTÔNIO DAS MISSÕES | MUNICIPAL | 157.500,00 |
+| RS | 431775 | SANTO ANTÔNIO DO PLANALTO | MUNICIPAL | 2.700,00 |
+| RS | 431780 | SANTO AUGUSTO | MUNICIPAL | 150.903,55 |
+| RS | 431790 | SANTO CRISTO | MUNICIPAL | 177.070,50 |
+| RS | 431795 | SANTO EXPEDITO DO SUL | MUNICIPAL | 35.220,06 |
+| RS | 431800 | SÃO BORJA | MUNICIPAL | 14.550.830,80 |
+| RS | 431805 | SÃO DOMINGOS DO SUL | MUNICIPAL | 4.056,30 |
+| RS | 431810 | SÃO FRANCISCO DE ASSIS | MUNICIPAL | 497.160,00 |
+| RS | 431820 | SÃO FRANCISCO DE PAULA | MUNICIPAL | 497.160,00 |
+| RS | 431830 | SÃO GABRIEL | MUNICIPAL | 1.258.151,79 |
+| RS | 431840 | SÃO JERÔNIMO | MUNICIPAL | 376.390,19 |
+| RS | 431842 | SÃO JOÃO DA URTIGA | MUNICIPAL | 38.816,64 |
+| RS | 431844 | SÃO JORGE | MUNICIPAL | 22.439,25 |
+| RS | 431846 | SÃO JOSÉ DO HERVAL | MUNICIPAL | 29.131,20 |
+| RS | 431849 | SÃO JOSÉ DO INHACORÁ | MUNICIPAL | 2.941,20 |
+| RS | 431850 | SÃO JOSÉ DO NORTE | MUNICIPAL | 2.688.831,20 |
+| RS | 431860 | SÃO JOSÉ DO OURO | MUNICIPAL | 215.526,24 |
+| RS | 431862 | SÃO JOSÉ DOS AUSENTES | MUNICIPAL | 32.721,53 |
+| RS | 431870 | SÃO LEOPOLDO | MUNICIPAL | 37.388.664,63 |
+| RS | 431880 | SÃO LOURENÇO DO SUL | MUNICIPAL | 2.502.720,00 |
+| RS | 431890 | SÃO LUIZ GONZAGA | MUNICIPAL | 1.031.895,00 |
+| RS | 431900 | SÃO MARCOS | MUNICIPAL | 2.055.248,81 |
+| RS | 431910 | SÃO MARTINHO | MUNICIPAL | 106.898,10 |
+| RS | 431920 | SÃO NICOLAU | MUNICIPAL | 157.500,00 |
+| RS | 431935 | SÃO PEDRO DA SERRA | MUNICIPAL | 4.773,60 |
+| RS | 431940 | SÃO PEDRO DO SUL | MUNICIPAL | 497.160,00 |
+| RS | 431950 | SÃO SEBASTIÃO DO CAÍ | MUNICIPAL | 669.744,00 |
+| RS | 431960 | SÃO SEPÉ | MUNICIPAL | 497.160,00 |
+| RS | 431975 | SÃO VENDELINO | MUNICIPAL | 3.825,77 |
+| RS | 431980 | SÃO VICENTE DO SUL | MUNICIPAL | 98.118,00 |
+| RS | 431990 | SAPIRANGA | MUNICIPAL | 3.105.421,60 |
+| RS | 432000 | SAPUCAIA DO SUL | MUNICIPAL | 29.144.838,22 |
+| RS | 432010 | SARANDI | MUNICIPAL | 318.312,00 |
+| RS | 432020 | SEBERI | MUNICIPAL | 698.178,00 |
+| RS | 432023 | SEDE NOVA | MUNICIPAL | 94.056,30 |
+| RS | 432040 | SERAFINA CORRÊA | MUNICIPAL | 1.351.761,19 |
+| RS | 432045 | SÉRIO | MUNICIPAL | 180.000,00 |
+| RS | 432050 | SERTÃO | MUNICIPAL | 55.997,64 |
+| RS | 432060 | SEVERIANO DE ALMEIDA | MUNICIPAL | 43.146,00 |
+| RS | 432067 | SINIMBU | MUNICIPAL | 874.297,68 |
+| RS | 432080 | SOLEDADE | MUNICIPAL | 597.555,48 |
+| RS | 432090 | TAPEJARA | MUNICIPAL | 497.160,00 |
+| RS | 432100 | TAPERA | MUNICIPAL | 49.585,56 |
+| RS | 432110 | TAPES | MUNICIPAL | 157.500,00 |
+| RS | 432120 | TAQUARA | MUNICIPAL | 2.162.280,00 |
+| RS | 432130 | TAQUARI | MUNICIPAL | 2.448.140,78 |
+| RS | 432135 | TAVARES | MUNICIPAL | 157.500,00 |
+| RS | 432140 | TENENTE PORTELA | MUNICIPAL | 497.160,00 |
+| RS | 432143 | TERRA DE AREIA | MUNICIPAL | 157.500,00 |
+| RS | 432145 | TEUTÔNIA | MUNICIPAL | 6.458.660,42 |
+| RS | 432146 | TIO HUGO | MUNICIPAL | 23.521,50 |
+| RS | 432147 | TIRADENTES DO SUL | MUNICIPAL | 45.252,00 |
+| RS | 432150 | TORRES | MUNICIPAL | 1.043.160,00 |
+| RS | 432160 | TRAMANDAÍ | MUNICIPAL | 5.300.535,00 |
+| RS | 432163 | TRÊS ARROIOS | MUNICIPAL | 20.304,00 |
+| RS | 432166 | TRÊS CACHOEIRAS | MUNICIPAL | 157.500,00 |
+| RS | 432170 | TRÊS COROAS | MUNICIPAL | 339.660,00 |
+| RS | 432180 | TRÊS DE MAIO | MUNICIPAL | 497.160,00 |
+| RS | 432185 | TRÊS PALMEIRAS | MUNICIPAL | 31.536,00 |
+| RS | 432190 | TRÊS PASSOS | MUNICIPAL | 709.866,00 |
+| RS | 432195 | TRINDADE DO SUL | MUNICIPAL | 215.692,09 |
+| RS | 432200 | TRIUNFO | MUNICIPAL | 497.160,00 |
+| RS | 432215 | TUNAS | MUNICIPAL | 41.169,06 |
+| RS | 432218 | TUPANCI DO SUL | MUNICIPAL | 2.067,30 |
+| RS | 432220 | TUPANCIRETÃ | MUNICIPAL | 497.160,00 |
+| RS | 432230 | TUPARENDI | MUNICIPAL | 157.500,00 |
+| RS | 432235 | UNIÃO DA SERRA | MUNICIPAL | 3.472,59 |
+| RS | 432240 | URUGUAIANA | MUNICIPAL | 6.043.312,96 |
+| RS | 432250 | VACARIA | MUNICIPAL | 10.952.559,45 |
+| RS | 432253 | VALE DO SOL | MUNICIPAL | 97.113,60 |
+| RS | 432254 | VALE REAL | MUNICIPAL | 21.004,30 |
+| RS | 432255 | VANINI | MUNICIPAL | 2.784,60 |
+| RS | 432260 | VENÂNCIO AIRES | MUNICIPAL | 12.926.011,84 |
+| RS | 432270 | VERA CRUZ | MUNICIPAL | 807.330,96 |
+| RS | 432280 | VERANÓPOLIS | MUNICIPAL | 3.375.291,28 |
+| RS | 432285 | VESPASIANO CORREA | MUNICIPAL | 17.560,57 |
+| RS | 432300 | VIAMÃO | MUNICIPAL | 4.814.490,00 |
+| RS | 432310 | VICENTE DUTRA | MUNICIPAL | 37.044,00 |
+| RS | 432320 | VICTOR GRAEFF | MUNICIPAL | 4.056,30 |
+| RS | 432330 | VILA FLORES | MUNICIPAL | 19.835,88 |
+| RS | 432340 | VILA MARIA | MUNICIPAL | 35.363,88 |
+| RS | 432350 | VISTA ALEGRE | MUNICIPAL | 20.412,00 |
+| RS | 432360 | VISTA ALEGRE DO PRATA | MUNICIPAL | 973,11 |
+| RS | 432375 | VITÓRIA DAS MISSÕES | MUNICIPAL | 4.463,00 |
+| RS | 432377 | WESTFALIA | MUNICIPAL | 7.159,34 |
+| RS | 432380 | XANGRI-LÁ | MUNICIPAL | 157.500,00 |
+| SC | 420000 | SANTA CATARINA | TOTAL UF | 1.394.846.825,25 |
+| SC | 420000 | SANTA CATARINA | ESTADUAL | 422.816.686,32 |
+| SC | 420005 | ABDON BATISTA | MUNICIPAL | 35.685,37 |
+| SC | 420010 | ABELARDO LUZ | MUNICIPAL | 852.258,95 |
+| SC | 420020 | AGROLÂNDIA | MUNICIPAL | 274.363,67 |
+| SC | 420030 | AGRONÔMICA | MUNICIPAL | 84.130,10 |
+| SC | 420040 | ÁGUA DOCE | MUNICIPAL | 512.920,03 |
+| SC | 420050 | ÁGUAS DE CHAPECÓ | MUNICIPAL | 240.971,14 |
+| SC | 420055 | ÁGUAS FRIAS | MUNICIPAL | 43.602,56 |
+| SC | 420060 | ÁGUAS MORNAS | MUNICIPAL | 306.167,18 |
+| SC | 420070 | ALFREDO WAGNER | MUNICIPAL | 355.727,18 |
+| SC | 420075 | ALTO BELA VISTA | MUNICIPAL | 33.918,20 |
+| SC | 420080 | ANCHIETA | MUNICIPAL | 267.213,13 |
+| SC | 420090 | ANGELINA | MUNICIPAL | 13.290,86 |
+| SC | 420100 | ANITA GARIBALDI | MUNICIPAL | 334.837,55 |
 
-<table><tr></tr><tr><td><p>SC</p></td><td><p>420110</p></td><td><p>ANITÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>11.460,92</p></td></tr><tr><td><p>SC</p></td><td><p>420120</p></td><td><p>ANTÔNIO CARLOS</p></td><td><p>MUNICIPAL</p></td><td><p>145.047,69</p></td></tr><tr><td><p>SC</p></td><td><p>420125</p></td><td><p>APIÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>597.253,18</p></td></tr><tr><td><p>SC</p></td><td><p>420127</p></td><td><p>ARABUTÃ</p></td><td><p>MUNICIPAL</p></td><td><p>55.381,87</p></td></tr><tr><td><p>SC</p></td><td><p>420130</p></td><td><p>ARAQUARI</p></td><td><p>MUNICIPAL</p></td><td><p>566.342,04</p></td></tr><tr><td><p>SC</p></td><td><p>420140</p></td><td><p>ARARANGUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>5.189.695,15</p></td></tr><tr><td><p>SC</p></td><td><p>420150</p></td><td><p>ARMAZÉM</p></td><td><p>MUNICIPAL</p></td><td><p>240.286,01</p></td></tr><tr><td><p>SC</p></td><td><p>420160</p></td><td><p>ARROIO TRINTA</p></td><td><p>MUNICIPAL</p></td><td><p>19.001,99</p></td></tr><tr><td><p>SC</p></td><td><p>420165</p></td><td><p>ARVOREDO</p></td><td><p>MUNICIPAL</p></td><td><p>33.114,73</p></td></tr><tr><td><p>SC</p></td><td><p>420170</p></td><td><p>ASCURRA</p></td><td><p>MUNICIPAL</p></td><td><p>252.726,16</p></td></tr><tr><td><p>SC</p></td><td><p>420180</p></td><td><p>ATALANTA</p></td><td><p>MUNICIPAL</p></td><td><p>22.278,81</p></td></tr><tr><td><p>SC</p></td><td><p>420190</p></td><td><p>AURORA</p></td><td><p>MUNICIPAL</p></td><td><p>103.343,65</p></td></tr><tr><td><p>SC</p></td><td><p>420195</p></td><td><p>BALNEÁRIO ARROIO DO SILVA</p></td><td><p>MUNICIPAL</p></td><td><p>151.092,49</p></td></tr><tr><td><p>SC</p></td><td><p>420200</p></td><td><p>BALNEÁRIO CAMBORIÚ</p></td><td><p>MUNICIPAL</p></td><td><p>16.970.558,95</p></td></tr><tr><td><p>SC</p></td><td><p>420205</p></td><td><p>BALNEÁRIO BARRA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>106.905,41</p></td></tr><tr><td><p>SC</p></td><td><p>420207</p></td><td><p>BALNEÁRIO GAIVOTA</p></td><td><p>MUNICIPAL</p></td><td><p>113.542,32</p></td></tr><tr><td><p>SC</p></td><td><p>420208</p></td><td><p>BANDEIRANTE</p></td><td><p>MUNICIPAL</p></td><td><p>70.111,75</p></td></tr><tr><td><p>SC</p></td><td><p>420209</p></td><td><p>BARRA BONITA</p></td><td><p>MUNICIPAL</p></td><td><p>25.382,67</p></td></tr><tr><td><p>SC</p></td><td><p>420210</p></td><td><p>BARRA VELHA</p></td><td><p>MUNICIPAL</p></td><td><p>535.103,22</p></td></tr><tr><td><p>SC</p></td><td><p>420213</p></td><td><p>BELA VISTA DO TOLDO</p></td><td><p>MUNICIPAL</p></td><td><p>45.531,75</p></td></tr><tr><td><p>SC</p></td><td><p>420215</p></td><td><p>BELMONTE</p></td><td><p>MUNICIPAL</p></td><td><p>57.613,00</p></td></tr><tr><td><p>SC</p></td><td><p>420220</p></td><td><p>BENEDITO NOVO</p></td><td><p>MUNICIPAL</p></td><td><p>310.124,69</p></td></tr><tr><td><p>SC</p></td><td><p>420230</p></td><td><p>BIGUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>21.540.705,96</p></td></tr><tr><td><p>SC</p></td><td><p>420240</p></td><td><p>BLUMENAU</p></td><td><p>MUNICIPAL</p></td><td><p>121.673.308,64</p></td></tr><tr><td><p>SC</p></td><td><p>420243</p></td><td><p>BOCAINA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>363.268,19</p></td></tr><tr><td><p>SC</p></td><td><p>420245</p></td><td><p>BOMBINHAS</p></td><td><p>MUNICIPAL</p></td><td><p>542.000,82</p></td></tr><tr><td><p>SC</p></td><td><p>420250</p></td><td><p>BOM JARDIM DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>35.105,86</p></td></tr><tr><td><p>SC</p></td><td><p>420253</p></td><td><p>BOM JESUS</p></td><td><p>MUNICIPAL</p></td><td><p>14.562,94</p></td></tr><tr><td><p>SC</p></td><td><p>420257</p></td><td><p>BOM JESUS DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>104.688,50</p></td></tr><tr><td><p>SC</p></td><td><p>420260</p></td><td><p>BOM RETIRO</p></td><td><p>MUNICIPAL</p></td><td><p>606.962,47</p></td></tr><tr><td><p>SC</p></td><td><p>420270</p></td><td><p>BOTUVERÁ</p></td><td><p>MUNICIPAL</p></td><td><p>63.011,30</p></td></tr><tr><td><p>SC</p></td><td><p>420280</p></td><td><p>BRAÇO DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.245.050,43</p></td></tr><tr><td><p>SC</p></td><td><p>420285</p></td><td><p>BRAÇO DO TROMBUDO</p></td><td><p>MUNICIPAL</p></td><td><p>69.688,64</p></td></tr><tr><td><p>SC</p></td><td><p>420287</p></td><td><p>BRUNÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>31.142,31</p></td></tr><tr><td><p>SC</p></td><td><p>420290</p></td><td><p>BRUSQUE</p></td><td><p>MUNICIPAL</p></td><td><p>18.836.122,09</p></td></tr><tr><td><p>SC</p></td><td><p>420300</p></td><td><p>CAÇADOR</p></td><td><p>MUNICIPAL</p></td><td><p>2.963.375,80</p></td></tr><tr><td><p>SC</p></td><td><p>420310</p></td><td><p>CAIBI</p></td><td><p>MUNICIPAL</p></td><td><p>273.193,59</p></td></tr><tr><td><p>SC</p></td><td><p>420315</p></td><td><p>CALMON</p></td><td><p>MUNICIPAL</p></td><td><p>87.810,53</p></td></tr><tr><td><p>SC</p></td><td><p>420320</p></td><td><p>CAMBORIÚ</p></td><td><p>MUNICIPAL</p></td><td><p>2.794.024,64</p></td></tr><tr><td><p>SC</p></td><td><p>420325</p></td><td><p>CAPÃO ALTO</p></td><td><p>MUNICIPAL</p></td><td><p>13.636,21</p></td></tr><tr><td><p>SC</p></td><td><p>420330</p></td><td><p>CAMPO ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>143.033,97</p></td></tr><tr><td><p>SC</p></td><td><p>420340</p></td><td><p>CAMPO BELO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>462.547,27</p></td></tr><tr><td><p>SC</p></td><td><p>420350</p></td><td><p>CAMPO ERÊ</p></td><td><p>MUNICIPAL</p></td><td><p>660.704,12</p></td></tr><tr><td><p>SC</p></td><td><p>420360</p></td><td><p>CAMPOS NOVOS</p></td><td><p>MUNICIPAL</p></td><td><p>1.364.817,55</p></td></tr><tr><td><p>SC</p></td><td><p>420370</p></td><td><p>CANELINHA</p></td><td><p>MUNICIPAL</p></td><td><p>453.540,95</p></td></tr><tr><td><p>SC</p></td><td><p>420380</p></td><td><p>CANOINHAS</p></td><td><p>MUNICIPAL</p></td><td><p>10.869.864,20</p></td></tr><tr><td><p>SC</p></td><td><p>420390</p></td><td><p>CAPINZAL</p></td><td><p>MUNICIPAL</p></td><td><p>638.434,75</p></td></tr><tr><td><p>SC</p></td><td><p>420395</p></td><td><p>CAPIVARI DE BAIXO</p></td><td><p>MUNICIPAL</p></td><td><p>1.509.778,93</p></td></tr><tr><td><p>SC</p></td><td><p>420400</p></td><td><p>CATANDUVAS</p></td><td><p>MUNICIPAL</p></td><td><p>388.437,28</p></td></tr><tr><td><p>SC</p></td><td><p>420410</p></td><td><p>CAXAMBU DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>56.218,25</p></td></tr><tr><td><p>SC</p></td><td><p>420415</p></td><td><p>CELSO RAMOS</p></td><td><p>MUNICIPAL</p></td><td><p>18.342,44</p></td></tr><tr><td><p>SC</p></td><td><p>420417</p></td><td><p>CERRO NEGRO</p></td><td><p>MUNICIPAL</p></td><td><p>22.732,70</p></td></tr><tr><td><p>SC</p></td><td><p>420419</p></td><td><p>CHAPADÃO DO LAGEADO</p></td><td><p>MUNICIPAL</p></td><td><p>20.322,64</p></td></tr><tr><td><p>SC</p></td><td><p>420420</p></td><td><p>CHAPECÓ</p></td><td><p>MUNICIPAL</p></td><td><p>81.441.143,68</p></td></tr><tr><td><p>SC</p></td><td><p>420425</p></td><td><p>COCAL DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>1.069.435,53</p></td></tr><tr><td><p>SC</p></td><td><p>420430</p></td><td><p>CONCÓRDIA</p></td><td><p>MUNICIPAL</p></td><td><p>25.149.012,09</p></td></tr><tr><td><p>SC</p></td><td><p>420435</p></td><td><p>CORDILHEIRA ALTA</p></td><td><p>MUNICIPAL</p></td><td><p>51.464,50</p></td></tr><tr><td><p>SC</p></td><td><p>420440</p></td><td><p>CORONEL FREITAS</p></td><td><p>MUNICIPAL</p></td><td><p>156.423,33</p></td></tr><tr><td><p>SC</p></td><td><p>420445</p></td><td><p>CORONEL MARTINS</p></td><td><p>MUNICIPAL</p></td><td><p>17.153,88</p></td></tr><tr><td><p>SC</p></td><td><p>420450</p></td><td><p>CORUPÁ</p></td><td><p>MUNICIPAL</p></td><td><p>274.543,54</p></td></tr><tr><td><p>SC</p></td><td><p>420455</p></td><td><p>CORREIA PINTO</p></td><td><p>MUNICIPAL</p></td><td><p>1.117.045,21</p></td></tr><tr><td><p>SC</p></td><td><p>420460</p></td><td><p>CRICIÚMA</p></td><td><p>MUNICIPAL</p></td><td><p>90.013.365,54</p></td></tr><tr><td><p>SC</p></td><td><p>420470</p></td><td><p>CUNHA PORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>399.949,31</p></td></tr><tr><td><p>SC</p></td><td><p>420475</p></td><td><p>CUNHATAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>81.177,92</p></td></tr><tr><td><p>SC</p></td><td><p>420480</p></td><td><p>CURITIBANOS</p></td><td><p>MUNICIPAL</p></td><td><p>2.232.407,61</p></td></tr><tr><td><p>SC</p></td><td><p>420490</p></td><td><p>DESCANSO</p></td><td><p>MUNICIPAL</p></td><td><p>331.546,73</p></td></tr><tr><td><p>SC</p></td><td><p>420500</p></td><td><p>DIONÍSIO CERQUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.654.369,29</p></td></tr><tr><td><p>SC</p></td><td><p>420510</p></td><td><p>DONA EMMA</p></td><td><p>MUNICIPAL</p></td><td><p>67.780,47</p></td></tr><tr><td><p>SC</p></td><td><p>420515</p></td><td><p>DOUTOR PEDRINHO</p></td><td><p>MUNICIPAL</p></td><td><p>45.671,30</p></td></tr><tr><td><p>SC</p></td><td><p>420517</p></td><td><p>ENTRE RIOS</p></td><td><p>MUNICIPAL</p></td><td><p>101.738,18</p></td></tr><tr><td><p>SC</p></td><td><p>420519</p></td><td><p>ERMO</p></td><td><p>MUNICIPAL</p></td><td><p>11.655,85</p></td></tr><tr><td><p>SC</p></td><td><p>420520</p></td><td><p>ERVAL VELHO</p></td><td><p>MUNICIPAL</p></td><td><p>14.390,04</p></td></tr><tr><td><p>SC</p></td><td><p>420530</p></td><td><p>FAXINAL DOS GUEDES</p></td><td><p>MUNICIPAL</p></td><td><p>378.069,71</p></td></tr><tr><td><p>SC</p></td><td><p>420535</p></td><td><p>FLOR DO SERTÃO</p></td><td><p>MUNICIPAL</p></td><td><p>12.385,59</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>42.827.698,38</p></td></tr><tr><td><p>SC</p></td><td><p>420543</p></td><td><p>FORMOSA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>35.332,76</p></td></tr><tr><td><p>SC</p></td><td><p>420545</p></td><td><p>FORQUILHINHA</p></td><td><p>MUNICIPAL</p></td><td><p>982.417,10</p></td></tr><tr><td><p>SC</p></td><td><p>420550</p></td><td><p>FRAIBURGO</p></td><td><p>MUNICIPAL</p></td><td><p>1.907.104,62</p></td></tr><tr><td><p>SC</p></td><td><p>420555</p></td><td><p>FREI ROGÉRIO</p></td><td><p>MUNICIPAL</p></td><td><p>33.309,25</p></td></tr><tr><td><p>SC</p></td><td><p>420560</p></td><td><p>GALVÃO</p></td><td><p>MUNICIPAL</p></td><td><p>170.111,48</p></td></tr><tr><td><p>SC</p></td><td><p>420570</p></td><td><p>GAROPABA</p></td><td><p>MUNICIPAL</p></td><td><p>1.313.005,86</p></td></tr><tr><td><p>SC</p></td><td><p>420580</p></td><td><p>GARUVA</p></td><td><p>MUNICIPAL</p></td><td><p>312.255,65</p></td></tr><tr><td><p>SC</p></td><td><p>420590</p></td><td><p>GASPAR</p></td><td><p>MUNICIPAL</p></td><td><p>6.233.652,14</p></td></tr><tr><td><p>SC</p></td><td><p>420600</p></td><td><p>GOVERNADOR CELSO RAMOS</p></td><td><p>MUNICIPAL</p></td><td><p>260.946,52</p></td></tr><tr><td><p>SC</p></td><td><p>420610</p></td><td><p>GRÃO PARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>230.399,51</p></td></tr><tr><td><p>SC</p></td><td><p>420620</p></td><td><p>GRAVATAL</p></td><td><p>MUNICIPAL</p></td><td><p>345.750,71</p></td></tr><tr><td><p>SC</p></td><td><p>420630</p></td><td><p>GUABIRUBA</p></td><td><p>MUNICIPAL</p></td><td><p>384.354,21</p></td></tr><tr><td><p>SC</p></td><td><p>420640</p></td><td><p>GUARACIABA</p></td><td><p>MUNICIPAL</p></td><td><p>375.165,36</p></td></tr><tr><td><p>SC</p></td><td><p>420650</p></td><td><p>GUARAMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>2.255.261,40</p></td></tr><tr><td><p>SC</p></td><td><p>420660</p></td><td><p>GUARUJÁ DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>305.109,24</p></td></tr><tr><td><p>SC</p></td><td><p>420665</p></td><td><p>GUATAMBÚ</p></td><td><p>MUNICIPAL</p></td><td><p>88.523,72</p></td></tr><tr><td><p>SC</p></td><td><p>420670</p></td><td><p>HERVAL D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>2.597.756,84</p></td></tr><tr><td><p>SC</p></td><td><p>420675</p></td><td><p>IBIAM</p></td><td><p>MUNICIPAL</p></td><td><p>21.064,24</p></td></tr><tr><td><p>SC</p></td><td><p>420680</p></td><td><p>IBICARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>14.223,90</p></td></tr><tr><td><p>SC</p></td><td><p>420690</p></td><td><p>IBIRAMA</p></td><td><p>MUNICIPAL</p></td><td><p>1.304.028,90</p></td></tr><tr><td><p>SC</p></td><td><p>420700</p></td><td><p>IÇARA</p></td><td><p>MUNICIPAL</p></td><td><p>1.987.116,07</p></td></tr><tr><td><p>SC</p></td><td><p>420710</p></td><td><p>ILHOTA</p></td><td><p>MUNICIPAL</p></td><td><p>231.522,58</p></td></tr><tr><td><p>SC</p></td><td><p>420720</p></td><td><p>IMARUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>386.978,72</p></td></tr><tr><td><p>SC</p></td><td><p>420730</p></td><td><p>IMBITUBA</p></td><td><p>MUNICIPAL</p></td><td><p>2.797.369,29</p></td></tr><tr><td><p>SC</p></td><td><p>420740</p></td><td><p>IMBUIA</p></td><td><p>MUNICIPAL</p></td><td><p>61.360,84</p></td></tr><tr><td><p>SC</p></td><td><p>420750</p></td><td><p>INDAIAL</p></td><td><p>MUNICIPAL</p></td><td><p>5.989.278,63</p></td></tr><tr><td><p>SC</p></td><td><p>420757</p></td><td><p>IOMERÊ</p></td><td><p>MUNICIPAL</p></td><td><p>293.542,59</p></td></tr><tr><td><p>SC</p></td><td><p>420760</p></td><td><p>IPIRA</p></td><td><p>MUNICIPAL</p></td><td><p>52.942,15</p></td></tr><tr><td><p>SC</p></td><td><p>420765</p></td><td><p>IPORÃ DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>260.616,20</p></td></tr><tr><td><p>SC</p></td><td><p>420768</p></td><td><p>IPUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>207.739,10</p></td></tr><tr><td><p>SC</p></td><td><p>420770</p></td><td><p>IPUMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>103.242,37</p></td></tr><tr><td><p>SC</p></td><td><p>420775</p></td><td><p>IRACEMINHA</p></td><td><p>MUNICIPAL</p></td><td><p>129.069,99</p></td></tr><tr><td><p>SC</p></td><td><p>420780</p></td><td><p>IRANI</p></td><td><p>MUNICIPAL</p></td><td><p>409.379,88</p></td></tr><tr><td><p>SC</p></td><td><p>420785</p></td><td><p>IRATI</p></td><td><p>MUNICIPAL</p></td><td><p>123.092,49</p></td></tr><tr><td><p>SC</p></td><td><p>420790</p></td><td><p>IRINEÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>614.672,27</p></td></tr><tr><td><p>SC</p></td><td><p>420800</p></td><td><p>ITÁ</p></td><td><p>MUNICIPAL</p></td><td><p>146.840,89</p></td></tr><tr><td><p>SC</p></td><td><p>420810</p></td><td><p>ITAIÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>967.536,34</p></td></tr><tr><td><p>SC</p></td><td><p>420820</p></td><td><p>ITAJAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>95.563.773,62</p></td></tr><tr><td><p>SC</p></td><td><p>420830</p></td><td><p>ITAPEMA</p></td><td><p>MUNICIPAL</p></td><td><p>1.715.860,24</p></td></tr><tr><td><p>SC</p></td><td><p>420840</p></td><td><p>ITAPIRANGA</p></td><td><p>MUNICIPAL</p></td><td><p>606.287,54</p></td></tr><tr><td><p>SC</p></td><td><p>420845</p></td><td><p>ITAPOÁ</p></td><td><p>MUNICIPAL</p></td><td><p>419.810,84</p></td></tr><tr><td><p>SC</p></td><td><p>420850</p></td><td><p>ITUPORANGA</p></td><td><p>MUNICIPAL</p></td><td><p>814.543,07</p></td></tr><tr><td><p>SC</p></td><td><p>420860</p></td><td><p>JABORÁ</p></td><td><p>MUNICIPAL</p></td><td><p>413.004,08</p></td></tr><tr><td><p>SC</p></td><td><p>420870</p></td><td><p>JACINTO MACHADO</p></td><td><p>MUNICIPAL</p></td><td><p>118.096,92</p></td></tr><tr><td><p>SC</p></td><td><p>420880</p></td><td><p>JAGUARUNA</p></td><td><p>MUNICIPAL</p></td><td><p>172.620,33</p></td></tr><tr><td><p>SC</p></td><td><p>420890</p></td><td><p>JARAGUÁ DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>57.073.837,28</p></td></tr><tr><td><p>SC</p></td><td><p>420895</p></td><td><p>JARDINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>12.065,76</p></td></tr><tr><td><p>SC</p></td><td><p>420900</p></td><td><p>JOAÇABA</p></td><td><p>MUNICIPAL</p></td><td><p>4.329.398,44</p></td></tr><tr><td><p>SC</p></td><td><p>420910</p></td><td><p>JOINVILLE</p></td><td><p>MUNICIPAL</p></td><td><p>89.622.927,15</p></td></tr><tr><td><p>SC</p></td><td><p>420915</p></td><td><p>JOSÉ BOITEUX</p></td><td><p>MUNICIPAL</p></td><td><p>179.840,53</p></td></tr><tr><td><p>SC</p></td><td><p>420917</p></td><td><p>JUPIÁ</p></td><td><p>MUNICIPAL</p></td><td><p>14.487,61</p></td></tr><tr><td><p>SC</p></td><td><p>420920</p></td><td><p>LACERDÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>22.157,85</p></td></tr><tr><td><p>SC</p></td><td><p>420930</p></td><td><p>LAGES</p></td><td><p>MUNICIPAL</p></td><td><p>47.122.652,75</p></td></tr><tr><td><p>SC</p></td><td><p>420940</p></td><td><p>LAGUNA</p></td><td><p>MUNICIPAL</p></td><td><p>7.180.755,98</p></td></tr><tr><td><p>SC</p></td><td><p>420945</p></td><td><p>LAJEADO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>11.461,31</p></td></tr><tr><td><p>SC</p></td><td><p>420950</p></td><td><p>LAURENTINO</p></td><td><p>MUNICIPAL</p></td><td><p>40.526,63</p></td></tr><tr><td><p>SC</p></td><td><p>420960</p></td><td><p>LAURO MULLER</p></td><td><p>MUNICIPAL</p></td><td><p>1.326.805,20</p></td></tr><tr><td><p>SC</p></td><td><p>420970</p></td><td><p>LEBON RÉGIS</p></td><td><p>MUNICIPAL</p></td><td><p>270.327,17</p></td></tr><tr><td><p>SC</p></td><td><p>420980</p></td><td><p>LEOBERTO LEAL</p></td><td><p>MUNICIPAL</p></td><td><p>34.169,46</p></td></tr><tr><td><p>SC</p></td><td><p>420985</p></td><td><p>LINDÓIA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>66.699,50</p></td></tr><tr><td><p>SC</p></td><td><p>420990</p></td><td><p>LONTRAS</p></td><td><p>MUNICIPAL</p></td><td><p>205.551,18</p></td></tr><tr><td><p>SC</p></td><td><p>421000</p></td><td><p>LUIZ ALVES</p></td><td><p>MUNICIPAL</p></td><td><p>1.278.057,25</p></td></tr><tr><td><p>SC</p></td><td><p>421003</p></td><td><p>LUZERNA</p></td><td><p>MUNICIPAL</p></td><td><p>20.166,22</p></td></tr><tr><td><p>SC</p></td><td><p>421005</p></td><td><p>MACIEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>21.639,09</p></td></tr><tr><td><p>SC</p></td><td><p>421010</p></td><td><p>MAFRA</p></td><td><p>MUNICIPAL</p></td><td><p>4.101.488,68</p></td></tr><tr><td><p>SC</p></td><td><p>421020</p></td><td><p>MAJOR GERCINO</p></td><td><p>MUNICIPAL</p></td><td><p>31.808,48</p></td></tr><tr><td><p>SC</p></td><td><p>421030</p></td><td><p>MAJOR VIEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>571.299,26</p></td></tr><tr><td><p>SC</p></td><td><p>421040</p></td><td><p>MARACAJÁ</p></td><td><p>MUNICIPAL</p></td><td><p>86.906,77</p></td></tr><tr><td><p>SC</p></td><td><p>421050</p></td><td><p>MARAVILHA</p></td><td><p>MUNICIPAL</p></td><td><p>1.852.354,73</p></td></tr><tr><td><p>SC</p></td><td><p>421055</p></td><td><p>MAREMA</p></td><td><p>MUNICIPAL</p></td><td><p>22.305,43</p></td></tr><tr><td><p>SC</p></td><td><p>421060</p></td><td><p>MASSARANDUBA</p></td><td><p>MUNICIPAL</p></td><td><p>1.331.469,10</p></td></tr><tr><td><p>SC</p></td><td><p>421070</p></td><td><p>MATOS COSTA</p></td><td><p>MUNICIPAL</p></td><td><p>188.716,79</p></td></tr><tr><td><p>SC</p></td><td><p>421080</p></td><td><p>MELEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>220.816,38</p></td></tr><tr><td><p>SC</p></td><td><p>421085</p></td><td><p>MIRIM DOCE</p></td><td><p>MUNICIPAL</p></td><td><p>15.717,97</p></td></tr><tr><td><p>SC</p></td><td><p>421090</p></td><td><p>MODELO</p></td><td><p>MUNICIPAL</p></td><td><p>353.868,91</p></td></tr><tr><td><p>SC</p></td><td><p>421100</p></td><td><p>MONDAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>707.176,72</p></td></tr><tr><td><p>SC</p></td><td><p>421105</p></td><td><p>MONTE CARLO</p></td><td><p>MUNICIPAL</p></td><td><p>228.146,06</p></td></tr><tr><td><p>SC</p></td><td><p>421110</p></td><td><p>MONTE CASTELO</p></td><td><p>MUNICIPAL</p></td><td><p>815.938,54</p></td></tr><tr><td><p>SC</p></td><td><p>421120</p></td><td><p>MORRO DA FUMAÇA</p></td><td><p>MUNICIPAL</p></td><td><p>932.457,01</p></td></tr><tr><td><p>SC</p></td><td><p>421125</p></td><td><p>MORRO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>43.090,61</p></td></tr><tr><td><p>SC</p></td><td><p>421130</p></td><td><p>NAVEGANTES</p></td><td><p>MUNICIPAL</p></td><td><p>3.632.814,00</p></td></tr><tr><td><p>SC</p></td><td><p>421140</p></td><td><p>NOVA ERECHIM</p></td><td><p>MUNICIPAL</p></td><td><p>90.916,84</p></td></tr><tr><td><p>SC</p></td><td><p>421145</p></td><td><p>NOVA ITABERABA</p></td><td><p>MUNICIPAL</p></td><td><p>81.212,60</p></td></tr><tr><td><p>SC</p></td><td><p>421150</p></td><td><p>NOVA TRENTO</p></td><td><p>MUNICIPAL</p></td><td><p>1.831.600,01</p></td></tr><tr><td><p>SC</p></td><td><p>421160</p></td><td><p>NOVA VENEZA</p></td><td><p>MUNICIPAL</p></td><td><p>306.438,94</p></td></tr><tr><td><p>SC</p></td><td><p>421165</p></td><td><p>NOVO HORIZONTE</p></td><td><p>MUNICIPAL</p></td><td><p>19.139,57</p></td></tr><tr><td><p>SC</p></td><td><p>421170</p></td><td><p>ORLEANS</p></td><td><p>MUNICIPAL</p></td><td><p>2.179.682,46</p></td></tr><tr><td><p>SC</p></td><td><p>421175</p></td><td><p>OTACÍLIO COSTA</p></td><td><p>MUNICIPAL</p></td><td><p>479.045,32</p></td></tr><tr><td><p>SC</p></td><td><p>421180</p></td><td><p>OURO</p></td><td><p>MUNICIPAL</p></td><td><p>79.443,11</p></td></tr><tr><td><p>SC</p></td><td><p>421185</p></td><td><p>OURO VERDE</p></td><td><p>MUNICIPAL</p></td><td><p>95.628,25</p></td></tr><tr><td><p>SC</p></td><td><p>421187</p></td><td><p>PAIAL</p></td><td><p>MUNICIPAL</p></td><td><p>32.873,34</p></td></tr><tr><td><p>SC</p></td><td><p>421189</p></td><td><p>PAINEL</p></td><td><p>MUNICIPAL</p></td><td><p>9.208,96</p></td></tr><tr><td><p>SC</p></td><td><p>421190</p></td><td><p>PALHOÇA</p></td><td><p>MUNICIPAL</p></td><td><p>5.426.285,39</p></td></tr><tr><td><p>SC</p></td><td><p>421200</p></td><td><p>PALMA SOLA</p></td><td><p>MUNICIPAL</p></td><td><p>322.244,09</p></td></tr><tr><td><p>SC</p></td><td><p>421205</p></td><td><p>PALMEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>9.708,47</p></td></tr><tr><td><p>SC</p></td><td><p>421210</p></td><td><p>PALMITOS</p></td><td><p>MUNICIPAL</p></td><td><p>1.081.686,73</p></td></tr><tr><td><p>SC</p></td><td><p>421220</p></td><td><p>PAPANDUVA</p></td><td><p>MUNICIPAL</p></td><td><p>880.058,88</p></td></tr><tr><td><p>SC</p></td><td><p>421223</p></td><td><p>PARAÍSO</p></td><td><p>MUNICIPAL</p></td><td><p>50.471,75</p></td></tr><tr><td><p>SC</p></td><td><p>421225</p></td><td><p>PASSO DE TORRES</p></td><td><p>MUNICIPAL</p></td><td><p>131.862,43</p></td></tr><tr><td><p>SC</p></td><td><p>421227</p></td><td><p>PASSOS MAIA</p></td><td><p>MUNICIPAL</p></td><td><p>70.174,42</p></td></tr><tr><td><p>SC</p></td><td><p>421230</p></td><td><p>PAULO LOPES</p></td><td><p>MUNICIPAL</p></td><td><p>313.966,49</p></td></tr><tr><td><p>SC</p></td><td><p>421240</p></td><td><p>PEDRAS GRANDES</p></td><td><p>MUNICIPAL</p></td><td><p>54.645,46</p></td></tr><tr><td><p>SC</p></td><td><p>421250</p></td><td><p>PENHA</p></td><td><p>MUNICIPAL</p></td><td><p>516.694,47</p></td></tr><tr><td><p>SC</p></td><td><p>421260</p></td><td><p>PERITIBA</p></td><td><p>MUNICIPAL</p></td><td><p>38.747,75</p></td></tr><tr><td><p>SC</p></td><td><p>421265</p></td><td><p>PESCARIA BRAVA</p></td><td><p>MUNICIPAL</p></td><td><p>141.002,52</p></td></tr><tr><td><p>SC</p></td><td><p>421270</p></td><td><p>PETROLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>60.563,27</p></td></tr><tr><td><p>SC</p></td><td><p>421280</p></td><td><p>BALNEÁRIO PIÇARRAS</p></td><td><p>MUNICIPAL</p></td><td><p>833.210,36</p></td></tr><tr><td><p>SC</p></td><td><p>421290</p></td><td><p>PINHALZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>523.054,68</p></td></tr><tr><td><p>SC</p></td><td><p>421300</p></td><td><p>PINHEIRO PRETO</p></td><td><p>MUNICIPAL</p></td><td><p>51.060,85</p></td></tr><tr><td><p>SC</p></td><td><p>421310</p></td><td><p>PIRATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>29.045,37</p></td></tr><tr><td><p>SC</p></td><td><p>421315</p></td><td><p>PLANALTO ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>43.833,20</p></td></tr><tr><td><p>SC</p></td><td><p>421320</p></td><td><p>POMERODE</p></td><td><p>MUNICIPAL</p></td><td><p>1.174.879,55</p></td></tr><tr><td><p>SC</p></td><td><p>421330</p></td><td><p>PONTE ALTA</p></td><td><p>MUNICIPAL</p></td><td><p>59.426,02</p></td></tr><tr><td><p>SC</p></td><td><p>421335</p></td><td><p>PONTE ALTA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>18.621,20</p></td></tr><tr><td><p>SC</p></td><td><p>421340</p></td><td><p>PONTE SERRADA</p></td><td><p>MUNICIPAL</p></td><td><p>609.898,55</p></td></tr><tr><td><p>SC</p></td><td><p>421350</p></td><td><p>PORTO BELO</p></td><td><p>MUNICIPAL</p></td><td><p>448.108,20</p></td></tr><tr><td><p>SC</p></td><td><p>421360</p></td><td><p>PORTO UNIÃO</p></td><td><p>MUNICIPAL</p></td><td><p>1.335.340,06</p></td></tr><tr><td><p>SC</p></td><td><p>421370</p></td><td><p>POUSO REDONDO</p></td><td><p>MUNICIPAL</p></td><td><p>253.897,45</p></td></tr><tr><td><p>SC</p></td><td><p>421380</p></td><td><p>PRAIA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>126.082,67</p></td></tr><tr><td><p>SC</p></td><td><p>421390</p></td><td><p>PRESIDENTE CASTELLO BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>14.759,67</p></td></tr><tr><td><p>SC</p></td><td><p>421400</p></td><td><p>PRESIDENTE GETÚLIO</p></td><td><p>MUNICIPAL</p></td><td><p>199.530,14</p></td></tr><tr><td><p>SC</p></td><td><p>421410</p></td><td><p>PRESIDENTE NEREU</p></td><td><p>MUNICIPAL</p></td><td><p>38.074,84</p></td></tr><tr><td><p>SC</p></td><td><p>421415</p></td><td><p>PRINCESA</p></td><td><p>MUNICIPAL</p></td><td><p>57.923,49</p></td></tr><tr><td><p>SC</p></td><td><p>421420</p></td><td><p>QUILOMBO</p></td><td><p>MUNICIPAL</p></td><td><p>2.698.640,14</p></td></tr><tr><td><p>SC</p></td><td><p>421430</p></td><td><p>RANCHO QUEIMADO</p></td><td><p>MUNICIPAL</p></td><td><p>286.750,45</p></td></tr><tr><td><p>SC</p></td><td><p>421440</p></td><td><p>RIO DAS ANTAS</p></td><td><p>MUNICIPAL</p></td><td><p>258.388,94</p></td></tr><tr><td><p>SC</p></td><td><p>421450</p></td><td><p>RIO DO CAMPO</p></td><td><p>MUNICIPAL</p></td><td><p>10.102,56</p></td></tr><tr><td><p>SC</p></td><td><p>421460</p></td><td><p>RIO DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>226.035,72</p></td></tr><tr><td><p>SC</p></td><td><p>421470</p></td><td><p>RIO DOS CEDROS</p></td><td><p>MUNICIPAL</p></td><td><p>231.569,40</p></td></tr><tr><td><p>SC</p></td><td><p>421480</p></td><td><p>RIO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>47.502.261,01</p></td></tr><tr><td><p>SC</p></td><td><p>421490</p></td><td><p>RIO FORTUNA</p></td><td><p>MUNICIPAL</p></td><td><p>165.363,83</p></td></tr><tr><td><p>SC</p></td><td><p>421500</p></td><td><p>RIO NEGRINHO</p></td><td><p>MUNICIPAL</p></td><td><p>6.602.908,30</p></td></tr><tr><td><p>SC</p></td><td><p>421505</p></td><td><p>RIO RUFINO</p></td><td><p>MUNICIPAL</p></td><td><p>13.527,97</p></td></tr><tr><td><p>SC</p></td><td><p>421507</p></td><td><p>RIQUEZA</p></td><td><p>MUNICIPAL</p></td><td><p>87.633,98</p></td></tr><tr><td><p>SC</p></td><td><p>421510</p></td><td><p>RODEIO</p></td><td><p>MUNICIPAL</p></td><td><p>212.307,77</p></td></tr><tr><td><p>SC</p></td><td><p>421520</p></td><td><p>ROMELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>234.503,29</p></td></tr><tr><td><p>SC</p></td><td><p>421530</p></td><td><p>SALETE</p></td><td><p>MUNICIPAL</p></td><td><p>12.505,17</p></td></tr><tr><td><p>SC</p></td><td><p>421535</p></td><td><p>SALTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>129.302,62</p></td></tr><tr><td><p>SC</p></td><td><p>421540</p></td><td><p>SALTO VELOSO</p></td><td><p>MUNICIPAL</p></td><td><p>27.380,42</p></td></tr><tr><td><p>SC</p></td><td><p>421545</p></td><td><p>SANGÃO</p></td><td><p>MUNICIPAL</p></td><td><p>185.856,78</p></td></tr><tr><td><p>SC</p></td><td><p>421550</p></td><td><p>SANTA CECÍLIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.185.337,76</p></td></tr><tr><td><p>SC</p></td><td><p>421555</p></td><td><p>SANTA HELENA</p></td><td><p>MUNICIPAL</p></td><td><p>266.102,13</p></td></tr><tr><td><p>SC</p></td><td><p>421560</p></td><td><p>SANTA ROSA DE LIMA</p></td><td><p>MUNICIPAL</p></td><td><p>16.073,97</p></td></tr><tr><td><p>SC</p></td><td><p>421565</p></td><td><p>SANTA ROSA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>263.377,07</p></td></tr><tr><td><p>SC</p></td><td><p>421567</p></td><td><p>SANTA TEREZINHA</p></td><td><p>MUNICIPAL</p></td><td><p>70.049,26</p></td></tr><tr><td><p>SC</p></td><td><p>421568</p></td><td><p>SANTA TEREZINHA DO PROGRESSO</p></td><td><p>MUNICIPAL</p></td><td><p>79.865,62</p></td></tr><tr><td><p>SC</p></td><td><p>421569</p></td><td><p>SANTIAGO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>9.470,60</p></td></tr><tr><td><p>SC</p></td><td><p>421570</p></td><td><p>SANTO AMARO DA IMPERATRIZ</p></td><td><p>MUNICIPAL</p></td><td><p>1.297.537,99</p></td></tr></table>
+| SC | 420110 | ANITÁPOLIS | MUNICIPAL | 11.460,92 |
+| --- | --- | --- | --- | --- |
+| SC | 420120 | ANTÔNIO CARLOS | MUNICIPAL | 145.047,69 |
+| SC | 420125 | APIÚNA | MUNICIPAL | 597.253,18 |
+| SC | 420127 | ARABUTÃ | MUNICIPAL | 55.381,87 |
+| SC | 420130 | ARAQUARI | MUNICIPAL | 566.342,04 |
+| SC | 420140 | ARARANGUÁ | MUNICIPAL | 5.189.695,15 |
+| SC | 420150 | ARMAZÉM | MUNICIPAL | 240.286,01 |
+| SC | 420160 | ARROIO TRINTA | MUNICIPAL | 19.001,99 |
+| SC | 420165 | ARVOREDO | MUNICIPAL | 33.114,73 |
+| SC | 420170 | ASCURRA | MUNICIPAL | 252.726,16 |
+| SC | 420180 | ATALANTA | MUNICIPAL | 22.278,81 |
+| SC | 420190 | AURORA | MUNICIPAL | 103.343,65 |
+| SC | 420195 | BALNEÁRIO ARROIO DO SILVA | MUNICIPAL | 151.092,49 |
+| SC | 420200 | BALNEÁRIO CAMBORIÚ | MUNICIPAL | 16.970.558,95 |
+| SC | 420205 | BALNEÁRIO BARRA DO SUL | MUNICIPAL | 106.905,41 |
+| SC | 420207 | BALNEÁRIO GAIVOTA | MUNICIPAL | 113.542,32 |
+| SC | 420208 | BANDEIRANTE | MUNICIPAL | 70.111,75 |
+| SC | 420209 | BARRA BONITA | MUNICIPAL | 25.382,67 |
+| SC | 420210 | BARRA VELHA | MUNICIPAL | 535.103,22 |
+| SC | 420213 | BELA VISTA DO TOLDO | MUNICIPAL | 45.531,75 |
+| SC | 420215 | BELMONTE | MUNICIPAL | 57.613,00 |
+| SC | 420220 | BENEDITO NOVO | MUNICIPAL | 310.124,69 |
+| SC | 420230 | BIGUAÇU | MUNICIPAL | 21.540.705,96 |
+| SC | 420240 | BLUMENAU | MUNICIPAL | 121.673.308,64 |
+| SC | 420243 | BOCAINA DO SUL | MUNICIPAL | 363.268,19 |
+| SC | 420245 | BOMBINHAS | MUNICIPAL | 542.000,82 |
+| SC | 420250 | BOM JARDIM DA SERRA | MUNICIPAL | 35.105,86 |
+| SC | 420253 | BOM JESUS | MUNICIPAL | 14.562,94 |
+| SC | 420257 | BOM JESUS DO OESTE | MUNICIPAL | 104.688,50 |
+| SC | 420260 | BOM RETIRO | MUNICIPAL | 606.962,47 |
+| SC | 420270 | BOTUVERÁ | MUNICIPAL | 63.011,30 |
+| SC | 420280 | BRAÇO DO NORTE | MUNICIPAL | 1.245.050,43 |
+| SC | 420285 | BRAÇO DO TROMBUDO | MUNICIPAL | 69.688,64 |
+| SC | 420287 | BRUNÓPOLIS | MUNICIPAL | 31.142,31 |
+| SC | 420290 | BRUSQUE | MUNICIPAL | 18.836.122,09 |
+| SC | 420300 | CAÇADOR | MUNICIPAL | 2.963.375,80 |
+| SC | 420310 | CAIBI | MUNICIPAL | 273.193,59 |
+| SC | 420315 | CALMON | MUNICIPAL | 87.810,53 |
+| SC | 420320 | CAMBORIÚ | MUNICIPAL | 2.794.024,64 |
+| SC | 420325 | CAPÃO ALTO | MUNICIPAL | 13.636,21 |
+| SC | 420330 | CAMPO ALEGRE | MUNICIPAL | 143.033,97 |
+| SC | 420340 | CAMPO BELO DO SUL | MUNICIPAL | 462.547,27 |
+| SC | 420350 | CAMPO ERÊ | MUNICIPAL | 660.704,12 |
+| SC | 420360 | CAMPOS NOVOS | MUNICIPAL | 1.364.817,55 |
+| SC | 420370 | CANELINHA | MUNICIPAL | 453.540,95 |
+| SC | 420380 | CANOINHAS | MUNICIPAL | 10.869.864,20 |
+| SC | 420390 | CAPINZAL | MUNICIPAL | 638.434,75 |
+| SC | 420395 | CAPIVARI DE BAIXO | MUNICIPAL | 1.509.778,93 |
+| SC | 420400 | CATANDUVAS | MUNICIPAL | 388.437,28 |
+| SC | 420410 | CAXAMBU DO SUL | MUNICIPAL | 56.218,25 |
+| SC | 420415 | CELSO RAMOS | MUNICIPAL | 18.342,44 |
+| SC | 420417 | CERRO NEGRO | MUNICIPAL | 22.732,70 |
+| SC | 420419 | CHAPADÃO DO LAGEADO | MUNICIPAL | 20.322,64 |
+| SC | 420420 | CHAPECÓ | MUNICIPAL | 81.441.143,68 |
+| SC | 420425 | COCAL DO SUL | MUNICIPAL | 1.069.435,53 |
+| SC | 420430 | CONCÓRDIA | MUNICIPAL | 25.149.012,09 |
+| SC | 420435 | CORDILHEIRA ALTA | MUNICIPAL | 51.464,50 |
+| SC | 420440 | CORONEL FREITAS | MUNICIPAL | 156.423,33 |
+| SC | 420445 | CORONEL MARTINS | MUNICIPAL | 17.153,88 |
+| SC | 420450 | CORUPÁ | MUNICIPAL | 274.543,54 |
+| SC | 420455 | CORREIA PINTO | MUNICIPAL | 1.117.045,21 |
+| SC | 420460 | CRICIÚMA | MUNICIPAL | 90.013.365,54 |
+| SC | 420470 | CUNHA PORÃ | MUNICIPAL | 399.949,31 |
+| SC | 420475 | CUNHATAÍ | MUNICIPAL | 81.177,92 |
+| SC | 420480 | CURITIBANOS | MUNICIPAL | 2.232.407,61 |
+| SC | 420490 | DESCANSO | MUNICIPAL | 331.546,73 |
+| SC | 420500 | DIONÍSIO CERQUEIRA | MUNICIPAL | 1.654.369,29 |
+| SC | 420510 | DONA EMMA | MUNICIPAL | 67.780,47 |
+| SC | 420515 | DOUTOR PEDRINHO | MUNICIPAL | 45.671,30 |
+| SC | 420517 | ENTRE RIOS | MUNICIPAL | 101.738,18 |
+| SC | 420519 | ERMO | MUNICIPAL | 11.655,85 |
+| SC | 420520 | ERVAL VELHO | MUNICIPAL | 14.390,04 |
+| SC | 420530 | FAXINAL DOS GUEDES | MUNICIPAL | 378.069,71 |
+| SC | 420535 | FLOR DO SERTÃO | MUNICIPAL | 12.385,59 |
+| SC | 420540 | FLORIANÓPOLIS | MUNICIPAL | 42.827.698,38 |
+| SC | 420543 | FORMOSA DO SUL | MUNICIPAL | 35.332,76 |
+| SC | 420545 | FORQUILHINHA | MUNICIPAL | 982.417,10 |
+| SC | 420550 | FRAIBURGO | MUNICIPAL | 1.907.104,62 |
+| SC | 420555 | FREI ROGÉRIO | MUNICIPAL | 33.309,25 |
+| SC | 420560 | GALVÃO | MUNICIPAL | 170.111,48 |
+| SC | 420570 | GAROPABA | MUNICIPAL | 1.313.005,86 |
+| SC | 420580 | GARUVA | MUNICIPAL | 312.255,65 |
+| SC | 420590 | GASPAR | MUNICIPAL | 6.233.652,14 |
+| SC | 420600 | GOVERNADOR CELSO RAMOS | MUNICIPAL | 260.946,52 |
+| SC | 420610 | GRÃO PARÁ | MUNICIPAL | 230.399,51 |
+| SC | 420620 | GRAVATAL | MUNICIPAL | 345.750,71 |
+| SC | 420630 | GUABIRUBA | MUNICIPAL | 384.354,21 |
+| SC | 420640 | GUARACIABA | MUNICIPAL | 375.165,36 |
+| SC | 420650 | GUARAMIRIM | MUNICIPAL | 2.255.261,40 |
+| SC | 420660 | GUARUJÁ DO SUL | MUNICIPAL | 305.109,24 |
+| SC | 420665 | GUATAMBÚ | MUNICIPAL | 88.523,72 |
+| SC | 420670 | HERVAL D'OESTE | MUNICIPAL | 2.597.756,84 |
+| SC | 420675 | IBIAM | MUNICIPAL | 21.064,24 |
+| SC | 420680 | IBICARÉ | MUNICIPAL | 14.223,90 |
+| SC | 420690 | IBIRAMA | MUNICIPAL | 1.304.028,90 |
+| SC | 420700 | IÇARA | MUNICIPAL | 1.987.116,07 |
+| SC | 420710 | ILHOTA | MUNICIPAL | 231.522,58 |
+| SC | 420720 | IMARUÍ | MUNICIPAL | 386.978,72 |
+| SC | 420730 | IMBITUBA | MUNICIPAL | 2.797.369,29 |
+| SC | 420740 | IMBUIA | MUNICIPAL | 61.360,84 |
+| SC | 420750 | INDAIAL | MUNICIPAL | 5.989.278,63 |
+| SC | 420757 | IOMERÊ | MUNICIPAL | 293.542,59 |
+| SC | 420760 | IPIRA | MUNICIPAL | 52.942,15 |
+| SC | 420765 | IPORÃ DO OESTE | MUNICIPAL | 260.616,20 |
+| SC | 420768 | IPUAÇU | MUNICIPAL | 207.739,10 |
+| SC | 420770 | IPUMIRIM | MUNICIPAL | 103.242,37 |
+| SC | 420775 | IRACEMINHA | MUNICIPAL | 129.069,99 |
+| SC | 420780 | IRANI | MUNICIPAL | 409.379,88 |
+| SC | 420785 | IRATI | MUNICIPAL | 123.092,49 |
+| SC | 420790 | IRINEÓPOLIS | MUNICIPAL | 614.672,27 |
+| SC | 420800 | ITÁ | MUNICIPAL | 146.840,89 |
+| SC | 420810 | ITAIÓPOLIS | MUNICIPAL | 967.536,34 |
+| SC | 420820 | ITAJAÍ | MUNICIPAL | 95.563.773,62 |
+| SC | 420830 | ITAPEMA | MUNICIPAL | 1.715.860,24 |
+| SC | 420840 | ITAPIRANGA | MUNICIPAL | 606.287,54 |
+| SC | 420845 | ITAPOÁ | MUNICIPAL | 419.810,84 |
+| SC | 420850 | ITUPORANGA | MUNICIPAL | 814.543,07 |
+| SC | 420860 | JABORÁ | MUNICIPAL | 413.004,08 |
+| SC | 420870 | JACINTO MACHADO | MUNICIPAL | 118.096,92 |
+| SC | 420880 | JAGUARUNA | MUNICIPAL | 172.620,33 |
+| SC | 420890 | JARAGUÁ DO SUL | MUNICIPAL | 57.073.837,28 |
+| SC | 420895 | JARDINÓPOLIS | MUNICIPAL | 12.065,76 |
+| SC | 420900 | JOAÇABA | MUNICIPAL | 4.329.398,44 |
+| SC | 420910 | JOINVILLE | MUNICIPAL | 89.622.927,15 |
+| SC | 420915 | JOSÉ BOITEUX | MUNICIPAL | 179.840,53 |
+| SC | 420917 | JUPIÁ | MUNICIPAL | 14.487,61 |
+| SC | 420920 | LACERDÓPOLIS | MUNICIPAL | 22.157,85 |
+| SC | 420930 | LAGES | MUNICIPAL | 47.122.652,75 |
+| SC | 420940 | LAGUNA | MUNICIPAL | 7.180.755,98 |
+| SC | 420945 | LAJEADO GRANDE | MUNICIPAL | 11.461,31 |
+| SC | 420950 | LAURENTINO | MUNICIPAL | 40.526,63 |
+| SC | 420960 | LAURO MULLER | MUNICIPAL | 1.326.805,20 |
+| SC | 420970 | LEBON RÉGIS | MUNICIPAL | 270.327,17 |
+| SC | 420980 | LEOBERTO LEAL | MUNICIPAL | 34.169,46 |
+| SC | 420985 | LINDÓIA DO SUL | MUNICIPAL | 66.699,50 |
+| SC | 420990 | LONTRAS | MUNICIPAL | 205.551,18 |
+| SC | 421000 | LUIZ ALVES | MUNICIPAL | 1.278.057,25 |
+| SC | 421003 | LUZERNA | MUNICIPAL | 20.166,22 |
+| SC | 421005 | MACIEIRA | MUNICIPAL | 21.639,09 |
+| SC | 421010 | MAFRA | MUNICIPAL | 4.101.488,68 |
+| SC | 421020 | MAJOR GERCINO | MUNICIPAL | 31.808,48 |
+| SC | 421030 | MAJOR VIEIRA | MUNICIPAL | 571.299,26 |
+| SC | 421040 | MARACAJÁ | MUNICIPAL | 86.906,77 |
+| SC | 421050 | MARAVILHA | MUNICIPAL | 1.852.354,73 |
+| SC | 421055 | MAREMA | MUNICIPAL | 22.305,43 |
+| SC | 421060 | MASSARANDUBA | MUNICIPAL | 1.331.469,10 |
+| SC | 421070 | MATOS COSTA | MUNICIPAL | 188.716,79 |
+| SC | 421080 | MELEIRO | MUNICIPAL | 220.816,38 |
+| SC | 421085 | MIRIM DOCE | MUNICIPAL | 15.717,97 |
+| SC | 421090 | MODELO | MUNICIPAL | 353.868,91 |
+| SC | 421100 | MONDAÍ | MUNICIPAL | 707.176,72 |
+| SC | 421105 | MONTE CARLO | MUNICIPAL | 228.146,06 |
+| SC | 421110 | MONTE CASTELO | MUNICIPAL | 815.938,54 |
+| SC | 421120 | MORRO DA FUMAÇA | MUNICIPAL | 932.457,01 |
+| SC | 421125 | MORRO GRANDE | MUNICIPAL | 43.090,61 |
+| SC | 421130 | NAVEGANTES | MUNICIPAL | 3.632.814,00 |
+| SC | 421140 | NOVA ERECHIM | MUNICIPAL | 90.916,84 |
+| SC | 421145 | NOVA ITABERABA | MUNICIPAL | 81.212,60 |
+| SC | 421150 | NOVA TRENTO | MUNICIPAL | 1.831.600,01 |
+| SC | 421160 | NOVA VENEZA | MUNICIPAL | 306.438,94 |
+| SC | 421165 | NOVO HORIZONTE | MUNICIPAL | 19.139,57 |
+| SC | 421170 | ORLEANS | MUNICIPAL | 2.179.682,46 |
+| SC | 421175 | OTACÍLIO COSTA | MUNICIPAL | 479.045,32 |
+| SC | 421180 | OURO | MUNICIPAL | 79.443,11 |
+| SC | 421185 | OURO VERDE | MUNICIPAL | 95.628,25 |
+| SC | 421187 | PAIAL | MUNICIPAL | 32.873,34 |
+| SC | 421189 | PAINEL | MUNICIPAL | 9.208,96 |
+| SC | 421190 | PALHOÇA | MUNICIPAL | 5.426.285,39 |
+| SC | 421200 | PALMA SOLA | MUNICIPAL | 322.244,09 |
+| SC | 421205 | PALMEIRA | MUNICIPAL | 9.708,47 |
+| SC | 421210 | PALMITOS | MUNICIPAL | 1.081.686,73 |
+| SC | 421220 | PAPANDUVA | MUNICIPAL | 880.058,88 |
+| SC | 421223 | PARAÍSO | MUNICIPAL | 50.471,75 |
+| SC | 421225 | PASSO DE TORRES | MUNICIPAL | 131.862,43 |
+| SC | 421227 | PASSOS MAIA | MUNICIPAL | 70.174,42 |
+| SC | 421230 | PAULO LOPES | MUNICIPAL | 313.966,49 |
+| SC | 421240 | PEDRAS GRANDES | MUNICIPAL | 54.645,46 |
+| SC | 421250 | PENHA | MUNICIPAL | 516.694,47 |
+| SC | 421260 | PERITIBA | MUNICIPAL | 38.747,75 |
+| SC | 421265 | PESCARIA BRAVA | MUNICIPAL | 141.002,52 |
+| SC | 421270 | PETROLÂNDIA | MUNICIPAL | 60.563,27 |
+| SC | 421280 | BALNEÁRIO PIÇARRAS | MUNICIPAL | 833.210,36 |
+| SC | 421290 | PINHALZINHO | MUNICIPAL | 523.054,68 |
+| SC | 421300 | PINHEIRO PRETO | MUNICIPAL | 51.060,85 |
+| SC | 421310 | PIRATUBA | MUNICIPAL | 29.045,37 |
+| SC | 421315 | PLANALTO ALEGRE | MUNICIPAL | 43.833,20 |
+| SC | 421320 | POMERODE | MUNICIPAL | 1.174.879,55 |
+| SC | 421330 | PONTE ALTA | MUNICIPAL | 59.426,02 |
+| SC | 421335 | PONTE ALTA DO NORTE | MUNICIPAL | 18.621,20 |
+| SC | 421340 | PONTE SERRADA | MUNICIPAL | 609.898,55 |
+| SC | 421350 | PORTO BELO | MUNICIPAL | 448.108,20 |
+| SC | 421360 | PORTO UNIÃO | MUNICIPAL | 1.335.340,06 |
+| SC | 421370 | POUSO REDONDO | MUNICIPAL | 253.897,45 |
+| SC | 421380 | PRAIA GRANDE | MUNICIPAL | 126.082,67 |
+| SC | 421390 | PRESIDENTE CASTELLO BRANCO | MUNICIPAL | 14.759,67 |
+| SC | 421400 | PRESIDENTE GETÚLIO | MUNICIPAL | 199.530,14 |
+| SC | 421410 | PRESIDENTE NEREU | MUNICIPAL | 38.074,84 |
+| SC | 421415 | PRINCESA | MUNICIPAL | 57.923,49 |
+| SC | 421420 | QUILOMBO | MUNICIPAL | 2.698.640,14 |
+| SC | 421430 | RANCHO QUEIMADO | MUNICIPAL | 286.750,45 |
+| SC | 421440 | RIO DAS ANTAS | MUNICIPAL | 258.388,94 |
+| SC | 421450 | RIO DO CAMPO | MUNICIPAL | 10.102,56 |
+| SC | 421460 | RIO DO OESTE | MUNICIPAL | 226.035,72 |
+| SC | 421470 | RIO DOS CEDROS | MUNICIPAL | 231.569,40 |
+| SC | 421480 | RIO DO SUL | MUNICIPAL | 47.502.261,01 |
+| SC | 421490 | RIO FORTUNA | MUNICIPAL | 165.363,83 |
+| SC | 421500 | RIO NEGRINHO | MUNICIPAL | 6.602.908,30 |
+| SC | 421505 | RIO RUFINO | MUNICIPAL | 13.527,97 |
+| SC | 421507 | RIQUEZA | MUNICIPAL | 87.633,98 |
+| SC | 421510 | RODEIO | MUNICIPAL | 212.307,77 |
+| SC | 421520 | ROMELÂNDIA | MUNICIPAL | 234.503,29 |
+| SC | 421530 | SALETE | MUNICIPAL | 12.505,17 |
+| SC | 421535 | SALTINHO | MUNICIPAL | 129.302,62 |
+| SC | 421540 | SALTO VELOSO | MUNICIPAL | 27.380,42 |
+| SC | 421545 | SANGÃO | MUNICIPAL | 185.856,78 |
+| SC | 421550 | SANTA CECÍLIA | MUNICIPAL | 1.185.337,76 |
+| SC | 421555 | SANTA HELENA | MUNICIPAL | 266.102,13 |
+| SC | 421560 | SANTA ROSA DE LIMA | MUNICIPAL | 16.073,97 |
+| SC | 421565 | SANTA ROSA DO SUL | MUNICIPAL | 263.377,07 |
+| SC | 421567 | SANTA TEREZINHA | MUNICIPAL | 70.049,26 |
+| SC | 421568 | SANTA TEREZINHA DO PROGRESSO | MUNICIPAL | 79.865,62 |
+| SC | 421569 | SANTIAGO DO SUL | MUNICIPAL | 9.470,60 |
+| SC | 421570 | SANTO AMARO DA IMPERATRIZ | MUNICIPAL | 1.297.537,99 |
 
-<table><tr></tr><tr><td><p>SC</p></td><td><p>421575</p></td><td><p>SÃO BERNARDINO</p></td><td><p>MUNICIPAL</p></td><td><p>18.565,45</p></td></tr><tr><td><p>SC</p></td><td><p>421580</p></td><td><p>SÃO BENTO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>9.797.850,75</p></td></tr><tr><td><p>SC</p></td><td><p>421590</p></td><td><p>SÃO BONIFÁCIO</p></td><td><p>MUNICIPAL</p></td><td><p>279.460,86</p></td></tr><tr><td><p>SC</p></td><td><p>421600</p></td><td><p>SÃO CARLOS</p></td><td><p>MUNICIPAL</p></td><td><p>979.454,86</p></td></tr><tr><td><p>SC</p></td><td><p>421605</p></td><td><p>SÃO CRISTOVÃO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>85.168,10</p></td></tr><tr><td><p>SC</p></td><td><p>421610</p></td><td><p>SÃO DOMINGOS</p></td><td><p>MUNICIPAL</p></td><td><p>484.567,31</p></td></tr><tr><td><p>SC</p></td><td><p>421620</p></td><td><p>SÃO FRANCISCO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>4.819.404,83</p></td></tr><tr><td><p>SC</p></td><td><p>421625</p></td><td><p>SÃO JOÃO DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>154.547,54</p></td></tr><tr><td><p>SC</p></td><td><p>421630</p></td><td><p>SÃO JOÃO BATISTA</p></td><td><p>MUNICIPAL</p></td><td><p>1.305.048,73</p></td></tr><tr><td><p>SC</p></td><td><p>421635</p></td><td><p>SÃO JOÃO DO ITAPERIÚ</p></td><td><p>MUNICIPAL</p></td><td><p>16.416,47</p></td></tr><tr><td><p>SC</p></td><td><p>421640</p></td><td><p>SÃO JOÃO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>288.183,73</p></td></tr><tr><td><p>SC</p></td><td><p>421650</p></td><td><p>SÃO JOAQUIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.169.200,31</p></td></tr><tr><td><p>SC</p></td><td><p>421660</p></td><td><p>SÃO JOSÉ</p></td><td><p>MUNICIPAL</p></td><td><p>7.132.607,62</p></td></tr><tr><td><p>SC</p></td><td><p>421670</p></td><td><p>SÃO JOSÉ DO CEDRO</p></td><td><p>MUNICIPAL</p></td><td><p>475.369,35</p></td></tr><tr><td><p>SC</p></td><td><p>421680</p></td><td><p>SÃO JOSÉ DO CERRITO</p></td><td><p>MUNICIPAL</p></td><td><p>503.492,82</p></td></tr><tr><td><p>SC</p></td><td><p>421690</p></td><td><p>SÃO LOURENÇO DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.480.808,68</p></td></tr><tr><td><p>SC</p></td><td><p>421700</p></td><td><p>SÃO LUDGERO</p></td><td><p>MUNICIPAL</p></td><td><p>301.830,46</p></td></tr><tr><td><p>SC</p></td><td><p>421710</p></td><td><p>SÃO MARTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>105.765,83</p></td></tr><tr><td><p>SC</p></td><td><p>421715</p></td><td><p>SÃO MIGUEL DA BOA VISTA</p></td><td><p>MUNICIPAL</p></td><td><p>21.776,50</p></td></tr><tr><td><p>SC</p></td><td><p>421720</p></td><td><p>SÃO MIGUEL DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>4.488.318,27</p></td></tr><tr><td><p>SC</p></td><td><p>421725</p></td><td><p>SÃO PEDRO DE ALCÂNTARA</p></td><td><p>MUNICIPAL</p></td><td><p>162.938,01</p></td></tr><tr><td><p>SC</p></td><td><p>421730</p></td><td><p>SAUDADES</p></td><td><p>MUNICIPAL</p></td><td><p>169.933,71</p></td></tr><tr><td><p>SC</p></td><td><p>421740</p></td><td><p>SCHROEDER</p></td><td><p>MUNICIPAL</p></td><td><p>246.703,31</p></td></tr><tr><td><p>SC</p></td><td><p>421750</p></td><td><p>SEARA</p></td><td><p>MUNICIPAL</p></td><td><p>3.388.414,85</p></td></tr><tr><td><p>SC</p></td><td><p>421755</p></td><td><p>SERRA ALTA</p></td><td><p>MUNICIPAL</p></td><td><p>63.996,17</p></td></tr><tr><td><p>SC</p></td><td><p>421760</p></td><td><p>SIDERÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>957.343,38</p></td></tr><tr><td><p>SC</p></td><td><p>421770</p></td><td><p>SOMBRIO</p></td><td><p>MUNICIPAL</p></td><td><p>474.310,99</p></td></tr><tr><td><p>SC</p></td><td><p>421775</p></td><td><p>SUL BRASIL</p></td><td><p>MUNICIPAL</p></td><td><p>88.719,45</p></td></tr><tr><td><p>SC</p></td><td><p>421780</p></td><td><p>TAIÓ</p></td><td><p>MUNICIPAL</p></td><td><p>778.753,93</p></td></tr><tr><td><p>SC</p></td><td><p>421790</p></td><td><p>TANGARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>662.087,68</p></td></tr><tr><td><p>SC</p></td><td><p>421795</p></td><td><p>TIGRINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>70.933,88</p></td></tr><tr><td><p>SC</p></td><td><p>421800</p></td><td><p>TIJUCAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.126.429,31</p></td></tr><tr><td><p>SC</p></td><td><p>421810</p></td><td><p>TIMBÉ DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>195.910,43</p></td></tr><tr><td><p>SC</p></td><td><p>421820</p></td><td><p>TIMBÓ</p></td><td><p>MUNICIPAL</p></td><td><p>1.829.181,96</p></td></tr><tr><td><p>SC</p></td><td><p>421825</p></td><td><p>TIMBÓ GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>147.384,19</p></td></tr><tr><td><p>SC</p></td><td><p>421830</p></td><td><p>TRÊS BARRAS</p></td><td><p>MUNICIPAL</p></td><td><p>4.602.665,47</p></td></tr><tr><td><p>SC</p></td><td><p>421835</p></td><td><p>TREVISO</p></td><td><p>MUNICIPAL</p></td><td><p>65.993,79</p></td></tr><tr><td><p>SC</p></td><td><p>421840</p></td><td><p>TREZE DE MAIO</p></td><td><p>MUNICIPAL</p></td><td><p>90.451,05</p></td></tr><tr><td><p>SC</p></td><td><p>421850</p></td><td><p>TREZE TÍLIAS</p></td><td><p>MUNICIPAL</p></td><td><p>141.866,84</p></td></tr><tr><td><p>SC</p></td><td><p>421860</p></td><td><p>TROMBUDO CENTRAL</p></td><td><p>MUNICIPAL</p></td><td><p>86.994,87</p></td></tr><tr><td><p>SC</p></td><td><p>421870</p></td><td><p>TUBARÃO</p></td><td><p>MUNICIPAL</p></td><td><p>4.853.191,74</p></td></tr><tr><td><p>SC</p></td><td><p>421875</p></td><td><p>TUNÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>270.107,78</p></td></tr><tr><td><p>SC</p></td><td><p>421880</p></td><td><p>TURVO</p></td><td><p>MUNICIPAL</p></td><td><p>316.895,05</p></td></tr><tr><td><p>SC</p></td><td><p>421885</p></td><td><p>UNIÃO DO OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>32.705,58</p></td></tr><tr><td><p>SC</p></td><td><p>421890</p></td><td><p>URUBICI</p></td><td><p>MUNICIPAL</p></td><td><p>309.170,86</p></td></tr><tr><td><p>SC</p></td><td><p>421895</p></td><td><p>URUPEMA</p></td><td><p>MUNICIPAL</p></td><td><p>13.147,75</p></td></tr><tr><td><p>SC</p></td><td><p>421900</p></td><td><p>URUSSANGA</p></td><td><p>MUNICIPAL</p></td><td><p>3.996.190,27</p></td></tr><tr><td><p>SC</p></td><td><p>421910</p></td><td><p>VARGEÃO</p></td><td><p>MUNICIPAL</p></td><td><p>18.282,74</p></td></tr><tr><td><p>SC</p></td><td><p>421915</p></td><td><p>VARGEM</p></td><td><p>MUNICIPAL</p></td><td><p>61.389,38</p></td></tr><tr><td><p>SC</p></td><td><p>421917</p></td><td><p>VARGEM BONITA</p></td><td><p>MUNICIPAL</p></td><td><p>140.027,28</p></td></tr><tr><td><p>SC</p></td><td><p>421920</p></td><td><p>VIDAL RAMOS</p></td><td><p>MUNICIPAL</p></td><td><p>84.975,14</p></td></tr><tr><td><p>SC</p></td><td><p>421930</p></td><td><p>VIDEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>4.503.082,20</p></td></tr><tr><td><p>SC</p></td><td><p>421935</p></td><td><p>VITOR MEIRELES</p></td><td><p>MUNICIPAL</p></td><td><p>149.536,08</p></td></tr><tr><td><p>SC</p></td><td><p>421940</p></td><td><p>WITMARSUM</p></td><td><p>MUNICIPAL</p></td><td><p>366.624,84</p></td></tr><tr><td><p>SC</p></td><td><p>421950</p></td><td><p>XANXERÊ</p></td><td><p>MUNICIPAL</p></td><td><p>2.096.738,28</p></td></tr><tr><td><p>SC</p></td><td><p>421960</p></td><td><p>XAVANTINA</p></td><td><p>MUNICIPAL</p></td><td><p>22.286,84</p></td></tr><tr><td><p>SC</p></td><td><p>421970</p></td><td><p>XAXIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.112.724,12</p></td></tr><tr><td><p>SC</p></td><td><p>421985</p></td><td><p>ZORTÉA</p></td><td><p>MUNICIPAL</p></td><td><p>35.583,87</p></td></tr><tr><td><p>SC</p></td><td><p>422000</p></td><td><p>BALNEÁRIO RINCÃO</p></td><td><p>MUNICIPAL</p></td><td><p>177.908,55</p></td></tr><tr><td><p>SE</p></td><td><p>280000</p></td><td><p>SERGIPE</p></td><td><p>TOTAL UF</p></td><td><p>484.144.249,45</p></td></tr><tr><td><p>SE</p></td><td><p>280000</p></td><td><p>SERGIPE</p></td><td><p>ESTADUAL</p></td><td><p>281.954.874,28</p></td></tr><tr><td><p>SE</p></td><td><p>280010</p></td><td><p>AMPARO DE SÃO FRANCISCO</p></td><td><p>MUNICIPAL</p></td><td><p>33.080,78</p></td></tr><tr><td><p>SE</p></td><td><p>280020</p></td><td><p>AQUIDABÃ</p></td><td><p>MUNICIPAL</p></td><td><p>591.551,44</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>ARACAJU</p></td><td><p>MUNICIPAL</p></td><td><p>130.450.914,97</p></td></tr><tr><td><p>SE</p></td><td><p>280040</p></td><td><p>ARAUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>299.507,65</p></td></tr><tr><td><p>SE</p></td><td><p>280050</p></td><td><p>AREIA BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>1.200,00</p></td></tr><tr><td><p>SE</p></td><td><p>280060</p></td><td><p>BARRA DOS COQUEIROS</p></td><td><p>MUNICIPAL</p></td><td><p>593.302,60</p></td></tr><tr><td><p>SE</p></td><td><p>280067</p></td><td><p>BOQUIM</p></td><td><p>MUNICIPAL</p></td><td><p>1.022.259,25</p></td></tr><tr><td><p>SE</p></td><td><p>280070</p></td><td><p>BREJO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>73.694,71</p></td></tr><tr><td><p>SE</p></td><td><p>280100</p></td><td><p>CAMPO DO BRITO</p></td><td><p>MUNICIPAL</p></td><td><p>532.762,11</p></td></tr><tr><td><p>SE</p></td><td><p>280110</p></td><td><p>CANHOBA</p></td><td><p>MUNICIPAL</p></td><td><p>44.970,40</p></td></tr><tr><td><p>SE</p></td><td><p>280120</p></td><td><p>CANINDÉ DE SÃO FRANCISCO</p></td><td><p>MUNICIPAL</p></td><td><p>2.083.223,12</p></td></tr><tr><td><p>SE</p></td><td><p>280130</p></td><td><p>CAPELA</p></td><td><p>MUNICIPAL</p></td><td><p>282.487,46</p></td></tr><tr><td><p>SE</p></td><td><p>280140</p></td><td><p>CARIRA</p></td><td><p>MUNICIPAL</p></td><td><p>632.734,14</p></td></tr><tr><td><p>SE</p></td><td><p>280150</p></td><td><p>CARMÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>177.435,62</p></td></tr><tr><td><p>SE</p></td><td><p>280160</p></td><td><p>CEDRO DE SÃO JOÃO</p></td><td><p>MUNICIPAL</p></td><td><p>214.119,36</p></td></tr><tr><td><p>SE</p></td><td><p>280170</p></td><td><p>CRISTINÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>574.302,53</p></td></tr><tr><td><p>SE</p></td><td><p>280190</p></td><td><p>CUMBE</p></td><td><p>MUNICIPAL</p></td><td><p>47.358,25</p></td></tr><tr><td><p>SE</p></td><td><p>280200</p></td><td><p>DIVINA PASTORA</p></td><td><p>MUNICIPAL</p></td><td><p>17.471,45</p></td></tr><tr><td><p>SE</p></td><td><p>280210</p></td><td><p>ESTÂNCIA</p></td><td><p>MUNICIPAL</p></td><td><p>10.078.317,42</p></td></tr><tr><td><p>SE</p></td><td><p>280220</p></td><td><p>FEIRA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>31.301,28</p></td></tr><tr><td><p>SE</p></td><td><p>280230</p></td><td><p>FREI PAULO</p></td><td><p>MUNICIPAL</p></td><td><p>245.069,39</p></td></tr><tr><td><p>SE</p></td><td><p>280240</p></td><td><p>GARARU</p></td><td><p>MUNICIPAL</p></td><td><p>224.920,90</p></td></tr><tr><td><p>SE</p></td><td><p>280260</p></td><td><p>GRACHO CARDOSO</p></td><td><p>MUNICIPAL</p></td><td><p>68.073,69</p></td></tr><tr><td><p>SE</p></td><td><p>280270</p></td><td><p>ILHA DAS FLORES</p></td><td><p>MUNICIPAL</p></td><td><p>171.963,96</p></td></tr><tr><td><p>SE</p></td><td><p>280280</p></td><td><p>INDIAROBA</p></td><td><p>MUNICIPAL</p></td><td><p>308.695,68</p></td></tr><tr><td><p>SE</p></td><td><p>280290</p></td><td><p>ITABAIANA</p></td><td><p>MUNICIPAL</p></td><td><p>11.983.300,48</p></td></tr><tr><td><p>SE</p></td><td><p>280300</p></td><td><p>ITABAIANINHA</p></td><td><p>MUNICIPAL</p></td><td><p>1.338.655,74</p></td></tr><tr><td><p>SE</p></td><td><p>280310</p></td><td><p>ITABI</p></td><td><p>MUNICIPAL</p></td><td><p>25.169,40</p></td></tr><tr><td><p>SE</p></td><td><p>280320</p></td><td><p>ITAPORANGA D'AJUDA</p></td><td><p>MUNICIPAL</p></td><td><p>945.336,51</p></td></tr><tr><td><p>SE</p></td><td><p>280330</p></td><td><p>JAPARATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>397.662,10</p></td></tr><tr><td><p>SE</p></td><td><p>280340</p></td><td><p>JAPOATÃ</p></td><td><p>MUNICIPAL</p></td><td><p>324.547,13</p></td></tr><tr><td><p>SE</p></td><td><p>280350</p></td><td><p>LAGARTO</p></td><td><p>MUNICIPAL</p></td><td><p>8.857.027,44</p></td></tr><tr><td><p>SE</p></td><td><p>280360</p></td><td><p>LARANJEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>877.893,44</p></td></tr><tr><td><p>SE</p></td><td><p>280370</p></td><td><p>MACAMBIRA</p></td><td><p>MUNICIPAL</p></td><td><p>33.052,82</p></td></tr><tr><td><p>SE</p></td><td><p>280380</p></td><td><p>MALHADA DOS BOIS</p></td><td><p>MUNICIPAL</p></td><td><p>31.250,04</p></td></tr><tr><td><p>SE</p></td><td><p>280390</p></td><td><p>MALHADOR</p></td><td><p>MUNICIPAL</p></td><td><p>45.421,58</p></td></tr><tr><td><p>SE</p></td><td><p>280400</p></td><td><p>MARUIM</p></td><td><p>MUNICIPAL</p></td><td><p>759.670,76</p></td></tr><tr><td><p>SE</p></td><td><p>280410</p></td><td><p>MOITA BONITA</p></td><td><p>MUNICIPAL</p></td><td><p>83.141,01</p></td></tr><tr><td><p>SE</p></td><td><p>280420</p></td><td><p>MONTE ALEGRE DE SERGIPE</p></td><td><p>MUNICIPAL</p></td><td><p>360.672,26</p></td></tr><tr><td><p>SE</p></td><td><p>280430</p></td><td><p>MURIBECA</p></td><td><p>MUNICIPAL</p></td><td><p>50.749,80</p></td></tr><tr><td><p>SE</p></td><td><p>280440</p></td><td><p>NEÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>729.171,00</p></td></tr><tr><td><p>SE</p></td><td><p>280445</p></td><td><p>NOSSA SENHORA APARECIDA</p></td><td><p>MUNICIPAL</p></td><td><p>54.825,72</p></td></tr><tr><td><p>SE</p></td><td><p>280450</p></td><td><p>NOSSA SENHORA DA GLÓRIA</p></td><td><p>MUNICIPAL</p></td><td><p>220.546,44</p></td></tr><tr><td><p>SE</p></td><td><p>280460</p></td><td><p>NOSSA SENHORA DAS DORES</p></td><td><p>MUNICIPAL</p></td><td><p>764.046,15</p></td></tr><tr><td><p>SE</p></td><td><p>280470</p></td><td><p>NOSSA SENHORA DE LOURDES</p></td><td><p>MUNICIPAL</p></td><td><p>25.628,39</p></td></tr><tr><td><p>SE</p></td><td><p>280480</p></td><td><p>NOSSA SENHORA DO SOCORRO</p></td><td><p>MUNICIPAL</p></td><td><p>8.492.565,84</p></td></tr><tr><td><p>SE</p></td><td><p>280490</p></td><td><p>PACATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>609.766,00</p></td></tr><tr><td><p>SE</p></td><td><p>280500</p></td><td><p>PEDRA MOLE</p></td><td><p>MUNICIPAL</p></td><td><p>25.062,44</p></td></tr><tr><td><p>SE</p></td><td><p>280510</p></td><td><p>PEDRINHAS</p></td><td><p>MUNICIPAL</p></td><td><p>87.766,36</p></td></tr><tr><td><p>SE</p></td><td><p>280520</p></td><td><p>PINHÃO</p></td><td><p>MUNICIPAL</p></td><td><p>29.350,55</p></td></tr><tr><td><p>SE</p></td><td><p>280530</p></td><td><p>PIRAMBU</p></td><td><p>MUNICIPAL</p></td><td><p>101.712,41</p></td></tr><tr><td><p>SE</p></td><td><p>280540</p></td><td><p>POÇO REDONDO</p></td><td><p>MUNICIPAL</p></td><td><p>1.723.452,22</p></td></tr><tr><td><p>SE</p></td><td><p>280550</p></td><td><p>POÇO VERDE</p></td><td><p>MUNICIPAL</p></td><td><p>818.911,55</p></td></tr><tr><td><p>SE</p></td><td><p>280560</p></td><td><p>PORTO DA FOLHA</p></td><td><p>MUNICIPAL</p></td><td><p>2.006.465,92</p></td></tr><tr><td><p>SE</p></td><td><p>280570</p></td><td><p>PROPRIÁ</p></td><td><p>MUNICIPAL</p></td><td><p>3.340.989,56</p></td></tr><tr><td><p>SE</p></td><td><p>280580</p></td><td><p>RIACHÃO DO DANTAS</p></td><td><p>MUNICIPAL</p></td><td><p>635.681,89</p></td></tr><tr><td><p>SE</p></td><td><p>280600</p></td><td><p>RIBEIRÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>283.481,81</p></td></tr><tr><td><p>SE</p></td><td><p>280610</p></td><td><p>ROSÁRIO DO CATETE</p></td><td><p>MUNICIPAL</p></td><td><p>90.961,93</p></td></tr><tr><td><p>SE</p></td><td><p>280620</p></td><td><p>SALGADO</p></td><td><p>MUNICIPAL</p></td><td><p>361.317,93</p></td></tr><tr><td><p>SE</p></td><td><p>280630</p></td><td><p>SANTA LUZIA DO ITANHY</p></td><td><p>MUNICIPAL</p></td><td><p>78.027,23</p></td></tr><tr><td><p>SE</p></td><td><p>280640</p></td><td><p>SANTANA DO SÃO FRANCISCO</p></td><td><p>MUNICIPAL</p></td><td><p>111.944,88</p></td></tr><tr><td><p>SE</p></td><td><p>280660</p></td><td><p>SANTO AMARO DAS BROTAS</p></td><td><p>MUNICIPAL</p></td><td><p>26.685,12</p></td></tr><tr><td><p>SE</p></td><td><p>280670</p></td><td><p>SÃO CRISTÓVÃO</p></td><td><p>MUNICIPAL</p></td><td><p>950.058,48</p></td></tr><tr><td><p>SE</p></td><td><p>280680</p></td><td><p>SÃO DOMINGOS</p></td><td><p>MUNICIPAL</p></td><td><p>365.811,24</p></td></tr><tr><td><p>SE</p></td><td><p>280690</p></td><td><p>SÃO FRANCISCO</p></td><td><p>MUNICIPAL</p></td><td><p>19.363,20</p></td></tr><tr><td><p>SE</p></td><td><p>280700</p></td><td><p>SÃO MIGUEL DO ALEIXO</p></td><td><p>MUNICIPAL</p></td><td><p>23.751,71</p></td></tr><tr><td><p>SE</p></td><td><p>280710</p></td><td><p>SIMÃO DIAS</p></td><td><p>MUNICIPAL</p></td><td><p>3.193.252,78</p></td></tr><tr><td><p>SE</p></td><td><p>280720</p></td><td><p>SIRIRI</p></td><td><p>MUNICIPAL</p></td><td><p>41.240,10</p></td></tr><tr><td><p>SE</p></td><td><p>280730</p></td><td><p>TELHA</p></td><td><p>MUNICIPAL</p></td><td><p>25.649,14</p></td></tr><tr><td><p>SE</p></td><td><p>280740</p></td><td><p>TOBIAS BARRETO</p></td><td><p>MUNICIPAL</p></td><td><p>671.532,59</p></td></tr><tr><td><p>SE</p></td><td><p>280750</p></td><td><p>TOMAR DO GERU</p></td><td><p>MUNICIPAL</p></td><td><p>496.425,27</p></td></tr><tr><td><p>SE</p></td><td><p>280760</p></td><td><p>UMBAÚBA</p></td><td><p>MUNICIPAL</p></td><td><p>869.660,65</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SÃO PAULO</p></td><td><p>TOTAL UF</p></td><td><p>8.829.279.196,58</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SÃO PAULO</p></td><td><p>ESTADUAL</p></td><td><p>3.930.113.232,65</p></td></tr><tr><td><p>SP</p></td><td><p>350010</p></td><td><p>ADAMANTINA</p></td><td><p>MUNICIPAL</p></td><td><p>11.936.772,79</p></td></tr><tr><td><p>SP</p></td><td><p>350020</p></td><td><p>ADOLFO</p></td><td><p>MUNICIPAL</p></td><td><p>75.202,91</p></td></tr><tr><td><p>SP</p></td><td><p>350030</p></td><td><p>AGUAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>924.966,06</p></td></tr><tr><td><p>SP</p></td><td><p>350040</p></td><td><p>ÁGUAS DA PRATA</p></td><td><p>MUNICIPAL</p></td><td><p>151.927,86</p></td></tr><tr><td><p>SP</p></td><td><p>350050</p></td><td><p>ÁGUAS DE LINDÓIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.796.811,01</p></td></tr><tr><td><p>SP</p></td><td><p>350055</p></td><td><p>ÁGUAS DE SANTA BÁRBARA</p></td><td><p>MUNICIPAL</p></td><td><p>83.889,61</p></td></tr><tr><td><p>SP</p></td><td><p>350060</p></td><td><p>ÁGUAS DE SÃO PEDRO</p></td><td><p>MUNICIPAL</p></td><td><p>64.126,03</p></td></tr><tr><td><p>SP</p></td><td><p>350070</p></td><td><p>AGUDOS</p></td><td><p>MUNICIPAL</p></td><td><p>4.244.821,68</p></td></tr><tr><td><p>SP</p></td><td><p>350075</p></td><td><p>ALAMBARI</p></td><td><p>MUNICIPAL</p></td><td><p>277.727,95</p></td></tr><tr><td><p>SP</p></td><td><p>350080</p></td><td><p>ALFREDO MARCONDES</p></td><td><p>MUNICIPAL</p></td><td><p>23.396,45</p></td></tr><tr><td><p>SP</p></td><td><p>350090</p></td><td><p>ALTAIR</p></td><td><p>MUNICIPAL</p></td><td><p>194.112,94</p></td></tr><tr><td><p>SP</p></td><td><p>350100</p></td><td><p>ALTINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>2.527.930,61</p></td></tr><tr><td><p>SP</p></td><td><p>350110</p></td><td><p>ALTO ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>195.588,90</p></td></tr><tr><td><p>SP</p></td><td><p>350115</p></td><td><p>ALUMÍNIO</p></td><td><p>MUNICIPAL</p></td><td><p>309.859,98</p></td></tr><tr><td><p>SP</p></td><td><p>350120</p></td><td><p>ÁLVARES FLORENCE</p></td><td><p>MUNICIPAL</p></td><td><p>32.016,54</p></td></tr><tr><td><p>SP</p></td><td><p>350130</p></td><td><p>ÁLVARES MACHADO</p></td><td><p>MUNICIPAL</p></td><td><p>1.625.083,39</p></td></tr><tr><td><p>SP</p></td><td><p>350140</p></td><td><p>ÁLVARO DE CARVALHO</p></td><td><p>MUNICIPAL</p></td><td><p>5.565,66</p></td></tr><tr><td><p>SP</p></td><td><p>350150</p></td><td><p>ALVINLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.937,88</p></td></tr><tr><td><p>SP</p></td><td><p>350160</p></td><td><p>AMERICANA</p></td><td><p>MUNICIPAL</p></td><td><p>21.747.187,77</p></td></tr><tr><td><p>SP</p></td><td><p>350170</p></td><td><p>AMÉRICO BRASILIENSE</p></td><td><p>MUNICIPAL</p></td><td><p>1.473.942,05</p></td></tr><tr><td><p>SP</p></td><td><p>350180</p></td><td><p>AMÉRICO DE CAMPOS</p></td><td><p>MUNICIPAL</p></td><td><p>82.143,71</p></td></tr><tr><td><p>SP</p></td><td><p>350190</p></td><td><p>AMPARO</p></td><td><p>MUNICIPAL</p></td><td><p>16.296.485,59</p></td></tr><tr><td><p>SP</p></td><td><p>350200</p></td><td><p>ANALÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>54.617,10</p></td></tr><tr><td><p>SP</p></td><td><p>350210</p></td><td><p>ANDRADINA</p></td><td><p>MUNICIPAL</p></td><td><p>1.401.812,55</p></td></tr><tr><td><p>SP</p></td><td><p>350220</p></td><td><p>ANGATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>2.419.333,50</p></td></tr><tr><td><p>SP</p></td><td><p>350230</p></td><td><p>ANHEMBI</p></td><td><p>MUNICIPAL</p></td><td><p>289.753,11</p></td></tr><tr><td><p>SP</p></td><td><p>350240</p></td><td><p>ANHUMAS</p></td><td><p>MUNICIPAL</p></td><td><p>23.029,51</p></td></tr><tr><td><p>SP</p></td><td><p>350250</p></td><td><p>APARECIDA</p></td><td><p>MUNICIPAL</p></td><td><p>1.380.008,69</p></td></tr><tr><td><p>SP</p></td><td><p>350260</p></td><td><p>APARECIDA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>316.108,21</p></td></tr><tr><td><p>SP</p></td><td><p>350270</p></td><td><p>APIAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>3.666.790,20</p></td></tr><tr><td><p>SP</p></td><td><p>350275</p></td><td><p>ARAÇARIGUAMA</p></td><td><p>MUNICIPAL</p></td><td><p>363.527,71</p></td></tr><tr><td><p>SP</p></td><td><p>350280</p></td><td><p>ARAÇATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>20.196.983,63</p></td></tr><tr><td><p>SP</p></td><td><p>350290</p></td><td><p>ARAÇOIABA DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>748.902,52</p></td></tr><tr><td><p>SP</p></td><td><p>350300</p></td><td><p>ARAMINA</p></td><td><p>MUNICIPAL</p></td><td><p>95.988,37</p></td></tr><tr><td><p>SP</p></td><td><p>350310</p></td><td><p>ARANDU</p></td><td><p>MUNICIPAL</p></td><td><p>317.773,98</p></td></tr><tr><td><p>SP</p></td><td><p>350315</p></td><td><p>ARAPEÍ</p></td><td><p>MUNICIPAL</p></td><td><p>191.165,46</p></td></tr><tr><td><p>SP</p></td><td><p>350320</p></td><td><p>ARARAQUARA</p></td><td><p>MUNICIPAL</p></td><td><p>58.236.592,37</p></td></tr><tr><td><p>SP</p></td><td><p>350330</p></td><td><p>ARARAS</p></td><td><p>MUNICIPAL</p></td><td><p>24.929.141,26</p></td></tr><tr><td><p>SP</p></td><td><p>350335</p></td><td><p>ARCO-ÍRIS</p></td><td><p>MUNICIPAL</p></td><td><p>13.866,77</p></td></tr><tr><td><p>SP</p></td><td><p>350340</p></td><td><p>AREALVA</p></td><td><p>MUNICIPAL</p></td><td><p>654.553,95</p></td></tr><tr><td><p>SP</p></td><td><p>350350</p></td><td><p>AREIAS</p></td><td><p>MUNICIPAL</p></td><td><p>64.847,72</p></td></tr><tr><td><p>SP</p></td><td><p>350360</p></td><td><p>AREIÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>368.128,93</p></td></tr><tr><td><p>SP</p></td><td><p>350370</p></td><td><p>ARIRANHA</p></td><td><p>MUNICIPAL</p></td><td><p>219.495,68</p></td></tr><tr><td><p>SP</p></td><td><p>350380</p></td><td><p>ARTUR NOGUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.175.364,99</p></td></tr><tr><td><p>SP</p></td><td><p>350390</p></td><td><p>ARUJÁ</p></td><td><p>MUNICIPAL</p></td><td><p>2.951.501,34</p></td></tr><tr><td><p>SP</p></td><td><p>350395</p></td><td><p>ASPÁSIA</p></td><td><p>MUNICIPAL</p></td><td><p>23.056,51</p></td></tr><tr><td><p>SP</p></td><td><p>350400</p></td><td><p>ASSIS</p></td><td><p>MUNICIPAL</p></td><td><p>19.710.382,45</p></td></tr><tr><td><p>SP</p></td><td><p>350410</p></td><td><p>ATIBAIA</p></td><td><p>MUNICIPAL</p></td><td><p>7.754.554,83</p></td></tr><tr><td><p>SP</p></td><td><p>350420</p></td><td><p>AURIFLAMA</p></td><td><p>MUNICIPAL</p></td><td><p>1.453.965,78</p></td></tr><tr><td><p>SP</p></td><td><p>350430</p></td><td><p>AVAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>33.126,29</p></td></tr><tr><td><p>SP</p></td><td><p>350440</p></td><td><p>AVANHANDAVA</p></td><td><p>MUNICIPAL</p></td><td><p>223.916,34</p></td></tr><tr><td><p>SP</p></td><td><p>350450</p></td><td><p>AVARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>20.386.450,01</p></td></tr><tr><td><p>SP</p></td><td><p>350460</p></td><td><p>BADY BASSITT</p></td><td><p>MUNICIPAL</p></td><td><p>142.894,01</p></td></tr><tr><td><p>SP</p></td><td><p>350470</p></td><td><p>BALBINOS</p></td><td><p>MUNICIPAL</p></td><td><p>48,30</p></td></tr><tr><td><p>SP</p></td><td><p>350480</p></td><td><p>BÁLSAMO</p></td><td><p>MUNICIPAL</p></td><td><p>66.416,17</p></td></tr><tr><td><p>SP</p></td><td><p>350490</p></td><td><p>BANANAL</p></td><td><p>MUNICIPAL</p></td><td><p>1.181.356,12</p></td></tr><tr><td><p>SP</p></td><td><p>350500</p></td><td><p>BARÃO DE ANTONINA</p></td><td><p>MUNICIPAL</p></td><td><p>31.631,54</p></td></tr><tr><td><p>SP</p></td><td><p>350510</p></td><td><p>BARBOSA</p></td><td><p>MUNICIPAL</p></td><td><p>32.566,65</p></td></tr><tr><td><p>SP</p></td><td><p>350520</p></td><td><p>BARIRI</p></td><td><p>MUNICIPAL</p></td><td><p>3.085.469,39</p></td></tr><tr><td><p>SP</p></td><td><p>350530</p></td><td><p>BARRA BONITA</p></td><td><p>MUNICIPAL</p></td><td><p>2.933.279,41</p></td></tr><tr><td><p>SP</p></td><td><p>350535</p></td><td><p>BARRA DO CHAPÉU</p></td><td><p>MUNICIPAL</p></td><td><p>8.241,63</p></td></tr><tr><td><p>SP</p></td><td><p>350540</p></td><td><p>BARRA DO TURVO</p></td><td><p>MUNICIPAL</p></td><td><p>79.424,52</p></td></tr><tr><td><p>SP</p></td><td><p>350550</p></td><td><p>BARRETOS</p></td><td><p>MUNICIPAL</p></td><td><p>38.340.972,35</p></td></tr><tr><td><p>SP</p></td><td><p>350560</p></td><td><p>BARRINHA</p></td><td><p>MUNICIPAL</p></td><td><p>1.934.751,12</p></td></tr><tr><td><p>SP</p></td><td><p>350570</p></td><td><p>BARUERI</p></td><td><p>MUNICIPAL</p></td><td><p>29.105.912,72</p></td></tr><tr><td><p>SP</p></td><td><p>350580</p></td><td><p>BASTOS</p></td><td><p>MUNICIPAL</p></td><td><p>1.903.175,12</p></td></tr><tr><td><p>SP</p></td><td><p>350590</p></td><td><p>BATATAIS</p></td><td><p>MUNICIPAL</p></td><td><p>18.344.932,92</p></td></tr><tr><td><p>SP</p></td><td><p>350600</p></td><td><p>BAURU</p></td><td><p>MUNICIPAL</p></td><td><p>36.894.868,66</p></td></tr><tr><td><p>SP</p></td><td><p>350610</p></td><td><p>BEBEDOURO</p></td><td><p>MUNICIPAL</p></td><td><p>9.825.579,41</p></td></tr><tr><td><p>SP</p></td><td><p>350620</p></td><td><p>BENTO DE ABREU</p></td><td><p>MUNICIPAL</p></td><td><p>7.529,16</p></td></tr><tr><td><p>SP</p></td><td><p>350630</p></td><td><p>BERNARDINO DE CAMPOS</p></td><td><p>MUNICIPAL</p></td><td><p>814.503,46</p></td></tr><tr><td><p>SP</p></td><td><p>350635</p></td><td><p>BERTIOGA</p></td><td><p>MUNICIPAL</p></td><td><p>6.677.092,17</p></td></tr><tr><td><p>SP</p></td><td><p>350640</p></td><td><p>BILAC</p></td><td><p>MUNICIPAL</p></td><td><p>482.505,78</p></td></tr><tr><td><p>SP</p></td><td><p>350650</p></td><td><p>BIRIGUI</p></td><td><p>MUNICIPAL</p></td><td><p>7.356.018,63</p></td></tr><tr><td><p>SP</p></td><td><p>350660</p></td><td><p>BIRITIBA-MIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>2.068.910,56</p></td></tr><tr><td><p>SP</p></td><td><p>350670</p></td><td><p>BOA ESPERANÇA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>814.086,24</p></td></tr><tr><td><p>SP</p></td><td><p>350680</p></td><td><p>BOCAINA</p></td><td><p>MUNICIPAL</p></td><td><p>422.400,59</p></td></tr><tr><td><p>SP</p></td><td><p>350690</p></td><td><p>BOFETE</p></td><td><p>MUNICIPAL</p></td><td><p>39.144,01</p></td></tr><tr><td><p>SP</p></td><td><p>350700</p></td><td><p>BOITUVA</p></td><td><p>MUNICIPAL</p></td><td><p>2.894.154,95</p></td></tr><tr><td><p>SP</p></td><td><p>350710</p></td><td><p>BOM JESUS DOS PERDÕES</p></td><td><p>MUNICIPAL</p></td><td><p>702.941,38</p></td></tr><tr><td><p>SP</p></td><td><p>350715</p></td><td><p>BOM SUCESSO DE ITARARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>7.655,77</p></td></tr><tr><td><p>SP</p></td><td><p>350720</p></td><td><p>BORÁ</p></td><td><p>MUNICIPAL</p></td><td><p>8.924,80</p></td></tr><tr><td><p>SP</p></td><td><p>350730</p></td><td><p>BORACÉIA</p></td><td><p>MUNICIPAL</p></td><td><p>20.461,78</p></td></tr><tr><td><p>SP</p></td><td><p>350740</p></td><td><p>BORBOREMA</p></td><td><p>MUNICIPAL</p></td><td><p>724.908,88</p></td></tr><tr><td><p>SP</p></td><td><p>350745</p></td><td><p>BOREBI</p></td><td><p>MUNICIPAL</p></td><td><p>4.604,26</p></td></tr><tr><td><p>SP</p></td><td><p>350750</p></td><td><p>BOTUCATU</p></td><td><p>MUNICIPAL</p></td><td><p>6.642.891,22</p></td></tr><tr><td><p>SP</p></td><td><p>350760</p></td><td><p>BRAGANÇA PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>16.478.575,66</p></td></tr><tr><td><p>SP</p></td><td><p>350770</p></td><td><p>BRAÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>18.874,30</p></td></tr></table>
+| SC | 421575 | SÃO BERNARDINO | MUNICIPAL | 18.565,45 |
+| --- | --- | --- | --- | --- |
+| SC | 421580 | SÃO BENTO DO SUL | MUNICIPAL | 9.797.850,75 |
+| SC | 421590 | SÃO BONIFÁCIO | MUNICIPAL | 279.460,86 |
+| SC | 421600 | SÃO CARLOS | MUNICIPAL | 979.454,86 |
+| SC | 421605 | SÃO CRISTOVÃO DO SUL | MUNICIPAL | 85.168,10 |
+| SC | 421610 | SÃO DOMINGOS | MUNICIPAL | 484.567,31 |
+| SC | 421620 | SÃO FRANCISCO DO SUL | MUNICIPAL | 4.819.404,83 |
+| SC | 421625 | SÃO JOÃO DO OESTE | MUNICIPAL | 154.547,54 |
+| SC | 421630 | SÃO JOÃO BATISTA | MUNICIPAL | 1.305.048,73 |
+| SC | 421635 | SÃO JOÃO DO ITAPERIÚ | MUNICIPAL | 16.416,47 |
+| SC | 421640 | SÃO JOÃO DO SUL | MUNICIPAL | 288.183,73 |
+| SC | 421650 | SÃO JOAQUIM | MUNICIPAL | 1.169.200,31 |
+| SC | 421660 | SÃO JOSÉ | MUNICIPAL | 7.132.607,62 |
+| SC | 421670 | SÃO JOSÉ DO CEDRO | MUNICIPAL | 475.369,35 |
+| SC | 421680 | SÃO JOSÉ DO CERRITO | MUNICIPAL | 503.492,82 |
+| SC | 421690 | SÃO LOURENÇO DO OESTE | MUNICIPAL | 1.480.808,68 |
+| SC | 421700 | SÃO LUDGERO | MUNICIPAL | 301.830,46 |
+| SC | 421710 | SÃO MARTINHO | MUNICIPAL | 105.765,83 |
+| SC | 421715 | SÃO MIGUEL DA BOA VISTA | MUNICIPAL | 21.776,50 |
+| SC | 421720 | SÃO MIGUEL DO OESTE | MUNICIPAL | 4.488.318,27 |
+| SC | 421725 | SÃO PEDRO DE ALCÂNTARA | MUNICIPAL | 162.938,01 |
+| SC | 421730 | SAUDADES | MUNICIPAL | 169.933,71 |
+| SC | 421740 | SCHROEDER | MUNICIPAL | 246.703,31 |
+| SC | 421750 | SEARA | MUNICIPAL | 3.388.414,85 |
+| SC | 421755 | SERRA ALTA | MUNICIPAL | 63.996,17 |
+| SC | 421760 | SIDERÓPOLIS | MUNICIPAL | 957.343,38 |
+| SC | 421770 | SOMBRIO | MUNICIPAL | 474.310,99 |
+| SC | 421775 | SUL BRASIL | MUNICIPAL | 88.719,45 |
+| SC | 421780 | TAIÓ | MUNICIPAL | 778.753,93 |
+| SC | 421790 | TANGARÁ | MUNICIPAL | 662.087,68 |
+| SC | 421795 | TIGRINHOS | MUNICIPAL | 70.933,88 |
+| SC | 421800 | TIJUCAS | MUNICIPAL | 1.126.429,31 |
+| SC | 421810 | TIMBÉ DO SUL | MUNICIPAL | 195.910,43 |
+| SC | 421820 | TIMBÓ | MUNICIPAL | 1.829.181,96 |
+| SC | 421825 | TIMBÓ GRANDE | MUNICIPAL | 147.384,19 |
+| SC | 421830 | TRÊS BARRAS | MUNICIPAL | 4.602.665,47 |
+| SC | 421835 | TREVISO | MUNICIPAL | 65.993,79 |
+| SC | 421840 | TREZE DE MAIO | MUNICIPAL | 90.451,05 |
+| SC | 421850 | TREZE TÍLIAS | MUNICIPAL | 141.866,84 |
+| SC | 421860 | TROMBUDO CENTRAL | MUNICIPAL | 86.994,87 |
+| SC | 421870 | TUBARÃO | MUNICIPAL | 4.853.191,74 |
+| SC | 421875 | TUNÁPOLIS | MUNICIPAL | 270.107,78 |
+| SC | 421880 | TURVO | MUNICIPAL | 316.895,05 |
+| SC | 421885 | UNIÃO DO OESTE | MUNICIPAL | 32.705,58 |
+| SC | 421890 | URUBICI | MUNICIPAL | 309.170,86 |
+| SC | 421895 | URUPEMA | MUNICIPAL | 13.147,75 |
+| SC | 421900 | URUSSANGA | MUNICIPAL | 3.996.190,27 |
+| SC | 421910 | VARGEÃO | MUNICIPAL | 18.282,74 |
+| SC | 421915 | VARGEM | MUNICIPAL | 61.389,38 |
+| SC | 421917 | VARGEM BONITA | MUNICIPAL | 140.027,28 |
+| SC | 421920 | VIDAL RAMOS | MUNICIPAL | 84.975,14 |
+| SC | 421930 | VIDEIRA | MUNICIPAL | 4.503.082,20 |
+| SC | 421935 | VITOR MEIRELES | MUNICIPAL | 149.536,08 |
+| SC | 421940 | WITMARSUM | MUNICIPAL | 366.624,84 |
+| SC | 421950 | XANXERÊ | MUNICIPAL | 2.096.738,28 |
+| SC | 421960 | XAVANTINA | MUNICIPAL | 22.286,84 |
+| SC | 421970 | XAXIM | MUNICIPAL | 1.112.724,12 |
+| SC | 421985 | ZORTÉA | MUNICIPAL | 35.583,87 |
+| SC | 422000 | BALNEÁRIO RINCÃO | MUNICIPAL | 177.908,55 |
+| SE | 280000 | SERGIPE | TOTAL UF | 484.144.249,45 |
+| SE | 280000 | SERGIPE | ESTADUAL | 281.954.874,28 |
+| SE | 280010 | AMPARO DE SÃO FRANCISCO | MUNICIPAL | 33.080,78 |
+| SE | 280020 | AQUIDABÃ | MUNICIPAL | 591.551,44 |
+| SE | 280030 | ARACAJU | MUNICIPAL | 130.450.914,97 |
+| SE | 280040 | ARAUÁ | MUNICIPAL | 299.507,65 |
+| SE | 280050 | AREIA BRANCA | MUNICIPAL | 1.200,00 |
+| SE | 280060 | BARRA DOS COQUEIROS | MUNICIPAL | 593.302,60 |
+| SE | 280067 | BOQUIM | MUNICIPAL | 1.022.259,25 |
+| SE | 280070 | BREJO GRANDE | MUNICIPAL | 73.694,71 |
+| SE | 280100 | CAMPO DO BRITO | MUNICIPAL | 532.762,11 |
+| SE | 280110 | CANHOBA | MUNICIPAL | 44.970,40 |
+| SE | 280120 | CANINDÉ DE SÃO FRANCISCO | MUNICIPAL | 2.083.223,12 |
+| SE | 280130 | CAPELA | MUNICIPAL | 282.487,46 |
+| SE | 280140 | CARIRA | MUNICIPAL | 632.734,14 |
+| SE | 280150 | CARMÓPOLIS | MUNICIPAL | 177.435,62 |
+| SE | 280160 | CEDRO DE SÃO JOÃO | MUNICIPAL | 214.119,36 |
+| SE | 280170 | CRISTINÁPOLIS | MUNICIPAL | 574.302,53 |
+| SE | 280190 | CUMBE | MUNICIPAL | 47.358,25 |
+| SE | 280200 | DIVINA PASTORA | MUNICIPAL | 17.471,45 |
+| SE | 280210 | ESTÂNCIA | MUNICIPAL | 10.078.317,42 |
+| SE | 280220 | FEIRA NOVA | MUNICIPAL | 31.301,28 |
+| SE | 280230 | FREI PAULO | MUNICIPAL | 245.069,39 |
+| SE | 280240 | GARARU | MUNICIPAL | 224.920,90 |
+| SE | 280260 | GRACHO CARDOSO | MUNICIPAL | 68.073,69 |
+| SE | 280270 | ILHA DAS FLORES | MUNICIPAL | 171.963,96 |
+| SE | 280280 | INDIAROBA | MUNICIPAL | 308.695,68 |
+| SE | 280290 | ITABAIANA | MUNICIPAL | 11.983.300,48 |
+| SE | 280300 | ITABAIANINHA | MUNICIPAL | 1.338.655,74 |
+| SE | 280310 | ITABI | MUNICIPAL | 25.169,40 |
+| SE | 280320 | ITAPORANGA D'AJUDA | MUNICIPAL | 945.336,51 |
+| SE | 280330 | JAPARATUBA | MUNICIPAL | 397.662,10 |
+| SE | 280340 | JAPOATÃ | MUNICIPAL | 324.547,13 |
+| SE | 280350 | LAGARTO | MUNICIPAL | 8.857.027,44 |
+| SE | 280360 | LARANJEIRAS | MUNICIPAL | 877.893,44 |
+| SE | 280370 | MACAMBIRA | MUNICIPAL | 33.052,82 |
+| SE | 280380 | MALHADA DOS BOIS | MUNICIPAL | 31.250,04 |
+| SE | 280390 | MALHADOR | MUNICIPAL | 45.421,58 |
+| SE | 280400 | MARUIM | MUNICIPAL | 759.670,76 |
+| SE | 280410 | MOITA BONITA | MUNICIPAL | 83.141,01 |
+| SE | 280420 | MONTE ALEGRE DE SERGIPE | MUNICIPAL | 360.672,26 |
+| SE | 280430 | MURIBECA | MUNICIPAL | 50.749,80 |
+| SE | 280440 | NEÓPOLIS | MUNICIPAL | 729.171,00 |
+| SE | 280445 | NOSSA SENHORA APARECIDA | MUNICIPAL | 54.825,72 |
+| SE | 280450 | NOSSA SENHORA DA GLÓRIA | MUNICIPAL | 220.546,44 |
+| SE | 280460 | NOSSA SENHORA DAS DORES | MUNICIPAL | 764.046,15 |
+| SE | 280470 | NOSSA SENHORA DE LOURDES | MUNICIPAL | 25.628,39 |
+| SE | 280480 | NOSSA SENHORA DO SOCORRO | MUNICIPAL | 8.492.565,84 |
+| SE | 280490 | PACATUBA | MUNICIPAL | 609.766,00 |
+| SE | 280500 | PEDRA MOLE | MUNICIPAL | 25.062,44 |
+| SE | 280510 | PEDRINHAS | MUNICIPAL | 87.766,36 |
+| SE | 280520 | PINHÃO | MUNICIPAL | 29.350,55 |
+| SE | 280530 | PIRAMBU | MUNICIPAL | 101.712,41 |
+| SE | 280540 | POÇO REDONDO | MUNICIPAL | 1.723.452,22 |
+| SE | 280550 | POÇO VERDE | MUNICIPAL | 818.911,55 |
+| SE | 280560 | PORTO DA FOLHA | MUNICIPAL | 2.006.465,92 |
+| SE | 280570 | PROPRIÁ | MUNICIPAL | 3.340.989,56 |
+| SE | 280580 | RIACHÃO DO DANTAS | MUNICIPAL | 635.681,89 |
+| SE | 280600 | RIBEIRÓPOLIS | MUNICIPAL | 283.481,81 |
+| SE | 280610 | ROSÁRIO DO CATETE | MUNICIPAL | 90.961,93 |
+| SE | 280620 | SALGADO | MUNICIPAL | 361.317,93 |
+| SE | 280630 | SANTA LUZIA DO ITANHY | MUNICIPAL | 78.027,23 |
+| SE | 280640 | SANTANA DO SÃO FRANCISCO | MUNICIPAL | 111.944,88 |
+| SE | 280660 | SANTO AMARO DAS BROTAS | MUNICIPAL | 26.685,12 |
+| SE | 280670 | SÃO CRISTÓVÃO | MUNICIPAL | 950.058,48 |
+| SE | 280680 | SÃO DOMINGOS | MUNICIPAL | 365.811,24 |
+| SE | 280690 | SÃO FRANCISCO | MUNICIPAL | 19.363,20 |
+| SE | 280700 | SÃO MIGUEL DO ALEIXO | MUNICIPAL | 23.751,71 |
+| SE | 280710 | SIMÃO DIAS | MUNICIPAL | 3.193.252,78 |
+| SE | 280720 | SIRIRI | MUNICIPAL | 41.240,10 |
+| SE | 280730 | TELHA | MUNICIPAL | 25.649,14 |
+| SE | 280740 | TOBIAS BARRETO | MUNICIPAL | 671.532,59 |
+| SE | 280750 | TOMAR DO GERU | MUNICIPAL | 496.425,27 |
+| SE | 280760 | UMBAÚBA | MUNICIPAL | 869.660,65 |
+| SP | 350000 | SÃO PAULO | TOTAL UF | 8.829.279.196,58 |
+| SP | 350000 | SÃO PAULO | ESTADUAL | 3.930.113.232,65 |
+| SP | 350010 | ADAMANTINA | MUNICIPAL | 11.936.772,79 |
+| SP | 350020 | ADOLFO | MUNICIPAL | 75.202,91 |
+| SP | 350030 | AGUAÍ | MUNICIPAL | 924.966,06 |
+| SP | 350040 | ÁGUAS DA PRATA | MUNICIPAL | 151.927,86 |
+| SP | 350050 | ÁGUAS DE LINDÓIA | MUNICIPAL | 1.796.811,01 |
+| SP | 350055 | ÁGUAS DE SANTA BÁRBARA | MUNICIPAL | 83.889,61 |
+| SP | 350060 | ÁGUAS DE SÃO PEDRO | MUNICIPAL | 64.126,03 |
+| SP | 350070 | AGUDOS | MUNICIPAL | 4.244.821,68 |
+| SP | 350075 | ALAMBARI | MUNICIPAL | 277.727,95 |
+| SP | 350080 | ALFREDO MARCONDES | MUNICIPAL | 23.396,45 |
+| SP | 350090 | ALTAIR | MUNICIPAL | 194.112,94 |
+| SP | 350100 | ALTINÓPOLIS | MUNICIPAL | 2.527.930,61 |
+| SP | 350110 | ALTO ALEGRE | MUNICIPAL | 195.588,90 |
+| SP | 350115 | ALUMÍNIO | MUNICIPAL | 309.859,98 |
+| SP | 350120 | ÁLVARES FLORENCE | MUNICIPAL | 32.016,54 |
+| SP | 350130 | ÁLVARES MACHADO | MUNICIPAL | 1.625.083,39 |
+| SP | 350140 | ÁLVARO DE CARVALHO | MUNICIPAL | 5.565,66 |
+| SP | 350150 | ALVINLÂNDIA | MUNICIPAL | 1.937,88 |
+| SP | 350160 | AMERICANA | MUNICIPAL | 21.747.187,77 |
+| SP | 350170 | AMÉRICO BRASILIENSE | MUNICIPAL | 1.473.942,05 |
+| SP | 350180 | AMÉRICO DE CAMPOS | MUNICIPAL | 82.143,71 |
+| SP | 350190 | AMPARO | MUNICIPAL | 16.296.485,59 |
+| SP | 350200 | ANALÂNDIA | MUNICIPAL | 54.617,10 |
+| SP | 350210 | ANDRADINA | MUNICIPAL | 1.401.812,55 |
+| SP | 350220 | ANGATUBA | MUNICIPAL | 2.419.333,50 |
+| SP | 350230 | ANHEMBI | MUNICIPAL | 289.753,11 |
+| SP | 350240 | ANHUMAS | MUNICIPAL | 23.029,51 |
+| SP | 350250 | APARECIDA | MUNICIPAL | 1.380.008,69 |
+| SP | 350260 | APARECIDA D'OESTE | MUNICIPAL | 316.108,21 |
+| SP | 350270 | APIAÍ | MUNICIPAL | 3.666.790,20 |
+| SP | 350275 | ARAÇARIGUAMA | MUNICIPAL | 363.527,71 |
+| SP | 350280 | ARAÇATUBA | MUNICIPAL | 20.196.983,63 |
+| SP | 350290 | ARAÇOIABA DA SERRA | MUNICIPAL | 748.902,52 |
+| SP | 350300 | ARAMINA | MUNICIPAL | 95.988,37 |
+| SP | 350310 | ARANDU | MUNICIPAL | 317.773,98 |
+| SP | 350315 | ARAPEÍ | MUNICIPAL | 191.165,46 |
+| SP | 350320 | ARARAQUARA | MUNICIPAL | 58.236.592,37 |
+| SP | 350330 | ARARAS | MUNICIPAL | 24.929.141,26 |
+| SP | 350335 | ARCO-ÍRIS | MUNICIPAL | 13.866,77 |
+| SP | 350340 | AREALVA | MUNICIPAL | 654.553,95 |
+| SP | 350350 | AREIAS | MUNICIPAL | 64.847,72 |
+| SP | 350360 | AREIÓPOLIS | MUNICIPAL | 368.128,93 |
+| SP | 350370 | ARIRANHA | MUNICIPAL | 219.495,68 |
+| SP | 350380 | ARTUR NOGUEIRA | MUNICIPAL | 1.175.364,99 |
+| SP | 350390 | ARUJÁ | MUNICIPAL | 2.951.501,34 |
+| SP | 350395 | ASPÁSIA | MUNICIPAL | 23.056,51 |
+| SP | 350400 | ASSIS | MUNICIPAL | 19.710.382,45 |
+| SP | 350410 | ATIBAIA | MUNICIPAL | 7.754.554,83 |
+| SP | 350420 | AURIFLAMA | MUNICIPAL | 1.453.965,78 |
+| SP | 350430 | AVAÍ | MUNICIPAL | 33.126,29 |
+| SP | 350440 | AVANHANDAVA | MUNICIPAL | 223.916,34 |
+| SP | 350450 | AVARÉ | MUNICIPAL | 20.386.450,01 |
+| SP | 350460 | BADY BASSITT | MUNICIPAL | 142.894,01 |
+| SP | 350470 | BALBINOS | MUNICIPAL | 48,30 |
+| SP | 350480 | BÁLSAMO | MUNICIPAL | 66.416,17 |
+| SP | 350490 | BANANAL | MUNICIPAL | 1.181.356,12 |
+| SP | 350500 | BARÃO DE ANTONINA | MUNICIPAL | 31.631,54 |
+| SP | 350510 | BARBOSA | MUNICIPAL | 32.566,65 |
+| SP | 350520 | BARIRI | MUNICIPAL | 3.085.469,39 |
+| SP | 350530 | BARRA BONITA | MUNICIPAL | 2.933.279,41 |
+| SP | 350535 | BARRA DO CHAPÉU | MUNICIPAL | 8.241,63 |
+| SP | 350540 | BARRA DO TURVO | MUNICIPAL | 79.424,52 |
+| SP | 350550 | BARRETOS | MUNICIPAL | 38.340.972,35 |
+| SP | 350560 | BARRINHA | MUNICIPAL | 1.934.751,12 |
+| SP | 350570 | BARUERI | MUNICIPAL | 29.105.912,72 |
+| SP | 350580 | BASTOS | MUNICIPAL | 1.903.175,12 |
+| SP | 350590 | BATATAIS | MUNICIPAL | 18.344.932,92 |
+| SP | 350600 | BAURU | MUNICIPAL | 36.894.868,66 |
+| SP | 350610 | BEBEDOURO | MUNICIPAL | 9.825.579,41 |
+| SP | 350620 | BENTO DE ABREU | MUNICIPAL | 7.529,16 |
+| SP | 350630 | BERNARDINO DE CAMPOS | MUNICIPAL | 814.503,46 |
+| SP | 350635 | BERTIOGA | MUNICIPAL | 6.677.092,17 |
+| SP | 350640 | BILAC | MUNICIPAL | 482.505,78 |
+| SP | 350650 | BIRIGUI | MUNICIPAL | 7.356.018,63 |
+| SP | 350660 | BIRITIBA-MIRIM | MUNICIPAL | 2.068.910,56 |
+| SP | 350670 | BOA ESPERANÇA DO SUL | MUNICIPAL | 814.086,24 |
+| SP | 350680 | BOCAINA | MUNICIPAL | 422.400,59 |
+| SP | 350690 | BOFETE | MUNICIPAL | 39.144,01 |
+| SP | 350700 | BOITUVA | MUNICIPAL | 2.894.154,95 |
+| SP | 350710 | BOM JESUS DOS PERDÕES | MUNICIPAL | 702.941,38 |
+| SP | 350715 | BOM SUCESSO DE ITARARÉ | MUNICIPAL | 7.655,77 |
+| SP | 350720 | BORÁ | MUNICIPAL | 8.924,80 |
+| SP | 350730 | BORACÉIA | MUNICIPAL | 20.461,78 |
+| SP | 350740 | BORBOREMA | MUNICIPAL | 724.908,88 |
+| SP | 350745 | BOREBI | MUNICIPAL | 4.604,26 |
+| SP | 350750 | BOTUCATU | MUNICIPAL | 6.642.891,22 |
+| SP | 350760 | BRAGANÇA PAULISTA | MUNICIPAL | 16.478.575,66 |
+| SP | 350770 | BRAÚNA | MUNICIPAL | 18.874,30 |
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>350775</p></td><td><p>BREJO ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>7.127,90</p></td></tr><tr><td><p>SP</p></td><td><p>350780</p></td><td><p>BRODOWSKI</p></td><td><p>MUNICIPAL</p></td><td><p>859.396,73</p></td></tr><tr><td><p>SP</p></td><td><p>350790</p></td><td><p>BROTAS</p></td><td><p>MUNICIPAL</p></td><td><p>821.770,33</p></td></tr><tr><td><p>SP</p></td><td><p>350800</p></td><td><p>BURI</p></td><td><p>MUNICIPAL</p></td><td><p>902.096,70</p></td></tr><tr><td><p>SP</p></td><td><p>350810</p></td><td><p>BURITAMA</p></td><td><p>MUNICIPAL</p></td><td><p>5.000.586,36</p></td></tr><tr><td><p>SP</p></td><td><p>350820</p></td><td><p>BURITIZAL</p></td><td><p>MUNICIPAL</p></td><td><p>54.750,98</p></td></tr><tr><td><p>SP</p></td><td><p>350830</p></td><td><p>CABRÁLIA PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>6.434,07</p></td></tr><tr><td><p>SP</p></td><td><p>350840</p></td><td><p>CABREÚVA</p></td><td><p>MUNICIPAL</p></td><td><p>1.949.754,18</p></td></tr><tr><td><p>SP</p></td><td><p>350850</p></td><td><p>CAÇAPAVA</p></td><td><p>MUNICIPAL</p></td><td><p>10.658.580,02</p></td></tr><tr><td><p>SP</p></td><td><p>350860</p></td><td><p>CACHOEIRA PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>1.873.197,62</p></td></tr><tr><td><p>SP</p></td><td><p>350870</p></td><td><p>CACONDE</p></td><td><p>MUNICIPAL</p></td><td><p>212.051,48</p></td></tr><tr><td><p>SP</p></td><td><p>350880</p></td><td><p>CAFELÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>2.491.085,22</p></td></tr><tr><td><p>SP</p></td><td><p>350890</p></td><td><p>CAIABU</p></td><td><p>MUNICIPAL</p></td><td><p>1.082,94</p></td></tr><tr><td><p>SP</p></td><td><p>350900</p></td><td><p>CAIEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>3.301.138,08</p></td></tr><tr><td><p>SP</p></td><td><p>350910</p></td><td><p>CAIUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1.272,16</p></td></tr><tr><td><p>SP</p></td><td><p>350920</p></td><td><p>CAJAMAR</p></td><td><p>MUNICIPAL</p></td><td><p>7.260.835,65</p></td></tr><tr><td><p>SP</p></td><td><p>350925</p></td><td><p>CAJATI</p></td><td><p>MUNICIPAL</p></td><td><p>1.348.434,55</p></td></tr><tr><td><p>SP</p></td><td><p>350930</p></td><td><p>CAJOBI</p></td><td><p>MUNICIPAL</p></td><td><p>759.912,18</p></td></tr><tr><td><p>SP</p></td><td><p>350940</p></td><td><p>CAJURU</p></td><td><p>MUNICIPAL</p></td><td><p>3.957.222,68</p></td></tr><tr><td><p>SP</p></td><td><p>350945</p></td><td><p>CAMPINA DO MONTE ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>16.768,04</p></td></tr><tr><td><p>SP</p></td><td><p>350950</p></td><td><p>CAMPINAS</p></td><td><p>MUNICIPAL</p></td><td><p>264.011.045,53</p></td></tr><tr><td><p>SP</p></td><td><p>350960</p></td><td><p>CAMPO LIMPO PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>4.542.227,36</p></td></tr><tr><td><p>SP</p></td><td><p>350970</p></td><td><p>CAMPOS DO JORDÃO</p></td><td><p>MUNICIPAL</p></td><td><p>4.123.120,91</p></td></tr><tr><td><p>SP</p></td><td><p>350980</p></td><td><p>CAMPOS NOVOS PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>3.937,87</p></td></tr><tr><td><p>SP</p></td><td><p>350990</p></td><td><p>CANANÉIA</p></td><td><p>MUNICIPAL</p></td><td><p>308.045,15</p></td></tr><tr><td><p>SP</p></td><td><p>350995</p></td><td><p>CANAS</p></td><td><p>MUNICIPAL</p></td><td><p>2.803,69</p></td></tr><tr><td><p>SP</p></td><td><p>351000</p></td><td><p>CÂNDIDO MOTA</p></td><td><p>MUNICIPAL</p></td><td><p>2.463.072,24</p></td></tr><tr><td><p>SP</p></td><td><p>351010</p></td><td><p>CÂNDIDO RODRIGUES</p></td><td><p>MUNICIPAL</p></td><td><p>74.974,07</p></td></tr><tr><td><p>SP</p></td><td><p>351015</p></td><td><p>CANITAR</p></td><td><p>MUNICIPAL</p></td><td><p>1.432,61</p></td></tr><tr><td><p>SP</p></td><td><p>351020</p></td><td><p>CAPÃO BONITO</p></td><td><p>MUNICIPAL</p></td><td><p>4.716.693,78</p></td></tr><tr><td><p>SP</p></td><td><p>351030</p></td><td><p>CAPELA DO ALTO</p></td><td><p>MUNICIPAL</p></td><td><p>711.287,64</p></td></tr><tr><td><p>SP</p></td><td><p>351040</p></td><td><p>CAPIVARI</p></td><td><p>MUNICIPAL</p></td><td><p>5.954.610,26</p></td></tr><tr><td><p>SP</p></td><td><p>351050</p></td><td><p>CARAGUATATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>17.273.062,82</p></td></tr><tr><td><p>SP</p></td><td><p>351060</p></td><td><p>CARAPICUÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>7.504.284,08</p></td></tr><tr><td><p>SP</p></td><td><p>351070</p></td><td><p>CARDOSO</p></td><td><p>MUNICIPAL</p></td><td><p>337.704,30</p></td></tr><tr><td><p>SP</p></td><td><p>351080</p></td><td><p>CASA BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>3.131.241,45</p></td></tr><tr><td><p>SP</p></td><td><p>351090</p></td><td><p>CÁSSIA DOS COQUEIROS</p></td><td><p>MUNICIPAL</p></td><td><p>24.354,89</p></td></tr><tr><td><p>SP</p></td><td><p>351100</p></td><td><p>CASTILHO</p></td><td><p>MUNICIPAL</p></td><td><p>1.138.697,98</p></td></tr><tr><td><p>SP</p></td><td><p>351110</p></td><td><p>CATANDUVA</p></td><td><p>MUNICIPAL</p></td><td><p>12.137.103,19</p></td></tr><tr><td><p>SP</p></td><td><p>351120</p></td><td><p>CATIGUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>70.403,88</p></td></tr><tr><td><p>SP</p></td><td><p>351130</p></td><td><p>CEDRAL</p></td><td><p>MUNICIPAL</p></td><td><p>578.204,64</p></td></tr><tr><td><p>SP</p></td><td><p>351140</p></td><td><p>CERQUEIRA CÉSAR</p></td><td><p>MUNICIPAL</p></td><td><p>2.072.954,55</p></td></tr><tr><td><p>SP</p></td><td><p>351150</p></td><td><p>CERQUILHO</p></td><td><p>MUNICIPAL</p></td><td><p>3.243.613,94</p></td></tr><tr><td><p>SP</p></td><td><p>351160</p></td><td><p>CESÁRIO LANGE</p></td><td><p>MUNICIPAL</p></td><td><p>757.164,40</p></td></tr><tr><td><p>SP</p></td><td><p>351170</p></td><td><p>CHARQUEADA</p></td><td><p>MUNICIPAL</p></td><td><p>629.433,61</p></td></tr><tr><td><p>SP</p></td><td><p>351190</p></td><td><p>CLEMENTINA</p></td><td><p>MUNICIPAL</p></td><td><p>49.083,31</p></td></tr><tr><td><p>SP</p></td><td><p>351200</p></td><td><p>COLINA</p></td><td><p>MUNICIPAL</p></td><td><p>1.149.231,24</p></td></tr><tr><td><p>SP</p></td><td><p>351210</p></td><td><p>COLÔMBIA</p></td><td><p>MUNICIPAL</p></td><td><p>360.222,33</p></td></tr><tr><td><p>SP</p></td><td><p>351220</p></td><td><p>CONCHAL</p></td><td><p>MUNICIPAL</p></td><td><p>2.951.979,48</p></td></tr><tr><td><p>SP</p></td><td><p>351230</p></td><td><p>CONCHAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.051.421,15</p></td></tr><tr><td><p>SP</p></td><td><p>351240</p></td><td><p>CORDEIRÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>1.665.860,49</p></td></tr><tr><td><p>SP</p></td><td><p>351250</p></td><td><p>COROADOS</p></td><td><p>MUNICIPAL</p></td><td><p>2.357,07</p></td></tr><tr><td><p>SP</p></td><td><p>351260</p></td><td><p>CORONEL MACEDO</p></td><td><p>MUNICIPAL</p></td><td><p>92.397,82</p></td></tr><tr><td><p>SP</p></td><td><p>351270</p></td><td><p>CORUMBATAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>312.675,67</p></td></tr><tr><td><p>SP</p></td><td><p>351280</p></td><td><p>COSMÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>5.746.087,02</p></td></tr><tr><td><p>SP</p></td><td><p>351290</p></td><td><p>COSMORAMA</p></td><td><p>MUNICIPAL</p></td><td><p>115.551,24</p></td></tr><tr><td><p>SP</p></td><td><p>351300</p></td><td><p>COTIA</p></td><td><p>MUNICIPAL</p></td><td><p>6.190.073,54</p></td></tr><tr><td><p>SP</p></td><td><p>351310</p></td><td><p>CRAVINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>891.760,91</p></td></tr><tr><td><p>SP</p></td><td><p>351320</p></td><td><p>CRISTAIS PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>54.386,13</p></td></tr><tr><td><p>SP</p></td><td><p>351330</p></td><td><p>CRUZÁLIA</p></td><td><p>MUNICIPAL</p></td><td><p>35.753,46</p></td></tr><tr><td><p>SP</p></td><td><p>351340</p></td><td><p>CRUZEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>10.456.252,22</p></td></tr><tr><td><p>SP</p></td><td><p>351350</p></td><td><p>CUBATÃO</p></td><td><p>MUNICIPAL</p></td><td><p>16.368.411,13</p></td></tr><tr><td><p>SP</p></td><td><p>351360</p></td><td><p>CUNHA</p></td><td><p>MUNICIPAL</p></td><td><p>2.519.248,40</p></td></tr><tr><td><p>SP</p></td><td><p>351370</p></td><td><p>DESCALVADO</p></td><td><p>MUNICIPAL</p></td><td><p>1.106.541,91</p></td></tr><tr><td><p>SP</p></td><td><p>351380</p></td><td><p>DIADEMA</p></td><td><p>MUNICIPAL</p></td><td><p>46.733.206,46</p></td></tr><tr><td><p>SP</p></td><td><p>351385</p></td><td><p>DIRCE REIS</p></td><td><p>MUNICIPAL</p></td><td><p>8.949,62</p></td></tr><tr><td><p>SP</p></td><td><p>351390</p></td><td><p>DIVINOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>55.227,91</p></td></tr><tr><td><p>SP</p></td><td><p>351400</p></td><td><p>DOBRADA</p></td><td><p>MUNICIPAL</p></td><td><p>17.252,87</p></td></tr><tr><td><p>SP</p></td><td><p>351410</p></td><td><p>DOIS CÓRREGOS</p></td><td><p>MUNICIPAL</p></td><td><p>2.559.736,76</p></td></tr><tr><td><p>SP</p></td><td><p>351420</p></td><td><p>DOLCINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>13.174,91</p></td></tr><tr><td><p>SP</p></td><td><p>351430</p></td><td><p>DOURADO</p></td><td><p>MUNICIPAL</p></td><td><p>228.145,60</p></td></tr><tr><td><p>SP</p></td><td><p>351440</p></td><td><p>DRACENA</p></td><td><p>MUNICIPAL</p></td><td><p>9.231.831,05</p></td></tr><tr><td><p>SP</p></td><td><p>351450</p></td><td><p>DUARTINA</p></td><td><p>MUNICIPAL</p></td><td><p>2.735.358,74</p></td></tr><tr><td><p>SP</p></td><td><p>351460</p></td><td><p>DUMONT</p></td><td><p>MUNICIPAL</p></td><td><p>567.300,97</p></td></tr><tr><td><p>SP</p></td><td><p>351470</p></td><td><p>ECHAPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>150.952,73</p></td></tr><tr><td><p>SP</p></td><td><p>351480</p></td><td><p>ELDORADO</p></td><td><p>MUNICIPAL</p></td><td><p>403.148,91</p></td></tr><tr><td><p>SP</p></td><td><p>351490</p></td><td><p>ELIAS FAUSTO</p></td><td><p>MUNICIPAL</p></td><td><p>488.428,88</p></td></tr><tr><td><p>SP</p></td><td><p>351492</p></td><td><p>ELISIÁRIO</p></td><td><p>MUNICIPAL</p></td><td><p>24.514,01</p></td></tr><tr><td><p>SP</p></td><td><p>351495</p></td><td><p>EMBAÚBA</p></td><td><p>MUNICIPAL</p></td><td><p>9.029,21</p></td></tr><tr><td><p>SP</p></td><td><p>351500</p></td><td><p>EMBU DAS ARTES</p></td><td><p>MUNICIPAL</p></td><td><p>15.145.703,48</p></td></tr><tr><td><p>SP</p></td><td><p>351510</p></td><td><p>EMBU-GUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>3.110.066,02</p></td></tr><tr><td><p>SP</p></td><td><p>351512</p></td><td><p>EMILIANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>15.789,81</p></td></tr><tr><td><p>SP</p></td><td><p>351515</p></td><td><p>ENGENHEIRO COELHO</p></td><td><p>MUNICIPAL</p></td><td><p>186.007,40</p></td></tr><tr><td><p>SP</p></td><td><p>351518</p></td><td><p>ESPÍRITO SANTO DO PINHAL</p></td><td><p>MUNICIPAL</p></td><td><p>5.747.936,48</p></td></tr><tr><td><p>SP</p></td><td><p>351519</p></td><td><p>ESPÍRITO SANTO DO TURVO</p></td><td><p>MUNICIPAL</p></td><td><p>3.411,43</p></td></tr><tr><td><p>SP</p></td><td><p>351520</p></td><td><p>ESTRELA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>570.182,49</p></td></tr><tr><td><p>SP</p></td><td><p>351530</p></td><td><p>ESTRELA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>23.296,03</p></td></tr><tr><td><p>SP</p></td><td><p>351535</p></td><td><p>EUCLIDES DA CUNHA PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>284.427,53</p></td></tr><tr><td><p>SP</p></td><td><p>351540</p></td><td><p>FARTURA</p></td><td><p>MUNICIPAL</p></td><td><p>1.385.848,66</p></td></tr><tr><td><p>SP</p></td><td><p>351550</p></td><td><p>FERNANDÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>4.693.495,13</p></td></tr><tr><td><p>SP</p></td><td><p>351560</p></td><td><p>FERNANDO PRESTES</p></td><td><p>MUNICIPAL</p></td><td><p>58.600,96</p></td></tr><tr><td><p>SP</p></td><td><p>351565</p></td><td><p>FERNÃO</p></td><td><p>MUNICIPAL</p></td><td><p>3.129,27</p></td></tr><tr><td><p>SP</p></td><td><p>351570</p></td><td><p>FERRAZ DE VASCONCELOS</p></td><td><p>MUNICIPAL</p></td><td><p>3.213.737,55</p></td></tr><tr><td><p>SP</p></td><td><p>351580</p></td><td><p>FLORA RICA</p></td><td><p>MUNICIPAL</p></td><td><p>2.153,90</p></td></tr><tr><td><p>SP</p></td><td><p>351590</p></td><td><p>FLOREAL</p></td><td><p>MUNICIPAL</p></td><td><p>34.712,30</p></td></tr><tr><td><p>SP</p></td><td><p>351600</p></td><td><p>FLÓRIDA PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>197.031,27</p></td></tr><tr><td><p>SP</p></td><td><p>351610</p></td><td><p>FLORÍNIA</p></td><td><p>MUNICIPAL</p></td><td><p>79.031,95</p></td></tr><tr><td><p>SP</p></td><td><p>351620</p></td><td><p>FRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>20.841.902,65</p></td></tr><tr><td><p>SP</p></td><td><p>351630</p></td><td><p>FRANCISCO MORATO</p></td><td><p>MUNICIPAL</p></td><td><p>10.690.205,49</p></td></tr><tr><td><p>SP</p></td><td><p>351640</p></td><td><p>FRANCO DA ROCHA</p></td><td><p>MUNICIPAL</p></td><td><p>9.016.253,12</p></td></tr><tr><td><p>SP</p></td><td><p>351650</p></td><td><p>GABRIEL MONTEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>8.517,03</p></td></tr><tr><td><p>SP</p></td><td><p>351660</p></td><td><p>GÁLIA</p></td><td><p>MUNICIPAL</p></td><td><p>444.798,23</p></td></tr><tr><td><p>SP</p></td><td><p>351670</p></td><td><p>GARÇA</p></td><td><p>MUNICIPAL</p></td><td><p>8.131.661,33</p></td></tr><tr><td><p>SP</p></td><td><p>351680</p></td><td><p>GASTÃO VIDIGAL</p></td><td><p>MUNICIPAL</p></td><td><p>40.816,59</p></td></tr><tr><td><p>SP</p></td><td><p>351685</p></td><td><p>GAVIÃO PEIXOTO</p></td><td><p>MUNICIPAL</p></td><td><p>37.244,50</p></td></tr><tr><td><p>SP</p></td><td><p>351690</p></td><td><p>GENERAL SALGADO</p></td><td><p>MUNICIPAL</p></td><td><p>564.766,01</p></td></tr><tr><td><p>SP</p></td><td><p>351700</p></td><td><p>GETULINA</p></td><td><p>MUNICIPAL</p></td><td><p>430.482,66</p></td></tr><tr><td><p>SP</p></td><td><p>351710</p></td><td><p>GLICÉRIO</p></td><td><p>MUNICIPAL</p></td><td><p>70.335,65</p></td></tr><tr><td><p>SP</p></td><td><p>351720</p></td><td><p>GUAIÇARA</p></td><td><p>MUNICIPAL</p></td><td><p>8.359,18</p></td></tr><tr><td><p>SP</p></td><td><p>351730</p></td><td><p>GUAIMBÊ</p></td><td><p>MUNICIPAL</p></td><td><p>111.494,15</p></td></tr><tr><td><p>SP</p></td><td><p>351740</p></td><td><p>GUAÍRA</p></td><td><p>MUNICIPAL</p></td><td><p>2.995.501,10</p></td></tr><tr><td><p>SP</p></td><td><p>351750</p></td><td><p>GUAPIAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>840.509,77</p></td></tr><tr><td><p>SP</p></td><td><p>351760</p></td><td><p>GUAPIARA</p></td><td><p>MUNICIPAL</p></td><td><p>1.232.050,61</p></td></tr><tr><td><p>SP</p></td><td><p>351770</p></td><td><p>GUARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>1.515.015,88</p></td></tr><tr><td><p>SP</p></td><td><p>351780</p></td><td><p>GUARAÇAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>428.083,89</p></td></tr><tr><td><p>SP</p></td><td><p>351790</p></td><td><p>GUARACI</p></td><td><p>MUNICIPAL</p></td><td><p>380.897,26</p></td></tr><tr><td><p>SP</p></td><td><p>351800</p></td><td><p>GUARANI D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>41.795,79</p></td></tr><tr><td><p>SP</p></td><td><p>351810</p></td><td><p>GUARANTÃ</p></td><td><p>MUNICIPAL</p></td><td><p>66.781,81</p></td></tr><tr><td><p>SP</p></td><td><p>351820</p></td><td><p>GUARARAPES</p></td><td><p>MUNICIPAL</p></td><td><p>2.307.777,85</p></td></tr><tr><td><p>SP</p></td><td><p>351830</p></td><td><p>GUARAREMA</p></td><td><p>MUNICIPAL</p></td><td><p>2.545.885,81</p></td></tr><tr><td><p>SP</p></td><td><p>351840</p></td><td><p>GUARATINGUETÁ</p></td><td><p>MUNICIPAL</p></td><td><p>25.330.437,22</p></td></tr><tr><td><p>SP</p></td><td><p>351850</p></td><td><p>GUAREÍ</p></td><td><p>MUNICIPAL</p></td><td><p>1.163.596,44</p></td></tr><tr><td><p>SP</p></td><td><p>351860</p></td><td><p>GUARIBA</p></td><td><p>MUNICIPAL</p></td><td><p>3.418.403,67</p></td></tr><tr><td><p>SP</p></td><td><p>351870</p></td><td><p>GUARUJÁ</p></td><td><p>MUNICIPAL</p></td><td><p>56.372.036,24</p></td></tr><tr><td><p>SP</p></td><td><p>351880</p></td><td><p>GUARULHOS</p></td><td><p>MUNICIPAL</p></td><td><p>120.945.338,64</p></td></tr><tr><td><p>SP</p></td><td><p>351885</p></td><td><p>GUATAPARÁ</p></td><td><p>MUNICIPAL</p></td><td><p>216.517,73</p></td></tr><tr><td><p>SP</p></td><td><p>351890</p></td><td><p>GUZOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>12.950,43</p></td></tr><tr><td><p>SP</p></td><td><p>351900</p></td><td><p>HERCULÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>191.232,94</p></td></tr><tr><td><p>SP</p></td><td><p>351905</p></td><td><p>HOLAMBRA</p></td><td><p>MUNICIPAL</p></td><td><p>279.266,80</p></td></tr><tr><td><p>SP</p></td><td><p>351907</p></td><td><p>HORTOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>19.954.291,01</p></td></tr><tr><td><p>SP</p></td><td><p>351910</p></td><td><p>IACANGA</p></td><td><p>MUNICIPAL</p></td><td><p>587.035,85</p></td></tr><tr><td><p>SP</p></td><td><p>351920</p></td><td><p>IACRI</p></td><td><p>MUNICIPAL</p></td><td><p>233.859,53</p></td></tr><tr><td><p>SP</p></td><td><p>351925</p></td><td><p>IARAS</p></td><td><p>MUNICIPAL</p></td><td><p>37.893,71</p></td></tr><tr><td><p>SP</p></td><td><p>351930</p></td><td><p>IBATÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.421.216,09</p></td></tr><tr><td><p>SP</p></td><td><p>351940</p></td><td><p>IBIRÁ</p></td><td><p>MUNICIPAL</p></td><td><p>636.207,78</p></td></tr><tr><td><p>SP</p></td><td><p>351950</p></td><td><p>IBIRAREMA</p></td><td><p>MUNICIPAL</p></td><td><p>84.180,19</p></td></tr><tr><td><p>SP</p></td><td><p>351960</p></td><td><p>IBITINGA</p></td><td><p>MUNICIPAL</p></td><td><p>5.729.627,09</p></td></tr><tr><td><p>SP</p></td><td><p>351970</p></td><td><p>IBIÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>4.178.251,30</p></td></tr><tr><td><p>SP</p></td><td><p>351980</p></td><td><p>ICÉM</p></td><td><p>MUNICIPAL</p></td><td><p>418.277,28</p></td></tr><tr><td><p>SP</p></td><td><p>351990</p></td><td><p>IEPÊ</p></td><td><p>MUNICIPAL</p></td><td><p>694.503,80</p></td></tr><tr><td><p>SP</p></td><td><p>352000</p></td><td><p>IGARAÇU DO TIETÊ</p></td><td><p>MUNICIPAL</p></td><td><p>889.192,20</p></td></tr><tr><td><p>SP</p></td><td><p>352010</p></td><td><p>IGARAPAVA</p></td><td><p>MUNICIPAL</p></td><td><p>2.969.121,10</p></td></tr><tr><td><p>SP</p></td><td><p>352020</p></td><td><p>IGARATÁ</p></td><td><p>MUNICIPAL</p></td><td><p>73.041,71</p></td></tr><tr><td><p>SP</p></td><td><p>352030</p></td><td><p>IGUAPE</p></td><td><p>MUNICIPAL</p></td><td><p>1.194.440,41</p></td></tr><tr><td><p>SP</p></td><td><p>352040</p></td><td><p>ILHABELA</p></td><td><p>MUNICIPAL</p></td><td><p>1.979.874,43</p></td></tr><tr><td><p>SP</p></td><td><p>352042</p></td><td><p>ILHA COMPRIDA</p></td><td><p>MUNICIPAL</p></td><td><p>211.393,22</p></td></tr><tr><td><p>SP</p></td><td><p>352044</p></td><td><p>ILHA SOLTEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>608.844,39</p></td></tr><tr><td><p>SP</p></td><td><p>352050</p></td><td><p>INDAIATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>33.095.190,48</p></td></tr><tr><td><p>SP</p></td><td><p>352060</p></td><td><p>INDIANA</p></td><td><p>MUNICIPAL</p></td><td><p>1.807,59</p></td></tr><tr><td><p>SP</p></td><td><p>352070</p></td><td><p>INDIAPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>262.436,52</p></td></tr><tr><td><p>SP</p></td><td><p>352080</p></td><td><p>INÚBIA PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>48.921,86</p></td></tr><tr><td><p>SP</p></td><td><p>352090</p></td><td><p>IPAUSSU</p></td><td><p>MUNICIPAL</p></td><td><p>1.361.566,75</p></td></tr><tr><td><p>SP</p></td><td><p>352100</p></td><td><p>IPERÓ</p></td><td><p>MUNICIPAL</p></td><td><p>886.301,55</p></td></tr><tr><td><p>SP</p></td><td><p>352110</p></td><td><p>IPEÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>330.109,71</p></td></tr><tr><td><p>SP</p></td><td><p>352115</p></td><td><p>IPIGUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>18.197,13</p></td></tr><tr><td><p>SP</p></td><td><p>352120</p></td><td><p>IPORANGA</p></td><td><p>MUNICIPAL</p></td><td><p>39.310,11</p></td></tr><tr><td><p>SP</p></td><td><p>352130</p></td><td><p>IPUÃ</p></td><td><p>MUNICIPAL</p></td><td><p>2.087.208,89</p></td></tr><tr><td><p>SP</p></td><td><p>352140</p></td><td><p>IRACEMÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>218.187,55</p></td></tr><tr><td><p>SP</p></td><td><p>352150</p></td><td><p>IRAPUÃ</p></td><td><p>MUNICIPAL</p></td><td><p>93.421,37</p></td></tr><tr><td><p>SP</p></td><td><p>352160</p></td><td><p>IRAPURU</p></td><td><p>MUNICIPAL</p></td><td><p>21.044,70</p></td></tr><tr><td><p>SP</p></td><td><p>352170</p></td><td><p>ITABERÁ</p></td><td><p>MUNICIPAL</p></td><td><p>864.907,73</p></td></tr><tr><td><p>SP</p></td><td><p>352180</p></td><td><p>ITAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>1.374.742,39</p></td></tr><tr><td><p>SP</p></td><td><p>352190</p></td><td><p>ITAJOBI</p></td><td><p>MUNICIPAL</p></td><td><p>645.358,48</p></td></tr><tr><td><p>SP</p></td><td><p>352200</p></td><td><p>ITAJU</p></td><td><p>MUNICIPAL</p></td><td><p>27.120,71</p></td></tr><tr><td><p>SP</p></td><td><p>352210</p></td><td><p>ITANHAÉM</p></td><td><p>MUNICIPAL</p></td><td><p>8.991.618,81</p></td></tr><tr><td><p>SP</p></td><td><p>352215</p></td><td><p>ITAÓCA</p></td><td><p>MUNICIPAL</p></td><td><p>4.811,90</p></td></tr><tr><td><p>SP</p></td><td><p>352220</p></td><td><p>ITAPECERICA DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>10.104.692,52</p></td></tr><tr><td><p>SP</p></td><td><p>352230</p></td><td><p>ITAPETININGA</p></td><td><p>MUNICIPAL</p></td><td><p>14.191.081,55</p></td></tr><tr><td><p>SP</p></td><td><p>352240</p></td><td><p>ITAPEVA</p></td><td><p>MUNICIPAL</p></td><td><p>29.954.822,11</p></td></tr><tr><td><p>SP</p></td><td><p>352250</p></td><td><p>ITAPEVI</p></td><td><p>MUNICIPAL</p></td><td><p>9.082.442,96</p></td></tr><tr><td><p>SP</p></td><td><p>352260</p></td><td><p>ITAPIRA</p></td><td><p>MUNICIPAL</p></td><td><p>11.235.475,83</p></td></tr><tr><td><p>SP</p></td><td><p>352265</p></td><td><p>ITAPIRAPUÃ PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>268.562,41</p></td></tr><tr><td><p>SP</p></td><td><p>352270</p></td><td><p>ITÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>4.412.451,94</p></td></tr><tr><td><p>SP</p></td><td><p>352280</p></td><td><p>ITAPORANGA</p></td><td><p>MUNICIPAL</p></td><td><p>1.358.154,36</p></td></tr><tr><td><p>SP</p></td><td><p>352290</p></td><td><p>ITAPUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>626.668,90</p></td></tr><tr><td><p>SP</p></td><td><p>352300</p></td><td><p>ITAPURA</p></td><td><p>MUNICIPAL</p></td><td><p>27.321,40</p></td></tr><tr><td><p>SP</p></td><td><p>352310</p></td><td><p>ITAQUAQUECETUBA</p></td><td><p>MUNICIPAL</p></td><td><p>6.917.918,59</p></td></tr><tr><td><p>SP</p></td><td><p>352320</p></td><td><p>ITARARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>5.386.911,59</p></td></tr><tr><td><p>SP</p></td><td><p>352330</p></td><td><p>ITARIRI</p></td><td><p>MUNICIPAL</p></td><td><p>339.758,90</p></td></tr><tr><td><p>SP</p></td><td><p>352340</p></td><td><p>ITATIBA</p></td><td><p>MUNICIPAL</p></td><td><p>11.306.178,81</p></td></tr><tr><td><p>SP</p></td><td><p>352350</p></td><td><p>ITATINGA</p></td><td><p>MUNICIPAL</p></td><td><p>526.068,32</p></td></tr><tr><td><p>SP</p></td><td><p>352360</p></td><td><p>ITIRAPINA</p></td><td><p>MUNICIPAL</p></td><td><p>773.529,68</p></td></tr><tr><td><p>SP</p></td><td><p>352370</p></td><td><p>ITIRAPUÃ</p></td><td><p>MUNICIPAL</p></td><td><p>24.254,45</p></td></tr><tr><td><p>SP</p></td><td><p>352380</p></td><td><p>ITOBI</p></td><td><p>MUNICIPAL</p></td><td><p>65.787,13</p></td></tr><tr><td><p>SP</p></td><td><p>352390</p></td><td><p>ITU</p></td><td><p>MUNICIPAL</p></td><td><p>5.266.802,32</p></td></tr><tr><td><p>SP</p></td><td><p>352400</p></td><td><p>ITUPEVA</p></td><td><p>MUNICIPAL</p></td><td><p>3.090.403,59</p></td></tr><tr><td><p>SP</p></td><td><p>352410</p></td><td><p>ITUVERAVA</p></td><td><p>MUNICIPAL</p></td><td><p>9.299.868,05</p></td></tr><tr><td><p>SP</p></td><td><p>352420</p></td><td><p>JABORANDI</p></td><td><p>MUNICIPAL</p></td><td><p>422.611,54</p></td></tr><tr><td><p>SP</p></td><td><p>352430</p></td><td><p>JABOTICABAL</p></td><td><p>MUNICIPAL</p></td><td><p>9.933.117,85</p></td></tr><tr><td><p>SP</p></td><td><p>352440</p></td><td><p>JACAREÍ</p></td><td><p>MUNICIPAL</p></td><td><p>44.518.118,83</p></td></tr><tr><td><p>SP</p></td><td><p>352450</p></td><td><p>JACI</p></td><td><p>MUNICIPAL</p></td><td><p>3.669,35</p></td></tr><tr><td><p>SP</p></td><td><p>352460</p></td><td><p>JACUPIRANGA</p></td><td><p>MUNICIPAL</p></td><td><p>524.419,76</p></td></tr><tr><td><p>SP</p></td><td><p>352470</p></td><td><p>JAGUARIÚNA</p></td><td><p>MUNICIPAL</p></td><td><p>5.017.824,83</p></td></tr><tr><td><p>SP</p></td><td><p>352480</p></td><td><p>JALES</p></td><td><p>MUNICIPAL</p></td><td><p>4.318.071,84</p></td></tr><tr><td><p>SP</p></td><td><p>352490</p></td><td><p>JAMBEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>315.576,26</p></td></tr><tr><td><p>SP</p></td><td><p>352500</p></td><td><p>JANDIRA</p></td><td><p>MUNICIPAL</p></td><td><p>7.517.732,56</p></td></tr><tr><td><p>SP</p></td><td><p>352510</p></td><td><p>JARDINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>1.689.825,64</p></td></tr><tr><td><p>SP</p></td><td><p>352520</p></td><td><p>JARINU</p></td><td><p>MUNICIPAL</p></td><td><p>342.527,63</p></td></tr><tr><td><p>SP</p></td><td><p>352530</p></td><td><p>JAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>36.188.654,31</p></td></tr><tr><td><p>SP</p></td><td><p>352540</p></td><td><p>JERIQUARA</p></td><td><p>MUNICIPAL</p></td><td><p>15.056,78</p></td></tr><tr><td><p>SP</p></td><td><p>352550</p></td><td><p>JOANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>438.911,26</p></td></tr><tr><td><p>SP</p></td><td><p>352560</p></td><td><p>JOÃO RAMALHO</p></td><td><p>MUNICIPAL</p></td><td><p>34.627,65</p></td></tr><tr><td><p>SP</p></td><td><p>352570</p></td><td><p>JOSÉ BONIFÁCIO</p></td><td><p>MUNICIPAL</p></td><td><p>557.354,00</p></td></tr><tr><td><p>SP</p></td><td><p>352580</p></td><td><p>JÚLIO MESQUITA</p></td><td><p>MUNICIPAL</p></td><td><p>31.875,14</p></td></tr><tr><td><p>SP</p></td><td><p>352585</p></td><td><p>JUMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>13.802,20</p></td></tr><tr><td><p>SP</p></td><td><p>352590</p></td><td><p>JUNDIAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>80.285.169,33</p></td></tr><tr><td><p>SP</p></td><td><p>352600</p></td><td><p>JUNQUEIRÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>2.452.347,67</p></td></tr><tr><td><p>SP</p></td><td><p>352610</p></td><td><p>JUQUIÁ</p></td><td><p>MUNICIPAL</p></td><td><p>966.354,35</p></td></tr><tr><td><p>SP</p></td><td><p>352620</p></td><td><p>JUQUITIBA</p></td><td><p>MUNICIPAL</p></td><td><p>1.572.291,54</p></td></tr><tr><td><p>SP</p></td><td><p>352630</p></td><td><p>LAGOINHA</p></td><td><p>MUNICIPAL</p></td><td><p>377.387,34</p></td></tr><tr><td><p>SP</p></td><td><p>352640</p></td><td><p>LARANJAL PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>2.595.722,01</p></td></tr><tr><td><p>SP</p></td><td><p>352650</p></td><td><p>LAVÍNIA</p></td><td><p>MUNICIPAL</p></td><td><p>38.332,64</p></td></tr><tr><td><p>SP</p></td><td><p>352670</p></td><td><p>LEME</p></td><td><p>MUNICIPAL</p></td><td><p>12.967.261,70</p></td></tr><tr><td><p>SP</p></td><td><p>352680</p></td><td><p>LENÇÓIS PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>7.956.231,58</p></td></tr><tr><td><p>SP</p></td><td><p>352690</p></td><td><p>LIMEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>60.812.959,06</p></td></tr><tr><td><p>SP</p></td><td><p>352700</p></td><td><p>LINDÓIA</p></td><td><p>MUNICIPAL</p></td><td><p>2.606.420,80</p></td></tr><tr><td><p>SP</p></td><td><p>352710</p></td><td><p>LINS</p></td><td><p>MUNICIPAL</p></td><td><p>14.949.602,39</p></td></tr><tr><td><p>SP</p></td><td><p>352720</p></td><td><p>LORENA</p></td><td><p>MUNICIPAL</p></td><td><p>13.061.795,00</p></td></tr><tr><td><p>SP</p></td><td><p>352725</p></td><td><p>LOURDES</p></td><td><p>MUNICIPAL</p></td><td><p>15.108,52</p></td></tr><tr><td><p>SP</p></td><td><p>352730</p></td><td><p>LOUVEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>2.079.165,94</p></td></tr><tr><td><p>SP</p></td><td><p>352740</p></td><td><p>LUCÉLIA</p></td><td><p>MUNICIPAL</p></td><td><p>2.050.490,36</p></td></tr><tr><td><p>SP</p></td><td><p>352750</p></td><td><p>LUCIANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>31.832,68</p></td></tr><tr><td><p>SP</p></td><td><p>352760</p></td><td><p>LUÍS ANTÔNIO</p></td><td><p>MUNICIPAL</p></td><td><p>531.743,04</p></td></tr></table>
+| SP | 350775 | BREJO ALEGRE | MUNICIPAL | 7.127,90 |
+| --- | --- | --- | --- | --- |
+| SP | 350780 | BRODOWSKI | MUNICIPAL | 859.396,73 |
+| SP | 350790 | BROTAS | MUNICIPAL | 821.770,33 |
+| SP | 350800 | BURI | MUNICIPAL | 902.096,70 |
+| SP | 350810 | BURITAMA | MUNICIPAL | 5.000.586,36 |
+| SP | 350820 | BURITIZAL | MUNICIPAL | 54.750,98 |
+| SP | 350830 | CABRÁLIA PAULISTA | MUNICIPAL | 6.434,07 |
+| SP | 350840 | CABREÚVA | MUNICIPAL | 1.949.754,18 |
+| SP | 350850 | CAÇAPAVA | MUNICIPAL | 10.658.580,02 |
+| SP | 350860 | CACHOEIRA PAULISTA | MUNICIPAL | 1.873.197,62 |
+| SP | 350870 | CACONDE | MUNICIPAL | 212.051,48 |
+| SP | 350880 | CAFELÂNDIA | MUNICIPAL | 2.491.085,22 |
+| SP | 350890 | CAIABU | MUNICIPAL | 1.082,94 |
+| SP | 350900 | CAIEIRAS | MUNICIPAL | 3.301.138,08 |
+| SP | 350910 | CAIUÁ | MUNICIPAL | 1.272,16 |
+| SP | 350920 | CAJAMAR | MUNICIPAL | 7.260.835,65 |
+| SP | 350925 | CAJATI | MUNICIPAL | 1.348.434,55 |
+| SP | 350930 | CAJOBI | MUNICIPAL | 759.912,18 |
+| SP | 350940 | CAJURU | MUNICIPAL | 3.957.222,68 |
+| SP | 350945 | CAMPINA DO MONTE ALEGRE | MUNICIPAL | 16.768,04 |
+| SP | 350950 | CAMPINAS | MUNICIPAL | 264.011.045,53 |
+| SP | 350960 | CAMPO LIMPO PAULISTA | MUNICIPAL | 4.542.227,36 |
+| SP | 350970 | CAMPOS DO JORDÃO | MUNICIPAL | 4.123.120,91 |
+| SP | 350980 | CAMPOS NOVOS PAULISTA | MUNICIPAL | 3.937,87 |
+| SP | 350990 | CANANÉIA | MUNICIPAL | 308.045,15 |
+| SP | 350995 | CANAS | MUNICIPAL | 2.803,69 |
+| SP | 351000 | CÂNDIDO MOTA | MUNICIPAL | 2.463.072,24 |
+| SP | 351010 | CÂNDIDO RODRIGUES | MUNICIPAL | 74.974,07 |
+| SP | 351015 | CANITAR | MUNICIPAL | 1.432,61 |
+| SP | 351020 | CAPÃO BONITO | MUNICIPAL | 4.716.693,78 |
+| SP | 351030 | CAPELA DO ALTO | MUNICIPAL | 711.287,64 |
+| SP | 351040 | CAPIVARI | MUNICIPAL | 5.954.610,26 |
+| SP | 351050 | CARAGUATATUBA | MUNICIPAL | 17.273.062,82 |
+| SP | 351060 | CARAPICUÍBA | MUNICIPAL | 7.504.284,08 |
+| SP | 351070 | CARDOSO | MUNICIPAL | 337.704,30 |
+| SP | 351080 | CASA BRANCA | MUNICIPAL | 3.131.241,45 |
+| SP | 351090 | CÁSSIA DOS COQUEIROS | MUNICIPAL | 24.354,89 |
+| SP | 351100 | CASTILHO | MUNICIPAL | 1.138.697,98 |
+| SP | 351110 | CATANDUVA | MUNICIPAL | 12.137.103,19 |
+| SP | 351120 | CATIGUÁ | MUNICIPAL | 70.403,88 |
+| SP | 351130 | CEDRAL | MUNICIPAL | 578.204,64 |
+| SP | 351140 | CERQUEIRA CÉSAR | MUNICIPAL | 2.072.954,55 |
+| SP | 351150 | CERQUILHO | MUNICIPAL | 3.243.613,94 |
+| SP | 351160 | CESÁRIO LANGE | MUNICIPAL | 757.164,40 |
+| SP | 351170 | CHARQUEADA | MUNICIPAL | 629.433,61 |
+| SP | 351190 | CLEMENTINA | MUNICIPAL | 49.083,31 |
+| SP | 351200 | COLINA | MUNICIPAL | 1.149.231,24 |
+| SP | 351210 | COLÔMBIA | MUNICIPAL | 360.222,33 |
+| SP | 351220 | CONCHAL | MUNICIPAL | 2.951.979,48 |
+| SP | 351230 | CONCHAS | MUNICIPAL | 1.051.421,15 |
+| SP | 351240 | CORDEIRÓPOLIS | MUNICIPAL | 1.665.860,49 |
+| SP | 351250 | COROADOS | MUNICIPAL | 2.357,07 |
+| SP | 351260 | CORONEL MACEDO | MUNICIPAL | 92.397,82 |
+| SP | 351270 | CORUMBATAÍ | MUNICIPAL | 312.675,67 |
+| SP | 351280 | COSMÓPOLIS | MUNICIPAL | 5.746.087,02 |
+| SP | 351290 | COSMORAMA | MUNICIPAL | 115.551,24 |
+| SP | 351300 | COTIA | MUNICIPAL | 6.190.073,54 |
+| SP | 351310 | CRAVINHOS | MUNICIPAL | 891.760,91 |
+| SP | 351320 | CRISTAIS PAULISTA | MUNICIPAL | 54.386,13 |
+| SP | 351330 | CRUZÁLIA | MUNICIPAL | 35.753,46 |
+| SP | 351340 | CRUZEIRO | MUNICIPAL | 10.456.252,22 |
+| SP | 351350 | CUBATÃO | MUNICIPAL | 16.368.411,13 |
+| SP | 351360 | CUNHA | MUNICIPAL | 2.519.248,40 |
+| SP | 351370 | DESCALVADO | MUNICIPAL | 1.106.541,91 |
+| SP | 351380 | DIADEMA | MUNICIPAL | 46.733.206,46 |
+| SP | 351385 | DIRCE REIS | MUNICIPAL | 8.949,62 |
+| SP | 351390 | DIVINOLÂNDIA | MUNICIPAL | 55.227,91 |
+| SP | 351400 | DOBRADA | MUNICIPAL | 17.252,87 |
+| SP | 351410 | DOIS CÓRREGOS | MUNICIPAL | 2.559.736,76 |
+| SP | 351420 | DOLCINÓPOLIS | MUNICIPAL | 13.174,91 |
+| SP | 351430 | DOURADO | MUNICIPAL | 228.145,60 |
+| SP | 351440 | DRACENA | MUNICIPAL | 9.231.831,05 |
+| SP | 351450 | DUARTINA | MUNICIPAL | 2.735.358,74 |
+| SP | 351460 | DUMONT | MUNICIPAL | 567.300,97 |
+| SP | 351470 | ECHAPORÃ | MUNICIPAL | 150.952,73 |
+| SP | 351480 | ELDORADO | MUNICIPAL | 403.148,91 |
+| SP | 351490 | ELIAS FAUSTO | MUNICIPAL | 488.428,88 |
+| SP | 351492 | ELISIÁRIO | MUNICIPAL | 24.514,01 |
+| SP | 351495 | EMBAÚBA | MUNICIPAL | 9.029,21 |
+| SP | 351500 | EMBU DAS ARTES | MUNICIPAL | 15.145.703,48 |
+| SP | 351510 | EMBU-GUAÇU | MUNICIPAL | 3.110.066,02 |
+| SP | 351512 | EMILIANÓPOLIS | MUNICIPAL | 15.789,81 |
+| SP | 351515 | ENGENHEIRO COELHO | MUNICIPAL | 186.007,40 |
+| SP | 351518 | ESPÍRITO SANTO DO PINHAL | MUNICIPAL | 5.747.936,48 |
+| SP | 351519 | ESPÍRITO SANTO DO TURVO | MUNICIPAL | 3.411,43 |
+| SP | 351520 | ESTRELA D'OESTE | MUNICIPAL | 570.182,49 |
+| SP | 351530 | ESTRELA DO NORTE | MUNICIPAL | 23.296,03 |
+| SP | 351535 | EUCLIDES DA CUNHA PAULISTA | MUNICIPAL | 284.427,53 |
+| SP | 351540 | FARTURA | MUNICIPAL | 1.385.848,66 |
+| SP | 351550 | FERNANDÓPOLIS | MUNICIPAL | 4.693.495,13 |
+| SP | 351560 | FERNANDO PRESTES | MUNICIPAL | 58.600,96 |
+| SP | 351565 | FERNÃO | MUNICIPAL | 3.129,27 |
+| SP | 351570 | FERRAZ DE VASCONCELOS | MUNICIPAL | 3.213.737,55 |
+| SP | 351580 | FLORA RICA | MUNICIPAL | 2.153,90 |
+| SP | 351590 | FLOREAL | MUNICIPAL | 34.712,30 |
+| SP | 351600 | FLÓRIDA PAULISTA | MUNICIPAL | 197.031,27 |
+| SP | 351610 | FLORÍNIA | MUNICIPAL | 79.031,95 |
+| SP | 351620 | FRANCA | MUNICIPAL | 20.841.902,65 |
+| SP | 351630 | FRANCISCO MORATO | MUNICIPAL | 10.690.205,49 |
+| SP | 351640 | FRANCO DA ROCHA | MUNICIPAL | 9.016.253,12 |
+| SP | 351650 | GABRIEL MONTEIRO | MUNICIPAL | 8.517,03 |
+| SP | 351660 | GÁLIA | MUNICIPAL | 444.798,23 |
+| SP | 351670 | GARÇA | MUNICIPAL | 8.131.661,33 |
+| SP | 351680 | GASTÃO VIDIGAL | MUNICIPAL | 40.816,59 |
+| SP | 351685 | GAVIÃO PEIXOTO | MUNICIPAL | 37.244,50 |
+| SP | 351690 | GENERAL SALGADO | MUNICIPAL | 564.766,01 |
+| SP | 351700 | GETULINA | MUNICIPAL | 430.482,66 |
+| SP | 351710 | GLICÉRIO | MUNICIPAL | 70.335,65 |
+| SP | 351720 | GUAIÇARA | MUNICIPAL | 8.359,18 |
+| SP | 351730 | GUAIMBÊ | MUNICIPAL | 111.494,15 |
+| SP | 351740 | GUAÍRA | MUNICIPAL | 2.995.501,10 |
+| SP | 351750 | GUAPIAÇU | MUNICIPAL | 840.509,77 |
+| SP | 351760 | GUAPIARA | MUNICIPAL | 1.232.050,61 |
+| SP | 351770 | GUARÁ | MUNICIPAL | 1.515.015,88 |
+| SP | 351780 | GUARAÇAÍ | MUNICIPAL | 428.083,89 |
+| SP | 351790 | GUARACI | MUNICIPAL | 380.897,26 |
+| SP | 351800 | GUARANI D'OESTE | MUNICIPAL | 41.795,79 |
+| SP | 351810 | GUARANTÃ | MUNICIPAL | 66.781,81 |
+| SP | 351820 | GUARARAPES | MUNICIPAL | 2.307.777,85 |
+| SP | 351830 | GUARAREMA | MUNICIPAL | 2.545.885,81 |
+| SP | 351840 | GUARATINGUETÁ | MUNICIPAL | 25.330.437,22 |
+| SP | 351850 | GUAREÍ | MUNICIPAL | 1.163.596,44 |
+| SP | 351860 | GUARIBA | MUNICIPAL | 3.418.403,67 |
+| SP | 351870 | GUARUJÁ | MUNICIPAL | 56.372.036,24 |
+| SP | 351880 | GUARULHOS | MUNICIPAL | 120.945.338,64 |
+| SP | 351885 | GUATAPARÁ | MUNICIPAL | 216.517,73 |
+| SP | 351890 | GUZOLÂNDIA | MUNICIPAL | 12.950,43 |
+| SP | 351900 | HERCULÂNDIA | MUNICIPAL | 191.232,94 |
+| SP | 351905 | HOLAMBRA | MUNICIPAL | 279.266,80 |
+| SP | 351907 | HORTOLÂNDIA | MUNICIPAL | 19.954.291,01 |
+| SP | 351910 | IACANGA | MUNICIPAL | 587.035,85 |
+| SP | 351920 | IACRI | MUNICIPAL | 233.859,53 |
+| SP | 351925 | IARAS | MUNICIPAL | 37.893,71 |
+| SP | 351930 | IBATÉ | MUNICIPAL | 1.421.216,09 |
+| SP | 351940 | IBIRÁ | MUNICIPAL | 636.207,78 |
+| SP | 351950 | IBIRAREMA | MUNICIPAL | 84.180,19 |
+| SP | 351960 | IBITINGA | MUNICIPAL | 5.729.627,09 |
+| SP | 351970 | IBIÚNA | MUNICIPAL | 4.178.251,30 |
+| SP | 351980 | ICÉM | MUNICIPAL | 418.277,28 |
+| SP | 351990 | IEPÊ | MUNICIPAL | 694.503,80 |
+| SP | 352000 | IGARAÇU DO TIETÊ | MUNICIPAL | 889.192,20 |
+| SP | 352010 | IGARAPAVA | MUNICIPAL | 2.969.121,10 |
+| SP | 352020 | IGARATÁ | MUNICIPAL | 73.041,71 |
+| SP | 352030 | IGUAPE | MUNICIPAL | 1.194.440,41 |
+| SP | 352040 | ILHABELA | MUNICIPAL | 1.979.874,43 |
+| SP | 352042 | ILHA COMPRIDA | MUNICIPAL | 211.393,22 |
+| SP | 352044 | ILHA SOLTEIRA | MUNICIPAL | 608.844,39 |
+| SP | 352050 | INDAIATUBA | MUNICIPAL | 33.095.190,48 |
+| SP | 352060 | INDIANA | MUNICIPAL | 1.807,59 |
+| SP | 352070 | INDIAPORÃ | MUNICIPAL | 262.436,52 |
+| SP | 352080 | INÚBIA PAULISTA | MUNICIPAL | 48.921,86 |
+| SP | 352090 | IPAUSSU | MUNICIPAL | 1.361.566,75 |
+| SP | 352100 | IPERÓ | MUNICIPAL | 886.301,55 |
+| SP | 352110 | IPEÚNA | MUNICIPAL | 330.109,71 |
+| SP | 352115 | IPIGUÁ | MUNICIPAL | 18.197,13 |
+| SP | 352120 | IPORANGA | MUNICIPAL | 39.310,11 |
+| SP | 352130 | IPUÃ | MUNICIPAL | 2.087.208,89 |
+| SP | 352140 | IRACEMÁPOLIS | MUNICIPAL | 218.187,55 |
+| SP | 352150 | IRAPUÃ | MUNICIPAL | 93.421,37 |
+| SP | 352160 | IRAPURU | MUNICIPAL | 21.044,70 |
+| SP | 352170 | ITABERÁ | MUNICIPAL | 864.907,73 |
+| SP | 352180 | ITAÍ | MUNICIPAL | 1.374.742,39 |
+| SP | 352190 | ITAJOBI | MUNICIPAL | 645.358,48 |
+| SP | 352200 | ITAJU | MUNICIPAL | 27.120,71 |
+| SP | 352210 | ITANHAÉM | MUNICIPAL | 8.991.618,81 |
+| SP | 352215 | ITAÓCA | MUNICIPAL | 4.811,90 |
+| SP | 352220 | ITAPECERICA DA SERRA | MUNICIPAL | 10.104.692,52 |
+| SP | 352230 | ITAPETININGA | MUNICIPAL | 14.191.081,55 |
+| SP | 352240 | ITAPEVA | MUNICIPAL | 29.954.822,11 |
+| SP | 352250 | ITAPEVI | MUNICIPAL | 9.082.442,96 |
+| SP | 352260 | ITAPIRA | MUNICIPAL | 11.235.475,83 |
+| SP | 352265 | ITAPIRAPUÃ PAULISTA | MUNICIPAL | 268.562,41 |
+| SP | 352270 | ITÁPOLIS | MUNICIPAL | 4.412.451,94 |
+| SP | 352280 | ITAPORANGA | MUNICIPAL | 1.358.154,36 |
+| SP | 352290 | ITAPUÍ | MUNICIPAL | 626.668,90 |
+| SP | 352300 | ITAPURA | MUNICIPAL | 27.321,40 |
+| SP | 352310 | ITAQUAQUECETUBA | MUNICIPAL | 6.917.918,59 |
+| SP | 352320 | ITARARÉ | MUNICIPAL | 5.386.911,59 |
+| SP | 352330 | ITARIRI | MUNICIPAL | 339.758,90 |
+| SP | 352340 | ITATIBA | MUNICIPAL | 11.306.178,81 |
+| SP | 352350 | ITATINGA | MUNICIPAL | 526.068,32 |
+| SP | 352360 | ITIRAPINA | MUNICIPAL | 773.529,68 |
+| SP | 352370 | ITIRAPUÃ | MUNICIPAL | 24.254,45 |
+| SP | 352380 | ITOBI | MUNICIPAL | 65.787,13 |
+| SP | 352390 | ITU | MUNICIPAL | 5.266.802,32 |
+| SP | 352400 | ITUPEVA | MUNICIPAL | 3.090.403,59 |
+| SP | 352410 | ITUVERAVA | MUNICIPAL | 9.299.868,05 |
+| SP | 352420 | JABORANDI | MUNICIPAL | 422.611,54 |
+| SP | 352430 | JABOTICABAL | MUNICIPAL | 9.933.117,85 |
+| SP | 352440 | JACAREÍ | MUNICIPAL | 44.518.118,83 |
+| SP | 352450 | JACI | MUNICIPAL | 3.669,35 |
+| SP | 352460 | JACUPIRANGA | MUNICIPAL | 524.419,76 |
+| SP | 352470 | JAGUARIÚNA | MUNICIPAL | 5.017.824,83 |
+| SP | 352480 | JALES | MUNICIPAL | 4.318.071,84 |
+| SP | 352490 | JAMBEIRO | MUNICIPAL | 315.576,26 |
+| SP | 352500 | JANDIRA | MUNICIPAL | 7.517.732,56 |
+| SP | 352510 | JARDINÓPOLIS | MUNICIPAL | 1.689.825,64 |
+| SP | 352520 | JARINU | MUNICIPAL | 342.527,63 |
+| SP | 352530 | JAÚ | MUNICIPAL | 36.188.654,31 |
+| SP | 352540 | JERIQUARA | MUNICIPAL | 15.056,78 |
+| SP | 352550 | JOANÓPOLIS | MUNICIPAL | 438.911,26 |
+| SP | 352560 | JOÃO RAMALHO | MUNICIPAL | 34.627,65 |
+| SP | 352570 | JOSÉ BONIFÁCIO | MUNICIPAL | 557.354,00 |
+| SP | 352580 | JÚLIO MESQUITA | MUNICIPAL | 31.875,14 |
+| SP | 352585 | JUMIRIM | MUNICIPAL | 13.802,20 |
+| SP | 352590 | JUNDIAÍ | MUNICIPAL | 80.285.169,33 |
+| SP | 352600 | JUNQUEIRÓPOLIS | MUNICIPAL | 2.452.347,67 |
+| SP | 352610 | JUQUIÁ | MUNICIPAL | 966.354,35 |
+| SP | 352620 | JUQUITIBA | MUNICIPAL | 1.572.291,54 |
+| SP | 352630 | LAGOINHA | MUNICIPAL | 377.387,34 |
+| SP | 352640 | LARANJAL PAULISTA | MUNICIPAL | 2.595.722,01 |
+| SP | 352650 | LAVÍNIA | MUNICIPAL | 38.332,64 |
+| SP | 352670 | LEME | MUNICIPAL | 12.967.261,70 |
+| SP | 352680 | LENÇÓIS PAULISTA | MUNICIPAL | 7.956.231,58 |
+| SP | 352690 | LIMEIRA | MUNICIPAL | 60.812.959,06 |
+| SP | 352700 | LINDÓIA | MUNICIPAL | 2.606.420,80 |
+| SP | 352710 | LINS | MUNICIPAL | 14.949.602,39 |
+| SP | 352720 | LORENA | MUNICIPAL | 13.061.795,00 |
+| SP | 352725 | LOURDES | MUNICIPAL | 15.108,52 |
+| SP | 352730 | LOUVEIRA | MUNICIPAL | 2.079.165,94 |
+| SP | 352740 | LUCÉLIA | MUNICIPAL | 2.050.490,36 |
+| SP | 352750 | LUCIANÓPOLIS | MUNICIPAL | 31.832,68 |
+| SP | 352760 | LUÍS ANTÔNIO | MUNICIPAL | 531.743,04 |
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>352770</p></td><td><p>LUIZIÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>164.431,56</p></td></tr><tr><td><p>SP</p></td><td><p>352780</p></td><td><p>LUPÉRCIO</p></td><td><p>MUNICIPAL</p></td><td><p>196.233,83</p></td></tr><tr><td><p>SP</p></td><td><p>352790</p></td><td><p>LUTÉCIA</p></td><td><p>MUNICIPAL</p></td><td><p>23.647,58</p></td></tr><tr><td><p>SP</p></td><td><p>352800</p></td><td><p>MACATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>1.375.198,18</p></td></tr><tr><td><p>SP</p></td><td><p>352810</p></td><td><p>MACAUBAL</p></td><td><p>MUNICIPAL</p></td><td><p>260.684,73</p></td></tr><tr><td><p>SP</p></td><td><p>352820</p></td><td><p>MACEDÔNIA</p></td><td><p>MUNICIPAL</p></td><td><p>14.680,30</p></td></tr><tr><td><p>SP</p></td><td><p>352830</p></td><td><p>MAGDA</p></td><td><p>MUNICIPAL</p></td><td><p>53.133,13</p></td></tr><tr><td><p>SP</p></td><td><p>352840</p></td><td><p>MAIRINQUE</p></td><td><p>MUNICIPAL</p></td><td><p>1.533.620,66</p></td></tr><tr><td><p>SP</p></td><td><p>352850</p></td><td><p>MAIRIPORÃ</p></td><td><p>MUNICIPAL</p></td><td><p>6.245.766,55</p></td></tr><tr><td><p>SP</p></td><td><p>352860</p></td><td><p>MANDURI</p></td><td><p>MUNICIPAL</p></td><td><p>23.513,25</p></td></tr><tr><td><p>SP</p></td><td><p>352870</p></td><td><p>MARABÁ PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>1.117,95</p></td></tr><tr><td><p>SP</p></td><td><p>352880</p></td><td><p>MARACAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>1.294.514,09</p></td></tr><tr><td><p>SP</p></td><td><p>352885</p></td><td><p>MARAPOAMA</p></td><td><p>MUNICIPAL</p></td><td><p>22.716,44</p></td></tr><tr><td><p>SP</p></td><td><p>352890</p></td><td><p>MARIÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>27.341,32</p></td></tr><tr><td><p>SP</p></td><td><p>352900</p></td><td><p>MARÍLIA</p></td><td><p>MUNICIPAL</p></td><td><p>49.658.219,03</p></td></tr><tr><td><p>SP</p></td><td><p>352910</p></td><td><p>MARINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>18.394,51</p></td></tr><tr><td><p>SP</p></td><td><p>352920</p></td><td><p>MARTINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>3.720.608,70</p></td></tr><tr><td><p>SP</p></td><td><p>352930</p></td><td><p>MATÃO</p></td><td><p>MUNICIPAL</p></td><td><p>1.064.002,65</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>MAUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>83.630.964,64</p></td></tr><tr><td><p>SP</p></td><td><p>352950</p></td><td><p>MENDONÇA</p></td><td><p>MUNICIPAL</p></td><td><p>288.873,78</p></td></tr><tr><td><p>SP</p></td><td><p>352960</p></td><td><p>MERIDIANO</p></td><td><p>MUNICIPAL</p></td><td><p>27.122,27</p></td></tr><tr><td><p>SP</p></td><td><p>352965</p></td><td><p>MESÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>34.405,01</p></td></tr><tr><td><p>SP</p></td><td><p>352970</p></td><td><p>MIGUELÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>927.253,10</p></td></tr><tr><td><p>SP</p></td><td><p>352980</p></td><td><p>MINEIROS DO TIETÊ</p></td><td><p>MUNICIPAL</p></td><td><p>86.995,72</p></td></tr><tr><td><p>SP</p></td><td><p>352990</p></td><td><p>MIRACATU</p></td><td><p>MUNICIPAL</p></td><td><p>699.178,99</p></td></tr><tr><td><p>SP</p></td><td><p>353000</p></td><td><p>MIRA ESTRELA</p></td><td><p>MUNICIPAL</p></td><td><p>16.010,78</p></td></tr><tr><td><p>SP</p></td><td><p>353010</p></td><td><p>MIRANDÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>217.510,17</p></td></tr><tr><td><p>SP</p></td><td><p>353020</p></td><td><p>MIRANTE DO PARANAPANEMA</p></td><td><p>MUNICIPAL</p></td><td><p>456.985,33</p></td></tr><tr><td><p>SP</p></td><td><p>353030</p></td><td><p>MIRASSOL</p></td><td><p>MUNICIPAL</p></td><td><p>4.363.888,27</p></td></tr><tr><td><p>SP</p></td><td><p>353040</p></td><td><p>MIRASSOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>19.341,81</p></td></tr><tr><td><p>SP</p></td><td><p>353050</p></td><td><p>MOCOCA</p></td><td><p>MUNICIPAL</p></td><td><p>15.679.316,88</p></td></tr><tr><td><p>SP</p></td><td><p>353060</p></td><td><p>MOGI DAS CRUZES</p></td><td><p>MUNICIPAL</p></td><td><p>79.263.406,62</p></td></tr><tr><td><p>SP</p></td><td><p>353070</p></td><td><p>MOGI GUAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>27.034.321,71</p></td></tr><tr><td><p>SP</p></td><td><p>353080</p></td><td><p>MOGI MIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>16.765.018,75</p></td></tr><tr><td><p>SP</p></td><td><p>353090</p></td><td><p>MOMBUCA</p></td><td><p>MUNICIPAL</p></td><td><p>50.526,93</p></td></tr><tr><td><p>SP</p></td><td><p>353100</p></td><td><p>MONÇÕES</p></td><td><p>MUNICIPAL</p></td><td><p>24.996,56</p></td></tr><tr><td><p>SP</p></td><td><p>353110</p></td><td><p>MONGAGUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>3.768.927,81</p></td></tr><tr><td><p>SP</p></td><td><p>353120</p></td><td><p>MONTE ALEGRE DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>46.140,92</p></td></tr><tr><td><p>SP</p></td><td><p>353130</p></td><td><p>MONTE ALTO</p></td><td><p>MUNICIPAL</p></td><td><p>7.360.325,58</p></td></tr><tr><td><p>SP</p></td><td><p>353140</p></td><td><p>MONTE APRAZÍVEL</p></td><td><p>MUNICIPAL</p></td><td><p>324.976,81</p></td></tr><tr><td><p>SP</p></td><td><p>353150</p></td><td><p>MONTE AZUL PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>1.638.131,53</p></td></tr><tr><td><p>SP</p></td><td><p>353160</p></td><td><p>MONTE CASTELO</p></td><td><p>MUNICIPAL</p></td><td><p>5.142,17</p></td></tr><tr><td><p>SP</p></td><td><p>353170</p></td><td><p>MONTEIRO LOBATO</p></td><td><p>MUNICIPAL</p></td><td><p>6.507,53</p></td></tr><tr><td><p>SP</p></td><td><p>353180</p></td><td><p>MONTE MOR</p></td><td><p>MUNICIPAL</p></td><td><p>2.743.204,61</p></td></tr><tr><td><p>SP</p></td><td><p>353190</p></td><td><p>MORRO AGUDO</p></td><td><p>MUNICIPAL</p></td><td><p>3.587.616,16</p></td></tr><tr><td><p>SP</p></td><td><p>353200</p></td><td><p>MORUNGABA</p></td><td><p>MUNICIPAL</p></td><td><p>771.203,97</p></td></tr><tr><td><p>SP</p></td><td><p>353205</p></td><td><p>MOTUCA</p></td><td><p>MUNICIPAL</p></td><td><p>26.622,87</p></td></tr><tr><td><p>SP</p></td><td><p>353210</p></td><td><p>MURUTINGA DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>37.554,56</p></td></tr><tr><td><p>SP</p></td><td><p>353215</p></td><td><p>NANTES</p></td><td><p>MUNICIPAL</p></td><td><p>17.716,13</p></td></tr><tr><td><p>SP</p></td><td><p>353220</p></td><td><p>NARANDIBA</p></td><td><p>MUNICIPAL</p></td><td><p>32.701,38</p></td></tr><tr><td><p>SP</p></td><td><p>353230</p></td><td><p>NATIVIDADE DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>292.932,41</p></td></tr><tr><td><p>SP</p></td><td><p>353240</p></td><td><p>NAZARÉ PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>649.688,09</p></td></tr><tr><td><p>SP</p></td><td><p>353250</p></td><td><p>NEVES PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>680.394,96</p></td></tr><tr><td><p>SP</p></td><td><p>353260</p></td><td><p>NHANDEARA</p></td><td><p>MUNICIPAL</p></td><td><p>230.627,76</p></td></tr><tr><td><p>SP</p></td><td><p>353270</p></td><td><p>NIPOÃ</p></td><td><p>MUNICIPAL</p></td><td><p>5.535,84</p></td></tr><tr><td><p>SP</p></td><td><p>353280</p></td><td><p>NOVA ALIANÇA</p></td><td><p>MUNICIPAL</p></td><td><p>32.136,84</p></td></tr><tr><td><p>SP</p></td><td><p>353282</p></td><td><p>NOVA CAMPINA</p></td><td><p>MUNICIPAL</p></td><td><p>20.861,65</p></td></tr><tr><td><p>SP</p></td><td><p>353284</p></td><td><p>NOVA CANAÃ PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>13.518,78</p></td></tr><tr><td><p>SP</p></td><td><p>353286</p></td><td><p>NOVA CASTILHO</p></td><td><p>MUNICIPAL</p></td><td><p>4.270,98</p></td></tr><tr><td><p>SP</p></td><td><p>353290</p></td><td><p>NOVA EUROPA</p></td><td><p>MUNICIPAL</p></td><td><p>267.674,96</p></td></tr><tr><td><p>SP</p></td><td><p>353300</p></td><td><p>NOVA GRANADA</p></td><td><p>MUNICIPAL</p></td><td><p>803.674,79</p></td></tr><tr><td><p>SP</p></td><td><p>353310</p></td><td><p>NOVA GUATAPORANGA</p></td><td><p>MUNICIPAL</p></td><td><p>5.746,38</p></td></tr><tr><td><p>SP</p></td><td><p>353320</p></td><td><p>NOVA INDEPENDÊNCIA</p></td><td><p>MUNICIPAL</p></td><td><p>20.107,10</p></td></tr><tr><td><p>SP</p></td><td><p>353325</p></td><td><p>NOVAIS</p></td><td><p>MUNICIPAL</p></td><td><p>45.144,63</p></td></tr><tr><td><p>SP</p></td><td><p>353330</p></td><td><p>NOVA LUZITÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>12.360,26</p></td></tr><tr><td><p>SP</p></td><td><p>353340</p></td><td><p>NOVA ODESSA</p></td><td><p>MUNICIPAL</p></td><td><p>2.087.363,91</p></td></tr><tr><td><p>SP</p></td><td><p>353350</p></td><td><p>NOVO HORIZONTE</p></td><td><p>MUNICIPAL</p></td><td><p>3.635.720,32</p></td></tr><tr><td><p>SP</p></td><td><p>353360</p></td><td><p>NUPORANGA</p></td><td><p>MUNICIPAL</p></td><td><p>155.270,87</p></td></tr><tr><td><p>SP</p></td><td><p>353370</p></td><td><p>OCAUÇU</p></td><td><p>MUNICIPAL</p></td><td><p>3.672,08</p></td></tr><tr><td><p>SP</p></td><td><p>353380</p></td><td><p>ÓLEO</p></td><td><p>MUNICIPAL</p></td><td><p>36.607,69</p></td></tr><tr><td><p>SP</p></td><td><p>353390</p></td><td><p>OLÍMPIA</p></td><td><p>MUNICIPAL</p></td><td><p>9.267.658,71</p></td></tr><tr><td><p>SP</p></td><td><p>353400</p></td><td><p>ONDA VERDE</p></td><td><p>MUNICIPAL</p></td><td><p>43.632,16</p></td></tr><tr><td><p>SP</p></td><td><p>353410</p></td><td><p>ORIENTE</p></td><td><p>MUNICIPAL</p></td><td><p>48.089,83</p></td></tr><tr><td><p>SP</p></td><td><p>353420</p></td><td><p>ORINDIÚVA</p></td><td><p>MUNICIPAL</p></td><td><p>828.861,32</p></td></tr><tr><td><p>SP</p></td><td><p>353430</p></td><td><p>ORLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>4.152.478,32</p></td></tr><tr><td><p>SP</p></td><td><p>353440</p></td><td><p>OSASCO</p></td><td><p>MUNICIPAL</p></td><td><p>50.523.283,68</p></td></tr><tr><td><p>SP</p></td><td><p>353450</p></td><td><p>OSCAR BRESSANE</p></td><td><p>MUNICIPAL</p></td><td><p>15.233,43</p></td></tr><tr><td><p>SP</p></td><td><p>353460</p></td><td><p>OSVALDO CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>2.858.336,80</p></td></tr><tr><td><p>SP</p></td><td><p>353470</p></td><td><p>OURINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>39.627.380,66</p></td></tr><tr><td><p>SP</p></td><td><p>353475</p></td><td><p>OUROESTE</p></td><td><p>MUNICIPAL</p></td><td><p>293.113,52</p></td></tr><tr><td><p>SP</p></td><td><p>353480</p></td><td><p>OURO VERDE</p></td><td><p>MUNICIPAL</p></td><td><p>54.696,60</p></td></tr><tr><td><p>SP</p></td><td><p>353490</p></td><td><p>PACAEMBU</p></td><td><p>MUNICIPAL</p></td><td><p>799.480,42</p></td></tr><tr><td><p>SP</p></td><td><p>353500</p></td><td><p>PALESTINA</p></td><td><p>MUNICIPAL</p></td><td><p>217.513,46</p></td></tr><tr><td><p>SP</p></td><td><p>353510</p></td><td><p>PALMARES PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>26.903,67</p></td></tr><tr><td><p>SP</p></td><td><p>353520</p></td><td><p>PALMEIRA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>1.511.847,67</p></td></tr><tr><td><p>SP</p></td><td><p>353530</p></td><td><p>PALMITAL</p></td><td><p>MUNICIPAL</p></td><td><p>2.559.398,95</p></td></tr><tr><td><p>SP</p></td><td><p>353540</p></td><td><p>PANORAMA</p></td><td><p>MUNICIPAL</p></td><td><p>604.724,11</p></td></tr><tr><td><p>SP</p></td><td><p>353550</p></td><td><p>PARAGUAÇU PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>7.653.291,71</p></td></tr><tr><td><p>SP</p></td><td><p>353560</p></td><td><p>PARAIBUNA</p></td><td><p>MUNICIPAL</p></td><td><p>309.174,58</p></td></tr><tr><td><p>SP</p></td><td><p>353570</p></td><td><p>PARAÍSO</p></td><td><p>MUNICIPAL</p></td><td><p>63.977,02</p></td></tr><tr><td><p>SP</p></td><td><p>353580</p></td><td><p>PARANAPANEMA</p></td><td><p>MUNICIPAL</p></td><td><p>836.727,31</p></td></tr><tr><td><p>SP</p></td><td><p>353590</p></td><td><p>PARANAPUÃ</p></td><td><p>MUNICIPAL</p></td><td><p>18.303,94</p></td></tr><tr><td><p>SP</p></td><td><p>353600</p></td><td><p>PARAPUÃ</p></td><td><p>MUNICIPAL</p></td><td><p>661.786,81</p></td></tr><tr><td><p>SP</p></td><td><p>353610</p></td><td><p>PARDINHO</p></td><td><p>MUNICIPAL</p></td><td><p>366.966,07</p></td></tr><tr><td><p>SP</p></td><td><p>353620</p></td><td><p>PARIQUERA-AÇU</p></td><td><p>MUNICIPAL</p></td><td><p>203.822,70</p></td></tr><tr><td><p>SP</p></td><td><p>353625</p></td><td><p>PARISI</p></td><td><p>MUNICIPAL</p></td><td><p>16.761,02</p></td></tr><tr><td><p>SP</p></td><td><p>353630</p></td><td><p>PATROCÍNIO PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>288.922,09</p></td></tr><tr><td><p>SP</p></td><td><p>353640</p></td><td><p>PAULICÉIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.885,33</p></td></tr><tr><td><p>SP</p></td><td><p>353650</p></td><td><p>PAULÍNIA</p></td><td><p>MUNICIPAL</p></td><td><p>7.138.793,14</p></td></tr><tr><td><p>SP</p></td><td><p>353657</p></td><td><p>PAULISTÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>3.201,51</p></td></tr><tr><td><p>SP</p></td><td><p>353660</p></td><td><p>PAULO DE FARIA</p></td><td><p>MUNICIPAL</p></td><td><p>459.689,63</p></td></tr><tr><td><p>SP</p></td><td><p>353670</p></td><td><p>PEDERNEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>4.446.430,36</p></td></tr><tr><td><p>SP</p></td><td><p>353680</p></td><td><p>PEDRA BELA</p></td><td><p>MUNICIPAL</p></td><td><p>271.504,08</p></td></tr><tr><td><p>SP</p></td><td><p>353690</p></td><td><p>PEDRANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>7.734,19</p></td></tr><tr><td><p>SP</p></td><td><p>353700</p></td><td><p>PEDREGULHO</p></td><td><p>MUNICIPAL</p></td><td><p>309.097,53</p></td></tr><tr><td><p>SP</p></td><td><p>353710</p></td><td><p>PEDREIRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.947.074,85</p></td></tr><tr><td><p>SP</p></td><td><p>353715</p></td><td><p>PEDRINHAS PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>81.901,30</p></td></tr><tr><td><p>SP</p></td><td><p>353720</p></td><td><p>PEDRO DE TOLEDO</p></td><td><p>MUNICIPAL</p></td><td><p>478.606,79</p></td></tr><tr><td><p>SP</p></td><td><p>353730</p></td><td><p>PENÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>13.811.822,90</p></td></tr><tr><td><p>SP</p></td><td><p>353740</p></td><td><p>PEREIRA BARRETO</p></td><td><p>MUNICIPAL</p></td><td><p>2.072.403,78</p></td></tr><tr><td><p>SP</p></td><td><p>353750</p></td><td><p>PEREIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>42.728,20</p></td></tr><tr><td><p>SP</p></td><td><p>353760</p></td><td><p>PERUÍBE</p></td><td><p>MUNICIPAL</p></td><td><p>7.060.505,02</p></td></tr><tr><td><p>SP</p></td><td><p>353770</p></td><td><p>PIACATU</p></td><td><p>MUNICIPAL</p></td><td><p>27.785,66</p></td></tr><tr><td><p>SP</p></td><td><p>353780</p></td><td><p>PIEDADE</p></td><td><p>MUNICIPAL</p></td><td><p>4.190.947,00</p></td></tr><tr><td><p>SP</p></td><td><p>353790</p></td><td><p>PILAR DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>2.400.500,54</p></td></tr><tr><td><p>SP</p></td><td><p>353800</p></td><td><p>PINDAMONHANGABA</p></td><td><p>MUNICIPAL</p></td><td><p>14.183.879,06</p></td></tr><tr><td><p>SP</p></td><td><p>353810</p></td><td><p>PINDORAMA</p></td><td><p>MUNICIPAL</p></td><td><p>167.727,22</p></td></tr><tr><td><p>SP</p></td><td><p>353820</p></td><td><p>PINHALZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>421.765,78</p></td></tr><tr><td><p>SP</p></td><td><p>353830</p></td><td><p>PIQUEROBI</p></td><td><p>MUNICIPAL</p></td><td><p>639,51</p></td></tr><tr><td><p>SP</p></td><td><p>353850</p></td><td><p>PIQUETE</p></td><td><p>MUNICIPAL</p></td><td><p>623.890,05</p></td></tr><tr><td><p>SP</p></td><td><p>353860</p></td><td><p>PIRACAIA</p></td><td><p>MUNICIPAL</p></td><td><p>937.478,23</p></td></tr><tr><td><p>SP</p></td><td><p>353870</p></td><td><p>PIRACICABA</p></td><td><p>MUNICIPAL</p></td><td><p>86.513.311,85</p></td></tr><tr><td><p>SP</p></td><td><p>353880</p></td><td><p>PIRAJU</p></td><td><p>MUNICIPAL</p></td><td><p>3.305.190,56</p></td></tr><tr><td><p>SP</p></td><td><p>353890</p></td><td><p>PIRAJUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>860.349,09</p></td></tr><tr><td><p>SP</p></td><td><p>353900</p></td><td><p>PIRANGI</p></td><td><p>MUNICIPAL</p></td><td><p>473.110,13</p></td></tr><tr><td><p>SP</p></td><td><p>353910</p></td><td><p>PIRAPORA DO BOM JESUS</p></td><td><p>MUNICIPAL</p></td><td><p>1.071.978,00</p></td></tr><tr><td><p>SP</p></td><td><p>353920</p></td><td><p>PIRAPOZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>1.860.750,61</p></td></tr><tr><td><p>SP</p></td><td><p>353930</p></td><td><p>PIRASSUNUNGA</p></td><td><p>MUNICIPAL</p></td><td><p>8.028.916,55</p></td></tr><tr><td><p>SP</p></td><td><p>353940</p></td><td><p>PIRATININGA</p></td><td><p>MUNICIPAL</p></td><td><p>555.946,84</p></td></tr><tr><td><p>SP</p></td><td><p>353950</p></td><td><p>PITANGUEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>2.539.082,86</p></td></tr><tr><td><p>SP</p></td><td><p>353960</p></td><td><p>PLANALTO</p></td><td><p>MUNICIPAL</p></td><td><p>283.429,09</p></td></tr><tr><td><p>SP</p></td><td><p>353970</p></td><td><p>PLATINA</p></td><td><p>MUNICIPAL</p></td><td><p>21.296,80</p></td></tr><tr><td><p>SP</p></td><td><p>353980</p></td><td><p>POÁ</p></td><td><p>MUNICIPAL</p></td><td><p>4.375.442,84</p></td></tr><tr><td><p>SP</p></td><td><p>353990</p></td><td><p>POLONI</p></td><td><p>MUNICIPAL</p></td><td><p>48.647,29</p></td></tr><tr><td><p>SP</p></td><td><p>354000</p></td><td><p>POMPÉIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.953.193,85</p></td></tr><tr><td><p>SP</p></td><td><p>354010</p></td><td><p>PONGAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>1.805,55</p></td></tr><tr><td><p>SP</p></td><td><p>354020</p></td><td><p>PONTAL</p></td><td><p>MUNICIPAL</p></td><td><p>2.796.554,21</p></td></tr><tr><td><p>SP</p></td><td><p>354025</p></td><td><p>PONTALINDA</p></td><td><p>MUNICIPAL</p></td><td><p>31.537,93</p></td></tr><tr><td><p>SP</p></td><td><p>354030</p></td><td><p>PONTES GESTAL</p></td><td><p>MUNICIPAL</p></td><td><p>74.534,50</p></td></tr><tr><td><p>SP</p></td><td><p>354040</p></td><td><p>POPULINA</p></td><td><p>MUNICIPAL</p></td><td><p>348.105,12</p></td></tr><tr><td><p>SP</p></td><td><p>354050</p></td><td><p>PORANGABA</p></td><td><p>MUNICIPAL</p></td><td><p>13.071,47</p></td></tr><tr><td><p>SP</p></td><td><p>354060</p></td><td><p>PORTO FELIZ</p></td><td><p>MUNICIPAL</p></td><td><p>5.236.759,36</p></td></tr><tr><td><p>SP</p></td><td><p>354070</p></td><td><p>PORTO FERREIRA</p></td><td><p>MUNICIPAL</p></td><td><p>3.423.919,16</p></td></tr><tr><td><p>SP</p></td><td><p>354075</p></td><td><p>POTIM</p></td><td><p>MUNICIPAL</p></td><td><p>646.742,30</p></td></tr><tr><td><p>SP</p></td><td><p>354080</p></td><td><p>POTIRENDABA</p></td><td><p>MUNICIPAL</p></td><td><p>557.787,10</p></td></tr><tr><td><p>SP</p></td><td><p>354085</p></td><td><p>PRACINHA</p></td><td><p>MUNICIPAL</p></td><td><p>3.234,65</p></td></tr><tr><td><p>SP</p></td><td><p>354090</p></td><td><p>PRADÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>748.916,24</p></td></tr><tr><td><p>SP</p></td><td><p>354100</p></td><td><p>PRAIA GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>38.116.212,34</p></td></tr><tr><td><p>SP</p></td><td><p>354105</p></td><td><p>PRATÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>15.306,65</p></td></tr><tr><td><p>SP</p></td><td><p>354110</p></td><td><p>PRESIDENTE ALVES</p></td><td><p>MUNICIPAL</p></td><td><p>16.923,26</p></td></tr><tr><td><p>SP</p></td><td><p>354120</p></td><td><p>PRESIDENTE BERNARDES</p></td><td><p>MUNICIPAL</p></td><td><p>1.544.478,71</p></td></tr><tr><td><p>SP</p></td><td><p>354130</p></td><td><p>PRESIDENTE EPITÁCIO</p></td><td><p>MUNICIPAL</p></td><td><p>4.299.889,76</p></td></tr><tr><td><p>SP</p></td><td><p>354140</p></td><td><p>PRESIDENTE PRUDENTE</p></td><td><p>MUNICIPAL</p></td><td><p>7.148.613,05</p></td></tr><tr><td><p>SP</p></td><td><p>354150</p></td><td><p>PRESIDENTE VENCESLAU</p></td><td><p>MUNICIPAL</p></td><td><p>6.060.161,61</p></td></tr><tr><td><p>SP</p></td><td><p>354160</p></td><td><p>PROMISSÃO</p></td><td><p>MUNICIPAL</p></td><td><p>618.273,46</p></td></tr><tr><td><p>SP</p></td><td><p>354165</p></td><td><p>QUADRA</p></td><td><p>MUNICIPAL</p></td><td><p>265.825,94</p></td></tr><tr><td><p>SP</p></td><td><p>354170</p></td><td><p>QUATÁ</p></td><td><p>MUNICIPAL</p></td><td><p>157.996,94</p></td></tr><tr><td><p>SP</p></td><td><p>354180</p></td><td><p>QUEIROZ</p></td><td><p>MUNICIPAL</p></td><td><p>3.547,30</p></td></tr><tr><td><p>SP</p></td><td><p>354190</p></td><td><p>QUELUZ</p></td><td><p>MUNICIPAL</p></td><td><p>1.270.745,27</p></td></tr><tr><td><p>SP</p></td><td><p>354200</p></td><td><p>QUINTANA</p></td><td><p>MUNICIPAL</p></td><td><p>34.168,50</p></td></tr><tr><td><p>SP</p></td><td><p>354210</p></td><td><p>RAFARD</p></td><td><p>MUNICIPAL</p></td><td><p>160.145,42</p></td></tr><tr><td><p>SP</p></td><td><p>354220</p></td><td><p>RANCHARIA</p></td><td><p>MUNICIPAL</p></td><td><p>1.312.071,17</p></td></tr><tr><td><p>SP</p></td><td><p>354230</p></td><td><p>REDENÇÃO DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>246.539,34</p></td></tr><tr><td><p>SP</p></td><td><p>354240</p></td><td><p>REGENTE FEIJÓ</p></td><td><p>MUNICIPAL</p></td><td><p>1.015.755,86</p></td></tr><tr><td><p>SP</p></td><td><p>354250</p></td><td><p>REGINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>16.019,31</p></td></tr><tr><td><p>SP</p></td><td><p>354260</p></td><td><p>REGISTRO</p></td><td><p>MUNICIPAL</p></td><td><p>3.881.699,38</p></td></tr><tr><td><p>SP</p></td><td><p>354270</p></td><td><p>RESTINGA</p></td><td><p>MUNICIPAL</p></td><td><p>32.421,24</p></td></tr><tr><td><p>SP</p></td><td><p>354280</p></td><td><p>RIBEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>639,39</p></td></tr><tr><td><p>SP</p></td><td><p>354290</p></td><td><p>RIBEIRÃO BONITO</p></td><td><p>MUNICIPAL</p></td><td><p>476.335,37</p></td></tr><tr><td><p>SP</p></td><td><p>354300</p></td><td><p>RIBEIRÃO BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>851.426,87</p></td></tr><tr><td><p>SP</p></td><td><p>354310</p></td><td><p>RIBEIRÃO CORRENTE</p></td><td><p>MUNICIPAL</p></td><td><p>90.328,21</p></td></tr><tr><td><p>SP</p></td><td><p>354320</p></td><td><p>RIBEIRÃO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>29.864,41</p></td></tr><tr><td><p>SP</p></td><td><p>354323</p></td><td><p>RIBEIRÃO DOS ÍNDIOS</p></td><td><p>MUNICIPAL</p></td><td><p>1.436,32</p></td></tr><tr><td><p>SP</p></td><td><p>354325</p></td><td><p>RIBEIRÃO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>14.764,34</p></td></tr><tr><td><p>SP</p></td><td><p>354330</p></td><td><p>RIBEIRÃO PIRES</p></td><td><p>MUNICIPAL</p></td><td><p>20.757.749,54</p></td></tr><tr><td><p>SP</p></td><td><p>354340</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>MUNICIPAL</p></td><td><p>104.288.476,92</p></td></tr><tr><td><p>SP</p></td><td><p>354350</p></td><td><p>RIVERSUL</p></td><td><p>MUNICIPAL</p></td><td><p>48.964,75</p></td></tr><tr><td><p>SP</p></td><td><p>354360</p></td><td><p>RIFAINA</p></td><td><p>MUNICIPAL</p></td><td><p>63.865,71</p></td></tr><tr><td><p>SP</p></td><td><p>354370</p></td><td><p>RINCÃO</p></td><td><p>MUNICIPAL</p></td><td><p>95.969,24</p></td></tr><tr><td><p>SP</p></td><td><p>354380</p></td><td><p>RINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>783.131,88</p></td></tr><tr><td><p>SP</p></td><td><p>354390</p></td><td><p>RIO CLARO</p></td><td><p>MUNICIPAL</p></td><td><p>29.833.011,11</p></td></tr><tr><td><p>SP</p></td><td><p>354400</p></td><td><p>RIO DAS PEDRAS</p></td><td><p>MUNICIPAL</p></td><td><p>1.894.195,38</p></td></tr><tr><td><p>SP</p></td><td><p>354410</p></td><td><p>RIO GRANDE DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>4.747.469,65</p></td></tr><tr><td><p>SP</p></td><td><p>354420</p></td><td><p>RIOLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>389.930,88</p></td></tr><tr><td><p>SP</p></td><td><p>354425</p></td><td><p>ROSANA</p></td><td><p>MUNICIPAL</p></td><td><p>632.305,44</p></td></tr><tr><td><p>SP</p></td><td><p>354430</p></td><td><p>ROSEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>64.985,36</p></td></tr><tr><td><p>SP</p></td><td><p>354440</p></td><td><p>RUBIÁCEA</p></td><td><p>MUNICIPAL</p></td><td><p>729,24</p></td></tr><tr><td><p>SP</p></td><td><p>354450</p></td><td><p>RUBINÉIA</p></td><td><p>MUNICIPAL</p></td><td><p>64.393,87</p></td></tr><tr><td><p>SP</p></td><td><p>354460</p></td><td><p>SABINO</p></td><td><p>MUNICIPAL</p></td><td><p>2.503,11</p></td></tr><tr><td><p>SP</p></td><td><p>354470</p></td><td><p>SAGRES</p></td><td><p>MUNICIPAL</p></td><td><p>599,99</p></td></tr><tr><td><p>SP</p></td><td><p>354480</p></td><td><p>SALES</p></td><td><p>MUNICIPAL</p></td><td><p>72.486,98</p></td></tr><tr><td><p>SP</p></td><td><p>354490</p></td><td><p>SALES OLIVEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>406.362,61</p></td></tr><tr><td><p>SP</p></td><td><p>354500</p></td><td><p>SALESÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>1.565.099,41</p></td></tr><tr><td><p>SP</p></td><td><p>354510</p></td><td><p>SALMOURÃO</p></td><td><p>MUNICIPAL</p></td><td><p>25.590,25</p></td></tr><tr><td><p>SP</p></td><td><p>354515</p></td><td><p>SALTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>107.968,14</p></td></tr><tr><td><p>SP</p></td><td><p>354520</p></td><td><p>SALTO</p></td><td><p>MUNICIPAL</p></td><td><p>11.336.617,39</p></td></tr><tr><td><p>SP</p></td><td><p>354530</p></td><td><p>SALTO DE PIRAPORA</p></td><td><p>MUNICIPAL</p></td><td><p>4.204.269,01</p></td></tr><tr><td><p>SP</p></td><td><p>354540</p></td><td><p>SALTO GRANDE</p></td><td><p>MUNICIPAL</p></td><td><p>1.164.513,48</p></td></tr><tr><td><p>SP</p></td><td><p>354550</p></td><td><p>SANDOVALINA</p></td><td><p>MUNICIPAL</p></td><td><p>31.484,16</p></td></tr><tr><td><p>SP</p></td><td><p>354560</p></td><td><p>SANTA ADÉLIA</p></td><td><p>MUNICIPAL</p></td><td><p>504.236,11</p></td></tr><tr><td><p>SP</p></td><td><p>354570</p></td><td><p>SANTA ALBERTINA</p></td><td><p>MUNICIPAL</p></td><td><p>226.459,69</p></td></tr><tr><td><p>SP</p></td><td><p>354580</p></td><td><p>SANTA BÁRBARA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>16.906.147,88</p></td></tr><tr><td><p>SP</p></td><td><p>354600</p></td><td><p>SANTA BRANCA</p></td><td><p>MUNICIPAL</p></td><td><p>177.841,70</p></td></tr><tr><td><p>SP</p></td><td><p>354610</p></td><td><p>SANTA CLARA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>17.179,11</p></td></tr><tr><td><p>SP</p></td><td><p>354620</p></td><td><p>SANTA CRUZ DA CONCEIÇÃO</p></td><td><p>MUNICIPAL</p></td><td><p>31.510,17</p></td></tr><tr><td><p>SP</p></td><td><p>354625</p></td><td><p>SANTA CRUZ DA ESPERANÇA</p></td><td><p>MUNICIPAL</p></td><td><p>285.932,51</p></td></tr><tr><td><p>SP</p></td><td><p>354630</p></td><td><p>SANTA CRUZ DAS PALMEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>2.701.979,69</p></td></tr><tr><td><p>SP</p></td><td><p>354640</p></td><td><p>SANTA CRUZ DO RIO PARDO</p></td><td><p>MUNICIPAL</p></td><td><p>11.541.015,19</p></td></tr><tr><td><p>SP</p></td><td><p>354650</p></td><td><p>SANTA ERNESTINA</p></td><td><p>MUNICIPAL</p></td><td><p>82.186,08</p></td></tr><tr><td><p>SP</p></td><td><p>354660</p></td><td><p>SANTA FÉ DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>7.332.362,76</p></td></tr><tr><td><p>SP</p></td><td><p>354670</p></td><td><p>SANTA GERTRUDES</p></td><td><p>MUNICIPAL</p></td><td><p>1.065.453,20</p></td></tr><tr><td><p>SP</p></td><td><p>354680</p></td><td><p>SANTA ISABEL</p></td><td><p>MUNICIPAL</p></td><td><p>10.377.238,97</p></td></tr><tr><td><p>SP</p></td><td><p>354690</p></td><td><p>SANTA LÚCIA</p></td><td><p>MUNICIPAL</p></td><td><p>97.768,54</p></td></tr><tr><td><p>SP</p></td><td><p>354700</p></td><td><p>SANTA MARIA DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>158.097,89</p></td></tr><tr><td><p>SP</p></td><td><p>354710</p></td><td><p>SANTA MERCEDES</p></td><td><p>MUNICIPAL</p></td><td><p>2.401,89</p></td></tr><tr><td><p>SP</p></td><td><p>354720</p></td><td><p>SANTANA DA PONTE PENSA</p></td><td><p>MUNICIPAL</p></td><td><p>22.497,44</p></td></tr><tr><td><p>SP</p></td><td><p>354730</p></td><td><p>SANTANA DE PARNAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>6.979.900,10</p></td></tr><tr><td><p>SP</p></td><td><p>354740</p></td><td><p>SANTA RITA D'OESTE</p></td><td><p>MUNICIPAL</p></td><td><p>21.905,90</p></td></tr><tr><td><p>SP</p></td><td><p>354750</p></td><td><p>SANTA RITA DO PASSA QUATRO</p></td><td><p>MUNICIPAL</p></td><td><p>2.196.806,85</p></td></tr><tr><td><p>SP</p></td><td><p>354760</p></td><td><p>SANTA ROSA DE VITERBO</p></td><td><p>MUNICIPAL</p></td><td><p>984.350,21</p></td></tr><tr><td><p>SP</p></td><td><p>354765</p></td><td><p>SANTA SALETE</p></td><td><p>MUNICIPAL</p></td><td><p>28.462,15</p></td></tr><tr><td><p>SP</p></td><td><p>354770</p></td><td><p>SANTO ANASTÁCIO</p></td><td><p>MUNICIPAL</p></td><td><p>2.152.550,43</p></td></tr><tr><td><p>SP</p></td><td><p>354780</p></td><td><p>SANTO ANDRÉ</p></td><td><p>MUNICIPAL</p></td><td><p>90.521.809,31</p></td></tr></table>
+| SP | 352770 | LUIZIÂNIA | MUNICIPAL | 164.431,56 |
+| --- | --- | --- | --- | --- |
+| SP | 352780 | LUPÉRCIO | MUNICIPAL | 196.233,83 |
+| SP | 352790 | LUTÉCIA | MUNICIPAL | 23.647,58 |
+| SP | 352800 | MACATUBA | MUNICIPAL | 1.375.198,18 |
+| SP | 352810 | MACAUBAL | MUNICIPAL | 260.684,73 |
+| SP | 352820 | MACEDÔNIA | MUNICIPAL | 14.680,30 |
+| SP | 352830 | MAGDA | MUNICIPAL | 53.133,13 |
+| SP | 352840 | MAIRINQUE | MUNICIPAL | 1.533.620,66 |
+| SP | 352850 | MAIRIPORÃ | MUNICIPAL | 6.245.766,55 |
+| SP | 352860 | MANDURI | MUNICIPAL | 23.513,25 |
+| SP | 352870 | MARABÁ PAULISTA | MUNICIPAL | 1.117,95 |
+| SP | 352880 | MARACAÍ | MUNICIPAL | 1.294.514,09 |
+| SP | 352885 | MARAPOAMA | MUNICIPAL | 22.716,44 |
+| SP | 352890 | MARIÁPOLIS | MUNICIPAL | 27.341,32 |
+| SP | 352900 | MARÍLIA | MUNICIPAL | 49.658.219,03 |
+| SP | 352910 | MARINÓPOLIS | MUNICIPAL | 18.394,51 |
+| SP | 352920 | MARTINÓPOLIS | MUNICIPAL | 3.720.608,70 |
+| SP | 352930 | MATÃO | MUNICIPAL | 1.064.002,65 |
+| SP | 352940 | MAUÁ | MUNICIPAL | 83.630.964,64 |
+| SP | 352950 | MENDONÇA | MUNICIPAL | 288.873,78 |
+| SP | 352960 | MERIDIANO | MUNICIPAL | 27.122,27 |
+| SP | 352965 | MESÓPOLIS | MUNICIPAL | 34.405,01 |
+| SP | 352970 | MIGUELÓPOLIS | MUNICIPAL | 927.253,10 |
+| SP | 352980 | MINEIROS DO TIETÊ | MUNICIPAL | 86.995,72 |
+| SP | 352990 | MIRACATU | MUNICIPAL | 699.178,99 |
+| SP | 353000 | MIRA ESTRELA | MUNICIPAL | 16.010,78 |
+| SP | 353010 | MIRANDÓPOLIS | MUNICIPAL | 217.510,17 |
+| SP | 353020 | MIRANTE DO PARANAPANEMA | MUNICIPAL | 456.985,33 |
+| SP | 353030 | MIRASSOL | MUNICIPAL | 4.363.888,27 |
+| SP | 353040 | MIRASSOLÂNDIA | MUNICIPAL | 19.341,81 |
+| SP | 353050 | MOCOCA | MUNICIPAL | 15.679.316,88 |
+| SP | 353060 | MOGI DAS CRUZES | MUNICIPAL | 79.263.406,62 |
+| SP | 353070 | MOGI GUAÇU | MUNICIPAL | 27.034.321,71 |
+| SP | 353080 | MOGI MIRIM | MUNICIPAL | 16.765.018,75 |
+| SP | 353090 | MOMBUCA | MUNICIPAL | 50.526,93 |
+| SP | 353100 | MONÇÕES | MUNICIPAL | 24.996,56 |
+| SP | 353110 | MONGAGUÁ | MUNICIPAL | 3.768.927,81 |
+| SP | 353120 | MONTE ALEGRE DO SUL | MUNICIPAL | 46.140,92 |
+| SP | 353130 | MONTE ALTO | MUNICIPAL | 7.360.325,58 |
+| SP | 353140 | MONTE APRAZÍVEL | MUNICIPAL | 324.976,81 |
+| SP | 353150 | MONTE AZUL PAULISTA | MUNICIPAL | 1.638.131,53 |
+| SP | 353160 | MONTE CASTELO | MUNICIPAL | 5.142,17 |
+| SP | 353170 | MONTEIRO LOBATO | MUNICIPAL | 6.507,53 |
+| SP | 353180 | MONTE MOR | MUNICIPAL | 2.743.204,61 |
+| SP | 353190 | MORRO AGUDO | MUNICIPAL | 3.587.616,16 |
+| SP | 353200 | MORUNGABA | MUNICIPAL | 771.203,97 |
+| SP | 353205 | MOTUCA | MUNICIPAL | 26.622,87 |
+| SP | 353210 | MURUTINGA DO SUL | MUNICIPAL | 37.554,56 |
+| SP | 353215 | NANTES | MUNICIPAL | 17.716,13 |
+| SP | 353220 | NARANDIBA | MUNICIPAL | 32.701,38 |
+| SP | 353230 | NATIVIDADE DA SERRA | MUNICIPAL | 292.932,41 |
+| SP | 353240 | NAZARÉ PAULISTA | MUNICIPAL | 649.688,09 |
+| SP | 353250 | NEVES PAULISTA | MUNICIPAL | 680.394,96 |
+| SP | 353260 | NHANDEARA | MUNICIPAL | 230.627,76 |
+| SP | 353270 | NIPOÃ | MUNICIPAL | 5.535,84 |
+| SP | 353280 | NOVA ALIANÇA | MUNICIPAL | 32.136,84 |
+| SP | 353282 | NOVA CAMPINA | MUNICIPAL | 20.861,65 |
+| SP | 353284 | NOVA CANAÃ PAULISTA | MUNICIPAL | 13.518,78 |
+| SP | 353286 | NOVA CASTILHO | MUNICIPAL | 4.270,98 |
+| SP | 353290 | NOVA EUROPA | MUNICIPAL | 267.674,96 |
+| SP | 353300 | NOVA GRANADA | MUNICIPAL | 803.674,79 |
+| SP | 353310 | NOVA GUATAPORANGA | MUNICIPAL | 5.746,38 |
+| SP | 353320 | NOVA INDEPENDÊNCIA | MUNICIPAL | 20.107,10 |
+| SP | 353325 | NOVAIS | MUNICIPAL | 45.144,63 |
+| SP | 353330 | NOVA LUZITÂNIA | MUNICIPAL | 12.360,26 |
+| SP | 353340 | NOVA ODESSA | MUNICIPAL | 2.087.363,91 |
+| SP | 353350 | NOVO HORIZONTE | MUNICIPAL | 3.635.720,32 |
+| SP | 353360 | NUPORANGA | MUNICIPAL | 155.270,87 |
+| SP | 353370 | OCAUÇU | MUNICIPAL | 3.672,08 |
+| SP | 353380 | ÓLEO | MUNICIPAL | 36.607,69 |
+| SP | 353390 | OLÍMPIA | MUNICIPAL | 9.267.658,71 |
+| SP | 353400 | ONDA VERDE | MUNICIPAL | 43.632,16 |
+| SP | 353410 | ORIENTE | MUNICIPAL | 48.089,83 |
+| SP | 353420 | ORINDIÚVA | MUNICIPAL | 828.861,32 |
+| SP | 353430 | ORLÂNDIA | MUNICIPAL | 4.152.478,32 |
+| SP | 353440 | OSASCO | MUNICIPAL | 50.523.283,68 |
+| SP | 353450 | OSCAR BRESSANE | MUNICIPAL | 15.233,43 |
+| SP | 353460 | OSVALDO CRUZ | MUNICIPAL | 2.858.336,80 |
+| SP | 353470 | OURINHOS | MUNICIPAL | 39.627.380,66 |
+| SP | 353475 | OUROESTE | MUNICIPAL | 293.113,52 |
+| SP | 353480 | OURO VERDE | MUNICIPAL | 54.696,60 |
+| SP | 353490 | PACAEMBU | MUNICIPAL | 799.480,42 |
+| SP | 353500 | PALESTINA | MUNICIPAL | 217.513,46 |
+| SP | 353510 | PALMARES PAULISTA | MUNICIPAL | 26.903,67 |
+| SP | 353520 | PALMEIRA D'OESTE | MUNICIPAL | 1.511.847,67 |
+| SP | 353530 | PALMITAL | MUNICIPAL | 2.559.398,95 |
+| SP | 353540 | PANORAMA | MUNICIPAL | 604.724,11 |
+| SP | 353550 | PARAGUAÇU PAULISTA | MUNICIPAL | 7.653.291,71 |
+| SP | 353560 | PARAIBUNA | MUNICIPAL | 309.174,58 |
+| SP | 353570 | PARAÍSO | MUNICIPAL | 63.977,02 |
+| SP | 353580 | PARANAPANEMA | MUNICIPAL | 836.727,31 |
+| SP | 353590 | PARANAPUÃ | MUNICIPAL | 18.303,94 |
+| SP | 353600 | PARAPUÃ | MUNICIPAL | 661.786,81 |
+| SP | 353610 | PARDINHO | MUNICIPAL | 366.966,07 |
+| SP | 353620 | PARIQUERA-AÇU | MUNICIPAL | 203.822,70 |
+| SP | 353625 | PARISI | MUNICIPAL | 16.761,02 |
+| SP | 353630 | PATROCÍNIO PAULISTA | MUNICIPAL | 288.922,09 |
+| SP | 353640 | PAULICÉIA | MUNICIPAL | 1.885,33 |
+| SP | 353650 | PAULÍNIA | MUNICIPAL | 7.138.793,14 |
+| SP | 353657 | PAULISTÂNIA | MUNICIPAL | 3.201,51 |
+| SP | 353660 | PAULO DE FARIA | MUNICIPAL | 459.689,63 |
+| SP | 353670 | PEDERNEIRAS | MUNICIPAL | 4.446.430,36 |
+| SP | 353680 | PEDRA BELA | MUNICIPAL | 271.504,08 |
+| SP | 353690 | PEDRANÓPOLIS | MUNICIPAL | 7.734,19 |
+| SP | 353700 | PEDREGULHO | MUNICIPAL | 309.097,53 |
+| SP | 353710 | PEDREIRA | MUNICIPAL | 1.947.074,85 |
+| SP | 353715 | PEDRINHAS PAULISTA | MUNICIPAL | 81.901,30 |
+| SP | 353720 | PEDRO DE TOLEDO | MUNICIPAL | 478.606,79 |
+| SP | 353730 | PENÁPOLIS | MUNICIPAL | 13.811.822,90 |
+| SP | 353740 | PEREIRA BARRETO | MUNICIPAL | 2.072.403,78 |
+| SP | 353750 | PEREIRAS | MUNICIPAL | 42.728,20 |
+| SP | 353760 | PERUÍBE | MUNICIPAL | 7.060.505,02 |
+| SP | 353770 | PIACATU | MUNICIPAL | 27.785,66 |
+| SP | 353780 | PIEDADE | MUNICIPAL | 4.190.947,00 |
+| SP | 353790 | PILAR DO SUL | MUNICIPAL | 2.400.500,54 |
+| SP | 353800 | PINDAMONHANGABA | MUNICIPAL | 14.183.879,06 |
+| SP | 353810 | PINDORAMA | MUNICIPAL | 167.727,22 |
+| SP | 353820 | PINHALZINHO | MUNICIPAL | 421.765,78 |
+| SP | 353830 | PIQUEROBI | MUNICIPAL | 639,51 |
+| SP | 353850 | PIQUETE | MUNICIPAL | 623.890,05 |
+| SP | 353860 | PIRACAIA | MUNICIPAL | 937.478,23 |
+| SP | 353870 | PIRACICABA | MUNICIPAL | 86.513.311,85 |
+| SP | 353880 | PIRAJU | MUNICIPAL | 3.305.190,56 |
+| SP | 353890 | PIRAJUÍ | MUNICIPAL | 860.349,09 |
+| SP | 353900 | PIRANGI | MUNICIPAL | 473.110,13 |
+| SP | 353910 | PIRAPORA DO BOM JESUS | MUNICIPAL | 1.071.978,00 |
+| SP | 353920 | PIRAPOZINHO | MUNICIPAL | 1.860.750,61 |
+| SP | 353930 | PIRASSUNUNGA | MUNICIPAL | 8.028.916,55 |
+| SP | 353940 | PIRATININGA | MUNICIPAL | 555.946,84 |
+| SP | 353950 | PITANGUEIRAS | MUNICIPAL | 2.539.082,86 |
+| SP | 353960 | PLANALTO | MUNICIPAL | 283.429,09 |
+| SP | 353970 | PLATINA | MUNICIPAL | 21.296,80 |
+| SP | 353980 | POÁ | MUNICIPAL | 4.375.442,84 |
+| SP | 353990 | POLONI | MUNICIPAL | 48.647,29 |
+| SP | 354000 | POMPÉIA | MUNICIPAL | 1.953.193,85 |
+| SP | 354010 | PONGAÍ | MUNICIPAL | 1.805,55 |
+| SP | 354020 | PONTAL | MUNICIPAL | 2.796.554,21 |
+| SP | 354025 | PONTALINDA | MUNICIPAL | 31.537,93 |
+| SP | 354030 | PONTES GESTAL | MUNICIPAL | 74.534,50 |
+| SP | 354040 | POPULINA | MUNICIPAL | 348.105,12 |
+| SP | 354050 | PORANGABA | MUNICIPAL | 13.071,47 |
+| SP | 354060 | PORTO FELIZ | MUNICIPAL | 5.236.759,36 |
+| SP | 354070 | PORTO FERREIRA | MUNICIPAL | 3.423.919,16 |
+| SP | 354075 | POTIM | MUNICIPAL | 646.742,30 |
+| SP | 354080 | POTIRENDABA | MUNICIPAL | 557.787,10 |
+| SP | 354085 | PRACINHA | MUNICIPAL | 3.234,65 |
+| SP | 354090 | PRADÓPOLIS | MUNICIPAL | 748.916,24 |
+| SP | 354100 | PRAIA GRANDE | MUNICIPAL | 38.116.212,34 |
+| SP | 354105 | PRATÂNIA | MUNICIPAL | 15.306,65 |
+| SP | 354110 | PRESIDENTE ALVES | MUNICIPAL | 16.923,26 |
+| SP | 354120 | PRESIDENTE BERNARDES | MUNICIPAL | 1.544.478,71 |
+| SP | 354130 | PRESIDENTE EPITÁCIO | MUNICIPAL | 4.299.889,76 |
+| SP | 354140 | PRESIDENTE PRUDENTE | MUNICIPAL | 7.148.613,05 |
+| SP | 354150 | PRESIDENTE VENCESLAU | MUNICIPAL | 6.060.161,61 |
+| SP | 354160 | PROMISSÃO | MUNICIPAL | 618.273,46 |
+| SP | 354165 | QUADRA | MUNICIPAL | 265.825,94 |
+| SP | 354170 | QUATÁ | MUNICIPAL | 157.996,94 |
+| SP | 354180 | QUEIROZ | MUNICIPAL | 3.547,30 |
+| SP | 354190 | QUELUZ | MUNICIPAL | 1.270.745,27 |
+| SP | 354200 | QUINTANA | MUNICIPAL | 34.168,50 |
+| SP | 354210 | RAFARD | MUNICIPAL | 160.145,42 |
+| SP | 354220 | RANCHARIA | MUNICIPAL | 1.312.071,17 |
+| SP | 354230 | REDENÇÃO DA SERRA | MUNICIPAL | 246.539,34 |
+| SP | 354240 | REGENTE FEIJÓ | MUNICIPAL | 1.015.755,86 |
+| SP | 354250 | REGINÓPOLIS | MUNICIPAL | 16.019,31 |
+| SP | 354260 | REGISTRO | MUNICIPAL | 3.881.699,38 |
+| SP | 354270 | RESTINGA | MUNICIPAL | 32.421,24 |
+| SP | 354280 | RIBEIRA | MUNICIPAL | 639,39 |
+| SP | 354290 | RIBEIRÃO BONITO | MUNICIPAL | 476.335,37 |
+| SP | 354300 | RIBEIRÃO BRANCO | MUNICIPAL | 851.426,87 |
+| SP | 354310 | RIBEIRÃO CORRENTE | MUNICIPAL | 90.328,21 |
+| SP | 354320 | RIBEIRÃO DO SUL | MUNICIPAL | 29.864,41 |
+| SP | 354323 | RIBEIRÃO DOS ÍNDIOS | MUNICIPAL | 1.436,32 |
+| SP | 354325 | RIBEIRÃO GRANDE | MUNICIPAL | 14.764,34 |
+| SP | 354330 | RIBEIRÃO PIRES | MUNICIPAL | 20.757.749,54 |
+| SP | 354340 | RIBEIRÃO PRETO | MUNICIPAL | 104.288.476,92 |
+| SP | 354350 | RIVERSUL | MUNICIPAL | 48.964,75 |
+| SP | 354360 | RIFAINA | MUNICIPAL | 63.865,71 |
+| SP | 354370 | RINCÃO | MUNICIPAL | 95.969,24 |
+| SP | 354380 | RINÓPOLIS | MUNICIPAL | 783.131,88 |
+| SP | 354390 | RIO CLARO | MUNICIPAL | 29.833.011,11 |
+| SP | 354400 | RIO DAS PEDRAS | MUNICIPAL | 1.894.195,38 |
+| SP | 354410 | RIO GRANDE DA SERRA | MUNICIPAL | 4.747.469,65 |
+| SP | 354420 | RIOLÂNDIA | MUNICIPAL | 389.930,88 |
+| SP | 354425 | ROSANA | MUNICIPAL | 632.305,44 |
+| SP | 354430 | ROSEIRA | MUNICIPAL | 64.985,36 |
+| SP | 354440 | RUBIÁCEA | MUNICIPAL | 729,24 |
+| SP | 354450 | RUBINÉIA | MUNICIPAL | 64.393,87 |
+| SP | 354460 | SABINO | MUNICIPAL | 2.503,11 |
+| SP | 354470 | SAGRES | MUNICIPAL | 599,99 |
+| SP | 354480 | SALES | MUNICIPAL | 72.486,98 |
+| SP | 354490 | SALES OLIVEIRA | MUNICIPAL | 406.362,61 |
+| SP | 354500 | SALESÓPOLIS | MUNICIPAL | 1.565.099,41 |
+| SP | 354510 | SALMOURÃO | MUNICIPAL | 25.590,25 |
+| SP | 354515 | SALTINHO | MUNICIPAL | 107.968,14 |
+| SP | 354520 | SALTO | MUNICIPAL | 11.336.617,39 |
+| SP | 354530 | SALTO DE PIRAPORA | MUNICIPAL | 4.204.269,01 |
+| SP | 354540 | SALTO GRANDE | MUNICIPAL | 1.164.513,48 |
+| SP | 354550 | SANDOVALINA | MUNICIPAL | 31.484,16 |
+| SP | 354560 | SANTA ADÉLIA | MUNICIPAL | 504.236,11 |
+| SP | 354570 | SANTA ALBERTINA | MUNICIPAL | 226.459,69 |
+| SP | 354580 | SANTA BÁRBARA D'OESTE | MUNICIPAL | 16.906.147,88 |
+| SP | 354600 | SANTA BRANCA | MUNICIPAL | 177.841,70 |
+| SP | 354610 | SANTA CLARA D'OESTE | MUNICIPAL | 17.179,11 |
+| SP | 354620 | SANTA CRUZ DA CONCEIÇÃO | MUNICIPAL | 31.510,17 |
+| SP | 354625 | SANTA CRUZ DA ESPERANÇA | MUNICIPAL | 285.932,51 |
+| SP | 354630 | SANTA CRUZ DAS PALMEIRAS | MUNICIPAL | 2.701.979,69 |
+| SP | 354640 | SANTA CRUZ DO RIO PARDO | MUNICIPAL | 11.541.015,19 |
+| SP | 354650 | SANTA ERNESTINA | MUNICIPAL | 82.186,08 |
+| SP | 354660 | SANTA FÉ DO SUL | MUNICIPAL | 7.332.362,76 |
+| SP | 354670 | SANTA GERTRUDES | MUNICIPAL | 1.065.453,20 |
+| SP | 354680 | SANTA ISABEL | MUNICIPAL | 10.377.238,97 |
+| SP | 354690 | SANTA LÚCIA | MUNICIPAL | 97.768,54 |
+| SP | 354700 | SANTA MARIA DA SERRA | MUNICIPAL | 158.097,89 |
+| SP | 354710 | SANTA MERCEDES | MUNICIPAL | 2.401,89 |
+| SP | 354720 | SANTANA DA PONTE PENSA | MUNICIPAL | 22.497,44 |
+| SP | 354730 | SANTANA DE PARNAÍBA | MUNICIPAL | 6.979.900,10 |
+| SP | 354740 | SANTA RITA D'OESTE | MUNICIPAL | 21.905,90 |
+| SP | 354750 | SANTA RITA DO PASSA QUATRO | MUNICIPAL | 2.196.806,85 |
+| SP | 354760 | SANTA ROSA DE VITERBO | MUNICIPAL | 984.350,21 |
+| SP | 354765 | SANTA SALETE | MUNICIPAL | 28.462,15 |
+| SP | 354770 | SANTO ANASTÁCIO | MUNICIPAL | 2.152.550,43 |
+| SP | 354780 | SANTO ANDRÉ | MUNICIPAL | 90.521.809,31 |
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>354790</p></td><td><p>SANTO ANTÔNIO DA ALEGRIA</p></td><td><p>MUNICIPAL</p></td><td><p>474.076,48</p></td></tr><tr><td><p>SP</p></td><td><p>354800</p></td><td><p>SANTO ANTÔNIO DE POSSE</p></td><td><p>MUNICIPAL</p></td><td><p>888.122,02</p></td></tr><tr><td><p>SP</p></td><td><p>354805</p></td><td><p>SANTO ANTÔNIO DO ARACANGUÁ</p></td><td><p>MUNICIPAL</p></td><td><p>5.906,67</p></td></tr><tr><td><p>SP</p></td><td><p>354810</p></td><td><p>SANTO ANTÔNIO DO JARDIM</p></td><td><p>MUNICIPAL</p></td><td><p>374.110,64</p></td></tr><tr><td><p>SP</p></td><td><p>354820</p></td><td><p>SANTO ANTÔNIO DO PINHAL</p></td><td><p>MUNICIPAL</p></td><td><p>263.293,74</p></td></tr><tr><td><p>SP</p></td><td><p>354830</p></td><td><p>SANTO EXPEDITO</p></td><td><p>MUNICIPAL</p></td><td><p>8.898,39</p></td></tr><tr><td><p>SP</p></td><td><p>354840</p></td><td><p>SANTÓPOLIS DO AGUAPEÍ</p></td><td><p>MUNICIPAL</p></td><td><p>239.997,35</p></td></tr><tr><td><p>SP</p></td><td><p>354850</p></td><td><p>SANTOS</p></td><td><p>MUNICIPAL</p></td><td><p>125.117.231,73</p></td></tr><tr><td><p>SP</p></td><td><p>354860</p></td><td><p>SÃO BENTO DO SAPUCAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>1.395.068,38</p></td></tr><tr><td><p>SP</p></td><td><p>354870</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>MUNICIPAL</p></td><td><p>256.511.092,83</p></td></tr><tr><td><p>SP</p></td><td><p>354880</p></td><td><p>SÃO CAETANO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>28.174.589,12</p></td></tr><tr><td><p>SP</p></td><td><p>354890</p></td><td><p>SÃO CARLOS</p></td><td><p>MUNICIPAL</p></td><td><p>53.404.865,43</p></td></tr><tr><td><p>SP</p></td><td><p>354900</p></td><td><p>SÃO FRANCISCO</p></td><td><p>MUNICIPAL</p></td><td><p>23.820,96</p></td></tr><tr><td><p>SP</p></td><td><p>354910</p></td><td><p>SÃO JOÃO DA BOA VISTA</p></td><td><p>MUNICIPAL</p></td><td><p>20.546.551,98</p></td></tr><tr><td><p>SP</p></td><td><p>354920</p></td><td><p>SÃO JOÃO DAS DUAS PONTES</p></td><td><p>MUNICIPAL</p></td><td><p>11.792,77</p></td></tr><tr><td><p>SP</p></td><td><p>354925</p></td><td><p>SÃO JOÃO DE IRACEMA</p></td><td><p>MUNICIPAL</p></td><td><p>11.879,70</p></td></tr><tr><td><p>SP</p></td><td><p>354930</p></td><td><p>SÃO JOÃO DO PAU D'ALHO</p></td><td><p>MUNICIPAL</p></td><td><p>10.736,87</p></td></tr><tr><td><p>SP</p></td><td><p>354940</p></td><td><p>SÃO JOAQUIM DA BARRA</p></td><td><p>MUNICIPAL</p></td><td><p>2.225.820,29</p></td></tr><tr><td><p>SP</p></td><td><p>354950</p></td><td><p>SÃO JOSÉ DA BELA VISTA</p></td><td><p>MUNICIPAL</p></td><td><p>276.772,17</p></td></tr><tr><td><p>SP</p></td><td><p>354960</p></td><td><p>SÃO JOSÉ DO BARREIRO</p></td><td><p>MUNICIPAL</p></td><td><p>321.053,64</p></td></tr><tr><td><p>SP</p></td><td><p>354970</p></td><td><p>SÃO JOSÉ DO RIO PARDO</p></td><td><p>MUNICIPAL</p></td><td><p>8.741.607,42</p></td></tr><tr><td><p>SP</p></td><td><p>354980</p></td><td><p>SÃO JOSÉ DO RIO PRETO</p></td><td><p>MUNICIPAL</p></td><td><p>95.551.736,24</p></td></tr><tr><td><p>SP</p></td><td><p>354990</p></td><td><p>SÃO JOSÉ DOS CAMPOS</p></td><td><p>MUNICIPAL</p></td><td><p>111.406.800,03</p></td></tr><tr><td><p>SP</p></td><td><p>354995</p></td><td><p>SÃO LOURENÇO DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>472.578,23</p></td></tr><tr><td><p>SP</p></td><td><p>355000</p></td><td><p>SÃO LUÍS DO PARAITINGA</p></td><td><p>MUNICIPAL</p></td><td><p>805.832,83</p></td></tr><tr><td><p>SP</p></td><td><p>355010</p></td><td><p>SÃO MANUEL</p></td><td><p>MUNICIPAL</p></td><td><p>3.912.106,65</p></td></tr><tr><td><p>SP</p></td><td><p>355020</p></td><td><p>SÃO MIGUEL ARCANJO</p></td><td><p>MUNICIPAL</p></td><td><p>1.799.992,88</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td><p>MUNICIPAL</p></td><td><p>1.024.466.384,64</p></td></tr><tr><td><p>SP</p></td><td><p>355040</p></td><td><p>SÃO PEDRO</p></td><td><p>MUNICIPAL</p></td><td><p>4.930.200,15</p></td></tr><tr><td><p>SP</p></td><td><p>355050</p></td><td><p>SÃO PEDRO DO TURVO</p></td><td><p>MUNICIPAL</p></td><td><p>112.319,26</p></td></tr><tr><td><p>SP</p></td><td><p>355060</p></td><td><p>SÃO ROQUE</p></td><td><p>MUNICIPAL</p></td><td><p>7.016.144,56</p></td></tr><tr><td><p>SP</p></td><td><p>355070</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>MUNICIPAL</p></td><td><p>9.273.519,08</p></td></tr><tr><td><p>SP</p></td><td><p>355080</p></td><td><p>SÃO SEBASTIÃO DA GRAMA</p></td><td><p>MUNICIPAL</p></td><td><p>1.429.278,02</p></td></tr><tr><td><p>SP</p></td><td><p>355090</p></td><td><p>SÃO SIMÃO</p></td><td><p>MUNICIPAL</p></td><td><p>1.352.648,85</p></td></tr><tr><td><p>SP</p></td><td><p>355100</p></td><td><p>SÃO VICENTE</p></td><td><p>MUNICIPAL</p></td><td><p>29.657.831,85</p></td></tr><tr><td><p>SP</p></td><td><p>355110</p></td><td><p>SARAPUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>320.045,16</p></td></tr><tr><td><p>SP</p></td><td><p>355120</p></td><td><p>SARUTAIÁ</p></td><td><p>MUNICIPAL</p></td><td><p>25.460,64</p></td></tr><tr><td><p>SP</p></td><td><p>355130</p></td><td><p>SEBASTIANÓPOLIS DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>25.272,53</p></td></tr><tr><td><p>SP</p></td><td><p>355140</p></td><td><p>SERRA AZUL</p></td><td><p>MUNICIPAL</p></td><td><p>541.613,97</p></td></tr><tr><td><p>SP</p></td><td><p>355150</p></td><td><p>SERRANA</p></td><td><p>MUNICIPAL</p></td><td><p>3.454.724,56</p></td></tr><tr><td><p>SP</p></td><td><p>355160</p></td><td><p>SERRA NEGRA</p></td><td><p>MUNICIPAL</p></td><td><p>1.861.598,02</p></td></tr><tr><td><p>SP</p></td><td><p>355170</p></td><td><p>SERTÃOZINHO</p></td><td><p>MUNICIPAL</p></td><td><p>18.704.896,85</p></td></tr><tr><td><p>SP</p></td><td><p>355180</p></td><td><p>SETE BARRAS</p></td><td><p>MUNICIPAL</p></td><td><p>211.596,04</p></td></tr><tr><td><p>SP</p></td><td><p>355190</p></td><td><p>SEVERÍNIA</p></td><td><p>MUNICIPAL</p></td><td><p>440.611,59</p></td></tr><tr><td><p>SP</p></td><td><p>355200</p></td><td><p>SILVEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>96.682,72</p></td></tr><tr><td><p>SP</p></td><td><p>355210</p></td><td><p>SOCORRO</p></td><td><p>MUNICIPAL</p></td><td><p>3.893.409,30</p></td></tr><tr><td><p>SP</p></td><td><p>355220</p></td><td><p>SOROCABA</p></td><td><p>MUNICIPAL</p></td><td><p>108.076.247,64</p></td></tr><tr><td><p>SP</p></td><td><p>355230</p></td><td><p>SUD MENNUCCI</p></td><td><p>MUNICIPAL</p></td><td><p>585.527,81</p></td></tr><tr><td><p>SP</p></td><td><p>355240</p></td><td><p>SUMARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>12.117.531,96</p></td></tr><tr><td><p>SP</p></td><td><p>355250</p></td><td><p>SUZANO</p></td><td><p>MUNICIPAL</p></td><td><p>26.879.721,74</p></td></tr><tr><td><p>SP</p></td><td><p>355255</p></td><td><p>SUZANÁPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>26.955,53</p></td></tr><tr><td><p>SP</p></td><td><p>355260</p></td><td><p>TABAPUÃ</p></td><td><p>MUNICIPAL</p></td><td><p>466.823,75</p></td></tr><tr><td><p>SP</p></td><td><p>355270</p></td><td><p>TABATINGA</p></td><td><p>MUNICIPAL</p></td><td><p>609.696,90</p></td></tr><tr><td><p>SP</p></td><td><p>355280</p></td><td><p>TABOÃO DA SERRA</p></td><td><p>MUNICIPAL</p></td><td><p>14.903.699,10</p></td></tr><tr><td><p>SP</p></td><td><p>355290</p></td><td><p>TACIBA</p></td><td><p>MUNICIPAL</p></td><td><p>29.723,91</p></td></tr><tr><td><p>SP</p></td><td><p>355300</p></td><td><p>TAGUAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>1.211.495,99</p></td></tr><tr><td><p>SP</p></td><td><p>355310</p></td><td><p>TAIAÇU</p></td><td><p>MUNICIPAL</p></td><td><p>104.003,33</p></td></tr><tr><td><p>SP</p></td><td><p>355320</p></td><td><p>TAIÚVA</p></td><td><p>MUNICIPAL</p></td><td><p>118.386,98</p></td></tr><tr><td><p>SP</p></td><td><p>355330</p></td><td><p>TAMBAÚ</p></td><td><p>MUNICIPAL</p></td><td><p>1.482.052,36</p></td></tr><tr><td><p>SP</p></td><td><p>355340</p></td><td><p>TANABI</p></td><td><p>MUNICIPAL</p></td><td><p>399.723,56</p></td></tr><tr><td><p>SP</p></td><td><p>355350</p></td><td><p>TAPIRAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>37.696,36</p></td></tr><tr><td><p>SP</p></td><td><p>355360</p></td><td><p>TAPIRATIBA</p></td><td><p>MUNICIPAL</p></td><td><p>1.471.289,72</p></td></tr><tr><td><p>SP</p></td><td><p>355365</p></td><td><p>TAQUARAL</p></td><td><p>MUNICIPAL</p></td><td><p>29.399,08</p></td></tr><tr><td><p>SP</p></td><td><p>355370</p></td><td><p>TAQUARITINGA</p></td><td><p>MUNICIPAL</p></td><td><p>12.133.394,85</p></td></tr><tr><td><p>SP</p></td><td><p>355380</p></td><td><p>TAQUARITUBA</p></td><td><p>MUNICIPAL</p></td><td><p>2.207.193,72</p></td></tr><tr><td><p>SP</p></td><td><p>355385</p></td><td><p>TAQUARIVAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>5.977,30</p></td></tr><tr><td><p>SP</p></td><td><p>355390</p></td><td><p>TARABAI</p></td><td><p>MUNICIPAL</p></td><td><p>177.860,60</p></td></tr><tr><td><p>SP</p></td><td><p>355395</p></td><td><p>TARUMÃ</p></td><td><p>MUNICIPAL</p></td><td><p>1.029.041,68</p></td></tr><tr><td><p>SP</p></td><td><p>355400</p></td><td><p>TATUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>13.206.882,71</p></td></tr><tr><td><p>SP</p></td><td><p>355410</p></td><td><p>TAUBATÉ</p></td><td><p>MUNICIPAL</p></td><td><p>15.867.826,35</p></td></tr><tr><td><p>SP</p></td><td><p>355420</p></td><td><p>TEJUPÁ</p></td><td><p>MUNICIPAL</p></td><td><p>14.069,48</p></td></tr><tr><td><p>SP</p></td><td><p>355430</p></td><td><p>TEODORO SAMPAIO</p></td><td><p>MUNICIPAL</p></td><td><p>2.813.968,71</p></td></tr><tr><td><p>SP</p></td><td><p>355440</p></td><td><p>TERRA ROXA</p></td><td><p>MUNICIPAL</p></td><td><p>263.718,76</p></td></tr><tr><td><p>SP</p></td><td><p>355450</p></td><td><p>TIETÊ</p></td><td><p>MUNICIPAL</p></td><td><p>3.560.762,10</p></td></tr><tr><td><p>SP</p></td><td><p>355460</p></td><td><p>TIMBURI</p></td><td><p>MUNICIPAL</p></td><td><p>158.571,54</p></td></tr><tr><td><p>SP</p></td><td><p>355465</p></td><td><p>TORRE DE PEDRA</p></td><td><p>MUNICIPAL</p></td><td><p>963,11</p></td></tr><tr><td><p>SP</p></td><td><p>355470</p></td><td><p>TORRINHA</p></td><td><p>MUNICIPAL</p></td><td><p>215.003,13</p></td></tr><tr><td><p>SP</p></td><td><p>355475</p></td><td><p>TRABIJU</p></td><td><p>MUNICIPAL</p></td><td><p>6.173,01</p></td></tr><tr><td><p>SP</p></td><td><p>355480</p></td><td><p>TREMEMBÉ</p></td><td><p>MUNICIPAL</p></td><td><p>1.688.026,52</p></td></tr><tr><td><p>SP</p></td><td><p>355490</p></td><td><p>TRÊS FRONTEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>38.323,82</p></td></tr><tr><td><p>SP</p></td><td><p>355495</p></td><td><p>TUIUTI</p></td><td><p>MUNICIPAL</p></td><td><p>263.487,00</p></td></tr><tr><td><p>SP</p></td><td><p>355500</p></td><td><p>TUPÃ</p></td><td><p>MUNICIPAL</p></td><td><p>2.850.355,34</p></td></tr><tr><td><p>SP</p></td><td><p>355510</p></td><td><p>TUPI PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>1.839.819,60</p></td></tr><tr><td><p>SP</p></td><td><p>355520</p></td><td><p>TURIÚBA</p></td><td><p>MUNICIPAL</p></td><td><p>4.602,42</p></td></tr><tr><td><p>SP</p></td><td><p>355530</p></td><td><p>TURMALINA</p></td><td><p>MUNICIPAL</p></td><td><p>8.333,16</p></td></tr><tr><td><p>SP</p></td><td><p>355535</p></td><td><p>UBARANA</p></td><td><p>MUNICIPAL</p></td><td><p>48.374,61</p></td></tr><tr><td><p>SP</p></td><td><p>355540</p></td><td><p>UBATUBA</p></td><td><p>MUNICIPAL</p></td><td><p>7.482.615,67</p></td></tr><tr><td><p>SP</p></td><td><p>355550</p></td><td><p>UBIRAJARA</p></td><td><p>MUNICIPAL</p></td><td><p>12.456,37</p></td></tr><tr><td><p>SP</p></td><td><p>355560</p></td><td><p>UCHOA</p></td><td><p>MUNICIPAL</p></td><td><p>219.396,97</p></td></tr><tr><td><p>SP</p></td><td><p>355570</p></td><td><p>UNIÃO PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>15.341,74</p></td></tr><tr><td><p>SP</p></td><td><p>355580</p></td><td><p>URÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>530.840,84</p></td></tr><tr><td><p>SP</p></td><td><p>355590</p></td><td><p>URU</p></td><td><p>MUNICIPAL</p></td><td><p>27.551,85</p></td></tr><tr><td><p>SP</p></td><td><p>355600</p></td><td><p>URUPÊS</p></td><td><p>MUNICIPAL</p></td><td><p>678.352,07</p></td></tr><tr><td><p>SP</p></td><td><p>355610</p></td><td><p>VALENTIM GENTIL</p></td><td><p>MUNICIPAL</p></td><td><p>329.169,82</p></td></tr><tr><td><p>SP</p></td><td><p>355620</p></td><td><p>VALINHOS</p></td><td><p>MUNICIPAL</p></td><td><p>9.713.286,89</p></td></tr><tr><td><p>SP</p></td><td><p>355630</p></td><td><p>VALPARAÍSO</p></td><td><p>MUNICIPAL</p></td><td><p>1.051.740,01</p></td></tr><tr><td><p>SP</p></td><td><p>355635</p></td><td><p>VARGEM</p></td><td><p>MUNICIPAL</p></td><td><p>169.883,03</p></td></tr><tr><td><p>SP</p></td><td><p>355640</p></td><td><p>VARGEM GRANDE DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>2.960.719,15</p></td></tr><tr><td><p>SP</p></td><td><p>355645</p></td><td><p>VARGEM GRANDE PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>1.619.812,01</p></td></tr><tr><td><p>SP</p></td><td><p>355650</p></td><td><p>VÁRZEA PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>8.063.420,22</p></td></tr><tr><td><p>SP</p></td><td><p>355660</p></td><td><p>VERA CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>28.904,32</p></td></tr><tr><td><p>SP</p></td><td><p>355670</p></td><td><p>VINHEDO</p></td><td><p>MUNICIPAL</p></td><td><p>7.805.888,83</p></td></tr><tr><td><p>SP</p></td><td><p>355680</p></td><td><p>VIRADOURO</p></td><td><p>MUNICIPAL</p></td><td><p>700.772,71</p></td></tr><tr><td><p>SP</p></td><td><p>355690</p></td><td><p>VISTA ALEGRE DO ALTO</p></td><td><p>MUNICIPAL</p></td><td><p>174.530,62</p></td></tr><tr><td><p>SP</p></td><td><p>355695</p></td><td><p>VITÓRIA BRASIL</p></td><td><p>MUNICIPAL</p></td><td><p>11.335,55</p></td></tr><tr><td><p>SP</p></td><td><p>355700</p></td><td><p>VOTORANTIM</p></td><td><p>MUNICIPAL</p></td><td><p>8.652.860,22</p></td></tr><tr><td><p>SP</p></td><td><p>355710</p></td><td><p>VOTUPORANGA</p></td><td><p>MUNICIPAL</p></td><td><p>6.000.553,98</p></td></tr><tr><td><p>SP</p></td><td><p>355715</p></td><td><p>ZACARIAS</p></td><td><p>MUNICIPAL</p></td><td><p>11.405,79</p></td></tr><tr><td><p>SP</p></td><td><p>355720</p></td><td><p>CHAVANTES</p></td><td><p>MUNICIPAL</p></td><td><p>67.950,48</p></td></tr><tr><td><p>SP</p></td><td><p>355730</p></td><td><p>ESTIVA GERBI</p></td><td><p>MUNICIPAL</p></td><td><p>368.934,48</p></td></tr><tr><td><p>TO</p></td><td><p>170000</p></td><td><p>TOCANTINS</p></td><td><p>TOTAL UF</p></td><td><p>386.662.895,69</p></td></tr><tr><td><p>TO</p></td><td><p>170000</p></td><td><p>TOCANTINS</p></td><td><p>ESTADUAL</p></td><td><p>267.755.043,90</p></td></tr><tr><td><p>TO</p></td><td><p>170030</p></td><td><p>AGUIARNÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>11.356,34</p></td></tr><tr><td><p>TO</p></td><td><p>170035</p></td><td><p>ALIANÇA DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>51.697,94</p></td></tr><tr><td><p>TO</p></td><td><p>170100</p></td><td><p>ANANÁS</p></td><td><p>MUNICIPAL</p></td><td><p>528.963,14</p></td></tr><tr><td><p>TO</p></td><td><p>170110</p></td><td><p>APARECIDA DO RIO NEGRO</p></td><td><p>MUNICIPAL</p></td><td><p>243.510,04</p></td></tr><tr><td><p>TO</p></td><td><p>170190</p></td><td><p>ARAGUACEMA</p></td><td><p>MUNICIPAL</p></td><td><p>232.135,80</p></td></tr><tr><td><p>TO</p></td><td><p>170210</p></td><td><p>ARAGUAÍNA</p></td><td><p>MUNICIPAL</p></td><td><p>24.891.392,31</p></td></tr><tr><td><p>TO</p></td><td><p>170215</p></td><td><p>ARAGUANÃ</p></td><td><p>MUNICIPAL</p></td><td><p>64.008,73</p></td></tr><tr><td><p>TO</p></td><td><p>170220</p></td><td><p>ARAGUATINS</p></td><td><p>MUNICIPAL</p></td><td><p>1.850.829,05</p></td></tr><tr><td><p>TO</p></td><td><p>170255</p></td><td><p>AUGUSTINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>512.495,90</p></td></tr><tr><td><p>TO</p></td><td><p>170290</p></td><td><p>AXIXÁ DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>25.406,94</p></td></tr><tr><td><p>TO</p></td><td><p>170300</p></td><td><p>BABAÇULÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>23.300,22</p></td></tr><tr><td><p>TO</p></td><td><p>170307</p></td><td><p>BARRA DO OURO</p></td><td><p>MUNICIPAL</p></td><td><p>11.201,47</p></td></tr><tr><td><p>TO</p></td><td><p>170310</p></td><td><p>BARROLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>267.944,88</p></td></tr><tr><td><p>TO</p></td><td><p>170320</p></td><td><p>BERNARDO SAYÃO</p></td><td><p>MUNICIPAL</p></td><td><p>26.869,43</p></td></tr><tr><td><p>TO</p></td><td><p>170360</p></td><td><p>BRASILÂNDIA DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>28.759,84</p></td></tr><tr><td><p>TO</p></td><td><p>170370</p></td><td><p>BREJINHO DE NAZARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>230.504,15</p></td></tr><tr><td><p>TO</p></td><td><p>170380</p></td><td><p>BURITI DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>477.089,78</p></td></tr><tr><td><p>TO</p></td><td><p>170386</p></td><td><p>CARIRI DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>10.070,34</p></td></tr><tr><td><p>TO</p></td><td><p>170390</p></td><td><p>CASEARA</p></td><td><p>MUNICIPAL</p></td><td><p>68.481,64</p></td></tr><tr><td><p>TO</p></td><td><p>170550</p></td><td><p>COLINAS DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>6.469.484,22</p></td></tr><tr><td><p>TO</p></td><td><p>170555</p></td><td><p>COMBINADO</p></td><td><p>MUNICIPAL</p></td><td><p>231.644,45</p></td></tr><tr><td><p>TO</p></td><td><p>170560</p></td><td><p>CONCEIÇÃO DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>64.724,22</p></td></tr><tr><td><p>TO</p></td><td><p>170600</p></td><td><p>COUTO MAGALHÃES</p></td><td><p>MUNICIPAL</p></td><td><p>129.446,78</p></td></tr><tr><td><p>TO</p></td><td><p>170610</p></td><td><p>CRISTALÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>471.860,49</p></td></tr><tr><td><p>TO</p></td><td><p>170650</p></td><td><p>DARCINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>14.538,85</p></td></tr><tr><td><p>TO</p></td><td><p>170700</p></td><td><p>DIANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>477.371,35</p></td></tr><tr><td><p>TO</p></td><td><p>170710</p></td><td><p>DIVINÓPOLIS DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>246.614,38</p></td></tr><tr><td><p>TO</p></td><td><p>170720</p></td><td><p>DOIS IRMÃOS DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>170.878,91</p></td></tr><tr><td><p>TO</p></td><td><p>170730</p></td><td><p>DUERÉ</p></td><td><p>MUNICIPAL</p></td><td><p>233.191,06</p></td></tr><tr><td><p>TO</p></td><td><p>170740</p></td><td><p>ESPERANTINA</p></td><td><p>MUNICIPAL</p></td><td><p>21.011,73</p></td></tr><tr><td><p>TO</p></td><td><p>170755</p></td><td><p>FÁTIMA</p></td><td><p>MUNICIPAL</p></td><td><p>37.708,36</p></td></tr><tr><td><p>TO</p></td><td><p>170765</p></td><td><p>FIGUEIRÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>181.990,98</p></td></tr><tr><td><p>TO</p></td><td><p>170770</p></td><td><p>FILADÉLFIA</p></td><td><p>MUNICIPAL</p></td><td><p>18.992,08</p></td></tr><tr><td><p>TO</p></td><td><p>170820</p></td><td><p>FORMOSO DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>824.913,92</p></td></tr><tr><td><p>TO</p></td><td><p>170825</p></td><td><p>FORTALEZA DO TABOCÃO</p></td><td><p>MUNICIPAL</p></td><td><p>9.658,22</p></td></tr><tr><td><p>TO</p></td><td><p>170830</p></td><td><p>GOIANORTE</p></td><td><p>MUNICIPAL</p></td><td><p>21.432,02</p></td></tr><tr><td><p>TO</p></td><td><p>170900</p></td><td><p>GOIATINS</p></td><td><p>MUNICIPAL</p></td><td><p>397.330,96</p></td></tr><tr><td><p>TO</p></td><td><p>170930</p></td><td><p>GUARAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>448.746,24</p></td></tr><tr><td><p>TO</p></td><td><p>170950</p></td><td><p>GURUPI</p></td><td><p>MUNICIPAL</p></td><td><p>9.065.452,76</p></td></tr><tr><td><p>TO</p></td><td><p>171050</p></td><td><p>ITACAJÁ</p></td><td><p>MUNICIPAL</p></td><td><p>538.806,36</p></td></tr><tr><td><p>TO</p></td><td><p>171110</p></td><td><p>ITAPORÃ DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>32.921,90</p></td></tr><tr><td><p>TO</p></td><td><p>171150</p></td><td><p>JAÚ DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>34.608,67</p></td></tr><tr><td><p>TO</p></td><td><p>171190</p></td><td><p>LAGOA DA CONFUSÃO</p></td><td><p>MUNICIPAL</p></td><td><p>294.431,43</p></td></tr><tr><td><p>TO</p></td><td><p>171195</p></td><td><p>LAGOA DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>16.279,70</p></td></tr><tr><td><p>TO</p></td><td><p>171200</p></td><td><p>LAJEADO</p></td><td><p>MUNICIPAL</p></td><td><p>373.838,35</p></td></tr><tr><td><p>TO</p></td><td><p>171215</p></td><td><p>LAVANDEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>5.107,12</p></td></tr><tr><td><p>TO</p></td><td><p>171250</p></td><td><p>MARIANÓPOLIS DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>52.408,27</p></td></tr><tr><td><p>TO</p></td><td><p>171320</p></td><td><p>MIRACEMA DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>865.801,15</p></td></tr><tr><td><p>TO</p></td><td><p>171330</p></td><td><p>MIRANORTE</p></td><td><p>MUNICIPAL</p></td><td><p>787.941,44</p></td></tr><tr><td><p>TO</p></td><td><p>171360</p></td><td><p>MONTE DO CARMO</p></td><td><p>MUNICIPAL</p></td><td><p>215.171,86</p></td></tr><tr><td><p>TO</p></td><td><p>171370</p></td><td><p>MONTE SANTO DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>24.660,75</p></td></tr><tr><td><p>TO</p></td><td><p>171380</p></td><td><p>PALMEIRAS DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>12.628,68</p></td></tr><tr><td><p>TO</p></td><td><p>171420</p></td><td><p>NATIVIDADE</p></td><td><p>MUNICIPAL</p></td><td><p>491.807,31</p></td></tr><tr><td><p>TO</p></td><td><p>171430</p></td><td><p>NAZARÉ</p></td><td><p>MUNICIPAL</p></td><td><p>68.239,79</p></td></tr><tr><td><p>TO</p></td><td><p>171488</p></td><td><p>NOVA OLINDA</p></td><td><p>MUNICIPAL</p></td><td><p>355.716,61</p></td></tr><tr><td><p>TO</p></td><td><p>171500</p></td><td><p>NOVA ROSALÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>59.380,02</p></td></tr><tr><td><p>TO</p></td><td><p>171510</p></td><td><p>NOVO ACORDO</p></td><td><p>MUNICIPAL</p></td><td><p>243.342,46</p></td></tr><tr><td><p>TO</p></td><td><p>171515</p></td><td><p>NOVO ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>30.511,47</p></td></tr><tr><td><p>TO</p></td><td><p>171575</p></td><td><p>PALMEIRÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>382.246,86</p></td></tr><tr><td><p>TO</p></td><td><p>171610</p></td><td><p>PARAÍSO DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>2.879.793,72</p></td></tr><tr><td><p>TO</p></td><td><p>171620</p></td><td><p>PARANÃ</p></td><td><p>MUNICIPAL</p></td><td><p>668.052,06</p></td></tr><tr><td><p>TO</p></td><td><p>171630</p></td><td><p>PAU D'ARCO</p></td><td><p>MUNICIPAL</p></td><td><p>11.708,42</p></td></tr><tr><td><p>TO</p></td><td><p>171660</p></td><td><p>PEIXE</p></td><td><p>MUNICIPAL</p></td><td><p>372.031,66</p></td></tr><tr><td><p>TO</p></td><td><p>171665</p></td><td><p>PEQUIZEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>450.452,58</p></td></tr><tr><td><p>TO</p></td><td><p>171670</p></td><td><p>COLMÉIA</p></td><td><p>MUNICIPAL</p></td><td><p>666.169,28</p></td></tr><tr><td><p>TO</p></td><td><p>171700</p></td><td><p>PINDORAMA DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>96.542,88</p></td></tr><tr><td><p>TO</p></td><td><p>171720</p></td><td><p>PIRAQUÊ</p></td><td><p>MUNICIPAL</p></td><td><p>30.395,77</p></td></tr><tr><td><p>TO</p></td><td><p>171750</p></td><td><p>PIUM</p></td><td><p>MUNICIPAL</p></td><td><p>252.775,83</p></td></tr><tr><td><p>TO</p></td><td><p>171780</p></td><td><p>PONTE ALTA DO BOM JESUS</p></td><td><p>MUNICIPAL</p></td><td><p>99.951,28</p></td></tr><tr><td><p>TO</p></td><td><p>171790</p></td><td><p>PONTE ALTA DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>114.631,46</p></td></tr><tr><td><p>TO</p></td><td><p>171820</p></td><td><p>PORTO NACIONAL</p></td><td><p>MUNICIPAL</p></td><td><p>6.529.033,52</p></td></tr><tr><td><p>TO</p></td><td><p>171830</p></td><td><p>PRAIA NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>141.705,32</p></td></tr><tr><td><p>TO</p></td><td><p>171840</p></td><td><p>PRESIDENTE KENNEDY</p></td><td><p>MUNICIPAL</p></td><td><p>177.172,41</p></td></tr><tr><td><p>TO</p></td><td><p>171855</p></td><td><p>RIACHINHO</p></td><td><p>MUNICIPAL</p></td><td><p>10.641,03</p></td></tr><tr><td><p>TO</p></td><td><p>171886</p></td><td><p>SANTA FÉ DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>161.857,74</p></td></tr><tr><td><p>TO</p></td><td><p>171890</p></td><td><p>SANTA ROSA DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>61.391,58</p></td></tr><tr><td><p>TO</p></td><td><p>172000</p></td><td><p>SANTA TEREZINHA DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>5.442,80</p></td></tr><tr><td><p>TO</p></td><td><p>172020</p></td><td><p>SÃO MIGUEL DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>31.148,12</p></td></tr><tr><td><p>TO</p></td><td><p>172065</p></td><td><p>SILVANÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>243.153,32</p></td></tr><tr><td><p>TO</p></td><td><p>172080</p></td><td><p>SÍTIO NOVO DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>411.464,66</p></td></tr><tr><td><p>TO</p></td><td><p>172090</p></td><td><p>TAGUATINGA</p></td><td><p>MUNICIPAL</p></td><td><p>1.349.300,33</p></td></tr><tr><td><p>TO</p></td><td><p>172097</p></td><td><p>TALISMÃ</p></td><td><p>MUNICIPAL</p></td><td><p>56.798,07</p></td></tr><tr><td><p>TO</p></td><td><p>172100</p></td><td><p>PALMAS</p></td><td><p>MUNICIPAL</p></td><td><p>46.240.618,58</p></td></tr><tr><td><p>TO</p></td><td><p>172110</p></td><td><p>TOCANTÍNIA</p></td><td><p>MUNICIPAL</p></td><td><p>100.683,20</p></td></tr><tr><td><p>TO</p></td><td><p>172120</p></td><td><p>TOCANTINÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>3.492.917,23</p></td></tr><tr><td><p>TO</p></td><td><p>172208</p></td><td><p>WANDERLÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>273.158,82</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>41.795.912.423,21</p></td></tr></table>
+| SP | 354790 | SANTO ANTÔNIO DA ALEGRIA | MUNICIPAL | 474.076,48 |
+| --- | --- | --- | --- | --- |
+| SP | 354800 | SANTO ANTÔNIO DE POSSE | MUNICIPAL | 888.122,02 |
+| SP | 354805 | SANTO ANTÔNIO DO ARACANGUÁ | MUNICIPAL | 5.906,67 |
+| SP | 354810 | SANTO ANTÔNIO DO JARDIM | MUNICIPAL | 374.110,64 |
+| SP | 354820 | SANTO ANTÔNIO DO PINHAL | MUNICIPAL | 263.293,74 |
+| SP | 354830 | SANTO EXPEDITO | MUNICIPAL | 8.898,39 |
+| SP | 354840 | SANTÓPOLIS DO AGUAPEÍ | MUNICIPAL | 239.997,35 |
+| SP | 354850 | SANTOS | MUNICIPAL | 125.117.231,73 |
+| SP | 354860 | SÃO BENTO DO SAPUCAÍ | MUNICIPAL | 1.395.068,38 |
+| SP | 354870 | SÃO BERNARDO DO CAMPO | MUNICIPAL | 256.511.092,83 |
+| SP | 354880 | SÃO CAETANO DO SUL | MUNICIPAL | 28.174.589,12 |
+| SP | 354890 | SÃO CARLOS | MUNICIPAL | 53.404.865,43 |
+| SP | 354900 | SÃO FRANCISCO | MUNICIPAL | 23.820,96 |
+| SP | 354910 | SÃO JOÃO DA BOA VISTA | MUNICIPAL | 20.546.551,98 |
+| SP | 354920 | SÃO JOÃO DAS DUAS PONTES | MUNICIPAL | 11.792,77 |
+| SP | 354925 | SÃO JOÃO DE IRACEMA | MUNICIPAL | 11.879,70 |
+| SP | 354930 | SÃO JOÃO DO PAU D'ALHO | MUNICIPAL | 10.736,87 |
+| SP | 354940 | SÃO JOAQUIM DA BARRA | MUNICIPAL | 2.225.820,29 |
+| SP | 354950 | SÃO JOSÉ DA BELA VISTA | MUNICIPAL | 276.772,17 |
+| SP | 354960 | SÃO JOSÉ DO BARREIRO | MUNICIPAL | 321.053,64 |
+| SP | 354970 | SÃO JOSÉ DO RIO PARDO | MUNICIPAL | 8.741.607,42 |
+| SP | 354980 | SÃO JOSÉ DO RIO PRETO | MUNICIPAL | 95.551.736,24 |
+| SP | 354990 | SÃO JOSÉ DOS CAMPOS | MUNICIPAL | 111.406.800,03 |
+| SP | 354995 | SÃO LOURENÇO DA SERRA | MUNICIPAL | 472.578,23 |
+| SP | 355000 | SÃO LUÍS DO PARAITINGA | MUNICIPAL | 805.832,83 |
+| SP | 355010 | SÃO MANUEL | MUNICIPAL | 3.912.106,65 |
+| SP | 355020 | SÃO MIGUEL ARCANJO | MUNICIPAL | 1.799.992,88 |
+| SP | 355030 | SÃO PAULO | MUNICIPAL | 1.024.466.384,64 |
+| SP | 355040 | SÃO PEDRO | MUNICIPAL | 4.930.200,15 |
+| SP | 355050 | SÃO PEDRO DO TURVO | MUNICIPAL | 112.319,26 |
+| SP | 355060 | SÃO ROQUE | MUNICIPAL | 7.016.144,56 |
+| SP | 355070 | SÃO SEBASTIÃO | MUNICIPAL | 9.273.519,08 |
+| SP | 355080 | SÃO SEBASTIÃO DA GRAMA | MUNICIPAL | 1.429.278,02 |
+| SP | 355090 | SÃO SIMÃO | MUNICIPAL | 1.352.648,85 |
+| SP | 355100 | SÃO VICENTE | MUNICIPAL | 29.657.831,85 |
+| SP | 355110 | SARAPUÍ | MUNICIPAL | 320.045,16 |
+| SP | 355120 | SARUTAIÁ | MUNICIPAL | 25.460,64 |
+| SP | 355130 | SEBASTIANÓPOLIS DO SUL | MUNICIPAL | 25.272,53 |
+| SP | 355140 | SERRA AZUL | MUNICIPAL | 541.613,97 |
+| SP | 355150 | SERRANA | MUNICIPAL | 3.454.724,56 |
+| SP | 355160 | SERRA NEGRA | MUNICIPAL | 1.861.598,02 |
+| SP | 355170 | SERTÃOZINHO | MUNICIPAL | 18.704.896,85 |
+| SP | 355180 | SETE BARRAS | MUNICIPAL | 211.596,04 |
+| SP | 355190 | SEVERÍNIA | MUNICIPAL | 440.611,59 |
+| SP | 355200 | SILVEIRAS | MUNICIPAL | 96.682,72 |
+| SP | 355210 | SOCORRO | MUNICIPAL | 3.893.409,30 |
+| SP | 355220 | SOROCABA | MUNICIPAL | 108.076.247,64 |
+| SP | 355230 | SUD MENNUCCI | MUNICIPAL | 585.527,81 |
+| SP | 355240 | SUMARÉ | MUNICIPAL | 12.117.531,96 |
+| SP | 355250 | SUZANO | MUNICIPAL | 26.879.721,74 |
+| SP | 355255 | SUZANÁPOLIS | MUNICIPAL | 26.955,53 |
+| SP | 355260 | TABAPUÃ | MUNICIPAL | 466.823,75 |
+| SP | 355270 | TABATINGA | MUNICIPAL | 609.696,90 |
+| SP | 355280 | TABOÃO DA SERRA | MUNICIPAL | 14.903.699,10 |
+| SP | 355290 | TACIBA | MUNICIPAL | 29.723,91 |
+| SP | 355300 | TAGUAÍ | MUNICIPAL | 1.211.495,99 |
+| SP | 355310 | TAIAÇU | MUNICIPAL | 104.003,33 |
+| SP | 355320 | TAIÚVA | MUNICIPAL | 118.386,98 |
+| SP | 355330 | TAMBAÚ | MUNICIPAL | 1.482.052,36 |
+| SP | 355340 | TANABI | MUNICIPAL | 399.723,56 |
+| SP | 355350 | TAPIRAÍ | MUNICIPAL | 37.696,36 |
+| SP | 355360 | TAPIRATIBA | MUNICIPAL | 1.471.289,72 |
+| SP | 355365 | TAQUARAL | MUNICIPAL | 29.399,08 |
+| SP | 355370 | TAQUARITINGA | MUNICIPAL | 12.133.394,85 |
+| SP | 355380 | TAQUARITUBA | MUNICIPAL | 2.207.193,72 |
+| SP | 355385 | TAQUARIVAÍ | MUNICIPAL | 5.977,30 |
+| SP | 355390 | TARABAI | MUNICIPAL | 177.860,60 |
+| SP | 355395 | TARUMÃ | MUNICIPAL | 1.029.041,68 |
+| SP | 355400 | TATUÍ | MUNICIPAL | 13.206.882,71 |
+| SP | 355410 | TAUBATÉ | MUNICIPAL | 15.867.826,35 |
+| SP | 355420 | TEJUPÁ | MUNICIPAL | 14.069,48 |
+| SP | 355430 | TEODORO SAMPAIO | MUNICIPAL | 2.813.968,71 |
+| SP | 355440 | TERRA ROXA | MUNICIPAL | 263.718,76 |
+| SP | 355450 | TIETÊ | MUNICIPAL | 3.560.762,10 |
+| SP | 355460 | TIMBURI | MUNICIPAL | 158.571,54 |
+| SP | 355465 | TORRE DE PEDRA | MUNICIPAL | 963,11 |
+| SP | 355470 | TORRINHA | MUNICIPAL | 215.003,13 |
+| SP | 355475 | TRABIJU | MUNICIPAL | 6.173,01 |
+| SP | 355480 | TREMEMBÉ | MUNICIPAL | 1.688.026,52 |
+| SP | 355490 | TRÊS FRONTEIRAS | MUNICIPAL | 38.323,82 |
+| SP | 355495 | TUIUTI | MUNICIPAL | 263.487,00 |
+| SP | 355500 | TUPÃ | MUNICIPAL | 2.850.355,34 |
+| SP | 355510 | TUPI PAULISTA | MUNICIPAL | 1.839.819,60 |
+| SP | 355520 | TURIÚBA | MUNICIPAL | 4.602,42 |
+| SP | 355530 | TURMALINA | MUNICIPAL | 8.333,16 |
+| SP | 355535 | UBARANA | MUNICIPAL | 48.374,61 |
+| SP | 355540 | UBATUBA | MUNICIPAL | 7.482.615,67 |
+| SP | 355550 | UBIRAJARA | MUNICIPAL | 12.456,37 |
+| SP | 355560 | UCHOA | MUNICIPAL | 219.396,97 |
+| SP | 355570 | UNIÃO PAULISTA | MUNICIPAL | 15.341,74 |
+| SP | 355580 | URÂNIA | MUNICIPAL | 530.840,84 |
+| SP | 355590 | URU | MUNICIPAL | 27.551,85 |
+| SP | 355600 | URUPÊS | MUNICIPAL | 678.352,07 |
+| SP | 355610 | VALENTIM GENTIL | MUNICIPAL | 329.169,82 |
+| SP | 355620 | VALINHOS | MUNICIPAL | 9.713.286,89 |
+| SP | 355630 | VALPARAÍSO | MUNICIPAL | 1.051.740,01 |
+| SP | 355635 | VARGEM | MUNICIPAL | 169.883,03 |
+| SP | 355640 | VARGEM GRANDE DO SUL | MUNICIPAL | 2.960.719,15 |
+| SP | 355645 | VARGEM GRANDE PAULISTA | MUNICIPAL | 1.619.812,01 |
+| SP | 355650 | VÁRZEA PAULISTA | MUNICIPAL | 8.063.420,22 |
+| SP | 355660 | VERA CRUZ | MUNICIPAL | 28.904,32 |
+| SP | 355670 | VINHEDO | MUNICIPAL | 7.805.888,83 |
+| SP | 355680 | VIRADOURO | MUNICIPAL | 700.772,71 |
+| SP | 355690 | VISTA ALEGRE DO ALTO | MUNICIPAL | 174.530,62 |
+| SP | 355695 | VITÓRIA BRASIL | MUNICIPAL | 11.335,55 |
+| SP | 355700 | VOTORANTIM | MUNICIPAL | 8.652.860,22 |
+| SP | 355710 | VOTUPORANGA | MUNICIPAL | 6.000.553,98 |
+| SP | 355715 | ZACARIAS | MUNICIPAL | 11.405,79 |
+| SP | 355720 | CHAVANTES | MUNICIPAL | 67.950,48 |
+| SP | 355730 | ESTIVA GERBI | MUNICIPAL | 368.934,48 |
+| TO | 170000 | TOCANTINS | TOTAL UF | 386.662.895,69 |
+| TO | 170000 | TOCANTINS | ESTADUAL | 267.755.043,90 |
+| TO | 170030 | AGUIARNÓPOLIS | MUNICIPAL | 11.356,34 |
+| TO | 170035 | ALIANÇA DO TOCANTINS | MUNICIPAL | 51.697,94 |
+| TO | 170100 | ANANÁS | MUNICIPAL | 528.963,14 |
+| TO | 170110 | APARECIDA DO RIO NEGRO | MUNICIPAL | 243.510,04 |
+| TO | 170190 | ARAGUACEMA | MUNICIPAL | 232.135,80 |
+| TO | 170210 | ARAGUAÍNA | MUNICIPAL | 24.891.392,31 |
+| TO | 170215 | ARAGUANÃ | MUNICIPAL | 64.008,73 |
+| TO | 170220 | ARAGUATINS | MUNICIPAL | 1.850.829,05 |
+| TO | 170255 | AUGUSTINÓPOLIS | MUNICIPAL | 512.495,90 |
+| TO | 170290 | AXIXÁ DO TOCANTINS | MUNICIPAL | 25.406,94 |
+| TO | 170300 | BABAÇULÂNDIA | MUNICIPAL | 23.300,22 |
+| TO | 170307 | BARRA DO OURO | MUNICIPAL | 11.201,47 |
+| TO | 170310 | BARROLÂNDIA | MUNICIPAL | 267.944,88 |
+| TO | 170320 | BERNARDO SAYÃO | MUNICIPAL | 26.869,43 |
+| TO | 170360 | BRASILÂNDIA DO TOCANTINS | MUNICIPAL | 28.759,84 |
+| TO | 170370 | BREJINHO DE NAZARÉ | MUNICIPAL | 230.504,15 |
+| TO | 170380 | BURITI DO TOCANTINS | MUNICIPAL | 477.089,78 |
+| TO | 170386 | CARIRI DO TOCANTINS | MUNICIPAL | 10.070,34 |
+| TO | 170390 | CASEARA | MUNICIPAL | 68.481,64 |
+| TO | 170550 | COLINAS DO TOCANTINS | MUNICIPAL | 6.469.484,22 |
+| TO | 170555 | COMBINADO | MUNICIPAL | 231.644,45 |
+| TO | 170560 | CONCEIÇÃO DO TOCANTINS | MUNICIPAL | 64.724,22 |
+| TO | 170600 | COUTO MAGALHÃES | MUNICIPAL | 129.446,78 |
+| TO | 170610 | CRISTALÂNDIA | MUNICIPAL | 471.860,49 |
+| TO | 170650 | DARCINÓPOLIS | MUNICIPAL | 14.538,85 |
+| TO | 170700 | DIANÓPOLIS | MUNICIPAL | 477.371,35 |
+| TO | 170710 | DIVINÓPOLIS DO TOCANTINS | MUNICIPAL | 246.614,38 |
+| TO | 170720 | DOIS IRMÃOS DO TOCANTINS | MUNICIPAL | 170.878,91 |
+| TO | 170730 | DUERÉ | MUNICIPAL | 233.191,06 |
+| TO | 170740 | ESPERANTINA | MUNICIPAL | 21.011,73 |
+| TO | 170755 | FÁTIMA | MUNICIPAL | 37.708,36 |
+| TO | 170765 | FIGUEIRÓPOLIS | MUNICIPAL | 181.990,98 |
+| TO | 170770 | FILADÉLFIA | MUNICIPAL | 18.992,08 |
+| TO | 170820 | FORMOSO DO ARAGUAIA | MUNICIPAL | 824.913,92 |
+| TO | 170825 | FORTALEZA DO TABOCÃO | MUNICIPAL | 9.658,22 |
+| TO | 170830 | GOIANORTE | MUNICIPAL | 21.432,02 |
+| TO | 170900 | GOIATINS | MUNICIPAL | 397.330,96 |
+| TO | 170930 | GUARAÍ | MUNICIPAL | 448.746,24 |
+| TO | 170950 | GURUPI | MUNICIPAL | 9.065.452,76 |
+| TO | 171050 | ITACAJÁ | MUNICIPAL | 538.806,36 |
+| TO | 171110 | ITAPORÃ DO TOCANTINS | MUNICIPAL | 32.921,90 |
+| TO | 171150 | JAÚ DO TOCANTINS | MUNICIPAL | 34.608,67 |
+| TO | 171190 | LAGOA DA CONFUSÃO | MUNICIPAL | 294.431,43 |
+| TO | 171195 | LAGOA DO TOCANTINS | MUNICIPAL | 16.279,70 |
+| TO | 171200 | LAJEADO | MUNICIPAL | 373.838,35 |
+| TO | 171215 | LAVANDEIRA | MUNICIPAL | 5.107,12 |
+| TO | 171250 | MARIANÓPOLIS DO TOCANTINS | MUNICIPAL | 52.408,27 |
+| TO | 171320 | MIRACEMA DO TOCANTINS | MUNICIPAL | 865.801,15 |
+| TO | 171330 | MIRANORTE | MUNICIPAL | 787.941,44 |
+| TO | 171360 | MONTE DO CARMO | MUNICIPAL | 215.171,86 |
+| TO | 171370 | MONTE SANTO DO TOCANTINS | MUNICIPAL | 24.660,75 |
+| TO | 171380 | PALMEIRAS DO TOCANTINS | MUNICIPAL | 12.628,68 |
+| TO | 171420 | NATIVIDADE | MUNICIPAL | 491.807,31 |
+| TO | 171430 | NAZARÉ | MUNICIPAL | 68.239,79 |
+| TO | 171488 | NOVA OLINDA | MUNICIPAL | 355.716,61 |
+| TO | 171500 | NOVA ROSALÂNDIA | MUNICIPAL | 59.380,02 |
+| TO | 171510 | NOVO ACORDO | MUNICIPAL | 243.342,46 |
+| TO | 171515 | NOVO ALEGRE | MUNICIPAL | 30.511,47 |
+| TO | 171575 | PALMEIRÓPOLIS | MUNICIPAL | 382.246,86 |
+| TO | 171610 | PARAÍSO DO TOCANTINS | MUNICIPAL | 2.879.793,72 |
+| TO | 171620 | PARANÃ | MUNICIPAL | 668.052,06 |
+| TO | 171630 | PAU D'ARCO | MUNICIPAL | 11.708,42 |
+| TO | 171660 | PEIXE | MUNICIPAL | 372.031,66 |
+| TO | 171665 | PEQUIZEIRO | MUNICIPAL | 450.452,58 |
+| TO | 171670 | COLMÉIA | MUNICIPAL | 666.169,28 |
+| TO | 171700 | PINDORAMA DO TOCANTINS | MUNICIPAL | 96.542,88 |
+| TO | 171720 | PIRAQUÊ | MUNICIPAL | 30.395,77 |
+| TO | 171750 | PIUM | MUNICIPAL | 252.775,83 |
+| TO | 171780 | PONTE ALTA DO BOM JESUS | MUNICIPAL | 99.951,28 |
+| TO | 171790 | PONTE ALTA DO TOCANTINS | MUNICIPAL | 114.631,46 |
+| TO | 171820 | PORTO NACIONAL | MUNICIPAL | 6.529.033,52 |
+| TO | 171830 | PRAIA NORTE | MUNICIPAL | 141.705,32 |
+| TO | 171840 | PRESIDENTE KENNEDY | MUNICIPAL | 177.172,41 |
+| TO | 171855 | RIACHINHO | MUNICIPAL | 10.641,03 |
+| TO | 171886 | SANTA FÉ DO ARAGUAIA | MUNICIPAL | 161.857,74 |
+| TO | 171890 | SANTA ROSA DO TOCANTINS | MUNICIPAL | 61.391,58 |
+| TO | 172000 | SANTA TEREZINHA DO TOCANTINS | MUNICIPAL | 5.442,80 |
+| TO | 172020 | SÃO MIGUEL DO TOCANTINS | MUNICIPAL | 31.148,12 |
+| TO | 172065 | SILVANÓPOLIS | MUNICIPAL | 243.153,32 |
+| TO | 172080 | SÍTIO NOVO DO TOCANTINS | MUNICIPAL | 411.464,66 |
+| TO | 172090 | TAGUATINGA | MUNICIPAL | 1.349.300,33 |
+| TO | 172097 | TALISMÃ | MUNICIPAL | 56.798,07 |
+| TO | 172100 | PALMAS | MUNICIPAL | 46.240.618,58 |
+| TO | 172110 | TOCANTÍNIA | MUNICIPAL | 100.683,20 |
+| TO | 172120 | TOCANTINÓPOLIS | MUNICIPAL | 3.492.917,23 |
+| TO | 172208 | WANDERLÂNDIA | MUNICIPAL | 273.158,82 |
+| TOTAL GERAL | 41.795.912.423,21 |  |  |  |
 
 ## ANEXO II — Incentivos de custeio incluídos no Limite MAC
 
@@ -161,12 +4376,950 @@ Leitos para Gestantes de Alto Risco (GAR)
 
 ## ANEXO III — Valores CEO e LRPD que passaram a ser financiados pela Atenção Básica
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ESTADO/MUNICIPIO</p></td><td></td><td><p>GESTÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>AC</p></td><td><p>120000</p></td><td><p>ACRE</p></td><td></td><td><p>TOTAL UF</p></td><td><p>343.200,00</p></td></tr><tr><td><p>AC</p></td><td><p>120000</p></td><td><p>ACRE</p></td><td></td><td><p>Estadual</p></td><td><p>184.800,00</p></td></tr><tr><td><p>AC</p></td><td><p>120040</p></td><td><p>RIO BRANCO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>AL</p></td><td><p>270000</p></td><td><p>ALAGOAS</p></td><td></td><td><p>TOTAL UF</p></td><td><p>3.544.200,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>AL</p></td><td><p>270070</p></td><td><p>BATALHA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>AL</p></td><td><p>270100</p></td><td><p>BOCA DA MATA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>AL</p></td><td><p>270140</p></td><td><p>CAMPO ALEGRE</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>AL</p></td><td><p>270150</p></td><td><p>CAMPO GRANDE</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>IGREJA NOVA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>AL</p></td><td><p>270380</p></td><td><p>JOAQUIM GOMES</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>AL</p></td><td><p>270410</p></td><td><p>LAGOA DA CANOA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>AL</p></td><td><p>270470</p></td><td><p>MARECHAL DEODORO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270510</p></td><td><p>MATRIZ DE CAMARAGIBE</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>AL</p></td><td><p>270520</p></td><td><p>MESSIAS</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>AL</p></td><td><p>270570</p></td><td><p>OLHO D'ÁGUA DAS FLORES</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>AL</p></td><td><p>270670</p></td><td><p>PENEDO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>AL</p></td><td><p>270710</p></td><td><p>PIRANHAS</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270730</p></td><td><p>PORTO CALVO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270760</p></td><td><p>QUEBRANGULO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>AL</p></td><td><p>270810</p></td><td><p>SANTANA DO MUNDAÚ</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>SÃO LUÍS DO QUITUNDE</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>AL</p></td><td><p>270860</p></td><td><p>SÃO MIGUEL DOS CAMPOS</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270880</p></td><td><p>SÃO SEBASTIÃO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>AL</p></td><td><p>270915</p></td><td><p>TEOTÔNIO VILELA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>AL</p></td><td><p>270930</p></td><td><p>UNIÃO DOS PALMARES</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>AM</p></td><td><p>130000</p></td><td><p>AMAZONAS</p></td><td></td><td><p>TOTAL UF</p></td><td><p>2.785.200,00</p></td></tr><tr><td><p>AM</p></td><td><p>130000</p></td><td><p>AMAZONAS</p></td><td></td><td><p>Estadual</p></td><td><p>158.400,00</p></td></tr><tr><td><p>AM</p></td><td><p>130070</p></td><td><p>BOCA DO ACRE</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>AM</p></td><td><p>130185</p></td><td><p>IRANDUBA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>AM</p></td><td><p>130190</p></td><td><p>ITACOATIARA</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>AM</p></td><td><p>130240</p></td><td><p>LÁBREA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td></td><td><p>Municipal</p></td><td><p>1.214.400,00</p></td></tr><tr><td><p>AM</p></td><td><p>130290</p></td><td><p>MAUÉS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>AM</p></td><td><p>130340</p></td><td><p>PARINTINS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>AM</p></td><td><p>130380</p></td><td><p>SÃO GABRIEL DA CACHOEIRA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>AM</p></td><td><p>130420</p></td><td><p>TEFÉ</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>AM</p></td><td><p>160000</p></td><td><p>AMAPÁ</p></td><td></td><td><p>TOTAL UF</p></td><td><p>580.800,00</p></td></tr><tr><td><p>AM</p></td><td><p>160000</p></td><td><p>AMAPÁ</p></td><td></td><td><p>Estadual</p></td><td><p>462.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>160060</p></td><td><p>SANTANA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>290000</p></td><td><p>BAHIA</p></td><td></td><td><p>TOTAL UF</p></td><td><p>14.097.600,00</p></td></tr><tr><td><p>BA</p></td><td><p>290070</p></td><td><p>ALAGOINHAS</p></td><td></td><td><p>Municipal</p></td><td><p>369.600,00</p></td></tr><tr><td><p>BA</p></td><td><p>290080</p></td><td><p>ALCOBAÇA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>BA</p></td><td><p>290100</p></td><td><p>AMARGOSA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>BA</p></td><td><p>290380</p></td><td><p>BOA VISTA DO TUPIM</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>290390</p></td><td><p>BOM JESUS DA LAPA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>290460</p></td><td><p>BRUMADO</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>290490</p></td><td><p>CACHOEIRA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>290500</p></td><td><p>CACULÉ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>290570</p></td><td><p>CAMAÇARI</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>290610</p></td><td><p>CANÁPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>290650</p></td><td><p>CANDEIAS</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>BA</p></td><td><p>290670</p></td><td><p>CÂNDIDO SALES</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>290687</p></td><td><p>CAPIM GROSSO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>290750</p></td><td><p>CATU</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>BA</p></td><td><p>290840</p></td><td><p>CONCEIÇÃO DO COITÉ</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290930</p></td><td><p>CORRENTINA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>291005</p></td><td><p>DIAS D'ÁVILA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>291072</p></td><td><p>EUNÁPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>291080</p></td><td><p>FEIRA DE SANTANA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>BA</p></td><td><p>291160</p></td><td><p>GOVERNADOR MANGABEIRA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>291170</p></td><td><p>GUANAMBI</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>291190</p></td><td><p>IAÇU</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291320</p></td><td><p>IBOTIRAMA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>BA</p></td><td><p>291340</p></td><td><p>IGAPORÃ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>291360</p></td><td><p>ILHÉUS</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>BA</p></td><td><p>291390</p></td><td><p>IPIAÚ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>291400</p></td><td><p>IPIRÁ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>291440</p></td><td><p>IRAQUARA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>291460</p></td><td><p>IRECÊ</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>BA</p></td><td><p>291465</p></td><td><p>ITABELA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>291470</p></td><td><p>ITABERABA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>291480</p></td><td><p>ITABUNA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>291500</p></td><td><p>ITAETÉ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>291550</p></td><td><p>ITAJUÍPE</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>BA</p></td><td><p>291560</p></td><td><p>ITAMARAJU</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>291600</p></td><td><p>ITANHÉM</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>291640</p></td><td><p>ITAPETINGA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>291750</p></td><td><p>JACOBINA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>291760</p></td><td><p>JAGUAQUARA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>291800</p></td><td><p>JEQUIÉ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>291840</p></td><td><p>JUAZEIRO</p></td><td></td><td><p>Municipal</p></td><td><p>435.600,00</p></td></tr><tr><td><p>BA</p></td><td><p>291920</p></td><td><p>LAURO DE FREITAS</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>BA</p></td><td><p>291950</p></td><td><p>LIVRAMENTO DE NOSSA SENHORA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>291955</p></td><td><p>LUÍS EDUARDO MAGALHÃES</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>BA</p></td><td><p>291992</p></td><td><p>MADRE DE DEUS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>292010</p></td><td><p>MAIRI</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>292100</p></td><td><p>MATA DE SÃO JOÃO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>BA</p></td><td><p>292110</p></td><td><p>MEDEIROS NETO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>292170</p></td><td><p>MORRO DO CHAPÉU</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>292270</p></td><td><p>NOVA CANAÃ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>292300</p></td><td><p>NOVA VIÇOSA</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292400</p></td><td><p>PAULO AFONSO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>292465</p></td><td><p>PINTADAS</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>BA</p></td><td><p>292520</p></td><td><p>POJUCA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>292530</p></td><td><p>PORTO SEGURO</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>292550</p></td><td><p>PRADO</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292720</p></td><td><p>RUY BARBOSA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td></td><td><p>Municipal</p></td><td><p>1.683.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292810</p></td><td><p>SANTA MARIA DA VITÓRIA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>292840</p></td><td><p>SANTA RITA DE CÁSSIA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>292870</p></td><td><p>SANTO ANTÔNIO DE JESUS</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>BA</p></td><td><p>292880</p></td><td><p>SANTO ESTÊVÃO</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>292890</p></td><td><p>SÃO DESIDÉRIO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>292900</p></td><td><p>SÃO FÉLIX</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>292905</p></td><td><p>SÃO FÉLIX DO CORIBE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>292950</p></td><td><p>SÃO SEBASTIÃO DO PASSÉ</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>293010</p></td><td><p>SENHOR DO BONFIM</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>293135</p></td><td><p>TEIXEIRA DE FREITAS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>BA</p></td><td><p>293250</p></td><td><p>UNA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>BA</p></td><td><p>293280</p></td><td><p>UTINGA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>293320</p></td><td><p>VERA CRUZ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>BA</p></td><td><p>293330</p></td><td><p>VITÓRIA DA CONQUISTA</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>BA</p></td><td><p>293350</p></td><td><p>WENCESLAU GUIMARÃES</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230000</p></td><td><p>CEARÁ</p></td><td></td><td><p>TOTAL UF</p></td><td><p>19.390.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230000</p></td><td><p>CEARÁ</p></td><td></td><td><p>Estadual</p></td><td><p>8.434.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230010</p></td><td><p>ABAIARA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230030</p></td><td><p>ACOPIARA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>CE</p></td><td><p>230070</p></td><td><p>ALTO SANTO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230100</p></td><td><p>AQUIRAZ</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>CE</p></td><td><p>230130</p></td><td><p>ARARIPE</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230170</p></td><td><p>AURORA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230185</p></td><td><p>BANABUIÚ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230190</p></td><td><p>BARBALHA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>CE</p></td><td><p>230230</p></td><td><p>BELA CRUZ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230250</p></td><td><p>BREJO SANTO</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>CE</p></td><td><p>230260</p></td><td><p>CAMOCIM</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230280</p></td><td><p>CANINDÉ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>CE</p></td><td><p>230320</p></td><td><p>CARIRIAÇU</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>CE</p></td><td><p>230330</p></td><td><p>CARIÚS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230360</p></td><td><p>CATARINA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230370</p></td><td><p>CAUCAIA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>CE</p></td><td><p>230380</p></td><td><p>CEDRO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>CE</p></td><td><p>230400</p></td><td><p>COREAÚ</p></td><td></td><td><p>Municipal</p></td><td><p>19.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230410</p></td><td><p>CRATEÚS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230420</p></td><td><p>CRATO</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230425</p></td><td><p>CRUZ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230428</p></td><td><p>EUSÉBIO</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>CE</p></td><td><p>230430</p></td><td><p>FARIAS BRITO</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>CE</p></td><td><p>230435</p></td><td><p>FORQUILHA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td></td><td><p>Municipal</p></td><td><p>1.617.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230480</p></td><td><p>GRANJEIRO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230495</p></td><td><p>GUAIÚBA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230500</p></td><td><p>GUARACIABA DO NORTE</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>CE</p></td><td><p>230523</p></td><td><p>HORIZONTE</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230540</p></td><td><p>ICÓ</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230550</p></td><td><p>IGUATU</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230565</p></td><td><p>IPAPORANGA</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230580</p></td><td><p>IPU</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230625</p></td><td><p>ITAITINGA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>CE</p></td><td><p>230720</p></td><td><p>JATI</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230725</p></td><td><p>JIJOCA DE JERICOACOARA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>CE</p></td><td><p>230730</p></td><td><p>JUAZEIRO DO NORTE</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230760</p></td><td><p>LIMOEIRO DO NORTE</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230765</p></td><td><p>MARACANAÚ</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>CE</p></td><td><p>230770</p></td><td><p>MARANGUAPE</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>CE</p></td><td><p>230800</p></td><td><p>MASSAPÊ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230810</p></td><td><p>MAURITI</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>CE</p></td><td><p>230830</p></td><td><p>MILAGRES</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>CE</p></td><td><p>230840</p></td><td><p>MISSÃO VELHA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230850</p></td><td><p>MOMBAÇA</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230860</p></td><td><p>MONSENHOR TABOSA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>CE</p></td><td><p>230920</p></td><td><p>NOVA OLINDA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>CE</p></td><td><p>230930</p></td><td><p>NOVA RUSSAS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>230950</p></td><td><p>ORÓS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>231020</p></td><td><p>PARACURU</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>231030</p></td><td><p>PARAMBU</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>231060</p></td><td><p>PENAFORTE</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>231110</p></td><td><p>PORTEIRAS</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>CE</p></td><td><p>231130</p></td><td><p>QUIXADÁ</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>CE</p></td><td><p>231135</p></td><td><p>QUIXELÔ</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>CE</p></td><td><p>231160</p></td><td><p>REDENÇÃO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>CE</p></td><td><p>231195</p></td><td><p>SALITRE</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>CE</p></td><td><p>231200</p></td><td><p>SANTANA DO ACARAÚ</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>CE</p></td><td><p>231210</p></td><td><p>SANTANA DO CARIRI</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>CE</p></td><td><p>231270</p></td><td><p>SENADOR POMPEU</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>CE</p></td><td><p>231290</p></td><td><p>SOBRAL</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>CE</p></td><td><p>231300</p></td><td><p>SOLONÓPOLE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>CE</p></td><td><p>231360</p></td><td><p>UBAJARA</p></td><td></td><td><p>Municipal</p></td><td><p>19.800,00</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>DISTRITO FEDERAL</p></td><td></td><td><p>TOTAL UF</p></td><td><p>2.211.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>320000</p></td><td><p>ESPÍRITO SANTO</p></td><td></td><td><p>TOTAL UF</p></td><td><p>1.762.200,00</p></td></tr><tr><td><p>ES</p></td><td><p>320120</p></td><td><p>CACHOEIRO DE ITAPEMIRIM</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>ES</p></td><td><p>320130</p></td><td><p>CARIACICA</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>320140</p></td><td><p>CASTELO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>ES</p></td><td><p>320150</p></td><td><p>COLATINA</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>ES</p></td><td><p>320230</p></td><td><p>GUAÇUÍ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>ES</p></td><td><p>320390</p></td><td><p>NOVA VENÉCIA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>ES</p></td><td><p>320480</p></td><td><p>SÃO JOSÉ DO CALÇADO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>ES</p></td><td><p>320500</p></td><td><p>SERRA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>ES</p></td><td><p>320520</p></td><td><p>VILA VELHA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>ES</p></td><td><p>320530</p></td><td><p>VITÓRIA</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>GO</p></td><td><p>520000</p></td><td><p>GOIÁS</p></td><td></td><td><p>TOTAL UF</p></td><td><p>8.421.600,00</p></td></tr><tr><td><p>GO</p></td><td><p>520000</p></td><td><p>GOIÁS</p></td><td></td><td><p>Estadual</p></td><td><p>646.800,00</p></td></tr><tr><td><p>GO</p></td><td><p>520055</p></td><td><p>ALTO HORIZONTE</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520110</p></td><td><p>ANÁPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>739.200,00</p></td></tr><tr><td><p>GO</p></td><td><p>520330</p></td><td><p>BELA VISTA DE GOIÁS</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520350</p></td><td><p>BOM JESUS DE GOIÁS</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520540</p></td><td><p>CERES</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>GO</p></td><td><p>520620</p></td><td><p>CRISTALINA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>GO</p></td><td><p>520800</p></td><td><p>FORMOSA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>GO</p></td><td><p>520870</p></td><td><p>GOIÂNIA</p></td><td></td><td><p>Municipal</p></td><td><p>732.600,00</p></td></tr><tr><td><p>GO</p></td><td><p>520910</p></td><td><p>GOIATUBA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>GO</p></td><td><p>520970</p></td><td><p>HIDROLÂNDIA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>GO</p></td><td><p>521020</p></td><td><p>IPORÁ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>GO</p></td><td><p>521150</p></td><td><p>ITUMBIARA</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>GO</p></td><td><p>521190</p></td><td><p>JATAÍ</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>GO</p></td><td><p>521220</p></td><td><p>JUSSARA</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521250</p></td><td><p>LUZIÂNIA</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521310</p></td><td><p>MINEIROS</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>GO</p></td><td><p>521380</p></td><td><p>MORRINHOS</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521460</p></td><td><p>NIQUELÂNDIA</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>GO</p></td><td><p>521710</p></td><td><p>PIRACANJUBA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>GO</p></td><td><p>521740</p></td><td><p>PIRES DO RIO</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>GO</p></td><td><p>521760</p></td><td><p>PLANALTINA</p></td><td></td><td><p>Municipal</p></td><td><p>435.600,00</p></td></tr><tr><td><p>GO</p></td><td><p>521800</p></td><td><p>PORANGATU</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>GO</p></td><td><p>521850</p></td><td><p>QUIRINÓPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>GO</p></td><td><p>521880</p></td><td><p>RIO VERDE</p></td><td></td><td><p>Municipal</p></td><td><p>415.800,00</p></td></tr><tr><td><p>GO</p></td><td><p>521890</p></td><td><p>RUBIATABA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>GO</p></td><td><p>521930</p></td><td><p>SANTA HELENA DE GOIÁS</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>GO</p></td><td><p>521975</p></td><td><p>SANTO ANTÔNIO DO DESCOBERTO</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr></table>
+| UF | IBGE | ESTADO/MUNICIPIO | GESTÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- |
+| AC | 120000 | ACRE | TOTAL UF | 343.200,00 |
+| AC | 120000 | ACRE | Estadual | 184.800,00 |
+| AC | 120040 | RIO BRANCO | Municipal | 158.400,00 |
+| AL | 270000 | ALAGOAS | TOTAL UF | 3.544.200,00 |
+| AL | 270030 | ARAPIRACA | Municipal | 158.400,00 |
+| AL | 270070 | BATALHA | Municipal | 118.800,00 |
+| AL | 270100 | BOCA DA MATA | Municipal | 138.600,00 |
+| AL | 270140 | CAMPO ALEGRE | Municipal | 118.800,00 |
+| AL | 270150 | CAMPO GRANDE | Municipal | 99.000,00 |
+| AL | 270240 | DELMIRO GOUVEIA | Municipal | 184.800,00 |
+| AL | 270320 | IGREJA NOVA | Municipal | 184.800,00 |
+| AL | 270380 | JOAQUIM GOMES | Municipal | 158.400,00 |
+| AL | 270410 | LAGOA DA CANOA | Municipal | 138.600,00 |
+| AL | 270470 | MARECHAL DEODORO | Municipal | 99.000,00 |
+| AL | 270510 | MATRIZ DE CAMARAGIBE | Municipal | 138.600,00 |
+| AL | 270520 | MESSIAS | Municipal | 138.600,00 |
+| AL | 270570 | OLHO D'ÁGUA DAS FLORES | Municipal | 118.800,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | Municipal | 211.200,00 |
+| AL | 270670 | PENEDO | Municipal | 158.400,00 |
+| AL | 270710 | PIRANHAS | Municipal | 99.000,00 |
+| AL | 270730 | PORTO CALVO | Municipal | 99.000,00 |
+| AL | 270760 | QUEBRANGULO | Municipal | 118.800,00 |
+| AL | 270800 | SANTANA DO IPANEMA | Municipal | 184.800,00 |
+| AL | 270810 | SANTANA DO MUNDAÚ | Municipal | 138.600,00 |
+| AL | 270850 | SÃO LUÍS DO QUITUNDE | Municipal | 118.800,00 |
+| AL | 270860 | SÃO MIGUEL DOS CAMPOS | Municipal | 99.000,00 |
+| AL | 270880 | SÃO SEBASTIÃO | Municipal | 158.400,00 |
+| AL | 270915 | TEOTÔNIO VILELA | Municipal | 178.200,00 |
+| AL | 270930 | UNIÃO DOS PALMARES | Municipal | 184.800,00 |
+| AM | 130000 | AMAZONAS | TOTAL UF | 2.785.200,00 |
+| AM | 130000 | AMAZONAS | Estadual | 158.400,00 |
+| AM | 130070 | BOCA DO ACRE | Municipal | 184.800,00 |
+| AM | 130185 | IRANDUBA | Municipal | 158.400,00 |
+| AM | 130190 | ITACOATIARA | Municipal | 290.400,00 |
+| AM | 130240 | LÁBREA | Municipal | 118.800,00 |
+| AM | 130260 | MANAUS | Municipal | 1.214.400,00 |
+| AM | 130290 | MAUÉS | Municipal | 158.400,00 |
+| AM | 130340 | PARINTINS | Municipal | 158.400,00 |
+| AM | 130380 | SÃO GABRIEL DA CACHOEIRA | Municipal | 158.400,00 |
+| AM | 130420 | TEFÉ | Municipal | 184.800,00 |
+| AM | 160000 | AMAPÁ | TOTAL UF | 580.800,00 |
+| AM | 160000 | AMAPÁ | Estadual | 462.000,00 |
+| AM | 160060 | SANTANA | Municipal | 118.800,00 |
+| BA | 290000 | BAHIA | TOTAL UF | 14.097.600,00 |
+| BA | 290070 | ALAGOINHAS | Municipal | 369.600,00 |
+| BA | 290080 | ALCOBAÇA | Municipal | 138.600,00 |
+| BA | 290100 | AMARGOSA | Municipal | 178.200,00 |
+| BA | 290380 | BOA VISTA DO TUPIM | Municipal | 118.800,00 |
+| BA | 290390 | BOM JESUS DA LAPA | Municipal | 158.400,00 |
+| BA | 290460 | BRUMADO | Municipal | 184.800,00 |
+| BA | 290490 | CACHOEIRA | Municipal | 158.400,00 |
+| BA | 290500 | CACULÉ | Municipal | 118.800,00 |
+| BA | 290570 | CAMAÇARI | Municipal | 323.400,00 |
+| BA | 290610 | CANÁPOLIS | Municipal | 158.400,00 |
+| BA | 290650 | CANDEIAS | Municipal | 211.200,00 |
+| BA | 290670 | CÂNDIDO SALES | Municipal | 118.800,00 |
+| BA | 290687 | CAPIM GROSSO | Municipal | 118.800,00 |
+| BA | 290750 | CATU | Municipal | 237.600,00 |
+| BA | 290840 | CONCEIÇÃO DO COITÉ | Municipal | 99.000,00 |
+| BA | 290930 | CORRENTINA | Municipal | 158.400,00 |
+| BA | 291005 | DIAS D'ÁVILA | Municipal | 118.800,00 |
+| BA | 291072 | EUNÁPOLIS | Municipal | 184.800,00 |
+| BA | 291080 | FEIRA DE SANTANA | Municipal | 237.600,00 |
+| BA | 291160 | GOVERNADOR MANGABEIRA | Municipal | 118.800,00 |
+| BA | 291170 | GUANAMBI | Municipal | 184.800,00 |
+| BA | 291190 | IAÇU | Municipal | 198.000,00 |
+| BA | 291320 | IBOTIRAMA | Municipal | 138.600,00 |
+| BA | 291340 | IGAPORÃ | Municipal | 158.400,00 |
+| BA | 291360 | ILHÉUS | Municipal | 277.200,00 |
+| BA | 291390 | IPIAÚ | Municipal | 158.400,00 |
+| BA | 291400 | IPIRÁ | Municipal | 158.400,00 |
+| BA | 291440 | IRAQUARA | Municipal | 118.800,00 |
+| BA | 291460 | IRECÊ | Municipal | 237.600,00 |
+| BA | 291465 | ITABELA | Municipal | 118.800,00 |
+| BA | 291470 | ITABERABA | Municipal | 184.800,00 |
+| BA | 291480 | ITABUNA | Municipal | 158.400,00 |
+| BA | 291500 | ITAETÉ | Municipal | 158.400,00 |
+| BA | 291550 | ITAJUÍPE | Municipal | 211.200,00 |
+| BA | 291560 | ITAMARAJU | Municipal | 158.400,00 |
+| BA | 291600 | ITANHÉM | Municipal | 158.400,00 |
+| BA | 291640 | ITAPETINGA | Municipal | 184.800,00 |
+| BA | 291750 | JACOBINA | Municipal | 118.800,00 |
+| BA | 291760 | JAGUAQUARA | Municipal | 184.800,00 |
+| BA | 291800 | JEQUIÉ | Municipal | 118.800,00 |
+| BA | 291840 | JUAZEIRO | Municipal | 435.600,00 |
+| BA | 291920 | LAURO DE FREITAS | Municipal | 237.600,00 |
+| BA | 291950 | LIVRAMENTO DE NOSSA SENHORA | Municipal | 158.400,00 |
+| BA | 291955 | LUÍS EDUARDO MAGALHÃES | Municipal | 178.200,00 |
+| BA | 291992 | MADRE DE DEUS | Municipal | 118.800,00 |
+| BA | 292010 | MAIRI | Municipal | 118.800,00 |
+| BA | 292100 | MATA DE SÃO JOÃO | Municipal | 138.600,00 |
+| BA | 292110 | MEDEIROS NETO | Municipal | 118.800,00 |
+| BA | 292170 | MORRO DO CHAPÉU | Municipal | 158.400,00 |
+| BA | 292270 | NOVA CANAÃ | Municipal | 158.400,00 |
+| BA | 292300 | NOVA VIÇOSA | Municipal | 99.000,00 |
+| BA | 292400 | PAULO AFONSO | Municipal | 158.400,00 |
+| BA | 292465 | PINTADAS | Municipal | 178.200,00 |
+| BA | 292520 | POJUCA | Municipal | 158.400,00 |
+| BA | 292530 | PORTO SEGURO | Municipal | 290.400,00 |
+| BA | 292550 | PRADO | Municipal | 198.000,00 |
+| BA | 292720 | RUY BARBOSA | Municipal | 118.800,00 |
+| BA | 292740 | SALVADOR | Municipal | 1.683.000,00 |
+| BA | 292810 | SANTA MARIA DA VITÓRIA | Municipal | 184.800,00 |
+| BA | 292840 | SANTA RITA DE CÁSSIA | Municipal | 158.400,00 |
+| BA | 292870 | SANTO ANTÔNIO DE JESUS | Municipal | 178.200,00 |
+| BA | 292880 | SANTO ESTÊVÃO | Municipal | 184.800,00 |
+| BA | 292890 | SÃO DESIDÉRIO | Municipal | 118.800,00 |
+| BA | 292900 | SÃO FÉLIX | Municipal | 158.400,00 |
+| BA | 292905 | SÃO FÉLIX DO CORIBE | Municipal | 158.400,00 |
+| BA | 292950 | SÃO SEBASTIÃO DO PASSÉ | Municipal | 198.000,00 |
+| BA | 293010 | SENHOR DO BONFIM | Municipal | 118.800,00 |
+| BA | 293135 | TEIXEIRA DE FREITAS | Municipal | 184.800,00 |
+| BA | 293250 | UNA | Municipal | 138.600,00 |
+| BA | 293280 | UTINGA | Municipal | 158.400,00 |
+| BA | 293320 | VERA CRUZ | Municipal | 158.400,00 |
+| BA | 293330 | VITÓRIA DA CONQUISTA | Municipal | 277.200,00 |
+| BA | 293350 | WENCESLAU GUIMARÃES | Municipal | 118.800,00 |
+| CE | 230000 | CEARÁ | TOTAL UF | 19.390.800,00 |
+| CE | 230000 | CEARÁ | Estadual | 8.434.800,00 |
+| CE | 230010 | ABAIARA | Municipal | 118.800,00 |
+| CE | 230030 | ACOPIARA | Municipal | 138.600,00 |
+| CE | 230070 | ALTO SANTO | Municipal | 118.800,00 |
+| CE | 230100 | AQUIRAZ | Municipal | 138.600,00 |
+| CE | 230130 | ARARIPE | Municipal | 99.000,00 |
+| CE | 230170 | AURORA | Municipal | 118.800,00 |
+| CE | 230185 | BANABUIÚ | Municipal | 118.800,00 |
+| CE | 230190 | BARBALHA | Municipal | 158.400,00 |
+| CE | 230230 | BELA CRUZ | Municipal | 118.800,00 |
+| CE | 230250 | BREJO SANTO | Municipal | 323.400,00 |
+| CE | 230260 | CAMOCIM | Municipal | 118.800,00 |
+| CE | 230280 | CANINDÉ | Municipal | 158.400,00 |
+| CE | 230320 | CARIRIAÇU | Municipal | 138.600,00 |
+| CE | 230330 | CARIÚS | Municipal | 118.800,00 |
+| CE | 230360 | CATARINA | Municipal | 118.800,00 |
+| CE | 230370 | CAUCAIA | Municipal | 158.400,00 |
+| CE | 230380 | CEDRO | Municipal | 138.600,00 |
+| CE | 230400 | COREAÚ | Municipal | 19.800,00 |
+| CE | 230410 | CRATEÚS | Municipal | 184.800,00 |
+| CE | 230420 | CRATO | Municipal | 184.800,00 |
+| CE | 230425 | CRUZ | Municipal | 118.800,00 |
+| CE | 230428 | EUSÉBIO | Municipal | 323.400,00 |
+| CE | 230430 | FARIAS BRITO | Municipal | 178.200,00 |
+| CE | 230435 | FORQUILHA | Municipal | 158.400,00 |
+| CE | 230440 | FORTALEZA | Municipal | 1.617.000,00 |
+| CE | 230480 | GRANJEIRO | Municipal | 118.800,00 |
+| CE | 230495 | GUAIÚBA | Municipal | 118.800,00 |
+| CE | 230500 | GUARACIABA DO NORTE | Municipal | 138.600,00 |
+| CE | 230523 | HORIZONTE | Municipal | 184.800,00 |
+| CE | 230540 | ICÓ | Municipal | 184.800,00 |
+| CE | 230550 | IGUATU | Municipal | 184.800,00 |
+| CE | 230565 | IPAPORANGA | Municipal | 99.000,00 |
+| CE | 230580 | IPU | Municipal | 118.800,00 |
+| CE | 230625 | ITAITINGA | Municipal | 158.400,00 |
+| CE | 230720 | JATI | Municipal | 184.800,00 |
+| CE | 230725 | JIJOCA DE JERICOACOARA | Municipal | 178.200,00 |
+| CE | 230730 | JUAZEIRO DO NORTE | Municipal | 264.000,00 |
+| CE | 230760 | LIMOEIRO DO NORTE | Municipal | 118.800,00 |
+| CE | 230765 | MARACANAÚ | Municipal | 277.200,00 |
+| CE | 230770 | MARANGUAPE | Municipal | 138.600,00 |
+| CE | 230800 | MASSAPÊ | Municipal | 118.800,00 |
+| CE | 230810 | MAURITI | Municipal | 138.600,00 |
+| CE | 230830 | MILAGRES | Municipal | 178.200,00 |
+| CE | 230840 | MISSÃO VELHA | Municipal | 118.800,00 |
+| CE | 230850 | MOMBAÇA | Municipal | 99.000,00 |
+| CE | 230860 | MONSENHOR TABOSA | Municipal | 138.600,00 |
+| CE | 230920 | NOVA OLINDA | Municipal | 178.200,00 |
+| CE | 230930 | NOVA RUSSAS | Municipal | 118.800,00 |
+| CE | 230950 | ORÓS | Municipal | 118.800,00 |
+| CE | 231020 | PARACURU | Municipal | 118.800,00 |
+| CE | 231030 | PARAMBU | Municipal | 118.800,00 |
+| CE | 231060 | PENAFORTE | Municipal | 184.800,00 |
+| CE | 231110 | PORTEIRAS | Municipal | 138.600,00 |
+| CE | 231130 | QUIXADÁ | Municipal | 178.200,00 |
+| CE | 231135 | QUIXELÔ | Municipal | 138.600,00 |
+| CE | 231160 | REDENÇÃO | Municipal | 158.400,00 |
+| CE | 231195 | SALITRE | Municipal | 118.800,00 |
+| CE | 231200 | SANTANA DO ACARAÚ | Municipal | 138.600,00 |
+| CE | 231210 | SANTANA DO CARIRI | Municipal | 158.400,00 |
+| CE | 231270 | SENADOR POMPEU | Municipal | 138.600,00 |
+| CE | 231290 | SOBRAL | Municipal | 323.400,00 |
+| CE | 231300 | SOLONÓPOLE | Municipal | 158.400,00 |
+| CE | 231360 | UBAJARA | Municipal | 19.800,00 |
+| DF | 530000 | DISTRITO FEDERAL | TOTAL UF | 2.211.000,00 |
+| ES | 320000 | ESPÍRITO SANTO | TOTAL UF | 1.762.200,00 |
+| ES | 320120 | CACHOEIRO DE ITAPEMIRIM | Municipal | 323.400,00 |
+| ES | 320130 | CARIACICA | Municipal | 99.000,00 |
+| ES | 320140 | CASTELO | Municipal | 158.400,00 |
+| ES | 320150 | COLATINA | Municipal | 277.200,00 |
+| ES | 320230 | GUAÇUÍ | Municipal | 118.800,00 |
+| ES | 320390 | NOVA VENÉCIA | Municipal | 118.800,00 |
+| ES | 320480 | SÃO JOSÉ DO CALÇADO | Municipal | 118.800,00 |
+| ES | 320500 | SERRA | Municipal | 118.800,00 |
+| ES | 320520 | VILA VELHA | Municipal | 138.600,00 |
+| ES | 320530 | VITÓRIA | Municipal | 290.400,00 |
+| GO | 520000 | GOIÁS | TOTAL UF | 8.421.600,00 |
+| GO | 520000 | GOIÁS | Estadual | 646.800,00 |
+| GO | 520055 | ALTO HORIZONTE | Municipal | 99.000,00 |
+| GO | 520110 | ANÁPOLIS | Municipal | 739.200,00 |
+| GO | 520330 | BELA VISTA DE GOIÁS | Municipal | 198.000,00 |
+| GO | 520350 | BOM JESUS DE GOIÁS | Municipal | 132.000,00 |
+| GO | 520540 | CERES | Municipal | 237.600,00 |
+| GO | 520620 | CRISTALINA | Municipal | 237.600,00 |
+| GO | 520800 | FORMOSA | Municipal | 184.800,00 |
+| GO | 520870 | GOIÂNIA | Municipal | 732.600,00 |
+| GO | 520910 | GOIATUBA | Municipal | 184.800,00 |
+| GO | 520970 | HIDROLÂNDIA | Municipal | 118.800,00 |
+| GO | 521020 | IPORÁ | Municipal | 158.400,00 |
+| GO | 521150 | ITUMBIARA | Municipal | 290.400,00 |
+| GO | 521190 | JATAÍ | Municipal | 290.400,00 |
+| GO | 521220 | JUSSARA | Municipal | 198.000,00 |
+| GO | 521250 | LUZIÂNIA | Municipal | 264.000,00 |
+| GO | 521310 | MINEIROS | Municipal | 237.600,00 |
+| GO | 521380 | MORRINHOS | Municipal | 132.000,00 |
+| GO | 521460 | NIQUELÂNDIA | Municipal | 323.400,00 |
+| GO | 521710 | PIRACANJUBA | Municipal | 184.800,00 |
+| GO | 521740 | PIRES DO RIO | Municipal | 237.600,00 |
+| GO | 521760 | PLANALTINA | Municipal | 435.600,00 |
+| GO | 521800 | PORANGATU | Municipal | 178.200,00 |
+| GO | 521850 | QUIRINÓPOLIS | Municipal | 178.200,00 |
+| GO | 521880 | RIO VERDE | Municipal | 415.800,00 |
+| GO | 521890 | RUBIATABA | Municipal | 138.600,00 |
+| GO | 521930 | SANTA HELENA DE GOIÁS | Municipal | 138.600,00 |
+| GO | 521975 | SANTO ANTÔNIO DO DESCOBERTO | Municipal | 184.800,00 |
 
-<table><tr></tr><tr><td><p>GO</p></td><td><p>522010</p></td><td><p>SÃO LUÍS DE MONTES BELOS</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>GO</p></td><td><p>522020</p></td><td><p>SÃO MIGUEL DO ARAGUAIA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>GO</p></td><td><p>522045</p></td><td><p>SENADOR CANEDO</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>GO</p></td><td><p>522160</p></td><td><p>URUAÇU</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>GO</p></td><td><p>522185</p></td><td><p>VALPARAÍSO DE GOIÁS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>210000</p></td><td><p>MARANHÃO</p></td><td></td><td><p>TOTAL UF</p></td><td><p>4.831.200,00</p></td></tr><tr><td><p>MA</p></td><td><p>210120</p></td><td><p>BACABAL</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>210140</p></td><td><p>BALSAS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>MA</p></td><td><p>210160</p></td><td><p>BARRA DO CORDA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>210300</p></td><td><p>CAXIAS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>210330</p></td><td><p>CODÓ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>210340</p></td><td><p>COELHO NETO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MA</p></td><td><p>210350</p></td><td><p>COLINAS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>210360</p></td><td><p>COROATÁ</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>MA</p></td><td><p>210370</p></td><td><p>CURURUPU</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>210380</p></td><td><p>DOM PEDRO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MA</p></td><td><p>210530</p></td><td><p>IMPERATRIZ</p></td><td></td><td><p>Municipal</p></td><td><p>475.200,00</p></td></tr><tr><td><p>MA</p></td><td><p>210550</p></td><td><p>JOÃO LISBOA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MA</p></td><td><p>210570</p></td><td><p>LAGO DA PEDRA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>210640</p></td><td><p>MATA ROMA</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210750</p></td><td><p>PAÇO DO LUMIAR</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>210780</p></td><td><p>PARNARAMA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>210820</p></td><td><p>PEDREIRAS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>210890</p></td><td><p>POÇÃO DE PEDRAS</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210900</p></td><td><p>PORTO FRANCO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>210910</p></td><td><p>PRESIDENTE DUTRA</p></td><td></td><td><p>Municipal</p></td><td><p>52.800,00</p></td></tr><tr><td><p>MA</p></td><td><p>210990</p></td><td><p>SANTA INÊS</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MA</p></td><td><p>211120</p></td><td><p>SÃO JOSÉ DE RIBAMAR</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MA</p></td><td><p>211130</p></td><td><p>SÃO LUÍS</p></td><td></td><td><p>Municipal</p></td><td><p>554.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>211140</p></td><td><p>SÃO LUÍS GONZAGA DO MARANHÃO</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211220</p></td><td><p>TIMON</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MA</p></td><td><p>211230</p></td><td><p>TUNTUM</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MA</p></td><td><p>211300</p></td><td><p>VITORINO FREIRE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>MINAS GERAIS</p></td><td></td><td><p>TOTAL UF</p></td><td><p>18.671.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>MINAS GERAIS</p></td><td></td><td><p>estadual</p></td><td><p>178.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>310090</p></td><td><p>ÁGUAS FORMOSAS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>310150</p></td><td><p>ALÉM PARAÍBA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>310350</p></td><td><p>ARAGUARI</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310400</p></td><td><p>ARAXÁ</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>310620</p></td><td><p>BELO HORIZONTE</p></td><td></td><td><p>Municipal</p></td><td><p>798.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>310670</p></td><td><p>BETIM</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>310740</p></td><td><p>BOM DESPACHO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>310860</p></td><td><p>BRASÍLIA DE MINAS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>310900</p></td><td><p>BRUMADINHO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>310940</p></td><td><p>BURITIZEIRO</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>311120</p></td><td><p>CAMPO BELO</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>311340</p></td><td><p>CARATINGA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>311430</p></td><td><p>CARMO DO PARANAÍBA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>311530</p></td><td><p>CATAGUASES</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>311800</p></td><td><p>CONGONHAS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>311830</p></td><td><p>CONSELHEIRO LAFAIETE</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>CONTAGEM</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>311880</p></td><td><p>CORAÇÃO DE JESUS</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>311940</p></td><td><p>CORONEL FABRICIANO</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>312410</p></td><td><p>ESMERALDAS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>312610</p></td><td><p>FORMIGA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>312710</p></td><td><p>FRUTAL</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>312770</p></td><td><p>GOVERNADOR VALADARES</p></td><td></td><td><p>Municipal</p></td><td><p>409.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>312780</p></td><td><p>GRÃO MOGOL</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>312980</p></td><td><p>IBIRITÉ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>IPATINGA</p></td><td></td><td><p>Municipal</p></td><td><p>409.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>313170</p></td><td><p>ITABIRA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>313190</p></td><td><p>ITABIRITO</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>313210</p></td><td><p>ITACARAMBI</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>313300</p></td><td><p>ITAMONTE</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>313310</p></td><td><p>ITANHANDU</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>313380</p></td><td><p>ITAÚNA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>313490</p></td><td><p>JACUTINGA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>313580</p></td><td><p>JEQUITINHONHA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>313620</p></td><td><p>JOÃO MONLEVADE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>313670</p></td><td><p>JUIZ DE FORA</p></td><td></td><td><p>Municipal</p></td><td><p>990.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313720</p></td><td><p>LAGOA DA PRATA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>313750</p></td><td><p>LAGOA FORMOSA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>313760</p></td><td><p>LAGOA SANTA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>313820</p></td><td><p>LAVRAS</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>313840</p></td><td><p>LEOPOLDINA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>314180</p></td><td><p>MINAS NOVAS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>314290</p></td><td><p>MONTE AZUL</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>314330</p></td><td><p>MONTES CLAROS</p></td><td></td><td><p>Municipal</p></td><td><p>488.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>314390</p></td><td><p>MURIAÉ</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>314480</p></td><td><p>NOVA LIMA</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>314520</p></td><td><p>NOVA SERRANA</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314560</p></td><td><p>OLIVEIRA</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>314590</p></td><td><p>OURO BRANCO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>314610</p></td><td><p>OURO PRETO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314790</p></td><td><p>PASSOS</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>314800</p></td><td><p>PATOS DE MINAS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>314810</p></td><td><p>PATROCÍNIO</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>314820</p></td><td><p>PATROCÍNIO DO MURIAÉ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>314930</p></td><td><p>PEDRO LEOPOLDO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>314980</p></td><td><p>PERDIZES</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315150</p></td><td><p>PIUMHI</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>315170</p></td><td><p>POÇO FUNDO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>315180</p></td><td><p>POÇOS DE CALDAS</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>315210</p></td><td><p>PONTE NOVA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>315220</p></td><td><p>PORTEIRINHA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>315460</p></td><td><p>RIBEIRÃO DAS NEVES</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>315560</p></td><td><p>RIO PARDO DE MINAS</p></td><td></td><td><p>Municipal</p></td><td><p>26.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>315670</p></td><td><p>SABARÁ</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>315690</p></td><td><p>SACRAMENTO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>315700</p></td><td><p>SALINAS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>315895</p></td><td><p>SANTANA DO PARAÍSO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>316070</p></td><td><p>SANTOS DUMONT</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>316105</p></td><td><p>SÃO FÉLIX DE MINAS</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>316270</p></td><td><p>SÃO JOÃO DO PARAÍSO</p></td><td></td><td><p>Municipal</p></td><td><p>19.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>316290</p></td><td><p>SÃO JOÃO NEPOMUCENO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>316370</p></td><td><p>SÃO LOURENÇO</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316470</p></td><td><p>SÃO SEBASTIÃO DO PARAÍSO</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>316553</p></td><td><p>SARZEDO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>316720</p></td><td><p>SETE LAGOAS</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>316800</p></td><td><p>TAIOBEIRAS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>316860</p></td><td><p>TEÓFILO OTONI</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>316870</p></td><td><p>TIMÓTEO</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>316930</p></td><td><p>TRÊS CORAÇÕES</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316940</p></td><td><p>TRÊS PONTAS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>316960</p></td><td><p>TUPACIGUARA</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316990</p></td><td><p>UBÁ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>317010</p></td><td><p>UBERABA</p></td><td></td><td><p>Municipal</p></td><td><p>508.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>317020</p></td><td><p>UBERLÂNDIA</p></td><td></td><td><p>Municipal</p></td><td><p>356.400,00</p></td></tr><tr><td><p>MG</p></td><td><p>317070</p></td><td><p>VARGINHA</p></td><td></td><td><p>Municipal</p></td><td><p>415.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>317080</p></td><td><p>VÁRZEA DA PALMA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MG</p></td><td><p>317120</p></td><td><p>VESPASIANO</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>317200</p></td><td><p>VISCONDE DO RIO BRANCO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MS</p></td><td><p>500000</p></td><td><p>MATO GROSSO DO SUL</p></td><td></td><td><p>TOTAL UF</p></td><td><p>3.504.600,00</p></td></tr><tr><td><p>MS</p></td><td><p>500110</p></td><td><p>AQUIDAUANA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td></td><td><p>Municipal</p></td><td><p>1.115.400,00</p></td></tr><tr><td><p>MS</p></td><td><p>500290</p></td><td><p>CASSILÂNDIA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MS</p></td><td><p>500320</p></td><td><p>CORUMBÁ</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500330</p></td><td><p>COXIM</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MS</p></td><td><p>500370</p></td><td><p>DOURADOS</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>MS</p></td><td><p>500570</p></td><td><p>NAVIRAÍ</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500620</p></td><td><p>NOVA ANDRADINA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>MS</p></td><td><p>500630</p></td><td><p>PARANAÍBA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MS</p></td><td><p>500660</p></td><td><p>PONTA PORÃ</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MS</p></td><td><p>500769</p></td><td><p>SÃO GABRIEL DO OESTE</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>MS</p></td><td><p>500790</p></td><td><p>SIDROLÂNDIA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>MS</p></td><td><p>500830</p></td><td><p>TRÊS LAGOAS</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MT</p></td><td><p>510000</p></td><td><p>MATO GROSSO</p></td><td></td><td><p>TOTAL UF</p></td><td><p>3.867.600,00</p></td></tr><tr><td><p>MT</p></td><td><p>510000</p></td><td><p>MATO GROSSO</p></td><td></td><td><p>Estadual</p></td><td><p>171.600,00</p></td></tr><tr><td><p>MT</p></td><td><p>510020</p></td><td><p>ÁGUA BOA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>MT</p></td><td><p>510250</p></td><td><p>CÁCERES</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>CUIABÁ</p></td><td></td><td><p>Municipal</p></td><td><p>2.230.800,00</p></td></tr><tr><td><p>MT</p></td><td><p>510410</p></td><td><p>GUARANTÃ DO NORTE</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>MT</p></td><td><p>510675</p></td><td><p>PONTES E LACERDA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>MT</p></td><td><p>510704</p></td><td><p>PRIMAVERA DO LESTE</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>MT</p></td><td><p>510790</p></td><td><p>SINOP</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>MT</p></td><td><p>510792</p></td><td><p>SORRISO</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PA</p></td><td><p>150000</p></td><td><p>PARÁ</p></td><td></td><td><p>TOTAL UF</p></td><td><p>6.362.400,00</p></td></tr><tr><td><p>PA</p></td><td><p>150000</p></td><td><p>PARÁ</p></td><td></td><td><p>Estadual</p></td><td><p>798.600,00</p></td></tr><tr><td><p>PA</p></td><td><p>150010</p></td><td><p>ABAETETUBA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PA</p></td><td><p>150034</p></td><td><p>ÁGUA AZUL DO NORTE</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PA</p></td><td><p>150040</p></td><td><p>ALENQUER</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PA</p></td><td><p>150060</p></td><td><p>ALTAMIRA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PA</p></td><td><p>150080</p></td><td><p>ANANINDEUA</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>PA</p></td><td><p>150140</p></td><td><p>BELÉM</p></td><td></td><td><p>Municipal</p></td><td><p>1.155.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150150</p></td><td><p>BENEVIDES</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150172</p></td><td><p>BRASIL NOVO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PA</p></td><td><p>150215</p></td><td><p>CANAÃ DOS CARAJÁS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PA</p></td><td><p>150220</p></td><td><p>CAPANEMA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PA</p></td><td><p>150240</p></td><td><p>CASTANHAL</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150270</p></td><td><p>CONCEIÇÃO DO ARAGUAIA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PA</p></td><td><p>150293</p></td><td><p>DOM ELISEU</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150442</p></td><td><p>MARITUBA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PA</p></td><td><p>150543</p></td><td><p>OURILÂNDIA DO NORTE</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PA</p></td><td><p>150555</p></td><td><p>PAU D'ARCO</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150613</p></td><td><p>REDENÇÃO</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150620</p></td><td><p>SALINÓPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PA</p></td><td><p>150650</p></td><td><p>SANTA IZABEL DO PARÁ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PA</p></td><td><p>150680</p></td><td><p>SANTARÉM</p></td><td></td><td><p>Municipal</p></td><td><p>541.200,00</p></td></tr><tr><td><p>PA</p></td><td><p>150760</p></td><td><p>SÃO MIGUEL DO GUAMÁ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PA</p></td><td><p>150795</p></td><td><p>TAILÂNDIA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PA</p></td><td><p>150797</p></td><td><p>TERRA SANTA</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150808</p></td><td><p>TUCUMÃ</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PA</p></td><td><p>150810</p></td><td><p>TUCURUÍ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PA</p></td><td><p>150830</p></td><td><p>VISEU</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PA</p></td><td><p>150840</p></td><td><p>XINGUARA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250000</p></td><td><p>PARAÍBA</p></td><td></td><td><p>TOTAL UF</p></td><td><p>13.285.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250000</p></td><td><p>PARAÍBA</p></td><td></td><td><p>Estadual</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250020</p></td><td><p>AGUIAR</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250030</p></td><td><p>ALAGOA GRANDE</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250040</p></td><td><p>ALAGOA NOVA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250060</p></td><td><p>ALHANDRA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250070</p></td><td><p>SÃO JOÃO DO RIO DO PEIXE</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250077</p></td><td><p>APARECIDA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250100</p></td><td><p>ARARUNA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250130</p></td><td><p>AROEIRAS</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250150</p></td><td><p>BANANEIRAS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250157</p></td><td><p>BARRA DE SANTANA</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>250180</p></td><td><p>BAYEUX</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PB</p></td><td><p>250190</p></td><td><p>BELÉM</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PB</p></td><td><p>250250</p></td><td><p>BOQUEIRÃO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250260</p></td><td><p>IGARACY</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250280</p></td><td><p>BREJO DO CRUZ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250300</p></td><td><p>CAAPORÃ</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250320</p></td><td><p>CABEDELO</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250330</p></td><td><p>CACHOEIRA DOS ÍNDIOS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250370</p></td><td><p>CAJAZEIRAS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PB</p></td><td><p>250390</p></td><td><p>CAMALAÚ</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>250400</p></td><td><p>CAMPINA GRANDE</p></td><td></td><td><p>Municipal</p></td><td><p>732.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250430</p></td><td><p>CATOLÉ DO ROCHA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PB</p></td><td><p>250440</p></td><td><p>CONCEIÇÃO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250450</p></td><td><p>CONDADO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250460</p></td><td><p>CONDE</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250470</p></td><td><p>CONGO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>250480</p></td><td><p>COREMAS</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>250510</p></td><td><p>CUITÉ</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250560</p></td><td><p>DIAMANTE</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250600</p></td><td><p>ESPERANÇA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250630</p></td><td><p>GUARABIRA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>PB</p></td><td><p>250650</p></td><td><p>GURJÃO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>250680</p></td><td><p>INGÁ</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250690</p></td><td><p>ITABAIANA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PB</p></td><td><p>250700</p></td><td><p>ITAPORANGA</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250720</p></td><td><p>ITATUBA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250740</p></td><td><p>JERICÓ</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>250750</p></td><td><p>JOÃO PESSOA</p></td><td></td><td><p>Municipal</p></td><td><p>1.188.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>250770</p></td><td><p>JUAZEIRINHO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250790</p></td><td><p>JURIPIRANGA</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250830</p></td><td><p>LAGOA SECA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250890</p></td><td><p>MAMANGUAPE</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250915</p></td><td><p>MARIZÓPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>250920</p></td><td><p>MASSARANDUBA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250940</p></td><td><p>MOGEIRO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr></table>
+| GO | 522010 | SÃO LUÍS DE MONTES BELOS | Municipal | 211.200,00 |
+| --- | --- | --- | --- | --- |
+| GO | 522020 | SÃO MIGUEL DO ARAGUAIA | Municipal | 158.400,00 |
+| GO | 522045 | SENADOR CANEDO | Municipal | 237.600,00 |
+| GO | 522160 | URUAÇU | Municipal | 158.400,00 |
+| GO | 522185 | VALPARAÍSO DE GOIÁS | Municipal | 158.400,00 |
+| MA | 210000 | MARANHÃO | TOTAL UF | 4.831.200,00 |
+| MA | 210120 | BACABAL | Municipal | 158.400,00 |
+| MA | 210140 | BALSAS | Municipal | 184.800,00 |
+| MA | 210160 | BARRA DO CORDA | Municipal | 158.400,00 |
+| MA | 210300 | CAXIAS | Municipal | 158.400,00 |
+| MA | 210330 | CODÓ | Municipal | 158.400,00 |
+| MA | 210340 | COELHO NETO | Municipal | 118.800,00 |
+| MA | 210350 | COLINAS | Municipal | 158.400,00 |
+| MA | 210360 | COROATÁ | Municipal | 184.800,00 |
+| MA | 210370 | CURURUPU | Municipal | 158.400,00 |
+| MA | 210380 | DOM PEDRO | Municipal | 118.800,00 |
+| MA | 210530 | IMPERATRIZ | Municipal | 475.200,00 |
+| MA | 210550 | JOÃO LISBOA | Municipal | 118.800,00 |
+| MA | 210570 | LAGO DA PEDRA | Municipal | 158.400,00 |
+| MA | 210640 | MATA ROMA | Municipal | 99.000,00 |
+| MA | 210750 | PAÇO DO LUMIAR | Municipal | 158.400,00 |
+| MA | 210780 | PARNARAMA | Municipal | 158.400,00 |
+| MA | 210820 | PEDREIRAS | Municipal | 158.400,00 |
+| MA | 210890 | POÇÃO DE PEDRAS | Municipal | 99.000,00 |
+| MA | 210900 | PORTO FRANCO | Municipal | 158.400,00 |
+| MA | 210910 | PRESIDENTE DUTRA | Municipal | 52.800,00 |
+| MA | 210990 | SANTA INÊS | Municipal | 211.200,00 |
+| MA | 211120 | SÃO JOSÉ DE RIBAMAR | Municipal | 211.200,00 |
+| MA | 211130 | SÃO LUÍS | Municipal | 554.400,00 |
+| MA | 211140 | SÃO LUÍS GONZAGA DO MARANHÃO | Municipal | 132.000,00 |
+| MA | 211220 | TIMON | Municipal | 211.200,00 |
+| MA | 211230 | TUNTUM | Municipal | 158.400,00 |
+| MA | 211300 | VITORINO FREIRE | Municipal | 158.400,00 |
+| MG | 310000 | MINAS GERAIS | TOTAL UF | 18.671.400,00 |
+| MG | 310000 | MINAS GERAIS | estadual | 178.200,00 |
+| MG | 310090 | ÁGUAS FORMOSAS | Municipal | 184.800,00 |
+| MG | 310150 | ALÉM PARAÍBA | Municipal | 158.400,00 |
+| MG | 310350 | ARAGUARI | Municipal | 132.000,00 |
+| MG | 310400 | ARAXÁ | Municipal | 290.400,00 |
+| MG | 310620 | BELO HORIZONTE | Municipal | 798.600,00 |
+| MG | 310670 | BETIM | Municipal | 237.600,00 |
+| MG | 310740 | BOM DESPACHO | Municipal | 158.400,00 |
+| MG | 310860 | BRASÍLIA DE MINAS | Municipal | 158.400,00 |
+| MG | 310900 | BRUMADINHO | Municipal | 118.800,00 |
+| MG | 310940 | BURITIZEIRO | Municipal | 178.200,00 |
+| MG | 311120 | CAMPO BELO | Municipal | 211.200,00 |
+| MG | 311340 | CARATINGA | Municipal | 237.600,00 |
+| MG | 311430 | CARMO DO PARANAÍBA | Municipal | 138.600,00 |
+| MG | 311530 | CATAGUASES | Municipal | 158.400,00 |
+| MG | 311800 | CONGONHAS | Municipal | 158.400,00 |
+| MG | 311830 | CONSELHEIRO LAFAIETE | Municipal | 211.200,00 |
+| MG | 311860 | CONTAGEM | Municipal | 184.800,00 |
+| MG | 311880 | CORAÇÃO DE JESUS | Municipal | 211.200,00 |
+| MG | 311940 | CORONEL FABRICIANO | Municipal | 211.200,00 |
+| MG | 312410 | ESMERALDAS | Municipal | 118.800,00 |
+| MG | 312610 | FORMIGA | Municipal | 184.800,00 |
+| MG | 312710 | FRUTAL | Municipal | 158.400,00 |
+| MG | 312770 | GOVERNADOR VALADARES | Municipal | 409.200,00 |
+| MG | 312780 | GRÃO MOGOL | Municipal | 158.400,00 |
+| MG | 312980 | IBIRITÉ | Municipal | 118.800,00 |
+| MG | 313130 | IPATINGA | Municipal | 409.200,00 |
+| MG | 313170 | ITABIRA | Municipal | 211.200,00 |
+| MG | 313190 | ITABIRITO | Municipal | 290.400,00 |
+| MG | 313210 | ITACARAMBI | Municipal | 184.800,00 |
+| MG | 313300 | ITAMONTE | Municipal | 138.600,00 |
+| MG | 313310 | ITANHANDU | Municipal | 158.400,00 |
+| MG | 313380 | ITAÚNA | Municipal | 237.600,00 |
+| MG | 313490 | JACUTINGA | Municipal | 138.600,00 |
+| MG | 313580 | JEQUITINHONHA | Municipal | 158.400,00 |
+| MG | 313620 | JOÃO MONLEVADE | Municipal | 158.400,00 |
+| MG | 313670 | JUIZ DE FORA | Municipal | 990.000,00 |
+| MG | 313720 | LAGOA DA PRATA | Municipal | 184.800,00 |
+| MG | 313750 | LAGOA FORMOSA | Municipal | 118.800,00 |
+| MG | 313760 | LAGOA SANTA | Municipal | 138.600,00 |
+| MG | 313820 | LAVRAS | Municipal | 237.600,00 |
+| MG | 313840 | LEOPOLDINA | Municipal | 118.800,00 |
+| MG | 314180 | MINAS NOVAS | Municipal | 184.800,00 |
+| MG | 314290 | MONTE AZUL | Municipal | 138.600,00 |
+| MG | 314330 | MONTES CLAROS | Municipal | 488.400,00 |
+| MG | 314390 | MURIAÉ | Municipal | 138.600,00 |
+| MG | 314480 | NOVA LIMA | Municipal | 290.400,00 |
+| MG | 314520 | NOVA SERRANA | Municipal | 264.000,00 |
+| MG | 314560 | OLIVEIRA | Municipal | 217.800,00 |
+| MG | 314590 | OURO BRANCO | Municipal | 118.800,00 |
+| MG | 314610 | OURO PRETO | Municipal | 99.000,00 |
+| MG | 314790 | PASSOS | Municipal | 211.200,00 |
+| MG | 314800 | PATOS DE MINAS | Municipal | 184.800,00 |
+| MG | 314810 | PATROCÍNIO | Municipal | 290.400,00 |
+| MG | 314820 | PATROCÍNIO DO MURIAÉ | Municipal | 118.800,00 |
+| MG | 314930 | PEDRO LEOPOLDO | Municipal | 158.400,00 |
+| MG | 314980 | PERDIZES | Municipal | 99.000,00 |
+| MG | 315150 | PIUMHI | Municipal | 211.200,00 |
+| MG | 315170 | POÇO FUNDO | Municipal | 138.600,00 |
+| MG | 315180 | POÇOS DE CALDAS | Municipal | 211.200,00 |
+| MG | 315210 | PONTE NOVA | Municipal | 237.600,00 |
+| MG | 315220 | PORTEIRINHA | Municipal | 118.800,00 |
+| MG | 315460 | RIBEIRÃO DAS NEVES | Municipal | 178.200,00 |
+| MG | 315560 | RIO PARDO DE MINAS | Municipal | 26.400,00 |
+| MG | 315670 | SABARÁ | Municipal | 237.600,00 |
+| MG | 315690 | SACRAMENTO | Municipal | 158.400,00 |
+| MG | 315700 | SALINAS | Municipal | 158.400,00 |
+| MG | 315895 | SANTANA DO PARAÍSO | Municipal | 158.400,00 |
+| MG | 316070 | SANTOS DUMONT | Municipal | 158.400,00 |
+| MG | 316105 | SÃO FÉLIX DE MINAS | Municipal | 138.600,00 |
+| MG | 316270 | SÃO JOÃO DO PARAÍSO | Municipal | 19.800,00 |
+| MG | 316290 | SÃO JOÃO NEPOMUCENO | Municipal | 118.800,00 |
+| MG | 316370 | SÃO LOURENÇO | Municipal | 264.000,00 |
+| MG | 316470 | SÃO SEBASTIÃO DO PARAÍSO | Municipal | 211.200,00 |
+| MG | 316553 | SARZEDO | Municipal | 138.600,00 |
+| MG | 316720 | SETE LAGOAS | Municipal | 237.600,00 |
+| MG | 316800 | TAIOBEIRAS | Municipal | 184.800,00 |
+| MG | 316860 | TEÓFILO OTONI | Municipal | 237.600,00 |
+| MG | 316870 | TIMÓTEO | Municipal | 211.200,00 |
+| MG | 316930 | TRÊS CORAÇÕES | Municipal | 264.000,00 |
+| MG | 316940 | TRÊS PONTAS | Municipal | 184.800,00 |
+| MG | 316960 | TUPACIGUARA | Municipal | 198.000,00 |
+| MG | 316990 | UBÁ | Municipal | 158.400,00 |
+| MG | 317010 | UBERABA | Municipal | 508.200,00 |
+| MG | 317020 | UBERLÂNDIA | Municipal | 356.400,00 |
+| MG | 317070 | VARGINHA | Municipal | 415.800,00 |
+| MG | 317080 | VÁRZEA DA PALMA | Municipal | 118.800,00 |
+| MG | 317120 | VESPASIANO | Municipal | 211.200,00 |
+| MG | 317200 | VISCONDE DO RIO BRANCO | Municipal | 158.400,00 |
+| MS | 500000 | MATO GROSSO DO SUL | TOTAL UF | 3.504.600,00 |
+| MS | 500110 | AQUIDAUANA | Municipal | 158.400,00 |
+| MS | 500270 | CAMPO GRANDE | Municipal | 1.115.400,00 |
+| MS | 500290 | CASSILÂNDIA | Municipal | 158.400,00 |
+| MS | 500320 | CORUMBÁ | Municipal | 264.000,00 |
+| MS | 500330 | COXIM | Municipal | 158.400,00 |
+| MS | 500370 | DOURADOS | Municipal | 237.600,00 |
+| MS | 500570 | NAVIRAÍ | Municipal | 264.000,00 |
+| MS | 500620 | NOVA ANDRADINA | Municipal | 158.400,00 |
+| MS | 500630 | PARANAÍBA | Municipal | 211.200,00 |
+| MS | 500660 | PONTA PORÃ | Municipal | 211.200,00 |
+| MS | 500769 | SÃO GABRIEL DO OESTE | Municipal | 178.200,00 |
+| MS | 500790 | SIDROLÂNDIA | Municipal | 178.200,00 |
+| MS | 500830 | TRÊS LAGOAS | Municipal | 211.200,00 |
+| MT | 510000 | MATO GROSSO | TOTAL UF | 3.867.600,00 |
+| MT | 510000 | MATO GROSSO | Estadual | 171.600,00 |
+| MT | 510020 | ÁGUA BOA | Municipal | 211.200,00 |
+| MT | 510250 | CÁCERES | Municipal | 277.200,00 |
+| MT | 510340 | CUIABÁ | Municipal | 2.230.800,00 |
+| MT | 510410 | GUARANTÃ DO NORTE | Municipal | 132.000,00 |
+| MT | 510675 | PONTES E LACERDA | Municipal | 118.800,00 |
+| MT | 510704 | PRIMAVERA DO LESTE | Municipal | 217.800,00 |
+| MT | 510790 | SINOP | Municipal | 323.400,00 |
+| MT | 510792 | SORRISO | Municipal | 184.800,00 |
+| PA | 150000 | PARÁ | TOTAL UF | 6.362.400,00 |
+| PA | 150000 | PARÁ | Estadual | 798.600,00 |
+| PA | 150010 | ABAETETUBA | Municipal | 158.400,00 |
+| PA | 150034 | ÁGUA AZUL DO NORTE | Municipal | 178.200,00 |
+| PA | 150040 | ALENQUER | Municipal | 118.800,00 |
+| PA | 150060 | ALTAMIRA | Municipal | 178.200,00 |
+| PA | 150080 | ANANINDEUA | Municipal | 323.400,00 |
+| PA | 150140 | BELÉM | Municipal | 1.155.000,00 |
+| PA | 150150 | BENEVIDES | Municipal | 264.000,00 |
+| PA | 150172 | BRASIL NOVO | Municipal | 118.800,00 |
+| PA | 150215 | CANAÃ DOS CARAJÁS | Municipal | 118.800,00 |
+| PA | 150220 | CAPANEMA | Municipal | 118.800,00 |
+| PA | 150240 | CASTANHAL | Municipal | 99.000,00 |
+| PA | 150270 | CONCEIÇÃO DO ARAGUAIA | Municipal | 118.800,00 |
+| PA | 150293 | DOM ELISEU | Municipal | 99.000,00 |
+| PA | 150442 | MARITUBA | Municipal | 158.400,00 |
+| PA | 150543 | OURILÂNDIA DO NORTE | Municipal | 118.800,00 |
+| PA | 150555 | PAU D'ARCO | Municipal | 198.000,00 |
+| PA | 150613 | REDENÇÃO | Municipal | 264.000,00 |
+| PA | 150620 | SALINÓPOLIS | Municipal | 118.800,00 |
+| PA | 150650 | SANTA IZABEL DO PARÁ | Municipal | 158.400,00 |
+| PA | 150680 | SANTARÉM | Municipal | 541.200,00 |
+| PA | 150760 | SÃO MIGUEL DO GUAMÁ | Municipal | 118.800,00 |
+| PA | 150795 | TAILÂNDIA | Municipal | 184.800,00 |
+| PA | 150797 | TERRA SANTA | Municipal | 99.000,00 |
+| PA | 150808 | TUCUMÃ | Municipal | 178.200,00 |
+| PA | 150810 | TUCURUÍ | Municipal | 118.800,00 |
+| PA | 150830 | VISEU | Municipal | 118.800,00 |
+| PA | 150840 | XINGUARA | Municipal | 138.600,00 |
+| PB | 250000 | PARAÍBA | TOTAL UF | 13.285.800,00 |
+| PB | 250000 | PARAÍBA | Estadual | 118.800,00 |
+| PB | 250020 | AGUIAR | Municipal | 138.600,00 |
+| PB | 250030 | ALAGOA GRANDE | Municipal | 184.800,00 |
+| PB | 250040 | ALAGOA NOVA | Municipal | 138.600,00 |
+| PB | 250060 | ALHANDRA | Municipal | 138.600,00 |
+| PB | 250070 | SÃO JOÃO DO RIO DO PEIXE | Municipal | 118.800,00 |
+| PB | 250077 | APARECIDA | Municipal | 118.800,00 |
+| PB | 250100 | ARARUNA | Municipal | 118.800,00 |
+| PB | 250130 | AROEIRAS | Municipal | 138.600,00 |
+| PB | 250150 | BANANEIRAS | Municipal | 118.800,00 |
+| PB | 250157 | BARRA DE SANTANA | Municipal | 99.000,00 |
+| PB | 250180 | BAYEUX | Municipal | 158.400,00 |
+| PB | 250190 | BELÉM | Municipal | 158.400,00 |
+| PB | 250250 | BOQUEIRÃO | Municipal | 138.600,00 |
+| PB | 250260 | IGARACY | Municipal | 138.600,00 |
+| PB | 250280 | BREJO DO CRUZ | Municipal | 118.800,00 |
+| PB | 250300 | CAAPORÃ | Municipal | 138.600,00 |
+| PB | 250320 | CABEDELO | Municipal | 237.600,00 |
+| PB | 250330 | CACHOEIRA DOS ÍNDIOS | Municipal | 118.800,00 |
+| PB | 250370 | CAJAZEIRAS | Municipal | 158.400,00 |
+| PB | 250390 | CAMALAÚ | Municipal | 99.000,00 |
+| PB | 250400 | CAMPINA GRANDE | Municipal | 732.600,00 |
+| PB | 250430 | CATOLÉ DO ROCHA | Municipal | 158.400,00 |
+| PB | 250440 | CONCEIÇÃO | Municipal | 118.800,00 |
+| PB | 250450 | CONDADO | Municipal | 138.600,00 |
+| PB | 250460 | CONDE | Municipal | 138.600,00 |
+| PB | 250470 | CONGO | Municipal | 99.000,00 |
+| PB | 250480 | COREMAS | Municipal | 198.000,00 |
+| PB | 250510 | CUITÉ | Municipal | 138.600,00 |
+| PB | 250560 | DIAMANTE | Municipal | 118.800,00 |
+| PB | 250600 | ESPERANÇA | Municipal | 118.800,00 |
+| PB | 250630 | GUARABIRA | Municipal | 211.200,00 |
+| PB | 250650 | GURJÃO | Municipal | 99.000,00 |
+| PB | 250680 | INGÁ | Municipal | 138.600,00 |
+| PB | 250690 | ITABAIANA | Municipal | 158.400,00 |
+| PB | 250700 | ITAPORANGA | Municipal | 217.800,00 |
+| PB | 250720 | ITATUBA | Municipal | 118.800,00 |
+| PB | 250740 | JERICÓ | Municipal | 99.000,00 |
+| PB | 250750 | JOÃO PESSOA | Municipal | 1.188.000,00 |
+| PB | 250770 | JUAZEIRINHO | Municipal | 138.600,00 |
+| PB | 250790 | JURIPIRANGA | Municipal | 217.800,00 |
+| PB | 250830 | LAGOA SECA | Municipal | 184.800,00 |
+| PB | 250890 | MAMANGUAPE | Municipal | 118.800,00 |
+| PB | 250915 | MARIZÓPOLIS | Municipal | 118.800,00 |
+| PB | 250920 | MASSARANDUBA | Municipal | 138.600,00 |
+| PB | 250940 | MOGEIRO | Municipal | 99.000,00 |
 
-<table><tr></tr><tr><td><p>PB</p></td><td><p>250950</p></td><td><p>MONTADAS</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250970</p></td><td><p>MONTEIRO</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>PB</p></td><td><p>250980</p></td><td><p>MULUNGU</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>251080</p></td><td><p>PATOS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251090</p></td><td><p>PAULISTA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251110</p></td><td><p>PEDRA LAVRADA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251120</p></td><td><p>PEDRAS DE FOGO</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PB</p></td><td><p>251130</p></td><td><p>PIANCÓ</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251140</p></td><td><p>PICUÍ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PB</p></td><td><p>251150</p></td><td><p>PILAR</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PB</p></td><td><p>251200</p></td><td><p>POCINHOS</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>251210</p></td><td><p>POMBAL</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PB</p></td><td><p>251220</p></td><td><p>PRATA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251230</p></td><td><p>PRINCESA ISABEL</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PB</p></td><td><p>251250</p></td><td><p>QUEIMADAS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251270</p></td><td><p>REMÍGIO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>251290</p></td><td><p>RIO TINTO</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PB</p></td><td><p>251320</p></td><td><p>SANTA CRUZ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251330</p></td><td><p>SANTA HELENA</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>251340</p></td><td><p>SANTA LUZIA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251370</p></td><td><p>SANTA RITA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PB</p></td><td><p>251390</p></td><td><p>SÃO BENTO</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251398</p></td><td><p>SÃO FRANCISCO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>251410</p></td><td><p>SÃO JOÃO DO TIGRE</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251510</p></td><td><p>SÃO SEBASTIÃO DE LAGOA DE ROÇA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251520</p></td><td><p>SÃO SEBASTIÃO DO UMBUZEIRO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251530</p></td><td><p>SAPÉ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251600</p></td><td><p>SOLÂNEA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PB</p></td><td><p>251610</p></td><td><p>SOLEDADE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PB</p></td><td><p>251620</p></td><td><p>SOUSA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PB</p></td><td><p>251630</p></td><td><p>SUMÉ</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>251650</p></td><td><p>TAPEROÁ</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>251670</p></td><td><p>TEIXEIRA</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>251675</p></td><td><p>TENÓRIO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260000</p></td><td><p>PERNAMBUCO</p></td><td></td><td><p>TOTAL UF</p></td><td><p>11.074.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>260000</p></td><td><p>PERNAMBUCO</p></td><td></td><td><p>Estadual</p></td><td><p>231.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260010</p></td><td><p>AFOGADOS DA INGAZEIRA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PE</p></td><td><p>260030</p></td><td><p>AGRESTINA</p></td><td></td><td><p>Municipal</p></td><td><p>303.600,00</p></td></tr><tr><td><p>PE</p></td><td><p>260040</p></td><td><p>ÁGUA PRETA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>260050</p></td><td><p>ÁGUAS BELAS</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260120</p></td><td><p>ARCOVERDE</p></td><td></td><td><p>Municipal</p></td><td><p>376.200,00</p></td></tr><tr><td><p>PE</p></td><td><p>260170</p></td><td><p>BELO JARDIM</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>PE</p></td><td><p>260190</p></td><td><p>BEZERROS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>260230</p></td><td><p>BONITO</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>PE</p></td><td><p>260260</p></td><td><p>BREJO DA MADRE DE DEUS</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>PE</p></td><td><p>260290</p></td><td><p>CABO DE SANTO AGOSTINHO</p></td><td></td><td><p>Municipal</p></td><td><p>316.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>260310</p></td><td><p>CACHOEIRINHA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>260320</p></td><td><p>CAETÉS</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260345</p></td><td><p>CAMARAGIBE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PE</p></td><td><p>260370</p></td><td><p>CANHOTINHO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260400</p></td><td><p>CARPINA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PE</p></td><td><p>260410</p></td><td><p>CARUARU</p></td><td></td><td><p>Municipal</p></td><td><p>534.600,00</p></td></tr><tr><td><p>PE</p></td><td><p>260430</p></td><td><p>CEDRO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PE</p></td><td><p>260460</p></td><td><p>CONDADO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PE</p></td><td><p>260500</p></td><td><p>CUPIRA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PE</p></td><td><p>260530</p></td><td><p>EXU</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>260600</p></td><td><p>GARANHUNS</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>PE</p></td><td><p>260620</p></td><td><p>GOIANA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>260640</p></td><td><p>GRAVATÁ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PE</p></td><td><p>260660</p></td><td><p>IBIMIRIM</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>260680</p></td><td><p>IGARASSU</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260720</p></td><td><p>IPOJUCA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>PE</p></td><td><p>260765</p></td><td><p>ITAMBÉ</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260775</p></td><td><p>ITAPISSUMA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>260790</p></td><td><p>JABOATÃO DOS GUARARAPES</p></td><td></td><td><p>Municipal</p></td><td><p>712.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>260860</p></td><td><p>LAGOA DO OURO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PE</p></td><td><p>260890</p></td><td><p>LIMOEIRO</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>PE</p></td><td><p>260940</p></td><td><p>MORENO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PE</p></td><td><p>260960</p></td><td><p>OLINDA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>PE</p></td><td><p>260990</p></td><td><p>OURICURI</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>261000</p></td><td><p>PALMARES</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>PE</p></td><td><p>261030</p></td><td><p>PARANATAMA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>261040</p></td><td><p>PARNAMIRIM</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>261070</p></td><td><p>PAULISTA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>261080</p></td><td><p>PEDRA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PE</p></td><td><p>261090</p></td><td><p>PESQUEIRA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PE</p></td><td><p>261110</p></td><td><p>PETROLINA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PE</p></td><td><p>261160</p></td><td><p>RECIFE</p></td><td></td><td><p>Municipal</p></td><td><p>1.273.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>261170</p></td><td><p>RIACHO DAS ALMAS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PE</p></td><td><p>261180</p></td><td><p>RIBEIRÃO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>261230</p></td><td><p>SALOÁ</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>261330</p></td><td><p>SÃO JOAQUIM DO MONTE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PE</p></td><td><p>261390</p></td><td><p>SERRA TALHADA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PE</p></td><td><p>261410</p></td><td><p>SERTÂNIA</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>261600</p></td><td><p>VENTUROSA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>261630</p></td><td><p>VICÊNCIA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PE</p></td><td><p>261640</p></td><td><p>VITÓRIA DE SANTO ANTÃO</p></td><td></td><td><p>Municipal</p></td><td><p>343.200,00</p></td></tr><tr><td><p>PE</p></td><td><p>261650</p></td><td><p>XEXÉU</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PI</p></td><td><p>220000</p></td><td><p>PIAUÍ</p></td><td></td><td><p>TOTAL UF</p></td><td><p>5.504.400,00</p></td></tr><tr><td><p>PI</p></td><td><p>220020</p></td><td><p>ÁGUA BRANCA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>PI</p></td><td><p>220120</p></td><td><p>BARRAS</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>PI</p></td><td><p>220150</p></td><td><p>BATALHA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PI</p></td><td><p>220190</p></td><td><p>BOM JESUS</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PI</p></td><td><p>220200</p></td><td><p>BURITI DOS LOPES</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PI</p></td><td><p>220220</p></td><td><p>CAMPO MAIOR</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PI</p></td><td><p>220290</p></td><td><p>CORRENTE</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PI</p></td><td><p>220350</p></td><td><p>ELESBÃO VELOSO</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PI</p></td><td><p>220390</p></td><td><p>FLORIANO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PI</p></td><td><p>220520</p></td><td><p>JAICÓS</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>PI</p></td><td><p>220550</p></td><td><p>JOSÉ DE FREITAS</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PI</p></td><td><p>220570</p></td><td><p>LUÍS CORREIA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PI</p></td><td><p>220580</p></td><td><p>LUZILÂNDIA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PI</p></td><td><p>220620</p></td><td><p>MIGUEL ALVES</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>PI</p></td><td><p>220700</p></td><td><p>OEIRAS</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PI</p></td><td><p>220770</p></td><td><p>PARNAÍBA</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>PI</p></td><td><p>220780</p></td><td><p>PAULISTANA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PI</p></td><td><p>220790</p></td><td><p>PEDRO II</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PI</p></td><td><p>220830</p></td><td><p>PIRACURUCA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PI</p></td><td><p>220840</p></td><td><p>PIRIPIRI</p></td><td></td><td><p>Municipal</p></td><td><p>415.800,00</p></td></tr><tr><td><p>PI</p></td><td><p>220880</p></td><td><p>REGENERAÇÃO</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PI</p></td><td><p>221000</p></td><td><p>SÃO JOÃO DO PIAUÍ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PI</p></td><td><p>221050</p></td><td><p>SÃO PEDRO DO PIAUÍ</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>PI</p></td><td><p>221060</p></td><td><p>SÃO RAIMUNDO NONATO</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PI</p></td><td><p>221070</p></td><td><p>SIMÕES</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PI</p></td><td><p>221080</p></td><td><p>SIMPLÍCIO MENDES</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td></td><td><p>Municipal</p></td><td><p>422.400,00</p></td></tr><tr><td><p>PI</p></td><td><p>221110</p></td><td><p>UNIÃO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PI</p></td><td><p>221130</p></td><td><p>VALENÇA DO PIAUÍ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>PARANÁ</p></td><td></td><td><p>TOTAL UF</p></td><td><p>13.002.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>PARANÁ</p></td><td></td><td><p>Estadual</p></td><td><p>1.907.400,00</p></td></tr><tr><td><p>PR</p></td><td><p>410140</p></td><td><p>APUCARANA</p></td><td></td><td><p>Municipal</p></td><td><p>514.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>410150</p></td><td><p>ARAPONGAS</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>PR</p></td><td><p>410160</p></td><td><p>ARAPOTI</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>410180</p></td><td><p>ARAUCÁRIA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>PR</p></td><td><p>410370</p></td><td><p>CAMBÉ</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>PR</p></td><td><p>410430</p></td><td><p>CAMPO MOURÃO</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>PR</p></td><td><p>410442</p></td><td><p>CANDÓI</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>410480</p></td><td><p>CASCAVEL</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PR</p></td><td><p>410490</p></td><td><p>CASTRO</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>410550</p></td><td><p>CIANORTE</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410580</p></td><td><p>COLOMBO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PR</p></td><td><p>410590</p></td><td><p>COLORADO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410600</p></td><td><p>CONGONHINHAS</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410640</p></td><td><p>CORNÉLIO PROCÓPIO</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>PR</p></td><td><p>410650</p></td><td><p>CORONEL VIVIDA</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410660</p></td><td><p>CRUZEIRO DO OESTE</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td></td><td><p>Municipal</p></td><td><p>957.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410720</p></td><td><p>DOIS VIZINHOS</p></td><td></td><td><p>Municipal</p></td><td><p>19.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>410830</p></td><td><p>FOZ DO IGUAÇU</p></td><td></td><td><p>Municipal</p></td><td><p>415.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>410840</p></td><td><p>FRANCISCO BELTRÃO</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>410940</p></td><td><p>GUARAPUAVA</p></td><td></td><td><p>Municipal</p></td><td><p>415.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>410980</p></td><td><p>IBIPORÃ</p></td><td></td><td><p>Municipal</p></td><td><p>376.200,00</p></td></tr><tr><td><p>PR</p></td><td><p>411370</p></td><td><p>LONDRINA</p></td><td></td><td><p>Municipal</p></td><td><p>587.400,00</p></td></tr><tr><td><p>PR</p></td><td><p>411420</p></td><td><p>MANDAGUARI</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411520</p></td><td><p>MARINGÁ</p></td><td></td><td><p>Municipal</p></td><td><p>877.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>411580</p></td><td><p>MEDIANEIRA</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>PR</p></td><td><p>411770</p></td><td><p>PALMEIRA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PR</p></td><td><p>411780</p></td><td><p>PALMITAL</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411840</p></td><td><p>PARANAVAÍ</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PR</p></td><td><p>411850</p></td><td><p>PATO BRANCO</p></td><td></td><td><p>Municipal</p></td><td><p>316.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>411960</p></td><td><p>PITANGA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PR</p></td><td><p>411990</p></td><td><p>PONTA GROSSA</p></td><td></td><td><p>Municipal</p></td><td><p>409.200,00</p></td></tr><tr><td><p>PR</p></td><td><p>412240</p></td><td><p>ROLÂNDIA</p></td><td></td><td><p>Municipal</p></td><td><p>508.200,00</p></td></tr><tr><td><p>PR</p></td><td><p>412405</p></td><td><p>SANTA TEREZINHA DE ITAIPU</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>412410</p></td><td><p>SANTO ANTÔNIO DA PLATINA</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>PR</p></td><td><p>412550</p></td><td><p>SÃO JOSÉ DOS PINHAIS</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>PR</p></td><td><p>412570</p></td><td><p>SÃO MIGUEL DO IGUAÇU</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>PR</p></td><td><p>412800</p></td><td><p>UBIRATÃ</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>PR</p></td><td><p>412810</p></td><td><p>UMUARAMA</p></td><td></td><td><p>Municipal</p></td><td><p>600.600,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330000</p></td><td><p>RIO DE JANEIRO</p></td><td></td><td><p>TOTAL UF</p></td><td><p>14.652.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330010</p></td><td><p>ANGRA DOS REIS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330022</p></td><td><p>AREAL</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330025</p></td><td><p>ARRAIAL DO CABO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330030</p></td><td><p>BARRA DO PIRAÍ</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330040</p></td><td><p>BARRA MANSA</p></td><td></td><td><p>Municipal</p></td><td><p>745.800,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330045</p></td><td><p>BELFORD ROXO</p></td><td></td><td><p>Municipal</p></td><td><p>369.600,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330050</p></td><td><p>BOM JARDIM</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330060</p></td><td><p>BOM JESUS DO ITABAPOANA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330080</p></td><td><p>CACHOEIRAS DE MACACU</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330095</p></td><td><p>COMENDADOR LEVY GASPARIAN</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330130</p></td><td><p>CASIMIRO DE ABREU</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330170</p></td><td><p>DUQUE DE CAXIAS</p></td><td></td><td><p>Municipal</p></td><td><p>620.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330187</p></td><td><p>IGUABA GRANDE</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330200</p></td><td><p>ITAGUAÍ</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330220</p></td><td><p>ITAPERUNA</p></td><td></td><td><p>Municipal</p></td><td><p>415.800,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330225</p></td><td><p>ITATIAIA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330227</p></td><td><p>JAPERI</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330240</p></td><td><p>MACAÉ</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330250</p></td><td><p>MAGÉ</p></td><td></td><td><p>Municipal</p></td><td><p>554.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330260</p></td><td><p>MANGARATIBA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330270</p></td><td><p>MARICÁ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330285</p></td><td><p>MESQUITA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330310</p></td><td><p>NATIVIDADE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330320</p></td><td><p>NILÓPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330330</p></td><td><p>NITERÓI</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330350</p></td><td><p>NOVA IGUAÇU</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330370</p></td><td><p>PARAÍBA DO SUL</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330380</p></td><td><p>PARATY</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330390</p></td><td><p>PETRÓPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>422.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330395</p></td><td><p>PINHEIRAL</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330400</p></td><td><p>PIRAÍ</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330410</p></td><td><p>PORCIÚNCULA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330411</p></td><td><p>PORTO REAL</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330414</p></td><td><p>QUEIMADOS</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330420</p></td><td><p>RESENDE</p></td><td></td><td><p>Municipal</p></td><td><p>580.800,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330430</p></td><td><p>RIO BONITO</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330440</p></td><td><p>RIO CLARO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330450</p></td><td><p>RIO DAS FLORES</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330455</p></td><td><p>RIO DE JANEIRO</p></td><td></td><td><p>Municipal</p></td><td><p>3.174.600,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330470</p></td><td><p>SANTO ANTÔNIO DE PÁDUA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330510</p></td><td><p>SÃO JOÃO DE MERITI</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330515</p></td><td><p>SÃO JOSÉ DO VALE DO RIO PRETO</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330520</p></td><td><p>SÃO PEDRO DA ALDEIA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330550</p></td><td><p>SAQUAREMA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330555</p></td><td><p>SEROPÉDICA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330600</p></td><td><p>TRÊS RIOS</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330610</p></td><td><p>VALENÇA</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330620</p></td><td><p>VASSOURAS</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330630</p></td><td><p>VOLTA REDONDA</p></td><td></td><td><p>Municipal</p></td><td><p>554.400,00</p></td></tr><tr><td><p>RN</p></td><td><p>240000</p></td><td><p>RIO GRANDE DO NORTE</p></td><td></td><td><p>TOTAL UF</p></td><td><p>5.187.600,00</p></td></tr><tr><td><p>RN</p></td><td><p>240020</p></td><td><p>AÇU</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RN</p></td><td><p>240050</p></td><td><p>ALEXANDRIA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>RN</p></td><td><p>240060</p></td><td><p>ALMINO AFONSO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>RN</p></td><td><p>240100</p></td><td><p>APODI</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RN</p></td><td><p>240220</p></td><td><p>CANGUARETAMA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>RN</p></td><td><p>240230</p></td><td><p>CARAÚBAS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RN</p></td><td><p>240260</p></td><td><p>CEARÁ-MIRIM</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>RN</p></td><td><p>240310</p></td><td><p>CURRAIS NOVOS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RN</p></td><td><p>240325</p></td><td><p>PARNAMIRIM</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RN</p></td><td><p>240400</p></td><td><p>FRUTUOSO GOMES</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>RN</p></td><td><p>240420</p></td><td><p>GOIANINHA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>RN</p></td><td><p>240580</p></td><td><p>JOÃO CÂMARA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>RN</p></td><td><p>240690</p></td><td><p>LUCRÉCIA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr></table>
+| PB | 250950 | MONTADAS | Municipal | 138.600,00 |
+| --- | --- | --- | --- | --- |
+| PB | 250970 | MONTEIRO | Municipal | 290.400,00 |
+| PB | 250980 | MULUNGU | Municipal | 138.600,00 |
+| PB | 251080 | PATOS | Municipal | 184.800,00 |
+| PB | 251090 | PAULISTA | Municipal | 118.800,00 |
+| PB | 251110 | PEDRA LAVRADA | Municipal | 118.800,00 |
+| PB | 251120 | PEDRAS DE FOGO | Municipal | 178.200,00 |
+| PB | 251130 | PIANCÓ | Municipal | 184.800,00 |
+| PB | 251140 | PICUÍ | Municipal | 158.400,00 |
+| PB | 251150 | PILAR | Municipal | 158.400,00 |
+| PB | 251200 | POCINHOS | Municipal | 138.600,00 |
+| PB | 251210 | POMBAL | Municipal | 178.200,00 |
+| PB | 251220 | PRATA | Municipal | 118.800,00 |
+| PB | 251230 | PRINCESA ISABEL | Municipal | 178.200,00 |
+| PB | 251250 | QUEIMADAS | Municipal | 118.800,00 |
+| PB | 251270 | REMÍGIO | Municipal | 138.600,00 |
+| PB | 251290 | RIO TINTO | Municipal | 178.200,00 |
+| PB | 251320 | SANTA CRUZ | Municipal | 118.800,00 |
+| PB | 251330 | SANTA HELENA | Municipal | 99.000,00 |
+| PB | 251340 | SANTA LUZIA | Municipal | 184.800,00 |
+| PB | 251370 | SANTA RITA | Municipal | 158.400,00 |
+| PB | 251390 | SÃO BENTO | Municipal | 217.800,00 |
+| PB | 251398 | SÃO FRANCISCO | Municipal | 99.000,00 |
+| PB | 251410 | SÃO JOÃO DO TIGRE | Municipal | 118.800,00 |
+| PB | 251510 | SÃO SEBASTIÃO DE LAGOA DE ROÇA | Municipal | 118.800,00 |
+| PB | 251520 | SÃO SEBASTIÃO DO UMBUZEIRO | Municipal | 118.800,00 |
+| PB | 251530 | SAPÉ | Municipal | 118.800,00 |
+| PB | 251600 | SOLÂNEA | Municipal | 118.800,00 |
+| PB | 251610 | SOLEDADE | Municipal | 158.400,00 |
+| PB | 251620 | SOUSA | Municipal | 158.400,00 |
+| PB | 251630 | SUMÉ | Municipal | 237.600,00 |
+| PB | 251650 | TAPEROÁ | Municipal | 237.600,00 |
+| PB | 251670 | TEIXEIRA | Municipal | 99.000,00 |
+| PB | 251675 | TENÓRIO | Municipal | 99.000,00 |
+| PE | 260000 | PERNAMBUCO | TOTAL UF | 11.074.800,00 |
+| PE | 260000 | PERNAMBUCO | Estadual | 231.000,00 |
+| PE | 260010 | AFOGADOS DA INGAZEIRA | Municipal | 178.200,00 |
+| PE | 260030 | AGRESTINA | Municipal | 303.600,00 |
+| PE | 260040 | ÁGUA PRETA | Municipal | 118.800,00 |
+| PE | 260050 | ÁGUAS BELAS | Municipal | 99.000,00 |
+| PE | 260120 | ARCOVERDE | Municipal | 376.200,00 |
+| PE | 260170 | BELO JARDIM | Municipal | 237.600,00 |
+| PE | 260190 | BEZERROS | Municipal | 184.800,00 |
+| PE | 260230 | BONITO | Municipal | 237.600,00 |
+| PE | 260260 | BREJO DA MADRE DE DEUS | Municipal | 277.200,00 |
+| PE | 260290 | CABO DE SANTO AGOSTINHO | Municipal | 316.800,00 |
+| PE | 260310 | CACHOEIRINHA | Municipal | 118.800,00 |
+| PE | 260320 | CAETÉS | Municipal | 99.000,00 |
+| PE | 260345 | CAMARAGIBE | Municipal | 158.400,00 |
+| PE | 260370 | CANHOTINHO | Municipal | 99.000,00 |
+| PE | 260400 | CARPINA | Municipal | 158.400,00 |
+| PE | 260410 | CARUARU | Municipal | 534.600,00 |
+| PE | 260430 | CEDRO | Municipal | 138.600,00 |
+| PE | 260460 | CONDADO | Municipal | 138.600,00 |
+| PE | 260500 | CUPIRA | Municipal | 138.600,00 |
+| PE | 260530 | EXU | Municipal | 118.800,00 |
+| PE | 260600 | GARANHUNS | Municipal | 237.600,00 |
+| PE | 260620 | GOIANA | Municipal | 184.800,00 |
+| PE | 260640 | GRAVATÁ | Municipal | 158.400,00 |
+| PE | 260660 | IBIMIRIM | Municipal | 184.800,00 |
+| PE | 260680 | IGARASSU | Municipal | 99.000,00 |
+| PE | 260720 | IPOJUCA | Municipal | 211.200,00 |
+| PE | 260765 | ITAMBÉ | Municipal | 198.000,00 |
+| PE | 260775 | ITAPISSUMA | Municipal | 118.800,00 |
+| PE | 260790 | JABOATÃO DOS GUARARAPES | Municipal | 712.800,00 |
+| PE | 260860 | LAGOA DO OURO | Municipal | 138.600,00 |
+| PE | 260890 | LIMOEIRO | Municipal | 237.600,00 |
+| PE | 260940 | MORENO | Municipal | 138.600,00 |
+| PE | 260960 | OLINDA | Municipal | 237.600,00 |
+| PE | 260990 | OURICURI | Municipal | 99.000,00 |
+| PE | 261000 | PALMARES | Municipal | 211.200,00 |
+| PE | 261030 | PARANATAMA | Municipal | 118.800,00 |
+| PE | 261040 | PARNAMIRIM | Municipal | 99.000,00 |
+| PE | 261070 | PAULISTA | Municipal | 184.800,00 |
+| PE | 261080 | PEDRA | Municipal | 158.400,00 |
+| PE | 261090 | PESQUEIRA | Municipal | 158.400,00 |
+| PE | 261110 | PETROLINA | Municipal | 158.400,00 |
+| PE | 261160 | RECIFE | Municipal | 1.273.800,00 |
+| PE | 261170 | RIACHO DAS ALMAS | Municipal | 158.400,00 |
+| PE | 261180 | RIBEIRÃO | Municipal | 118.800,00 |
+| PE | 261230 | SALOÁ | Municipal | 99.000,00 |
+| PE | 261330 | SÃO JOAQUIM DO MONTE | Municipal | 158.400,00 |
+| PE | 261390 | SERRA TALHADA | Municipal | 158.400,00 |
+| PE | 261410 | SERTÂNIA | Municipal | 99.000,00 |
+| PE | 261600 | VENTUROSA | Municipal | 118.800,00 |
+| PE | 261630 | VICÊNCIA | Municipal | 118.800,00 |
+| PE | 261640 | VITÓRIA DE SANTO ANTÃO | Municipal | 343.200,00 |
+| PE | 261650 | XEXÉU | Municipal | 118.800,00 |
+| PI | 220000 | PIAUÍ | TOTAL UF | 5.504.400,00 |
+| PI | 220020 | ÁGUA BRANCA | Municipal | 237.600,00 |
+| PI | 220120 | BARRAS | Municipal | 290.400,00 |
+| PI | 220150 | BATALHA | Municipal | 138.600,00 |
+| PI | 220190 | BOM JESUS | Municipal | 138.600,00 |
+| PI | 220200 | BURITI DOS LOPES | Municipal | 158.400,00 |
+| PI | 220220 | CAMPO MAIOR | Municipal | 184.800,00 |
+| PI | 220290 | CORRENTE | Municipal | 138.600,00 |
+| PI | 220350 | ELESBÃO VELOSO | Municipal | 178.200,00 |
+| PI | 220390 | FLORIANO | Municipal | 138.600,00 |
+| PI | 220520 | JAICÓS | Municipal | 217.800,00 |
+| PI | 220550 | JOSÉ DE FREITAS | Municipal | 138.600,00 |
+| PI | 220570 | LUÍS CORREIA | Municipal | 184.800,00 |
+| PI | 220580 | LUZILÂNDIA | Municipal | 184.800,00 |
+| PI | 220620 | MIGUEL ALVES | Municipal | 237.600,00 |
+| PI | 220700 | OEIRAS | Municipal | 178.200,00 |
+| PI | 220770 | PARNAÍBA | Municipal | 290.400,00 |
+| PI | 220780 | PAULISTANA | Municipal | 158.400,00 |
+| PI | 220790 | PEDRO II | Municipal | 118.800,00 |
+| PI | 220830 | PIRACURUCA | Municipal | 158.400,00 |
+| PI | 220840 | PIRIPIRI | Municipal | 415.800,00 |
+| PI | 220880 | REGENERAÇÃO | Municipal | 178.200,00 |
+| PI | 221000 | SÃO JOÃO DO PIAUÍ | Municipal | 118.800,00 |
+| PI | 221050 | SÃO PEDRO DO PIAUÍ | Municipal | 138.600,00 |
+| PI | 221060 | SÃO RAIMUNDO NONATO | Municipal | 184.800,00 |
+| PI | 221070 | SIMÕES | Municipal | 118.800,00 |
+| PI | 221080 | SIMPLÍCIO MENDES | Municipal | 178.200,00 |
+| PI | 221100 | TERESINA | Municipal | 422.400,00 |
+| PI | 221110 | UNIÃO | Municipal | 158.400,00 |
+| PI | 221130 | VALENÇA DO PIAUÍ | Municipal | 118.800,00 |
+| PR | 410000 | PARANÁ | TOTAL UF | 13.002.000,00 |
+| PR | 410000 | PARANÁ | Estadual | 1.907.400,00 |
+| PR | 410140 | APUCARANA | Municipal | 514.800,00 |
+| PR | 410150 | ARAPONGAS | Municipal | 323.400,00 |
+| PR | 410160 | ARAPOTI | Municipal | 118.800,00 |
+| PR | 410180 | ARAUCÁRIA | Municipal | 237.600,00 |
+| PR | 410370 | CAMBÉ | Municipal | 290.400,00 |
+| PR | 410430 | CAMPO MOURÃO | Municipal | 237.600,00 |
+| PR | 410442 | CANDÓI | Municipal | 118.800,00 |
+| PR | 410480 | CASCAVEL | Municipal | 158.400,00 |
+| PR | 410490 | CASTRO | Municipal | 184.800,00 |
+| PR | 410550 | CIANORTE | Municipal | 198.000,00 |
+| PR | 410580 | COLOMBO | Municipal | 158.400,00 |
+| PR | 410590 | COLORADO | Municipal | 99.000,00 |
+| PR | 410600 | CONGONHINHAS | Municipal | 99.000,00 |
+| PR | 410640 | CORNÉLIO PROCÓPIO | Municipal | 290.400,00 |
+| PR | 410650 | CORONEL VIVIDA | Municipal | 198.000,00 |
+| PR | 410660 | CRUZEIRO DO OESTE | Municipal | 132.000,00 |
+| PR | 410690 | CURITIBA | Municipal | 957.000,00 |
+| PR | 410720 | DOIS VIZINHOS | Municipal | 19.800,00 |
+| PR | 410830 | FOZ DO IGUAÇU | Municipal | 415.800,00 |
+| PR | 410840 | FRANCISCO BELTRÃO | Municipal | 184.800,00 |
+| PR | 410940 | GUARAPUAVA | Municipal | 415.800,00 |
+| PR | 410980 | IBIPORÃ | Municipal | 376.200,00 |
+| PR | 411370 | LONDRINA | Municipal | 587.400,00 |
+| PR | 411420 | MANDAGUARI | Municipal | 132.000,00 |
+| PR | 411520 | MARINGÁ | Municipal | 877.800,00 |
+| PR | 411580 | MEDIANEIRA | Municipal | 290.400,00 |
+| PR | 411770 | PALMEIRA | Municipal | 158.400,00 |
+| PR | 411780 | PALMITAL | Municipal | 99.000,00 |
+| PR | 411840 | PARANAVAÍ | Municipal | 178.200,00 |
+| PR | 411850 | PATO BRANCO | Municipal | 316.800,00 |
+| PR | 411960 | PITANGA | Municipal | 178.200,00 |
+| PR | 411990 | PONTA GROSSA | Municipal | 409.200,00 |
+| PR | 412240 | ROLÂNDIA | Municipal | 508.200,00 |
+| PR | 412405 | SANTA TEREZINHA DE ITAIPU | Municipal | 184.800,00 |
+| PR | 412410 | SANTO ANTÔNIO DA PLATINA | Municipal | 217.800,00 |
+| PR | 412550 | SÃO JOSÉ DOS PINHAIS | Municipal | 290.400,00 |
+| PR | 412570 | SÃO MIGUEL DO IGUAÇU | Municipal | 158.400,00 |
+| PR | 412800 | UBIRATÃ | Municipal | 178.200,00 |
+| PR | 412810 | UMUARAMA | Municipal | 600.600,00 |
+| RJ | 330000 | RIO DE JANEIRO | TOTAL UF | 14.652.000,00 |
+| RJ | 330010 | ANGRA DOS REIS | Municipal | 158.400,00 |
+| RJ | 330022 | AREAL | Municipal | 132.000,00 |
+| RJ | 330025 | ARRAIAL DO CABO | Municipal | 158.400,00 |
+| RJ | 330030 | BARRA DO PIRAÍ | Municipal | 237.600,00 |
+| RJ | 330040 | BARRA MANSA | Municipal | 745.800,00 |
+| RJ | 330045 | BELFORD ROXO | Municipal | 369.600,00 |
+| RJ | 330050 | BOM JARDIM | Municipal | 118.800,00 |
+| RJ | 330060 | BOM JESUS DO ITABAPOANA | Municipal | 158.400,00 |
+| RJ | 330080 | CACHOEIRAS DE MACACU | Municipal | 158.400,00 |
+| RJ | 330095 | COMENDADOR LEVY GASPARIAN | Municipal | 178.200,00 |
+| RJ | 330130 | CASIMIRO DE ABREU | Municipal | 138.600,00 |
+| RJ | 330170 | DUQUE DE CAXIAS | Municipal | 620.400,00 |
+| RJ | 330187 | IGUABA GRANDE | Municipal | 138.600,00 |
+| RJ | 330200 | ITAGUAÍ | Municipal | 132.000,00 |
+| RJ | 330220 | ITAPERUNA | Municipal | 415.800,00 |
+| RJ | 330225 | ITATIAIA | Municipal | 211.200,00 |
+| RJ | 330227 | JAPERI | Municipal | 158.400,00 |
+| RJ | 330240 | MACAÉ | Municipal | 184.800,00 |
+| RJ | 330250 | MAGÉ | Municipal | 554.400,00 |
+| RJ | 330260 | MANGARATIBA | Municipal | 211.200,00 |
+| RJ | 330270 | MARICÁ | Municipal | 118.800,00 |
+| RJ | 330285 | MESQUITA | Municipal | 184.800,00 |
+| RJ | 330310 | NATIVIDADE | Municipal | 158.400,00 |
+| RJ | 330320 | NILÓPOLIS | Municipal | 158.400,00 |
+| RJ | 330330 | NITERÓI | Municipal | 158.400,00 |
+| RJ | 330350 | NOVA IGUAÇU | Municipal | 323.400,00 |
+| RJ | 330370 | PARAÍBA DO SUL | Municipal | 178.200,00 |
+| RJ | 330380 | PARATY | Municipal | 184.800,00 |
+| RJ | 330390 | PETRÓPOLIS | Municipal | 422.400,00 |
+| RJ | 330395 | PINHEIRAL | Municipal | 118.800,00 |
+| RJ | 330400 | PIRAÍ | Municipal | 178.200,00 |
+| RJ | 330410 | PORCIÚNCULA | Municipal | 211.200,00 |
+| RJ | 330411 | PORTO REAL | Municipal | 237.600,00 |
+| RJ | 330414 | QUEIMADOS | Municipal | 132.000,00 |
+| RJ | 330420 | RESENDE | Municipal | 580.800,00 |
+| RJ | 330430 | RIO BONITO | Municipal | 211.200,00 |
+| RJ | 330440 | RIO CLARO | Municipal | 158.400,00 |
+| RJ | 330450 | RIO DAS FLORES | Municipal | 118.800,00 |
+| RJ | 330455 | RIO DE JANEIRO | Municipal | 3.174.600,00 |
+| RJ | 330470 | SANTO ANTÔNIO DE PÁDUA | Municipal | 178.200,00 |
+| RJ | 330510 | SÃO JOÃO DE MERITI | Municipal | 184.800,00 |
+| RJ | 330515 | SÃO JOSÉ DO VALE DO RIO PRETO | Municipal | 184.800,00 |
+| RJ | 330520 | SÃO PEDRO DA ALDEIA | Municipal | 237.600,00 |
+| RJ | 330550 | SAQUAREMA | Municipal | 158.400,00 |
+| RJ | 330555 | SEROPÉDICA | Municipal | 158.400,00 |
+| RJ | 330600 | TRÊS RIOS | Municipal | 237.600,00 |
+| RJ | 330610 | VALENÇA | Municipal | 277.200,00 |
+| RJ | 330620 | VASSOURAS | Municipal | 290.400,00 |
+| RJ | 330630 | VOLTA REDONDA | Municipal | 554.400,00 |
+| RN | 240000 | RIO GRANDE DO NORTE | TOTAL UF | 5.187.600,00 |
+| RN | 240020 | AÇU | Municipal | 158.400,00 |
+| RN | 240050 | ALEXANDRIA | Municipal | 184.800,00 |
+| RN | 240060 | ALMINO AFONSO | Municipal | 99.000,00 |
+| RN | 240100 | APODI | Municipal | 158.400,00 |
+| RN | 240220 | CANGUARETAMA | Municipal | 237.600,00 |
+| RN | 240230 | CARAÚBAS | Municipal | 158.400,00 |
+| RN | 240260 | CEARÁ-MIRIM | Municipal | 184.800,00 |
+| RN | 240310 | CURRAIS NOVOS | Municipal | 158.400,00 |
+| RN | 240325 | PARNAMIRIM | Municipal | 158.400,00 |
+| RN | 240400 | FRUTUOSO GOMES | Municipal | 99.000,00 |
+| RN | 240420 | GOIANINHA | Municipal | 184.800,00 |
+| RN | 240580 | JOÃO CÂMARA | Municipal | 211.200,00 |
+| RN | 240690 | LUCRÉCIA | Municipal | 138.600,00 |
 
-<table><tr></tr><tr><td><p>RN</p></td><td><p>240710</p></td><td><p>MACAÍBA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>RN</p></td><td><p>240720</p></td><td><p>MACAU</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>RN</p></td><td><p>240800</p></td><td><p>MOSSORÓ</p></td><td></td><td><p>Municipal</p></td><td><p>435.600,00</p></td></tr><tr><td><p>RN</p></td><td><p>240810</p></td><td><p>NATAL</p></td><td></td><td><p>Municipal</p></td><td><p>587.400,00</p></td></tr><tr><td><p>RN</p></td><td><p>240830</p></td><td><p>NOVA CRUZ</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>RN</p></td><td><p>240890</p></td><td><p>PARELHAS</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>RN</p></td><td><p>241150</p></td><td><p>SANTO ANTÔNIO</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>RN</p></td><td><p>241200</p></td><td><p>SÃO GONÇALO DO AMARANTE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RN</p></td><td><p>241220</p></td><td><p>SÃO JOSÉ DE MIPIBU</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>RN</p></td><td><p>241230</p></td><td><p>SÃO JOSÉ DO CAMPESTRE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RN</p></td><td><p>241250</p></td><td><p>SÃO MIGUEL</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RN</p></td><td><p>241260</p></td><td><p>SÃO PAULO DO POTENGI</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>RO</p></td><td><p>110000</p></td><td><p>RONDÔNIA</p></td><td></td><td><p>TOTAL UF</p></td><td><p>1.570.800,00</p></td></tr><tr><td><p>RO</p></td><td><p>110000</p></td><td><p>RONDÔNIA</p></td><td></td><td><p>Estadual</p></td><td><p>118.800,00</p></td></tr><tr><td><p>RO</p></td><td><p>110002</p></td><td><p>ARIQUEMES</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RO</p></td><td><p>110004</p></td><td><p>CACOAL</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>RO</p></td><td><p>110005</p></td><td><p>CEREJEIRAS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>RO</p></td><td><p>110012</p></td><td><p>JI-PARANÁ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RO</p></td><td><p>110020</p></td><td><p>PORTO VELHO</p></td><td></td><td><p>Municipal</p></td><td><p>607.200,00</p></td></tr><tr><td><p>RO</p></td><td><p>110025</p></td><td><p>PRESIDENTE MÉDICI</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>140000</p></td><td><p>RORAIMA</p></td><td></td><td><p>TOTAL UF</p></td><td><p>290.400,00</p></td></tr><tr><td><p>RR</p></td><td><p>140010</p></td><td><p>BOA VISTA</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>RS</p></td><td><p>430000</p></td><td><p>RIO GRANDE DO SUL</p></td><td></td><td><p>TOTAL UF</p></td><td><p>5.464.800,00</p></td></tr><tr><td><p>RS</p></td><td><p>430040</p></td><td><p>ALEGRETE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RS</p></td><td><p>430060</p></td><td><p>ALVORADA</p></td><td></td><td><p>Municipal</p></td><td><p>151.800,00</p></td></tr><tr><td><p>RS</p></td><td><p>430160</p></td><td><p>BAGÉ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>RS</p></td><td><p>430310</p></td><td><p>CACHOEIRINHA</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430450</p></td><td><p>CANGUÇU</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>RS</p></td><td><p>430460</p></td><td><p>CANOAS</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>RS</p></td><td><p>430510</p></td><td><p>CAXIAS DO SUL</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>RS</p></td><td><p>430700</p></td><td><p>ERECHIM</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>RS</p></td><td><p>430890</p></td><td><p>GETÚLIO VARGAS</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430920</p></td><td><p>GRAVATAÍ</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>RS</p></td><td><p>431020</p></td><td><p>IJUÍ</p></td><td></td><td><p>Municipal</p></td><td><p>376.200,00</p></td></tr><tr><td><p>RS</p></td><td><p>431140</p></td><td><p>LAJEADO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RS</p></td><td><p>431240</p></td><td><p>MONTENEGRO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431350</p></td><td><p>OSÓRIO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>RS</p></td><td><p>431390</p></td><td><p>PANAMBI</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RS</p></td><td><p>431440</p></td><td><p>PELOTAS</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>RS</p></td><td><p>431490</p></td><td><p>PORTO ALEGRE</p></td><td></td><td><p>Municipal</p></td><td><p>1.029.600,00</p></td></tr><tr><td><p>RS</p></td><td><p>431640</p></td><td><p>ROSÁRIO DO SUL</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RS</p></td><td><p>431690</p></td><td><p>SANTA MARIA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RS</p></td><td><p>431740</p></td><td><p>SANTIAGO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>RS</p></td><td><p>431750</p></td><td><p>SANTO ÂNGELO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RS</p></td><td><p>431800</p></td><td><p>SÃO BORJA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RS</p></td><td><p>431880</p></td><td><p>SÃO LOURENÇO DO SUL</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>RS</p></td><td><p>431890</p></td><td><p>SÃO LUIZ GONZAGA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>RS</p></td><td><p>431960</p></td><td><p>SÃO SEPÉ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>RS</p></td><td><p>432140</p></td><td><p>TENENTE PORTELA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>RS</p></td><td><p>432240</p></td><td><p>URUGUAIANA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>420000</p></td><td><p>SANTA CATARINA</p></td><td></td><td><p>TOTAL UF</p></td><td><p>9.827.400,00</p></td></tr><tr><td><p>SC</p></td><td><p>420000</p></td><td><p>SANTA CATARINA</p></td><td></td><td><p>Estadual</p></td><td><p>132.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420140</p></td><td><p>ARARANGUÁ</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>SC</p></td><td><p>420200</p></td><td><p>BALNEÁRIO CAMBORIÚ</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>SC</p></td><td><p>420230</p></td><td><p>BIGUAÇU</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>420240</p></td><td><p>BLUMENAU</p></td><td></td><td><p>Municipal</p></td><td><p>382.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>420280</p></td><td><p>BRAÇO DO NORTE</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>420290</p></td><td><p>BRUSQUE</p></td><td></td><td><p>Municipal</p></td><td><p>257.400,00</p></td></tr><tr><td><p>SC</p></td><td><p>420300</p></td><td><p>CAÇADOR</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>SC</p></td><td><p>420380</p></td><td><p>CANOINHAS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SC</p></td><td><p>420420</p></td><td><p>CHAPECÓ</p></td><td></td><td><p>Municipal</p></td><td><p>508.200,00</p></td></tr><tr><td><p>SC</p></td><td><p>420430</p></td><td><p>CONCÓRDIA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SC</p></td><td><p>420460</p></td><td><p>CRICIÚMA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>SC</p></td><td><p>420480</p></td><td><p>CURITIBANOS</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>SC</p></td><td><p>420500</p></td><td><p>DIONÍSIO CERQUEIRA</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>369.600,00</p></td></tr><tr><td><p>SC</p></td><td><p>420590</p></td><td><p>GASPAR</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420690</p></td><td><p>IBIRAMA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>SC</p></td><td><p>420700</p></td><td><p>IÇARA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SC</p></td><td><p>420730</p></td><td><p>IMBITUBA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SC</p></td><td><p>420820</p></td><td><p>ITAJAÍ</p></td><td></td><td><p>Municipal</p></td><td><p>448.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>420830</p></td><td><p>ITAPEMA</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>420850</p></td><td><p>ITUPORANGA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>420890</p></td><td><p>JARAGUÁ DO SUL</p></td><td></td><td><p>Municipal</p></td><td><p>257.400,00</p></td></tr><tr><td><p>SC</p></td><td><p>420910</p></td><td><p>JOINVILLE</p></td><td></td><td><p>Municipal</p></td><td><p>613.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>420930</p></td><td><p>LAGES</p></td><td></td><td><p>Municipal</p></td><td><p>435.600,00</p></td></tr><tr><td><p>SC</p></td><td><p>420940</p></td><td><p>LAGUNA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>SC</p></td><td><p>421010</p></td><td><p>MAFRA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>421050</p></td><td><p>MARAVILHA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>421130</p></td><td><p>NAVEGANTES</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SC</p></td><td><p>421190</p></td><td><p>PALHOÇA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SC</p></td><td><p>421210</p></td><td><p>PALMITOS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>421290</p></td><td><p>PINHALZINHO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SC</p></td><td><p>421360</p></td><td><p>PORTO UNIÃO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>SC</p></td><td><p>421480</p></td><td><p>RIO DO SUL</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>SC</p></td><td><p>421570</p></td><td><p>SANTO AMARO DA IMPERATRIZ</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>SC</p></td><td><p>421580</p></td><td><p>SÃO BENTO DO SUL</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>421650</p></td><td><p>SÃO JOAQUIM</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>SC</p></td><td><p>421660</p></td><td><p>SÃO JOSÉ</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>SC</p></td><td><p>421690</p></td><td><p>SÃO LOURENÇO DO OESTE</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>421720</p></td><td><p>SÃO MIGUEL DO OESTE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SC</p></td><td><p>421800</p></td><td><p>TIJUCAS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>421870</p></td><td><p>TUBARÃO</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SC</p></td><td><p>421900</p></td><td><p>URUSSANGA</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>421930</p></td><td><p>VIDEIRA</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>SC</p></td><td><p>421950</p></td><td><p>XANXERÊ</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>SE</p></td><td><p>280000</p></td><td><p>SERGIPE</p></td><td></td><td><p>TOTAL UF</p></td><td><p>2.712.600,00</p></td></tr><tr><td><p>SE</p></td><td><p>280000</p></td><td><p>SERGIPE</p></td><td></td><td><p>Estadual</p></td><td><p>1.577.400,00</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>ARACAJU</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>SE</p></td><td><p>280120</p></td><td><p>CANINDÉ DE SÃO FRANCISCO</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SE</p></td><td><p>280210</p></td><td><p>ESTÂNCIA</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>SE</p></td><td><p>280350</p></td><td><p>LAGARTO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SE</p></td><td><p>280480</p></td><td><p>NOSSA SENHORA DO SOCORRO</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SÃO PAULO</p></td><td></td><td><p>TOTAL UF</p></td><td><p>40.504.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>350100</p></td><td><p>ALTINÓPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350170</p></td><td><p>AMÉRICO BRASILIENSE</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>350190</p></td><td><p>AMPARO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>350250</p></td><td><p>APARECIDA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>350270</p></td><td><p>APIAÍ</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>350280</p></td><td><p>ARAÇATUBA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>350320</p></td><td><p>ARARAQUARA</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>350370</p></td><td><p>ARIRANHA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>350410</p></td><td><p>ATIBAIA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>350450</p></td><td><p>AVARÉ</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>350520</p></td><td><p>BARIRI</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>350530</p></td><td><p>BARRA BONITA</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350550</p></td><td><p>BARRETOS</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350580</p></td><td><p>BASTOS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>350590</p></td><td><p>BATATAIS</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350600</p></td><td><p>BAURU</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>350650</p></td><td><p>BIRIGUI</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350750</p></td><td><p>BOTUCATU</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>350760</p></td><td><p>BRAGANÇA PAULISTA</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>350810</p></td><td><p>BURITAMA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>350850</p></td><td><p>CAÇAPAVA</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350860</p></td><td><p>CACHOEIRA PAULISTA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>350940</p></td><td><p>CAJURU</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>350950</p></td><td><p>CAMPINAS</p></td><td></td><td><p>Municipal</p></td><td><p>409.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>350970</p></td><td><p>CAMPOS DO JORDÃO</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>351040</p></td><td><p>CAPIVARI</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351050</p></td><td><p>CARAGUATATUBA</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351060</p></td><td><p>CARAPICUÍBA</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>351110</p></td><td><p>CATANDUVA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>351150</p></td><td><p>CERQUILHO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>351240</p></td><td><p>CORDEIRÓPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>351280</p></td><td><p>COSMÓPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351300</p></td><td><p>COTIA</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351340</p></td><td><p>CRUZEIRO</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>351350</p></td><td><p>CUBATÃO</p></td><td></td><td><p>Municipal</p></td><td><p>369.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>351370</p></td><td><p>DESCALVADO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>351380</p></td><td><p>DIADEMA</p></td><td></td><td><p>Municipal</p></td><td><p>415.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>351500</p></td><td><p>EMBU DAS ARTES</p></td><td></td><td><p>Municipal</p></td><td><p>396.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351510</p></td><td><p>EMBU-GUAÇU</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>351550</p></td><td><p>FERNANDÓPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>351560</p></td><td><p>FERNANDO PRESTES</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351570</p></td><td><p>FERRAZ DE VASCONCELOS</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>351630</p></td><td><p>FRANCISCO MORATO</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351670</p></td><td><p>GARÇA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>351690</p></td><td><p>GENERAL SALGADO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351740</p></td><td><p>GUAÍRA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>351770</p></td><td><p>GUARÁ</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>351840</p></td><td><p>GUARATINGUETÁ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>351860</p></td><td><p>GUARIBA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>351870</p></td><td><p>GUARUJÁ</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351880</p></td><td><p>GUARULHOS</p></td><td></td><td><p>Municipal</p></td><td><p>871.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>351907</p></td><td><p>HORTOLÂNDIA</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352000</p></td><td><p>IGARAÇU DO TIETÊ</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352010</p></td><td><p>IGARAPAVA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>352050</p></td><td><p>INDAIATUBA</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>352130</p></td><td><p>IPUÃ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>352210</p></td><td><p>ITANHAÉM</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>352220</p></td><td><p>ITAPECERICA DA SERRA</p></td><td></td><td><p>Municipal</p></td><td><p>323.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>352230</p></td><td><p>ITAPETININGA</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>352240</p></td><td><p>ITAPEVA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>352260</p></td><td><p>ITAPIRA</p></td><td></td><td><p>Municipal</p></td><td><p>231.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352340</p></td><td><p>ITATIBA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>352390</p></td><td><p>ITU</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>352410</p></td><td><p>ITUVERAVA</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352430</p></td><td><p>JABOTICABAL</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352440</p></td><td><p>JACAREÍ</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352470</p></td><td><p>JAGUARIÚNA</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>352480</p></td><td><p>JALES</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>352500</p></td><td><p>JANDIRA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>352530</p></td><td><p>JAÚ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>352590</p></td><td><p>JUNDIAÍ</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>352600</p></td><td><p>JUNQUEIRÓPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>352670</p></td><td><p>LEME</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>352690</p></td><td><p>LIMEIRA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>352700</p></td><td><p>LINDÓIA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>352710</p></td><td><p>LINS</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>352720</p></td><td><p>LORENA</p></td><td></td><td><p>Municipal</p></td><td><p>409.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>352800</p></td><td><p>MACATUBA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>352840</p></td><td><p>MAIRINQUE</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352850</p></td><td><p>MAIRIPORÃ</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352900</p></td><td><p>MARÍLIA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>352930</p></td><td><p>MATÃO</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>MAUÁ</p></td><td></td><td><p>Municipal</p></td><td><p>415.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>353030</p></td><td><p>MIRASSOL</p></td><td></td><td><p>Municipal</p></td><td><p>217.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>353050</p></td><td><p>MOCOCA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>353070</p></td><td><p>MOGI GUAÇU</p></td><td></td><td><p>Municipal</p></td><td><p>283.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>353080</p></td><td><p>MOGI MIRIM</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>353180</p></td><td><p>MONTE MOR</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>353190</p></td><td><p>MORRO AGUDO</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353340</p></td><td><p>NOVA ODESSA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>353350</p></td><td><p>NOVO HORIZONTE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>353390</p></td><td><p>OLÍMPIA</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>353430</p></td><td><p>ORLÂNDIA</p></td><td></td><td><p>Municipal</p></td><td><p>125.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>353440</p></td><td><p>OSASCO</p></td><td></td><td><p>Municipal</p></td><td><p>231.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353460</p></td><td><p>OSVALDO CRUZ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>353470</p></td><td><p>OURINHOS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>353550</p></td><td><p>PARAGUAÇU PAULISTA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>353670</p></td><td><p>PEDERNEIRAS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>353730</p></td><td><p>PENÁPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353740</p></td><td><p>PEREIRA BARRETO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>353760</p></td><td><p>PERUÍBE</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>353800</p></td><td><p>PINDAMONHANGABA</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>353870</p></td><td><p>PIRACICABA</p></td><td></td><td><p>Municipal</p></td><td><p>785.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>353880</p></td><td><p>PIRAJU</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>353900</p></td><td><p>PIRANGI</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>353980</p></td><td><p>POÁ</p></td><td></td><td><p>Municipal</p></td><td><p>211.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>354000</p></td><td><p>POMPÉIA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>354060</p></td><td><p>PORTO FELIZ</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354070</p></td><td><p>PORTO FERREIRA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>354140</p></td><td><p>PRESIDENTE PRUDENTE</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354190</p></td><td><p>QUELUZ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>354200</p></td><td><p>QUINTANA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>354260</p></td><td><p>REGISTRO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>354330</p></td><td><p>RIBEIRÃO PIRES</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>354340</p></td><td><p>RIBEIRÃO PRETO</p></td><td></td><td><p>Municipal</p></td><td><p>336.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>354360</p></td><td><p>RIFAINA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>354390</p></td><td><p>RIO CLARO</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354520</p></td><td><p>SALTO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>354580</p></td><td><p>SANTA BÁRBARA D'OESTE</p></td><td></td><td><p>Municipal</p></td><td><p>462.000,00</p></td></tr></table>
+| RN | 240710 | MACAÍBA | Municipal | 211.200,00 |
+| --- | --- | --- | --- | --- |
+| RN | 240720 | MACAU | Municipal | 184.800,00 |
+| RN | 240800 | MOSSORÓ | Municipal | 435.600,00 |
+| RN | 240810 | NATAL | Municipal | 587.400,00 |
+| RN | 240830 | NOVA CRUZ | Municipal | 211.200,00 |
+| RN | 240890 | PARELHAS | Municipal | 211.200,00 |
+| RN | 241150 | SANTO ANTÔNIO | Municipal | 211.200,00 |
+| RN | 241200 | SÃO GONÇALO DO AMARANTE | Municipal | 158.400,00 |
+| RN | 241220 | SÃO JOSÉ DE MIPIBU | Municipal | 290.400,00 |
+| RN | 241230 | SÃO JOSÉ DO CAMPESTRE | Municipal | 158.400,00 |
+| RN | 241250 | SÃO MIGUEL | Municipal | 158.400,00 |
+| RN | 241260 | SÃO PAULO DO POTENGI | Municipal | 237.600,00 |
+| RO | 110000 | RONDÔNIA | TOTAL UF | 1.570.800,00 |
+| RO | 110000 | RONDÔNIA | Estadual | 118.800,00 |
+| RO | 110002 | ARIQUEMES | Municipal | 158.400,00 |
+| RO | 110004 | CACOAL | Municipal | 277.200,00 |
+| RO | 110005 | CEREJEIRAS | Municipal | 118.800,00 |
+| RO | 110012 | JI-PARANÁ | Municipal | 158.400,00 |
+| RO | 110020 | PORTO VELHO | Municipal | 607.200,00 |
+| RO | 110025 | PRESIDENTE MÉDICI | Municipal | 132.000,00 |
+| RR | 140000 | RORAIMA | TOTAL UF | 290.400,00 |
+| RR | 140010 | BOA VISTA | Municipal | 290.400,00 |
+| RS | 430000 | RIO GRANDE DO SUL | TOTAL UF | 5.464.800,00 |
+| RS | 430040 | ALEGRETE | Municipal | 158.400,00 |
+| RS | 430060 | ALVORADA | Municipal | 151.800,00 |
+| RS | 430160 | BAGÉ | Municipal | 118.800,00 |
+| RS | 430310 | CACHOEIRINHA | Municipal | 198.000,00 |
+| RS | 430450 | CANGUÇU | Municipal | 237.600,00 |
+| RS | 430460 | CANOAS | Municipal | 217.800,00 |
+| RS | 430510 | CAXIAS DO SUL | Municipal | 323.400,00 |
+| RS | 430700 | ERECHIM | Municipal | 118.800,00 |
+| RS | 430890 | GETÚLIO VARGAS | Municipal | 99.000,00 |
+| RS | 430920 | GRAVATAÍ | Municipal | 217.800,00 |
+| RS | 431020 | IJUÍ | Municipal | 376.200,00 |
+| RS | 431140 | LAJEADO | Municipal | 158.400,00 |
+| RS | 431240 | MONTENEGRO | Municipal | 99.000,00 |
+| RS | 431350 | OSÓRIO | Municipal | 118.800,00 |
+| RS | 431390 | PANAMBI | Municipal | 158.400,00 |
+| RS | 431440 | PELOTAS | Municipal | 277.200,00 |
+| RS | 431490 | PORTO ALEGRE | Municipal | 1.029.600,00 |
+| RS | 431640 | ROSÁRIO DO SUL | Municipal | 158.400,00 |
+| RS | 431690 | SANTA MARIA | Municipal | 158.400,00 |
+| RS | 431740 | SANTIAGO | Municipal | 118.800,00 |
+| RS | 431750 | SANTO ÂNGELO | Municipal | 158.400,00 |
+| RS | 431800 | SÃO BORJA | Municipal | 158.400,00 |
+| RS | 431880 | SÃO LOURENÇO DO SUL | Municipal | 118.800,00 |
+| RS | 431890 | SÃO LUIZ GONZAGA | Municipal | 118.800,00 |
+| RS | 431960 | SÃO SEPÉ | Municipal | 158.400,00 |
+| RS | 432140 | TENENTE PORTELA | Municipal | 138.600,00 |
+| RS | 432240 | URUGUAIANA | Municipal | 118.800,00 |
+| SC | 420000 | SANTA CATARINA | TOTAL UF | 9.827.400,00 |
+| SC | 420000 | SANTA CATARINA | Estadual | 132.000,00 |
+| SC | 420140 | ARARANGUÁ | Municipal | 178.200,00 |
+| SC | 420200 | BALNEÁRIO CAMBORIÚ | Municipal | 290.400,00 |
+| SC | 420230 | BIGUAÇU | Municipal | 118.800,00 |
+| SC | 420240 | BLUMENAU | Municipal | 382.800,00 |
+| SC | 420280 | BRAÇO DO NORTE | Municipal | 217.800,00 |
+| SC | 420290 | BRUSQUE | Municipal | 257.400,00 |
+| SC | 420300 | CAÇADOR | Municipal | 178.200,00 |
+| SC | 420380 | CANOINHAS | Municipal | 158.400,00 |
+| SC | 420420 | CHAPECÓ | Municipal | 508.200,00 |
+| SC | 420430 | CONCÓRDIA | Municipal | 237.600,00 |
+| SC | 420460 | CRICIÚMA | Municipal | 178.200,00 |
+| SC | 420480 | CURITIBANOS | Municipal | 138.600,00 |
+| SC | 420500 | DIONÍSIO CERQUEIRA | Municipal | 217.800,00 |
+| SC | 420540 | FLORIANÓPOLIS | Municipal | 369.600,00 |
+| SC | 420590 | GASPAR | Municipal | 198.000,00 |
+| SC | 420690 | IBIRAMA | Municipal | 178.200,00 |
+| SC | 420700 | IÇARA | Municipal | 158.400,00 |
+| SC | 420730 | IMBITUBA | Municipal | 158.400,00 |
+| SC | 420820 | ITAJAÍ | Municipal | 448.800,00 |
+| SC | 420830 | ITAPEMA | Municipal | 198.000,00 |
+| SC | 420850 | ITUPORANGA | Municipal | 184.800,00 |
+| SC | 420890 | JARAGUÁ DO SUL | Municipal | 257.400,00 |
+| SC | 420910 | JOINVILLE | Municipal | 613.800,00 |
+| SC | 420930 | LAGES | Municipal | 435.600,00 |
+| SC | 420940 | LAGUNA | Municipal | 178.200,00 |
+| SC | 421010 | MAFRA | Municipal | 184.800,00 |
+| SC | 421050 | MARAVILHA | Municipal | 118.800,00 |
+| SC | 421130 | NAVEGANTES | Municipal | 158.400,00 |
+| SC | 421190 | PALHOÇA | Municipal | 158.400,00 |
+| SC | 421210 | PALMITOS | Municipal | 184.800,00 |
+| SC | 421290 | PINHALZINHO | Municipal | 158.400,00 |
+| SC | 421360 | PORTO UNIÃO | Municipal | 138.600,00 |
+| SC | 421480 | RIO DO SUL | Municipal | 290.400,00 |
+| SC | 421570 | SANTO AMARO DA IMPERATRIZ | Municipal | 138.600,00 |
+| SC | 421580 | SÃO BENTO DO SUL | Municipal | 217.800,00 |
+| SC | 421650 | SÃO JOAQUIM | Municipal | 138.600,00 |
+| SC | 421660 | SÃO JOSÉ | Municipal | 211.200,00 |
+| SC | 421690 | SÃO LOURENÇO DO OESTE | Municipal | 184.800,00 |
+| SC | 421720 | SÃO MIGUEL DO OESTE | Municipal | 158.400,00 |
+| SC | 421800 | TIJUCAS | Municipal | 118.800,00 |
+| SC | 421870 | TUBARÃO | Municipal | 237.600,00 |
+| SC | 421900 | URUSSANGA | Municipal | 99.000,00 |
+| SC | 421930 | VIDEIRA | Municipal | 217.800,00 |
+| SC | 421950 | XANXERÊ | Municipal | 138.600,00 |
+| SE | 280000 | SERGIPE | TOTAL UF | 2.712.600,00 |
+| SE | 280000 | SERGIPE | Estadual | 1.577.400,00 |
+| SE | 280030 | ARACAJU | Municipal | 277.200,00 |
+| SE | 280120 | CANINDÉ DE SÃO FRANCISCO | Municipal | 237.600,00 |
+| SE | 280210 | ESTÂNCIA | Municipal | 277.200,00 |
+| SE | 280350 | LAGARTO | Municipal | 158.400,00 |
+| SE | 280480 | NOSSA SENHORA DO SOCORRO | Municipal | 184.800,00 |
+| SP | 350000 | SÃO PAULO | TOTAL UF | 40.504.200,00 |
+| SP | 350100 | ALTINÓPOLIS | Municipal | 99.000,00 |
+| SP | 350170 | AMÉRICO BRASILIENSE | Municipal | 217.800,00 |
+| SP | 350190 | AMPARO | Municipal | 158.400,00 |
+| SP | 350250 | APARECIDA | Municipal | 138.600,00 |
+| SP | 350270 | APIAÍ | Municipal | 184.800,00 |
+| SP | 350280 | ARAÇATUBA | Municipal | 158.400,00 |
+| SP | 350320 | ARARAQUARA | Municipal | 323.400,00 |
+| SP | 350370 | ARIRANHA | Municipal | 158.400,00 |
+| SP | 350410 | ATIBAIA | Municipal | 237.600,00 |
+| SP | 350450 | AVARÉ | Municipal | 184.800,00 |
+| SP | 350520 | BARIRI | Municipal | 118.800,00 |
+| SP | 350530 | BARRA BONITA | Municipal | 198.000,00 |
+| SP | 350550 | BARRETOS | Municipal | 264.000,00 |
+| SP | 350580 | BASTOS | Municipal | 118.800,00 |
+| SP | 350590 | BATATAIS | Municipal | 99.000,00 |
+| SP | 350600 | BAURU | Municipal | 290.400,00 |
+| SP | 350650 | BIRIGUI | Municipal | 99.000,00 |
+| SP | 350750 | BOTUCATU | Municipal | 211.200,00 |
+| SP | 350760 | BRAGANÇA PAULISTA | Municipal | 184.800,00 |
+| SP | 350810 | BURITAMA | Municipal | 118.800,00 |
+| SP | 350850 | CAÇAPAVA | Municipal | 264.000,00 |
+| SP | 350860 | CACHOEIRA PAULISTA | Municipal | 158.400,00 |
+| SP | 350940 | CAJURU | Municipal | 118.800,00 |
+| SP | 350950 | CAMPINAS | Municipal | 409.200,00 |
+| SP | 350970 | CAMPOS DO JORDÃO | Municipal | 237.600,00 |
+| SP | 351040 | CAPIVARI | Municipal | 99.000,00 |
+| SP | 351050 | CARAGUATATUBA | Municipal | 198.000,00 |
+| SP | 351060 | CARAPICUÍBA | Municipal | 277.200,00 |
+| SP | 351110 | CATANDUVA | Municipal | 158.400,00 |
+| SP | 351150 | CERQUILHO | Municipal | 158.400,00 |
+| SP | 351240 | CORDEIRÓPOLIS | Municipal | 158.400,00 |
+| SP | 351280 | COSMÓPOLIS | Municipal | 132.000,00 |
+| SP | 351300 | COTIA | Municipal | 198.000,00 |
+| SP | 351340 | CRUZEIRO | Municipal | 237.600,00 |
+| SP | 351350 | CUBATÃO | Municipal | 369.600,00 |
+| SP | 351370 | DESCALVADO | Municipal | 138.600,00 |
+| SP | 351380 | DIADEMA | Municipal | 415.800,00 |
+| SP | 351500 | EMBU DAS ARTES | Municipal | 396.000,00 |
+| SP | 351510 | EMBU-GUAÇU | Municipal | 158.400,00 |
+| SP | 351550 | FERNANDÓPOLIS | Municipal | 158.400,00 |
+| SP | 351560 | FERNANDO PRESTES | Municipal | 99.000,00 |
+| SP | 351570 | FERRAZ DE VASCONCELOS | Municipal | 184.800,00 |
+| SP | 351630 | FRANCISCO MORATO | Municipal | 132.000,00 |
+| SP | 351670 | GARÇA | Municipal | 138.600,00 |
+| SP | 351690 | GENERAL SALGADO | Municipal | 99.000,00 |
+| SP | 351740 | GUAÍRA | Municipal | 211.200,00 |
+| SP | 351770 | GUARÁ | Municipal | 217.800,00 |
+| SP | 351840 | GUARATINGUETÁ | Municipal | 158.400,00 |
+| SP | 351860 | GUARIBA | Municipal | 211.200,00 |
+| SP | 351870 | GUARUJÁ | Municipal | 264.000,00 |
+| SP | 351880 | GUARULHOS | Municipal | 871.200,00 |
+| SP | 351907 | HORTOLÂNDIA | Municipal | 132.000,00 |
+| SP | 352000 | IGARAÇU DO TIETÊ | Municipal | 198.000,00 |
+| SP | 352010 | IGARAPAVA | Municipal | 158.400,00 |
+| SP | 352050 | INDAIATUBA | Municipal | 290.400,00 |
+| SP | 352130 | IPUÃ | Municipal | 158.400,00 |
+| SP | 352210 | ITANHAÉM | Municipal | 118.800,00 |
+| SP | 352220 | ITAPECERICA DA SERRA | Municipal | 323.400,00 |
+| SP | 352230 | ITAPETININGA | Municipal | 290.400,00 |
+| SP | 352240 | ITAPEVA | Municipal | 158.400,00 |
+| SP | 352260 | ITAPIRA | Municipal | 231.000,00 |
+| SP | 352340 | ITATIBA | Municipal | 237.600,00 |
+| SP | 352390 | ITU | Municipal | 158.400,00 |
+| SP | 352410 | ITUVERAVA | Municipal | 264.000,00 |
+| SP | 352430 | JABOTICABAL | Municipal | 198.000,00 |
+| SP | 352440 | JACAREÍ | Municipal | 198.000,00 |
+| SP | 352470 | JAGUARIÚNA | Municipal | 138.600,00 |
+| SP | 352480 | JALES | Municipal | 277.200,00 |
+| SP | 352500 | JANDIRA | Municipal | 118.800,00 |
+| SP | 352530 | JAÚ | Municipal | 158.400,00 |
+| SP | 352590 | JUNDIAÍ | Municipal | 290.400,00 |
+| SP | 352600 | JUNQUEIRÓPOLIS | Municipal | 118.800,00 |
+| SP | 352670 | LEME | Municipal | 237.600,00 |
+| SP | 352690 | LIMEIRA | Municipal | 158.400,00 |
+| SP | 352700 | LINDÓIA | Municipal | 237.600,00 |
+| SP | 352710 | LINS | Municipal | 138.600,00 |
+| SP | 352720 | LORENA | Municipal | 409.200,00 |
+| SP | 352800 | MACATUBA | Municipal | 118.800,00 |
+| SP | 352840 | MAIRINQUE | Municipal | 132.000,00 |
+| SP | 352850 | MAIRIPORÃ | Municipal | 99.000,00 |
+| SP | 352900 | MARÍLIA | Municipal | 211.200,00 |
+| SP | 352930 | MATÃO | Municipal | 211.200,00 |
+| SP | 352940 | MAUÁ | Municipal | 415.800,00 |
+| SP | 353030 | MIRASSOL | Municipal | 217.800,00 |
+| SP | 353050 | MOCOCA | Municipal | 158.400,00 |
+| SP | 353070 | MOGI GUAÇU | Municipal | 283.800,00 |
+| SP | 353080 | MOGI MIRIM | Municipal | 237.600,00 |
+| SP | 353180 | MONTE MOR | Municipal | 158.400,00 |
+| SP | 353190 | MORRO AGUDO | Municipal | 99.000,00 |
+| SP | 353340 | NOVA ODESSA | Municipal | 118.800,00 |
+| SP | 353350 | NOVO HORIZONTE | Municipal | 158.400,00 |
+| SP | 353390 | OLÍMPIA | Municipal | 237.600,00 |
+| SP | 353430 | ORLÂNDIA | Municipal | 125.400,00 |
+| SP | 353440 | OSASCO | Municipal | 231.000,00 |
+| SP | 353460 | OSVALDO CRUZ | Municipal | 118.800,00 |
+| SP | 353470 | OURINHOS | Municipal | 158.400,00 |
+| SP | 353550 | PARAGUAÇU PAULISTA | Municipal | 118.800,00 |
+| SP | 353670 | PEDERNEIRAS | Municipal | 158.400,00 |
+| SP | 353730 | PENÁPOLIS | Municipal | 264.000,00 |
+| SP | 353740 | PEREIRA BARRETO | Municipal | 158.400,00 |
+| SP | 353760 | PERUÍBE | Municipal | 158.400,00 |
+| SP | 353800 | PINDAMONHANGABA | Municipal | 211.200,00 |
+| SP | 353870 | PIRACICABA | Municipal | 785.400,00 |
+| SP | 353880 | PIRAJU | Municipal | 184.800,00 |
+| SP | 353900 | PIRANGI | Municipal | 118.800,00 |
+| SP | 353980 | POÁ | Municipal | 211.200,00 |
+| SP | 354000 | POMPÉIA | Municipal | 158.400,00 |
+| SP | 354060 | PORTO FELIZ | Municipal | 198.000,00 |
+| SP | 354070 | PORTO FERREIRA | Municipal | 158.400,00 |
+| SP | 354140 | PRESIDENTE PRUDENTE | Municipal | 264.000,00 |
+| SP | 354190 | QUELUZ | Municipal | 118.800,00 |
+| SP | 354200 | QUINTANA | Municipal | 118.800,00 |
+| SP | 354260 | REGISTRO | Municipal | 138.600,00 |
+| SP | 354330 | RIBEIRÃO PIRES | Municipal | 237.600,00 |
+| SP | 354340 | RIBEIRÃO PRETO | Municipal | 336.600,00 |
+| SP | 354360 | RIFAINA | Municipal | 158.400,00 |
+| SP | 354390 | RIO CLARO | Municipal | 264.000,00 |
+| SP | 354520 | SALTO | Municipal | 118.800,00 |
+| SP | 354580 | SANTA BÁRBARA D'OESTE | Municipal | 462.000,00 |
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>354640</p></td><td><p>SANTA CRUZ DO RIO PARDO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>354660</p></td><td><p>SANTA FÉ DO SUL</p></td><td></td><td><p>Municipal</p></td><td><p>132.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354670</p></td><td><p>SANTA GERTRUDES</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354730</p></td><td><p>SANTANA DE PARNAÍBA</p></td><td></td><td><p>Municipal</p></td><td><p>99.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354780</p></td><td><p>SANTO ANDRÉ</p></td><td></td><td><p>Municipal</p></td><td><p>475.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>354850</p></td><td><p>SANTOS</p></td><td></td><td><p>Municipal</p></td><td><p>396.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354870</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td></td><td><p>Municipal</p></td><td><p>1.155.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354880</p></td><td><p>SÃO CAETANO DO SUL</p></td><td></td><td><p>Municipal</p></td><td><p>415.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>354890</p></td><td><p>SÃO CARLOS</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>354910</p></td><td><p>SÃO JOÃO DA BOA VISTA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>354970</p></td><td><p>SÃO JOSÉ DO RIO PARDO</p></td><td></td><td><p>Municipal</p></td><td><p>138.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>354980</p></td><td><p>SÃO JOSÉ DO RIO PRETO</p></td><td></td><td><p>Municipal</p></td><td><p>666.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td></td><td><p>Municipal</p></td><td><p>6.791.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>355060</p></td><td><p>SÃO ROQUE</p></td><td></td><td><p>Municipal</p></td><td><p>264.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355070</p></td><td><p>SÃO SEBASTIÃO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>355100</p></td><td><p>SÃO VICENTE</p></td><td></td><td><p>Municipal</p></td><td><p>528.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355150</p></td><td><p>SERRANA</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>355170</p></td><td><p>SERTÃOZINHO</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>355220</p></td><td><p>SOROCABA</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>355240</p></td><td><p>SUMARÉ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>355250</p></td><td><p>SUZANO</p></td><td></td><td><p>Municipal</p></td><td><p>184.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>355260</p></td><td><p>TABAPUÃ</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>355280</p></td><td><p>TABOÃO DA SERRA</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>355370</p></td><td><p>TAQUARITINGA</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355400</p></td><td><p>TATUÍ</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>SP</p></td><td><p>355410</p></td><td><p>TAUBATÉ</p></td><td></td><td><p>Municipal</p></td><td><p>415.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>355500</p></td><td><p>TUPÃ</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>355580</p></td><td><p>URÂNIA</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>355620</p></td><td><p>VALINHOS</p></td><td></td><td><p>Municipal</p></td><td><p>290.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>355630</p></td><td><p>VALPARAÍSO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>355640</p></td><td><p>VARGEM GRANDE DO SUL</p></td><td></td><td><p>Municipal</p></td><td><p>178.200,00</p></td></tr><tr><td><p>SP</p></td><td><p>355650</p></td><td><p>VÁRZEA PAULISTA</p></td><td></td><td><p>Municipal</p></td><td><p>316.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>355670</p></td><td><p>VINHEDO</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>SP</p></td><td><p>355680</p></td><td><p>VIRADOURO</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>355700</p></td><td><p>VOTORANTIM</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>SP</p></td><td><p>355710</p></td><td><p>VOTUPORANGA</p></td><td></td><td><p>Municipal</p></td><td><p>198.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170000</p></td><td><p>TOCANTINS</p></td><td></td><td><p>TOTAL UF</p></td><td><p>1.458.600,00</p></td></tr><tr><td><p>TO</p></td><td><p>170210</p></td><td><p>ARAGUAÍNA</p></td><td></td><td><p>Municipal</p></td><td><p>277.200,00</p></td></tr><tr><td><p>TO</p></td><td><p>170550</p></td><td><p>COLINAS DO TOCANTINS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>TO</p></td><td><p>170700</p></td><td><p>DIANÓPOLIS</p></td><td></td><td><p>Municipal</p></td><td><p>118.800,00</p></td></tr><tr><td><p>TO</p></td><td><p>170950</p></td><td><p>GURUPI</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>TO</p></td><td><p>171610</p></td><td><p>PARAÍSO DO TOCANTINS</p></td><td></td><td><p>Municipal</p></td><td><p>158.400,00</p></td></tr><tr><td><p>TO</p></td><td><p>171820</p></td><td><p>PORTO NACIONAL</p></td><td></td><td><p>Municipal</p></td><td><p>237.600,00</p></td></tr><tr><td><p>TO</p></td><td><p>172100</p></td><td><p>PALMAS</p></td><td></td><td><p>Municipal</p></td><td><p>389.400,00</p></td></tr><tr><td></td><td><p>TOTAL GERAL</p></td><td><p>214.909.200,00</p></td></tr></table>
+| SP | 354640 | SANTA CRUZ DO RIO PARDO | Municipal | 158.400,00 |
+| --- | --- | --- | --- | --- |
+| SP | 354660 | SANTA FÉ DO SUL | Municipal | 132.000,00 |
+| SP | 354670 | SANTA GERTRUDES | Municipal | 99.000,00 |
+| SP | 354730 | SANTANA DE PARNAÍBA | Municipal | 99.000,00 |
+| SP | 354780 | SANTO ANDRÉ | Municipal | 475.200,00 |
+| SP | 354850 | SANTOS | Municipal | 396.000,00 |
+| SP | 354870 | SÃO BERNARDO DO CAMPO | Municipal | 1.155.000,00 |
+| SP | 354880 | SÃO CAETANO DO SUL | Municipal | 415.800,00 |
+| SP | 354890 | SÃO CARLOS | Municipal | 290.400,00 |
+| SP | 354910 | SÃO JOÃO DA BOA VISTA | Municipal | 118.800,00 |
+| SP | 354970 | SÃO JOSÉ DO RIO PARDO | Municipal | 138.600,00 |
+| SP | 354980 | SÃO JOSÉ DO RIO PRETO | Municipal | 666.600,00 |
+| SP | 355030 | SÃO PAULO | Municipal | 6.791.400,00 |
+| SP | 355060 | SÃO ROQUE | Municipal | 264.000,00 |
+| SP | 355070 | SÃO SEBASTIÃO | Municipal | 158.400,00 |
+| SP | 355100 | SÃO VICENTE | Municipal | 528.000,00 |
+| SP | 355150 | SERRANA | Municipal | 118.800,00 |
+| SP | 355170 | SERTÃOZINHO | Municipal | 290.400,00 |
+| SP | 355220 | SOROCABA | Municipal | 158.400,00 |
+| SP | 355240 | SUMARÉ | Municipal | 158.400,00 |
+| SP | 355250 | SUZANO | Municipal | 184.800,00 |
+| SP | 355260 | TABAPUÃ | Municipal | 158.400,00 |
+| SP | 355280 | TABOÃO DA SERRA | Municipal | 277.200,00 |
+| SP | 355370 | TAQUARITINGA | Municipal | 198.000,00 |
+| SP | 355400 | TATUÍ | Municipal | 237.600,00 |
+| SP | 355410 | TAUBATÉ | Municipal | 415.800,00 |
+| SP | 355500 | TUPÃ | Municipal | 118.800,00 |
+| SP | 355580 | URÂNIA | Municipal | 178.200,00 |
+| SP | 355620 | VALINHOS | Municipal | 290.400,00 |
+| SP | 355630 | VALPARAÍSO | Municipal | 118.800,00 |
+| SP | 355640 | VARGEM GRANDE DO SUL | Municipal | 178.200,00 |
+| SP | 355650 | VÁRZEA PAULISTA | Municipal | 316.800,00 |
+| SP | 355670 | VINHEDO | Municipal | 118.800,00 |
+| SP | 355680 | VIRADOURO | Municipal | 158.400,00 |
+| SP | 355700 | VOTORANTIM | Municipal | 158.400,00 |
+| SP | 355710 | VOTUPORANGA | Municipal | 198.000,00 |
+| TO | 170000 | TOCANTINS | TOTAL UF | 1.458.600,00 |
+| TO | 170210 | ARAGUAÍNA | Municipal | 277.200,00 |
+| TO | 170550 | COLINAS DO TOCANTINS | Municipal | 118.800,00 |
+| TO | 170700 | DIANÓPOLIS | Municipal | 118.800,00 |
+| TO | 170950 | GURUPI | Municipal | 158.400,00 |
+| TO | 171610 | PARAÍSO DO TOCANTINS | Municipal | 158.400,00 |
+| TO | 171820 | PORTO NACIONAL | Municipal | 237.600,00 |
+| TO | 172100 | PALMAS | Municipal | 389.400,00 |
+|  | TOTAL GERAL | 214.909.200,00 |  |  |

@@ -25,7 +25,17 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 Tabela 1 - Tolerância Individual (T)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conteúdo Nominal Qn (g ou ml)</p><p></p></td>      <td rowspan="1" colspan="1"><p>Percentual de Qn</p><p></p></td>      <td rowspan="1" colspan="1"><p>g ou ml</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5 a 50</p><p></p></td>      <td rowspan="1" colspan="1"><p>18</p><p></p></td>      <td rowspan="1" colspan="1"><p>-</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50 a 100</p><p></p></td>      <td rowspan="1" colspan="1"><p>-</p><p></p></td>      <td rowspan="1" colspan="1"><p>9</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100 a 200</p><p></p></td>      <td rowspan="1" colspan="1"><p>9</p><p></p></td>      <td rowspan="1" colspan="1"><p>-</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>200 a 300</p><p></p></td>      <td rowspan="1" colspan="1"><p>-</p><p></p></td>      <td rowspan="1" colspan="1"><p>18</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>300 a 500</p><p></p></td>      <td rowspan="1" colspan="1"><p>6</p><p></p></td>      <td rowspan="1" colspan="1"><p>-</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>500 a 1000</p><p></p></td>      <td rowspan="1" colspan="1"><p>-</p><p></p></td>      <td rowspan="1" colspan="1"><p>30</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1000 a 10000</p><p></p></td>      <td rowspan="1" colspan="1"><p>3</p><p></p></td>      <td rowspan="1" colspan="1"><p>-</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10000 a 15000</p><p></p></td>      <td rowspan="1" colspan="1"><p>-</p><p></p></td>      <td rowspan="1" colspan="1"><p>300</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15000 a 25000</p><p></p></td>      <td rowspan="1" colspan="1"><p>2</p><p></p></td>      <td rowspan="1" colspan="1"><p>-</p><p></p></td>     </tr>    </tbody>   </table>
+| Conteúdo Nominal Qn (g ou ml) | Percentual de Qn | g ou ml |
+| --- | --- | --- |
+| 5 a 50 | 18 | - |
+| 50 a 100 | - | 9 |
+| 100 a 200 | 9 | - |
+| 200 a 300 | - | 18 |
+| 300 a 500 | 6 | - |
+| 500 a 1000 | - | 30 |
+| 1000 a 10000 | 3 | - |
+| 10000 a 15000 | - | 300 |
+| 15000 a 25000 | 2 | - |
 
 **Art. 2º** A infringência a quaisquer dispositivos desta portaria, sujeitará os infratores às penalidades previstas no artigo 8º da Lei nº 9.933, de 20 de dezembro de 1999 e alterações da Lei nº 12.545, de 14 de dezembro de 2011.
 

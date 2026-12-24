@@ -29,7 +29,16 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda do Estado da Bahi
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>BAHIA</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>BA</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>01.125.282/0001-16</p> </td> <td> <p>043860432</p> </td> <td> <p>PETROBAHIA S/A</p> </td> <td> <p>02.10.23</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>BA</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>01.125.282/0003-88</p> </td> <td> <p>062336904</p> </td> <td> <p>PETROBAHIA S/A</p> </td> <td> <p>02.10.23</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>BA</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>01.125.282/0004-69</p> </td> <td> <p>044905116</p> </td> <td> <p>PETROBAHIA S/A</p> </td> <td> <p>02.10.23</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>BA</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>   01.125.282/0007-01</p> </td> <td> <p>075567103</p> </td> <td> <p>PETROBAHIA S/A</p> </td> <td> <p>02.10.23</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>BA</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>01.125.282/0006-20</p> </td> <td> <p>064225365</p> </td> <td> <p>PETROBAHIA S/A</p> </td> <td> <p>02.10.23</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>BA</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>01.125.282/0011-98</p> </td> <td> <p>086727398</p> </td> <td> <p>PETROBAHIA S/A</p> </td> <td> <p>02.10.23</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>17</td><td>BA</td><td>EAC</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>01.125.282/0001-16</td><td>043860432</td><td>PETROBAHIA S/A</td><td>02.10.23</td></tr>
+<tr><td>18</td><td>BA</td><td>EAC</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>01.125.282/0003-88</td><td>062336904</td><td>PETROBAHIA S/A</td><td>02.10.23</td></tr>
+<tr><td>19</td><td>BA</td><td>EAC</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>01.125.282/0004-69</td><td>044905116</td><td>PETROBAHIA S/A</td><td>02.10.23</td></tr>
+<tr><td>20</td><td>BA</td><td>EAC</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>01.125.282/0007-01</td><td>075567103</td><td>PETROBAHIA S/A</td><td>02.10.23</td></tr>
+<tr><td>21</td><td>BA</td><td>EAC</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>01.125.282/0006-20</td><td>064225365</td><td>PETROBAHIA S/A</td><td>02.10.23</td></tr>
+<tr><td>22</td><td>BA</td><td>EAC</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>01.125.282/0011-98</td><td>086727398</td><td>PETROBAHIA S/A</td><td>02.10.23</td></tr>
+</table>
 
 ”.
 

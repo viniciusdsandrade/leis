@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30060/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30060/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30060"
-sha256_texto: "119e5cb6ff6803d94d3ac0968cabc7b9b234414179dfef49d56fe22b98a97ae3"
+sha256_texto: "50fd76c557946f198f1170294d5f64ec8c37f08468c266bc2133c22a15b46175"
 baixado_em: "2026-10-21"
 ---
 # Portaria Sutri nº 1092, de 14 de maio de 2010
@@ -37,6 +37,9 @@ Relação de processos a serem transferidos da DRJ São Paulo I (SP) para a DRJ 
 
 15983.001049/2009-87 19515.004990/2009-20 19515.005788/2009-15 19515.005420/2009-57 16643.000053/2009-41 19515.006048/2009-04 19515.005980/2009-10 19515.005831/2009-42
 
-<table>      <tbody><tr>     <td>     <p>15983.001049/2009-87     </p>     </td>     <td>     <p>19515.004990/2009-20     </p>     </td>     <td>       <p>19515.005788/2009-15     </p>     </td>     </tr>    <tr>     <td>     <p>19515.005420/2009-57     </p>     </td>     <td>       <p>16643.000053/2009-41     </p>     </td>     <td>     <p>19515.006048/2009-04     </p>     </td>     </tr>    <tr>     <td>       <p>19515.005980/2009-10     </p>     </td>     <td>     <p>19515.005831/2009-42     </p>     </td>     <td>     <p> </p>     </td>       </tr>   </tbody></table>
+| 15983.001049/2009-87 | 19515.004990/2009-20 | 19515.005788/2009-15 |
+| --- | --- | --- |
+| 19515.005420/2009-57 | 16643.000053/2009-41 | 19515.006048/2009-04 |
+| 19515.005980/2009-10 | 19515.005831/2009-42 |  |
 
 14:34 15/12/2011

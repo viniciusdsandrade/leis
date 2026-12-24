@@ -95,19 +95,68 @@ ROMEU DONIZETE RUFINO
 
 ## ANEXO I — Tabela 1 - Data de Referência Contratual
 
-<table><tr></tr><tr><td><p>Cooperativa</p></td><td><p>Principal Supridora</p></td><td><p>Data de Reajuste da Supridora</p></td><td><p>Data de Referência da Cooperativa</p></td></tr><tr><td><p>CERCI</p></td><td><p>ENEL RIO</p></td><td><p>15/mar</p></td><td><p>29/abr</p></td></tr><tr><td><p>CERAL ARARUAMA</p></td><td><p>ENEL RIO</p></td><td><p>15/mar</p></td><td><p>29/abr</p></td></tr><tr><td><p>CEMIRIM</p></td><td><p>CPFL PAULISTA</p></td><td><p>08/abr</p></td><td><p>29/mai</p></td></tr><tr><td><p>CERFOX</p></td><td><p>RGE</p></td><td><p>19/jun</p></td><td><p>30/jul</p></td></tr><tr><td><p>CERTHIL</p></td><td><p>RGE</p></td><td><p>19/jun</p></td><td><p>30/jul</p></td></tr><tr><td><p>ELETRORURAL</p></td><td><p>COPEL</p></td><td><p>22/jun</p></td><td><p>30/jul</p></td></tr><tr><td><p>CERVAM</p></td><td><p>ELEKTRO</p></td><td><p>27/ago</p></td><td><p>30/set</p></td></tr><tr><td><p>CEGERO</p></td><td><p>CELESC</p></td><td><p>22/ago</p></td><td><p>30/set</p></td></tr><tr><td><p>CERSAD</p></td><td><p>CELESC</p></td><td><p>22/ago</p></td><td><p>30/set</p></td></tr><tr><td><p>CODESAM</p></td><td><p>CELESC</p></td><td><p>22/ago</p></td><td><p>30/set</p></td></tr><tr><td><p>COOPERZEM</p></td><td><p>CELESC</p></td><td><p>22/ago</p></td><td><p>30/set</p></td></tr><tr><td><p>COOPERSUL</p></td><td><p>CEEE</p></td><td><p>22/nov</p></td><td><p>22/dez</p></td></tr><tr><td><p>COOPERNORTE</p></td><td><p>CEEE</p></td><td><p>22/nov</p></td><td><p>22/dez</p></td></tr></table>
+| Cooperativa | Principal Supridora | Data de Reajuste da Supridora | Data de Referência da Cooperativa |
+| --- | --- | --- | --- |
+| CERCI | ENEL RIO | 15/mar | 29/abr |
+| CERAL ARARUAMA | ENEL RIO | 15/mar | 29/abr |
+| CEMIRIM | CPFL PAULISTA | 08/abr | 29/mai |
+| CERFOX | RGE | 19/jun | 30/jul |
+| CERTHIL | RGE | 19/jun | 30/jul |
+| ELETRORURAL | COPEL | 22/jun | 30/jul |
+| CERVAM | ELEKTRO | 27/ago | 30/set |
+| CEGERO | CELESC | 22/ago | 30/set |
+| CERSAD | CELESC | 22/ago | 30/set |
+| CODESAM | CELESC | 22/ago | 30/set |
+| COOPERZEM | CELESC | 22/ago | 30/set |
+| COOPERSUL | CEEE | 22/nov | 22/dez |
+| COOPERNORTE | CEEE | 22/nov | 22/dez |
 
 Tabela 2 - Data de Referência do Laudo de Ativos
 
-<table><tr></tr><tr><td><p>Cooperativa</p></td><td><p>Principal Supridora</p></td><td><p>Data de Referência para Parcela B</p></td><td><p>Data de Referência para Subvenção</p></td></tr><tr><td><p>CERCI</p></td><td><p>ENEL RIO</p></td><td><p>31/10/2017</p></td><td><p>31/10/2017</p></td></tr><tr><td><p>CERAL ARARUAMA</p></td><td><p>ENEL RIO</p></td><td><p>31/10/2017</p></td><td><p>31/10/2017</p></td></tr><tr><td><p>CEMIRIM</p></td><td><p>CPFL PAULISTA</p></td><td><p>30/11/2017</p></td><td><p>30/11/2017</p></td></tr><tr><td><p>CERFOX</p></td><td><p>RGE</p></td><td><p>31/01/2018</p></td><td><p>31/01/2018</p></td></tr><tr><td><p>CERTHIL</p></td><td><p>RGE</p></td><td><p>31/01/2018</p></td><td><p>31/01/2018</p></td></tr><tr><td><p>ELETRORURAL</p></td><td><p>COPEL</p></td><td><p>31/01/2018</p></td><td><p>31/12/2015</p></td></tr><tr><td><p>CERVAM</p></td><td><p>ELEKTRO</p></td><td><p>30/03/2018</p></td><td><p>28/02/2015</p></td></tr><tr><td><p>CEGERO</p></td><td><p>CELESC</p></td><td><p>31/03/2018</p></td><td><p>28/02/2016</p></td></tr><tr><td><p>CERSAD</p></td><td><p>CELESC</p></td><td><p>31/03/2018</p></td><td><p>28/02/2016</p></td></tr><tr><td><p>CODESAM</p></td><td><p>CELESC</p></td><td><p>31/03/2018</p></td><td><p>28/02/2016</p></td></tr><tr><td><p>COOPERZEM</p></td><td><p>CELESC</p></td><td><p>31/03/2018</p></td><td><p>28/02/2016</p></td></tr><tr><td><p>COOPERSUL</p></td><td><p>CEEE</p></td><td><p>30/06/2018</p></td><td><p>31/05/2016</p></td></tr><tr><td><p>COOPERNORTE</p></td><td><p>CEEE</p></td><td><p>30/06/2018</p></td><td><p>31/05/2016</p></td></tr></table>
+| Cooperativa | Principal Supridora | Data de Referência para Parcela B | Data de Referência para Subvenção |
+| --- | --- | --- | --- |
+| CERCI | ENEL RIO | 31/10/2017 | 31/10/2017 |
+| CERAL ARARUAMA | ENEL RIO | 31/10/2017 | 31/10/2017 |
+| CEMIRIM | CPFL PAULISTA | 30/11/2017 | 30/11/2017 |
+| CERFOX | RGE | 31/01/2018 | 31/01/2018 |
+| CERTHIL | RGE | 31/01/2018 | 31/01/2018 |
+| ELETRORURAL | COPEL | 31/01/2018 | 31/12/2015 |
+| CERVAM | ELEKTRO | 30/03/2018 | 28/02/2015 |
+| CEGERO | CELESC | 31/03/2018 | 28/02/2016 |
+| CERSAD | CELESC | 31/03/2018 | 28/02/2016 |
+| CODESAM | CELESC | 31/03/2018 | 28/02/2016 |
+| COOPERZEM | CELESC | 31/03/2018 | 28/02/2016 |
+| COOPERSUL | CEEE | 30/06/2018 | 31/05/2016 |
+| COOPERNORTE | CEEE | 30/06/2018 | 31/05/2016 |
 
 Tabela 3 - Densidade de Carga e Subvenção
 
-<table><tr></tr><tr><td><p>Cooperativa</p></td><td><p>Principal Supridora</p></td><td><p>Densidade da Cooperativa</p></td><td><p>Densidade da Principal Supridora</p></td></tr><tr><td><p>CERCI</p></td><td><p>ENEL RIO</p></td><td><p>29,23</p></td><td><p>183,67</p></td></tr><tr><td><p>CERAL ARARUANA</p></td><td><p>ENEL RIO</p></td><td><p>30,78</p></td><td><p>183,67</p></td></tr><tr><td><p>CEMIRIM</p></td><td><p>CPFL PAULISTA</p></td><td><p>109,7</p></td><td><p>243,76</p></td></tr><tr><td><p>CERFOX</p></td><td><p>RGE</p></td><td><p>13,9</p></td><td><p>108,15</p></td></tr><tr><td><p>CERTHIL</p></td><td><p>RGE</p></td><td><p>17,5</p></td><td><p>108,15</p></td></tr><tr><td><p>ELETRORURAL</p></td><td><p>COPEL</p></td><td><p>138,0</p></td><td><p>114,85</p></td></tr><tr><td><p>CERVAM</p></td><td><p>ELEKTRO</p></td><td><p>52,8</p></td><td><p>148,52</p></td></tr><tr><td><p>CEGERO</p></td><td><p>CELESC</p></td><td><p>218,3</p></td><td><p>138,92</p></td></tr><tr><td><p>CERSAD</p></td><td><p>CELESC</p></td><td><p>58,77</p></td><td><p>138,92</p></td></tr><tr><td><p>CODESAM</p></td><td><p>CELESC</p></td><td><p>259,9</p></td><td><p>138,92</p></td></tr><tr><td><p>COOPERZEM</p></td><td><p>CELESC</p></td><td><p>33,23</p></td><td><p>138,92</p></td></tr><tr><td><p>COOPERSUL</p></td><td><p>CEEE</p></td><td><p>9,41</p></td><td><p>141,81</p></td></tr><tr><td><p>COOPERNORTE</p></td><td><p>CEEE</p></td><td><p>23,23</p></td><td><p>141,81</p></td></tr></table>
+| Cooperativa | Principal Supridora | Densidade da Cooperativa | Densidade da Principal Supridora |
+| --- | --- | --- | --- |
+| CERCI | ENEL RIO | 29,23 | 183,67 |
+| CERAL ARARUANA | ENEL RIO | 30,78 | 183,67 |
+| CEMIRIM | CPFL PAULISTA | 109,7 | 243,76 |
+| CERFOX | RGE | 13,9 | 108,15 |
+| CERTHIL | RGE | 17,5 | 108,15 |
+| ELETRORURAL | COPEL | 138,0 | 114,85 |
+| CERVAM | ELEKTRO | 52,8 | 148,52 |
+| CEGERO | CELESC | 218,3 | 138,92 |
+| CERSAD | CELESC | 58,77 | 138,92 |
+| CODESAM | CELESC | 259,9 | 138,92 |
+| COOPERZEM | CELESC | 33,23 | 138,92 |
+| COOPERSUL | CEEE | 9,41 | 141,81 |
+| COOPERNORTE | CEEE | 23,23 | 141,81 |
 
 Tabela 4: Etapas do Processo de Regularização
 
-<table><tr></tr><tr><td><p>Evento</p></td><td><p>Número de dias antes da Data de Referência Contratual (DRC)</p></td><td><p>Áreas Envolvidas</p></td></tr><tr><td><p>1. Encaminhamento do laudo de ativos pela cooperativa.</p></td><td><p>90</p></td><td><p>SGT/SFF</p></td></tr><tr><td><p>2. Divulgação do valor de Parcela B teto pela ANEEL</p></td><td><p>60</p></td><td><p>SGT</p></td></tr><tr><td><p>3. Aprovação de Resolução Autorizativa (REA) referente ao enquadramento da cooperativa como permissionária, contendo área de permissão e valor de Parcela B teto.</p></td><td><p>Entre 60 e 20</p></td><td><p>SCT</p></td></tr><tr><td><p>4. Data limite para assinatura do Contrato de Permissão</p></td><td><p>15</p></td><td><p>SCT</p></td></tr><tr><td><p>5. Envio de informações complementares para a definição da tarifa inicial</p></td><td><p>15</p></td><td><p>SGT</p></td></tr><tr><td><p>6. Data de Referência Contratual (Início da aplicação das tarifas iniciais)</p></td><td><p>0</p></td><td><p>SGT</p></td></tr></table>
+| Evento | Número de dias antes da Data de Referência Contratual (DRC) | Áreas Envolvidas |
+| --- | --- | --- |
+| 1. Encaminhamento do laudo de ativos pela cooperativa. | 90 | SGT/SFF |
+| 2. Divulgação do valor de Parcela B teto pela ANEEL | 60 | SGT |
+| 3. Aprovação de Resolução Autorizativa (REA) referente ao enquadramento da cooperativa como permissionária, contendo área de permissão e valor de Parcela B teto. | Entre 60 e 20 | SCT |
+| 4. Data limite para assinatura do Contrato de Permissão | 15 | SCT |
+| 5. Envio de informações complementares para a definição da tarifa inicial | 15 | SGT |
+| 6. Data de Referência Contratual (Início da aplicação das tarifas iniciais) | 0 | SGT |
 
 ## ANEXO II — Alterações do Submódulo 8.1 do PRORET
 
@@ -139,4 +188,10 @@ CU: Insumos (Cobre - LME).
 
 Banco de Preços Referenciais - Valores por Módulos (ANEXO II)
 
-<table><tr></tr><tr><td><p>TFC01</p></td><td><p>TRANSFORMADOR DE FORÇA TRIFÁSICO - 34,5/13,8kV</p></td><td><p>MVA</p></td><td><p>y = -86,83*MVA2+</p><p>40.509,16*MVA - 24.077,25</p></td></tr><tr><td><p>TFC02</p></td><td><p>TRANSFORMADOR DE FORÇA TRIFÁSICO - 69/34,5kV</p></td><td><p>MVA</p></td><td><p>y = -126,54*MVA2+</p><p>59.027,63*MVA - 35.084,00</p></td></tr><tr><td><p>TFC03</p></td><td><p>TRANSFORMADOR DE FORÇA TRIFÁSICO - 69/13,8kV</p></td><td><p>MVA</p></td><td><p>y = -124,05*MVA2+</p><p>57.870,22*MVA - 34.396,08</p></td></tr><tr><td><p>TFC04</p></td><td><p>TRANSFORMADOR DE FORÇA TRIFÁSICO - 138/69kV</p></td><td><p>MVA</p></td><td><p>y = -40,43*MVA2+</p><p>61.709,28*MVA - 41.721,59</p></td></tr><tr><td><p>TFC05</p></td><td><p>TRANSFORMADOR DE FORÇA TRIFÁSICO - 138/34,5kV</p></td><td><p>MVA</p></td><td><p>y = -39,63*MVA2+</p><p>60.475,09*MVA - 40.887,16</p></td></tr><tr><td><p>TFC06</p></td><td><p>TRANSFORMADOR DE FORÇA TRIFÁSICO - 138/13,8kV</p></td><td><p>MVA</p></td><td><p>y = -38,82*MVA2+</p><p>59.240,90*MVA - 40.052,73</p></td></tr></table>
+| TFC01 | TRANSFORMADOR DE FORÇA TRIFÁSICO - 34,5/13,8kV | MVA | y = -86,83\*MVA2+<br>40.509,16\*MVA - 24.077,25 |
+| --- | --- | --- | --- |
+| TFC02 | TRANSFORMADOR DE FORÇA TRIFÁSICO - 69/34,5kV | MVA | y = -126,54\*MVA2+<br>59.027,63\*MVA - 35.084,00 |
+| TFC03 | TRANSFORMADOR DE FORÇA TRIFÁSICO - 69/13,8kV | MVA | y = -124,05\*MVA2+<br>57.870,22\*MVA - 34.396,08 |
+| TFC04 | TRANSFORMADOR DE FORÇA TRIFÁSICO - 138/69kV | MVA | y = -40,43\*MVA2+<br>61.709,28\*MVA - 41.721,59 |
+| TFC05 | TRANSFORMADOR DE FORÇA TRIFÁSICO - 138/34,5kV | MVA | y = -39,63\*MVA2+<br>60.475,09\*MVA - 40.887,16 |
+| TFC06 | TRANSFORMADOR DE FORÇA TRIFÁSICO - 138/13,8kV | MVA | y = -38,82\*MVA2+<br>59.240,90\*MVA - 40.052,73 |

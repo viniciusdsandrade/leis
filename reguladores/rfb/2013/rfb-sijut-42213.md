@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42213/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42213/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42213"
-sha256_texto: "305e512de5de446275b6a9be96ff170adc12ce6c4c8c614fda4dc1c358f155f7"
+sha256_texto: "7c8ec0f3f13377e0c978151ec4ea0a377ce437ee1e8dad0f5f14313ad55fba81"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 79, de 20 de maio de 2013
@@ -25,6 +25,8 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1 Autorizar o fornecimento de 618(seiscentos e dezoito) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Quantidade de Unidades</p>    </td>   </tr>   <tr>    <td>    <p>THE GLENLIVET FRENCH OAK CAN 15 YO</p>    </td>    <td>    <p>Caixas de    6 garrafas de 1 litro, 40 GL, idade 15 anos</p>    </td>    <td>    <p>618</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| THE GLENLIVET FRENCH OAK CAN 15 YO | Caixas de 6 garrafas de 1 litro, 40 GL, idade 15 anos | 618 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

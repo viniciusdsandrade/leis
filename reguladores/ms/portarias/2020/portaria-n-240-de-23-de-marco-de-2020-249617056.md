@@ -37,4 +37,20 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Valor</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>Gestão estadual</p></td><td><p>Estadual</p></td><td><p>R$ 8.798.060,30</p></td></tr><tr><td><p>PR</p></td><td><p>410430</p></td><td><p>Campo Mourão</p></td><td><p>Municipal</p></td><td><p>R$ 112.829,04</p></td></tr><tr><td><p>PR</p></td><td><p>410550</p></td><td><p>Cianorte</p></td><td><p>Municipal</p></td><td><p>R$ 98.271,49</p></td></tr><tr><td><p>PR</p></td><td><p>410590</p></td><td><p>Colorado</p></td><td><p>Municipal</p></td><td><p>R$ 28.560,82</p></td></tr><tr><td><p>PR</p></td><td><p>410650</p></td><td><p>Coronel Vivida</p></td><td><p>Municipal</p></td><td><p>R$ 24.661,84</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>Curitiba</p></td><td><p>Municipal</p></td><td><p>R$ 2.299.311,43</p></td></tr><tr><td><p>PR</p></td><td><p>410830</p></td><td><p>Foz do Iguaçu</p></td><td><p>Municipal</p></td><td><p>R$ 307.508,17</p></td></tr><tr><td><p>PR</p></td><td><p>410840</p></td><td><p>Francisco Beltrão</p></td><td><p>Municipal</p></td><td><p>R$ 108.349,61</p></td></tr><tr><td><p>PR</p></td><td><p>411370</p></td><td><p>Londrina</p></td><td><p>Municipal</p></td><td><p>R$ 677.662,93</p></td></tr><tr><td><p>PR</p></td><td><p>411520</p></td><td><p>Maringá</p></td><td><p>Municipal</p></td><td><p>R$ 503.925,07</p></td></tr><tr><td><p>PR</p></td><td><p>411850</p></td><td><p>Pato Branco</p></td><td><p>Municipal</p></td><td><p>R$ 98.581,93</p></td></tr><tr><td><p>PR</p></td><td><p>412550</p></td><td><p>São José dos Pinhais</p></td><td><p>Municipal</p></td><td><p>R$ 384.593,37</p></td></tr><tr><td><p>PR</p></td><td><p>412800</p></td><td><p>Ubiratã</p></td><td><p>Municipal</p></td><td><p>R$ 24.993,69</p></td></tr><tr><td><p>PR</p></td><td><p>412810</p></td><td><p>Umuarama</p></td><td><p>Municipal</p></td><td><p>R$ 132.690,30</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 13.600.000,00</p></td></tr></table>
+| UF | IBGE | Município | Gestão | Valor |
+| --- | --- | --- | --- | --- |
+| PR | 410000 | Gestão estadual | Estadual | R$ 8.798.060,30 |
+| PR | 410430 | Campo Mourão | Municipal | R$ 112.829,04 |
+| PR | 410550 | Cianorte | Municipal | R$ 98.271,49 |
+| PR | 410590 | Colorado | Municipal | R$ 28.560,82 |
+| PR | 410650 | Coronel Vivida | Municipal | R$ 24.661,84 |
+| PR | 410690 | Curitiba | Municipal | R$ 2.299.311,43 |
+| PR | 410830 | Foz do Iguaçu | Municipal | R$ 307.508,17 |
+| PR | 410840 | Francisco Beltrão | Municipal | R$ 108.349,61 |
+| PR | 411370 | Londrina | Municipal | R$ 677.662,93 |
+| PR | 411520 | Maringá | Municipal | R$ 503.925,07 |
+| PR | 411850 | Pato Branco | Municipal | R$ 98.581,93 |
+| PR | 412550 | São José dos Pinhais | Municipal | R$ 384.593,37 |
+| PR | 412800 | Ubiratã | Municipal | R$ 24.993,69 |
+| PR | 412810 | Umuarama | Municipal | R$ 132.690,30 |
+| Total | R$ 13.600.000,00 |  |  |  |

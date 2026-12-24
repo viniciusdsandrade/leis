@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51572/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51572/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51572"
-sha256_texto: "33bfba3a8a337c12d6cb6d7ac6a2a43b3552307137adcc9cd583a0bd66acdc35"
+sha256_texto: "5f18c9fb8547aec8cf182c9392821c5c83d87236969c43f2acfd9ccc2de149d5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 56, de 8 de abril de 2014
@@ -31,7 +31,12 @@ CNPJ: 13.286.823/0001-77
 
 RUA GABRIEL D'ANUNCIO STRAPASSON, Nº 19, COLOMBO PR.
 
-<table>   <tr>    <td>    <p>Produto (em garrafas de vidro)</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE</p>    </td>   </tr>   <tr>    <td>    <p>VINHO TINTO DE MESA SECO</p>    </td>    <td>    <p>VINHOS CAVALLI</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>VINHO TINTO DE MESA SUAVE</p>    </td>    <td>    <p>VINHOS CAVALLI</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>VINHO BRANCO DE MESA SECO</p>    </td>    <td>    <p>VINHOS CAVALLI</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>VINHO BRANCO DE MESA SUAVE</p>    </td>    <td>    <p>VINHOS CAVALLI</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>  </table>
+| Produto (em garrafas de vidro) | MARCA COMERCIAL | CAPACIDADE |
+| --- | --- | --- |
+| VINHO TINTO DE MESA SECO | VINHOS CAVALLI | 750 ml |
+| VINHO TINTO DE MESA SUAVE | VINHOS CAVALLI | 750 ml |
+| VINHO BRANCO DE MESA SECO | VINHOS CAVALLI | 750 ml |
+| VINHO BRANCO DE MESA SUAVE | VINHOS CAVALLI | 750 ml |
 
 **Art. 2º** O estabelecimento inscrito fica obrigado ao cumprimento das normas previstas na Instrução Normativa RFB n° 1.432 de 2013 e demais atos normativos que regem a matéria, sob pena de cancelamento do registro nos termos do artigo 8º da referida Instrução Normativa.
 

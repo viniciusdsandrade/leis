@@ -29,7 +29,14 @@ CONSIDERANDO a deliberação da Assembleia de Delegados Regionais, em reunião r
 
 **Art. 1º** - Aprovar a Previsão Orçamentária do Conselho Federal de Psicologia, para o ano de 2022 em REAIS (R$), como segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>50.092.391,05</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>49.011.591,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>161.200,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.242.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Total</p></td>      <td rowspan="1" colspan="1"><p>50.253.591,05</p></td>      <td rowspan="1" colspan="1"><p>Despesa Total</p></td>      <td rowspan="1" colspan="1"><p>50.253.591,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Crédito Adicional por Fonte (Superávit Financeiro)</p></td>      <td rowspan="1" colspan="1"><p>21.691.344,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>Orçamento Bruto</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>71.944.935,71</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Receita Corrente</td><td>50.092.391,05</td><td>Despesa Corrente</td><td>49.011.591,05</td></tr>
+<tr><td>Receita de Capital</td><td>161.200,00</td><td>Despesa de Capital</td><td>1.242.000,00</td></tr>
+<tr><td>Receita Total</td><td>50.253.591,05</td><td>Despesa Total</td><td>50.253.591,05</td></tr>
+<tr><td colspan="3">Crédito Adicional por Fonte (Superávit Financeiro)</td><td>21.691.344,66</td></tr>
+<tr><td colspan="3"><strong>Orçamento Bruto</strong></td><td><strong>71.944.935,71</strong></td></tr>
+</table>
 
 **Art. 2º** Esta Resolução tem efeitos a partir de 1º de janeiro de 2022.
 

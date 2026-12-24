@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66304/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66304/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66304"
-sha256_texto: "fff682eb990603f6c6505804fef31815cd407dd041318f04d9157bd638b976a4"
+sha256_texto: "a5010404d84a91f30621d97963f030ca564b320fb2e8836ea6d1b69d1236c408"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 8, de 13 de julho de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 **Art. 1º** Conceder Registro de Ajudante de Despachante Aduaneiro, em razão da solicitação da interessado:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>Nome</p>  			</td>  			<td>  				<p>e-Processo</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>097.031.039-01</p>  			</td>  			<td>  				<p>LUIZ  				ANTÔNIO MARTINS DUARTE</p>  			</td>  			<td>  				<p>10916.720011/2015-35</p>  			</td>  		</tr>  	</table>
+| CPF | Nome | e-Processo |
+| --- | --- | --- |
+| 097.031.039-01 | LUIZ ANTÔNIO MARTINS DUARTE | 10916.720011/2015-35 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

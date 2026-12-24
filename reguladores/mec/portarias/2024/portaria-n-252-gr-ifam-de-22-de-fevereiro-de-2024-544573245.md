@@ -21,11 +21,18 @@ A REITORA SUBSTITUTA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 **Art. 1º** ALTERAR, na estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Manaus Distrito Industrial, a Função Gratificada da Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Cursos, Programas, Projetos e Relações Comunitárias</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | DE | PARA |
+| --- | --- | --- |
+| Coordenação de Cursos, Programas, Projetos e Relações Comunitárias | FG-01 | FG-02 |
 
 **Art. 2º** ALTERAR, na estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Manaus Distrito Industrial, a nomenclatura e Função Gratificada da Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Coordenação do Centro de Documentação e Informação.</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARA</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão do Centro de Documentação e Informação</p></td>      <td rowspan="1" colspan="1"><p>SEM FUNÇÃO</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">NOMENCLATURA</td><td>FUNÇÃO</td></tr>
+<tr><td>DE</td><td>Coordenação do Centro de Documentação e Informação.</td><td>FG-02</td></tr>
+<tr><td>PARA</td><td>Núcleo de Gestão do Centro de Documentação e Informação</td><td>SEM FUNÇÃO</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor a partir da data de sua publicação.
 

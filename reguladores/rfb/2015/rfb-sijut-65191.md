@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65191/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65191/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65191"
-sha256_texto: "2043bdf1b4399cade1083d39eb51df46b7d13bead4a8f947503d7cf514ba877e"
+sha256_texto: "1fb16fbd1eb8111c1788bf8f0f97560e0ea6b9ec3561c008ab81bf4ee390455c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 105, de 15 de junho de 2015
@@ -25,6 +25,12 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 Autorizar o fornecimento de 528.882 (quinhentos e vinte e oito mil, oitocentos e oitenta e dois) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JW  			RED LABEL</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>133.152</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHITE  			HORSE</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>195.672</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GRAND  			OLD PARR</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>165.564</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JW  			WALKER GOLD RESERVE</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 750 ml, 40 GL, idade acima de 12 anos</p>  		</td>  		<td>  			<p>15.678</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LOGAN</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 700 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>18.816</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| JW RED LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 133.152 |
+| WHITE HORSE | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 195.672 |
+| GRAND OLD PARR | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 165.564 |
+| JW WALKER GOLD RESERVE | Caixas de 6 garrafas de 750 ml, 40 GL, idade acima de 12 anos | 15.678 |
+| LOGAN | Caixas de 12 garrafas de 700 ml, 40 GL, idade até 8 anos | 18.816 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

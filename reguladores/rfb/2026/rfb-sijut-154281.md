@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154281
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154281/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154281"
-sha256_texto: "2d2369bfb16175b139a1983b254cff10e447d437276e6bc3e83abf05d19c29b2"
+sha256_texto: "eeb6e29deb2e93b532eaeded91ebd9d3a08656ab3658e85824ddef541cb2f332"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/REC nº 24, de 22 de outubro de 2026
@@ -27,6 +27,9 @@ Autorizar o fornecimento de 82.500 (Oitenta e dois mil e quinhentos) selos de co
 
 Tabela
 
-<table>   <tr>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Características    do Produto</p>    </td>    <td>    <p>Quantidade    de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>JACK    DANIEL'S</p>    </td>    <td>    <p>Uísque    americano, em caixas de 12 garrafas de 1000 ML 40% GL até 8 anos.</p>    </td>    <td>    <p>75.900</p>    </td>   </tr>   <tr>    <td>    <p>JACK    DANIEL'S</p>    </td>    <td>    <p>Uísque    americano, em caixas de 6 garrafas de 750 ML 43,20% GL até 8 anos.</p>    </td>    <td>    <p>6.600</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| JACK DANIEL'S | Uísque americano, em caixas de 12 garrafas de 1000 ML 40% GL até 8 anos. | 75.900 |
+| JACK DANIEL'S | Uísque americano, em caixas de 6 garrafas de 750 ML 43,20% GL até 8 anos. | 6.600 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

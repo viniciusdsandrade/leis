@@ -37,13 +37,23 @@ CÓRNEA: 24.07
 
 MARANHÃO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 19 MA 02</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - membro: Isa Maria Bastos Mendes Silva Jordão, oftalmologista, CRM 9879 - MA.</p></td></tr></table>
+Nº do SNT: 1 11 19 MA 02
+
+IV - membro: Isa Maria Bastos Mendes Silva Jordão, oftalmologista, CRM 9879 - MA.
 
 **Art. 2º** Ficam incluídos na equipe de transplante de intestino delgado e multivisceral, habilitada no art. 2° da Portaria nº 245/SAES/MS, de 18 de fevereiro de 2019, publicada no Diário Oficial da União nº 38, de 22 de fevereiro de 2019, Seção 1, página 52, os membros a seguir:
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 72 14 SP 05</p></td></tr><tr><td rowspan="1" colspan="1"><p>XVIII - membro: Amanda Pinter Carvalheiro da Silva Boteon, cirurgiã do aparelho digestivo, CRM 144598 - SP;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XIX - membro: Marcelo Bruno de Rezende, cirurgião do aparelho digestivo, CRM 81302 - SP;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XX - membro: Patricia Holanda Almeida, gastroenterologista, CRM 159821 - SP;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XXI - membro: Yuri Longatto Boteon, cirurgião do aparelho digestivo, CRM 144829 - SP.</p></td></tr></table>
+Nº do SNT: 1 72 14 SP 05
+
+XVIII - membro: Amanda Pinter Carvalheiro da Silva Boteon, cirurgiã do aparelho digestivo, CRM 144598 - SP;
+
+XIX - membro: Marcelo Bruno de Rezende, cirurgião do aparelho digestivo, CRM 81302 - SP;
+
+XX - membro: Patricia Holanda Almeida, gastroenterologista, CRM 159821 - SP;
+
+XXI - membro: Yuri Longatto Boteon, cirurgião do aparelho digestivo, CRM 144829 - SP.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada no art. 8° da Portaria nº 563/SAES/MS, de 9 de maio de 2018, publicada no Diário Oficial da União nº 92, de 15 de maio de 2018, Seção 1, página 44, os membros a seguir:
 
@@ -51,7 +61,15 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 16 SP 27</p></td></tr><tr><td rowspan="1" colspan="1"><p>XVIII - membro: Amanda Pinter Carvalheiro da Silva Boteon, cirurgiã do aparelho digestivo, CRM 144598 - SP;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XIX - membro: Marcelo Bruno de Rezende, cirurgião do aparelho digestivo, CRM 81302 - SP;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XX - membro: Patricia Holanda Almeida, gastroenterologista, CRM 159821 - SP;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XXI - membro: Yuri Longatto Boteon, cirurgião do aparelho digestivo, CRM 144829 - SP.</p></td></tr></table>
+Nº do SNT: 1 02 16 SP 27
+
+XVIII - membro: Amanda Pinter Carvalheiro da Silva Boteon, cirurgiã do aparelho digestivo, CRM 144598 - SP;
+
+XIX - membro: Marcelo Bruno de Rezende, cirurgião do aparelho digestivo, CRM 81302 - SP;
+
+XX - membro: Patricia Holanda Almeida, gastroenterologista, CRM 159821 - SP;
+
+XXI - membro: Yuri Longatto Boteon, cirurgião do aparelho digestivo, CRM 144829 - SP.
 
 **Art. 4°** Fica incluído na equipe de transplante habilitada no art. 2º da Portaria nº 515 SAES/MS, de 22 de junho de 2020, publicada no Diário Oficial da União nº 125, de 02 de julho de 2020, Seção 1, página 46, o membro a seguir:
 
@@ -59,7 +77,9 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 20 PR 01</p></td></tr><tr><td rowspan="1" colspan="1"><p>VIII - membro: Gabriel Augusto Sardeto, cirurgião geral e cirurgião do aparelho digestivo, CRM 31700 - PR.</p></td></tr></table>
+Nº do SNT: 1 02 20 PR 01
+
+VIII - membro: Gabriel Augusto Sardeto, cirurgião geral e cirurgião do aparelho digestivo, CRM 31700 - PR.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada no art. 10 da Portaria nº 1.675 SAS/MS, de 27 de outubro de 2017, publicada no Diário Oficial da União nº 210, de 01 de novembro de 2017, Seção 1, página 59, o membro a seguir:
 
@@ -67,7 +87,9 @@ CORAÇÃO: 24.11
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 05 DF 08</p></td></tr><tr><td rowspan="1" colspan="1"><p>XIII - membro: Murilo Teixeira Macedo, cirurgião cardiovascular, CRM 22064 - DF.</p></td></tr></table>
+Nº do SNT: 1 03 05 DF 08
+
+XIII - membro: Murilo Teixeira Macedo, cirurgião cardiovascular, CRM 22064 - DF.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

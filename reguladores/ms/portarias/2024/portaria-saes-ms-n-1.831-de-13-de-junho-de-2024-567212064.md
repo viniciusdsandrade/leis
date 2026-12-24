@@ -41,11 +41,35 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 00 CE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Prontoclínica de Fortaleza LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.939.414/0001-80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2562472</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida João Pessoa, nº 4.408, Bairro: Damas, Fortaleza/CE, CEP: 60.425-812.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 00 CE 02
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 06 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: CCO Centro Cearense de Oftalmologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 02.572.726/0001-24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3051803</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Ildefonso albano, nº 1373, Bairro: Aldeota, Fortaleza/CE, CEP: 60.115-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Prontoclínica de Fortaleza LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 10 CE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Clínica Provison Especialidades Medicas - Clínica Oftalmológica Hyder Carneiro Ltda ME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 07.192.123/0001-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2561239</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Tiburcio Cavalcante, nº 1904, Bairro: Aldeota, Fotaleza/CE, CEP: 60125-100.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 00.939.414/0001-80
+
+III - CNES: 2562472
+
+IV - endereço: Avenida João Pessoa, nº 4.408, Bairro: Damas, Fortaleza/CE, CEP: 60.425-812.
+
+Nº do SNT: 2 11 06 CE 01
+
+I - denominação: CCO Centro Cearense de Oftalmologia
+
+II - CNPJ: 02.572.726/0001-24
+
+III - CNES: 3051803
+
+IV - endereço: Rua Ildefonso albano, nº 1373, Bairro: Aldeota, Fortaleza/CE, CEP: 60.115-000.
+
+Nº do SNT: 2 11 10 CE 02
+
+I - denominação: Clínica Provison Especialidades Medicas - Clínica Oftalmológica Hyder Carneiro Ltda ME
+
+II - CNPJ: 07.192.123/0001-10
+
+III - CNES: 2561239
+
+IV - endereço: Rua Tiburcio Cavalcante, nº 1904, Bairro: Aldeota, Fotaleza/CE, CEP: 60125-100.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de fígado ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +79,15 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 10 RJ 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Quinta Dor - Rede Dor São Luiz SA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 06.047.087/0010-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3034984</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Almirante Baltazar, nº 383, Bairro: São Cristóvão, Rio de Janeiro/RJ, CEP: 20.941-150.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 10 RJ 03
+
+I - denominação: Hospital Quinta Dor - Rede Dor São Luiz SA
+
+II - CNPJ: 06.047.087/0010-20
+
+III - CNES: 3034984
+
+IV - endereço: Rua Almirante Baltazar, nº 383, Bairro: São Cristóvão, Rio de Janeiro/RJ, CEP: 20.941-150.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de rim aos estabelecimentos de saúde a seguir identificados:
 
@@ -65,9 +97,25 @@ TRANSPLANTE RENAL: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 10 RJ 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Quinta Dor - Rede Dor São Luiz SA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 06.047.087/0010-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3034984</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Almirante Baltazar, nº 383, Bairro: São Cristóvão, Rio de Janeiro/RJ, CEP: 20.941-150.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 10 RJ 02
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 18 RJ 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Copa Star - Rede Dor São Luiz S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 06.047.087/0026-97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 9065946</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Figueiredo Magalhães, nº 700, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22.031-012.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Quinta Dor - Rede Dor São Luiz SA
+
+II - CNPJ: 06.047.087/0010-20
+
+III - CNES: 3034984
+
+IV - endereço: Rua Almirante Baltazar, nº 383, Bairro: São Cristóvão, Rio de Janeiro/RJ, CEP: 20.941-150.
+
+Nº do SNT: 2 01 18 RJ 01
+
+I - denominação: Hospital Copa Star - Rede Dor São Luiz S A
+
+II - CNPJ: 06.047.087/0026-97
+
+III - CNES: 9065946
+
+IV - endereço: Rua Figueiredo Magalhães, nº 700, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22.031-012.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -75,11 +123,33 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 06 CE 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Jailton Vieira Silva, oftalmologista, CRM 5622-CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Francisco Nepomuceno Neto, oftalmologista, CRM 12652-CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 06 CE 03
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 06 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Giuliano Veras Pinto Pires, oftalmologista, CRM 10030-CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Roberto Briand Cavalcante Junior, oftalmologista, CRM 9732-CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: João Crispim Moraes Lima, oftalmologista, CRM 11222-CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Pedro Veras Franco, oftalmologista, CRM 11222-CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Francisco Nepomuceno Neto, oftalmologista, CRM 12652-CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Lúcio de Vieira Leite Maranhão, oftalmologista, CRM 15656-CE.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Jailton Vieira Silva, oftalmologista, CRM 5622-CE;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 10 CE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Dacio Carvalho Costa, oftalmologista, CRM 8699 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Francisco Edison Andrade Costa, oftalmologista, CRM 2214 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Isa Ferreira Gomes Barreto, oftalmologista, CRM 15107 - CE.</p></td>     </tr>    </tbody>   </table>
+II - membro: Francisco Nepomuceno Neto, oftalmologista, CRM 12652-CE.
+
+Nº do SNT: 1 11 06 CE 01
+
+I - responsável técnico: Giuliano Veras Pinto Pires, oftalmologista, CRM 10030-CE;
+
+II - membro: Roberto Briand Cavalcante Junior, oftalmologista, CRM 9732-CE;
+
+III - membro: João Crispim Moraes Lima, oftalmologista, CRM 11222-CE;
+
+IV - membro: Pedro Veras Franco, oftalmologista, CRM 11222-CE;
+
+V - membro: Francisco Nepomuceno Neto, oftalmologista, CRM 12652-CE;
+
+VI - membro: Lúcio de Vieira Leite Maranhão, oftalmologista, CRM 15656-CE.
+
+Nº do SNT: 1 11 10 CE 02
+
+I - responsável técnico: Dacio Carvalho Costa, oftalmologista, CRM 8699 - CE;
+
+II - membro: Francisco Edison Andrade Costa, oftalmologista, CRM 2214 - CE;
+
+III - membro: Isa Ferreira Gomes Barreto, oftalmologista, CRM 15107 - CE.
 
 **Art. 5º** Fica concedida renovação de autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -87,7 +157,49 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 10 RJ 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Lucio Filgueiras Pacheco Moreira, cirurgião geral e do aparelho digestivo, CRM 597798 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Elizabeth Balbi, hepatologista, CRM 576939 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Lucio Jose Auler de Faria, anestesiologista, CRM 668877 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Daniele Pestana Marques de Azevedo, pediatra, CRM 775878 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Gustavo Guimarães Torres, anestesiologista, CRM 1071823 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Joyce Roma Lucas de Silva, gastroenterologista, CRM 752452 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Laura Cristina Machado Pinto, hepatologista, CRM 755770 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Lívia Barroso Victor Bianchine de Moura, gastroenterologista e hepatologista, CRM 920452 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 856215 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Lucca Jaeger Martins, cirurgião geral, CRM 1096923 - RJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Luciana Pereira Carius, hepatologista, CRM 781266 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 964735 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Marcia Halpern, infectologista, CRM 538850 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Mariana Conti Sampaio Schul, pediatra, CRM 931632 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Renata Marcolino Nogueira, cirurgiã geral, CRM 1119885 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Renato Toledo Maciel, anestesiologista, CRM 760803 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 865079 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 968200 - RJ.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Matheus Oliveira Bastos, infectologista, CRM 1156845 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX - membro: Thaís Dias Vieira Paradelas, gastroenterologista, CRM 1065513 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXI - membro: Camila Marques de Alcantara Barreto, gastroenterologista, CRM 871087 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 10 RJ 12
+
+I - responsável técnico: Lucio Filgueiras Pacheco Moreira, cirurgião geral e do aparelho digestivo, CRM 597798 - RJ;
+
+II - membro: Elizabeth Balbi, hepatologista, CRM 576939 - RJ;
+
+III - membro: Lucio Jose Auler de Faria, anestesiologista, CRM 668877 - RJ;
+
+IV - membro: Daniele Pestana Marques de Azevedo, pediatra, CRM 775878 - RJ;
+
+V - membro: Gustavo Guimarães Torres, anestesiologista, CRM 1071823 - RJ;
+
+VI - membro: Joyce Roma Lucas de Silva, gastroenterologista, CRM 752452 - RJ;
+
+VII - membro: Laura Cristina Machado Pinto, hepatologista, CRM 755770 - RJ;
+
+VIII - membro: Lívia Barroso Victor Bianchine de Moura, gastroenterologista e hepatologista, CRM 920452 - RJ;
+
+IX - membro: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 856215 - RJ;
+
+X - membro: Lucca Jaeger Martins, cirurgião geral, CRM 1096923 - RJ
+
+XI - membro: Luciana Pereira Carius, hepatologista, CRM 781266 - RJ;
+
+XII - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 964735 - RJ;
+
+XIII - membro: Marcia Halpern, infectologista, CRM 538850 - RJ;
+
+XIV - membro: Mariana Conti Sampaio Schul, pediatra, CRM 931632 - RJ;
+
+XV - membro: Renata Marcolino Nogueira, cirurgiã geral, CRM 1119885 - RJ;
+
+XVI - membro: Renato Toledo Maciel, anestesiologista, CRM 760803 - RJ;
+
+XVII - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 865079 - RJ;
+
+XVIII - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 968200 - RJ.
+
+XIX - membro: Matheus Oliveira Bastos, infectologista, CRM 1156845 - RJ;
+
+XX - membro: Thaís Dias Vieira Paradelas, gastroenterologista, CRM 1065513 - RJ;
+
+XXI - membro: Camila Marques de Alcantara Barreto, gastroenterologista, CRM 871087 - RJ.
 
 **Art. 6º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -95,7 +207,31 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 10 RJ 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Elizabeth Regina Maccariello, nefrologista, CRM 502154 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Onofre de Oliveira Barros Junior, nefrologista, CRM 8286454 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: José Alexandre Pereira Pedrosa, urologista, CRM 807680 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Helio Bonomo Junior, nefrologista, CRM 667030 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 964735 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Eduardo Rocha, nefrologista, CRM 478145 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Tiago Ribeiro Lemos, nefrologista, CRM 871893 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral e do aparelho digestivo, CRM 597798 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 856215 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Regina Helena Lemos Leite Novaes, pediatra, CRM 405270 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Talita Mourão Chaves Corriça Loyola, nefrologista, CRM 869147 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Rodrigo Augusto Raymundo Silva, cirurgião geral, CRM 749613 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 10 RJ 11
+
+I - responsável técnico: Elizabeth Regina Maccariello, nefrologista, CRM 502154 - RJ;
+
+II - membro: Onofre de Oliveira Barros Junior, nefrologista, CRM 8286454 - RJ;
+
+III - membro: José Alexandre Pereira Pedrosa, urologista, CRM 807680 - RJ;
+
+IV - membro: Helio Bonomo Junior, nefrologista, CRM 667030 - RJ;
+
+V - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 964735 - RJ;
+
+VI - membro: Eduardo Rocha, nefrologista, CRM 478145 - RJ;
+
+VII - membro: Tiago Ribeiro Lemos, nefrologista, CRM 871893 - RJ;
+
+VIII - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral e do aparelho digestivo, CRM 597798 - RJ;
+
+IX - membro: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 856215 - RJ;
+
+X - membro: Regina Helena Lemos Leite Novaes, pediatra, CRM 405270 - RJ;
+
+XI - membro: Talita Mourão Chaves Corriça Loyola, nefrologista, CRM 869147 - RJ;
+
+XII - membro: Rodrigo Augusto Raymundo Silva, cirurgião geral, CRM 749613 - RJ.
 
 **Art. 7º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

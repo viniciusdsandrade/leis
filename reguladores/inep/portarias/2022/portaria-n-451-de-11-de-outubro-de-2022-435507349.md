@@ -29,4 +29,34 @@ CARLOS EDUARDO MORENO SAMPAIO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORDEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Leandro Rodrigues Alves Diniz</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Matilde Virginia Ricardi Scaramucci</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Patricia Maria Campos de Almeida</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Cirlene de Sousa Sanson</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Juliana Roquele Schoffen</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Andrea Lima Belfort Duarte</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Ana Cecília Cossi Bizon</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Natália Moreira Tosatti</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Alexandre do Amaral Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Elias Ribeiro da Silva</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Leticia Grubert dos Santos</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Ronaldo Amorim Ozório da Matta Lima</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Graziela Hoerbe Andrighetti</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Henrique Rodrigues Leroy</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Marcia Elenita França Niederauer</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Fidel Armando Cañas Chávez</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Simone da Costa Carvalho</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Meire Celedonio da Silva</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Débora Racy Soares</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Elisa Marchioro Stumpf</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Hellen Margareth Pompeu de Sales</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Pâmela Andrade Lima</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Kaiane Mendel</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Maíra Gomes</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Ellen Yurika Nagasawa Avila</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Luhema Santos Ueti</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Josué de Sousa Mendes</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Karina Mendes Nunes Viana</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>Aline Jéssica Antunes</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+| ORDEM | NOME | PONTUAÇÃO |
+| --- | --- | --- |
+| 1 | Leandro Rodrigues Alves Diniz | 49 |
+| 2 | Matilde Virginia Ricardi Scaramucci | 48 |
+| 3 | Patricia Maria Campos de Almeida | 45 |
+| 4 | Cirlene de Sousa Sanson | 43 |
+| 5 | Juliana Roquele Schoffen | 43 |
+| 6 | Andrea Lima Belfort Duarte | 42 |
+| 7 | Ana Cecília Cossi Bizon | 39 |
+| 8 | Natália Moreira Tosatti | 39 |
+| 9 | Alexandre do Amaral Ribeiro | 36 |
+| 10 | Elias Ribeiro da Silva | 36 |
+| 11 | Leticia Grubert dos Santos | 35 |
+| 12 | Ronaldo Amorim Ozório da Matta Lima | 35 |
+| 13 | Graziela Hoerbe Andrighetti | 31 |
+| 14 | Henrique Rodrigues Leroy | 30 |
+| 15 | Marcia Elenita França Niederauer | 29 |
+| 16 | Fidel Armando Cañas Chávez | 29 |
+| 17 | Simone da Costa Carvalho | 21 |
+| 18 | Meire Celedonio da Silva | 21 |
+| 19 | Débora Racy Soares | 20 |
+| 20 | Elisa Marchioro Stumpf | 20 |
+| 21 | Hellen Margareth Pompeu de Sales | 20 |
+| 22 | Pâmela Andrade Lima | 20 |
+| 23 | Kaiane Mendel | 19 |
+| 24 | Maíra Gomes | 19 |
+| 25 | Ellen Yurika Nagasawa Avila | 16 |
+| 26 | Luhema Santos Ueti | 15 |
+| 27 | Josué de Sousa Mendes | 13 |
+| 28 | Karina Mendes Nunes Viana | 11 |
+| 29 | Aline Jéssica Antunes | 10 |

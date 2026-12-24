@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa Ativitá Automação Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no07.737.403/0001-67, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p><strong>PRODUTO</strong></p></td><td><p><strong>MODELOS</strong></p></td></tr><tr><td><p>Aparelho de massagem, baseado em técnica digital</p></td><td><p>ZEN; MAXI 2.0; SPA 2.0; TOUCH; RF; SPA; RELAX; MAXI; FLEX; DOWER; CONFORTO; PUSH BOTTOM; PREMIUM; SENSATION; POLTRONA NEXT; REVITALIZADOR; PILLOW TOP; KAPPA</p></td></tr></table>
+| **PRODUTO** | **MODELOS** |
+| --- | --- |
+| Aparelho de massagem, baseado em técnica digital | ZEN; MAXI 2.0; SPA 2.0; TOUCH; RF; SPA; RELAX; MAXI; FLEX; DOWER; CONFORTO; PUSH BOTTOM; PREMIUM; SENSATION; POLTRONA NEXT; REVITALIZADOR; PILLOW TOP; KAPPA |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

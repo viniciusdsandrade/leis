@@ -121,14 +121,53 @@ Ministro de Estado
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Amaury Rainho Neto.</p></td><td><p>CPF: 053.743.579-48.</p></td></tr><tr><td><p>Representante legal: Nicolas Paul Antoine Thouverez.</p></td><td><p>CPF: 233.971.118-54.</p></td></tr><tr><td><p>Responsável técnico: Vitor Rodrigo Alves Emerenciano.</p></td><td><p>CPF: 046.596.904-66.</p></td></tr><tr><td><p>Contador: Olivia Raquel Vieira dos Santos.</p></td><td><p>CPF: 118.055.627-54.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>168.544.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>4.917.330,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>5.220.330,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>178.681.660,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>152.953.680,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>4.462.480,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>4.737.450,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>162.153.610,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 2 de fevereiro de 2020 a 2 de dezembro de 2020.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Amaury Rainho Neto. | CPF: 053.743.579-48. |
+| Representante legal: Nicolas Paul Antoine Thouverez. | CPF: 233.971.118-54. |
+| Responsável técnico: Vitor Rodrigo Alves Emerenciano. | CPF: 046.596.904-66. |
+| Contador: Olivia Raquel Vieira dos Santos. | CPF: 118.055.627-54. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 168.544.000,00. |
+| Serviços | 4.917.330,00. |
+| Outros | 5.220.330,00. |
+| Total (1) | 178.681.660,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 152.953.680,00. |
+| Serviços | 4.462.480,00. |
+| Outros | 4.737.450,00. |
+| Total (2) | 162.153.610,00. |
+| Período de execução do projeto: De 2 de fevereiro de 2020 a 2 de dezembro de 2020. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Voltalia Energia do Brasil Ltda.</p><p>Voltalia S.A.</p></td><td><p>CNPJ</p><p>08.351.042/0001-89</p><p>08.477.084/0001-60.</p></td><td><p>Participação</p><p>10,00 %</p><p>90,00 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Voltalia Energia do Brasil Ltda.<br>Voltalia S.A. | CNPJ<br>08.351.042/0001-89<br>08.477.084/0001-60. | Participação<br>10,00 %<br>90,00 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Vila Paraíba II</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>721018</p></td><td><p>9436133</p></td></tr><tr><td><p>2</p></td><td><p>721018</p></td><td><p>9435905</p></td></tr><tr><td><p>3</p></td><td><p>721018</p></td><td><p>9435677</p></td></tr><tr><td><p>4</p></td><td><p>721018</p></td><td><p>9435449</p></td></tr><tr><td><p>5</p></td><td><p>721018</p></td><td><p>9435221</p></td></tr><tr><td><p>6</p></td><td><p>721018</p></td><td><p>9434993</p></td></tr><tr><td><p>7</p></td><td><p>721018</p></td><td><p>9434765</p></td></tr><tr><td><p>8</p></td><td><p>721018</p></td><td><p>9434537</p></td></tr><tr><td><p>9</p></td><td><p>721018</p></td><td><p>9434309</p></td></tr><tr><td><p>10</p></td><td><p>721018</p></td><td><p>9434081</p></td></tr><tr><td><p>11</p></td><td><p>721018</p></td><td><p>9433853</p></td></tr><tr><td><p>12</p></td><td><p>721018</p></td><td><p>9433625</p></td></tr><tr><td><p>13</p></td><td><p>721018</p></td><td><p>9433397</p></td></tr><tr><td><p>14</p></td><td><p>721018</p></td><td><p>9433169</p></td></tr><tr><td><p>15</p></td><td><p>721018</p></td><td><p>9432941</p></td></tr><tr><td><p>16</p></td><td><p>721018</p></td><td><p>9432713</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Vila Paraíba II |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 721018 | 9436133 |
+| 2 | 721018 | 9435905 |
+| 3 | 721018 | 9435677 |
+| 4 | 721018 | 9435449 |
+| 5 | 721018 | 9435221 |
+| 6 | 721018 | 9434993 |
+| 7 | 721018 | 9434765 |
+| 8 | 721018 | 9434537 |
+| 9 | 721018 | 9434309 |
+| 10 | 721018 | 9434081 |
+| 11 | 721018 | 9433853 |
+| 12 | 721018 | 9433625 |
+| 13 | 721018 | 9433397 |
+| 14 | 721018 | 9433169 |
+| 15 | 721018 | 9432941 |
+| 16 | 721018 | 9432713 |
 
 Fuso/Datum: 24S/SIRGAS2000.

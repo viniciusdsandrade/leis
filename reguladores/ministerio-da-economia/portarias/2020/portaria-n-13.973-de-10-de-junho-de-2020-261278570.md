@@ -25,7 +25,10 @@ Considerando a necessidade de aprimorar a classificação orçamentária por fon
 
 **Art. 1º** Modificar a descrição das seguintes fontes de recursos no item "b" do Anexo I da Portaria SECAD/SOF nº 15.073, de 26 de dezembro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>00</p></td><td><p>Recursos Primários de Livre Aplicação</p></td></tr><tr><td><p>88</p></td><td><p>Recursos Financeiros de Livre Aplicação</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 00 | Recursos Primários de Livre Aplicação |
+| 88 | Recursos Financeiros de Livre Aplicação |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

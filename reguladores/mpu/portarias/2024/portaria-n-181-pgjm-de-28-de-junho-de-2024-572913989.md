@@ -447,7 +447,25 @@ CLAURO ROBERTO DE BORTOLLI
 
 ANEXO IPROGRAMA DE RESIDÊNCIAÁREAS DO CONHECIMENTO PARA OS CURSOS DE PÓS-GRADUAÇÃO EM DIREITO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Na área jurídica</p></td>      <td rowspan="1" colspan="1"><p>Em outras áreas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Direito Público*</p></td>      <td rowspan="1" colspan="1"><p>Teoria Geral do Direito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Direito do Estado</p></td>      <td rowspan="1" colspan="1"><p>Filosofia do Direito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Direito Constitucional</p></td>      <td rowspan="1" colspan="1"><p>História do Direito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Direito Administrativo</p></td>      <td rowspan="1" colspan="1"><p>Hermenêutica Jurídica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Direito Penal</p></td>      <td rowspan="1" colspan="1"><p>Ciências Políticas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Direito Penal Militar</p></td>      <td rowspan="1" colspan="1"><p>Psicologia Jurídica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Direito Processual Penal</p></td>      <td rowspan="1" colspan="1"><p>Ciências Penais ou Criminais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Direito de Execução Penal</p></td>      <td rowspan="1" colspan="1"><p>Medicina Legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Direito Processual Penal Militar</p></td>      <td rowspan="1" colspan="1"><p>Criminologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Direito Ambiental</p></td>      <td rowspan="1" colspan="1"><p>Política criminal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Direito Legislativo ou do Processo Legislativo</p></td>      <td rowspan="1" colspan="1"><p>Meio ambiente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Direito Eletrônico ou Digital</p></td>      <td rowspan="1" colspan="1"><p>Criminalística</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Direitos Difusos e Coletivos</p></td>      <td rowspan="1" colspan="1"><p>Psicologia criminal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Direito Internacional dos Conflitos Armados</p></td>      <td rowspan="1" colspan="1"><p>Sociologia criminal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Direito da Criança e do Adolescente</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Direito da Moralidade Administrativa</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Direitos Humanos e Cidadania</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+|  | Na área jurídica | Em outras áreas |
+| --- | --- | --- |
+| 1 | Direito Público\* | Teoria Geral do Direito |
+| 2 | Direito do Estado | Filosofia do Direito |
+| 3 | Direito Constitucional | História do Direito |
+| 4 | Direito Administrativo | Hermenêutica Jurídica |
+| 5 | Direito Penal | Ciências Políticas |
+| 6 | Direito Penal Militar | Psicologia Jurídica |
+| 7 | Direito Processual Penal | Ciências Penais ou Criminais |
+| 8 | Direito de Execução Penal | Medicina Legal |
+| 9 | Direito Processual Penal Militar | Criminologia |
+| 10 | Direito Ambiental | Política criminal |
+| 11 | Direito Legislativo ou do Processo Legislativo | Meio ambiente |
+| 12 | Direito Eletrônico ou Digital | Criminalística |
+| 13 | Direitos Difusos e Coletivos | Psicologia criminal |
+| 14 | Direito Internacional dos Conflitos Armados | Sociologia criminal |
+| 15 | Direito da Criança e do Adolescente |  |
+| 16 | Direito da Moralidade Administrativa |  |
+| 17 | Direitos Humanos e Cidadania |  |
 
 \* Exceto Direito do Trabalho, Direito Processual do Trabalho e Direito Previdenciário.
 
@@ -455,7 +473,22 @@ ANEXO IPROGRAMA DE RESIDÊNCIAÁREAS DO CONHECIMENTO PARA OS CURSOS DE PÓS-GRAD
 
 1\. O Programa de Residência em Área Diversa do Direito contará com vagas oferecidas para profissionais de ramos do conhecimento diversos do Direito, nas seguintes áreas de atuação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Administração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Arquitetura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Arquivologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Biblioteconomia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Ciências Contábeis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Civil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Elétrica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Informática</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Jornalismo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Letras Português</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Psicologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Serviço Social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Comunicação Social (Relações Públicas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Relações Internacionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Secretariado Executivo</p></td>     </tr>    </tbody>   </table>
+| 1 | Administração |
+| --- | --- |
+| 2 | Arquitetura |
+| 3 | Arquivologia |
+| 4 | Biblioteconomia |
+| 5 | Ciências Contábeis |
+| 6 | Engenharia Civil |
+| 7 | Engenharia Elétrica |
+| 8 | Informática |
+| 9 | Jornalismo |
+| 10 | Letras Português |
+| 11 | Psicologia |
+| 12 | Serviço Social |
+| 13 | Comunicação Social (Relações Públicas) |
+| 14 | Relações Internacionais |
+| 15 | Secretariado Executivo |
 
 2\. Poderão ser oferecidas vagas em outras áreas, devidamente fixadas por ato do Procurador-Geral de Justiça Militar, desde que afetas às atividades institucionais do Ministério Público Militar.
 

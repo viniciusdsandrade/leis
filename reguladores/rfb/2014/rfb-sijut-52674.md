@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52674/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52674/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52674"
-sha256_texto: "8418bf1d3a0a78b4573a4876674ff7e9de89f917feed53e38882d62fe1b3239d"
+sha256_texto: "5ee7f78cd093f0d5ece2ef0a0292e5b142b4d3d22bd3401bf374ffdf6c8cf853"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 3, de 19 de maio de 2014
@@ -27,7 +27,9 @@ A Auditora-Fiscal da RFB que exerce a função de Inspetora-Chefe da INSPETORIA 
 
 **Artigo 2º.** Declarar ineficazes, em termos tributários, os documentos emitidos pela pessoa jurídica a partir da data informada.
 
-<table>   <tr>    <td>    <p>INTERESSADO</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DA INAPTIDÃO</p>    </td>   </tr>   <tr>    <td>    <p>VAN IMPORTAÇÃO E COMÉRCIO DE    PAPÉIS LTDA.</p>    </td>    <td>    <p>07.944.882/0001-92</p>    </td>    <td>    <p>10980.721749/2011-12</p>    </td>    <td>    <p>01/01/2007</p>    </td>   </tr>  </table>
+| INTERESSADO | CNPJ | PROCESSO | DATA DA INAPTIDÃO |
+| --- | --- | --- | --- |
+| VAN IMPORTAÇÃO E COMÉRCIO DE PAPÉIS LTDA. | 07.944.882/0001-92 | 10980.721749/2011-12 | 01/01/2007 |
 
 CLÁUDIA REGINA LEÃO DO N. THOMAZ
 

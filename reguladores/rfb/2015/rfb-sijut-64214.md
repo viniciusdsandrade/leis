@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64214/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64214/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64214"
-sha256_texto: "f4dd3e0587c85468c17b113bb4b844ccb22ee49cd953e0a9b2a79139b9b0ced7"
+sha256_texto: "2a9ab7b5bdb13487b98e0a6887fd56632490078e7fba97398c7465b3e9d1fc57"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 12, de 19 de maio de 2015
@@ -25,7 +25,14 @@ O INSPETOR-CHEFE SUBSTITUTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO 
 
 I-Com fundamento nos §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, ficam inscritos no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, os peticionários abaixo identificados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF  			(REGISTRO)</p>  		</td>  		<td>  			<p>N.º  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARTUR  			SOUSA QUEIROZ</p>  		</td>  		<td>  			<p>013.755.312-98</p>  		</td>  		<td>  			<p>12266.720561/2015-81</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CLEMESON  			NONATO SANTOS DE SOUZA</p>  		</td>  		<td>  			<p>847.858.022-00</p>  		</td>  		<td>  			<p>12266.720508/2015-81</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELVIS  			DA SILVA NASCIMENTO</p>  		</td>  		<td>  			<p>816.452.362-34</p>  		</td>  		<td>  			<p>12266.720452/2015-64</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAULDNEY   			DOS SANTOS NEVES</p>  		</td>  		<td>  			<p>015.531.722-99</p>  		</td>  		<td>  			<p>12266.720241/2015-21</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JAIRO  			GOMES SILVA</p>  		</td>  		<td>  			<p>018.989.792-94</p>  		</td>  		<td>  			<p>12266.724481/2014-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SUANY  			REGINA DA SILVA CÂNDIDO</p>  		</td>  		<td>  			<p>877.356.792-20</p>  		</td>  		<td>  			<p>12266.720921/2015-45</p>  		</td>  	</tr>  </table>
+| NOME | CPF (REGISTRO) | N.º DO PROCESSO |
+| --- | --- | --- |
+| ARTUR SOUSA QUEIROZ | 013.755.312-98 | 12266.720561/2015-81 |
+| CLEMESON NONATO SANTOS DE SOUZA | 847.858.022-00 | 12266.720508/2015-81 |
+| ELVIS DA SILVA NASCIMENTO | 816.452.362-34 | 12266.720452/2015-64 |
+| RAULDNEY DOS SANTOS NEVES | 015.531.722-99 | 12266.720241/2015-21 |
+| JAIRO GOMES SILVA | 018.989.792-94 | 12266.724481/2014-14 |
+| SUANY REGINA DA SILVA CÂNDIDO | 877.356.792-20 | 12266.720921/2015-45 |
 
 II- Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

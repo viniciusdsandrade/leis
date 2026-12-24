@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42208/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42208/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42208"
-sha256_texto: "a518e4da153df95772a9a307a76b3a391628494a39c96e755a46ae3c9b47d587"
+sha256_texto: "502d05dcdcfdf2776d1193c24d0c10d046ccca7f52e358bab7cf1977d3c3cf69"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 74, de 20 de maio de 2013
@@ -25,6 +25,8 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1 Autorizar o fornecimento de 12.720 (doze mil, setecentos e vinte) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Quantidade de Unidades</p>    </td>   </tr>   <tr>    <td>    <p>OLD PARR SILVER</p>    </td>    <td>    <p>Caixas de 12 garrafas de 1 litro, 40 GL, idade    até 8 Anos</p>    </td>    <td>    <p>12.720</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| OLD PARR SILVER | Caixas de 12 garrafas de 1 litro, 40 GL, idade até 8 Anos | 12.720 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

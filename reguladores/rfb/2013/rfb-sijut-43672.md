@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43672/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43672/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43672"
-sha256_texto: "437d88c831d3a492e19529b9a013b80f4c189cda93909774d18d7facbf7563f7"
+sha256_texto: "dfe5995237e870240f2726c23f4e363dcf23d7ab4c55b0425e4ee7fbd870b50d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 27, de 8 de julho de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE MANAUS/A
 
 Com fundamento nos §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica(m) inscrito(a)(s) no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o(a)(s) peticionário(a)(s) abaixo identificado(a)(s):
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF (REGISTRO) </p>    </td>    <td>    <p>N.º DO PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>HEIDER CARDOSO AGUIAR </p>    </td>    <td>    <p>854.837.452-72 </p>    </td>    <td>    <p>12266.722432/2013-66 </p>    </td>   </tr>  </table>
+| NOME | CPF (REGISTRO) | N.º DO PROCESSO |
+| --- | --- | --- |
+| HEIDER CARDOSO AGUIAR | 854.837.452-72 | 12266.722432/2013-66 |
 
 Este(s) ato(s) entra(m) em vigor na data de sua publicação no Diário Oficial da União.
 

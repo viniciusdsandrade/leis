@@ -21,8 +21,27 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 01/2021, publicado no DOU de 04/08/2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Faculdade de Educação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Educação I</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Psicologia da Educação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.0282899/2022-11</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Bianca Becker</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Anderson Fontes Passos Guimarães</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Jacqueline Meireles</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Tadeu Lucas de Lavor Filho</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Faculdade de Educação |
+| --- | --- |
+| Departamento: Educação I | Área de Conhecimento: Psicologia da Educação |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo: 23066.0282899/2022-11 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | Bianca Becker |
+| 2º | Anderson Fontes Passos Guimarães |
+| 3º | Jacqueline Meireles |
+| 4º | Tadeu Lucas de Lavor Filho |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Instituto de Computação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Ciência da Computação</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Ciência da Computação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.031263/2022-15</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Bruno Pereira dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Islame felipe da Costa Fernandes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Larissa Rocha Soares Bastos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Ramon Pereira Lopes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Roberto Vito Rodrigues Filho</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Instituto de Computação |
+| --- | --- |
+| Departamento: Ciência da Computação | Área de Conhecimento: Ciência da Computação |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo: 23066.031263/2022-15 | Vagas: 02 |
+| Ord Classif Geral | Nome |
+| 1º | Bruno Pereira dos Santos |
+| 2º | Islame felipe da Costa Fernandes |
+| 3º | Larissa Rocha Soares Bastos |
+| 4º | Ramon Pereira Lopes |
+| 5º | Roberto Vito Rodrigues Filho |
 
 DENISE VIEIRA DA SILVA

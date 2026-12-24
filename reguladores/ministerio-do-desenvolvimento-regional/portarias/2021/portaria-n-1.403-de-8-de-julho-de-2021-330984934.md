@@ -43,4 +43,6 @@ ROGÉRIO MARINHO
 
 EMPREENDIMENTO SELECIONADO NO PROCESSO SELETIVO - IN MCIDADES N. 22/2018
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>UF</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Município Beneficiado</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Carta-consulta</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Proponente</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Modalidade</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Empreendimento</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>MS</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Nova Alvorada do Sul</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2510.2.2007/2020</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>SANESUL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Esgotamento Sanitário</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Ampliação do SES na sede municipal</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | Município Beneficiado | Carta-consulta | Proponente | Modalidade | Empreendimento |
+| --- | --- | --- | --- | --- | --- |
+| MS | Nova Alvorada do Sul | 2510.2.2007/2020 | SANESUL | Esgotamento Sanitário | Ampliação do SES na sede municipal |

@@ -23,7 +23,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Fica alterada para dois por cento a alíquota ad valorem do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do MERCOSUL - NCM, pelo prazo de doze meses, conforme quotas discriminadas na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>3907.40.90</p></td><td><p>Outros</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Ex 001 - Policarbonato na forma de pó ou flocos</p></td><td><p>35.040 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 3907.40.90 | Outros |  |
+|  | Ex 001 - Policarbonato na forma de pó ou flocos | 35.040 toneladas |
 
 **Art. 2º** A alíquota correspondente ao código acima, da Nomenclatura Comum do MERCOSUL - NCM, fica assinalada com o sinal gráfico \*\*, enquanto vigorar a referida redução tarifária.
 

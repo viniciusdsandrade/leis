@@ -31,7 +31,11 @@ Os percentuais constantes no Anexo II do Convênio ICMS 03/99 , de 16 de abril d
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gás Liquefeito de Petróleo - GLP     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      181,92     </p>    </td>    <td>               <p>      220,36     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gás Liquefeito de Petróleo - GLP</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>GO</td><td>181,92</td><td>220,36</td></tr>
+</table>
 
 **Cláusula segunda**
 
@@ -39,7 +43,11 @@ Os percentuais constantes no Anexo II do Convênio ICMS 37/00 , de 26 de junho d
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gás Liquefeito de Petróleo - GLP     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      146,00     </p>    </td>    <td>               <p>      179,55     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gás Liquefeito de Petróleo - GLP</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>GO</td><td>146,00</td><td>179,55</td></tr>
+</table>
 
 **Cláusula terceira**
 

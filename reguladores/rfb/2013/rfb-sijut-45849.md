@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45849/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45849/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45849"
-sha256_texto: "39d53eeb611a3ae0761b5e26e6f00d386ae30d98aafed9413810b6298a15e542"
+sha256_texto: "7bbb72b7b19350d57c46be593652f17f2d28f2fa3b5bf6d6f506dafc033365b5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 12, de 30 de agosto de 2013
@@ -27,7 +27,9 @@ RESOLVE:
 
 **Art. 1º** Incluir no Regime de Ajudantes de Despachante Aduaneiro, a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>053.521.799-40</p>    </td>    <td>    <p>PEDRO ALBERTO DE SOUZA TRINDADE    FILHO</p>    </td>    <td>    <p>12719.720649/2013-66</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 053.521.799-40 | PEDRO ALBERTO DE SOUZA TRINDADE FILHO | 12719.720649/2013-66 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

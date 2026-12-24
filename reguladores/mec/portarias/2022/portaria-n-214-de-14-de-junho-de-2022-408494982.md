@@ -21,7 +21,12 @@ O REITOR DA UNIVERSIDADE FEDERAL DO DELTA DO PARNAÍBA - UFDPar, nomeado pela Po
 
 **Art. 1º** Homologar o resultado final do Processo Seletivo para a contratação de Professor Substituto, Classe Auxiliar Nível I, TI-40, com lotação no Curso de Turismo, do Campus Ministro Reis Velloso, da Universidade Federal do Delta do Parnaíba, da forma como segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ MARIA ALVES DA CUNHA</p></td>      <td rowspan="1" colspan="1"><p>Aprovado e classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANDERSON FONTENELE VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ADRIANA MONTEIRO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO PEREIRA DA SILVA FILHO</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome do Candidato | Resultado |
+| --- | --- | --- |
+| 1º | JOSÉ MARIA ALVES DA CUNHA | Aprovado e classificado |
+| 2º | ANDERSON FONTENELE VIEIRA | Aprovado |
+| 3º | ADRIANA MONTEIRO DA SILVA | Aprovado |
+| 4º | FRANCISCO PEREIRA DA SILVA FILHO | Aprovado |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

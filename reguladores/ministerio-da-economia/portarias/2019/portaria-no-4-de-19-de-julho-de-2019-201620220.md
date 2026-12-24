@@ -23,7 +23,10 @@ O SUBSECRETÁRIO DE GESTÃO ORÇAMENTÁRIA, da Secretaria de Orçamento Federal 
 
 **Art. 1º** Alterar os prazos das atividades do processo orçamentário federal, abaixo relacionadas, constantes do Anexo da Portaria SOF no1.295, de 11 de fevereiro de 2019, republicado nas págs. 27 e 28 da Seção 1 do Diário Oficial da União de 14 de fevereiro de 2019:
 
-<table><tr></tr><tr><td><p>DATA/PERÍODO</p></td><td><p>ATIVIDADE</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>22/7 a 26/7</p></td><td><p>Divulgação dos referenciais monetários dos órgãos setoriais para o PLOA-2020</p></td><td><p>PLOA-2020</p></td></tr><tr><td><p>26/7 a 15/8</p></td><td><p>Captação no SIOP do detalhamento da proposta orçamentária dos órgãos setoriais para o PLOA-2020</p></td><td><p>PLOA-2020</p></td></tr></table>
+| DATA/PERÍODO | ATIVIDADE | PROCESSO |
+| --- | --- | --- |
+| 22/7 a 26/7 | Divulgação dos referenciais monetários dos órgãos setoriais para o PLOA-2020 | PLOA-2020 |
+| 26/7 a 15/8 | Captação no SIOP do detalhamento da proposta orçamentária dos órgãos setoriais para o PLOA-2020 | PLOA-2020 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

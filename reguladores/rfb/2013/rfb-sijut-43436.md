@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43436/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43436/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43436"
-sha256_texto: "2ae03408240190827bba165547ef4cdcad166302e8d2a97d0491f370fed93d54"
+sha256_texto: "10c6e52c86f74c1ebc01ee07ac05747ecdd561dbad6405b760248b82ebc405a9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 102, de 28 de junho de 2013
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 600 (seiscentos) selos de controle, para produto estrangeiro a ser selado no exterior, 9822-13, Tipo VINHO, Cor AMARELO, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade </p>    </td>    <td>    <p>Caixa </p>    </td>    <td>    <p>Marca comercial </p>    </td>    <td>    <p>Características do produto </p>    </td>   </tr>   <tr>    <td>    <p>360 </p>    </td>    <td>    <p>60 </p>    </td>    <td>    <p>ALTUS </p>    </td>    <td>    <p>Vinho argentino, Reserva    Malbec, em caixas com 6 garrafas de 750 ml, Safra 2011 - Alc. 13,9%. </p>    </td>   </tr>   <tr>    <td>    <p>180 </p>    </td>    <td>    <p>30 </p>    </td>    <td>    <p>ALTUS </p>    </td>    <td>    <p>Vinho argentino , Gran    Reserva Blend, em caixas com 6 garrafas de 750 ml, Safra 2007 - Alc. 14,1%. </p>    </td>   </tr>   <tr>    <td>    <p>60 </p>    </td>    <td>    <p>10 </p>    </td>    <td>    <p>GUALTALLARY </p>    </td>    <td>    <p>Vinho argentino, Malbec, em caixas com 6 garrafas de 750    ml, Safra 2007 - Alc. 14,2% </p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 360 | 60 | ALTUS | Vinho argentino, Reserva Malbec, em caixas com 6 garrafas de 750 ml, Safra 2011 - Alc. 13,9%. |
+| 180 | 30 | ALTUS | Vinho argentino , Gran Reserva Blend, em caixas com 6 garrafas de 750 ml, Safra 2007 - Alc. 14,1%. |
+| 60 | 10 | GUALTALLARY | Vinho argentino, Malbec, em caixas com 6 garrafas de 750 ml, Safra 2007 - Alc. 14,2% |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

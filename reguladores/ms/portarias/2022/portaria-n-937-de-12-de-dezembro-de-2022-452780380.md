@@ -39,17 +39,37 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Faculdade Regional de Medicina de São José do Rio Preto</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 60.003.761/0001-29</p><p>CNES: 2077396</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Fundação Faculdade Regional de Medicina de São José do Rio Preto</td><td>CNPJ: 60.003.761/0001-29<br>CNES: 2077396</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sociedade Beneficente Israelita Bras Hosp Albert Einstein</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 60.765.823/0001-30</p><p>CNES: 2058391</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Sociedade Beneficente Israelita Bras Hosp Albert Einstein</td><td>CNPJ: 60.765.823/0001-30<br>CNES: 2058391</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Hemocentro de Ribeirão Preto</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 60.255.791/0001-22</p><p>CNES: 2047438</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Fundação Hemocentro de Ribeirão Preto</td><td>CNPJ: 60.255.791/0001-22<br>CNES: 2047438</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hospital das Clínicas da Unicamp de Campinas - Universidade Estadual de Campinas</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 46.068.425/0001-33</p><p>CNES: 2079798</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Hospital das Clínicas da Unicamp de Campinas - Universidade Estadual de Campinas</td><td>CNPJ: 46.068.425/0001-33<br>CNES: 2079798</td></tr>
+</table>
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hospital de Clínicas de Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 87.020.517/0001-20</p><p>CNES: 2237601</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Hospital de Clínicas de Porto Alegre</td><td>CNPJ: 87.020.517/0001-20<br>CNES: 2237601</td></tr>
+</table>
 
 **Art. 2º** As renovações das autorizações e das habilitações concedidas por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

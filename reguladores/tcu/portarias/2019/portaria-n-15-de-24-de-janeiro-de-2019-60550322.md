@@ -35,4 +35,6 @@ LUIZ HENRIQUE POCHYLY DA COSTA
 
 ## ANEXO
 
-<table><tr><td><p>Atividade</p></td><td><p>Grupo de Natureza de Despesa</p></td><td><p>Valor</p><p>(em R$)</p></td></tr><tr><td><p>01.032.0550.4018.0001 - Fiscalização da Aplicação dos Recursos Públicos Federais</p></td><td><p>3</p></td><td><p>768.000,00</p></td></tr></table>
+| Atividade | Grupo de Natureza de Despesa | Valor<br>(em R$) |
+| --- | --- | --- |
+| 01.032.0550.4018.0001 - Fiscalização da Aplicação dos Recursos Públicos Federais | 3 | 768.000,00 |

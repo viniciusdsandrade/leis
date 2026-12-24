@@ -31,7 +31,10 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>132</p> </td> <td> <p>3003.90.89</p> <p>3004.90.79</p> </td> <td> <p>Baricitinibe</p> </td> </tr><tr><td> <p>133</p> </td> <td> <p>3004.90.69</p> </td> <td> <p>Nirmatrelvir e ritonavir</p> </td> </tr></tbody></table>
+| ITEM | NCM | DESCRIÇÃO |
+| --- | --- | --- |
+| 132 | 3003.90.89<br>3004.90.79 | Baricitinibe |
+| 133 | 3004.90.69 | Nirmatrelvir e ritonavir |
 
 ”.
 

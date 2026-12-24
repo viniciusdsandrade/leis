@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63844/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63844/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63844"
-sha256_texto: "8cfc94d3e32f7d3602108302a1bbcb9670363704eda62210871a3ba7a98fdaf9"
+sha256_texto: "299f609a2dfc54decfe4403a93f7b333ea76ce5affa80009db8e96937ce23620"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 43, de 24 de abril de 2015
@@ -31,6 +31,8 @@ O Delegado da Receita Federal do Brasil em Joaçaba - Santa Catarina, no uso das
 
 **Art. 4º** Este ato entra em vigor na data de sua publicação.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica</p>  		</td>  		<td>  			<p>CNPJ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>W.L.M.  			IMPORTACAO E EXPORTACAO LTDA - EPP</p>  		</td>  		<td>  			<p>01.274.105/0001-00</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica | CNPJ Nº |
+| --- | --- |
+| W.L.M. IMPORTACAO E EXPORTACAO LTDA - EPP | 01.274.105/0001-00 |
 
 OTTO MARESCH

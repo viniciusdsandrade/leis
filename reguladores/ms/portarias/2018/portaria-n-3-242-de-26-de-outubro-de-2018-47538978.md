@@ -35,7 +35,9 @@ Considerando a documentação apresentada pelo Município de Porto Alegre (RS) s
 
 **Art. 1º** Fica habilitado o Município a seguir descrito, a receber, em parcela única o incentivo financeiro de implantação de Serviços Hospitalares de Referência.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Nº de Leitos</p></td><td><p>Razão Social</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>PO</p></td><td><p>Nº da proposta SAIPS</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>RS</p></td><td><p>Porto Alegre</p></td><td><p>431490</p></td><td><p>60</p></td><td><p>AESC HOSPITAL SANTA ANA</p></td><td><p>6295320</p></td><td><p>Municipal</p></td><td><p>0002</p></td><td><p>24328</p></td><td><p>R$ 198.000,00</p></td></tr></table>
+| UF | Município | IBGE | Nº de Leitos | Razão Social | CNES | Gestão | PO | Nº da proposta SAIPS | Valor (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Porto Alegre | 431490 | 60 | AESC HOSPITAL SANTA ANA | 6295320 | Municipal | 0002 | 24328 | R$ 198.000,00 |
 
 **Parágrafo único.** Consideram-se aptos os Estados e Municípios que tiveram as propostas analisadas e aprovadas no Sistema de Apoio à Implementação de Políticas em Saúde - SAIPS, considerando o estabelecido na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017; na Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017 e na Portaria nº 3.588/GM/MS, de 21 de dezembro de 2017;
 

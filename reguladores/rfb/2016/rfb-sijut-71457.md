@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71457/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71457/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71457"
-sha256_texto: "d49c8a2f8b3779d8df9a7dd99f138b4b21e91e740bfabedf60dd9a21e7ca2dbf"
+sha256_texto: "a2ba402b251d8740c979ddcd79f5ce6730b88a43cc91c5d58d77247583ffba64"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 3, de 19 de janeiro de 2016
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA-SC, no uso das atribuições
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>TEMASA  			INDÚSTRIA DE MÓVEIS LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>81.834.152/0001-91</p>  		</td>  	</tr>  </table>
+| Nome empresarial | TEMASA INDÚSTRIA DE MÓVEIS LTDA |
+| --- | --- |
+| CNPJ | 81.834.152/0001-91 |
 
 **Art. 2º** – O benefício do RECAP será aplicado a todos os estabelecimentos da pessoa jurídica habilitada (IN SRF nº 605/2006, art. 10, § 1º) e o prazo para sua fruição extingue-se após transcorridos 3 (três) anos contados da data da publicação do presente ato (IN SRF nº 605/2006, art. 13, § 2º).
 

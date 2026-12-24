@@ -33,7 +33,8 @@ C O N V Ê N I O
 
 O item 4 do Anexo Único do Convênio 28/05 , de 1º de abril de 2005, passa a vigorar com a seguinte redação:
 
-<table><tr><td>      <p>       "               4             </p>     </td>     <td>                  <p>       Cábreas; Guindastes, incluídos os de cabo; Pontes rolantes, pórticos de descarga ou de movimentação, pontes-guindastes, carros-pórticos e carros-guindastes      </p>     </td>     <td>                  <p>       8426.11.00      </p>      <p>       8426.12.00      </p>      <p>       8426.19.00      </p>      <p>       8426.20.00      </p>      <p>       8426.30.00      </p>      <p>       8426.41.10      </p>      <p>       8426.41.90      </p>      <p>       8426.49.00      </p>      <p>       8426.91.00      </p>      <p>       8426.99.00".      </p>     </td>    </tr></table>
+| " 4 | Cábreas; Guindastes, incluídos os de cabo; Pontes rolantes, pórticos de descarga ou de movimentação, pontes-guindastes, carros-pórticos e carros-guindastes | 8426.11.00<br>8426.12.00<br>8426.19.00<br>8426.20.00<br>8426.30.00<br>8426.41.10<br>8426.41.90<br>8426.49.00<br>8426.91.00<br>8426.99.00". |
+| --- | --- | --- |
 
 **Cláusula segunda**
 

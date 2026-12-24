@@ -83,4 +83,22 @@ Macapá-AP, 15 de dezembro de 2006.
 
 **Anexo Único ao Convênio ICMS 130, de 15 de dezembro de 2006**
 
-<table><tbody><tr><td colspan="3"> <p>Equipamentos e peças objeto da Isenção</p> </td> </tr><tr><td> <p>Item</p> </td> <td> <p>Código NCM</p> </td> <td> <p>Descrição</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>8517.80.00</p> </td> <td> <p>Equipamento de intercomunicação digital</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>8518.10.00</p> </td> <td> <p>Sistema de microfone sem fio sintetizado 256 freqüência</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>8525.10.34</p> </td> <td> <p>Transmissor harris modelo HT 20LS totalmente estado sólido para canais 2 a 6 potência máxima visual</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>8525.30.10</p> </td> <td> <p>Câmera profissional de televisão versão estúdio e externas</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>8528.12.11</p> </td> <td> <p>Receptor-decodificador integrado com saída de áudio e vídeo modelo TT 1260</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>8529.90.19</p> </td> <td> <p>Filtro de radar altímetro WR-229 modelo 15494</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>Unidade de controle de câmera - CCU</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>8533.21.90</p> </td> <td> <p>Resistor bird para carga RF 864</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>8543.89.11</p> </td> <td> <p>HPA banda “C” - amplificador de potência</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>8543.89.33</p> </td> <td> <p>Corretor de base de tempo</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>8543.89.40</p> </td> <td> <p>Conversor</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>8543.89.99</p> </td> <td> <p>Encoder “C”</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>8543.89.99</p> </td> <td> <p>Modulador banda “C”</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>8543.89.99</p> </td> <td> <p>Up converter banda “C”</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>8543.90.10</p> </td> <td> <p>Teclado para gerador de caracteres digitais</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">Equipamentos e peças objeto da Isenção</td></tr>
+<tr><td>Item</td><td>Código NCM</td><td>Descrição</td></tr>
+<tr><td>1</td><td>8517.80.00</td><td>Equipamento de intercomunicação digital</td></tr>
+<tr><td>2</td><td>8518.10.00</td><td>Sistema de microfone sem fio sintetizado 256 freqüência</td></tr>
+<tr><td>3</td><td>8525.10.34</td><td>Transmissor harris modelo HT 20LS totalmente estado sólido para canais 2 a 6 potência máxima visual</td></tr>
+<tr><td>4</td><td>8525.30.10</td><td>Câmera profissional de televisão versão estúdio e externas</td></tr>
+<tr><td>5</td><td>8528.12.11</td><td>Receptor-decodificador integrado com saída de áudio e vídeo modelo TT 1260</td></tr>
+<tr><td>6</td><td>8529.90.19</td><td>Filtro de radar altímetro WR-229 modelo 15494</td></tr>
+<tr><td>7</td><td>8529.90.90</td><td>Unidade de controle de câmera - CCU</td></tr>
+<tr><td>8</td><td>8533.21.90</td><td>Resistor bird para carga RF 864</td></tr>
+<tr><td>9</td><td>8543.89.11</td><td>HPA banda “C” - amplificador de potência</td></tr>
+<tr><td>10</td><td>8543.89.33</td><td>Corretor de base de tempo</td></tr>
+<tr><td>11</td><td>8543.89.40</td><td>Conversor</td></tr>
+<tr><td>12</td><td>8543.89.99</td><td>Encoder “C”</td></tr>
+<tr><td>13</td><td>8543.89.99</td><td>Modulador banda “C”</td></tr>
+<tr><td>14</td><td>8543.89.99</td><td>Up converter banda “C”</td></tr>
+<tr><td>15</td><td>8543.90.10</td><td>Teclado para gerador de caracteres digitais</td></tr>
+</table>

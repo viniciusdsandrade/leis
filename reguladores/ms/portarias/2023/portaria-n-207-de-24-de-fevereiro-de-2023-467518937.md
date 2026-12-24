@@ -27,7 +27,9 @@ O Secretário de Atenção Especializada à Saúde, no uso de suas atribuições
 
 Mato Grosso do Sul
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução CIB/MS</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Número de Cadastros de DVMO/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 055/2022 e Nº 139/2022</p></td>      <td rowspan="1" colspan="1"><p>Campo Grande/MS</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>Biomolecular Laboratório de Biologia Molecular e Histocompatibilidade, CNES: 3822613</p></td>      <td rowspan="1" colspan="1"><p>3.710</p></td>     </tr>    </tbody>   </table>
+| Resolução CIB/MS | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 055/2022 e Nº 139/2022 | Campo Grande/MS | Estadual | Biomolecular Laboratório de Biologia Molecular e Histocompatibilidade, CNES: 3822613 | 3.710 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação, com efeitos financeiros a partir da competência de setembro de 2022.
 

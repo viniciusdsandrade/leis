@@ -29,6 +29,8 @@ O Secretário de Vigilância em Saúde, no uso das atribuições que lhe confere
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÂO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Incentivo (Parcela única) R$ 1,00</p></td>      <td rowspan="1" colspan="1"><p>Repasse anual (R$ 1,00)</p></td>      <td rowspan="1" colspan="1"><p>TOTAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>1600303</p></td>      <td rowspan="1" colspan="1"><p>MACAPÁ</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST</p></td>      <td rowspan="1" colspan="1"><p>82.39 - CEREST MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>      <td rowspan="1" colspan="1"><p>360.0000,00</p></td>      <td rowspan="1" colspan="1"><p>410.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | DESCRIÇÂO | CÓDIGO DA HABILITAÇÃO | Incentivo (Parcela única) R$ 1,00 | Repasse anual (R$ 1,00) | TOTAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AP | 1600303 | MACAPÁ | MUNICIPAL | CEREST | 82.39 - CEREST MUNICIPAL | 50.000,00 | 360.0000,00 | 410.000,00 |
 
 ARNALDO CORREIA DE MEDEIROS

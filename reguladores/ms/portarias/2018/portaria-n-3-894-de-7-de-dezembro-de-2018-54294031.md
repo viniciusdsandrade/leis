@@ -35,7 +35,10 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito, como Unidade de Assistência de Alta Complexidade em Terapia Nutricional Enteral/ Parenteral:
 
-<table><tr></tr><tr><td><p>Nome fantasia/Razão social/Município</p></td><td><p>CNES</p></td><td><p>CNPJ-Mantenedora</p></td><td><p>Serviço/Classificação</p></td></tr><tr><td><p>Hospital de Urgência de Sergipe Governador João Alves Filho/Secretaria do Estado da Saúde de Sergipe/Aracajú-SE</p></td><td><p>2816210</p></td><td><p>13.128.798/0016-80</p></td><td><p>2301</p></td><td><p>Unidade Assistência de Alta Complexidade em Terapia Nutricional*</p></td></tr><tr><td></td><td></td><td></td><td><p>2304</p></td><td><p>Enteral e Parenteral</p></td></tr></table>
+| Nome fantasia/Razão social/Município | CNES | CNPJ-Mantenedora | Serviço/Classificação |  |
+| --- | --- | --- | --- | --- |
+| Hospital de Urgência de Sergipe Governador João Alves Filho/Secretaria do Estado da Saúde de Sergipe/Aracajú-SE | 2816210 | 13.128.798/0016-80 | 2301 | Unidade Assistência de Alta Complexidade em Terapia Nutricional\* |
+|  |  |  | 2304 | Enteral e Parenteral |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.578.173,24 (um milhão, quinhentos e setenta e oito mil e cento e setenta e três reais e vinte e quatro centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de Sergipe.
 

@@ -29,8 +29,46 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública</p></td></tr><tr><td><p>UNIDADE: 30202 - Fundação Nacional do Índio - FUNAI</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0901</p></td><td><p>Operações Especiais: Cumprimento de Sentenças Judiciais</p></td><td><p>3.398.951</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>0901 0005</p></td><td><p>Sentenças Judiciais Transitadas em Julgado (Precatórios)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.398.951</p></td></tr><tr><td><p>28 846</p></td><td><p>0901 0005 0001</p></td><td><p>Sentenças Judiciais Transitadas em Julgado (Precatórios) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.398.951</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.447.801</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.951.150</p></td></tr><tr><td><p>0909</p></td><td><p>Operações Especiais: Outros Encargos Especiais</p></td><td><p>162.864</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>0909 0536</p></td><td><p>Benefícios e Pensões Indenizatórias Decorrentes de Legislação Especial e/ou Decisões Judiciais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>162.864</p></td></tr><tr><td><p>28 846</p></td><td><p>0909 0536 0001</p></td><td><p>Benefícios e Pensões Indenizatórias Decorrentes de Legislação Especial e/ou Decisões Judiciais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>162.864</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>162.864</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>3.398.951</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>162.864</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>3.561.815</p></td></tr></table>
+| ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 30202 - Fundação Nacional do Índio - FUNAI |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0901 | Operações Especiais: Cumprimento de Sentenças Judiciais | 3.398.951 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0901 0005 | Sentenças Judiciais Transitadas em Julgado (Precatórios) |  |  |  |  |  |  | 3.398.951 |
+| 28 846 | 0901 0005 0001 | Sentenças Judiciais Transitadas em Julgado (Precatórios) - Nacional |  |  |  |  |  |  | 3.398.951 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 1.447.801 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 100 | 1.951.150 |
+| 0909 | Operações Especiais: Outros Encargos Especiais | 162.864 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0909 0536 | Benefícios e Pensões Indenizatórias Decorrentes de Legislação Especial e/ou Decisões Judiciais |  |  |  |  |  |  | 162.864 |
+| 28 846 | 0909 0536 0001 | Benefícios e Pensões Indenizatórias Decorrentes de Legislação Especial e/ou Decisões Judiciais - Nacional |  |  |  |  |  |  | 162.864 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 100 | 162.864 |
+| TOTAL - FISCAL | 3.398.951 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 162.864 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 3.561.815 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 81000 - Ministério da Mulher, da Família e dos Direitos Humanos</p></td></tr><tr><td><p>UNIDADE: 81201 - Fundação Nacional do Índio - FUNAI</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0901</p></td><td><p>Operações Especiais: Cumprimento de Sentenças Judiciais</p></td><td><p>3.398.951</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>0901 0005</p></td><td><p>Sentenças Judiciais Transitadas em Julgado (Precatórios)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.398.951</p></td></tr><tr><td><p>28 846</p></td><td><p>0901 0005 0001</p></td><td><p>Sentenças Judiciais Transitadas em Julgado (Precatórios) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.398.951</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.447.801</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.951.150</p></td></tr><tr><td><p>0909</p></td><td><p>Operações Especiais: Outros Encargos Especiais</p></td><td><p>162.864</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>0909 0536</p></td><td><p>Benefícios e Pensões Indenizatórias Decorrentes de Legislação Especial e/ou Decisões Judiciais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>162.864</p></td></tr><tr><td><p>28 846</p></td><td><p>0909 0536 0001</p></td><td><p>Benefícios e Pensões Indenizatórias Decorrentes de Legislação Especial e/ou Decisões Judiciais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>162.864</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>162.864</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>3.398.951</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>162.864</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>3.561.815</p></td></tr><tr><td><p></p></td><td></td></tr></table>
+| ÓRGÃO: 81000 - Ministério da Mulher, da Família e dos Direitos Humanos |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 81201 - Fundação Nacional do Índio - FUNAI |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0901 | Operações Especiais: Cumprimento de Sentenças Judiciais | 3.398.951 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0901 0005 | Sentenças Judiciais Transitadas em Julgado (Precatórios) |  |  |  |  |  |  | 3.398.951 |
+| 28 846 | 0901 0005 0001 | Sentenças Judiciais Transitadas em Julgado (Precatórios) - Nacional |  |  |  |  |  |  | 3.398.951 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 1.447.801 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 100 | 1.951.150 |
+| 0909 | Operações Especiais: Outros Encargos Especiais | 162.864 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0909 0536 | Benefícios e Pensões Indenizatórias Decorrentes de Legislação Especial e/ou Decisões Judiciais |  |  |  |  |  |  | 162.864 |
+| 28 846 | 0909 0536 0001 | Benefícios e Pensões Indenizatórias Decorrentes de Legislação Especial e/ou Decisões Judiciais - Nacional |  |  |  |  |  |  | 162.864 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 100 | 162.864 |
+| TOTAL - FISCAL | 3.398.951 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 162.864 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 3.561.815 |  |  |  |  |  |  |  |  |

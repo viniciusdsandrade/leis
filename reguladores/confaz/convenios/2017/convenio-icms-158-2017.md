@@ -65,8 +65,24 @@ II - não é cumulativo com qualquer outra remissão ou anistia prevista na legi
 
 ## ANEXO I
 
-<table><tbody><tr><td colspan="3"> <p>DÉBITOS DECORRENTES DE IMPOSTOS, MULTA E JUROS</p> </td> </tr><tr><td rowspan="2"> <p>Adesão</p> </td> <td colspan="2"> <p>Percentual de redução da multa e dos juros</p> </td> </tr><tr><td> <p>Pagamento integral</p> </td> <td> <p>Pagamento em até 60 parcelas</p> </td> </tr><tr><td> <p>Até 18/12/2017</p> </td> <td> <p>90%</p> </td> <td> <p>75%</p> </td> </tr><tr><td> <p>Até 27/12/2017</p> </td> <td> <p>80%</p> </td> <td> <p>70%</p> </td> </tr><tr><td> <p>Até 31/01/2018</p> </td> <td> <p>75%</p> </td> <td> <p>65%</p> </td> </tr><tr><td> <p>Até 28/02/2018</p> </td> <td> <p>60%</p> </td> <td> <p>55%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">DÉBITOS DECORRENTES DE IMPOSTOS, MULTA E JUROS</td></tr>
+<tr><td rowspan="2">Adesão</td><td colspan="2">Percentual de redução da multa e dos juros</td></tr>
+<tr><td>Pagamento integral</td><td>Pagamento em até 60 parcelas</td></tr>
+<tr><td>Até 18/12/2017</td><td>90%</td><td>75%</td></tr>
+<tr><td>Até 27/12/2017</td><td>80%</td><td>70%</td></tr>
+<tr><td>Até 31/01/2018</td><td>75%</td><td>65%</td></tr>
+<tr><td>Até 28/02/2018</td><td>60%</td><td>55%</td></tr>
+</table>
 
 ## ANEXO II
 
-<table><tbody><tr><td colspan="3"> <p>DÉBITOS DECORRENTES EXCLUSIVAMENTE DE MULTA OU JUROS OU AMBOS</p> </td> </tr><tr><td rowspan="2"> <p>Adesão</p> </td> <td colspan="2"> <p>Percentual de redução da multa e dos juros</p> </td> </tr><tr><td> <p>Pagamento integral</p> </td> <td> <p>Pagamento em até 60 parcelas</p> </td> </tr><tr><td> <p>Até 18/12/2017</p> </td> <td> <p>60%</p> </td> <td> <p>50%</p> </td> </tr><tr><td> <p>Até 27/12/2017</p> </td> <td> <p>55%</p> </td> <td> <p>45%</p> </td> </tr><tr><td> <p>Até 31/01/2018</p> </td> <td> <p>50%</p> </td> <td> <p>40%</p> </td> </tr><tr><td> <p>Até 28/02/2018</p> </td> <td> <p>45%</p> </td> <td> <p>35%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">DÉBITOS DECORRENTES EXCLUSIVAMENTE DE MULTA OU JUROS OU AMBOS</td></tr>
+<tr><td rowspan="2">Adesão</td><td colspan="2">Percentual de redução da multa e dos juros</td></tr>
+<tr><td>Pagamento integral</td><td>Pagamento em até 60 parcelas</td></tr>
+<tr><td>Até 18/12/2017</td><td>60%</td><td>50%</td></tr>
+<tr><td>Até 27/12/2017</td><td>55%</td><td>45%</td></tr>
+<tr><td>Até 31/01/2018</td><td>50%</td><td>40%</td></tr>
+<tr><td>Até 28/02/2018</td><td>45%</td><td>35%</td></tr>
+</table>

@@ -25,7 +25,12 @@ CONSIDERANDO o decidido na 36 ª Reunião Plenária, do XVII Plenário do Consel
 
 **Art. 1º** - Aprovar a primeira Reformulação Orçamentária do Conselho Regional de Psicologia - 08ª Região, para o exercício de 2019, conforme o que segue:
 
-<table><tr></tr><tr><td><p>Receitas Correntes</p></td><td><p>R$ 8.920.411,57</p></td><td><p>Despesas Correntes</p></td><td><p>R$ 9.592.461,57</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>R$ 800.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>R$ 977.950.00</p></td></tr><tr><td><p>TOTAL DA RECEITA</p></td><td><p>R$ 9.720.411,57</p></td><td><p>TOTAL DA DESPESA</p></td><td><p>R$ 10.570.411,57</p></td></tr><tr><td><p>Superávit Exercícios Anteriores</p></td><td><p>R$ 850.000.,00</p></td><td></td><td></td></tr><tr><td><p>Total Orçamento Bruto</p></td><td><p>R$ 10.570.411,57</p></td><td></td><td><p>R$ 10.570.411,57</p></td></tr></table>
+| Receitas Correntes | R$ 8.920.411,57 | Despesas Correntes | R$ 9.592.461,57 |
+| --- | --- | --- | --- |
+| Receitas de Capital | R$ 800.000,00 | Despesas de Capital | R$ 977.950.00 |
+| TOTAL DA RECEITA | R$ 9.720.411,57 | TOTAL DA DESPESA | R$ 10.570.411,57 |
+| Superávit Exercícios Anteriores | R$ 850.000.,00 |  |  |
+| Total Orçamento Bruto | R$ 10.570.411,57 |  | R$ 10.570.411,57 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

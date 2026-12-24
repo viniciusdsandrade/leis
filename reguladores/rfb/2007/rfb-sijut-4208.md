@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4208/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4208/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4208"
-sha256_texto: "aa2004a6ed545ec27d351476e0cec719e36f20b8b8603e173825b0f4ecd9cdf5"
+sha256_texto: "c33825f24e09bac0edf95763f1990369eab2f62a6ade06f0672d6c84c496637c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 26, de 11 de setembro de 2007
@@ -31,6 +31,12 @@ AGOSTO/2007
 
 Código Moeda Cotação Compra R$ Cotação Venda R$ 220 Dólar dos Estados Unidos 1,96120 1,96200 978 Euro 2,67312 2,67519 425 Franco Suíço 1,62308 1,62429 470 Iene Japonês 0,016926 0,016937 540 Libra Esterlina 3,95456 3,95888
 
-<table>   <tr>    <td>    <p>Código</p>    </td>    <td>    <p>Moeda</p>    </td>    <td>    <p>Cotação Compra R$</p>    </td>    <td>    <p>Cotação Venda R$</p>    </td>   </tr>   <tr>    <td>    <p>220</p>    </td>    <td>    <p>Dólar dos Estados Unidos</p>    </td>    <td>    <p>1,96120</p>    </td>    <td>    <p>1,96200</p>    </td>   </tr>   <tr>    <td>    <p>978</p>    </td>    <td>    <p>Euro</p>    </td>    <td>    <p>2,67312</p>    </td>    <td>    <p>2,67519</p>    </td>   </tr>   <tr>    <td>    <p>425</p>    </td>    <td>    <p>Franco Suíço</p>    </td>    <td>    <p>1,62308</p>    </td>    <td>    <p>1,62429</p>    </td>   </tr>   <tr>    <td>    <p>470</p>    </td>    <td>    <p>Iene Japonês</p>    </td>    <td>    <p>0,016926</p>    </td>    <td>    <p>0,016937</p>    </td>   </tr>   <tr>    <td>    <p>540</p>    </td>    <td>    <p>Libra Esterlina</p>    </td>    <td>    <p>3,95456</p>    </td>    <td>    <p>3,95888</p>    </td>   </tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 1,96120 | 1,96200 |
+| 978 | Euro | 2,67312 | 2,67519 |
+| 425 | Franco Suíço | 1,62308 | 1,62429 |
+| 470 | Iene Japonês | 0,016926 | 0,016937 |
+| 540 | Libra Esterlina | 3,95456 | 3,95888 |
 
 OTHONIEL LUCAS DE SOUSA JÚNIOR

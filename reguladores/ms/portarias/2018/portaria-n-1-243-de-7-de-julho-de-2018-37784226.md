@@ -27,7 +27,9 @@ Considerando os pareceres favoráveis dos respectivos gestores locais do SUS; re
 
 **Art. 1º** Fica habilitada a unidade de saúde a seguir descrita no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 02 leitos, em regime de Hospital Dia, nos termos da Portaria de Consolidação n° 2/GM/MS, de 28 de setembro de 2017:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>SP</p></td><td><p>São José do Rio Preto</p></td><td><p>3345327</p></td><td><p>05.762.456/0001-02</p></td><td><p>Kaiser Clínica Serviços Médicos</p></td><td><p>Municipal</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| SP | São José do Rio Preto | 3345327 | 05.762.456/0001-02 | Kaiser Clínica Serviços Médicos | Municipal |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará alteração n
 

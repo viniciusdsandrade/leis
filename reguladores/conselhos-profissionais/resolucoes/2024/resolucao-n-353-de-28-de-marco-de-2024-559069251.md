@@ -25,11 +25,34 @@ Considerando o que preceitua a Resolução CRCRO nº 352 de 28 de novembro de 20
 
 **Art.1º.** Aprovar a abertura de crédito adicional suplementar ao orçamento do CRCRO para o exercício financeiro de 2024, no valor de R$ 1.301.860,40 (um milhão, trezentos e um mil, oitocentos e sessenta reais e quarenta centavos), nas seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Grupo</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>37.047,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>37.047,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>894.762,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01</p></td>      <td rowspan="1" colspan="1"><p>Material de Consumo</p></td>      <td rowspan="1" colspan="1"><p>25.052,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>869.710,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4</p></td>      <td rowspan="1" colspan="1"><p>Financeiras</p></td>      <td rowspan="1" colspan="1"><p>18.160,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01.</p></td>      <td rowspan="1" colspan="1"><p>Financeiras</p></td>      <td rowspan="1" colspan="1"><p>18.160,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6</p></td>      <td rowspan="1" colspan="1"><p>Tributárias e contributivas</p></td>      <td rowspan="1" colspan="1"><p>405,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01</p></td>      <td rowspan="1" colspan="1"><p>Tributárias e contributivas</p></td>      <td rowspan="1" colspan="1"><p>405,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>351.484,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.01</p></td>      <td rowspan="1" colspan="1"><p>Obras, Instalações e Reformas</p></td>      <td rowspan="1" colspan="1"><p>312.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e Materiais Permanentes</p></td>      <td rowspan="1" colspan="1"><p>38.984,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.301.860,40</p></td>     </tr>    </tbody>   </table>
+| Conta | Grupo | Valor |
+| --- | --- | --- |
+| 6.3.1.1 | Pessoal e Encargos | 37.047,26 |
+| 6.3.1.1.01 | Pessoal e Encargos | 37.047,26 |
+| 6.3.1.3 | Uso de bens e serviços | 894.762,36 |
+| 6.3.1.3.01 | Material de Consumo | 25.052,34 |
+| 6.3.1.3.02 | Serviços | 869.710,02 |
+| 6.3.1.4 | Financeiras | 18.160,79 |
+| 6.3.1.4.01. | Financeiras | 18.160,79 |
+| 6.3.1.6 | Tributárias e contributivas | 405,24 |
+| 6.3.1.6.01 | Tributárias e contributivas | 405,24 |
+| 6.3.2.1 | Investimentos | 351.484,75 |
+| 6.3.2.1.01 | Obras, Instalações e Reformas | 312.500,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 38.984,75 |
+| TOTAL |  | 1.301.860,40 |
 
 **Art. 2º** - Aprovar a abertura de crédito adicional especial ao orçamento do CRCRO para o exercício financeiro de 2024, no valor de R$ 286.157,82 (duzentos e oitenta e seis mil, cento e cinquenta e sete reais e oitenta e dois centavos, criando:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Grupo</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>6.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>6.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>143.332,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01</p></td>      <td rowspan="1" colspan="1"><p>Material de Consumo</p></td>      <td rowspan="1" colspan="1"><p>50.461,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>92.871,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>136.325,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e Materiais Permanentes</p></td>      <td rowspan="1" colspan="1"><p>136.325,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>286.157,82</p></td>     </tr>    </tbody>   </table>
+| Conta | Grupo | Valor |
+| --- | --- | --- |
+| 6.3.1.1 | Pessoal e Encargos | 6.500,00 |
+| 6.3.1.1.01 | Pessoal e Encargos | 6.500,00 |
+| 6.3.1.3 | Uso de bens e serviços | 143.332,82 |
+| 6.3.1.3.01 | Material de Consumo | 50.461,82 |
+| 6.3.1.3.02 | Serviços | 92.871,00 |
+| 6.3.2.1. | Investimentos | 136.325,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 136.325,00 |
+| TOTAL |  | 286.157,82 |
 
 Parágrafo Único - Os valores dos créditos adicional suplementar e especial, somados em R$. 1.588.018,22 (um milhão, quinhentos e oitenta e oito mil, dezoito reais e vinte e dois centavos) serão cobertos com recursos provenientes de superávit financeiro dos exercícios anteriores do CRCRO.
 

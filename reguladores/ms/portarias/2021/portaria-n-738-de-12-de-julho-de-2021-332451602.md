@@ -39,7 +39,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 06 RS 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I -- Denominação: Empresa Brasileira de Serviços Hospitalares EBSERH / Hospital Escola da Universidade Federal de Pelotas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.126.437/0023-59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2252694</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Professor Doutor Araújo, n° 538, Bairro: Centro, Pelotas/RS, CEP: 96.020-360.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 06 RS 14
+
+I -- Denominação: Empresa Brasileira de Serviços Hospitalares EBSERH / Hospital Escola da Universidade Federal de Pelotas
+
+II - CNPJ: 15.126.437/0023-59
+
+III - CNES: 2252694
+
+IV - Endereço: Rua Professor Doutor Araújo, n° 538, Bairro: Centro, Pelotas/RS, CEP: 96.020-360.
 
 **Art. 2º** A autorização concedida por meio desta Portaria terá validade de dois anos.
 

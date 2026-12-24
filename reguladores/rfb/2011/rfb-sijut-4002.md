@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4002/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4002/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4002"
-sha256_texto: "eaa74145998b7ab4d508076747fe61ab326cb20c368cb50cb8be2010de7ba683"
+sha256_texto: "358fdf5da9dc38aa64ce41e7c4f13e5ceb5933a31c3e0949e799cccf1fa99144"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 20, de 1º de março de 2011
@@ -27,7 +27,10 @@ O COORDENADOR-GERAL DE ARRECADAÇÃO E COBRANÇA, no uso da atribuição que lhe
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 28 DASN-SIMEI - Declaração Anual do Simples Nacional para o Microempreendedor Individual. Ano-calendário de 2010
 
-<table>   <tbody><tr>    <td>    <p>Data de<br>    Apresentação</p>      </td>    <td>    <p>Declarações,    Demonstrativos e Documentos </p>       </td>    <td>    <p>Período    de<br>    Apuração</p>      </td>    </tr>   <tr>    <td>     <p> </p>      </td>    <td>    <p>De    Interesse Principal das Pessoas Jurídicas</p>      </td>    <td>    <p> </p>      </td>     </tr>   <tr>    <td>    <p>28</p>      </td>    <td>    <p>DASN-SIMEI    - Declaração Anual do Simples Nacional para o Microempreendedor Individual.</p>      </td>     <td>    <p>Ano-calendário    de 2010</p>           </td>    </tr>  </tbody></table>
+| Data de<br>Apresentação | Declarações, Demonstrativos e Documentos | Período de<br>Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 28 | DASN-SIMEI - Declaração Anual do Simples Nacional para o Microempreendedor Individual. | Ano-calendário de 2010 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

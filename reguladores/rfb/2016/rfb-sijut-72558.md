@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72558/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72558/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72558"
-sha256_texto: "c64cbd0e6b25727d28622c54072d0d793ab615c043b36999310534dd0bc27e25"
+sha256_texto: "700b19c12efc5b738435fd2d919a5002ad7c10cc20e36292905e97c6c51497bf"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 28, de 28 de março de 2016
@@ -27,7 +27,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7.236</p>  		</td>  		<td>  			<p>603</p>  		</td>  		<td>  			<p>The  			Singleton of Glen Ord</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 700 ml, 40 GL, idade até  			12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.618</p>  		</td>  		<td>  			<p>603</p>  		</td>  		<td>  			<p>Talisker</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 6 garrafas de 750 ml, 45.8 GL, idade  			até 10 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.618</p>  		</td>  		<td>  			<p>603</p>  		</td>  		<td>  			<p>Glenkinchie</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 6 garrafas de 750 ml, 43 GL, idade até  			12 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 7.236 | 603 | The Singleton of Glen Ord | Uísque escocês em caixas de 12 garrafas de 700 ml, 40 GL, idade até 12 anos. |
+| 3.618 | 603 | Talisker | Uísque escocês em caixas de 6 garrafas de 750 ml, 45.8 GL, idade até 10 anos. |
+| 3.618 | 603 | Glenkinchie | Uísque escocês em caixas de 6 garrafas de 750 ml, 43 GL, idade até 12 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

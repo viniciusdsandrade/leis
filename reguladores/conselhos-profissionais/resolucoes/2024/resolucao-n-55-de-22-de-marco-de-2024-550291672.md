@@ -47,7 +47,11 @@ DIAGRAMADOR(A)/DESIGNER GRÁFICO(A)
 
 Anexo V - Gratificações Restritas a Efetivos(as)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGOS/FUNÇÕES</p></td>      <td rowspan="1" colspan="1"><p>GRATIFICAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(...)</p></td>      <td rowspan="1" colspan="1"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestor(a) de Contratos</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.243,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(...)</p></td>      <td rowspan="1" colspan="1"><p>(...)</p></td>     </tr>    </tbody>   </table>
+| CARGOS/FUNÇÕES | GRATIFICAÇÕES |
+| --- | --- |
+| (...) | (...) |
+| Gestor(a) de Contratos | R$ 1.243,30 |
+| (...) | (...) |
 
 **Art. 4º** Esta Resolução entra em vigor a partir da data de sua publicação.
 

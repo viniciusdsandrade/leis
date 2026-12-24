@@ -82,7 +82,10 @@ CONVÊNIO
 
 Ficam os Estados do Rio Grande do Sul, de Pernambuco e de Santa Catarina autorizados a conceder crédito presumido do ICMS às indústrias vinícolas e as produtoras de derivados de uva e vinho, calculado por tonelada de uva industrializada, da seguinte forma:
 
-<table><tr><td>               <p>      TIPO DE UVA     </p>    </td>    <td>               <p>      VALOR (UFIR)     </p>    </td>   </tr><tr><td>               <p>      Uva americana e híbrida     </p>    </td>    <td>               <p>      15.00     </p>    </td>   </tr><tr><td>               <p>      Uva vinífera     </p>    </td>    <td>               <p>      25.00     </p>    </td>   </tr></table>
+| TIPO DE UVA | VALOR (UFIR) |
+| --- | --- |
+| Uva americana e híbrida | 15.00 |
+| Uva vinífera | 25.00 |
 
 **Parágrafo único.** Este benefício não poderá ser adotado cumulativamente com o previsto no Convênio ICMS 95/96 , de 13 de dezembro de 1996.
 

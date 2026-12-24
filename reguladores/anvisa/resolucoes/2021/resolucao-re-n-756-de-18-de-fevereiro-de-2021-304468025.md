@@ -21,7 +21,9 @@ O Gerente de Laboratórios de Saúde Pública, Substituto, no uso das atribuiç�
 
 **Art. 1º** Habilitar, na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS), conforme o disposto na Resolução de Diretoria Colegiada - RDC nº 390, de 26 de maio de 2020, o laboratório abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código na REBLAS  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Nome do Laboratório</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>001</p><p></p></td>      <td rowspan="1" colspan="1"><p>CETAL S/C Ltda</p><p></p></td>      <td rowspan="1" colspan="1"><p>Rua TTE. Onofre Rodrigues de Aguiar, 740 - Vila Industrial</p><p></p></td>      <td rowspan="1" colspan="1"><p>Mogi das Cruzes/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>05.253.717/0001-69</p><p></p></td>     </tr>    </tbody>   </table>
+| Código na REBLAS | Nome do Laboratório | Endereço | Cidade/UF | CNPJ |
+| --- | --- | --- | --- | --- |
+| 001 | CETAL S/C Ltda | Rua TTE. Onofre Rodrigues de Aguiar, 740 - Vila Industrial | Mogi das Cruzes/SP | 05.253.717/0001-69 |
 
 **Art. 2º** O período de vigência da habilitação será de quatro anos, a contar da data de publicação.
 

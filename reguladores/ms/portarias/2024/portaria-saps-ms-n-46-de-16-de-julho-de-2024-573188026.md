@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.145051/2023-95</p></td>      <td rowspan="1" colspan="1"><p>XXX.637.802-XX</p></td>      <td rowspan="1" colspan="1"><p>FREIDSON QUEIROZ DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>1505954</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>BELEM</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.145051/2023-95 | XXX.637.802-XX | FREIDSON QUEIROZ DE OLIVEIRA | 1505954 | PA | BELEM | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.145051/2023-95</p></td>      <td rowspan="1" colspan="1"><p>XXX. 637.802-XX</p></td>      <td rowspan="1" colspan="1"><p>FREIDSON QUEIROZ DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>1205625</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>SENA MADUREIRA</p></td>      <td rowspan="1" colspan="1"><p>10/07/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.145051/2023-95 | XXX. 637.802-XX | FREIDSON QUEIROZ DE OLIVEIRA | 1205625 | AC | SENA MADUREIRA | 10/07/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

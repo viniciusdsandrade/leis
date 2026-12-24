@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>C.G.M. Informatica Ltda EPP</p> </td> <td> <p> </p> <p>03.258.414/0001-03</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1052017,nome: CGM POSTO, versão: 4.0.000, código MD-5:</p> <p>AA48E4B00995DC02CE551AF9DB05BF5A *CGMVENPOSTO40</p> </td> </tr><tr><td> <p> </p> <p>C&amp;D Consultoria e Desenvolvimento de Sistemas Ltda EPP</p> </td> <td> <p> </p> <p>29.549.482/0001-15</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0882017,nome: Winsate, versão: 4.00, código MD-5:</p> <p>FA7F803366CD792B160E417E362EDDB9 *WINSATE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| C.G.M. Informatica Ltda EPP | 03.258.414/0001-03 | Laudo de Análise Funcional de PAF-ECF número:POL1052017,nome: CGM POSTO, versão: 4.0.000, código MD-5:<br>AA48E4B00995DC02CE551AF9DB05BF5A \*CGMVENPOSTO40 |
+| C&amp;D Consultoria e Desenvolvimento de Sistemas Ltda EPP | 29.549.482/0001-15 | Laudo de Análise Funcional de PAF-ECF número:POL0882017,nome: Winsate, versão: 4.00, código MD-5:<br>FA7F803366CD792B160E417E362EDDB9 \*WINSATE |
 
 2\. Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Junsoft Tecnologia Ltda - ME</p> <p> </p> </td> <td> <p> </p> <p>05.861.998/0001-32</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:IFL0192017,nome: ESTABIL, versão: 2.00.0297, código MD-5:</p> <p>76DC23F21C9E9867EE6043364E3C712E</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Junsoft Tecnologia Ltda - ME | 05.861.998/0001-32 | Laudo de Análise Funcional de PAF-ECF número:IFL0192017,nome: ESTABIL, versão: 2.00.0297, código MD-5:<br>76DC23F21C9E9867EE6043364E3C712E |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -31,7 +31,11 @@ Paulo, no dia 1º de setembro de 2022, registrada no processo SEI nº 12004.1009
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>SÃO PAULO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>626.</p></td>      <td rowspan="1" colspan="1"><p>D.A AVIAÇÃO LTDA</p><p>CNPJ: 01.747.148/0001-57</p><p>IE: 214.071.050.119</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>626.</td><td>D.A AVIAÇÃO LTDA<br>CNPJ: 01.747.148/0001-57<br>IE: 214.071.050.119</td></tr>
+</table>
 
 ".
 

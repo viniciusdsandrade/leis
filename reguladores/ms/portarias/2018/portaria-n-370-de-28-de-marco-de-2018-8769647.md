@@ -35,7 +35,13 @@ CÓRNEA/ESCLERA: 24.07
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 01 SC 05</p></td></tr><tr><td><p>II - membro: Aderval Junhiti Yoshii, oftalmologista, CRM 5080;</p><p>III - membro: Marcel Eduardo Blumer, oftalmologista, CRM 16641;</p><p>IV - membro: Adhemar Devienne Júnior, oftalmologista, CRM 8133.</p></td></tr></table>
+I - Nº do SNT 1 11 01 SC 05
+
+II - membro: Aderval Junhiti Yoshii, oftalmologista, CRM 5080;
+
+III - membro: Marcel Eduardo Blumer, oftalmologista, CRM 16641;
+
+IV - membro: Adhemar Devienne Júnior, oftalmologista, CRM 8133.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

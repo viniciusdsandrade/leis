@@ -27,7 +27,11 @@ Altera o Anexo Único do Ato COTEPE ICMS nº 10/08, que relaciona as empresas pr
 
 “
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>             109           </p>    </td>            <td>     <p>             E-1 Informática    e telecomunicações ltda           </p>    </td>            <td>     <p>             Belo Horizonte -    MG           </p>    </td>            <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)                           </p><p></p>                      </td>           </tr><tr><td>     <p>                     110        </p><p></p>                      </td>            <td>     <p>                     CGB VOIP INFORMÁTICA E COMUNICAÇÃO LTDA        </p><p></p>                      </td>            <td>     <p>             São Paulo -SP           </p>    </td>            <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)                           </p><p></p>                      </td>           </tr><tr><td>     <p>             111           </p>    </td>            <td>     <p>                     METROWEB TELEINFORMÁTICA IMPORTAÇÃO E EXPORTAÇÃO    LTDA        </p><p></p>                      </td>            <td>     <p>                     Porto Alegre - RS        </p><p></p>                      </td>            <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)                           </p><p></p>                      </td>           </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 109 | E-1 Informática e telecomunicações ltda | Belo Horizonte - MG | Todo o território nacional (STFC Local, LDN, LDI) |
+| 110 | CGB VOIP INFORMÁTICA E COMUNICAÇÃO LTDA | São Paulo -SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 111 | METROWEB TELEINFORMÁTICA IMPORTAÇÃO E EXPORTAÇÃO LTDA | Porto Alegre - RS | Todo o território nacional (STFC Local, LDN, LDI) |
 
 ”.
 

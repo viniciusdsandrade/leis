@@ -21,7 +21,11 @@ A Diretora do Instituto Nacional de Cardiologia do Ministério da Saúde, no uso
 
 **Art. 1º.** Tornar pública a listagem dos alunos concluintes dos cursos de pós-graduação para o prosseguimento das atividades de validação de registros acadêmicos e certificação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ALUNO</p></td>      <td rowspan="1" colspan="1"><p>CREFITO</p></td>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>ANO DE CONCLUSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAMILLA CARRERA DE ALMEIDA LOUREIRO</p></td>      <td rowspan="1" colspan="1"><p>253600-F</p></td>      <td rowspan="1" colspan="1"><p>Fisioterapia em Terapia Intensiva Cardiopediátrica e Neonatal</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ORLANDO GOMES DA SILVEIRA</p></td>      <td rowspan="1" colspan="1"><p>287432-F</p></td>      <td rowspan="1" colspan="1"><p>Fisioterapia em Terapia Intensiva Cardiopediátrica e Neonatal</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>THAINÁ CRUZ DEMIER</p></td>      <td rowspan="1" colspan="1"><p>313471-F</p></td>      <td rowspan="1" colspan="1"><p>Fisioterapia em Terapia Intensiva Cardiopediátrica e Neonatal</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>     </tr>    </tbody>   </table>
+| ALUNO | CREFITO | CURSO | ANO DE CONCLUSÃO |
+| --- | --- | --- | --- |
+| CAMILLA CARRERA DE ALMEIDA LOUREIRO | 253600-F | Fisioterapia em Terapia Intensiva Cardiopediátrica e Neonatal | 2023 |
+| ORLANDO GOMES DA SILVEIRA | 287432-F | Fisioterapia em Terapia Intensiva Cardiopediátrica e Neonatal | 2023 |
+| THAINÁ CRUZ DEMIER | 313471-F | Fisioterapia em Terapia Intensiva Cardiopediátrica e Neonatal | 2023 |
 
 **Art.2º.** Esta Portaria entra em vigor na data de publicação.
 

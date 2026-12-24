@@ -39,7 +39,11 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 06 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Allan Victor dos Santos Gonçalves, oftalmologista, CRM 16083-CE.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Francyelle Samyramis Lourenço Rodrigues, oftalmologista, CRM 19296-CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 06 CE 01
+
+VII - membro: Allan Victor dos Santos Gonçalves, oftalmologista, CRM 16083-CE.
+
+VIII - membro: Francyelle Samyramis Lourenço Rodrigues, oftalmologista, CRM 19296-CE.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

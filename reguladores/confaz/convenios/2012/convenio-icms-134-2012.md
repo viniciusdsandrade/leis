@@ -29,6 +29,10 @@ CONVÊNIO
 
 **Cláusula primeira** Ficam acrescidos aos itens VII, VIII e IX à cláusula primeira Convênio ICMS 103/11, de 30 de setembro de 2011, com a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Fármacos</p> </td> <td> <p>NCM Fármacos</p> </td> <td> <p>Medicamentos</p> </td> <td> <p>NCM Medicamentos</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>Concentrado de Fator VIII</p> </td> <td> <p>3504.00.90</p> </td> <td> <p>Concentrado de Fator VIII da Coagulação Recombinante Frasco de 250 UI</p> </td> <td> <p>3002.10.39</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>Concentrado de Fator VIII</p> </td> <td> <p>3504.00.90</p> </td> <td> <p>Concentrado de Fator VIII da Coagulação Recombinante Frasco de 500 UI</p> </td> <td> <p>3002.10.39</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>Concentrado de Fator VIII</p> </td> <td> <p>3504.00.90</p> </td> <td> <p>Concentrado de Fator VIII da Coagulação Recombinante Frasco de 1.000 UI</p> </td> <td> <p>3002.10.39</p> </td> </tr></tbody></table>
+| Item | Fármacos | NCM Fármacos | Medicamentos | NCM Medicamentos |
+| --- | --- | --- | --- | --- |
+| VII | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Recombinante Frasco de 250 UI | 3002.10.39 |
+| VIII | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Recombinante Frasco de 500 UI | 3002.10.39 |
+| IX | Concentrado de Fator VIII | 3504.00.90 | Concentrado de Fator VIII da Coagulação Recombinante Frasco de 1.000 UI | 3002.10.39 |
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional.

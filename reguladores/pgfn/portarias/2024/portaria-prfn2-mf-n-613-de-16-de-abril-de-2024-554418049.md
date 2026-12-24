@@ -23,7 +23,9 @@ A PROCURADORA-REGIONAL DA FAZENDA NACIONAL NA 2ª REGIÃO, no uso das atribuiç�
 
 **Art. 1º** Anular a Certidão Conjunta de Regularidade Fiscal em favor de DIVALDO CYSNEIROS DOS SANTOS, CPF \*\*\*.496.747-\*\*, expedida sob o código de controle constantes na tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código de Controle</p></td>      <td rowspan="1" colspan="1"><p>Data de Emissão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9E1F.315F.D886.218E</p></td>      <td rowspan="1" colspan="1"><p>28/06/2023</p></td>     </tr>    </tbody>   </table>
+| Código de Controle | Data de Emissão |
+| --- | --- |
+| 9E1F.315F.D886.218E | 28/06/2023 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

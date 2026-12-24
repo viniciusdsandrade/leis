@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60883/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60883/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60883"
-sha256_texto: "605ba17bad86e581b1b7949e8efdf18992ded4d036932fc28946fcfaf1240bf7"
+sha256_texto: "ebfb32ecf507fe1e5d023d92e7223fd1317753326486f24fc262c6c456905f4d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cofis nº 8, de 5 de fevereiro de 2015
@@ -25,7 +25,19 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO, no uso da atribuição que lhe confere o 
 
 **Art. 1º** Fica o estabelecimento da empresa JT Internacional do Brasil Ltda, CNPJ 03.922.088/0003-59, autorizado a importar cigarros de acordo com as especificações descritas abaixo.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>1)  				País de Origem</p>  			</td>  			<td colspan="2">  				<p>Alemanha</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2)  				Marca Comercial</p>  			</td>  			<td>  				<p>3)  				Preço de Venda a Varejo   				</p>  			</td>  			<td>  				<p>4)  				Quantidade autorizada de vintenas</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2.1)  				Camel Blue</p>  			</td>  			<td>  				<p>3.1)  				R$ 6,25 / vintena</p>  			</td>  			<td>  				<p>4.1)  				189.000</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2.2)  				Camel Filters</p>  			</td>  			<td>  				<p>3.2)  				R$ 6,25 / vintena</p>  			</td>  			<td>  				<p>4.2)  				76.000</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2.3)  				Camel Option</p>  			</td>  			<td>  				<p>3.3)  				R$ 6,25 / vintena</p>  			</td>  			<td>  				<p>4.3)  				53.500</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2.4)  				Winston Classic</p>  			</td>  			<td>  				<p>3.4)  				R$ 5,75 / vintena</p>  			</td>  			<td>  				<p>4.4)  				41.500</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2.5)  				Winston Blue</p>  			</td>  			<td>  				<p>3.5)  				R$ 6,00 / vintena</p>  			</td>  			<td>  				<p>4.4)  				44.000</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>5)  				Cigarro</p>  			</td>  			<td colspan="2">  				<p>King  				Size 84 mm</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>6)  				Embalagem   				</p>  			</td>  			<td colspan="2">  				<p>Rígida  				(Box)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>7)  				Valor Taxa art. 13 Lei n<del>º</del> 12.995/2014 - Cor  				dos Selos de Controle</p>  			</td>  			<td colspan="2">  				<p>R$  				0,01 / vintena – Selo Vermelho</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>8)  				Unidade da RFB para recebimento dos selos de controle</p>  			</td>  			<td colspan="2">  				<p>Delegacia  				da Receita Federal do Brasil Rio de Janeiro II</p>  			</td>  		</tr>  	</table>
+<table>
+<tr><td>1) País de Origem</td><td colspan="2">Alemanha</td></tr>
+<tr><td>2) Marca Comercial</td><td>3) Preço de Venda a Varejo</td><td>4) Quantidade autorizada de vintenas</td></tr>
+<tr><td>2.1) Camel Blue</td><td>3.1) R$ 6,25 / vintena</td><td>4.1) 189.000</td></tr>
+<tr><td>2.2) Camel Filters</td><td>3.2) R$ 6,25 / vintena</td><td>4.2) 76.000</td></tr>
+<tr><td>2.3) Camel Option</td><td>3.3) R$ 6,25 / vintena</td><td>4.3) 53.500</td></tr>
+<tr><td>2.4) Winston Classic</td><td>3.4) R$ 5,75 / vintena</td><td>4.4) 41.500</td></tr>
+<tr><td>2.5) Winston Blue</td><td>3.5) R$ 6,00 / vintena</td><td>4.4) 44.000</td></tr>
+<tr><td>5) Cigarro</td><td colspan="2">King Size 84 mm</td></tr>
+<tr><td>6) Embalagem</td><td colspan="2">Rígida (Box)</td></tr>
+<tr><td>7) Valor Taxa art. 13 Lei n<del>º</del> 12.995/2014 - Cor dos Selos de Controle</td><td colspan="2">R$ 0,01 / vintena – Selo Vermelho</td></tr>
+<tr><td>8) Unidade da RFB para recebimento dos selos de controle</td><td colspan="2">Delegacia da Receita Federal do Brasil Rio de Janeiro II</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

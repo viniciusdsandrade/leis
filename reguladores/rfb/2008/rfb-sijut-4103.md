@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4103/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4103/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4103"
-sha256_texto: "920b8215cd6fa442ba216f03bad5b589b2b1c587537bc1c31433d04b2b253329"
+sha256_texto: "e51cf101c82b47abbf79121f95aa99155a573175994c4a284e15e65fc17ffb63"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 23, de 3 de junho de 2008
@@ -27,7 +27,10 @@ O SECRETÁRIO ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência IV-R Rígida Virginia Slims 100 Super Slims Box (Black) 09/06/2008 IV-R Rígida Virginia Slims 100 Super Slims Box (White) 09/06/2008
 
-<table>    <tbody>      <tr>        <td>          <p>                    Classe           Fiscal                    </p>          <div>          </div>        </td>        <td>          <p>Embalagem                    </p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial                    </p>          <div>          </div>        </td>        <td>          <p>Versão                    </p>          <div>          </div>        </td>        <td>          <p>Vigência                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>IV-R                    </p>          <div>          </div>        </td>        <td>          <p>Rígida                    </p>          <div>          </div>        </td>        <td>          <p>Virginia           Slims                    </p>          <div>          </div>        </td>        <td>          <p>100           Super Slims Box (Black)                                        </p>          <div>          </div>        </td>        <td>          <p>09/06/2008                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>IV-R                    </p>          <div>          </div>        </td>        <td>          <p>Rígida                    </p>          <div>          </div>        </td>        <td>          <p>Virginia           Slims                                        </p>          <div>          </div>        </td>        <td>          <p>100           Super Slims Box (White)                                        </p>          <div>          </div>        </td>        <td>          <p>09/06/2008                    </p></td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| IV-R | Rígida | Virginia Slims | 100 Super Slims Box (Black) | 09/06/2008 |
+| IV-R | Rígida | Virginia Slims | 100 Super Slims Box (White) | 09/06/2008 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

@@ -21,7 +21,9 @@ O REITOR SUBSTITUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO
 
 I. EXTINGUIR, da Estrutura Organizacional do Gabinete da Reitoria do Instituto Federal de Educação Ciência e Tecnologia do Amazonas - GAB/IFAM, a Assessoria, conforme especificação a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOMENCLATURA</strong></p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessoria de Relações Internacionais</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>     </tr>    </tbody>   </table>
+| **NOMENCLATURA** | CÓDIGO |
+| --- | --- |
+| Assessoria de Relações Internacionais | CD-04 |
 
 II. Esta Portaria entra em vigor a partir da data de sua publicação.
 

@@ -33,7 +33,13 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>Fortaleza/CE</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital Geral de Fortaleza</p></td></tr><tr><td><p>CNES</p></td><td><p>2497654</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.14</p></td></tr><tr><td><p>Nº de leitos GAR</p></td><td><p>28</p></td></tr></table>
+| Município | Fortaleza/CE |
+| --- | --- |
+| Estabelecimento de Saúde | Hospital Geral de Fortaleza |
+| CNES | 2497654 |
+| Nível de Referência | Tipo 2 |
+| Código de Habilitação | 14.14 |
+| Nº de leitos GAR | 28 |
 
 Parágrafo Único. A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas portarias, terão suspensos os efeitos de sua habilitação.
 

@@ -27,6 +27,11 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Danúbia Hillesheim</p></td>      <td rowspan="1" colspan="1"><p>9,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Gicélia Barreto Nascimento</p></td>      <td rowspan="1" colspan="1"><p>9,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Cornelius Lange</p></td>      <td rowspan="1" colspan="1"><p>8,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Eliana Funk</p></td>      <td rowspan="1" colspan="1"><p>7,87</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Danúbia Hillesheim | 9,35 |
+| 2º | Gicélia Barreto Nascimento | 9,02 |
+| 3º | Fernanda Cornelius Lange | 8,29 |
+| 4º | Eliana Funk | 7,87 |
 
 ELIETE WARQUEN BAHIA COSTA

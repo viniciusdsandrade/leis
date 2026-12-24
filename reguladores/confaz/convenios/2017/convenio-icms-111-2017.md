@@ -59,11 +59,37 @@ Cláusula segunda A lista de preço final a consumidor sugerido pelo fabricante 
 
 Schema XML: envPSCF\_v9.99.xsd
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>Ele</p> </td> <td> <p>Pai</p> </td> <td> <p>Tipo</p> </td> <td> <p>Ocorr</p> </td> <td> <p>Tam.</p> </td> <td> <p>Dec.</p> </td> <td> <p>Descrição/Observação</p> </td> </tr><tr><td> <p>A01</p> </td> <td> <p>enviPSCF</p> </td> <td> <p>Raiz</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> <td> <p>TAG raiz do documento</p> </td> </tr><tr><td> <p>A02</p> </td> <td> <p>versao</p> </td> <td> <p>A</p> </td> <td> <p>A01</p> </td> <td> <p>N</p> </td> <td> <p>1-1</p> </td> <td> <p>1-4</p> </td> <td> <p>2</p> </td> <td> <p>Versão do leiaute do arquivo.</p> </td> </tr><tr><td> <p>B01</p> </td> <td> <p>dadosDeclarante</p> </td> <td> <p>G</p> </td> <td> <p>A01</p> </td> <td> <p> </p> </td> <td> <p>1-1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Dados do declarante do arquivo de produtos.</p> </td> </tr><tr><td> <p>C01</p> </td> <td> <p>CNPJ</p> </td> <td> <p>E</p> </td> <td> <p>B01</p> </td> <td> <p>N</p> </td> <td> <p>1-1</p> </td> <td> <p>14</p> </td> <td> <p> </p> </td> <td> <p>CNPJ do declarante.</p> </td> </tr><tr><td> <p>C02</p> </td> <td> <p>IEST</p> </td> <td> <p>E</p> </td> <td> <p>B01</p> </td> <td> <p>N</p> </td> <td> <p>0-1</p> </td> <td> <p>2-14</p> </td> <td> <p> </p> </td> <td> <p>Inscrição Estadual de Substituto Tributário na UF de destino.</p> </td> </tr><tr><td> <p>C03</p> </td> <td> <p>xNome</p> </td> <td> <p>E</p> </td> <td> <p>B01</p> </td> <td> <p>C</p> </td> <td> <p>1-1</p> </td> <td> <p>3-100</p> </td> <td> <p> </p> </td> <td> <p>Razão social do declarante.</p> </td> </tr><tr><td> <p>D01</p> </td> <td> <p>listaProdutos</p> </td> <td> <p>G</p> </td> <td> <p>A01</p> </td> <td> <p> </p> </td> <td> <p>1-1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Lista de produtos.</p> </td> </tr><tr><td> <p>E01</p> </td> <td> <p>produtos</p> </td> <td> <p>G</p> </td> <td> <p>D01</p> </td> <td> <p> </p> </td> <td> <p>1-N</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>TAG de grupo do detalhamento das informações de produtos.</p> </td> </tr><tr><td> <p>F01</p> </td> <td> <p>cProd</p> </td> <td> <p>E</p> </td> <td> <p>E01</p> </td> <td> <p>C</p> </td> <td> <p>1-1</p> </td> <td> <p>1-60</p> </td> <td> <p> </p> </td> <td> <p>Código interno do produto que consta no cadastro do declarante.</p> </td> </tr><tr><td> <p>F02</p> </td> <td> <p>xProd</p> </td> <td> <p>E</p> </td> <td> <p>E01</p> </td> <td> <p>C</p> </td> <td> <p>1-1</p> </td> <td> <p>1-120</p> </td> <td> <p> </p> </td> <td> <p>Descrição completa do item como adotada na NF-e.</p> </td> </tr><tr><td> <p>F03</p> </td> <td> <p>CEST</p> </td> <td> <p>E</p> </td> <td> <p>E01</p> </td> <td> <p>N</p> </td> <td> <p>1-1</p> </td> <td> <p>7</p> </td> <td> <p> </p> </td> <td> <p>Código CEST do produto declarado.</p> </td> </tr><tr><td> <p>F04</p> </td> <td> <p>NCM</p> </td> <td> <p>E</p> </td> <td> <p>E01</p> </td> <td> <p>N</p> </td> <td> <p>1-1</p> </td> <td> <p>2-8</p> </td> <td> <p> </p> </td> <td> <p>Código NCM/SH do produto.</p> </td> </tr><tr><td> <p>F05</p> </td> <td> <p>cEAN</p> </td> <td> <p>E</p> </td> <td> <p>E01</p> </td> <td> <p>N</p> </td> <td> <p>0-1</p> </td> <td> <p>0,8,12 13,14</p> </td> <td> <p> </p> </td> <td> <p>GTIN (Global Trade Item Number) do produto, antigo código EAN Comercial ou código de barras, conforme informada na NF-e.</p> </td> </tr><tr><td> <p>F06</p> </td> <td> <p>cEANTrib</p> </td> <td> <p>E</p> </td> <td> <p>E01</p> </td> <td> <p>N</p> </td> <td> <p>0-1</p> </td> <td> <p>0,8,12 13,14</p> </td> <td> <p> </p> </td> <td> <p>GTIN (Global Trade Item Number) do produto, antigo código EAN Tributário ou código de barras, conforme informada na NF-e.</p> </td> </tr><tr><td> <p>F07</p> </td> <td> <p>uCom</p> </td> <td> <p>E</p> </td> <td> <p>E01</p> </td> <td> <p>C</p> </td> <td> <p>1-1</p> </td> <td> <p>6</p> </td> <td> <p> </p> </td> <td> <p>Unidade de comercialização do produto, conforme informada na NF-e.</p> </td> </tr><tr><td> <p>F08</p> </td> <td> <p>uTrib</p> </td> <td> <p>E</p> </td> <td> <p>E01</p> </td> <td> <p>C</p> </td> <td> <p>1.1</p> </td> <td> <p>6</p> </td> <td> <p> </p> </td> <td> <p>Unidade Tributária do produto, conforme informada na NF-e.</p> </td> </tr><tr><td> <p>F09</p> </td> <td> <p>clEnq</p> </td> <td> <p>E</p> </td> <td> <p>E01</p> </td> <td> <p>C</p> </td> <td> <p>1-1</p> </td> <td> <p>1-5</p> </td> <td> <p> </p> </td> <td> <p>Classe fiscal do IPI, conforme informada na NF-e.</p> </td> </tr><tr><td> <p>F10</p> </td> <td> <p>cUF</p> </td> <td> <p>E</p> </td> <td> <p>E01</p> </td> <td> <p>C</p> </td> <td> <p>1-1</p> </td> <td> <p>2</p> </td> <td> <p> </p> </td> <td> <p>Sigla da UF de destino.</p> </td> </tr><tr><td> <p>F11</p> </td> <td> <p>vUnTrib</p> </td> <td> <p>E</p> </td> <td> <p>E01</p> </td> <td> <p>N</p> </td> <td> <p>1-1</p> </td> <td> <p>10</p> </td> <td> <p>2</p> </td> <td> <p>Preço sugerido conforme Unidade Tributária definida em F08.</p> </td> </tr><tr><td> <p>F12</p> </td> <td> <p>INIC_TAB</p> </td> <td> <p>D</p> </td> <td> <p>E01</p> </td> <td> <p>C</p> </td> <td> <p>1-1</p> </td> <td> <p>2-8</p> </td> <td> <p> </p> </td> <td> <p>Data de início da vigência do preço sugerido de venda a consumidor final - tabela atual. Formato: AAAA-MM-DD</p> </td> </tr><tr><td> <p>F13</p> </td> <td> <p>INIC_TAB_ANTERIOR</p> </td> <td> <p>D</p> </td> <td> <p>E01</p> </td> <td> <p>C</p> </td> <td> <p>1-1</p> </td> <td> <p>2-8</p> </td> <td> <p> </p> </td> <td> <p>Data de início da vigência do preço sugerido de venda a consumidor final - tabela anterior. Formato: AAAA-MM-DD</p> </td> </tr></tbody></table>
+| # | Campo | Ele | Pai | Tipo | Ocorr | Tam. | Dec. | Descrição/Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A01 | enviPSCF | Raiz | - | - | - | - | - | TAG raiz do documento |
+| A02 | versao | A | A01 | N | 1-1 | 1-4 | 2 | Versão do leiaute do arquivo. |
+| B01 | dadosDeclarante | G | A01 |  | 1-1 |  |  | Dados do declarante do arquivo de produtos. |
+| C01 | CNPJ | E | B01 | N | 1-1 | 14 |  | CNPJ do declarante. |
+| C02 | IEST | E | B01 | N | 0-1 | 2-14 |  | Inscrição Estadual de Substituto Tributário na UF de destino. |
+| C03 | xNome | E | B01 | C | 1-1 | 3-100 |  | Razão social do declarante. |
+| D01 | listaProdutos | G | A01 |  | 1-1 |  |  | Lista de produtos. |
+| E01 | produtos | G | D01 |  | 1-N |  |  | TAG de grupo do detalhamento das informações de produtos. |
+| F01 | cProd | E | E01 | C | 1-1 | 1-60 |  | Código interno do produto que consta no cadastro do declarante. |
+| F02 | xProd | E | E01 | C | 1-1 | 1-120 |  | Descrição completa do item como adotada na NF-e. |
+| F03 | CEST | E | E01 | N | 1-1 | 7 |  | Código CEST do produto declarado. |
+| F04 | NCM | E | E01 | N | 1-1 | 2-8 |  | Código NCM/SH do produto. |
+| F05 | cEAN | E | E01 | N | 0-1 | 0,8,12 13,14 |  | GTIN (Global Trade Item Number) do produto, antigo código EAN Comercial ou código de barras, conforme informada na NF-e. |
+| F06 | cEANTrib | E | E01 | N | 0-1 | 0,8,12 13,14 |  | GTIN (Global Trade Item Number) do produto, antigo código EAN Tributário ou código de barras, conforme informada na NF-e. |
+| F07 | uCom | E | E01 | C | 1-1 | 6 |  | Unidade de comercialização do produto, conforme informada na NF-e. |
+| F08 | uTrib | E | E01 | C | 1.1 | 6 |  | Unidade Tributária do produto, conforme informada na NF-e. |
+| F09 | clEnq | E | E01 | C | 1-1 | 1-5 |  | Classe fiscal do IPI, conforme informada na NF-e. |
+| F10 | cUF | E | E01 | C | 1-1 | 2 |  | Sigla da UF de destino. |
+| F11 | vUnTrib | E | E01 | N | 1-1 | 10 | 2 | Preço sugerido conforme Unidade Tributária definida em F08. |
+| F12 | INIC\_TAB | D | E01 | C | 1-1 | 2-8 |  | Data de início da vigência do preço sugerido de venda a consumidor final - tabela atual. Formato: AAAA-MM-DD |
+| F13 | INIC\_TAB\_ANTERIOR | D | E01 | C | 1-1 | 2-8 |  | Data de início da vigência do preço sugerido de venda a consumidor final - tabela anterior. Formato: AAAA-MM-DD |
 
 FORMATOS DOS CAMPOS:
 
-<table><tbody><tr><td> <p>TTipo</p> </td> <td> <p>N → Indica campo numérico</p> <p>C → Indica campo alfanumérico</p> <p>D → Indica campo de data</p> </td> </tr><tr><td> <p>OOcorr.</p> </td> <td> <p>Campo Ocorrência iniciado com 1 → Indica que o campo de é preenchimento obrigatório</p> <p>Campo Ocorrência iniciado com 0 → Indica que o campo só será preenchido se houver a informação</p> </td> </tr><tr><td> <p>TTam.</p> </td> <td> <p>Tamanho do campo (1-n) → pode ter de 1 a “n” caracteres</p> <p>Tamanho do campo (n) → deve ter “n” caracteres</p> <p>Tamanho do campo (n, n’, n”, n’”...) → pode ter n, n”, n”’... caracteres</p> </td> </tr><tr><td> <p>DDec.</p> </td> <td> <p>Quantidade de casas decimais do campo numérico</p> </td> </tr></tbody></table>
+| TTipo | N → Indica campo numérico<br>C → Indica campo alfanumérico<br>D → Indica campo de data |
+| --- | --- |
+| OOcorr. | Campo Ocorrência iniciado com 1 → Indica que o campo de é preenchimento obrigatório<br>Campo Ocorrência iniciado com 0 → Indica que o campo só será preenchido se houver a informação |
+| TTam. | Tamanho do campo (1-n) → pode ter de 1 a “n” caracteres<br>Tamanho do campo (n) → deve ter “n” caracteres<br>Tamanho do campo (n, n’, n”, n’”...) → pode ter n, n”, n”’... caracteres |
+| DDec. | Quantidade de casas decimais do campo numérico |
 
 RETIFICAÇÃO
 
@@ -71,12 +97,18 @@ Publicada no DOU de 10.11.17.
 
 No Convênio ICMS 111/17, de 29 de setembro de 2017, publicado no DOU de 5 de outubro de 2017, Seção 1, página 36, na coluna "Tam", do anexo único **onde se lê:** "
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>Ele</p> </td> <td> <p>Pai</p> </td> <td> <p>Tipo</p> </td> <td> <p>Ocorr</p> </td> <td> <p>Tam.</p> </td> <td> <p>Dec.</p> </td> <td> <p>Descrição/Observação</p> </td> </tr><tr><td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> </tr><tr><td> <p>F07</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>2</p> </td> <td> <p> </p> </td> <td> <p>...</p> </td> </tr><tr><td> <p>F08</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>2</p> </td> <td> <p> </p> </td> <td> <p>...</p> </td> </tr></tbody></table>
+| # | Campo | Ele | Pai | Tipo | Ocorr | Tam. | Dec. | Descrição/Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ... | ... | ... | ... | ... | ... | ... | ... | ... |
+| F07 | ... | ... | ... | ... | ... | 2 |  | ... |
+| F08 | ... | ... | ... | ... | ... | 2 |  | ... |
 
 **leia-se:** “
 
 ...
 
-<table><tbody><tr><td> <p>F07</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>6</p> </td> <td> <p> </p> </td> <td> <p>...</p> </td> </tr><tr><td> <p>F08</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>6</p> </td> <td> <p> </p> </td> <td> <p>...</p> </td> </tr></tbody></table>
+| F07 | ... | ... | ... | ... | ... | 6 | ... |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| F08 | ... | ... | ... | ... | ... | 6 | ... |
 
 ...”.

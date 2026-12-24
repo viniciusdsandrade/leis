@@ -37,4 +37,6 @@ JEAN CARLOS PEJO
 
 SELEÇÃO DE PROPOSTAS REFROTA17 - PRÓ-TRANSPORTE - SETOR PRIVADO
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIOS BENEFICIADOS</p></td><td><p>Processo SEI</p></td></tr><tr><td><p>Plataforma Transportes SPE/SA</p></td><td><p>Aquisição de 75 ônibus</p></td><td><p>Banco Mercedes Benz do Brasil/ SA</p></td><td><p>R$ 27.787.500,00</p></td><td><p>Salvador /BA</p></td><td><p>59000.007615/2019-28</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Plataforma Transportes SPE/SA | Aquisição de 75 ônibus | Banco Mercedes Benz do Brasil/ SA | R$ 27.787.500,00 | Salvador /BA | 59000.007615/2019-28 |

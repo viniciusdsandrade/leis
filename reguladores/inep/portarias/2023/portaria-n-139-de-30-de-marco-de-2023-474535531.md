@@ -77,7 +77,17 @@ XI - ............................
 
 **Art. 9º** O concedente, na ocasião do recebimento da proposta, analisará todas as propostas encaminhadas por meio do Transferegov.br, em ordem cronológica de recebimento, conforme distribuição entre os técnicos e conforme o cronograma a seguir:". (NR)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AÇÃO</p></td>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL</p></td>      <td rowspan="1" colspan="1"><p>PRAZOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação do Programa no Transferegov.br</p></td>      <td rowspan="1" colspan="1"><p>Concedente</p></td>      <td rowspan="1" colspan="1"><p>Até 60 (sessenta) dias após a publicação da Lei n° 14.535, de 17 de Janeiro de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Envio da Proposta, Plano de Trabalho, Projeto de execução e Projeto Básico/Termo de Referência, se for o caso</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>De 6 de março a 14 de abril de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª Análise</p></td>      <td rowspan="1" colspan="1"><p>Concedente</p></td>      <td rowspan="1" colspan="1"><p>Até 05 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª complementação</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Até 12 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª análise</p></td>      <td rowspan="1" colspan="1"><p>Concedente</p></td>      <td rowspan="1" colspan="1"><p>Até 24 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª complementação</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Até 31 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª análise</p></td>      <td rowspan="1" colspan="1"><p>Concedente</p></td>      <td rowspan="1" colspan="1"><p>Até 07 de junho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª complementação</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Até 15 de junho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aprovação/Rejeição</p></td>      <td rowspan="1" colspan="1"><p>Concedente</p></td>      <td rowspan="1" colspan="1"><p>Até 22 de junho de 2023</p></td>     </tr>    </tbody>   </table>
+| AÇÃO | RESPONSÁVEL | PRAZOS |
+| --- | --- | --- |
+| Divulgação do Programa no Transferegov.br | Concedente | Até 60 (sessenta) dias após a publicação da Lei n° 14.535, de 17 de Janeiro de 2023. |
+| Envio da Proposta, Plano de Trabalho, Projeto de execução e Projeto Básico/Termo de Referência, se for o caso | Proponente | De 6 de março a 14 de abril de 2023 |
+| 1ª Análise | Concedente | Até 05 de maio de 2023 |
+| 1ª complementação | Proponente | Até 12 de maio de 2023 |
+| 2ª análise | Concedente | Até 24 de maio de 2023 |
+| 2ª complementação | Proponente | Até 31 de maio de 2023 |
+| 3ª análise | Concedente | Até 07 de junho de 2023 |
+| 3ª complementação | Proponente | Até 15 de junho de 2023 |
+| Aprovação/Rejeição | Concedente | Até 22 de junho de 2023 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

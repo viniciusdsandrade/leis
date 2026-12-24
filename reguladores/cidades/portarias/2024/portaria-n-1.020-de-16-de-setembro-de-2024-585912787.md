@@ -33,8 +33,15 @@ LEONARDO CARNEIRO MONTEIRO PICCIANI
 
 ## ANEXO I — CRONOGRAMA DE ATIVIDADES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Data Limite</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo para levantamento de cláusula suspensiva parcial</p></td>      <td rowspan="1" colspan="1"><p>30/12/2024</p></td>      <td rowspan="1" colspan="1"><p>CAIXA e Governo Estadual/Municipal</p></td>     </tr>    </tbody>   </table>
+| Atividade | Data Limite | Responsável |
+| --- | --- | --- |
+| Prazo para levantamento de cláusula suspensiva parcial | 30/12/2024 | CAIXA e Governo Estadual/Municipal |
 
 ## ANEXO II — RELAÇÃO DE TERMOS DE COMPROMISSO ABRANGIDOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Termo de Compromisso</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0367.938-83</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Governo do Estado do Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>Nova Friburgo</p></td>      <td rowspan="1" colspan="1"><p>Manejo de Águas Pluviais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0367.942-42</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Governo do Estado do Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>Teresópolis</p></td>      <td rowspan="1" colspan="1"><p>Manejo de Águas Pluviais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0402.526-57</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Governo do Estado do Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>Gravataí, Cachoeirinha, Alvorada, Viamão, Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>Estudos e Projetos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0402.532-34</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Governo do Estado do Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>Parobé, Sapiranga, Campo Bom, Novo Hamburgo, São Leopoldo, Rolante, Riozinho, Taquara</p></td>      <td rowspan="1" colspan="1"><p>Estudos e Projetos</p></td>     </tr>    </tbody>   </table>
+| Termo de Compromisso | UF | Proponente | Município Beneficiado | Modalidade |
+| --- | --- | --- | --- | --- |
+| 0367.938-83 | RJ | Governo do Estado do Rio de Janeiro | Nova Friburgo | Manejo de Águas Pluviais |
+| 0367.942-42 | RJ | Governo do Estado do Rio de Janeiro | Teresópolis | Manejo de Águas Pluviais |
+| 0402.526-57 | RS | Governo do Estado do Rio Grande do Sul | Gravataí, Cachoeirinha, Alvorada, Viamão, Porto Alegre | Estudos e Projetos |
+| 0402.532-34 | RS | Governo do Estado do Rio Grande do Sul | Parobé, Sapiranga, Campo Bom, Novo Hamburgo, São Leopoldo, Rolante, Riozinho, Taquara | Estudos e Projetos |

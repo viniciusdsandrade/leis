@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica sem efeito a habilitação da Unidade de Acolhimento Adulto no Município a seguir descrito, constante do anexo da Portaria nº 3.596/GM/MS, de 18 de dezembro de 2020, publicada no Diário Oficial da União nº 243, de 21 de dezembro de 2020, Seção 1, páginas 299 e 300, por ter sido habilitada em duplicidade.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410640</p></td>      <td rowspan="1" colspan="1"><p>CORNÉLIO PROCÓPIO</p></td>      <td rowspan="1" colspan="1"><p>9395253</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>111599</p></td>      <td rowspan="1" colspan="1"><p>UAA</p></td>      <td rowspan="1" colspan="1"><p>82.29 - UA INFANTO JUVENIL</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 410640 | CORNÉLIO PROCÓPIO | 9395253 | MUNICIPAL | 111599 | UAA | 82.29 - UA INFANTO JUVENIL | 300.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

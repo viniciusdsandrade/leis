@@ -39,7 +39,8 @@ CONSIDERANDO a deliberação tomada em Reunião Plenária do CREF13/BA realizada
 
 Receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01.001 - SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 640.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.1.4.01.01.001 - SUPERÁVIT FINANCEIRO | R$ 640.000,00 |
+| --- | --- |
 
 Despesas de Capital:
 

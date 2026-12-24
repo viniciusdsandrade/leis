@@ -21,6 +21,10 @@ A Vice-Diretora da Escola de Química da Universidade Federal do Rio de Janeiro,
 
 Homologar o resultado final do Processo Seletivo Simplificado para Contratação de Professor Substituto do Departamento de Engenharia Química (DEQ), Setor de Modelagem, Controle de Peocessos e Instrumentação conforme Edital UFRJ nº 885 de 14 de dezembro de 2022, tendo como classificação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Cota Negro (Sim ou Não)</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Cota Negro</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Nomeação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Israel Bernardo de Souza Poblete</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Felipe Coelho Cunha</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Victor Marques de Queiroz</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Candidato | Cota Negro (Sim ou Não) | Ordem de Classificação Ampla Concorrência | Ordem de Classificação Cota Negro | Ordem de Nomeação |
+| --- | --- | --- | --- | --- |
+| Israel Bernardo de Souza Poblete | Não | 1 | 2 | 2 |
+| Felipe Coelho Cunha | Não | 2 | 3 | 3 |
+| João Victor Marques de Queiroz | Sim | 3 | 1 | 1 |
 
 ANDREA MEDEIROS SALGADO

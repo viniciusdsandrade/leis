@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Fundaçao Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Top System lnfonnatica Ltda Me</p> </td> <td> <p> </p> <p>06.369.202/0001-91</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNO2622017, nome:</p> <p>TopPDV, versão: 3.0.1.1, código MD-5:</p> <p>075F66EAD77AC38F95FA26209AC8344D</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Top System lnfonnatica Ltda Me | 06.369.202/0001-91 | Laudo de Análise Funcional de PAF-ECF número: UNO2622017, nome:<br>TopPDV, versão: 3.0.1.1, código MD-5:<br>075F66EAD77AC38F95FA26209AC8344D |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA.

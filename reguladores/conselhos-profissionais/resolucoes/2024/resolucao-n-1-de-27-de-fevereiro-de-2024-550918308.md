@@ -23,4 +23,12 @@ A PRESIDENTA DO CONSELHO REGIONAL DE PSICOLOGIA DA 8ª REGIÃO (CRP-PR), no uso 
 
 Griziele Martins Feitosa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ANEXO I À RESOLUÇÃO Nº 001/2024, DE 27 DE FEVEREIRO DE 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VERBAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIRAS(OS/ES), EMPREGADAS(OS/ES), COLABORADORES, PRESTADORAS(ES) DE SERVIÇO E CONVIDADAS(OS/ES) EM VIAGEM NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 837,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIRAS(OS/ES), EMPREGADAS(OS/ES), COLABORADORES, PRESTADORAS(ES) DE SERVIÇO E CONVIDADAS(OS/ES) EM VIAGEM AO EXTERIOR</p></td>      <td rowspan="1" colspan="1"><p>US$ 310,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUXÍLIO DE REPRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>R$ 262,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADICIONAL DE EMBARQUE E DESEMBARQUE</p></td>      <td rowspan="1" colspan="1"><p>até 30%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ANEXO I À RESOLUÇÃO Nº 001/2024, DE 27 DE FEVEREIRO DE 2024</td></tr>
+<tr><td>VERBAS</td><td>VALOR</td></tr>
+<tr><td>CONSELHEIRAS(OS/ES), EMPREGADAS(OS/ES), COLABORADORES, PRESTADORAS(ES) DE SERVIÇO E CONVIDADAS(OS/ES) EM VIAGEM NACIONAL</td><td>R$ 837,00</td></tr>
+<tr><td>CONSELHEIRAS(OS/ES), EMPREGADAS(OS/ES), COLABORADORES, PRESTADORAS(ES) DE SERVIÇO E CONVIDADAS(OS/ES) EM VIAGEM AO EXTERIOR</td><td>US$ 310,00</td></tr>
+<tr><td>AUXÍLIO DE REPRESENTAÇÃO</td><td>R$ 262,00</td></tr>
+<tr><td>ADICIONAL DE EMBARQUE E DESEMBARQUE</td><td>até 30%</td></tr>
+</table>

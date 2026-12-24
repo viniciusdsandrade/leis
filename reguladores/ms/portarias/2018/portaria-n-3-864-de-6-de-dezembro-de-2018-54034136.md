@@ -35,7 +35,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo (UTI), Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2082888</p></td><td><p>Santa Casa de Rio Claro - Rio Claro/SP</p></td><td><p></p></td></tr><tr><td><p>26.03 - Pediátrica</p></td><td><p></p></td><td><p>02</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2082888 | Santa Casa de Rio Claro - Rio Claro/SP |  |
+| 26.03 - Pediátrica |  | 02 |
 
 **Art. 2º** Fica estabelecida a dedução do recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de 189.388,80 (cento e oitenta e nove mil trezentos e oitenta e oito reais e oitenta centavos), incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC), do Estado de São Paulo, conforme anexo a esta Portaria.
 
@@ -47,4 +50,7 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>LEITOS UTI PEDIÁTRICO TIPO II (DESABILITADOS)</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>PORTARIA DE CUSTEIO</p></td><td><p>VALOR A SER DEDUZIDO DO TETO MAC R$ ANO</p></td></tr><tr><td><p>SP</p></td><td><p>RIO CLARO</p></td><td><p>STA CASA DE RIO CLARO</p></td><td><p>2082888</p></td><td><p>MUNICIPAL</p></td><td><p>04</p></td><td><p>PRT Nº 1.400/GM/MS, DE 22/07/2003</p></td><td><p>PRT Nº 1.643/GM/MS DE 20/08/2003</p></td><td><p>189.388,80</p></td></tr><tr><td><p>TOTAL A SER DEDUZIDO DO TETO MAC</p></td><td><p>04 LEITOS</p></td><td><p></p></td><td><p></p></td><td><p>189.388,80</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | LEITOS UTI PEDIÁTRICO TIPO II (DESABILITADOS) | PORTARIA DE HABILITAÇÃO | PORTARIA DE CUSTEIO | VALOR A SER DEDUZIDO DO TETO MAC R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | RIO CLARO | STA CASA DE RIO CLARO | 2082888 | MUNICIPAL | 04 | PRT Nº 1.400/GM/MS, DE 22/07/2003 | PRT Nº 1.643/GM/MS DE 20/08/2003 | 189.388,80 |
+| TOTAL A SER DEDUZIDO DO TETO MAC | 04 LEITOS |  |  | 189.388,80 |  |  |  |  |

@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO DE EMAESM</p></td><td><p>CÓDIGO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>500270</p></td><td><p>MS</p></td><td><p>CAMPO GRANDE</p></td><td><p>AMBULATÓRIO DE SAÚDE MENTAL</p></td><td><p>9437401</p></td><td><p>MUNICIPAL</p></td><td><p>33120</p></td><td><p>3</p></td><td><p>59</p></td><td><p>360.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO DE EMAESM | CÓDIGO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 500270 | MS | CAMPO GRANDE | AMBULATÓRIO DE SAÚDE MENTAL | 9437401 | MUNICIPAL | 33120 | 3 | 59 | 360.000,00 |

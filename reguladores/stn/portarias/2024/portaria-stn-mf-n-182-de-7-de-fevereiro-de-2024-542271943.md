@@ -97,11 +97,26 @@ Fatores de avaliação
 
 I - demais instituições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Fator de Avaliação</p></td>      <td rowspan="1" colspan="2"><p>Instituição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Candidata</p></td>      <td rowspan="1" colspan="1"><p>Credenciada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) atuação em sistema eletrônico de negociação</p></td>      <td rowspan="1" colspan="1"><p>Não avaliado</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) operações definitivas</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) operações definitivas dos objetos de negociação</p></td>      <td rowspan="1" colspan="1"><p>Não avaliado</p></td>      <td rowspan="1" colspan="1"><p>15%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) ofertas públicas</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>      <td rowspan="1" colspan="1"><p>35%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) relacionamento com a Codip</p></td>      <td rowspan="1" colspan="1"><p>Não avaliado</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Fator de Avaliação</td><td colspan="2">Instituição</td></tr>
+<tr><td></td><td>Candidata</td><td>Credenciada</td></tr>
+<tr><td>a) atuação em sistema eletrônico de negociação</td><td>Não avaliado</td><td>20%</td></tr>
+<tr><td>b) operações definitivas</td><td>60%</td><td>10%</td></tr>
+<tr><td>c) operações definitivas dos objetos de negociação</td><td>Não avaliado</td><td>15%</td></tr>
+<tr><td>d) ofertas públicas</td><td>40%</td><td>35%</td></tr>
+<tr><td>e) relacionamento com a Codip</td><td>Não avaliado</td><td>20%</td></tr>
+</table>
 
 II - corretoras ou distribuidoras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Fator de Avaliação</p></td>      <td rowspan="1" colspan="2"><p>Instituição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Candidata</p></td>      <td rowspan="1" colspan="1"><p>Credenciada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) operações definitivas</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) relacionamento com a Codip</p></td>      <td rowspan="1" colspan="1"><p>Não avaliado</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Fator de Avaliação</td><td colspan="2">Instituição</td></tr>
+<tr><td></td><td>Candidata</td><td>Credenciada</td></tr>
+<tr><td>a) operações definitivas</td><td>100%</td><td>80%</td></tr>
+<tr><td>b) relacionamento com a Codip</td><td>Não avaliado</td><td>20%</td></tr>
+</table>
 
 **Art. 8º** Somente as operações realizadas em condições competitivas serão objeto de avaliação, excluídas, em qualquer hipótese, as que apresentarem indícios de artificialidade, as contratadas com outras instituições do mesmo conglomerado financeiro e as contratadas com fundos de investimento e congêneres administrados pela própria instituição ou por qualquer outra integrante do mesmo conglomerado financeiro.
 
@@ -115,7 +130,18 @@ II - definitivas dos objetos de negociação, somente as referidas no art. 10.
 
 **Art. 9º** De acordo com o título negociado e de seu prazo de vencimento, as operações definitivas e as decorrentes de ofertas públicas serão computadas pelos seguintes preços unitários:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Título</p></td>      <td rowspan="1" colspan="1"><p>Prazo de Vencimento [anos]</p></td>      <td rowspan="1" colspan="1"><p>Preço Unitário (multiplicador do preço contratado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LTN ou NTN-F</p></td>      <td rowspan="1" colspan="1"><p>Inferior a 0,25</p></td>      <td rowspan="1" colspan="1"><p>0,5x Preço Contratado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LTN ou NTN-F</p></td>      <td rowspan="1" colspan="1"><p>Superior ou igual a 0,25 e inferior ou igual a 1,5</p></td>      <td rowspan="1" colspan="1"><p>Preço Contratado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LTN ou NTN-F</p></td>      <td rowspan="1" colspan="1"><p>Superior a 1,5 e inferior ou igual a 3</p></td>      <td rowspan="1" colspan="1"><p>1,5x Preço Contratado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LTN ou NTN-F</p></td>      <td rowspan="1" colspan="1"><p>Superior a 3 e inferior ou igual a 5</p></td>      <td rowspan="1" colspan="1"><p>2x Preço Contratado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LTN ou NTN-F</p></td>      <td rowspan="1" colspan="1"><p>Superior a 5</p></td>      <td rowspan="1" colspan="1"><p>4x Preço Contratado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NTN-B</p></td>      <td rowspan="1" colspan="1"><p>Inferior ou igual a 4</p></td>      <td rowspan="1" colspan="1"><p>Preço Contratado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NTN-B</p></td>      <td rowspan="1" colspan="1"><p>Superior a 4 e inferior ou igual a 8</p></td>      <td rowspan="1" colspan="1"><p>2x Preço Contratado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NTN-B</p></td>      <td rowspan="1" colspan="1"><p>Superior a 8 e inferior ou igual a 15</p></td>      <td rowspan="1" colspan="1"><p>3x Preço Contratado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NTN-B</p></td>      <td rowspan="1" colspan="1"><p>Superior a 15</p></td>      <td rowspan="1" colspan="1"><p>4x Preço Contratado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>Todos</p></td>      <td rowspan="1" colspan="1"><p>0,5x Preço Contratado</p></td>     </tr>    </tbody>   </table>
+| Título | Prazo de Vencimento [anos] | Preço Unitário (multiplicador do preço contratado) |
+| --- | --- | --- |
+| LTN ou NTN-F | Inferior a 0,25 | 0,5x Preço Contratado |
+| LTN ou NTN-F | Superior ou igual a 0,25 e inferior ou igual a 1,5 | Preço Contratado |
+| LTN ou NTN-F | Superior a 1,5 e inferior ou igual a 3 | 1,5x Preço Contratado |
+| LTN ou NTN-F | Superior a 3 e inferior ou igual a 5 | 2x Preço Contratado |
+| LTN ou NTN-F | Superior a 5 | 4x Preço Contratado |
+| NTN-B | Inferior ou igual a 4 | Preço Contratado |
+| NTN-B | Superior a 4 e inferior ou igual a 8 | 2x Preço Contratado |
+| NTN-B | Superior a 8 e inferior ou igual a 15 | 3x Preço Contratado |
+| NTN-B | Superior a 15 | 4x Preço Contratado |
+| Demais | Todos | 0,5x Preço Contratado |
 
 **§ 1º** Não serão consideradas para fins de avaliação as operações especiais do Tesouro Nacional.
 

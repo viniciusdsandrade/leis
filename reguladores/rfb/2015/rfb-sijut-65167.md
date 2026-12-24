@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65167/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65167/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65167"
-sha256_texto: "139289b301c88b350ab448d84759a89a27532799c07e633119026eabea792833"
+sha256_texto: "cc57fc71a7e680035151358667656181db43fd6d7ecc69048366e61b2788fc44"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 23, de 12 de junho de 2015
@@ -27,6 +27,10 @@ Declarar BAIXADA de ofício a inscrição no Cadastro Nacional da Pessoa Jurídi
 
 A declaração de baixa baseia-se na ausência da regularização cadastral e pelo não atendimento da intimação do edital publicado no DOU, nos termos do § 2º do artigo 29 da IN RFB 1.470/2014, sendo constatada a inexistência de fato do contribuinte de acordo com a alínea b do inciso II do artigo 27 da Instrução Normativa 1.470, de 30/05/2014, devido a não localização da empresa no endereço informado a RFB, não localização dos integrantes do QSA, seu representante no CNPJ e o preposto dele.
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			10875.721114/2015-46</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			ANTONIO MAURICIO DE FREITAS BAIRAO – EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			14.757.615/0001-71</p>  		</td>  	</tr>  </table>
+PROCESSO: 10875.721114/2015-46
+
+CONTRIBUINTE: ANTONIO MAURICIO DE FREITAS BAIRAO – EPP
+
+CNPJ: 14.757.615/0001-71
 
 PAULO ANTONIO ESPÍNDOLA GONZÁLEZ

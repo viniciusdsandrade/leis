@@ -33,4 +33,10 @@ ANEXO ÚNICO
 
 Grupo Natureza de Despesa: Outras Despesas Correntes
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>Natureza de Despesa</p></td><td><p>Descrição</p></td><td><p>Data de desembolso</p></td><td><p>Valor (em R$)</p></td></tr><tr><td><p>01.032.0550.4018.0001 -</p><p>Fiscalização da Aplicação dos Recursos Públicos Federais (PO 0002 - Capacitação de Recursos Humanos)</p></td><td><p>3.3.91.39</p></td><td><p>Outros Serviços de Terceiros - Pessoa Jurídica</p></td><td><p>2º sem/2018</p></td><td><p>R$ 2.354,70</p></td></tr><tr><td></td><td></td><td></td><td><p>1º sem/2019</p></td><td><p>R$ 6.866,22</p></td></tr><tr><td></td><td></td><td></td><td><p>2º sem/2019</p></td><td><p>R$ 6.344,67</p></td></tr><tr><td></td><td></td><td></td><td><p>1º sem/2020</p></td><td><p>R$ 11.235,42</p></td></tr><tr><td></td><td></td><td></td><td><p>TOTAL</p></td><td><p>R$ 26.801,01</p></td></tr></table>
+| Atividade | Natureza de Despesa | Descrição | Data de desembolso | Valor (em R$) |
+| --- | --- | --- | --- | --- |
+| 01.032.0550.4018.0001 -<br>Fiscalização da Aplicação dos Recursos Públicos Federais (PO 0002 - Capacitação de Recursos Humanos) | 3.3.91.39 | Outros Serviços de Terceiros - Pessoa Jurídica | 2º sem/2018 | R$ 2.354,70 |
+|  |  |  | 1º sem/2019 | R$ 6.866,22 |
+|  |  |  | 2º sem/2019 | R$ 6.344,67 |
+|  |  |  | 1º sem/2020 | R$ 11.235,42 |
+|  |  |  | TOTAL | R$ 26.801,01 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58315/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58315/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58315"
-sha256_texto: "89acd60bf63013cee005cbe7a3432dd7005f4caa444309f6710a72fd6568227c"
+sha256_texto: "12005080d557eb2cb0ab7406278d1c3351de91188cc0e49201a3792dfd7a83d1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 137, de 13 de novembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COLSON  			GROUP HOLDINGS LLC.   			</p>  		</td>  		<td>  			<p>05.619.136/0001-06</p>  		</td>  		<td>  			<p>11089.720061/2014-94</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| COLSON GROUP HOLDINGS LLC. | 05.619.136/0001-06 | 11089.720061/2014-94 |
 
 ARTHUR CEZAR ROCHA CAZELLA

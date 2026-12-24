@@ -37,9 +37,19 @@ CONSIDERANDO que a Resolução CFF nº 718, de 16 de dezembro de 2021, prorrogou
 
 **§2º** - Os débitos/créditos não abrangidos pela Resolução CFF nº 533/2010 e nº 716/2021, e seguintes, poderão ser parcelados conforme tabela abaixo, considerando que a parcela periódica não poderá ser inferior a R$150,00 (cento e cinquenta reais):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ANUIDADES - PESSOA FÍSICA E JURÍDICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de parcelas</p></td>      <td rowspan="1" colspan="1"><p>Desconto da multa</p></td>      <td rowspan="1" colspan="1"><p>Desconto dos juros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 10 (dez)</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ANUIDADES - PESSOA FÍSICA E JURÍDICA</td></tr>
+<tr><td>Quantidade de parcelas</td><td>Desconto da multa</td><td>Desconto dos juros</td></tr>
+<tr><td>Até 10 (dez)</td><td>0%</td><td>0%</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>MULTAS - PESSOA JURÍDICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de parcelas</p></td>      <td rowspan="1" colspan="1"><p>Desconto da multa</p></td>      <td rowspan="1" colspan="1"><p>Desconto dos juros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 10 (dez)</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">MULTAS - PESSOA JURÍDICA</td></tr>
+<tr><td>Quantidade de parcelas</td><td>Desconto da multa</td><td>Desconto dos juros</td></tr>
+<tr><td>Até 10 (dez)</td><td>0%</td><td>0%</td></tr>
+</table>
 
 **Artigo 3º** - As formas de parcelamento de débitos divergente, omissas ou excepcionais às Resoluções e Deliberações do CFF, serão submetidos à análise e aprovação do Plenário desta entidade autárquica, inclusive as do art. 2º, §2º desta Deliberação, mediante apresentação - pelo interessado - de requerimento administrativo fundamentado e instruído.
 

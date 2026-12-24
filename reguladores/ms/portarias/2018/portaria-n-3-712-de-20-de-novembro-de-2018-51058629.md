@@ -39,4 +39,7 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>BA</p></td><td><p>292880</p></td><td><p>Santo Estêvão</p></td></tr><tr><td><p>RR</p></td><td><p>140050</p></td><td><p>São João da Baliza</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| BA | 292880 | Santo Estêvão |
+| RR | 140050 | São João da Baliza |

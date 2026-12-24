@@ -27,26 +27,42 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VB SYSTEM AUTOMAÇÃO LTDA</p> </td> <td> <p>07.193.169/0001-54</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0962015, nome: VB SYSTEM FRENTE DE CAIXA, versão: 4.0, código MD5: 5BA99D321A7E2954276F3507C64A5BA7 VBS_PAFECF</p> </td> </tr><tr><td> <p>PROINFO SISTEMAS E SERVIÇOS LTDA</p> </td> <td> <p>12.594.503/0001-11</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0942015, nome: SIV - SISTEMA INTEGRADO DE VENDAS, versão: 3.3.4, código MD-5: 300D6B54DC766B2A75D39D4E229ED1E4 VCAIXA</p> </td> </tr><tr><td> <p>DATAGOLD ASSESSORIA E INFORMÁTICA LTDA</p> </td> <td> <p>00.718.461/0001-02</p> </td> <td> <p>Laudo De Análise Funcional PAF-ECF Número: FVC0922015, Nome: DGCOM, Versão: 6.16, Código MD-5: fd7805601c7b06539e6f3cfac8150940</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VB SYSTEM AUTOMAÇÃO LTDA | 07.193.169/0001-54 | Laudo de Análise Funcional PAF-ECF número: FVC0962015, nome: VB SYSTEM FRENTE DE CAIXA, versão: 4.0, código MD5: 5BA99D321A7E2954276F3507C64A5BA7 VBS\_PAFECF |
+| PROINFO SISTEMAS E SERVIÇOS LTDA | 12.594.503/0001-11 | Laudo de Análise Funcional PAF-ECF número: FVC0942015, nome: SIV - SISTEMA INTEGRADO DE VENDAS, versão: 3.3.4, código MD-5: 300D6B54DC766B2A75D39D4E229ED1E4 VCAIXA |
+| DATAGOLD ASSESSORIA E INFORMÁTICA LTDA | 00.718.461/0001-02 | Laudo De Análise Funcional PAF-ECF Número: FVC0922015, Nome: DGCOM, Versão: 6.16, Código MD-5: fd7805601c7b06539e6f3cfac8150940 |
 
 2\. Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0202015, nome: PRISMA, versão: 4027, código MD-5:</p> <p>1CCF3ACF2DFDBBA786889E7DA67DICCD</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número: PSP0202015, nome: PRISMA, versão: 4027, código MD-5:<br>1CCF3ACF2DFDBBA786889E7DA67DICCD |
 
 3\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CGI - CONSULTORIA GAÚCHA DE INFORMÁTICA</p> </td> <td> <p>90.130.014/0001-12</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0262015, nome: Consultor’s, versão: 2.20, código MD-5: d6b96e7ecd168b00bb2eef251c9af179 * prowin32</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CGI - CONSULTORIA GAÚCHA DE INFORMÁTICA | 90.130.014/0001-12 | Laudo de Análise Funcional PAF-ECF número: PRS0262015, nome: Consultor’s, versão: 2.20, código MD-5: d6b96e7ecd168b00bb2eef251c9af179 \* prowin32 |
 
 4\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>NACIONAL COMERCIO DE EQUIPAMENTOS PARA AUTOMAÇÃO LTDA - ME</p> </td> <td> <p>02.887.418/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2482015, nome: Galago, versão: 2.3, código MD-5:</p> <p>F1322FE98579C63160A20CF415DECBA2 * FRENTE</p> </td> </tr><tr><td> <p>EXPAND TECNOLOGIA E INFORMÁTICA LTDA - ME</p> </td> <td> <p>07.806.808/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2472015, nome: +Facil, versão: 2016, código MD-5: 464DB920AE61BE99A3ABEF30AACE0D03 * FACIL_PDV</p> </td> </tr><tr><td> <p>MICRO SOLUTIONS LTDA - ME</p> </td> <td> <p>11.857.880/0001-33</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2412015, nome: Aplicativo Comercial Integrado, versão: 1.0, código MD-5: A7CC2DF1ED7F31BB3224D271BA177755 * PLUS_PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NACIONAL COMERCIO DE EQUIPAMENTOS PARA AUTOMAÇÃO LTDA - ME | 02.887.418/0001-98 | Laudo de Análise Funcional PAF-ECF número: POL2482015, nome: Galago, versão: 2.3, código MD-5:<br>F1322FE98579C63160A20CF415DECBA2 \* FRENTE |
+| EXPAND TECNOLOGIA E INFORMÁTICA LTDA - ME | 07.806.808/0001-00 | Laudo de Análise Funcional PAF-ECF número: POL2472015, nome: +Facil, versão: 2016, código MD-5: 464DB920AE61BE99A3ABEF30AACE0D03 \* FACIL\_PDV |
+| MICRO SOLUTIONS LTDA - ME | 11.857.880/0001-33 | Laudo de Análise Funcional PAF-ECF número: POL2412015, nome: Aplicativo Comercial Integrado, versão: 1.0, código MD-5: A7CC2DF1ED7F31BB3224D271BA177755 \* PLUS\_PDV |
 
 5\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MAX WORK AUTOMAÇÃO LTDA</p> </td> <td> <p>05.210.314/0001-32</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2052015, nome: MAXPDV, versão: 4.00, código MD-5:</p> <p>4E4CDA289F24AF8F08C7C302C1A1C4E7</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MAX WORK AUTOMAÇÃO LTDA | 05.210.314/0001-32 | Laudo de Análise Funcional PAF-ECF número: UNO2052015, nome: MAXPDV, versão: 4.00, código MD-5:<br>4E4CDA289F24AF8F08C7C302C1A1C4E7 |
 
 6\. Universidade Federal do Piauí - UPI
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>INFOCOMPANY INFORMÁTICA E CIA LTDA</p> </td> <td> <p>00.173.679/0001-10</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UPI0032015, nome: xCompany, versão: 4.0, código MD-5:</p> <p>2EE2DF83B8AE70594BC843C443CA0D2E</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFOCOMPANY INFORMÁTICA E CIA LTDA | 00.173.679/0001-10 | Laudo de Análise Funcional PAF-ECF número: UPI0032015, nome: xCompany, versão: 4.0, código MD-5:<br>2EE2DF83B8AE70594BC843C443CA0D2E |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

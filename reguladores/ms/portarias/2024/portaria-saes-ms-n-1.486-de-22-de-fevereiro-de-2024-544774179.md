@@ -41,7 +41,15 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 03 20 DF 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Unidade Brasília IV/Sociedade Beneficente de Senhoras Hospital Sírio Libanês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 61.590.410/0012-87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 9748202</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Quadra SGAS 613, S/N, Lote 94, Bairro: Asa Sul, Brasília/DF, CEP: 70.200-730.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 03 20 DF 01
+
+I - denominação: Unidade Brasília IV/Sociedade Beneficente de Senhoras Hospital Sírio Libanês
+
+II - CNPJ: 61.590.410/0012-87
+
+III - CNES: 9748202
+
+IV - endereço: Quadra SGAS 613, S/N, Lote 94, Bairro: Asa Sul, Brasília/DF, CEP: 70.200-730.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 15 PR 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital de Olhos e Serviços Médicos Dr. Wittmann</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.682.145/0001-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2501171</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pedro Ramires de Melo, nº 240, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 15 PR 02
+
+I - denominação: Hospital de Olhos e Serviços Médicos Dr. Wittmann
+
+II - CNPJ: 00.682.145/0001-10
+
+III - CNES: 2501171
+
+IV - endereço: Rua Pedro Ramires de Melo, nº 240, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -59,7 +75,23 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 20 DF 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Fernando Antibas Atik, cirurgião cardiovascular, CRM 14789;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Renato Bueno Chaves, cardiologista, CRM 14748;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marcelo Botelho Ulhoa Junior, cardiologista, CRM 20271;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Ana Thalita de Oliveira Miranda, cirurgiã cardiovascular, CRM 21696;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Tatiane Sampaio de Souza, cirurgiã cardiovascular, CRM 17934;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Vitor Salvatore Barzilai, cardiologista, CRM 17062;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Maurício Daher Andrade Gomes, anestesiologista, CRM 12483;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Lauro Afonso Côrtes Bogniotti, anestesiologista, CRM 20866.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 20 DF 01
+
+I - responsável técnico: Fernando Antibas Atik, cirurgião cardiovascular, CRM 14789;
+
+II - membro: Renato Bueno Chaves, cardiologista, CRM 14748;
+
+III - membro: Marcelo Botelho Ulhoa Junior, cardiologista, CRM 20271;
+
+IV - membro: Ana Thalita de Oliveira Miranda, cirurgiã cardiovascular, CRM 21696;
+
+V - membro: Tatiane Sampaio de Souza, cirurgiã cardiovascular, CRM 17934;
+
+VI - membro: Vitor Salvatore Barzilai, cardiologista, CRM 17062;
+
+VII - membro: Maurício Daher Andrade Gomes, anestesiologista, CRM 12483;
+
+VIII - membro: Lauro Afonso Côrtes Bogniotti, anestesiologista, CRM 20866.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -67,11 +99,23 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Jose Alfredo Wittmann, oftalmologista, CRM 6450 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Fabio Alberto Roloff, oftalmologista, CRM 27480 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 PR 01
+
+I - responsável técnico: Jose Alfredo Wittmann, oftalmologista, CRM 6450 - PR;
+
+II - membro: Fabio Alberto Roloff, oftalmologista, CRM 27480 - PR.
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 13 PB 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Antonio Harrison Sarmento Costa, oftalmologista, CRM 4777 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Sabino Rolim Guimarães Filho, oftalmologista, CRM 3397 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Fábio Gomes Queiroz, oftalmologista, CRM 4502 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Laura Portela Rabello, oftalmologista, CRM 9084 - PB.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 13 PB 04
+
+I - responsável técnico: Antonio Harrison Sarmento Costa, oftalmologista, CRM 4777 - PB;
+
+II - membro: Sabino Rolim Guimarães Filho, oftalmologista, CRM 3397 - PB;
+
+III - membro: Fábio Gomes Queiroz, oftalmologista, CRM 4502 - PB;
+
+IV - membro: Laura Portela Rabello, oftalmologista, CRM 9084 - PB.
 
 **Art. 5º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de 1 (um) ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

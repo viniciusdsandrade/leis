@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58268/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58268/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58268"
-sha256_texto: "baefc45de18dfa58b0aa141ec1f867f89af066cc74fdd54e92e91677037c9388"
+sha256_texto: "e7fb0fb6d2c14645f820dfa283a3b1b4e423ebc71b26bbae5865f3b0e6dcef44"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 295, de 14 de novembro de 2014
@@ -25,7 +25,11 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 **Artigo 1º** – Autorizar o fornecimento de 1.410 (um mil, quatrocentos e dez) selos de controle de IPI, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa TRADBRAS IMPORTAÇÃO E EXPORTAÇÃO LTDA, CNPJ 60.836.798/0001-38, detentora do registro especial de importador nº 08190/027, para os produtos e quantidades abaixo informados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Qtde  			de Caixas</p>  		</td>  		<td>  			<p>Total  			de Un.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHISKY  			HIBIKI 12 ANOS</p>  		</td>  		<td>  			<p>Caixas  			com 6 garrafas de 700 ml</p>  		</td>  		<td>  			<p>35  			caixas</p>  		</td>  		<td>  			<p>210</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHISKY  			KAKUBIN</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 700 ml</p>  		</td>  		<td>  			<p>75  			caixas</p>  		</td>  		<td>  			<p>900</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHISKY  			HIBIKI 17 ANOS</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 700 ml</p>  		</td>  		<td>  			<p>25  			caixas</p>  		</td>  		<td>  			<p>300</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Qtde de Caixas | Total de Un. |
+| --- | --- | --- | --- |
+| WHISKY HIBIKI 12 ANOS | Caixas com 6 garrafas de 700 ml | 35 caixas | 210 |
+| WHISKY KAKUBIN | Caixas com 12 garrafas de 700 ml | 75 caixas | 900 |
+| WHISKY HIBIKI 17 ANOS | Caixas com 12 garrafas de 700 ml | 25 caixas | 300 |
 
 **Artigo 2º** – O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

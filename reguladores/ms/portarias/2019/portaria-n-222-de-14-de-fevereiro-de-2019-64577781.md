@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 19 BA 01</p></td></tr><tr><td><p>II - Denominação: Banco de Olhos da Bahia - Hospital Geral Roberto Ramos</p></td></tr><tr><td><p>III - CNPJ: 13.937.131/0053-72</p><p>IV - CNES: 0003859</p><p>V - Endereço: Estrada Saboeiro, s/n°, Bairro: Saboeiro, Salvador/BA, CEP: 41.180-900.</p></td></tr></table>
+I - Nº do SNT 3 51 19 BA 01
+
+II - Denominação: Banco de Olhos da Bahia - Hospital Geral Roberto Ramos
+
+III - CNPJ: 13.937.131/0053-72
+
+IV - CNES: 0003859
+
+V - Endereço: Estrada Saboeiro, s/n°, Bairro: Saboeiro, Salvador/BA, CEP: 41.180-900.
 
 **Art. 2º** Fica concedida renovação de autorização ao Banco de Tecido Músculo Esquelético do estabelecimento de saúde a seguir identificado:
 
@@ -45,7 +53,15 @@ BANCO DE TECIDO MÚSCULO ESQUELÉTICO: 24.15
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 52 05 SP 04</p></td></tr><tr><td><p>II - Denominação: Associação Beneficente Hospital Universitário de Marília</p></td></tr><tr><td><p>III - CNPJ: 09.528.436/0001-22</p><p>IV - CNES: 5860490</p><p>V - Endereço: Rua Doutor Próspero Cecílio Coimbra, nº 80, Bairro: Jardim São Gabriel, Marília/SP, CEP: 17.525-160.</p></td></tr></table>
+I - Nº do SNT 3 52 05 SP 04
+
+II - Denominação: Associação Beneficente Hospital Universitário de Marília
+
+III - CNPJ: 09.528.436/0001-22
+
+IV - CNES: 5860490
+
+V - Endereço: Rua Doutor Próspero Cecílio Coimbra, nº 80, Bairro: Jardim São Gabriel, Marília/SP, CEP: 17.525-160.
 
 **Art. 3º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

@@ -493,4 +493,12 @@ Vencimento: Classe CC3
 
 ## ANEXO X — QUADRO DE VENCIMENTOS / SALÁRIO DE REFERÊNCIA - EMPREGOS EM COMISSÃO / FUNÇÃO DE CONFIANÇA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓD. REFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CC 1</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.341,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CC 2</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.560,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CC 3</p></td>      <td rowspan="1" colspan="1"><p>R$ 11.526,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CC 4</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.674,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC 1</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.492,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC 2</p></td>      <td rowspan="1" colspan="1"><p>Salário Base mais Adicional de 20% sobre o salário base</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC 3</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.674,47</p></td>     </tr>    </tbody>   </table>
+| CÓD. REFERÊNCIA | VALOR |
+| --- | --- |
+| CC 1 | R$ 20.341,21 |
+| CC 2 | R$ 13.560,78 |
+| CC 3 | R$ 11.526,68 |
+| CC 4 | R$ 17.674,47 |
+| FC 1 | R$ 9.492,54 |
+| FC 2 | Salário Base mais Adicional de 20% sobre o salário base |
+| FC 3 | R$ 17.674,47 |

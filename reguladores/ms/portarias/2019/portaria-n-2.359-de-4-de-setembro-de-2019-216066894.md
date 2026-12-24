@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>510704</p></td><td><p>MT</p></td><td><p>PRIMAVERA DO LESTE</p></td><td><p>UPA 24HS DR THIAGO FERNANDO SANDRI DOS SANTOS</p></td><td><p>9112529</p></td><td><p>MUNICIPAL</p></td><td><p>20.068</p></td><td><p>VII</p></td><td><p>82.60 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO VII</p></td><td><p>3.377.400,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 510704 | MT | PRIMAVERA DO LESTE | UPA 24HS DR THIAGO FERNANDO SANDRI DOS SANTOS | 9112529 | MUNICIPAL | 20.068 | VII | 82.60 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO VII | 3.377.400,00 |

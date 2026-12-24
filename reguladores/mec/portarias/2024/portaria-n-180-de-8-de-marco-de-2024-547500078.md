@@ -21,6 +21,14 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 01/2023, publicado no Diário Oficial da União de 04/07/2023, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Farmácia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Análises Bromatológicas</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Métodos Físicos de Análises Aplicadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.086151/2023-82</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>José Marcos Teixeira de Alencar Filho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Paulo Roberto Ribeiro de Mesquita</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Salvador | Unidade Universitária: Faculdade de Farmácia |
+| --- | --- |
+| Departamento: Análises Bromatológicas | Área de Conhecimento: Métodos Físicos de Análises Aplicadas |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A / A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.086151/2023-82 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | José Marcos Teixeira de Alencar Filho |
+| 2º | Paulo Roberto Ribeiro de Mesquita |
 
 Jeilson Barreto Andrade

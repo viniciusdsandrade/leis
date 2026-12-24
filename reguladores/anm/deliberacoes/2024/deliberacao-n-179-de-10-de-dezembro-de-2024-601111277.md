@@ -31,4 +31,17 @@ Diretor-Geral
 
 Calendário das Reuniões Ordinárias Públicas da Diretoria Colegiada da ANM - ano-base 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ROP</p></td>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Dia do mês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70ª</p></td>      <td rowspan="1" colspan="1"><p>Janeiro</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>71ª</p></td>      <td rowspan="1" colspan="1"><p>Fevereiro</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>72ª</p></td>      <td rowspan="1" colspan="1"><p>Março</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>73ª</p></td>      <td rowspan="1" colspan="1"><p>Abril</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74ª</p></td>      <td rowspan="1" colspan="1"><p>Maio</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75ª</p></td>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>76ª</p></td>      <td rowspan="1" colspan="1"><p>Julho</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>77ª</p></td>      <td rowspan="1" colspan="1"><p>Agosto</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>78ª</p></td>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>79ª</p></td>      <td rowspan="1" colspan="1"><p>Outubro</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>80ª</p></td>      <td rowspan="1" colspan="1"><p>Novembro</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81ª</p></td>      <td rowspan="1" colspan="1"><p>Dezembro</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>     </tr>    </tbody>   </table>
+| ROP | Mês | Dia do mês |
+| --- | --- | --- |
+| 70ª | Janeiro | 29 |
+| 71ª | Fevereiro | 26 |
+| 72ª | Março | 26 |
+| 73ª | Abril | 30 |
+| 74ª | Maio | 28 |
+| 75ª | Junho | 25 |
+| 76ª | Julho | 30 |
+| 77ª | Agosto | 27 |
+| 78ª | Setembro | 30 |
+| 79ª | Outubro | 22 |
+| 80ª | Novembro | 26 |
+| 81ª | Dezembro | 17 |

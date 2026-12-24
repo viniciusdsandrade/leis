@@ -31,4 +31,8 @@ Presidente do Conselho
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Reunião</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>11 e 12 de junho de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>12 e 13 de setembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>27 e 28 de novembro de 2024</p></td>     </tr>    </tbody>   </table>
+| Reunião | Data |
+| --- | --- |
+| 3ª Reunião Ordinária | 11 e 12 de junho de 2024 |
+| 4ª Reunião Ordinária | 12 e 13 de setembro de 2024 |
+| 5ª Reunião Ordinária | 27 e 28 de novembro de 2024 |

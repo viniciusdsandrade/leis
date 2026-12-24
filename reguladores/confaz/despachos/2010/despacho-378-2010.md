@@ -27,6 +27,10 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Fundação Instituto Nacional de Telecomunicações -FINATEL
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Unisys Brasil Ltda     </p>    </td>    <td>     <p>      33.426.420/0009-40     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  INA0502010, nome: Calypso, versão: CA.14.c06, código MD-5:  f5229b775e8ffd19c33675c7d8927a9b *EXECUT\sc_beet     </p>    </td>   </tr><tr><td>     <p>             Unisys  Brasil Ltda       </p><p></p>               </td>    <td>     <p>             33.426.420/0009-40       </p><p></p>               </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  INA0492010, nome: Calypso, versão: TPLinux CA.01.c22, código MD-5:  403c3a6a24dd80b684ee81233d206e84 *EXECUT\sc_beet     </p>    </td>   </tr><tr><td>     <p>             Freeline  Informática Ltda       </p><p></p>               </td>    <td>     <p>             83.188.342/0001-04       </p><p></p>               </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  INA0512010, nome: $imples_CXP, versão: 1.0, código MD-5:  74ba0d6a12b8a5ac4712ac6fa2474d31     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Unisys Brasil Ltda | 33.426.420/0009-40 | Laudo de Análise Funcional de PAF-ECF número INA0502010, nome: Calypso, versão: CA.14.c06, código MD-5: f5229b775e8ffd19c33675c7d8927a9b \*EXECUT\sc\_beet |
+| Unisys Brasil Ltda | 33.426.420/0009-40 | Laudo de Análise Funcional de PAF-ECF número INA0492010, nome: Calypso, versão: TPLinux CA.01.c22, código MD-5: 403c3a6a24dd80b684ee81233d206e84 \*EXECUT\sc\_beet |
+| Freeline Informática Ltda | 83.188.342/0001-04 | Laudo de Análise Funcional de PAF-ECF número INA0512010, nome: $imples\_CXP, versão: 1.0, código MD-5: 74ba0d6a12b8a5ac4712ac6fa2474d31 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

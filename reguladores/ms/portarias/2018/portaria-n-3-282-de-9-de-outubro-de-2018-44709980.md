@@ -61,4 +61,9 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table>   <tbody>     <tr>     </tr>     <tr>       <td>       <p>UF</p>       </td>       <td>       <p>MUNICÍPIO</p>       </td>       <td>       <p>ENTIDADE</p>       </td>       <td>       <p>Nº DA PROPOSTA</p>       </td>       <td>       <p>CÓD. EMENDA</p>       </td>       <td>       <p>VALOR POR PARLAMENTAR (R$)</p>       </td>       <td>       <p>VALOR TOTAL DA PROPOSTA (R$)</p>       </td>       <td>       <p>FUNCIONAL PROGRAMÁTICA</p>       </td>     </tr>     <tr>       <td>       <p>SP</p>       </td>       <td>       <p>SARAPUI</p>       </td>       <td>       <p>FUNDO MUNICIPAL DE SAUDE DE SARAPUI</p>       </td>       <td>       <p>97530536000118001</p>       </td>       <td>       <p>33460002</p>        <p>28090002</p>        <p>37730014</p>       </td>       <td>       <p>200.000,00</p>        <p>150.000,00</p>        <p>400.000,00</p>       </td>       <td>       <p>750.000,00</p>       </td>       <td>       <p>10301201585810035</p>        <p>10301201585810035</p>        <p>10301201585810035</p>       </td>     </tr>     <tr>       <td colspan="3">       <p>TOTAL</p>       </td>       <td>       <p>1 PROPOSTAS</p>       </td>       <td> </td>         <td> </td>       <td>       <p>750.000,00</p>       </td>       <td> </td>     </tr>   </tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>SP</td><td>SARAPUI</td><td>FUNDO MUNICIPAL DE SAUDE DE SARAPUI</td><td>97530536000118001</td><td>33460002<br>28090002<br>37730014</td><td>200.000,00<br>150.000,00<br>400.000,00</td><td>750.000,00</td><td>10301201585810035<br>10301201585810035<br>10301201585810035</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTAS</td><td></td><td></td><td>750.000,00</td><td></td></tr>
+</table>

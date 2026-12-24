@@ -45,4 +45,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>ESB</p></td></tr><tr><td><p>Estado</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Novo Credenciamento ESB1</p></td><td><p>Total após Credenciamento ESB1</p></td><td><p>Novo Credenciamento ESB2</p></td><td><p>Total após Credenciamento ESB2</p></td></tr><tr><td><p>AL</p></td><td><p>270210</p></td><td><p>Colônia Leopoldina</p></td><td><p>3</p></td><td><p>8</p></td><td><p>0</p></td><td><p>0</p></td></tr></table>
+|  |  |  | ESB |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Estado | IBGE | Município | Novo Credenciamento ESB1 | Total após Credenciamento ESB1 | Novo Credenciamento ESB2 | Total após Credenciamento ESB2 |
+| AL | 270210 | Colônia Leopoldina | 3 | 8 | 0 | 0 |

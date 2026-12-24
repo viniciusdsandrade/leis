@@ -27,37 +27,61 @@ CONSELHO REGIONAL DE BIOMEDICINA 1ª REGIÃO
 
 ORÇAMENTO PROGRAMA - EXERCÍCIO 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>36.800.000,00</p></td>      <td rowspan="1" colspan="1"><p>36.800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>10.100.000,00</p></td>      <td rowspan="1" colspan="1"><p>10.100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>46.900.000,00</p></td>      <td rowspan="1" colspan="1"><p>46.900.000,00</p></td>     </tr>    </tbody>   </table>
+|  | RECEITA | DESPESA |
+| --- | --- | --- |
+| RECEITAS E DESPESAS CORRENTES | 36.800.000,00 | 36.800.000,00 |
+| RECEITAS E DESPESAS DE CAPITAL | 10.100.000,00 | 10.100.000,00 |
+| TOTAL | 46.900.000,00 | 46.900.000,00 |
 
 CONSELHO REGIONAL DE BIOMEDICINA 2ª REGIÃO
 
 ORÇAMENTO PROGRAMA - EXERCÍCIO 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>10.681.493,00</p></td>      <td rowspan="1" colspan="1"><p>10.181.493,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>_____________</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.681.493,00</p></td>      <td rowspan="1" colspan="1"><p>10.681.493,00</p></td>     </tr>    </tbody>   </table>
+|  | RECEITA | DESPESA |
+| --- | --- | --- |
+| RECEITAS E DESPESAS CORRENTES | 10.681.493,00 | 10.181.493,00 |
+| RECEITAS E DESPESAS DE CAPITAL | \_\_\_\_\_\_\_\_\_\_\_\_\_ | 500.000,00 |
+| TOTAL | 10.681.493,00 | 10.681.493,00 |
 
 CONSELHO REGIONAL DE BIOMEDICINA 3ª REGIÃO
 
 ORÇAMENTO PROGRAMA - EXERCÍCIO 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>17.790.546,63</p></td>      <td rowspan="1" colspan="1"><p>15.775.727,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>6.177.181,03</p></td>      <td rowspan="1" colspan="1"><p>8.192.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>23.967.727,66</p></td>      <td rowspan="1" colspan="1"><p>23.967.727,66</p></td>     </tr>    </tbody>   </table>
+|  | RECEITA | DESPESA |
+| --- | --- | --- |
+| RECEITAS E DESPESAS CORRENTES | 17.790.546,63 | 15.775.727,66 |
+| RECEITAS E DESPESAS DE CAPITAL | 6.177.181,03 | 8.192.000,00 |
+| TOTAL | 23.967.727,66 | 23.967.727,66 |
 
 CONSELHO REGIONAL DE BIOMEDICINA 4ª REGIÃO
 
 ORÇAMENTO PROGRAMA - EXERCÍCIO 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>7.676.766,63</p></td>      <td rowspan="1" colspan="1"><p>7.676.766,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>2.224.755,00</p></td>      <td rowspan="1" colspan="1"><p>2.224.755,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>9.901.521,63</p></td>      <td rowspan="1" colspan="1"><p>9.901.521,63</p></td>     </tr>    </tbody>   </table>
+|  | RECEITA | DESPESA |
+| --- | --- | --- |
+| RECEITAS E DESPESAS CORRENTES | 7.676.766,63 | 7.676.766,63 |
+| RECEITAS E DESPESAS DE CAPITAL | 2.224.755,00 | 2.224.755,00 |
+| TOTAL | 9.901.521,63 | 9.901.521,63 |
 
 CONSELHO REGIONAL DE BIOMEDICINA 5ª REGIÃO
 
 ORÇAMENTO PROGRAMA - EXERCÍCIO 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>7.570.849,00</p></td>      <td rowspan="1" colspan="1"><p>7.272.685,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>3.775.836,00</p></td>      <td rowspan="1" colspan="1"><p>4.074.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>11.346.685,00</p></td>      <td rowspan="1" colspan="1"><p>11.346.685,00</p></td>     </tr>    </tbody>   </table>
+|  | RECEITA | DESPESA |
+| --- | --- | --- |
+| RECEITAS E DESPESAS CORRENTES | 7.570.849,00 | 7.272.685,00 |
+| RECEITAS E DESPESAS DE CAPITAL | 3.775.836,00 | 4.074.000,00 |
+| TOTAL | 11.346.685,00 | 11.346.685,00 |
 
 CONSELHO REGIONAL DE BIOMEDICINA 6ª REGIÃO
 
 ORÇAMENTO PROGRAMA - EXERCÍCIO 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>5.900.056,22</p></td>      <td rowspan="1" colspan="1"><p>5.709.556,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>____________</p></td>      <td rowspan="1" colspan="1"><p>190.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>5.900.056,22</p></td>      <td rowspan="1" colspan="1"><p>5.900.056,22</p></td>     </tr>    </tbody>   </table>
+|  | RECEITA | DESPESA |
+| --- | --- | --- |
+| RECEITAS E DESPESAS CORRENTES | 5.900.056,22 | 5.709.556,22 |
+| RECEITAS E DESPESAS DE CAPITAL | \_\_\_\_\_\_\_\_\_\_\_\_ | 190.500,00 |
+| TOTAL | 5.900.056,22 | 5.900.056,22 |
 
 EDGAR GARCEZ JUNIOR
 

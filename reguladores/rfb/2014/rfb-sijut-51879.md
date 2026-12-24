@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51879/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51879/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51879"
-sha256_texto: "681a95744ca8366d4a26895216602ddf61494027187f4e20ac80763f939fc2f9"
+sha256_texto: "b525b93e371c12eda4e56f172d172541c7e9a88d1259e2430b42606dd4286ed5"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/JPA nº 55, de 22 de abril de 2014
@@ -25,7 +25,10 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM JOÃO PESSOA/PB, tendo em vista a co
 
 **Art. 1º** - Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II, do art. 5º, da Lei 9.964/2000 combinado com o inciso II, do art. 2º, da Resolução CG/REFIS nº 09/2011 – inadimplência com as prestações mensais do Programa, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 02 de maio de 2014, conforme Representação constante dos autos dos processos administrativos a seguir indicados.
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>CNPJ</p>  							</td>  							<td>  								<p>NOME  								EMPRESARIAL</p>  							</td>  							<td>  								<p>PROCESSO</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>08.592.727/0001-17</p>  							</td>  							<td>  								<p>GRAFICA  								E EDITORA FENIX LTDA - ME</p>  							</td>  							<td>  								<p>14747-720.148/2013-78</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>09.237.611/0001-22</p>  							</td>  							<td>  								<p>ROSSITER  								TENORIO COMERCIO E REPRESENTAÇÕES LTDA –  								ME.</p>  							</td>  							<td>  								<p>14747-720.170/2013-18</p>  							</td>  						</tr>  					</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 08.592.727/0001-17 | GRAFICA E EDITORA FENIX LTDA - ME | 14747-720.148/2013-78 |
+| 09.237.611/0001-22 | ROSSITER TENORIO COMERCIO E REPRESENTAÇÕES LTDA – ME. | 14747-720.170/2013-18 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

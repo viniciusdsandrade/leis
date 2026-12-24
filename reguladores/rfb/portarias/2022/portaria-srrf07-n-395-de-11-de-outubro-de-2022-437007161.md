@@ -71,4 +71,15 @@ FLÁVIO JOSE PASSOS COELHO
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Equipe Regional de Gerenciamento de Risco de Regimes Aduaneiros Especiais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Delegado Dirigente</p></td>      <td rowspan="1" colspan="3"><p>Delegado da Alfândega da RFB no Porto do Rio de Janeiro (ALF/RJO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Equipe</p></td>      <td rowspan="1" colspan="3"><p>Herica Gomes Vieira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Membros da Equipe</p></td>      <td rowspan="1" colspan="1"><p>Lotação</p></td>      <td rowspan="1" colspan="1"><p>Exercício</p></td>      <td rowspan="1" colspan="1"><p>Regime de Dedicação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Victor de Castro Junior</p></td>      <td rowspan="1" colspan="1"><p>ALF/RJO</p></td>      <td rowspan="1" colspan="1"><p>EAD2 -Equipe Aduaneira 2 ALF/RJO</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcelo Fernandes Pimentel</p></td>      <td rowspan="1" colspan="1"><p>IRF/CGZ</p></td>      <td rowspan="1" colspan="1"><p>EAD2 -Equipe Aduaneira 2 ALF/RJO</p></td>      <td rowspan="1" colspan="1"><p>25%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcelo Paixão Guimarães</p></td>      <td rowspan="1" colspan="1"><p>DRF/NIT</p></td>      <td rowspan="1" colspan="1"><p>EAD2 -Equipe Aduaneira 2 ALF/RJO</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renato da Silva Braga</p></td>      <td rowspan="1" colspan="1"><p>IRF/CGZ</p></td>      <td rowspan="1" colspan="1"><p>EAD2 -Equipe Aduaneira 2 ALF/RJO</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Thiago Henrique da Silva Freitas</p></td>      <td rowspan="1" colspan="1"><p>SRRF07</p></td>      <td rowspan="1" colspan="1"><p>EAD2 -Equipe Aduaneira 2 ALF/RJO</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Equipe Regional de Gerenciamento de Risco de Regimes Aduaneiros Especiais</td></tr>
+<tr><td>Delegado Dirigente</td><td colspan="3">Delegado da Alfândega da RFB no Porto do Rio de Janeiro (ALF/RJO)</td></tr>
+<tr><td>Chefe de Equipe</td><td colspan="3">Herica Gomes Vieira</td></tr>
+<tr><td>Membros da Equipe</td><td>Lotação</td><td>Exercício</td><td>Regime de Dedicação</td></tr>
+<tr><td>José Victor de Castro Junior</td><td>ALF/RJO</td><td>EAD2 -Equipe Aduaneira 2 ALF/RJO</td><td>100%</td></tr>
+<tr><td>Marcelo Fernandes Pimentel</td><td>IRF/CGZ</td><td>EAD2 -Equipe Aduaneira 2 ALF/RJO</td><td>25%</td></tr>
+<tr><td>Marcelo Paixão Guimarães</td><td>DRF/NIT</td><td>EAD2 -Equipe Aduaneira 2 ALF/RJO</td><td>100%</td></tr>
+<tr><td>Renato da Silva Braga</td><td>IRF/CGZ</td><td>EAD2 -Equipe Aduaneira 2 ALF/RJO</td><td>50%</td></tr>
+<tr><td>Thiago Henrique da Silva Freitas</td><td>SRRF07</td><td>EAD2 -Equipe Aduaneira 2 ALF/RJO</td><td>100%</td></tr>
+</table>

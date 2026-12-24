@@ -29,7 +29,9 @@ baixado_em: 2026-11-23
 
 **“ANEXO ÚNICO**
 
-<table><tr><td>     <p>             <strong>        ENCOMENDANTE        </strong></p><p></p>                      </td>    <td>     <p>             <strong>        INDUSTRIALIZADOR        </strong></p><p></p>                      </td>   </tr><tr><td>     <p>             <strong>        J. MACEDO S.A       </strong>                   .       </p><p></p>                <p>             IE: 001037974.04.43       </p><p></p>                <p>             ENDEREÇO: Rua Antonio Scodeler nº    387, Pouso Alegre, MG       </p><p></p>               </td>    <td>     <p>             <strong>        BUNGE ALIMENTOS S.A.        </strong></p><p></p>                       <p>             IE: 20106602-65       </p><p></p>                <p>             ENDEREÇO: Rod. BR-376 SN – KM    507,7 Ponta Grossa, PR       </p><p></p>                <p>                              </p><p></p>                       <p>             <strong>        J. MACEDO S.A.        </strong></p><p></p>                       <p>             IE: 90290722-02       </p><p></p>                <p>             ENDEREÇO: Av. Tiradentes, 3.200       </p><p></p>                <p>             Prédio I – Jockey Club       </p><p></p>                <p>             Londrina, PR       </p><p></p>               </td>   </tr></table>
+| **ENCOMENDANTE** | **INDUSTRIALIZADOR** |
+| --- | --- |
+| **J. MACEDO S.A** .<br>IE: 001037974.04.43<br>ENDEREÇO: Rua Antonio Scodeler nº 387, Pouso Alegre, MG | **BUNGE ALIMENTOS S.A.**<br>IE: 20106602-65<br>ENDEREÇO: Rod. BR-376 SN – KM 507,7 Ponta Grossa, PR<br>**J. MACEDO S.A.**<br>IE: 90290722-02<br>ENDEREÇO: Av. Tiradentes, 3.200<br>Prédio I – Jockey Club<br>Londrina, PR |
 
 ”
 

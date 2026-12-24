@@ -159,7 +159,30 @@ LOTAÇÃO:
 
 EDITAL Nº:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>DOCUMENTOS NECESSÁRIOS PARA A ENTREVISTA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>FORMULÁRIO DE AUTODECLARAÇÃO:</p></td>      <td rowspan="1" colspan="2"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CUMPRIU DATA E HORÁRIO PREVISTOS:</p></td>      <td rowspan="1" colspan="2"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>IMPORTANTE: A verificação da condição de Preto ou Pardo será limitada pelas características fenotípicas do candidato, isto é, suas características observáveis, e não de ascendência e/ou apresentação de quaisquer documentos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PRETO OU PARDO</p></td>      <td rowspan="1" colspan="2"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>APTO PARA A VAGA</p></td>      <td rowspan="1" colspan="2"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CASO NÃO APTO PARA A VAGA, A COMISSÃO DEVE APRESENTAR JUSTIFICATIVA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>AVALIADORES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSINATURA</p></td>      <td rowspan="1" colspan="2"><p>ASSINATURA</p></td>      <td rowspan="1" colspan="1"><p>ASSINATURA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ASSINATURA</p></td>      <td rowspan="1" colspan="2"><p>ASSINATURA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>LOCAL:</p></td>      <td rowspan="1" colspan="2"><p>DATA:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">DOCUMENTOS NECESSÁRIOS PARA A ENTREVISTA:</td></tr>
+<tr><td colspan="2">FORMULÁRIO DE AUTODECLARAÇÃO:</td><td colspan="2">( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">CUMPRIU DATA E HORÁRIO PREVISTOS:</td><td colspan="2">( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="4">IMPORTANTE: A verificação da condição de Preto ou Pardo será limitada pelas características fenotípicas do candidato, isto é, suas características observáveis, e não de ascendência e/ou apresentação de quaisquer documentos.</td></tr>
+<tr><td colspan="2">PRETO OU PARDO</td><td colspan="2">( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">APTO PARA A VAGA</td><td colspan="2">( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="4">CASO NÃO APTO PARA A VAGA, A COMISSÃO DEVE APRESENTAR JUSTIFICATIVA:</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">AVALIADORES</td></tr>
+<tr><td>ASSINATURA</td><td colspan="2">ASSINATURA</td><td>ASSINATURA</td></tr>
+<tr><td colspan="2">ASSINATURA</td><td colspan="2">ASSINATURA</td></tr>
+<tr><td colspan="2">LOCAL:</td><td colspan="2">DATA:</td></tr>
+</table>
 
 ## ANEXO II — FORMULÁRIO DE DESISTÊNCIA
 

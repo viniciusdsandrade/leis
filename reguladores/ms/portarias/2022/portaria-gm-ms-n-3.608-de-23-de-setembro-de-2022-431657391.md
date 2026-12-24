@@ -33,7 +33,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica habilitado, como Laboratório de Exame Citopatológico do Colo do Útero Tipo I - código 32.02, o estabelecimento de saúde a seguir informado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CHECK UP Laboratório de Análises Clínicas- Uberlândia - MG</p></td>      <td rowspan="1" colspan="1"><p>2152118</p></td>      <td rowspan="1" colspan="1"><p>01.032.209/0001-08</p></td>      <td rowspan="1" colspan="1"><p>Laboratório de Exame Citopatológico do Colo do Útero, Tipo I</p></td>      <td rowspan="1" colspan="1"><p>32.02</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| CHECK UP Laboratório de Análises Clínicas- Uberlândia - MG | 2152118 | 01.032.209/0001-08 | Laboratório de Exame Citopatológico do Colo do Útero, Tipo I | 32.02 |
 
 **Art. 2º** O custeio do impacto financeiro gerado por esta habilitação será calculado após 12 (doze) meses de habilitação do laboratório, conforme os critérios estabelecidos pela Portaria de Consolidação GM/MS nº 3, de 28 de setembro de 2017.
 

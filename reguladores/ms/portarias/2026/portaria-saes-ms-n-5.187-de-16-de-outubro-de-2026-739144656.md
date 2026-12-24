@@ -23,7 +23,9 @@ O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que
 
 **Art. 1º** Fica habilita como Terapia Gênica, o estabelecimento de saúde a seguir descrito:.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>MOSSORÓ</p></td>      <td rowspan="1" colspan="1"><p>Hospital da Liga Mossoroense de Estudos e Combate ao Câncer -LMECC</p></td>      <td rowspan="1" colspan="1"><p>3675580</p></td>      <td rowspan="1" colspan="1"><p>240800</p></td>      <td rowspan="1" colspan="1"><p></p><p>04.026.039/0001-39</p></td>      <td rowspan="1" colspan="1"><p></p><p>35.16 - Terapia Gênica</p></td>      <td rowspan="1" colspan="1"><p></p><p>25000.153652/2026-14</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | IBGE | CNPJ | CÓDIGO DE HABILITAÇÃO | PROCESSO SEI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | MOSSORÓ | Hospital da Liga Mossoroense de Estudos e Combate ao Câncer -LMECC | 3675580 | 240800 | 04.026.039/0001-39 | 35.16 - Terapia Gênica | 25000.153652/2026-14 |
 
 **Art. 2º** - A habilitação do serviço será realizada sem impacto orçamentário.
 

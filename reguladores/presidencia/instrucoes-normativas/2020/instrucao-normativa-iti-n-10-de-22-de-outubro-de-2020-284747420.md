@@ -57,11 +57,45 @@ Versão 4.0
 
 CONTROLE DE ALTERAÇÕES
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>Resolução que aprovou</p><p>a alteração</p></td><td rowspan="1" colspan="1"><p>Item alterado</p></td><td rowspan="1" colspan="1"><p>Descrição da alteração</p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrução Normativa ITI</p><p>nº 10, de 22.10.2020</p><p>Versão 4.0</p></td><td rowspan="1" colspan="1"><p>Nova versão</p><p>integral</p></td><td rowspan="1" colspan="1"><p>Revisão e consolidação do DOC-ICP-03.01, conforme Decreto nº 10.139, de 28 de novembro de 2019.</p><p>Adequação para emissão por meio de videoconferência.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução nº 154,</p><p>de 01.10.2019</p><p>Versão 3.1</p></td><td rowspan="1" colspan="1"><p>4.1.2, alínea "m"</p></td><td rowspan="1" colspan="1"><p>Alínea revogada.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução nº 151,</p><p>de 30.05.2019</p><p>Versão 3.0</p></td><td rowspan="1" colspan="1"><p>1, 2, 3, 4, 5, 6, 7, 8 e 9</p></td><td rowspan="1" colspan="1"><p>Simplificação dos Processos da ICP-Brasil.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrução Normativa</p><p>nº 11, de 19.09.2018</p><p>Versão 2.6</p></td><td rowspan="1" colspan="1"><p>4.1.2 e 4.1.7</p></td><td rowspan="1" colspan="1"><p>Ampliação da obrigação de uso de georreferenciamento para todas as estações de trabalho das Autoridades de Registro.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução 139</p><p>de 03.07.2018</p><p>Versão 2.5</p></td><td rowspan="1" colspan="1"><p>6.2.3, 6.2.12</p></td><td rowspan="1" colspan="1"><p>Criação da Política de Certificado para Objetos Metrológicos - OM-BR no âmbito da ICP-Brasil.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrução Normativa</p><p>nº 05, de 06.04.2018</p><p>Versão 2.4</p></td><td rowspan="1" colspan="1"><p>4.2.1</p></td><td rowspan="1" colspan="1"><p>Formato para citação da coordenada geográfica.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução n° 136,</p><p>de 08.03.2018</p><p>Versão 2.3</p></td><td rowspan="1" colspan="1"><p>1.3 e 9.1</p></td><td rowspan="1" colspan="1"><p>Procedimentos para criação do termo de titularidade digital.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução n° 130,</p><p>de 19.09.2017</p><p>Versão 2.2</p></td><td rowspan="1" colspan="1"><p>1.3, 1.6, 2.1.3, 2.2.3, 3.8, 4.1.2, 4.1.6, 4.2.1."h", 6.1.7.1, 6.1.7.2, 6.2.1 e 8A (novo)</p></td><td rowspan="1" colspan="1"><p>Instituição da Instalação Técnica Secundária e a definição de procedimentos adicionais para validação externa.</p></td></tr><tr><td rowspan="1" colspan="1"><p>IN 09/2015,</p><p>de 07.12.2015</p><p>Versão 2.1</p></td><td rowspan="1" colspan="1"><p>4.1.2."k"</p></td><td rowspan="1" colspan="1"><p>Incluída a referência da FCT ICP-BR para sincronização das estações de trabalho das ARs - item 4.1.2."k".</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução n° 115,</p><p>de 11.11.2015</p><p>Versão 2.0</p></td><td rowspan="1" colspan="1"><p>6.2.3 e 6.2.12</p></td><td rowspan="1" colspan="1"><p>Criação de Política de Certificado A CF-e-SAT.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução 90/2012,</p><p>de 05.07.2012</p><p>Versão 1.6</p></td><td rowspan="1" colspan="1"><p>7.2, 7.3</p></td><td rowspan="1" colspan="1"><p>Altera o item 7.2 e inclui o item 7.3. que recomenda que em caso de apresentação da CNH - Carteira Nacional de Habilitação a AR consulte à base de dados dos órgãos emissores.</p></td></tr><tr><td rowspan="1" colspan="1"><p>IN 05/2012,</p><p>de 25.05.2012</p><p>Versão 1.5</p></td><td rowspan="1" colspan="1"><p>7.2</p></td><td rowspan="1" colspan="1"><p>Incluído item 7.2 que recomenda a convalidação de dados, quando apresentado a Cédula de Identidade para efeito de identificação de indivíduo.</p></td></tr><tr><td rowspan="1" colspan="1"><p>IN 09/2010,</p><p>de 18.11.2010</p><p>Versão 1.4</p></td><td rowspan="1" colspan="1"><p>2.2.4, 4.2.1, 6.1.7</p></td><td rowspan="1" colspan="1"><p>Alteração dos itens citados para adequação ao processo de emissão de certificados digitais que integram o documento de Registro de Identidade Civil - RIC.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução 74,</p><p>de 24.11.2008</p><p>Versão 1.3</p></td><td rowspan="1" colspan="1"><p>Os itens 1.3, alínea f, h e item 6.2.10</p></td><td rowspan="1" colspan="1"><p>Alteração dos itens citados</p></td></tr><tr><td rowspan="1" colspan="1"><p>IN 02/2008,</p><p>de 06.08.2008</p><p>Versão 1.2</p></td><td rowspan="1" colspan="1"><p>4.2.1.d</p></td><td rowspan="1" colspan="1"><p>Alterado o requisito de timeout.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução 10,</p><p>de 15.09.2006</p><p>Versão 1.1</p></td><td rowspan="1" colspan="1"><p>-</p></td><td rowspan="1" colspan="1"><p>Estabelece diretrizes da política tarifária da AC Raiz.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução 07,</p><p>de 19.05.2006</p><p>Versão 1.0</p></td><td rowspan="1" colspan="1"><p>-</p></td><td rowspan="1" colspan="1"><p>Aprovar a versão 1.0 do documento</p></td></tr></tbody></table>
+| Resolução que aprovou<br>a alteração | Item alterado | Descrição da alteração |
+| --- | --- | --- |
+| Instrução Normativa ITI<br>nº 10, de 22.10.2020<br>Versão 4.0 | Nova versão<br>integral | Revisão e consolidação do DOC-ICP-03.01, conforme Decreto nº 10.139, de 28 de novembro de 2019.<br>Adequação para emissão por meio de videoconferência. |
+| Resolução nº 154,<br>de 01.10.2019<br>Versão 3.1 | 4.1.2, alínea "m" | Alínea revogada. |
+| Resolução nº 151,<br>de 30.05.2019<br>Versão 3.0 | 1, 2, 3, 4, 5, 6, 7, 8 e 9 | Simplificação dos Processos da ICP-Brasil. |
+| Instrução Normativa<br>nº 11, de 19.09.2018<br>Versão 2.6 | 4.1.2 e 4.1.7 | Ampliação da obrigação de uso de georreferenciamento para todas as estações de trabalho das Autoridades de Registro. |
+| Resolução 139<br>de 03.07.2018<br>Versão 2.5 | 6.2.3, 6.2.12 | Criação da Política de Certificado para Objetos Metrológicos - OM-BR no âmbito da ICP-Brasil. |
+| Instrução Normativa<br>nº 05, de 06.04.2018<br>Versão 2.4 | 4.2.1 | Formato para citação da coordenada geográfica. |
+| Resolução n° 136,<br>de 08.03.2018<br>Versão 2.3 | 1.3 e 9.1 | Procedimentos para criação do termo de titularidade digital. |
+| Resolução n° 130,<br>de 19.09.2017<br>Versão 2.2 | 1.3, 1.6, 2.1.3, 2.2.3, 3.8, 4.1.2, 4.1.6, 4.2.1."h", 6.1.7.1, 6.1.7.2, 6.2.1 e 8A (novo) | Instituição da Instalação Técnica Secundária e a definição de procedimentos adicionais para validação externa. |
+| IN 09/2015,<br>de 07.12.2015<br>Versão 2.1 | 4.1.2."k" | Incluída a referência da FCT ICP-BR para sincronização das estações de trabalho das ARs - item 4.1.2."k". |
+| Resolução n° 115,<br>de 11.11.2015<br>Versão 2.0 | 6.2.3 e 6.2.12 | Criação de Política de Certificado A CF-e-SAT. |
+| Resolução 90/2012,<br>de 05.07.2012<br>Versão 1.6 | 7.2, 7.3 | Altera o item 7.2 e inclui o item 7.3. que recomenda que em caso de apresentação da CNH - Carteira Nacional de Habilitação a AR consulte à base de dados dos órgãos emissores. |
+| IN 05/2012,<br>de 25.05.2012<br>Versão 1.5 | 7.2 | Incluído item 7.2 que recomenda a convalidação de dados, quando apresentado a Cédula de Identidade para efeito de identificação de indivíduo. |
+| IN 09/2010,<br>de 18.11.2010<br>Versão 1.4 | 2.2.4, 4.2.1, 6.1.7 | Alteração dos itens citados para adequação ao processo de emissão de certificados digitais que integram o documento de Registro de Identidade Civil - RIC. |
+| Resolução 74,<br>de 24.11.2008<br>Versão 1.3 | Os itens 1.3, alínea f, h e item 6.2.10 | Alteração dos itens citados |
+| IN 02/2008,<br>de 06.08.2008<br>Versão 1.2 | 4.2.1.d | Alterado o requisito de timeout. |
+| Resolução 10,<br>de 15.09.2006<br>Versão 1.1 | - | Estabelece diretrizes da política tarifária da AC Raiz. |
+| Resolução 07,<br>de 19.05.2006<br>Versão 1.0 | - | Aprovar a versão 1.0 do documento |
 
 LISTA DE SIGLAS e ACRÔNIMOS
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>SIGLA</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>AC</p></td><td rowspan="1" colspan="1"><p>Autoridade Certificadora</p></td></tr><tr><td rowspan="1" colspan="1"><p>AGR</p></td><td rowspan="1" colspan="1"><p>Agente de Registro</p></td></tr><tr><td rowspan="1" colspan="1"><p>AR</p></td><td rowspan="1" colspan="1"><p>Autoridades de Registro</p></td></tr><tr><td rowspan="1" colspan="1"><p>CF-e</p></td><td rowspan="1" colspan="1"><p>Cupom Fiscal Eletrônico</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>CG</p></td><td rowspan="1" colspan="1"><p>Comitê Gestor</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>FCT</p></td><td rowspan="1" colspan="1"><p>Fonte Confiável do Tempo</p></td></tr><tr><td rowspan="1" colspan="1"><p>ICP-Brasil</p></td><td rowspan="1" colspan="1"><p>Infraestrutura de Chaves Públicas Brasileira</p></td></tr><tr><td rowspan="1" colspan="1"><p>ITI</p></td><td rowspan="1" colspan="1"><p>Instituto Nacional de Tecnologia da Informação</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>OM-BR</p></td><td rowspan="1" colspan="1"><p>Objetos Metrológicos ICP-Brasil</p></td></tr><tr><td rowspan="1" colspan="1"><p>PC</p></td><td rowspan="1" colspan="1"><p>Políticas de Certificado</p></td></tr><tr><td rowspan="1" colspan="1"><p>PCN</p></td><td rowspan="1" colspan="1"><p>Plano de Continuidade de Negócios</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>PS</p></td><td rowspan="1" colspan="1"><p>Política de Segurança</p></td></tr><tr><td rowspan="1" colspan="1"><p>SAT</p></td><td rowspan="1" colspan="1"><p>Sistema de Autenticação e Transmissão</p></td></tr><tr><td rowspan="1" colspan="1"><p>SSL</p></td><td rowspan="1" colspan="1"><p>Secure Socket Layer</p></td></tr><tr><td rowspan="1" colspan="1"><p>VPN</p></td><td rowspan="1" colspan="1"><p>Virtual Private Network</p></td></tr></tbody></table>
+| SIGLA | DESCRIÇÃO |
+| --- | --- |
+| AC | Autoridade Certificadora |
+| AGR | Agente de Registro |
+| AR | Autoridades de Registro |
+| CF-e | Cupom Fiscal Eletrônico |
+| CG | Comitê Gestor |
+| FCT | Fonte Confiável do Tempo |
+| ICP-Brasil | Infraestrutura de Chaves Públicas Brasileira |
+| ITI | Instituto Nacional de Tecnologia da Informação |
+| OM-BR | Objetos Metrológicos ICP-Brasil |
+| PC | Políticas de Certificado |
+| PCN | Plano de Continuidade de Negócios |
+| PS | Política de Segurança |
+| SAT | Sistema de Autenticação e Transmissão |
+| SSL | Secure Socket Layer |
+| VPN | Virtual Private Network |
 
 1 DISPOSIÇÕES GERAIS
 
@@ -393,15 +427,25 @@ Os processos que dizem respeito ao ciclo de vida do certificado - solicitação,
 
 9.1 Os documentos abaixo são aprovados por Resoluções do Comitê Gestor da ICP-Brasil, podendo ser alterados, quando necessário, pelo mesmo tipo de dispositivo legal. O sítio http://www.iti.gov.br publica a versão mais atualizada desses documentos e as Resoluções que os aprovaram.
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>REF.</p></td><td rowspan="1" colspan="1"><p>NOME DO DOCUMENTO</p></td><td rowspan="1" colspan="1"><p>CÓDIGO</p></td></tr><tr><td rowspan="1" colspan="1"><p>[1]</p></td><td rowspan="1" colspan="1"><p>REQUISITOS MÍNIMOS PARA AS DECLARAÇÕES DE PRÁTICAS DE CERTIFICAÇÃO DAS AUTORIDADES CERTIFICADORAS DA ICP-BRASIL</p><p>Aprovado pela Resolução nº 08, de 12 de dezembro de 2001</p></td><td rowspan="1" colspan="1"><p>DOC-ICP-05</p></td></tr><tr><td rowspan="1" colspan="1"><p>[2]</p></td><td rowspan="1" colspan="1"><p>POLÍTICA DE SEGURANÇA DA ICP-BRASIL</p><p>Aprovado pela Resolução nº 02, de 25 de setembro de 2001</p></td><td rowspan="1" colspan="1"><p>DOC-ICP-02</p></td></tr><tr><td rowspan="1" colspan="1"><p>[3]</p></td><td rowspan="1" colspan="1"><p>CRITÉRIOS E PROCEDIMENTOS PARA CREDENCIAMENTO DAS ENTIDADES INTEGRANTES DA ICP-BRASIL</p><p>Aprovado pela Resolução nº 06, de 22 de novembro de 2001</p></td><td rowspan="1" colspan="1"><p>DOC-ICP-03</p></td></tr><tr><td rowspan="1" colspan="1"><p>[5]</p></td><td rowspan="1" colspan="1"><p>CRITÉRIOS E PROCEDIMENTOS PARA REALIZAÇÃO DE AUDITORIAS NAS ENTIDADES INTEGRANTES DA ICP-BRASIL</p><p>Aprovado pela Resolução nº 24, de 29 de agosto de 2003</p></td><td rowspan="1" colspan="1"><p>DOC-ICP-08</p></td></tr><tr><td rowspan="1" colspan="1"><p>[6]</p></td><td rowspan="1" colspan="1"><p>CRITÉRIOS E PROCEDIMENTOS PARA FISCALIZAÇÃO DAS ENTIDADES INTEGRANTES DA ICP-BRASIL</p><p>Aprovado pela Resolução nº 25, de 24 de outubro de 2003</p></td><td rowspan="1" colspan="1"><p>DOC-ICP-09</p></td></tr></tbody></table>
+| REF. | NOME DO DOCUMENTO | CÓDIGO |
+| --- | --- | --- |
+| [1] | REQUISITOS MÍNIMOS PARA AS DECLARAÇÕES DE PRÁTICAS DE CERTIFICAÇÃO DAS AUTORIDADES CERTIFICADORAS DA ICP-BRASIL<br>Aprovado pela Resolução nº 08, de 12 de dezembro de 2001 | DOC-ICP-05 |
+| [2] | POLÍTICA DE SEGURANÇA DA ICP-BRASIL<br>Aprovado pela Resolução nº 02, de 25 de setembro de 2001 | DOC-ICP-02 |
+| [3] | CRITÉRIOS E PROCEDIMENTOS PARA CREDENCIAMENTO DAS ENTIDADES INTEGRANTES DA ICP-BRASIL<br>Aprovado pela Resolução nº 06, de 22 de novembro de 2001 | DOC-ICP-03 |
+| [5] | CRITÉRIOS E PROCEDIMENTOS PARA REALIZAÇÃO DE AUDITORIAS NAS ENTIDADES INTEGRANTES DA ICP-BRASIL<br>Aprovado pela Resolução nº 24, de 29 de agosto de 2003 | DOC-ICP-08 |
+| [6] | CRITÉRIOS E PROCEDIMENTOS PARA FISCALIZAÇÃO DAS ENTIDADES INTEGRANTES DA ICP-BRASIL<br>Aprovado pela Resolução nº 25, de 24 de outubro de 2003 | DOC-ICP-09 |
 
 9.2 Os documentos abaixo são aprovados por Instrução Normativa da AC Raiz, podendo ser alterados, quando necessário, pelo mesmo tipo de dispositivo legal. O sítio https://www.gov.br/iti/pt-br publica a versão mais atualizada desses documentos e as Instruções Normativas que os aprovaram.
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>REF.</p></td><td rowspan="1" colspan="1"><p>NOME DO DOCUMENTO</p></td><td rowspan="1" colspan="1"><p>CÓDIGO</p></td></tr><tr><td rowspan="1" colspan="1"><p>[7]</p></td><td rowspan="1" colspan="1"><p>PADRÕES E ALGORITMOS CRIPTOGRÁFICOS DA ICP-BRASIL</p><p>Aprovado pela Instrução Normativa nº 4, de 18.05.2006</p></td><td rowspan="1" colspan="1"><p>DOC-ICP-01.01</p></td></tr></tbody></table>
+| REF. | NOME DO DOCUMENTO | CÓDIGO |
+| --- | --- | --- |
+| [7] | PADRÕES E ALGORITMOS CRIPTOGRÁFICOS DA ICP-BRASIL<br>Aprovado pela Instrução Normativa nº 4, de 18.05.2006 | DOC-ICP-01.01 |
 
 9.3 Os documentos abaixo são aprovados pela AC Raiz, podendo ser alterados, quando necessário, mediante publicação de uma nova versão no sítio web http://www.iti.gov.br
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>REF.</p></td><td rowspan="1" colspan="1"><p>NOME DO DOCUMENTO</p></td><td rowspan="1" colspan="1"><p>CÓDIGO</p></td></tr><tr><td rowspan="1" colspan="1"><p>[4]</p></td><td rowspan="1" colspan="1"><p>FORMULÁRIO DE CREDENCIAMENTO DE AR</p></td><td rowspan="1" colspan="1"><p>ADE-ICP-03.B</p></td></tr></tbody></table>
+| REF. | NOME DO DOCUMENTO | CÓDIGO |
+| --- | --- | --- |
+| [4] | FORMULÁRIO DE CREDENCIAMENTO DE AR | ADE-ICP-03.B |
 
 9.4 Referências bibliográficas
 

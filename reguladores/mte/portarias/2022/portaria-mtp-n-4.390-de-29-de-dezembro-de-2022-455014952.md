@@ -25,7 +25,10 @@ O MINISTRO DE ESTADO DO TRABALHO E PREVIDÊNCIA, no uso das atribuições que lh
 
 "Art. 3º ..............................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Prazo</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>.....................</p></td>      <td rowspan="1" colspan="1"><p>.....................</p></td>      <td rowspan="1" colspan="1"><p>.....................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.17.2</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>      <td rowspan="1" colspan="1"><p>Uso de contêiner de transporte de cargas em área de vivência.</p></td>     </tr>    </tbody>   </table>
+| Item | Prazo | Descrição |
+| --- | --- | --- |
+| ..................... | ..................... | ..................... |
+| 18.17.2 | 36 meses | Uso de contêiner de transporte de cargas em área de vivência. |
 
 ..............................................................
 

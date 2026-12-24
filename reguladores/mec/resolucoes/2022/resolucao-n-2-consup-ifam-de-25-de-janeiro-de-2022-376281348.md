@@ -23,7 +23,10 @@ O REITOR SUBSTITUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO
 
 **Art. 1º** Criar, ad referendum do Conselho Superior, na estrutura dos campi Avançados de Boca do Acre e Iranduba do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM, as coordenações, conforme especificado a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomenclatura</p></td>      <td rowspan="1" colspan="1"><p>Código</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Geral de Administração</p></td>      <td rowspan="1" colspan="1"><p>FG 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Pesquisa, Extensão e Estágios</p></td>      <td rowspan="1" colspan="1"><p>FG 02</p></td>     </tr>    </tbody>   </table>
+| Nomenclatura | Código |
+| --- | --- |
+| Coordenação Geral de Administração | FG 02 |
+| Coordenação de Pesquisa, Extensão e Estágios | FG 02 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

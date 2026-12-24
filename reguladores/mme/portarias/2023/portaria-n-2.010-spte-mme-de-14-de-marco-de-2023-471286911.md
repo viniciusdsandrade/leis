@@ -109,7 +109,13 @@ II - 5% (cinco por cento) do investimento estimado para implantação do empreen
 
 III - até 5% (cinco por cento) do investimento estimado para implantação de empreendimento, aplicada de forma progressiva, aumentando à medida que, de acordo com a fiscalização, ocorrerem atrasos injustificados superiores a 90 (noventa) dias nos marcos do cronograma de implantação do empreendimento indicados no Quadro a seguir, e observado que:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Marco do cronograma</p></td>      <td rowspan="1" colspan="1"><p>Período de atraso</p></td>      <td rowspan="1" colspan="2"><p>Multa editalícia/contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>% do investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início das Obras Civis das Estruturas*</p></td>      <td rowspan="1" colspan="1"><p>&gt; 90 dias</p></td>      <td rowspan="1" colspan="1"><p>1,25%</p></td>      <td rowspan="1" colspan="1"><p>644.846,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início da Operação Comercial da Última Unidade Geradora</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2,5% a 5,0%</p></td>      <td rowspan="1" colspan="1"><p>1.289.692,75 a 2.579.385,50</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Marco do cronograma</td><td>Período de atraso</td><td colspan="2">Multa editalícia/contratual</td></tr>
+<tr><td></td><td></td><td>% do investimento</td><td>Valor (R$)</td></tr>
+<tr><td>Início das Obras Civis das Estruturas*</td><td>&gt; 90 dias</td><td>1,25%</td><td>644.846,37</td></tr>
+<tr><td>Início da Operação Comercial da Última Unidade Geradora</td><td></td><td>2,5% a 5,0%</td><td>1.289.692,75 a 2.579.385,50</td></tr>
+</table>
 
 \*Não se limita à infraestrutura de canteiro de obras e acessos.
 
@@ -177,4 +183,18 @@ THIAGO VASCONCELLOS BARRAL FERREIRA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>23.019.680,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>24.260.820,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>4.307.210,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (1)</p></td>      <td rowspan="1" colspan="1"><p>51.587.710,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>20.890.360,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>22.016.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>4.307.210,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (2)</p></td>      <td rowspan="1" colspan="1"><p>47.214.270,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de execução do projeto: De 1º de janeiro de 2024 a 1º de janeiro de 2026.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>23.019.680,00</td></tr>
+<tr><td>Serviços</td><td>24.260.820,00</td></tr>
+<tr><td>Outros</td><td>4.307.210,00</td></tr>
+<tr><td>Total (1)</td><td>51.587.710,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>20.890.360,00</td></tr>
+<tr><td>Serviços</td><td>22.016.700,00</td></tr>
+<tr><td>Outros</td><td>4.307.210,00</td></tr>
+<tr><td>Total (2)</td><td>47.214.270,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 1º de janeiro de 2024 a 1º de janeiro de 2026.</td></tr>
+</table>

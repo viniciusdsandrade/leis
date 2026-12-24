@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42700/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42700/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42700"
-sha256_texto: "f3f7044b60d267f66b7eff08d1268d9bb21175933e92a7d17fb447edf021cf15"
+sha256_texto: "010d9d4588dd81b9800bbd803ed55aade3070c397dd3a0930f9cc1d79c138dd9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 19, de 7 de junho de 2013
@@ -41,8 +41,11 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes). Três parcelas
 
 Relação dos CPF das pessoas físicas excluídas:
 
-<table>   <tr>    <td>    <p>072.546.284-15 </p>    </td>    <td>    <p>176.435.544-04 </p>    </td>    <td>    <p>453.105.563-20 </p>    </td>   </tr>   <tr>    <td>    <p>840.948.184-72 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 072.546.284-15 | 176.435.544-04 | 453.105.563-20 |
+| --- | --- | --- |
+| 840.948.184-72 |  |  |
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>01.407.052/0001-40</p>    </td>    <td>    <p>02.040.656/0001-63</p>    </td>    <td>    <p>03.696.354/0001-00</p>    </td>   </tr>  </table>
+| 01.407.052/0001-40 | 02.040.656/0001-63 | 03.696.354/0001-00 |
+| --- | --- | --- |

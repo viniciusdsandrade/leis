@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47894/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47894/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47894"
-sha256_texto: "576103efcc7aabdd205c5397eafd440b66c30aed6e274ab81f6dd07d7926cefe"
+sha256_texto: "ac36966aff8cda6863a20a5e935836b4736a863790c2152bd6b39588bbe94a6a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 72, de 7 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Nulidade da empresa abaixo relacionada, em razão de vício no ato cadastral.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>14.652.674/0001-85 </p>    </td>    <td>    <p>EMERSON S. DE JESUS    PRODUÇÕES-ME </p>    </td>    <td>    <p>10580.727.064/2013-54 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 14.652.674/0001-85 | EMERSON S. DE JESUS PRODUÇÕES-ME | 10580.727.064/2013-54 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

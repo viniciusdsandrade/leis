@@ -43,7 +43,12 @@ d) vedada a realização da aplicação em outras condições meteorológicas qu
 
 **Art. 3º** A obrigatoriedade da adequação da máquina com cabine fechada original ou adaptada deve atender aos seguintes prazos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PRAZOS</p></td>      <td rowspan="1" colspan="1"><p>CONDIÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>120 meses</p></td>      <td rowspan="1" colspan="1"><p>propriedades com área abrangida pela aplicação com atomizador mecanizado de até 25 hectares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>96 meses</p></td>      <td rowspan="1" colspan="1"><p>propriedades com área abrangida pela aplicação com atomizador mecanizado de até 50 hectares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84 meses</p></td>      <td rowspan="1" colspan="1"><p>propriedades com área abrangida pela aplicação com atomizador mecanizado de 51 a 100 hectares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60 meses</p></td>      <td rowspan="1" colspan="1"><p>para propriedades com área abrangida pela aplicação com atomizador mecanizado de mais de 100 hectares</p></td>     </tr>    </tbody>   </table>
+| PRAZOS | CONDIÇÕES |
+| --- | --- |
+| 120 meses | propriedades com área abrangida pela aplicação com atomizador mecanizado de até 25 hectares |
+| 96 meses | propriedades com área abrangida pela aplicação com atomizador mecanizado de até 50 hectares |
+| 84 meses | propriedades com área abrangida pela aplicação com atomizador mecanizado de 51 a 100 hectares |
+| 60 meses | para propriedades com área abrangida pela aplicação com atomizador mecanizado de mais de 100 hectares |
 
 **Parágrafo único.** Durante a vigência dos prazos de adequação previstos no caput, o empregador rural ou equiparado deve atender os subitens 31.7.4.2 e 31.7.4.2.1.
 

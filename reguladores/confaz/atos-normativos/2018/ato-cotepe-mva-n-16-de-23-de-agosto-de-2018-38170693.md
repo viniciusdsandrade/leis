@@ -27,73 +27,110 @@ BRUNO PESSANHA NEGRIS
 
 (Art. 1º, I, "a", 1 - regra geral)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Gasolina Automotiva e Álcool Anidro</p></td><td><p>Gasolina Automotiva Premium e Álcool Anidro</p></td><td><p>Álcool Hidratado</p></td><td><p>Óleo Combustível</p></td><td><p>Gás Natural Veicular</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Interestaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7%</p></td><td><p>12%</p></td><td><p>Originado de Importação 4%</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>*SP</p></td><td><p>45,74%</p></td><td><p>93,58%</p></td><td><p>45,74%</p></td><td><p>93,58%</p></td><td><p>20,66%</p></td><td><p>29,75%</p></td><td><p>37,12%</p></td><td><p>25,69%</p></td><td><p>10,48%</p></td><td><p>34,73%</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| UF | Gasolina Automotiva e Álcool Anidro | Gasolina Automotiva Premium e Álcool Anidro | Álcool Hidratado | Óleo Combustível | Gás Natural Veicular |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Interestaduais | Internas | Inter-estaduais | Internas | Inter-estaduais |  |  |
+|  |  |  |  |  |  | 7% | 12% | Originado de Importação 4% |  |  |  |  |
+| \*SP | 45,74% | 93,58% | 45,74% | 93,58% | 20,66% | 29,75% | 37,12% | 25,69% | 10,48% | 34,73% | - | - |
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS
 
 (Art. 1º, I, "b", 1 - regra geral)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Gasolina Automotiva Comum</p></td><td><p>Gasolina Automotiva Premium</p></td><td><p>Óleo Diesel</p></td><td><p>Óleo Diesel S10</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>Óleo Combustível</p></td><td><p>Gás Natural Veicular</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td></tr><tr><td><p>*SP</p></td><td><p>45,74%</p></td><td><p>93,58%</p></td><td><p>45,74%</p></td><td><p>93,58%</p></td><td><p>42,37%</p></td><td><p>61,31%</p></td><td><p>44,28%</p></td><td><p>63,48%</p></td><td><p>139,42%</p></td><td><p>172,07%</p></td><td><p>62,42%</p></td><td><p>84,56%</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| UF | Gasolina Automotiva Comum | Gasolina Automotiva Premium | Óleo Diesel | Óleo Diesel S10 | GLP (P13) | GLP | Óleo Combustível | Gás Natural Veicular |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais |
+| \*SP | 45,74% | 93,58% | 45,74% | 93,58% | 42,37% | 61,31% | 44,28% | 63,48% | 139,42% | 172,07% | 62,42% | 84,56% | - | - | - | - |
 
 ## ANEXO III — OPERAÇÕES REALIZADAS POR IMPORTADORES DE COMBUSTÍVEIS
 
 (Art. 1º, I, "c", 1 - regra geral)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Gasolina Automotiva Comum</p></td><td><p>Gasolina Automotiva Premium</p></td><td><p>Óleo Diesel</p></td><td><p>Óleo Diesel S10</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>Álcool Hidratado</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td></tr><tr><td><p>*SP</p></td><td><p>45,74%</p></td><td><p>93,58%</p></td><td><p>45,74%</p></td><td><p>93,58%</p></td><td><p>42,37%</p></td><td><p>61,31%</p></td><td><p>44,28%</p></td><td><p>63,48%</p></td><td><p>139,42%</p></td><td><p>172,07%</p></td><td><p>62,42%</p></td><td><p>84,56%</p></td><td><p>40,76%</p></td><td><p>87,69%</p></td><td><p>20,66%</p></td><td><p>25,69%</p></td></tr></table>
+| UF | Gasolina Automotiva Comum | Gasolina Automotiva Premium | Óleo Diesel | Óleo Diesel S10 | GLP (P13) | GLP | QAV | Álcool Hidratado |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais |
+| \*SP | 45,74% | 93,58% | 45,74% | 93,58% | 42,37% | 61,31% | 44,28% | 63,48% | 139,42% | 172,07% | 62,42% | 84,56% | 40,76% | 87,69% | 20,66% | 25,69% |
 
 ## ANEXO IV — OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS E DEMAIS REMETENTES DE OUTRAS UNIDADES DA FEDERAÇÃO
 
 (Art. 1º, I, "a", 2 - CIDE não computada no preço pelo produtor nacional)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Gasolina Automotiva Comum e</p><p>Álcool Anidro</p></td><td><p>Gasolina Automotiva Premium e</p><p>Álcool Anidro</p></td><td><p>Óleo Combustível</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Interestaduais</p></td><td><p>Internas</p></td><td><p>Interestaduais</p></td><td><p>Internas</p></td><td><p>Interestaduais</p></td></tr><tr><td><p>*SP</p></td><td><p>50,73%</p></td><td><p>100,31%</p></td><td><p>50,73%</p></td><td><p>100,31%</p></td><td><p>18,73%</p></td><td><p>44,80%</p></td></tr></table>
+| UF | Gasolina Automotiva Comum e<br>Álcool Anidro | Gasolina Automotiva Premium e<br>Álcool Anidro | Óleo Combustível |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Interestaduais | Internas | Interestaduais | Internas | Interestaduais |
+| \*SP | 50,73% | 100,31% | 50,73% | 100,31% | 18,73% | 44,80% |
 
 ## ANEXO V — OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS
 
 (Art. 1º, I, "b", 2 - CIDE não computada no preço pelo produtor nacional)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Gasolina Automotiva Comum</p></td><td><p>Gasolina Automotiva Premium</p></td><td><p>Óleo Diesel</p></td><td><p>Óleo Diesel S10</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>Óleo Combustível</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td></tr><tr><td><p>*SP</p></td><td><p>50,73%</p></td><td><p>100,31%</p></td><td><p>50,73%</p></td><td><p>100,31%</p></td><td><p>45,53%</p></td><td><p>64,98%</p></td><td><p>47,42%</p></td><td><p>67,12%</p></td><td><p>139,42%</p></td><td><p>172,07%</p></td><td><p>62,42%</p></td><td><p>84,56%</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| UF | Gasolina Automotiva Comum | Gasolina Automotiva Premium | Óleo Diesel | Óleo Diesel S10 | GLP (P13) | GLP | Óleo Combustível |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais |
+| \*SP | 50,73% | 100,31% | 50,73% | 100,31% | 45,53% | 64,98% | 47,42% | 67,12% | 139,42% | 172,07% | 62,42% | 84,56% | - | - |
 
 ## ANEXO VI — OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS E DEMAIS REMETENTES DE OUTRAS UNIDADES DA FEDERAÇÃO
 
 (Art. 1º, I, "a", 3 - PIS/PASEP e COFINS não computadas no preço pelo produtor nacional)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Gasolina Automotiva Comum e Álcool Anidro</p></td><td><p>Gasolina Automotiva Premium e Álcool Anidro</p></td><td><p>Óleo Combustível</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Interestaduais</p></td><td><p>Internas</p></td><td><p>Interestaduais</p></td><td><p>Internas</p></td><td><p>Interestaduais</p></td></tr><tr><td><p>*SP</p></td><td><p>98,49%</p></td><td><p>163,78%</p></td><td><p>98,49%</p></td><td><p>163,78%</p></td><td><p>19,11%</p></td><td><p>45,25%</p></td></tr></table>
+| UF | Gasolina Automotiva Comum e Álcool Anidro | Gasolina Automotiva Premium e Álcool Anidro | Óleo Combustível |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Interestaduais | Internas | Interestaduais | Internas | Interestaduais |
+| \*SP | 98,49% | 163,78% | 98,49% | 163,78% | 19,11% | 45,25% |
 
 ## ANEXO VII — OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS
 
 (Art. 1º, I, "b", 3 - PIS/PASEP e COFINS não computadas no preço pelo produtor nacional)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Gasolina Automotiva Comum</p></td><td><p>Gasolina Automotiva Premium</p></td><td><p>Óleo Diesel</p></td><td><p>Óleo Diesel S10</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>Óleo Combustível</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td></tr><tr><td><p>*SP</p></td><td><p>98,49%</p></td><td><p>163,78%</p></td><td><p>98,49%</p></td><td><p>163,78%</p></td><td><p>79,04%</p></td><td><p>102,96%</p></td><td><p>80,51%</p></td><td><p>104,63%</p></td><td><p>151,18%</p></td><td><p>161,21%</p></td><td><p>100,14%</p></td><td><p>127,43%</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| UF | Gasolina Automotiva Comum | Gasolina Automotiva Premium | Óleo Diesel | Óleo Diesel S10 | GLP (P13) | GLP | Óleo Combustível |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais |
+| \*SP | 98,49% | 163,78% | 98,49% | 163,78% | 79,04% | 102,96% | 80,51% | 104,63% | 151,18% | 161,21% | 100,14% | 127,43% | - | - |
 
 ## ANEXO VIII — OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS E DEMAIS REMETENTES DE OUTRAS UNIDADES DA FEDERAÇÃO
 
 (Art. 1º, I, "a", 4 - PIS/PASEP, COFINS e CIDE não computadas no preço pelo produtor nacional)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Gasolina Automotiva Comum e Álcool Anidro</p></td><td><p>Gasolina Automotiva Premium e Álcool Anidro</p></td><td><p>Óleo Combustível</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Interestaduais</p></td><td><p>Internas</p></td><td><p>Interestaduais</p></td><td><p>Internas</p></td><td><p>Interestaduais</p></td></tr><tr><td><p>*SP</p></td><td><p>108,01%</p></td><td><p>176,43%</p></td><td><p>108,01%</p></td><td><p>176,43%</p></td><td><p>24,26%</p></td><td><p>51,54%</p></td></tr></table>
+| UF | Gasolina Automotiva Comum e Álcool Anidro | Gasolina Automotiva Premium e Álcool Anidro | Óleo Combustível |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Interestaduais | Internas | Interestaduais | Internas | Interestaduais |
+| \*SP | 108,01% | 176,43% | 108,01% | 176,43% | 24,26% | 51,54% |
 
 ## ANEXO IX — OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS
 
 (Art. 1º, I, "b", 4 - PIS/PASEP, COFINS e CIDE não computadas no preço pelo produtor nacional)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Gasolina Automotiva Comum</p></td><td><p>Gasolina Automotiva Premium</p></td><td><p>Óleo Diesel</p></td><td><p>Óleo Diesel S10</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>Óleo Combustível</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td></tr><tr><td><p>*SP</p></td><td><p>108,01%</p></td><td><p>176,43%</p></td><td><p>108,01%</p></td><td><p>176,43%</p></td><td><p>84,19%</p></td><td><p>108,80%</p></td><td><p>85,57%</p></td><td><p>110,37%</p></td><td><p>151,18%</p></td><td><p>161,21%</p></td><td><p>100,14%</p></td><td><p>127,43%</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| UF | Gasolina Automotiva Comum | Gasolina Automotiva Premium | Óleo Diesel | Óleo Diesel S10 | GLP (P13) | GLP | Óleo Combustível |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais |
+| \*SP | 108,01% | 176,43% | 108,01% | 176,43% | 84,19% | 108,80% | 85,57% | 110,37% | 151,18% | 161,21% | 100,14% | 127,43% | - | - |
 
 ## ANEXO X — OPERAÇÕES REALIZADAS POR IMPORTADOR DE COMBUSTÍVEIS
 
 (Art. 1º, I, "c", 2 - exigibilidade suspensa ou sem pagamento de CIDE pelo importador)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Gasolina Automotiva Comum</p></td><td><p>Gasolina Automotiva Premium</p></td><td><p>Óleo Diesel</p></td><td><p>Óleo Diesel S10</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>Álcool Hidratado</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>estaduais</p></td><td><p>Internas</p></td><td><p>Inter-</p><p>Estaduais</p></td></tr><tr><td><p>*SP</p></td><td><p>50,73%</p></td><td><p>100,31%</p></td><td><p>50,73%</p></td><td><p>100,31%</p></td><td><p>45,53%</p></td><td><p>64,98%</p></td><td><p>47,42%</p></td><td><p>67,12%</p></td><td><p>139,42%</p></td><td><p>172,07%</p></td><td><p>62,42%</p></td><td><p>84,56%</p></td><td><p>47,69%</p></td><td><p>96,92%</p></td><td><p>20,66%</p></td><td><p>25,69%</p></td></tr></table>
+| UF | Gasolina Automotiva Comum | Gasolina Automotiva Premium | Óleo Diesel | Óleo Diesel S10 | GLP (P13) | GLP | QAV | Álcool Hidratado |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>estaduais | Internas | Inter-<br>Estaduais |
+| \*SP | 50,73% | 100,31% | 50,73% | 100,31% | 45,53% | 64,98% | 47,42% | 67,12% | 139,42% | 172,07% | 62,42% | 84,56% | 47,69% | 96,92% | 20,66% | 25,69% |
 
 ## ANEXO XI — OPERAÇÕES REALIZADAS POR IMPORTADOR DE COMBUSTÍVEIS
 
 (Art. 1º, I, "c", 3 - exigibilidade suspensa ou sem pagamento de PIS/PASEP e COFINS pelo importador)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Gasolina Automotiva Comum</p></td><td><p>Gasolina Automotiva Premium</p></td><td><p>Óleo Diesel</p></td><td><p>Óleo Diesel S10</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>Álcool Hidratado</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td></tr><tr><td><p>*SP</p></td><td><p>98,49%</p></td><td><p>163,78%</p></td><td><p>98,49%</p></td><td><p>163,78%</p></td><td><p>79,04%</p></td><td><p>102,96%</p></td><td><p>80,51%</p></td><td><p>104,63%</p></td><td><p>151,18%</p></td><td><p>161,21%</p></td><td><p>100,14%</p></td><td><p>127,43%</p></td><td><p>47,97%</p></td><td><p>97,29%</p></td><td><p>20,66%</p></td><td><p>25,69%</p></td></tr></table>
+| UF | Gasolina Automotiva Comum | Gasolina Automotiva Premium | Óleo Diesel | Óleo Diesel S10 | GLP (P13) | GLP | QAV | Álcool Hidratado |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais |
+| \*SP | 98,49% | 163,78% | 98,49% | 163,78% | 79,04% | 102,96% | 80,51% | 104,63% | 151,18% | 161,21% | 100,14% | 127,43% | 47,97% | 97,29% | 20,66% | 25,69% |
 
 ## ANEXO XII — OPERAÇÕES REALIZADAS POR IMPORTADOR DE COMBUSTÍVEIS
 
 (Art. 1º, I, "c", 4 - exigibilidade suspensa ou sem pagamento de PIS/PASEP, COFINS e CIDE pelo Importador)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Gasolina Automotiva Comum</p></td><td><p>Gasolina Automotiva Premium</p></td><td><p>Óleo Diesel</p></td><td><p>Óleo Diesel S10</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>Álcool Hidratado</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td><td><p>Internas</p></td><td><p>Inter-estaduais</p></td></tr><tr><td><p>*SP</p></td><td><p>108,01%</p></td><td><p>176,43%</p></td><td><p>108,01%</p></td><td><p>176,43%</p></td><td><p>84,19%</p></td><td><p>108,80%</p></td><td><p>85,57%</p></td><td><p>110,37%</p></td><td><p>151,18%</p></td><td><p>161,21%</p></td><td><p>100,14%</p></td><td><p>127,43%</p></td><td><p>55,25%</p></td><td><p>107,00%</p></td><td><p>20,66%</p></td><td><p>25,69%</p></td></tr></table>
+| UF | Gasolina Automotiva Comum | Gasolina Automotiva Premium | Óleo Diesel | Óleo Diesel S10 | GLP (P13) | GLP | QAV | Álcool Hidratado |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais | Internas | Inter-estaduais |
+| \*SP | 108,01% | 176,43% | 108,01% | 176,43% | 84,19% | 108,80% | 85,57% | 110,37% | 151,18% | 161,21% | 100,14% | 127,43% | 55,25% | 107,00% | 20,66% | 25,69% |
 
 ## ANEXO XIII — OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS E DEMAIS REMETENTES DE OUTRAS
 
@@ -101,10 +138,18 @@ UNIDADES DA FEDERAÇÃO
 
 (Art. 1º, I, "a", 5 - PIS/PASEP e COFINS não computadas no preço pela distribuidora de combustíveis)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Álcool Hidratado</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Interestaduais</p></td></tr><tr><td></td><td></td><td><p>7%</p></td><td><p>12%</p></td><td><p>Originado de Importação 4%</p></td></tr><tr><td><p>*SP</p></td><td><p>20,66%</p></td><td><p>-</p></td><td><p>37,12%</p></td><td><p>-</p></td></tr></table>
+| UF | Álcool Hidratado |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Internas | Interestaduais |  |  |
+|  |  | 7% | 12% | Originado de Importação 4% |
+| \*SP | 20,66% | - | 37,12% | - |
 
 ## ANEXO XIV — OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS DE COMBUSTÍVEIS, PRODUTOR NACIONAL DE LUBRIFICANTES, IMPORTADOR DE LUBRIFICANTES E DEMAIS REMETENTES DE OUTRAS UNIDADES DA FEDERAÇÃO
 
 (Art. 1º, II - lubrificantes)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Lubrificantes Derivados de Petróleo</p></td><td><p>Lubrificantes Não Derivados de Petróleo</p></td></tr><tr><td></td><td><p>Internas</p></td><td><p>Interestaduais</p></td><td><p>Internas</p></td><td><p>Interestaduais</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7%</p></td><td><p>12%</p></td><td><p>Originado de Importação 4%</p></td></tr><tr><td><p>*SP</p></td><td><p>61,31%</p></td><td><p>96,72%</p></td><td><p>61,31%</p></td><td><p>-</p></td><td><p>73,12%</p></td><td><p>88,85%</p></td></tr></table>
+| UF | Lubrificantes Derivados de Petróleo | Lubrificantes Não Derivados de Petróleo |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Internas | Interestaduais | Internas | Interestaduais |  |  |
+|  |  |  |  | 7% | 12% | Originado de Importação 4% |
+| \*SP | 61,31% | 96,72% | 61,31% | - | 73,12% | 88,85% |

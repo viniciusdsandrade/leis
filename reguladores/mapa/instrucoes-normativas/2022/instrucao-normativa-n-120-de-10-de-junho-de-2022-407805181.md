@@ -55,15 +55,36 @@ GERALDO JOSÉ DA CÂMARA FERREIRA DE MELO FILHO
 
 1\. INFORMAÇÕES DA(O) REQUERENTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Nome:</p><p></p></td>      <td rowspan="1" colspan="1"><p>CPF:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N° Documento de Identidade:</p><p></p></td>      <td rowspan="1" colspan="2"><p>Órgão/UF emissor:</p><p></p></td>      <td rowspan="1" colspan="2"><p>Sexo:</p><p>( ) Masculino ( ) Feminino</p></td>      <td rowspan="1" colspan="1"><p>Nacionalidade</p><p>( ) Brasileiro ( ) Estrangeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Naturalidade/UF:</p><p></p><p></p><p></p></td>      <td rowspan="1" colspan="4"><p>Estado Civil:</p><p></p><p>( ) Casado ( ) Solteiro ( ) Separado ( ) Divorciado ( ) Viúvo</p><p></p></td>      <td rowspan="1" colspan="1"><p>Data de Nascimento:</p><p>___/ /___</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Endereço para Correspondência:</p><p></p><p></p><p></p></td>      <td rowspan="1" colspan="2"><p>Telefone para Contato:</p><p>( ) _______________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Município/UF:</p><p></p></td>      <td rowspan="1" colspan="4"><p>E-mail:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Opção de entrega de eventuais notificações e/ou Guias de Recolhimento</p><p></p><p>( ) Autorizo o envio para o e-mail acima informado. ( ) Virei buscar assim que for comunicado.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Nome:</td><td>CPF:</td></tr>
+<tr><td>N° Documento de Identidade:</td><td colspan="2">Órgão/UF emissor:</td><td colspan="2">Sexo:<br>( ) Masculino ( ) Feminino</td><td>Nacionalidade<br>( ) Brasileiro ( ) Estrangeiro</td></tr>
+<tr><td>Naturalidade/UF:</td><td colspan="4">Estado Civil:<br>( ) Casado ( ) Solteiro ( ) Separado ( ) Divorciado ( ) Viúvo</td><td>Data de Nascimento:<br>___/ /___</td></tr>
+<tr><td colspan="4">Endereço para Correspondência:</td><td colspan="2">Telefone para Contato:<br>( ) _______________</td></tr>
+<tr><td colspan="2">Município/UF:</td><td colspan="4">E-mail:</td></tr>
+<tr><td colspan="6">Opção de entrega de eventuais notificações e/ou Guias de Recolhimento<br>( ) Autorizo o envio para o e-mail acima informado. ( ) Virei buscar assim que for comunicado.</td></tr>
+</table>
 
 2\. INFORMAÇÕES DA (O) CÔNJUGE, COMPANHEIRA (O)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome:</p><p></p></td>      <td rowspan="1" colspan="1"><p>CPF:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N° Documento de Identidade:</p><p></p></td>      <td rowspan="1" colspan="1"><p>Órgão/UF Emissor</p><p></p></td>      <td rowspan="1" colspan="1"><p>Sexo</p><p>( ) Masculino ( ) Feminino</p></td>      <td rowspan="1" colspan="1"><p>Nacionalidade</p><p>( ) Brasileiro ( ) Estrangeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Naturalidade/UF:</p><p></p><p></p></td>      <td rowspan="1" colspan="2"><p>Estado Civil</p><p></p><p>( ) Casado ( ) Solteiro ( ) Separado ( ) Divorciado ( ) Viúvo</p></td>      <td rowspan="1" colspan="1"><p>Data de Nascimento</p><p></p><p>/ /</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Nome:</td><td>CPF:</td></tr>
+<tr><td>N° Documento de Identidade:</td><td>Órgão/UF Emissor</td><td>Sexo<br>( ) Masculino ( ) Feminino</td><td>Nacionalidade<br>( ) Brasileiro ( ) Estrangeiro</td></tr>
+<tr><td>Naturalidade/UF:</td><td colspan="2">Estado Civil<br>( ) Casado ( ) Solteiro ( ) Separado ( ) Divorciado ( ) Viúvo</td><td>Data de Nascimento<br>/ /</td></tr>
+</table>
 
 3\. INFORMAÇÕES DA GLEBA E DO IMÓVEL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do imóvel:</p><p></p></td>      <td rowspan="1" colspan="1"><p>N° do lote:</p><p></p></td>      <td rowspan="1" colspan="1"><p>Município/UF:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da gleba:</p><p></p><p></p><p></p></td>      <td rowspan="1" colspan="2"><p>Espécie de documento:</p><p>( ) Contrato de Promessa de Compra e Venda - CPCV</p><p>( ) Licença de Ocupação - LO</p><p>( ) Outros:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Possui algum documento expedido por Órgão público? ( )Sim ( )Não</p><p></p></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Indicações para acesso (Coordenada Geográfica Principal, se houver):</p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>Código do imóvel rural no SNCR:</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área (ha):</p><p></p><p>( ) Declarada ( ) Medida</p></td>      <td rowspan="1" colspan="1"><p>Principal Atividade Econômica Desenvolvida:</p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>Cadastro realizado através de procuração? ( ) Sim ( ) Não</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>É ocupante primitivo? ( ) Sim ( ) Não</p><p></p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>Data da ocupação originaria:</p><p>___/ /___</p></td>      <td rowspan="1" colspan="1"><p>Data da ocupação atual:</p><p>____/ /_____</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nome do imóvel:</td><td>N° do lote:</td><td>Município/UF:</td></tr>
+<tr><td>Nome da gleba:</td><td colspan="2">Espécie de documento:<br>( ) Contrato de Promessa de Compra e Venda - CPCV<br>( ) Licença de Ocupação - LO<br>( ) Outros:</td></tr>
+<tr><td>Possui algum documento expedido por Órgão público? ( )Sim ( )Não</td><td colspan="2"></td></tr>
+<tr><td colspan="2">Indicações para acesso (Coordenada Geográfica Principal, se houver):</td><td>Código do imóvel rural no SNCR:</td></tr>
+<tr><td>Área (ha):<br>( ) Declarada ( ) Medida</td><td>Principal Atividade Econômica Desenvolvida:</td><td>Cadastro realizado através de procuração? ( ) Sim ( ) Não</td></tr>
+<tr><td>É ocupante primitivo? ( ) Sim ( ) Não</td><td>Data da ocupação originaria:<br>___/ /___</td><td>Data da ocupação atual:<br>____/ /_____</td></tr>
+</table>
 
 DECLARAÇÕES DO REQUERENTE
 

@@ -267,16 +267,24 @@ ENUNCIADO PROPOSTO
 
 ACORDÃOS INDICADOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NÚMERO DO</p><p>ACÓRDÃO</p></td>      <td rowspan="1" colspan="1"><p>DATA DA SESSÃO</p></td>      <td rowspan="1" colspan="1"><p>COLEGIADO (exceto TE)</p></td>      <td rowspan="1" colspan="1"><p>LINK DO ACÓRDÃO NO SÍTIO DO CARF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | NÚMERO DO<br>ACÓRDÃO | DATA DA SESSÃO | COLEGIADO (exceto TE) | LINK DO ACÓRDÃO NO SÍTIO DO CARF |
+| --- | --- | --- | --- | --- |
+| 01 |  |  |  |  |
+| 02 |  |  |  |  |
+| 03 |  |  |  |  |
+| 04 |  |  |  |  |
+| 05 |  |  |  |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>JUSTIFICATIVA:</p></td>     </tr>    </tbody>   </table>
+JUSTIFICATIVA:
 
-## ANEXO II — <table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROPOSTA DE REVISÃO OU CANCELAMENTO</p></td>     </tr>    </tbody>   </table>
+## ANEXO II —
+
+PROPOSTA DE REVISÃO OU CANCELAMENTO
 
 SÚMULA ( ):
 
 RESOLUÇÃO ( ):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Proponente:</p></td>     </tr>    </tbody>   </table>
+Proponente:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>JUSTIFICATIVA:</p></td>     </tr>    </tbody>   </table>
+JUSTIFICATIVA:

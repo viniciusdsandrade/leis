@@ -27,4 +27,12 @@ ROGÉRIO LUIZ REZAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE / RG</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>ALBERTO PINA MONTANO</p></td><td><p>G008599Q</p></td><td><p>3501763</p></td><td><p>25000.067310/2014-49</p></td></tr><tr><td><p>CIRINEU JOSE DA SILVEIRA</p></td><td><p>42464048</p></td><td><p>4200437</p></td><td><p>25000.080431/2015-67</p></td></tr><tr><td><p>ISKRA ISABEL BAEZ CABADILLA</p></td><td><p>V971657X</p></td><td><p>2900506</p></td><td><p>25000.219099/2013-75</p></td></tr><tr><td><p>LISKEYDYS RODRIGUEZ RODRIGUEZ</p></td><td><p>V969498U</p></td><td><p>4200147</p></td><td><p>25000.216032/2013-89</p></td></tr><tr><td><p>MARIA ADAIS VILARDEBO RIVAS</p></td><td><p>G010679P</p></td><td><p>3501522</p></td><td><p>25000.068444/2014-87</p></td></tr><tr><td><p>NEIVIS SANCHEZ ACOSTA</p></td><td><p>G0075944</p></td><td><p>4100653</p></td><td><p>25000.075484/2014-85</p></td></tr><tr><td><p>NIVALDO MONTERO RODRIGUEZ</p></td><td><p>G007553I</p></td><td><p>4100650</p></td><td><p>25000.075550/2014-17</p></td></tr></table>
+| NOME | RNE / RG | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| ALBERTO PINA MONTANO | G008599Q | 3501763 | 25000.067310/2014-49 |
+| CIRINEU JOSE DA SILVEIRA | 42464048 | 4200437 | 25000.080431/2015-67 |
+| ISKRA ISABEL BAEZ CABADILLA | V971657X | 2900506 | 25000.219099/2013-75 |
+| LISKEYDYS RODRIGUEZ RODRIGUEZ | V969498U | 4200147 | 25000.216032/2013-89 |
+| MARIA ADAIS VILARDEBO RIVAS | G010679P | 3501522 | 25000.068444/2014-87 |
+| NEIVIS SANCHEZ ACOSTA | G0075944 | 4100653 | 25000.075484/2014-85 |
+| NIVALDO MONTERO RODRIGUEZ | G007553I | 4100650 | 25000.075550/2014-17 |

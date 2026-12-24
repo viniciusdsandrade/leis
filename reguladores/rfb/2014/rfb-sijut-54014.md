@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54014/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54014/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54014"
-sha256_texto: "2e612dbb7e3a2c25029f52d49b52cbad3338af442dd9d8f8c8eb694362b2a1e2"
+sha256_texto: "0ee7cac829f37df697c7dade26d472078daa9951ebfd7f1ec1e2f89b2c78d259"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 25, de 1º de julho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, no uso das atribu
 
 **Art. 1º** Fica incluída no Registro de Ajudantes de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MAIRA  			ALVES</p>  		</td>  		<td>  			<p>337.005.048-02</p>  		</td>  		<td>  			<p>10813.720196/2014-55</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| MAIRA ALVES | 337.005.048-02 | 10813.720196/2014-55 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

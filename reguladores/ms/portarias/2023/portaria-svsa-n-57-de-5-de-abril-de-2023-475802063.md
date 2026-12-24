@@ -29,8 +29,26 @@ ETHEL MACIEL
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÂO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>2304400</p></td>      <td rowspan="1" colspan="1"><p>6143865</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST</p></td>      <td rowspan="1" colspan="1"><p>82.40 - CEREST REGIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>2304400</p></td>      <td rowspan="1" colspan="1"><p>6143865</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST</p></td>      <td rowspan="1" colspan="1"><p>82.39 - CEREST MUNICIPAL</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>CNES</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>DESCRIÇÂO</td><td>CÓDIGO DA HABILITAÇÃO</td></tr>
+<tr><td>CE</td><td>2304400</td><td>6143865</td><td>Fortaleza</td><td>MUNICIPAL</td><td>CEREST</td><td>82.40 - CEREST REGIONAL</td></tr>
+<tr><td colspan="7">PARA</td></tr>
+<tr><td>CE</td><td>2304400</td><td>6143865</td><td>Fortaleza</td><td>MUNICIPAL</td><td>CEREST</td><td>82.39 - CEREST MUNICIPAL</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÂO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>5208707</p></td>      <td rowspan="1" colspan="1"><p>6048196</p></td>      <td rowspan="1" colspan="1"><p>GOIÂNIA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST</p></td>      <td rowspan="1" colspan="1"><p>82.40 - CEREST REGIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>5208707</p></td>      <td rowspan="1" colspan="1"><p>6048196</p></td>      <td rowspan="1" colspan="1"><p>GOIÂNIA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST</p></td>      <td rowspan="1" colspan="1"><p>82.39 - CEREST MUNICIPAL</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>CNES</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>DESCRIÇÂO</td><td>CÓDIGO DA HABILITAÇÃO</td></tr>
+<tr><td>GO</td><td>5208707</td><td>6048196</td><td>GOIÂNIA</td><td>MUNICIPAL</td><td>CEREST</td><td>82.40 - CEREST REGIONAL</td></tr>
+<tr><td colspan="7">PARA</td></tr>
+<tr><td>GO</td><td>5208707</td><td>6048196</td><td>GOIÂNIA</td><td>MUNICIPAL</td><td>CEREST</td><td>82.39 - CEREST MUNICIPAL</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÂO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>4314902</p></td>      <td rowspan="1" colspan="1"><p>2264307</p></td>      <td rowspan="1" colspan="1"><p>PORTO ALEGRE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST</p></td>      <td rowspan="1" colspan="1"><p>82.40 - CEREST REGIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>4314902</p></td>      <td rowspan="1" colspan="1"><p>2264307</p></td>      <td rowspan="1" colspan="1"><p>PORTO ALEGRE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST</p></td>      <td rowspan="1" colspan="1"><p>82.39 - CEREST MUNICIPAL</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>CNES</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>DESCRIÇÂO</td><td>CÓDIGO DA HABILITAÇÃO</td></tr>
+<tr><td>RS</td><td>4314902</td><td>2264307</td><td>PORTO ALEGRE</td><td>MUNICIPAL</td><td>CEREST</td><td>82.40 - CEREST REGIONAL</td></tr>
+<tr><td colspan="7">PARA</td></tr>
+<tr><td>RS</td><td>4314902</td><td>2264307</td><td>PORTO ALEGRE</td><td>MUNICIPAL</td><td>CEREST</td><td>82.39 - CEREST MUNICIPAL</td></tr>
+</table>

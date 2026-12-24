@@ -87,7 +87,15 @@ IMIGRANTE (S)
 
 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>DATA DE NASCIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>ESTADO CIVIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÚMERO DO PASSAPORTE</p></td>      <td rowspan="1" colspan="1"><p>VALIDADE DO PASSAPORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEXO</p></td>      <td rowspan="1" colspan="1"><p>ESCOLARIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNÇÃO NO BRASIL</p></td>      <td rowspan="1" colspan="1"><p>SALÁRIO MENSAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>REPARTIÇÃO CONSULAR BRASILEIRA NO EXTERIOR</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>NOME</td><td>DATA DE NASCIMENTO</td></tr>
+<tr><td>NACIONALIDADE</td><td>ESTADO CIVIL</td></tr>
+<tr><td>NÚMERO DO PASSAPORTE</td><td>VALIDADE DO PASSAPORTE</td></tr>
+<tr><td>SEXO</td><td>ESCOLARIDADE</td></tr>
+<tr><td>FUNÇÃO NO BRASIL</td><td>SALÁRIO MENSAL</td></tr>
+<tr><td colspan="2">REPARTIÇÃO CONSULAR BRASILEIRA NO EXTERIOR</td></tr>
+</table>
 
 2... (\*)
 
@@ -105,7 +113,12 @@ IMIGRANTE (S)
 
 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>DATA DE NASCIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>ESTADO CIVIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEXO</p></td>      <td rowspan="1" colspan="1"><p>ESCOLARIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNÇÃO NO BRASIL</p></td>      <td rowspan="1" colspan="1"><p>SALÁRIO MENSAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÚMERO DA CARTEIRA DE MARITIMO OU DOCUMENTO EQUIVALENTE</p></td>      <td rowspan="1" colspan="1"><p>VALIDADE DA CARTEIRA DE MARITIMO OU DOCUMENTO EQUIVALENTE</p></td>     </tr>    </tbody>   </table>
+| NOME | DATA DE NASCIMENTO |
+| --- | --- |
+| NACIONALIDADE | ESTADO CIVIL |
+| SEXO | ESCOLARIDADE |
+| FUNÇÃO NO BRASIL | SALÁRIO MENSAL |
+| NÚMERO DA CARTEIRA DE MARITIMO OU DOCUMENTO EQUIVALENTE | VALIDADE DA CARTEIRA DE MARITIMO OU DOCUMENTO EQUIVALENTE |
 
 2... (\*)
 

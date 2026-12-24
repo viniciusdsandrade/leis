@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55034/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55034/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55034"
-sha256_texto: "9909487a0f573cddd5f9af8c2c878b5671e4ba15aa22067c132c0562648230a8"
+sha256_texto: "ec4809b9fc1a1020c283d96204dcc9ebe7a022099bfa7b9b70e304d58760c183"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/PGA nº 6, de 11 de agosto de 2014
@@ -27,7 +27,9 @@ DECLARA:
 
 **Art. 1º** A inclusão no Registro de Despachantes Aduaneiros da seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>037.996.009-57</p>  		</td>  		<td>  			<p>LUCIANO  			PINHEIRO DOS SANTOS</p>  		</td>  		<td>  			<p>10907.721025/2014-02</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 037.996.009-57 | LUCIANO PINHEIRO DOS SANTOS | 10907.721025/2014-02 |
 
 **Art. 2º** O Despachante Aduaneiro supramencionado deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de despachantes aduaneiros e ajudantes de despachante aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

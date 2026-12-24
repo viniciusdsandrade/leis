@@ -71,36 +71,768 @@ Nomenclatura de produtos em natureza comestíveis, obtidos das espécies animais
 
 Tabela 1. Nomenclatura de produtos em natureza comestíveis, obtidos de aves: frango (Gallus gallus domesticus), peru (Meleagris gallopavo), pato, marreco (Anatidae), codorna (Coturnix spp.), perdiz (Perdix perdix), faisão (Phasianus spp.), galinha d`Angola (Numida meleagris).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Frango (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Frango (resfriado ou congelado) - meio frango</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Frango desossado (resfriado ou congelado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. (indicar a espécie) a passarinho (resfriado ou congelado) (indicar os cortes contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Galeto (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos) OBS: máximo de 800g e máximo de 28 dias de idade.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Galinha (resfriada ou congelada) (sem miúdos) ou (indicar os miúdos contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Galo (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Peru (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Pato (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos) OBS: permite-se a inclusão da linhagem do pato.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Ganso (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11. Marreco (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12. Codorna (resfriada ou congelada) (sem miúdos) ou (indicar os miúdos contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13. Perdiz (resfriada ou congelada) (sem miúdos) ou (indicar os miúdos contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14. Faisão (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15. Galinha d'Angola (resfriada ou congelada) (sem miúdos) ou (indicar os miúdos contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16. Pombo (Resfriado ou Congelado) (sem miúdos) ou (indicar os miúdos contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17. Carne (resfriada ou congelada) de (indicar a espécie) (com ou sem osso)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Cabeça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pescoço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Peito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Peito sem filezinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé de peito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Meio peito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filezinho (sassami)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Peito com dorso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Dorso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Dorso com pescoço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé de coxa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Sobrecoxa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé de sobrecoxa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxa e sobrecoxa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxa e sobrecoxa com porção dorsal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé de coxa e sobrecoxa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Sambiquira ou sobre ou curanxim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Asa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxinha da asa ou drumette</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Meio da asa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Meio da asa ou tulipa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxinha da asa com meio da asa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Meio da asa com ponta da asa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ponta da asa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBS: No caso de pato, permite-se a inclusão da linhagem.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18. Miúdos (resfriado ou congelado) de (indicar a espécie):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Fígado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Moela</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19. Recortes (resfriados ou congelados) de (indicar a espécie) OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20. Ingredientes (resfriados ou congelados) de (informar a espécie) para canja (indicar os cortes contidos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21. Outros produtos comestíveis por hábitos regionais ou destinados à exportação OBS. Não podem ser destinados ao mercado nacional para industrialização de produtos cárneos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Testículos (resfriados ou congelados) de (informar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Cartilagens (resfriadas ou congeladas) de (informar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22. Pele (resfriada ou congelada) de (informar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23. Gordura (resfriada ou congelada) de (informar a espécie)</p></td>     </tr>    </tbody>   </table>
+1. Frango (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos)
+
+2. Frango (resfriado ou congelado) - meio frango
+
+3. Frango desossado (resfriado ou congelado)
+
+4. (indicar a espécie) a passarinho (resfriado ou congelado) (indicar os cortes contidos)
+
+5. Galeto (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos) OBS: máximo de 800g e máximo de 28 dias de idade.
+
+6. Galinha (resfriada ou congelada) (sem miúdos) ou (indicar os miúdos contidos)
+
+7. Galo (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos)
+
+8. Peru (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos)
+
+9. Pato (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos) OBS: permite-se a inclusão da linhagem do pato.
+
+10. Ganso (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos)
+
+11. Marreco (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos)
+
+12. Codorna (resfriada ou congelada) (sem miúdos) ou (indicar os miúdos contidos)
+
+13. Perdiz (resfriada ou congelada) (sem miúdos) ou (indicar os miúdos contidos)
+
+14. Faisão (resfriado ou congelado) (sem miúdos) ou (indicar os miúdos contidos)
+
+15. Galinha d'Angola (resfriada ou congelada) (sem miúdos) ou (indicar os miúdos contidos)
+
+16. Pombo (Resfriado ou Congelado) (sem miúdos) ou (indicar os miúdos contidos)
+
+17. Carne (resfriada ou congelada) de (indicar a espécie) (com ou sem osso)
+
+- Cabeça
+
+- Pé
+
+- Pescoço
+
+- Peito
+
+- Peito sem filezinho
+
+- Filé de peito
+
+- Meio peito
+
+- Filezinho (sassami)
+
+- Peito com dorso
+
+- Dorso
+
+- Dorso com pescoço
+
+- Coxa
+
+- Filé de coxa
+
+- Sobrecoxa
+
+- Filé de sobrecoxa
+
+- Coxa e sobrecoxa
+
+- Coxa e sobrecoxa com porção dorsal
+
+- Filé de coxa e sobrecoxa
+
+- Sambiquira ou sobre ou curanxim
+
+- Asa
+
+- Coxinha da asa ou drumette
+
+- Meio da asa
+
+- Meio da asa ou tulipa
+
+- Coxinha da asa com meio da asa
+
+- Meio da asa com ponta da asa
+
+- Ponta da asa
+
+OBS: No caso de pato, permite-se a inclusão da linhagem.
+
+18. Miúdos (resfriado ou congelado) de (indicar a espécie):
+
+- Coração
+
+- Fígado
+
+- Moela
+
+19. Recortes (resfriados ou congelados) de (indicar a espécie) OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO
+
+20. Ingredientes (resfriados ou congelados) de (informar a espécie) para canja (indicar os cortes contidos)
+
+21. Outros produtos comestíveis por hábitos regionais ou destinados à exportação OBS. Não podem ser destinados ao mercado nacional para industrialização de produtos cárneos.
+
+- Testículos (resfriados ou congelados) de (informar a espécie)
+
+- Cartilagens (resfriadas ou congeladas) de (informar a espécie)
+
+22. Pele (resfriada ou congelada) de (informar a espécie)
+
+23. Gordura (resfriada ou congelada) de (informar a espécie)
 
 Tabela 2. Nomenclatura de produtos em natureza comestíveis, obtidos de avestruz (Struthio camelus).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Carne (resfriada ou congelada) de avestruz com osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Carcaça (inclui o pescoço)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Meia carcaça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Sobrecoxas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pescoço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Asas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Carne (resfriada ou congelada) de avestruz sem osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxa interna</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxa externa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxa média</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Músculo duro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Sobrecoxas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxão de fora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Alcatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé ostra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé leque</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé plano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé de fora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxão de dentro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé pequeno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Recortes OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Miúdos (resfriados ou congelados) de avestruz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Fígado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Moela</p></td>     </tr>    </tbody>   </table>
+1. Carne (resfriada ou congelada) de avestruz com osso
+
+- Carcaça (inclui o pescoço)
+
+- Meia carcaça
+
+- Coxas
+
+- Sobrecoxas
+
+- Pescoço
+
+- Asas
+
+2. Carne (resfriada ou congelada) de avestruz sem osso
+
+- Coxas
+
+- Coxa interna
+
+- Coxa externa
+
+- Coxa média
+
+- Músculo duro
+
+- Sobrecoxas
+
+- Coxão de fora
+
+- Alcatra
+
+- Filé ostra
+
+- Filé leque
+
+- Filé plano
+
+- Filé de fora
+
+- Coxão de dentro
+
+- Filé pequeno
+
+- Recortes OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO
+
+3. Miúdos (resfriados ou congelados) de avestruz
+
+- Coração
+
+- Fígado
+
+- Moela
 
 Tabela 3. Nomenclatura de produtos em natureza comestíveis, obtidos de bovinos (Bos taurus) e bubalinos (Bubalus bubalis).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Carne (resfriada ou congelada) de (bovino ou bubalino) com osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Meia carcaça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Quarto dianteiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Quarto traseiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Dianteiro sem paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Traseiro serrote</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Lombo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Lombo alcatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Alcatra coxão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ponta de agulha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Costela do dianteiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Bisteca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Tibone</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ossobuco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Costela do traseiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxão Bola</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Acém</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé de costela</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Carne (resfriada ou congelada) de (bovino ou bubalino) sem osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Peixinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coração da paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Acém</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Cupim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pescoço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Peito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Raquete</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Músculo do dianteiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ponta de agulha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Alcatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Alcatra com maminha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé de costela</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Costela do dianteiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Entranha grossa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Capa de filé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé mignon</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxão mole</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxão duro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Lagarto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Patinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Músculo mole</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Músculo duro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé de lombo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Contra-filé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Bife do vazio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Costela do traseiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Matambre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Vazio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Fralda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Diafragma ou fraldinha ou entranha fina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Maminha da alcatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Picanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coração da alcatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Bananinha do contra-filé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Aranha da alcatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Rolha da alcatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pêra do coxão mole</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Capa do coxão mole</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Lombinho do diafragma</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Cordão do filé mignon</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Recortes OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Carne industrial OBS: Após a nomenclatura oficial incluir os dizeres: EXCLUSIVO PARA O TRATAMENTO TÉRMICO (COCÇÃO OU ESTERILIZAÇÃO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Carne de raspagem de ossos OBS: Após a nomenclatura oficial incluir os dizeres: EXCLUSIVO PARA O TRATAMENTO TÉRMICO (COCÇÃO OU ESTERILIZAÇÃO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Miúdos (resfriados ou congelados) de (bovino ou bubalino):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Encéfalo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Língua</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Fígado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Rim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Mocotó</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Rabo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Rúmen</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Retículo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Omaso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Carne (resfriada ou congelada) de (bovino ou bubalino) (com ou sem osso) OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA DESTINADA AO APROVEITAMENTO CONDICIONAL - ESTERILIZAÇÃO COMERCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Carne (resfriada ou congelada) de (bovino ou bubalino) (com ou sem osso) OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA DESTINADA AO APROVEITAMENTO CONDICIONAL - PRODUTOS SUBMETIDOS AO COZIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Carne (resfriada ou congelada) de (bovino ou bubalino) (com ou sem osso) OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA PARA DESTINADA AO APROVEITAMENTO CONDICIONAL - SALGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Envoltórios naturais (resfriados ou congelados) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Gordura (resfriada ou congelada) de (bovino ou bubalino) OBS. Somente gordura obtida da sala de desossa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Outros produtos do abate comestíveis por hábito regional ou destinados à exportação. OBS. Não podem ser destinados ao mercado nacional para industrialização de produtos cárneos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pulmão (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Timo (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Baço (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Testículos (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Glândula mamária (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Vergalho (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ligamentos (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Tendões (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Aorta (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Cartilagens (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Lábios (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Papilas (resfriadas ou congeladas) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Traquéia (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Glote (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ossos (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Medula (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Abomaso (resfriado ou congelado) de (bovino ou bubalino) OBS: Deve ser retirada a mucosa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Sangue (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11. Plasma (resfriado ou congelado) de (bovino ou bubalino)</p></td>     </tr>    </tbody>   </table>
+1. Carne (resfriada ou congelada) de (bovino ou bubalino) com osso
+
+- Meia carcaça
+
+- Quarto dianteiro
+
+- Quarto traseiro
+
+- Dianteiro sem paleta
+
+- Paleta
+
+- Traseiro serrote
+
+- Lombo
+
+- Lombo alcatra
+
+- Alcatra coxão
+
+- Ponta de agulha
+
+- Pá
+
+- Costela do dianteiro
+
+- Coxão
+
+- Bisteca
+
+- Tibone
+
+- Ossobuco
+
+- Costela do traseiro
+
+- Coxão Bola
+
+- Acém
+
+- Filé de costela
+
+2. Carne (resfriada ou congelada) de (bovino ou bubalino) sem osso
+
+- Peixinho
+
+- Coração da paleta
+
+- Acém
+
+- Cupim
+
+- Pá
+
+- Paleta
+
+- Pescoço
+
+- Peito
+
+- Raquete
+
+- Músculo do dianteiro
+
+- Ponta de agulha
+
+- Coxão
+
+- Alcatra
+
+- Alcatra com maminha
+
+- Filé de costela
+
+- Costela do dianteiro
+
+- Entranha grossa
+
+- Capa de filé
+
+- Filé mignon
+
+- Coxão mole
+
+- Coxão duro
+
+- Lagarto
+
+- Patinho
+
+- Músculo mole
+
+- Músculo duro
+
+- Filé de lombo
+
+- Contra-filé
+
+- Bife do vazio
+
+- Costela do traseiro
+
+- Matambre
+
+- Vazio
+
+- Fralda
+
+- Diafragma ou fraldinha ou entranha fina
+
+- Maminha da alcatra
+
+- Picanha
+
+- Coração da alcatra
+
+- Bananinha do contra-filé
+
+- Aranha da alcatra
+
+- Rolha da alcatra
+
+- Pêra do coxão mole
+
+- Capa do coxão mole
+
+- Lombinho do diafragma
+
+- Cordão do filé mignon
+
+- Recortes OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO
+
+- Carne industrial OBS: Após a nomenclatura oficial incluir os dizeres: EXCLUSIVO PARA O TRATAMENTO TÉRMICO (COCÇÃO OU ESTERILIZAÇÃO)
+
+- Carne de raspagem de ossos OBS: Após a nomenclatura oficial incluir os dizeres: EXCLUSIVO PARA O TRATAMENTO TÉRMICO (COCÇÃO OU ESTERILIZAÇÃO)
+
+3. Miúdos (resfriados ou congelados) de (bovino ou bubalino):
+
+- Encéfalo
+
+- Língua
+
+- Coração
+
+- Fígado
+
+- Rim
+
+- Mocotó
+
+- Rabo
+
+- Rúmen
+
+- Retículo
+
+- Omaso
+
+4. Carne (resfriada ou congelada) de (bovino ou bubalino) (com ou sem osso) OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA DESTINADA AO APROVEITAMENTO CONDICIONAL - ESTERILIZAÇÃO COMERCIAL
+
+5. Carne (resfriada ou congelada) de (bovino ou bubalino) (com ou sem osso) OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA DESTINADA AO APROVEITAMENTO CONDICIONAL - PRODUTOS SUBMETIDOS AO COZIMENTO
+
+6. Carne (resfriada ou congelada) de (bovino ou bubalino) (com ou sem osso) OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA PARA DESTINADA AO APROVEITAMENTO CONDICIONAL - SALGA
+
+7. Envoltórios naturais (resfriados ou congelados) de (bovino ou bubalino)
+
+8. Gordura (resfriada ou congelada) de (bovino ou bubalino) OBS. Somente gordura obtida da sala de desossa
+
+9. Outros produtos do abate comestíveis por hábito regional ou destinados à exportação. OBS. Não podem ser destinados ao mercado nacional para industrialização de produtos cárneos.
+
+- Pulmão (resfriado ou congelado) de (bovino ou bubalino)
+
+- Timo (resfriado ou congelado) de (bovino ou bubalino)
+
+- Baço (resfriado ou congelado) de (bovino ou bubalino)
+
+- Testículos (resfriado ou congelado) de (bovino ou bubalino)
+
+- Glândula mamária (resfriado ou congelado) de (bovino ou bubalino)
+
+- Vergalho (resfriado ou congelado) de (bovino ou bubalino)
+
+- Ligamentos (resfriado ou congelado) de (bovino ou bubalino)
+
+- Tendões (resfriado ou congelado) de (bovino ou bubalino)
+
+- Aorta (resfriado ou congelado) de (bovino ou bubalino)
+
+- Cartilagens (resfriado ou congelado) de (bovino ou bubalino)
+
+- Lábios (resfriado ou congelado) de (bovino ou bubalino)
+
+- Papilas (resfriadas ou congeladas) de (bovino ou bubalino)
+
+- Traquéia (resfriado ou congelado) de (bovino ou bubalino)
+
+- Glote (resfriado ou congelado) de (bovino ou bubalino)
+
+- Ossos (resfriado ou congelado) de (bovino ou bubalino)
+
+- Medula (resfriado ou congelado) de (bovino ou bubalino)
+
+- Abomaso (resfriado ou congelado) de (bovino ou bubalino) OBS: Deve ser retirada a mucosa
+
+10. Sangue (resfriado ou congelado) de (bovino ou bubalino)
+
+11. Plasma (resfriado ou congelado) de (bovino ou bubalino)
 
 Tabela 4. Nomenclatura de produtos em natureza comestíveis, obtidos de caprinos (Capra aegagrus hircus) e ovinos (Ovis spp.).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Carne (resfriada ou congelada) de (caprino ou ovino) com osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Carcaça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Meia carcaça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pernil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Carré</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Costela</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Espinhaço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pescoço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Peito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Dianteiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Dianteiro sem paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Carne (resfriada ou congelada) de (caprino ou ovino) sem osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pernil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Lombo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Costela</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Peito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pescoço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filezinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-Coxão duro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxão mole</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Alcatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Patinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Recortes OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Carne industrial OBS: Após a nomenclatura oficial incluir os dizeres: EXCLUSIVO PARA O TRATAMENTO TÉRMICO (COCÇÃO OU ESTERILIZAÇÃO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Miúdos (resfriados ou congelados) de (caprino ou ovino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Fígado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Rins</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Língua</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Rúmen</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Retículo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Omaso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Cordeiro (resfriado ou congelado) OBS: animais com dentes de leite, sem a queda das pinças e peso mínimo de carcaça de 6 kg.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Borrego (resfriado ou congelado) OBS: macho castrado ou fêmea com no máximo as pinças da 2ª dentição, sem queda dos primeiros médios e com peso mínimo de carcaça de 15 Kg.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Capão (resfriado ou congelado) OBS: adulto castrado com mais de seis dentes incisivos e peso mínimo de carcaça de 19 Kg.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Envoltórios naturais (resfriados ou congelados) de (caprino ou ovino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Outros produtos comestíveis por hábitos regionais ou destinados à exportação OBS. Não podem ser destinados ao mercado nacional para industrialização de produtos cárneos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Medula (resfriada ou congelada) de (caprino ou ovino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Esôfago (resfriado ou congelado) de (caprino ou ovino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Sangue (resfriado ou congelado) de (ovino ou caprino)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Plasma (resfriado ou congelado) de (ovino ou caprino)</p></td>     </tr>    </tbody>   </table>
+1. Carne (resfriada ou congelada) de (caprino ou ovino) com osso
+
+- Carcaça
+
+- Meia carcaça
+
+- Pernil
+
+- Paleta
+
+- Carré
+
+- Costela
+
+- Espinhaço
+
+- Pescoço
+
+- Peito
+
+- Dianteiro
+
+- Dianteiro sem paleta
+
+2. Carne (resfriada ou congelada) de (caprino ou ovino) sem osso
+
+- Pernil
+
+- Lombo
+
+- Costela
+
+- Paleta
+
+- Peito
+
+- Pescoço
+
+- Filezinho
+
+-Coxão duro
+
+- Coxão mole
+
+- Alcatra
+
+- Patinho
+
+- Recortes OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO
+
+- Carne industrial OBS: Após a nomenclatura oficial incluir os dizeres: EXCLUSIVO PARA O TRATAMENTO TÉRMICO (COCÇÃO OU ESTERILIZAÇÃO)
+
+3. Miúdos (resfriados ou congelados) de (caprino ou ovino)
+
+- Fígado
+
+- Coração
+
+- Rins
+
+- Língua
+
+- Rúmen
+
+- Retículo
+
+- Omaso
+
+4. Cordeiro (resfriado ou congelado) OBS: animais com dentes de leite, sem a queda das pinças e peso mínimo de carcaça de 6 kg.
+
+5. Borrego (resfriado ou congelado) OBS: macho castrado ou fêmea com no máximo as pinças da 2ª dentição, sem queda dos primeiros médios e com peso mínimo de carcaça de 15 Kg.
+
+6. Capão (resfriado ou congelado) OBS: adulto castrado com mais de seis dentes incisivos e peso mínimo de carcaça de 19 Kg.
+
+7. Envoltórios naturais (resfriados ou congelados) de (caprino ou ovino)
+
+8. Outros produtos comestíveis por hábitos regionais ou destinados à exportação OBS. Não podem ser destinados ao mercado nacional para industrialização de produtos cárneos.
+
+- Medula (resfriada ou congelada) de (caprino ou ovino)
+
+- Esôfago (resfriado ou congelado) de (caprino ou ovino)
+
+9. Sangue (resfriado ou congelado) de (ovino ou caprino)
+
+10. Plasma (resfriado ou congelado) de (ovino ou caprino)
 
 Tabela 5. Nomenclatura de produtos em natureza comestíveis, obtidos de coelhos (Leporidae).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Coelho (resfriado ou congelado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Coelho (resfriado ou congelado) - meia carcaça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Coelho (resfriado ou congelado) (em partes)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.Carne resfriada ou congelada de coelho (com ou sem osso)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Dianteiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Traseiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Dorso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Dorso com Costelas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Lombo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Miúdos resfriados ou congelados de coelho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Fígado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Recortes resfriados ou congelados de coelho OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO</p></td>     </tr>    </tbody>   </table>
+1. Coelho (resfriado ou congelado)
+
+2. Coelho (resfriado ou congelado) - meia carcaça
+
+3. Coelho (resfriado ou congelado) (em partes)
+
+4.Carne resfriada ou congelada de coelho (com ou sem osso)
+
+- Dianteiro
+
+- Traseiro
+
+- Dorso
+
+- Dorso com Costelas
+
+- Lombo
+
+5. Miúdos resfriados ou congelados de coelho
+
+- Fígado
+
+- Coração
+
+6. Recortes resfriados ou congelados de coelho OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO
 
 Tabela 6. Nomenclatura de produtos em natureza comestíveis, obtidos de emas (Rhea americana).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Carne (resfriada ou congelada) de ema com osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Sobrecoxas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Lombo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pescoço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Asas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Carne (resfriada ou congelada) de ema sem osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Sobrecoxas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Lombo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé mignon</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Miúdos (resfriados ou congelados) de ema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Fígado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Moela</p></td>     </tr>    </tbody>   </table>
+1. Carne (resfriada ou congelada) de ema com osso
+
+- Coxas
+
+- Sobrecoxas
+
+- Lombo
+
+- Pescoço
+
+- Asas
+
+2. Carne (resfriada ou congelada) de ema sem osso
+
+- Coxas
+
+- Sobrecoxas
+
+- Lombo
+
+- Filé mignon
+
+3. Miúdos (resfriados ou congelados) de ema
+
+- Coração
+
+- Fígado
+
+- Moela
 
 Tabela 7. Nomenclatura de produtos em natureza comestíveis, obtidos de equinos (Equus ferus caballus), asinino (Equus africanus asinus) e muar (E. cabalus x E. asinus).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Carne (resfriada ou congelada) de (indicar espécie) com osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Meia carcaça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Quarto dianteiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Quarto traseiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Dianteiro sem paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Traseiro serrote</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Lombo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Costela</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Carne (resfriada ou congelada) de (indicar espécie) sem osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxão mole</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxão duro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Patinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Alcatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Contra-filé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filé mignon</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coração-da-paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Entranha grossa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Peito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pescoço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Recortes OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Carne industrial OBS: Após a nomenclatura oficial incluir os dizeres: EXCLUSIVO PARA O TRATAMENTO TÉRMICO (COCÇÃO OU ESTERILIZAÇÃO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Miúdos resfriados ou congelados de (indicar espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Língua</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Fígado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Rins</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Estômago</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Envoltórios naturais (resfriados ou congelados) de (indicar espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Outros produtos comestíveis por hábitos regionais ou destinados à exportação OBS. Não podem ser destinados ao mercado nacional para industrialização de produtos cárneos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Baço (resfriado ou congelado) de (indicar espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Traqueia (resfriada ou congelada) de (indicar espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tendões (resfriados ou congelados) de (indicar espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ligamentos (resfriados ou congelados) de (indicar espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tendões e ligamentos (resfriados ou congelados) de (indicar espécie)</p></td>     </tr>    </tbody>   </table>
+1. Carne (resfriada ou congelada) de (indicar espécie) com osso
+
+- Meia carcaça
+
+- Quarto dianteiro
+
+- Quarto traseiro
+
+- Dianteiro sem paleta
+
+- Traseiro serrote
+
+- Paleta
+
+- Lombo
+
+- Costela
+
+2. Carne (resfriada ou congelada) de (indicar espécie) sem osso
+
+- Coxão mole
+
+- Coxão duro
+
+- Patinho
+
+- Alcatra
+
+- Contra-filé
+
+- Filé mignon
+
+- Paleta
+
+- Coração-da-paleta
+
+- Entranha grossa
+
+- Peito
+
+- Pescoço
+
+- Recortes OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO
+
+- Carne industrial OBS: Após a nomenclatura oficial incluir os dizeres: EXCLUSIVO PARA O TRATAMENTO TÉRMICO (COCÇÃO OU ESTERILIZAÇÃO)
+
+3. Miúdos resfriados ou congelados de (indicar espécie)
+
+- Coração
+
+- Língua
+
+- Fígado
+
+- Rins
+
+- Estômago
+
+4. Envoltórios naturais (resfriados ou congelados) de (indicar espécie)
+
+5. Outros produtos comestíveis por hábitos regionais ou destinados à exportação OBS. Não podem ser destinados ao mercado nacional para industrialização de produtos cárneos.
+
+Baço (resfriado ou congelado) de (indicar espécie)
+
+Traqueia (resfriada ou congelada) de (indicar espécie)
+
+Tendões (resfriados ou congelados) de (indicar espécie)
+
+Ligamentos (resfriados ou congelados) de (indicar espécie)
+
+Tendões e ligamentos (resfriados ou congelados) de (indicar espécie)
 
 Tabela 8. Nomenclatura de produtos em natureza comestíveis, obtidos de jacarés (Caiman yacare).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Jacaré eviscerado (resfriado ou congelado) - com osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carne de jacaré (resfriado ou congelado) sem osso - filé de cauda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carne de jacaré (resfriado ou congelado) sem osso - filé de lombo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carne de jacaré (resfriado ou congelado) sem osso - filé de dorso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carne de jacaré (resfriado ou congelado) sem osso - filé mignon</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carne de jacaré (resfriado ou congelado) sem osso - aparas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carne de jacaré (resfriado ou congelado) sem osso - em pedaços</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carne de jacaré (resfriado ou congelado) sem osso - coxa desossada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carne de jacaré (resfriado ou congelado) com osso - sobrecoxa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carne de jacaré (resfriado ou congelado) com osso - coxa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carne de jacaré (resfriado ou congelado) com osso - ponta de cauda</p></td>     </tr>    </tbody>   </table>
+Jacaré eviscerado (resfriado ou congelado) - com osso
+
+Carne de jacaré (resfriado ou congelado) sem osso - filé de cauda
+
+Carne de jacaré (resfriado ou congelado) sem osso - filé de lombo
+
+Carne de jacaré (resfriado ou congelado) sem osso - filé de dorso
+
+Carne de jacaré (resfriado ou congelado) sem osso - filé mignon
+
+Carne de jacaré (resfriado ou congelado) sem osso - aparas
+
+Carne de jacaré (resfriado ou congelado) sem osso - em pedaços
+
+Carne de jacaré (resfriado ou congelado) sem osso - coxa desossada
+
+Carne de jacaré (resfriado ou congelado) com osso - sobrecoxa
+
+Carne de jacaré (resfriado ou congelado) com osso - coxa
+
+Carne de jacaré (resfriado ou congelado) com osso - ponta de cauda
 
 Tabela 9. Nomenclatura de produtos em natureza comestíveis, obtidos de suínos (Sus scrofa domesticus) ou javalis (Sus scrofa).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Carne (resfriada ou congelada) de (indicar espécie) com osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Meia carcaça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Carcaça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Meia carcaça sem paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Joelho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pernil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Sobrepaleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Costela ou costelinha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Carré</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Bisteca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Barriga com costela</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ponta do peito ou ponta da costela</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Carne (resfriada ou congelada) de (indicar a espécie) sem osso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pernil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Paleta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Costela</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Lombo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Sobrepaleta ou nuca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Filezinho ou filé mignon</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxão mole</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coxão duro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Patinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Alcatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Lagarto ou tatu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Barriga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Picanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Recortes</p><p>OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Carne industrial</p><p>OBS: Após a nomenclatura oficial incluir os dizeres: EXCLUSIVO PARA O TRATAMENTO TÉRMICO (COCÇÃO OU ESTERILIZAÇÃO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Miúdos (Resfriados ou Congelados) de (indicar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Rim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Fígado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Coração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Língua</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Estômago</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Encéfalo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Pés</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Orelhas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Rabo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Máscara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Leitão resfriado</p><p>OBS: animais com idade máxima de 2 meses, até 20 kg de peso vivo e 8 a 12 kg de carcaça.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Papada (resfriada ou congelada) de (indicar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Espinhaço (resfriado ou congelado) de (indicar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Focinho (resfriado ou congelado) de (indicar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Toucinho (resfriado ou congelado) de (indicar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Pele (resfriada ou congelada) de (indicar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.Gordura (resfriada ou congelada) de (indicar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11. Gordura em rama (resfriada ou congelada) de (indicar a espécie)</p><p>OBS: Após a nomenclatura oficial incluir os dizeres: EXCLUSIVO PARA O PROCESSAMENTO TÉRMICO - FUSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12. Sangue (resfriado ou congelado) de (indicar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13. Plasma (resfriado ou congelado) de (indicar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14. Envoltórios naturais (resfriados ou congelados) de (indicar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15. Fressura (resfriada ou congelada) de (indicar a espécie) (informar os componentes presentes)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16. Carne (resfriada ou congelada) de (indicar a espécie) (com osso ou sem osso)</p><p>OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA DESTINADA AO APROVEITAMENTO CONDICIONAL - PRODUTOS SUBMETIDOS A ESTERILIZAÇÃO COMERCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17. Carne (resfriada ou congelada) de (indicar a espécie) (com osso ou sem osso)</p><p>OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA DESTINADA AO APROVEITAMENTO CONDICIONAL - PRODUTOS SUBMETIDOS AO COZIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18. Carne (resfriada ou congelada) de (indicar a espécie) (com osso ou sem osso)</p><p>OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA DESTINADA AO APROVEITAMENTO CONDICIONAL - SALGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19. Gordura (resfriada ou congelada) de (indicar a espécie)</p><p>OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA DESTINADA AO APROVEITAMENTO CONDICIONAL - FUSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20. Outros produtos comestíveis por hábitos regionais ou destinados à exportação</p><p>OBS. Não podem ser destinados ao mercado nacional para industrialização de produtos cárneos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Medula (resfriado ou congelado) de (indicar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Cabeça congelada de (indicar espécie)</p><p>OBS: Produto destinado exclusivamente para exportação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Garganta (resfriado ou congelado) de (indicar a espécie)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ossos (resfriado ou congelado) de (indicar a espécie)</p></td>     </tr>    </tbody>   </table>
+1. Carne (resfriada ou congelada) de (indicar espécie) com osso
+
+- Meia carcaça
+
+- Carcaça
+
+- Meia carcaça sem paleta
+
+- Joelho
+
+- Pernil
+
+- Paleta
+
+- Sobrepaleta
+
+- Costela ou costelinha
+
+- Carré
+
+- Bisteca
+
+- Barriga com costela
+
+- Ponta do peito ou ponta da costela
+
+2. Carne (resfriada ou congelada) de (indicar a espécie) sem osso
+
+- Pernil
+
+- Paleta
+
+- Costela
+
+- Lombo
+
+- Sobrepaleta ou nuca
+
+- Filezinho ou filé mignon
+
+- Coxão mole
+
+- Coxão duro
+
+- Patinho
+
+- Alcatra
+
+- Lagarto ou tatu
+
+- Barriga
+
+- Picanha
+
+- Recortes
+
+OBS: Após a nomenclatura oficial incluir os dizeres: PROIBIDA A VENDA A VAREJO
+
+- Carne industrial
+
+OBS: Após a nomenclatura oficial incluir os dizeres: EXCLUSIVO PARA O TRATAMENTO TÉRMICO (COCÇÃO OU ESTERILIZAÇÃO)
+
+3. Miúdos (Resfriados ou Congelados) de (indicar a espécie)
+
+- Rim
+
+- Fígado
+
+- Coração
+
+- Língua
+
+- Estômago
+
+- Encéfalo
+
+- Pés
+
+- Orelhas
+
+- Rabo
+
+- Máscara
+
+4. Leitão resfriado
+
+OBS: animais com idade máxima de 2 meses, até 20 kg de peso vivo e 8 a 12 kg de carcaça.
+
+5. Papada (resfriada ou congelada) de (indicar a espécie)
+
+6. Espinhaço (resfriado ou congelado) de (indicar a espécie)
+
+7. Focinho (resfriado ou congelado) de (indicar a espécie)
+
+8. Toucinho (resfriado ou congelado) de (indicar a espécie)
+
+9. Pele (resfriada ou congelada) de (indicar a espécie)
+
+10.Gordura (resfriada ou congelada) de (indicar a espécie)
+
+11. Gordura em rama (resfriada ou congelada) de (indicar a espécie)
+
+OBS: Após a nomenclatura oficial incluir os dizeres: EXCLUSIVO PARA O PROCESSAMENTO TÉRMICO - FUSÃO
+
+12. Sangue (resfriado ou congelado) de (indicar a espécie)
+
+13. Plasma (resfriado ou congelado) de (indicar a espécie)
+
+14. Envoltórios naturais (resfriados ou congelados) de (indicar a espécie)
+
+15. Fressura (resfriada ou congelada) de (indicar a espécie) (informar os componentes presentes)
+
+16. Carne (resfriada ou congelada) de (indicar a espécie) (com osso ou sem osso)
+
+OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA DESTINADA AO APROVEITAMENTO CONDICIONAL - PRODUTOS SUBMETIDOS A ESTERILIZAÇÃO COMERCIAL
+
+17. Carne (resfriada ou congelada) de (indicar a espécie) (com osso ou sem osso)
+
+OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA DESTINADA AO APROVEITAMENTO CONDICIONAL - PRODUTOS SUBMETIDOS AO COZIMENTO
+
+18. Carne (resfriada ou congelada) de (indicar a espécie) (com osso ou sem osso)
+
+OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA DESTINADA AO APROVEITAMENTO CONDICIONAL - SALGA
+
+19. Gordura (resfriada ou congelada) de (indicar a espécie)
+
+OBS: Após a nomenclatura oficial incluir os dizeres: MATÉRIA-PRIMA DESTINADA AO APROVEITAMENTO CONDICIONAL - FUSÃO
+
+20. Outros produtos comestíveis por hábitos regionais ou destinados à exportação
+
+OBS. Não podem ser destinados ao mercado nacional para industrialização de produtos cárneos.
+
+- Medula (resfriado ou congelado) de (indicar a espécie)
+
+- Cabeça congelada de (indicar espécie)
+
+OBS: Produto destinado exclusivamente para exportação
+
+- Garganta (resfriado ou congelado) de (indicar a espécie)
+
+- Ossos (resfriado ou congelado) de (indicar a espécie)

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46805/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46805/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46805"
-sha256_texto: "290acaf41bf939ae0461b6bb52c59d3a89a71c12c181761e9c9da2ab1c0d7527"
+sha256_texto: "d7764e25d8c9cc196a45b33a99e6296dedd3f6e1e4be8a913661e5cc2ad53a64"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 63, de 8 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Baixa, de ofício, da empresa abaixo relacionada, por inexistência de fato:
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>RAZÃO SOCIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>13.603.360/0001-20</p>    </td>    <td>    <p>SÃO MARCOS EMPRENDIMENTOS    HOSPITALARES S. A.</p>    </td>    <td>    <p>10580.724.228/2013-91</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 13.603.360/0001-20 | SÃO MARCOS EMPRENDIMENTOS HOSPITALARES S. A. | 10580.724.228/2013-91 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42250/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42250/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42250"
-sha256_texto: "1b102ddcfdadb43ce7f28dfdcc5f1b27180a6c7a8181e21281074200d2be0ec1"
+sha256_texto: "44a624a305b2e3c91313153bb360a6da28f0721c203422fc20f63d42a150be65"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/STM nº 18, de 21 de maio de 2013
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA/RS, tendo em vista a com
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, a pedido, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme registrado nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DE EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>93.475.499/0001-74</p>    </td>    <td>    <p>SPAÇO PAPELARIA LTDA ME</p>    </td>    <td>    <p>11060.400920/00-55</p>    </td>    <td>    <p>21/05/2013</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 93.475.499/0001-74 | SPAÇO PAPELARIA LTDA ME | 11060.400920/00-55 | 21/05/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

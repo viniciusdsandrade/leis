@@ -23,7 +23,18 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam incluídos no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, conforme descrições e alíquotas a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NCM</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>ALÍQUOTA (%)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.90.92</p></td>      <td rowspan="1" colspan="1"><p>Para a saúde humana</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 004 - Imuno Bacilo de Calmette-Guérin vivos, liofilizados, apresentado em frascos de 40 mg/ml</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.69</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 079 - Tosilato de sorafenibe</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 080 - Contendo regorafenibe</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 081 - Contendo lenalidomida</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 042 - Venetoclax</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.99</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 062 - Contendo dobesilato de cálcio monohidratado</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| **NCM** | **DESCRIÇÃO** | **ALÍQUOTA (%)** |
+| --- | --- | --- |
+| 3002.90.92 | Para a saúde humana | 4 |
+|  | Ex 004 - Imuno Bacilo de Calmette-Guérin vivos, liofilizados, apresentado em frascos de 40 mg/ml | 0 |
+| 3004.90.69 | Outros | 8 |
+|  | Ex 079 - Tosilato de sorafenibe | 0 |
+|  | Ex 080 - Contendo regorafenibe | 0 |
+|  | Ex 081 - Contendo lenalidomida | 0 |
+| 3004.90.79 | Outros | 8 |
+|  | Ex 042 - Venetoclax | 0 |
+| 3004.90.99 | Outros | 8 |
+|  | Ex 062 - Contendo dobesilato de cálcio monohidratado | 0 |
 
 **Art. 2º** Fica alterada no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 2016, a quota de 300.000 (trezentas mil) para 600.000 (seiscentas mil) toneladas, referente à redução tarifária para o código 1107.10.10 da Nomenclatura Comum do Mercosul - NCM, de que trata o art. 2º da Resolução nº 129 do Comitê-Executivo da Câmara de Comércio Exterior, de 24 de dezembro de 2020.
 

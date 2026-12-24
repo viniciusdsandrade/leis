@@ -25,6 +25,8 @@ Publica o Laudo de Análise Funcional - PAF – ECF.
 
 1\. Pontifícia Universidade Católica do Rio Grande Sul – PUC/RS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>COMPUSIS INFORMATICA LTDA</p> <p>Rua Coronel Oscar Jost, 969, Verena, Santa Cruz do Sul/ RS</p> <p>CEP: 96820-505</p> </td> <td> <p>03.740.476/0001-57</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0062018, nome: COMPUSIS Frente de caixa, versão: 4.14.0, código</p> <p>MD-5:</p> <p> 3dc87473f1f56cbac8c0788374dffd87 *frentedecaixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| COMPUSIS INFORMATICA LTDA<br>Rua Coronel Oscar Jost, 969, Verena, Santa Cruz do Sul/ RS<br>CEP: 96820-505 | 03.740.476/0001-57 | Laudo de Análise Funcional de PAF-ECF número: PRS0062018, nome: COMPUSIS Frente de caixa, versão: 4.14.0, código<br>MD-5:<br>3dc87473f1f56cbac8c0788374dffd87 \*frentedecaixa |
 
 BRUNO PESSANHA NEGRIS

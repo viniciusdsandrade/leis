@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46705/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46705/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46705"
-sha256_texto: "f139107d7954dc45d21ab53ebd97e2271ac1f926ede930f77a351fcba7d36b48"
+sha256_texto: "f4c55c2ccca276bc481f3af77e916afaead92eecf06e21fdee86cd287478993a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 342, de 4 de outubro de 2013
@@ -25,7 +25,9 @@ A INSPETORA-CHEFE ADJUNTA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso
 
 **Art. 1º** Cancelar o seguinte registro de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>ANSELMO LEMOS BARRETO FILHO</p>    </td>    <td>    <p>107.761.297-40</p>    </td>    <td>    <p>10074.722741/2013-68</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ANSELMO LEMOS BARRETO FILHO | 107.761.297-40 | 10074.722741/2013-68 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

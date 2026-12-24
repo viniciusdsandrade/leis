@@ -37,4 +37,7 @@ ROGÉRIO MARINHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>UF</p></td><td><p>Protocolo</p></td><td><p>Objeto da Proposta</p></td><td><p>Agente Financeiro</p></td><td><p>Valor do Financiamento (R$)</p></td></tr><tr><td><p>Passo Fundo</p></td><td><p>RS</p></td><td><p>1493.2.0501/2018</p></td><td><p>Obras de Qualificação Viária</p></td><td><p>Caixa Econômica Federal (CAIXA)</p></td><td><p>1.520.000,00</p></td></tr><tr><td><p>Vespasiano</p></td><td><p>MG</p></td><td><p>957.3.3110/2017</p></td><td><p>Obras de Infraestrutura Para Não Motorizados</p></td><td><p>Caixa Econômica Federal (CAIXA)</p></td><td><p>1.346.921,84</p></td></tr></table>
+| Município | UF | Protocolo | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Passo Fundo | RS | 1493.2.0501/2018 | Obras de Qualificação Viária | Caixa Econômica Federal (CAIXA) | 1.520.000,00 |
+| Vespasiano | MG | 957.3.3110/2017 | Obras de Infraestrutura Para Não Motorizados | Caixa Econômica Federal (CAIXA) | 1.346.921,84 |

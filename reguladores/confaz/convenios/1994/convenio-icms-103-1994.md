@@ -33,7 +33,17 @@ CONVÊNIO
 
 Fica o Estado de Minas Gerais autorizado a conceder, em substituição à aplicação dos percentuais de que trata o Convênio ICMS 15/91 , de 25 de abril de 1991, redução da base de cálculo do ICMS, até os limites dos percentuais abaixo indicados, na exportação dos produtos classificados nos seguintes códigos da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH:
 
-<table><tr><td>               <p>      I     </p>    </td>    <td>               <p>      7201     </p>    </td>    <td>               <p>      80,76%     </p>    </td>   </tr><tr><td>               <p>      II     </p>    </td>    <td>               <p>      7202.1 a 7202.92     </p>    </td>    <td>               <p>      73,07%     </p>    </td>   </tr><tr><td>               <p>      III     </p>    </td>    <td>               <p>      7202.99     </p>    </td>    <td>               <p>      73,07%     </p>    </td>   </tr><tr><td>               <p>      IV     </p>    </td>    <td>               <p>      7203 a 7206     </p>    </td>    <td>               <p>      84,61%     </p>    </td>   </tr><tr><td>               <p>      V     </p>    </td>    <td>               <p>      7207 a 7211     </p>    </td>    <td>               <p>      83,00%     </p>    </td>   </tr><tr><td>               <p>      VI     </p>    </td>    <td>               <p>      7212     </p>    </td>    <td>               <p>      84,61%     </p>    </td>   </tr><tr><td>               <p>      VII     </p>    </td>    <td>               <p>      7213 a 7216     </p>    </td>    <td>               <p>      88,46%     </p>    </td>   </tr><tr><td>               <p>      VIII     </p>    </td>    <td>               <p>      7218 a 7224     </p>    </td>    <td>               <p>      88,46%     </p>    </td>   </tr><tr><td>               <p>      IX     </p>    </td>    <td>               <p>      7225 e 7226     </p>    </td>    <td>               <p>      84,61%     </p>    </td>   </tr><tr><td>               <p>      X     </p>    </td>    <td>               <p>      7227 a 7229     </p>    </td>    <td>               <p>      88,46%     </p>    </td>   </tr></table>
+| I | 7201 | 80,76% |
+| --- | --- | --- |
+| II | 7202.1 a 7202.92 | 73,07% |
+| III | 7202.99 | 73,07% |
+| IV | 7203 a 7206 | 84,61% |
+| V | 7207 a 7211 | 83,00% |
+| VI | 7212 | 84,61% |
+| VII | 7213 a 7216 | 88,46% |
+| VIII | 7218 a 7224 | 88,46% |
+| IX | 7225 e 7226 | 84,61% |
+| X | 7227 a 7229 | 88,46% |
 
 **Parágrafo único.** Em relação aos produtos denominados granalha de aço e microgranalha de aço, classificados no código 7205.10.9900 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH, a autorização prevista nesta cláusula é de até 100%.
 

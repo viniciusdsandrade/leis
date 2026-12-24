@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital do Rim e Hipertensão - Fundação Oswaldo Ramos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 52.803.319/0001-59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2089785</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Borges Lagoa, nº 960, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.038-002.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital do Rim e Hipertensão - Fundação Oswaldo Ramos
+
+II - CNPJ: 52.803.319/0001-59
+
+III - CNES: 2089785
+
+IV - endereço: Rua Borges Lagoa, nº 960, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.038-002.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL C: 24.28
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Estadual Dr. Alberto Rassi HGG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 02.529.964/0007-42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2338734</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Anhanguera, nº 4.379, Bairro: Oeste, Goiânia/GO, CEP: 74.125-015.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Estadual Dr. Alberto Rassi HGG
+
+II - CNPJ: 02.529.964/0007-42
+
+III - CNES: 2338734
+
+IV - endereço: Avenida Anhanguera, nº 4.379, Bairro: Oeste, Goiânia/GO, CEP: 74.125-015.
 
 **Art. 3º** As classificações concedidas para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

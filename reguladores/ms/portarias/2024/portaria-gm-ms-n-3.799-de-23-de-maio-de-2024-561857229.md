@@ -37,4 +37,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>4108304</p></td>      <td rowspan="1" colspan="1"><p>Foz do Iguaçu</p></td>     </tr>    </tbody>   </table>
+| **UF** | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| PR | 4108304 | Foz do Iguaçu |

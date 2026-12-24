@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66366/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66366/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66366"
-sha256_texto: "da261570227bebf75fd118877ce1a2e8f7b3e65154fc3bcf14dfcb0f817e424b"
+sha256_texto: "97f986ca3113fec32dd1eacd31141adeaddc73eabe261ad6499098afafed978b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 267, de 14 de julho de 2015
@@ -25,11 +25,21 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme os artigos 22; 37, inciso II; e 39, inciso I; da Instrução Normativa RFB nº 1.470, em virtude de não ter sido localizada em seu domicílio tributário:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13149.720315/2012-86</p>  		</td>  		<td>  			<p>15.775.283/0001-10</p>  		</td>  		<td>  			<p>MARIZA  			BEATRIZ SOLIMANN CAMPOS 68824068049</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18088.720122/2015-53</p>  		</td>  		<td>  			<p>11.310.820/0001-04</p>  		</td>  		<td>  			<p>JAFER  			COMÉRCIO EXTERIOR LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18088.720124/2015-42</p>  		</td>  		<td>  			<p>10.308.753/0001-12</p>  		</td>  		<td>  			<p>B  			R X 2008 INDÚSTRIA DE PLÁSTICO LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10010.046451/0315-01</p>  		</td>  		<td>  			<p>35.904.606/0001-60</p>  		</td>  		<td>  			<p>LA  			LAMPADA DI TOSCANA ANTIGUIDADES LTDA</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 13149.720315/2012-86 | 15.775.283/0001-10 | MARIZA BEATRIZ SOLIMANN CAMPOS 68824068049 |
+| 18088.720122/2015-53 | 11.310.820/0001-04 | JAFER COMÉRCIO EXTERIOR LTDA |
+| 18088.720124/2015-42 | 10.308.753/0001-12 | B R X 2008 INDÚSTRIA DE PLÁSTICO LTDA - ME |
+| 10010.046451/0315-01 | 35.904.606/0001-60 | LA LAMPADA DI TOSCANA ANTIGUIDADES LTDA |
 
 **Art. 2º** - TORNAR INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme os artigos 37, inciso I, e 38, § 2º, da Instrução Normativa RFB nº 1.470/2014, com redação dada pela Instrução Normativa RFB nº 1.511/2014, em virtude de encontrar-se omissa de declarações e demonstrativos em 2 (dois), ou mais, exercícios consecutivos:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18470.730853/2013-21</p>  		</td>  		<td>  			<p>15.715.463/0001-07</p>  		</td>  		<td>  			<p>NADIA  			MARIA REMANOWSKI 01342513770</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11707.720873/2014-13</p>  		</td>  		<td>  			<p>33.294.083/0001-28</p>  		</td>  		<td>  			<p>MALHARIA  			MENA LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15463.722228/2014-98</p>  		</td>  		<td>  			<p>12.645.044/0001-58</p>  		</td>  		<td>  			<p>CELSO  			DA SILVA JUNIOR 13390506764</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10010.032250/1114-66</p>  		</td>  		<td>  			<p>06.929.663/0001-71</p>  		</td>  		<td>  			<p>ASYS  			TECNOLOGIA DA INFORMAÇÃO LTDA - EPP</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 18470.730853/2013-21 | 15.715.463/0001-07 | NADIA MARIA REMANOWSKI 01342513770 |
+| 11707.720873/2014-13 | 33.294.083/0001-28 | MALHARIA MENA LTDA |
+| 15463.722228/2014-98 | 12.645.044/0001-58 | CELSO DA SILVA JUNIOR 13390506764 |
+| 10010.032250/1114-66 | 06.929.663/0001-71 | ASYS TECNOLOGIA DA INFORMAÇÃO LTDA - EPP |
 
 **Art. 3º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

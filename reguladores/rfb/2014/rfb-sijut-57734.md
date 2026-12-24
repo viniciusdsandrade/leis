@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57734/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57734/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57734"
-sha256_texto: "5c1f1bfae1ff2b4923f6d81e36cce0ef077c078f1fe36e6649f3379b07ae2f12"
+sha256_texto: "59906623232bc09390ce05907f4beafa8364cff74d3d01324daf6a2b199d67cb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 132, de 29 de outubro de 2014
@@ -43,8 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ de pessoa jurídica excluída
 
-<table>  	<col>  	<tr>  		<td>  			<p>00.242.414/0001-27</p>  		</td>  	</tr>  </table>
+00.242.414/0001-27
 
 CPF de pessoa física excluída
 
-<table>  	<col>  	<tr>  		<td>  			<p>480.494.769-87  			  			</p>  		</td>  	</tr>  </table>
+480.494.769-87

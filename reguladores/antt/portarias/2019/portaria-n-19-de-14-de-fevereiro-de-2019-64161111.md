@@ -37,4 +37,14 @@ ALEXANDRE PORTO MENDES DE SOUZA
 
 Quadro 1 - Orçamentos dos projetos
 
-<table><tr></tr><tr><td><p><strong>Obra</strong></p></td><td><p>Estado</p></td><td><p>Valor</p></td></tr><tr><td><p>Construção do Pátio de Buriti</p></td><td><p>Minas Gerais</p></td><td><p>R$ 3.222.902,34</p></td></tr><tr><td><p>Construção do Pátio de Canaã</p></td><td><p>São Paulo</p></td><td><p>R$ 3.418.282,14</p></td></tr><tr><td><p>Construção do Pátio de Anil</p></td><td><p>Minas Gerais</p></td><td><p>R$ 3.797.192,82</p></td></tr><tr><td><p>Construção do Pátio de Pioneiros</p></td><td><p>São Paulo</p></td><td><p>R$ 3.982.051,00</p></td></tr><tr><td><p>Construção do Pátio de São Benedito</p></td><td><p>São Paulo</p></td><td><p>R$ 3.157.631,81</p></td></tr><tr><td><p>Ampliação do Pátio de Evangelina</p></td><td><p>São Paulo</p></td><td><p>R$ 761.081,08</p></td></tr><tr><td><p>Ampliação do Pátio de Jaguariúna</p></td><td><p>São Paulo</p></td><td><p>R$ 1.588.225,99</p></td></tr><tr><td><p>Ampliação do Pátio de Mogi Guaçu</p></td><td><p>São Paulo</p></td><td><p>R$ 1.483.424,57</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 21.410.791,75</p></td></tr></table>
+| **Obra** | Estado | Valor |
+| --- | --- | --- |
+| Construção do Pátio de Buriti | Minas Gerais | R$ 3.222.902,34 |
+| Construção do Pátio de Canaã | São Paulo | R$ 3.418.282,14 |
+| Construção do Pátio de Anil | Minas Gerais | R$ 3.797.192,82 |
+| Construção do Pátio de Pioneiros | São Paulo | R$ 3.982.051,00 |
+| Construção do Pátio de São Benedito | São Paulo | R$ 3.157.631,81 |
+| Ampliação do Pátio de Evangelina | São Paulo | R$ 761.081,08 |
+| Ampliação do Pátio de Jaguariúna | São Paulo | R$ 1.588.225,99 |
+| Ampliação do Pátio de Mogi Guaçu | São Paulo | R$ 1.483.424,57 |
+| TOTAL | R$ 21.410.791,75 |  |

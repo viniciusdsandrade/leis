@@ -35,4 +35,8 @@ REIVE BARROS DOS SANTOS
 
 GARANTIA FÍSICA DE ENERGIA DAS USINAS EÓLICAS
 
-<table><tr></tr><tr><td><p>Código Único de Empreendimentos de Geração (CEG) - ANEEL</p></td><td><p>Empreendimento</p></td><td><p>Potência Instalada (MW)</p></td><td><p>Garantia Física de Energia</p><p>(MW médio)</p></td></tr><tr><td><p>EOL.CV.RN.038142-0.01</p></td><td><p>Vila Sergipe I</p></td><td><p>37,8</p></td><td><p>21,5</p></td></tr><tr><td><p>EOL.CV.RN.038141-1.01</p></td><td><p>Vila Rio Grande do Norte I</p></td><td><p>25,2</p></td><td><p>13,3</p></td></tr><tr><td><p>EOL.CV.RN.038140-3.01</p></td><td><p>Vila Rio Grande do Norte II</p></td><td><p>37,8</p></td><td><p>21,1</p></td></tr></table>
+| Código Único de Empreendimentos de Geração (CEG) - ANEEL | Empreendimento | Potência Instalada (MW) | Garantia Física de Energia<br>(MW médio) |
+| --- | --- | --- | --- |
+| EOL.CV.RN.038142-0.01 | Vila Sergipe I | 37,8 | 21,5 |
+| EOL.CV.RN.038141-1.01 | Vila Rio Grande do Norte I | 25,2 | 13,3 |
+| EOL.CV.RN.038140-3.01 | Vila Rio Grande do Norte II | 37,8 | 21,1 |

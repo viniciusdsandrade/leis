@@ -53,4 +53,11 @@ GILBERTO OCCHI
 
 Central de Regulação das Urgências e Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Número da Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>SP</p></td><td><p>Fernandópolis</p></td><td><p>351550</p></td><td><p>6784437</p></td><td><p>1 CRU</p></td><td><p>25000. 495367/2017-87</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>14982</p></td><td><p>R$ 127.260,00</p></td></tr><tr><td></td><td></td><td></td><td><p>6940560</p></td><td><p>1 USB</p></td><td></td><td></td><td><p>82.51</p></td><td><p>18996</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>6940579</p></td><td><p>1 USB</p></td><td></td><td></td><td><p>82.51</p></td><td><p>18996</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>6940587</p></td><td><p>1 USB</p></td><td></td><td></td><td><p>82.51</p></td><td><p>18996</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>6940552</p></td><td><p>1 USA</p></td><td></td><td></td><td><p>82.51</p></td><td><p>18996</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p></p></td><td><p>TOTAL/ ANO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 560.496,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | SIPAR | Gestão | Código | Número da Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Fernandópolis | 351550 | 6784437 | 1 CRU | 25000. 495367/2017-87 | Municipal | 82.51 | 14982 | R$ 127.260,00 |
+|  |  |  | 6940560 | 1 USB |  |  | 82.51 | 18996 | R$ 105.528,00 |
+|  |  |  | 6940579 | 1 USB |  |  | 82.51 | 18996 | R$ 105.528,00 |
+|  |  |  | 6940587 | 1 USB |  |  | 82.51 | 18996 | R$ 105.528,00 |
+|  |  |  | 6940552 | 1 USA |  |  | 82.51 | 18996 | R$ 116.652,00 |
+|  | TOTAL/ ANO |  |  |  |  |  |  |  | R$ 560.496,00 |

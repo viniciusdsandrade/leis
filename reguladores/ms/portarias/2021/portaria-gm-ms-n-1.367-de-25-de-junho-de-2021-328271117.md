@@ -39,13 +39,17 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado, para Tratamento do Glaucoma com Medicamentos no Âmbito da Política Nacional de Atenção Oftalmológica, o estabelecimento de saúde a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (Descrição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vision Laser Centro de Correção Visual Ltda/Palmas/TO</p></td>      <td rowspan="1" colspan="1"><p>7024010</p></td>      <td rowspan="1" colspan="1"><p>13.351.412/0001-18</p></td>      <td rowspan="1" colspan="1"><p>05.06</p></td>      <td rowspan="1" colspan="1"><p>Tratamento do Glaucoma com Medicamentos no Âmbito da Política Nacional de Atenção Oftalmológica</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | TIPO DE HABILITAÇÃO (Descrição) |
+| --- | --- | --- | --- | --- |
+| Vision Laser Centro de Correção Visual Ltda/Palmas/TO | 7024010 | 13.351.412/0001-18 | 05.06 | Tratamento do Glaucoma com Medicamentos no Âmbito da Política Nacional de Atenção Oftalmológica |
 
 **Art. 2º** Fica excluído do código de habilitação 05.06 o Vision Laser Centro de Correção Visual Ltda.
 
 **Art. 3º** Fica habilitado, para Tratamento do Glaucoma com Medicamentos no Âmbito da Política Nacional de Atenção Oftalmológica, o estabelecimento de saúde a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (Descrição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hospital de Olhos Yano Ltda/Palmas/TO</p></td>      <td rowspan="1" colspan="1"><p>7015267</p></td>      <td rowspan="1" colspan="1"><p>13.665.485/0001-84</p></td>      <td rowspan="1" colspan="1"><p>05.06</p></td>      <td rowspan="1" colspan="1"><p>Tratamento do Glaucoma com Medicamentos no Âmbito da Política Nacional de Atenção Oftalmológica</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | TIPO DE HABILITAÇÃO (Descrição) |
+| --- | --- | --- | --- | --- |
+| Hospital de Olhos Yano Ltda/Palmas/TO | 7015267 | 13.665.485/0001-84 | 05.06 | Tratamento do Glaucoma com Medicamentos no Âmbito da Política Nacional de Atenção Oftalmológica |
 
 **Parágrafo único.** O custeio dessa habilitação será realizado por meio de remanejamento do recurso do estabelecimento ora desabilitado e serão realocados no teto do gestor municipal de Palmas/TO, não acarretando impacto para o Ministério da Saúde.
 

@@ -37,7 +37,17 @@ RETIRADA DE ÓRGÃOS E TECIDOS: 24.20
 
 PIAUÍ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 71 17 PI 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Antônio Reginaldo de Sousa Junior, urologista, CRM 2539 - PI;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Pedro Café Barroso, urologista, CRM 2210 - PI;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Jesus Antônio de Carvalho Abreu, cirurgião vascular, CRM 2209 - PI;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Renato Duarte Barbosa, cirurgião vascular, CRM 1794 - PI;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Carlos Renato Sales Bezerra, cirurgião geral, CRM 2168 - PI.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 71 17 PI 02
+
+III - membro: Antônio Reginaldo de Sousa Junior, urologista, CRM 2539 - PI;
+
+V - membro: Pedro Café Barroso, urologista, CRM 2210 - PI;
+
+VI - membro: Jesus Antônio de Carvalho Abreu, cirurgião vascular, CRM 2209 - PI;
+
+VII - membro: Renato Duarte Barbosa, cirurgião vascular, CRM 1794 - PI;
+
+VIII - membro: Carlos Renato Sales Bezerra, cirurgião geral, CRM 2168 - PI.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

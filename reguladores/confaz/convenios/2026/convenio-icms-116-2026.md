@@ -8,7 +8,7 @@ revogada: null
 versao_texto: "Texto e notas oficiais do portal CONFAZ conforme a captura; sem certificação de vigência."
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV116_26"
 sha256_html_fonte: "f2a6f24d5afd25eb2b5e6a05b8d2c339a31cdc385bf6580c723abd6706e21341"
-sha256_texto: "b797dfce8c8076ed29e86d7a7d162a0849ce044c278d92c14e6f5d84dd0ed6d7"
+sha256_texto: "bd3faaa3db390f2f94a7f544bf908c0d86dd8ec357354e0134f716fb3afe46fe"
 baixado_em: "2026-10-27"
 observacao_captura: "timestamp original do cliente com fuso, convertido para America/Recife"
 observacao_efeitos: "Condições de ratificação e produção de efeitos preservadas literalmente. Nenhuma data de vigência calculada."
@@ -110,8 +110,18 @@ V - outros critérios que considerar necessários para controle e operacionaliza
 
 ## ANEXO I
 
-<table><tbody><tr><td colspan="5"><p>PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS</p> <p>COMPOSTOS DE IMPOSTO E MULTA</p></td></tr><tr><td colspan="5"><p>PRAZO DE PAGAMENTO</p></td></tr><tr><td><p>À VISTA</p></td><td><p>ATÉ 3 PARCELAS</p></td><td><p>DE 4 A 12 PARCELAS</p></td><td><p>DE 13 A 30 PARCELAS</p></td><td><p>DE 31 A 60 PARCELAS</p></td></tr><tr><td><p>100%</p></td><td><p>90%</p></td><td><p>85%</p></td><td><p>75%</p></td><td><p>65%</p></td></tr></tbody></table>
+<table>
+<tr><td colspan="5">PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS<br>COMPOSTOS DE IMPOSTO E MULTA</td></tr>
+<tr><td colspan="5">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA</td><td>ATÉ 3 PARCELAS</td><td>DE 4 A 12 PARCELAS</td><td>DE 13 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td></tr>
+<tr><td>100%</td><td>90%</td><td>85%</td><td>75%</td><td>65%</td></tr>
+</table>
 
 ## ANEXO II
 
-<table><tbody><tr><td colspan="5"><p>PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS</p> <p>COMPOSTOS APENAS DE MULTA</p></td></tr><tr><td colspan="5"><p>PRAZO DE PAGAMENTO</p></td></tr><tr><td><p>À VISTA</p></td><td><p>ATÉ 3 PARCELAS</p></td><td><p>DE 4 A 12 PARCELAS</p></td><td><p>DE 13 A 30 PARCELAS</p></td><td><p>DE 31 A 60 PARCELAS</p></td></tr><tr><td><p>80%</p></td><td><p>75%</p></td><td><p>70%</p></td><td><p>65%</p></td><td><p>55%</p></td></tr></tbody></table>
+<table>
+<tr><td colspan="5">PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS<br>COMPOSTOS APENAS DE MULTA</td></tr>
+<tr><td colspan="5">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA</td><td>ATÉ 3 PARCELAS</td><td>DE 4 A 12 PARCELAS</td><td>DE 13 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td></tr>
+<tr><td>80%</td><td>75%</td><td>70%</td><td>65%</td><td>55%</td></tr>
+</table>

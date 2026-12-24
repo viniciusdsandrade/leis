@@ -31,7 +31,11 @@ Fica incluída no Anexo II do Convênio ICMS 03/99 , de 16 de abril de 1999, o p
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS
 
-<table><tr><td rowspan="2">                  <p>       UF      </p>     </td>     <td>                  <p>       Gás Natural Veicular      </p>     </td>    </tr><tr><td>                  <p>       Interna      </p>     </td>    </tr><tr><td>                  <p>       AL      </p>     </td>     <td>                  <p>       247,79      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td>Gás Natural Veicular</td></tr>
+<tr><td>Interna</td></tr>
+<tr><td>AL</td><td>247,79</td></tr>
+</table>
 
 **Cláusula segunda**
 

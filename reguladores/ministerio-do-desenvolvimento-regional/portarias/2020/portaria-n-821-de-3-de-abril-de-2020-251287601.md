@@ -21,7 +21,22 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>João Dourado</p></td><td><p>Alagamentos - 1.2.3.0.0</p></td><td><p>2458</p></td><td><p>06/03/2020</p></td><td><p>59051.008207/2020-21</p></td></tr><tr><td><p>MG</p></td><td><p>Imbé de Minas</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>004</p></td><td><p>26/02/2020</p></td><td><p>59051.008287/2020-15</p></td></tr><tr><td><p>MG</p></td><td><p>Juvenília</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>087</p></td><td><p>23/12/2019</p></td><td><p>59051.008211/2020-90</p></td></tr><tr><td><p>MG</p></td><td><p>Turvolândia</p></td><td><p>Alagamentos - 1.2.3.0.0</p></td><td><p>15</p></td><td><p>11/02/2020</p></td><td><p>59051.008277/2020-80</p></td></tr><tr><td><p>PA</p></td><td><p>Belém</p></td><td><p>Alagamentos - 1.2.3.0.0</p></td><td><p>95.912</p></td><td><p>10/03/2020</p></td><td><p>59051.008274/2020-46</p></td></tr><tr><td><p>PA</p></td><td><p>Cachoeira do Arari</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>009</p></td><td><p>03/03/2020</p></td><td><p>59051.008206/2020-87</p></td></tr><tr><td><p>PI</p></td><td><p>Piripiri</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>1678</p></td><td><p>07/03/2020</p></td><td><p>59051.008160/2020-04</p></td></tr><tr><td><p>RJ</p></td><td><p>Queimados</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>2.480</p></td><td><p>09/03/2020</p></td><td><p>59051.008165/2020-29</p></td></tr><tr><td><p>RS</p></td><td><p>Caçapava do Sul</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>4434</p></td><td><p>05/03/2020</p></td><td><p>59051.008276/2020-35</p></td></tr><tr><td><p>RS</p></td><td><p>Putinga</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2.151</p></td><td><p>10/03/2020</p></td><td><p>59051.008272/2020-57</p></td></tr><tr><td><p>RS</p></td><td><p>São João do Polêsine</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2.244</p></td><td><p>16/03/2020</p></td><td><p>59051.008278/2020-24</p></td></tr><tr><td><p>RS</p></td><td><p>São Vicente do Sul</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>020</p></td><td><p>12/03/2020</p></td><td><p>59051.008291/2020-83</p></td></tr><tr><td><p>SC</p></td><td><p>Itapoá</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>4313</p></td><td><p>10/02/2020</p></td><td><p>59051.008251/2020-31</p></td></tr><tr><td><p>SE</p></td><td><p>Poço Verde</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>030</p></td><td><p>13/03/2020</p></td><td><p>59051.008182/2020-66</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | João Dourado | Alagamentos - 1.2.3.0.0 | 2458 | 06/03/2020 | 59051.008207/2020-21 |
+| MG | Imbé de Minas | Inundações - 1.2.1.0.0 | 004 | 26/02/2020 | 59051.008287/2020-15 |
+| MG | Juvenília | Seca - 1.4.1.2.0 | 087 | 23/12/2019 | 59051.008211/2020-90 |
+| MG | Turvolândia | Alagamentos - 1.2.3.0.0 | 15 | 11/02/2020 | 59051.008277/2020-80 |
+| PA | Belém | Alagamentos - 1.2.3.0.0 | 95.912 | 10/03/2020 | 59051.008274/2020-46 |
+| PA | Cachoeira do Arari | Inundações - 1.2.1.0.0 | 009 | 03/03/2020 | 59051.008206/2020-87 |
+| PI | Piripiri | Chuvas Intensas - 1.3.2.1.4 | 1678 | 07/03/2020 | 59051.008160/2020-04 |
+| RJ | Queimados | Chuvas Intensas - 1.3.2.1.4 | 2.480 | 09/03/2020 | 59051.008165/2020-29 |
+| RS | Caçapava do Sul | Estiagem - 1.4.1.1.0 | 4434 | 05/03/2020 | 59051.008276/2020-35 |
+| RS | Putinga | Estiagem - 1.4.1.1.0 | 2.151 | 10/03/2020 | 59051.008272/2020-57 |
+| RS | São João do Polêsine | Estiagem - 1.4.1.1.0 | 2.244 | 16/03/2020 | 59051.008278/2020-24 |
+| RS | São Vicente do Sul | Estiagem - 1.4.1.1.0 | 020 | 12/03/2020 | 59051.008291/2020-83 |
+| SC | Itapoá | Chuvas Intensas - 1.3.2.1.4 | 4313 | 10/02/2020 | 59051.008251/2020-31 |
+| SE | Poço Verde | Estiagem - 1.4.1.1.0 | 030 | 13/03/2020 | 59051.008182/2020-66 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

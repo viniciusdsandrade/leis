@@ -27,7 +27,12 @@ Altera o Anexo Único do Ato COTEPE/ICMS nº 10/08, que relaciona as empresas pr
 
 “
 
-<table><tr><td>      <p>       Item      </p>     </td>     <td>      <p>       Empresa      </p>     </td>     <td>      <p>       Sede      </p>     </td>     <td>      <p>       Área de Atuação      </p>     </td>    </tr><tr><td>      <p>       100      </p>     </td>     <td>      <p>       OTS - Option Telecom Serviços de Telecomunicações    Ltda.      </p>     </td>     <td>      <p>       São Paulo - SP      </p>     </td>     <td>      <p>       Todo o território nacional (STFC Local, LDN, LDI)      </p>     </td>    </tr><tr><td>      <p>       101      </p>     </td>     <td>      <p>       Alotelecom S/A      </p>     </td>     <td>      <p>       Rio de Janeiro - RJ      </p>     </td>     <td>      <p>       Municípios relacionados no Ato Anatel nº 20154 de    19/10/01, Ato Anatel nº 13880 de 18/12/2000, e Ato Anatel nº 16105 de    04/04/01.               (STFC Local, LDN,    LDI)        </p><p></p>                  </td>    </tr><tr><td>      <p>       102      </p>     </td>     <td>      <p>               Myhost    Internet Ltda.        </p><p></p>                  </td>     <td>      <p>               Rio de    Janeiro - RJ        </p><p></p>                  </td>     <td>      <p>       Todo o território nacional (STFC Local, LDN, LDI)      </p>     </td>    </tr><tr><td>      <p>       103      </p>     </td>     <td>      <p>               ITAVOICE    SERVIÇOS DE TELECOMUNICAÇÕES LTDA.        </p><p></p>                  </td>     <td>      <p>               São    Paulo - SP        </p><p></p>                  </td>     <td>      <p>       Todo o território nacional (STFC Local, LDN, LDI)      </p>     </td>    </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 100 | OTS - Option Telecom Serviços de Telecomunicações Ltda. | São Paulo - SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 101 | Alotelecom S/A | Rio de Janeiro - RJ | Municípios relacionados no Ato Anatel nº 20154 de 19/10/01, Ato Anatel nº 13880 de 18/12/2000, e Ato Anatel nº 16105 de 04/04/01. (STFC Local, LDN, LDI) |
+| 102 | Myhost Internet Ltda. | Rio de Janeiro - RJ | Todo o território nacional (STFC Local, LDN, LDI) |
+| 103 | ITAVOICE SERVIÇOS DE TELECOMUNICAÇÕES LTDA. | São Paulo - SP | Todo o território nacional (STFC Local, LDN, LDI) |
 
 ”.
 
@@ -35,7 +40,12 @@ Altera o Anexo Único do Ato COTEPE/ICMS nº 10/08, que relaciona as empresas pr
 
 “
 
-<table><tr><td>      <p>       Item      </p>     </td>     <td>      <p>       Empresa      </p>     </td>     <td>      <p>       Sede      </p>     </td>     <td>      <p>       Área de Atuação      </p>     </td>    </tr><tr><td>      <p>       30      </p>     </td>     <td>      <p>               Global    Village Telecom Ltda. - GVT        </p><p></p>                  </td>     <td>      <p>               Maringá    - PR        </p><p></p>                  </td>     <td>      <p>       Todo o Território Nacional (STFC Local, LDN, LDI)      </p>     </td>    </tr><tr><td>      <p>       53      </p>     </td>     <td>      <p>               SERCOMTEL    Celular S/A        </p><p></p>                  </td>     <td>      <p>               Londrina    - PR        </p><p></p>                  </td>     <td>      <p>       Municípios de Londrina e Tamarana - PR (SMP)      </p>     </td>    </tr><tr><td>      <p>       54      </p>     </td>     <td>      <p>               SERCOMTEL    S/A Telecomunicações        </p><p></p>                  </td>     <td>      <p>               Londrina    - PR        </p><p></p>                  </td>     <td>      <p>       Municípios de Londrina e Tamarana - PR (STFC    Local, LDN, LDI - Setor 20)      </p>     </td>    </tr><tr><td>      <p>       97      </p>     </td>     <td>      <p>               VIVO    S/A.        </p><p></p>                  </td>     <td>      <p>               Londrina    - PR        </p><p></p>                  </td>     <td>      <p>       PR, SC, SE, BA, MS, MT, GO, TO, DF, RO, AC, RJ,    ES, SP, AM, RR, AP, PA, MA, RS, AL, CE, PB, PI, PE e RN. (SMP)      </p>     </td>    </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 30 | Global Village Telecom Ltda. - GVT | Maringá - PR | Todo o Território Nacional (STFC Local, LDN, LDI) |
+| 53 | SERCOMTEL Celular S/A | Londrina - PR | Municípios de Londrina e Tamarana - PR (SMP) |
+| 54 | SERCOMTEL S/A Telecomunicações | Londrina - PR | Municípios de Londrina e Tamarana - PR (STFC Local, LDN, LDI - Setor 20) |
+| 97 | VIVO S/A. | Londrina - PR | PR, SC, SE, BA, MS, MT, GO, TO, DF, RO, AC, RJ, ES, SP, AM, RR, AP, PA, MA, RS, AL, CE, PB, PI, PE e RN. (SMP) |
 
 ”.
 
@@ -43,7 +53,9 @@ Altera o Anexo Único do Ato COTEPE/ICMS nº 10/08, que relaciona as empresas pr
 
 “
 
-<table><tr><td>      <p>       Item      </p>     </td>     <td>      <p>       Empresa      </p>     </td>     <td>      <p>       Sede      </p>     </td>     <td>      <p>       Área de Atuação      </p>     </td>    </tr><tr><td>      <p>       38      </p>     </td>     <td>      <p>       IPÊ INFORMÁTICA lTDA.      </p>     </td>     <td>      <p>               Curitiba    - PR        </p><p></p>                  </td>     <td>      <p>       Todo o Território Nacional (SCM)      </p>     </td>    </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 38 | IPÊ INFORMÁTICA lTDA. | Curitiba - PR | Todo o Território Nacional (SCM) |
 
 ”.
 

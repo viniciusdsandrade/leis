@@ -53,4 +53,24 @@ Presidente da Comissão de Seleção do 5º Processo de Seleção dos Peritos do
 
 ## ANEXO I — CALENDÁRIO DO PROCESSO DE SELEÇÃO - MNPCT/2020
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>DATA</p></td></tr><tr><td><p>Período de inscrições.</p></td><td><p>18/05/2020 a 05/06/2020</p><p></p></td></tr><tr><td><p>Reabertura do período de inscrições.</p></td><td><p>01/07/2020 a 15/07/2020</p></td></tr><tr><td><p>Análise das candidaturas.</p></td><td><p>16/07/2020 a 26/07/2020</p></td></tr><tr><td><p>Divulgação do deferimento ou indeferimento das inscrições.</p></td><td><p>27/07/2020</p></td></tr><tr><td><p>Recurso sobre o indeferimento das inscrições.</p></td><td><p>28/07/2020 a 30/07/2020</p></td></tr><tr><td><p>Análise dos recursos.</p></td><td><p>30/07/2020 a 06/08/2020</p></td></tr><tr><td><p>Divulgação da lista definitiva de inscritos.</p></td><td><p>07/08/2020</p></td></tr><tr><td><p>Análise da documentação dos deferidos</p></td><td><p>08/08/2020 a 20/08/2020</p></td></tr><tr><td><p>Divulgação da pontuação da análise dos currículos e das documentações e da lista provisória de candidatos classificados para a entrevista.</p></td><td><p>21/08/2020</p></td></tr><tr><td><p>Recurso sobre a pontuação da análise dos currículos e das documentações e a lista de candidatos classificados para a entrevista.</p></td><td><p>22/08/2020 a 25/08/2020</p></td></tr><tr><td><p>Análise de recursos sobre a pontuação da análise dos currículos e das documentações e a lista de candidatos classificados para a entrevista.</p></td><td><p>26/08/2020 a 31/08/2020</p></td></tr><tr><td><p>Divulgação da lista definitiva de candidatos classificados para entrevista.</p></td><td><p>01/09/2020</p></td></tr><tr><td><p>Período para realização das entrevistas</p></td><td><p>03/09/2020 a 17/09/2020</p></td></tr><tr><td><p>Divulgação de lista de classificação final.</p></td><td><p>Até 21/09/2020</p></td></tr><tr><td><p>Recurso sobre a lista final de classificação (item 7.3)</p></td><td><p>22/09/2020</p></td></tr><tr><td><p>Análise de recurso</p></td><td><p>23 e 24/09/2020</p></td></tr><tr><td><p>Divulgação do resultado dos recursos</p></td><td><p>25/09/2020</p></td></tr><tr><td><p>Reunião do CNPCT para homologação do resultado final do processo de seleção de peritos para as vagas remanescentes do MNPCT.</p></td><td><p>30/09/2020</p></td></tr><tr><td><p>Publicação da lista de peritos para as vagas remanescentes do MNPCT.</p></td><td><p>06/10/2020</p></td></tr></table>
+| ATIVIDADE | DATA |
+| --- | --- |
+| Período de inscrições. | 18/05/2020 a 05/06/2020 |
+| Reabertura do período de inscrições. | 01/07/2020 a 15/07/2020 |
+| Análise das candidaturas. | 16/07/2020 a 26/07/2020 |
+| Divulgação do deferimento ou indeferimento das inscrições. | 27/07/2020 |
+| Recurso sobre o indeferimento das inscrições. | 28/07/2020 a 30/07/2020 |
+| Análise dos recursos. | 30/07/2020 a 06/08/2020 |
+| Divulgação da lista definitiva de inscritos. | 07/08/2020 |
+| Análise da documentação dos deferidos | 08/08/2020 a 20/08/2020 |
+| Divulgação da pontuação da análise dos currículos e das documentações e da lista provisória de candidatos classificados para a entrevista. | 21/08/2020 |
+| Recurso sobre a pontuação da análise dos currículos e das documentações e a lista de candidatos classificados para a entrevista. | 22/08/2020 a 25/08/2020 |
+| Análise de recursos sobre a pontuação da análise dos currículos e das documentações e a lista de candidatos classificados para a entrevista. | 26/08/2020 a 31/08/2020 |
+| Divulgação da lista definitiva de candidatos classificados para entrevista. | 01/09/2020 |
+| Período para realização das entrevistas | 03/09/2020 a 17/09/2020 |
+| Divulgação de lista de classificação final. | Até 21/09/2020 |
+| Recurso sobre a lista final de classificação (item 7.3) | 22/09/2020 |
+| Análise de recurso | 23 e 24/09/2020 |
+| Divulgação do resultado dos recursos | 25/09/2020 |
+| Reunião do CNPCT para homologação do resultado final do processo de seleção de peritos para as vagas remanescentes do MNPCT. | 30/09/2020 |
+| Publicação da lista de peritos para as vagas remanescentes do MNPCT. | 06/10/2020 |

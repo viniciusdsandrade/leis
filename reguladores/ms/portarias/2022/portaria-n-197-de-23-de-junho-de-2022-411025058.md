@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MATO GROSSO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 20 MT 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Maria Carolina Marquezan da Silva, oftalmologista, CRM 6017 - MT.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 20 MT 01
+
+III - membro: Maria Carolina Marquezan da Silva, oftalmologista, CRM 6017 - MT.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada no art. 3º da Portaria SAES/MS nº 659, de 24 de julho de 2020, publicada no Diário Oficial da União nº 147, de 3 de agosto de 2020, seção 1, página 74, o membro a seguir:
 
@@ -45,7 +47,9 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 11 SP 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Luciana Neiva de Miranda, nefrologista, CRM 153378-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 11 SP 08
+
+XV - membro: Luciana Neiva de Miranda, nefrologista, CRM 153378-SP.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

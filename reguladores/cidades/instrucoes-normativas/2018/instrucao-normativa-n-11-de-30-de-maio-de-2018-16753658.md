@@ -33,4 +33,13 @@ ALEXANDRE BALDY
 
 Cronograma Para a Segunda Fase da Seleção de Cartas-Consulta para Contratação em 2019 - Processo de Seleção Simplificado - Mutuários Públicos
 
-<table><tr></tr><tr><td><p>PROCEDIMENTO</p></td><td><p>PRAZOS</p></td></tr><tr><td></td><td><p>INÍCIO</p></td><td><p>TÉRMINO</p></td></tr><tr><td><p>Cadastramento da carta-consulta pelo proponente no sistema da SNSA/MCIDADES e anexação da documentação para pré-qualificação institucional e técnica</p></td><td><p>02/04/2018</p></td><td><p>18/06/2018</p></td></tr><tr><td><p>Prazo complementar para envio pelos proponentes de documentação técnica complementar ao MCidades, em meio digital, via serviço postal ou protocolada no MCidades</p></td><td><p>Até 22/06/2018</p></td></tr><tr><td><p>Enquadramento e pré-qualificação técnica das cartas-consulta pela SNSA/MCIDADES</p></td><td><p>Até 14/09/2018</p></td></tr><tr><td><p>Divulgação<em>on-line</em>das propostas a serem apresentadas aos agentes financeiros</p></td><td><p>Até 21/09/2018</p></td></tr><tr><td><p>Apresentação pelo proponente das documentações técnicas, jurídicas e institucionais junto ao agente financeiro</p></td><td><p>Até 15/10/2018</p></td></tr><tr><td><p>Validação das propostas pelos agentes financeiros</p></td><td><p>Até 07/12/2018</p></td></tr><tr><td><p>Hierarquização e resultado da Seleção</p></td><td><p>Até 19/12/2018</p></td></tr></table>
+| PROCEDIMENTO | PRAZOS |  |
+| --- | --- | --- |
+|  | INÍCIO | TÉRMINO |
+| Cadastramento da carta-consulta pelo proponente no sistema da SNSA/MCIDADES e anexação da documentação para pré-qualificação institucional e técnica | 02/04/2018 | 18/06/2018 |
+| Prazo complementar para envio pelos proponentes de documentação técnica complementar ao MCidades, em meio digital, via serviço postal ou protocolada no MCidades | Até 22/06/2018 |  |
+| Enquadramento e pré-qualificação técnica das cartas-consulta pela SNSA/MCIDADES | Até 14/09/2018 |  |
+| Divulgação*on-line*das propostas a serem apresentadas aos agentes financeiros | Até 21/09/2018 |  |
+| Apresentação pelo proponente das documentações técnicas, jurídicas e institucionais junto ao agente financeiro | Até 15/10/2018 |  |
+| Validação das propostas pelos agentes financeiros | Até 07/12/2018 |  |
+| Hierarquização e resultado da Seleção | Até 19/12/2018 |  |

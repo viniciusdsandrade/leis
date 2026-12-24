@@ -31,13 +31,27 @@ Considerando a solicitação da Secretaria de Estado da Saúde do Pará, por mei
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir descrito, como Serviço de Referência em Triagem Neonatal - SRTN, no Estado do Pará.
 
-<table><tr></tr><tr><td><p>CNES:</p></td><td><p>2334283</p></td></tr><tr><td><p>Município:</p></td><td><p>Belém (PA)</p></td></tr><tr><td><p>Nome Empresarial:</p></td><td><p>Unidade de Referência Especializada Materno Infantil e Adolescente</p></td></tr><tr><td><p>Razão Social:</p></td><td><p>Unidade de Referência Especializada Materno Infantil e Adolescente</p></td></tr><tr><td><p>CNPJ:</p></td><td><p>05.054.929-0001-17</p></td></tr><tr><td><p>Habilitação:</p></td><td><p>14.06 Centro de Referência em Triagem Neonatal/ Acompanhamento e Tratamento - Doenças Falciformes e Outras Hemoglobinopatias</p></td></tr><tr><td></td><td><p>14.07 Centro de Referência em Triagem Neonatal/Acompanhamento e Tratamento - Fibrose Cística</p></td></tr><tr><td></td><td><p>14.08 Triagem Neonatal Fase IV</p></td></tr></table>
+| CNES: | 2334283 |
+| --- | --- |
+| Município: | Belém (PA) |
+| Nome Empresarial: | Unidade de Referência Especializada Materno Infantil e Adolescente |
+| Razão Social: | Unidade de Referência Especializada Materno Infantil e Adolescente |
+| CNPJ: | 05.054.929-0001-17 |
+| Habilitação: | 14.06 Centro de Referência em Triagem Neonatal/ Acompanhamento e Tratamento - Doenças Falciformes e Outras Hemoglobinopatias |
+|  | 14.07 Centro de Referência em Triagem Neonatal/Acompanhamento e Tratamento - Fibrose Cística |
+|  | 14.08 Triagem Neonatal Fase IV |
 
 **Parágrafo único.** Os procedimentos complementares não disponíveis no SRTN devem ser assegurados através da rede assistencial complementar, que garante atenção integral aos pacientes triados no SRTN.
 
 **Art. 2º** Fica desabilitado o estabelecimento de saúde a seguir descrito, como Serviço de Referência em Triagem Neonatal - SRTN, no Estado do Pará:
 
-<table><tr></tr><tr><td><p>CNES:</p></td><td><p>2333201</p></td></tr><tr><td><p>Município:</p></td><td><p>Belém (PA)</p></td></tr><tr><td><p>Nome Empresarial:</p></td><td><p>Centro de Saúde Escola do Marco/UEPA</p></td></tr><tr><td><p>Razão Social:</p></td><td><p>Universidade do Estado do Pará</p></td></tr><tr><td><p>CNPJ:</p></td><td><p>34.860.833-0001-44</p></td></tr><tr><td><p>Códigos:</p></td><td><p>14.05, 14.06, 14.07 e 14.08</p></td></tr></table>
+| CNES: | 2333201 |
+| --- | --- |
+| Município: | Belém (PA) |
+| Nome Empresarial: | Centro de Saúde Escola do Marco/UEPA |
+| Razão Social: | Universidade do Estado do Pará |
+| CNPJ: | 34.860.833-0001-44 |
+| Códigos: | 14.05, 14.06, 14.07 e 14.08 |
 
 **Art. 3º** Para esta habilitação não haverá impacto financeiro por parte do Ministério da Saúde, uma vez que a transferência de recursos para o prestador de serviços já está estabelecida, ficando sobre a responsabilidade do Estado a formalização da contratualização com a Unidade de Referência Especializada Materno Infantil e Adolescente - UREMIA e o Laboratório Central do Estado - LACEN/PA.
 

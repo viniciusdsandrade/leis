@@ -25,7 +25,10 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 46 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      CORREIA &amp; MACHADO MATERIAL DE INFORMÁTICA LTDA     </p>    </td>    <td>     <p>      12.272.205/0001-05     </p>    </td>    <td>     <p>      Av. Menino Marcelo,     </p>     <p>      7709 Loja 08 - Serraria     </p>     <p>      Maceió - AL     </p>     <p>      CEP 57.046-000     </p>    </td>   </tr><tr><td>     <p>      VISÃO INFORMÁTICA LTDA - ME     </p>    </td>    <td>     <p>      04.118.332/0001-26     </p>    </td>    <td>     <p>      Rua Fritz Von Lutzow, 264- Centro     </p>     <p>      Baixo Guandu – ES     </p>     <p>      CEP: 29.730-000     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| CORREIA &amp; MACHADO MATERIAL DE INFORMÁTICA LTDA | 12.272.205/0001-05 | Av. Menino Marcelo,<br>7709 Loja 08 - Serraria<br>Maceió - AL<br>CEP 57.046-000 |
+| VISÃO INFORMÁTICA LTDA - ME | 04.118.332/0001-26 | Rua Fritz Von Lutzow, 264- Centro<br>Baixo Guandu – ES<br>CEP: 29.730-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

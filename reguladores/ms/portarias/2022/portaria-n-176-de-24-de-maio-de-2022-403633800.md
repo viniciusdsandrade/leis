@@ -39,4 +39,6 @@ MAÍRA BATISTA BOTELHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DELIBERAÇÃO CIE/SE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE CADASTROS DE DVMO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 045/2022</p></td>      <td rowspan="1" colspan="1"><p>MACEIÓ/AL</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>HISTOCON SERVIÇOS LABORATORIAIS LTDA EPP, CNES 7884672</p></td>      <td rowspan="1" colspan="1"><p>3.465</p></td>     </tr>    </tbody>   </table>
+| DELIBERAÇÃO CIE/SE | MUNICÍPIO/UF | GESTÃO | LABORATÓRIO | NÚMERO DE CADASTROS DE DVMO/ANO |
+| --- | --- | --- | --- | --- |
+| Nº 045/2022 | MACEIÓ/AL | MUNICIPAL | HISTOCON SERVIÇOS LABORATORIAIS LTDA EPP, CNES 7884672 | 3.465 |

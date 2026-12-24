@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39266/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39266/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39266"
-sha256_texto: "88bac9aee30de59bb5a5039fd8221b3e33afce3ca7057a23d5f8d9d26ff4388b"
+sha256_texto: "45c97ae7a22d07ac7ff11f42a971ae8d2b038174a392197973052b6171b21232"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 10, de 28 de dezembro de 2012
@@ -35,8 +35,16 @@ CARLOS ALBERTO FREITAS BARRETO
 
 ## ANEXO I
 
-<table>   <tr>    <td>    <p><strong>NCM</strong></p>    </td>    <td>    <p><strong>DESCRIÇÃO</strong></p>    </td>   </tr>   <tr>    <td>    <p>8433.60.21</p>    </td>    <td>    <p>Com capacidade superior a 250.000 ovos por hora</p>    </td>   </tr>  </table>
+| **NCM** | **DESCRIÇÃO** |
+| --- | --- |
+| 8433.60.21 | Com capacidade superior a 250.000 ovos por hora |
 
 ## ANEXO II
 
-<table>   <tr>    <td>    <p><strong>NCM</strong></p>    </td>    <td>    <p><strong>DESCRIÇÃO</strong></p>    </td>    <td>    <p><strong>ALÍQUOTA (%)</strong></p>    </td>   </tr>   <tr>    <td>    <p>5402.33</p>    </td>    <td>    <p>-- De poliésteres</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>5402.33.10</p>    </td>    <td>    <p>Crus</p>    </td>    <td>    <p>0</p>    </td>   </tr>   <tr>    <td>    <p>5402.33.20</p>    </td>    <td>    <p>Tintos</p>    </td>    <td>    <p>0</p>    </td>   </tr>   <tr>    <td>    <p>5402.33.90</p>    </td>    <td>    <p>Outros</p>    </td>    <td>    <p>0</p>    </td>   </tr>   <tr>    <td>    <p>8431.49.23</p>    </td>    <td>    <p>Tanques de combustível e demais reservatórios</p>    </td>    <td>    <p>0</p>    </td>   </tr>  </table>
+| **NCM** | **DESCRIÇÃO** | **ALÍQUOTA (%)** |
+| --- | --- | --- |
+| 5402.33 | -- De poliésteres |  |
+| 5402.33.10 | Crus | 0 |
+| 5402.33.20 | Tintos | 0 |
+| 5402.33.90 | Outros | 0 |
+| 8431.49.23 | Tanques de combustível e demais reservatórios | 0 |

@@ -29,4 +29,11 @@ JUSCELINO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Classe do Canal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.028921/2023-19</p></td>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Arapiraca</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.000655/2024-32</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Campos dos Goytacazes</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.000641/2024-19</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Divinópolis</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>B1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.000645/2024-05</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Lençóis</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.014793/2023-18</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Mossoró</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.000696/2024-29</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Sobral</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>    </tbody>   </table>
+| Processo | UF | Município | Canal Digital | Classe do Canal |
+| --- | --- | --- | --- | --- |
+| 53115.028921/2023-19 | AL | Arapiraca | 196 | A4 |
+| 53115.000655/2024-32 | RJ | Campos dos Goytacazes | 196 | A4 |
+| 53115.000641/2024-19 | MG | Divinópolis | 196 | B1 |
+| 53115.000645/2024-05 | BA | Lençóis | 196 | C |
+| 53115.014793/2023-18 | RN | Mossoró | 196 | A4 |
+| 53115.000696/2024-29 | CE | Sobral | 196 | A4 |

@@ -35,7 +35,10 @@ CONSIDERANDO, o norteamento dos princípios e diretrizes estabelecidos no Plano 
 
 É a vantagem pecuniária paga ao empregado em razão do exercício de funções específicas e técnicas em tempo integral, exclusivamente voltadas à área de tecnologia da informação ou criação de conteúdos audiovisuais que não fazem parte do escopo de sua descrição funcional.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Condição</p></td>      <td rowspan="1" colspan="1"><p>Atividade Desenvolvida</p></td>      <td rowspan="1" colspan="1"><p>Gratificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação Superior em curso correlato exclusivamente voltado às áreas de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"><p>Auxílio no Suporte Técnico de Softwares, Redes e Segurança</p></td>      <td rowspan="1" colspan="1"><p>50% do piso salarial CRCSP</p><p>(R$ 1.161,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação Superior em curso correlato exclusivamente voltado às áreas de Tecnologia da Informação ou Criação de Conteúdos Audiovisuais</p></td>      <td rowspan="1" colspan="1"><p>Gravação e Edição de Vídeos e Operação de Equipamentos de Áudio e Vídeo em Transmissões.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Condição | Atividade Desenvolvida | Gratificação |
+| --- | --- | --- |
+| Formação Superior em curso correlato exclusivamente voltado às áreas de Tecnologia da Informação | Auxílio no Suporte Técnico de Softwares, Redes e Segurança | 50% do piso salarial CRCSP<br>(R$ 1.161,00) |
+| Formação Superior em curso correlato exclusivamente voltado às áreas de Tecnologia da Informação ou Criação de Conteúdos Audiovisuais | Gravação e Edição de Vídeos e Operação de Equipamentos de Áudio e Vídeo em Transmissões. |  |
 
 **Artigo 2º.** A presente Resolução entra em vigor a partir de 20 de maio de 2024.
 

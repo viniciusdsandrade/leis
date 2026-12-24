@@ -29,23 +29,39 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>NASAJON SISTEMAS LTDA</p> </td> <td> <p>27.915.735/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0752015, nome: Loja PDV, versão: 2.4.1.1, código MD-5: F5557B965AEAC916586606056E707798 *PDV2</p> </td> </tr><tr><td> <p>W.M SANTANA SOFTWARE</p> </td> <td> <p>03.652.170/0001-49</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1152015, nome: FUTURAPDVPAF, versão: 3.0, código MD-5:</p> <p>0DBE2B9660ECA1F180EBF39A0519D66F *FUTURAPDVPAF</p> </td> </tr><tr><td> <p>CASA DE SOFTWARE S/A</p> </td> <td> <p>23.326.549/0001-76</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1222015, nome: Sistemas de Vendas de Passagens, versão: 12, código MD-5:</p> <p>A124F3B475AB4AFEDC7922841184AB2E *VPECF</p> </td> </tr><tr><td> <p>C&amp;D CONSULTORIA E DESENVOLVIMENTO DE SISTEMAS LTDA EPP</p> </td> <td> <p>29.549.482/0001-15</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1262015, nome: WINSATE, versão: 3.00, código MD-5:</p> <p>73F0F6BB8512C01699CFD4EBFB85E052 *WINSATE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NASAJON SISTEMAS LTDA | 27.915.735/0001-00 | Laudo de Análise Funcional PAF-ECF número: POL0752015, nome: Loja PDV, versão: 2.4.1.1, código MD-5: F5557B965AEAC916586606056E707798 \*PDV2 |
+| W.M SANTANA SOFTWARE | 03.652.170/0001-49 | Laudo de Análise Funcional PAF-ECF número: POL1152015, nome: FUTURAPDVPAF, versão: 3.0, código MD-5:<br>0DBE2B9660ECA1F180EBF39A0519D66F \*FUTURAPDVPAF |
+| CASA DE SOFTWARE S/A | 23.326.549/0001-76 | Laudo de Análise Funcional PAF-ECF número: POL1222015, nome: Sistemas de Vendas de Passagens, versão: 12, código MD-5:<br>A124F3B475AB4AFEDC7922841184AB2E \*VPECF |
+| C&amp;D CONSULTORIA E DESENVOLVIMENTO DE SISTEMAS LTDA EPP | 29.549.482/0001-15 | Laudo de Análise Funcional PAF-ECF número: POL1262015, nome: WINSATE, versão: 3.00, código MD-5:<br>73F0F6BB8512C01699CFD4EBFB85E052 \*WINSATE |
 
 2 . Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SBF COMÉRCIO DE PRODUTOS ESPORTIVOS LTDA.</p> </td> <td> <p>06.347.409/0001-65</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0042015, nome: Sistemas de Automação de Lojas, versão: 11.0, código CFD47363E6F3CF85C2F5CEA69BD32C61</p> </td> </tr><tr><td> <p>UNISYS BRASIL LTDA.</p> </td> <td> <p>33.426.420/0001-40</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0082015, nome: Unisys_AT, versão: AT.10.c00, código: F3E1E4D9A741D0AC3348EEDA090F73C2</p> </td> </tr><tr><td> <p>UNISYS BRASIL LTDA.</p> </td> <td> <p>33.426.420/0001-40</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0092015, nome: TPLinux_AT, versão: AT.11.c00, código: 1C10B3ABE25BC8D82340C6D4967B0145</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SBF COMÉRCIO DE PRODUTOS ESPORTIVOS LTDA. | 06.347.409/0001-65 | Laudo de Análise Funcional PAF-ECF número: INA0042015, nome: Sistemas de Automação de Lojas, versão: 11.0, código CFD47363E6F3CF85C2F5CEA69BD32C61 |
+| UNISYS BRASIL LTDA. | 33.426.420/0001-40 | Laudo de Análise Funcional PAF-ECF número: INA0082015, nome: Unisys\_AT, versão: AT.10.c00, código: F3E1E4D9A741D0AC3348EEDA090F73C2 |
+| UNISYS BRASIL LTDA. | 33.426.420/0001-40 | Laudo de Análise Funcional PAF-ECF número: INA0092015, nome: TPLinux\_AT, versão: AT.11.c00, código: 1C10B3ABE25BC8D82340C6D4967B0145 |
 
 3\. Pontíficia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ACS TECNOLOGIA DA INFORMAÇÃO LTDA</p> </td> <td> <p>94.008.323/0001-75</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0132015, nome: PAF DATALAN, versão: 1.0, código MD-5: 1f311cb573d7219fab62072651006c0b *WsepePa</p> </td> </tr><tr><td> <p>TECNICON SISTEMAS GERENCIAIS LTDA</p> </td> <td> <p>93.070.159/0001-63</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0142015, nome: TECNICON PAF-ECF, versão: 2015.003.0, código MD-5: ee27c473f24bc8b478183d67d4aa6014 *TecniconEcf</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ACS TECNOLOGIA DA INFORMAÇÃO LTDA | 94.008.323/0001-75 | Laudo de Análise Funcional de PAF-ECF número: PRS0132015, nome: PAF DATALAN, versão: 1.0, código MD-5: 1f311cb573d7219fab62072651006c0b \*WsepePa |
+| TECNICON SISTEMAS GERENCIAIS LTDA | 93.070.159/0001-63 | Laudo de Análise Funcional de PAF-ECF número: PRS0142015, nome: TECNICON PAF-ECF, versão: 2015.003.0, código MD-5: ee27c473f24bc8b478183d67d4aa6014 \*TecniconEcf |
 
 4\. Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PALANCIO SOLUÇÕES EM INFORMÁTICA LTDA</p> </td> <td> <p>08.927.517/0001-32</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UDB0052015, nome: Palancio PDV, versão: 4, código MD-5: 908AFB817DF090F42236A8586D40A9AE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PALANCIO SOLUÇÕES EM INFORMÁTICA LTDA | 08.927.517/0001-32 | Laudo de Análise Funcional de PAF-ECF número: UDB0052015, nome: Palancio PDV, versão: 4, código MD-5: 908AFB817DF090F42236A8586D40A9AE |
 
 5\. Faculdades Integradas Espírito-Santense - FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PINOTTI SISTEMAS LTDA</p> </td> <td> <p>11.050.703/0001-40</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FAE0122015, nome: PiFrente, versão: 02.02, código MD-5: BA0504C84F23BD6EA90A03DC3DEF0D7C</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PINOTTI SISTEMAS LTDA | 11.050.703/0001-40 | Laudo de Análise Funcional de PAF-ECF número: FAE0122015, nome: PiFrente, versão: 02.02, código MD-5: BA0504C84F23BD6EA90A03DC3DEF0D7C |
 
 **RETIFICAÇÃO**
 

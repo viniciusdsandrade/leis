@@ -35,7 +35,10 @@ Considerando a deliberação pelo Plenário do Conselho Regional de Educação F
 
 **§ 1º** - O pagamento da anuidade a que se refere este artigo poderá ser efetuado nos seguintes prazos e condições:
 
-<table><tr></tr><tr><td><p>Pagamento com desconto até 31/01/2020</p></td><td><p>Pagamento com desconto até 28/02/2020</p></td><td><p>Pagamento com desconto até 31/03/2020</p></td><td><p>Pagamento sem desconto até 30/04/2020</p></td></tr><tr><td><p>Desconto de 41%</p></td><td><p>Desconto de 40%</p></td><td><p>Desconto de 35%</p></td><td><p>Sem desconto</p></td></tr><tr><td><p>R$ 355,81</p></td><td><p>R$ 361,84</p></td><td><p>R$ 392,00</p></td><td><p>R$ 603,07</p></td></tr></table>
+| Pagamento com desconto até 31/01/2020 | Pagamento com desconto até 28/02/2020 | Pagamento com desconto até 31/03/2020 | Pagamento sem desconto até 30/04/2020 |
+| --- | --- | --- | --- |
+| Desconto de 41% | Desconto de 40% | Desconto de 35% | Sem desconto |
+| R$ 355,81 | R$ 361,84 | R$ 392,00 | R$ 603,07 |
 
 I - até 31 de janeiro de 2020, com 41% de desconto, totalizando o valor de R$ 355,81 (trezentos e cinquenta e cinco reais e oitenta e um centavos), em parcela única;
 
@@ -63,7 +66,9 @@ V - em 05 (cinco) parcelas mensais, iguais e sucessivas, sem juros e sem multa, 
 
 **§ 1º** À pessoa jurídica será concedido desconto de 50% do valor da anuidade para pagamentos nos meses de janeiro, fevereiro e março, além da possibilidade de parcelamento em cinco parcelas do valor com desconto, conforme tabela abaixo:
 
-<table><tr></tr><tr><td><p>Pagamento a vista ou parcelado em 5X até 31/01/2020</p></td><td><p>Pagamento a vista ou parcelado em 5X até 28/02/2020</p></td><td><p>Pagamento a vista ou parcelado em 5X até 31/03/2020</p></td><td><p>Pagamento a vista até 30/04/2020</p><p>Parcela única</p></td><td><p>Pagamento em 05 parcelas, com início em abril de 2020</p></td></tr><tr><td><p>R$ 745,20 (desconto de 50%)</p></td><td><p>R$ 745,20 (desconto de 50%)</p></td><td><p>R$ 745,20 (desconto de 50%)</p></td><td><p>R$ 1.490,40 (sem desconto)</p></td><td><p>5 x R$ 298,08</p></td></tr></table>
+| Pagamento a vista ou parcelado em 5X até 31/01/2020 | Pagamento a vista ou parcelado em 5X até 28/02/2020 | Pagamento a vista ou parcelado em 5X até 31/03/2020 | Pagamento a vista até 30/04/2020<br>Parcela única | Pagamento em 05 parcelas, com início em abril de 2020 |
+| --- | --- | --- | --- | --- |
+| R$ 745,20 (desconto de 50%) | R$ 745,20 (desconto de 50%) | R$ 745,20 (desconto de 50%) | R$ 1.490,40 (sem desconto) | 5 x R$ 298,08 |
 
 **§ 2º** - O pagamento da anuidade da pessoa jurídica poderá ser efetuado em até 5 (cinco) parcelas mensais, iguais e sucessivas, com desconto, sem juros e sem multa, cuja adesão ao pagamento parcelado poderá ser realizada nos meses de janeiro, fevereiro e março, sendo imutável a opção.
 

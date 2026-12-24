@@ -41,7 +41,46 @@ Dotação Suplementada - 01/2019 a 12/2019
 
 Valores em R$ 1,00
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p></p></td><td><p>Reformulação</p></td></tr><tr><td><p>30000000</p></td><td><p>Despesas Correntes</p></td><td><p>5.196.723.995,67</p></td></tr><tr><td><p>31000000</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>2.783.974.210,54</p></td></tr><tr><td><p>31900000</p></td><td><p>Aplicacoes Diretas</p></td><td><p>2.783.974.210,54</p></td></tr><tr><td><p>31900700</p></td><td><p>Contribuicao a Ent. Fechadas d</p></td><td><p>36.233.794,93</p></td></tr><tr><td><p>31900800</p></td><td><p>Outros Beneficios Assistenciai</p></td><td><p>316.083.063,89</p></td></tr><tr><td><p>31901100</p></td><td><p>Vencimentos e Vantagens Fixas</p></td><td><p>1.513.146.143,04</p></td></tr><tr><td><p>31901300</p></td><td><p>Obrigacoes Patronais</p></td><td><p>918.511.208,68</p></td></tr><tr><td><p>32000000</p></td><td><p>Juros e Encargos da Divida</p></td><td><p>70.188.266,08</p></td></tr><tr><td><p>32900000</p></td><td><p>Aplicacoes Diretas</p></td><td><p>70.188.266,08</p></td></tr><tr><td><p>32902100</p></td><td><p>Juros sobre a Divida por Contr</p></td><td><p>70.188.266,08</p></td></tr><tr><td><p>33000000</p></td><td><p>Outras Despesas Correntes</p></td><td><p>2.342.561.519,05</p></td></tr><tr><td><p>33500000</p></td><td><p>Transferencias a Instituicoes</p></td><td><p>676.253.744,22</p></td></tr><tr><td><p>33504100</p></td><td><p>Contribuicoes</p></td><td><p>226.141.208,70</p></td></tr><tr><td><p>33504300</p></td><td><p>Subvencoes Sociais</p></td><td><p>450.112.535,52</p></td></tr><tr><td><p>33900000</p></td><td><p>Aplicacoes Diretas</p></td><td><p>1.666.307.774,83</p></td></tr><tr><td><p>33901400</p></td><td><p>Diarias</p></td><td><p>28.307.693,68</p></td></tr><tr><td><p>33903000</p></td><td><p>Material de Consumo</p></td><td><p>289.435.577,70</p></td></tr><tr><td><p>33903200</p></td><td><p>Material de Distribuicao Gratu</p></td><td><p>3.626.951,72</p></td></tr><tr><td><p>33903300</p></td><td><p>Passagens e Despesas com Locom</p></td><td><p>93.314.726,56</p></td></tr><tr><td><p>33903500</p></td><td><p>Servicos de Consultoria</p></td><td><p>80.273.924,42</p></td></tr><tr><td><p>33903600</p></td><td><p>Outros Servicos de Terceiros -</p></td><td><p>1.605.941,50</p></td></tr><tr><td><p>33903800</p></td><td><p>Arrendamento Mercantil</p></td><td><p>720,00</p></td></tr><tr><td><p>33903900</p></td><td><p>Outros Servicos de Terceiros -</p></td><td><p>1.169.742.239,25</p></td></tr><tr><td><p>40000000</p></td><td><p>Despesas de Capital</p></td><td><p>853.445.606,79</p></td></tr><tr><td><p>44000000</p></td><td><p>Investimentos</p></td><td><p>716.141.985,22</p></td></tr><tr><td><p>44500000</p></td><td><p>Transferencias a Instituicoes</p></td><td><p>96.588.062,81</p></td></tr><tr><td><p>44504200</p></td><td><p>Auxilios</p></td><td><p>96.588.062,81</p></td></tr><tr><td><p>44900000</p></td><td><p>Aplicacoes Diretas</p></td><td><p>619.553.922,41</p></td></tr><tr><td><p>44905100</p></td><td><p>Obras e Instalacoes</p></td><td><p>267.307.547,20</p></td></tr><tr><td><p>44905200</p></td><td><p>Equipamentos e Material Perman</p></td><td><p>352.246.375,21</p></td></tr><tr><td><p>45000000</p></td><td><p>Inversoes Financeiras</p></td><td><p>245.639,24</p></td></tr><tr><td><p>45900000</p></td><td><p>Aplicacoes Diretas</p></td><td><p>245.639,24</p></td></tr><tr><td><p>45906600</p></td><td><p>Concessao de Emprestimos e Fin</p></td><td><p>9.840,00</p></td></tr><tr><td><p>45906700</p></td><td><p>Depositos Compulsorios</p></td><td><p>235.799,24</p></td></tr><tr><td><p>46000000</p></td><td><p>Amortizacao da Divida</p></td><td><p>137.057.982,33</p></td></tr><tr><td><p>46900000</p></td><td><p>Aplicacoes Diretas</p></td><td><p>137.057.982,33</p></td></tr><tr><td><p>46907100</p></td><td><p>Principal da Divida Contratual</p></td><td><p>137.057.982,33</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>6.050.169.602,46</p></td></tr></table>
+| Código |  | Reformulação |
+| --- | --- | --- |
+| 30000000 | Despesas Correntes | 5.196.723.995,67 |
+| 31000000 | Pessoal e Encargos Sociais | 2.783.974.210,54 |
+| 31900000 | Aplicacoes Diretas | 2.783.974.210,54 |
+| 31900700 | Contribuicao a Ent. Fechadas d | 36.233.794,93 |
+| 31900800 | Outros Beneficios Assistenciai | 316.083.063,89 |
+| 31901100 | Vencimentos e Vantagens Fixas | 1.513.146.143,04 |
+| 31901300 | Obrigacoes Patronais | 918.511.208,68 |
+| 32000000 | Juros e Encargos da Divida | 70.188.266,08 |
+| 32900000 | Aplicacoes Diretas | 70.188.266,08 |
+| 32902100 | Juros sobre a Divida por Contr | 70.188.266,08 |
+| 33000000 | Outras Despesas Correntes | 2.342.561.519,05 |
+| 33500000 | Transferencias a Instituicoes | 676.253.744,22 |
+| 33504100 | Contribuicoes | 226.141.208,70 |
+| 33504300 | Subvencoes Sociais | 450.112.535,52 |
+| 33900000 | Aplicacoes Diretas | 1.666.307.774,83 |
+| 33901400 | Diarias | 28.307.693,68 |
+| 33903000 | Material de Consumo | 289.435.577,70 |
+| 33903200 | Material de Distribuicao Gratu | 3.626.951,72 |
+| 33903300 | Passagens e Despesas com Locom | 93.314.726,56 |
+| 33903500 | Servicos de Consultoria | 80.273.924,42 |
+| 33903600 | Outros Servicos de Terceiros - | 1.605.941,50 |
+| 33903800 | Arrendamento Mercantil | 720,00 |
+| 33903900 | Outros Servicos de Terceiros - | 1.169.742.239,25 |
+| 40000000 | Despesas de Capital | 853.445.606,79 |
+| 44000000 | Investimentos | 716.141.985,22 |
+| 44500000 | Transferencias a Instituicoes | 96.588.062,81 |
+| 44504200 | Auxilios | 96.588.062,81 |
+| 44900000 | Aplicacoes Diretas | 619.553.922,41 |
+| 44905100 | Obras e Instalacoes | 267.307.547,20 |
+| 44905200 | Equipamentos e Material Perman | 352.246.375,21 |
+| 45000000 | Inversoes Financeiras | 245.639,24 |
+| 45900000 | Aplicacoes Diretas | 245.639,24 |
+| 45906600 | Concessao de Emprestimos e Fin | 9.840,00 |
+| 45906700 | Depositos Compulsorios | 235.799,24 |
+| 46000000 | Amortizacao da Divida | 137.057.982,33 |
+| 46900000 | Aplicacoes Diretas | 137.057.982,33 |
+| 46907100 | Principal da Divida Contratual | 137.057.982,33 |
+| TOTAL |  | 6.050.169.602,46 |
 
 RECEITA
 
@@ -53,7 +92,53 @@ Dotação Suplementada - 01/2019 a 12/2019
 
 Valores em R$ 1,00
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p></p></td><td><p>Reformulação</p></td></tr><tr><td><p>10000000</p></td><td><p>Receitas Correntes</p></td><td><p>5.619.236.973,38</p></td></tr><tr><td><p>12000000</p></td><td><p>Receita de Contribuicoes</p></td><td><p>3.605.308.634,66</p></td></tr><tr><td><p>12100000</p></td><td><p>Contribuicoes Sociais</p></td><td><p>3.605.308.634,66</p></td></tr><tr><td><p>12103401</p></td><td><p>Contribuicao para o SENAI</p></td><td><p>1.977.195.757,70</p></td></tr><tr><td><p>12103402</p></td><td><p>Adicional a Contribuicao do SE</p></td><td><p>403.241.644,61</p></td></tr><tr><td><p>12103601</p></td><td><p>Contribuicoes Indiretas</p></td><td><p>1.224.871.232,35</p></td></tr><tr><td><p>13000000</p></td><td><p>Receita Patrimonial</p></td><td><p>175.780.975,19</p></td></tr><tr><td><p>13100000</p></td><td><p>Receitas Imobiliarias</p></td><td><p>16.327.516,34</p></td></tr><tr><td><p>13190000</p></td><td><p>Outras Receitas Imobiliarias</p></td><td><p>16.327.516,34</p></td></tr><tr><td><p>13200000</p></td><td><p>Receita de Valores Mobiliarios</p></td><td><p>159.453.458,85</p></td></tr><tr><td><p>13210000</p></td><td><p>Juros de Titulos de Renda</p></td><td><p>151.369.457,17</p></td></tr><tr><td><p>13220000</p></td><td><p>Dividendos</p></td><td><p>8.084.001,68</p></td></tr><tr><td><p>15000000</p></td><td><p>Receita Industrial</p></td><td><p>19.913,00</p></td></tr><tr><td><p>15200000</p></td><td><p>Receita da Industria de Transf</p></td><td><p>19.913,00</p></td></tr><tr><td><p>15209900</p></td><td><p>Outras Receitas da Ind. de Tra</p></td><td><p>19.913,00</p></td></tr><tr><td><p>16000000</p></td><td><p>Receitas de Servicos</p></td><td><p>1.089.907.621,49</p></td></tr><tr><td><p>16000100</p></td><td><p>Servicos Comerciais</p></td><td><p>1.925.680,89</p></td></tr><tr><td><p>16000200</p></td><td><p>Servicos Financeiros</p></td><td><p>1.625.330,74</p></td></tr><tr><td><p>16001200</p></td><td><p>Servicos Tecnologicos</p></td><td><p>191.407.607,28</p></td></tr><tr><td><p>16001300</p></td><td><p>Servicos Administrativos</p></td><td><p>4.670.710,87</p></td></tr><tr><td><p>16001600</p></td><td><p>Servicos Educacionais</p></td><td><p>798.547.237,50</p></td></tr><tr><td><p>16002000</p></td><td><p>Servicos de Consultoria e Assi</p></td><td><p>91.731.054,21</p></td></tr><tr><td><p>19000000</p></td><td><p>Outras Receitas Correntes</p></td><td><p>748.219.829,04</p></td></tr><tr><td><p>19200000</p></td><td><p>Indenizacoes e Restituicoes</p></td><td><p>6.944.720,57</p></td></tr><tr><td><p>19220000</p></td><td><p>Restituicoes</p></td><td><p>6.944.720,57</p></td></tr><tr><td><p>19900000</p></td><td><p>Receitas Diversas</p></td><td><p>741.275.108,47</p></td></tr><tr><td><p>19909900</p></td><td><p>Outras Receitas</p></td><td><p>54.626.310,44</p></td></tr><tr><td><p>19909902</p></td><td><p>Subvencoes Especiais</p></td><td><p>249.614.278,69</p></td></tr><tr><td><p>19909905</p></td><td><p>Saldo de Exerc. Anteriores Rec</p></td><td><p>33.339.670,59</p></td></tr><tr><td><p>19909999</p></td><td><p>Outras Receitas Diversas</p></td><td><p>403.694.848,75</p></td></tr><tr><td><p>20000000</p></td><td><p>Receitas de Capital</p></td><td><p>430.932.629,08</p></td></tr><tr><td><p>21000000</p></td><td><p>Operacoes de Credito</p></td><td><p>140.219.579,14</p></td></tr><tr><td><p>21100000</p></td><td><p>Operacoes de Credito Internas</p></td><td><p>11.964.264,00</p></td></tr><tr><td><p>21190000</p></td><td><p>Outras Operacoes de Credito In</p></td><td><p>11.964.264,00</p></td></tr><tr><td><p>21200000</p></td><td><p>Operacoes de Credito Externas</p></td><td><p>128.255.315,14</p></td></tr><tr><td><p>21290000</p></td><td><p>Outras Operacoes de Credito Ex</p></td><td><p>128.255.315,14</p></td></tr><tr><td><p>22000000</p></td><td><p>Alienacao de Bens</p></td><td><p>71.405.147,11</p></td></tr><tr><td><p>22100000</p></td><td><p>Alienacao de Bens Moveis</p></td><td><p>1.655.795,43</p></td></tr><tr><td><p>22190000</p></td><td><p>Alienacao Outros Bens Moveis</p></td><td><p>1.655.795,43</p></td></tr><tr><td><p>22200000</p></td><td><p>Alienacao de Bens Imoveis</p></td><td><p>69.749.351,68</p></td></tr><tr><td><p>22290000</p></td><td><p>Alienacao de Outros Bens Imove</p></td><td><p>69.749.351,68</p></td></tr><tr><td><p>25000000</p></td><td><p>Outras Receitas de Capital</p></td><td><p>219.307.902,83</p></td></tr><tr><td><p>25800000</p></td><td><p>Saldos Ex. Anterior - Rec. Cap</p></td><td><p>102.220.501,45</p></td></tr><tr><td><p>25920000</p></td><td><p>Outras Receitas de Capital</p></td><td><p>117.087.401,38</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>6.050.169.602,46</p></td></tr></table>
+| Código |  | Reformulação |
+| --- | --- | --- |
+| 10000000 | Receitas Correntes | 5.619.236.973,38 |
+| 12000000 | Receita de Contribuicoes | 3.605.308.634,66 |
+| 12100000 | Contribuicoes Sociais | 3.605.308.634,66 |
+| 12103401 | Contribuicao para o SENAI | 1.977.195.757,70 |
+| 12103402 | Adicional a Contribuicao do SE | 403.241.644,61 |
+| 12103601 | Contribuicoes Indiretas | 1.224.871.232,35 |
+| 13000000 | Receita Patrimonial | 175.780.975,19 |
+| 13100000 | Receitas Imobiliarias | 16.327.516,34 |
+| 13190000 | Outras Receitas Imobiliarias | 16.327.516,34 |
+| 13200000 | Receita de Valores Mobiliarios | 159.453.458,85 |
+| 13210000 | Juros de Titulos de Renda | 151.369.457,17 |
+| 13220000 | Dividendos | 8.084.001,68 |
+| 15000000 | Receita Industrial | 19.913,00 |
+| 15200000 | Receita da Industria de Transf | 19.913,00 |
+| 15209900 | Outras Receitas da Ind. de Tra | 19.913,00 |
+| 16000000 | Receitas de Servicos | 1.089.907.621,49 |
+| 16000100 | Servicos Comerciais | 1.925.680,89 |
+| 16000200 | Servicos Financeiros | 1.625.330,74 |
+| 16001200 | Servicos Tecnologicos | 191.407.607,28 |
+| 16001300 | Servicos Administrativos | 4.670.710,87 |
+| 16001600 | Servicos Educacionais | 798.547.237,50 |
+| 16002000 | Servicos de Consultoria e Assi | 91.731.054,21 |
+| 19000000 | Outras Receitas Correntes | 748.219.829,04 |
+| 19200000 | Indenizacoes e Restituicoes | 6.944.720,57 |
+| 19220000 | Restituicoes | 6.944.720,57 |
+| 19900000 | Receitas Diversas | 741.275.108,47 |
+| 19909900 | Outras Receitas | 54.626.310,44 |
+| 19909902 | Subvencoes Especiais | 249.614.278,69 |
+| 19909905 | Saldo de Exerc. Anteriores Rec | 33.339.670,59 |
+| 19909999 | Outras Receitas Diversas | 403.694.848,75 |
+| 20000000 | Receitas de Capital | 430.932.629,08 |
+| 21000000 | Operacoes de Credito | 140.219.579,14 |
+| 21100000 | Operacoes de Credito Internas | 11.964.264,00 |
+| 21190000 | Outras Operacoes de Credito In | 11.964.264,00 |
+| 21200000 | Operacoes de Credito Externas | 128.255.315,14 |
+| 21290000 | Outras Operacoes de Credito Ex | 128.255.315,14 |
+| 22000000 | Alienacao de Bens | 71.405.147,11 |
+| 22100000 | Alienacao de Bens Moveis | 1.655.795,43 |
+| 22190000 | Alienacao Outros Bens Moveis | 1.655.795,43 |
+| 22200000 | Alienacao de Bens Imoveis | 69.749.351,68 |
+| 22290000 | Alienacao de Outros Bens Imove | 69.749.351,68 |
+| 25000000 | Outras Receitas de Capital | 219.307.902,83 |
+| 25800000 | Saldos Ex. Anterior - Rec. Cap | 102.220.501,45 |
+| 25920000 | Outras Receitas de Capital | 117.087.401,38 |
+| TOTAL |  | 6.050.169.602,46 |
 
 ## ANEXO II — PROGRAMAS
 
@@ -67,37 +152,77 @@ Valores em R$ 1,00
 
 Programa: 0301 - INSTITUCIONAL
 
-<table><tr></tr><tr><td><p>Objetivo</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Indicador: Orçamento destinado para a área fim (negócio)</p></td><td><p>Total</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>1.772.302.661,55</p></td></tr><tr><td><p>Ação</p></td><td><p></p></td><td><p>Título</p></td><td><p></p></td><td><p>Produto (Unidade) Meta</p></td><td><p></p></td></tr><tr><td><p>3110</p></td><td><p></p></td><td><p>GESTAO INSTITUCIONAL</p></td><td><p></p></td><td><p>Percentual 87%</p></td><td><p>192.066.554,66</p></td></tr><tr><td><p>3111</p></td><td><p></p></td><td><p>COMUNICACAO E MARKETING</p></td><td><p></p></td><td><p>Percentual 87%</p></td><td><p>104.404.630,47</p></td></tr><tr><td><p>3113</p></td><td><p></p></td><td><p>ASSISTENCIA FINANCEIRA A ENTID</p></td><td><p></p></td><td><p>Percentual 87%</p></td><td><p>478.014.489,56</p></td></tr><tr><td><p>3114</p></td><td><p></p></td><td><p>PESQUISA, AVALIACAO E DESENVOL</p></td><td><p></p></td><td><p>Percentual 87%</p></td><td><p>292.867.076,29</p></td></tr><tr><td><p>3115</p></td><td><p></p></td><td><p>APOIO ADMINISTRATIVO</p></td><td><p></p></td><td><p>Percentual 87%</p></td><td><p>696.639.898,01</p></td></tr></table>
+| Objetivo |  | Indicador: Orçamento destinado para a área fim (negócio) | Total |
+| --- | --- | --- | --- |
+|  |  |  | 1.772.302.661,55 |
+| Ação | Título | Produto (Unidade) Meta |  |
+| 3110 | GESTAO INSTITUCIONAL | Percentual 87% | 192.066.554,66 |
+| 3111 | COMUNICACAO E MARKETING | Percentual 87% | 104.404.630,47 |
+| 3113 | ASSISTENCIA FINANCEIRA A ENTID | Percentual 87% | 478.014.489,56 |
+| 3114 | PESQUISA, AVALIACAO E DESENVOL | Percentual 87% | 292.867.076,29 |
+| 3115 | APOIO ADMINISTRATIVO | Percentual 87% | 696.639.898,01 |
 
 Programa: 0301 - INSTITUCIONAL
 
-<table><tr></tr><tr><td><p>Objetivo</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Indicador: Indíce de colaboradores capacitados</p></td><td><p>Total</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>8.310.012,56</p></td></tr><tr><td><p>Ação</p></td><td><p></p></td><td><p>Título</p></td><td><p></p></td><td><p>Produto (Unidade) Meta</p></td><td><p></p></td></tr><tr><td><p>3112</p></td><td><p></p></td><td><p>CAPACITACAO DE RECURSOS HUMANO</p></td><td><p></p></td><td><p>Percentual 4%</p></td><td><p>8.310.012,56</p></td></tr></table>
+| Objetivo |  | Indicador: Indíce de colaboradores capacitados | Total |
+| --- | --- | --- | --- |
+|  |  |  | 8.310.012,56 |
+| Ação | Título | Produto (Unidade) Meta |  |
+| 3112 | CAPACITACAO DE RECURSOS HUMANO | Percentual 4% | 8.310.012,56 |
 
 Programa: 0302 - EDUCACAO
 
-<table><tr></tr><tr><td><p>Objetivo</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Indicador: Percentual de matriculas em EaD</p></td><td><p>Total</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>3.418.262.418,13</p></td></tr><tr><td><p>Ação</p></td><td><p></p></td><td><p>Título</p></td><td><p></p></td><td><p>Produto (Unidade) Meta</p></td><td><p></p></td></tr><tr><td><p>3116</p></td><td><p></p></td><td><p>AMPLIAR A QUALIDADE DA EDU. PR</p></td><td><p></p></td><td><p></p></td><td><p>1.694.781.973,46</p></td></tr><tr><td><p>3118</p></td><td><p></p></td><td><p>GESTAO DA EDUCACAO</p></td><td><p></p></td><td><p>Percentual 20%</p></td><td><p>796.252.327,32</p></td></tr><tr><td><p>3119</p></td><td><p></p></td><td><p>GESTAO DAS UNIDADES OPERACIONA</p></td><td><p></p></td><td><p>Percentual 20%</p></td><td><p>880.212.028,19</p></td></tr><tr><td><p>3117</p></td><td><p></p></td><td><p>PROGRAMA NACIONAL DE EDU. A DI</p></td><td><p></p></td><td><p>Percentual 20%</p></td><td><p>32.277.668,92</p></td></tr></table>
+| Objetivo |  | Indicador: Percentual de matriculas em EaD | Total |
+| --- | --- | --- | --- |
+|  |  |  | 3.418.262.418,13 |
+| Ação | Título | Produto (Unidade) Meta |  |
+| 3116 | AMPLIAR A QUALIDADE DA EDU. PR |  | 1.694.781.973,46 |
+| 3118 | GESTAO DA EDUCACAO | Percentual 20% | 796.252.327,32 |
+| 3119 | GESTAO DAS UNIDADES OPERACIONA | Percentual 20% | 880.212.028,19 |
+| 3117 | PROGRAMA NACIONAL DE EDU. A DI | Percentual 20% | 32.277.668,92 |
 
 Programa: 0302 - EDUCACAO
 
-<table><tr></tr><tr><td><p>Objetivo</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Indicador: Índice de colaboradores capacitados</p></td><td><p>Total</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>14.738.420,24</p></td></tr><tr><td><p>Ação</p></td><td><p></p></td><td><p>Título</p></td><td><p></p></td><td><p>Produto (Unidade) Meta</p></td><td><p></p></td></tr><tr><td><p>3112</p></td><td><p></p></td><td><p>CAPACITACAO DE RECURSOS HUMANO</p></td><td><p></p></td><td><p>Percentual 4%</p></td><td><p>14.738.420,24</p></td></tr></table>
+| Objetivo |  | Indicador: Índice de colaboradores capacitados | Total |
+| --- | --- | --- | --- |
+|  |  |  | 14.738.420,24 |
+| Ação | Título | Produto (Unidade) Meta |  |
+| 3112 | CAPACITACAO DE RECURSOS HUMANO | Percentual 4% | 14.738.420,24 |
 
 Programa: 0303 - TECNOLOGIA E INOVACAO
 
-<table><tr></tr><tr><td><p>Objetivo</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Indicador: Nº de projetos de Pesquisa, Desenvolvimento e Inovação realizados para a indústria</p></td><td><p>Total</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>554.363.809,56</p></td></tr><tr><td><p>Ação</p></td><td><p></p></td><td><p>Título</p></td><td><p></p></td><td><p>Produto (Unidade) Meta</p></td><td><p></p></td></tr><tr><td><p>3120</p></td><td><p></p></td><td><p>PROVER SOLUCOES DE PESQ E DESE</p></td><td><p></p></td><td><p></p></td><td><p>193.155.944,06</p></td></tr><tr><td><p>3121</p></td><td><p></p></td><td><p>GESTAO DA TECNOLOGIA E INOVACA</p></td><td><p></p></td><td><p>Número 300</p></td><td><p>359.736.900,29</p></td></tr></table>
+| Objetivo |  | Indicador: Nº de projetos de Pesquisa, Desenvolvimento e Inovação realizados para a indústria | Total |
+| --- | --- | --- | --- |
+|  |  |  | 554.363.809,56 |
+| Ação | Título | Produto (Unidade) Meta |  |
+| 3120 | PROVER SOLUCOES DE PESQ E DESE |  | 193.155.944,06 |
+| 3121 | GESTAO DA TECNOLOGIA E INOVACA | Número 300 | 359.736.900,29 |
 
 Programa: 0303 - TECNOLOGIA E INOVACAO
 
-<table><tr></tr><tr><td><p>Objetivo</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Indicador: Índice de colaboradores capacitados</p></td><td><p>Total</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>1.470.965,21</p></td></tr><tr><td><p>Ação</p></td><td><p></p></td><td><p>Título</p></td><td><p></p></td><td><p>Produto (Unidade) Meta</p></td><td><p></p></td></tr><tr><td><p>3112</p></td><td><p></p></td><td><p>CAPACITACAO DE RECURSOS HUMANO</p></td><td><p></p></td><td><p>Percentual 4%</p></td><td><p>1.470.965,21</p></td></tr></table>
+| Objetivo |  | Indicador: Índice de colaboradores capacitados | Total |
+| --- | --- | --- | --- |
+|  |  |  | 1.470.965,21 |
+| Ação | Título | Produto (Unidade) Meta |  |
+| 3112 | CAPACITACAO DE RECURSOS HUMANO | Percentual 4% | 1.470.965,21 |
 
 Programa: 0304 - DESEMPENHO DE SISTEMA
 
-<table><tr></tr><tr><td><p>Objetivo</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Indicador: Nº de Departamentos Regionais Alinhados</p></td><td><p>Total</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>157.572.950,17</p></td></tr><tr><td><p>Ação</p></td><td><p></p></td><td><p>Título</p></td><td><p></p></td><td><p>Produto (Unidade) Meta</p></td><td><p></p></td></tr><tr><td><p>3122</p></td><td><p></p></td><td><p>PLANEJAMENTO E ORCAMENTO</p></td><td><p></p></td><td><p>Número 27</p></td><td><p>47.983.309,95</p></td></tr></table>
+| Objetivo |  | Indicador: Nº de Departamentos Regionais Alinhados | Total |
+| --- | --- | --- | --- |
+|  |  |  | 157.572.950,17 |
+| Ação | Título | Produto (Unidade) Meta |  |
+| 3122 | PLANEJAMENTO E ORCAMENTO | Número 27 | 47.983.309,95 |
 
 Programa: 0304 - DESEMPENHO DE SISTEMA
 
-<table><tr></tr><tr><td><p>Objetivo</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Indicador: Nº de Estabelecimentos industriais atendidos</p></td><td><p>Total</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>109.589.640,22</p></td></tr><tr><td><p>3123</p></td><td><p></p></td><td><p>COBERTURA DE ATENDIMENTO A EST</p></td><td><p></p></td><td><p>Número 123.511</p></td><td><p></p></td></tr></table>
+| Objetivo |  | Indicador: Nº de Estabelecimentos industriais atendidos | Total |
+| --- | --- | --- | --- |
+|  |  |  | 109.589.640,22 |
+| 3123 | COBERTURA DE ATENDIMENTO A EST | Número 123.511 |  |
 
-<table><tr></tr><tr><td><p>TOTAL DOS PROGRAMAS</p></td><td><p></p></td><td><p></p></td><td><p>5.902.501.839,41</p></td></tr></table>
+| TOTAL DOS PROGRAMAS | 5.902.501.839,41 |
+| --- | --- |
 
 ## ANEXO III — DETALHAMENTO DAS AÇÕES
 
@@ -109,7 +234,90 @@ Dotação Inicial - 01/2019 a 12/2019
 
 Valores em R$ 1,00
 
-<table><tr></tr><tr><td><p>Programática</p></td><td><p>Programa/Ação/Produto</p></td><td><p>Valor</p></td><td><p>Grupo de Despesa</p></td><td><p>Detalhamento de Valor</p></td></tr><tr><td><p></p></td><td><p>11-TRABALHO</p></td><td><p>6.050.169.602,46</p></td><td><p></p></td><td><p>6.050.169.602,46</p></td></tr><tr><td><p>0301</p></td><td><p>APOIO ADMINISTRATIVO</p></td><td><p>703.729.144,31</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Amortizacao da Divida</p></td><td><p>45.258.379,15</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Inversoes Financeiras</p></td><td><p>223.561,67</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>123.978.134,91</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Juros e Encargos da Divida</p></td><td><p>23.231.422,74</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>252.210.874,31</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>258.826.771,53</p></td></tr><tr><td><p></p></td><td><p>ASSISTENCIA FINANCEIRA A ENTID</p></td><td><p>554.176.635,70</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>554.176.635,70</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>0</p></td></tr><tr><td><p></p></td><td><p>CAPACITACAO DE RECURSOS HUMANO</p></td><td><p>7.077.445,34</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>260.000,00</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>4.132.039,40</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>2.685.405,94</p></td></tr><tr><td><p></p></td><td><p>COMUNICACAO E MARKETING</p></td><td><p>87.011.226,07</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>428.383,98</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>62.455.709,23</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>24.127.132,86</p></td></tr><tr><td><p></p></td><td><p>GESTAO INSTITUCIONAL</p></td><td><p>186.973.247,19</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Amortizacao da Divida</p></td><td><p>10.622.871,27</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Inversoes Financeiras</p></td><td><p>21.977,57</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>2.952.332,35</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Juros e Encargos da Divida</p></td><td><p>2.123.256,82</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>54.786.209,07</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>116.466.600,11</p></td></tr><tr><td><p></p></td><td><p>PESQUISA, AVALIACAO E DESENVOL</p></td><td><p>332.731.613,25</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Amortizacao da Divida</p></td><td><p>1.800.000,00</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>65.566.563,50</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Juros e Encargos da Divida</p></td><td><p>1.437.121,00</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>150.073.247,21</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>113.854.681,54</p></td></tr><tr><td><p>0302</p></td><td><p>AMPLIAR A QUALIDADE DA EDU. PR</p></td><td><p>1.723.958.291,00</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Amortizacao da Divida</p></td><td><p>25.929.441,73</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>125.074.822,18</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Juros e Encargos da Divida</p></td><td><p>10.672.538,36</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>414.010.184,04</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>1.148.271.304,69</p></td></tr><tr><td><p></p></td><td><p>CAPACITACAO DE RECURSOS HUMANO</p></td><td><p>14.669.323,83</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Juros e Encargos da Divida</p></td><td><p>9.315,48</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>12.781.814,84</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>1.878.193,51</p></td></tr><tr><td><p></p></td><td><p>GESTAO DA EDUCACAO</p></td><td><p>841.169.734,14</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Amortizacao da Divida</p></td><td><p>29.360.210,76</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Inversoes Financeiras</p></td><td><p>100,00</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>159.882.704,69</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Juros e Encargos da Divida</p></td><td><p>15.225.019,38</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>181.599.094,01</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>455.102.605,30</p></td></tr><tr><td><p></p></td><td><p>GESTAO DAS UNIDADES OPERACIONA</p></td><td><p>911.889.180,45</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Amortizacao da Divida</p></td><td><p>14.736.430,43</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>125.698.197,86</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Juros e Encargos da Divida</p></td><td><p>10.642.996,04</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>417.452.828,24</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>343.358.727,88</p></td></tr><tr><td><p></p></td><td><p>PROGRAMA NACIONAL DE EDU. A DI</p></td><td><p>37.170.122,21</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>1.766.782,28</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Juros e Encargos da Divida</p></td><td><p>2.067,96</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>9.464.525,20</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>25.936.746,77</p></td></tr><tr><td><p>0303</p></td><td><p>CAPACITACAO DE RECURSOS HUMANO</p></td><td><p>1.946.643,34</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>1.497.248,01</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>449.395,33</p></td></tr><tr><td><p></p></td><td><p>GESTAO DA TECNOLOGIA E INOVACA</p></td><td><p>317.169.710,35</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Amortizacao da Divida</p></td><td><p>9.350.648,99</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>100.515.713,33</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Juros e Encargos da Divida</p></td><td><p>6.841.547,30</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>131.233.605,96</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>69.228.194,77</p></td></tr><tr><td><p></p></td><td><p>PROVER SOLUCOES DE PESQ E DESE</p></td><td><p>198.176.011,25</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>6.505.718,00</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Juros e Encargos da Divida</p></td><td><p>2.981,00</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>49.747.420,68</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>141.919.891,57</p></td></tr><tr><td><p>0304</p></td><td><p>COBERTURA DE ATENDIMENTO A EST</p></td><td><p>94.630.737,02</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>1.919.446,86</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>38.067.324,20</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>54.643.965,96</p></td></tr><tr><td><p></p></td><td><p>PLANEJAMENTO E ORCAMENTO</p></td><td><p>37.690.537,01</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>1.593.185,28</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>8.872.758,95</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>27.224.592,78</p></td></tr></table>
+| Programática | Programa/Ação/Produto | Valor | Grupo de Despesa | Detalhamento de Valor |
+| --- | --- | --- | --- | --- |
+|  | 11-TRABALHO | 6.050.169.602,46 |  | 6.050.169.602,46 |
+| 0301 | APOIO ADMINISTRATIVO | 703.729.144,31 |  |  |
+|  |  |  | Amortizacao da Divida | 45.258.379,15 |
+|  |  |  | Inversoes Financeiras | 223.561,67 |
+|  |  |  | Investimentos | 123.978.134,91 |
+|  |  |  | Juros e Encargos da Divida | 23.231.422,74 |
+|  |  |  | Outras Despesas Correntes | 252.210.874,31 |
+|  |  |  | Pessoal e Encargos Sociais | 258.826.771,53 |
+|  | ASSISTENCIA FINANCEIRA A ENTID | 554.176.635,70 |  |  |
+|  |  |  | Outras Despesas Correntes | 554.176.635,70 |
+|  |  |  | Pessoal e Encargos Sociais | 0 |
+|  | CAPACITACAO DE RECURSOS HUMANO | 7.077.445,34 |  |  |
+|  |  |  | Investimentos | 260.000,00 |
+|  |  |  | Outras Despesas Correntes | 4.132.039,40 |
+|  |  |  | Pessoal e Encargos Sociais | 2.685.405,94 |
+|  | COMUNICACAO E MARKETING | 87.011.226,07 |  |  |
+|  |  |  | Investimentos | 428.383,98 |
+|  |  |  | Outras Despesas Correntes | 62.455.709,23 |
+|  |  |  | Pessoal e Encargos Sociais | 24.127.132,86 |
+|  | GESTAO INSTITUCIONAL | 186.973.247,19 |  |  |
+|  |  |  | Amortizacao da Divida | 10.622.871,27 |
+|  |  |  | Inversoes Financeiras | 21.977,57 |
+|  |  |  | Investimentos | 2.952.332,35 |
+|  |  |  | Juros e Encargos da Divida | 2.123.256,82 |
+|  |  |  | Outras Despesas Correntes | 54.786.209,07 |
+|  |  |  | Pessoal e Encargos Sociais | 116.466.600,11 |
+|  | PESQUISA, AVALIACAO E DESENVOL | 332.731.613,25 |  |  |
+|  |  |  | Amortizacao da Divida | 1.800.000,00 |
+|  |  |  | Investimentos | 65.566.563,50 |
+|  |  |  | Juros e Encargos da Divida | 1.437.121,00 |
+|  |  |  | Outras Despesas Correntes | 150.073.247,21 |
+|  |  |  | Pessoal e Encargos Sociais | 113.854.681,54 |
+| 0302 | AMPLIAR A QUALIDADE DA EDU. PR | 1.723.958.291,00 |  |  |
+|  |  |  | Amortizacao da Divida | 25.929.441,73 |
+|  |  |  | Investimentos | 125.074.822,18 |
+|  |  |  | Juros e Encargos da Divida | 10.672.538,36 |
+|  |  |  | Outras Despesas Correntes | 414.010.184,04 |
+|  |  |  | Pessoal e Encargos Sociais | 1.148.271.304,69 |
+|  | CAPACITACAO DE RECURSOS HUMANO | 14.669.323,83 |  |  |
+|  |  |  | Juros e Encargos da Divida | 9.315,48 |
+|  |  |  | Outras Despesas Correntes | 12.781.814,84 |
+|  |  |  | Pessoal e Encargos Sociais | 1.878.193,51 |
+|  | GESTAO DA EDUCACAO | 841.169.734,14 |  |  |
+|  |  |  | Amortizacao da Divida | 29.360.210,76 |
+|  |  |  | Inversoes Financeiras | 100,00 |
+|  |  |  | Investimentos | 159.882.704,69 |
+|  |  |  | Juros e Encargos da Divida | 15.225.019,38 |
+|  |  |  | Outras Despesas Correntes | 181.599.094,01 |
+|  |  |  | Pessoal e Encargos Sociais | 455.102.605,30 |
+|  | GESTAO DAS UNIDADES OPERACIONA | 911.889.180,45 |  |  |
+|  |  |  | Amortizacao da Divida | 14.736.430,43 |
+|  |  |  | Investimentos | 125.698.197,86 |
+|  |  |  | Juros e Encargos da Divida | 10.642.996,04 |
+|  |  |  | Outras Despesas Correntes | 417.452.828,24 |
+|  |  |  | Pessoal e Encargos Sociais | 343.358.727,88 |
+|  | PROGRAMA NACIONAL DE EDU. A DI | 37.170.122,21 |  |  |
+|  |  |  | Investimentos | 1.766.782,28 |
+|  |  |  | Juros e Encargos da Divida | 2.067,96 |
+|  |  |  | Outras Despesas Correntes | 9.464.525,20 |
+|  |  |  | Pessoal e Encargos Sociais | 25.936.746,77 |
+| 0303 | CAPACITACAO DE RECURSOS HUMANO | 1.946.643,34 |  |  |
+|  |  |  | Outras Despesas Correntes | 1.497.248,01 |
+|  |  |  | Pessoal e Encargos Sociais | 449.395,33 |
+|  | GESTAO DA TECNOLOGIA E INOVACA | 317.169.710,35 |  |  |
+|  |  |  | Amortizacao da Divida | 9.350.648,99 |
+|  |  |  | Investimentos | 100.515.713,33 |
+|  |  |  | Juros e Encargos da Divida | 6.841.547,30 |
+|  |  |  | Outras Despesas Correntes | 131.233.605,96 |
+|  |  |  | Pessoal e Encargos Sociais | 69.228.194,77 |
+|  | PROVER SOLUCOES DE PESQ E DESE | 198.176.011,25 |  |  |
+|  |  |  | Investimentos | 6.505.718,00 |
+|  |  |  | Juros e Encargos da Divida | 2.981,00 |
+|  |  |  | Outras Despesas Correntes | 49.747.420,68 |
+|  |  |  | Pessoal e Encargos Sociais | 141.919.891,57 |
+| 0304 | COBERTURA DE ATENDIMENTO A EST | 94.630.737,02 |  |  |
+|  |  |  | Investimentos | 1.919.446,86 |
+|  |  |  | Outras Despesas Correntes | 38.067.324,20 |
+|  |  |  | Pessoal e Encargos Sociais | 54.643.965,96 |
+|  | PLANEJAMENTO E ORCAMENTO | 37.690.537,01 |  |  |
+|  |  |  | Investimentos | 1.593.185,28 |
+|  |  |  | Outras Despesas Correntes | 8.872.758,95 |
+|  |  |  | Pessoal e Encargos Sociais | 27.224.592,78 |
 
 QUADRO SÍNTESE: FUNÇÃO, SUBFUNÇÃO E PROGRAMA
 
@@ -121,7 +329,50 @@ Dotação Suplementada - 01/2019 a 12/2019
 
 Valores em R$ 1,00
 
-<table><tr></tr><tr><td><p>Sunfunção</p></td><td><p>Total</p></td><td><p>Programa</p></td><td><p>Total</p></td></tr><tr><td><p>11-TRABALHO</p></td><td><p>6.050.169.602,46</p></td><td><p></p></td><td><p>6.050.169.602,46</p></td></tr><tr><td><p>121-PLANEJAMENTO E ORCAMENTO</p></td><td><p>49.404.685,15</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0301-INSTITUCIONAL</p></td><td><p>11.714.148,14</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0304-DESEMPENHO DE SISTEMA</p></td><td><p>37.690.537,01</p></td></tr><tr><td><p>122-ADMINISTRACAO GERAL</p></td><td><p>534.142.128,32</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0301-INSTITUCIONAL</p></td><td><p>439.511.391,30</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0304-DESEMPENHO DE SISTEMA</p></td><td><p>94.630.737,02</p></td></tr><tr><td><p>123-ADMINISTRACAO FINANCEIRA</p></td><td><p>322.469.871,83</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0301-INSTITUCIONAL</p></td><td><p>322.469.871,83</p></td></tr><tr><td><p>126-TECNOLOGIA DA INFORMACAO</p></td><td><p>128.645.356,20</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0301-INSTITUCIONAL</p></td><td><p>128.645.356,20</p></td></tr><tr><td><p>128-FORMACAO DE R.H.</p></td><td><p>23.693.412,51</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0301-INSTITUCIONAL</p></td><td><p>7.077.445,34</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0302-EDUCACAO</p></td><td><p>14.669.323,83</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0303-TECNOLOGIA E INOVACAO</p></td><td><p>1.946.643,34</p></td></tr><tr><td><p>131-COMUNICACAO SOCIAL</p></td><td><p>87.011.226,07</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0301-INSTITUCIONAL</p></td><td><p>87.011.226,07</p></td></tr><tr><td><p>331-PROTECAO E BENEFICIOS AO TRABA</p></td><td><p>75.772,17</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0301-INTITUCIONAL</p></td><td><p>75.772,17</p></td></tr><tr><td><p>333-EMPREGABILIDADE</p></td><td><p>3.302.279.515,92</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0302-EDUCACAO</p></td><td><p>3.302.279.515,92</p></td></tr><tr><td><p>362-ENSINO MEDIO</p></td><td><p>2.612.534,00</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0302-EDUCACAO</p></td><td><p>2.612.534,00</p></td></tr><tr><td><p>363-ENSINO PROFISSIONAL</p></td><td><p>90.424.136,09</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0302-EDUCACAO</p></td><td><p>90.424.136,09</p></td></tr><tr><td><p>364-ENSINO SUPERIOR</p></td><td><p>101.177.003,62</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0302-EDUCACAO</p></td><td><p>101.177.003,62</p></td></tr><tr><td><p>366-EDUCACAO DE JOVENS E ADULTOS</p></td><td><p>277.729,00</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0302-EDUCACAO</p></td><td><p>277.729,00</p></td></tr><tr><td><p>571-DESENVOLVIMENTO CIENTIFICO</p></td><td><p>333.533,80</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0303-TECNOLOGIA E INOVACAO</p></td><td><p>333.533,80</p></td></tr><tr><td><p>573-DIFUSAO CONHECIMENTO CIENTIFIC</p></td><td><p>343.403.656,74</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0302-EDUCACAO</p></td><td><p>17.181.173,15</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0303-TECNOLOGIA E INOVACAO</p></td><td><p>326.222.483,59</p></td></tr><tr><td><p>661-PROMOCAO INDUSTRIAL</p></td><td><p>235.236,02</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0302-EDUCACAO</p></td><td><p>235.236,02</p></td></tr><tr><td><p>662-PRODUCAO INDUSTRIAL</p></td><td><p>321.017.465,11</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0301-INSTITUCIONAL</p></td><td><p>321.017.465,11</p></td></tr><tr><td><p>665-NORMALIZACAO E QUALIDADE</p></td><td><p>188.789.704,21</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0303-TECNOLOGIA E INOVACAO</p></td><td><p>188.789.704,21</p></td></tr><tr><td><p>845-OUTRAS TRANSFERENCIAS</p></td><td><p>554.176.635,70</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>0301-INSTITUCIONAL</p></td><td><p>554.176.635,70</p></td></tr></table>
+| Sunfunção | Total | Programa | Total |
+| --- | --- | --- | --- |
+| 11-TRABALHO | 6.050.169.602,46 |  | 6.050.169.602,46 |
+| 121-PLANEJAMENTO E ORCAMENTO | 49.404.685,15 |  |  |
+|  |  | 0301-INSTITUCIONAL | 11.714.148,14 |
+|  |  | 0304-DESEMPENHO DE SISTEMA | 37.690.537,01 |
+| 122-ADMINISTRACAO GERAL | 534.142.128,32 |  |  |
+|  |  | 0301-INSTITUCIONAL | 439.511.391,30 |
+|  |  | 0304-DESEMPENHO DE SISTEMA | 94.630.737,02 |
+| 123-ADMINISTRACAO FINANCEIRA | 322.469.871,83 |  |  |
+|  |  | 0301-INSTITUCIONAL | 322.469.871,83 |
+| 126-TECNOLOGIA DA INFORMACAO | 128.645.356,20 |  |  |
+|  |  | 0301-INSTITUCIONAL | 128.645.356,20 |
+| 128-FORMACAO DE R.H. | 23.693.412,51 |  |  |
+|  |  | 0301-INSTITUCIONAL | 7.077.445,34 |
+|  |  | 0302-EDUCACAO | 14.669.323,83 |
+|  |  | 0303-TECNOLOGIA E INOVACAO | 1.946.643,34 |
+| 131-COMUNICACAO SOCIAL | 87.011.226,07 |  |  |
+|  |  | 0301-INSTITUCIONAL | 87.011.226,07 |
+| 331-PROTECAO E BENEFICIOS AO TRABA | 75.772,17 |  |  |
+|  |  | 0301-INTITUCIONAL | 75.772,17 |
+| 333-EMPREGABILIDADE | 3.302.279.515,92 |  |  |
+|  |  | 0302-EDUCACAO | 3.302.279.515,92 |
+| 362-ENSINO MEDIO | 2.612.534,00 |  |  |
+|  |  | 0302-EDUCACAO | 2.612.534,00 |
+| 363-ENSINO PROFISSIONAL | 90.424.136,09 |  |  |
+|  |  | 0302-EDUCACAO | 90.424.136,09 |
+| 364-ENSINO SUPERIOR | 101.177.003,62 |  |  |
+|  |  | 0302-EDUCACAO | 101.177.003,62 |
+| 366-EDUCACAO DE JOVENS E ADULTOS | 277.729,00 |  |  |
+|  |  | 0302-EDUCACAO | 277.729,00 |
+| 571-DESENVOLVIMENTO CIENTIFICO | 333.533,80 |  |  |
+|  |  | 0303-TECNOLOGIA E INOVACAO | 333.533,80 |
+| 573-DIFUSAO CONHECIMENTO CIENTIFIC | 343.403.656,74 |  |  |
+|  |  | 0302-EDUCACAO | 17.181.173,15 |
+|  |  | 0303-TECNOLOGIA E INOVACAO | 326.222.483,59 |
+| 661-PROMOCAO INDUSTRIAL | 235.236,02 |  |  |
+|  |  | 0302-EDUCACAO | 235.236,02 |
+| 662-PRODUCAO INDUSTRIAL | 321.017.465,11 |  |  |
+|  |  | 0301-INSTITUCIONAL | 321.017.465,11 |
+| 665-NORMALIZACAO E QUALIDADE | 188.789.704,21 |  |  |
+|  |  | 0303-TECNOLOGIA E INOVACAO | 188.789.704,21 |
+| 845-OUTRAS TRANSFERENCIAS | 554.176.635,70 |  |  |
+|  |  | 0301-INSTITUCIONAL | 554.176.635,70 |
 
 TOTAL POR GRUPO DE DESPESA
 
@@ -133,7 +384,9 @@ Dotação Suplementada - 01/2019 a 12/2019
 
 Valores em R$ 1,00
 
-<table><tr></tr><tr><td><p>TOTAL</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>Juros e Encargos da Divida</p></td><td><p>Outras Despesas Correntes</p></td><td><p>Investimentos</p></td><td><p>Inversões Financeiras</p></td><td><p>Amortização da Divida</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>6.050.169.602,46</p></td><td><p>2.783.974.210,54</p></td><td><p>70.188.266,08</p></td><td><p>2.342.561.519,05</p></td><td><p>716.141.985,22</p></td><td><p>245.639,24</p></td><td><p>137.057.982,33</p></td></tr></table>
+| TOTAL | Pessoal e Encargos Sociais | Juros e Encargos da Divida | Outras Despesas Correntes | Investimentos | Inversões Financeiras | Amortização da Divida |
+| --- | --- | --- | --- | --- | --- | --- |
+| 6.050.169.602,46 | 2.783.974.210,54 | 70.188.266,08 | 2.342.561.519,05 | 716.141.985,22 | 245.639,24 | 137.057.982,33 |
 
 ## ANEXO IV — DEMONSTRATIVO DA RECEITA E DA DESPESA SEGUNDO AS CATEGORIAS ECONOMICAS
 
@@ -145,4 +398,23 @@ Dotação Suplementada - 01/2019 a 12/2019
 
 Valores em R$ 1,00
 
-<table><tr></tr><tr><td><p>Receitas</p></td><td><p>Despesas</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Especificação</p></td><td><p>Parcial</p></td><td><p>Total</p></td><td><p>Especificação</p></td><td><p>Parcial</p></td><td><p>Total</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p></p></td><td><p>5.619.236.973,38</p></td><td><p>Despesas Correntes</p></td><td><p></p></td><td><p>5.196.723.995,67</p></td></tr><tr><td><p>Receita de Contribuicoes</p></td><td><p>3.605.308.634,66</p></td><td><p></p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>2.783.974.210,54</p></td><td><p></p></td></tr><tr><td><p>Receita Patrimonial</p></td><td><p>175.780.975,19</p></td><td><p></p></td><td><p>Juros e Encargos da Divida</p></td><td><p>70.188.266,08</p></td><td><p></p></td></tr><tr><td><p>Receita Industrial</p></td><td><p>19.913,00</p></td><td><p></p></td><td><p>Outras Despesas Correntes</p></td><td><p>2.342.561.519,05</p></td><td><p></p></td></tr><tr><td><p>Receitas de Servicos</p></td><td><p>1.089.907.621,49</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Outras Receitas Correntes</p></td><td><p>748.219.829,04</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>SUPERAVIT DO ORÇAMENTO CORRENTE</p></td><td><p></p></td><td><p>422.512.977,71</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>5.619.236.973,38</p></td><td><p>TOTAL</p></td><td><p></p></td><td><p>5.619.236.973,38</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p></p></td><td><p>430.932.629,08</p></td><td><p>Despesas de Capital</p></td><td><p></p></td><td><p>853.445.606,79</p></td></tr><tr><td><p>Operacoes de Credito</p></td><td><p>140.219.579,14</p></td><td><p></p></td><td><p>Investimentos</p></td><td><p>716.141.985,22</p></td><td><p></p></td></tr><tr><td><p>Alienacao de Bens</p></td><td><p>71.405.147,11</p></td><td><p></p></td><td><p>Inversoes Financeiras</p></td><td><p>245.639,24</p></td><td><p></p></td></tr><tr><td><p>Outras Receitas de Capital</p></td><td><p>219.307.902,83</p></td><td><p></p></td><td><p>Amortizacao da Divida</p></td><td><p>137.057.982,33</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SUPERAVIT DO ORÇAMENTO CORRENTE</p></td><td><p></p></td><td><p>422.512.977,71</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>853.445.606,79</p></td><td><p>TOTAL</p></td><td><p></p></td><td><p>853.445.606,79</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p></p></td><td><p>5.619.236.973,38</p></td><td><p>Despesas Correntes</p></td><td><p></p></td><td><p>5.196.723.995,67</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p></p></td><td><p>430.932.629,08</p></td><td><p>Despesas de Capital</p></td><td><p></p></td><td><p>853.445.606,79</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>RECEITA TOTAL</p></td><td><p></p></td><td><p>6.050.169.602,46</p></td><td><p>DESPESA TOTAL</p></td><td><p></p></td><td><p>6.050.169.602,46</p></td></tr></table>
+| Receitas | Despesas |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Especificação | Parcial | Total | Especificação | Parcial | Total |
+| Receitas Correntes |  | 5.619.236.973,38 | Despesas Correntes |  | 5.196.723.995,67 |
+| Receita de Contribuicoes | 3.605.308.634,66 |  | Pessoal e Encargos Sociais | 2.783.974.210,54 |  |
+| Receita Patrimonial | 175.780.975,19 |  | Juros e Encargos da Divida | 70.188.266,08 |  |
+| Receita Industrial | 19.913,00 |  | Outras Despesas Correntes | 2.342.561.519,05 |  |
+| Receitas de Servicos | 1.089.907.621,49 |  |  |  |  |
+| Outras Receitas Correntes | 748.219.829,04 |  |  |  |  |
+|  |  |  | SUPERAVIT DO ORÇAMENTO CORRENTE |  | 422.512.977,71 |
+| TOTAL |  | 5.619.236.973,38 | TOTAL |  | 5.619.236.973,38 |
+| Receitas de Capital |  | 430.932.629,08 | Despesas de Capital |  | 853.445.606,79 |
+| Operacoes de Credito | 140.219.579,14 |  | Investimentos | 716.141.985,22 |  |
+| Alienacao de Bens | 71.405.147,11 |  | Inversoes Financeiras | 245.639,24 |  |
+| Outras Receitas de Capital | 219.307.902,83 |  | Amortizacao da Divida | 137.057.982,33 |  |
+| SUPERAVIT DO ORÇAMENTO CORRENTE |  | 422.512.977,71 |  |  |  |
+| TOTAL |  | 853.445.606,79 | TOTAL |  | 853.445.606,79 |
+| Receitas Correntes |  | 5.619.236.973,38 | Despesas Correntes |  | 5.196.723.995,67 |
+| Receitas de Capital |  | 430.932.629,08 | Despesas de Capital |  | 853.445.606,79 |
+| RECEITA TOTAL |  | 6.050.169.602,46 | DESPESA TOTAL |  | 6.050.169.602,46 |

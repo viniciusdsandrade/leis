@@ -39,4 +39,9 @@ SWEDENBERGER DO NASCIMENTO BARBOSA
 
 Entes federados autorizados a receberem recursos financeiros federais destinados à aquisição de equipamentos e materiais permanentes.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PARLAMENTAR (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>SOLONOPOLE</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNCIPAL DE SAUDE DE SOLONOPLE</p></td>      <td rowspan="1" colspan="1"><p>10734149000124023</p></td>      <td rowspan="1" colspan="1"><p>71070003</p></td>      <td rowspan="1" colspan="1"><p>992.217,00</p></td>      <td rowspan="1" colspan="1"><p>992.217,00</p></td>      <td rowspan="1" colspan="1"><p>10302511885358696</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTAS</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>992.217,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>CE</td><td>SOLONOPOLE</td><td>FUNDO MUNCIPAL DE SAUDE DE SOLONOPLE</td><td>10734149000124023</td><td>71070003</td><td>992.217,00</td><td>992.217,00</td><td>10302511885358696</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTAS</td><td colspan="2"></td><td>992.217,00</td><td></td></tr>
+</table>

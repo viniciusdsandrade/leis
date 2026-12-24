@@ -32,7 +32,8 @@ CONVÊNIO
 
 Passa a vigorar com a seguinte redação o item 15.8 do Anexo I do Convênio ICMS 52/91 , de 26 de setembro de 1991:
 
-<table><tr><td>               <p>      "15.8     </p>    </td>    <td>               <p>      Elevadores de carga de uso industrial e monta-cargas     </p>    </td>    <td>               <p>      8428.10.0000"     </p>    </td>   </tr></table>
+| "15.8 | Elevadores de carga de uso industrial e monta-cargas | 8428.10.0000" |
+| --- | --- | --- |
 
 **Cláusula segunda**
 

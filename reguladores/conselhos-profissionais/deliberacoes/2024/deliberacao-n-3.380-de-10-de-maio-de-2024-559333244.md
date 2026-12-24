@@ -199,9 +199,65 @@ O Serviço Financeiro deverá informar a Diretoria do CRF/RJ, através de relat�
 
 **Art. 26** - As diárias para fora do Estado do Rio de Janeiro, dentro do Estado do Rio de Janeiro e Região metropolitana seguem os seguintes valores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>VALORES DE DIÁRIAS PARA FORA DO ESTADO DO RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA/CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>770,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EMPREGADOS, ASSESSORES E CONVIDADOS</p></td>      <td rowspan="1" colspan="1"><p>539,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL FUNDAMENTAL</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESLOCAMENTOS PARA O EXTERIOR DO PAÍS</p></td>      <td rowspan="1" colspan="1"><p>700 US$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>VALORES DE DIÁRIAS DENTRO DO ESTADO DO RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA/CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>660,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EMPREGADOS, ASSESSORES E CONVIDADOS DA DIRETORIA</p></td>      <td rowspan="1" colspan="1"><p>495,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>REGIÃO METROPOLITANA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">VALORES DE DIÁRIAS PARA FORA DO ESTADO DO RIO DE JANEIRO</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>DIRETORIA/CONSELHEIROS</td><td>770,00</td></tr>
+<tr><td>EMPREGADOS, ASSESSORES E CONVIDADOS</td><td>539,00</td></tr>
+<tr><td>NÍVEL FUNDAMENTAL</td><td>-</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>DESLOCAMENTOS PARA O EXTERIOR DO PAÍS</td><td>700 US$</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">VALORES DE DIÁRIAS DENTRO DO ESTADO DO RIO DE JANEIRO</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>DIRETORIA/CONSELHEIROS</td><td>660,00</td></tr>
+<tr><td>EMPREGADOS, ASSESSORES E CONVIDADOS DA DIRETORIA</td><td>495,00</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">REGIÃO METROPOLITANA</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Belford Roxo</p><p>Cachoeiras de Macacu</p><p>Duque de Caxias</p><p>Guapimirim</p><p>Itaboraí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itaguaí</p><p>Japeri</p><p>Magé</p><p>Maricá</p><p>Mesquita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nilópolis</p><p>Niterói</p><p>Nova Iguaçu</p><p>Paracambi</p><p>Petrópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Queimados</p><p>Rio Bonito</p><p>São Gonçalo</p><p>São João de Meriti</p><p>Seropédica</p><p>Tanguá</p></td>     </tr>    </tbody>   </table>
+Belford Roxo
+
+Cachoeiras de Macacu
+
+Duque de Caxias
+
+Guapimirim
+
+Itaboraí
+
+Itaguaí
+
+Japeri
+
+Magé
+
+Maricá
+
+Mesquita
+
+Nilópolis
+
+Niterói
+
+Nova Iguaçu
+
+Paracambi
+
+Petrópolis
+
+Queimados
+
+Rio Bonito
+
+São Gonçalo
+
+São João de Meriti
+
+Seropédica
+
+Tanguá
 
 Art. 27- Esta Deliberação entrará em vigor na data de sua publicação e revoga a deliberação nº 3033/2023
 
@@ -211,4 +267,34 @@ Presidente do Conselhoem exercício
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="10"><p>RELATÓRIO DE VIAGEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>IDENTIFICAÇÃO DO BENEFICIÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>CARGO/FUNÇÃO:</p></td>      <td rowspan="1" colspan="5"><p>CPF Nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>ENDEREÇO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>CIDADE:</p></td>      <td rowspan="1" colspan="5"><p>ESTADO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>CEP:</p></td>      <td rowspan="1" colspan="5"><p>FONE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>INFORMAÇÕES SOBRE O DESLOCAMENTO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>PERÍODO DE DESLOCAMENTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Nº DE DIÁRIAS:</p></td>      <td rowspan="1" colspan="5"><p>VALOR RECEBIDO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>RELATÓRIO DAS ATIVIDADES DESENVOLVIDAS E/OU IDENTIFICAÇÃO DO EVENTO:</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>INFORMAÇÕES SOBRE O TRANSPORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>DESLOCAMENTO INICIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>EMPRESA:</p></td>      <td rowspan="1" colspan="5"><p>VOO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>ORIGEM:</p></td>      <td rowspan="1" colspan="5"><p>DESTINO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>DATA E HORA DE SAÍDA:</p></td>      <td rowspan="1" colspan="5"><p>DATA E HORA DE CHEGADA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>DESLOCAMENTO DE RETORNO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>EMPRESA:</p></td>      <td rowspan="1" colspan="5"><p>VOO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>ORIGEM:</p></td>      <td rowspan="1" colspan="5"><p>DESTINO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>DATA E HORA DE SAÍDA:</p></td>      <td rowspan="1" colspan="5"><p>DATA E HORA DE CHEGADA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>ASSINATURA DO BENEFICIÁRIO:</p></td>      <td rowspan="1" colspan="5"><p>DATA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>RECEBIDO NO CRF POR:</p></td>      <td rowspan="1" colspan="5"><p>DATA:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="10">RELATÓRIO DE VIAGEM</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="10">IDENTIFICAÇÃO DO BENEFICIÁRIO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="10">NOME:</td></tr>
+<tr><td colspan="5">CARGO/FUNÇÃO:</td><td colspan="5">CPF Nº:</td></tr>
+<tr><td colspan="10">ENDEREÇO:</td></tr>
+<tr><td colspan="5">CIDADE:</td><td colspan="5">ESTADO:</td></tr>
+<tr><td colspan="5">CEP:</td><td colspan="5">FONE:</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="10">INFORMAÇÕES SOBRE O DESLOCAMENTO</td></tr>
+<tr><td colspan="10">PERÍODO DE DESLOCAMENTO:</td></tr>
+<tr><td colspan="5">Nº DE DIÁRIAS:</td><td colspan="5">VALOR RECEBIDO:</td></tr>
+<tr><td colspan="10">RELATÓRIO DAS ATIVIDADES DESENVOLVIDAS E/OU IDENTIFICAÇÃO DO EVENTO:</td></tr>
+<tr><td colspan="10">INFORMAÇÕES SOBRE O TRANSPORTE</td></tr>
+<tr><td colspan="10">DESLOCAMENTO INICIAL</td></tr>
+<tr><td colspan="5">EMPRESA:</td><td colspan="5">VOO:</td></tr>
+<tr><td colspan="5">ORIGEM:</td><td colspan="5">DESTINO:</td></tr>
+<tr><td colspan="5">DATA E HORA DE SAÍDA:</td><td colspan="5">DATA E HORA DE CHEGADA:</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="10">DESLOCAMENTO DE RETORNO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">EMPRESA:</td><td colspan="5">VOO:</td></tr>
+<tr><td colspan="5">ORIGEM:</td><td colspan="5">DESTINO:</td></tr>
+<tr><td colspan="5">DATA E HORA DE SAÍDA:</td><td colspan="5">DATA E HORA DE CHEGADA:</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">ASSINATURA DO BENEFICIÁRIO:</td><td colspan="5">DATA:</td></tr>
+<tr><td colspan="5">RECEBIDO NO CRF POR:</td><td colspan="5">DATA:</td></tr>
+</table>

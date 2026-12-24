@@ -25,11 +25,16 @@ O ADVOGADO-GERAL DA UNIÃO, no uso da atribuição que lhe confere o inciso I do
 
 "...............................................................................................................................
 
-<table><tr></tr><tr><td><p>10017286</p></td><td><p>VERONICA DE SOUZA RIBEIRO CHAVES</p></td><td><p>128</p></td><td></td></tr><tr><td><p>10014904</p></td><td><p>THIAGO DE MAMAN DORIGATTI</p></td><td><p>129</p></td><td></td></tr></table>
+| 10017286 | VERONICA DE SOUZA RIBEIRO CHAVES | 128 |
+| --- | --- | --- |
+| 10014904 | THIAGO DE MAMAN DORIGATTI | 129 |
 
 ....................................................................................................................................................
 
-<table><tr></tr><tr><td><p>10018528</p></td><td><p>JOSE DE LIMA COUTO NETO</p></td><td><p>148</p></td><td></td></tr><tr><td><p>10008401</p></td><td><p>MARCILIA SOARES MELQUIADES DE ARAUJO</p></td><td><p>149</p></td><td><p><em>Sub judice</em></p></td></tr><tr><td><p>10005982</p></td><td><p>MATEUS FERREIRA ROSA</p></td><td><p>149</p></td><td></td></tr></table>
+| 10018528 | JOSE DE LIMA COUTO NETO | 148 |  |
+| --- | --- | --- | --- |
+| 10008401 | MARCILIA SOARES MELQUIADES DE ARAUJO | 149 | *Sub judice* |
+| 10005982 | MATEUS FERREIRA ROSA | 149 |  |
 
 .................................................................................................................................................."
 

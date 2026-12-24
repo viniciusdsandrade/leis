@@ -33,7 +33,13 @@ NÍVEL A: 24.26
 
 SÂO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Real e Benemérita Associação Portuguesa de Beneficência</p></td></tr><tr><td><p>II - CNPJ: 61.599.908/0001-58</p></td></tr><tr><td><p>III - CNES: 2080575</p></td></tr><tr><td><p>IV - endereço: Rua Maestro Cardim, n° 769, Bairro: Liberdade, São Paulo/SP, CEP: 01.323-900.</p></td></tr></table>
+I - denominação: Real e Benemérita Associação Portuguesa de Beneficência
+
+II - CNPJ: 61.599.908/0001-58
+
+III - CNES: 2080575
+
+IV - endereço: Rua Maestro Cardim, n° 769, Bairro: Liberdade, São Paulo/SP, CEP: 01.323-900.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

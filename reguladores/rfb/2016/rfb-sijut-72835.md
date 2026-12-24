@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72835/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72835/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72835"
-sha256_texto: "e433e9539b6a41cb6ca02fdca96534300229cc241fbcbd6921d7132be8af11d7"
+sha256_texto: "aadc2a6cdee1f10d0719bdd87f05cf5d5475471dbe548f00d43c6b3d0929eb61"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 31, de 6 de abril de 2016
@@ -27,6 +27,12 @@ Art. 1~~º~~ - Autorizado o fornecimento de 5.094 (cinco mil e noventa e quatro)
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>660</p>  		</td>  		<td>  			<p>55</p>  		</td>  		<td>  			<p> Grant’s  			Family Reserve</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 1 Litro, graduação  			alcoólica 40 %, standard até 8 anos e sem idade  			definida.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.600</p>  		</td>  		<td>  			<p>300</p>  		</td>  		<td>  			<p>Glenfiddich  			  			</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 750ml, graduação  			alcoólica 40 %, 12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>504</p>  		</td>  		<td>  			<p>42</p>  		</td>  		<td>  			<p>Glenfiddich   			  			</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 750ml, graduação  			alcoólica 40 %, 18 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90</p>  		</td>  		<td>  			<p>30</p>  		</td>  		<td>  			<p>Glenfiddich   			  			</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 3 garrafas de 700ml, graduação  			alcoólica 40 %, 21 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>240</p>  		</td>  		<td>  			<p>20</p>  		</td>  		<td>  			<p>Glenfiddich   			  			</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 750ml, graduação  			alcoólica 40 %, 15 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 660 | 55 | Grant’s Family Reserve | Uísque escocês em caixas de 12 garrafas de 1 Litro, graduação alcoólica 40 %, standard até 8 anos e sem idade definida. |
+| 3.600 | 300 | Glenfiddich | Uísque escocês em caixas de 12 garrafas de 750ml, graduação alcoólica 40 %, 12 anos. |
+| 504 | 42 | Glenfiddich | Uísque escocês em caixas de 12 garrafas de 750ml, graduação alcoólica 40 %, 18 anos. |
+| 90 | 30 | Glenfiddich | Uísque escocês em caixas de 3 garrafas de 700ml, graduação alcoólica 40 %, 21 anos. |
+| 240 | 20 | Glenfiddich | Uísque escocês em caixas de 12 garrafas de 750ml, graduação alcoólica 40 %, 15 anos. |
 
 SAULO FIGUEIREDO PEREIRA

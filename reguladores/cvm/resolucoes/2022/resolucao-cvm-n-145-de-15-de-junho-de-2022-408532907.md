@@ -39,7 +39,15 @@ Passivo Decorrente de Participação em Mercado Específico - Resíduos de Equip
 
 Correlação às Normas Internacionais de Contabilidade - IFRIC 6
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Índice</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INTRODUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>IN1 - IN2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTEXTO</p></td>      <td rowspan="1" colspan="1"><p>1 - 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>6 - 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESTÃO</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+| Índice | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| INTRODUÇÃO | IN1 - IN2 |
+| CONTEXTO | 1 - 5 |
+| ALCANCE | 6 - 7 |
+| QUESTÃO | 8 |
+| CONSENSO | 9 |
+| VIGÊNCIA | 10 |
 
 Referências
 

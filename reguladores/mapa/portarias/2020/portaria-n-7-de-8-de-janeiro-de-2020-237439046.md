@@ -23,7 +23,9 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 EQUÍDEOS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV-SP nº</p></td></tr><tr><td><p>1085 - SP</p></td><td><p>Victor Leandro Lombardi Moraes</p></td><td><p>35.784</p></td></tr></table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1085 - SP | Victor Leandro Lombardi Moraes | 35.784 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2020 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

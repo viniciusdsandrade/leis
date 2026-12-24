@@ -109,14 +109,46 @@ Secretário Executivo
 
 Quadro I - Formulário para indicação dos diretores
 
-<table><tr></tr><tr><td><p>Indicações para a lista de substituição</p><p>Diretor: ________________________________</p></td></tr><tr><td><p>Posição</p></td><td><p>Servidor</p></td><td><p>UORG</p></td></tr><tr><td><p>1ª posição</p></td><td></td><td></td></tr><tr><td><p>2ª posição</p></td><td></td><td></td></tr><tr><td><p>3ª posição</p></td><td></td><td></td></tr><tr><td><p>4ª posição</p></td><td></td><td></td></tr><tr><td><p>5ª posição</p></td><td></td><td></td></tr><tr><td><p>6ª posição</p></td><td></td><td></td></tr><tr><td><p>7ª posição</p></td><td></td><td></td></tr><tr><td><p>8ª posição</p></td><td></td><td></td></tr><tr><td><p>9ª posição</p></td><td></td><td></td></tr></table>
+| Indicações para a lista de substituição<br>Diretor: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |  |  |
+| --- | --- | --- |
+| Posição | Servidor | UORG |
+| 1ª posição |  |  |
+| 2ª posição |  |  |
+| 3ª posição |  |  |
+| 4ª posição |  |  |
+| 5ª posição |  |  |
+| 6ª posição |  |  |
+| 7ª posição |  |  |
+| 8ª posição |  |  |
+| 9ª posição |  |  |
 
 Quadro II - Tabela de Pontuação
 
-<table><tr></tr><tr><td><p>Posição</p></td><td><p>Pontos</p></td></tr><tr><td><p>1ª posição</p></td><td><p>9</p></td></tr><tr><td><p>2ª posição</p></td><td><p>8</p></td></tr><tr><td><p>3ª posição</p></td><td><p>7</p></td></tr><tr><td><p>4ª posição</p></td><td><p>6</p></td></tr><tr><td><p>5ª posição</p></td><td><p>5</p></td></tr><tr><td><p>6ª posição</p></td><td><p>4</p></td></tr><tr><td><p>7ª posição</p></td><td><p>3</p></td></tr><tr><td><p>8ª posição</p></td><td><p>2</p></td></tr><tr><td><p>9ª posição</p></td><td><p>1</p></td></tr></table>
+| Posição | Pontos |
+| --- | --- |
+| 1ª posição | 9 |
+| 2ª posição | 8 |
+| 3ª posição | 7 |
+| 4ª posição | 6 |
+| 5ª posição | 5 |
+| 6ª posição | 4 |
+| 7ª posição | 3 |
+| 8ª posição | 2 |
+| 9ª posição | 1 |
 
 ## Anexo II
 
 (de que trata o §3º, do art. 5º da Portaria nº 39, de 20 de fevereiro de 2020)
 
-<table><tr></tr><tr><td><p>Resultado das indicações dos Diretores</p></td></tr><tr><td><p>Posição</p></td><td><p>Servidor</p></td></tr><tr><td><p>1ª Vaga</p></td><td><p>1ª posição</p></td><td><p>1ª maior pontuação</p></td></tr><tr><td></td><td><p>2ª posição</p></td><td><p>4ª maior pontuação</p></td></tr><tr><td></td><td><p>3ª posição</p></td><td><p>7ª maior pontuação</p></td></tr><tr><td><p>2ª Vaga</p></td><td><p>1ª posição</p></td><td><p>2ª maior pontuação</p></td></tr><tr><td></td><td><p>2ª posição</p></td><td><p>5ª maior pontuação</p></td></tr><tr><td></td><td><p>3ª posição</p></td><td><p>8ª maior pontuação</p></td></tr><tr><td><p>3ª Vaga</p></td><td><p>1ª posição</p></td><td><p>3ª maior pontuação</p></td></tr><tr><td></td><td><p>2ª posição</p></td><td><p>6ª maior pontuação</p></td></tr><tr><td></td><td><p>3ª posição</p></td><td><p>9ª maior pontuação</p></td></tr></table>
+| Resultado das indicações dos Diretores |  |  |
+| --- | --- | --- |
+| Posição | Servidor |  |
+| 1ª Vaga | 1ª posição | 1ª maior pontuação |
+|  | 2ª posição | 4ª maior pontuação |
+|  | 3ª posição | 7ª maior pontuação |
+| 2ª Vaga | 1ª posição | 2ª maior pontuação |
+|  | 2ª posição | 5ª maior pontuação |
+|  | 3ª posição | 8ª maior pontuação |
+| 3ª Vaga | 1ª posição | 3ª maior pontuação |
+|  | 2ª posição | 6ª maior pontuação |
+|  | 3ª posição | 9ª maior pontuação |

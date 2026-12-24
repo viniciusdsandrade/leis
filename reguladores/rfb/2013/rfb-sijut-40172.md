@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40172/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40172/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40172"
-sha256_texto: "cc8eef22f4e2ccd77f1137a2359cbc7aa57d9d36ba9a43bc97c56135437d7dae"
+sha256_texto: "c1e02cc2888d417bebc2b4c10f997a699da1802d73a77c9d5d18e5f2bdf35c6b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 27, de 26 de fevereiro de 2013
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribui
 
 Art. Único. Baixar de Oficio, por cancelamento, as inscrições no CNPJ de número abaixo indicado, por estar o referido número cadastral CANCELADO na JUCEPE com base na Lei 8.934/1994.
 
-<table>   <tr>    <td>    <p>CNPJ BAIXADO / PROCESSO </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>02.177.266/0001-30</p>    <p>19647.001440/2010-97</p>    </td>    <td>    <p>HORTENCIA COSMETICOS E    PERFUMARIA LTDA</p>    </td>   </tr>  </table>
+| CNPJ BAIXADO / PROCESSO | NOME EMPRESARIAL |
+| --- | --- |
+| 02.177.266/0001-30<br>19647.001440/2010-97 | HORTENCIA COSMETICOS E PERFUMARIA LTDA |
 
 PAULO JOSÉ ANTUNES DE LIRA

@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.064916/2014-22</p></td><td><p>ONEIDA FURONES LAFFITA</p></td><td><p>3501252</p></td><td><p>SP</p></td><td><p>MAUÁ</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.064916/2014-22 | ONEIDA FURONES LAFFITA | 3501252 | SP | MAUÁ |

@@ -28,7 +28,11 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> <p> </p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>CNOOC PETROLEUM BRASIL LTDA</p> </td> <td> <p>19.246.634/0002-38</p> </td> <td> <p>87.394.00-0</p> </td> </tr><tr><td> <p>CNOOC PETROLEUM BRASIL LTDA</p> </td> <td> <p>19.246.634/0004-08</p> </td> <td> <p>12.123.710</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S A</p> </td> <td> <p>03.571.723/0018-87</p> </td> <td> <p>12.061.641</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| CNOOC PETROLEUM BRASIL LTDA | 19.246.634/0002-38 | 87.394.00-0 |
+| CNOOC PETROLEUM BRASIL LTDA | 19.246.634/0004-08 | 12.123.710 |
+| PETROGAL BRASIL S A | 03.571.723/0018-87 | 12.061.641 |
 
 ”.
 

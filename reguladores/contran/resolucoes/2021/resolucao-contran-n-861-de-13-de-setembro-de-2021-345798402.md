@@ -115,8 +115,27 @@ p/Ministério da Economia
 
 CRONOGRAMA PARA RENOVAÇÃO DAS CNH E ACC VENCIDAS EM 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Data de vencimento</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Período de renovação</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fevereiro de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 31 de agosto de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março, abril e maio de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 30 de setembro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho, julho e agosto de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 31 de outubro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro e outubro de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 30 de novembro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro e dezembro de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 31 de dezembro de 2021</p></td>     </tr>    </tbody>   </table>
+| **Data de vencimento** | **Período de renovação** |
+| --- | --- |
+| Fevereiro de 2020 | até 31 de agosto de 2021 |
+| Março, abril e maio de 2020 | até 30 de setembro de 2021 |
+| Junho, julho e agosto de 2020 | até 31 de outubro de 2021 |
+| Setembro e outubro de 2020 | até 30 de novembro de 2021 |
+| Novembro e dezembro de 2020 | até 31 de dezembro de 2021 |
 
 CRONOGRAMA PARA RENOVAÇÃO DAS CNH E ACC VENCIDAS EM 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Data de vencimento</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Período de renovação</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de janeiro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fevereiro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 28 de fevereiro 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de março 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abril de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 30 de abril 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de maio 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 30 de junho 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de julho 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agosto de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de agosto 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 30 de setembro 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de outubro 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 30 de novembro 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de dezembro 2022</p></td>     </tr>    </tbody>   </table>
+| **Data de vencimento** | **Período de renovação** |
+| --- | --- |
+| Janeiro de 2021 | até 31 de janeiro de 2022 |
+| Fevereiro de 2021 | até 28 de fevereiro 2022 |
+| Março de 2021 | até 31 de março 2022 |
+| Abril de 2021 | até 30 de abril 2022 |
+| Maio de 2021 | até 31 de maio 2022 |
+| Junho de 2021 | até 30 de junho 2022 |
+| Julho de 2021 | até 31 de julho 2022 |
+| Agosto de 2021 | até 31 de agosto 2022 |
+| Setembro de 2021 | até 30 de setembro 2022 |
+| Outubro de 2021 | até 31 de outubro 2022 |
+| Novembro de 2021 | até 30 de novembro 2022 |
+| Dezembro de 2021 | até 31 de dezembro 2022 |

@@ -51,4 +51,8 @@ NELSON TEICH
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>PARCELA ÚNICA</p></td></tr><tr><td><p>MS</p></td><td><p>500000</p></td><td><p>BATAGUASSU</p></td><td><p>SANTA CASA DE MISSERICÓRDIA DE BATAGUASSU</p></td><td><p>2371782</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>5</p></td><td><p>5</p></td><td><p>720.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500830</p></td><td><p>TRÊS LAGOAS</p></td><td><p>HOSPITAL NOSSA SENHORA AUXILIADORA</p></td><td><p>2756951</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>10</p></td><td><p>10</p></td><td><p>1.440.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>15</p></td><td><p>R$ 2.160.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | PARCELA ÚNICA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | 500000 | BATAGUASSU | SANTA CASA DE MISSERICÓRDIA DE BATAGUASSU | 2371782 | ESTADUAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 5 | 5 | 720.000,00 |
+| MS | 500830 | TRÊS LAGOAS | HOSPITAL NOSSA SENHORA AUXILIADORA | 2756951 | MUNICIPAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 10 | 10 | 1.440.000,00 |
+| TOTAL | 15 | R$ 2.160.000,00 |  |  |  |  |  |  |  |  |

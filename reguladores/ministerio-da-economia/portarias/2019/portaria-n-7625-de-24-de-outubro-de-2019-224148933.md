@@ -29,7 +29,12 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Despesas Discricionárias</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>PAC</p> 			</td> 			<td> 			<p>Emenda Impositivas</p> 			</td> 			<td> 			<p>Demais</p> 			</td> 			<td> 			<p>Total</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> 			<p>Individuais</p> 			</td> 			<td> 			<p>Bancada</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>39250</p> 			</td> 			<td> 			<p>Agência Nacional de Transportes Terrestres - ANTT</p> 			</td> 			<td> 			<p>1.000.000</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>1.000.000</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>TOTAL</p> 			</td> 			<td> </td> 			<td> 			<p>1.000.000</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>1.000.000</p> 			</td> 		</tr> 	</tbody> </table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emenda Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 39250 | Agência Nacional de Transportes Terrestres - ANTT | 1.000.000 | 0 | 0 | 0 | 1.000.000 |
+| TOTAL |  | 1.000.000 | 0 | 0 | 0 | 1.000.000 |
 
 ## ANEXO II — ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
@@ -37,4 +42,9 @@ R$ 1,00
 
 R$ 1,00
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Despesas Discricionárias</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>PAC</p> 			</td> 			<td> 			<p>Emendas Impositivas</p> 			</td> 			<td> 			<p>Demais</p> 			</td> 			<td> 			<p>Total</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> 			<p>Individuais</p> 			</td> 			<td> 			<p>Bancada</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>39250</p> 			</td> 			<td> 			<p>Agência Nacional de Transportes Terrestres - ANTT</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>1.000.000</p> 			</td> 			<td> 			<p>1.000.000</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>TOTAL</p> 			</td> 			<td> </td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>1.000.000</p> 			</td> 			<td> 			<p>1.000.000</p> 			</td> 		</tr> 	</tbody> </table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 39250 | Agência Nacional de Transportes Terrestres - ANTT | 0 | 0 | 0 | 1.000.000 | 1.000.000 |
+| TOTAL |  | 0 | 0 | 0 | 1.000.000 | 1.000.000 |

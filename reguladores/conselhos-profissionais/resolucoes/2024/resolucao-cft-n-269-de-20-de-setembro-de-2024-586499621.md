@@ -61,7 +61,16 @@ II- Desconto de 10% (dez por cento) para pagamento até 28 de fevereiro de 2025:
 
 **Art. 5º** O valor da anuidade para pessoa jurídica será de acordo com o Capital Social registrado, conforme tabela, com data final de pagamento em 31 de março de 2025.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>VALOR DO CAPITAL SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 349,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 50.001,00 até R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 661,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 200.001,00 até R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 992,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 500.001,00 até R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.323,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 1.000.001,00 até R$ 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.684,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 2.000.001,00 até R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.985,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.000.001,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.647,75</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">VALOR DO CAPITAL SOCIAL</td></tr>
+<tr><td>Até R$ 50.000,00</td><td>R$ 349,92</td></tr>
+<tr><td>de R$ 50.001,00 até R$ 200.000,00</td><td>R$ 661,93</td></tr>
+<tr><td>de R$ 200.001,00 até R$ 500.000,00</td><td>R$ 992,91</td></tr>
+<tr><td>de R$ 500.001,00 até R$ 1.000.000,00</td><td>R$ 1.323,88</td></tr>
+<tr><td>de R$ 1.000.001,00 até R$ 2.000.000,00</td><td>R$ 1.684,95</td></tr>
+<tr><td>de R$ 2.000.001,00 até R$ 10.000.000,00</td><td>R$ 1.985,82</td></tr>
+<tr><td>Acima de R$ 10.000.001,00</td><td>R$ 2.647,75</td></tr>
+</table>
 
 **§ 1º** A anuidade de pessoa jurídica referente ao exercício de 2025 poderá ser parcelada em 5 (cinco) vezes, pelo valor integral, sendo o vencimento da 1ª parcela em 31/01/2025, 2ª parcela em 28/02/2025, 3ª parcela em 31/03/2025, 4ª parcela em 30/04/2025 e 5ª parcela em 31/05/2025.
 

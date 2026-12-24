@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64897/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64897/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64897"
-sha256_texto: "a4d1d3377e1f51c6c193bdd36ea6fcaac1e489a57aaaf23f60d55515decff3d0"
+sha256_texto: "a100e58e5ed1030845be51259e8f10175450a91fddba74d356daf1d9b7d44c41"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 28, de 5 de junho de 2015
@@ -35,4 +35,20 @@ LUIZ GONZAGA VENTURA LEITE JÚNIOR
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.857.292/0001-71</p>  		</td>  		<td>  			<p>CACHAÇA  			CABOCLINHA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.857.292/0001-71</p>  		</td>  		<td>  			<p>CACHAÇA  			CABOCLINHA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.857.292/0001-71</p>  		</td>  		<td>  			<p>CACHAÇA  			CABOCLINHA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.078.914/0001-91</p>  		</td>  		<td>  			<p>PRIMEIRO  			BEIJO PLATINUM</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.482.581/0001-24</p>  		</td>  		<td>  			<p>ALEGRIA  			DO POVO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.482.581/0001-24</p>  		</td>  		<td>  			<p>TRUMBUCA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.482.581/0001-24</p>  		</td>  		<td>  			<p>CACHAÇA  			ALEGRIA DO POVO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.482.581/0001-24</p>  		</td>  		<td>  			<p>ALEGRIA  			DO POVO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.482.581/0001-24</p>  		</td>  		<td>  			<p>ALEGRIA  			DO POVO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.482.581/0001-24</p>  		</td>  		<td>  			<p>CACHAÇA  			ALEGRIA DO POVO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.359.703/0001-15</p>  		</td>  		<td>  			<p>CACHAÇA  			DO SANTINHO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.359.703/0001-15</p>  		</td>  		<td>  			<p>CACHAÇA  			DO SANTINHO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.359.703/0001-15</p>  		</td>  		<td>  			<p>CACHAÇA  			DO SANTINHO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.359.703/0001-15</p>  		</td>  		<td>  			<p>CACHAÇA  			DO SANTINHO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.359.703/0001-15</p>  		</td>  		<td>  			<p>CACHAÇA  			DO SANTINHO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.857.292/0001-71 | CACHAÇA CABOCLINHA | Até 180ml | 2208.40.00 | G |
+| 03.857.292/0001-71 | CACHAÇA CABOCLINHA | De 181ml até 375ml | 2208.40.00 | K |
+| 03.857.292/0001-71 | CACHAÇA CABOCLINHA | De 671ml até 1000ml | 2208.40.00 | O |
+| 11.078.914/0001-91 | PRIMEIRO BEIJO PLATINUM | De 376ml até 670ml | 2208.40.00 | N |
+| 12.482.581/0001-24 | ALEGRIA DO POVO | De 376ml até 670ml | 2208.40.00 | C |
+| 12.482.581/0001-24 | TRUMBUCA | De 376ml até 670ml | 2208.40.00 | N |
+| 12.482.581/0001-24 | CACHAÇA ALEGRIA DO POVO | De 376ml até 670ml | 2208.40.00 | C |
+| 12.482.581/0001-24 | ALEGRIA DO POVO | De 671ml até 1000ml | 2208.40.00 | F |
+| 12.482.581/0001-24 | ALEGRIA DO POVO | De 671ml até 1000ml | 2208.40.00 | F |
+| 12.482.581/0001-24 | CACHAÇA ALEGRIA DO POVO | De 671ml até 1000ml | 2208.40.00 | F |
+| 14.359.703/0001-15 | CACHAÇA DO SANTINHO | De 376ml até 670ml | 2208.40.00 | D |
+| 14.359.703/0001-15 | CACHAÇA DO SANTINHO | De 376ml até 670ml | 2208.40.00 | D |
+| 14.359.703/0001-15 | CACHAÇA DO SANTINHO | De 376ml até 670ml | 2208.40.00 | C |
+| 14.359.703/0001-15 | CACHAÇA DO SANTINHO | De 671ml até 1000ml | 2208.40.00 | H |
+| 14.359.703/0001-15 | CACHAÇA DO SANTINHO | De 671ml até 1000ml | 2208.40.00 | H |

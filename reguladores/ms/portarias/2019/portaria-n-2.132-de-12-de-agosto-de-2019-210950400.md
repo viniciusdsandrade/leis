@@ -85,20 +85,74 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Anexo I: Distribuição dos Valores aos Estados e ao Distrito Federal</p><p>Fonte: Ação 20AB</p></td></tr><tr><td><p>UF</p></td><td><p>Código IBGE</p></td><td><p>Valor (em R$)</p></td></tr><tr><td><p>Rondônia</p></td><td><p>110000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Acre</p></td><td><p>120000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Amazonas</p></td><td><p>130000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Roraima</p></td><td><p>140000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Pará</p></td><td><p>150000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>Amapá</p></td><td><p>160000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Tocantins</p></td><td><p>170000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Maranhão</p></td><td><p>210000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>Piauí</p></td><td><p>220000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Ceará</p></td><td><p>230000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>Rio Grande do Norte</p></td><td><p>240000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Paraíba</p></td><td><p>250000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Pernambuco</p></td><td><p>260000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>Alagoas</p></td><td><p>270000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Sergipe</p></td><td><p>280000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Bahia</p></td><td><p>290000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>Minas Gerais</p></td><td><p>310000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>Espírito Santo</p></td><td><p>320000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Rio de Janeiro</p></td><td><p>330000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>São Paulo</p></td><td><p>350000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>Paraná</p></td><td><p>410000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>Santa Catarina</p></td><td><p>420000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>Rio Grande do Sul</p></td><td><p>430000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>Mato Grosso do Sul</p></td><td><p>500000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Mato Grosso</p></td><td><p>510000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Goiás</p></td><td><p>520000</p></td><td><p>500.000,00</p></td></tr><tr><td><p>Distrito Federal</p></td><td><p>530000</p></td><td><p>414.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>27</p></td><td><p>12.210.000,00</p></td></tr></table>
+| Anexo I: Distribuição dos Valores aos Estados e ao Distrito Federal<br>Fonte: Ação 20AB |  |  |
+| --- | --- | --- |
+| UF | Código IBGE | Valor (em R$) |
+| Rondônia | 110000 | 414.000,00 |
+| Acre | 120000 | 414.000,00 |
+| Amazonas | 130000 | 414.000,00 |
+| Roraima | 140000 | 414.000,00 |
+| Pará | 150000 | 500.000,00 |
+| Amapá | 160000 | 414.000,00 |
+| Tocantins | 170000 | 414.000,00 |
+| Maranhão | 210000 | 500.000,00 |
+| Piauí | 220000 | 414.000,00 |
+| Ceará | 230000 | 500.000,00 |
+| Rio Grande do Norte | 240000 | 414.000,00 |
+| Paraíba | 250000 | 414.000,00 |
+| Pernambuco | 260000 | 500.000,00 |
+| Alagoas | 270000 | 414.000,00 |
+| Sergipe | 280000 | 414.000,00 |
+| Bahia | 290000 | 500.000,00 |
+| Minas Gerais | 310000 | 500.000,00 |
+| Espírito Santo | 320000 | 414.000,00 |
+| Rio de Janeiro | 330000 | 500.000,00 |
+| São Paulo | 350000 | 500.000,00 |
+| Paraná | 410000 | 500.000,00 |
+| Santa Catarina | 420000 | 500.000,00 |
+| Rio Grande do Sul | 430000 | 500.000,00 |
+| Mato Grosso do Sul | 500000 | 414.000,00 |
+| Mato Grosso | 510000 | 414.000,00 |
+| Goiás | 520000 | 500.000,00 |
+| Distrito Federal | 530000 | 414.000,00 |
+| Total | 27 | 12.210.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Anexo II: Distribuição dos Valores a Estados</p><p>Fonte: Ação 20AB</p></td></tr><tr><td><p>UF</p></td><td><p>Código IBGE</p></td><td><p>Valor (em R$)</p></td></tr><tr><td><p>Minas Gerais</p></td><td><p>310000</p></td><td><p>400.000,00</p></td></tr><tr><td><p>Santa Catarina</p></td><td><p>420000</p></td><td><p>200.000,00</p></td></tr><tr><td><p>Paraná</p></td><td><p>410000</p></td><td><p>200.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>3</p></td><td><p>800.000,00</p></td></tr></table>
+| Anexo II: Distribuição dos Valores a Estados<br>Fonte: Ação 20AB |  |  |
+| --- | --- | --- |
+| UF | Código IBGE | Valor (em R$) |
+| Minas Gerais | 310000 | 400.000,00 |
+| Santa Catarina | 420000 | 200.000,00 |
+| Paraná | 410000 | 200.000,00 |
+| Total | 3 | 800.000,00 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Anexo III: Distribuição dos Valores a Municípios</p><p>Fonte: Ação 20AB</p></td></tr><tr><td><p>UF</p></td><td><p>Código IBGE</p></td><td><p>Valor (em R$)</p></td></tr><tr><td><p>Belo Horizonte</p></td><td><p>310620</p></td><td><p>400.000,00</p></td></tr><tr><td><p>Florianópolis</p></td><td><p>420540</p></td><td><p>200.000,00</p></td></tr><tr><td><p>Curitiba</p></td><td><p>410690</p></td><td><p>200.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>3</p></td><td><p>800.000,00</p></td></tr></table>
+| Anexo III: Distribuição dos Valores a Municípios<br>Fonte: Ação 20AB |  |  |
+| --- | --- | --- |
+| UF | Código IBGE | Valor (em R$) |
+| Belo Horizonte | 310620 | 400.000,00 |
+| Florianópolis | 420540 | 200.000,00 |
+| Curitiba | 410690 | 200.000,00 |
+| Total | 3 | 800.000,00 |
 
 ## ANEXO IV
 
-<table><tr></tr><tr><td><p>Anexo IV: Distribuição dos Valores a Estados</p><p>Fonte: Ação 8719</p></td></tr><tr><td><p>UF</p></td><td><p>Código IBGE</p></td><td><p>Valor (em R$)</p></td></tr><tr><td><p>Minas Gerais</p></td><td><p>310000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Santa Catarina</p></td><td><p>420000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Paraná</p></td><td><p>410000</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>3</p></td><td><p>300.000,00</p></td></tr></table>
+| Anexo IV: Distribuição dos Valores a Estados<br>Fonte: Ação 8719 |  |  |
+| --- | --- | --- |
+| UF | Código IBGE | Valor (em R$) |
+| Minas Gerais | 310000 | 100.000,00 |
+| Santa Catarina | 420000 | 100.000,00 |
+| Paraná | 410000 | 100.000,00 |
+| Total | 3 | 300.000,00 |
 
 ## ANEXO V
 
-<table><tr></tr><tr><td><p>Anexo V: Distribuição dos Valores a Municípios</p><p>Fonte: Ação 8719</p></td></tr><tr><td><p>UF</p></td><td><p>Código IBGE</p></td><td><p>Valor (em R$)</p></td></tr><tr><td><p>Belo Horizonte</p></td><td><p>310620</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Florianópolis</p></td><td><p>420540</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Curitiba</p></td><td><p>410690</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>3</p></td><td><p>300.000,00</p></td></tr></table>
+| Anexo V: Distribuição dos Valores a Municípios<br>Fonte: Ação 8719 |  |  |
+| --- | --- | --- |
+| UF | Código IBGE | Valor (em R$) |
+| Belo Horizonte | 310620 | 100.000,00 |
+| Florianópolis | 420540 | 100.000,00 |
+| Curitiba | 410690 | 100.000,00 |
+| Total | 3 | 300.000,00 |

@@ -77,7 +77,7 @@ XVI - petróleo de xisto: hidrocarboneto no estado líquido obtido por meio de u
 
 **Art. 4º** O cálculo do preço de referência do petróleo para um determinado tipo de petróleo nacional a que se refere o caput do art. 7º-A, do Decreto nº 2.705, de 1998, será determinado a cada mês, de acordo com a seguinte fórmula:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Pref = TC x 6,2898 x (PPref + Dq)</p></td>     </tr>    </tbody>   </table>
+Pref = TC x 6,2898 x (PPref + Dq)
 
 em que:
 
@@ -91,7 +91,7 @@ Dq - diferencial de qualidade entre petróleo nacional e o petróleo de referên
 
 **§ 1º** O diferencial de qualidade entre o petróleo nacional e o petróleo de referência será determinado pela seguinte fórmula:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Dq = VBPnac - VBPref - S - A - N</p></td>     </tr>    </tbody>   </table>
+Dq = VBPnac - VBPref - S - A - N
 
 em que:
 
@@ -107,7 +107,9 @@ N - deságio dado aos petróleos com teor de nitrogênio superior a 0,25% m/m, e
 
 **§ 2º** Os valores brutos dos produtos do tipo de petróleo nacional e do petróleo de referência serão determinados, respectivamente, pelas seguintes fórmulas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>VBPnac = Fl x Pl + Fm x Pm + Fp x Pp</p><p>VBPref = Flref x Pl + Fmref x Pm + Fpref x Pp</p></td>     </tr>    </tbody>   </table>
+VBPnac = Fl x Pl + Fm x Pm + Fp x Pp
+
+VBPref = Flref x Pl + Fmref x Pm + Fpref x Pp
 
 em que:
 
@@ -119,7 +121,9 @@ Pl, Pm e Pp - preços associados respectivamente às frações de derivados leve
 
 **§ 3º** O deságio dado ao petróleo devido ao teor de enxofre atenderá às seguintes condições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Se SPnac £ 0,60% m/m, S = 0</p><p>Se SPnac &gt; 0,60% m/m, S = [(SPnac - 0,60) x Ds ] / 0,10</p></td>     </tr>    </tbody>   </table>
+Se SPnac £ 0,60% m/m, S = 0
+
+Se SPnac &gt; 0,60% m/m, S = [(SPnac - 0,60) x Ds ] / 0,10
 
 em que:
 
@@ -129,7 +133,9 @@ Ds - desconto utilizado para petróleos com alto teor de enxofre obtido junto à
 
 **§ 4º** O deságio dado ao petróleo devido à acidez naftênica atenderá às seguintes condições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Se TANPnac £ 0,5 mgKOH/g, A = 0</p><p>Se TANPnac &gt; 0,5 mgKOH/g, A = 0,0133 x (TANPnac - 0,5) x PPref.</p></td>     </tr>    </tbody>   </table>
+Se TANPnac £ 0,5 mgKOH/g, A = 0
+
+Se TANPnac &gt; 0,5 mgKOH/g, A = 0,0133 x (TANPnac - 0,5) x PPref.
 
 em que:
 
@@ -139,7 +145,9 @@ PPref - preço do petróleo de referência obtido junto à agência de informaç
 
 **§ 5º** O deságio dado ao petróleo devido ao nitrogênio atenderá às seguintes condições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Se NPnac £ 0,25 % m/m, N = 0</p><p>Se NPnac &gt; 0,25 % m/m, N = 0,0133 x (NPnac - 0,25) x PPref</p></td>     </tr>    </tbody>   </table>
+Se NPnac £ 0,25 % m/m, N = 0
+
+Se NPnac &gt; 0,25 % m/m, N = 0,0133 x (NPnac - 0,25) x PPref
 
 em que:
 
@@ -149,7 +157,12 @@ PPref - preço do petróleo de referência obtido junto à agência de informaç
 
 **§ 6º** As frações de destilados leves, médios e pesados obtidos para cada tipo de petróleo nacional e para o petróleo de referência serão estabelecidos com base na análise de seus Pontos de Ebulição Verdadeiros (curva PEV) e dos seus pontos de corte, segundo a seguinte tabela:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Pontos de Cortes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Destilados Leves</p></td>      <td rowspan="1" colspan="1"><p>Destilados Médios</p></td>      <td rowspan="1" colspan="1"><p>Resíduos Pesados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 180°C</p></td>      <td rowspan="1" colspan="1"><p>180°C a 350°C</p></td>      <td rowspan="1" colspan="1"><p>Acima de 350°C</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Pontos de Cortes</td></tr>
+<tr><td>Destilados Leves</td><td>Destilados Médios</td><td>Resíduos Pesados</td></tr>
+<tr><td>Até 180°C</td><td>180°C a 350°C</td><td>Acima de 350°C</td></tr>
+</table>
 
 **§ 7º** Os derivados referentes às frações Fl, Fm e Fp, Flref, Fmref e Fpref - respectivamente, leves, médios e pesados obtidos a partir de cada tipo de petróleo nacional e do petróleo de referência - utilizados para o cálculo do preço de referência do petróleo, estão estabelecidos no Anexo.
 
@@ -157,7 +170,7 @@ PPref - preço do petróleo de referência obtido junto à agência de informaç
 
 **Art. 5º** Para uma área produtora operada por concessionária classificada como empresa de pequeno porte, até que essa providencie uma curva PEV de seu tipo de petróleo, será facultada a valoração do preço de referência do petróleo, nos termos do art. 4º, utilizando-se para o cálculo do valor bruto do petróleo nacional (VBPnac), os percentuais de destilados leves, médios e pesados, obtidos a partir das seguintes fórmulas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Se API  &lt;  13°</p></td>      <td rowspan="1" colspan="1"><p>F <sub>lcd</sub> = 9,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>F <sub>mcd</sub> = 14,37%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>F <sub>pcd</sub> = 76,63%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Se 13°  &lt;  API  &lt;  50°</p></td>      <td rowspan="1" colspan="1"><p>F <sub>lcd</sub> = 0,0004 x API <sup>2</sup> - 0,0109 x API + 0,1641</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>F <sub>mcd</sub> = 1 - F <sub>lcd</sub> - F <sub>pcd</sub> </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>F <sub>pcd</sub> = - 0,0002 x API <sup>2</sup> - 0,0026 x API + 0,8339</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Se API &gt;50°</p></td>      <td rowspan="1" colspan="1"><p>F <sub>lcd</sub> = 61,91%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>F <sub>mcd</sub> = 17,70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>F <sub>pcd</sub> = 20,39%</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="1"><p>Se API &lt; 13°</p></td> <td rowspan="1" colspan="1"><p>F <sub>lcd</sub> = 9,00%</p></td> </tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="1"><p>F <sub>mcd</sub> = 14,37%</p></td> </tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="1"><p>F <sub>pcd</sub> = 76,63%</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Se 13° &lt; API &lt; 50°</p></td> <td rowspan="1" colspan="1"><p>F <sub>lcd</sub> = 0,0004 x API <sup>2</sup> - 0,0109 x API + 0,1641</p></td> </tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="1"><p>F <sub>mcd</sub> = 1 - F <sub>lcd</sub> - F <sub>pcd</sub> </p></td> </tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="1"><p>F <sub>pcd</sub> = - 0,0002 x API <sup>2</sup> - 0,0026 x API + 0,8339</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Se API &gt;50°</p></td> <td rowspan="1" colspan="1"><p>F <sub>lcd</sub> = 61,91%</p></td> </tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="1"><p>F <sub>mcd</sub> = 17,70%</p></td> </tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="1"><p>F <sub>pcd</sub> = 20,39%</p></td> </tr> </tbody> </table>
 
 em que:
 
@@ -263,12 +276,21 @@ COTAÇÕES DO PETRÓLEO TIPO BRENT E DERIVADOS
 
 1.1 Caso a agência de informações de preços estabelecida pela ANP seja a Platts, as cotações do petróleo de referência, dos derivados utilizados e do deságio dado a petróleos com alto teor de enxofre, serão os apresentados na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Publicação</p></td>      <td rowspan="1" colspan="1"><p>Cotações</p></td>      <td rowspan="1" colspan="1"><p>Referência</p></td>      <td rowspan="1" colspan="1"><p>Código</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Platts Crude Oil</p><p>Marketwire</p></td>      <td rowspan="1" colspan="1"><p>P <sub>Pref</sub> </p></td>      <td rowspan="1" colspan="1"><p>Brent DTD</p></td>      <td rowspan="1" colspan="1"><p>PCAAS00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>D <sub>s</sub> </p></td>      <td rowspan="1" colspan="1"><p>Sulfur De-escalator</p></td>      <td rowspan="1" colspan="1"><p>AAUXL00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Platts European</p><p>Marketscan</p></td>      <td rowspan="1" colspan="1"><p>P <sub>l</sub> </p></td>      <td rowspan="1" colspan="1"><p>Gasoline 10 ppm</p></td>      <td rowspan="1" colspan="1"><p>AAXFQ00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>P <sub>m</sub> </p></td>      <td rowspan="1" colspan="1"><p>ULSD 10 ppm</p></td>      <td rowspan="1" colspan="1"><p>AAVBG00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>P <sub>p</sub> </p></td>      <td rowspan="1" colspan="1"><p>FO 3.5%</p></td>      <td rowspan="1" colspan="1"><p>PUABA00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Todos os derivados são cotados CIF NWE/Basis ARA</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="1"><p>Publicação</p></td> <td rowspan="1" colspan="1"><p>Cotações</p></td> <td rowspan="1" colspan="1"><p>Referência</p></td> <td rowspan="1" colspan="1"><p>Código</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Platts Crude Oil</p><p>Marketwire</p></td> <td rowspan="1" colspan="1"><p>P <sub>Pref</sub> </p></td> <td rowspan="1" colspan="1"><p>Brent DTD</p></td> <td rowspan="1" colspan="1"><p>PCAAS00</p></td> </tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="1"><p>D <sub>s</sub> </p></td> <td rowspan="1" colspan="1"><p>Sulfur De-escalator</p></td> <td rowspan="1" colspan="1"><p>AAUXL00</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Platts European</p><p>Marketscan</p></td> <td rowspan="1" colspan="1"><p>P <sub>l</sub> </p></td> <td rowspan="1" colspan="1"><p>Gasoline 10 ppm</p></td> <td rowspan="1" colspan="1"><p>AAXFQ00</p></td> </tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="1"><p>P <sub>m</sub> </p></td> <td rowspan="1" colspan="1"><p>ULSD 10 ppm</p></td> <td rowspan="1" colspan="1"><p>AAVBG00</p></td> </tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="1"><p>P <sub>p</sub> </p></td> <td rowspan="1" colspan="1"><p>FO 3.5%</p></td> <td rowspan="1" colspan="1"><p>PUABA00</p></td> </tr> <tr> <td rowspan="1" colspan="4"><p>Todos os derivados são cotados CIF NWE/Basis ARA</p></td> </tr> </tbody> </table>
 
 1.2. Caso a agência de informações de preços estabelecida pela ANP seja a Argus, as cotações do petróleo de referência, dos derivados utilizados e do deságio dado a petróleos com alto teor de enxofre, serão os apresentados na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Publicação</p></td>      <td rowspan="1" colspan="1"><p>Cotações</p></td>      <td rowspan="1" colspan="1"><p>Referência</p></td>      <td rowspan="1" colspan="1"><p>Código</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argus Crude Oil</p></td>      <td rowspan="1" colspan="1"><p>PPref</p></td>      <td rowspan="1" colspan="1"><p>North Sea Dated</p></td>      <td rowspan="1" colspan="1"><p>PA0001723</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ds</p></td>      <td rowspan="1" colspan="1"><p>North Sea Sulphur De-escalator</p></td>      <td rowspan="1" colspan="1"><p>PA0025866</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argus European Products</p></td>      <td rowspan="1" colspan="1"><p>Pl</p></td>      <td rowspan="1" colspan="1"><p>Gasoline 95r 10ppm</p></td>      <td rowspan="1" colspan="1"><p>PA0003081</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pm</p></td>      <td rowspan="1" colspan="1"><p>Diesel French 10ppm</p></td>      <td rowspan="1" colspan="1"><p>PA0000856</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pp</p></td>      <td rowspan="1" colspan="1"><p>Pp Fuel Oil 3.5% S</p></td>      <td rowspan="1" colspan="1"><p>PA0000763</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Todos os derivados são cotados CIF NWE/prompt</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Publicação</td><td>Cotações</td><td>Referência</td><td>Código</td></tr>
+<tr><td>Argus Crude Oil</td><td>PPref</td><td>North Sea Dated</td><td>PA0001723</td></tr>
+<tr><td></td><td>Ds</td><td>North Sea Sulphur De-escalator</td><td>PA0025866</td></tr>
+<tr><td>Argus European Products</td><td>Pl</td><td>Gasoline 95r 10ppm</td><td>PA0003081</td></tr>
+<tr><td></td><td>Pm</td><td>Diesel French 10ppm</td><td>PA0000856</td></tr>
+<tr><td></td><td>Pp</td><td>Pp Fuel Oil 3.5% S</td><td>PA0000763</td></tr>
+<tr><td colspan="4">Todos os derivados são cotados CIF NWE/prompt</td></tr>
+</table>
 
 2\. Sem prejuízo do disposto no art. 2º da Resolução ANP nº 874, de 18 de abril de 2022, são apresentadas abaixo as definições técnicas das constantes e das variáveis utilizadas na Resolução e neste anexo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6,2898</p></td>      <td rowspan="1" colspan="1"><p>Fator de conversão de barris para metro cúbico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>% S <sub>PNac</sub> </p></td>      <td rowspan="1" colspan="1"><p>Teor de enxofre do tipo de petróleo nacional, em % SPNac (m/m).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Deságio dado aos preços de petróleos com TAN superior a 0,50 mgKOH/g, em dólares americanos por barril.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D <sub>q</sub> </p></td>      <td rowspan="1" colspan="1"><p>Diferencial entre o preço do petróleo nacional e o do petróleo Brent, em dólares americanos por barril.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D <sub>s</sub> </p></td>      <td rowspan="1" colspan="1"><p>Desconto utilizado para petróleos com alto teor de enxofre, cotado na<em>Platts</em>ou na<em>Argus</em>, em dólares por barril a cada 0,10% m/m de enxofre.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F <sub>l</sub> , F <sub>m</sub> e F <sub>p</sub> </p></td>      <td rowspan="1" colspan="1"><p>Frações de derivados leves, de derivados médios e de resíduos pesados obtidas a partir da curva PEV do petróleo nacional de cada campo, em % volume.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F <sub>lref</sub> , F <sub>mref</sub> e F <sub>pref</sub> </p></td>      <td rowspan="1" colspan="1"><p>Frações de derivados leves, de derivados médios e de resíduos pesados obtidas a partir da curva PEV do petróleo de referência, em % volume.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F <sub>lcd</sub> , F <sub>mcd</sub> e F <sub>pcd</sub> </p></td>      <td rowspan="1" colspan="1"><p>Frações de derivados leves, de derivados médios e de resíduos pesados calculados pela ANP para os petróleos dos operadores classificados como Empresas de Pequeno Porte, em % volume.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P <sub>Pref</sub> </p></td>      <td rowspan="1" colspan="1"><p>Valor médio mensal dos preços diários do petróleo de referência, cotados na Agência de Informação de Preços, em dólares americanos por barril, para o mês.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P <sub>l</sub> , P <sub>m</sub> e P <sub>p</sub> </p></td>      <td rowspan="1" colspan="1"><p>Cotações de preços associadas respectivamente às frações de derivados leves, de derivados médios e de resíduos pesados, em dólares americanos por barril.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>S</p></td>      <td rowspan="1" colspan="1"><p>Deságio dado aos preços de petróleos com teor de enxofre superior a 0,60 % m/m.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TAN <sub>Pref</sub> </p></td>      <td rowspan="1" colspan="1"><p>Número de acidez total do petróleo de referência, em mgKOH/g.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TAN <sub>Pnac</sub> </p></td>      <td rowspan="1" colspan="1"><p>Número de acidez total do petróleo nacional, em mgKOH/g.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TC</p></td>      <td rowspan="1" colspan="1"><p>Média mensal das taxas de câmbio diárias para compra do dólar americano, obtidas junto ao Banco Central do Brasil, para o mês.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VB <sub>Pref</sub> </p></td>      <td rowspan="1" colspan="1"><p>Valor bruto dos produtos derivados do petróleo de referência, em dólares americanos por barril.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VB <sub>PNac</sub> </p></td>      <td rowspan="1" colspan="1"><p>Valor bruto dos produtos derivados do petróleo nacional, em dólares americanos por barril.</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="1"><p>6,2898</p></td> <td rowspan="1" colspan="1"><p>Fator de conversão de barris para metro cúbico</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>% S <sub>PNac</sub> </p></td> <td rowspan="1" colspan="1"><p>Teor de enxofre do tipo de petróleo nacional, em % SPNac (m/m).</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>A</p></td> <td rowspan="1" colspan="1"><p>Deságio dado aos preços de petróleos com TAN superior a 0,50 mgKOH/g, em dólares americanos por barril.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>D <sub>q</sub> </p></td> <td rowspan="1" colspan="1"><p>Diferencial entre o preço do petróleo nacional e o do petróleo Brent, em dólares americanos por barril.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>D <sub>s</sub> </p></td> <td rowspan="1" colspan="1"><p>Desconto utilizado para petróleos com alto teor de enxofre, cotado na<em>Platts</em>ou na<em>Argus</em>, em dólares por barril a cada 0,10% m/m de enxofre.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>F <sub>l</sub> , F <sub>m</sub> e F <sub>p</sub> </p></td> <td rowspan="1" colspan="1"><p>Frações de derivados leves, de derivados médios e de resíduos pesados obtidas a partir da curva PEV do petróleo nacional de cada campo, em % volume.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>F <sub>lref</sub> , F <sub>mref</sub> e F <sub>pref</sub> </p></td> <td rowspan="1" colspan="1"><p>Frações de derivados leves, de derivados médios e de resíduos pesados obtidas a partir da curva PEV do petróleo de referência, em % volume.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>F <sub>lcd</sub> , F <sub>mcd</sub> e F <sub>pcd</sub> </p></td> <td rowspan="1" colspan="1"><p>Frações de derivados leves, de derivados médios e de resíduos pesados calculados pela ANP para os petróleos dos operadores classificados como Empresas de Pequeno Porte, em % volume.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>P <sub>Pref</sub> </p></td> <td rowspan="1" colspan="1"><p>Valor médio mensal dos preços diários do petróleo de referência, cotados na Agência de Informação de Preços, em dólares americanos por barril, para o mês.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>P <sub>l</sub> , P <sub>m</sub> e P <sub>p</sub> </p></td> <td rowspan="1" colspan="1"><p>Cotações de preços associadas respectivamente às frações de derivados leves, de derivados médios e de resíduos pesados, em dólares americanos por barril.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>S</p></td> <td rowspan="1" colspan="1"><p>Deságio dado aos preços de petróleos com teor de enxofre superior a 0,60 % m/m.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>TAN <sub>Pref</sub> </p></td> <td rowspan="1" colspan="1"><p>Número de acidez total do petróleo de referência, em mgKOH/g.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>TAN <sub>Pnac</sub> </p></td> <td rowspan="1" colspan="1"><p>Número de acidez total do petróleo nacional, em mgKOH/g.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>TC</p></td> <td rowspan="1" colspan="1"><p>Média mensal das taxas de câmbio diárias para compra do dólar americano, obtidas junto ao Banco Central do Brasil, para o mês.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>VB <sub>Pref</sub> </p></td> <td rowspan="1" colspan="1"><p>Valor bruto dos produtos derivados do petróleo de referência, em dólares americanos por barril.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>VB <sub>PNac</sub> </p></td> <td rowspan="1" colspan="1"><p>Valor bruto dos produtos derivados do petróleo nacional, em dólares americanos por barril.</p></td> </tr> </tbody> </table>

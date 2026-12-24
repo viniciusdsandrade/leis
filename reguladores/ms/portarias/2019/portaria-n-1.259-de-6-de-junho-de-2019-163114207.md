@@ -55,4 +55,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td><td><p>SIPAR</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO</p></td><td><p>NÚMERO PROPOSTA</p></td><td><p>VALOR ANUAL A SER INCORPORADO (R$)</p></td></tr><tr><td><p>RO</p></td><td><p>Ariquemes</p></td><td><p>110002</p></td><td><p>7121202</p></td><td><p>CRU</p></td><td><p>25000.034031/2018-22</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>24468</p></td><td><p>165.438,00</p></td></tr><tr><td><p>RO</p></td><td><p>Ariquemes</p></td><td><p>110002</p></td><td><p>7120737</p></td><td><p>USA</p></td><td><p>25000.034031/2018-22</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>24468</p></td><td><p>151.650,00</p></td></tr><tr><td><p>RO</p></td><td><p>Ariquemes</p></td><td><p>110002</p></td><td><p>7121156</p></td><td><p>USB</p></td><td><p>25000.034031/2018-22</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>24468</p></td><td><p>137.186,40</p></td></tr><tr><td><p>RO</p></td><td><p>Ariquemes</p></td><td><p>110002</p></td><td><p>7121164</p></td><td><p>USB</p></td><td><p>25000.034031/2018-22</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>24468</p></td><td><p>137.186,40</p></td></tr><tr><td><p>RO</p></td><td><p>Ariquemes</p></td><td><p>110002</p></td><td><p>7121172</p></td><td><p>USB</p></td><td><p>25000.034031/2018-22</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>24468</p></td><td><p>137.186,40</p></td></tr><tr><td><p>RO</p></td><td><p>Ariquemes</p></td><td><p>110002</p></td><td><p>7681283</p></td><td><p>USB</p></td><td><p>25000.034031/2018-22</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>24468</p></td><td><p>137.186,40</p></td></tr><tr><td><p>TOTAL/ ANO</p></td><td><p></p></td><td><p>865.833,60</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | DESCRIÇÃO | SIPAR | GESTÃO | CÓDIGO | NÚMERO PROPOSTA | VALOR ANUAL A SER INCORPORADO (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RO | Ariquemes | 110002 | 7121202 | CRU | 25000.034031/2018-22 | Municipal | 82.51 | 24468 | 165.438,00 |
+| RO | Ariquemes | 110002 | 7120737 | USA | 25000.034031/2018-22 | Municipal | 82.51 | 24468 | 151.650,00 |
+| RO | Ariquemes | 110002 | 7121156 | USB | 25000.034031/2018-22 | Municipal | 82.51 | 24468 | 137.186,40 |
+| RO | Ariquemes | 110002 | 7121164 | USB | 25000.034031/2018-22 | Municipal | 82.51 | 24468 | 137.186,40 |
+| RO | Ariquemes | 110002 | 7121172 | USB | 25000.034031/2018-22 | Municipal | 82.51 | 24468 | 137.186,40 |
+| RO | Ariquemes | 110002 | 7681283 | USB | 25000.034031/2018-22 | Municipal | 82.51 | 24468 | 137.186,40 |
+| TOTAL/ ANO |  | 865.833,60 |  |  |  |  |  |  |  |

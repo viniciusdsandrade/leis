@@ -31,6 +31,8 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>26000 Ministério da Educação</p></td><td><p>6.380</p></td><td><p>6.380</p></td><td><p>6.380</p></td><td><p>6.380</p></td><td><p>6.380</p></td><td><p>6.380</p></td></tr></table>
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 26000 Ministério da Educação | 6.380 | 6.380 | 6.380 | 6.380 | 6.380 | 6.380 |
 
 (1)Exclui emendas impositivas.

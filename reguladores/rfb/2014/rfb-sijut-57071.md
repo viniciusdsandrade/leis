@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57071/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57071/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57071"
-sha256_texto: "7c192e0d4a64799f65ceb8358cf2deeda528136f224264b6a12904a2ea317685"
+sha256_texto: "7008919152319c3d54e0db057e65f24b572ee32901dc0669a668539ee0db3223"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 124, de 8 de outubro de 2014
@@ -27,6 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR no uso das atribuiçõe
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos por estas empresas, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARCOIRIS  			COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO  			LTDA - ME</p>  		</td>  		<td>  			<p>05.262.789/0001-72</p>  		</td>  		<td>  			<p>15983.720154/2014-86</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TRANPORTES  			SOARES E VEIGA IMPORTADORA E EXPORTADORA LTDA - ME</p>  		</td>  		<td>  			<p>10.331.721/0001-38</p>  		</td>  		<td>  			<p>15983.720143/2014-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMONTCONTRAU  			ENGENHARIA E MONTAGENS ELETROMECANICAS LTDA - ME</p>  		</td>  		<td>  			<p>01.065.573/0001-66</p>  		</td>  		<td>  			<p>10980.722539/2014-94</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| ARCOIRIS COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO LTDA - ME | 05.262.789/0001-72 | 15983.720154/2014-86 |
+| TRANPORTES SOARES E VEIGA IMPORTADORA E EXPORTADORA LTDA - ME | 10.331.721/0001-38 | 15983.720143/2014-04 |
+| EMONTCONTRAU ENGENHARIA E MONTAGENS ELETROMECANICAS LTDA - ME | 01.065.573/0001-66 | 10980.722539/2014-94 |
 
 ARTHUR CEZAR ROCHA CAZELLA

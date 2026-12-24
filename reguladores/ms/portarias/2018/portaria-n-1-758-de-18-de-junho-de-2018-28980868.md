@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção às Pessoas com D
 
 **Art. 1º** Fica habilitado o Hospital descrito a seguir como Unidade de Assistência de Alta Complexidade em Oncologia (UNACON) Exclusiva de Oncologia Pediátrica (código 17.11).
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Estadual da Criança - Feira de Santana/BA</p></td><td><p>6602533</p></td><td><p>UNACON Exclusiva de Oncologia Pediátrica</p></td><td><p>13.937.131/0001-41</p></td></tr></table>
+| Estabelecimento - Município/UF | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Hospital Estadual da Criança - Feira de Santana/BA | 6602533 | UNACON Exclusiva de Oncologia Pediátrica | 13.937.131/0001-41 |
 
 **Parágrafo único.** O custeio do impacto financeiro gerado por esta habilitação correrá por conta do orçamento do Ministério da Saúde. Os recursos serão alocados no teto de Média e Alta Complexidade do Estado ou Município de acordo com o vínculo da unidade e modalidade da gestão.
 

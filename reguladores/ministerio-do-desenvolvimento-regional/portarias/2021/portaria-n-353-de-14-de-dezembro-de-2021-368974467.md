@@ -27,6 +27,17 @@ Fernando Marcondes de Araújo Leão
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria CEST/CE</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K2.1 (R$/1000m3)</p></td>      <td rowspan="1" colspan="1"><p>K2.2 (R$/ha/mês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Jaguaribe Apodi(Pequenos Produtores</p></td>      <td rowspan="1" colspan="1"><p>R$ 322,48</p></td>      <td rowspan="1" colspan="1"><p>16,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Jaaguaribe Apodi (Médio Produtor)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>22,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Jaguaribe Apodi (Empresas)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>27,99</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria CEST/CE</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2</td></tr>
+<tr><td></td><td></td><td>K2.1 (R$/1000m3)</td><td>K2.2 (R$/ha/mês)</td></tr>
+<tr><td></td><td>Jaguaribe Apodi(Pequenos Produtores</td><td>R$ 322,48</td><td>16,33</td></tr>
+<tr><td></td><td>Jaaguaribe Apodi (Médio Produtor)</td><td></td><td>22,10</td></tr>
+<tr><td></td><td>Jaguaribe Apodi (Empresas)</td><td></td><td>27,99</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Jaguaribe Apodi</p></td>      <td rowspan="1" colspan="1"><p>7.432.042,99</p></td>      <td rowspan="1" colspan="1"><p>1.345.183,86</p></td>      <td rowspan="1" colspan="1"><p>8.777.226,85</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-CE</td><td>Jaguaribe Apodi</td><td>7.432.042,99</td><td>1.345.183,86</td><td>8.777.226,85</td></tr>
+</table>

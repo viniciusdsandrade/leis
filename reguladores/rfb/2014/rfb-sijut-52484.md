@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52484/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52484/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52484"
-sha256_texto: "37973f12c6e08b2466df2eab31ea2f0ab71e8d63e093538385006a70d08d2760"
+sha256_texto: "59023cebe12b5294669102554c3f6355f9390d1a3718126b7f2cffe70b92b80f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 77, de 9 de maio de 2014
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art.1º** - TORNAR INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1.183, em virtude de não ter sido localizada em seu domicílio tributário:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO</p>    </td>    <td>    <p>INSCRIÇÃO CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>   </tr>   <tr>    <td>    <p>15470.000729/2007-00</p>    </td>    <td>    <p>30.319.586/0001-12</p>    </td>    <td>    <p>DIVERSÕES JOTRIMAR LTDA. -    ME</p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 15470.000729/2007-00 | 30.319.586/0001-12 | DIVERSÕES JOTRIMAR LTDA. - ME |
 
 **Art.2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

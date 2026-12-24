@@ -21,7 +21,12 @@ O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA TRANSPARÊNCIA E CONTROLADORIA-GERAL D
 
 **Art. 1º** Delegar competência aos ocupantes dos seguintes cargos para a prática dos atos de gestão orçamentária e financeira referentes à Unidade Gestora Executora 370002/COGEP/DGI/SE/CGU:
 
-<table><tr></tr><tr><td><p>RESPONSÁVEL</p></td><td><p>ENCARGO</p></td></tr><tr><td><p>Diretor de Gestão Interna</p></td><td><p>Ordenador de Despesas</p></td></tr><tr><td><p>Diretor de Gestão Interna - Substituto</p></td><td><p>Ordenador de Despesas - Substituto</p></td></tr><tr><td><p>Coordenação-Geral de Orçamento, Finanças e Contabilidade</p></td><td><p>Gestor Financeiro</p></td></tr><tr><td><p>Coordenação-Geral de Orçamento, Finanças e Contabilidade - Substituto</p></td><td><p>Gestor Financeiro - Substituto</p></td></tr></table>
+| RESPONSÁVEL | ENCARGO |
+| --- | --- |
+| Diretor de Gestão Interna | Ordenador de Despesas |
+| Diretor de Gestão Interna - Substituto | Ordenador de Despesas - Substituto |
+| Coordenação-Geral de Orçamento, Finanças e Contabilidade | Gestor Financeiro |
+| Coordenação-Geral de Orçamento, Finanças e Contabilidade - Substituto | Gestor Financeiro - Substituto |
 
 **Art. 2º** Fica revogada a Portaria nº 1.118, de 10 de maio de 2017, publicada no D.O.U nº 91, de 15 de maio de 2017.
 

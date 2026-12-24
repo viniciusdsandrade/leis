@@ -75,8 +75,16 @@ PAULO GUEDES
 
 PARENTES EM LINHA RETA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRAU</p></td>      <td rowspan="1" colspan="1"><p>CONSANGUINIDADE</p></td>      <td rowspan="1" colspan="1"><p>AFINIDADE (vínculos atuais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 o </p></td>      <td rowspan="1" colspan="1"><p>Pai/mãe, filho/filha do agente público</p></td>      <td rowspan="1" colspan="1"><p>Sogro/sogra, genro/nora; madrasta/padrasto, enteado/enteada do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 o </p></td>      <td rowspan="1" colspan="1"><p>Avó/avô, neto/neta do agente público</p></td>      <td rowspan="1" colspan="1"><p>Avô/avó, neto/neta do cônjuge ou companheiro do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 o </p></td>      <td rowspan="1" colspan="1"><p>Bisavô/bisavó, bisneto/bisneta do agente público</p></td>      <td rowspan="1" colspan="1"><p>Bisavô/bisavó, bisneto/bisneta do cônjuge ou companheiro do agente público</p></td>     </tr>    </tbody>   </table>
+| GRAU | CONSANGUINIDADE | AFINIDADE (vínculos atuais) |
+| --- | --- | --- |
+| 1 o | Pai/mãe, filho/filha do agente público | Sogro/sogra, genro/nora; madrasta/padrasto, enteado/enteada do agente público |
+| 2 o | Avó/avô, neto/neta do agente público | Avô/avó, neto/neta do cônjuge ou companheiro do agente público |
+| 3 o | Bisavô/bisavó, bisneto/bisneta do agente público | Bisavô/bisavó, bisneto/bisneta do cônjuge ou companheiro do agente público |
 
 PARENTES EM LINHA COLATERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRAU</p></td>      <td rowspan="1" colspan="1"><p>CONSANGUINIDADE</p></td>      <td rowspan="1" colspan="1"><p>AFINIDADE (vínculos atuais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 o </p></td>      <td rowspan="1" colspan="1"><p>---</p></td>      <td rowspan="1" colspan="1"><p>---</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 o </p></td>      <td rowspan="1" colspan="1"><p>Irmão/irmã do agente público</p></td>      <td rowspan="1" colspan="1"><p>Cunhado/cunhada do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 o </p></td>      <td rowspan="1" colspan="1"><p>Tio/tia, sobrinho/sobrinha do agente público</p></td>      <td rowspan="1" colspan="1"><p>Tio/tia, sobrinho/sobrinha do cônjuge ou companheiro do agente público</p></td>     </tr>    </tbody>   </table>
+| GRAU | CONSANGUINIDADE | AFINIDADE (vínculos atuais) |
+| --- | --- | --- |
+| 1 o | --- | --- |
+| 2 o | Irmão/irmã do agente público | Cunhado/cunhada do agente público |
+| 3 o | Tio/tia, sobrinho/sobrinha do agente público | Tio/tia, sobrinho/sobrinha do cônjuge ou companheiro do agente público |

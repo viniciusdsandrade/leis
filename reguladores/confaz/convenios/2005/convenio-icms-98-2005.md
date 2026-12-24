@@ -29,9 +29,17 @@ C O N V Ê N I O
 
 O Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vigorar com a seguinte redação, substituindo-se o item 84 e renumerando-se os itens 110 a 114 para 97 a 101:
 
-<table><tr><td>                                <p>       "       Item      </p>     </td>     <td>                  <p>       Empresa      </p>     </td>     <td>                  <p>       Sede      </p>     </td>     <td>                  <p>       Área de Atuação      </p>     </td>    </tr><tr><td>                  <p>       84      </p>     </td>     <td>                  <p>       Telet s/a      </p>     </td>     <td>                  <p>       Porto Alegre - RS      </p>     </td>     <td>                  <p>       Todo Território Nacional,      </p>      <p>       (STFC em LDN e LDI) e RS, SC e PR  (SMP)";      </p>     </td>    </tr></table>
+| " Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 84 | Telet s/a | Porto Alegre - RS | Todo Território Nacional,<br>(STFC em LDN e LDI) e RS, SC e PR (SMP)"; |
 
-<table><tr><td>                  <p>       "Item      </p>     </td>     <td>                  <p>       Empresa      </p>     </td>     <td>                  <p>       Sede      </p>     </td>     <td>                  <p>       Área de Atuação      </p>     </td>    </tr><tr><td>                  <p>       97      </p>     </td>     <td>                  <p>       DSLi Vox3 BRASILTELECOMUNICAÇÕES LTDA      </p>     </td>     <td>                  <p>       São Paulo - SP      </p>     </td>     <td>                  <p>       SP, RJ e DF (STFC Local, em LDN e LDI)      </p>     </td>    </tr><tr><td>                  <p>       98      </p>     </td>     <td>                  <p>       Epsilon Informática e Telecomunicações Ltda.      </p>     </td>     <td>                  <p>       São Paulo - SP      </p>     </td>     <td>                  <p>       Todo Território Nacional (STFC Local, LDN e LDI)      </p>     </td>    </tr><tr><td>                  <p>       99      </p>     </td>     <td>                  <p>       Alpamayo Telecomunicações e Participações S.A.      </p>     </td>     <td>                  <p>       Rio de Janeiro – RJ      </p>     </td>     <td>                  <p>       Todo Território Nacional (STFC Local, LDN e LDI)      </p>     </td>    </tr><tr><td>                  <p>       100      </p>     </td>     <td>                  <p>       Local Serviços de Telecomunicações Ltda.      </p>     </td>     <td>                  <p>       Eusébio - CE      </p>     </td>     <td>                  <p>       CE (STFC Local)      </p>     </td>    </tr><tr><td>                  <p>       101      </p>     </td>     <td>                  <p>       LinkNet Tecnologia e Telecomunicações Ltda.      </p>     </td>     <td>                  <p>       DF      </p>     </td>     <td>                  <p>       Todo Território Nacional (STFC Local, LDN e LDI)".      </p>     </td>    </tr></table>
+| "Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 97 | DSLi Vox3 BRASILTELECOMUNICAÇÕES LTDA | São Paulo - SP | SP, RJ e DF (STFC Local, em LDN e LDI) |
+| 98 | Epsilon Informática e Telecomunicações Ltda. | São Paulo - SP | Todo Território Nacional (STFC Local, LDN e LDI) |
+| 99 | Alpamayo Telecomunicações e Participações S.A. | Rio de Janeiro – RJ | Todo Território Nacional (STFC Local, LDN e LDI) |
+| 100 | Local Serviços de Telecomunicações Ltda. | Eusébio - CE | CE (STFC Local) |
+| 101 | LinkNet Tecnologia e Telecomunicações Ltda. | DF | Todo Território Nacional (STFC Local, LDN e LDI)". |
 
 **Cláusula segunda**
 

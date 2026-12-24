@@ -93,6 +93,32 @@ FLÁVIO JOSÉ PASSOS COELHO
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>EQUIPE REGIONAL</p></td><td><p>DELEGACIA DIRIGENTE</p></td></tr><tr><td><p>Equipe de Contencioso Administrativo I (ECOA1)</p></td><td><p>DRF - Vitória</p></td></tr><tr><td><p>Equipe de Contencioso Administrativo II (ECOA2)</p></td><td><p>DRF - Nova Iguaçu</p></td></tr><tr><td><p>Equipe de Contencioso Judicial I (ECOJ1)</p></td><td><p>DRF - Rio de Janeiro II</p></td></tr><tr><td><p>Equipe de Contencioso Judicial II (ECOJ2)</p></td><td><p>DRF - Rio de Janeiro I</p></td></tr><tr><td><p>Equipe de Contencioso Judicial III (ECOJ3)</p></td><td><p>DRF - Rio de Janeiro I</p></td></tr><tr><td><p>Equipe de Revisão do Crédito Tributário I (EQREV1)</p></td><td><p>DRF - Rio de Janeiro I</p></td></tr><tr><td><p>Equipe de Revisão do Crédito Tributário II (EQREV2)</p></td><td><p>DRF - Vitória</p></td></tr><tr><td><p>Equipe de Revisão do Crédito Tributário III (EQREV3)</p></td><td><p>DRF - Niterói</p></td></tr><tr><td><p>Equipe de Parcelamento I (EQPAR1)</p></td><td><p>DRF - Rio de Janeiro I</p></td></tr><tr><td><p>Equipe de Parcelamento II (EQPAR2)</p></td><td><p>DRF - Rio de Janeiro I</p></td></tr><tr><td><p>Equipe de Parcelamento III (EQPAR3)</p></td><td><p>DRF - Rio de Janeiro II</p></td></tr><tr><td><p>Equipe de Cobrança I (ECOB1)</p></td><td><p>DRF - Rio de Janeiro I</p></td></tr><tr><td><p>Equipe de Cobrança II (ECOB2)</p></td><td><p>DRF - Rio de Janeiro II</p></td></tr><tr><td><p>Equipe de Cobrança III (ECOB3)</p></td><td><p>DRF - Rio de Janeiro I</p></td></tr><tr><td><p>Equipe de Cobrança IV (ECOB4)</p></td><td><p>DRF - Rio de Janeiro II</p></td></tr><tr><td><p>Equipe de Garantia do Crédito Tributário (EGAR)</p></td><td><p>DRF - Rio de Janeiro II</p></td></tr><tr><td><p>Equipe de Execução do Direito Creditório I (EQCRE1)</p></td><td><p>DRF - Niterói</p></td></tr></table>
+| EQUIPE REGIONAL | DELEGACIA DIRIGENTE |
+| --- | --- |
+| Equipe de Contencioso Administrativo I (ECOA1) | DRF - Vitória |
+| Equipe de Contencioso Administrativo II (ECOA2) | DRF - Nova Iguaçu |
+| Equipe de Contencioso Judicial I (ECOJ1) | DRF - Rio de Janeiro II |
+| Equipe de Contencioso Judicial II (ECOJ2) | DRF - Rio de Janeiro I |
+| Equipe de Contencioso Judicial III (ECOJ3) | DRF - Rio de Janeiro I |
+| Equipe de Revisão do Crédito Tributário I (EQREV1) | DRF - Rio de Janeiro I |
+| Equipe de Revisão do Crédito Tributário II (EQREV2) | DRF - Vitória |
+| Equipe de Revisão do Crédito Tributário III (EQREV3) | DRF - Niterói |
+| Equipe de Parcelamento I (EQPAR1) | DRF - Rio de Janeiro I |
+| Equipe de Parcelamento II (EQPAR2) | DRF - Rio de Janeiro I |
+| Equipe de Parcelamento III (EQPAR3) | DRF - Rio de Janeiro II |
+| Equipe de Cobrança I (ECOB1) | DRF - Rio de Janeiro I |
+| Equipe de Cobrança II (ECOB2) | DRF - Rio de Janeiro II |
+| Equipe de Cobrança III (ECOB3) | DRF - Rio de Janeiro I |
+| Equipe de Cobrança IV (ECOB4) | DRF - Rio de Janeiro II |
+| Equipe de Garantia do Crédito Tributário (EGAR) | DRF - Rio de Janeiro II |
+| Equipe de Execução do Direito Creditório I (EQCRE1) | DRF - Niterói |
 
-<table><tr></tr><tr><td><p>Equipe de Execução do Direito Creditório II (EQCRE2)</p></td><td><p>DRF - Vitória</p></td></tr><tr><td><p>Equipe de Execução do Direito Creditório III (EQCRE3)</p></td><td><p>DRF - Rio de Janeiro I</p></td></tr><tr><td><p>Equipe de Auditoria do Direito Creditório I (EQAUD1)</p></td><td><p>DRF - Rio de Janeiro II</p></td></tr><tr><td><p>Equipe de Auditoria do Direito Creditório II (EQAUD2)</p></td><td><p>DRF - Vitória</p></td></tr><tr><td><p>Equipe de Auditoria do Direito Creditório III (EQAUD3)</p></td><td><p>DRF - Niterói</p></td></tr><tr><td><p>Equipe de Auditoria do Direito Creditório IV (EQAUD4)</p></td><td><p>DRF - Rio de Janeiro I</p></td></tr><tr><td><p>Equipe de Auditoria do Direito Creditório V (EQAUD5)</p></td><td><p>DRF - Nova Iguaçu</p></td></tr><tr><td><p>Equipe de Benefícios Fiscais e Regimes Especiais (EBEN)</p></td><td><p>DRF - Niterói</p></td></tr></table>
+| Equipe de Execução do Direito Creditório II (EQCRE2) | DRF - Vitória |
+| --- | --- |
+| Equipe de Execução do Direito Creditório III (EQCRE3) | DRF - Rio de Janeiro I |
+| Equipe de Auditoria do Direito Creditório I (EQAUD1) | DRF - Rio de Janeiro II |
+| Equipe de Auditoria do Direito Creditório II (EQAUD2) | DRF - Vitória |
+| Equipe de Auditoria do Direito Creditório III (EQAUD3) | DRF - Niterói |
+| Equipe de Auditoria do Direito Creditório IV (EQAUD4) | DRF - Rio de Janeiro I |
+| Equipe de Auditoria do Direito Creditório V (EQAUD5) | DRF - Nova Iguaçu |
+| Equipe de Benefícios Fiscais e Regimes Especiais (EBEN) | DRF - Niterói |

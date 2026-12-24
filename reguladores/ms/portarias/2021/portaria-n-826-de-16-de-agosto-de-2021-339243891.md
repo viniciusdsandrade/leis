@@ -37,7 +37,9 @@ CORAÇÃO: 24.11
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 01 PR 25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Fabio Olaer Okipney, cardiologista, CRM 20455 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 01 PR 25
+
+III - membro: Fabio Olaer Okipney, cardiologista, CRM 20455 - PR.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

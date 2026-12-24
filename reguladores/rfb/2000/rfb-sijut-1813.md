@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1813/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1813/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1813"
-sha256_texto: "f1d6a22bddcc5d96190eb174486fe8478d9159b50356255147a55004b276ae85"
+sha256_texto: "19d824cfb96161287cac805c63b4a8979b1ef8aab7ad12c0b63ef286bf0d11bb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 41, de 30 de maio de 2000
@@ -31,4 +31,4 @@ EVERARDO MACIEL
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ CÓDIGO TIPI DESCRIÇÃO DO PRODUTO/IPI-R$ RECIPIENTE \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ 2105.00 Sorvetes de massa ou cremo- sos e sorvetes especiais, segundo a capacidade do recipiente: 1 - mais de 0,45 até 1 litro ............ 0,04 2 - mais de 1 até 2 litros ........... 0,08 3 - mais de 2 até 3 litros ............ 0,134 - mais de 3 até 5 litros ............ 0,20 5 - mais de 5 até 10 litros........... 0,38 6- mais de 10 litros ............ 0,75
 
-<table>        <tbody>          <tr>            <td>              ______________________________________________________              CÓDIGO TIPI  DESCRIÇÃO DO PRODUTO/           IPI-R$                           RECIPIENTE              ______________________________________________________               2105.00    Sorvetes de massa ou cremo-                          sos e sorvetes   especiais,                          segundo a capacidade do re-                          cipiente:                          1 - mais de 0,45 até 1 litro..........0,04                          2 - mais de 1    até 2 litros.........0,08                          3 - mais de 2    até 3 litros........ 0,13                          4 - mais de 3    até 5 litros.........0,20                          5 - mais de 5    até 10litros.........0,38                          6- mais    de        10 litros........0,75              ______________________________________________________            </td>          </tr>        </tbody>      </table>
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ CÓDIGO TIPI DESCRIÇÃO DO PRODUTO/ IPI-R$ RECIPIENTE \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ 2105.00 Sorvetes de massa ou cremo- sos e sorvetes especiais, segundo a capacidade do re- cipiente: 1 - mais de 0,45 até 1 litro..........0,04 2 - mais de 1 até 2 litros.........0,08 3 - mais de 2 até 3 litros........ 0,13 4 - mais de 3 até 5 litros.........0,20 5 - mais de 5 até 10litros.........0,38 6- mais de 10 litros........0,75 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_

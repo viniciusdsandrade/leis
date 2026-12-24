@@ -33,4 +33,6 @@ HELENA MARIA SANTANA SAMPAIO ANDERY
 
 (RENOVAÇÃO DE RECONHECIMENTO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202214756</p></td>      <td rowspan="1" colspan="1"><p>DIREITO (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>200 (duzentas)</p></td>      <td rowspan="1" colspan="1"><p>CENTRO UNIVERSITÁRIO DO VALE DO JAGUARIBE</p></td>      <td rowspan="1" colspan="1"><p>UNIAO DE EDUCACAO E CULTURA VALE DO JAGUARIBE LTDA</p></td>      <td rowspan="1" colspan="1"><p>Rodovia CE-040, Km 138, FACULDADE DO VALE DO JAGUARIBE, - Aeroporto, Aracati/CE</p></td>     </tr>    </tbody>   </table>
+| Nº de ordem | Registro e-MEC nº | Curso | Nº vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202214756 | DIREITO (Bacharelado) | 200 (duzentas) | CENTRO UNIVERSITÁRIO DO VALE DO JAGUARIBE | UNIAO DE EDUCACAO E CULTURA VALE DO JAGUARIBE LTDA | Rodovia CE-040, Km 138, FACULDADE DO VALE DO JAGUARIBE, - Aeroporto, Aracati/CE |

@@ -45,4 +45,6 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP SEI</p></td><td><p>Valor repassado anualmente</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>SP</p></td><td><p>Guarulhos</p></td><td><p>351880</p></td><td><p>9242295</p></td><td><p>Opção V</p></td><td><p>6 (seis)</p></td><td><p>82.42</p></td><td><p>25000.012123/2018-51</p></td><td><p>R$ 2.100.000,00</p></td><td><p>Municipal</p></td><td><p>16032</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Nº de Profissionais Médicos 24h | CÓD | NUP SEI | Valor repassado anualmente | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Guarulhos | 351880 | 9242295 | Opção V | 6 (seis) | 82.42 | 25000.012123/2018-51 | R$ 2.100.000,00 | Municipal | 16032 |

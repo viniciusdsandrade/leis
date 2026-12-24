@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66032/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66032/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66032"
-sha256_texto: "68438604566ce18870291bc023d7ef35f2c02ada442937edb581563b74ad00a9"
+sha256_texto: "b1ddaf4fa9077d317ba47a5d1a2178f44b77f97aac684b16e15d79ed3ed9e4e9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 178, de 8 de julho de 2015
@@ -37,4 +37,7 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td colspan="2">  			<p>ENQUADRAMENTO  			(letra/ nº recibo )</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.175.533/0001-16</p>  		</td>  		<td>  			<p>JURUPIRA  			BOMPANI</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00-03</p>  		</td>  		<td>  			<p>06616029749259</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo )</td></tr>
+<tr><td>08.175.533/0001-16</td><td>JURUPIRA BOMPANI</td><td>De 671ml até 1000ml</td><td>2204.21.00-03</td><td>06616029749259</td><td>C</td></tr>
+</table>

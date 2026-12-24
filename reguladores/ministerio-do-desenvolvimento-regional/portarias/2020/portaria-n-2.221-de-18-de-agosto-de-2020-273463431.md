@@ -21,7 +21,110 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Tornar sem efeito o Reconhecimento Federal de Estado de Calamidade Pública nas áreas dos municípios do Estado de Santa Catarina/SC, conforme tabela abaixo, publicado no D.O.U n° 139, de 22/07/2020, Portaria n° 1973, de 20 de julho de 2020, por não terem cumpridos no prazo legal os requisitos da Instrução Normativa MI n° 02/2016.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N°</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Alto Bela Vista</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Anchieta</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Arabutã</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Araranguá</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Atalanta</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Balneário Arroio do Silva</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Balneário Gaivota</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Balneário Rincão</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Bandeirante</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>Barra Bonita</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Belmonte</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>Bocaina do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>Bom Jesus</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Bom Jesus do Oeste</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>Bombinhas</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>Botuverá</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>Braço do Norte</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>Calmon</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>Campo Alegre</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>Campo Erê</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>Capinzal</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>Capivari de Baixo</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>Catanduvas</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>Chapadão do Lageado</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>Cordilheira Alta</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>Cunha Porã</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>Cunhataí</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>Dionísio Cerqueira</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>Dona Emma</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>Entre Rios</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>Ermo</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>Flor do Sertão</p></td></tr><tr><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>Formosa do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>Garopaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>Guaraciaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>Guarujá do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>Ibiam</p></td></tr><tr><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>Ibicaré</p></td></tr><tr><td rowspan="1" colspan="1"><p>39</p></td><td rowspan="1" colspan="1"><p>Imaruí</p></td></tr><tr><td rowspan="1" colspan="1"><p>40</p></td><td rowspan="1" colspan="1"><p>Imbituba</p></td></tr><tr><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>Imbuia</p></td></tr><tr><td rowspan="1" colspan="1"><p>42</p></td><td rowspan="1" colspan="1"><p>Iomerê</p></td></tr><tr><td rowspan="1" colspan="1"><p>43</p></td><td rowspan="1" colspan="1"><p>Ipira</p></td></tr><tr><td rowspan="1" colspan="1"><p>44</p></td><td rowspan="1" colspan="1"><p>Iporã do Oeste</p></td></tr><tr><td rowspan="1" colspan="1"><p>45</p></td><td rowspan="1" colspan="1"><p>Iraceminha</p></td></tr><tr><td rowspan="1" colspan="1"><p>46</p></td><td rowspan="1" colspan="1"><p>Irani</p></td></tr><tr><td rowspan="1" colspan="1"><p>47</p></td><td rowspan="1" colspan="1"><p>Jaguaruna</p></td></tr><tr><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>Jardinópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>49</p></td><td rowspan="1" colspan="1"><p>José Boiteux</p></td></tr><tr><td rowspan="1" colspan="1"><p>50</p></td><td rowspan="1" colspan="1"><p>Jupiá</p></td></tr><tr><td rowspan="1" colspan="1"><p>51</p></td><td rowspan="1" colspan="1"><p>Lacerdópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>52</p></td><td rowspan="1" colspan="1"><p>Lindóia do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>53</p></td><td rowspan="1" colspan="1"><p>Maravilha</p></td></tr><tr><td rowspan="1" colspan="1"><p>54</p></td><td rowspan="1" colspan="1"><p>Mirim Doce</p></td></tr><tr><td rowspan="1" colspan="1"><p>55</p></td><td rowspan="1" colspan="1"><p>Modelo</p></td></tr><tr><td rowspan="1" colspan="1"><p>56</p></td><td rowspan="1" colspan="1"><p>Nova Itaberaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>57</p></td><td rowspan="1" colspan="1"><p>Otacílio Costa</p></td></tr><tr><td rowspan="1" colspan="1"><p>58</p></td><td rowspan="1" colspan="1"><p>Ouro</p></td></tr><tr><td rowspan="1" colspan="1"><p>59</p></td><td rowspan="1" colspan="1"><p>Painel</p></td></tr><tr><td rowspan="1" colspan="1"><p>60</p></td><td rowspan="1" colspan="1"><p>Palma Sola</p></td></tr><tr><td rowspan="1" colspan="1"><p>61</p></td><td rowspan="1" colspan="1"><p>Paraíso</p></td></tr><tr><td rowspan="1" colspan="1"><p>62</p></td><td rowspan="1" colspan="1"><p>Passo de Torres</p></td></tr><tr><td rowspan="1" colspan="1"><p>63</p></td><td rowspan="1" colspan="1"><p>Paulo Lopes</p></td></tr><tr><td rowspan="1" colspan="1"><p>64</p></td><td rowspan="1" colspan="1"><p>Pedras Grandes</p></td></tr><tr><td rowspan="1" colspan="1"><p>65</p></td><td rowspan="1" colspan="1"><p>Peritiba</p></td></tr><tr><td rowspan="1" colspan="1"><p>66</p></td><td rowspan="1" colspan="1"><p>Petrolândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>67</p></td><td rowspan="1" colspan="1"><p>Pinhalzinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>68</p></td><td rowspan="1" colspan="1"><p>Pinheiro Preto</p></td></tr><tr><td rowspan="1" colspan="1"><p>69</p></td><td rowspan="1" colspan="1"><p>Ponte Alta</p></td></tr><tr><td rowspan="1" colspan="1"><p>70</p></td><td rowspan="1" colspan="1"><p>Princesa</p></td></tr><tr><td rowspan="1" colspan="1"><p>71</p></td><td rowspan="1" colspan="1"><p>Riqueza</p></td></tr><tr><td rowspan="1" colspan="1"><p>72</p></td><td rowspan="1" colspan="1"><p>Romelândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>73</p></td><td rowspan="1" colspan="1"><p>Salete</p></td></tr><tr><td rowspan="1" colspan="1"><p>74</p></td><td rowspan="1" colspan="1"><p>Saltinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>75</p></td><td rowspan="1" colspan="1"><p>Santa Helena</p></td></tr><tr><td rowspan="1" colspan="1"><p>76</p></td><td rowspan="1" colspan="1"><p>Santa Terezinha do Progresso</p></td></tr><tr><td rowspan="1" colspan="1"><p>77</p></td><td rowspan="1" colspan="1"><p>Santiago do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>78</p></td><td rowspan="1" colspan="1"><p>São Bernardino</p></td></tr><tr><td rowspan="1" colspan="1"><p>79</p></td><td rowspan="1" colspan="1"><p>São Bonifácio</p></td></tr><tr><td rowspan="1" colspan="1"><p>80</p></td><td rowspan="1" colspan="1"><p>São Francisco do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>81</p></td><td rowspan="1" colspan="1"><p>São João do Oeste</p></td></tr><tr><td rowspan="1" colspan="1"><p>82</p></td><td rowspan="1" colspan="1"><p>São José do Cedro</p></td></tr><tr><td rowspan="1" colspan="1"><p>83</p></td><td rowspan="1" colspan="1"><p>São Ludgero</p></td></tr><tr><td rowspan="1" colspan="1"><p>84</p></td><td rowspan="1" colspan="1"><p>São Martinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>85</p></td><td rowspan="1" colspan="1"><p>São Miguel da Boa Vista</p></td></tr><tr><td rowspan="1" colspan="1"><p>86</p></td><td rowspan="1" colspan="1"><p>São Miguel do Oeste</p></td></tr><tr><td rowspan="1" colspan="1"><p>87</p></td><td rowspan="1" colspan="1"><p>São Pedro de Alcântara</p></td></tr><tr><td rowspan="1" colspan="1"><p>88</p></td><td rowspan="1" colspan="1"><p>Saudades</p></td></tr><tr><td rowspan="1" colspan="1"><p>89</p></td><td rowspan="1" colspan="1"><p>Seara</p></td></tr><tr><td rowspan="1" colspan="1"><p>90</p></td><td rowspan="1" colspan="1"><p>Serra Alta</p></td></tr><tr><td rowspan="1" colspan="1"><p>91</p></td><td rowspan="1" colspan="1"><p>Sombrio</p></td></tr><tr><td rowspan="1" colspan="1"><p>92</p></td><td rowspan="1" colspan="1"><p>Sul Brasil</p></td></tr><tr><td rowspan="1" colspan="1"><p>93</p></td><td rowspan="1" colspan="1"><p>Tigrinhos</p></td></tr><tr><td rowspan="1" colspan="1"><p>94</p></td><td rowspan="1" colspan="1"><p>Treze de Maio</p></td></tr><tr><td rowspan="1" colspan="1"><p>95</p></td><td rowspan="1" colspan="1"><p>Trombudo Central</p></td></tr><tr><td rowspan="1" colspan="1"><p>96</p></td><td rowspan="1" colspan="1"><p>União do Oeste</p></td></tr><tr><td rowspan="1" colspan="1"><p>97</p></td><td rowspan="1" colspan="1"><p>Vargem Bonita</p></td></tr><tr><td rowspan="1" colspan="1"><p>98</p></td><td rowspan="1" colspan="1"><p>Videira</p></td></tr><tr><td rowspan="1" colspan="1"><p>99</p></td><td rowspan="1" colspan="1"><p>Vitor Meireles</p></td></tr><tr><td rowspan="1" colspan="1"><p>100</p></td><td rowspan="1" colspan="1"><p>Witmarsum</p></td></tr><tr><td rowspan="1" colspan="1"><p>101</p></td><td rowspan="1" colspan="1"><p>Xavantina</p></td></tr><tr><td rowspan="1" colspan="1"><p>102</p></td><td rowspan="1" colspan="1"><p>Zortéa</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Alto Bela Vista |
+| 2 | Anchieta |
+| 3 | Arabutã |
+| 4 | Araranguá |
+| 5 | Atalanta |
+| 6 | Balneário Arroio do Silva |
+| 7 | Balneário Gaivota |
+| 8 | Balneário Rincão |
+| 9 | Bandeirante |
+| 10 | Barra Bonita |
+| 11 | Belmonte |
+| 12 | Bocaina do Sul |
+| 13 | Bom Jesus |
+| 14 | Bom Jesus do Oeste |
+| 15 | Bombinhas |
+| 16 | Botuverá |
+| 17 | Braço do Norte |
+| 18 | Calmon |
+| 19 | Campo Alegre |
+| 20 | Campo Erê |
+| 21 | Capinzal |
+| 22 | Capivari de Baixo |
+| 23 | Catanduvas |
+| 24 | Chapadão do Lageado |
+| 25 | Cordilheira Alta |
+| 26 | Cunha Porã |
+| 27 | Cunhataí |
+| 28 | Dionísio Cerqueira |
+| 29 | Dona Emma |
+| 30 | Entre Rios |
+| 31 | Ermo |
+| 32 | Flor do Sertão |
+| 33 | Formosa do Sul |
+| 34 | Garopaba |
+| 35 | Guaraciaba |
+| 36 | Guarujá do Sul |
+| 37 | Ibiam |
+| 38 | Ibicaré |
+| 39 | Imaruí |
+| 40 | Imbituba |
+| 41 | Imbuia |
+| 42 | Iomerê |
+| 43 | Ipira |
+| 44 | Iporã do Oeste |
+| 45 | Iraceminha |
+| 46 | Irani |
+| 47 | Jaguaruna |
+| 48 | Jardinópolis |
+| 49 | José Boiteux |
+| 50 | Jupiá |
+| 51 | Lacerdópolis |
+| 52 | Lindóia do Sul |
+| 53 | Maravilha |
+| 54 | Mirim Doce |
+| 55 | Modelo |
+| 56 | Nova Itaberaba |
+| 57 | Otacílio Costa |
+| 58 | Ouro |
+| 59 | Painel |
+| 60 | Palma Sola |
+| 61 | Paraíso |
+| 62 | Passo de Torres |
+| 63 | Paulo Lopes |
+| 64 | Pedras Grandes |
+| 65 | Peritiba |
+| 66 | Petrolândia |
+| 67 | Pinhalzinho |
+| 68 | Pinheiro Preto |
+| 69 | Ponte Alta |
+| 70 | Princesa |
+| 71 | Riqueza |
+| 72 | Romelândia |
+| 73 | Salete |
+| 74 | Saltinho |
+| 75 | Santa Helena |
+| 76 | Santa Terezinha do Progresso |
+| 77 | Santiago do Sul |
+| 78 | São Bernardino |
+| 79 | São Bonifácio |
+| 80 | São Francisco do Sul |
+| 81 | São João do Oeste |
+| 82 | São José do Cedro |
+| 83 | São Ludgero |
+| 84 | São Martinho |
+| 85 | São Miguel da Boa Vista |
+| 86 | São Miguel do Oeste |
+| 87 | São Pedro de Alcântara |
+| 88 | Saudades |
+| 89 | Seara |
+| 90 | Serra Alta |
+| 91 | Sombrio |
+| 92 | Sul Brasil |
+| 93 | Tigrinhos |
+| 94 | Treze de Maio |
+| 95 | Trombudo Central |
+| 96 | União do Oeste |
+| 97 | Vargem Bonita |
+| 98 | Videira |
+| 99 | Vitor Meireles |
+| 100 | Witmarsum |
+| 101 | Xavantina |
+| 102 | Zortéa |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

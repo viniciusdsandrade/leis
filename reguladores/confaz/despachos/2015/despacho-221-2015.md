@@ -29,15 +29,23 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>T.A.N TECNOLOGIA DA INFORMAÇÃO APLICADA A NEGÓCIOS LTDA</p> </td> <td> <p>01.021.501/0001-17</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2142015, nome: XR9, versão: 4.4, código MD-5:</p> <p>42D214A3888946A75E8248C3532013E0</p> <p>* XR9PF41</p> </td> </tr><tr><td> <p>GET4 SERVIÇOS DE INFORMÁTICA LTDA - ME</p> </td> <td> <p> 07.216.249/0001-88</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2152015, nome: G - COM PDV, versão: 1.2, código MD-5: 48610BA3F5D57B73720BF920ECAE98CC *G - COM PDV</p> </td> </tr><tr><td> <p>ATLANTA SISTEMAS LTDA</p> <p> </p> </td> <td> <p>02.890.944/0001-07</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2202015, nome: Auto Sistem PDV, versão: 2.0.0, código MD-5:</p> <p>50539B0820B28DAF3FB9B652E62C1F7D</p> <p>* ASPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| T.A.N TECNOLOGIA DA INFORMAÇÃO APLICADA A NEGÓCIOS LTDA | 01.021.501/0001-17 | Laudo de Análise Funcional PAF-ECF número: POL2142015, nome: XR9, versão: 4.4, código MD-5:<br>42D214A3888946A75E8248C3532013E0<br>\* XR9PF41 |
+| GET4 SERVIÇOS DE INFORMÁTICA LTDA - ME | 07.216.249/0001-88 | Laudo de Análise Funcional PAF-ECF número: POL2152015, nome: G - COM PDV, versão: 1.2, código MD-5: 48610BA3F5D57B73720BF920ECAE98CC \*G - COM PDV |
+| ATLANTA SISTEMAS LTDA | 02.890.944/0001-07 | Laudo de Análise Funcional PAF-ECF número: POL2202015, nome: Auto Sistem PDV, versão: 2.0.0, código MD-5:<br>50539B0820B28DAF3FB9B652E62C1F7D<br>\* ASPDV |
 
 2\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SOCIN SOLUÇÕES COMERCIAIS INTEGRADAS LTDA</p> </td> <td> <p>68.319.656/0001-05</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0152015, nome: e-conect, versão:7, código MD-5:</p> <p>182BED8D2D2531F1CA777ED134F73C0A</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOCIN SOLUÇÕES COMERCIAIS INTEGRADAS LTDA | 68.319.656/0001-05 | Laudo de Análise Funcional de PAF-ECF número: INA0152015, nome: e-conect, versão:7, código MD-5:<br>182BED8D2D2531F1CA777ED134F73C0A |
 
 3\. Instituto de Tecnologia do Paraná - Tecpar - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SILVIA REDON - ME</p> </td> <td> <p>07.784.174/0001-31</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0162015, nome: Manager Control, versão: 8.0, código MD-5:</p> <p>3D93B15174B2185CAFECA3D0206F2293</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SILVIA REDON - ME | 07.784.174/0001-31 | Laudo de Análise Funcional de PAF-ECF número: TEC0162015, nome: Manager Control, versão: 8.0, código MD-5:<br>3D93B15174B2185CAFECA3D0206F2293 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

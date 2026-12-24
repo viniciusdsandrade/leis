@@ -29,7 +29,9 @@ P R O T O C O L O
 
 “
 
-<table><tr><td>      <p>       ITEM      </p>     </td>     <td>      <p>       NCM/SH      </p>     </td>     <td>      <p>       DESCRIÇÃO DAS MERCADORIAS      </p>     </td>     <td>      <p>       MVA (%) ORIGINAL      </p>     </td>    </tr><tr><td>      <p>       17      </p>     </td>     <td>      <p>       8536      </p>     </td>     <td>      <p>       Aparelhos para interrupção, seccionamento,    proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo,    interruptores, comutadores, relés, corta-circuitos, eliminadores de onda,    plugues e tomadas de corrente, suportes para lâmpadas e outros conectores,    caixas de junção), para uma tensão não superior a 1.000V; conectores para    fibras ópticas, feixes ou cabos de fibras ópticas, exceto “starter”    classificado na subposição 8536.50 e os de uso automotivo      </p>     </td>     <td>      <p>       38      </p>     </td>    </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO DAS MERCADORIAS | MVA (%) ORIGINAL |
+| --- | --- | --- | --- |
+| 17 | 8536 | Aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, relés, corta-circuitos, eliminadores de onda, plugues e tomadas de corrente, suportes para lâmpadas e outros conectores, caixas de junção), para uma tensão não superior a 1.000V; conectores para fibras ópticas, feixes ou cabos de fibras ópticas, exceto “starter” classificado na subposição 8536.50 e os de uso automotivo | 38 |
 
 “
 

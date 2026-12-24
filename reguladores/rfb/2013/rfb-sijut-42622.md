@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42622/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42622/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42622"
-sha256_texto: "87d043b6a1364036c5281f88878e07cb13bb0050d8066f7beacbae530115e110"
+sha256_texto: "f393bec6ecba9366909c9d22cd3c01162db3508f364ac3bea37a526bc014b8e1"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 11, de 4 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Baixa, de ofício, da empresa abaixo relacionada, por inexistência de fato:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>00.506.186/0001-55 </p>    </td>    <td>    <p>MRS REPRESENTAÇÕES LTDA- ME </p>    </td>    <td>    <p>10580.722.260/2013-32 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 00.506.186/0001-55 | MRS REPRESENTAÇÕES LTDA- ME | 10580.722.260/2013-32 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

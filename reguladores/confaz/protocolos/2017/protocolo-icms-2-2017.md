@@ -31,7 +31,22 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>8418.50</p> </td> <td> <p>Outros móveis (arcas, armários, vitrines, balcões e móveis semelhantes) para a conservação e exposição de produtos, que incorporem um equipamento para a produção de frio</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>8450.11.00</p> </td> <td> <p>Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade não superior a 10 kg, em peso de roupa seca, inteiramente automáticas</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>8450.12.00</p> </td> <td> <p>Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, com secador centrífugo incorporado</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>8450.19.00</p> </td> <td> <p>Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>8516.60.00</p> </td> <td> <p>Outros fornos; fogareiros (incluídas as chapas de cocção), grelhas e assadeiras, exceto os portáteis</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>8517.11.00</p> </td> <td> <p>Aparelhos telefônicos por fio com unidade auscultador - microfone sem fio</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>8517.12</p> </td> <td> <p>Outros telefones para outras redes sem fio, exceto para redes de celulares e os de uso automotivo</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>8517.18.91</p> </td> <td> <p>Outros aparelhos telefônicos não combinados com outros aparelhos</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>8521.90.90</p> </td> <td> <p>Outros aparelhos videofônicos de gravação ou reprodução, mesmo incorporando um receptor de sinais videofônicos, exceto os de uso automotivo</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>8525.80.2</p> </td> <td> <p>Câmeras fotográficas digitais e câmeras de vídeo e suas partes</p> </td> </tr><tr><td> <p>62</p> </td> <td> <p>8528.49.29<br> 8528.59.20<br> 8528.69</p> </td> <td> <p>Monitores e projetores que não incorporem aparelhos receptores de televisão, policromáticos</p> </td> </tr><tr><td> <p>71</p> </td> <td> <p>9504.50.00</p> </td> <td> <p>Consoles e máquinas de jogos de vídeo, exceto os classificados na subposição 9504.30</p> </td> </tr><tr><td> <p>80</p> </td> <td> <p>8414.5</p> </td> <td> <p>Ventiladores, exceto os de uso agrícola</p> </td> </tr><tr><td> <p>87</p> </td> <td> <p>8421.21.00</p> </td> <td> <p>Aparelhos elétricos para filtrar ou depurar água (purificadores de água refrigerados), exceto os classificados no item 87-A.</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 7 | 8418.50 | Outros móveis (arcas, armários, vitrines, balcões e móveis semelhantes) para a conservação e exposição de produtos, que incorporem um equipamento para a produção de frio |
+| 19 | 8450.11.00 | Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade não superior a 10 kg, em peso de roupa seca, inteiramente automáticas |
+| 20 | 8450.12.00 | Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, com secador centrífugo incorporado |
+| 21 | 8450.19.00 | Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico |
+| 45 | 8516.60.00 | Outros fornos; fogareiros (incluídas as chapas de cocção), grelhas e assadeiras, exceto os portáteis |
+| 50 | 8517.11.00 | Aparelhos telefônicos por fio com unidade auscultador - microfone sem fio |
+| 51 | 8517.12 | Outros telefones para outras redes sem fio, exceto para redes de celulares e os de uso automotivo |
+| 52 | 8517.18.91 | Outros aparelhos telefônicos não combinados com outros aparelhos |
+| 57 | 8521.90.90 | Outros aparelhos videofônicos de gravação ou reprodução, mesmo incorporando um receptor de sinais videofônicos, exceto os de uso automotivo |
+| 59 | 8525.80.2 | Câmeras fotográficas digitais e câmeras de vídeo e suas partes |
+| 62 | 8528.49.29<br>8528.59.20<br>8528.69 | Monitores e projetores que não incorporem aparelhos receptores de televisão, policromáticos |
+| 71 | 9504.50.00 | Consoles e máquinas de jogos de vídeo, exceto os classificados na subposição 9504.30 |
+| 80 | 8414.5 | Ventiladores, exceto os de uso agrícola |
+| 87 | 8421.21.00 | Aparelhos elétricos para filtrar ou depurar água (purificadores de água refrigerados), exceto os classificados no item 87-A. |
 
 ”.
 
@@ -39,7 +54,14 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>45-A</p> </td> <td> <p>8516.60.00</p> </td> <td> <p>Outros fornos; fogareiros (incluídas as chapas de cocção), grelhas e assadeiras, portáteis</p> </td> </tr><tr><td> <p>50-A</p> </td> <td> <p>8517.12.3</p> </td> <td> <p>Telefones para redes celulares, exceto por satélite, os de uso automotivo e os classificados no item 50-B</p> </td> </tr><tr><td> <p>50-B</p> </td> <td> <p>8517.12.31</p> </td> <td> <p>Telefones para redes celulares portáteis, exceto por satélite</p> </td> </tr><tr><td> <p>62-A</p> </td> <td> <p>8528.61.00</p> </td> <td> <p>Projetores dos tipos exclusiva ou principalmente utilizados num sistema automático para processamento de dados da posição 84.71</p> </td> </tr><tr><td> <p>64-A</p> </td> <td> <p>8528.7</p> </td> <td> <p>Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de LCD (Display de Cristal Líquido)</p> </td> </tr><tr><td> <p>87-A</p> </td> <td> <p>8421.21.00</p> </td> <td> <p>Outros aparelhos elétricos para filtrar ou depurar água</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 45-A | 8516.60.00 | Outros fornos; fogareiros (incluídas as chapas de cocção), grelhas e assadeiras, portáteis |
+| 50-A | 8517.12.3 | Telefones para redes celulares, exceto por satélite, os de uso automotivo e os classificados no item 50-B |
+| 50-B | 8517.12.31 | Telefones para redes celulares portáteis, exceto por satélite |
+| 62-A | 8528.61.00 | Projetores dos tipos exclusiva ou principalmente utilizados num sistema automático para processamento de dados da posição 84.71 |
+| 64-A | 8528.7 | Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de LCD (Display de Cristal Líquido) |
+| 87-A | 8421.21.00 | Outros aparelhos elétricos para filtrar ou depurar água |
 
 ”.
 

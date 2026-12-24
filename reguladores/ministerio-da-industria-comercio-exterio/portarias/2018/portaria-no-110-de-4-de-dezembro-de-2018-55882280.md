@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa CATAMOEDA PESQUISA E DESENVOLVIMENTO DE MÁQUINAS S/A., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPffff010096040000ffff010096040000J sob o no16.605.674/0001-50, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Equipamento anti-furto para cédulas, com mecanismo de auto destruição, baseado em técnica dígital.</p></td><td><p>Super Armário</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Equipamento anti-furto para cédulas, com mecanismo de auto destruição, baseado em técnica dígital. | Super Armário |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

@@ -37,7 +37,10 @@ Considerando a solicitação de redistribuição da cota anual para cadastro de 
 
 **Art. 1º** Fica redistribuída a cota anual para cadastro de novos doadores voluntários de medula óssea do estado de Pernambuco, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>Resolução CIB/PE</p></td><td><p>Município/UF</p></td><td><p>Gestão</p></td><td><p>Laboratório</p></td><td><p>Número de Cadastros de DVMO/ano</p></td></tr><tr><td><p>Nº 5.165/2019</p></td><td><p>Recife/PE</p></td><td><p>Estadual</p></td><td><p>HLA Diagnóstico LTDA</p><p>CNES: 2711842</p></td><td><p>7.500</p></td></tr><tr><td></td><td><p>Recife/PE</p></td><td><p>Estadual</p></td><td><p>Genomika Diagnósticos S/A</p><p>CNES: 7442122</p></td><td><p>7.500</p></td></tr></table>
+| Resolução CIB/PE | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 5.165/2019 | Recife/PE | Estadual | HLA Diagnóstico LTDA<br>CNES: 2711842 | 7.500 |
+|  | Recife/PE | Estadual | Genomika Diagnósticos S/A<br>CNES: 7442122 | 7.500 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

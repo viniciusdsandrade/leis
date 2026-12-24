@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43851/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43851/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43851"
-sha256_texto: "cdfc5a76de8147673906f023170a5a21fb32517e52cc3d9e368649fd9fb36c6c"
+sha256_texto: "0bc45b1318762da4aac5f4b579c480ed05f8808f8e4f37a5142ba52f0ea6235e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 11, de 11 de julho de 2013
@@ -25,6 +25,23 @@ O CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO – SACAT - DE PONTA
 
 Artigo único. Declarar o cancelamento no Cadastro de Pessoas Físicas (CPF) das inscrições abaixo identificadas, por constatar multiplicidade de inscrição apurada nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>ANA PAULA DE MORAES</p>    </td>    <td>    <p>099.329.969-55</p>    </td>    <td>    <p>10940.720864/2013-16</p>    </td>   </tr>   <tr>    <td>    <p>LEANDRO ALVES VENTURA</p>    </td>    <td>    <p>099.307.979-20</p>    </td>    <td>    <p>10940.720865/2013-52</p>    </td>   </tr>   <tr>    <td>    <p>LUIZ EDUARDO SIQUEIRA MORAIS</p>    </td>    <td>    <p>097.850.239-66</p>    </td>    <td>    <p>10940.720866/2013-05</p>    </td>   </tr>   <tr>    <td>    <p>ANTONIO CARLOS SIQUEIRA</p>    </td>    <td>    <p>092.980.559-35</p>    </td>    <td>    <p>10940.720867/2013-41</p>    </td>   </tr>   <tr>    <td>    <p>ANTONIO CARLOS SIQUEIRA</p>    </td>    <td>    <p>095.627.279-71</p>    </td>    <td>    <p>10940.720867/2013-41</p>    </td>   </tr>   <tr>    <td>    <p>ADRIELE CARVALHO DE FARIAS</p>    </td>    <td>    <p>096.060.219-47</p>    </td>    <td>    <p>10940.720884/2013-89</p>    </td>   </tr>   <tr>    <td>    <p>CLEVERSON DE CARVALHO</p>    </td>    <td>    <p>098.222.069-33</p>    </td>    <td>    <p>10940.720886/2013-78</p>    </td>   </tr>   <tr>    <td>    <p>GIOVANI NUNES</p>    </td>    <td>    <p>097.902.909-00</p>    </td>    <td>    <p>10940.720887/2013-12</p>    </td>   </tr>   <tr>    <td>    <p>IZIQUIEL MACIEL</p>    </td>    <td>    <p>099.202.069-70</p>    </td>    <td>    <p>10940.720888/2013-67</p>    </td>   </tr>   <tr>    <td>    <p>TATIANE FARIA DE SIQUEIRA</p>    </td>    <td>    <p>096.297.559-12</p>    </td>    <td>    <p>10940.720947/2013-05</p>    </td>   </tr>   <tr>    <td>    <p>WILDE WANDERLEI GOMES DO VALLE</p>    </td>    <td>    <p>095.640.339-50</p>    </td>    <td>    <p>10940.720949/2013-96</p>    </td>   </tr>   <tr>    <td>    <p>LUCIANO MONTEIRO</p>    </td>    <td>    <p>086.605.639-48</p>    </td>    <td>    <p>10940.721003/2013-47</p>    </td>   </tr>   <tr>    <td>    <p>LUCIANO MONTEIRO</p>    </td>    <td>    <p>034.282.079-63</p>    </td>    <td>    <p>10940.721003/2013-47</p>    </td>   </tr>   <tr>    <td>    <p>IGOR CEZAR RIBEIRO</p>    </td>    <td>    <p>095.124.349-70</p>    </td>    <td>    <p>10940.721004/2013-91</p>    </td>   </tr>   <tr>    <td>    <p>MARCELO UBIRATAN ALVES</p>    </td>    <td>    <p>081.264.239-27</p>    </td>    <td>    <p>10940.721006/2013-81</p>    </td>   </tr>   <tr>    <td>    <p>ORLEI DAMIÃO ROMÃO DE ALMEIDA MACHADO</p>    </td>    <td>    <p>093.968.699-61</p>    </td>    <td>    <p>10940.721008/2013-70</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| ANA PAULA DE MORAES | 099.329.969-55 | 10940.720864/2013-16 |
+| LEANDRO ALVES VENTURA | 099.307.979-20 | 10940.720865/2013-52 |
+| LUIZ EDUARDO SIQUEIRA MORAIS | 097.850.239-66 | 10940.720866/2013-05 |
+| ANTONIO CARLOS SIQUEIRA | 092.980.559-35 | 10940.720867/2013-41 |
+| ANTONIO CARLOS SIQUEIRA | 095.627.279-71 | 10940.720867/2013-41 |
+| ADRIELE CARVALHO DE FARIAS | 096.060.219-47 | 10940.720884/2013-89 |
+| CLEVERSON DE CARVALHO | 098.222.069-33 | 10940.720886/2013-78 |
+| GIOVANI NUNES | 097.902.909-00 | 10940.720887/2013-12 |
+| IZIQUIEL MACIEL | 099.202.069-70 | 10940.720888/2013-67 |
+| TATIANE FARIA DE SIQUEIRA | 096.297.559-12 | 10940.720947/2013-05 |
+| WILDE WANDERLEI GOMES DO VALLE | 095.640.339-50 | 10940.720949/2013-96 |
+| LUCIANO MONTEIRO | 086.605.639-48 | 10940.721003/2013-47 |
+| LUCIANO MONTEIRO | 034.282.079-63 | 10940.721003/2013-47 |
+| IGOR CEZAR RIBEIRO | 095.124.349-70 | 10940.721004/2013-91 |
+| MARCELO UBIRATAN ALVES | 081.264.239-27 | 10940.721006/2013-81 |
+| ORLEI DAMIÃO ROMÃO DE ALMEIDA MACHADO | 093.968.699-61 | 10940.721008/2013-70 |
 
 LUIZA HELENA MACHADO DE SOUSA LESSA

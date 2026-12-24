@@ -25,11 +25,19 @@ CONSIDERANDO a análise da execução orçamentária, onde foi verificada a nece
 
 **Art.1º.** Proceder o crédito adicional suplementar nos grupos de despesas: Uso de bens e serviços, no valor de R$ 4.000,00 (quatro mil reais), suplementando:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Grupo</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>4.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.014</p></td>      <td rowspan="1" colspan="1"><p>Uniformes, tecidos e aviamentos</p></td>      <td rowspan="1" colspan="1"><p>1.400,00</p></td>      <td rowspan="1" colspan="1"><p>5013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.015</p></td>      <td rowspan="1" colspan="1"><p>Gêneros de alimentação</p></td>      <td rowspan="1" colspan="1"><p>650,00</p></td>      <td rowspan="1" colspan="1"><p>5013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.016</p></td>      <td rowspan="1" colspan="1"><p>Mat. De higiene, limpeza e conservação</p></td>      <td rowspan="1" colspan="1"><p>1.950,00</p></td>      <td rowspan="1" colspan="1"><p>5013</p></td>     </tr>    </tbody>   </table>
+| Conta | Grupo | Valor R$ | Projeto |
+| --- | --- | --- | --- |
+| 6.3.1.3 | Uso de Bens e Serviços | 4.000,00 |  |
+| 6.3.1.3.01.01.014 | Uniformes, tecidos e aviamentos | 1.400,00 | 5013 |
+| 6.3.1.3.01.01.015 | Gêneros de alimentação | 650,00 | 5013 |
+| 6.3.1.3.01.01.016 | Mat. De higiene, limpeza e conservação | 1.950,00 | 5013 |
 
 Parágrafo Único - O valor do crédito adicional suplementar será coberto com recursos provenientes de anulação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Grupo</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>4.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>4.000,00</p></td>      <td rowspan="1" colspan="1"><p>5001</p></td>     </tr>    </tbody>   </table>
+| Conta | Grupo | Valor R$ | Projeto |
+| --- | --- | --- | --- |
+| 6.3.1.3 | Uso de Bens e Serviços | 4.000,00 |  |
+| 6.3.1.3.02.01.022 | DEMAIS SERVIÇOS PROFISSIONAIS | 4.000,00 | 5001 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua assinatura.
 

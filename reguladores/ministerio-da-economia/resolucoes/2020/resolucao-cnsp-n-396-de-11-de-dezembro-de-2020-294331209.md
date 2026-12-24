@@ -315,13 +315,24 @@ II - caso a operação de hedge seja feita de acordo com a alínea "b" do Inciso
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>      <td rowspan="1" colspan="1"><p>Tipo 2</p></td>      <td rowspan="1" colspan="1"><p>Tipo 3</p></td>      <td rowspan="1" colspan="1"><p>Tipo 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grau 1</p></td>      <td rowspan="1" colspan="1"><p>1,93%</p></td>      <td rowspan="1" colspan="1"><p>2,53%</p></td>      <td rowspan="1" colspan="1"><p>3,04%</p></td>      <td rowspan="1" colspan="1"><p>0,44%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grau 2</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4,56%</p></td>      <td rowspan="1" colspan="1"><p>5,48%</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grau 3</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>11,36%</p></td>      <td rowspan="1" colspan="1"><p>13,63%</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+|  | Tipo 1 | Tipo 2 | Tipo 3 | Tipo 4 |
+| --- | --- | --- | --- | --- |
+| Grau 1 | 1,93% | 2,53% | 3,04% | 0,44% |
+| Grau 2 | - | 4,56% | 5,48% | - |
+| Grau 3 | - | 11,36% | 13,63% | - |
 
 Quadro 1: Fatores de risco correspondentes à contraparte "i" ou "j".
 
 ...
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Tipos de contraparte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>      <td rowspan="1" colspan="1"><p>seguradoras, EAPC, sociedades de capitalização e resseguradores locais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo 2</p></td>      <td rowspan="1" colspan="1"><p>resseguradores admitidos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo 3</p></td>      <td rowspan="1" colspan="1"><p>resseguradores eventuais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo 4</p></td>      <td rowspan="1" colspan="1"><p>RPE que mantenha a totalidade dos ativos garantidores investidos, exclusivamente, em títulos públicos federais pós-fixados atrelados à SELIC e cujo contrato de resseguro ou retrocessão seja baseado em moeda nacional.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Tipos de contraparte</td></tr>
+<tr><td>Tipo 1</td><td>seguradoras, EAPC, sociedades de capitalização e resseguradores locais.</td></tr>
+<tr><td>Tipo 2</td><td>resseguradores admitidos.</td></tr>
+<tr><td>Tipo 3</td><td>resseguradores eventuais.</td></tr>
+<tr><td>Tipo 4</td><td>RPE que mantenha a totalidade dos ativos garantidores investidos, exclusivamente, em títulos públicos federais pós-fixados atrelados à SELIC e cujo contrato de resseguro ou retrocessão seja baseado em moeda nacional.</td></tr>
+</table>
 
 Quadro 3: Definição dos tipos de contraparte.
 

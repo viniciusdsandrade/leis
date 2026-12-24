@@ -33,7 +33,9 @@ Considerando a avaliação da Coordenação-Geral da Média e Alta Complexidade 
 
 **Art. 1º** Fica desabilitado o estabelecimento de saúde a seguir da realização de procedimentos do Serviço de Alta Complexidade em Cirurgia Cardiovascular Pediátrica, código de serviço/classificação: 0804.
 
-<table><tr></tr><tr><td><p>Hospital/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Instituto Nossa Senhora Aparecida / Umuarama / Paraná</p></td><td><p>2594366</p></td><td><p>05.961.193/0001-60</p></td></tr></table>
+| Hospital/Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| Instituto Nossa Senhora Aparecida / Umuarama / Paraná | 2594366 | 05.961.193/0001-60 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

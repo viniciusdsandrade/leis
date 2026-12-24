@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44860/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44860/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44860"
-sha256_texto: "364094f0389783e80a72bda1b9a9427c06e1843373b721e0889a0bb978cd03f9"
+sha256_texto: "7a60892e1ca592620d338738939d306ed6d4f8fe2503af19de676484da6c0c7d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 168, de 14 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso da atri
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF Nº    REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>Nº do    Processo</p>    </td>   </tr>   <tr>    <td>    <p>022.637.010-01</p>    </td>    <td>    <p>RAVANARI    DE MATOS</p>    </td>    <td>    <p>11020.722731/2013-11</p>    </td>   </tr>  </table>
+| CPF Nº REGISTRO | NOME | Nº do Processo |
+| --- | --- | --- |
+| 022.637.010-01 | RAVANARI DE MATOS | 11020.722731/2013-11 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

@@ -43,4 +43,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO / ESTADO</p></td><td><p>GESTÃO</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL</p></td><td><p>VALOR MENSAL</p></td></tr><tr><td><p>SP</p></td><td><p>351870</p></td><td><p>Guarujá / São Paulo</p></td><td><p>Municipal</p></td><td><p>Municipal</p></td><td><p>Ambulatorial</p></td><td><p>I</p></td><td><p>nº 2.975, de 21 de dezembro de 2012 (DOU de 24/12/2012)</p></td><td><p>6490794</p></td><td><p>R$ 194.400,00</p></td><td><p>R$ 16.200,00</p><p></p></td></tr></table>
+| UF | IBGE | MUNICÍPIO / ESTADO | GESTÃO | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL | PORTE | PORTARIA DE HABILITAÇÃO | CNES | VALOR ANUAL | VALOR MENSAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 351870 | Guarujá / São Paulo | Municipal | Municipal | Ambulatorial | I | nº 2.975, de 21 de dezembro de 2012 (DOU de 24/12/2012) | 6490794 | R$ 194.400,00 | R$ 16.200,00 |

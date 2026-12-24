@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>CE</p></td><td><p>Acopiara</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>016</p></td><td><p>06/04/2020</p></td><td><p>59051.008551/2020-11</p></td></tr><tr><td><p>RN</p></td><td><p>Caraúbas</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>38</p></td><td><p>25/03/2020</p></td><td><p>59051.008543/2020-74</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Acopiara | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 016 | 06/04/2020 | 59051.008551/2020-11 |
+| RN | Caraúbas | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 38 | 25/03/2020 | 59051.008543/2020-74 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

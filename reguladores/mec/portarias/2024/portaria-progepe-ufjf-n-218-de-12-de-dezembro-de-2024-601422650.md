@@ -27,7 +27,9 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 1.1.1 - Seleção nº 81: Departamento de Música - Processo nº 23071.933967/2024-17 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>AMANDA MARTINS BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>8,04</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | AMANDA MARTINS BARBOSA | 8,04 |
 
 2 - Edital nº 98/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,12 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 2.1.1 - Seleção nº 83: Departamento de Fisioterapia - Processo nº 23071.939407/2024-76 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LAURA OLIVEIRA CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>7,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LAURA BIANCA DORÁSIO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>KAMILA PACHECO MARTINS</p></td>      <td rowspan="1" colspan="1"><p>6,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>ANA LUIZA SOARES</p></td>      <td rowspan="1" colspan="1"><p>6,53</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LAURA OLIVEIRA CAMPOS | 7,93 |
+| 2º | LAURA BIANCA DORÁSIO DA SILVA | 6,67 |
+| 3º | KAMILA PACHECO MARTINS | 6,58 |
+| 4º | ANA LUIZA SOARES | 6,53 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

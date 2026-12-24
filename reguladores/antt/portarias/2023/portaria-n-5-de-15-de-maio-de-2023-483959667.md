@@ -23,11 +23,29 @@ O SUPERINTENDENTE DE TRANSPORTE FERROVIÁRIO DA AGÊNCIA NACIONAL DE TRANSPORTES
 
 "[...]
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="3"><p>Ferrovia Norte Sul S/A - FNSTN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante</p></td>      <td rowspan="1" colspan="1"><p>Titular</p></td>      <td rowspan="1" colspan="1"><p>Suplente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTT</p></td>      <td rowspan="1" colspan="1"><p>Marcos Aurélio Pires Sampaio Ferreira</p></td>      <td rowspan="1" colspan="1"><p>Átila Moreira Martins</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ferrovia</p></td>      <td rowspan="1" colspan="1"><p>Eduardo Azevedo de Paula</p></td>      <td rowspan="1" colspan="1"><p>Ana Luisa Borges Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Usuário</p></td>      <td rowspan="1" colspan="1"><p>Daniel Furlan Amaral</p></td>      <td rowspan="1" colspan="1"><p>Bernardo José Figueiredo Gonçalves de Oliveira</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="3">Ferrovia Norte Sul S/A - FNSTN</td></tr>
+<tr><td>Representante</td><td>Titular</td><td>Suplente</td></tr>
+<tr><td>ANTT</td><td>Marcos Aurélio Pires Sampaio Ferreira</td><td>Átila Moreira Martins</td></tr>
+<tr><td>Ferrovia</td><td>Eduardo Azevedo de Paula</td><td>Ana Luisa Borges Silva</td></tr>
+<tr><td>Usuário</td><td>Daniel Furlan Amaral</td><td>Bernardo José Figueiredo Gonçalves de Oliveira</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="3"><p>Ferrovia Transnordestina Logística S/A - FTL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante</p></td>      <td rowspan="1" colspan="1"><p>Titular</p></td>      <td rowspan="1" colspan="1"><p>Suplente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTT</p></td>      <td rowspan="1" colspan="1"><p>Antônio Ricardo Pereira de Jesus</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Cavalcanti Da Costa Leite</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ferrovia</p></td>      <td rowspan="1" colspan="1"><p>Roberto Jorge Braun Vieira Neto</p></td>      <td rowspan="1" colspan="1"><p>Ana Paula Tabosa Martins</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Usuário</p></td>      <td rowspan="1" colspan="1"><p>Edgar de Vasconcellos Correa</p></td>      <td rowspan="1" colspan="1"><p>Lucas Escamilhas Bagnasco</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="3">Ferrovia Transnordestina Logística S/A - FTL</td></tr>
+<tr><td>Representante</td><td>Titular</td><td>Suplente</td></tr>
+<tr><td>ANTT</td><td>Antônio Ricardo Pereira de Jesus</td><td>Gustavo Cavalcanti Da Costa Leite</td></tr>
+<tr><td>Ferrovia</td><td>Roberto Jorge Braun Vieira Neto</td><td>Ana Paula Tabosa Martins</td></tr>
+<tr><td>Usuário</td><td>Edgar de Vasconcellos Correa</td><td>Lucas Escamilhas Bagnasco</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="3"><p>VALE S/A (Estrada de Ferro Carajás - EFC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante</p></td>      <td rowspan="1" colspan="1"><p>Titular</p></td>      <td rowspan="1" colspan="1"><p>Suplente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTT</p></td>      <td rowspan="1" colspan="1"><p>Romulo Augustulo Monteles da Silva</p></td>      <td rowspan="1" colspan="1"><p>Clodoaldo Bento Da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ferrovia</p></td>      <td rowspan="1" colspan="1"><p>Pedro de Franco</p></td>      <td rowspan="1" colspan="1"><p>Fabio Alves Fernandes Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Usuário</p></td>      <td rowspan="1" colspan="1"><p>Lucas Escamilhas Bagnasco</p></td>      <td rowspan="1" colspan="1"><p>Edgard de Vasconcelos Corrêa</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="3">VALE S/A (Estrada de Ferro Carajás - EFC)</td></tr>
+<tr><td>Representante</td><td>Titular</td><td>Suplente</td></tr>
+<tr><td>ANTT</td><td>Romulo Augustulo Monteles da Silva</td><td>Clodoaldo Bento Da Silva</td></tr>
+<tr><td>Ferrovia</td><td>Pedro de Franco</td><td>Fabio Alves Fernandes Oliveira</td></tr>
+<tr><td>Usuário</td><td>Lucas Escamilhas Bagnasco</td><td>Edgard de Vasconcelos Corrêa</td></tr>
+</table>
 
 [...]" (NR)
 

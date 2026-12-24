@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53679/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53679/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53679"
-sha256_texto: "cd5b988185ea9dc4fdb9de272074d69bdeb1625665edd0a184948479e885b825"
+sha256_texto: "3c56622ae05ae57508de4c368ed840f81eee9a0d3ffac50126e15414515613c2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOB nº 3, de 30 de junho de 2014
@@ -43,4 +43,4 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>02.238.3480001-47</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+02.238.3480001-47

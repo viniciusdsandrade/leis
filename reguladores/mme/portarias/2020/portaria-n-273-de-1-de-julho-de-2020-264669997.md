@@ -35,4 +35,16 @@ REIVE BARROS DOS SANTOS
 
 GARANTIA FÍSICA DE ENERGIA
 
-<table><tr></tr><tr><td><p>Código Único de</p><p>Empreendimentos de Geração</p><p>(CEG) - ANEEL</p></td><td><p>Empreendimento</p></td><td><p>Potência Instalada (kW)</p></td><td><p>Garantia física de energia (MWmed)</p></td></tr><tr><td><p>EOL.CV.BA.034614-4.01</p></td><td><p>Campo Largo VIII</p></td><td><p>33.600</p></td><td><p>18,5</p></td></tr><tr><td><p>EOL.CV.BA.034631-4.01</p></td><td><p>Campo Largo IX</p></td><td><p>25.200</p></td><td><p>13,0</p></td></tr><tr><td><p>EOL.CV.BA.034630-6.01</p></td><td><p>Campo Largo X</p></td><td><p>33.600</p></td><td><p>18,5</p></td></tr><tr><td><p>EOL.CV.BA.034625-0.01</p></td><td><p>Campo Largo XI</p></td><td><p>16.800</p></td><td><p>8,7</p></td></tr><tr><td><p>EOL.CV.BA.034623-3.01</p></td><td><p>Campo Largo XII</p></td><td><p>54.600</p></td><td><p>27,6</p></td></tr><tr><td><p>EOL.CV.BA.034622-5.01</p></td><td><p>Campo Largo XIII</p></td><td><p>42.000</p></td><td><p>22,5</p></td></tr><tr><td><p>EOL.CV.BA.034634-9.01</p></td><td><p>Campo Largo XIV</p></td><td><p>21.000</p></td><td><p>12,0</p></td></tr><tr><td><p>EOL.CV.BA.034638-1.01</p></td><td><p>Campo Largo XVII</p></td><td><p>29.400</p></td><td><p>16,2</p></td></tr><tr><td><p>EOL.CV.BA.034645-4.01</p></td><td><p>Campo Largo XIX</p></td><td><p>33.600</p></td><td><p>17,9</p></td></tr><tr><td><p>EOL.CV.BA.034647-0.01</p></td><td><p>Campo Largo XX</p></td><td><p>37.800</p></td><td><p>20,6</p></td></tr><tr><td><p>EOL.CV.BA.034648-9.01</p></td><td><p>Campo Largo XXII</p></td><td><p>33.600</p></td><td><p>17,0</p></td></tr></table>
+| Código Único de<br>Empreendimentos de Geração<br>(CEG) - ANEEL | Empreendimento | Potência Instalada (kW) | Garantia física de energia (MWmed) |
+| --- | --- | --- | --- |
+| EOL.CV.BA.034614-4.01 | Campo Largo VIII | 33.600 | 18,5 |
+| EOL.CV.BA.034631-4.01 | Campo Largo IX | 25.200 | 13,0 |
+| EOL.CV.BA.034630-6.01 | Campo Largo X | 33.600 | 18,5 |
+| EOL.CV.BA.034625-0.01 | Campo Largo XI | 16.800 | 8,7 |
+| EOL.CV.BA.034623-3.01 | Campo Largo XII | 54.600 | 27,6 |
+| EOL.CV.BA.034622-5.01 | Campo Largo XIII | 42.000 | 22,5 |
+| EOL.CV.BA.034634-9.01 | Campo Largo XIV | 21.000 | 12,0 |
+| EOL.CV.BA.034638-1.01 | Campo Largo XVII | 29.400 | 16,2 |
+| EOL.CV.BA.034645-4.01 | Campo Largo XIX | 33.600 | 17,9 |
+| EOL.CV.BA.034647-0.01 | Campo Largo XX | 37.800 | 20,6 |
+| EOL.CV.BA.034648-9.01 | Campo Largo XXII | 33.600 | 17,0 |

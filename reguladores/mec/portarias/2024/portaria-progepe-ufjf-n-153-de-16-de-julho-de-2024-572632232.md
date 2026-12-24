@@ -27,7 +27,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 31: Departamento de Zoologia - Processo nº 23071.913952/2024-32 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUCIANA FALCI THEZA RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>7,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CHRISTIANA MARA DE ASSIS FARIA</p></td>      <td rowspan="1" colspan="1"><p>7,44</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LUCIANA FALCI THEZA RODRIGUES | 7,61 |
+| 2º | CHRISTIANA MARA DE ASSIS FARIA | 7,44 |
 
 2- Edital nº 37/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 32: Departamento de Psicologia - Processo nº23071.915552/2024-61 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DOUGLAS DE ARAÚJO VILHENA</p></td>      <td rowspan="1" colspan="1"><p>7,40</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | DOUGLAS DE ARAÚJO VILHENA | 7,40 |
 
 3 - Edital nº 39/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +48,13 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 34: Departamento de Matemática - Processo nº 23071.913557/2024-50 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DANIEL JOSÉ DE PAULA</p></td>      <td rowspan="1" colspan="1"><p>8,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ALEX DE ASSIS LAURIA</p></td>      <td rowspan="1" colspan="1"><p>7,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>TAYNARA SCHINCARIOL ALVES</p></td>      <td rowspan="1" colspan="1"><p>6,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>SARA CRISTINA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>6,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>GEOVANNA VILELA AVELAR</p></td>      <td rowspan="1" colspan="1"><p>6,46</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | DANIEL JOSÉ DE PAULA | 8,44 |
+| 2º | ALEX DE ASSIS LAURIA | 7,76 |
+| 3º | TAYNARA SCHINCARIOL ALVES | 6,57 |
+| 4º | SARA CRISTINA DOS SANTOS | 6,52 |
+| 5º | GEOVANNA VILELA AVELAR | 6,46 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

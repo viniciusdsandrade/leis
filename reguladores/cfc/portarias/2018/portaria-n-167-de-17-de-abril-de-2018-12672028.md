@@ -33,13 +33,46 @@ Considerando a necessidade de suplementar a despesa estimada anteriormente, para
 
 SUPLEMENTAÇÃO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>CONTA</p> 			</td> 			<td> 			<p>DESCRIÇÃO</p> 			</td> 			<td> 			<p>VALOR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3</p> 			</td> 			<td> 			<p>EXECUÇÃO DA DESPESA</p> 			</td> 			<td> 			<p>1.694.476,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1</p> 			</td> 			<td> 			<p>DESPESAS CORRENTES</p> 			</td> 			<td> 			<p>1.454.476,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.3</p> 			</td> 			<td> 			<p>USO DE BENS E SERVIÇOS</p> 			</td> 			<td> 			<p>1.253.956,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.3.01</p> 			</td> 			<td> 			<p>MATERIAL DE CONSUMO</p> 			</td> 			<td> 			<p>32.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.3.01.01</p> 			</td> 			<td> 			<p>MATERIAL DE CONSUMO</p> 			</td> 			<td> 			<p>32.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.3.02</p> 			</td> 			<td> 			<p>SERVIÇOS</p> 			</td> 			<td> 			<p>1.221.956,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.3.02.01</p> 			</td> 			<td> 			<p>SERVIÇOS</p> 			</td> 			<td> 			<p>10.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.3.02.03</p> 			</td> 			<td> 			<p>DIÁRIAS</p> 			</td> 			<td> 			<p>358.856,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.3.02.04</p> 			</td> 			<td> 			<p>PASSAGENS</p> 			</td> 			<td> 			<p>833.800,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.3.02.06</p> 			</td> 			<td> 			<p>DESPESA COM LOCOMOÇAO</p> 			</td> 			<td> 			<p>19.300,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.5</p> 			</td> 			<td> 			<p>TRANSFERÊNCIAS CORRENTES</p> 			</td> 			<td> 			<p>200.520,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.5.01</p> 			</td> 			<td> 			<p>TRANSFERÊNCIAS CORRENTES</p> 			</td> 			<td> 			<p>200.520,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.5.01.01</p> 			</td> 			<td> 			<p>SUBVENÇÕES</p> 			</td> 			<td> 			<p>200.520,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.2</p> 			</td> 			<td> 			<p>DESPESAS DE CAPITAL</p> 			</td> 			<td> 			<p>240.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.2.2</p> 			</td> 			<td> 			<p>EMPRÉSTIMOS CONCEDIDOS</p> 			</td> 			<td> 			<p>70.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.2.2.01</p> 			</td> 			<td> 			<p>EMPRÉSTIMOS CONCEDIDOS</p> 			</td> 			<td> 			<p>70.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.2.4</p> 			</td> 			<td> 			<p>TRANSFERÊNCIAS DE CAPITAL</p> 			</td> 			<td> 			<p>170.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.2.4.01</p> 			</td> 			<td> 			<p>TRANSFERÊNCIAS DE CAPITAL</p> 			</td> 			<td> 			<p>170.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.2.4.01.01</p> 			</td> 			<td> 			<p>TRANSFERÊNCIAS DE CAPITAL</p> 			</td> 			<td> 			<p>170.000,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>TOTAL DAS SUPLEMENTAÇÕES</p> 			</td> 			<td> 			<p>1.694.476,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>CONTA</td><td>DESCRIÇÃO</td><td>VALOR</td></tr>
+<tr><td>6.3</td><td>EXECUÇÃO DA DESPESA</td><td>1.694.476,00</td></tr>
+<tr><td>6.3.1</td><td>DESPESAS CORRENTES</td><td>1.454.476,00</td></tr>
+<tr><td>6.3.1.3</td><td>USO DE BENS E SERVIÇOS</td><td>1.253.956,00</td></tr>
+<tr><td>6.3.1.3.01</td><td>MATERIAL DE CONSUMO</td><td>32.000,00</td></tr>
+<tr><td>6.3.1.3.01.01</td><td>MATERIAL DE CONSUMO</td><td>32.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>SERVIÇOS</td><td>1.221.956,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>SERVIÇOS</td><td>10.000,00</td></tr>
+<tr><td>6.3.1.3.02.03</td><td>DIÁRIAS</td><td>358.856,00</td></tr>
+<tr><td>6.3.1.3.02.04</td><td>PASSAGENS</td><td>833.800,00</td></tr>
+<tr><td>6.3.1.3.02.06</td><td>DESPESA COM LOCOMOÇAO</td><td>19.300,00</td></tr>
+<tr><td>6.3.1.5</td><td>TRANSFERÊNCIAS CORRENTES</td><td>200.520,00</td></tr>
+<tr><td>6.3.1.5.01</td><td>TRANSFERÊNCIAS CORRENTES</td><td>200.520,00</td></tr>
+<tr><td>6.3.1.5.01.01</td><td>SUBVENÇÕES</td><td>200.520,00</td></tr>
+<tr><td>6.3.2</td><td>DESPESAS DE CAPITAL</td><td>240.000,00</td></tr>
+<tr><td>6.3.2.2</td><td>EMPRÉSTIMOS CONCEDIDOS</td><td>70.000,00</td></tr>
+<tr><td>6.3.2.2.01</td><td>EMPRÉSTIMOS CONCEDIDOS</td><td>70.000,00</td></tr>
+<tr><td>6.3.2.4</td><td>TRANSFERÊNCIAS DE CAPITAL</td><td>170.000,00</td></tr>
+<tr><td>6.3.2.4.01</td><td>TRANSFERÊNCIAS DE CAPITAL</td><td>170.000,00</td></tr>
+<tr><td>6.3.2.4.01.01</td><td>TRANSFERÊNCIAS DE CAPITAL</td><td>170.000,00</td></tr>
+<tr><td colspan="2">TOTAL DAS SUPLEMENTAÇÕES</td><td>1.694.476,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
 ANULAÇÃO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>CONTA</p> 			</td> 			<td> 			<p>DESCRIÇÃO</p> 			</td> 			<td> 			<p>VALOR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3</p> 			</td> 			<td> 			<p>EXECUÇÃO DA DESPESA</p> 			</td> 			<td> 			<p>1.694.476,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1</p> 			</td> 			<td> 			<p>DESPESAS CORRENTES</p> 			</td> 			<td> 			<p>1.694.476,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.3</p> 			</td> 			<td> 			<p>USO DE BENS E SERVIÇOS</p> 			</td> 			<td> 			<p>1.694.476,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.3.02</p> 			</td> 			<td> 			<p>SERVIÇOS</p> 			</td> 			<td> 			<p>1.694.476,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.3.02.01</p> 			</td> 			<td> 			<p>SERVIÇOS</p> 			</td> 			<td> 			<p>1.694.476,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.3.1.3.02.01.011</p> 			</td> 			<td> 			<p>SELEÇÃO, TREINAMENTO E ORG/APLICAÇÃO DE EXAMES</p> 			</td> 			<td> 			<p>1.694.476,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>TOTAL DAS ANULAÇÕES</p> 			</td> 			<td> 			<p>1.694.476,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>CONTA</td><td>DESCRIÇÃO</td><td>VALOR</td></tr>
+<tr><td>6.3</td><td>EXECUÇÃO DA DESPESA</td><td>1.694.476,00</td></tr>
+<tr><td>6.3.1</td><td>DESPESAS CORRENTES</td><td>1.694.476,00</td></tr>
+<tr><td>6.3.1.3</td><td>USO DE BENS E SERVIÇOS</td><td>1.694.476,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>SERVIÇOS</td><td>1.694.476,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>SERVIÇOS</td><td>1.694.476,00</td></tr>
+<tr><td>6.3.1.3.02.01.011</td><td>SELEÇÃO, TREINAMENTO E ORG/APLICAÇÃO DE EXAMES</td><td>1.694.476,00</td></tr>
+<tr><td colspan="2">TOTAL DAS ANULAÇÕES</td><td>1.694.476,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

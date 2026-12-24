@@ -51,4 +51,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR R$ CUSTEIO DIÁRIA COVID 19 (MÊS)</p></td><td><p>VALOR</p><p>R$</p></td></tr><tr><td><p>RO</p></td><td><p>110000</p></td><td><p>PORTO VELHO</p></td><td><p>HOSPITAL SAMAR</p></td><td><p>2515369</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID 19</p></td><td><p>26.12 - UTI ADULTO II - COVID 19</p></td><td><p>15</p></td><td><p>15</p></td><td><p>720.000,00</p></td><td><p>2.160.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR R$ CUSTEIO DIÁRIA COVID 19 (MÊS) | VALOR<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RO | 110000 | PORTO VELHO | HOSPITAL SAMAR | 2515369 | ESTADUAL | UTI ADULTO II - COVID 19 | 26.12 - UTI ADULTO II - COVID 19 | 15 | 15 | 720.000,00 | 2.160.000,00 |

@@ -27,4 +27,9 @@ FABIO LYRIO SANTOS
 
 Área de Estudo/Disciplina: GESTÃO - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSC.</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>G-10</p></td>      <td rowspan="1" colspan="1"><p>Ricardo Daher Oliveira</p></td>      <td rowspan="1" colspan="1"><p>67,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>G-25</p></td>      <td rowspan="1" colspan="1"><p>Sabrina Oliveira de Figueiredo</p></td>      <td rowspan="1" colspan="1"><p>66,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>G-03</p></td>      <td rowspan="1" colspan="1"><p>Wendel Miquele de Almeida</p></td>      <td rowspan="1" colspan="1"><p>61,20</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>G-16</p></td>      <td rowspan="1" colspan="1"><p>Viviane Zanetti Becalli Gogge</p></td>      <td rowspan="1" colspan="1"><p>48,80</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| INSC. | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| G-10 | Ricardo Daher Oliveira | 67,60 | 1º |
+| G-25 | Sabrina Oliveira de Figueiredo | 66,80 | 2º |
+| G-03 | Wendel Miquele de Almeida | 61,20 | 3º |
+| G-16 | Viviane Zanetti Becalli Gogge | 48,80 | 4º |

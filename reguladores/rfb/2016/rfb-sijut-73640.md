@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73640/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73640/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73640"
-sha256_texto: "092b3a8b599100c3a2a9b549f33704a10ba741478255e54874299df490bec06e"
+sha256_texto: "ffe129e5ea584b8499b1d98496f74a1d636fa64733f328422ab03dd409b799ae"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 222, de 28 de abril de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ - A ANULAÇÃO da inscrição, abaixo especificadas, no Cadastro Pe
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>TITULAR</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10880.723833/2016-11</p>  		</td>  		<td>  			<p>ALEXANDRE  			MATOS ABRESSOR</p>  		</td>  		<td>  			<p>307.189.208-05</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | TITULAR | CPF |
+| --- | --- | --- |
+| 10880.723833/2016-11 | ALEXANDRE MATOS ABRESSOR | 307.189.208-05 |
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

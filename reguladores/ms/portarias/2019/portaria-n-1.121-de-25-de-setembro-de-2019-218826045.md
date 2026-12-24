@@ -37,7 +37,9 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Hemocentro Dalton Barbosa Cunha - HEMONORTE</p></td><td><p>CNPJ: 08.241.754/0101-08</p><p>CNES: 2381451</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Hemocentro Dalton Barbosa Cunha - HEMONORTE | CNPJ: 08.241.754/0101-08<br>CNES: 2381451 |
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -45,7 +47,9 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Hemocentro Dalton Barbosa Cunha - HEMONORTE</p></td><td><p>CNPJ: 08.241.754/0101-08</p><p>CNES: 2381451</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Hemocentro Dalton Barbosa Cunha - HEMONORTE | CNPJ: 08.241.754/0101-08<br>CNES: 2381451 |
 
 **Art. 3º** A renovação de autorização e o recadastramento concedido por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

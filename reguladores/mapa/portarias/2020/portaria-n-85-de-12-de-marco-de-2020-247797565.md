@@ -23,11 +23,15 @@ O SUPERINTENDENTE SUBSTITUTO FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO N
 
 AVES E OVOS FÉRTEIS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV-SP nº</p></td></tr><tr><td><p>161 - SP</p></td><td><p>Rosane Aparecida Provinciano Araujo Tranquillini</p></td><td><p>02.739</p></td></tr></table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 161 - SP | Rosane Aparecida Provinciano Araujo Tranquillini | 02.739 |
 
 EGRESSOS DE EVENTOS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV-SP nº</p></td></tr><tr><td><p>749 - SP</p></td><td><p>Giedre Gião Ansani</p></td><td><p>28.823</p></td></tr></table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 749 - SP | Giedre Gião Ansani | 28.823 |
 
 **Artigo 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

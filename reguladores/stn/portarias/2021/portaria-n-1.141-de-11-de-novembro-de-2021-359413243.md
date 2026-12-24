@@ -25,7 +25,8 @@ Considerando a necessidade de aprimoramento da padronização das classificaçõ
 
 **Art. 1º** Incluir, no Anexo I da Portaria STN nº 710, de 25 de fevereiro de 2021, a classificação por fonte ou destinação de recursos a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>711</p></td>      <td rowspan="1" colspan="1"><p>Demais Transferências Obrigatórias não Decorrentes de Repartições de Receitas.</p></td>      <td rowspan="1" colspan="1"><p>Controla os recursos originários de transferências obrigatórias da União que não decorram de repartição de receitas, como as transferências a título de auxílio ou apoio financeiro, e para os quais não tenha sido criada fonte ou destinação de receitas específica.</p></td>     </tr>    </tbody>   </table>
+| 711 | Demais Transferências Obrigatórias não Decorrentes de Repartições de Receitas. | Controla os recursos originários de transferências obrigatórias da União que não decorram de repartição de receitas, como as transferências a título de auxílio ou apoio financeiro, e para os quais não tenha sido criada fonte ou destinação de receitas específica. |
+| --- | --- | --- |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, observando-se os prazos estabelecidos no art. 3º da Portaria Conjunta STN/SOF nº 20, de 23 de fevereiro de 2021.
 

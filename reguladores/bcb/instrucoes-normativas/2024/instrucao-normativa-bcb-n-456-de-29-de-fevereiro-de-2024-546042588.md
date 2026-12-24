@@ -43,7 +43,10 @@ Manual de APIs do Open Finance Versão 5.0
 
 Histórico de revisão
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Versão</p></td>      <td rowspan="1" colspan="1"><p>Descrição das alterações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29/2/2024</p></td>      <td rowspan="1" colspan="1"><p>5.0</p></td>      <td rowspan="1" colspan="1"><p>Simplificação da seção 2 "APIs do Open Finance".</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Atualização da seção 5 "Requisitos não funcionais", incluindo mais uma faixa de frequência a ser considerada, e detalhamento dos indicadores de desempenho e de disponibilidade das APIs.</p></td>     </tr>    </tbody>   </table>
+| Data | Versão | Descrição das alterações |
+| --- | --- | --- |
+| 29/2/2024 | 5.0 | Simplificação da seção 2 "APIs do Open Finance". |
+|  |  | Atualização da seção 5 "Requisitos não funcionais", incluindo mais uma faixa de frequência a ser considerada, e detalhamento dos indicadores de desempenho e de disponibilidade das APIs. |
 
 Termos de Uso
 
@@ -59,7 +62,14 @@ Referências
 
 As especificações baseiam-se, referenciam e complementam, quando aplicável, os seguintes documentos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Referência</p></td>      <td rowspan="1" colspan="1"><p>Origem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução Conjunta nº 1, de 2020</p></td>      <td rowspan="1" colspan="1"><p>https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&amp;numero=1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução BCB nº 32, de 2020</p></td>      <td rowspan="1" colspan="1"><p>https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BC B&amp;numero=32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hypertext Transfer Protocol - HTTP/1.1</p></td>      <td rowspan="1" colspan="1"><p>https://tools.ietf.org/html/rfc2616</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ISO 20022</p></td>      <td rowspan="1" colspan="1"><p>https://www.iso20022.org/</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OpenAPI Specification</p></td>      <td rowspan="1" colspan="1"><p>https://github.com/OAI/OpenAPI-Specification/blob/3.0.0/versions/3.0.0.md</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representational State Transfer</p></td>      <td rowspan="1" colspan="1"><p>https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm</p></td>     </tr>    </tbody>   </table>
+| Referência | Origem |
+| --- | --- |
+| Resolução Conjunta nº 1, de 2020 | https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&amp;numero=1 |
+| Resolução BCB nº 32, de 2020 | https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BC B&amp;numero=32 |
+| Hypertext Transfer Protocol - HTTP/1.1 | https://tools.ietf.org/html/rfc2616 |
+| ISO 20022 | https://www.iso20022.org/ |
+| OpenAPI Specification | https://github.com/OAI/OpenAPI-Specification/blob/3.0.0/versions/3.0.0.md |
+| Representational State Transfer | https://www.ics.uci.edu/\~fielding/pubs/dissertation/rest\_arch\_style.htm |
 
 1\. Introdução
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43220/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43220/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43220"
-sha256_texto: "4024ed55ef468b707eaf12875ae25f06bdec8dab3ea774fe7d8f18ea30bd3932"
+sha256_texto: "09bf1653d6af606b82cf34a87abfb94cc658ba4f84c983060e175625fe83536f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 137, de 21 de junho de 2013
@@ -41,4 +41,5 @@ Relação das pessoas excluídas do Parcelamento Especial (Paex). Duas parcelas 
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.353.879/0001-55</p>    </td>    <td>    <p>CONSTRUTORA VILAS BOAS SAFAR LTDA</p>    </td>   </tr>  </table>
+| 00.353.879/0001-55 | CONSTRUTORA VILAS BOAS SAFAR LTDA |
+| --- | --- |

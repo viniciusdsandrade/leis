@@ -39,7 +39,14 @@ EXTINÇÃO DE PASSIVOS FINANCEIROS COM INSTRUMENTOS PATRIMONIAIS
 
 Correlação às Normas Internacionais de Contabilidade - IFRIC 19
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Índice</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTECEDENTES</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESTÕES</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>5 - 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE TRANSIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>12 - 13</p></td>     </tr>    </tbody>   </table>
+| Índice | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| ANTECEDENTES | 1 |
+| ALCANCE | 2 - 3 |
+| QUESTÕES | 4 |
+| CONSENSO | 5 - 11 |
+| DATA DE TRANSIÇÃO | 12 - 13 |
 
 Referências
 

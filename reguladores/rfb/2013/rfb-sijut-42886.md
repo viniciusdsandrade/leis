@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42886/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42886/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42886"
-sha256_texto: "1699e31caf653c09508477cde28b74b67afbc28c873c52304c82df08d7f35525"
+sha256_texto: "a02643fe8116e8b5cf03f43adc3b2a1d678ca99b0de106fd3c5f5cb916879caa"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 184, de 11 de junho de 2013
@@ -35,6 +35,28 @@ ROBSON DO COUTO ALVES
 
 ## ANEXO
 
-<table>   <tr>    <td colspan="5">    <p>Processo nº 10768.000596/2011-91    (sistema informatizado)</p>    </td>   </tr>   <tr>    <td colspan="5">    <p>Processos nº 10768.000978/2011-14    e 10074.720242/2013-36(*)</p>    </td>   </tr>   <tr>    <td>    <p>Nº NO CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº CONTRATO (ANP)</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Campos em Exploração:</p>    </td>    <td>    <p>Contrato de afretamento</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>a casco nu s/nº, de </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Bacia de Santos</p>    </td>    <td>    <p>26.02.2010, e </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>11.437.203/0001-66</p>    </td>    <td>    <p>OGX PETRÓLEO E </p>    </td>    <td>    <p>BLOCOS: S-M-226,    S-M-268,</p>    </td>    <td>    <p>seus Aditivos 1º ao 4º</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>11.437.203/0002-47</p>    </td>    <td>    <p>GÁS LTDA.</p>    </td>    <td>    <p>S-M-270 e S-M-314</p>    </td>    <td>    <p> </p>    </td>    <td>    <p>31.12.2020</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Contrato de operação </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Bacia de Campos</p>    <p>BLOCOS: C-M-466, C-M-499,    C-M-592, C-M-620 e C-M-621</p>    </td>    <td>    <p>s/nº, de 23.02.2011, e seu    Aditivo, de 24.06.2011</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>FPSO OSX 1</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td colspan="5">    <p>(*)INCLUSÃO DE FILIAIS</p>    </td>   </tr>   <tr>    <td colspan="5">    <p>CNPJ nº 11.437.203/0003-28- Rua    Vereador Odilon Braga s/nº, lote 01 parte, Qdr, Pátio Arara, Caju, Rio de    Janeiro.RJ.</p>    </td>   </tr>   <tr>    <td colspan="5">    <p>CNPJ nº 11.437.203/0004-09-Praça    Independência nº 3, sala 13, Edifício Work Center, Centro, Arraial do    Cabo.RJ.</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">Processo nº 10768.000596/2011-91 (sistema informatizado)</td></tr>
+<tr><td colspan="5">Processos nº 10768.000978/2011-14 e 10074.720242/2013-36(*)</td></tr>
+<tr><td>Nº NO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº CONTRATO (ANP)</td><td>TERMO FINAL</td></tr>
+<tr><td></td><td></td><td>Campos em Exploração:</td><td>Contrato de afretamento</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>a casco nu s/nº, de</td><td></td></tr>
+<tr><td></td><td></td><td>Bacia de Santos</td><td>26.02.2010, e</td><td></td></tr>
+<tr><td>11.437.203/0001-66</td><td>OGX PETRÓLEO E</td><td>BLOCOS: S-M-226, S-M-268,</td><td>seus Aditivos 1º ao 4º</td><td></td></tr>
+<tr><td>11.437.203/0002-47</td><td>GÁS LTDA.</td><td>S-M-270 e S-M-314</td><td></td><td>31.12.2020</td></tr>
+<tr><td></td><td></td><td></td><td>Contrato de operação</td><td></td></tr>
+<tr><td></td><td></td><td>Bacia de Campos<br>BLOCOS: C-M-466, C-M-499, C-M-592, C-M-620 e C-M-621</td><td>s/nº, de 23.02.2011, e seu Aditivo, de 24.06.2011</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>FPSO OSX 1</td><td></td></tr>
+<tr><td colspan="5">(*)INCLUSÃO DE FILIAIS</td></tr>
+<tr><td colspan="5">CNPJ nº 11.437.203/0003-28- Rua Vereador Odilon Braga s/nº, lote 01 parte, Qdr, Pátio Arara, Caju, Rio de Janeiro.RJ.</td></tr>
+<tr><td colspan="5">CNPJ nº 11.437.203/0004-09-Praça Independência nº 3, sala 13, Edifício Work Center, Centro, Arraial do Cabo.RJ.</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>Processo nº 10074.720754/2013-01</p>    </td>   </tr>   <tr>    <td>    <p>Nº NO CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE    CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº DO CONTRATO</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td>    <p>11.437.203/0001-66</p>    </td>    <td>    <p>OGX Petróleo e    Gás S.A.</p>    </td>    <td>    <p>Bacia de    Campos</p>    <p>bloco C-M-592    (BM-C-41)</p>    </td>    <td>    <p>Contrato de    Aluguel s/nº, de 23 de março de 2012.</p>    </td>    <td>    <p>Até 31 de    dezembro de 2020.</p>    </td>   </tr>   <tr>    <td>    <p>11.437.203/0002-47</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Contrato de    Operação s/nº, de 13 de dezembro de 2012.</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>11.437.203/0003-28</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Plataforma    FPSO OSX 2</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>11.437.203/0004-09</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">Processo nº 10074.720754/2013-01</td></tr>
+<tr><td>Nº NO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº DO CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>11.437.203/0001-66</td><td>OGX Petróleo e Gás S.A.</td><td>Bacia de Campos<br>bloco C-M-592 (BM-C-41)</td><td>Contrato de Aluguel s/nº, de 23 de março de 2012.</td><td>Até 31 de dezembro de 2020.</td></tr>
+<tr><td>11.437.203/0002-47</td><td></td><td></td><td>Contrato de Operação s/nº, de 13 de dezembro de 2012.</td><td></td></tr>
+<tr><td>11.437.203/0003-28</td><td></td><td></td><td>Plataforma FPSO OSX 2</td><td></td></tr>
+<tr><td>11.437.203/0004-09</td><td></td><td></td><td></td><td></td></tr>
+</table>

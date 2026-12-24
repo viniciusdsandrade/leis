@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3749/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3749/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3749"
-sha256_texto: "047feea58b0c5ceda953d0d3114118240222b8225db27220a1a6d8410eee5dd0"
+sha256_texto: "1dfb229ebd63f68a2d867d7183b03e9e4c6647aa6666ba2fb1121c9578467d1e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 14, de 7 de abril de 2003
@@ -29,151 +29,176 @@ Produtos Classificados na Letra F
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>      </td>    <td>     <p>MARCA COMERCIAL</p>      </td>    <td>    <p>CÓD. TIPI/NCM</p>      </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 181 ml a 375 ml
 
 85.142.420/0001-65 85.142.420/0001-65 Birita 101 3 Pipas 2208.90.00 2208.90.00
 
-<table>   <tbody><tr>    <td>    <p>85.142.420/0001-65</p>      <p>85.142.420/0001-65</p>       </td>    <td>    <p>Birita 101</p>      <p>3 Pipas</p>      </td>    <td>    <p>2208.90.00</p>       <p>2208.90.00</p>      </td>    </tr>  </tbody></table>
+| 85.142.420/0001-65<br>85.142.420/0001-65 | Birita 101<br>3 Pipas | 2208.90.00<br>2208.90.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra G
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>      </td>    <td>    <p>MARCA COMERCIAL</p>      </td>     <td>    <p>CÓD. TIPI/NCM</p>      </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: até 180 ml
 
 03.524.987/0001-31 02.532.292/0001-39 Musa Ouro Trago de Minas 2208.90.00 2208.40.00
 
-<table>   <tbody><tr>    <td>    <p>03.524.987/0001-31</p>      <p>02.532.292/0001-39</p>      </td>    <td>     <p>Musa Ouro</p>      <p>Trago de Minas</p>      </td>    <td>    <p>2208.90.00</p>      <p>2208.40.00</p>      </td>     </tr>  </tbody></table>
+| 03.524.987/0001-31<br>02.532.292/0001-39 | Musa Ouro<br>Trago de Minas | 2208.90.00<br>2208.40.00 |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 181 ml a 375 ml
 
 03.102.205/0001-60 03.102.205/0001-60 03.102.205/0001-60 Biri Night Cuba Libre Biri Night Fi-Hi Biri Night Ice 2208.90.00 Ex 02 2208.90.00 Ex 02 2208.90.00 Ex 02
 
-<table>   <tbody><tr>     <td>    <p>03.102.205/0001-60</p>      <p>03.102.205/0001-60</p>      <p>03.102.205/0001-60</p>      </td>    <td>    <p>Biri Night Cuba Libre</p>       <p>Biri Night Fi-Hi</p>      <p>Biri Night Ice</p>      </td>    <td>    <p>2208.90.00 Ex 02</p>      <p>2208.90.00 Ex 02</p>      <p>2208.90.00 Ex 02</p>       </td>    </tr>  </tbody></table>
+| 03.102.205/0001-60<br>03.102.205/0001-60<br>03.102.205/0001-60 | Biri Night Cuba Libre<br>Biri Night Fi-Hi<br>Biri Night Ice | 2208.90.00 Ex 02<br>2208.90.00 Ex 02<br>2208.90.00 Ex 02 |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 376 ml a 670 ml
 
 18.630.905/0001-00 Aguardente Deliciosa 2208.90.00
 
-<table>    <tbody><tr>    <td>    <p>18.630.905/0001-00</p>      </td>    <td>    <p>Aguardente Deliciosa</p>      </td>    <td>     <p>2208.90.00</p>      </td>    </tr>  </tbody></table>
+| 18.630.905/0001-00 | Aguardente Deliciosa | 2208.90.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra H
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>      </td>    <td>    <p>MARCA COMERCIAL</p>      </td>     <td>    <p>CÓD. TIPI/NCM</p>      </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671ml a 1000 ml
 
 20.839.056/0001-41 Faísca 2208.40.00
 
-<table>   <tbody><tr>    <td>    <p>20.839.056/0001-41</p>      </td>    <td>    <p>Faísca</p>       </td>    <td>    <p>2208.40.00</p>      </td>    </tr>  </tbody></table>
+| 20.839.056/0001-41 | Faísca | 2208.40.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra I
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>      </td>    <td>     <p>MARCA COMERCIAL</p>      </td>    <td>    <p>CÓD. TIPI/NCM</p>      </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 376 ml a 670 ml
 
 17.477.860/0001-13 Sassafraz 2208.90.00
 
-<table>   <tbody><tr>    <td>    <p>17.477.860/0001-13</p>       </td>    <td>    <p>Sassafraz</p>      </td>    <td>    <p>2208.90.00</p>      </td>    </tr>   </tbody></table>
+| 17.477.860/0001-13 | Sassafraz | 2208.90.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra J
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>      </td>     <td>    <p>MARCA COMERCIAL</p>      </td>    <td>    <p>CÓD. TIPI/NCM</p>      </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: até 180 ml
 
 03.524.987/0001-31 Musa Prata 2208.90.00
 
-<table>    <tbody><tr>    <td>    <p>03.524.987/0001-31</p>      </td>    <td>    <p>Musa Prata</p>      </td>    <td>     <p>2208.90.00</p>      </td>    </tr>  </tbody></table>
+| 03.524.987/0001-31 | Musa Prata | 2208.90.00 |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671ml a 1000 ml
 
 18.630.905/0001-00 Aguardente Deliciosa 2208.90.00
 
-<table>   <tbody><tr>    <td>    <p>18.630.905/0001-00</p>      </td>    <td>    <p>Aguardente Deliciosa</p>      </td>     <td>    <p>2208.90.00</p>      </td>    </tr>  </tbody></table>
+| 18.630.905/0001-00 | Aguardente Deliciosa | 2208.90.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra K
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>      </td>    <td>    <p>MARCA COMERCIAL</p>       </td>    <td>    <p>CÓD. TIPI/NCM</p>      </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 21.980.495/0001-72 Monjolo 2208.90.00
 
-<table>   <tbody><tr>    <td>    <p>21.980.495/0001-72</p>      </td>    <td>     <p>Monjolo</p>      </td>    <td>    <p>2208.90.00</p>      </td>    </tr>  </tbody></table>
+| 21.980.495/0001-72 | Monjolo | 2208.90.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra L
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>      </td>     <td>    <p>MARCA COMERCIAL</p>      </td>    <td>    <p>CÓD. TIPI/NCM</p>      </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 17.477.860/0001-13 61.220.935/0001-78 61.220.935/0001-78 61.220.935/0001-78 61.220.935/0001-78 85.142.420/0001-65 85.142.420/0001-65 Sassafraz Topus Pernambukana Artera Jamaica Gold 3 Pipas Birita 101 2208.90.00 2208.90.00 2208.90.00 2208.90.00 2208.40.00 2208.90.00 2208.90.00
 
-<table>   <tbody><tr>    <td>    <p>17.477.860/0001-13</p>       <p>61.220.935/0001-78</p>      <p>61.220.935/0001-78</p>      <p>61.220.935/0001-78</p>      <p>61.220.935/0001-78</p>      <p>85.142.420/0001-65</p>      <p>85.142.420/0001-65</p>       </td>    <td>    <p>Sassafraz</p>      <p>Topus</p>      <p>Pernambukana</p>      <p>Artera</p>      <p>Jamaica Gold</p>       <p>3 Pipas</p>      <p>Birita 101</p>      </td>    <td>    <p>2208.90.00</p>      <p>2208.90.00</p>      <p>2208.90.00</p>       <p>2208.90.00</p>      <p>2208.40.00</p>      <p>2208.90.00</p>      <p>2208.90.00</p>      </td>    </tr>  </tbody></table>
+| 17.477.860/0001-13<br>61.220.935/0001-78<br>61.220.935/0001-78<br>61.220.935/0001-78<br>61.220.935/0001-78<br>85.142.420/0001-65<br>85.142.420/0001-65 | Sassafraz<br>Topus<br>Pernambukana<br>Artera<br>Jamaica Gold<br>3 Pipas<br>Birita 101 | 2208.90.00<br>2208.90.00<br>2208.90.00<br>2208.90.00<br>2208.40.00<br>2208.90.00<br>2208.90.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra M
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>       </td>    <td>    <p>MARCA COMERCIAL</p>      </td>    <td>    <p>CÓD. TIPI/NCM</p>      </td>    </tr>   </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 02.532.292/0001-39 61.220.935/0001-78 Trago de Minas Jamaica 2208.40.00 2208.40.00
 
-<table>   <tbody><tr>    <td>     <p>02.532.292/0001-39</p>      <p>61.220.935/0001-78</p>      </td>    <td>    <p>Trago de Minas</p>      <p>Jamaica</p>      </td>     <td>    <p>2208.40.00</p>      <p>2208.40.00</p>      </td>    </tr>  </tbody></table>
+| 02.532.292/0001-39<br>61.220.935/0001-78 | Trago de Minas<br>Jamaica | 2208.40.00<br>2208.40.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra O
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>      </td>     <td>    <p>MARCA COMERCIAL</p>      </td>    <td>    <p>CÓD. TIPI/NCM</p>      </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 19.989.722/0001-49 Veredas de Minas 2208.40.00
 
-<table>   <tbody><tr>    <td>    <p>19.989.722/0001-49</p>       </td>    <td>    <p>Veredas de Minas</p>      </td>    <td>    <p>2208.40.00</p>      </td>    </tr>   </tbody></table>
+| 19.989.722/0001-49 | Veredas de Minas | 2208.40.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra Q
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>     <p>CNPJ</p>      </td>    <td>    <p>MARCA COMERCIAL</p>      </td>    <td>    <p>CÓD. TIPI/NCM</p>       </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 03.524.987/0001-31 61.220.935/0001-78 Musa Ouro Passarela 2208.90.00 2208.90.00
 
-<table>    <tbody><tr>    <td>    <p>03.524.987/0001-31</p>      <p>61.220.935/0001-78</p>      </td>    <td>    <p>Musa Ouro</p>       <p>Passarela</p>      </td>    <td>    <p>2208.90.00</p>      <p>2208.90.00</p>      </td>    </tr>   </tbody></table>
+| 03.524.987/0001-31<br>61.220.935/0001-78 | Musa Ouro<br>Passarela | 2208.90.00<br>2208.90.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra R
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>     <p>CNPJ</p>      </td>    <td>    <p>MARCA COMERCIAL</p>      </td>    <td>    <p>CÓD. TIPI/NCM</p>       </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 03.524.987/0001-31 Musa Prata 2208.90.00
 
-<table>    <tbody><tr>    <td>    <p>03.524.987/0001-31</p>      </td>    <td>    <p>Musa Prata</p>      </td>    <td>     <p>2208.90.00</p>           </td>    </tr>  </tbody></table>
+| 03.524.987/0001-31 | Musa Prata | 2208.90.00 |
+| --- | --- | --- |
 
 **Art. 2º** Este Ato Declaratório Executivo produz efeitos a partir de 11 de abril de 2003.
 

@@ -35,4 +35,9 @@ ALEXANDRE SILVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Leilão de Transmissão</p></td>      <td rowspan="1" colspan="1"><p>Sessão Pública</p></td>      <td rowspan="1" colspan="1"><p>Data Limite para Celebração do CUST</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/2024</p></td>      <td rowspan="1" colspan="1"><p>Setembro/2024</p></td>      <td rowspan="1" colspan="1"><p>15 de março de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/2025</p></td>      <td rowspan="1" colspan="1"><p>Outubro/2025</p></td>      <td rowspan="1" colspan="1"><p>15 de abril de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º/2026</p></td>      <td rowspan="1" colspan="1"><p>Abril/2026</p></td>      <td rowspan="1" colspan="1"><p>15 de outubro de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º/2026</p></td>      <td rowspan="1" colspan="1"><p>Outubro/2026</p></td>      <td rowspan="1" colspan="1"><p>15 de abril de 2026</p></td>     </tr>    </tbody>   </table>
+| Leilão de Transmissão | Sessão Pública | Data Limite para Celebração do CUST |
+| --- | --- | --- |
+| 2º/2024 | Setembro/2024 | 15 de março de 2024 |
+| 1º/2025 | Outubro/2025 | 15 de abril de 2025 |
+| 1º/2026 | Abril/2026 | 15 de outubro de 2025 |
+| 2º/2026 | Outubro/2026 | 15 de abril de 2026 |

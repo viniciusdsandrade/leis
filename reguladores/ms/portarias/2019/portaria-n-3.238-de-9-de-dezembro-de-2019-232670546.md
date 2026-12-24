@@ -65,12 +65,160 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Estrato</p></td><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Valor Total (R$)</p></td></tr><tr><td><p>1</p></td><td><p>SES/MG</p></td><td><p>310000</p></td><td><p>750.000,00</p></td></tr><tr><td><p>1</p></td><td><p>SES/PR</p></td><td><p>410000</p></td><td><p>750.000,00</p></td></tr><tr><td><p>1</p></td><td><p>SES/BA</p></td><td><p>290000</p></td><td><p>750.000,00</p></td></tr><tr><td><p>1</p></td><td><p>SES/SC</p></td><td><p>420000</p></td><td><p>750.000,00</p></td></tr><tr><td><p>1</p></td><td><p>SES/SP</p></td><td><p>350000</p></td><td><p>750.000,00</p></td></tr><tr><td><p>1</p></td><td><p>SES/PE</p></td><td><p>260000</p></td><td><p>750.000,00</p></td></tr><tr><td><p>1</p></td><td><p>SES/RJ</p></td><td><p>330000</p></td><td><p>750.000,00</p></td></tr><tr><td><p>1</p></td><td><p>SES/RS</p></td><td><p>430000</p></td><td><p>750.000,00</p></td></tr><tr><td><p>2</p></td><td><p>SES/PA</p></td><td><p>150000</p></td><td><p>600.000,00</p></td></tr><tr><td><p>2</p></td><td><p>SES/CE</p></td><td><p>230000</p></td><td><p>600.000,00</p></td></tr><tr><td><p>2</p></td><td><p>SES/GO</p></td><td><p>520000</p></td><td><p>600.000,00</p></td></tr><tr><td><p>2</p></td><td><p>SES/MT</p></td><td><p>510000</p></td><td><p>600.000,00</p></td></tr><tr><td><p>2</p></td><td><p>SES/RN</p></td><td><p>240000</p></td><td><p>600.000,00</p></td></tr><tr><td><p>2</p></td><td><p>SES/ES</p></td><td><p>320000</p></td><td><p>600.000,00</p></td></tr><tr><td><p>2</p></td><td><p>SES/MA</p></td><td><p>210000</p></td><td><p>600.000,00</p></td></tr><tr><td><p>3</p></td><td><p>SES/AL</p></td><td><p>270000</p></td><td><p>450.000,00</p></td></tr><tr><td><p>3</p></td><td><p>SES/DF</p></td><td><p>530000</p></td><td><p>450.000,00</p></td></tr><tr><td><p>3</p></td><td><p>SES/PB</p></td><td><p>250000</p></td><td><p>450.000,00</p></td></tr><tr><td><p>3</p></td><td><p>SES/PI</p></td><td><p>220000</p></td><td><p>450.000,00</p></td></tr><tr><td><p>3</p></td><td><p>SES/AM</p></td><td><p>130000</p></td><td><p>450.000,00</p></td></tr><tr><td><p>3</p></td><td><p>SES/MS</p></td><td><p>500000</p></td><td><p>450.000,00</p></td></tr><tr><td><p>4</p></td><td><p>SES/RO</p></td><td><p>110000</p></td><td><p>375.000,00</p></td></tr><tr><td><p>4</p></td><td><p>SES/SE</p></td><td><p>280000</p></td><td><p>375.000,00</p></td></tr><tr><td><p>4</p></td><td><p>SES/TO</p></td><td><p>170000</p></td><td><p>375.000,00</p></td></tr><tr><td><p>4</p></td><td><p>SES/AP</p></td><td><p>160000</p></td><td><p>375.000,00</p></td></tr><tr><td><p>4</p></td><td><p>SES/AC</p></td><td><p>120000</p></td><td><p>375.000,00</p></td></tr><tr><td><p>4</p></td><td><p>SES/RR</p></td><td><p>140000</p></td><td><p>375.000,00</p></td></tr></table>
+| Estrato | UF | IBGE | Valor Total (R$) |
+| --- | --- | --- | --- |
+| 1 | SES/MG | 310000 | 750.000,00 |
+| 1 | SES/PR | 410000 | 750.000,00 |
+| 1 | SES/BA | 290000 | 750.000,00 |
+| 1 | SES/SC | 420000 | 750.000,00 |
+| 1 | SES/SP | 350000 | 750.000,00 |
+| 1 | SES/PE | 260000 | 750.000,00 |
+| 1 | SES/RJ | 330000 | 750.000,00 |
+| 1 | SES/RS | 430000 | 750.000,00 |
+| 2 | SES/PA | 150000 | 600.000,00 |
+| 2 | SES/CE | 230000 | 600.000,00 |
+| 2 | SES/GO | 520000 | 600.000,00 |
+| 2 | SES/MT | 510000 | 600.000,00 |
+| 2 | SES/RN | 240000 | 600.000,00 |
+| 2 | SES/ES | 320000 | 600.000,00 |
+| 2 | SES/MA | 210000 | 600.000,00 |
+| 3 | SES/AL | 270000 | 450.000,00 |
+| 3 | SES/DF | 530000 | 450.000,00 |
+| 3 | SES/PB | 250000 | 450.000,00 |
+| 3 | SES/PI | 220000 | 450.000,00 |
+| 3 | SES/AM | 130000 | 450.000,00 |
+| 3 | SES/MS | 500000 | 450.000,00 |
+| 4 | SES/RO | 110000 | 375.000,00 |
+| 4 | SES/SE | 280000 | 375.000,00 |
+| 4 | SES/TO | 170000 | 375.000,00 |
+| 4 | SES/AP | 160000 | 375.000,00 |
+| 4 | SES/AC | 120000 | 375.000,00 |
+| 4 | SES/RR | 140000 | 375.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Estrato</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>1</p></td><td><p>MG</p></td><td><p>Belo Horizonte</p></td><td><p>310620</p></td><td><p>250.000,00</p></td></tr><tr><td><p>1</p></td><td><p>PR</p></td><td><p>Curitiba</p></td><td><p>410690</p></td><td><p>250.000,00</p></td></tr><tr><td><p>1</p></td><td><p>BA</p></td><td><p>Salvador</p></td><td><p>292740</p></td><td><p>250.000,00</p></td></tr><tr><td><p>1</p></td><td><p>SC</p></td><td><p>Florianópolis</p></td><td><p>420540</p></td><td><p>250.000,00</p></td></tr><tr><td><p>1</p></td><td><p>SP</p></td><td><p>São Paulo</p></td><td><p>355030</p></td><td><p>250.000,00</p></td></tr><tr><td><p>1</p></td><td><p>PE</p></td><td><p>Recife</p></td><td><p>261160</p></td><td><p>250.000,00</p></td></tr><tr><td><p>1</p></td><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>330455</p></td><td><p>250.000,00</p></td></tr><tr><td><p>1</p></td><td><p>RS</p></td><td><p>Porto Alegre</p></td><td><p>431490</p></td><td><p>250.000,00</p></td></tr><tr><td><p>2</p></td><td><p>PA</p></td><td><p>Belém</p></td><td><p>150140</p></td><td><p>200.000,00</p></td></tr><tr><td><p>2</p></td><td><p>CE</p></td><td><p>Fortaleza</p></td><td><p>230440</p></td><td><p>200.000,00</p></td></tr><tr><td><p>2</p></td><td><p>GO</p></td><td><p>Goiânia</p></td><td><p>520870</p></td><td><p>200.000,00</p></td></tr><tr><td><p>2</p></td><td><p>MT</p></td><td><p>Cuiabá</p></td><td><p>510340</p></td><td><p>200.000,00</p></td></tr><tr><td><p>2</p></td><td><p>RN</p></td><td><p>Natal</p></td><td><p>240810</p></td><td><p>200.000,00</p></td></tr><tr><td><p>2</p></td><td><p>ES</p></td><td><p>Vitória</p></td><td><p>320530</p></td><td><p>200.000,00</p></td></tr><tr><td><p>2</p></td><td><p>MA</p></td><td><p>São Luís</p></td><td><p>211130</p></td><td><p>200.000,00</p></td></tr><tr><td><p>3</p></td><td><p>AL</p></td><td><p>Maceió</p></td><td><p>270430</p></td><td><p>150.000,00</p></td></tr><tr><td><p>3</p></td><td><p>PB</p></td><td><p>João Pessoa</p></td><td><p>250750</p></td><td><p>150.000,00</p></td></tr><tr><td><p>3</p></td><td><p>PI</p></td><td><p>Teresina</p></td><td><p>221100</p></td><td><p>150.000,00</p></td></tr><tr><td><p>3</p></td><td><p>AM</p></td><td><p>Manaus</p></td><td><p>130260</p></td><td><p>150.000,00</p></td></tr><tr><td><p>3</p></td><td><p>MS</p></td><td><p>Campo Grande</p></td><td><p>500270</p></td><td><p>150.000,00</p></td></tr><tr><td><p>4</p></td><td><p>RO</p></td><td><p>Porto Velho</p></td><td><p>110020</p></td><td><p>125.000,00</p></td></tr><tr><td><p>4</p></td><td><p>SE</p></td><td><p>Aracaju</p></td><td><p>280030</p></td><td><p>125.000,00</p></td></tr><tr><td><p>4</p></td><td><p>TO</p></td><td><p>Palmas</p></td><td><p>172100</p></td><td><p>125.000,00</p></td></tr><tr><td><p>4</p></td><td><p>AP</p></td><td><p>Macapá</p></td><td><p>160030</p></td><td><p>125.000,00</p></td></tr><tr><td><p>4</p></td><td><p>AC</p></td><td><p>Rio Branco</p></td><td><p>120040</p></td><td><p>125.000,00</p></td></tr><tr><td><p>4</p></td><td><p>RR</p></td><td><p>Boa Vista</p></td><td><p>140010</p></td><td><p>125.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>RO</p></td><td><p>Guajará-Mirim</p></td><td><p>110010</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>AC</p></td><td><p>Brasiléia</p></td><td><p>120010</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>AM</p></td><td><p>Tabatinga</p></td><td><p>130406</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>RR</p></td><td><p>Pacaraima</p></td><td><p>140045</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>AP</p></td><td><p>Oiapoque</p></td><td><p>160050</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>PR</p></td><td><p>Foz do Iguaçu</p></td><td><p>410830</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>SC</p></td><td><p>Dionísio Cerqueira</p></td><td><p>420500</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>RS</p></td><td><p>Santana do Livramento</p></td><td><p>431710</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>RS</p></td><td><p>São Borja</p></td><td><p>431800</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>RS</p></td><td><p>Uruguaiana</p></td><td><p>432240</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>MS</p></td><td><p>Corumbá</p></td><td><p>500320</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>MS</p></td><td><p>Ponta Porã</p></td><td><p>500660</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Fronteira</p></td><td><p>MT</p></td><td><p>Cáceres</p></td><td><p>510250</p></td><td><p>50.000,00</p></td></tr></table>
+| Estrato | UF | Município | IBGE | Valor (R$) |
+| --- | --- | --- | --- | --- |
+| 1 | MG | Belo Horizonte | 310620 | 250.000,00 |
+| 1 | PR | Curitiba | 410690 | 250.000,00 |
+| 1 | BA | Salvador | 292740 | 250.000,00 |
+| 1 | SC | Florianópolis | 420540 | 250.000,00 |
+| 1 | SP | São Paulo | 355030 | 250.000,00 |
+| 1 | PE | Recife | 261160 | 250.000,00 |
+| 1 | RJ | Rio de Janeiro | 330455 | 250.000,00 |
+| 1 | RS | Porto Alegre | 431490 | 250.000,00 |
+| 2 | PA | Belém | 150140 | 200.000,00 |
+| 2 | CE | Fortaleza | 230440 | 200.000,00 |
+| 2 | GO | Goiânia | 520870 | 200.000,00 |
+| 2 | MT | Cuiabá | 510340 | 200.000,00 |
+| 2 | RN | Natal | 240810 | 200.000,00 |
+| 2 | ES | Vitória | 320530 | 200.000,00 |
+| 2 | MA | São Luís | 211130 | 200.000,00 |
+| 3 | AL | Maceió | 270430 | 150.000,00 |
+| 3 | PB | João Pessoa | 250750 | 150.000,00 |
+| 3 | PI | Teresina | 221100 | 150.000,00 |
+| 3 | AM | Manaus | 130260 | 150.000,00 |
+| 3 | MS | Campo Grande | 500270 | 150.000,00 |
+| 4 | RO | Porto Velho | 110020 | 125.000,00 |
+| 4 | SE | Aracaju | 280030 | 125.000,00 |
+| 4 | TO | Palmas | 172100 | 125.000,00 |
+| 4 | AP | Macapá | 160030 | 125.000,00 |
+| 4 | AC | Rio Branco | 120040 | 125.000,00 |
+| 4 | RR | Boa Vista | 140010 | 125.000,00 |
+| Fronteira | RO | Guajará-Mirim | 110010 | 50.000,00 |
+| Fronteira | AC | Brasiléia | 120010 | 50.000,00 |
+| Fronteira | AM | Tabatinga | 130406 | 50.000,00 |
+| Fronteira | RR | Pacaraima | 140045 | 50.000,00 |
+| Fronteira | AP | Oiapoque | 160050 | 50.000,00 |
+| Fronteira | PR | Foz do Iguaçu | 410830 | 50.000,00 |
+| Fronteira | SC | Dionísio Cerqueira | 420500 | 50.000,00 |
+| Fronteira | RS | Santana do Livramento | 431710 | 50.000,00 |
+| Fronteira | RS | São Borja | 431800 | 50.000,00 |
+| Fronteira | RS | Uruguaiana | 432240 | 50.000,00 |
+| Fronteira | MS | Corumbá | 500320 | 50.000,00 |
+| Fronteira | MS | Ponta Porã | 500660 | 50.000,00 |
+| Fronteira | MT | Cáceres | 510250 | 50.000,00 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Os estratos foram definidos a partir das variáveis abaixo, aplicadas às Unidades Federadas. Após a soma da pontuação de todas as variáveis foi feita a divisão das UF em quartis. O recurso financeiro disponível foi então dividido para cada estrato:</p></td></tr><tr><td><p>Estrato 1 - R$ 1.000.000,00;</p></td></tr><tr><td><p>Estrato 2 - R$ 800.000,00;</p></td></tr><tr><td><p>Estrato 3 - R$ 600.000,00;</p></td></tr><tr><td><p>Estrato 4 - R$ 500.000,00; e</p></td></tr><tr><td><p>Finalmente, o valor foi dividido em 75% para a UF e 25% para a respectiva capital.</p></td></tr><tr><td><p></p></td></tr><tr><td><p>1 - Densidade populacional - densidade populacional estimada pelo IBGE para 2017 para cada UF. Divisão em quartis, cada quartil recebendo a seguinte pontuação:</p></td></tr><tr><td><p>1º quartil - 1 ponto;</p></td></tr><tr><td><p>2º quartil - 2 pontos;</p></td></tr><tr><td><p>3º quartil - 3 pontos;</p></td></tr><tr><td><p>4º quartil - 4 pontos;</p></td></tr><tr><td><p></p></td></tr><tr><td><p>2 - Número de municípios - número de municípios por UF. Divisão em quartis, cada quartil recebendo a seguinte pontuação:</p></td></tr><tr><td><p>1º quartil - 1 ponto;</p></td></tr><tr><td><p>2º quartil - 2 pontos;</p></td></tr><tr><td><p>3º quartil - 3 pontos;</p></td></tr><tr><td><p>4º quartil - 4 pontos;</p></td></tr><tr><td><p></p></td></tr><tr><td><p>3 - Fluxo de passageiros em aeroportos - número de passageiros em aeroportos por UF (capital e aeroportos com movimento acima de 1 milhão de passageiros no ano de 2018 - fonte: ANAC). Divisão em quartis, cada quartil recebendo a seguinte pontuação:</p></td></tr><tr><td><p>1º quartil - 1 ponto;</p></td></tr><tr><td><p>2º quartil - 2 pontos;</p></td></tr><tr><td><p>3º quartil - 3 pontos;</p></td></tr><tr><td><p>4º quartil - 4 pontos;</p></td></tr><tr><td><p></p></td></tr><tr><td><p>4 - Número de salas CIEVS por UF, programadas no plano de atualização tecnológica e expansão da rede CIEVS da Secretaria de Vigilância em Saúde do MS.</p></td></tr><tr><td><p>Até 2 salas CIEVS na UF - 1 ponto;</p></td></tr><tr><td><p>3 ou mais salas CIEVS na UF - 2 pontos;</p></td></tr><tr><td><p></p></td></tr><tr><td><p>5 - Núcleos de Vigilância Epidemiológica Hospitalar (VEH) - número de núcleos de VEH credenciados na UF (Fonte: CGEMSP/DSASTE/SVS/MS). Divisão em quartis, cada quartil recebendo a seguinte pontuação:</p></td></tr><tr><td><p>1º quartil - 1 ponto;</p></td></tr><tr><td><p>2º quartil - 2 pontos;</p></td></tr><tr><td><p>3º quartil - 3 pontos;</p></td></tr><tr><td><p>4º quartil - 4 pontos;</p></td></tr><tr><td><p></p></td></tr><tr><td><p>6 - Decretos de emergência em saúde - número de municípios por UF com decretos de emergência em saúde reconhecidos em 2018 (Fonte: CGEMSP/DSASTE/SVS/MS). Divisão em quartis, cada quartil recebendo a seguinte pontuação:</p></td></tr><tr><td><p>1º quartil - 1 ponto;</p></td></tr><tr><td><p>2º quartil - 2 pontos;</p></td></tr><tr><td><p>3º quartil - 3 pontos;</p></td></tr><tr><td><p>4º quartil - 4 pontos;</p></td></tr><tr><td><p></p></td></tr><tr><td><p>7 - Epizootias em Primatas Não-Humanos (PNH) - número de notificações de epizootias em PNH em 2018, por UF (Fonte: CGARB/DEIDT/SVS/MS). Divisão em quartis, cada quartil recebendo a seguinte pontuação:</p></td></tr><tr><td><p>1º quartil - 1 ponto;</p></td></tr><tr><td><p>2º quartil - 2 pontos;</p></td></tr><tr><td><p>3º quartil - 3 pontos;</p></td></tr><tr><td><p>4º quartil - 4 pontos;</p></td></tr><tr><td><p></p></td></tr><tr><td><p>8 - Região Amazônica - UF componente da Amazônia Legal - 1 ponto;</p></td></tr><tr><td><p></p></td></tr><tr><td><p>9 - Fronteira - UF de fronteira - 1 ponto;</p></td></tr></table>
+Os estratos foram definidos a partir das variáveis abaixo, aplicadas às Unidades Federadas. Após a soma da pontuação de todas as variáveis foi feita a divisão das UF em quartis. O recurso financeiro disponível foi então dividido para cada estrato:
+
+Estrato 1 - R$ 1.000.000,00;
+
+Estrato 2 - R$ 800.000,00;
+
+Estrato 3 - R$ 600.000,00;
+
+Estrato 4 - R$ 500.000,00; e
+
+Finalmente, o valor foi dividido em 75% para a UF e 25% para a respectiva capital.
+
+1 - Densidade populacional - densidade populacional estimada pelo IBGE para 2017 para cada UF. Divisão em quartis, cada quartil recebendo a seguinte pontuação:
+
+1º quartil - 1 ponto;
+
+2º quartil - 2 pontos;
+
+3º quartil - 3 pontos;
+
+4º quartil - 4 pontos;
+
+2 - Número de municípios - número de municípios por UF. Divisão em quartis, cada quartil recebendo a seguinte pontuação:
+
+1º quartil - 1 ponto;
+
+2º quartil - 2 pontos;
+
+3º quartil - 3 pontos;
+
+4º quartil - 4 pontos;
+
+3 - Fluxo de passageiros em aeroportos - número de passageiros em aeroportos por UF (capital e aeroportos com movimento acima de 1 milhão de passageiros no ano de 2018 - fonte: ANAC). Divisão em quartis, cada quartil recebendo a seguinte pontuação:
+
+1º quartil - 1 ponto;
+
+2º quartil - 2 pontos;
+
+3º quartil - 3 pontos;
+
+4º quartil - 4 pontos;
+
+4 - Número de salas CIEVS por UF, programadas no plano de atualização tecnológica e expansão da rede CIEVS da Secretaria de Vigilância em Saúde do MS.
+
+Até 2 salas CIEVS na UF - 1 ponto;
+
+3 ou mais salas CIEVS na UF - 2 pontos;
+
+5 - Núcleos de Vigilância Epidemiológica Hospitalar (VEH) - número de núcleos de VEH credenciados na UF (Fonte: CGEMSP/DSASTE/SVS/MS). Divisão em quartis, cada quartil recebendo a seguinte pontuação:
+
+1º quartil - 1 ponto;
+
+2º quartil - 2 pontos;
+
+3º quartil - 3 pontos;
+
+4º quartil - 4 pontos;
+
+6 - Decretos de emergência em saúde - número de municípios por UF com decretos de emergência em saúde reconhecidos em 2018 (Fonte: CGEMSP/DSASTE/SVS/MS). Divisão em quartis, cada quartil recebendo a seguinte pontuação:
+
+1º quartil - 1 ponto;
+
+2º quartil - 2 pontos;
+
+3º quartil - 3 pontos;
+
+4º quartil - 4 pontos;
+
+7 - Epizootias em Primatas Não-Humanos (PNH) - número de notificações de epizootias em PNH em 2018, por UF (Fonte: CGARB/DEIDT/SVS/MS). Divisão em quartis, cada quartil recebendo a seguinte pontuação:
+
+1º quartil - 1 ponto;
+
+2º quartil - 2 pontos;
+
+3º quartil - 3 pontos;
+
+4º quartil - 4 pontos;
+
+8 - Região Amazônica - UF componente da Amazônia Legal - 1 ponto;
+
+9 - Fronteira - UF de fronteira - 1 ponto;

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43415/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43415/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43415"
-sha256_texto: "4c21a7324cb58edd0e72feb10af679c84491690999b0c3ce78b7266963ab18b0"
+sha256_texto: "84330df03b9d27b801c4eee79775d8ad2dd2497a4102e61c8d74b51449500de1"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 29, de 27 de junho de 2013
@@ -37,4 +37,12 @@ ANEXO ÚNICO
 
 Relação dos CNPJ excluídos do Parcelamento Especial Simples/2007- Previdenciário
 
-<table>   <tr>    <td>    <p>07.074.128/0001-49 - TCA - BH Telecomunicações Ltda</p>    </td>   </tr>   <tr>    <td>    <p>19.088.335/0001-31 - Rio Grande Hoteis e Turismo Ltda -    EPP</p>    </td>   </tr>   <tr>    <td>    <p>05.105.277/0001-00 - Útil Transportes de Abaeté Ltda</p>    </td>   </tr>   <tr>    <td>    <p>03.379.033/0001-82 - IMACOP - Indústria de Materiais de    Construção Progresso</p>    </td>   </tr>   <tr>    <td>    <p>64.239.387/0001-16 - METHA Matérias Ltda</p>    </td>   </tr>  </table>
+07.074.128/0001-49 - TCA - BH Telecomunicações Ltda
+
+19.088.335/0001-31 - Rio Grande Hoteis e Turismo Ltda - EPP
+
+05.105.277/0001-00 - Útil Transportes de Abaeté Ltda
+
+03.379.033/0001-82 - IMACOP - Indústria de Materiais de Construção Progresso
+
+64.239.387/0001-16 - METHA Matérias Ltda

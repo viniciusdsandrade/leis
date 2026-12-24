@@ -29,7 +29,9 @@ Considerando a avaliação da Coordenação Geral de Atenção Especializada do 
 
 **Art. 1º** Fica reabilitado o Hospital de Clínicas, localizado em Porto Alegre/RS, como Centro de Assistência de Alta Complexidade em Oncologia (CACON), com Serviço de Oncologia Pediátrica (Código 17.13).
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital de Clínicas - Porto Alegre/RS</p></td><td><p>2237601</p></td><td><p>CACON com Serviço de Oncologia Pediátrica</p></td><td><p>87.020.517/0001-20</p></td></tr></table>
+| Estabelecimento - Município/UF | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Hospital de Clínicas - Porto Alegre/RS | 2237601 | CACON com Serviço de Oncologia Pediátrica | 87.020.517/0001-20 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

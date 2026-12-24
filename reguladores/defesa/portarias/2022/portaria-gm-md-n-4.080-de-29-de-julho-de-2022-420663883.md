@@ -187,7 +187,9 @@ JUNTO AO MINISTÉRIO DA DEFESA
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_(Nome ou razão social do Devedor) com sede/residência na \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, CEP \_\_\_\_\_\_\_\_, inscrita no CNPJ/MF sob o nº \_\_\_\_\_\_\_\_\_\_\_\_\_, neste ato representado por \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, inscrito no CPF/MF sob o n° \_\_\_\_\_\_\_\_\_\_\_\_\_, Carteira de Identidade nº \_\_\_\_\_\_\_\_\_\_, expedida pela \_\_\_\_\_\_\_\_, vem requerer, com fundamento no art. 10, c/c o art. 26-A, da Lei nº 10.522, de 19 de julho de 2002, o parcelamento de sua dívida constituída dos débitos abaixo discriminados, em \_\_\_\_\_ (número por extenso) parcelas mensais e sucessivas, no valor inicial de R$ \_\_\_\_\_\_\_\_\_\_\_\_\_\_ cada, decorrente do seguinte instrumento: (informar o número do contrato administrativo, convênio, termo de colaboração ou de fomento, acordo de cooperação, termo de execução descentralizada ou outro instrumento firmado com o Ministério da Defesa).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR DO DÉBITO APURADO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE PARCELAS</p><p>(máx. 60)</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO DO PARCELAMENTO</p></td>      <td rowspan="1" colspan="1"><p>VALOR INICIAL DA PARCELA</p></td>      <td rowspan="1" colspan="1"><p>DATA DO PAGAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ __________</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>___/___/___ a ___/___/____</p></td>      <td rowspan="1" colspan="1"><p>R$ ____________</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| VALOR DO DÉBITO APURADO | NÚMERO DE PARCELAS<br>(máx. 60) | PERÍODO DO PARCELAMENTO | VALOR INICIAL DA PARCELA | DATA DO PAGAMENTO |
+| --- | --- | --- | --- | --- |
+| R$ \_\_\_\_\_\_\_\_\_\_ |  | \_\_\_/\_\_\_/\_\_\_ a \_\_\_/\_\_\_/\_\_\_\_ | R$ \_\_\_\_\_\_\_\_\_\_\_\_ |  |
 
 O presente requerimento está fundamentado nas seguintes justificativas:
 
@@ -263,11 +265,21 @@ Cláusula Terceira. Tendo o DEVEDOR requerido o pagamento parcelado da dívida e
 
 Cláusula Quarta. Formaliza-se o acordo de parcelamento através do presente Termo, acompanhado de comprovação do pagamento da \_\_\_\_ parcela(s), no valor de R$ \_\_\_\_\_\_\_\_ (\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_) cada, paga(s) na(s) data(s) de \_\_\_\_\_\_\_\_\_\_, restando \_\_\_\_ (\_\_\_\_\_\_\_) parcelas a serem pagas de acordo com a Lei nº 10.522, de 19 de julho de 2002, nas condições demonstradas a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR DO DÉBITO APURADO</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO DO PARCELAMENTO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA PARCELA</p></td>      <td rowspan="1" colspan="1"><p>DATA (S) DO (S) PAGAMENTO (S)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ __________</p></td>      <td rowspan="1" colspan="1"><p>___/___/___ a ___/___/____</p></td>      <td rowspan="1" colspan="1"><p>R$ __________</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| VALOR DO DÉBITO APURADO | PERÍODO DO PARCELAMENTO | VALOR DA PARCELA | DATA (S) DO (S) PAGAMENTO (S) |
+| --- | --- | --- | --- |
+| R$ \_\_\_\_\_\_\_\_\_\_ | \_\_\_/\_\_\_/\_\_\_ a \_\_\_/\_\_\_/\_\_\_\_ | R$ \_\_\_\_\_\_\_\_\_\_ |  |
 
 Cláusula Quinta. A Dívida objeto do presente Termo de Acordo de Parcelamento consolidada em / / (data) perfaz o montante total de R$ \_\_\_\_\_\_\_\_\_\_\_ (valor por extenso), sendo que o valor inicial da prestação do parcelamento deferido foi obtido a partir da divisão do valor consolidado\* pelo número de parcelas, ficando cada parcela mensal com o valor de R$ \_\_\_\_\_\_\_\_\_\_\_ (valor por extenso).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>VALORES DO DÉBITO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Moeda</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Principal</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa (se houver)</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juros e atualização monetária</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>* Valor Consolidado</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">VALORES DO DÉBITO</td></tr>
+<tr><td></td><td>Moeda</td><td>Valor</td></tr>
+<tr><td>Valor Principal</td><td>R$</td><td></td></tr>
+<tr><td>Multa (se houver)</td><td>R$</td><td></td></tr>
+<tr><td>Juros e atualização monetária</td><td>R$</td><td></td></tr>
+<tr><td>* Valor Consolidado</td><td>R$</td><td></td></tr>
+</table>
 
 Cláusula Sexta. O valor de cada parcela mensal, por ocasião do pagamento, será acrescido de juros equivalentes à Taxa Referencial do Sistema Especial de Liquidação e Custódia (SELIC) para títulos federais, acumuladas mensalmente, calculados a partir do mês subsequente ao da consolidação até o mês anterior ao do pagamento, e de 1% (um por cento) relativamente ao mês em que o pagamento estiver sendo efetuado, sendo que estes critérios poderão ser alterados com a legislação superveniente.
 

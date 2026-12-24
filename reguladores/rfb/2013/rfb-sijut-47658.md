@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47658/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47658/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47658"
-sha256_texto: "679c9a197f868a5c1e7b02b704088751a56181da4175364acf85d176523313d3"
+sha256_texto: "1b60e697c23f83ea77d3e3630af906d5fe8d4d70af403da87251e4de4c18d965"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 28, de 8 de novembro de 2013
@@ -25,7 +25,11 @@ O CHEFE DO SERVIÇO DE DESPACHO ADUANEIRO DA INSPETORIA DA RECEITA FEDERAL DO BR
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Nº processo </p>    </td>   </tr>   <tr>    <td>    <p>CARLA ZWIERZCHACZEWSKI KUSS </p>    </td>    <td>    <p>066.186.379-45 </p>    </td>    <td>    <p>15165.723597/2013-81 </p>    </td>   </tr>   <tr>    <td>    <p>ELIANE BARDINI DELMONICO </p>    </td>    <td>    <p>036.333.399-14 </p>    </td>    <td>    <p>15165.723600/2013-67 </p>    </td>   </tr>   <tr>    <td>    <p>TATIANE APARECIDA JETKA </p>    </td>    <td>    <p>041.960.309-39 </p>    </td>    <td>    <p>15165.723605/2013-90 </p>    </td>   </tr>  </table>
+| Nome | CPF | Nº processo |
+| --- | --- | --- |
+| CARLA ZWIERZCHACZEWSKI KUSS | 066.186.379-45 | 15165.723597/2013-81 |
+| ELIANE BARDINI DELMONICO | 036.333.399-14 | 15165.723600/2013-67 |
+| TATIANE APARECIDA JETKA | 041.960.309-39 | 15165.723605/2013-90 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

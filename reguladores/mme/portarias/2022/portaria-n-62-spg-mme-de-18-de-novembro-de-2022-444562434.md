@@ -47,8 +47,69 @@ RAFAEL BASTOS DA SILVA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>1. Razão Social, Endereço, Telefone e CNPJ da Sociedade Titular do Projeto:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social: ENAUTA ENERGIA S.A.</p><p>Endereço da sede: Avenida Almirante Barroso, número 52, salas 1101, 1102 e 1301 - Centro - Rio de Janeiro, RJ - CEP: 20.031-918.</p><p>CNPJ/MF: 11.253.257/0001-71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>2. Relação de Pessoas Jurídicas que Integram a Sociedade Titular do Projeto, com Respectivos CNPJ e Percentuais de Participação:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enauta Participações S.A. (CNPJ: 11.669.021/0001-10): Participação: 100,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>3. Representante (s) Legal (is) da Sociedade Titular do Projeto:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Décio Fabricio Oddone da Costa</strong></p><p>Cargo: Diretor Presidente</p><p><strong>Paula Vasconcelos da Costa Côrte-Real</strong></p><p>Cargo: Diretora-Financeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>4. Denominação do Projeto:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Projeto de Desenvolvimento do Sistema Definitivo do Campo de Atlanta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>5. Número e Data do Ato de Outorga de Autorização, Concessão ou Ato Administrativo equivalente emitido pela ANP:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campo de Atlanta: Contrato de Concessão n° 48000.003573/97- 91, cuja totalidade da participação indivisa de direitos e obrigações passou a ser integralmente detida pela Enauta Energia S.A. nos termos da Resolução de Diretoria da ANP n° 197/2021 e formalizada por meio do Termo Aditivo n° 09 ao Contrato de Concessão.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O Termo Aditivo n° 09 foi assinado conforme Extrato de Termo Aditivo disponibilizado no Diário Oficial da União em 30/06/2021| Edição: 121| Seção: 3 e por meio do Despacho ANP n° 83/2021 (que também aprovou o Termo de Cessão).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Para referência, o processo de cessão da ANP é o de n° 48610.201260/2021-81. O referido Contrato de Concessão teve sua prorrogação contratual aprovada nos termos da Resolução de Diretoria da ANP RD n° 241/2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6. Localização do Projeto (Município(s) e Unidade(s) da Federação):</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bacia de Santos, 185 km a sudeste do munícipio do Rio de Janeiro, confrontante com o município de Arraial do Cabo.</p><p>Estado: Rio de Janeiro (RJ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>7. Descrição do Projeto e Indicação dos Principais Elementos Constitutivos e Características:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O Campo de Atlanta está situado na Bacia de Santos, 185 km a sudeste do município do Rio de Janeiro em lâmina de água média de 1.550 m. O Campo de Atlanta possui óleo pesado, com 14º API e baixo teor de enxofre.</p><p>O projeto de desenvolvimento de Atlanta prevê a perfuração de dez poços produtores distribuídos em diferentes etapas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Em linha com o previsto no Plano de Desenvolvimento n° 06, aprovado pela Resolução de Diretoria da ANP RD n° 241/2022, apresenta-se o cronograma para implementação do sistema definitivo, bem como os poços e prospectos que serão perfurados e completados no âmbito deste Projeto:</p></td>     </tr>    </tbody>   </table>
+**1. Razão Social, Endereço, Telefone e CNPJ da Sociedade Titular do Projeto:**
+
+Razão Social: ENAUTA ENERGIA S.A.
+
+Endereço da sede: Avenida Almirante Barroso, número 52, salas 1101, 1102 e 1301 - Centro - Rio de Janeiro, RJ - CEP: 20.031-918.
+
+CNPJ/MF: 11.253.257/0001-71
+
+**2. Relação de Pessoas Jurídicas que Integram a Sociedade Titular do Projeto, com Respectivos CNPJ e Percentuais de Participação:**
+
+Enauta Participações S.A. (CNPJ: 11.669.021/0001-10): Participação: 100,00%
+
+**3. Representante (s) Legal (is) da Sociedade Titular do Projeto:**
+
+**Décio Fabricio Oddone da Costa**
+
+Cargo: Diretor Presidente
+
+**Paula Vasconcelos da Costa Côrte-Real**
+
+Cargo: Diretora-Financeira
+
+**4. Denominação do Projeto:**
+
+Projeto de Desenvolvimento do Sistema Definitivo do Campo de Atlanta
+
+**5. Número e Data do Ato de Outorga de Autorização, Concessão ou Ato Administrativo equivalente emitido pela ANP:**
+
+Campo de Atlanta: Contrato de Concessão n° 48000.003573/97- 91, cuja totalidade da participação indivisa de direitos e obrigações passou a ser integralmente detida pela Enauta Energia S.A. nos termos da Resolução de Diretoria da ANP n° 197/2021 e formalizada por meio do Termo Aditivo n° 09 ao Contrato de Concessão.
+
+O Termo Aditivo n° 09 foi assinado conforme Extrato de Termo Aditivo disponibilizado no Diário Oficial da União em 30/06/2021| Edição: 121| Seção: 3 e por meio do Despacho ANP n° 83/2021 (que também aprovou o Termo de Cessão).
+
+Para referência, o processo de cessão da ANP é o de n° 48610.201260/2021-81. O referido Contrato de Concessão teve sua prorrogação contratual aprovada nos termos da Resolução de Diretoria da ANP RD n° 241/2022.
+
+**6. Localização do Projeto (Município(s) e Unidade(s) da Federação):**
+
+Bacia de Santos, 185 km a sudeste do munícipio do Rio de Janeiro, confrontante com o município de Arraial do Cabo.
+
+Estado: Rio de Janeiro (RJ).
+
+**7. Descrição do Projeto e Indicação dos Principais Elementos Constitutivos e Características:**
+
+O Campo de Atlanta está situado na Bacia de Santos, 185 km a sudeste do município do Rio de Janeiro em lâmina de água média de 1.550 m. O Campo de Atlanta possui óleo pesado, com 14º API e baixo teor de enxofre.
+
+O projeto de desenvolvimento de Atlanta prevê a perfuração de dez poços produtores distribuídos em diferentes etapas.
+
+Em linha com o previsto no Plano de Desenvolvimento n° 06, aprovado pela Resolução de Diretoria da ANP RD n° 241/2022, apresenta-se o cronograma para implementação do sistema definitivo, bem como os poços e prospectos que serão perfurados e completados no âmbito deste Projeto:
 
 Cronograma de Atividades
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ATIVO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>ATIVIDADE</strong></p></td>      <td rowspan="1" colspan="2"><p><strong>DATA LIMITE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FPSO</p></td>      <td rowspan="1" colspan="1"><p>Entrada em operação do sistema definitivo</p></td>      <td rowspan="1" colspan="2"><p>30/06/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poço 4</p></td>      <td rowspan="1" colspan="1"><p>Perfuração e completação</p></td>      <td rowspan="1" colspan="2"><p>31/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poço 5</p></td>      <td rowspan="1" colspan="1"><p>Perfuração e completação</p></td>      <td rowspan="1" colspan="2"><p>31/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poço 6</p></td>      <td rowspan="1" colspan="1"><p>Perfuração e completação</p></td>      <td rowspan="1" colspan="2"><p>31/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poço 7</p></td>      <td rowspan="1" colspan="1"><p>Perfuração e completação</p></td>      <td rowspan="1" colspan="2"><p>31/12/2027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poço 8</p></td>      <td rowspan="1" colspan="1"><p>Perfuração e completação</p></td>      <td rowspan="1" colspan="2"><p>31/12/2027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poço Prospecto de Piapara</p></td>      <td rowspan="1" colspan="1"><p>Perfuração</p></td>      <td rowspan="1" colspan="2"><p>31/12/2028</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poço 9</p></td>      <td rowspan="1" colspan="1"><p>Perfuração e completação</p></td>      <td rowspan="1" colspan="2"><p>31/12/2029</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poço 10</p></td>      <td rowspan="1" colspan="1"><p>Perfuração e completação</p></td>      <td rowspan="1" colspan="2"><p>31/12/2029</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poços<em>upsides</em>oeste e sul</p></td>      <td rowspan="1" colspan="1"><p>Perfuração</p></td>      <td rowspan="1" colspan="2"><p>31/12/2024*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>*Caso não seja apresentada proposta de devolução.</p><p>Os prazos destacados acima poderão ser revistos, pela Superintendência de Desenvolvimento e Produção da ANP, no âmbito do Programa Anual de Trabalho e Orçamento (PAT), nos termos da Resolução de Diretoria da ANP RD n° 241/2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p><strong>8. Prazo Previsto para Entrada em Operação Comercial:</strong>30/06/2024 (data prevista para entrada em produção do Sistema Definitivo de Produção).</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>ATIVO</strong></td><td><strong>ATIVIDADE</strong></td><td colspan="2"><strong>DATA LIMITE</strong></td></tr>
+<tr><td>FPSO</td><td>Entrada em operação do sistema definitivo</td><td colspan="2">30/06/2024</td></tr>
+<tr><td>Poço 4</td><td>Perfuração e completação</td><td colspan="2">31/12/2023</td></tr>
+<tr><td>Poço 5</td><td>Perfuração e completação</td><td colspan="2">31/12/2023</td></tr>
+<tr><td>Poço 6</td><td>Perfuração e completação</td><td colspan="2">31/12/2023</td></tr>
+<tr><td>Poço 7</td><td>Perfuração e completação</td><td colspan="2">31/12/2027</td></tr>
+<tr><td>Poço 8</td><td>Perfuração e completação</td><td colspan="2">31/12/2027</td></tr>
+<tr><td>Poço Prospecto de Piapara</td><td>Perfuração</td><td colspan="2">31/12/2028</td></tr>
+<tr><td>Poço 9</td><td>Perfuração e completação</td><td colspan="2">31/12/2029</td></tr>
+<tr><td>Poço 10</td><td>Perfuração e completação</td><td colspan="2">31/12/2029</td></tr>
+<tr><td>Poços<em>upsides</em>oeste e sul</td><td>Perfuração</td><td colspan="2">31/12/2024*</td></tr>
+<tr><td colspan="4">*Caso não seja apresentada proposta de devolução.<br>Os prazos destacados acima poderão ser revistos, pela Superintendência de Desenvolvimento e Produção da ANP, no âmbito do Programa Anual de Trabalho e Orçamento (PAT), nos termos da Resolução de Diretoria da ANP RD n° 241/2022.</td></tr>
+<tr><td colspan="4"><strong>8. Prazo Previsto para Entrada em Operação Comercial:</strong>30/06/2024 (data prevista para entrada em produção do Sistema Definitivo de Produção).</td></tr>
+</table>

@@ -31,7 +31,11 @@ CONVÊNIO
 
 “**ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>MERCADORIAS</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>2932.20.00</p> </td> <td> <p>ESPIRODICLOFENO TECNICO</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>2934.20.90</p> </td> <td> <p>BENZISOTIAZOLONA 85%</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>2930.90.39</p> </td> <td> <p>DIMETHYLSULFOXIDE DMSO - ISK</p> </td> </tr></tbody></table>
+| ITEM | NCM | MERCADORIAS |
+| --- | --- | --- |
+| 58 | 2932.20.00 | ESPIRODICLOFENO TECNICO |
+| 59 | 2934.20.90 | BENZISOTIAZOLONA 85% |
+| 60 | 2930.90.39 | DIMETHYLSULFOXIDE DMSO - ISK |
 
 ”.
 

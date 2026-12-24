@@ -27,14 +27,21 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ALFASERV COMÉRCIO E SERVIÇOS DE INFORMÁTICA LTDA</p> </td> <td> <p>07.522.897/0001-62</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2592014, nome: SALMAT VENDAS, versão: 2.4, código MD-5: 2B36FFF5CB948FCFF4DE03F9FDE2A4CE * VENDAS</p> </td> </tr><tr><td> <p>SUCCESS SISTEMAS &amp; INFORMÁTICA LTDA.</p> </td> <td> <p>02.706.535/0001-08</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2702014, nome: SUCCESS - SISTEMA GERENCIAL, versão: Ver9S, código MD-5:</p> <p>2B6861F9987E15F1BC6B848B9F3C660F *PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALFASERV COMÉRCIO E SERVIÇOS DE INFORMÁTICA LTDA | 07.522.897/0001-62 | Laudo de Análise Funcional de PAF-ECF número: POL2592014, nome: SALMAT VENDAS, versão: 2.4, código MD-5: 2B36FFF5CB948FCFF4DE03F9FDE2A4CE \* VENDAS |
+| SUCCESS SISTEMAS &amp; INFORMÁTICA LTDA. | 02.706.535/0001-08 | Laudo de Análise Funcional de PAF-ECF número: POL2702014, nome: SUCCESS - SISTEMA GERENCIAL, versão: Ver9S, código MD-5:<br>2B6861F9987E15F1BC6B848B9F3C660F \*PDV |
 
 2\. Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TREINACON INFORMÁTICA LTDA</p> </td> <td> <p>02.408.939/0001-15</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UDB0192014 , nome: GECON Frente de Caixa, versão: 3.2.1.25, código MD-5: 1C7192BB232976A89265F391F264D6F2</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TREINACON INFORMÁTICA LTDA | 02.408.939/0001-15 | Laudo de Análise Funcional de PAF-ECF número: UDB0192014 , nome: GECON Frente de Caixa, versão: 3.2.1.25, código MD-5: 1C7192BB232976A89265F391F264D6F2 |
 
 3\. Fundação Educacional Serra dos Órgãos - FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>AUTOCOM3 AUTOMAÇÃO COMERCIAL LTDA</p> </td> <td> <p>03.798.829/0001-70</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FSO0212014, nome: AUTOCOM3 PAFECF, versão: 5.20, código MD-5: 9ADFD3ECDFA607383F59609B92A801F0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| AUTOCOM3 AUTOMAÇÃO COMERCIAL LTDA | 03.798.829/0001-70 | Laudo de Análise Funcional de PAF-ECF número: FSO0212014, nome: AUTOCOM3 PAFECF, versão: 5.20, código MD-5: 9ADFD3ECDFA607383F59609B92A801F0 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

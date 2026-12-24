@@ -33,4 +33,7 @@ LEANDRO DE OLIVEIRA ALBUQUERQUE
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Compensação - Acordo Judicial</p><p>SEÇÃO V - DAS OBRIGAÇÕES DA UNIÃO</p></td>      <td rowspan="1" colspan="1"><p>Pagamento</p></td>      <td rowspan="1" colspan="1"><p>Valor original</p><p>(Agosto/2021)</p><p>(R$)</p></td>      <td rowspan="1" colspan="1"><p>Valor atualizado e</p><p>Auditado</p><p>(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARCELAS - COMPENSAÇÃO POR IMPACTOS SOCIOAMBIENTAIS</p><p>IRREVERSÍVEIS E FORTALECIMENTO</p><p>DO PWA NA TERRA INDÍGENA</p></td>      <td rowspan="1" colspan="1"><p>7ª Parcela</p></td>      <td rowspan="1" colspan="1"><p>1.849.729,28</p></td>      <td rowspan="1" colspan="1"><p>2.193.376,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1.849.729,28</p></td>      <td rowspan="1" colspan="1"><p>2.193.376,03</p></td>     </tr>    </tbody>   </table>
+| Compensação - Acordo Judicial<br>SEÇÃO V - DAS OBRIGAÇÕES DA UNIÃO | Pagamento | Valor original<br>(Agosto/2021)<br>(R$) | Valor atualizado e<br>Auditado<br>(R$) |
+| --- | --- | --- | --- |
+| PARCELAS - COMPENSAÇÃO POR IMPACTOS SOCIOAMBIENTAIS<br>IRREVERSÍVEIS E FORTALECIMENTO<br>DO PWA NA TERRA INDÍGENA | 7ª Parcela | 1.849.729,28 | 2.193.376,03 |
+| Total | - | 1.849.729,28 | 2.193.376,03 |

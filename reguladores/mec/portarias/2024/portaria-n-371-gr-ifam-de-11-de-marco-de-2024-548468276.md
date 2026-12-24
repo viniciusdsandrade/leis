@@ -21,15 +21,31 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMAZONAS -
 
 **Art. 1º** EXTINGUIR, da Estrutura Organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Coari, a Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Geral Acadêmico - COGEA</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | CÓDIGO |
+| --- | --- |
+| Coordenação Geral Acadêmico - COGEA | FG-01 |
 
 **Art. 2º** ALTERAR, na Estrutura Organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Coari, a Função Gratificada da Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão de Pessoas - CGP</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | DE | PARA |
+| --- | --- | --- |
+| Coordenação de Gestão de Pessoas - CGP | FG-02 | FG-01 |
 
 **Art. 3º** CRIAR, na Estrutura Organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Coari, as Coordenações e os Núcleos, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Geral de Ensino - CGE</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Ensino, Pesquisa e Extensão - DEPE</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Apoio ao Estudante - CAE</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Ensino, Pesquisa e Extensão - DEPE</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo Pedagógico</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Apoio ao Estudante - CAE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Serviço Social</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Apoio ao Estudante - CAE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Medicina e Enfermagem</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Apoio ao Estudante - CAE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Psicologia</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Apoio ao Estudante - CAE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Nutrição</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Apoio ao Estudante - CAE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Pesca e Aquicultura</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Extensão - COEX</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Centro de Idiomas</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Extensão - COEX</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo da Incubadora</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Extensão - COEX</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Ensino, Pesquisa e Extensão Florestal</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Extensão - COEX</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação Geral de Ensino - CGE | Departamento de Ensino, Pesquisa e Extensão - DEPE | FG-01 |
+| Coordenação de Apoio ao Estudante - CAE | Departamento de Ensino, Pesquisa e Extensão - DEPE | FG-02 |
+| Núcleo Pedagógico | Coordenação de Apoio ao Estudante - CAE | S/F |
+| Núcleo de Serviço Social | Coordenação de Apoio ao Estudante - CAE | S/F |
+| Núcleo de Medicina e Enfermagem | Coordenação de Apoio ao Estudante - CAE | S/F |
+| Núcleo de Psicologia | Coordenação de Apoio ao Estudante - CAE | S/F |
+| Núcleo de Nutrição | Coordenação de Apoio ao Estudante - CAE | S/F |
+| Núcleo de Pesca e Aquicultura | Coordenação de Extensão - COEX | S/F |
+| Núcleo de Centro de Idiomas | Coordenação de Extensão - COEX | S/F |
+| Núcleo da Incubadora | Coordenação de Extensão - COEX | S/F |
+| Núcleo de Ensino, Pesquisa e Extensão Florestal | Coordenação de Extensão - COEX | S/F |
 
 **Art. 4º** Esta Portaria entra em vigor a partir da data de sua publicação.
 

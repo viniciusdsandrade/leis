@@ -33,35 +33,96 @@ ANEXO I do Convênio ICMS 03/99
 
 OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS
 
-<table><tr><td rowspan="3">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>   <td colspan="3">            <p>     Álcool Hidratado    </p>   </td>   <td colspan="2">            <p>     Óleo Combustível    </p>   </td>  </tr><tr><td rowspan="2">            <p>     Internas    </p>   </td>   <td rowspan="2">            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td colspan="2">            <p>     Interestaduais    </p>   </td>   <td rowspan="2">            <p>     Internas    </p>   </td>   <td rowspan="2">            <p>     Interestaduais    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>   <td>            <p>     Alíquota 7%    </p>   </td>   <td>            <p>     Alíquota 12%    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     22,69%    </p>   </td>   <td>            <p>     63,58%    </p>   </td>   <td>            <p>     29,69%    </p>   </td>   <td>            <p>     60,82%    </p>   </td>   <td>            <p>     52,17%    </p>   </td>   <td>    <p>    </p>   </td>   <td>    <p>    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Gasolina Automotiva e Álcool Anidro</td><td colspan="3">Álcool Hidratado</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td>Internas</td><td colspan="2">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td></tr>
+<tr><td></td><td>Alíquota 7%</td><td>Alíquota 12%</td></tr>
+<tr><td>ES</td><td>22,69%</td><td>63,58%</td><td>29,69%</td><td>60,82%</td><td>52,17%</td><td></td><td></td></tr>
+</table>
 
 ANEXO II do Convênio ICMS 03/99
 
 OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="3">               <p>      Gasolina Automotiva     </p>    </td>    <td colspan="2">               <p>      Óleo Diesel     </p>    </td>    <td colspan="2">               <p>      GLP     </p>    </td>    <td colspan="2">               <p>      Óleo Combustível     </p>    </td>    <td>               <p>      Gás Natural Veicular     </p>    </td>   </tr><tr><td colspan="2">               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>    <td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>    <td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>    <td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>    <td>               <p>      Internas     </p>    </td>   </tr><tr><td>               <p>      ES     </p>    </td>    <td>               <p>      70,58%     </p>    </td>    <td colspan="2">               <p>      127,44%     </p>    </td>    <td>               <p>      88,48%     </p>    </td>    <td>               <p>      127,09%     </p>    </td>    <td>               <p>      88,94%     </p>    </td>    <td>               <p>      127,64%     </p>    </td>    <td>     <p>     </p>    </td>    <td>     <p>     </p>    </td>    <td>               <p>      156,63%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="3">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td><td>Gás Natural Veicular</td></tr>
+<tr><td colspan="2">Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td></tr>
+<tr><td>ES</td><td>70,58%</td><td colspan="2">127,44%</td><td>88,48%</td><td>127,09%</td><td>88,94%</td><td>127,64%</td><td></td><td></td><td>156,63%</td></tr>
+</table>
 
 ANEXO III do Convênio ICMS 03/99
 
 OPERAÇÕES REALIZADAS POR IMPORTADORES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva     </p>    </td>    <td colspan="2">               <p>      Óleo Diesel     </p>    </td>    <td colspan="2">               <p>      GLP     </p>    </td>    <td colspan="2">               <p>      QAV     </p>    </td>   </tr><tr><td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>    <td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>    <td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>    <td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>   </tr><tr><td>               <p>      ES     </p>    </td>    <td>               <p>      70,58%     </p>    </td>    <td>               <p>      127,44%     </p>    </td>    <td>               <p>      88,43%     </p>    </td>    <td>               <p>      127,48%     </p>    </td>    <td>               <p>      88,94%     </p>    </td>    <td>               <p>      127,64%     </p>    </td>    <td>               <p>      41,17%     </p>    </td>    <td>               <p>      88,63%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">GLP</td><td colspan="2">QAV</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>ES</td><td>70,58%</td><td>127,44%</td><td>88,43%</td><td>127,48%</td><td>88,94%</td><td>127,64%</td><td>41,17%</td><td>88,63%</td></tr>
+</table>
 
 **Cláusula segunda**
 
 Os percentuais relativos às unidades federadas e às operações abaixo listada, constantes dos Anexos, II, IV, VI, VII, VIII e IX do Convênio ICMS 91/02 , de 28 de junho de 2002, passam a vigorar como seguem:
 
-<table><tr><td colspan="3">            <p>     ANEXO II do Convênio ICMS 91/02    </p>   </td>  </tr><tr><td colspan="3">            <p>          </p>   </td>  </tr><tr><td colspan="3">            <p>     OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS    </p>   </td>  </tr><tr><td colspan="3">    <p>    </p>   </td>  </tr><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     ES    </p>    <p>    </p>   </td>   <td>            <p>     156,15%    </p>   </td>   <td>            <p>     191,08%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">ANEXO II do Convênio ICMS 91/02</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td rowspan="2">UF</td><td colspan="2">Óleo Diesel</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>ES</td><td>156,15%</td><td>191,08%</td></tr>
+</table>
 
-<table><tr><td colspan="3">            <p>     ANEXO IV do Convênio ICMS 91/02    </p>   </td>  </tr><tr><td colspan="3">            <p>          </p>   </td>  </tr><tr><td colspan="3">            <p>     OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS    </p>   </td>  </tr><tr><td colspan="3">    <p>    </p>   </td>  </tr><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     131,67%    </p>   </td>   <td>            <p>     163,26%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">ANEXO IV do Convênio ICMS 91/02</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td rowspan="2">UF</td><td colspan="2">Óleo Diesel</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>ES</td><td>131,67%</td><td>163,26%</td></tr>
+</table>
 
-<table><tr><td colspan="3">            <p>     ANEXO VI do Convênio ICMS 91/02    </p>   </td>  </tr><tr><td colspan="3">            <p>          </p>   </td>  </tr><tr><td colspan="3">            <p>     OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS    </p>   </td>  </tr><tr><td colspan="3">    <p>    </p>   </td>  </tr><tr><td rowspan="2">            <p>     UF    </p>    <p>    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     119,71%    </p>   </td>   <td>            <p>     149,67%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">ANEXO VI do Convênio ICMS 91/02</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td rowspan="2">UF</td><td colspan="2">Óleo Diesel</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>ES</td><td>119,71%</td><td>149,67%</td></tr>
+</table>
 
-<table><tr><td colspan="3">            <p>     ANEXO VII do Convênio ICMS 91/02    </p>   </td>  </tr><tr><td colspan="3">            <p>          </p>   </td>  </tr><tr><td colspan="3">            <p>     OPERAÇÕES REALIZADAS POR IMPORTADORES    </p>   </td>  </tr><tr><td colspan="3">    <p>    </p>   </td>  </tr><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     156,15%    </p>   </td>   <td>            <p>     191,08%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">ANEXO VII do Convênio ICMS 91/02</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">OPERAÇÕES REALIZADAS POR IMPORTADORES</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td rowspan="2">UF</td><td colspan="2">Óleo Diesel</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>ES</td><td>156,15%</td><td>191,08%</td></tr>
+</table>
 
-<table><tr><td colspan="3">            <p>     ANEXO VIII do Convênio ICMS 91/02    </p>   </td>  </tr><tr><td colspan="3">            <p>          </p>   </td>  </tr><tr><td colspan="3">            <p>     OPERAÇÕES REALIZADAS POR IMPORTADORES    </p>   </td>  </tr><tr><td colspan="3">    <p>    </p>   </td>  </tr><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     131,67%    </p>   </td>   <td>            <p>     163,26%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">ANEXO VIII do Convênio ICMS 91/02</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">OPERAÇÕES REALIZADAS POR IMPORTADORES</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td rowspan="2">UF</td><td colspan="2">Óleo Diesel</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>ES</td><td>131,67%</td><td>163,26%</td></tr>
+</table>
 
-<table><tr><td colspan="3">            <p>     ANEXO IX do Convênio ICMS 91/02    </p>   </td>  </tr><tr><td colspan="3">            <p>          </p>   </td>  </tr><tr><td colspan="3">            <p>     OPERAÇÕES REALIZADAS POR IMPORTADORES    </p>   </td>  </tr><tr><td colspan="3">    <p>    </p>   </td>  </tr><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     119,71%    </p>   </td>   <td>            <p>     149,67%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">ANEXO IX do Convênio ICMS 91/02</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">OPERAÇÕES REALIZADAS POR IMPORTADORES</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td rowspan="2">UF</td><td colspan="2">Óleo Diesel</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>ES</td><td>119,71%</td><td>149,67%</td></tr>
+</table>
 
 **Cláusula terceira**
 

@@ -138,7 +138,17 @@ Nova redação dada ao Anexo I pelo Prot. ICMS 18/06, efeitos a partir de 14.07.
 
 ## ANEXO I
 
-<table><tr><td>        </td>   <td>            <p>     NOME DA EMPRESA    </p>   </td>   <td>            <p>     CNPJ    </p>   </td>   <td>            <p>     IE    </p>   </td>   <td>            <p>     UF    </p>   </td>  </tr><tr><td>            <p>     1    </p>   </td>   <td>            <p>     COMPANHIA VALE DO RIO DOCE – CVRD    </p>   </td>   <td>            <p>     33.592.510/0262-00    </p>   </td>   <td>            <p>     081.264.577    </p>   </td>   <td>            <p>     ES    </p>   </td>  </tr><tr><td>            <p>     2    </p>   </td>   <td>            <p>     COMPANHIA VALE DO RIO DOCE – CVRD    </p>   </td>   <td>            <p>     33.592.510/0315-48    </p>   </td>   <td>            <p>     277.024161.0321    </p>   </td>   <td>            <p>     MG    </p>   </td>  </tr><tr><td>            <p>     3    </p>   </td>   <td>            <p>     FERROVIA CENTRO ATLANTICA S/A    </p>   </td>   <td>            <p>     00.924.429/0001-75    </p>   </td>   <td>            <p>     062.978014.0041    </p>   </td>   <td>            <p>     MG    </p>   </td>  </tr><tr><td>            <p>     4    </p>   </td>   <td>            <p>     FERROVIA CENTRO ATLANTICA S/A    </p>   </td>   <td>            <p>     00.924.429/0004-18    </p>   </td>   <td>            <p>     081.837.909    </p>   </td>   <td>            <p>     ES    </p>   </td>  </tr><tr><td colspan="5">             <p>     Acrescido o  item 5, pelo Prot.                  07/07                      , efeitos a partir de 05.04.07.         </p>   </td>  </tr><tr><td>            <p>     5    </p>   </td>   <td>            <p>     FERROVIA CENTRO-ATLÂNTICA S/A    </p>   </td>   <td>            <p>     00.924.429/0006-80    </p>   </td>   <td>            <p>     10.285.297-9    </p>   </td>   <td>            <p>     GO    </p>   </td>  </tr><tr><td colspan="5">             <p>     Acrescido o  item 6, pelo Prot.                  07/07                      , efeitos a partir de 05.04.07.         </p>   </td>  </tr><tr><td>            <p>     6    </p>   </td>   <td>            <p>     FERROVIA CENTRO-ATLÂNTICA SUL    </p>   </td>   <td>            <p>     00.924.429/0007-60    </p>   </td>   <td>            <p>     27.092.369-1    </p>   </td>   <td>            <p>     SE    </p>   </td>  </tr></table>
+<table>
+<tr><td></td><td>NOME DA EMPRESA</td><td>CNPJ</td><td>IE</td><td>UF</td></tr>
+<tr><td>1</td><td>COMPANHIA VALE DO RIO DOCE – CVRD</td><td>33.592.510/0262-00</td><td>081.264.577</td><td>ES</td></tr>
+<tr><td>2</td><td>COMPANHIA VALE DO RIO DOCE – CVRD</td><td>33.592.510/0315-48</td><td>277.024161.0321</td><td>MG</td></tr>
+<tr><td>3</td><td>FERROVIA CENTRO ATLANTICA S/A</td><td>00.924.429/0001-75</td><td>062.978014.0041</td><td>MG</td></tr>
+<tr><td>4</td><td>FERROVIA CENTRO ATLANTICA S/A</td><td>00.924.429/0004-18</td><td>081.837.909</td><td>ES</td></tr>
+<tr><td colspan="5">Acrescido o item 5, pelo Prot. 07/07 , efeitos a partir de 05.04.07.</td></tr>
+<tr><td>5</td><td>FERROVIA CENTRO-ATLÂNTICA S/A</td><td>00.924.429/0006-80</td><td>10.285.297-9</td><td>GO</td></tr>
+<tr><td colspan="5">Acrescido o item 6, pelo Prot. 07/07 , efeitos a partir de 05.04.07.</td></tr>
+<tr><td>6</td><td>FERROVIA CENTRO-ATLÂNTICA SUL</td><td>00.924.429/0007-60</td><td>27.092.369-1</td><td>SE</td></tr>
+</table>
 
 **Redação original,**
 
@@ -146,6 +156,9 @@ efeitos até 13.07.06.
 
 ## ANEXO I
 
-<table><tr><td>          </td>    <td>               <p>      NOME DA EMPRESA     </p>    </td>    <td>               <p>      CNPJ     </p>    </td>    <td>               <p>      IE     </p>    </td>    <td>               <p>      UF     </p>    </td>   </tr><tr><td>               <p>      01     </p>    </td>    <td>                <p>      Companhia Vale do Rio Doce     </p>    </td>    <td>                <p>      33.592.510/0262-00     </p>    </td>    <td>                <p>      081.264-57-7     </p>    </td>    <td>               <p>      ES     </p>    </td>   </tr><tr><td>               <p>      02     </p>    </td>    <td>                <p>      Companhia Vale do Rio Doce     </p>    </td>    <td>                <p>      33.592.510/0315-48     </p>    </td>    <td>                <p>      277.024161.0321     </p>    </td>    <td>               <p>      MG     </p>    </td>   </tr></table>
+|  | NOME DA EMPRESA | CNPJ | IE | UF |
+| --- | --- | --- | --- | --- |
+| 01 | Companhia Vale do Rio Doce | 33.592.510/0262-00 | 081.264-57-7 | ES |
+| 02 | Companhia Vale do Rio Doce | 33.592.510/0315-48 | 277.024161.0321 | MG |
 
 ## ANEXO II

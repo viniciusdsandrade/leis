@@ -25,7 +25,9 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art 1º** Ficam acrescidos ao Anexo Único do Ato COTEPE/ICMS 50/13, de 21 de novembro 2013, as seguintes pessoas beneficiadas:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>HBS 2014 AG</p> </td> <td> <p>13.496.148/0001-00</p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 33 | HBS 2014 AG | 13.496.148/0001-00 |
 
 **Art 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

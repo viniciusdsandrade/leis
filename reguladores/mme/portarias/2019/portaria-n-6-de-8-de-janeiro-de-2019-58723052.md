@@ -139,14 +139,50 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Fernando Mano da Silva</p> 			</td> 			<td> 			<p>CPF: 690.436.121-20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Alessandro Gregori Filho</p> 			</td> 			<td> 			<p>CPF: 286.054.178/03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Responsável técnico: Júlio Cezar Lemes Pinto</p> 			</td> 			<td> 			<p>CPF: 725.211.126-15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Contador: Daniela Ribeiro Mendes</p> 			</td> 			<td> 			<p>CPF: 189.024.198-94</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>87.707.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>20.455.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>8.592.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (1)</p> 			</td> 			<td> 			<p>116.754.000,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>79.594.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>18.563.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>7.797.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (2)</p> 			</td> 			<td> 			<p>105.954.000,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Período de execução do projeto: De 29 de junho de 2022 a 29 de novembro de 2023.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</td></tr>
+<tr><td>Representante legal: Fernando Mano da Silva</td><td>CPF: 690.436.121-20</td></tr>
+<tr><td>Representante legal: Alessandro Gregori Filho</td><td>CPF: 286.054.178/03</td></tr>
+<tr><td>Responsável técnico: Júlio Cezar Lemes Pinto</td><td>CPF: 725.211.126-15</td></tr>
+<tr><td>Contador: Daniela Ribeiro Mendes</td><td>CPF: 189.024.198-94</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>87.707.000,00</td></tr>
+<tr><td>Serviços</td><td>20.455.000,00</td></tr>
+<tr><td>Outros</td><td>8.592.000,00</td></tr>
+<tr><td>Total (1)</td><td>116.754.000,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>79.594.000,00</td></tr>
+<tr><td>Serviços</td><td>18.563.000,00</td></tr>
+<tr><td>Outros</td><td>7.797.000,00</td></tr>
+<tr><td>Total (2)</td><td>105.954.000,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 29 de junho de 2022 a 29 de novembro de 2023.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Razão Social</p>  			<p>CPFL Energias Renováveis S.A.</p>  			<p>PCH Holding S.A.</p> 			</td> 			<td> 			<p>CNPJ 08.439.659/0001-50</p>  			<p>09.640.711/0001-03</p> 			</td> 			<td> 			<p>Participação</p>  			<p>99,99988 %</p>  			<p>0,00012 %</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social<br>CPFL Energias Renováveis S.A.<br>PCH Holding S.A.</td><td>CNPJ 08.439.659/0001-50<br>09.640.711/0001-03</td><td>Participação<br>99,99988 %<br>0,00012 %</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Gameleira</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Aerogerador</p> 			</td> 			<td colspan="2"> 			<p>Coordenadas UTM</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>227.417</p> 			</td> 			<td> 			<p>9.419.780</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>227.536</p> 			</td> 			<td> 			<p>9.420.066</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>227.672</p> 			</td> 			<td> 			<p>9.420.346</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>226.278</p> 			</td> 			<td> 			<p>9.420.721</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>226.362</p> 			</td> 			<td> 			<p>9.421.012</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>226.471</p> 			</td> 			<td> 			<p>9.421.296</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>226.562</p> 			</td> 			<td> 			<p>9.421.583</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Gameleira</td></tr>
+<tr><td rowspan="2">Aerogerador</td><td colspan="2">Coordenadas UTM</td></tr>
+<tr><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>227.417</td><td>9.419.780</td></tr>
+<tr><td>2</td><td>227.536</td><td>9.420.066</td></tr>
+<tr><td>3</td><td>227.672</td><td>9.420.346</td></tr>
+<tr><td>4</td><td>226.278</td><td>9.420.721</td></tr>
+<tr><td>5</td><td>226.362</td><td>9.421.012</td></tr>
+<tr><td>6</td><td>226.471</td><td>9.421.296</td></tr>
+<tr><td>7</td><td>226.562</td><td>9.421.583</td></tr>
+</table>
 
 Fuso/Datum: 25S/SIRGAS2000.

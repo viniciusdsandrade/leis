@@ -27,7 +27,8 @@ Acrescenta item ao anexo único do Ato COTEPE/ICMS 02/08 que divulga relação d
 
 “-.
 
-<table><tbody><tr><td> <p>17</p> </td> <td> <p>HB - SMR LOCAÇÕES DE MULTICAIXAS RETORNÁVEIS LTDA</p> </td> <td> <p>Al. Bom Pastor, n. 2216, módulos 6, 7 e 8, Bairro Campina</p> <p>São José dos Pinhais - Paraná</p> <p> </p> </td> <td> <p>Inscrição Estadual: 90692593-13</p> </td> <td> <p>CNPJ: 20.335.153/0001-05</p> </td> <td> <p>Cor dos “paletes” e “contentores”: preta</p> <p> </p> </td> <td> <p>Marca Distintiva: “HB-SMR</p> </td> </tr></tbody></table>
+| 17 | HB - SMR LOCAÇÕES DE MULTICAIXAS RETORNÁVEIS LTDA | Al. Bom Pastor, n. 2216, módulos 6, 7 e 8, Bairro Campina<br>São José dos Pinhais - Paraná | Inscrição Estadual: 90692593-13 | CNPJ: 20.335.153/0001-05 | Cor dos “paletes” e “contentores”: preta | Marca Distintiva: “HB-SMR |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ”.
 

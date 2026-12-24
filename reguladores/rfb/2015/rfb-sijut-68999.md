@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68999/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68999/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68999"
-sha256_texto: "462c92be2fe0c999b5a4cce361432c2cf240248b50f9fadbd65480e8857b6a35"
+sha256_texto: "a21cf91385247cb595a93549bf17af85a3f5e68c42b97fd48b8c48f48aaeb6dc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 31, de 3 de novembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuições que 
 
 Art. 1~~º~~ - Excluir do Regime Especial Unificado de Arrecadação de Tributos e Contribuições Devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), a pessoa jurídica a seguir identificada, com base no art. 28, parágrafo único, da Lei complementar n~~º~~ 123/2006 e no art. 5~~º~~, inciso XI, da Resolução CGSN n~~º~~ 15/2007, pois foi constatado que quando do ingresso no regime realizava cessão ou locação de mão de obra, incorrendo na hipótese de vedação prevista no artigo 17, inciso XII, da citada lei complementa, conforme demonstrado no processo administrativo n~~º~~ 15983.720177/2015-71:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL:</p>  		</td>  		<td>  			<p>AFIFE  			KABBACH PRIGENZI - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>07.561.058/0001-53</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL: | AFIFE KABBACH PRIGENZI - ME |
+| --- | --- |
+| CNPJ: | 07.561.058/0001-53 |
 
 Art. 2~~º~~ - Os efeitos da exclusão dar-se-ão a partir de dia 01/07/2007, conforme disposto no artigo 6~~º~~, inciso VII, da Resolução CGSN n~~º~~ 15/2007.
 

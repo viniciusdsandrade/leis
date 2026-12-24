@@ -27,4 +27,10 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE / RG</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>ILARIO CHALES GARCIA</p></td><td><p>G012268-0</p></td><td><p>3500938</p></td><td><p>25000.067450/2014-17</p></td></tr><tr><td><p>GRESEN GUERRA</p></td><td><p>G0102794</p></td><td><p>3500960</p></td><td><p>25000.067393/2014-76</p></td></tr><tr><td><p>YORDANI GRASS ROJAS</p></td><td><p>G005262-2</p></td><td><p>1100193</p></td><td><p>25000.075049/2014-51</p></td></tr><tr><td><p>YUSNEYDIS RICARDO ESCALONA</p></td><td><p>G005259S</p></td><td><p>1100208</p></td><td><p>25000.075195/2014-86</p></td></tr><tr><td><p>ARNALDO EMILIO GONZALEZ SOTOMAYOR</p></td><td><p>V958517Q</p></td><td><p>1300186</p></td><td><p>25000.195230/2013-00</p></td></tr></table>
+| NOME | RNE / RG | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| ILARIO CHALES GARCIA | G012268-0 | 3500938 | 25000.067450/2014-17 |
+| GRESEN GUERRA | G0102794 | 3500960 | 25000.067393/2014-76 |
+| YORDANI GRASS ROJAS | G005262-2 | 1100193 | 25000.075049/2014-51 |
+| YUSNEYDIS RICARDO ESCALONA | G005259S | 1100208 | 25000.075195/2014-86 |
+| ARNALDO EMILIO GONZALEZ SOTOMAYOR | V958517Q | 1300186 | 25000.195230/2013-00 |

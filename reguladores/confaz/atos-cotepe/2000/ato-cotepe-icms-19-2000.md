@@ -111,11 +111,23 @@ baixado_em: 2026-11-28
 
 2.5.5.1. portas internas:
 
-<table><tr><td>     <p>             CN1       </p><p></p>               </td>    <td>     <p>                                    Conector DB 25       </p><p></p>               </td>    <td>     <p>             Para    conexão serial com a impressora       </p><p></p>               </td>   </tr><tr><td>     <p>             CN2       </p><p></p>               </td>    <td>     <p>             Conector RJ45       </p><p></p>               </td>    <td>     <p>             Para    alimentação DC       </p><p></p>               </td>   </tr><tr><td>     <p>             CN3       </p><p></p>               </td>    <td>     <p>             Barra    de pinos 2x17       </p><p></p>               </td>    <td>     <p>             Para    conexão da memória fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>             CN4       </p><p></p>               </td>    <td>     <p>             Barra    de pinos 2x5       </p><p></p>               </td>    <td>     <p>             Para    teste da placa       </p><p></p>               </td>   </tr><tr><td>     <p>             JP1       </p><p></p>               </td>    <td colspan="2">     <p>                                    Jumper para intervenção técnica       </p><p></p>               </td>   </tr><tr><td>     <p>             JP3       </p><p></p>               </td>    <td colspan="2">     <p>             Jumper    para conexão emulador de EPROM – para testes da placa fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>             JP4       </p><p></p>               </td>    <td colspan="2">     <p>             Jumper    para Leitura da Memória Fiscal e Leitura X manual       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td>CN1</td><td>Conector DB 25</td><td>Para conexão serial com a impressora</td></tr>
+<tr><td>CN2</td><td>Conector RJ45</td><td>Para alimentação DC</td></tr>
+<tr><td>CN3</td><td>Barra de pinos 2x17</td><td>Para conexão da memória fiscal</td></tr>
+<tr><td>CN4</td><td>Barra de pinos 2x5</td><td>Para teste da placa</td></tr>
+<tr><td>JP1</td><td colspan="2">Jumper para intervenção técnica</td></tr>
+<tr><td>JP3</td><td colspan="2">Jumper para conexão emulador de EPROM – para testes da placa fiscal</td></tr>
+<tr><td>JP4</td><td colspan="2">Jumper para Leitura da Memória Fiscal e Leitura X manual</td></tr>
+</table>
 
 2.5.5.2. portas externas:
 
-<table><tr><td rowspan="3">     <p>             CN5                               </p><p></p>               </td>    <td>     <p>                                    Conector DB9 fêmea       </p><p></p>               </td>    <td>     <p>             Para    comunicação RS-232C       </p><p></p>               </td>   </tr><tr><td>     <p>                                    Conector                              RJ11       </p><p></p>               </td>    <td>     <p>             Para    controle de gaveta       </p><p></p>               </td>   </tr><tr><td>     <p>                                    Conector fêmea HOSIDEN 7CS7960-532010       </p><p></p>               </td>    <td>     <p>             Para    fonte de alimentação       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td rowspan="3">CN5</td><td>Conector DB9 fêmea</td><td>Para comunicação RS-232C</td></tr>
+<tr><td>Conector RJ11</td><td>Para controle de gaveta</td></tr>
+<tr><td>Conector fêmea HOSIDEN 7CS7960-532010</td><td>Para fonte de alimentação</td></tr>
+</table>
 
 2.5.6. Memória Fiscal:
 

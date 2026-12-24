@@ -23,11 +23,16 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº da CDA - Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1237 - SP</p></td>      <td rowspan="1" colspan="1"><p>Carolina de Oliveira Freitas</p></td>      <td rowspan="1" colspan="1"><p>51.075</p></td>      <td rowspan="1" colspan="1"><p>SAA-PRC-2022/08380, de 02/06/2022 - Guaratinguetá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1238 - SP</p></td>      <td rowspan="1" colspan="1"><p>Letícia Ramos Lucena de Souza</p></td>      <td rowspan="1" colspan="1"><p>54.921</p></td>      <td rowspan="1" colspan="1"><p>SAA-PRC-2022/05219, de 09/04/2022 - Orlândia</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº | Nº da CDA - Regional |
+| --- | --- | --- | --- |
+| 1237 - SP | Carolina de Oliveira Freitas | 51.075 | SAA-PRC-2022/08380, de 02/06/2022 - Guaratinguetá |
+| 1238 - SP | Letícia Ramos Lucena de Souza | 54.921 | SAA-PRC-2022/05219, de 09/04/2022 - Orlândia |
 
 ANIMAIS E AVES SILVESTRES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº da CDA - Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1239 - SP</p></td>      <td rowspan="1" colspan="1"><p>José Rubens Sabbadini</p></td>      <td rowspan="1" colspan="1"><p>47.898</p></td>      <td rowspan="1" colspan="1"><p>SAA-PRC-2022/0631, de 02/05/2022 - Registro</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº | Nº da CDA - Regional |
+| --- | --- | --- | --- |
+| 1239 - SP | José Rubens Sabbadini | 47.898 | SAA-PRC-2022/0631, de 02/05/2022 - Registro |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2023 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

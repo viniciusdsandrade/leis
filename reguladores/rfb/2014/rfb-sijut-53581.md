@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53581/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53581/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53581"
-sha256_texto: "1a7cf3567c260602fe5e881a5ec45862cc349a1dce5862107c322e9ba1c476be"
+sha256_texto: "26d304687b55393b5a81764941f1017ef1c39a8c0c61b5a9e9521da2e0b48244"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 45, de 24 de junho de 2014
@@ -27,11 +27,102 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Este regime aplica-se, exclusivamente, aos produtos a seguir relacionados, os quais serão remetidos com substituição do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			de piso</p>  		</td>  		<td>  			<p>72081000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			quente decapada</p>  		</td>  		<td>  			<p>72082500</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			fina a quente decapada</p>  		</td>  		<td>  			<p>72082610</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			quente decapada</p>  		</td>  		<td>  			<p>72082690</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a quente decapada</p>  		</td>  		<td>  			<p>72082710</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a quente decapada</p>  		</td>  		<td>  			<p>72082790</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			grossa a quente</p>  		</td>  		<td>  			<p>72083610</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			grossa</p>  		</td>  		<td>  			<p>72083690</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			grossa</p>  		</td>  		<td>  			<p>72083700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a quente</p>  		</td>  		<td>  			<p>72083810</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a quente</p>  		</td>  		<td>  			<p>72083890</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a quente</p>  		</td>  		<td>  			<p>72083910</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			fina a quente</p>  		</td>  		<td>  			<p>72083990</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			de piso</p>  		</td>  		<td>  			<p>72084000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			grossa</p>  		</td>  		<td>  			<p>72085100</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			grossa</p>  		</td>  		<td>  			<p>72085200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fina quente decapada</p>  		</td>  		<td>  			<p>72085300</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fina a quente</p>  		</td>  		<td>  			<p>72085400</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			de mq lisa normal</p>  		</td>  		<td>  			<p>72089000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a frio</p>  		</td>  		<td>  			<p>72091500</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a frio</p>  		</td>  		<td>  			<p>72091600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a frio</p>  		</td>  		<td>  			<p>72091700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a frio</p>  		</td>  		<td>  			<p>72091800</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fina a frio</p>  		</td>  		<td>  			<p>72092500</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fina a frio</p>  		</td>  		<td>  			<p>72092600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fina a frio</p>  		</td>  		<td>  			<p>72092700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fina a frio</p>  		</td>  		<td>  			<p>72092800</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a frio normal</p>  		</td>  		<td>  			<p>72099000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			eletrogalvanizada</p>  		</td>  		<td>  			<p>72103010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			galvanizada</p>  		</td>  		<td>  			<p>72104910</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			elétrica</p>  		</td>  		<td>  			<p>72251900</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a quente</p>  		</td>  		<td>  			<p>72253000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			grossa</p>  		</td>  		<td>  			<p>72254090</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a frio</p>  		</td>  		<td>  			<p>72255090</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			eletrogalvanizada</p>  		</td>  		<td>  			<p>72259100</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			galvanizada</p>  		</td>  		<td>  			<p>72259200</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código TIPI |
+| --- | --- |
+| Bobina de piso | 72081000 |
+| Bobina quente decapada | 72082500 |
+| Bobina fina a quente decapada | 72082610 |
+| Bobina quente decapada | 72082690 |
+| Bobina a quente decapada | 72082710 |
+| Bobina a quente decapada | 72082790 |
+| Bobina grossa a quente | 72083610 |
+| Bobina grossa | 72083690 |
+| Bobina grossa | 72083700 |
+| Bobina a quente | 72083810 |
+| Bobina a quente | 72083890 |
+| Bobina a quente | 72083910 |
+| Bobina fina a quente | 72083990 |
+| Chapa de piso | 72084000 |
+| Chapa grossa | 72085100 |
+| Chapa grossa | 72085200 |
+| Chapa fina quente decapada | 72085300 |
+| Chapa fina a quente | 72085400 |
+| Bobina de mq lisa normal | 72089000 |
+| Bobina a frio | 72091500 |
+| Bobina a frio | 72091600 |
+| Bobina a frio | 72091700 |
+| Bobina a frio | 72091800 |
+| Chapa fina a frio | 72092500 |
+| Chapa fina a frio | 72092600 |
+| Chapa fina a frio | 72092700 |
+| Chapa fina a frio | 72092800 |
+| Bobina a frio normal | 72099000 |
+| Bobina eletrogalvanizada | 72103010 |
+| Bobina galvanizada | 72104910 |
+| Bobina elétrica | 72251900 |
+| Bobina a quente | 72253000 |
+| Chapa grossa | 72254090 |
+| Bobina a frio | 72255090 |
+| Bobina eletrogalvanizada | 72259100 |
+| Bobina galvanizada | 72259200 |
 
 **Art. 3º** Os produtos constantes do artigo 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados na industrialização e/ou comercialização dos produtos abaixo:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			de piso</p>  		</td>  		<td>  			<p>72081000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			quente decapada</p>  		</td>  		<td>  			<p>72082500</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			fina a quente decapada</p>  		</td>  		<td>  			<p>72082610</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			quente decapada</p>  		</td>  		<td>  			<p>72082690</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a quente decapada</p>  		</td>  		<td>  			<p>72082710</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a quente decapada</p>  		</td>  		<td>  			<p>72082790</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			grossa a quente</p>  		</td>  		<td>  			<p>72083610</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			grossa</p>  		</td>  		<td>  			<p>72083690</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			grossa</p>  		</td>  		<td>  			<p>72083700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a quente</p>  		</td>  		<td>  			<p>72083810</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a quente</p>  		</td>  		<td>  			<p>72083890</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a quente</p>  		</td>  		<td>  			<p>72083910</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			fina a quente</p>  		</td>  		<td>  			<p>72083990</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			de piso</p>  		</td>  		<td>  			<p>72084000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			grossa</p>  		</td>  		<td>  			<p>72085100</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			grossa</p>  		</td>  		<td>  			<p>72085200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fina quente decapada</p>  		</td>  		<td>  			<p>72085300</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fina a quente</p>  		</td>  		<td>  			<p>72085400</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			de mq lisa normal</p>  		</td>  		<td>  			<p>72089000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a frio</p>  		</td>  		<td>  			<p>72091500</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a frio</p>  		</td>  		<td>  			<p>72091600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a frio</p>  		</td>  		<td>  			<p>72091700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a frio</p>  		</td>  		<td>  			<p>72091800</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fina a frio</p>  		</td>  		<td>  			<p>72092500</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fina a frio</p>  		</td>  		<td>  			<p>72092600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fina a frio</p>  		</td>  		<td>  			<p>72092700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fina a frio</p>  		</td>  		<td>  			<p>72092800</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a frio normal</p>  		</td>  		<td>  			<p>72099000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			eletrogalvanizada</p>  		</td>  		<td>  			<p>72103010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			eletrogalvanizada</p>  		</td>  		<td>  			<p>72103090</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			galvanizada</p>  		</td>  		<td>  			<p>72104910</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			galvanizada</p>  		</td>  		<td>  			<p>72104990</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rolo  			grosso</p>  		</td>  		<td>  			<p>72111400</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rolo  			a quente</p>  		</td>  		<td>  			<p>72111900</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rolo  			a quente</p>  		</td>  		<td>  			<p>72112300</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rolo  			a quente</p>  		</td>  		<td>  			<p>72119090</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rolo  			eletrogalvanizado</p>  		</td>  		<td>  			<p>72122010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rolo  			galvanizado</p>  		</td>  		<td>  			<p>72123000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			elétrica</p>  		</td>  		<td>  			<p>72251900</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a quente</p>  		</td>  		<td>  			<p>72253000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			grossa</p>  		</td>  		<td>  			<p>72254090</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			a frio</p>  		</td>  		<td>  			<p>72255090</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			eletrogalvanizada</p>  		</td>  		<td>  			<p>72259100</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bobina  			galvanizada</p>  		</td>  		<td>  			<p>72259200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			a quente</p>  		</td>  		<td>  			<p>72269100</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapa  			fria</p>  		</td>  		<td>  			<p>72269200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Tubo  			com costura</p>  		</td>  		<td>  			<p>73063000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Tubo  			com costura</p>  		</td>  		<td>  			<p>73065000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Tubo  			quadrado ou retangular</p>  		</td>  		<td>  			<p>73066100</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Tubo  			com costura</p>  		</td>  		<td>  			<p>73066900</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Tubo  			para andaimes</p>  		</td>  		<td>  			<p>73084000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapas/tubos  			para construções</p>  		</td>  		<td>  			<p>73089010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chapas/tubos/perfis</p>  		</td>  		<td>  			<p>73089090</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código TIPI |
+| --- | --- |
+| Bobina de piso | 72081000 |
+| Bobina quente decapada | 72082500 |
+| Bobina fina a quente decapada | 72082610 |
+| Bobina quente decapada | 72082690 |
+| Bobina a quente decapada | 72082710 |
+| Bobina a quente decapada | 72082790 |
+| Bobina grossa a quente | 72083610 |
+| Bobina grossa | 72083690 |
+| Bobina grossa | 72083700 |
+| Bobina a quente | 72083810 |
+| Bobina a quente | 72083890 |
+| Bobina a quente | 72083910 |
+| Bobina fina a quente | 72083990 |
+| Chapa de piso | 72084000 |
+| Chapa grossa | 72085100 |
+| Chapa grossa | 72085200 |
+| Chapa fina quente decapada | 72085300 |
+| Chapa fina a quente | 72085400 |
+| Bobina de mq lisa normal | 72089000 |
+| Bobina a frio | 72091500 |
+| Bobina a frio | 72091600 |
+| Bobina a frio | 72091700 |
+| Bobina a frio | 72091800 |
+| Chapa fina a frio | 72092500 |
+| Chapa fina a frio | 72092600 |
+| Chapa fina a frio | 72092700 |
+| Chapa fina a frio | 72092800 |
+| Bobina a frio normal | 72099000 |
+| Bobina eletrogalvanizada | 72103010 |
+| Chapa eletrogalvanizada | 72103090 |
+| Bobina galvanizada | 72104910 |
+| Chapa galvanizada | 72104990 |
+| Rolo grosso | 72111400 |
+| Rolo a quente | 72111900 |
+| Rolo a quente | 72112300 |
+| Rolo a quente | 72119090 |
+| Rolo eletrogalvanizado | 72122010 |
+| Rolo galvanizado | 72123000 |
+| Bobina elétrica | 72251900 |
+| Bobina a quente | 72253000 |
+| Chapa grossa | 72254090 |
+| Bobina a frio | 72255090 |
+| Bobina eletrogalvanizada | 72259100 |
+| Bobina galvanizada | 72259200 |
+| Chapa a quente | 72269100 |
+| Chapa fria | 72269200 |
+| Tubo com costura | 73063000 |
+| Tubo com costura | 73065000 |
+| Tubo quadrado ou retangular | 73066100 |
+| Tubo com costura | 73066900 |
+| Tubo para andaimes | 73084000 |
+| Chapas/tubos para construções | 73089010 |
+| Chapas/tubos/perfis | 73089090 |
 
 **Art. 4º** Este Ato Declaratório não convalida a classificação fiscal dos produtos, nem a correspondente alíquota, conforme relacionados pela pleiteante no Termo de Compromisso.
 

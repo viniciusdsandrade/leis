@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72959/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72959/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72959"
-sha256_texto: "a194a4743f2e8b9e53c4a6807baf138d925e6c3905de652bf3043bb76bc958da"
+sha256_texto: "fc81afce9740fb4d8780f70818c71c420470d7d3253fe541691fbbc617df6429"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 3, de 30 de março de 2016
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 Art. 1~~º~~. INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11077.720121/2016-70</p>  		</td>  		<td>  			<p>DOUGLAS  			AYRES MOREIRA</p>  		</td>  		<td>  			<p>031.238.270-70</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077.720121/2016-70 | DOUGLAS AYRES MOREIRA | 031.238.270-70 |
 
 Art. 2~~º~~. Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

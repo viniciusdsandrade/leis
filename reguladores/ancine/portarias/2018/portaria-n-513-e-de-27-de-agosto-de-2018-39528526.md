@@ -21,7 +21,11 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Asian Film Market", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 64 de 09 de janeiro de 2018, conforme abaixo discriminado e obedecendo a ordem de pontuação segundo os critérios expostos no mesmo regulamento:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA</p>  			<p>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS INTERNACIONAIS-2018</p>  			<p>ASIAN FILM MARKET</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p>  			<p>CONCESSÃO DO APOIO FINANCEIRO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Duo 2 TV Ltda.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Olé Produções Ltda. - ME</p> 			</td> 		</tr> 	</tbody> </table>
+| AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS INTERNACIONAIS-2018<br>ASIAN FILM MARKET |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Duo 2 TV Ltda. |
+| 2 | Olé Produções Ltda. - ME |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

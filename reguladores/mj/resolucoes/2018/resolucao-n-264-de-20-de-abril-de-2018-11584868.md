@@ -25,11 +25,25 @@ A COMISSÃO PERMANENTE DE ANÁLISE DE BENFEITORIAS - CPAB, instituída pela Inst
 
 **Art. 2º** Considerar como derivadas da ocupação de boa-fé, em conformidade com o estabelecido no Art. 1º, as benfeitorias instaladas pelos ocupantes não indígenas abaixo relacionados, cadastradas por Grupo Técnico designado pela Portaria n° 1.085/PRES, de 22 de agosto de 2006, que em consonância com o Art. 23 da IN nº 02, de 03/02/2012, são passíveis de indenização:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Laudo</p></td><td><p>Ocupante</p></td><td><p>Id</p></td></tr><tr><td><p>01</p></td><td><p>05</p></td><td><p>Conceição Silva de Melo</p></td><td><p>23.734</p></td></tr><tr><td><p>02</p></td><td><p>06</p></td><td><p>José Neves do Rosário</p></td><td><p>23.737</p></td></tr><tr><td><p>03</p></td><td><p>07</p></td><td><p>Moisés Batista de Araujo - espólio</p></td><td><p>23.738</p></td></tr><tr><td><p>04</p></td><td><p>08</p></td><td><p>José Pereira de Souza - espólio</p></td><td><p>23.739</p></td></tr><tr><td><p>05</p></td><td><p>09</p></td><td><p>Altevir Alves Lima</p></td><td><p>23.740</p></td></tr><tr><td><p>06</p></td><td><p>10</p></td><td><p>José Castro da Silva</p></td><td><p>23.743</p></td></tr><tr><td><p>07</p></td><td><p>11</p></td><td><p>Raimundo Arcos Teixeira</p></td><td><p>23.745</p></td></tr><tr><td><p>09</p></td><td><p>12</p></td><td><p>Rosenildo Pinheiro do Carmo</p></td><td><p>23.751</p></td></tr><tr><td><p>08</p></td><td><p>13</p></td><td><p>João Castro da Silva</p></td><td><p>23.752</p></td></tr><tr><td><p>10</p></td><td><p>14</p></td><td><p>João Castro da Silva</p></td><td><p>23.754</p></td></tr><tr><td><p>11</p></td><td><p>15</p></td><td><p>Osvaldo Pinto Lira</p></td><td><p>23.755</p></td></tr></table>
+| Nº | Laudo | Ocupante | Id |
+| --- | --- | --- | --- |
+| 01 | 05 | Conceição Silva de Melo | 23.734 |
+| 02 | 06 | José Neves do Rosário | 23.737 |
+| 03 | 07 | Moisés Batista de Araujo - espólio | 23.738 |
+| 04 | 08 | José Pereira de Souza - espólio | 23.739 |
+| 05 | 09 | Altevir Alves Lima | 23.740 |
+| 06 | 10 | José Castro da Silva | 23.743 |
+| 07 | 11 | Raimundo Arcos Teixeira | 23.745 |
+| 09 | 12 | Rosenildo Pinheiro do Carmo | 23.751 |
+| 08 | 13 | João Castro da Silva | 23.752 |
+| 10 | 14 | João Castro da Silva | 23.754 |
+| 11 | 15 | Osvaldo Pinto Lira | 23.755 |
 
 **Art. 3º** Considerar como de má-fé as ocupações e as benfeitorias instaladas pelos ocupantes não indígenas abaixo relacionados, nos termos do Art. 5º, da Instrução Normativa nº 02, de 03/02/2012, uma vez que ficou comprovado que a ocupação ocorreu após o marco previsto no Art.1º desta Resolução:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Laudo</p></td><td><p>Ocupante</p></td><td><p>Id</p></td></tr><tr><td><p>01</p></td><td><p>16</p></td><td><p>Francisco Santana Campos</p></td><td><p>23.757</p></td></tr></table>
+| Nº | Laudo | Ocupante | Id |
+| --- | --- | --- | --- |
+| 01 | 16 | Francisco Santana Campos | 23.757 |
 
 **Art. 4º** A presente Resolução poderá ser objeto de recurso fundamentado ao Presidente da Funai, no prazo de 30 dias, a contar da publicação desta no Diário Oficial da União, conforme o disposto no Art. 18 da IN nº 02, de 03/02/2012, cuja interposição deverá ser comprovada por meio do protocolo junto a qualquer unidade descentralizada ou na sede da Funai.
 

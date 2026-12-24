@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3317/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3317/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3317"
-sha256_texto: "ba39dc0c770bae24d5cd85d3f09fa86c069f9336d0b49e2216ce0346642a8560"
+sha256_texto: "acc37549cc3c7cde0e93022eaf0dc512535fa4299e034df8b2730afb1f71c45d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 4, de 5 de janeiro de 2005
@@ -57,4 +57,15 @@ Janeiro de 2005
 
 Data de Vencimento Tributos e Contribuições Código Darf Período do Fato Gerador (FG) 12 Imposto de Renda Retido na Fonte (IRRF) Rendimentos de Capital 2 a 8/Janeiro/2005 Ganhos líquidos em operações em bolsas e assemelhados 5557 2ª Semana de Janeiro 19 Imposto de Renda Retido na Fonte (IRRF) Rendimentos de Capital 9 a 15/Janeiro/2005 Ganhos líquidos em operações em bolsas e assemelhados 5557 3ª Semana de Janeiro 26 Imposto de Renda Retido na Fonte (IRRF) Rendimentos de Capital 16 a 22/Janeiro/2005 Ganhos líquidos em operações em bolsas e assemelhados 5557 4ª Semana de Janeiro
 
-<table>      <tbody><tr>     <td>     <p>Data de     Vencimento</p>     </td>          <td>     <p>Tributos     e Contribuições</p>     </td>          <td>       <p>Código</p>     <p>Darf</p>     </td>          <td>     <p>Período     do</p>     <p>Fato     Gerador (FG)</p>     </td>           </tr>    <tr>     <td rowspan="3">     <p>12</p>     </td>          <td>     <p>Imposto de Renda Retido na     Fonte (IRRF) </p>     </td>            <td>     <p> </p>     </td>          <td>     <p> </p>     </td>         </tr>    <tr>          <td>       <p>Rendimentos     de Capital </p>     </td>          <td>     <p> </p>     </td>          <td>     <p>2 a 8/Janeiro/2005</p>     </td>           </tr>    <tr>          <td>     <p>Ganhos líquidos em operações em bolsas e     assemelhados </p>     </td>          <td>     <p>5557</p>     </td>            <td>     <p>2ª Semana     de Janeiro</p>     </td>         </tr>    <tr>     <td rowspan="3">     <p>19</p>     </td>            <td>     <p>Imposto de Renda Retido na Fonte (IRRF) </p>     </td>          <td>     <p> </p>     </td>          <td>     <p> </p>       </td>         </tr>    <tr>          <td>     <p>Rendimentos     de Capital </p>     </td>          <td>     <p> </p>       </td>          <td>     <p>9 a 15/Janeiro/2005</p>     </td>         </tr>    <tr>          <td>     <p>Ganhos     líquidos em operações em bolsas e assemelhados </p>       </td>          <td>     <p>5557</p>     </td>          <td>     <p>3ª Semana de Janeiro</p>     </td>         </tr>      <tr>     <td rowspan="3">     <p>26</p>     </td>          <td>     <p>Imposto de Renda Retido na     Fonte (IRRF) </p>     </td>          <td>       <p> </p>     </td>          <td>     <p> </p>     </td>         </tr>    <tr>          <td>     <p>Rendimentos     de Capital </p>       </td>          <td>     <p> </p>     </td>          <td>     <p>16 a 22/Janeiro/2005</p>     </td>         </tr>      <tr>          <td>     <p>Ganhos líquidos em operações em bolsas e     assemelhados </p>     </td>          <td>     <p>5557</p>     </td>          <td>       <p>4ª Semana     de Janeiro</p>     </td>         </tr>   </tbody></table>
+<table>
+<tr><td>Data de Vencimento</td><td>Tributos e Contribuições</td><td>Código<br>Darf</td><td>Período do<br>Fato Gerador (FG)</td></tr>
+<tr><td rowspan="3">12</td><td>Imposto de Renda Retido na Fonte (IRRF)</td><td></td><td></td></tr>
+<tr><td>Rendimentos de Capital</td><td></td><td>2 a 8/Janeiro/2005</td></tr>
+<tr><td>Ganhos líquidos em operações em bolsas e assemelhados</td><td>5557</td><td>2ª Semana de Janeiro</td></tr>
+<tr><td rowspan="3">19</td><td>Imposto de Renda Retido na Fonte (IRRF)</td><td></td><td></td></tr>
+<tr><td>Rendimentos de Capital</td><td></td><td>9 a 15/Janeiro/2005</td></tr>
+<tr><td>Ganhos líquidos em operações em bolsas e assemelhados</td><td>5557</td><td>3ª Semana de Janeiro</td></tr>
+<tr><td rowspan="3">26</td><td>Imposto de Renda Retido na Fonte (IRRF)</td><td></td><td></td></tr>
+<tr><td>Rendimentos de Capital</td><td></td><td>16 a 22/Janeiro/2005</td></tr>
+<tr><td>Ganhos líquidos em operações em bolsas e assemelhados</td><td>5557</td><td>4ª Semana de Janeiro</td></tr>
+</table>

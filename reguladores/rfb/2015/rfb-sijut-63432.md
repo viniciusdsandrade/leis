@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63432/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63432/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63432"
-sha256_texto: "6c82a08943c463baf99fa318b34983d592d6131ae56a749771f805372b55c0a6"
+sha256_texto: "18e43aaa3b9df532beb6c3d7049ffbbd7c61466160d0f2c8f60444b1d9b3bb0e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 19, de 23 de abril de 2015
@@ -27,7 +27,14 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Vincular a concessão ao projeto descrito abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Projeto</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>EOL  			São Salvador</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>Centrais  			Eólicas São Salvador S.A.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			nº</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>11.197.380/0001-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de aprovação</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>SPE/MME  			nº 259, de 30 de setembro de 2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>Energia  			elétrica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado para execução da obra</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>De  			01/01/2016 a 01/01/2017</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Localidade  			do Projeto</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>Município  			de Riacho de Santana/BA</p>  		</td>  	</tr>  </table>
+| Projeto | : | EOL São Salvador |
+| --- | --- | --- |
+| Pessoa Jurídica Titular | : | Centrais Eólicas São Salvador S.A. |
+| CNPJ nº | : | 11.197.380/0001-12 |
+| Nº da Portaria de aprovação | : | SPE/MME nº 259, de 30 de setembro de 2014 |
+| Setor de infraestrutura favorecido | : | Energia elétrica |
+| Prazo estimado para execução da obra | : | De 01/01/2016 a 01/01/2017 |
+| Localidade do Projeto | : | Município de Riacho de Santana/BA |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

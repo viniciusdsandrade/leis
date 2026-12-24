@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/36974/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/36974/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "36974"
-sha256_texto: "98cb35fe3070608a0e85c9c502f6679452437be9b4453698376e32ccb8a9271e"
+sha256_texto: "961abec94ec01d5966df5c672b8c2a3f976757eec444ac518477840d68456c4a"
 baixado_em: "2026-10-21"
 ---
 # Portaria RFB / INSS / MD nº 3768, de 15 de dezembro de 2011
@@ -87,4 +87,12 @@ ANEXO I REQUERIMENTO PARA REGULARIZAÇÃO DE SITUAÇÃO PREVIDENCIÁRIA(ART. 9º
 
 ## ANEXO II
 
-<table>   <tr>    <td colspan="4">    <p>DEMONSTRATIVO ANALÍTICO DE SALÁRIOS DE CONTRIBUIÇÃO </p>    </td>   </tr>   <tr>    <td>    <p>Competência    Mês/Ano </p>    </td>    <td>    <p>Valor em    moeda estrangeira </p>    </td>    <td>    <p>Valor    convertido Moeda nacional </p>    </td>    <td>    <p>Equivalência    em Real (R$) </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="4">DEMONSTRATIVO ANALÍTICO DE SALÁRIOS DE CONTRIBUIÇÃO</td></tr>
+<tr><td>Competência Mês/Ano</td><td>Valor em moeda estrangeira</td><td>Valor convertido Moeda nacional</td><td>Equivalência em Real (R$)</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>

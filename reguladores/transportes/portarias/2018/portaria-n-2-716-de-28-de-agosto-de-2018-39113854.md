@@ -33,7 +33,9 @@ LUIZ FELIPE CARDOSO DE CARVALHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: RIO GRANDE DO NORTE</p><p>Processo nº 50000.040001/2017-11</p></td></tr></table>
+Unidade da Federação: RIO GRANDE DO NORTE
+
+Processo nº 50000.040001/2017-11
 
 PROGRAMA DE TRABALHO PARA 2018 - 2ª alteração
 
@@ -45,22 +47,56 @@ A - Programa de Restauração e Melhoramento da Malha Rodoviária Básica
 
 A1. Restauração de Trechos Rodoviários
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>01. RN-160</p></td><td><p>Entroncamento RN-002 (Pagão) - Lagoa de Pedras</p></td><td><p>672.147,89</p></td></tr><tr><td><p>02. RN-002</p></td><td><p>Monte Alegre - Lagoa Salgada</p></td><td><p>4.003.224,13</p></td></tr><tr><td><p>03. RN-316</p></td><td><p>Entroncamento RN-101 - Monte Alegre - Brejinho</p></td><td><p>5.989.090,52</p></td></tr><tr><td><p>04. RN-003</p></td><td><p>Entroncamento BR-101 - (Goianinha) - Tibau do Sul -Pipa</p></td><td><p>7.165.672,35</p></td></tr><tr><td><p>05. RN-118</p></td><td><p>Entroncamento BR-304 - (Itajá) - Entroncamento BR 406 (Macau)</p></td><td><p>6.111.421,85</p></td></tr><tr><td><p>06. RN-301</p></td><td><p>Recuperação da Cortina Atirantada na RN 301 (Via Costeira)</p></td><td><p>228.863,70</p></td></tr><tr><td><p>07. Ponte R.B.</p></td><td><p>Recuperação Estrutural e Construção de Passeios da Ponte Régis Bittencourt</p></td><td><p>1.033.315,77</p></td></tr><tr><td><p>Total do Subprograma A1</p></td><td><p>25.203.736,21</p></td></tr></table>
+| Rodovia | Trecho | Custo (R$1,00) |
+| --- | --- | --- |
+| 01. RN-160 | Entroncamento RN-002 (Pagão) - Lagoa de Pedras | 672.147,89 |
+| 02. RN-002 | Monte Alegre - Lagoa Salgada | 4.003.224,13 |
+| 03. RN-316 | Entroncamento RN-101 - Monte Alegre - Brejinho | 5.989.090,52 |
+| 04. RN-003 | Entroncamento BR-101 - (Goianinha) - Tibau do Sul -Pipa | 7.165.672,35 |
+| 05. RN-118 | Entroncamento BR-304 - (Itajá) - Entroncamento BR 406 (Macau) | 6.111.421,85 |
+| 06. RN-301 | Recuperação da Cortina Atirantada na RN 301 (Via Costeira) | 228.863,70 |
+| 07. Ponte R.B. | Recuperação Estrutural e Construção de Passeios da Ponte Régis Bittencourt | 1.033.315,77 |
+| Total do Subprograma A1 | 25.203.736,21 |  |
 
 A2. Conservação de Rodovias
 
-<table><tr></tr><tr><td><p>Distrito</p></td><td><p>Jurisdição</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>08. I Distrito Rodoviário</p></td><td><p>Malha rodoviária sob jurisdição do I - Distrito Rodoviário (MOSSORÓ)</p></td><td><p>3.634.752,44</p></td></tr><tr><td><p>09. II Distrito Rodoviário</p></td><td><p>Malha rodoviária sob jurisdição do II - Distrito Rodoviário (CAICÓ)</p></td><td><p>2.847.980,00</p></td></tr><tr><td><p>10. III Distrito Rodoviário</p></td><td><p>Malha rodoviária sob jurisdição do III - Distrito Rodoviário (JOÃO CÂMARA)</p></td><td><p>1.847.800,00</p></td></tr><tr><td><p>11. IV Distrito Rodoviário</p></td><td><p>Malha rodoviária sob jurisdição do IV - Distrito Rodoviário (NOVA CRUZ)</p></td><td><p>3.692.376,48</p></td></tr><tr><td><p>12. V Distrito Rodoviário</p></td><td><p>Malha rodoviária sob jurisdição do V - Distrito Rodoviário (NATAL)</p></td><td><p>3.651.085,80</p></td></tr><tr><td><p>13. VI Distrito Rodoviário</p></td><td><p>Malha rodoviária sob jurisdição do VI - Distrito Rodoviário (PAU DOS FERROS)</p></td><td><p>3.010.165,30</p></td></tr><tr><td><p>14. VII Distrito Rodoviário</p></td><td><p>Malha rodoviária sob jurisdição do VII - Distrito Rodoviário (SANTANA DO MATOS)</p></td><td><p>1.970.394,25</p></td></tr><tr><td><p>Total do Subprograma A2</p></td><td><p>20.654.554,27</p></td></tr><tr><td><p>Total do Programa A</p></td><td><p>45.858.290,48</p></td></tr></table>
+| Distrito | Jurisdição | Custo (R$1,00) |
+| --- | --- | --- |
+| 08. I Distrito Rodoviário | Malha rodoviária sob jurisdição do I - Distrito Rodoviário (MOSSORÓ) | 3.634.752,44 |
+| 09. II Distrito Rodoviário | Malha rodoviária sob jurisdição do II - Distrito Rodoviário (CAICÓ) | 2.847.980,00 |
+| 10. III Distrito Rodoviário | Malha rodoviária sob jurisdição do III - Distrito Rodoviário (JOÃO CÂMARA) | 1.847.800,00 |
+| 11. IV Distrito Rodoviário | Malha rodoviária sob jurisdição do IV - Distrito Rodoviário (NOVA CRUZ) | 3.692.376,48 |
+| 12. V Distrito Rodoviário | Malha rodoviária sob jurisdição do V - Distrito Rodoviário (NATAL) | 3.651.085,80 |
+| 13. VI Distrito Rodoviário | Malha rodoviária sob jurisdição do VI - Distrito Rodoviário (PAU DOS FERROS) | 3.010.165,30 |
+| 14. VII Distrito Rodoviário | Malha rodoviária sob jurisdição do VII - Distrito Rodoviário (SANTANA DO MATOS) | 1.970.394,25 |
+| Total do Subprograma A2 | 20.654.554,27 |  |
+| Total do Programa A | 45.858.290,48 |  |
 
 B - Programa de Construção de Trecho Rodoviário
 
-<table><tr></tr><tr><td><p>Serviços</p></td><td><p>Custo</p><p>(R$ 1,00)</p></td></tr><tr><td><p>15. Pavimentação do acesso ao Distrito Industrial de Macaíba</p></td><td><p>1.877.972,30</p></td></tr><tr><td><p>16. Pavimentação do acesso ao Polo Industrial Avançado de Goianinha</p></td><td><p>1.550.438,47</p></td></tr><tr><td><p>17. Pavimentação do acesso ao Aeroporto Internacional do RN (trecho 01)</p></td><td><p>8.552.000,00</p></td></tr><tr><td><p>18. Pavimentação do Prolongamento da Av. Prudente de Morais/Omar O'Grady</p></td><td><p>998.800,52</p></td></tr><tr><td><p>Total do Programa B</p></td><td><p>12.979.211,29</p></td></tr></table>
+| Serviços | Custo<br>(R$ 1,00) |
+| --- | --- |
+| 15. Pavimentação do acesso ao Distrito Industrial de Macaíba | 1.877.972,30 |
+| 16. Pavimentação do acesso ao Polo Industrial Avançado de Goianinha | 1.550.438,47 |
+| 17. Pavimentação do acesso ao Aeroporto Internacional do RN (trecho 01) | 8.552.000,00 |
+| 18. Pavimentação do Prolongamento da Av. Prudente de Morais/Omar O'Grady | 998.800,52 |
+| Total do Programa B | 12.979.211,29 |
 
 C - Programa de Elaboração de Projeto Executivo
 
-<table><tr></tr><tr><td><p>Serviços</p></td><td><p>Custo</p><p>(R$ 1,00)</p></td></tr><tr><td><p>19. Elaboração de Projetos Executivos para implantação e pavimentação da RN 221</p></td><td><p>699.698,06</p></td></tr><tr><td><p>Total do Programa C</p></td><td><p>699.698,06</p></td></tr></table>
+| Serviços | Custo<br>(R$ 1,00) |
+| --- | --- |
+| 19. Elaboração de Projetos Executivos para implantação e pavimentação da RN 221 | 699.698,06 |
+| Total do Programa C | 699.698,06 |
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Discriminação</p></td><td><p>Trimestre</p></td><td><p>Total programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>A - Programa de Restauração e Melhoramento da Malha Rodoviária Básica</p></td><td><p>5.110.085,15</p></td><td><p>8.270.406,97</p></td><td><p>20.801.497,38</p></td><td><p>11.676.300,98</p></td><td><p>45.858.290,48</p></td></tr><tr><td><p>B - Programa de Construção de Trecho Rodoviário</p></td><td><p>3.000.000,00</p></td><td><p>5.427.211,29</p></td><td><p>4.051.199,48</p></td><td><p>500.800,52</p></td><td><p>12.979.211,29</p></td></tr><tr><td><p>C - Programa de Elaboração de Projeto Executivo</p></td><td><p>0,00</p></td><td><p>0,00</p></td><td><p>299.698,06</p></td><td><p>400.000,00</p></td><td><p>699.698,06</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>8.110.085,15</p></td><td><p>13.697.618,26</p></td><td><p>25.152.394,92</p></td><td><p>12.577.101,50</p></td><td><p>59.537.199,83</p></td></tr></table>
+| Discriminação | Trimestre | Total programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| A - Programa de Restauração e Melhoramento da Malha Rodoviária Básica | 5.110.085,15 | 8.270.406,97 | 20.801.497,38 | 11.676.300,98 | 45.858.290,48 |
+| B - Programa de Construção de Trecho Rodoviário | 3.000.000,00 | 5.427.211,29 | 4.051.199,48 | 500.800,52 | 12.979.211,29 |
+| C - Programa de Elaboração de Projeto Executivo | 0,00 | 0,00 | 299.698,06 | 400.000,00 | 699.698,06 |
+| Total da Unidade da Federação | 8.110.085,15 | 13.697.618,26 | 25.152.394,92 | 12.577.101,50 | 59.537.199,83 |

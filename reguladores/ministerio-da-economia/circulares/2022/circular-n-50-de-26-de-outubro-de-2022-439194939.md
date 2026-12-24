@@ -21,6 +21,11 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 Tornar públicos os novos prazos que servirão de parâmetro para o restante da referida investigação, iniciada por intermédio da Circular SECEX nº 43, de 18 de junho de 2021, publicada no Diário Oficial da União - D.O.U. de 21 de junho de 2021 e complementarmente pela Circular SECEX nº 26, de 14 de junho de2022, publicada no Diário Oficial da União - D.O.U. de 15 de junho de 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Datas previstas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Nota Técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td>      <td rowspan="1" colspan="1"><p>7/11/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Realização de audiência final</p></td>      <td rowspan="1" colspan="1"><p>10/11/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e encerramento da fase de instrução do processo</p></td>      <td rowspan="1" colspan="1"><p>25/11/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição, pela SDCOM, do parecer de determinação final</p></td>      <td rowspan="1" colspan="1"><p>4/12/2022</p></td>     </tr>    </tbody>   </table>
+| Prazos | Datas previstas |
+| --- | --- |
+| Divulgação da Nota Técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 7/11/2022 |
+| Realização de audiência final | 10/11/2022 |
+| Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e encerramento da fase de instrução do processo | 25/11/2022 |
+| Expedição, pela SDCOM, do parecer de determinação final | 4/12/2022 |
 
 LUCAS FERRAZ

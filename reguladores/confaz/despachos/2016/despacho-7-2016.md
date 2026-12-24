@@ -27,10 +27,14 @@ Publicado no DOU de 15.01.16
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Linx Sistemas e Consultoria Ltda</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2342015, nome: SSG PREMIUM, versão: 5.2.0.0, código MD-5:</p> <p>7FDC3396D366B65597693242BF925B5B</p> <p>*SSGPDV PREMIUM</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Linx Sistemas e Consultoria Ltda | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: POL2342015, nome: SSG PREMIUM, versão: 5.2.0.0, código MD-5:<br>7FDC3396D366B65597693242BF925B5B<br>\*SSGPDV PREMIUM |
 
 2\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>L&amp;K ADMINISTRAÇÃO E SERVIÇOS LTDA</p> </td> <td> <p> </p> <p>36.030.279/0001.59</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FAE0202014, nome: LK Fiscal,versão:v01.01.00, código MD-5:</p> <p>E2751C34D8A70F722011B7B569C86E56</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| L&amp;K ADMINISTRAÇÃO E SERVIÇOS LTDA | 36.030.279/0001.59 | Laudo de Análise Funcional de PAF-ECF número: FAE0202014, nome: LK Fiscal,versão:v01.01.00, código MD-5:<br>E2751C34D8A70F722011B7B569C86E56 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

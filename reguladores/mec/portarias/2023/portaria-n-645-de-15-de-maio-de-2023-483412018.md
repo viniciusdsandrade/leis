@@ -27,7 +27,13 @@ Cargo: 6001 - TÉCNICO DE LABORATÓRIO / ELETROMECÂNICA
 
 Vagas: 01, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 06/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>903576</p></td>      <td rowspan="1" colspan="1"><p>MICHELL THOMPSON FERREIRA SANTIAGO</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>952817</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO SOUZA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>962229</p></td>      <td rowspan="1" colspan="1"><p>ARISTEU DOS REIS DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>905491</p></td>      <td rowspan="1" colspan="1"><p>FABIO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>907669</p></td>      <td rowspan="1" colspan="1"><p>BRUNO PEREIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 903576 | MICHELL THOMPSON FERREIRA SANTIAGO | 1º | 1º |
+| 952817 | RODRIGO SOUZA SANTOS | 2º | 2º |
+| 962229 | ARISTEU DOS REIS DA COSTA | 3º |  |
+| 905491 | FABIO DOS SANTOS | 4º | 3º |
+| 907669 | BRUNO PEREIRA DA SILVA | 5º | 4º |
 
 Campus: CAMAÇARI
 
@@ -35,7 +41,12 @@ Cargo: 6002 - TÉCNICO DE LABORATÓRIO / ELETRÔNICA
 
 Vagas Ampla Concorrência: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>897359</p></td>      <td rowspan="1" colspan="1"><p>ROBERTO BARBOSA DOS SANTOS JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>962501</p></td>      <td rowspan="1" colspan="1"><p>FLAVIO ARAUJO SANTOS</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>967932</p></td>      <td rowspan="1" colspan="1"><p>MARCOS GOMES BERNARDO</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>917177</p></td>      <td rowspan="1" colspan="1"><p>DANIEL ANTONIO DE JESUS MELO</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 897359 | ROBERTO BARBOSA DOS SANTOS JUNIOR | 1º |  |
+| 962501 | FLAVIO ARAUJO SANTOS | 2º |  |
+| 967932 | MARCOS GOMES BERNARDO | 3º |  |
+| 917177 | DANIEL ANTONIO DE JESUS MELO | 4º | 1º |
 
 Campus: CAMAÇARI
 
@@ -43,7 +54,13 @@ Cargo: 6003 - TÉCNICO DE LABORATÓRIO / FÍSICA
 
 Vagas Ampla Concorrência: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>987514</p></td>      <td rowspan="1" colspan="1"><p>VAGNER OLIVEIRA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>953202</p></td>      <td rowspan="1" colspan="1"><p>MARCOS CAVALCANTI DE SOUSA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>935116</p></td>      <td rowspan="1" colspan="1"><p>TALES CARNEIRO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>924927</p></td>      <td rowspan="1" colspan="1"><p>FÁBIO RODRIGO PEREIRA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>967732</p></td>      <td rowspan="1" colspan="1"><p>FILIPE SANTOS HERCULANO</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 987514 | VAGNER OLIVEIRA SANTOS | 1º |  |
+| 953202 | MARCOS CAVALCANTI DE SOUSA | 2º |  |
+| 935116 | TALES CARNEIRO DOS SANTOS | 3º | 1º |
+| 924927 | FÁBIO RODRIGO PEREIRA DOS SANTOS | 4º |  |
+| 967732 | FILIPE SANTOS HERCULANO | 5º |  |
 
 Campus: SALVADOR
 
@@ -51,7 +68,13 @@ Cargo: 6004 - TÉCNICO EM AGROPECUÁRIA
 
 Vagas Ampla Concorrência: 1, conforme §1º do Art. 3º da Lei 12.990/14 e Edital 06/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>964642</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ XAVIER COSTA</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>942022</p></td>      <td rowspan="1" colspan="1"><p>EDUARDO MICHELON DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>986331</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL HENRIQUE OLIVEIRA ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>973529</p></td>      <td rowspan="1" colspan="1"><p>ROBERVAL OLIVEIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>979577</p></td>      <td rowspan="1" colspan="1"><p>ANDERSON FELIPE RODRIGUES COELHO</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 964642 | JOSÉ XAVIER COSTA | 1º | 1º |
+| 942022 | EDUARDO MICHELON DO NASCIMENTO | 2º |  |
+| 986331 | GABRIEL HENRIQUE OLIVEIRA ALMEIDA | 3º |  |
+| 973529 | ROBERVAL OLIVEIRA DA SILVA | 4º | 2º |
+| 979577 | ANDERSON FELIPE RODRIGUES COELHO | 5º |  |
 
 Campus: SALVADOR
 
@@ -59,7 +82,13 @@ Cargo: 6005 - TÉCNICO DE LABORATÓRIO / MARCENARIA
 
 Vagas Ampla Concorrência: 1, conforme §1º do Art. 3º da Lei 12.990/14 e Edital 06/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>972341</p></td>      <td rowspan="1" colspan="1"><p>GEI CORREIA RIOS</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>954876</p></td>      <td rowspan="1" colspan="1"><p>CLEDSON DOREA SALES</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>960474</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE DOS SANTOS ALVES</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>900876</p></td>      <td rowspan="1" colspan="1"><p>ESTEFANO FERREIRA DE ASSIS</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>919479</p></td>      <td rowspan="1" colspan="1"><p>JOEL CRUZ DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 972341 | GEI CORREIA RIOS | 1º | 1º |
+| 954876 | CLEDSON DOREA SALES | 2º |  |
+| 960474 | HENRIQUE DOS SANTOS ALVES | 3º |  |
+| 900876 | ESTEFANO FERREIRA DE ASSIS | 4º |  |
+| 919479 | JOEL CRUZ DA SILVA | 6º | 2º |
 
 Campus: SALVADOR
 
@@ -67,7 +96,12 @@ Cargo: 6006 - TÉCNICO DE LABORATÓRIO / MECÂNICA
 
 Vagas Ampla Concorrência: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>981920</p></td>      <td rowspan="1" colspan="1"><p>FABIANO PEREIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>963765</p></td>      <td rowspan="1" colspan="1"><p>LONGMON DOS ANJOS BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>970777</p></td>      <td rowspan="1" colspan="1"><p>ARTHUR NICOLAS GAMA DALTRO</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>940456</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO AMORIM OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 981920 | FABIANO PEREIRA DA SILVA | 1º |  |
+| 963765 | LONGMON DOS ANJOS BARBOSA | 2º |  |
+| 970777 | ARTHUR NICOLAS GAMA DALTRO | 3º |  |
+| 940456 | RODRIGO AMORIM OLIVEIRA | 4º | 1º |
 
 Campus: SALVADOR
 
@@ -75,7 +109,13 @@ Cargo: 6007 - MÉDICO VETERINÁRIO /REPRODUÇÃO ANIMAL E OBSTETRÍCIA VETERINÁ
 
 Vagas Ampla Concorrência: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>899984</p></td>      <td rowspan="1" colspan="1"><p>SIDNEY GONÇALVES GONZALEZ ALVES</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>900948</p></td>      <td rowspan="1" colspan="1"><p>ENDRIGO ADONIS BRAGA DE ARAUJO</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>960899</p></td>      <td rowspan="1" colspan="1"><p>SAULLO VINÍCIUS PEREIRA ALVES</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>898392</p></td>      <td rowspan="1" colspan="1"><p>MARIANA ALVES DE ANDRADE SILVA</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>925686</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDRO BITENCOURT NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral |
+| --- | --- | --- |
+| 899984 | SIDNEY GONÇALVES GONZALEZ ALVES | 1º |
+| 900948 | ENDRIGO ADONIS BRAGA DE ARAUJO | 2º |
+| 960899 | SAULLO VINÍCIUS PEREIRA ALVES | 3º |
+| 898392 | MARIANA ALVES DE ANDRADE SILVA | 4º |
+| 925686 | ALESSANDRO BITENCOURT NASCIMENTO | 5º |
 
 ATENÇÃO:
 

@@ -39,7 +39,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 SP 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rodolfo Ferreira de Mello, oftalmologista, CRM 183364 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 SP 15
+
+I - responsável técnico: Rodolfo Ferreira de Mello, oftalmologista, CRM 183364 - SP.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -47,7 +49,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 22 SP 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Daniel Novais Guedes, ortopedista e traumatologista, CRM 130026 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 22 SP 16
+
+I - responsável técnico: Daniel Novais Guedes, ortopedista e traumatologista, CRM 130026 - SP.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - às equipes de saúde especializadas - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

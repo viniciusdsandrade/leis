@@ -25,7 +25,11 @@ O Conselho Federal de Fonoaudiologia, no uso das atribuições conferidas pela L
 
 CRFa 6ª Região
 
-<table><tr></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>2.248.260,00</p></td><td><p>Despesas Correntes</p></td><td><p>2.248.260,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>50.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>2.298.260,00</p></td><td><p>Total Geral</p></td><td><p>2.298.260,00</p></td></tr></table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 2.248.260,00 | Despesas Correntes | 2.248.260,00 |
+| Receitas de Capital | 50.000,00 | Despesas de Capital | 50.000,00 |
+| Total Geral | 2.298.260,00 | Total Geral | 2.298.260,00 |
 
 **Art. 2º** Esta Resolução entrará em vigor na data de sua publicação.
 

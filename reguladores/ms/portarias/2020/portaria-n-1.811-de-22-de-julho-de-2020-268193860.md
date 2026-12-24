@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR (R$) ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>RN</p></td><td><p>240810</p></td><td><p>NATAL</p></td><td><p>HOSPITAL DR. LUIZ ANTONIO</p></td><td><p>2409194</p></td><td><p>MUNICIPAL</p></td><td><p>123634</p></td><td><p>ADULTO TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>6</p></td><td><p>10</p></td><td><p>838.717,44</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR (R$) ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | 240810 | NATAL | HOSPITAL DR. LUIZ ANTONIO | 2409194 | MUNICIPAL | 123634 | ADULTO TIPO II | 26.01 - UTI II ADULTO | 6 | 10 | 838.717,44 |

@@ -29,7 +29,9 @@ P R O T O C O L O
 
 “
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>             NCM/SH       </p><p></p>               </td>    <td>     <p>             DESCRIÇÃO       </p><p></p>               </td>   </tr><tr><td>     <p>             28.       </p><p></p>               </td>    <td>     <p>             8515.90       </p><p></p>               </td>    <td>     <p>             Partes    de máquinas e aparelhos para soldadura forte ou fraca da posição 8515.1, e de    máquinas e aparelhos para soldar metais por resistência da posição 8515.2 -    Exceto dos produtos destinados à construção civil       </p><p></p>               </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 28. | 8515.90 | Partes de máquinas e aparelhos para soldadura forte ou fraca da posição 8515.1, e de máquinas e aparelhos para soldar metais por resistência da posição 8515.2 - Exceto dos produtos destinados à construção civil |
 
 ”.
 

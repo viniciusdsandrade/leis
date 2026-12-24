@@ -21,11 +21,26 @@ O SUPERINTENDENTE DO PATRIMÔNIO DA UNIÃO NO DISTRITO FEDERAL, nomeado pela Por
 
 Retificar a lista de imóveis da PORTARIA SPU-DF/SPU/MGI Nº 1.685, DE 18 DE MARÇO DE 2024 incluindo os imóveis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"><p>Valor da Taxa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SHIS QL 12, Cj. 15, Casa 04</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.222,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SQS 104, Bl. B, Ap. 102</p></td>      <td rowspan="1" colspan="1"><p>R$ 920,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SQS 302, Bl. D, Ap. 201</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.156,24</p></td>     </tr>    </tbody>   </table>
+| Endereço | Valor da Taxa |
+| --- | --- |
+| SHIS QL 12, Cj. 15, Casa 04 | R$ 4.222,89 |
+| SQS 104, Bl. B, Ap. 102 | R$ 920,78 |
+| SQS 302, Bl. D, Ap. 201 | R$ 1.156,24 |
 
 Retificar os valores dos seguintes imóveis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"><p>Valor da Taxa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SQN 104, Bl. B, Ap. 307</p></td>      <td rowspan="1" colspan="1"><p>R$ 619,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SQN 104, Bl. D, Ap. 506</p></td>      <td rowspan="1" colspan="1"><p>R$ 624,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SQN 108, Bl. A, Ap. 203</p></td>      <td rowspan="1" colspan="1"><p>R$ 707,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SQN 209, Bl. G, Ap. 208</p></td>      <td rowspan="1" colspan="1"><p>R$ 725,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SQN 304, Bl. B, Ap. 603</p></td>      <td rowspan="1" colspan="1"><p>R$ 726,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SQN 304, Bl. C, Ap. 302</p></td>      <td rowspan="1" colspan="1"><p>R$ 740,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SQN 304, Bl. D, Ap. 107</p></td>      <td rowspan="1" colspan="1"><p>R$ 729,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SQN 304, Bl. G, Ap. 507</p></td>      <td rowspan="1" colspan="1"><p>R$ 740,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SQN 307, Bl. H, Ap. 611</p></td>      <td rowspan="1" colspan="1"><p>R$ 676,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SQS 316, Bl. I, Ap. 504</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.132,92</p></td>     </tr>    </tbody>   </table>
+| Endereço | Valor da Taxa |
+| --- | --- |
+| SQN 104, Bl. B, Ap. 307 | R$ 619,77 |
+| SQN 104, Bl. D, Ap. 506 | R$ 624,22 |
+| SQN 108, Bl. A, Ap. 203 | R$ 707,52 |
+| SQN 209, Bl. G, Ap. 208 | R$ 725,29 |
+| SQN 304, Bl. B, Ap. 603 | R$ 726,40 |
+| SQN 304, Bl. C, Ap. 302 | R$ 740,84 |
+| SQN 304, Bl. D, Ap. 107 | R$ 729,73 |
+| SQN 304, Bl. G, Ap. 507 | R$ 740,84 |
+| SQN 307, Bl. H, Ap. 611 | R$ 676,42 |
+| SQS 316, Bl. I, Ap. 504 | R$ 1.132,92 |
 
 Ratificando os demais termos.
 

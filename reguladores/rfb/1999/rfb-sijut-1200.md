@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1200/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1200/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1200"
-sha256_texto: "5ee0c415c9ff3f20a854656a0087e91e2c548439d3c4d63a39cde919df5df0cf"
+sha256_texto: "fbb3347731a91e4c1352412554d7d8063292a8ef1f76c3607d0e26ba2de881c3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 20, de 9 de março de 1999
@@ -27,11 +27,19 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso da competência prevista no art. 127 do
 
 a) de acordo com a capacidade dos recipientes em que são comercializados, ressalvado o disposto na alínea subseqüente:
 
-<table>   <tr>    <td>    <p>Capacidade do Recipiente</p>    </td>    <td>    <p>Letra</p>    </td>   </tr>   <tr>    <td>    <p>I - até 180 ml</p>    </td>    <td>    <p>B</p>    </td>   </tr>   <tr>    <td>    <p>II - de 181 ml a 375    ml</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>III - de 376 ml a 670    ml</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>IV - de 671 ml a 1000    ml</p>    </td>    <td>    <p>J</p>    </td>   </tr>  </table>
+| Capacidade do Recipiente | Letra |
+| --- | --- |
+| I - até 180 ml | B |
+| II - de 181 ml a 375 ml | D |
+| III - de 376 ml a 670 ml | G |
+| IV - de 671 ml a 1000 ml | J |
 
 b) de acordo com a marca comercial dos produtos e a capacidade dos recipientes em que são comercializados:
 
-<table>   <tr>    <td>    <p>CGC</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Capacidade do recipiente *</p>    </td>    <td>    <p>Letra</p>    </td>   </tr>   <tr>    <td>    <p>61.084.794/0001-03</p>    </td>    <td>    <p>Cynar</p>    </td>    <td>    <p>IV</p>    </td>    <td>    <p>L</p>    </td>   </tr>   <tr>    <td>    <p>60.606.449/0001-20</p>    </td>    <td>    <p>St. Remy</p>    </td>    <td>    <p>IV</p>    </td>    <td>    <p>M </p>    </td>   </tr>  </table>
+| CGC | Marca Comercial | Capacidade do recipiente \* | Letra |
+| --- | --- | --- | --- |
+| 61.084.794/0001-03 | Cynar | IV | L |
+| 60.606.449/0001-20 | St. Remy | IV | M |
 
 \* Cfe. quadro alínea anterior
 

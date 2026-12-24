@@ -23,7 +23,9 @@ CONSIDERANDO o que determina o Artigo 2o da Instrução Normativa nº 22, de 20 
 
 **Art. 1º** HABILITAR o Médico Veterinário abaixo discriminado para realizar a emissão de Guia de Trânsito Animal/GTA para RUMINANTES E EQUIÍDEOS exclusivamente em eventos pecuários com aglomeração de animais no âmbito do Estado do Pará, no(s) município(s) de MARABÁ, ELDORADO DO CARAJÁS, ITUPIRANGA, SÃO FÉLIX DO XINGU, NOVO REPARTIMENTO, BOM JESUS DO TOCANTINS, ABEL FIGUEIREDO, SÃO GERALDO DO ARAGUAIA E NOVA IPIXUNA, conforme prevê a Instrução Normativa nº 22, de 20 de junho de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>N° CRMV-VP</p></td>      <td rowspan="1" colspan="1"><p>UF-VP</p></td>      <td rowspan="1" colspan="1"><p>N° CRMV-VS</p></td>      <td rowspan="1" colspan="1"><p>UF-VS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HENRIQUE EMANUEL MACHADO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>04407</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>----------------</p></td>      <td rowspan="1" colspan="1"><p>---------</p></td>     </tr>    </tbody>   </table>
+| NOME | N° CRMV-VP | UF-VP | N° CRMV-VS | UF-VS |
+| --- | --- | --- | --- | --- |
+| HENRIQUE EMANUEL MACHADO DE OLIVEIRA | 04407 | PA | ---------------- | --------- |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -43,6 +43,20 @@ Francisco Clineu Queiroz França
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>VR. (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>CONTRIBUIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.720.138,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.04</p></td>      <td rowspan="1" colspan="1"><p>EXPLORAÇÃO DE SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 559.861,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.05</p></td>      <td rowspan="1" colspan="1"><p>FINANCEIRA</p></td>      <td rowspan="1" colspan="1"><p>R$ 320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERAVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DA RECEITA ORÇADA</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.900.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RUBRICA</td><td>RECEITAS</td><td>VR. (R$)</td></tr>
+<tr><td>6.2.1.1.01.01</td><td>CONTRIBUIÇÕES</td><td>R$ 3.720.138,43</td></tr>
+<tr><td>6.2.1.1.01.04</td><td>EXPLORAÇÃO DE SERVIÇOS</td><td>R$ 559.861,57</td></tr>
+<tr><td>6.2.1.1.01.05</td><td>FINANCEIRA</td><td>R$ 320.000,00</td></tr>
+<tr><td>6.2.1.4.01.01.001</td><td>SUPERAVIT FINANCEIRO</td><td>R$ 2.300.000,00</td></tr>
+<tr><td colspan="2">TOTAL DA RECEITA ORÇADA</td><td>R$ 6.900.000,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CORRENTE E CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>VR. (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.082.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.02.02</p></td>      <td rowspan="1" colspan="1"><p>DESPESA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 818.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DA DESPESA ORÇADA</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.900.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RUBRICA</td><td>DESPESAS CORRENTE E CAPITAL</td><td>VR. (R$)</td></tr>
+<tr><td>6.2.2.1.01.01</td><td>DESPESA CORRENTE</td><td>R$ 6.082.000,00</td></tr>
+<tr><td>6.2.2.1.02.02</td><td>DESPESA DE CAPITAL</td><td>R$ 818.000,00</td></tr>
+<tr><td colspan="2">TOTAL DA DESPESA ORÇADA</td><td>R$ 6.900.000,00</td></tr>
+</table>

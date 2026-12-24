@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143578
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143578/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143578"
-sha256_texto: "d3890f0164b3065778380137ae6044b36f9443a8374f703ac588ce4203084ae6"
+sha256_texto: "298b62afebe67f9daee815a5fda8117be15959a98b155570ece9778a6ca3c7cc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 154, de 25 de agosto de 1989
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO-SUBSTITUTO, no uso de suas atribuiçõe
 
 DECLARA que o valor do BTN Fiscal, no período de 22 a 28 de agosto de 1989, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>22.08.89</p>    </td>    <td>    <p>2,4551</p>    </td>   </tr>   <tr>    <td>    <p>23.08.89</p>    </td>    <td>    <p>2,4836</p>    </td>   </tr>   <tr>    <td>    <p>24.08.89</p>    </td>    <td>    <p>2,5125</p>    </td>   </tr>   <tr>    <td>    <p>25.08.89</p>    </td>    <td>    <p>2,5416</p>    </td>   </tr>   <tr>    <td>    <p>26.08.89</p>    </td>    <td>    <p>2,5700</p>    </td>   </tr>   <tr>    <td>    <p>27.08.89</p>    </td>    <td>    <p>2,5700</p>    </td>   </tr>   <tr>    <td>    <p>28.08.89</p>    </td>    <td>    <p>2,5700</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 22.08.89 | 2,4551 |
+| 23.08.89 | 2,4836 |
+| 24.08.89 | 2,5125 |
+| 25.08.89 | 2,5416 |
+| 26.08.89 | 2,5700 |
+| 27.08.89 | 2,5700 |
+| 28.08.89 | 2,5700 |
 
 PAULO BALTAZAR CARNEIRO
 

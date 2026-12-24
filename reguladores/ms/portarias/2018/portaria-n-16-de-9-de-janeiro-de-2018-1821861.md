@@ -35,7 +35,12 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 **Art. 1º** Fica atualizada a habilitação do estabelecimento de saúde a seguir descrito como Referência Hospitalar na Atenção em GAR - Tipo II:
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>Rio de Janeiro/RJ</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Instituto Nacional de Saúde da Mulher, da Criança e do Adolescente Fernandes Figueira</p></td></tr><tr><td><p>CNES</p></td><td><p>2708353</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo II</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.14</p></td></tr></table>
+| Município | Rio de Janeiro/RJ |
+| --- | --- |
+| Estabelecimento de Saúde | Instituto Nacional de Saúde da Mulher, da Criança e do Adolescente Fernandes Figueira |
+| CNES | 2708353 |
+| Nível de Referência | Tipo II |
+| Código de Habilitação | 14.14 |
 
 **Parágrafo único.** O estabelecimento de saúde está sujeito à avaliação por técnicos da Secretaria de Atenção à Saúde (SAS/MS) e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

@@ -39,7 +39,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado, para Tratamento do Glaucoma com medicamentos no âmbito da Política Nacional de Atenção Oftalmológica, código 05.06, o estabelecimento de saúde descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO CNES)</p></td>      <td rowspan="1" colspan="1"><p>HABILITAÇÃO (DESCRIÇÃO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSOCIAÇÃO HOSPITALAR DE PROTEÇÃO A INFÂNCIA DR RAUL CARNEIRO/HOSPITAL INFANTIL PEQUENO PRINCIPE/CURITIBA/PR</p></td>      <td rowspan="1" colspan="1"><p>0015563</p></td>      <td rowspan="1" colspan="1"><p>DUPLA</p></td>      <td rowspan="1" colspan="1"><p>76.591.569/0001-30</p></td>      <td rowspan="1" colspan="1"><p>05.06</p></td>      <td rowspan="1" colspan="1"><p>TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | GESTÃO | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO CNES) | HABILITAÇÃO (DESCRIÇÃO) |
+| --- | --- | --- | --- | --- | --- |
+| ASSOCIAÇÃO HOSPITALAR DE PROTEÇÃO A INFÂNCIA DR RAUL CARNEIRO/HOSPITAL INFANTIL PEQUENO PRINCIPE/CURITIBA/PR | 0015563 | DUPLA | 76.591.569/0001-30 | 05.06 | TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA |
 
 **Art. 2º** Fica excluído o código de habilitação 05.06 do Hospital Infantil Pequeno Príncipe/PR.
 

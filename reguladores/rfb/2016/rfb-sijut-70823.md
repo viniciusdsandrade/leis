@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70823/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70823/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70823"
-sha256_texto: "741d27af1edca33a11ff65e5807a1990d5b240213e10ddc6114613c1a4f4ded0"
+sha256_texto: "0aece7a09f3cac0823a80f7fe7223dcb044549d8a97115579f1971eb0ed02b16"
 baixado_em: "2026-10-16"
 ---
 # Portaria Cotec nº 2, de 8 de janeiro de 2016
@@ -35,7 +35,21 @@ EXPERIÊNCIA-PILOTO DE TELETRABALHO EM TECNOLOGIA DA INFORMAÇÃO
 
 Apuração de Resultados – Período: 01/07/2015 a 30/09/2015
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="3">  			<p>Atividade  			I: Levantamento de Requisitos</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Servidor</p>  		</td>  		<td>  			<p>Siape</p>  		</td>  		<td>  			<p>ICP  			Apurado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Elmo  			Liguori Cruz</p>  		</td>  		<td>  			<p>1795185</p>  		</td>  		<td>  			<p>1,00</p>  		</td>  	</tr>  	<tr>  		<td colspan="3">  			<p>Atividade  			II: Desenvolvimento e Testes</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Servidor</p>  		</td>  		<td>  			<p>Siape</p>  		</td>  		<td>  			<p>ICP  			Apurado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rafael  			Lamare Silveira</p>  		</td>  		<td>  			<p>1540698</p>  		</td>  		<td>  			<p>1,00</p>  		</td>  	</tr>  	<tr>  		<td colspan="3">  			<p>Atividade  			III: Contagem e Validação de Pontos de Função</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Servidor</p>  		</td>  		<td>  			<p>Siape</p>  		</td>  		<td>  			<p>IAPF  			Apurado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Erick  			Rafael Bosso</p>  		</td>  		<td>  			<p>1779686</p>  		</td>  		<td>  			<p>1,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Felipe  			Eckhard</p>  		</td>  		<td>  			<p>1537784</p>  		</td>  		<td>  			<p>1,04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Gabriel  			Amaral Moreira de Assis</p>  		</td>  		<td>  			<p>1793924</p>  		</td>  		<td>  			<p>1,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>José  			Glaucy de Aguiar Rocha</p>  		</td>  		<td>  			<p>1439218</p>  		</td>  		<td>  			<p>1,07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Leandro  			Prade Nadaletti</p>  		</td>  		<td>  			<p>2217231</p>  		</td>  		<td>  			<p>1,00</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="3">Atividade I: Levantamento de Requisitos</td></tr>
+<tr><td>Servidor</td><td>Siape</td><td>ICP Apurado</td></tr>
+<tr><td>Elmo Liguori Cruz</td><td>1795185</td><td>1,00</td></tr>
+<tr><td colspan="3">Atividade II: Desenvolvimento e Testes</td></tr>
+<tr><td>Servidor</td><td>Siape</td><td>ICP Apurado</td></tr>
+<tr><td>Rafael Lamare Silveira</td><td>1540698</td><td>1,00</td></tr>
+<tr><td colspan="3">Atividade III: Contagem e Validação de Pontos de Função</td></tr>
+<tr><td>Servidor</td><td>Siape</td><td>IAPF Apurado</td></tr>
+<tr><td>Erick Rafael Bosso</td><td>1779686</td><td>1,00</td></tr>
+<tr><td>Felipe Eckhard</td><td>1537784</td><td>1,04</td></tr>
+<tr><td>Gabriel Amaral Moreira de Assis</td><td>1793924</td><td>1,00</td></tr>
+<tr><td>José Glaucy de Aguiar Rocha</td><td>1439218</td><td>1,07</td></tr>
+<tr><td>Leandro Prade Nadaletti</td><td>2217231</td><td>1,00</td></tr>
+</table>
 
 ICP – Indicador de Cumprimento de Prazo, dado pela fórmula ICP = (Dias úteis utilizados)/(Dias úteis previstos) e aplicável às atividades de Levantamento de Requisitos e Desenvolvimento e Testes. Considera-se cumprida a meta de produtividade e desempenho se o valor apurado for igual ou inferior a 1.
 

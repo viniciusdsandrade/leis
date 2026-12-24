@@ -41,7 +41,15 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 20 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto Presbiteriano Mackenzie / Hospital Universitario Evangelico Mackenzie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.967.551/0021-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Alameda Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 20 PR 01
+
+I - denominação: Instituto Presbiteriano Mackenzie / Hospital Universitario Evangelico Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - endereço: Alameda Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.
 
 **Art. 2º** Fica concedida renovação para realizar transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 03 PR 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Oftalmologia Barigui / Hospital Barigui de Oftalmologia Ltda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 74.062.019/0001-07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3087727</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Candido Hartmann, nº 1.712, Bairro: Merces, Curitiba/PR, CEP: 80.710-570.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 03 PR 03
+
+I - denominação: Oftalmologia Barigui / Hospital Barigui de Oftalmologia Ltda
+
+II - CNPJ: 74.062.019/0001-07
+
+III - CNES: 3087727
+
+IV - endereço: Rua Candido Hartmann, nº 1.712, Bairro: Merces, Curitiba/PR, CEP: 80.710-570.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -59,7 +75,21 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 20 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Igor Luna Peixoto, cirurgião geral e cirurgião do aparelho digestivo, CRM 29925 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Nertan Luiz Tefilli, cirurgião geral e cirurgião do aparelho digestivo, CRM 20297 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Fabiana Ligia Lora Campos, gastroenterologista, CRM 20104 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV- membro: Alysson Bernini Pereira da Silva, gastroenterologista, CRM 32660 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Claudio Wagner, anestesiologista, CRM 28107 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Marcelo Juvenal Krul, anestesiologista, CRM 28327 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Susanne Edinger Pereira, infectologista, CRM 28897 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 20 PR 01
+
+I - responsável técnico: Igor Luna Peixoto, cirurgião geral e cirurgião do aparelho digestivo, CRM 29925 - PR;
+
+II - membro: Nertan Luiz Tefilli, cirurgião geral e cirurgião do aparelho digestivo, CRM 20297 - PR;
+
+III - membro: Fabiana Ligia Lora Campos, gastroenterologista, CRM 20104 - PR;
+
+IV- membro: Alysson Bernini Pereira da Silva, gastroenterologista, CRM 32660 - PR;
+
+V - membro: Claudio Wagner, anestesiologista, CRM 28107 - PR;
+
+VI - membro: Marcelo Juvenal Krul, anestesiologista, CRM 28327 - PR;
+
+VII - membro: Susanne Edinger Pereira, infectologista, CRM 28897 - PR.
 
 **Art. 4º** Fica concedida renovação para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -67,7 +97,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 03 PR 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Pedro Modesto Piccoli, oftalmologista, CRM 5068 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 03 PR 03
+
+I - responsável técnico: Pedro Modesto Piccoli, oftalmologista, CRM 5068 - PR.
 
 **Art. 5º** As renovações de autorizações concedidas por meio desta Portaria - aos estabelecimentos e equipes de saúde especializadas - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

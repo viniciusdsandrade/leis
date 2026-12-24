@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1673/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1673/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1673"
-sha256_texto: "57e35daa90cb6e094111c7e60c8547c17cae1539086f7d639446a87fdfc124f4"
+sha256_texto: "48b260e42edf5a23b8d5662eb901dedec06bb3beed81208a7da8beb5cf3602d4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 36, de 14 de novembro de 1995
@@ -27,6 +27,6 @@ DECLARA que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 EMPRESA CLASSE VALOR VIGÊNCIA Alfredo Fantini Ind. e Co. Ltda A 34,34 01 de novembro de 1995
 
-<table>      <tbody>        <tr>          <td>                       EMPRESA         CLASSE   VALOR         VIGÊNCIA  Alfredo Fantini Ind.  e Co. Ltda               A      34,34   01 de novembro de 1995          </td>        </tr>      </tbody>    </table>
+EMPRESA CLASSE VALOR VIGÊNCIA Alfredo Fantini Ind. e Co. Ltda A 34,34 01 de novembro de 1995
 
 EVERARDO MACIEL

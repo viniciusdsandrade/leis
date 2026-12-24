@@ -23,46 +23,100 @@ Homologar o Resultado do Processo Seletivo Simplificado destinado à Contrataç�
 
 ÁREA DE ESTUDO/DISCIPLINA: Artes - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0005</p></td>      <td rowspan="1" colspan="1"><p>Pâmela Pimentel dos Reis</p></td>      <td rowspan="1" colspan="1"><p>77,70</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0069</p></td>      <td rowspan="1" colspan="1"><p>Katia Maria Secchin de Andrade</p></td>      <td rowspan="1" colspan="1"><p>68,52</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0062</p></td>      <td rowspan="1" colspan="1"><p>Geovanni Lima da Silva</p></td>      <td rowspan="1" colspan="1"><p>68,40</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0018</p></td>      <td rowspan="1" colspan="1"><p>Schirlei de Avelar França</p></td>      <td rowspan="1" colspan="1"><p>66,40</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0048</p></td>      <td rowspan="1" colspan="1"><p>Sandra Regina Bastos</p></td>      <td rowspan="1" colspan="1"><p>58,08</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0005 | Pâmela Pimentel dos Reis | 77,70 | 1º |
+| 0069 | Katia Maria Secchin de Andrade | 68,52 | 2º |
+| 0062 | Geovanni Lima da Silva | 68,40 | 3º |
+| 0018 | Schirlei de Avelar França | 66,40 | 4º |
+| 0048 | Sandra Regina Bastos | 58,08 | 5º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Atendimento Educacional Especializado - AEE 1 - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0090</p></td>      <td rowspan="1" colspan="1"><p>Rosemeire Geromini Alonso Insunza</p></td>      <td rowspan="1" colspan="1"><p>61,70</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0080</p></td>      <td rowspan="1" colspan="1"><p>Michele Silva da Mata</p></td>      <td rowspan="1" colspan="1"><p>59,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0044</p></td>      <td rowspan="1" colspan="1"><p>Talita Brasileiro Vaz Penatieri</p></td>      <td rowspan="1" colspan="1"><p>54,40</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0090 | Rosemeire Geromini Alonso Insunza | 61,70 | 1º |
+| 0080 | Michele Silva da Mata | 59,60 | 2º |
+| 0044 | Talita Brasileiro Vaz Penatieri | 54,40 | 3º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Atendimento Educacional Especializado - AEE 2 - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0061</p></td>      <td rowspan="1" colspan="1"><p>Waine Pegoretti Lage</p></td>      <td rowspan="1" colspan="1"><p>60,70</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0027</p></td>      <td rowspan="1" colspan="1"><p>Eloiza Duarte Botelho</p></td>      <td rowspan="1" colspan="1"><p>50,10</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0061 | Waine Pegoretti Lage | 60,70 | 1º |
+| 0027 | Eloiza Duarte Botelho | 50,10 | 2º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Eletrotécnica - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0007</p></td>      <td rowspan="1" colspan="1"><p>Stéfani Vanussi Melo Guaitolini</p></td>      <td rowspan="1" colspan="1"><p>72,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0039</p></td>      <td rowspan="1" colspan="1"><p>Victor Manuel Riva de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>69,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0083</p></td>      <td rowspan="1" colspan="1"><p>Elisama Rocha de Carvalho Durães</p></td>      <td rowspan="1" colspan="1"><p>65,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0058</p></td>      <td rowspan="1" colspan="1"><p>Daniel Campos Pompermayer</p></td>      <td rowspan="1" colspan="1"><p>58,88</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0007 | Stéfani Vanussi Melo Guaitolini | 72,00 | 1º |
+| 0039 | Victor Manuel Riva de Oliveira | 69,00 | 2º |
+| 0083 | Elisama Rocha de Carvalho Durães | 65,80 | 3º |
+| 0058 | Daniel Campos Pompermayer | 58,88 | 4º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Informática - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0050</p></td>      <td rowspan="1" colspan="1"><p>Marcelo Plotegher Campinhos</p></td>      <td rowspan="1" colspan="1"><p>58,80</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0081</p></td>      <td rowspan="1" colspan="1"><p>Filipe Alves Vaz</p></td>      <td rowspan="1" colspan="1"><p>54,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0050 | Marcelo Plotegher Campinhos | 58,80 | 1º |
+| 0081 | Filipe Alves Vaz | 54,00 | 2º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Letras-Inglês - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0022</p></td>      <td rowspan="1" colspan="1"><p>Alan Medeiros Casteluber</p></td>      <td rowspan="1" colspan="1"><p>76,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0021</p></td>      <td rowspan="1" colspan="1"><p>Jéssica Nunes Caldeira Cunha</p></td>      <td rowspan="1" colspan="1"><p>75,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0064</p></td>      <td rowspan="1" colspan="1"><p>Filipe Marinho de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>67,14</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0059</p></td>      <td rowspan="1" colspan="1"><p>Elisa Prado Có</p></td>      <td rowspan="1" colspan="1"><p>57,20</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0055</p></td>      <td rowspan="1" colspan="1"><p>Ana Luíza Henriques Coan</p></td>      <td rowspan="1" colspan="1"><p>54,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0022 | Alan Medeiros Casteluber | 76,00 | 1º |
+| 0021 | Jéssica Nunes Caldeira Cunha | 75,00 | 2º |
+| 0064 | Filipe Marinho de Oliveira | 67,14 | 3º |
+| 0059 | Elisa Prado Có | 57,20 | 4º |
+| 0055 | Ana Luíza Henriques Coan | 54,00 | 5º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Letras-Português-Espanhol - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0094</p></td>      <td rowspan="1" colspan="1"><p>Monica Andrea Rebolledo Seguel</p></td>      <td rowspan="1" colspan="1"><p>72,80</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0013</p></td>      <td rowspan="1" colspan="1"><p>Sara Lovatti Mancini</p></td>      <td rowspan="1" colspan="1"><p>59,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0034</p></td>      <td rowspan="1" colspan="1"><p>José Luiz Caires Neto</p></td>      <td rowspan="1" colspan="1"><p>54,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0033</p></td>      <td rowspan="1" colspan="1"><p>Ana Paula Barbosa de Vargas Schuster</p></td>      <td rowspan="1" colspan="1"><p>53,08</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0094 | Monica Andrea Rebolledo Seguel | 72,80 | 1º |
+| 0013 | Sara Lovatti Mancini | 59,40 | 2º |
+| 0034 | José Luiz Caires Neto | 54,80 | 3º |
+| 0033 | Ana Paula Barbosa de Vargas Schuster | 53,08 | 4º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Letras-Português/Estudos Literários - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0035</p></td>      <td rowspan="1" colspan="1"><p>Barbara Faria Tofoli</p></td>      <td rowspan="1" colspan="1"><p>72,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0075</p></td>      <td rowspan="1" colspan="1"><p>Diana Carla de Souza Barbosa</p></td>      <td rowspan="1" colspan="1"><p>72,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0020</p></td>      <td rowspan="1" colspan="1"><p>Pedro Antônio Freire</p></td>      <td rowspan="1" colspan="1"><p>65,92</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0073</p></td>      <td rowspan="1" colspan="1"><p>Vivian Pinto Riolo</p></td>      <td rowspan="1" colspan="1"><p>56,80</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0035 | Barbara Faria Tofoli | 72,40 | 1º |
+| 0075 | Diana Carla de Souza Barbosa | 72,00 | 2º |
+| 0020 | Pedro Antônio Freire | 65,92 | 3º |
+| 0073 | Vivian Pinto Riolo | 56,80 | 4º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Matemática - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0082</p></td>      <td rowspan="1" colspan="1"><p>Juliana Nunes Oliveira Pinto</p></td>      <td rowspan="1" colspan="1"><p>68,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0002</p></td>      <td rowspan="1" colspan="1"><p>Thaciane Jahring Schunk</p></td>      <td rowspan="1" colspan="1"><p>53,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0016</p></td>      <td rowspan="1" colspan="1"><p>Deyze Santos Carvalho</p></td>      <td rowspan="1" colspan="1"><p>51,60</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0024</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Panin Ramos</p></td>      <td rowspan="1" colspan="1"><p>47,40</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0029</p></td>      <td rowspan="1" colspan="1"><p>Beatriz da Penha Santos</p></td>      <td rowspan="1" colspan="1"><p>44,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0082 | Juliana Nunes Oliveira Pinto | 68,00 | 1º |
+| 0002 | Thaciane Jahring Schunk | 53,60 | 2º |
+| 0016 | Deyze Santos Carvalho | 51,60 | 3º |
+| 0024 | Gustavo Panin Ramos | 47,40 | 4º |
+| 0029 | Beatriz da Penha Santos | 44,00 | 5º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Mecânica - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0023</p></td>      <td rowspan="1" colspan="1"><p>Renan Valter Magnol</p></td>      <td rowspan="1" colspan="1"><p>68,70</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0078</p></td>      <td rowspan="1" colspan="1"><p>Bruno Muniz de Freitas Miotto</p></td>      <td rowspan="1" colspan="1"><p>67,20</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0087</p></td>      <td rowspan="1" colspan="1"><p>Jaqueline Polezi Mazini</p></td>      <td rowspan="1" colspan="1"><p>66,40</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0063</p></td>      <td rowspan="1" colspan="1"><p>Marcio Carvalho dos Santos Barreto</p></td>      <td rowspan="1" colspan="1"><p>65,10</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0037</p></td>      <td rowspan="1" colspan="1"><p>Jacó França Conceição Romanha</p></td>      <td rowspan="1" colspan="1"><p>64,40</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0023 | Renan Valter Magnol | 68,70 | 1º |
+| 0078 | Bruno Muniz de Freitas Miotto | 67,20 | 2º |
+| 0087 | Jaqueline Polezi Mazini | 66,40 | 3º |
+| 0063 | Marcio Carvalho dos Santos Barreto | 65,10 | 4º |
+| 0037 | Jacó França Conceição Romanha | 64,40 | 5º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Metalurgia Extrativa - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0041</p></td>      <td rowspan="1" colspan="1"><p>Caruline de Souza Carvalho Machado</p></td>      <td rowspan="1" colspan="1"><p>67,56</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0040</p></td>      <td rowspan="1" colspan="1"><p>Mariana Xavier Milagre</p></td>      <td rowspan="1" colspan="1"><p>66,24</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0028</p></td>      <td rowspan="1" colspan="1"><p>Camila dos Santos Pinto Soares</p></td>      <td rowspan="1" colspan="1"><p>64,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0003</p></td>      <td rowspan="1" colspan="1"><p>Lumena Glória de Souza Nunes</p></td>      <td rowspan="1" colspan="1"><p>58,88</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0041 | Caruline de Souza Carvalho Machado | 67,56 | 1º |
+| 0040 | Mariana Xavier Milagre | 66,24 | 2º |
+| 0028 | Camila dos Santos Pinto Soares | 64,80 | 3º |
+| 0003 | Lumena Glória de Souza Nunes | 58,88 | 4º |
 
 HUDSON LUIZ COGO

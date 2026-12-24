@@ -37,7 +37,9 @@ FÍGADO: 24.09
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 04 RS 02</p></td></tr><tr><td rowspan="1" colspan="1"><p>XII - membro: Pablo Duarte Rodrigues, cirurgião geral, CRM 37142 - RS.</p></td></tr></table>
+Nº do SNT: 1 02 04 RS 02
+
+XII - membro: Pablo Duarte Rodrigues, cirurgião geral, CRM 37142 - RS.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

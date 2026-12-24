@@ -37,4 +37,72 @@ Cláusula segunda Este convênio entra em vigor na data da publicação de sua r
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM/SH</p> </td> </tr><tr><td> <p>1.</p> </td> <td> <p>Satélite</p> </td> <td> <p>8802.60.00</p> </td> </tr><tr><td> <p>2.</p> </td> <td> <p>Transceiver VSAT em banda kA</p> </td> <td> <p>8517.62.65</p> </td> </tr><tr><td> <p>3.</p> </td> <td> <p>Células solares</p> </td> <td> <p>8501.31.20</p> </td> </tr><tr><td> <p>4.</p> </td> <td> <p>Computadores de bordo para satélites</p> </td> <td> <p>8471.50.90</p> </td> </tr><tr><td> <p>5.</p> </td> <td> <p>Antena VSAT em banda kA</p> </td> <td> <p>8517.70.29</p> </td> </tr><tr><td> <p>6.</p> </td> <td> <p>Unidades de condicionamento de potência</p> </td> <td> <p>8504.4</p> </td> </tr><tr><td> <p>7.</p> </td> <td> <p>Transmissores de dados</p> </td> <td> <p>8517.62.6</p> </td> </tr><tr><td> <p>8.</p> </td> <td> <p>Tanques de propelente</p> </td> <td> <p>8806.90.00</p> </td> </tr><tr><td> <p>9.</p> </td> <td> <p>Sensores de estrela</p> </td> <td> <p>9014.20.90</p> </td> </tr><tr><td> <p>10.</p> </td> <td> <p>Conjunto da estrutura do refletor</p> </td> <td> <p>8517.70.29</p> </td> </tr><tr><td> <p>11.</p> </td> <td> <p>Unidades inerciais (giroscópicas) para aplicação em satélite</p> </td> <td> <p>9014.20.90</p> </td> </tr><tr><td> <p>12.</p> </td> <td> <p>Mecanismo atuador dos painéis solares</p> </td> <td> <p>8501.10</p> </td> </tr><tr><td> <p>13.</p> </td> <td> <p>Gravadores de dados de bordo</p> </td> <td> <p>8543.70.99</p> </td> </tr><tr><td> <p>14.</p> </td> <td> <p>Receptores de GPS</p> </td> <td> <p>8526.91.00</p> </td> </tr><tr><td> <p>15.</p> </td> <td> <p>Transponder de serviço em banda ka</p> </td> <td> <p>8526.92.00</p> </td> </tr><tr><td> <p>16.</p> </td> <td> <p>Bateria para aplicação espacial</p> </td> <td> <p>8507</p> </td> </tr><tr><td> <p>17.</p> </td> <td> <p>Módulo ótica</p> </td> <td> <p>9002</p> </td> </tr><tr><td> <p>18.</p> </td> <td> <p>Unidade de processamento de sinal</p> </td> <td> <p>8543.70</p> </td> </tr><tr><td> <p>19.</p> </td> <td> <p>Rodas de momento e de reação</p> </td> <td> <p>8501.10</p> </td> </tr><tr><td> <p>20.</p> </td> <td> <p>Amplificador de alta potência (~500 W / Banda Ka)</p> </td> <td> <p>8543.70</p> </td> </tr><tr><td> <p>21.</p> </td> <td> <p>Propulsores para controle da altitude</p> </td> <td> <p>8412.10.00</p> </td> </tr><tr><td> <p>22.</p> </td> <td> <p>Transponder de serviço em banda S</p> </td> <td> <p>8526.92.00</p> </td> </tr><tr><td> <p>23.</p> </td> <td> <p>Conversores DC/DC</p> </td> <td> <p>8504.40.30</p> </td> </tr><tr><td> <p>24.</p> </td> <td> <p>Amplificador de tubo de guias de onda</p> </td> <td> <p>8543.70</p> </td> </tr><tr><td> <p>25.</p> </td> <td> <p>Sensor infravermelho de Terra</p> </td> <td> <p>9014.20.90</p> </td> </tr><tr><td> <p>26.</p> </td> <td> <p>Propulsores para elevação da órbita</p> </td> <td> <p>8412.10.00</p> </td> </tr><tr><td> <p>27.</p> </td> <td> <p>Eletrônica de plano focal</p> </td> <td> <p>8541.40</p> </td> </tr><tr><td> <p>28.</p> </td> <td> <p>Aquecedores térmicos de aplicação espacial</p> </td> <td> <p>8419.89.99</p> </td> </tr><tr><td> <p>29.</p> </td> <td> <p>Células de bateria</p> </td> <td> <p>8507</p> <p>8506</p> </td> </tr><tr><td> <p>30.</p> </td> <td> <p>Antenas de carga útil</p> </td> <td> <p>8517.70.29</p> </td> </tr><tr><td> <p>31.</p> </td> <td> <p>Alimentador da antena</p> </td> <td> <p>8543.70</p> </td> </tr><tr><td> <p>32.</p> </td> <td> <p>Antenas de serviço</p> </td> <td> <p>8529.10.19</p> </td> </tr><tr><td> <p>33.</p> </td> <td> <p>Bobinas magnéticas de torque</p> </td> <td> <p>8505.90.90</p> </td> </tr><tr><td> <p>34.</p> </td> <td> <p>Unidade de controle da antena</p> </td> <td> <p>9032.89.90</p> <p>8517.70.29</p> </td> </tr><tr><td> <p>35.</p> </td> <td> <p>Tubos de transferência de calor</p> </td> <td> <p>8803.90.00</p> </td> </tr><tr><td> <p>36.</p> </td> <td> <p>Refletor Solar Ótico</p> </td> <td> <p>8306.30.00</p> </td> </tr><tr><td> <p>37.</p> </td> <td> <p>Sensores solares digitais</p> </td> <td> <p>9014.20.90</p> </td> </tr><tr><td> <p>38.</p> </td> <td> <p>Eletrônica de controle de propulsão</p> </td> <td> <p>9032.89.90</p> </td> </tr><tr><td> <p>39.</p> </td> <td> <p>Analisador de espectro</p> </td> <td> <p>9030.89.20</p> </td> </tr><tr><td> <p>40.</p> </td> <td> <p>Sensores solares analógicos</p> </td> <td> <p>9014.20.90</p> </td> </tr><tr><td> <p>41.</p> </td> <td> <p>Conversor para alta frequência</p> </td> <td> <p>8543.70.99</p> </td> </tr><tr><td> <p>42.</p> </td> <td> <p>Conjunto do sistema de degelo</p> </td> <td> <p>8419.89.99</p> </td> </tr><tr><td> <p>43.</p> </td> <td> <p>Antena de recepção, banda Ka, de apontamento fixo</p> </td> <td> <p>8517.70.29</p> </td> </tr><tr><td> <p>44.</p> </td> <td> <p>Válvula de enchimento e dreno</p> </td> <td> <p>8481.80</p> </td> </tr><tr><td> <p>45.</p> </td> <td> <p>Transdutor de pressão</p> </td> <td> <p>9026.20.90</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>Codificadores</p> </td> <td> <p>8543.70.99</p> </td> </tr><tr><td> <p>47.</p> </td> <td> <p>Isoladores de camada múltipla</p> </td> <td> <p>5907.00.00</p> </td> </tr><tr><td> <p>48.</p> </td> <td> <p>Modulador DVB-S2</p> </td> <td> <p>8517.62.7</p> </td> </tr><tr><td> <p>49.</p> </td> <td> <p>Subsistema de controle da potência e dos servomecanismos, montagens do motor de passo, e acessórios elétricos</p> </td> <td> <p>8501</p> <p>8504</p> <p>8507</p> </td> </tr><tr><td> <p>50.</p> </td> <td> <p>Gerador de Ruído</p> </td> <td> <p>8543.20.00</p> </td> </tr><tr><td> <p>51.</p> </td> <td> <p>Terminal de usuário usado como referência</p> </td> <td> <p>9023.00.00</p> </td> </tr><tr><td> <p>52.</p> </td> <td> <p>Conversor para baixa     frequência</p> </td> <td> <p>8543.70.99</p> </td> </tr><tr><td> <p>53.</p> </td> <td> <p>Filtros de linha</p> </td> <td> <p>8421.29.90</p> </td> </tr><tr><td> <p>54.</p> </td> <td> <p>Válvula de travamento de fluxo</p> </td> <td> <p>8481.80</p> </td> </tr><tr><td> <p>55.</p> </td> <td> <p>Comutadores em banda L</p> </td> <td> <p>8517.62.3</p> </td> </tr><tr><td> <p>56.</p> </td> <td> <p>Emulador de link na banda Ka / Emulador de propagação de canal na banda Ka</p> </td> <td> <p>8543.20.00</p> </td> </tr><tr><td> <p>57.</p> </td> <td> <p>Receptor de rastreio</p> </td> <td> <p>8526.10.00</p> </td> </tr><tr><td> <p>58.</p> </td> <td> <p>Revestimentos e acabamentos superficiais para proteção térmica de satélites</p> </td> <td> <p>3208</p> <p>3214</p> </td> </tr><tr><td> <p>59.</p> </td> <td> <p>Amplificador de potência</p> </td> <td> <p>8543.70.1</p> </td> </tr><tr><td> <p>60.</p> </td> <td> <p>Unidades de frequência intermediária e banda base</p> </td> <td> <p>8517.70.29</p> </td> </tr><tr><td> <p>61.</p> </td> <td> <p>Conjunto do comutador de RF (Radio Frequência)</p> </td> <td> <p>8517.62.39</p> </td> </tr><tr><td> <p>62.</p> </td> <td> <p>Termistores de uso espacial</p> </td> <td> <p>8533.40.11</p> </td> </tr><tr><td> <p>63.</p> </td> <td> <p>Antenas de GPS</p> </td> <td> <p>8529.10.19</p> </td> </tr><tr><td> <p>64.</p> </td> <td> <p>Equalizador para transmissão e recepção</p> </td> <td> <p>8543.70.99</p> </td> </tr><tr><td> <p>65.</p> </td> <td> <p>Emulador de link na banda X / Emulador de propagação de canal na banda X</p> </td> <td> <p>8543.20.00</p> </td> </tr><tr><td> <p>66.</p> </td> <td> <p>Conversor de frequência para teste de enlace</p> </td> <td> <p>8543.70.99</p> </td> </tr><tr><td> <p>67.</p> </td> <td> <p>Híbrida</p> </td> <td> <p>8529.10.90</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 1. | Satélite | 8802.60.00 |
+| 2. | Transceiver VSAT em banda kA | 8517.62.65 |
+| 3. | Células solares | 8501.31.20 |
+| 4. | Computadores de bordo para satélites | 8471.50.90 |
+| 5. | Antena VSAT em banda kA | 8517.70.29 |
+| 6. | Unidades de condicionamento de potência | 8504.4 |
+| 7. | Transmissores de dados | 8517.62.6 |
+| 8. | Tanques de propelente | 8806.90.00 |
+| 9. | Sensores de estrela | 9014.20.90 |
+| 10. | Conjunto da estrutura do refletor | 8517.70.29 |
+| 11. | Unidades inerciais (giroscópicas) para aplicação em satélite | 9014.20.90 |
+| 12. | Mecanismo atuador dos painéis solares | 8501.10 |
+| 13. | Gravadores de dados de bordo | 8543.70.99 |
+| 14. | Receptores de GPS | 8526.91.00 |
+| 15. | Transponder de serviço em banda ka | 8526.92.00 |
+| 16. | Bateria para aplicação espacial | 8507 |
+| 17. | Módulo ótica | 9002 |
+| 18. | Unidade de processamento de sinal | 8543.70 |
+| 19. | Rodas de momento e de reação | 8501.10 |
+| 20. | Amplificador de alta potência (\~500 W / Banda Ka) | 8543.70 |
+| 21. | Propulsores para controle da altitude | 8412.10.00 |
+| 22. | Transponder de serviço em banda S | 8526.92.00 |
+| 23. | Conversores DC/DC | 8504.40.30 |
+| 24. | Amplificador de tubo de guias de onda | 8543.70 |
+| 25. | Sensor infravermelho de Terra | 9014.20.90 |
+| 26. | Propulsores para elevação da órbita | 8412.10.00 |
+| 27. | Eletrônica de plano focal | 8541.40 |
+| 28. | Aquecedores térmicos de aplicação espacial | 8419.89.99 |
+| 29. | Células de bateria | 8507<br>8506 |
+| 30. | Antenas de carga útil | 8517.70.29 |
+| 31. | Alimentador da antena | 8543.70 |
+| 32. | Antenas de serviço | 8529.10.19 |
+| 33. | Bobinas magnéticas de torque | 8505.90.90 |
+| 34. | Unidade de controle da antena | 9032.89.90<br>8517.70.29 |
+| 35. | Tubos de transferência de calor | 8803.90.00 |
+| 36. | Refletor Solar Ótico | 8306.30.00 |
+| 37. | Sensores solares digitais | 9014.20.90 |
+| 38. | Eletrônica de controle de propulsão | 9032.89.90 |
+| 39. | Analisador de espectro | 9030.89.20 |
+| 40. | Sensores solares analógicos | 9014.20.90 |
+| 41. | Conversor para alta frequência | 8543.70.99 |
+| 42. | Conjunto do sistema de degelo | 8419.89.99 |
+| 43. | Antena de recepção, banda Ka, de apontamento fixo | 8517.70.29 |
+| 44. | Válvula de enchimento e dreno | 8481.80 |
+| 45. | Transdutor de pressão | 9026.20.90 |
+| 46 | Codificadores | 8543.70.99 |
+| 47. | Isoladores de camada múltipla | 5907.00.00 |
+| 48. | Modulador DVB-S2 | 8517.62.7 |
+| 49. | Subsistema de controle da potência e dos servomecanismos, montagens do motor de passo, e acessórios elétricos | 8501<br>8504<br>8507 |
+| 50. | Gerador de Ruído | 8543.20.00 |
+| 51. | Terminal de usuário usado como referência | 9023.00.00 |
+| 52. | Conversor para baixa frequência | 8543.70.99 |
+| 53. | Filtros de linha | 8421.29.90 |
+| 54. | Válvula de travamento de fluxo | 8481.80 |
+| 55. | Comutadores em banda L | 8517.62.3 |
+| 56. | Emulador de link na banda Ka / Emulador de propagação de canal na banda Ka | 8543.20.00 |
+| 57. | Receptor de rastreio | 8526.10.00 |
+| 58. | Revestimentos e acabamentos superficiais para proteção térmica de satélites | 3208<br>3214 |
+| 59. | Amplificador de potência | 8543.70.1 |
+| 60. | Unidades de frequência intermediária e banda base | 8517.70.29 |
+| 61. | Conjunto do comutador de RF (Radio Frequência) | 8517.62.39 |
+| 62. | Termistores de uso espacial | 8533.40.11 |
+| 63. | Antenas de GPS | 8529.10.19 |
+| 64. | Equalizador para transmissão e recepção | 8543.70.99 |
+| 65. | Emulador de link na banda X / Emulador de propagação de canal na banda X | 8543.20.00 |
+| 66. | Conversor de frequência para teste de enlace | 8543.70.99 |
+| 67. | Híbrida | 8529.10.90 |

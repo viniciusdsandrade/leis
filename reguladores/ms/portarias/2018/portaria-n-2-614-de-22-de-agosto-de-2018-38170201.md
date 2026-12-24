@@ -31,7 +31,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado o Hospital Santo Ângelo (RS) como Unidade de Assistência de Alta Complexidade em Oncologia - UNACON (Código 17.06).
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CCNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Santo Ângelo - Santo Ângelo/RS</p></td><td><p>2259907</p></td><td><p>UNACON</p></td><td><p>96.210.047/0001-01</p><p></p></td></tr></table>
+| Estabelecimento - Município/UF | CCNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Hospital Santo Ângelo - Santo Ângelo/RS | 2259907 | UNACON | 96.210.047/0001-01 |
 
 **Art. 2º** Ficam estabelecidos recursos financeiros do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 5.641.912,94 (cinco milhões e seiscentos e quarenta e um mil novecentos e doze reais e noventa e quatro centavos) a serem incorporados ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar-MAC do Estado do Rio Grande do Sul.
 

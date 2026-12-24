@@ -33,7 +33,11 @@ Considerando os dados e documentos encaminhados pela Secretaria de Saúde do Est
 
 **§ 1º** O total do recurso MAC anual do Estado do Rio Grande do Norte fica assim distribuído:
 
-<table><tr></tr><tr><td><p>DESTINAÇÃO</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>236.645.162,28</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>465.247.062,41</p></td></tr><tr><td><p>TOTAL</p></td><td><p>701.892.224,69</p></td></tr></table>
+| DESTINAÇÃO | VALOR ANUAL (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 236.645.162,28 |
+| Fundos Municipais de Saúde | 465.247.062,41 |
+| TOTAL | 701.892.224,69 |
 
 **§ 2º** O Estado e os Municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br.
 

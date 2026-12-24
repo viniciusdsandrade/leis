@@ -37,7 +37,9 @@ PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 20 RJ 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Gabriel Ferreira Santiago, pneumologista, CRM 900516 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 20 RJ 09
+
+IX - membro: Gabriel Ferreira Santiago, pneumologista, CRM 900516 - RJ.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada no art. 8° da Portaria SAS/MS nº 563, de 9 de maio de 2018, publicada no Diário Oficial da União nº 92, de 15 de maio de 2018, seção 1, páginas 43 e 44, os membros a seguir:
 
@@ -45,7 +47,21 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 16 SP 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII - membro: Daniel Reis Waisberg, cirurgião do aparelho digestivo, CRM 151664 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Liliana Ducatti Lopes, cirurgiã do aparelho digestivo, CRM 122162 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX - membro: Rodrigo Bronze de Martino, cirurgião do aparelho digestivo, CRM 90866 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXI - membro: Roque Gabriel Rezende de Lima, gastroenterologista, CRM 137595 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXII - membro: Rubens Macedo Arantes Junior, cirurgião geral, CRM 109779 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIII - membro: Vinicius Rocha Santos, cirurgião do aparelho digestivo, CRM 90884 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIV - membro: Wellington Andraus, cirurgião do aparelho digestivo, CRM 86656 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 16 SP 27
+
+XVIII - membro: Daniel Reis Waisberg, cirurgião do aparelho digestivo, CRM 151664 - SP;
+
+XIX - membro: Liliana Ducatti Lopes, cirurgiã do aparelho digestivo, CRM 122162 - SP;
+
+XX - membro: Rodrigo Bronze de Martino, cirurgião do aparelho digestivo, CRM 90866 - SP;
+
+XXI - membro: Roque Gabriel Rezende de Lima, gastroenterologista, CRM 137595 - SP;
+
+XXII - membro: Rubens Macedo Arantes Junior, cirurgião geral, CRM 109779 - SP;
+
+XXIII - membro: Vinicius Rocha Santos, cirurgião do aparelho digestivo, CRM 90884 - SP;
+
+XXIV - membro: Wellington Andraus, cirurgião do aparelho digestivo, CRM 86656 - SP.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 4° da Portaria SAS/MS nº 463, de 5 de abril de 2019, publicada no Diário Oficial da União nº 70, de 11 de abril de 2019, seção 1, página 253, o membro a seguir:
 
@@ -53,7 +69,9 @@ CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 17 DF 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Laryssa Paiva de Ávila, oftalmologista, CRM 25872 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 17 DF 02
+
+VII - membro: Laryssa Paiva de Ávila, oftalmologista, CRM 25872 - DF.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 14 da Portaria SAS/MS nº 1.691, de 24 de outubro de 2018, publicada no Diário Oficial da União nº 212, de 5 de novembro de 2018, seção 1, páginas 68 e 69, o membro a seguir:
 
@@ -61,7 +79,9 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 99 SP 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Marcia Cristina Rodrigues de Matos, cardiologista pediátrica, CRM 111029 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 99 SP 18
+
+XIII - membro: Marcia Cristina Rodrigues de Matos, cardiologista pediátrica, CRM 111029 - SP.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

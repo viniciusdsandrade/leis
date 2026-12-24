@@ -49,4 +49,11 @@ Secretário-Executivo do Ministério da Justiça e Segurança Pública
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Atividade</p></td><td rowspan="1" colspan="1"><p>Perfil</p></td><td rowspan="1" colspan="1"><p>Quantidade</p></td></tr><tr><td rowspan="1" colspan="1"><p>Trabalhos técnicos com atividades especializadas</p></td><td rowspan="1" colspan="1"><p>Especialista Técnico de Obras - Engenharia</p></td><td rowspan="1" colspan="1"><p>37</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Analista Técnico de Obras - Engenharia</p></td><td rowspan="1" colspan="1"><p>61</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Analista Técnico de Obras - Arquitetura</p></td><td rowspan="1" colspan="1"><p>9</p></td></tr><tr><td rowspan="1" colspan="2"><p>Total</p></td><td rowspan="1" colspan="1"><p>107</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>Atividade</td><td>Perfil</td><td>Quantidade</td></tr>
+<tr><td>Trabalhos técnicos com atividades especializadas</td><td>Especialista Técnico de Obras - Engenharia</td><td>37</td></tr>
+<tr><td></td><td>Analista Técnico de Obras - Engenharia</td><td>61</td></tr>
+<tr><td></td><td>Analista Técnico de Obras - Arquitetura</td><td>9</td></tr>
+<tr><td colspan="2">Total</td><td>107</td></tr>
+</table>

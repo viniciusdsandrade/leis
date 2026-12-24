@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47461/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47461/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47461"
-sha256_texto: "4a2c12337e788523e77c395bbeb5bbc1fbcb879d83e1ca5fe1ade733841e6115"
+sha256_texto: "9de3fc8936e255fcdc0e5633353a7780edac668cfcbafa31b920232100872827"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 18, de 17 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NATAL/RN, no uso das atribuições qu
 
 **Art. 1º** - Conceder a Inscrição no REGISTRO ESPECIAL instituído pela Lei nº 11.945, de 04 de junho de 2009, alterada pela Lei nº 12.058 de 13 de outubro de 2009, publicadas no DOU de 05 de junho de 2009 e 14 de outubro de 2009, à empresa abaixo identificada, em atendimento ao disposto no § 2º do artigo 14 da IN RFB 976/2009.
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Processo </p>    </td>    <td>    <p>Tipo de Registro </p>    </td>    <td>    <p>Nº do Registro </p>    </td>   </tr>   <tr>    <td>    <p>Metropolitano Gráfica e    Editora Ltda ME </p>    </td>    <td>    <p>10.380.547/0001-13</p>    </td>    <td>    <p>10469.724599/2013-50</p>    </td>    <td>    <p>Usuário </p>    </td>    <td>    <p>UP-04201/ </p>    </td>   </tr>  </table>
+| Nome | CNPJ | Processo | Tipo de Registro | Nº do Registro |
+| --- | --- | --- | --- | --- |
+| Metropolitano Gráfica e Editora Ltda ME | 10.380.547/0001-13 | 10469.724599/2013-50 | Usuário | UP-04201/ |
 
 **Art. 2°** - Este Ato Declaratório entra em vigor na data de sua publicação.
 

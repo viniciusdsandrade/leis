@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71571/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71571/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71571"
-sha256_texto: "768f8254767fb949f52f47a9308ca4dacff8548961291083cc36db0d23da1f6c"
+sha256_texto: "2d3524af8802bb58a63fc90efc35e624c8fc2ac972535ab6280bef6e83337d41"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 2, de 16 de fevereiro de 2016
@@ -25,7 +25,9 @@ O ASSISTENTE DO INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM SÃ
 
 1\. Cancelar, no Registro de Despachantes Aduaneiros, a inscrição abaixo, em virtude de aplicação da penalidade de Cassação, com base na Lei n~~º~~ 10833/2003, artigo 76, inciso III, alínea “d”, regulamentada pelo Decreto n~~º~~ 6759/2009, artigo 735, inciso III, alínea “d”:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>253.643.598-91</p>  		</td>  		<td>  			<p>ELSON  			DINIZ</p>  		</td>  		<td>  			<p>11829.720060/2014-39</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 253.643.598-91 | ELSON DINIZ | 11829.720060/2014-39 |
 
 LUCIANA COUTO MARTINS
 

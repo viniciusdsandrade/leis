@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.101040/2023-01</p></td>      <td rowspan="1" colspan="1"><p>XXX.305.602-XX</p></td>      <td rowspan="1" colspan="1"><p>MOACYR DE ALMEIDA SIQUEIRA NETO</p></td>      <td rowspan="1" colspan="1"><p>1305761</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>MANAUS</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.101040/2023-01 | XXX.305.602-XX | MOACYR DE ALMEIDA SIQUEIRA NETO | 1305761 | AM | MANAUS | 04/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.101040/2023-01</p></td>      <td rowspan="1" colspan="1"><p>XXX.305.602-XX</p></td>      <td rowspan="1" colspan="1"><p>MOACYR DE ALMEIDA SIQUEIRA NETO</p></td>      <td rowspan="1" colspan="1"><p>1405740</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>CARACARAI</p></td>      <td rowspan="1" colspan="1"><p>24/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.101040/2023-01 | XXX.305.602-XX | MOACYR DE ALMEIDA SIQUEIRA NETO | 1405740 | RR | CARACARAI | 24/04/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

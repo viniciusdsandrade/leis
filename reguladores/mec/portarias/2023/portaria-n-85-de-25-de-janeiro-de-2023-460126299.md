@@ -21,6 +21,12 @@ O Pró-Reitor de Desenvolvimento de Pessoas, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 04/2022, publicado no DOU de 21/07/2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Faculdade de Farmácia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Análises Clínicas e Toxicológicas</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Bioquímica Clínica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.072019/2022-11</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Daniele Brustolim</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Faculdade de Farmácia |
+| --- | --- |
+| Departamento: Análises Clínicas e Toxicológicas | Área de Conhecimento: Bioquímica Clínica |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo: 23066.072019/2022-11 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | Daniele Brustolim |
 
 JEILSON BARRETO ANDRADE

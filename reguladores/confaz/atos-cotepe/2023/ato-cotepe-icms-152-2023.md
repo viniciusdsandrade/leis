@@ -33,7 +33,10 @@ I - o item 113 ao campo referente ao Estado do Rio de Janeiro:
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>113.</p> </td> <td> <p>AIRSPEED AVIATION SERVICOS AERONAUTICOS LTDA</p> <p>CNPJ: 16.433.891/0001-00</p> <p>IE: 797.234.44</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>RIO DE JANEIRO</strong></td></tr>
+<tr><td>113.</td><td>AIRSPEED AVIATION SERVICOS AERONAUTICOS LTDA<br>CNPJ: 16.433.891/0001-00<br>IE: 797.234.44</td></tr>
+</table>
 
 ”;
 
@@ -41,7 +44,10 @@ II - o item 670 ao campo referente ao Estado de São Paulo:
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>670.</p> </td> <td> <p>EXPRESS AVIATION TÁXI AÉREO LTDA</p> <p>CNPJ: 13.872.099/0001-63</p> <p>IE: 798.132.849.110</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>670.</td><td>EXPRESS AVIATION TÁXI AÉREO LTDA<br>CNPJ: 13.872.099/0001-63<br>IE: 798.132.849.110</td></tr>
+</table>
 
 ”.
 

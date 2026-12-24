@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica habilitado, como Unidade Especializada em DRC com TRS/Diálise tipo IV com hemodiálise (15.13) e Unidade Especialidade em DRC com TRS/Diálise tipo IV com diálise peritoneal (15.14), no município de Irecê (BA), o estabelecimento de saúde a seguir:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>14.022.332/0001-81</p></td><td><p>7642407</p></td><td><p>CLINICA DE HEMODIALISE DE IRECE/ CLINICA DE HEMODIALISE DE IRECE LTDA/ IRECE/BA</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 14.022.332/0001-81 | 7642407 | CLINICA DE HEMODIALISE DE IRECE/ CLINICA DE HEMODIALISE DE IRECE LTDA/ IRECE/BA |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação (FAEC) no montante anual de R$ 8.594.818,73 (oito milhões, quinhentos e noventa e quatro mil oitocentos e dezoito reais e setenta e três centavos), ao Estado da Bahia, destinado ao custeio da Nefrologia.
 

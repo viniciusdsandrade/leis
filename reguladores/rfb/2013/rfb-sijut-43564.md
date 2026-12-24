@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43564/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43564/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43564"
-sha256_texto: "7cf8cd8035d7680474dae0c87fa7a7342c21d7ca7768e8d7e9162e213f955146"
+sha256_texto: "9c7baab16f5c85245624088ab557e9577bf524c3c39819f825b0c91f63528e0b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 9, de 3 de julho de 2013
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRA
 
 **Art. 1º** Ficam inscritas no Registro de Ajudantes de Despachantes Aduaneiros, com fundamento no art. 810 do Decreto nº 6.759, de 5 de fevereiro de 2009 (Regulamento Aduaneiro), alterado pelo Decreto nº 7.213, de 15 de junho de 2010, as seguintes pessoas físicas:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>EDUARDO FISCHER JUNIOR </p>    </td>    <td>    <p>086.155.339-03 </p>    </td>    <td>    <p>10921.720500/2013-56 </p>    </td>   </tr>   <tr>    <td>    <p>LUIZ CARLOS DA ROCHA CASTRO </p>    </td>    <td>    <p>620.446.649-68 </p>    </td>    <td>    <p>10921.720501/2013-09 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| EDUARDO FISCHER JUNIOR | 086.155.339-03 | 10921.720500/2013-56 |
+| LUIZ CARLOS DA ROCHA CASTRO | 620.446.649-68 | 10921.720501/2013-09 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

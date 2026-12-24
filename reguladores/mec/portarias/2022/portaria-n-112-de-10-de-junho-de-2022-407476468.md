@@ -29,6 +29,10 @@ RESULTADO FINAL
 
 CURSO/DISCIPLINA: ATENDIMENTO EDUCACIONAL ESPECIALIZADO - 40H
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PROVA DE TÍTULOS</p><p>(PESO 4)</p></td>      <td rowspan="1" colspan="1"><p>PROVA DE DESEMPENHO DIDÁTICO (PESO 6)</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO TOTAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10/2022</p></td>      <td rowspan="1" colspan="1"><p>SILVANA VIANA JACINTHO</p></td>      <td rowspan="1" colspan="1"><p>52,50</p></td>      <td rowspan="1" colspan="1"><p>76,30</p></td>      <td rowspan="1" colspan="1"><p>66,78</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09/2022</p></td>      <td rowspan="1" colspan="1"><p>POLIANA KASSIA NASCIMENTO SILVA</p></td>      <td rowspan="1" colspan="1"><p>33,50</p></td>      <td rowspan="1" colspan="1"><p>82,30</p></td>      <td rowspan="1" colspan="1"><p>62,78</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06/2022</p></td>      <td rowspan="1" colspan="1"><p>JACONIAS DIAS RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>46,00</p></td>      <td rowspan="1" colspan="1"><p>71,00</p></td>      <td rowspan="1" colspan="1"><p>61,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | CANDIDATO | PROVA DE TÍTULOS<br>(PESO 4) | PROVA DE DESEMPENHO DIDÁTICO (PESO 6) | PONTUAÇÃO TOTAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| 10/2022 | SILVANA VIANA JACINTHO | 52,50 | 76,30 | 66,78 | 1º |
+| 09/2022 | POLIANA KASSIA NASCIMENTO SILVA | 33,50 | 82,30 | 62,78 | 2º |
+| 06/2022 | JACONIAS DIAS RODRIGUES | 46,00 | 71,00 | 61,00 | 3º |
 
 RENATO CHAVES OLIVEIRA

@@ -53,6 +53,313 @@ LUIZ HENRIQUE MANDETTA
 
 Estabelecimentos de Atenção Primária à Saúde com equipes de Saúde da Família não informatizadas e aderidos ao Projeto Piloto de Apoio à Implementação da Informatização na Atenção Primária à Saúde, do Estado de Alagoas.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES dos estabelecimentos com eSF não informatizadas</p></td><td><p>Valor da Parcela Única</p></td></tr><tr><td><p>AL</p></td><td><p>270010</p></td><td><p>ÁGUA BRANCA</p></td><td><p>2008580</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270010</p></td><td><p>ÁGUA BRANCA</p></td><td><p>2008599</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270010</p></td><td><p>ÁGUA BRANCA</p></td><td><p>2008610</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270010</p></td><td><p>ÁGUA BRANCA</p></td><td><p>2008629</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270010</p></td><td><p>ÁGUA BRANCA</p></td><td><p>7969791</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2007983</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2008009</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2008017</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2008025</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2008033</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2008041</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2008068</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2008084</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2008092</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2008114</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2008122</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2008130</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2008149</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>2011638</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270040</p></td><td><p>ATALAIA</p></td><td><p>7113978</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270090</p></td><td><p>BELO MONTE</p></td><td><p>2721694</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270120</p></td><td><p>CACIMBINHAS</p></td><td><p>2004712</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270130</p></td><td><p>CAJUEIRO</p></td><td><p>2007207</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270130</p></td><td><p>CAJUEIRO</p></td><td><p>2007215</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270130</p></td><td><p>CAJUEIRO</p></td><td><p>2007258</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270130</p></td><td><p>CAJUEIRO</p></td><td><p>2008467</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270130</p></td><td><p>CAJUEIRO</p></td><td><p>2010399</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270130</p></td><td><p>CAJUEIRO</p></td><td><p>2010402</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270130</p></td><td><p>CAJUEIRO</p></td><td><p>3426327</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270160</p></td><td><p>CANAPI</p></td><td><p>2004542</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270160</p></td><td><p>CANAPI</p></td><td><p>2793954</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270160</p></td><td><p>CANAPI</p></td><td><p>2793962</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270170</p></td><td><p>CAPELA</p></td><td><p>2719029</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270170</p></td><td><p>CAPELA</p></td><td><p>2719037</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270170</p></td><td><p>CAPELA</p></td><td><p>2719045</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270170</p></td><td><p>CAPELA</p></td><td><p>2719053</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270170</p></td><td><p>CAPELA</p></td><td><p>2719061</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270170</p></td><td><p>CAPELA</p></td><td><p>2719088</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270170</p></td><td><p>CAPELA</p></td><td><p>2719096</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270170</p></td><td><p>CAPELA</p></td><td><p>2719118</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270180</p></td><td><p>CARNEIROS</p></td><td><p>2011727</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270180</p></td><td><p>CARNEIROS</p></td><td><p>9183973</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>2005433</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>2005441</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>2005468</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>2005476</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>2005506</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>2005522</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>2006553</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>3032116</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>3032124</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>3032132</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>3508293</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>9413642</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td><p>2004763</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td><p>2009005</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td><p>2009099</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td><p>2816784</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td><p>2816806</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td><p>4020235</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td><p>6469965</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td><p>6576885</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270250</p></td><td><p>DOIS RIACHOS</p></td><td><p>2004364</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270250</p></td><td><p>DOIS RIACHOS</p></td><td><p>2004372</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270250</p></td><td><p>DOIS RIACHOS</p></td><td><p>6704891</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270250</p></td><td><p>DOIS RIACHOS</p></td><td><p>6704905</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270260</p></td><td><p>FEIRA GRANDE</p></td><td><p>2719754</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270260</p></td><td><p>FEIRA GRANDE</p></td><td><p>2720914</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270260</p></td><td><p>FEIRA GRANDE</p></td><td><p>2720930</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270260</p></td><td><p>FEIRA GRANDE</p></td><td><p>2722070</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270260</p></td><td><p>FEIRA GRANDE</p></td><td><p>4020251</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270260</p></td><td><p>FEIRA GRANDE</p></td><td><p>5680697</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270260</p></td><td><p>FEIRA GRANDE</p></td><td><p>5829615</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270260</p></td><td><p>FEIRA GRANDE</p></td><td><p>7596634</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270270</p></td><td><p>FELIZ DESERTO</p></td><td><p>2007193</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270270</p></td><td><p>FELIZ DESERTO</p></td><td><p>2719657</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270280</p></td><td><p>FLEXEIRAS</p></td><td><p>2010860</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270280</p></td><td><p>FLEXEIRAS</p></td><td><p>2010879</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270280</p></td><td><p>FLEXEIRAS</p></td><td><p>2010895</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270280</p></td><td><p>FLEXEIRAS</p></td><td><p>2010909</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270280</p></td><td><p>FLEXEIRAS</p></td><td><p>2010917</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270310</p></td><td><p>IGACI</p></td><td><p>2007525</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270310</p></td><td><p>IGACI</p></td><td><p>2007541</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270310</p></td><td><p>IGACI</p></td><td><p>2007568</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270310</p></td><td><p>IGACI</p></td><td><p>2007576</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270310</p></td><td><p>IGACI</p></td><td><p>2008513</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270310</p></td><td><p>IGACI</p></td><td><p>2008521</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270310</p></td><td><p>IGACI</p></td><td><p>2011484</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270310</p></td><td><p>IGACI</p></td><td><p>2011514</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270330</p></td><td><p>INHAPI</p></td><td><p>2007592</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270330</p></td><td><p>INHAPI</p></td><td><p>2007606</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270340</p></td><td><p>JACARÉ DOS HOMENS</p></td><td><p>2719835</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270340</p></td><td><p>JACARÉ DOS HOMENS</p></td><td><p>2720779</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270340</p></td><td><p>JACARÉ DOS HOMENS</p></td><td><p>7411383</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270370</p></td><td><p>JARAMATAIA</p></td><td><p>2719916</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270370</p></td><td><p>JARAMATAIA</p></td><td><p>2720345</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270370</p></td><td><p>JARAMATAIA</p></td><td><p>2720604</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270380</p></td><td><p>JOAQUIM GOMES</p></td><td><p>2009269</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270380</p></td><td><p>JOAQUIM GOMES</p></td><td><p>2720159</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270380</p></td><td><p>JOAQUIM GOMES</p></td><td><p>2720167</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270380</p></td><td><p>JOAQUIM GOMES</p></td><td><p>2720175</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270380</p></td><td><p>JOAQUIM GOMES</p></td><td><p>2721295</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270380</p></td><td><p>JOAQUIM GOMES</p></td><td><p>2721481</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270380</p></td><td><p>JOAQUIM GOMES</p></td><td><p>3467627</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270380</p></td><td><p>JOAQUIM GOMES</p></td><td><p>3467643</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270410</p></td><td><p>LAGOA DA CANOA</p></td><td><p>2719703</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270410</p></td><td><p>LAGOA DA CANOA</p></td><td><p>2720469</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270410</p></td><td><p>LAGOA DA CANOA</p></td><td><p>2720477</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270410</p></td><td><p>LAGOA DA CANOA</p></td><td><p>2722097</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270410</p></td><td><p>LAGOA DA CANOA</p></td><td><p>5944228</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270410</p></td><td><p>LAGOA DA CANOA</p></td><td><p>5944236</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>2007312</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>2007320</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>2007347</p></td><td><p>R$ 10.000,00</p></td></tr></table>
+| UF | IBGE | Município | CNES dos estabelecimentos com eSF não informatizadas | Valor da Parcela Única |
+| --- | --- | --- | --- | --- |
+| AL | 270010 | ÁGUA BRANCA | 2008580 | R$ 10.000,00 |
+| AL | 270010 | ÁGUA BRANCA | 2008599 | R$ 10.000,00 |
+| AL | 270010 | ÁGUA BRANCA | 2008610 | R$ 10.000,00 |
+| AL | 270010 | ÁGUA BRANCA | 2008629 | R$ 10.000,00 |
+| AL | 270010 | ÁGUA BRANCA | 7969791 | R$ 10.000,00 |
+| AL | 270040 | ATALAIA | 2007983 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2008009 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2008017 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2008025 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2008033 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2008041 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2008068 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2008084 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2008092 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2008114 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2008122 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2008130 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2008149 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 2011638 | R$ 8.500,00 |
+| AL | 270040 | ATALAIA | 7113978 | R$ 8.500,00 |
+| AL | 270090 | BELO MONTE | 2721694 | R$ 10.000,00 |
+| AL | 270120 | CACIMBINHAS | 2004712 | R$ 10.000,00 |
+| AL | 270130 | CAJUEIRO | 2007207 | R$ 8.500,00 |
+| AL | 270130 | CAJUEIRO | 2007215 | R$ 8.500,00 |
+| AL | 270130 | CAJUEIRO | 2007258 | R$ 8.500,00 |
+| AL | 270130 | CAJUEIRO | 2008467 | R$ 8.500,00 |
+| AL | 270130 | CAJUEIRO | 2010399 | R$ 8.500,00 |
+| AL | 270130 | CAJUEIRO | 2010402 | R$ 8.500,00 |
+| AL | 270130 | CAJUEIRO | 3426327 | R$ 8.500,00 |
+| AL | 270160 | CANAPI | 2004542 | R$ 10.000,00 |
+| AL | 270160 | CANAPI | 2793954 | R$ 10.000,00 |
+| AL | 270160 | CANAPI | 2793962 | R$ 10.000,00 |
+| AL | 270170 | CAPELA | 2719029 | R$ 8.500,00 |
+| AL | 270170 | CAPELA | 2719037 | R$ 8.500,00 |
+| AL | 270170 | CAPELA | 2719045 | R$ 8.500,00 |
+| AL | 270170 | CAPELA | 2719053 | R$ 8.500,00 |
+| AL | 270170 | CAPELA | 2719061 | R$ 8.500,00 |
+| AL | 270170 | CAPELA | 2719088 | R$ 8.500,00 |
+| AL | 270170 | CAPELA | 2719096 | R$ 8.500,00 |
+| AL | 270170 | CAPELA | 2719118 | R$ 8.500,00 |
+| AL | 270180 | CARNEIROS | 2011727 | R$ 10.000,00 |
+| AL | 270180 | CARNEIROS | 9183973 | R$ 10.000,00 |
+| AL | 270230 | CORURIPE | 2005433 | R$ 8.500,00 |
+| AL | 270230 | CORURIPE | 2005441 | R$ 8.500,00 |
+| AL | 270230 | CORURIPE | 2005468 | R$ 8.500,00 |
+| AL | 270230 | CORURIPE | 2005476 | R$ 8.500,00 |
+| AL | 270230 | CORURIPE | 2005506 | R$ 8.500,00 |
+| AL | 270230 | CORURIPE | 2005522 | R$ 8.500,00 |
+| AL | 270230 | CORURIPE | 2006553 | R$ 8.500,00 |
+| AL | 270230 | CORURIPE | 3032116 | R$ 8.500,00 |
+| AL | 270230 | CORURIPE | 3032124 | R$ 8.500,00 |
+| AL | 270230 | CORURIPE | 3032132 | R$ 8.500,00 |
+| AL | 270230 | CORURIPE | 3508293 | R$ 8.500,00 |
+| AL | 270230 | CORURIPE | 9413642 | R$ 8.500,00 |
+| AL | 270240 | DELMIRO GOUVEIA | 2004763 | R$ 8.500,00 |
+| AL | 270240 | DELMIRO GOUVEIA | 2009005 | R$ 8.500,00 |
+| AL | 270240 | DELMIRO GOUVEIA | 2009099 | R$ 8.500,00 |
+| AL | 270240 | DELMIRO GOUVEIA | 2816784 | R$ 8.500,00 |
+| AL | 270240 | DELMIRO GOUVEIA | 2816806 | R$ 8.500,00 |
+| AL | 270240 | DELMIRO GOUVEIA | 4020235 | R$ 8.500,00 |
+| AL | 270240 | DELMIRO GOUVEIA | 6469965 | R$ 8.500,00 |
+| AL | 270240 | DELMIRO GOUVEIA | 6576885 | R$ 8.500,00 |
+| AL | 270250 | DOIS RIACHOS | 2004364 | R$ 10.000,00 |
+| AL | 270250 | DOIS RIACHOS | 2004372 | R$ 10.000,00 |
+| AL | 270250 | DOIS RIACHOS | 6704891 | R$ 10.000,00 |
+| AL | 270250 | DOIS RIACHOS | 6704905 | R$ 10.000,00 |
+| AL | 270260 | FEIRA GRANDE | 2719754 | R$ 10.000,00 |
+| AL | 270260 | FEIRA GRANDE | 2720914 | R$ 10.000,00 |
+| AL | 270260 | FEIRA GRANDE | 2720930 | R$ 10.000,00 |
+| AL | 270260 | FEIRA GRANDE | 2722070 | R$ 10.000,00 |
+| AL | 270260 | FEIRA GRANDE | 4020251 | R$ 10.000,00 |
+| AL | 270260 | FEIRA GRANDE | 5680697 | R$ 10.000,00 |
+| AL | 270260 | FEIRA GRANDE | 5829615 | R$ 10.000,00 |
+| AL | 270260 | FEIRA GRANDE | 7596634 | R$ 10.000,00 |
+| AL | 270270 | FELIZ DESERTO | 2007193 | R$ 8.500,00 |
+| AL | 270270 | FELIZ DESERTO | 2719657 | R$ 8.500,00 |
+| AL | 270280 | FLEXEIRAS | 2010860 | R$ 8.500,00 |
+| AL | 270280 | FLEXEIRAS | 2010879 | R$ 8.500,00 |
+| AL | 270280 | FLEXEIRAS | 2010895 | R$ 8.500,00 |
+| AL | 270280 | FLEXEIRAS | 2010909 | R$ 8.500,00 |
+| AL | 270280 | FLEXEIRAS | 2010917 | R$ 8.500,00 |
+| AL | 270310 | IGACI | 2007525 | R$ 10.000,00 |
+| AL | 270310 | IGACI | 2007541 | R$ 10.000,00 |
+| AL | 270310 | IGACI | 2007568 | R$ 10.000,00 |
+| AL | 270310 | IGACI | 2007576 | R$ 10.000,00 |
+| AL | 270310 | IGACI | 2008513 | R$ 10.000,00 |
+| AL | 270310 | IGACI | 2008521 | R$ 10.000,00 |
+| AL | 270310 | IGACI | 2011484 | R$ 10.000,00 |
+| AL | 270310 | IGACI | 2011514 | R$ 10.000,00 |
+| AL | 270330 | INHAPI | 2007592 | R$ 10.000,00 |
+| AL | 270330 | INHAPI | 2007606 | R$ 10.000,00 |
+| AL | 270340 | JACARÉ DOS HOMENS | 2719835 | R$ 10.000,00 |
+| AL | 270340 | JACARÉ DOS HOMENS | 2720779 | R$ 10.000,00 |
+| AL | 270340 | JACARÉ DOS HOMENS | 7411383 | R$ 10.000,00 |
+| AL | 270370 | JARAMATAIA | 2719916 | R$ 10.000,00 |
+| AL | 270370 | JARAMATAIA | 2720345 | R$ 10.000,00 |
+| AL | 270370 | JARAMATAIA | 2720604 | R$ 10.000,00 |
+| AL | 270380 | JOAQUIM GOMES | 2009269 | R$ 10.000,00 |
+| AL | 270380 | JOAQUIM GOMES | 2720159 | R$ 10.000,00 |
+| AL | 270380 | JOAQUIM GOMES | 2720167 | R$ 10.000,00 |
+| AL | 270380 | JOAQUIM GOMES | 2720175 | R$ 10.000,00 |
+| AL | 270380 | JOAQUIM GOMES | 2721295 | R$ 10.000,00 |
+| AL | 270380 | JOAQUIM GOMES | 2721481 | R$ 10.000,00 |
+| AL | 270380 | JOAQUIM GOMES | 3467627 | R$ 10.000,00 |
+| AL | 270380 | JOAQUIM GOMES | 3467643 | R$ 10.000,00 |
+| AL | 270410 | LAGOA DA CANOA | 2719703 | R$ 10.000,00 |
+| AL | 270410 | LAGOA DA CANOA | 2720469 | R$ 10.000,00 |
+| AL | 270410 | LAGOA DA CANOA | 2720477 | R$ 10.000,00 |
+| AL | 270410 | LAGOA DA CANOA | 2722097 | R$ 10.000,00 |
+| AL | 270410 | LAGOA DA CANOA | 5944228 | R$ 10.000,00 |
+| AL | 270410 | LAGOA DA CANOA | 5944236 | R$ 10.000,00 |
+| AL | 270420 | LIMOEIRO DE ANADIA | 2007312 | R$ 10.000,00 |
+| AL | 270420 | LIMOEIRO DE ANADIA | 2007320 | R$ 10.000,00 |
+| AL | 270420 | LIMOEIRO DE ANADIA | 2007347 | R$ 10.000,00 |
 
-<table><tr></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>2007355</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>2719711</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>2720329</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>2720728</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>2720973</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>7054831</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>7775377</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>7775385</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>7775393</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270420</p></td><td><p>LIMOEIRO DE ANADIA</p></td><td><p>7791720</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2003325</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2005549</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2005654</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2005689</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2005697</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2005735</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2005751</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2005778</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2005786</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2005808</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2005816</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2005891</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2009684</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2009692</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2009706</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2009714</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2009838</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2009854</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2009870</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2009889</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>2009897</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>3231658</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>3413667</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>3413683</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>3652734</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>3741141</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>6481132</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270430</p></td><td><p>MACEIÓ</p></td><td><p>9307338</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270490</p></td><td><p>MAR VERMELHO</p></td><td><p>2004720</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270460</p></td><td><p>MARAVILHA</p></td><td><p>2719509</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270460</p></td><td><p>MARAVILHA</p></td><td><p>2720205</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270460</p></td><td><p>MARAVILHA</p></td><td><p>2720574</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270460</p></td><td><p>MARAVILHA</p></td><td><p>6705766</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270470</p></td><td><p>MARECHAL DEODORO</p></td><td><p>2007800</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270470</p></td><td><p>MARECHAL DEODORO</p></td><td><p>2007851</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270470</p></td><td><p>MARECHAL DEODORO</p></td><td><p>2007886</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270470</p></td><td><p>MARECHAL DEODORO</p></td><td><p>5992516</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270470</p></td><td><p>MARECHAL DEODORO</p></td><td><p>9278796</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270470</p></td><td><p>MARECHAL DEODORO</p></td><td><p>9279903</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270500</p></td><td><p>MATA GRANDE</p></td><td><p>2719878</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270500</p></td><td><p>MATA GRANDE</p></td><td><p>2721465</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270500</p></td><td><p>MATA GRANDE</p></td><td><p>6057578</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270570</p></td><td><p>OLHO D'ÁGUA DAS FLORES</p></td><td><p>2007754</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270570</p></td><td><p>OLHO D'ÁGUA DAS FLORES</p></td><td><p>2007770</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270570</p></td><td><p>OLHO D'ÁGUA DAS FLORES</p></td><td><p>2721589</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270570</p></td><td><p>OLHO D'ÁGUA DAS FLORES</p></td><td><p>2722003</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270570</p></td><td><p>OLHO D'ÁGUA DAS FLORES</p></td><td><p>2722739</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270570</p></td><td><p>OLHO D'ÁGUA DAS FLORES</p></td><td><p>3575233</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270570</p></td><td><p>OLHO D'ÁGUA DAS FLORES</p></td><td><p>3905578</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270570</p></td><td><p>OLHO D'ÁGUA DAS FLORES</p></td><td><p>9160604</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270580</p></td><td><p>OLHO D'ÁGUA DO CASADO</p></td><td><p>2008297</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270580</p></td><td><p>OLHO D'ÁGUA DO CASADO</p></td><td><p>2719797</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270600</p></td><td><p>OLIVENÇA</p></td><td><p>2722127</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270620</p></td><td><p>PALESTINA</p></td><td><p>2721651</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270620</p></td><td><p>PALESTINA</p></td><td><p>2721767</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270620</p></td><td><p>PALESTINA</p></td><td><p>9339035</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010534</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010550</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010569</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010577</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010585</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010712</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010771</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010801</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010836</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010844</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010852</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010933</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010941</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010968</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2010976</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2011018</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>2011026</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>3650030</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>3650103</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>3650138</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS ÍNDIOS</p></td><td><p>3650197</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270642</p></td><td><p>PARICONHA</p></td><td><p>2008386</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270642</p></td><td><p>PARICONHA</p></td><td><p>2008432</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270642</p></td><td><p>PARICONHA</p></td><td><p>6594565</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270650</p></td><td><p>PASSO DE CAMARAGIBE</p></td><td><p>2008327</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270650</p></td><td><p>PASSO DE CAMARAGIBE</p></td><td><p>2008335</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270650</p></td><td><p>PASSO DE CAMARAGIBE</p></td><td><p>2008343</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270650</p></td><td><p>PASSO DE CAMARAGIBE</p></td><td><p>2011123</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270650</p></td><td><p>PASSO DE CAMARAGIBE</p></td><td><p>2011131</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270650</p></td><td><p>PASSO DE CAMARAGIBE</p></td><td><p>6907334</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270690</p></td><td><p>PILAR</p></td><td><p>2007649</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270690</p></td><td><p>PILAR</p></td><td><p>2007665</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270690</p></td><td><p>PILAR</p></td><td><p>2007673</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270690</p></td><td><p>PILAR</p></td><td><p>2011174</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270690</p></td><td><p>PILAR</p></td><td><p>2011182</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270690</p></td><td><p>PILAR</p></td><td><p>2011190</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270690</p></td><td><p>PILAR</p></td><td><p>2011204</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270690</p></td><td><p>PILAR</p></td><td><p>2011212</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270750</p></td><td><p>PORTO REAL DO COLÉGIO</p></td><td><p>2008807</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270750</p></td><td><p>PORTO REAL DO COLÉGIO</p></td><td><p>2008815</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270750</p></td><td><p>PORTO REAL DO COLÉGIO</p></td><td><p>2008823</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270750</p></td><td><p>PORTO REAL DO COLÉGIO</p></td><td><p>2011239</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270750</p></td><td><p>PORTO REAL DO COLÉGIO</p></td><td><p>2011247</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270750</p></td><td><p>PORTO REAL DO COLÉGIO</p></td><td><p>6991912</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270750</p></td><td><p>PORTO REAL DO COLÉGIO</p></td><td><p>7370318</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270780</p></td><td><p>ROTEIRO</p></td><td><p>2719533</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270780</p></td><td><p>ROTEIRO</p></td><td><p>2721783</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270780</p></td><td><p>ROTEIRO</p></td><td><p>6289967</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270790</p></td><td><p>SANTA LUZIA DO NORTE</p></td><td><p>2720620</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270790</p></td><td><p>SANTA LUZIA DO NORTE</p></td><td><p>2721422</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270790</p></td><td><p>SANTA LUZIA DO NORTE</p></td><td><p>5232546</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270830</p></td><td><p>SÃO JOSÉ DA LAJE</p></td><td><p>2721937</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270830</p></td><td><p>SÃO JOSÉ DA LAJE</p></td><td><p>2721953</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270830</p></td><td><p>SÃO JOSÉ DA LAJE</p></td><td><p>2721961</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270830</p></td><td><p>SÃO JOSÉ DA LAJE</p></td><td><p>9366989</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>2003384</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>2003392</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>2003406</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>2721430</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>2721457</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>2721473</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>2721511</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>2721538</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>6461689</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>6467539</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>7350635</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>7370822</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>7496044</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>SÃO JOSÉ DA TAPERA</p></td><td><p>7496052</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>SÃO LUÍS DO QUITUNDE</p></td><td><p>2008874</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>SÃO LUÍS DO QUITUNDE</p></td><td><p>2008882</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>SÃO LUÍS DO QUITUNDE</p></td><td><p>2008890</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>SÃO LUÍS DO QUITUNDE</p></td><td><p>2008904</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>SÃO LUÍS DO QUITUNDE</p></td><td><p>2008912</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>SÃO LUÍS DO QUITUNDE</p></td><td><p>2008920</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>SÃO LUÍS DO QUITUNDE</p></td><td><p>5732573</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>SÃO LUÍS DO QUITUNDE</p></td><td><p>5732581</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>SÃO LUÍS DO QUITUNDE</p></td><td><p>5732603</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270850</p></td><td><p>SÃO LUÍS DO QUITUNDE</p></td><td><p>5881307</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270860</p></td><td><p>SÃO MIGUEL DOS CAMPOS</p></td><td><p>2010186</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270860</p></td><td><p>SÃO MIGUEL DOS CAMPOS</p></td><td><p>2010194</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270860</p></td><td><p>SÃO MIGUEL DOS CAMPOS</p></td><td><p>2010240</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270860</p></td><td><p>SÃO MIGUEL DOS CAMPOS</p></td><td><p>2010267</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270860</p></td><td><p>SÃO MIGUEL DOS CAMPOS</p></td><td><p>2010313</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270860</p></td><td><p>SÃO MIGUEL DOS CAMPOS</p></td><td><p>7059841</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270860</p></td><td><p>SÃO MIGUEL DOS CAMPOS</p></td><td><p>7132913</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270880</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>2720671</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270880</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>2721139</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270880</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>2721260</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270880</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>2721279</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270880</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>2722488</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270880</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>2722496</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270880</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>4020553</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270880</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>7017820</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270880</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>7017847</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270895</p></td><td><p>SENADOR RUI PALMEIRA</p></td><td><p>2719827</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270895</p></td><td><p>SENADOR RUI PALMEIRA</p></td><td><p>2721147</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270895</p></td><td><p>SENADOR RUI PALMEIRA</p></td><td><p>2722348</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270895</p></td><td><p>SENADOR RUI PALMEIRA</p></td><td><p>6281079</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270895</p></td><td><p>SENADOR RUI PALMEIRA</p></td><td><p>6590586</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270900</p></td><td><p>TANQUE D'ARCA</p></td><td><p>2004437</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270900</p></td><td><p>TANQUE D'ARCA</p></td><td><p>2009293</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270900</p></td><td><p>TANQUE D'ARCA</p></td><td><p>5933838</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270910</p></td><td><p>TAQUARANA</p></td><td><p>2009307</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270910</p></td><td><p>TAQUARANA</p></td><td><p>2009331</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270910</p></td><td><p>TAQUARANA</p></td><td><p>2009366</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270910</p></td><td><p>TAQUARANA</p></td><td><p>2009382</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270910</p></td><td><p>TAQUARANA</p></td><td><p>2720426</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270910</p></td><td><p>TAQUARANA</p></td><td><p>6416802</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270910</p></td><td><p>TAQUARANA</p></td><td><p>6566952</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270915</p></td><td><p>TEOTÔNIO VILELA</p></td><td><p>2722569</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270915</p></td><td><p>TEOTÔNIO VILELA</p></td><td><p>2722577</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270915</p></td><td><p>TEOTÔNIO VILELA</p></td><td><p>2722593</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270915</p></td><td><p>TEOTÔNIO VILELA</p></td><td><p>2722615</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270915</p></td><td><p>TEOTÔNIO VILELA</p></td><td><p>2722682</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270915</p></td><td><p>TEOTÔNIO VILELA</p></td><td><p>7770499</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270930</p></td><td><p>UNIÃO DOS PALMARES</p></td><td><p>2004585</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270930</p></td><td><p>UNIÃO DOS PALMARES</p></td><td><p>2004593</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270930</p></td><td><p>UNIÃO DOS PALMARES</p></td><td><p>2004623</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270930</p></td><td><p>UNIÃO DOS PALMARES</p></td><td><p>2006014</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270930</p></td><td><p>UNIÃO DOS PALMARES</p></td><td><p>2006162</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270930</p></td><td><p>UNIÃO DOS PALMARES</p></td><td><p>3238377</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270930</p></td><td><p>UNIÃO DOS PALMARES</p></td><td><p>3260860</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270930</p></td><td><p>UNIÃO DOS PALMARES</p></td><td><p>7166079</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270930</p></td><td><p>UNIÃO DOS PALMARES</p></td><td><p>7426623</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270930</p></td><td><p>UNIÃO DOS PALMARES</p></td><td><p>7426631</p></td><td><p>R$ 8.500,00</p></td></tr></table>
+| AL | 270420 | LIMOEIRO DE ANADIA | 2007355 | R$ 10.000,00 |
+| --- | --- | --- | --- | --- |
+| AL | 270420 | LIMOEIRO DE ANADIA | 2719711 | R$ 10.000,00 |
+| AL | 270420 | LIMOEIRO DE ANADIA | 2720329 | R$ 10.000,00 |
+| AL | 270420 | LIMOEIRO DE ANADIA | 2720728 | R$ 10.000,00 |
+| AL | 270420 | LIMOEIRO DE ANADIA | 2720973 | R$ 10.000,00 |
+| AL | 270420 | LIMOEIRO DE ANADIA | 7054831 | R$ 10.000,00 |
+| AL | 270420 | LIMOEIRO DE ANADIA | 7775377 | R$ 10.000,00 |
+| AL | 270420 | LIMOEIRO DE ANADIA | 7775385 | R$ 10.000,00 |
+| AL | 270420 | LIMOEIRO DE ANADIA | 7775393 | R$ 10.000,00 |
+| AL | 270420 | LIMOEIRO DE ANADIA | 7791720 | R$ 10.000,00 |
+| AL | 270430 | MACEIÓ | 2003325 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2005549 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2005654 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2005689 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2005697 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2005735 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2005751 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2005778 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2005786 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2005808 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2005816 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2005891 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2009684 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2009692 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2009706 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2009714 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2009838 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2009854 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2009870 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2009889 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 2009897 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 3231658 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 3413667 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 3413683 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 3652734 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 3741141 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 6481132 | R$ 8.500,00 |
+| AL | 270430 | MACEIÓ | 9307338 | R$ 8.500,00 |
+| AL | 270490 | MAR VERMELHO | 2004720 | R$ 10.000,00 |
+| AL | 270460 | MARAVILHA | 2719509 | R$ 10.000,00 |
+| AL | 270460 | MARAVILHA | 2720205 | R$ 10.000,00 |
+| AL | 270460 | MARAVILHA | 2720574 | R$ 10.000,00 |
+| AL | 270460 | MARAVILHA | 6705766 | R$ 10.000,00 |
+| AL | 270470 | MARECHAL DEODORO | 2007800 | R$ 8.500,00 |
+| AL | 270470 | MARECHAL DEODORO | 2007851 | R$ 8.500,00 |
+| AL | 270470 | MARECHAL DEODORO | 2007886 | R$ 8.500,00 |
+| AL | 270470 | MARECHAL DEODORO | 5992516 | R$ 8.500,00 |
+| AL | 270470 | MARECHAL DEODORO | 9278796 | R$ 8.500,00 |
+| AL | 270470 | MARECHAL DEODORO | 9279903 | R$ 8.500,00 |
+| AL | 270500 | MATA GRANDE | 2719878 | R$ 10.000,00 |
+| AL | 270500 | MATA GRANDE | 2721465 | R$ 10.000,00 |
+| AL | 270500 | MATA GRANDE | 6057578 | R$ 10.000,00 |
+| AL | 270570 | OLHO D'ÁGUA DAS FLORES | 2007754 | R$ 8.500,00 |
+| AL | 270570 | OLHO D'ÁGUA DAS FLORES | 2007770 | R$ 8.500,00 |
+| AL | 270570 | OLHO D'ÁGUA DAS FLORES | 2721589 | R$ 8.500,00 |
+| AL | 270570 | OLHO D'ÁGUA DAS FLORES | 2722003 | R$ 8.500,00 |
+| AL | 270570 | OLHO D'ÁGUA DAS FLORES | 2722739 | R$ 8.500,00 |
+| AL | 270570 | OLHO D'ÁGUA DAS FLORES | 3575233 | R$ 8.500,00 |
+| AL | 270570 | OLHO D'ÁGUA DAS FLORES | 3905578 | R$ 8.500,00 |
+| AL | 270570 | OLHO D'ÁGUA DAS FLORES | 9160604 | R$ 8.500,00 |
+| AL | 270580 | OLHO D'ÁGUA DO CASADO | 2008297 | R$ 10.000,00 |
+| AL | 270580 | OLHO D'ÁGUA DO CASADO | 2719797 | R$ 10.000,00 |
+| AL | 270600 | OLIVENÇA | 2722127 | R$ 10.000,00 |
+| AL | 270620 | PALESTINA | 2721651 | R$ 10.000,00 |
+| AL | 270620 | PALESTINA | 2721767 | R$ 10.000,00 |
+| AL | 270620 | PALESTINA | 9339035 | R$ 10.000,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010534 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010550 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010569 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010577 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010585 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010712 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010771 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010801 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010836 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010844 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010852 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010933 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010941 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010968 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2010976 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2011018 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 2011026 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 3650030 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 3650103 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 3650138 | R$ 8.500,00 |
+| AL | 270630 | PALMEIRA DOS ÍNDIOS | 3650197 | R$ 8.500,00 |
+| AL | 270642 | PARICONHA | 2008386 | R$ 10.000,00 |
+| AL | 270642 | PARICONHA | 2008432 | R$ 10.000,00 |
+| AL | 270642 | PARICONHA | 6594565 | R$ 10.000,00 |
+| AL | 270650 | PASSO DE CAMARAGIBE | 2008327 | R$ 10.000,00 |
+| AL | 270650 | PASSO DE CAMARAGIBE | 2008335 | R$ 10.000,00 |
+| AL | 270650 | PASSO DE CAMARAGIBE | 2008343 | R$ 10.000,00 |
+| AL | 270650 | PASSO DE CAMARAGIBE | 2011123 | R$ 10.000,00 |
+| AL | 270650 | PASSO DE CAMARAGIBE | 2011131 | R$ 10.000,00 |
+| AL | 270650 | PASSO DE CAMARAGIBE | 6907334 | R$ 10.000,00 |
+| AL | 270690 | PILAR | 2007649 | R$ 8.500,00 |
+| AL | 270690 | PILAR | 2007665 | R$ 8.500,00 |
+| AL | 270690 | PILAR | 2007673 | R$ 8.500,00 |
+| AL | 270690 | PILAR | 2011174 | R$ 8.500,00 |
+| AL | 270690 | PILAR | 2011182 | R$ 8.500,00 |
+| AL | 270690 | PILAR | 2011190 | R$ 8.500,00 |
+| AL | 270690 | PILAR | 2011204 | R$ 8.500,00 |
+| AL | 270690 | PILAR | 2011212 | R$ 8.500,00 |
+| AL | 270750 | PORTO REAL DO COLÉGIO | 2008807 | R$ 10.000,00 |
+| AL | 270750 | PORTO REAL DO COLÉGIO | 2008815 | R$ 10.000,00 |
+| AL | 270750 | PORTO REAL DO COLÉGIO | 2008823 | R$ 10.000,00 |
+| AL | 270750 | PORTO REAL DO COLÉGIO | 2011239 | R$ 10.000,00 |
+| AL | 270750 | PORTO REAL DO COLÉGIO | 2011247 | R$ 10.000,00 |
+| AL | 270750 | PORTO REAL DO COLÉGIO | 6991912 | R$ 10.000,00 |
+| AL | 270750 | PORTO REAL DO COLÉGIO | 7370318 | R$ 10.000,00 |
+| AL | 270780 | ROTEIRO | 2719533 | R$ 8.500,00 |
+| AL | 270780 | ROTEIRO | 2721783 | R$ 8.500,00 |
+| AL | 270780 | ROTEIRO | 6289967 | R$ 8.500,00 |
+| AL | 270790 | SANTA LUZIA DO NORTE | 2720620 | R$ 8.500,00 |
+| AL | 270790 | SANTA LUZIA DO NORTE | 2721422 | R$ 8.500,00 |
+| AL | 270790 | SANTA LUZIA DO NORTE | 5232546 | R$ 8.500,00 |
+| AL | 270830 | SÃO JOSÉ DA LAJE | 2721937 | R$ 8.500,00 |
+| AL | 270830 | SÃO JOSÉ DA LAJE | 2721953 | R$ 8.500,00 |
+| AL | 270830 | SÃO JOSÉ DA LAJE | 2721961 | R$ 8.500,00 |
+| AL | 270830 | SÃO JOSÉ DA LAJE | 9366989 | R$ 8.500,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 2003384 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 2003392 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 2003406 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 2721430 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 2721457 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 2721473 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 2721511 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 2721538 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 6461689 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 6467539 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 7350635 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 7370822 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 7496044 | R$ 10.000,00 |
+| AL | 270840 | SÃO JOSÉ DA TAPERA | 7496052 | R$ 10.000,00 |
+| AL | 270850 | SÃO LUÍS DO QUITUNDE | 2008874 | R$ 8.500,00 |
+| AL | 270850 | SÃO LUÍS DO QUITUNDE | 2008882 | R$ 8.500,00 |
+| AL | 270850 | SÃO LUÍS DO QUITUNDE | 2008890 | R$ 8.500,00 |
+| AL | 270850 | SÃO LUÍS DO QUITUNDE | 2008904 | R$ 8.500,00 |
+| AL | 270850 | SÃO LUÍS DO QUITUNDE | 2008912 | R$ 8.500,00 |
+| AL | 270850 | SÃO LUÍS DO QUITUNDE | 2008920 | R$ 8.500,00 |
+| AL | 270850 | SÃO LUÍS DO QUITUNDE | 5732573 | R$ 8.500,00 |
+| AL | 270850 | SÃO LUÍS DO QUITUNDE | 5732581 | R$ 8.500,00 |
+| AL | 270850 | SÃO LUÍS DO QUITUNDE | 5732603 | R$ 8.500,00 |
+| AL | 270850 | SÃO LUÍS DO QUITUNDE | 5881307 | R$ 8.500,00 |
+| AL | 270860 | SÃO MIGUEL DOS CAMPOS | 2010186 | R$ 8.500,00 |
+| AL | 270860 | SÃO MIGUEL DOS CAMPOS | 2010194 | R$ 8.500,00 |
+| AL | 270860 | SÃO MIGUEL DOS CAMPOS | 2010240 | R$ 8.500,00 |
+| AL | 270860 | SÃO MIGUEL DOS CAMPOS | 2010267 | R$ 8.500,00 |
+| AL | 270860 | SÃO MIGUEL DOS CAMPOS | 2010313 | R$ 8.500,00 |
+| AL | 270860 | SÃO MIGUEL DOS CAMPOS | 7059841 | R$ 8.500,00 |
+| AL | 270860 | SÃO MIGUEL DOS CAMPOS | 7132913 | R$ 8.500,00 |
+| AL | 270880 | SÃO SEBASTIÃO | 2720671 | R$ 10.000,00 |
+| AL | 270880 | SÃO SEBASTIÃO | 2721139 | R$ 10.000,00 |
+| AL | 270880 | SÃO SEBASTIÃO | 2721260 | R$ 10.000,00 |
+| AL | 270880 | SÃO SEBASTIÃO | 2721279 | R$ 10.000,00 |
+| AL | 270880 | SÃO SEBASTIÃO | 2722488 | R$ 10.000,00 |
+| AL | 270880 | SÃO SEBASTIÃO | 2722496 | R$ 10.000,00 |
+| AL | 270880 | SÃO SEBASTIÃO | 4020553 | R$ 10.000,00 |
+| AL | 270880 | SÃO SEBASTIÃO | 7017820 | R$ 10.000,00 |
+| AL | 270880 | SÃO SEBASTIÃO | 7017847 | R$ 10.000,00 |
+| AL | 270895 | SENADOR RUI PALMEIRA | 2719827 | R$ 10.000,00 |
+| AL | 270895 | SENADOR RUI PALMEIRA | 2721147 | R$ 10.000,00 |
+| AL | 270895 | SENADOR RUI PALMEIRA | 2722348 | R$ 10.000,00 |
+| AL | 270895 | SENADOR RUI PALMEIRA | 6281079 | R$ 10.000,00 |
+| AL | 270895 | SENADOR RUI PALMEIRA | 6590586 | R$ 10.000,00 |
+| AL | 270900 | TANQUE D'ARCA | 2004437 | R$ 10.000,00 |
+| AL | 270900 | TANQUE D'ARCA | 2009293 | R$ 10.000,00 |
+| AL | 270900 | TANQUE D'ARCA | 5933838 | R$ 10.000,00 |
+| AL | 270910 | TAQUARANA | 2009307 | R$ 10.000,00 |
+| AL | 270910 | TAQUARANA | 2009331 | R$ 10.000,00 |
+| AL | 270910 | TAQUARANA | 2009366 | R$ 10.000,00 |
+| AL | 270910 | TAQUARANA | 2009382 | R$ 10.000,00 |
+| AL | 270910 | TAQUARANA | 2720426 | R$ 10.000,00 |
+| AL | 270910 | TAQUARANA | 6416802 | R$ 10.000,00 |
+| AL | 270910 | TAQUARANA | 6566952 | R$ 10.000,00 |
+| AL | 270915 | TEOTÔNIO VILELA | 2722569 | R$ 8.500,00 |
+| AL | 270915 | TEOTÔNIO VILELA | 2722577 | R$ 8.500,00 |
+| AL | 270915 | TEOTÔNIO VILELA | 2722593 | R$ 8.500,00 |
+| AL | 270915 | TEOTÔNIO VILELA | 2722615 | R$ 8.500,00 |
+| AL | 270915 | TEOTÔNIO VILELA | 2722682 | R$ 8.500,00 |
+| AL | 270915 | TEOTÔNIO VILELA | 7770499 | R$ 8.500,00 |
+| AL | 270930 | UNIÃO DOS PALMARES | 2004585 | R$ 8.500,00 |
+| AL | 270930 | UNIÃO DOS PALMARES | 2004593 | R$ 8.500,00 |
+| AL | 270930 | UNIÃO DOS PALMARES | 2004623 | R$ 8.500,00 |
+| AL | 270930 | UNIÃO DOS PALMARES | 2006014 | R$ 8.500,00 |
+| AL | 270930 | UNIÃO DOS PALMARES | 2006162 | R$ 8.500,00 |
+| AL | 270930 | UNIÃO DOS PALMARES | 3238377 | R$ 8.500,00 |
+| AL | 270930 | UNIÃO DOS PALMARES | 3260860 | R$ 8.500,00 |
+| AL | 270930 | UNIÃO DOS PALMARES | 7166079 | R$ 8.500,00 |
+| AL | 270930 | UNIÃO DOS PALMARES | 7426623 | R$ 8.500,00 |
+| AL | 270930 | UNIÃO DOS PALMARES | 7426631 | R$ 8.500,00 |

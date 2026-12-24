@@ -23,47 +23,91 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 CRN-1 - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 4.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 3.975.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 125.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 4.100.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 4.100.000,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 4.000.000,00 | Despesa Corrente: 3.975.000,00 |
+| Receita Capital: 100.000,00 | Despesa Capital: 125.000,00 |
+| TOTAL: 4.100.000,00 | TOTAL: 4.100.000,00 |
 
 CRN-2 - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 4.245.129,08</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 4.245.129,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 486.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 486.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 4.731.129,08</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 4.731.129,08</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 4.245.129,08 | Despesa Corrente: 4.245.129,08 |
+| Receita Capital: 486.000,00 | Despesa Capital: 486.000,00 |
+| TOTAL: 4.731.129,08 | TOTAL: 4.731.129,08 |
 
 CRN-3 - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 17.206.917,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 17.206.917,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 2.640.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 2.640.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 19.846.917,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 19.846.917,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 17.206.917,00 | Despesa Corrente: 17.206.917,00 |
+| Receita Capital: 2.640.000,00 | Despesa Capital: 2.640.000,00 |
+| TOTAL: 19.846.917,00 | TOTAL: 19.846.917,00 |
 
 CRN-4 - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 8.373.200,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 8.373.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.965.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 1.965.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 10.338.200,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 10.338.200,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 8.373.200,00 | Despesa Corrente: 8.373.200,00 |
+| Receita Capital: 1.965.000,00 | Despesa Capital: 1.965.000,00 |
+| TOTAL: 10.338.200,00 | TOTAL: 10.338.200,00 |
 
 CRN-5 - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 5.062.500,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 5.062.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 98.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 98.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 5.160.500,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 5.160.500,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 5.062.500,00 | Despesa Corrente: 5.062.500,00 |
+| Receita Capital: 98.000,00 | Despesa Capital: 98.000,00 |
+| TOTAL: 5.160.500,00 | TOTAL: 5.160.500,00 |
 
 CRN-6 - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 8.818.946,17</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 8.818.946,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 9.818.946,17</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 9.918.946,17</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 8.818.946,17 | Despesa Corrente: 8.818.946,17 |
+| Receita Capital: 1.000.000,00 | Despesa Capital: 1.000.000,00 |
+| TOTAL: 9.818.946,17 | TOTAL: 9.918.946,17 |
 
 CRN-7 - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 4.015.176,67</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 3.690.265,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 140.088,71</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 465.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 4.155.265,38</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 4.155.265,38</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 4.015.176,67 | Despesa Corrente: 3.690.265,38 |
+| Receita Capital: 140.088,71 | Despesa Capital: 465.000,00 |
+| TOTAL: 4.155.265,38 | TOTAL: 4.155.265,38 |
 
 CRN-8 - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 3.349.623,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 3.349.623,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.316.100,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 1.316.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 4.665.723,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 4.665.723,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.349.623,00 | Despesa Corrente: 3.349.623,00 |
+| Receita Capital: 1.316.100,00 | Despesa Capital: 1.316.100,00 |
+| TOTAL: 4.665.723,00 | TOTAL: 4.665.723,00 |
 
 CRN-9 - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 6.957.166,53</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 6.957.166,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 3.726.234,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 3.726.234,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 10.683.400,53</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 10.683.400,53</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 6.957.166,53 | Despesa Corrente: 6.957.166,53 |
+| Receita Capital: 3.726.234,00 | Despesa Capital: 3.726.234,00 |
+| TOTAL: 10.683.400,53 | TOTAL: 10.683.400,53 |
 
 CRN-10 - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 2.749.194,91</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 2.743.994,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 800.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 805.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 3.549.194,91</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 3.549.194,91</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 2.749.194,91 | Despesa Corrente: 2.743.994,91 |
+| Receita Capital: 800.000,00 | Despesa Capital: 805.200,00 |
+| TOTAL: 3.549.194,91 | TOTAL: 3.549.194,91 |
 
 CRN-11 - PROPOSTA ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 5.328.260,73</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 5.328.260,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 6.328.260,73</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 6.328.260,73</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 5.328.260,73 | Despesa Corrente: 5.328.260,73 |
+| Receita Capital: 1.000.000,00 | Despesa Capital: 1.000.000,00 |
+| TOTAL: 6.328.260,73 | TOTAL: 6.328.260,73 |
 
 ÉLIDO BONOMO
 

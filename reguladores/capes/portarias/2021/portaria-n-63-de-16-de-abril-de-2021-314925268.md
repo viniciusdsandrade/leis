@@ -27,7 +27,21 @@ Considerando o encaminhamento adotado pelo Conselho Técnico Científico da Educ
 
 **Art. 1º** Alterar o calendário de atividades do processo de avaliação do Sistema Nacional de Pós-Graduação, que passa a vigorar nestes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2020</p><p>Envio dos dados pelo coordenador de programa (PPG)</p></td>      <td rowspan="1" colspan="1"><p>até 31/05/21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2020</p><p>Chancela pela Pró-reitoria dos dados enviados - Prazo final</p></td>      <td rowspan="1" colspan="1"><p>até 10/06/21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicação dos destaques Plataforma Sucupira - Coordenadores PPG*</p></td>      <td rowspan="1" colspan="1"><p>até 07/07/21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação da Produção Intelectual - Coordenações de Área*</p></td>      <td rowspan="1" colspan="1"><p>até 20/08/21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise Comissões de Avaliação - Coordenações de Área*</p></td>      <td rowspan="1" colspan="1"><p>11/10/21 a 05/11/21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades de Relatoria*</p></td>      <td rowspan="1" colspan="1"><p>08/11/21 a 26/11/21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Deliberação CTC-ES - AVALIAÇÃO QUADRIENAL*</p></td>      <td rowspan="1" colspan="1"><p>29/11/21 a 17/12/21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação dos Resultados*</p></td>      <td rowspan="1" colspan="1"><p>20/12/21 a 05/01/22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedidos de Reconsideração*</p></td>      <td rowspan="1" colspan="1"><p>06/01/22 a 21/01/22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise Reconsideração Comissões de Avaliação - Coordenações de Área*</p></td>      <td rowspan="1" colspan="1"><p>07/02/22 a 18/02/22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades de Relatoria - Reconsideração*</p></td>      <td rowspan="1" colspan="1"><p>21/02/22 a 11/03/22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Deliberação CTC-ES - Reconsideração AVALIAÇÃO QUADRIENAL*</p></td>      <td rowspan="1" colspan="1"><p>14/03/22 a 18/03/22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação dos Resultados da Reconsideração*</p></td>      <td rowspan="1" colspan="1"><p>21/03/22 a 01/04/22</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADE | DATA |
+| --- | --- |
+| COLETA - ano base 2020<br>Envio dos dados pelo coordenador de programa (PPG) | até 31/05/21 |
+| COLETA - ano base 2020<br>Chancela pela Pró-reitoria dos dados enviados - Prazo final | até 10/06/21 |
+| Indicação dos destaques Plataforma Sucupira - Coordenadores PPG\* | até 07/07/21 |
+| Classificação da Produção Intelectual - Coordenações de Área\* | até 20/08/21 |
+| Análise Comissões de Avaliação - Coordenações de Área\* | 11/10/21 a 05/11/21 |
+| Atividades de Relatoria\* | 08/11/21 a 26/11/21 |
+| Deliberação CTC-ES - AVALIAÇÃO QUADRIENAL\* | 29/11/21 a 17/12/21 |
+| Divulgação dos Resultados\* | 20/12/21 a 05/01/22 |
+| Pedidos de Reconsideração\* | 06/01/22 a 21/01/22 |
+| Análise Reconsideração Comissões de Avaliação - Coordenações de Área\* | 07/02/22 a 18/02/22 |
+| Atividades de Relatoria - Reconsideração\* | 21/02/22 a 11/03/22 |
+| Deliberação CTC-ES - Reconsideração AVALIAÇÃO QUADRIENAL\* | 14/03/22 a 18/03/22 |
+| Divulgação dos Resultados da Reconsideração\* | 21/03/22 a 01/04/22 |
 
 \* Atividades relacionadas à Avaliação Quadrienal (2017-2020)
 

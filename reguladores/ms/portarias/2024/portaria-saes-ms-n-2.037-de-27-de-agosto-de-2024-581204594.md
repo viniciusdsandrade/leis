@@ -41,7 +41,15 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 03 18 PE 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: PROCAPE - Pronto Socorro Cardiológico de Pernambuco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 11.022.597/0015-97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3983730</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua dos Palmares, S/N, Bairro: Santo Amaro, Recife/PE, CEP: 50.100-060</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 03 18 PE 05
+
+I - denominação: PROCAPE - Pronto Socorro Cardiológico de Pernambuco
+
+II - CNPJ: 11.022.597/0015-97
+
+III - CNES: 3983730
+
+IV - endereço: Rua dos Palmares, S/N, Bairro: Santo Amaro, Recife/PE, CEP: 50.100-060
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,19 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 18 PE 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo de Carvalho Lima, cirurgião cardiovascular, CRM 4807 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Frederico Browne Correia de Araujo e Sá, cirurgião cardiovascular, CRM 15852 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Davi de Castro Barros Nogueira, cirurgião torácico, CRM 16138 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Carlos Eduardo Lucena Montenegro, cardiologista, CRM 15590 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Valeria Cordeiro Gondim, anestesiologista, CRM 7328-PE.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Cristiane Maria de Pontes Teixeira, anestesiologista, CRM 13039 - PE;</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 18 PE 06
+
+I - responsável técnico: Ricardo de Carvalho Lima, cirurgião cardiovascular, CRM 4807 - PE;
+
+II - membro: Frederico Browne Correia de Araujo e Sá, cirurgião cardiovascular, CRM 15852 - PE;
+
+III - membro: Davi de Castro Barros Nogueira, cirurgião torácico, CRM 16138 - PE;
+
+IV - membro: Carlos Eduardo Lucena Montenegro, cardiologista, CRM 15590 - PE;
+
+V - membro: Valeria Cordeiro Gondim, anestesiologista, CRM 7328-PE.
+
+VI - membro: Cristiane Maria de Pontes Teixeira, anestesiologista, CRM 13039 - PE;
 
 **Art. 3º** A renovação de autorização concedida por meio desta Portaria para equipe especializada e estabelecimento de saúde terá validade de 1 (um) ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

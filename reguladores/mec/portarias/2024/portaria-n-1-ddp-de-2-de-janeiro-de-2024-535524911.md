@@ -29,7 +29,12 @@ Classe/Denominação/Nível: A/Auxiliar/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA SERAFIM KELLER</p></td>      <td rowspan="1" colspan="1"><p>9,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>DAVI FRANCISCO MACHADO</p></td>      <td rowspan="1" colspan="1"><p>8,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MURILO ZOMER FRASSON</p></td>      <td rowspan="1" colspan="1"><p>8,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>PAULO ROBERTO RAMOS ALVES</p></td>      <td rowspan="1" colspan="1"><p>8,34</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | GABRIELA SERAFIM KELLER | 9,45 |
+| 2º | DAVI FRANCISCO MACHADO | 8,82 |
+| 3º | MURILO ZOMER FRASSON | 8,75 |
+| 4º | PAULO ROBERTO RAMOS ALVES | 8,34 |
 
 Lista de Pessoas com Deficiência:
 

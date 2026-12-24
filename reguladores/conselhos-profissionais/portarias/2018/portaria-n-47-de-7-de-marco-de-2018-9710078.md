@@ -25,7 +25,22 @@ O presidente do Conselho Regional de Contabilidade do Estado de Santa Catarina -
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional serão utilizados recursos provenientes da redução/anulação de igual importância das dotações conforme abaixo.
 
-<table><tr></tr><tr><td><p><strong>CÓDIGO</strong></p></td><td><p><strong>RUBRICAS</strong></p></td><td><p><strong>SUPLEMENTA</strong></p></td><td><p><strong>ANULA</strong></p></td></tr><tr><td><p>6.3.1.6.01.01.002</p></td><td><p>IMPOSTOS E TAXAS</p></td><td><p>15.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.028</p></td><td><p>CONDOMÍNIOS</p></td><td><p>50.000,00</p></td><td></td></tr><tr><td><p>6.3.2.1.03.01.006</p></td><td><p>EQUIPAMENTOS DE PROCESSAMENTO DE DADOS</p></td><td><p>80.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.004</p></td><td><p>SERVIÇOS DE INSTRUTORES</p></td><td><p>1.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.017</p></td><td><p>SERVIÇOS FOTOGRÁFICOS E VÍDEOS</p></td><td></td><td><p>21.000,00</p></td></tr><tr><td><p>6.3.2.1.05.01.002</p></td><td><p>SOFTWARES</p></td><td></td><td><p>50.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.018</p></td><td><p>SERVIÇO DE DIVULGAÇÃO INSTITUCIONAL</p></td><td></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.002</p></td><td><p>SERVIÇO DE ASSESSORIA E CONSULTORIA</p></td><td></td><td><p>55.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.026</p></td><td><p>LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP.</p></td><td><p>25.000,00</p></td><td></td></tr><tr><td><p>6.3.2.1.03.01.001</p></td><td><p>MÓVEIS E UTENSÍLIOS DE ESCRITÓRIOS</p></td><td><p>8.000,00</p></td><td></td></tr><tr><td><p>6.3.2.1.03.01.003</p></td><td><p>INSTALAÇÕES</p></td><td><p>8.000,00</p></td><td></td></tr><tr><td><p>6.3.2.1.03.01.002</p></td><td><p>MÁQUINAS E EQUIPAMENTOS</p></td><td></td><td><p>16.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.027</p></td><td><p>LOCAÇÃO DE BENS IMÓVEIS</p></td><td></td><td><p>5.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01.015</p></td><td><p>GÊNEROS DE ALIMENTAÇÃO</p></td><td></td><td><p>20.000,00</p></td></tr></table>
+| **CÓDIGO** | **RUBRICAS** | **SUPLEMENTA** | **ANULA** |
+| --- | --- | --- | --- |
+| 6.3.1.6.01.01.002 | IMPOSTOS E TAXAS | 15.000,00 |  |
+| 6.3.1.3.02.01.028 | CONDOMÍNIOS | 50.000,00 |  |
+| 6.3.2.1.03.01.006 | EQUIPAMENTOS DE PROCESSAMENTO DE DADOS | 80.000,00 |  |
+| 6.3.1.3.02.01.004 | SERVIÇOS DE INSTRUTORES | 1.000,00 |  |
+| 6.3.1.3.02.01.017 | SERVIÇOS FOTOGRÁFICOS E VÍDEOS |  | 21.000,00 |
+| 6.3.2.1.05.01.002 | SOFTWARES |  | 50.000,00 |
+| 6.3.1.3.02.01.018 | SERVIÇO DE DIVULGAÇÃO INSTITUCIONAL |  | 20.000,00 |
+| 6.3.1.3.02.01.002 | SERVIÇO DE ASSESSORIA E CONSULTORIA |  | 55.000,00 |
+| 6.3.1.3.02.01.026 | LOC. DE BENS MÓVEIS, MÁQUINAS E EQUIP. | 25.000,00 |  |
+| 6.3.2.1.03.01.001 | MÓVEIS E UTENSÍLIOS DE ESCRITÓRIOS | 8.000,00 |  |
+| 6.3.2.1.03.01.003 | INSTALAÇÕES | 8.000,00 |  |
+| 6.3.2.1.03.01.002 | MÁQUINAS E EQUIPAMENTOS |  | 16.000,00 |
+| 6.3.1.3.02.01.027 | LOCAÇÃO DE BENS IMÓVEIS |  | 5.000,00 |
+| 6.3.1.3.01.01.015 | GÊNEROS DE ALIMENTAÇÃO |  | 20.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua assinatura.
 

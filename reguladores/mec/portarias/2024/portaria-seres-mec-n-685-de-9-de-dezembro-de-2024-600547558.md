@@ -31,4 +31,6 @@ MARTA ABRAMO
 
 ANEXO (Autorização de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202403073</p></td>      <td rowspan="1" colspan="1"><p>TERAPIA OCUPACIONAL (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>240 (duzentas e quarenta)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE UNINASSAU PALMAS</p></td>      <td rowspan="1" colspan="1"><p>SER EDUCACIONAL S.A.</p></td>      <td rowspan="1" colspan="1"><p>QUADRA AV 202 SUL AVENIDA TEOTONIO SEGURADO, S/N, PLANO DIRETOR SUL, PALMAS/TO</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202403073 | TERAPIA OCUPACIONAL (Bacharelado) | 240 (duzentas e quarenta) | FACULDADE UNINASSAU PALMAS | SER EDUCACIONAL S.A. | QUADRA AV 202 SUL AVENIDA TEOTONIO SEGURADO, S/N, PLANO DIRETOR SUL, PALMAS/TO |

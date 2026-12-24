@@ -25,7 +25,10 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 **Art. 1º** Descredenciar, como Empresa de Defesa - ED, as instituições abaixo relacionadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CREDENCIAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>CNH INDUSTRIAL BRASIL LTDA.</p></td>      <td rowspan="1" colspan="1"><p>01.844.555/0005-06</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 3.946/GM-MD, DE 24 DE SETEMBRO DE 2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>SAAB SENSORES E SERVIÇOS BRASIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>06.916.109/0001-50</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 2.666/GM-MD, DE 7 DE AGOSTO DE 2020</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ | PORTARIA DE CREDENCIAMENTO |
+| --- | --- | --- | --- |
+| 1. | CNH INDUSTRIAL BRASIL LTDA. | 01.844.555/0005-06 | PORTARIA Nº 3.946/GM-MD, DE 24 DE SETEMBRO DE 2019 |
+| 2. | SAAB SENSORES E SERVIÇOS BRASIL LTDA | 06.916.109/0001-50 | PORTARIA Nº 2.666/GM-MD, DE 7 DE AGOSTO DE 2020 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

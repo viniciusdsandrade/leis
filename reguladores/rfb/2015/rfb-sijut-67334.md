@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67334/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67334/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67334"
-sha256_texto: "6e46f00a602365c05df6ad69120d7b533ba6d33c7c8f524343e0281482ad7c76"
+sha256_texto: "3606c4fed5aada08851bd9c686e3f2c2041ac6698c635eccd83f0873e040409f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 78, de 25 de agosto de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, tendo em vista a constatação de vício no ato de inscrição praticado perante o CNPJ, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANTONIO  			HENRIQUE BAU NETO 02537143973</p>  		</td>  		<td>  			<p>15.664.068/0001-42</p>  		</td>  		<td>  			<p>10930.721220/2015-18</p>  		</td>  		<td>  			<p>05/06/2012</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| ANTONIO HENRIQUE BAU NETO 02537143973 | 15.664.068/0001-42 | 10930.721220/2015-18 | 05/06/2012 |
 
 ARTHUR CEZAR ROCHA CAZELLA

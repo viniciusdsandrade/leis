@@ -79,7 +79,11 @@ ANDRÉ LUIZ GONÇALVES MARTINS
 
 ## ANEXO I — 1) FORMATO DO ARQUIVO DAS SOBRAS DE BAGAGENS
 
-<table><tr></tr><tr><td><p>DATA_LEITURA</p></td><td><p>COD_SITUACAO</p></td><td><p>ETIQUETA</p></td><td><p>RESERVA</p></td><td><p>VOO_BAG</p></td><td><p>VOO_DATA_BAG</p></td><td><p>COR_TIPO</p></td><td><p>OBSERVACAO</p></td></tr><tr><td><p>DD/MM/AAAA HH:MM:SS</p></td><td><p>XX</p></td><td><p>XXXXXXXX</p></td><td><p>XXXXXX</p></td><td><p>XXXXXX</p></td><td><p>DD/MM/AAAA</p></td><td><p>CCTTEEE</p></td><td></td></tr><tr><td><p>DD/MM/AAAA HH:MM:SS</p></td><td><p>XX</p></td><td><p>XXXXXXXX</p></td><td><p>XXXXXX</p></td><td><p>XXXXXX</p></td><td><p>DD/MM/AAAA</p></td><td><p>CCTTEEE</p></td><td></td></tr><tr><td><p>DD/MM/AAAA HH:MM:SS</p></td><td><p>XX</p></td><td><p>XXXXXXXX</p></td><td><p>XXXXXX</p></td><td><p>XXXXXX</p></td><td><p>DD/MM/AAAA</p></td><td><p>CCTTEEE</p></td><td></td></tr></table>
+| DATA\_LEITURA | COD\_SITUACAO | ETIQUETA | RESERVA | VOO\_BAG | VOO\_DATA\_BAG | COR\_TIPO | OBSERVACAO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| DD/MM/AAAA HH:MM:SS | XX | XXXXXXXX | XXXXXX | XXXXXX | DD/MM/AAAA | CCTTEEE |  |
+| DD/MM/AAAA HH:MM:SS | XX | XXXXXXXX | XXXXXX | XXXXXX | DD/MM/AAAA | CCTTEEE |  |
+| DD/MM/AAAA HH:MM:SS | XX | XXXXXXXX | XXXXXX | XXXXXX | DD/MM/AAAA | CCTTEEE |  |
 
 DATA\_LEITURA
 
@@ -127,7 +131,18 @@ Obs.: Caso não haja observação informar 0 (zero).
 
 QUADRO 01
 
-<table><tr></tr><tr><td><p>COD_SITUACAO</p></td><td><p>SITUAÇÃO</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>PR</p></td><td><p>Processo PIR (*)</p></td><td><p>Possui um processo PIR já aberto.</p></td></tr><tr><td><p>LI</p></td><td><p>Processo posterior</p></td><td><p>Processo ainda não aberto.</p></td></tr><tr><td><p>CI</p></td><td><p>Conexão internacional</p></td><td><p>Bagagem descarregada erroneamente.</p></td></tr><tr><td><p>73</p></td><td><p>Abandonada</p></td><td><p>Foi abandonada pelo passageiro sem reclamação.</p></td></tr><tr><td><p>RT</p></td><td><p>Retirada</p></td><td><p>Retirada de um voo embarque.</p></td></tr><tr><td><p>RP</p></td><td><p>Achados e perdidos</p></td><td><p>Objetos esquecidos na aeronave/saguão...</p></td></tr><tr><td><p>SE</p></td><td><p>Sem etiqueta (**)</p></td><td><p>Não possui etiqueta de identificação.</p></td></tr><tr><td><p>NE</p></td><td><p>Não embarcado</p></td><td><p>Bagagem de passageiro não embarcado.</p></td></tr><tr><td><p>FC</p></td><td><p>Funcionário (***)</p></td><td><p>Nome completo e matrícula GRU do funcionário</p></td></tr><tr><td><p>OT</p></td><td><p>Outras</p></td><td><p>Outra situação não prevista, informar no campo OBSERVAÇÃO o motivo.</p></td></tr></table>
+| COD\_SITUACAO | SITUAÇÃO | DESCRIÇÃO |
+| --- | --- | --- |
+| PR | Processo PIR (\*) | Possui um processo PIR já aberto. |
+| LI | Processo posterior | Processo ainda não aberto. |
+| CI | Conexão internacional | Bagagem descarregada erroneamente. |
+| 73 | Abandonada | Foi abandonada pelo passageiro sem reclamação. |
+| RT | Retirada | Retirada de um voo embarque. |
+| RP | Achados e perdidos | Objetos esquecidos na aeronave/saguão... |
+| SE | Sem etiqueta (\*\*) | Não possui etiqueta de identificação. |
+| NE | Não embarcado | Bagagem de passageiro não embarcado. |
+| FC | Funcionário (\*\*\*) | Nome completo e matrícula GRU do funcionário |
+| OT | Outras | Outra situação não prevista, informar no campo OBSERVAÇÃO o motivo. |
 
 (\*) Situação PR (Processo PIR) informar no campo OBSERVACAO o número do processo PIR (Base + Cia Aérea + Número). Exemplo: GRUXX99999.
 
@@ -171,7 +186,11 @@ g) caso seja necessário corrigir, incluir ou excluir registros das bagagens, ba
 
 2) FORMATO DO ARQUIVO DOS PROCESSOS PIR
 
-<table><tr></tr><tr><td><p>DATA_VOO_PAX</p></td><td><p>VOO_PAX</p></td><td><p>PROCESSO_PIR</p></td><td><p>DATA_ABERTURA</p></td><td><p>ETIQUETA</p></td></tr><tr><td><p>DD/MM/AAAA</p></td><td><p>XXXXXX</p></td><td><p>XXXXXXX</p></td><td><p>DD/MM/AAAA</p></td><td><p>XXXXXXXX</p></td></tr><tr><td><p>DD/MM/AAAA</p></td><td><p>XXXXXX</p></td><td><p>XXXXXXX</p></td><td><p>DD/MM/AAAA</p></td><td><p>XXXXXXXX</p></td></tr><tr><td><p>DD/MM/AAAA</p></td><td><p>XXXXXX</p></td><td><p>XXXXXXX</p></td><td><p>DD/MM/AAAA</p></td><td><p>XXXXXXXX</p></td></tr></table>
+| DATA\_VOO\_PAX | VOO\_PAX | PROCESSO\_PIR | DATA\_ABERTURA | ETIQUETA |
+| --- | --- | --- | --- | --- |
+| DD/MM/AAAA | XXXXXX | XXXXXXX | DD/MM/AAAA | XXXXXXXX |
+| DD/MM/AAAA | XXXXXX | XXXXXXX | DD/MM/AAAA | XXXXXXXX |
+| DD/MM/AAAA | XXXXXX | XXXXXXX | DD/MM/AAAA | XXXXXXXX |
 
 Descrição dos campos
 

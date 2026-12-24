@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42019/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42019/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42019"
-sha256_texto: "46e26bac8a76812b26245c240339d69b3c81e00b9a6be96523c86718dea0aa16"
+sha256_texto: "2f4633179751e955bd03772fd8b7ed0826cad26310970aa24cb805b4798cb2a2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 15, de 16 de maio de 2013
@@ -25,7 +25,9 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM SÃO BERNARDO DO CAMPO, SP, n
 
 **Art. 1º** - Autorizado o fornecimento de 31.680 (trinta e um mil, seiscentos e oitenta) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9729-14, Tipo UÍSQUE, Cor AMARELO, para os produtos e quantidades a seguir especificados:
 
-<table>   <tr>    <td>    <p>MARCA    COMERCIAL </p>    </td>    <td>    <p>CARACTERÍSTICA    DO PRODUTO </p>    </td>    <td>    <p>QUANT.    CAIXAS </p>    </td>    <td>    <p>QUANT.    UNIDADES </p>    </td>   </tr>   <tr>    <td>    <p>GRANT'S    FAMILY RESERVE, S/ CARTUCHO </p>    </td>    <td>    <p>Caixa com    12 garrafas de 1 litro, 40 GL, idade até 8 anos </p>    </td>    <td>    <p>2.640 </p>    </td>    <td>    <p>31.680 </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. CAIXAS | QUANT. UNIDADES |
+| --- | --- | --- | --- |
+| GRANT'S FAMILY RESERVE, S/ CARTUCHO | Caixa com 12 garrafas de 1 litro, 40 GL, idade até 8 anos | 2.640 | 31.680 |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

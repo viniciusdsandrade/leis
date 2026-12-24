@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Curaçá</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>125</p></td><td><p>10/07/2019</p></td><td><p>59051.007248/2019-67</p></td></tr><tr><td><p>BA</p></td><td><p>Malhada</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>011</p></td><td><p>11/06/2019</p></td><td><p>59051.007178/2019-47</p></td></tr><tr><td><p>BA</p></td><td><p>Sebastião Laranjeiras</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>023</p></td><td><p>08/07/2019</p></td><td><p>59051.007247/2019-12</p></td></tr><tr><td><p>MG</p></td><td><p>Lassance</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>035</p></td><td><p>13/06/2019</p></td><td><p>59051.007242/2019-90</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Curaçá | Estiagem - 1.4.1.1.0 | 125 | 10/07/2019 | 59051.007248/2019-67 |
+| BA | Malhada | Estiagem - 1.4.1.1.0 | 011 | 11/06/2019 | 59051.007178/2019-47 |
+| BA | Sebastião Laranjeiras | Estiagem - 1.4.1.1.0 | 023 | 08/07/2019 | 59051.007247/2019-12 |
+| MG | Lassance | Seca - 1.4.1.2.0 | 035 | 13/06/2019 | 59051.007242/2019-90 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

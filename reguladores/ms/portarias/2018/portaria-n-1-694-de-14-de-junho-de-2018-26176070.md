@@ -45,6 +45,9 @@ ADEILSON LOUREIRO CAVALCANTE
 
 MUNICÍPIOS CREDENCIADOS - NÚCLEO AMPLIADO DE SAÚDE DA FAMÍLIA E ATENÇÃO BÁSICA (NASF-AB)
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>NASF 1 Novo Credenciamento</p></td><td><p>NASF 2 Novo Credenciamento</p></td><td><p>NASF 3 Novo Credenciamento</p></td><td><p>Total de NASF 1</p></td><td><p>Total de NASF 2</p></td><td><p>Total de NASF 3</p></td></tr><tr><td><p>AL</p></td><td><p>Campo Alegre</p></td><td><p>2701407</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr></table>
+| Estado | Município | IBGE | NASF 1 Novo Credenciamento | NASF 2 Novo Credenciamento | NASF 3 Novo Credenciamento | Total de NASF 1 | Total de NASF 2 | Total de NASF 3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | Campo Alegre | 2701407 | 1 | 0 | 0 | 3 | 0 | 0 |
+| TOTAL | 1 | 0 | 0 | 3 | 0 | 0 |  |  |
 
 Considera o credenciamento autorizado na respectiva Portaria somado aos credenciamentos anteriormente publicados pelo Ministério da Saúde.

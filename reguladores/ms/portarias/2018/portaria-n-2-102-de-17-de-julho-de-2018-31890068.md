@@ -55,4 +55,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>SC</p></td><td><p>São Miguel do Oeste</p></td><td><p>421720</p></td><td><p>7242492</p></td><td><p>34333</p></td><td><p>Opção III</p></td><td><p>82.01</p></td><td><p>25000.023930/2015-57</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | CÓD | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | São Miguel do Oeste | 421720 | 7242492 | 34333 | Opção III | 82.01 | 25000.023930/2015-57 | R$ 840.000,00 | Municipal |

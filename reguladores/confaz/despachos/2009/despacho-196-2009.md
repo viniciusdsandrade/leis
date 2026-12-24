@@ -25,10 +25,16 @@ Altera o Despacho do Secretário-Executivo nº 125/09, sobrehabilitação a exer
 
 Exclusão das empresas:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      DARUMA TELECOMUNICAÇÃO E INFORMÁTICA S/A.     </p>    </td>    <td>     <p>      45.170.289/0001-25     </p>    </td>    <td>     <p>      Av. Independência, 3500 Loteamento Industrial -  Taubaté - SP.     </p>    </td>   </tr><tr><td>     <p>      ELGIN INDUSTRIAL DA AMAZÔNIA LTDA.     </p>    </td>    <td>     <p>      14.200.166/0001-66     </p>    </td>    <td>     <p>      Av. Abiurana, 579 Distrito Industrial Manaus - AM.     </p>    </td>   </tr><tr><td>     <p>      URANO INDÚSTRIA DE BALANÇAS E EQUIPAMENTOS  ELETRÔNICOS LTDA.     </p>    </td>    <td>     <p>      88.979.042/0001-67     </p>    </td>    <td>     <p>      Rua Irmão Pedro, 709 - Vila Rosa     </p>     <p>      Canoas - RS.     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| DARUMA TELECOMUNICAÇÃO E INFORMÁTICA S/A. | 45.170.289/0001-25 | Av. Independência, 3500 Loteamento Industrial - Taubaté - SP. |
+| ELGIN INDUSTRIAL DA AMAZÔNIA LTDA. | 14.200.166/0001-66 | Av. Abiurana, 579 Distrito Industrial Manaus - AM. |
+| URANO INDÚSTRIA DE BALANÇAS E EQUIPAMENTOS ELETRÔNICOS LTDA. | 88.979.042/0001-67 | Rua Irmão Pedro, 709 - Vila Rosa<br>Canoas - RS. |
 
 Inclusão da empresa:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      E.A DE OLIVEIRA AUTOMAÇÃO COMERCIAL E SERVIÇO - ME     </p>    </td>    <td>     <p>      05.068.479/0001-11     </p>    </td>    <td>     <p>      Praça Dr. José Gonçalves, 246 - Centro - Senhor do  Bonfim - BA     </p>     <p>      CEP: 48.970-000     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| E.A DE OLIVEIRA AUTOMAÇÃO COMERCIAL E SERVIÇO - ME | 05.068.479/0001-11 | Praça Dr. José Gonçalves, 246 - Centro - Senhor do Bonfim - BA<br>CEP: 48.970-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

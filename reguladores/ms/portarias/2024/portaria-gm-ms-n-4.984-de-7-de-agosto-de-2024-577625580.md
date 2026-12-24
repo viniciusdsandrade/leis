@@ -41,4 +41,6 @@ NÍSIA TRINDADE LIMA
 
 SUSPENSÃO DA TRANSFERÊNCIA DO INCENTIVO FINANCEIRO EM FUNÇÃO DE IRREGULARIDADES IDENTIFICADAS POR ÓRGÃOS DE CONTROLE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>EQUIPE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>MOTIVO DA SUSPENSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Sumidouro</p></td>      <td rowspan="1" colspan="1"><p>Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>2268078</p></td>      <td rowspan="1" colspan="1"><p>0000314625</p></td>      <td rowspan="1" colspan="1"><p>Descumprimento de carga horária pelo Profissional</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | EQUIPE | CNES | INE | MOTIVO DA SUSPENSÃO |
+| --- | --- | --- | --- | --- | --- |
+| RJ | Sumidouro | Saúde da Família | 2268078 | 0000314625 | Descumprimento de carga horária pelo Profissional |

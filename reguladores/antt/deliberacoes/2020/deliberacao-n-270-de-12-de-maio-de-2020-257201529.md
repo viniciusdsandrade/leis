@@ -179,4 +179,27 @@ Diretor-GeralEm exercício
 
 O quadro abaixo estabelece o quantitativo máximo de Coordenações que podem ser criadas em cada Superintendência e Órgão de Assessoramento e Apoio da ANTT.
 
-<table><tr></tr><tr><td><p>Quantitativo máximo de Coordenações por Unidade Organizacional</p></td></tr><tr><td><p>Unidade Organizacional</p></td><td><p>Quantidade MÁXIMA de coordenações</p></td></tr><tr><td><p>Auditoria Interna</p></td><td><p>3</p></td></tr><tr><td><p>Procuradoria Federal junto à ANTT</p></td><td><p>11</p></td></tr><tr><td><p>Corregedoria</p></td><td><p>3</p></td></tr><tr><td><p>Secretaria-Executiva da Comissão de Ética da ANTT</p></td><td><p>0</p></td></tr><tr><td><p>Assessoria de Diretoria</p></td><td><p>0</p></td></tr><tr><td><p>Gabinete do Diretor-Geral</p></td><td><p></p><p>0</p></td></tr><tr><td><p>Secretaria-Geral</p></td><td><p>2</p></td></tr><tr><td><p>Assessoria de Comunicação Social</p></td><td><p>4</p></td></tr><tr><td><p>Assessoria de Relações Parlamentares</p></td><td><p>0</p></td></tr><tr><td><p>Assessoria de Relações Internacionais</p></td><td><p>2</p></td></tr><tr><td><p>Assessoria de Estruturação de Informações Estratégicas</p></td><td><p>2</p></td></tr><tr><td><p>Superintendência de Governança, Planejamento e Articulação Institucional</p></td><td><p>9</p></td></tr><tr><td><p>Superintendência de Serviços de Transporte Rodoviário de Passageiros</p></td><td><p>9</p></td></tr><tr><td><p>Superintendência de Concessão da Infraestrutura</p></td><td><p>6</p></td></tr><tr><td><p>Superintendência de Transporte Ferroviário</p></td><td><p>11</p></td></tr><tr><td><p>Superintendência de Infraestrutura Rodoviária</p></td><td><p>13</p></td></tr><tr><td><p>Superintendência de Fiscalização de Serviços de Transporte Rodoviário de Cargas e Passageiros</p></td><td><p>10</p></td></tr><tr><td><p>Superintendência de Serviços de Transporte Rodoviário e Multimodal de Cargas</p></td><td><p>4</p></td></tr><tr><td><p>Superintendência de Tecnologia da Informação</p></td><td><p>4</p></td></tr><tr><td><p>Superintendência de Gestão Administrativa</p></td><td><p>17</p></td></tr><tr><td><p>Ouvidoria</p></td><td><p>2</p></td></tr></table>
+| Quantitativo máximo de Coordenações por Unidade Organizacional |  |
+| --- | --- |
+| Unidade Organizacional | Quantidade MÁXIMA de coordenações |
+| Auditoria Interna | 3 |
+| Procuradoria Federal junto à ANTT | 11 |
+| Corregedoria | 3 |
+| Secretaria-Executiva da Comissão de Ética da ANTT | 0 |
+| Assessoria de Diretoria | 0 |
+| Gabinete do Diretor-Geral | 0 |
+| Secretaria-Geral | 2 |
+| Assessoria de Comunicação Social | 4 |
+| Assessoria de Relações Parlamentares | 0 |
+| Assessoria de Relações Internacionais | 2 |
+| Assessoria de Estruturação de Informações Estratégicas | 2 |
+| Superintendência de Governança, Planejamento e Articulação Institucional | 9 |
+| Superintendência de Serviços de Transporte Rodoviário de Passageiros | 9 |
+| Superintendência de Concessão da Infraestrutura | 6 |
+| Superintendência de Transporte Ferroviário | 11 |
+| Superintendência de Infraestrutura Rodoviária | 13 |
+| Superintendência de Fiscalização de Serviços de Transporte Rodoviário de Cargas e Passageiros | 10 |
+| Superintendência de Serviços de Transporte Rodoviário e Multimodal de Cargas | 4 |
+| Superintendência de Tecnologia da Informação | 4 |
+| Superintendência de Gestão Administrativa | 17 |
+| Ouvidoria | 2 |

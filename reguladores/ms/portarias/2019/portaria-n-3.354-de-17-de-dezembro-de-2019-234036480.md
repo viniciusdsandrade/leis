@@ -47,4 +47,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>SERVIÇOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>312160</p></td><td><p>MG</p></td><td><p>DIAMANTINA</p></td><td><p>HOSPITAL DE NOSSA SENHORA DA SAÚDE</p></td><td><p>2761203</p></td><td><p>MUNICIPAL</p></td><td><p>14.14 - ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO II</p></td><td><p>5 LEITOS DE GAR</p></td><td><p>744.600,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>14.15 - CASA DA GESTANTE, BEBÊ E PUÉRPERA</p></td><td><p>1 CGBP (10 CAMAS)</p></td><td><p>240.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>984.600,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | SERVIÇOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 312160 | MG | DIAMANTINA | HOSPITAL DE NOSSA SENHORA DA SAÚDE | 2761203 | MUNICIPAL | 14.14 - ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO II | 5 LEITOS DE GAR | 744.600,00 |
+|  |  |  |  |  |  | 14.15 - CASA DA GESTANTE, BEBÊ E PUÉRPERA | 1 CGBP (10 CAMAS) | 240.000,00 |
+| TOTAL | 984.600,00 |  |  |  |  |  |  |  |

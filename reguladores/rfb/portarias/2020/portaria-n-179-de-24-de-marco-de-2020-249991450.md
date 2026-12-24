@@ -85,4 +85,30 @@ FLÁVIO JOSÉ PASSOS COELHO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Equipe Regional de Cadastro</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal no Rio de Janeiro I - DRF/RJ1</p></td></tr><tr><td><p>Supervisor de Equipe</p></td><td><p>André Gustavo Costa da Cunha Oliveira</p></td></tr><tr><td><p>Supervisor de Equipe Substituto</p></td><td><p>Felipe de Almeida Rodrigues</p></td></tr><tr><td><p>Componentes da equipe</p></td></tr><tr><td><p>Nome</p></td><td><p>Lotação/Exercício</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Ana Maria Santos</p></td><td><p>SRRF07/DIVIC</p></td><td><p>100%</p></td></tr><tr><td><p>André Gustavo Costa da Cunha Oliveira</p></td><td><p>DRF - RIO DE JANEIRO I</p></td><td><p>100%</p></td></tr><tr><td><p>Andrea Silva Feijó Leitão</p></td><td><p>SRRF07/ECD</p></td><td><p>100%</p></td></tr><tr><td><p>Andreia Figueira Reis</p></td><td><p>ARF - NOVA FRIBURGO</p></td><td><p>100%</p></td></tr><tr><td><p>Eduardo Luiz Samico</p></td><td><p>DRF - RIO DE JANEIRO I</p></td><td><p>100%</p></td></tr><tr><td><p>Elen Cristina de Souza Oliveira</p></td><td><p>DRF - RIO DE JANEIRO I</p></td><td><p>100%</p></td></tr><tr><td><p>Elica Andrade Domingos</p></td><td><p>DRF - RIO DE JANEIRO I</p></td><td><p>100%</p></td></tr><tr><td><p>Elisabeth Beserra Lacerda da Silva</p></td><td><p>DRF - NOVA IGUACU</p></td><td><p>100%</p></td></tr><tr><td><p>Felipe de Almeida Rodrigues</p></td><td><p>DRF - RIO DE JANEIRO I</p></td><td><p>100%</p></td></tr><tr><td><p>Gustavo Brum Deccache Menengoy</p></td><td><p>DRF/VOLTA REDONDA</p></td><td><p>50%</p></td></tr><tr><td><p>Igor de Almeida Nascimento</p></td><td><p>DRF - RIO DE JANEIRO I</p></td><td><p>100%</p></td></tr><tr><td><p>Jose Luiz Portela Pinto</p></td><td><p>DRF - RIO DE JANEIRO I</p></td><td><p>100%</p></td></tr><tr><td><p>Juliana Salgueiro da Silva</p></td><td><p>DRF - RIO DE JANEIRO I</p></td><td><p>100%</p></td></tr><tr><td><p>Juracy Vale dos Santos</p></td><td><p>SRRF07/ECD</p></td><td><p>100%</p></td></tr><tr><td><p>Karina Cordeiro Pereira Pinto</p></td><td><p>DRF - RIO DE JANEIRO II</p></td><td><p>100%</p></td></tr><tr><td><p>Marcos Antonio Airoza de Paulo</p></td><td><p>DRF - NITERÓI</p></td><td><p>100%</p></td></tr><tr><td><p>Raika Ribeiro de Paiva</p></td><td><p>DRF - NOVA IGUACU</p></td><td><p>100%</p></td></tr><tr><td><p>Roberto de Mattos Cunha</p></td><td><p>DRF - RIO DE JANEIRO II</p></td><td><p>100%</p></td></tr><tr><td><p>Valeria Bof Lorenzoni</p></td><td><p>DRF - VITORIA</p></td><td><p>100%</p></td></tr><tr><td><p>Vera Creuza Souza Barros</p></td><td><p>SRRF07/ECD</p></td><td><p>100%</p></td></tr></table>
+| Equipe Regional de Cadastro |  |  |
+| --- | --- | --- |
+| Delegado Dirigente | Delegado da Receita Federal no Rio de Janeiro I - DRF/RJ1 |  |
+| Supervisor de Equipe | André Gustavo Costa da Cunha Oliveira |  |
+| Supervisor de Equipe Substituto | Felipe de Almeida Rodrigues |  |
+| Componentes da equipe |  |  |
+| Nome | Lotação/Exercício | Regime de Dedicação |
+| Ana Maria Santos | SRRF07/DIVIC | 100% |
+| André Gustavo Costa da Cunha Oliveira | DRF - RIO DE JANEIRO I | 100% |
+| Andrea Silva Feijó Leitão | SRRF07/ECD | 100% |
+| Andreia Figueira Reis | ARF - NOVA FRIBURGO | 100% |
+| Eduardo Luiz Samico | DRF - RIO DE JANEIRO I | 100% |
+| Elen Cristina de Souza Oliveira | DRF - RIO DE JANEIRO I | 100% |
+| Elica Andrade Domingos | DRF - RIO DE JANEIRO I | 100% |
+| Elisabeth Beserra Lacerda da Silva | DRF - NOVA IGUACU | 100% |
+| Felipe de Almeida Rodrigues | DRF - RIO DE JANEIRO I | 100% |
+| Gustavo Brum Deccache Menengoy | DRF/VOLTA REDONDA | 50% |
+| Igor de Almeida Nascimento | DRF - RIO DE JANEIRO I | 100% |
+| Jose Luiz Portela Pinto | DRF - RIO DE JANEIRO I | 100% |
+| Juliana Salgueiro da Silva | DRF - RIO DE JANEIRO I | 100% |
+| Juracy Vale dos Santos | SRRF07/ECD | 100% |
+| Karina Cordeiro Pereira Pinto | DRF - RIO DE JANEIRO II | 100% |
+| Marcos Antonio Airoza de Paulo | DRF - NITERÓI | 100% |
+| Raika Ribeiro de Paiva | DRF - NOVA IGUACU | 100% |
+| Roberto de Mattos Cunha | DRF - RIO DE JANEIRO II | 100% |
+| Valeria Bof Lorenzoni | DRF - VITORIA | 100% |
+| Vera Creuza Souza Barros | SRRF07/ECD | 100% |

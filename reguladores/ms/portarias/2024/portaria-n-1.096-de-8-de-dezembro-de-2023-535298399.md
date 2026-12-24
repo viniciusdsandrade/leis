@@ -33,12 +33,33 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ANEXO INCLUSÃO DE PROCEDIMENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>02.07.03.005-7 - RESSONÂNCIA MAGNÉTICA MULTIPARAMÉTRICA DA PRÓSTATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>CONSISTE EM EXAME DE IMAGEM POR RESSONÂNCIA MAGNÉTICA QUE COMBINA VÁRIAS SEQUÊNCIAS DE IMAGEM, INCLUINDO IMAGENS PONDERADAS EM T1, IMAGENS PONDERADAS EM T2 E IMAGENS PONDERADAS EM DIFUSÃO (DWI), ENTRE OUTRAS, PARA FORNECER INFORMAÇÕES DETALHADAS SOBRE A PRÓSTATA COM A FINALIDADE DE CONFIRMAR A SUSPEITA DE CÂNCER.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de atendimento:</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial 02 - Hospitalar 03 - Hospital Dia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>Média e Alta Complexidade (MAC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>02-BPA (Individualizado) 04-AIH (Proc. Especial)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Masculino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributos Complementares:</p></td>      <td rowspan="1" colspan="1"><p>009-Exige CNS, 005-0Admite liberação de quantidade na AIH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Ambulatorial:</p></td>      <td rowspan="1" colspan="1"><p>R$ 268,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Ambulatorial:</p></td>      <td rowspan="1" colspan="1"><p>R$ 268,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Hospitalar (SH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 268,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Profissional (SP)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Hospitalar</p></td>      <td rowspan="1" colspan="1"><p>R$ 268,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID:</p></td>      <td rowspan="1" colspan="1"><p>C61- Neoplasia maligna da próstata</p><p>D07.5-Próstata</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO:</p></td>      <td rowspan="1" colspan="1"><p>225320 - Médico em radiologia e diagnóstico por imagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Classificação:</p></td>      <td rowspan="1" colspan="1"><p>121 - 004 Ressonância magnética (Diagnóstico por imagem)</p><p>121 - 010 Ressonância magnética por telemedicina (Diagnóstico por imagem)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renases:</p></td>      <td rowspan="1" colspan="1"><p>076 - Diagnóstico por imagem</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 02.07.03.005-7 - RESSONÂNCIA MAGNÉTICA MULTIPARAMÉTRICA DA PRÓSTATA |
+| --- | --- |
+| Descrição: | CONSISTE EM EXAME DE IMAGEM POR RESSONÂNCIA MAGNÉTICA QUE COMBINA VÁRIAS SEQUÊNCIAS DE IMAGEM, INCLUINDO IMAGENS PONDERADAS EM T1, IMAGENS PONDERADAS EM T2 E IMAGENS PONDERADAS EM DIFUSÃO (DWI), ENTRE OUTRAS, PARA FORNECER INFORMAÇÕES DETALHADAS SOBRE A PRÓSTATA COM A FINALIDADE DE CONFIRMAR A SUSPEITA DE CÂNCER. |
+| Modalidade de atendimento: | 01 - Ambulatorial 02 - Hospitalar 03 - Hospital Dia |
+| Complexidade: | Alta Complexidade |
+| Financiamento: | Média e Alta Complexidade (MAC) |
+| Instrumento de Registro: | 02-BPA (Individualizado) 04-AIH (Proc. Especial) |
+| Sexo: | Masculino |
+| Quantidade Máxima: | 1 |
+| Idade Mínima | 0 meses |
+| Idade Máxima: | 130 anos |
+| Atributos Complementares: | 009-Exige CNS, 005-0Admite liberação de quantidade na AIH |
+| Serviço Ambulatorial: | R$ 268,75 |
+| Total Ambulatorial: | R$ 268,75 |
+| Serviço Hospitalar (SH) | R$ 268,75 |
+| Serviço Profissional (SP) | R$ 0,00 |
+| Total Hospitalar | R$ 268,75 |
+| CID: | C61- Neoplasia maligna da próstata<br>D07.5-Próstata |
+| CBO: | 225320 - Médico em radiologia e diagnóstico por imagem |
+| Serviço Classificação: | 121 - 004 Ressonância magnética (Diagnóstico por imagem)<br>121 - 010 Ressonância magnética por telemedicina (Diagnóstico por imagem) |
+| Renases: | 076 - Diagnóstico por imagem |
 
 ANEXO II EXCLUDÊNCIA
 
 PROCEDIMENTOS EXCLUDENTES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>02.07.03.005-7 - RESSONÂNCIA MAGNÉTICA MULTIPARAMÉTRICA DA PRÓSTATA</p></td>      <td rowspan="1" colspan="1"><p>02.07.03.002-2 - RESSONANCIA MAGNETICA DE BACIA / PELVE / ABDOMEN INFERIOR</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 02.07.03.005-7 - RESSONÂNCIA MAGNÉTICA MULTIPARAMÉTRICA DA PRÓSTATA | 02.07.03.002-2 - RESSONANCIA MAGNETICA DE BACIA / PELVE / ABDOMEN INFERIOR |
+| --- | --- | --- |
 
 Republicada por ter saído, no DOU nº 236, de 13-12-2023, Seção 1, pág. 184, com incorreção no original.

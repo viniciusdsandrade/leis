@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55867/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55867/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55867"
-sha256_texto: "3a68ef3850d3130716b5a39402ca26a81b8599b759982c47c9fac52b63440400"
+sha256_texto: "f83067e1a05f716c397c863339cadd969922e43683afbe1d724be52b5c1511c3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 10, de 3 de setembro de 2014
@@ -25,7 +25,17 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>Processo  				nº</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ANA CAROLINA  				ANTUNES DE OLIVEIRA DE SOUZA</p>  			</td>  			<td>  				<p>062.924.719-69</p>  			</td>  			<td>  				<p>10909.721861/2014-69</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ANA PAULA  				ROSEMBERG</p>  			</td>  			<td>  				<p>305.318.148-74</p>  			</td>  			<td>  				<p>10909.720128/2014-27</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>BRUNO FURTADO</p>  			</td>  			<td>  				<p>083.786.859-93</p>  			</td>  			<td>  				<p>10909.721896/2014-06</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>DANIELA WINTER</p>  			</td>  			<td>  				<p>101.632.299-92</p>  			</td>  			<td>  				<p>10909.721862/2014-11</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>HEVERTON DE  				OLIVEIRA</p>  			</td>  			<td>  				<p>079.088.769-00</p>  			</td>  			<td>  				<p>10909.721342/2014-09</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>KAROLINE  				GEHRKE</p>  			</td>  			<td>  				<p>085.656.139-84</p>  			</td>  			<td>  				<p>10909.721564/2014-13</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>LUCIANE  				SCHUTTER MAFRA</p>  			</td>  			<td>  				<p>041.743.929-60</p>  			</td>  			<td>  				<p>10909.721933/2014-78</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>MARIA DE FATIMA  				HENRIQUE</p>  			</td>  			<td>  				<p>886.908.069-20</p>  			</td>  			<td>  				<p>10909.721976/2014-53</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PAULA ELAINE  				FRANCISCO</p>  			</td>  			<td>  				<p>075.937.989-09</p>  			</td>  			<td>  				<p>10909.721366/2014-50</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| ANA CAROLINA ANTUNES DE OLIVEIRA DE SOUZA | 062.924.719-69 | 10909.721861/2014-69 |
+| ANA PAULA ROSEMBERG | 305.318.148-74 | 10909.720128/2014-27 |
+| BRUNO FURTADO | 083.786.859-93 | 10909.721896/2014-06 |
+| DANIELA WINTER | 101.632.299-92 | 10909.721862/2014-11 |
+| HEVERTON DE OLIVEIRA | 079.088.769-00 | 10909.721342/2014-09 |
+| KAROLINE GEHRKE | 085.656.139-84 | 10909.721564/2014-13 |
+| LUCIANE SCHUTTER MAFRA | 041.743.929-60 | 10909.721933/2014-78 |
+| MARIA DE FATIMA HENRIQUE | 886.908.069-20 | 10909.721976/2014-53 |
+| PAULA ELAINE FRANCISCO | 075.937.989-09 | 10909.721366/2014-50 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados, também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

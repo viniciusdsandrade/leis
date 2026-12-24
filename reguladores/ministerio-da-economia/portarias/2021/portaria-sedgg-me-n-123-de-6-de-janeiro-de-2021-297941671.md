@@ -27,4 +27,15 @@ CAIO MARIO PAES DE ANDRADE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p><p></p></td>      <td rowspan="1" colspan="1"><p>Perfil</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade Técnicas de Complexidade Gerencial, de Tecnologia da Informação e de Engenharia Sênior (inciso V, art. 8º do Decreto nº 4.748, de 16 de junho de 2003</p></td>      <td rowspan="1" colspan="1"><p>Especialista em Gestão de Projetos</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Especialista em Infraestrutura de Tecnologia da Informação TI</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Especialista em Ciência de Dados</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Especialista em Segurança da Informação e Proteção de Dados</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Especialista em Análise de Processos de Negócios</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Especialista em Experiência do Usuário (UX)</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Especialista em Desenvolvimento de Software</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>350</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Atividade</td><td>Perfil</td><td>Quantidade</td></tr>
+<tr><td>Atividade Técnicas de Complexidade Gerencial, de Tecnologia da Informação e de Engenharia Sênior (inciso V, art. 8º do Decreto nº 4.748, de 16 de junho de 2003</td><td>Especialista em Gestão de Projetos</td><td>56</td></tr>
+<tr><td></td><td>Especialista em Infraestrutura de Tecnologia da Informação TI</td><td>56</td></tr>
+<tr><td></td><td>Especialista em Ciência de Dados</td><td>56</td></tr>
+<tr><td></td><td>Especialista em Segurança da Informação e Proteção de Dados</td><td>56</td></tr>
+<tr><td></td><td>Especialista em Análise de Processos de Negócios</td><td>56</td></tr>
+<tr><td></td><td>Especialista em Experiência do Usuário (UX)</td><td>14</td></tr>
+<tr><td></td><td>Especialista em Desenvolvimento de Software</td><td>56</td></tr>
+<tr><td colspan="2">Total</td><td>350</td></tr>
+</table>

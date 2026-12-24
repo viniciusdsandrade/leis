@@ -45,4 +45,10 @@ Antonio Fernandes Toninho Costa
 
 EXECUÇÃO DOS RECURSOS ORÇAMENTÁRIOS DO FNI
 
-<table><tr></tr><tr><td></td><td><p>MÉDIA DE VALORES DAS PROPOSTAS</p></td><td><p>PROPOSTAS HABILITADAS NO SICONV</p></td><td><p>PROPOSTAS CLASSIFICADAS</p></td><td><p>SUGESTÃO</p><p>SNDPI</p></td><td><p>VALOR TOTAL</p></td></tr><tr><td><p>Fomento para capacitação de conselheiros</p></td><td><p>R$ 200.000,00</p></td><td><p>04</p></td><td><p>04</p></td><td><p>04</p></td><td><p>R$ 750.471,13</p></td></tr><tr><td><p>Fomento para equipagem ILPI</p></td><td><p>Entre R$ 136.000,00 à R$ 150.000,00</p></td><td><p>11</p></td><td><p>10</p></td><td><p>10</p></td><td><p>R$ 1.466.369,03</p></td></tr><tr><td><p>Programa Viver - Envelhecimento Ativo e Saudável</p></td><td><p>R$ 41.000,00</p></td><td></td><td><p>25</p></td><td><p>25</p></td><td><p>R$ 1.056.559,84</p></td></tr><tr><td><p>Convênio para Atividade Turísticas</p></td><td><p>R$ 420.000,00</p></td><td><p>06</p></td><td><p>02</p></td><td><p>02</p></td><td><p>R$ 826.600,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 4.100.000,00</p></td></tr></table>
+|  | MÉDIA DE VALORES DAS PROPOSTAS | PROPOSTAS HABILITADAS NO SICONV | PROPOSTAS CLASSIFICADAS | SUGESTÃO<br>SNDPI | VALOR TOTAL |
+| --- | --- | --- | --- | --- | --- |
+| Fomento para capacitação de conselheiros | R$ 200.000,00 | 04 | 04 | 04 | R$ 750.471,13 |
+| Fomento para equipagem ILPI | Entre R$ 136.000,00 à R$ 150.000,00 | 11 | 10 | 10 | R$ 1.466.369,03 |
+| Programa Viver - Envelhecimento Ativo e Saudável | R$ 41.000,00 |  | 25 | 25 | R$ 1.056.559,84 |
+| Convênio para Atividade Turísticas | R$ 420.000,00 | 06 | 02 | 02 | R$ 826.600,00 |
+| TOTAL | R$ 4.100.000,00 |  |  |  |  |

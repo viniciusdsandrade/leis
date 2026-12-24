@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47950/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47950/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47950"
-sha256_texto: "fd9739e7daf9382cf4172e6739f14335de0a7458ae48e3500a961a8d22e78559"
+sha256_texto: "f0c75197c4b3b114e2dbb50130276c31841693a367cdb810a4f3078b1d4318b2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 70, de 18 de novembro de 2013
@@ -41,4 +41,5 @@ Relação da pessoa jurídica excluída do Parcelamento Especial (Paes).
 
 Relação do CNPJ da pessoa jurídica:
 
-<table>   <tr>    <td>    <p>92.778.851/0001-88 </p>    </td>    <td>    <p>RETIFICADORA DE MOTORES    PASSO DA AREIA LTDA </p>    </td>   </tr>  </table>
+| 92.778.851/0001-88 | RETIFICADORA DE MOTORES PASSO DA AREIA LTDA |
+| --- | --- |

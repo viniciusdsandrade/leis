@@ -23,7 +23,13 @@ RESOLVE:
 
 Art. 1oEXCLUIR do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II, artigo 5º, da Lei nº 9.964, de 10 de abril de 2000, as pessoas jurídicas abaixo relacionadas, com efeitos a partir de 01/07/2018, conforme despachos decisórios exarados nos respectivos processos administrativos, a seguir indicados:
 
-<table><tr></tr><tr><td><p>Nº DO PROCESSO</p></td><td><p>NOME</p></td><td><p>CNPJ</p></td></tr><tr><td><p>10920.722380/2018-46</p></td><td><p>AUTO POSTO BRASILIA LTDA</p></td><td><p>82.768.839/0001-39</p></td></tr><tr><td><p>10920.722380/2018-46</p></td><td><p>COMERCIO DE CONFECCOES AUGELI EIRELI</p></td><td><p>75.882.126/0001-36</p></td></tr><tr><td><p>10920.722380/2018-46</p></td><td><p>DI COURO EXPORT CONFECCOES LTDA</p></td><td><p>72.297.765/0001-46</p></td></tr><tr><td><p>10920.722380/2018-46</p></td><td><p>NILMAR INDUSTRIA METALURGICA LTDA</p></td><td><p>78.662.772/0001-86</p></td></tr><tr><td><p>10920.722380/2018-46</p></td><td><p>W R SOLDAS LTDA</p></td><td><p>00.485.986/0001-37</p></td></tr></table>
+| Nº DO PROCESSO | NOME | CNPJ |
+| --- | --- | --- |
+| 10920.722380/2018-46 | AUTO POSTO BRASILIA LTDA | 82.768.839/0001-39 |
+| 10920.722380/2018-46 | COMERCIO DE CONFECCOES AUGELI EIRELI | 75.882.126/0001-36 |
+| 10920.722380/2018-46 | DI COURO EXPORT CONFECCOES LTDA | 72.297.765/0001-46 |
+| 10920.722380/2018-46 | NILMAR INDUSTRIA METALURGICA LTDA | 78.662.772/0001-86 |
+| 10920.722380/2018-46 | W R SOLDAS LTDA | 00.485.986/0001-37 |
 
 Art. 2oEsta Portaria entra em vigor na data de sua publicação no DOU.
 

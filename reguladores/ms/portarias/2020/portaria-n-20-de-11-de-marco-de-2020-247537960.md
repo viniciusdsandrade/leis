@@ -53,36 +53,460 @@ CAROLINE MARTINS JOSÉ DOS SANTOS
 
 IDENTIFICAÇÕES NACIONAIS DE EQUIPE - INE POR MUNICÍPIO REFERENTE ÀS EQUIPES DE SAÚDE DA FAMÍLIA (ESF) E EQUIPE DE SAÚDE FAMÍLIA RIBEIRINHA (ESFR) PARA FINS DA TRANSFERÊNCIA DOS INCENTIVOS DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>INE</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>AC</p></td><td><p>120045</p></td><td><p>SENADOR GUIOMARD</p></td><td><p>0000006424</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AL</p></td><td><p>270100</p></td><td><p>BOCA DA MATA</p></td><td><p>0000162914</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AL</p></td><td><p>270120</p></td><td><p>CACIMBINHAS</p></td><td><p>0001679864</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0000011878</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0000012114</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001596098</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001596136</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001596233</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001596381</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001596403</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001681362</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001681370</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001685937</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001693980</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001694340</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001694375</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0000011134</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0000011061</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001596241</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>0001593625</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130320</p></td><td><p>NOVO AIRÃO</p></td><td><p>0001695665</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>AM</p></td><td><p>130400</p></td><td><p>SILVES</p></td><td><p>0001680838</p></td><td><p>EQUIPE DE SAÚDE DA FAMÍLIA RIBEIRINHA</p></td></tr><tr><td><p>BA</p></td><td><p>290265</p></td><td><p>BANZAÊ</p></td><td><p>0001682210</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>290320</p></td><td><p>BARREIRAS</p></td><td><p>0001688634</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>290327</p></td><td><p>BARROCAS</p></td><td><p>0001695681</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>290360</p></td><td><p>BIRITINGA</p></td><td><p>0001695711</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>290390</p></td><td><p>BOM JESUS DA LAPA</p></td><td><p>0001693573</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>290570</p></td><td><p>CAMAÇARI</p></td><td><p>0001694677</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>290590</p></td><td><p>CAMPO ALEGRE DE LOURDES</p></td><td><p>0000185140</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>290590</p></td><td><p>CAMPO ALEGRE DE LOURDES</p></td><td><p>0000185132</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>290600</p></td><td><p>CAMPO FORMOSO</p></td><td><p>0001640682</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>290750</p></td><td><p>CATU</p></td><td><p>0000187097</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>290750</p></td><td><p>CATU</p></td><td><p>0000187194</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>291010</p></td><td><p>DOM BASÍLIO</p></td><td><p>0001693026</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>291120</p></td><td><p>GANDU</p></td><td><p>0000192023</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>291440</p></td><td><p>IRAQUARA</p></td><td><p>0001692054</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>291850</p></td><td><p>JUSSARA</p></td><td><p>0000200611</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>291915</p></td><td><p>LAPÃO</p></td><td><p>0001687085</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>291920</p></td><td><p>LAURO DE FREITAS</p></td><td><p>0001686291</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>291920</p></td><td><p>LAURO DE FREITAS</p></td><td><p>0001683578</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>291920</p></td><td><p>LAURO DE FREITAS</p></td><td><p>0001683586</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292010</p></td><td><p>MAIRI</p></td><td><p>0001693174</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292303</p></td><td><p>NOVO HORIZONTE</p></td><td><p>0001694316</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001695657</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001693182</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | INE | DESCRIÇÃO |
+| --- | --- | --- | --- | --- |
+| AC | 120045 | SENADOR GUIOMARD | 0000006424 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AL | 270100 | BOCA DA MATA | 0000162914 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AL | 270120 | CACIMBINHAS | 0001679864 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0000011878 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0000012114 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001596098 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001596136 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001596233 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001596381 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001596403 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001681362 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001681370 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001685937 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001693980 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001694340 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001694375 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0000011134 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0000011061 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001596241 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130260 | MANAUS | 0001593625 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130320 | NOVO AIRÃO | 0001695665 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| AM | 130400 | SILVES | 0001680838 | EQUIPE DE SAÚDE DA FAMÍLIA RIBEIRINHA |
+| BA | 290265 | BANZAÊ | 0001682210 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 290320 | BARREIRAS | 0001688634 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 290327 | BARROCAS | 0001695681 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 290360 | BIRITINGA | 0001695711 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 290390 | BOM JESUS DA LAPA | 0001693573 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 290570 | CAMAÇARI | 0001694677 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 290590 | CAMPO ALEGRE DE LOURDES | 0000185140 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 290590 | CAMPO ALEGRE DE LOURDES | 0000185132 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 290600 | CAMPO FORMOSO | 0001640682 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 290750 | CATU | 0000187097 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 290750 | CATU | 0000187194 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 291010 | DOM BASÍLIO | 0001693026 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 291120 | GANDU | 0000192023 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 291440 | IRAQUARA | 0001692054 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 291850 | JUSSARA | 0000200611 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 291915 | LAPÃO | 0001687085 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 291920 | LAURO DE FREITAS | 0001686291 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 291920 | LAURO DE FREITAS | 0001683578 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 291920 | LAURO DE FREITAS | 0001683586 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292010 | MAIRI | 0001693174 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292303 | NOVO HORIZONTE | 0001694316 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001695657 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001693182 | EQUIPES DE SAÚDE DA FAMÍLIA |
 
-<table><tr></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001692089</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001692070</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001503758</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0000211982</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0000210641</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001695649</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001695274</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001694626</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001694618</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001694596</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001694561</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001694553</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001693077</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001692763</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001692755</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001678426</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001676857</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001494848</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0000212733</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0000211087</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>0001692674</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>293050</p></td><td><p>SERRINHA</p></td><td><p>0001696157</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>293050</p></td><td><p>SERRINHA</p></td><td><p>0001696149</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>293070</p></td><td><p>SIMÕES FILHO</p></td><td><p>0001694030</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>293075</p></td><td><p>SÍTIO DO MATO</p></td><td><p>0001694995</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>293190</p></td><td><p>TUCANO</p></td><td><p>0000218057</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>293190</p></td><td><p>TUCANO</p></td><td><p>0000218103</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>293190</p></td><td><p>TUCANO</p></td><td><p>0000218111</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>BA</p></td><td><p>293320</p></td><td><p>VERA CRUZ</p></td><td><p>0000219428</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230400</p></td><td><p>COREAÚ</p></td><td><p>0000084743</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230425</p></td><td><p>CRUZ</p></td><td><p>0001694103</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001600494</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001613022</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001617044</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001617052</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001620665</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001624423</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001626213</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001626221</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001655973</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001663151</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001663194</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001666320</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001673300</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001680250</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000086746</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087157</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087351</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087440</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087467</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087610</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088056</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088153</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088293</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088439</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088498</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088641</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088927</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088986</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000089362</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000089605</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000089729</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000089796</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000090034</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000090263</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000091014</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001466550</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000086363</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000086428</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000086517</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000086606</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000086878</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000086894</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000086975</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087084</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087106</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087114</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087246</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087270</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087319</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087564</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000087955</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088099</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088420</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088714</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088757</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088889</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088943</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000088978</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000089818</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000089907</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000090026</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000090247</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr></table>
+| BA | 292740 | SALVADOR | 0001692089 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| --- | --- | --- | --- | --- |
+| BA | 292740 | SALVADOR | 0001692070 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001503758 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0000211982 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0000210641 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001695649 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001695274 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001694626 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001694618 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001694596 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001694561 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001694553 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001693077 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001692763 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001692755 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001678426 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001676857 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001494848 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0000212733 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0000211087 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 292740 | SALVADOR | 0001692674 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 293050 | SERRINHA | 0001696157 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 293050 | SERRINHA | 0001696149 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 293070 | SIMÕES FILHO | 0001694030 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 293075 | SÍTIO DO MATO | 0001694995 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 293190 | TUCANO | 0000218057 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 293190 | TUCANO | 0000218103 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 293190 | TUCANO | 0000218111 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| BA | 293320 | VERA CRUZ | 0000219428 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230400 | COREAÚ | 0000084743 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230425 | CRUZ | 0001694103 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001600494 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001613022 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001617044 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001617052 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001620665 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001624423 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001626213 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001626221 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001655973 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001663151 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001663194 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001666320 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001673300 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001680250 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000086746 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087157 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087351 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087440 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087467 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087610 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088056 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088153 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088293 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088439 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088498 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088641 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088927 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088986 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000089362 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000089605 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000089729 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000089796 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000090034 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000090263 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000091014 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001466550 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000086363 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000086428 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000086517 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000086606 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000086878 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000086894 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000086975 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087084 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087106 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087114 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087246 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087270 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087319 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087564 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000087955 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088099 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088420 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088714 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088757 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088889 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088943 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000088978 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000089818 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000089907 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000090026 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000090247 | EQUIPES DE SAÚDE DA FAMÍLIA |
 
-<table><tr></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000090395</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000090549</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0000090816</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001467328</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001467409</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001521276</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001550527</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001558889</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001564234</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001564277</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001574973</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001574981</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001599038</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>FORTALEZA</p></td><td><p>0001599348</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230523</p></td><td><p>HORIZONTE</p></td><td><p>0001691872</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230523</p></td><td><p>HORIZONTE</p></td><td><p>0001697110</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>230940</p></td><td><p>NOVO ORIENTE</p></td><td><p>0001693840</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>231010</p></td><td><p>PALMÁCIA</p></td><td><p>0001692801</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>231220</p></td><td><p>SANTA QUITÉRIA</p></td><td><p>0000103152</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>231395</p></td><td><p>VARJOTA</p></td><td><p>0001692127</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>CE</p></td><td><p>231395</p></td><td><p>VARJOTA</p></td><td><p>0001692135</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320040</p></td><td><p>ANCHIETA</p></td><td><p>0001694200</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320040</p></td><td><p>ANCHIETA</p></td><td><p>0001694197</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320060</p></td><td><p>ARACRUZ</p></td><td><p>0000279099</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320060</p></td><td><p>ARACRUZ</p></td><td><p>0000279145</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320060</p></td><td><p>ARACRUZ</p></td><td><p>0000279153</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320090</p></td><td><p>BARRA DE SÃO FRANCISCO</p></td><td><p>0001477706</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320120</p></td><td><p>CACHOEIRO DE ITAPEMIRIM</p></td><td><p>0001694863</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320130</p></td><td><p>CARIACICA</p></td><td><p>0000280216</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320130</p></td><td><p>CARIACICA</p></td><td><p>0000280224</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320130</p></td><td><p>CARIACICA</p></td><td><p>0000280291</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320190</p></td><td><p>DOMINGOS MARTINS</p></td><td><p>0000281190</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320190</p></td><td><p>DOMINGOS MARTINS</p></td><td><p>0000281204</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320280</p></td><td><p>ITAPEMIRIM</p></td><td><p>0001690299</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320320</p></td><td><p>LINHARES</p></td><td><p>0001692941</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320320</p></td><td><p>LINHARES</p></td><td><p>0001692739</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320320</p></td><td><p>LINHARES</p></td><td><p>0001693034</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320320</p></td><td><p>LINHARES</p></td><td><p>0001692569</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320332</p></td><td><p>MARATAÍZES</p></td><td><p>0000283010</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320334</p></td><td><p>MARECHAL FLORIANO</p></td><td><p>0001575619</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320340</p></td><td><p>MIMOSO DO SUL</p></td><td><p>0001690159</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320390</p></td><td><p>NOVA VENÉCIA</p></td><td><p>0001600419</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320400</p></td><td><p>PANCAS</p></td><td><p>0000283703</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320400</p></td><td><p>PANCAS</p></td><td><p>0000283746</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320420</p></td><td><p>PIÚMA</p></td><td><p>0000283991</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320455</p></td><td><p>SANTA MARIA DE JETIBÁ</p></td><td><p>0001696033</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320455</p></td><td><p>SANTA MARIA DE JETIBÁ</p></td><td><p>0001696203</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320500</p></td><td><p>SERRA</p></td><td><p>0001474456</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320500</p></td><td><p>SERRA</p></td><td><p>0000285277</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320503</p></td><td><p>VARGEM ALTA</p></td><td><p>0000285625</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320520</p></td><td><p>VILA VELHA</p></td><td><p>0001696599</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320520</p></td><td><p>VILA VELHA</p></td><td><p>0001696602</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>ES</p></td><td><p>320530</p></td><td><p>VITÓRIA</p></td><td><p>0000286478</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>520110</p></td><td><p>ANÁPOLIS</p></td><td><p>0001679171</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>520140</p></td><td><p>APARECIDA DE GOIÂNIA</p></td><td><p>0001688545</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>520540</p></td><td><p>CERES</p></td><td><p>0001695495</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>520620</p></td><td><p>CRISTALINA</p></td><td><p>0001691856</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>520830</p></td><td><p>DIVINÓPOLIS DE GOIÁS</p></td><td><p>0001695169</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>520800</p></td><td><p>FORMOSA</p></td><td><p>0001694391</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>520800</p></td><td><p>FORMOSA</p></td><td><p>0001687948</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>520800</p></td><td><p>FORMOSA</p></td><td><p>0001687956</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>521000</p></td><td><p>INHUMAS</p></td><td><p>0001695568</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>521000</p></td><td><p>INHUMAS</p></td><td><p>0001695584</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>521000</p></td><td><p>INHUMAS</p></td><td><p>0001696750</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>521000</p></td><td><p>INHUMAS</p></td><td><p>0001695576</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>521523</p></td><td><p>NOVO GAMA</p></td><td><p>0001659308</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>521710</p></td><td><p>PIRACANJUBA</p></td><td><p>0001693549</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>GO</p></td><td><p>521710</p></td><td><p>PIRACANJUBA</p></td><td><p>0001693557</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210160</p></td><td><p>BARRA DO CORDA</p></td><td><p>0000043826</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210200</p></td><td><p>BOM JARDIM</p></td><td><p>0001630458</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210355</p></td><td><p>CONCEIÇÃO DO LAGO-AÇU</p></td><td><p>0001694332</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210455</p></td><td><p>GOVERNADOR EDISON LOBÃO</p></td><td><p>0001693816</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210455</p></td><td><p>GOVERNADOR EDISON LOBÃO</p></td><td><p>0001693808</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210455</p></td><td><p>GOVERNADOR EDISON LOBÃO</p></td><td><p>0001694472</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210455</p></td><td><p>GOVERNADOR EDISON LOBÃO</p></td><td><p>0001694480</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210465</p></td><td><p>GOVERNADOR NEWTON BELLO</p></td><td><p>0000049638</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210800</p></td><td><p>PASTOS BONS</p></td><td><p>0001692119</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210830</p></td><td><p>PENALVA</p></td><td><p>0001694243</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210860</p></td><td><p>PINHEIRO</p></td><td><p>0001693492</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210960</p></td><td><p>ROSÁRIO</p></td><td><p>0001694065</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>210960</p></td><td><p>ROSÁRIO</p></td><td><p>0001694545</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>211040</p></td><td><p>SÃO BENEDITO DO RIO PRETO</p></td><td><p>0001696769</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>211090</p></td><td><p>SÃO FRANCISCO DO MARANHÃO</p></td><td><p>0001697145</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>211130</p></td><td><p>SÃO LUÍS</p></td><td><p>0001489178</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MA</p></td><td><p>211400</p></td><td><p>ZÉ DOCA</p></td><td><p>0001692453</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>310100</p></td><td><p>ÁGUAS VERMELHAS</p></td><td><p>0001694421</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>310610</p></td><td><p>BELMIRO BRAGA</p></td><td><p>0001692275</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>310710</p></td><td><p>BOA ESPERANÇA</p></td><td><p>0001696211</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>311320</p></td><td><p>CARANDAÍ</p></td><td><p>0001692364</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>311320</p></td><td><p>CARANDAÍ</p></td><td><p>0001694790</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>311320</p></td><td><p>CARANDAÍ</p></td><td><p>0001695258</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>311770</p></td><td><p>CONCEIÇÃO DO RIO VERDE</p></td><td><p>0001690310</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>311770</p></td><td><p>CONCEIÇÃO DO RIO VERDE</p></td><td><p>0001689312</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr></table>
+| CE | 230440 | FORTALEZA | 0000090395 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| --- | --- | --- | --- | --- |
+| CE | 230440 | FORTALEZA | 0000090549 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0000090816 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001467328 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001467409 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001521276 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001550527 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001558889 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001564234 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001564277 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001574973 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001574981 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001599038 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230440 | FORTALEZA | 0001599348 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230523 | HORIZONTE | 0001691872 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230523 | HORIZONTE | 0001697110 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 230940 | NOVO ORIENTE | 0001693840 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 231010 | PALMÁCIA | 0001692801 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 231220 | SANTA QUITÉRIA | 0000103152 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 231395 | VARJOTA | 0001692127 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| CE | 231395 | VARJOTA | 0001692135 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320040 | ANCHIETA | 0001694200 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320040 | ANCHIETA | 0001694197 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320060 | ARACRUZ | 0000279099 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320060 | ARACRUZ | 0000279145 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320060 | ARACRUZ | 0000279153 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320090 | BARRA DE SÃO FRANCISCO | 0001477706 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320120 | CACHOEIRO DE ITAPEMIRIM | 0001694863 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320130 | CARIACICA | 0000280216 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320130 | CARIACICA | 0000280224 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320130 | CARIACICA | 0000280291 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320190 | DOMINGOS MARTINS | 0000281190 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320190 | DOMINGOS MARTINS | 0000281204 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320280 | ITAPEMIRIM | 0001690299 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320320 | LINHARES | 0001692941 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320320 | LINHARES | 0001692739 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320320 | LINHARES | 0001693034 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320320 | LINHARES | 0001692569 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320332 | MARATAÍZES | 0000283010 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320334 | MARECHAL FLORIANO | 0001575619 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320340 | MIMOSO DO SUL | 0001690159 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320390 | NOVA VENÉCIA | 0001600419 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320400 | PANCAS | 0000283703 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320400 | PANCAS | 0000283746 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320420 | PIÚMA | 0000283991 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320455 | SANTA MARIA DE JETIBÁ | 0001696033 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320455 | SANTA MARIA DE JETIBÁ | 0001696203 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320500 | SERRA | 0001474456 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320500 | SERRA | 0000285277 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320503 | VARGEM ALTA | 0000285625 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320520 | VILA VELHA | 0001696599 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320520 | VILA VELHA | 0001696602 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| ES | 320530 | VITÓRIA | 0000286478 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 520110 | ANÁPOLIS | 0001679171 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 520140 | APARECIDA DE GOIÂNIA | 0001688545 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 520540 | CERES | 0001695495 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 520620 | CRISTALINA | 0001691856 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 520830 | DIVINÓPOLIS DE GOIÁS | 0001695169 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 520800 | FORMOSA | 0001694391 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 520800 | FORMOSA | 0001687948 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 520800 | FORMOSA | 0001687956 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 521000 | INHUMAS | 0001695568 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 521000 | INHUMAS | 0001695584 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 521000 | INHUMAS | 0001696750 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 521000 | INHUMAS | 0001695576 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 521523 | NOVO GAMA | 0001659308 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 521710 | PIRACANJUBA | 0001693549 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| GO | 521710 | PIRACANJUBA | 0001693557 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210160 | BARRA DO CORDA | 0000043826 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210200 | BOM JARDIM | 0001630458 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210355 | CONCEIÇÃO DO LAGO-AÇU | 0001694332 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210455 | GOVERNADOR EDISON LOBÃO | 0001693816 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210455 | GOVERNADOR EDISON LOBÃO | 0001693808 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210455 | GOVERNADOR EDISON LOBÃO | 0001694472 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210455 | GOVERNADOR EDISON LOBÃO | 0001694480 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210465 | GOVERNADOR NEWTON BELLO | 0000049638 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210800 | PASTOS BONS | 0001692119 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210830 | PENALVA | 0001694243 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210860 | PINHEIRO | 0001693492 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210960 | ROSÁRIO | 0001694065 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 210960 | ROSÁRIO | 0001694545 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 211040 | SÃO BENEDITO DO RIO PRETO | 0001696769 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 211090 | SÃO FRANCISCO DO MARANHÃO | 0001697145 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 211130 | SÃO LUÍS | 0001489178 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MA | 211400 | ZÉ DOCA | 0001692453 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 310100 | ÁGUAS VERMELHAS | 0001694421 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 310610 | BELMIRO BRAGA | 0001692275 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 310710 | BOA ESPERANÇA | 0001696211 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 311320 | CARANDAÍ | 0001692364 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 311320 | CARANDAÍ | 0001694790 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 311320 | CARANDAÍ | 0001695258 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 311770 | CONCEIÇÃO DO RIO VERDE | 0001690310 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 311770 | CONCEIÇÃO DO RIO VERDE | 0001689312 | EQUIPES DE SAÚDE DA FAMÍLIA |
 
-<table><tr></tr><tr><td><p>MG</p></td><td><p>311770</p></td><td><p>CONCEIÇÃO DO RIO VERDE</p></td><td><p>0000238538</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>312470</p></td><td><p>ESTRELA DO INDAIÁ</p></td><td><p>0001694529</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>312960</p></td><td><p>IBIAÍ</p></td><td><p>0001695312</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>IPATINGA</p></td><td><p>0000247707</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>313270</p></td><td><p>ITAMBACURI</p></td><td><p>0001694383</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>313500</p></td><td><p>JAGUARAÇU</p></td><td><p>0001690590</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>314480</p></td><td><p>NOVA LIMA</p></td><td><p>0001687360</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>314710</p></td><td><p>PARÁ DE MINAS</p></td><td><p>0001695754</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>315550</p></td><td><p>RIO PARANAÍBA</p></td><td><p>0001689401</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>316040</p></td><td><p>SANTO ANTÔNIO DO MONTE</p></td><td><p>0001691899</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>316870</p></td><td><p>TIMÓTEO</p></td><td><p>0001692747</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>316930</p></td><td><p>TRÊS CORAÇÕES</p></td><td><p>0001688790</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>317020</p></td><td><p>UBERLÂNDIA</p></td><td><p>0001683977</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>317020</p></td><td><p>UBERLÂNDIA</p></td><td><p>0001682288</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>317020</p></td><td><p>UBERLÂNDIA</p></td><td><p>0001570706</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>317020</p></td><td><p>UBERLÂNDIA</p></td><td><p>0001681265</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>317020</p></td><td><p>UBERLÂNDIA</p></td><td><p>0001680285</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>317020</p></td><td><p>UBERLÂNDIA</p></td><td><p>0001680277</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>317020</p></td><td><p>UBERLÂNDIA</p></td><td><p>0001681257</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>317070</p></td><td><p>VARGINHA</p></td><td><p>0001623532</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MG</p></td><td><p>317070</p></td><td><p>VARGINHA</p></td><td><p>0001686186</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0000439991</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0000440000</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0000440175</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0000439983</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0001644327</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0001644408</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0001686798</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0001667947</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>CAMPO GRANDE</p></td><td><p>0000439770</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500830</p></td><td><p>TRÊS LAGOAS</p></td><td><p>0000445045</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500830</p></td><td><p>TRÊS LAGOAS</p></td><td><p>0001691694</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500830</p></td><td><p>TRÊS LAGOAS</p></td><td><p>0001691708</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MS</p></td><td><p>500830</p></td><td><p>TRÊS LAGOAS</p></td><td><p>0001691716</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>CUIABÁ</p></td><td><p>0001687999</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>CUIABÁ</p></td><td><p>0001687980</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>MT</p></td><td><p>510590</p></td><td><p>NOBRES</p></td><td><p>0000449601</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PA</p></td><td><p>150130</p></td><td><p>BARCARENA</p></td><td><p>0001673785</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PA</p></td><td><p>150178</p></td><td><p>BREU BRANCO</p></td><td><p>0000021334</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PA</p></td><td><p>150307</p></td><td><p>GARRAFÃO DO NORTE</p></td><td><p>0001697099</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PA</p></td><td><p>150658</p></td><td><p>SANTA MARIA DAS BARREIRAS</p></td><td><p>0001696955</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PB</p></td><td><p>250110</p></td><td><p>AREIA</p></td><td><p>0001680420</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PB</p></td><td><p>250110</p></td><td><p>AREIA</p></td><td><p>0001685910</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PB</p></td><td><p>250680</p></td><td><p>INGÁ</p></td><td><p>0001668889</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PB</p></td><td><p>250820</p></td><td><p>LAGOA DE DENTRO</p></td><td><p>0001694456</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PB</p></td><td><p>251200</p></td><td><p>POCINHOS</p></td><td><p>0001621661</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PB</p></td><td><p>251570</p></td><td><p>SERRA GRANDE</p></td><td><p>0001695185</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PE</p></td><td><p>260110</p></td><td><p>ARARIPINA</p></td><td><p>0000135682</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PE</p></td><td><p>260400</p></td><td><p>CARPINA</p></td><td><p>0001694219</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PE</p></td><td><p>260400</p></td><td><p>CARPINA</p></td><td><p>0001694227</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PE</p></td><td><p>260515</p></td><td><p>DORMENTES</p></td><td><p>0001694952</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PE</p></td><td><p>261430</p></td><td><p>MOREILÂNDIA</p></td><td><p>0001631594</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PE</p></td><td><p>261520</p></td><td><p>TERRA NOVA</p></td><td><p>0000160016</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PE</p></td><td><p>261580</p></td><td><p>TUPANATINGA</p></td><td><p>0001696912</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PI</p></td><td><p>220700</p></td><td><p>OEIRAS</p></td><td><p>0001695363</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PI</p></td><td><p>220700</p></td><td><p>OEIRAS</p></td><td><p>0001695398</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>410480</p></td><td><p>CASCAVEL</p></td><td><p>0001692917</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>410630</p></td><td><p>CORBÉLIA</p></td><td><p>0001696777</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>410630</p></td><td><p>CORBÉLIA</p></td><td><p>0001696785</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0000381926</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0000382302</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0000382434</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0001471570</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0001595148</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0001485083</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0001513362</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0001516523</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>0001478702</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>411370</p></td><td><p>LONDRINA</p></td><td><p>0000388602</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>411800</p></td><td><p>PARAÍSO DO NORTE</p></td><td><p>0001690264</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>411930</p></td><td><p>PINHÃO</p></td><td><p>0001572490</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>412530</p></td><td><p>SÃO JORGE DO IVAÍ</p></td><td><p>0001695088</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>412625</p></td><td><p>SARANDI</p></td><td><p>0000397997</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>412625</p></td><td><p>SARANDI</p></td><td><p>0001692518</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>412625</p></td><td><p>SARANDI</p></td><td><p>0001692534</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>412770</p></td><td><p>TOLEDO</p></td><td><p>0001693115</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>412810</p></td><td><p>UMUARAMA</p></td><td><p>0001692488</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>412810</p></td><td><p>UMUARAMA</p></td><td><p>0001692496</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>PR</p></td><td><p>412810</p></td><td><p>UMUARAMA</p></td><td><p>0001692461</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RJ</p></td><td><p>330045</p></td><td><p>BELFORD ROXO</p></td><td><p>0001694774</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RJ</p></td><td><p>330170</p></td><td><p>DUQUE DE CAXIAS</p></td><td><p>0001693735</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RJ</p></td><td><p>330270</p></td><td><p>MARICÁ</p></td><td><p>0001674102</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RJ</p></td><td><p>330600</p></td><td><p>TRÊS RIOS</p></td><td><p>0001650092</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RN</p></td><td><p>240710</p></td><td><p>MACAÍBA</p></td><td><p>0001694162</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RN</p></td><td><p>240810</p></td><td><p>NATAL</p></td><td><p>0001465732</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RN</p></td><td><p>241040</p></td><td><p>PUREZA</p></td><td><p>0001695339</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RN</p></td><td><p>241220</p></td><td><p>SÃO JOSÉ DE MIPIBU</p></td><td><p>0001694510</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RO</p></td><td><p>110145</p></td><td><p>PARECIS</p></td><td><p>0001687832</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RO</p></td><td><p>110160</p></td><td><p>THEOBROMA</p></td><td><p>0000004154</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>430320</p></td><td><p>CACIQUE DOBLE</p></td><td><p>0000420921</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>430350</p></td><td><p>CAMAQUÃ</p></td><td><p>0001554050</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>430510</p></td><td><p>CAXIAS DO SUL</p></td><td><p>0001674862</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>430590</p></td><td><p>CORONEL BICACO</p></td><td><p>0001696726</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr></table>
+| MG | 311770 | CONCEIÇÃO DO RIO VERDE | 0000238538 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| --- | --- | --- | --- | --- |
+| MG | 312470 | ESTRELA DO INDAIÁ | 0001694529 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 312960 | IBIAÍ | 0001695312 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 313130 | IPATINGA | 0000247707 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 313270 | ITAMBACURI | 0001694383 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 313500 | JAGUARAÇU | 0001690590 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 314480 | NOVA LIMA | 0001687360 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 314710 | PARÁ DE MINAS | 0001695754 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 315550 | RIO PARANAÍBA | 0001689401 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 316040 | SANTO ANTÔNIO DO MONTE | 0001691899 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 316870 | TIMÓTEO | 0001692747 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 316930 | TRÊS CORAÇÕES | 0001688790 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 317020 | UBERLÂNDIA | 0001683977 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 317020 | UBERLÂNDIA | 0001682288 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 317020 | UBERLÂNDIA | 0001570706 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 317020 | UBERLÂNDIA | 0001681265 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 317020 | UBERLÂNDIA | 0001680285 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 317020 | UBERLÂNDIA | 0001680277 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 317020 | UBERLÂNDIA | 0001681257 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 317070 | VARGINHA | 0001623532 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MG | 317070 | VARGINHA | 0001686186 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500270 | CAMPO GRANDE | 0000439991 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500270 | CAMPO GRANDE | 0000440000 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500270 | CAMPO GRANDE | 0000440175 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500270 | CAMPO GRANDE | 0000439983 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500270 | CAMPO GRANDE | 0001644327 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500270 | CAMPO GRANDE | 0001644408 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500270 | CAMPO GRANDE | 0001686798 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500270 | CAMPO GRANDE | 0001667947 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500270 | CAMPO GRANDE | 0000439770 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500830 | TRÊS LAGOAS | 0000445045 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500830 | TRÊS LAGOAS | 0001691694 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500830 | TRÊS LAGOAS | 0001691708 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MS | 500830 | TRÊS LAGOAS | 0001691716 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MT | 510340 | CUIABÁ | 0001687999 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MT | 510340 | CUIABÁ | 0001687980 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| MT | 510590 | NOBRES | 0000449601 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PA | 150130 | BARCARENA | 0001673785 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PA | 150178 | BREU BRANCO | 0000021334 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PA | 150307 | GARRAFÃO DO NORTE | 0001697099 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PA | 150658 | SANTA MARIA DAS BARREIRAS | 0001696955 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PB | 250110 | AREIA | 0001680420 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PB | 250110 | AREIA | 0001685910 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PB | 250680 | INGÁ | 0001668889 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PB | 250820 | LAGOA DE DENTRO | 0001694456 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PB | 251200 | POCINHOS | 0001621661 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PB | 251570 | SERRA GRANDE | 0001695185 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PE | 260110 | ARARIPINA | 0000135682 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PE | 260400 | CARPINA | 0001694219 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PE | 260400 | CARPINA | 0001694227 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PE | 260515 | DORMENTES | 0001694952 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PE | 261430 | MOREILÂNDIA | 0001631594 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PE | 261520 | TERRA NOVA | 0000160016 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PE | 261580 | TUPANATINGA | 0001696912 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PI | 220700 | OEIRAS | 0001695363 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PI | 220700 | OEIRAS | 0001695398 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 410480 | CASCAVEL | 0001692917 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 410630 | CORBÉLIA | 0001696777 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 410630 | CORBÉLIA | 0001696785 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 410690 | CURITIBA | 0000381926 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 410690 | CURITIBA | 0000382302 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 410690 | CURITIBA | 0000382434 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 410690 | CURITIBA | 0001471570 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 410690 | CURITIBA | 0001595148 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 410690 | CURITIBA | 0001485083 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 410690 | CURITIBA | 0001513362 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 410690 | CURITIBA | 0001516523 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 410690 | CURITIBA | 0001478702 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 411370 | LONDRINA | 0000388602 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 411800 | PARAÍSO DO NORTE | 0001690264 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 411930 | PINHÃO | 0001572490 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 412530 | SÃO JORGE DO IVAÍ | 0001695088 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 412625 | SARANDI | 0000397997 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 412625 | SARANDI | 0001692518 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 412625 | SARANDI | 0001692534 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 412770 | TOLEDO | 0001693115 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 412810 | UMUARAMA | 0001692488 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 412810 | UMUARAMA | 0001692496 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| PR | 412810 | UMUARAMA | 0001692461 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RJ | 330045 | BELFORD ROXO | 0001694774 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RJ | 330170 | DUQUE DE CAXIAS | 0001693735 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RJ | 330270 | MARICÁ | 0001674102 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RJ | 330600 | TRÊS RIOS | 0001650092 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RN | 240710 | MACAÍBA | 0001694162 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RN | 240810 | NATAL | 0001465732 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RN | 241040 | PUREZA | 0001695339 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RN | 241220 | SÃO JOSÉ DE MIPIBU | 0001694510 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RO | 110145 | PARECIS | 0001687832 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RO | 110160 | THEOBROMA | 0000004154 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 430320 | CACIQUE DOBLE | 0000420921 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 430350 | CAMAQUÃ | 0001554050 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 430510 | CAXIAS DO SUL | 0001674862 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 430590 | CORONEL BICACO | 0001696726 | EQUIPES DE SAÚDE DA FAMÍLIA |
 
-<table><tr></tr><tr><td><p>RS</p></td><td><p>430673</p></td><td><p>DOUTOR MAURÍCIO CARDOSO</p></td><td><p>0001691767</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>430676</p></td><td><p>ELDORADO DO SUL</p></td><td><p>0001695932</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>430676</p></td><td><p>ELDORADO DO SUL</p></td><td><p>0001695835</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>430676</p></td><td><p>ELDORADO DO SUL</p></td><td><p>0001695843</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>430676</p></td><td><p>ELDORADO DO SUL</p></td><td><p>0001695916</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>430770</p></td><td><p>ESTEIO</p></td><td><p>0001695118</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>430770</p></td><td><p>ESTEIO</p></td><td><p>0001695096</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>431020</p></td><td><p>IJUÍ</p></td><td><p>0001685155</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>431020</p></td><td><p>IJUÍ</p></td><td><p>0001685147</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>431240</p></td><td><p>MONTENEGRO</p></td><td><p>0001686313</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>431240</p></td><td><p>MONTENEGRO</p></td><td><p>0000427292</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>431265</p></td><td><p>NÃO-ME-TOQUE</p></td><td><p>0000427497</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>431750</p></td><td><p>SANTO ÂNGELO</p></td><td><p>0001695002</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>RS</p></td><td><p>431960</p></td><td><p>SÃO SEPÉ</p></td><td><p>0001592475</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>420420</p></td><td><p>CHAPECÓ</p></td><td><p>0001693050</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>420430</p></td><td><p>CONCÓRDIA</p></td><td><p>0001683306</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>0000406317</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>0001605054</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>0001692682</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>0000405825</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>0001607316</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>420590</p></td><td><p>GASPAR</p></td><td><p>0001692690</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>420910</p></td><td><p>JOINVILLE</p></td><td><p>0001692895</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>420910</p></td><td><p>JOINVILLE</p></td><td><p>0001621831</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>420910</p></td><td><p>JOINVILLE</p></td><td><p>0000410292</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>420950</p></td><td><p>LAURENTINO</p></td><td><p>0001695436</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>421110</p></td><td><p>MONTE CASTELO</p></td><td><p>0001695134</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>421580</p></td><td><p>SÃO BENTO DO SUL</p></td><td><p>0001509756</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>421650</p></td><td><p>SÃO JOAQUIM</p></td><td><p>0001683756</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SC</p></td><td><p>421950</p></td><td><p>XANXERÊ</p></td><td><p>0001563211</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>ARACAJU</p></td><td><p>0000172073</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>ARACAJU</p></td><td><p>0000172529</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>ARACAJU</p></td><td><p>0000172561</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>ARACAJU</p></td><td><p>0001696513</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>350535</p></td><td><p>BARRA DO CHAPÉU</p></td><td><p>0000319627</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>350590</p></td><td><p>BATATAIS</p></td><td><p>0001691643</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>350750</p></td><td><p>BOTUCATU</p></td><td><p>0001691155</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>350950</p></td><td><p>CAMPINAS</p></td><td><p>0000322660</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>351060</p></td><td><p>CARAPICUÍBA</p></td><td><p>0001684752</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>351060</p></td><td><p>CARAPICUÍBA</p></td><td><p>0001684132</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>351070</p></td><td><p>CARDOSO</p></td><td><p>0001663402</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>351880</p></td><td><p>GUARULHOS</p></td><td><p>0001552058</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>352510</p></td><td><p>JARDINÓPOLIS</p></td><td><p>0000336106</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>352590</p></td><td><p>JUNDIAÍ</p></td><td><p>0001693425</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>352590</p></td><td><p>JUNDIAÍ</p></td><td><p>0001693409</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>352590</p></td><td><p>JUNDIAÍ</p></td><td><p>0001693417</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>352590</p></td><td><p>JUNDIAÍ</p></td><td><p>0001693395</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>352900</p></td><td><p>MARÍLIA</p></td><td><p>0001696629</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>MAUÁ</p></td><td><p>0000339024</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>MAUÁ</p></td><td><p>0001506668</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>MAUÁ</p></td><td><p>0000339350</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>MAUÁ</p></td><td><p>0000339393</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>353282</p></td><td><p>NOVA CAMPINA</p></td><td><p>0001695207</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>353390</p></td><td><p>OLÍMPIA</p></td><td><p>0001695126</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>353440</p></td><td><p>OSASCO</p></td><td><p>0000341851</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>353440</p></td><td><p>OSASCO</p></td><td><p>0001578146</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>353680</p></td><td><p>PEDRA BELA</p></td><td><p>0001695290</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>354070</p></td><td><p>PORTO FERREIRA</p></td><td><p>0001696548</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>354340</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>0001693379</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>354340</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>0001693360</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>354340</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>0001693387</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>354870</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>0000350702</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td><p>0000354759</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td><p>0001695967</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td><p>0001674455</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td><p>0000354805</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td><p>0001693670</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td><p>0001693646</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>355040</p></td><td><p>SÃO PEDRO</p></td><td><p>0001695924</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>355070</p></td><td><p>SÃO SEBASTIÃO</p></td><td><p>0001692887</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>355300</p></td><td><p>TAGUAÍ</p></td><td><p>0001690973</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>355410</p></td><td><p>TAUBATÉ</p></td><td><p>0001695142</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>SP</p></td><td><p>355410</p></td><td><p>TAUBATÉ</p></td><td><p>0001695150</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>TO</p></td><td><p>170220</p></td><td><p>ARAGUATINS</p></td><td><p>0001697056</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>TO</p></td><td><p>170220</p></td><td><p>ARAGUATINS</p></td><td><p>0001697137</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>TO</p></td><td><p>170950</p></td><td><p>GURUPI</p></td><td><p>0001695673</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>TO</p></td><td><p>170950</p></td><td><p>GURUPI</p></td><td><p>0001695703</p></td><td><p>EQUIPES DE SAÚDE DA FAMÍLIA</p></td></tr><tr><td><p>TOTAL</p></td><td><p>184 MUNICÍPIOS</p></td><td><p>400 EQUIPES DE SAÚDE DA FAMÍLIA e 1 EQUIPE DE SAÚDE DA FAMÍLIA RIBEIRINHA</p></td></tr></table>
+| RS | 430673 | DOUTOR MAURÍCIO CARDOSO | 0001691767 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| --- | --- | --- | --- | --- |
+| RS | 430676 | ELDORADO DO SUL | 0001695932 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 430676 | ELDORADO DO SUL | 0001695835 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 430676 | ELDORADO DO SUL | 0001695843 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 430676 | ELDORADO DO SUL | 0001695916 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 430770 | ESTEIO | 0001695118 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 430770 | ESTEIO | 0001695096 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 431020 | IJUÍ | 0001685155 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 431020 | IJUÍ | 0001685147 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 431240 | MONTENEGRO | 0001686313 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 431240 | MONTENEGRO | 0000427292 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 431265 | NÃO-ME-TOQUE | 0000427497 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 431750 | SANTO ÂNGELO | 0001695002 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| RS | 431960 | SÃO SEPÉ | 0001592475 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 420420 | CHAPECÓ | 0001693050 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 420430 | CONCÓRDIA | 0001683306 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 420540 | FLORIANÓPOLIS | 0000406317 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 420540 | FLORIANÓPOLIS | 0001605054 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 420540 | FLORIANÓPOLIS | 0001692682 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 420540 | FLORIANÓPOLIS | 0000405825 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 420540 | FLORIANÓPOLIS | 0001607316 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 420590 | GASPAR | 0001692690 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 420910 | JOINVILLE | 0001692895 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 420910 | JOINVILLE | 0001621831 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 420910 | JOINVILLE | 0000410292 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 420950 | LAURENTINO | 0001695436 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 421110 | MONTE CASTELO | 0001695134 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 421580 | SÃO BENTO DO SUL | 0001509756 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 421650 | SÃO JOAQUIM | 0001683756 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SC | 421950 | XANXERÊ | 0001563211 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SE | 280030 | ARACAJU | 0000172073 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SE | 280030 | ARACAJU | 0000172529 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SE | 280030 | ARACAJU | 0000172561 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SE | 280030 | ARACAJU | 0001696513 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 350535 | BARRA DO CHAPÉU | 0000319627 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 350590 | BATATAIS | 0001691643 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 350750 | BOTUCATU | 0001691155 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 350950 | CAMPINAS | 0000322660 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 351060 | CARAPICUÍBA | 0001684752 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 351060 | CARAPICUÍBA | 0001684132 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 351070 | CARDOSO | 0001663402 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 351880 | GUARULHOS | 0001552058 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 352510 | JARDINÓPOLIS | 0000336106 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 352590 | JUNDIAÍ | 0001693425 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 352590 | JUNDIAÍ | 0001693409 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 352590 | JUNDIAÍ | 0001693417 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 352590 | JUNDIAÍ | 0001693395 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 352900 | MARÍLIA | 0001696629 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 352940 | MAUÁ | 0000339024 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 352940 | MAUÁ | 0001506668 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 352940 | MAUÁ | 0000339350 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 352940 | MAUÁ | 0000339393 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 353282 | NOVA CAMPINA | 0001695207 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 353390 | OLÍMPIA | 0001695126 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 353440 | OSASCO | 0000341851 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 353440 | OSASCO | 0001578146 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 353680 | PEDRA BELA | 0001695290 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 354070 | PORTO FERREIRA | 0001696548 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 354340 | RIBEIRÃO PRETO | 0001693379 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 354340 | RIBEIRÃO PRETO | 0001693360 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 354340 | RIBEIRÃO PRETO | 0001693387 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 354870 | SÃO BERNARDO DO CAMPO | 0000350702 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 355030 | SÃO PAULO | 0000354759 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 355030 | SÃO PAULO | 0001695967 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 355030 | SÃO PAULO | 0001674455 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 355030 | SÃO PAULO | 0000354805 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 355030 | SÃO PAULO | 0001693670 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 355030 | SÃO PAULO | 0001693646 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 355040 | SÃO PEDRO | 0001695924 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 355070 | SÃO SEBASTIÃO | 0001692887 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 355300 | TAGUAÍ | 0001690973 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 355410 | TAUBATÉ | 0001695142 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| SP | 355410 | TAUBATÉ | 0001695150 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| TO | 170220 | ARAGUATINS | 0001697056 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| TO | 170220 | ARAGUATINS | 0001697137 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| TO | 170950 | GURUPI | 0001695673 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| TO | 170950 | GURUPI | 0001695703 | EQUIPES DE SAÚDE DA FAMÍLIA |
+| TOTAL | 184 MUNICÍPIOS | 400 EQUIPES DE SAÚDE DA FAMÍLIA e 1 EQUIPE DE SAÚDE DA FAMÍLIA RIBEIRINHA |  |  |
 
 ## ANEXO II
 
 IDENTIFICAÇÕES NACIONAIS DE EQUIPE POR MUNICÍPIO REFERENTE ÀS EQUIPES DE CONSULTÓRIO NA RUA - ECR PARA FINS DA TRANSFERÊNCIA DOS INCENTIVOS DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>INE</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>AP</p></td><td><p>160030</p></td><td><p>MACAPÁ</p></td><td><p>0001679104</p></td><td><p>CONSULTÓRIO NA RUA</p></td></tr><tr><td><p>BA</p></td><td><p>291360</p></td><td><p>ILHÉUS</p></td><td><p>0001688693</p></td><td><p>CONSULTÓRIO NA RUA</p></td></tr><tr><td><p>GO</p></td><td><p>522140</p></td><td><p>TRINDADE</p></td><td><p>0001690132</p></td><td><p>CONSULTÓRIO NA RUA</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>CONTAGEM</p></td><td><p>0001687530</p></td><td><p>CONSULTÓRIO NA RUA</p></td></tr><tr><td><p>SP</p></td><td><p>352900</p></td><td><p>MARÍLIA</p></td><td><p>0001687913</p></td><td><p>CONSULTÓRIO NA RUA</p></td></tr><tr><td><p>TOTAL</p></td><td><p>5 MUNICÍPIOS</p></td><td><p>5 EQUIPES DE CONSULTÓRIO NA RUA</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | INE | DESCRIÇÃO |
+| --- | --- | --- | --- | --- |
+| AP | 160030 | MACAPÁ | 0001679104 | CONSULTÓRIO NA RUA |
+| BA | 291360 | ILHÉUS | 0001688693 | CONSULTÓRIO NA RUA |
+| GO | 522140 | TRINDADE | 0001690132 | CONSULTÓRIO NA RUA |
+| MG | 311860 | CONTAGEM | 0001687530 | CONSULTÓRIO NA RUA |
+| SP | 352900 | MARÍLIA | 0001687913 | CONSULTÓRIO NA RUA |
+| TOTAL | 5 MUNICÍPIOS | 5 EQUIPES DE CONSULTÓRIO NA RUA |  |  |
 
 ## ANEXO III
 
 IDENTIFICAÇÕES NACIONAIS DE EQUIPE POR MUNICÍPIO REFERENTE ÀS EQUIPES DE ATENÇÃO BÁSICA PRISIONAL - EABP PARA FINS DA TRANSFERÊNCIA DOS INCENTIVOS DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>INE</p></td><td><p>DESCRIÇÃO</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>PE</p></td><td><p>260005</p></td><td><p>ABREU E LIMA</p></td><td><p>0001551515</p></td><td><p>EQUIPE DE ATENÇÃO BÁSICA PRISIONAL</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>RR</p></td><td><p>140010</p></td><td><p>BOA VISTA</p></td><td><p>0000015938</p></td><td><p>EQUIPE DE ATENÇÃO BÁSICA PRISIONAL</p></td><td><p>ESTADUAL</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 MUNICÍPIOS</p></td><td><p>2 EQUIPES DE ATENÇÃO BÁSICA PRISIONAL</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | INE | DESCRIÇÃO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| PE | 260005 | ABREU E LIMA | 0001551515 | EQUIPE DE ATENÇÃO BÁSICA PRISIONAL | ESTADUAL |
+| RR | 140010 | BOA VISTA | 0000015938 | EQUIPE DE ATENÇÃO BÁSICA PRISIONAL | ESTADUAL |
+| TOTAL | 2 MUNICÍPIOS | 2 EQUIPES DE ATENÇÃO BÁSICA PRISIONAL |  |  |  |
 
 ## ANEXO IV
 
 CADASTROS NACIONAIS DE ESTABELECIMENTOS DE SAÚDE - CNES REFERENTE ÀS UNIDADES MÓVEL ODONTOLÓGICA - UOM POR MUNICÍPIO PARA FINS DA TRANSFERÊNCIA DOS INCENTIVOS DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>MA</p></td><td><p>210407</p></td><td><p>FEIRA NOVA DO MARANHÃO</p></td><td><p>9710779</p></td><td><p>UOM</p></td></tr><tr><td><p>PA</p></td><td><p>150060</p></td><td><p>ALTAMIRA</p></td><td><p>7429045</p></td><td><p>UOM</p></td></tr><tr><td><p>PR</p></td><td><p>410020</p></td><td><p>ADRIANÓPOLIS</p></td><td><p>7124147</p></td><td><p>UOM</p></td></tr><tr><td><p>PR</p></td><td><p>410645</p></td><td><p>CORONEL DOMINGOS SOARES</p></td><td><p>7074867</p></td><td><p>UOM</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4 MUNICÍPIOS</p></td><td><p>4 CNES DE UNIDADE ODONTOLÓGICA MÓVEL</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | DESCRIÇÃO |
+| --- | --- | --- | --- | --- |
+| MA | 210407 | FEIRA NOVA DO MARANHÃO | 9710779 | UOM |
+| PA | 150060 | ALTAMIRA | 7429045 | UOM |
+| PR | 410020 | ADRIANÓPOLIS | 7124147 | UOM |
+| PR | 410645 | CORONEL DOMINGOS SOARES | 7074867 | UOM |
+| TOTAL | 4 MUNICÍPIOS | 4 CNES DE UNIDADE ODONTOLÓGICA MÓVEL |  |  |
 
 ## ANEXO V
 
 CADASTROS NACIONAIS DE ESTABELECIMENTOS DE SAÚDE - CNES REFERENTE ÀS UNIDADES BÁSICAS DE SAÚDE FLUVIAL - UBSF POR MUNICÍPIO PARA FINS DA TRANSFERÊNCIA DOS INCENTIVOS DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>AM</p></td><td><p>130120</p></td><td><p>COARI</p></td><td><p>9460977</p></td><td><p>UBSF</p></td></tr><tr><td><p>AM</p></td><td><p>130195</p></td><td><p>ITAMARATI</p></td><td><p>9312544</p></td><td><p>UBSF</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 MUNICÍPIOS</p></td><td><p>2 CNES DE UNIDADE BÁSICA DE SAÚDE FLUVIAL</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | DESCRIÇÃO |
+| --- | --- | --- | --- | --- |
+| AM | 130120 | COARI | 9460977 | UBSF |
+| AM | 130195 | ITAMARATI | 9312544 | UBSF |
+| TOTAL | 2 MUNICÍPIOS | 2 CNES DE UNIDADE BÁSICA DE SAÚDE FLUVIAL |  |  |

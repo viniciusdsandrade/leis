@@ -39,4 +39,6 @@ ADRIANO MASSUDA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Deliberação CIB/RN</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Número de Cadastros de DVMO/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 1876/2023</p></td>      <td rowspan="1" colspan="1"><p>Natal/RN</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>Hemocentro Dalton Barbosa Cunha - HEMONORTE, CNES 2381451</p></td>      <td rowspan="1" colspan="1"><p>2.679</p></td>     </tr>    </tbody>   </table>
+| Deliberação CIB/RN | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 1876/2023 | Natal/RN | Estadual | Hemocentro Dalton Barbosa Cunha - HEMONORTE, CNES 2381451 | 2.679 |

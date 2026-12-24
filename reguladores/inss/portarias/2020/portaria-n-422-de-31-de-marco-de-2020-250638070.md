@@ -215,7 +215,19 @@ LEONARDO JOSÉ ROLIM GUIMARÃES
 
 ## ANEXO I — FORMULÁRIO DE PACTUAÇÃO DE TRABALHO REMOTO - POR META DE PRODUTIVIDADE
 
-<table><tr></tr><tr><td><p>DADOS DO SERVIDOR, ESTAGIÁRIO OU EMPREGADO PÚBLICO</p></td></tr><tr><td><p>Nome completo:</p></td><td><p></p></td></tr><tr><td><p>CPF:</p></td><td><p></p></td></tr><tr><td><p>Matrícula:</p></td><td><p></p></td></tr><tr><td><p>Unidade de exercício (administração central):</p></td><td><p></p></td></tr><tr><td><p>Unidade de exercício (descentralizada)</p><p>SR:</p><p>GEX:</p><p>APS:</p></td></tr><tr><td><p>DETALHAMENTO DO PACTO</p></td></tr><tr><td><p>Período de trabalho remoto:</p></td><td><p></p></td></tr><tr><td><p>Tabela de aferição de produtividade utilizada como referência*:</p></td><td><p></p></td></tr><tr><td><p>Atividade(s) pactuadas(s)**:</p></td><td><p></p></td></tr><tr><td><p>Assinaturas</p></td></tr><tr><td><p>_________________________________</p><p>Servidor, estagiário ou empregado público</p></td><td><p>_____________________________</p><p>Chefia Imediata</p></td></tr></table>
+| DADOS DO SERVIDOR, ESTAGIÁRIO OU EMPREGADO PÚBLICO |  |
+| --- | --- |
+| Nome completo: |  |
+| CPF: |  |
+| Matrícula: |  |
+| Unidade de exercício (administração central): |  |
+| Unidade de exercício (descentralizada)<br>SR:<br>GEX:<br>APS: |  |
+| DETALHAMENTO DO PACTO |  |
+| Período de trabalho remoto: |  |
+| Tabela de aferição de produtividade utilizada como referência\*: |  |
+| Atividade(s) pactuadas(s)\*\*: |  |
+| Assinaturas |  |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Servidor, estagiário ou empregado público | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Chefia Imediata |
 
 \* Informar a tabela de aferição de produtividade utilizada para fins de contabilização da pontuação alcançada.
 
@@ -225,19 +237,64 @@ considerando o grupo de serviços/atividades da tabela de aferição corresponde
 
 ## ANEXO II — FORMULÁRIO DE PACTUAÇÃO DE TRABALHO REMOTO - POR PRODUTO
 
-<table><tr></tr><tr><td><p>DADOS DO SERVIDOR, ESTAGIÁRIO OU EMPREGADO PÚBLICO</p></td></tr><tr><td><p>Nome completo:</p></td><td><p></p></td></tr><tr><td><p>CPF:</p></td><td><p></p></td></tr><tr><td><p>Matrícula:</p></td><td><p></p></td></tr><tr><td><p>Unidade de exercício:</p></td><td><p></p></td></tr><tr><td><p>DETALHAMENTO DO PACTO</p></td></tr><tr><td><p>Período de trabalho remoto:</p></td><td><p></p></td></tr><tr><td><p>Atividades pactuadas</p></td></tr><tr><td><p>Descrição da atividade</p></td><td><p>Produto esperado</p></td><td><p>Data da entrega</p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Assinaturas</p></td></tr><tr><td><p>_________________________________</p><p>Servidor, estagiário ou empregado público</p></td><td><p>_____________________________</p><p>Chefia Imediata</p></td></tr></table>
+| DADOS DO SERVIDOR, ESTAGIÁRIO OU EMPREGADO PÚBLICO |  |  |
+| --- | --- | --- |
+| Nome completo: |  |  |
+| CPF: |  |  |
+| Matrícula: |  |  |
+| Unidade de exercício: |  |  |
+| DETALHAMENTO DO PACTO |  |  |
+| Período de trabalho remoto: |  |  |
+| Atividades pactuadas |  |  |
+| Descrição da atividade | Produto esperado | Data da entrega |
+| Assinaturas |  |  |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Servidor, estagiário ou empregado público | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Chefia Imediata |  |
 
 ## ANEXO III — DECLARAÇÃO DE IMPEDIMENTO DE REALIZAÇÃO DE TRABALHO REMOTO
 
-<table><tr></tr><tr><td><p>Nome completo:</p></td><td><p></p></td></tr><tr><td><p>Matrícula:</p></td><td><p></p></td></tr><tr><td><p>Endereço completo:</p></td><td><p></p></td></tr><tr><td><p>CPF:</p></td><td><p></p></td></tr><tr><td><p>Telefone de contato:</p></td><td><p></p></td></tr><tr><td><p>Motivo da Impossibilidade de exercer trabalho remoto:</p><p>(Descrever as razões que impedem a realização do trabalho remoto)</p></td><td><p></p><p></p><p></p><p></p></td></tr><tr><td><p>Servidor se enquadra nas hipóteses dos arts. 6º, 7º ou 8º?</p></td><td><p>( ) SIM ( ) NÃO</p></td></tr><tr><td><p>Hipótese de enquadramento com base no art. 6º, 7º ou 8º:</p></td><td><p></p></td></tr><tr><td><p>Declaro que que estou ciente de que a prestação de informação falsa me sujeitará às sanções penais e administravas previstas em Lei.</p></td></tr><tr><td><p>Local e Data:</p></td><td><p></p></td></tr><tr><td><p>Assinatura:</p></td><td><p></p></td></tr></table>
+| Nome completo: |  |
+| --- | --- |
+| Matrícula: |  |
+| Endereço completo: |  |
+| CPF: |  |
+| Telefone de contato: |  |
+| Motivo da Impossibilidade de exercer trabalho remoto:<br>(Descrever as razões que impedem a realização do trabalho remoto) |  |
+| Servidor se enquadra nas hipóteses dos arts. 6º, 7º ou 8º? | ( ) SIM ( ) NÃO |
+| Hipótese de enquadramento com base no art. 6º, 7º ou 8º: |  |
+| Declaro que que estou ciente de que a prestação de informação falsa me sujeitará às sanções penais e administravas previstas em Lei. |  |
+| Local e Data: |  |
+| Assinatura: |  |
 
 ## ANEXO IV — FORMULÁRIO DE ACOMPANHAMENTO DE TRABALHO REMOTO - POR PRODUTO
 
-<table><tr></tr><tr><td><p>DADOS DO SERVIDOR, ESTAGIÁRIO OU EMPREGADO PÚBLICO</p></td></tr><tr><td><p>Nome completo:</p></td><td><p></p></td></tr><tr><td><p>CPF:</p></td><td><p></p></td></tr><tr><td><p>Matrícula:</p></td><td><p></p></td></tr><tr><td><p>Unidade de exercício:</p></td><td><p></p></td></tr><tr><td><p>DETALHAMENTO DO PACTO</p></td></tr><tr><td><p>Período de trabalho remoto:</p></td><td><p></p></td></tr><tr><td><p>Avaliação das Atividades pactuadas</p></td></tr><tr><td><p>Descrição da atividade</p></td><td><p>Produto esperado</p></td><td><p>Data da entrega</p></td><td><p>Avaliação</p><p>C - Cumprido totalmente;</p><p>CP - Cumprido parcialmente;</p><p>NC - Não cumprido.</p></td><td><p>Observação</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Assinaturas</p></td></tr><tr><td><p>_________________________________</p><p>Servidor, estagiário</p><p>ou empregado público</p></td><td><p></p><p>_____________________________</p><p>Chefia Imediata</p></td></tr></table>
+| DADOS DO SERVIDOR, ESTAGIÁRIO OU EMPREGADO PÚBLICO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Nome completo: |  |  |  |  |
+| CPF: |  |  |  |  |
+| Matrícula: |  |  |  |  |
+| Unidade de exercício: |  |  |  |  |
+| DETALHAMENTO DO PACTO |  |  |  |  |
+| Período de trabalho remoto: |  |  |  |  |
+| Avaliação das Atividades pactuadas |  |  |  |  |
+| Descrição da atividade | Produto esperado | Data da entrega | Avaliação<br>C - Cumprido totalmente;<br>CP - Cumprido parcialmente;<br>NC - Não cumprido. | Observação |
+| Assinaturas |  |  |  |  |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Servidor, estagiário<br>ou empregado público | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Chefia Imediata |  |  |  |
 
 ## ANEXO V — FORMULÁRIO DE ACOMPANHAMENTO DE TRABALHO REMOTO - POR META DE PRODUTIVIDADE
 
-<table><tr></tr><tr><td><p>DADOS DO SERVIDOR, ESTAGIÁRIO OU EMPREGADO PÚBLICO</p></td></tr><tr><td><p>Nome completo:</p></td><td><p></p></td></tr><tr><td><p>CPF:</p></td><td><p></p></td></tr><tr><td><p>Matrícula:</p></td><td><p></p></td></tr><tr><td><p>Unidade de exercício:</p><p>(Nas unidades descentralizadas, informar SR, GEX e APS)</p></td><td><p></p></td></tr><tr><td><p>AVALIAÇÃO DAS ATIVIDADES PACTUADAS</p></td></tr><tr><td><p>Período de trabalho remoto:</p></td><td><p></p></td></tr><tr><td><p>Tabela de aferição de produtividade utilizada como referência*:</p></td><td><p></p></td></tr><tr><td><p>Atividade(s) pactuadas(s)**:</p></td><td><p></p><p></p><p></p><p></p></td><td><p>Avaliação</p><p>Informar umas das opções abaixo:</p><p>C - Cumprido totalmente;</p><p>CP - Cumprido parcialmente;</p><p>NC - Não cumprido.</p><p></p><p></p></td></tr><tr><td><p>Observação sobre o cumprimento do pacto:</p></td><td><p></p><p></p><p></p></td></tr><tr><td><p>Assinaturas</p></td></tr><tr><td><p>_________________________________</p><p>Servidor, estagiário</p><p>ou empregado público</p></td><td><p></p><p>_____________________________</p><p>Chefia Imediata</p></td></tr></table>
+| DADOS DO SERVIDOR, ESTAGIÁRIO OU EMPREGADO PÚBLICO |  |  |
+| --- | --- | --- |
+| Nome completo: |  |  |
+| CPF: |  |  |
+| Matrícula: |  |  |
+| Unidade de exercício:<br>(Nas unidades descentralizadas, informar SR, GEX e APS) |  |  |
+| AVALIAÇÃO DAS ATIVIDADES PACTUADAS |  |  |
+| Período de trabalho remoto: |  |  |
+| Tabela de aferição de produtividade utilizada como referência\*: |  |  |
+| Atividade(s) pactuadas(s)\*\*: |  | Avaliação<br>Informar umas das opções abaixo:<br>C - Cumprido totalmente;<br>CP - Cumprido parcialmente;<br>NC - Não cumprido. |
+| Observação sobre o cumprimento do pacto: |  |  |
+| Assinaturas |  |  |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Servidor, estagiário<br>ou empregado público | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Chefia Imediata |  |
 
 \* Informar a tabela de aferição de produtividade utilizada para fins de contabilização da pontuação alcançada.
 

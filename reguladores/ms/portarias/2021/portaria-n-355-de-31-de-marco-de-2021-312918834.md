@@ -41,7 +41,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 07 PR 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Santa Casa de Maringá Hospital e Mat M Auxiliadora / Irmandade Santa Casa de Misericórdia de Maringá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 79.115.762/0001-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2594714</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Santos Dumont, nº 555, Bairro: Vila Operária Z 03, Maringá/PR, CEP: 87.050-100.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 12 07 PR 02
+
+I - denominação: Santa Casa de Maringá Hospital e Mat M Auxiliadora / Irmandade Santa Casa de Misericórdia de Maringá
+
+II - CNPJ: 79.115.762/0001-93
+
+III - CNES: 2594714
+
+IV - endereço: Rua Santos Dumont, nº 555, Bairro: Vila Operária Z 03, Maringá/PR, CEP: 87.050-100.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,17 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 07 PR 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Cyro Kanabuhi, ortopedista e traumatologista, CRM 20562 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Gustavo Meira Dantas da Silva, ortopedista e traumatologista, CRM 19445 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Gilson Wassano Kuroda, ortopedista e traumatologista, CRM 20522 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Roger Leandro Nunes Ogassawara, ortopedista e traumatologista, CRM 20426 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Wellington Keity Ueda, ortopedista e traumatologista, CRM 27781 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 07 PR 07
+
+I - responsável técnico: Cyro Kanabuhi, ortopedista e traumatologista, CRM 20562 - PR;
+
+II - membro: Gustavo Meira Dantas da Silva, ortopedista e traumatologista, CRM 19445 - PR;
+
+III - membro: Gilson Wassano Kuroda, ortopedista e traumatologista, CRM 20522 - PR;
+
+IV - membro: Roger Leandro Nunes Ogassawara, ortopedista e traumatologista, CRM 20426 - PR;
+
+V - membro: Wellington Keity Ueda, ortopedista e traumatologista, CRM 27781 - PR.
 
 **Art. 3º** Fica concedida autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -57,9 +75,13 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 RJ 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Lucas Monferrari Monteiro Vianna, oftalmologista, CRM 938378 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 RJ 13
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 RJ 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Lucas Monferrari Monteiro Vianna, oftalmologista, CRM 938378 - RJ.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Lucas Monferrari Monteiro Vianna, oftalmologista, CRM 938378 - RJ.
+
+Nº do SNT: 1 11 21 RJ 14
+
+I - responsável técnico: Lucas Monferrari Monteiro Vianna, oftalmologista, CRM 938378 - RJ.
 
 **Art. 4º** Fica concedida autorização para realizar transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -67,7 +89,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 21 RJ 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Phelippe Augusto Valente Maia, ortopedista e traumatologista, CRM 752487 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 21 RJ 15
+
+I - responsável técnico: Phelippe Augusto Valente Maia, ortopedista e traumatologista, CRM 752487 - RJ.
 
 **Art. 5º** As autorizações concedidas por meio desta Portaria - ao estabelecimento de saúde e equipes especializadas - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

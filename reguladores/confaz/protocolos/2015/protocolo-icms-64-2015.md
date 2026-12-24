@@ -140,24 +140,294 @@ Nova Redação dada ao Anexo Único pelo Prot. ICMS 60/16, produzindo efeitos a 
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0003-34</p> </td> <td> <p>79.202.681</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0005-04</p> </td> <td> <p>86.550.881</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0007-68</p> </td> <td> <p>86.689.146</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0009-20</p> </td> <td> <p>86.911.868</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0010-63</p> </td> <td> <p>86.911.949</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0011-44</p> </td> <td> <p>86.911.892</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0004-15</p> </td> <td> <p>352.031.080.115</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0008-49</p> </td> <td> <p>352.026.820.116</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0016-59</p> </td> <td> <p>352.031.070.110</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</p> </td> <td> <p>33.000.167/0004-54</p> </td> <td> <p>082.119.36-8</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0183-10</p> </td> <td> <p>78.838.418</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0088-62</p> </td> <td> <p>80.170.270</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/1072-59</p> </td> <td> <p>80.616.635</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000167/1055-58</p> </td> <td> <p>80.933.460</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0792-98</p> </td> <td> <p>81.327.971</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0094-00</p> </td> <td> <p>81.889.414</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0603-50</p> </td> <td> <p>633.030.312.114</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</p> </td> <td> <p>33.000167/0895-01</p> </td> <td> <p>633.123.979.110</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0661-29</p> </td> <td> <p>654.001.349.110</p> </td> </tr><tr><td> <p>REPSOL SINOPEC BRASIL S/A</p> </td> <td> <p>02.270.689/0010-90</p> </td> <td> <p>78.049.642</p> </td> </tr><tr><td> <p>REPSOL SINOPEC BRASIL S/A</p> </td> <td> <p>02.270.689/0002-80</p> </td> <td> <p>352.027.979.113</p> </td> </tr><tr><td> <p>REPSOL SINOPEC BRASIL S/A</p> </td> <td> <p>02.270.689/0018-48</p> </td> <td> <p>352.027.960.116</p> </td> </tr><tr><td> <p>REPSOL SINOPEC BRASIL S/A</p> </td> <td> <p>02.270.689/0008-76</p> </td> <td> <p>147.741.071.117</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 71/16, produzindo efeitos a partir de 26.10.16.</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0006-71</p> </td> <td> <p>082.750.84-0</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0003-29</p> </td> <td> <p>79.262.900</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 30/17, produzindo efeitos a partir de 01.05.17.</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0121-18</p> </td> <td> <p>254.131.407.110</p> </td> </tr><tr><td colspan="3"> <p>Revogados pelo Prot. ICMS 29/18, efeitos a partir 18.04.2018.</p> </td> </tr><tr><td colspan="3"> <p>Revogado.</p> </td> </tr><tr><td colspan="3"> <p>Revogado.</p> </td> </tr><tr><td colspan="3"> <p>Revogado.</p> </td> </tr><tr><td colspan="3"> <p>Redação original dada pelo Prot. ICMS 36/17, produzindo efeitos a partir de 25.07.17.</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0012-25</p> </td> <td> <p>86.910.667</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0013-06</p> </td> <td> <p>86.910.632</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0014-97</p> </td> <td> <p>86.911.914</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0026-15</p> </td> <td> <p>87.271.269</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0027-04</p> </td> <td> <p>87.271.323</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0028-87</p> </td> <td> <p>87.271.277</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0029-68</p> </td> <td> <p>87.271.285</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0030-00</p> </td> <td> <p>87.271.293</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0031-82</p> </td> <td> <p>87.271.340</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0038-59</p> </td> <td> <p>352.038.386.118</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0037-78</p> </td> <td> <p>352.038.377.117</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0036-97</p> </td> <td> <p>352.038.368.116</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 29/18, efeitos a partir de 18.04.18.</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0034-25</p> </td> <td> <p>87.271.250</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0039-30</p> </td> <td> <p>87.333.248</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 41/18, efeitos a partir de 04.07.18.</p> </td> </tr><tr><td> <p>TOTAL E&amp;P DO BRASIL LTDA</p> </td> <td> <p>02.461.767/0006-58</p> </td> <td> <p>528.195.050.113</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 64/18, efeitos a partir de 04.10.18</p> </td> </tr><tr><td> <p>Petrogal Brasil S/A</p> </td> <td>03.571.723/0003-09</td> <td> <p>78.776.587</p> </td> </tr><tr><td> <p>Petrogal Brasil S/A</p> </td> <td> <p>03.571.723/0009-96</p> </td> <td> <p>79.943.410</p> </td> </tr><tr><td> <p>Petrogal Brasil S/A</p> </td> <td> <p>03.571.723/0010-20</p> </td> <td> <p>86.831.783</p> </td> </tr><tr><td> <p>Petrogal Brasil S/A</p> </td> <td> <p>03.571.723/0011-00</p> </td> <td> <p>86.985.110</p> </td> </tr><tr><td> <p>Petrogal Brasil S/A</p> </td> <td> <p>03.571.723/0012-91</p> </td> <td> <p>87.110.273</p> </td> </tr><tr><td> <p>Petrogal Brasil S/A</p> </td> <td> <p>03.571.723/0013-72</p> </td> <td> <p>87.182.401</p> </td> </tr><tr><td> <p>Petrogal Brasil S/A</p> </td> <td> <p>03.571.723/0008-05</p> </td> <td> <p>79.588.326</p> </td> </tr><tr><td colspan="3"> <p>Acrescentados pelo Prot. ICMS 83/18, efeitos a partir de 12.12.18.</p> </td> </tr><tr><td> <p>Shell Brasil Petróleo Ltda</p> </td> <td> <p>10.456.016/0032-63</p> </td> <td> <p>87.271.30-7</p> </td> </tr><tr><td> <p>Shell Brasil Petróleo Ltda</p> </td> <td> <p>10.456.016/0033-44</p> </td> <td> <p>87.271.31-5</p> </td> </tr><tr><td> <p>Shell Brasil Petróleo Ltda</p> </td> <td> <p>10.456.016/0040-73</p> </td> <td> <p>11.091.36-9</p> </td> </tr><tr><td> <p>Total E&amp;P do Brasil Ltda</p> </td> <td> <p>02.461.767/0004-96</p> </td> <td> <p>87.430.723</p> </td> </tr><tr><td> <p>Petrogal Brasil S/A</p> </td> <td> <p>03.571.723/0014-53</p> </td> <td> <p>11.249.12-4</p> </td> </tr><tr><td> <p>Petrogal Brasil S/A</p> </td> <td> <p>03.571.723/0015-34</p> </td> <td> <p>11.249.13-2</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 28/19, efeitos a partir de 04.07.2019.</p> </td> </tr><tr><td> <p>Total E&amp;P do Brasil Ltda</p> </td> <td> <p>02.461.767/0005-77</p> </td> <td> <p>87.430.740</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 86/19, efeitos a partir de 11.12.19.</p> </td> </tr><tr><td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> <td> <p>04.580.657/0004-79</p> </td> <td> <p>11.149.10-3</p> </td> </tr><tr><td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> <td> <p>04.580.657/0005-50</p> </td> <td> <p>11.135.04-8</p> </td> </tr><tr><td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> <td> <p>04.580.657/0006-30</p> </td> <td> <p>11.135.05-6</p> </td> </tr><tr><td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> <td> <p>04.580.657/0007-11</p> </td> <td> <p>11.149.09-0</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0016-15</p> </td> <td> <p>11.480.89-6</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0277-35</p> </td> <td> <p>633.848.885.118</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0278-16</p> </td> <td> <p>633.848.779.112</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0279-05</p> </td> <td> <p>633.848.797.114</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0284-64</p> </td> <td> <p>633.848.849.114</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0287-07</p> </td> <td> <p>633.848.876.117</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0290-02</p> </td> <td> <p>633.850.852.110</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0293-55</p> </td> <td> <p>633.858.055.118</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0281-11</p> </td> <td> <p>633.848.811.111</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0280-30</p> </td> <td> <p>633.848.802.110</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 15/20, efeitos a partir de 03.08.20.</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0048-20</p> </td> <td> <p>11.699.25-1</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0017-04</p> </td> <td> <p>11.699.32-4</p> </td> </tr><tr><td> <p>TOTAL E&amp;P DO BASIL LTDA</p> </td> <td> <p>02.461.767/0009-09</p> </td> <td> <p>11.699.626</p> </td> </tr><tr><td colspan="3"> <p>Nome da empresa alterado pelo Prot. ICMS 61/22, efeitos a partir de 20.09.22.</p> </td> </tr><tr><td> <p>CNODC BRASIL PETRÓLEO E GÁS LTDA</p> </td> <td> <p>19.233.194/0002-84</p> </td> <td> <p>87.394.018</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada pelo Prot. ICMS 22/21, efeitos a partir de 16.04.21 até 19.09.22.</p> </td> </tr><tr><td> <p>FPSO PIONEIRO DE LIBRA</p> </td> <td> <p>19.233.194/0002-84</p> </td> <td> <p>87.394.018</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 36/21, efeitos a partir de 09.07.21.</p> </td> </tr><tr><td> <p>CNODC BRASIL PETRÓLEO E GÁS LTDA.</p> </td> <td> <p>19.233.194/0004-46</p> </td> <td> <p>11958915</p> </td> </tr><tr><td> <p>CNODC BRASIL PETRÓLEO E GÁS LTDA.</p> </td> <td> <p>19.233.194/0003-65</p> </td> <td> <p>11958907</p> </td> </tr><tr><td> <p>CNODC BRASIL PETRÓLEO E GÁS LTDA.</p> </td> <td> <p>19.233.194/0006-08</p> </td> <td> <p>11958931</p> </td> </tr><tr><td> <p>CNODC BRASIL PETRÓLEO E GÁS LTDA.</p> </td> <td> <p>19.233.194/0005-27</p> </td> <td> <p>11958923</p> </td> </tr><tr><td> <p>KAROON PETRÓLEO E GÁS LTDA</p> </td> <td> <p>09.347.916/0004-30</p> </td> <td> <p>633.894.939.116</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 36/21, efeitos a partir de 09.07.21.</p> </td> </tr><tr><td> <p>CNODC BRASIL PETRÓLEO E GÁS LTDA.</p> </td> <td> <p>19.233.194/0004-46</p> </td> <td> <p>11958915</p> </td> </tr><tr><td> <p>CNODC BRASIL PETRÓLEO E GÁS LTDA.</p> </td> <td> <p>19.233.194/0003-65</p> </td> <td> <p>11958907</p> </td> </tr><tr><td> <p>CNODC BRASIL PETRÓLEO E GÁS LTDA.</p> </td> <td> <p>19.233.194/0006-08</p> </td> <td> <p>11958931</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 49/21, efeitos a partir de 15.10.21.</p> </td> </tr><tr><td> <p>CNOOC PETROLEUM BRASIL LTDA</p> </td> <td> <p>19.246.634/0002-38</p> </td> <td> <p>87.394.00-0</p> </td> </tr><tr><td> <p>CNOOC PETROLEUM BRASIL LTDA</p> </td> <td> <p>19.246.634/0004-08</p> </td> <td> <p>12.123.710</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S A</p> </td> <td> <p>03.571.723/0018-87</p> </td> <td> <p>12.061.641</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 51/21, efeitos a partir de 20.12.21.</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0344-30</p> </td> <td> <p>12129025</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0348-63</p> </td> <td> <p>12129033</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0305-23</p> </td> <td> <p>12129181</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0343-59</p> </td> <td> <p>12129165</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0323-05</p> </td> <td> <p>12129203</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0330-34</p> </td> <td> <p>12129190</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0324-96</p> </td> <td> <p>12129173</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0335-49</p> </td> <td> <p>12129319</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0300-19</p> </td> <td> <p>11591680</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0342-78</p> </td> <td> <p>12129327</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0346-00</p> </td> <td> <p>12129335</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0347-82</p> </td> <td> <p>12130236</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0358-35</p> </td> <td> <p>12130228</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0357-54</p> </td> <td> <p>12130210</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0353-20</p> </td> <td> <p>12129734</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0299-40</p> </td> <td> <p>11485235</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0334-68</p> </td> <td> <p>12130244</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 40/22, efeitos a partir de 06.07.22.</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0051-26</p> </td> <td> <p>87333248</p> </td> </tr><tr><td> <p>TOTALENERGIES EP BRASIL LTDA</p> </td> <td> <p>02.461.767/0013-87</p> </td> <td> <p>87430723</p> </td> </tr><tr><td> <p>TOTALENERGIES EP BRASIL LTDA</p> </td> <td> <p>02.461.767/0014-68</p> </td> <td> <p>12403593</p> </td> </tr><tr><td> <p>QP BRASIL LTDA</p> </td> <td> <p>15.916.060/0003-98</p> </td> <td> <p>12.399.944</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 69/22, efeitos a partir de 21.09.22.</p> </td> </tr><tr><td> <p>QP BRASIL LTDA</p> </td> <td> <p>15.916.060/0002-07</p> </td> <td> <p>083.007.28-8</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 14/23, efeitos a partir de 16.05.23.</p> </td> </tr><tr><td> <p>PETRONAS PETRÓLEO BRASIL LTDA.</p> </td> <td> <p>30.653.538/0002-47</p> </td> <td> <p>11.570.66-6</p> </td> </tr><tr><td> <p>PETRONAS PETRÓLEO BRASIL LTDA.</p> </td> <td> <p>30.653.538/0005-90</p> </td> <td> <p>12.428.82-0</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 16/23, efeitos a partir de 01.06.23.</p> </td> </tr><tr><td> <p>BW ENERGY MAROMBA DO BRASIL LTDA</p> </td> <td> <p>04.672.503/0002-45</p> </td> <td> <p>083.939.07-5</p> </td> </tr><tr><td colspan="3"> <p>Acrescentados pelo Prot. ICMS 20/23, efeitos a partir de 04.07.23.</p> </td> </tr><tr><td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> <td> <p>04.580.657/0001-26</p> </td> <td> <p>77.271.856</p> </td> </tr><tr><td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> <td> <p>04.580.657/0008-00</p> </td> <td> <p>11.155.057</p> </td> </tr><tr><td> <p>EQUINOR BRASIL ENERGIA LTDA</p> </td> <td> <p>04.028.583/0001-10</p> </td> <td> <p>77.178.384</p> </td> </tr><tr><td colspan="3"> <p>Acrescentados pelo Prot. ICMS 3/24, efeitos a partir de 16.02.24.</p> </td> </tr><tr><td> <p>SEACREST PETRÓLEO SPE NORTE CAPIXABA LTDA</p> </td> <td> <p>40.875.704/0001-22</p> </td> <td> <p>084.049.71-5</p> </td> </tr><tr><td colspan="3"> <p>Acrescentados pelo Prot. ICMS 28/24, efeitos a partir de 11.07.24.</p> </td> </tr><tr><td> <p>TOTALENERGIES EP BRASIL LTDA. - FPSO - Sepetiba</p> </td> <td> <p>02.461.767/0017-00</p> </td> <td> <p>82.430.723 (IE “centralizadora”)</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA. - FPSO-Sepetiba</p> </td> <td> <p>10.456.016/0053-98</p> </td> <td> <p>87.833.248 (IE“centralizadora”)</p> </td> </tr><tr><td> <p>PETRO RIO JAGUAR PETRÓLEO S/A.</p> </td> <td> <p>02.031.413/0009-16</p> </td> <td> <p>12.604.130</p> </td> </tr><tr><td colspan="3"> <p>Acrescentados pelo Prot. ICMS 40/24, efeitos a partir de 13.12.24.</p> </td> </tr><tr><td> <p>EQUINOR BRASIL ENERGIA LTDA.</p> </td> <td> <p>04.028.583/0011-91</p> </td> <td> <p>633.908.187.116</p> </td> </tr><tr><td> <p>PETROCHINA INTERNATIONAL (BRAZIL) TRADING LTDA.</p> </td> <td> <p>21.082.216/0001-13</p> </td> <td> <p>11.119.026</p> </td> </tr><tr><td colspan="3"> <p>Acrescentados pelo Prot. ICMS 10/25, efeitos a partir de 17.04.25.</p> </td> </tr><tr><td> <p>TOTALENERGIES EP BRASIL LTDA. - FPSO-Marechal Duque de Caxias</p> </td> <td> <p>02.461.767/0018-91</p> </td> <td> <p>87.430.723 (IE “centralizadora”)</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA. – FPSO  – Marechal Duque de Caxias</p> </td> <td> <p>10.456.016/0054-79</p> </td> <td> <p>87.333.248 (IE “centralizadora”)</p> </td> </tr><tr><td colspan="3"> <p>Acrescentados pelo Prot. ICMS 21/25, efeitos a partir de 11.07.25.</p> </td> </tr><tr><td> <p>EXXONMOBIL EXPLORAÇÃO BRASIL LTDA.</p> </td> <td> <p>04.033.958/0018-88</p> </td> <td> <p>133.812.399.116</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA. – FPSO -Alexandre Gusmão</p> </td> <td> <p>10.456.016/0055-50</p> <p> </p> </td> <td> <p>87.333.248 (IE “centralizadora”)</p> </td> </tr><tr><td> <p>TOTALENERGIES EP BRASIL</p> <p>LTDA. - FPSO-Alexandre Gusmão</p> </td> <td> <p>02.461.767/0020-06</p> </td> <td> <p>87.430.72-3 (IE “centralizadora”).</p> </td> </tr><tr><td> <p>PRIO FORTE S/A. - FPSO-Frade – Campo de Frade</p> </td> <td> <p>08.926.302/0018-45</p> </td> <td> <p>14.474.60-9</p> </td> </tr><tr><td> <p>PRIO FORTE S/A. - FPSO-Forte – Campo de Albacora Leste</p> </td> <td> <p>08.926.302/0015-00</p> </td> <td> <p>14.474.17-0</p> </td> </tr><tr><td> <p>PRIO FORTE S/A.</p> </td> <td> <p>08.926.302/0001-05</p> </td> <td> <p>78.412.05-4</p> </td> </tr><tr><td> <p>GALP ENERGIA BRASIL S/A.</p> </td> <td> <p>16.974.249/0001-38</p> </td> <td> <p>11.052.819</p> </td> </tr><tr><td colspan="3"> <p>Acrescentados pelo Prot. ICMS 34/25, efeitos a partir de 29.09.25.</p> </td> </tr><tr><td> <p>PRIO BRAVO S/A. - FPSO-Frade – Campo de Frade</p> </td> <td> <p>03.255.266/0002-54</p> </td> <td> <p>78.788.00-3</p> </td> </tr><tr><td> <p>PRIO BRAVO S/A. - FPSO-Bravo – (Campos de Tubarão Martelo e Polvo</p> </td> <td> <p>03.255.266/0006-88</p> </td> <td> <p>12.619.73-1</p> </td> </tr><tr><td> <p>PRIO BRAVO S/A.</p> </td> <td> <p>03.255.266/0001-73</p> </td> <td>86.093.17-0</td> </tr><tr><td> <p>PERENCO PETRÓLEO E GÁS DO BRASIL LTDA</p> </td> <td> <p>09.309.027/0004-88</p> </td> <td> <p>11.553.11-7</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0019-68</p> </td> <td> <p>132.005.374.116</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0020-00</p> </td> <td> <p>132.005.444.118</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 5/26, efeitos a partir de 10.02.26.</p> </td> </tr><tr><td> <p>PRIO TIGRIS S.A.</p> </td> <td> <p>06.871.406/0004-79</p> </td> <td> <p>79.393.17-7</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 26/26, efeitos a partir de 24.02.26.</p> </td> </tr><tr><td> <p>WESTLAWN ENERGIA BRASIL LTDA. - FPSO Atlanta</p> </td> <td> <p>53.031.967/0002-88</p> </td> <td> <p>14.924.647</p> </td> </tr><tr><td> <p>EXXONMOBIL EXPLORACAO BRASIL LTDA.</p> </td> <td> <p>04.033.958/0003-00</p> </td> <td> <p>11.426.44-1</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 29/26, efeitos a partir de 01.04.26.</p> </td> </tr><tr><td> <p>CNOOC TRADING BRASIL LTDA (CTBL)</p> </td> <td> <p>45.807.217/0001-46</p> </td> <td> <p>15.518.93-6</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 90/26, efeitos a partir de 15.09.26.</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0850-00</p> </td> <td> <p>100/0310334</p> </td> </tr><tr></tr></tbody></table>
+<table>
+<tr><td>NOME DA EMPRESA</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0003-34</td><td>79.202.681</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0005-04</td><td>86.550.881</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0007-68</td><td>86.689.146</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0009-20</td><td>86.911.868</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0010-63</td><td>86.911.949</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0011-44</td><td>86.911.892</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0004-15</td><td>352.031.080.115</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0008-49</td><td>352.026.820.116</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0016-59</td><td>352.031.070.110</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</td><td>33.000.167/0004-54</td><td>082.119.36-8</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0183-10</td><td>78.838.418</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0088-62</td><td>80.170.270</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/1072-59</td><td>80.616.635</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000167/1055-58</td><td>80.933.460</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0792-98</td><td>81.327.971</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0094-00</td><td>81.889.414</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0603-50</td><td>633.030.312.114</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</td><td>33.000167/0895-01</td><td>633.123.979.110</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0661-29</td><td>654.001.349.110</td></tr>
+<tr><td>REPSOL SINOPEC BRASIL S/A</td><td>02.270.689/0010-90</td><td>78.049.642</td></tr>
+<tr><td>REPSOL SINOPEC BRASIL S/A</td><td>02.270.689/0002-80</td><td>352.027.979.113</td></tr>
+<tr><td>REPSOL SINOPEC BRASIL S/A</td><td>02.270.689/0018-48</td><td>352.027.960.116</td></tr>
+<tr><td>REPSOL SINOPEC BRASIL S/A</td><td>02.270.689/0008-76</td><td>147.741.071.117</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 71/16, produzindo efeitos a partir de 26.10.16.</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0006-71</td><td>082.750.84-0</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0003-29</td><td>79.262.900</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 30/17, produzindo efeitos a partir de 01.05.17.</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0121-18</td><td>254.131.407.110</td></tr>
+<tr><td colspan="3">Revogados pelo Prot. ICMS 29/18, efeitos a partir 18.04.2018.</td></tr>
+<tr><td colspan="3">Revogado.</td></tr>
+<tr><td colspan="3">Revogado.</td></tr>
+<tr><td colspan="3">Revogado.</td></tr>
+<tr><td colspan="3">Redação original dada pelo Prot. ICMS 36/17, produzindo efeitos a partir de 25.07.17.</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0012-25</td><td>86.910.667</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0013-06</td><td>86.910.632</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0014-97</td><td>86.911.914</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0026-15</td><td>87.271.269</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0027-04</td><td>87.271.323</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0028-87</td><td>87.271.277</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0029-68</td><td>87.271.285</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0030-00</td><td>87.271.293</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0031-82</td><td>87.271.340</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0038-59</td><td>352.038.386.118</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0037-78</td><td>352.038.377.117</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0036-97</td><td>352.038.368.116</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 29/18, efeitos a partir de 18.04.18.</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0034-25</td><td>87.271.250</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0039-30</td><td>87.333.248</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 41/18, efeitos a partir de 04.07.18.</td></tr>
+<tr><td>TOTAL E&amp;P DO BRASIL LTDA</td><td>02.461.767/0006-58</td><td>528.195.050.113</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 64/18, efeitos a partir de 04.10.18</td></tr>
+<tr><td>Petrogal Brasil S/A</td><td>03.571.723/0003-09</td><td>78.776.587</td></tr>
+<tr><td>Petrogal Brasil S/A</td><td>03.571.723/0009-96</td><td>79.943.410</td></tr>
+<tr><td>Petrogal Brasil S/A</td><td>03.571.723/0010-20</td><td>86.831.783</td></tr>
+<tr><td>Petrogal Brasil S/A</td><td>03.571.723/0011-00</td><td>86.985.110</td></tr>
+<tr><td>Petrogal Brasil S/A</td><td>03.571.723/0012-91</td><td>87.110.273</td></tr>
+<tr><td>Petrogal Brasil S/A</td><td>03.571.723/0013-72</td><td>87.182.401</td></tr>
+<tr><td>Petrogal Brasil S/A</td><td>03.571.723/0008-05</td><td>79.588.326</td></tr>
+<tr><td colspan="3">Acrescentados pelo Prot. ICMS 83/18, efeitos a partir de 12.12.18.</td></tr>
+<tr><td>Shell Brasil Petróleo Ltda</td><td>10.456.016/0032-63</td><td>87.271.30-7</td></tr>
+<tr><td>Shell Brasil Petróleo Ltda</td><td>10.456.016/0033-44</td><td>87.271.31-5</td></tr>
+<tr><td>Shell Brasil Petróleo Ltda</td><td>10.456.016/0040-73</td><td>11.091.36-9</td></tr>
+<tr><td>Total E&amp;P do Brasil Ltda</td><td>02.461.767/0004-96</td><td>87.430.723</td></tr>
+<tr><td>Petrogal Brasil S/A</td><td>03.571.723/0014-53</td><td>11.249.12-4</td></tr>
+<tr><td>Petrogal Brasil S/A</td><td>03.571.723/0015-34</td><td>11.249.13-2</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 28/19, efeitos a partir de 04.07.2019.</td></tr>
+<tr><td>Total E&amp;P do Brasil Ltda</td><td>02.461.767/0005-77</td><td>87.430.740</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 86/19, efeitos a partir de 11.12.19.</td></tr>
+<tr><td>EQUINOR ENERGY DO BRASIL LTDA</td><td>04.580.657/0004-79</td><td>11.149.10-3</td></tr>
+<tr><td>EQUINOR ENERGY DO BRASIL LTDA</td><td>04.580.657/0005-50</td><td>11.135.04-8</td></tr>
+<tr><td>EQUINOR ENERGY DO BRASIL LTDA</td><td>04.580.657/0006-30</td><td>11.135.05-6</td></tr>
+<tr><td>EQUINOR ENERGY DO BRASIL LTDA</td><td>04.580.657/0007-11</td><td>11.149.09-0</td></tr>
+<tr><td>PETROGAL BRASIL S/A</td><td>03.571.723/0016-15</td><td>11.480.89-6</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0277-35</td><td>633.848.885.118</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0278-16</td><td>633.848.779.112</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0279-05</td><td>633.848.797.114</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0284-64</td><td>633.848.849.114</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0287-07</td><td>633.848.876.117</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0290-02</td><td>633.850.852.110</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0293-55</td><td>633.858.055.118</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0281-11</td><td>633.848.811.111</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0280-30</td><td>633.848.802.110</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 15/20, efeitos a partir de 03.08.20.</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0048-20</td><td>11.699.25-1</td></tr>
+<tr><td>PETROGAL BRASIL S/A</td><td>03.571.723/0017-04</td><td>11.699.32-4</td></tr>
+<tr><td>TOTAL E&amp;P DO BASIL LTDA</td><td>02.461.767/0009-09</td><td>11.699.626</td></tr>
+<tr><td colspan="3">Nome da empresa alterado pelo Prot. ICMS 61/22, efeitos a partir de 20.09.22.</td></tr>
+<tr><td>CNODC BRASIL PETRÓLEO E GÁS LTDA</td><td>19.233.194/0002-84</td><td>87.394.018</td></tr>
+<tr><td colspan="3">Redação anterior dada pelo Prot. ICMS 22/21, efeitos a partir de 16.04.21 até 19.09.22.</td></tr>
+<tr><td>FPSO PIONEIRO DE LIBRA</td><td>19.233.194/0002-84</td><td>87.394.018</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 36/21, efeitos a partir de 09.07.21.</td></tr>
+<tr><td>CNODC BRASIL PETRÓLEO E GÁS LTDA.</td><td>19.233.194/0004-46</td><td>11958915</td></tr>
+<tr><td>CNODC BRASIL PETRÓLEO E GÁS LTDA.</td><td>19.233.194/0003-65</td><td>11958907</td></tr>
+<tr><td>CNODC BRASIL PETRÓLEO E GÁS LTDA.</td><td>19.233.194/0006-08</td><td>11958931</td></tr>
+<tr><td>CNODC BRASIL PETRÓLEO E GÁS LTDA.</td><td>19.233.194/0005-27</td><td>11958923</td></tr>
+<tr><td>KAROON PETRÓLEO E GÁS LTDA</td><td>09.347.916/0004-30</td><td>633.894.939.116</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 36/21, efeitos a partir de 09.07.21.</td></tr>
+<tr><td>CNODC BRASIL PETRÓLEO E GÁS LTDA.</td><td>19.233.194/0004-46</td><td>11958915</td></tr>
+<tr><td>CNODC BRASIL PETRÓLEO E GÁS LTDA.</td><td>19.233.194/0003-65</td><td>11958907</td></tr>
+<tr><td>CNODC BRASIL PETRÓLEO E GÁS LTDA.</td><td>19.233.194/0006-08</td><td>11958931</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 49/21, efeitos a partir de 15.10.21.</td></tr>
+<tr><td>CNOOC PETROLEUM BRASIL LTDA</td><td>19.246.634/0002-38</td><td>87.394.00-0</td></tr>
+<tr><td>CNOOC PETROLEUM BRASIL LTDA</td><td>19.246.634/0004-08</td><td>12.123.710</td></tr>
+<tr><td>PETROGAL BRASIL S A</td><td>03.571.723/0018-87</td><td>12.061.641</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 51/21, efeitos a partir de 20.12.21.</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0344-30</td><td>12129025</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0348-63</td><td>12129033</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0305-23</td><td>12129181</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0343-59</td><td>12129165</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0323-05</td><td>12129203</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0330-34</td><td>12129190</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0324-96</td><td>12129173</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0335-49</td><td>12129319</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0300-19</td><td>11591680</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0342-78</td><td>12129327</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0346-00</td><td>12129335</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0347-82</td><td>12130236</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0358-35</td><td>12130228</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0357-54</td><td>12130210</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0353-20</td><td>12129734</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0299-40</td><td>11485235</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0334-68</td><td>12130244</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 40/22, efeitos a partir de 06.07.22.</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0051-26</td><td>87333248</td></tr>
+<tr><td>TOTALENERGIES EP BRASIL LTDA</td><td>02.461.767/0013-87</td><td>87430723</td></tr>
+<tr><td>TOTALENERGIES EP BRASIL LTDA</td><td>02.461.767/0014-68</td><td>12403593</td></tr>
+<tr><td>QP BRASIL LTDA</td><td>15.916.060/0003-98</td><td>12.399.944</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 69/22, efeitos a partir de 21.09.22.</td></tr>
+<tr><td>QP BRASIL LTDA</td><td>15.916.060/0002-07</td><td>083.007.28-8</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 14/23, efeitos a partir de 16.05.23.</td></tr>
+<tr><td>PETRONAS PETRÓLEO BRASIL LTDA.</td><td>30.653.538/0002-47</td><td>11.570.66-6</td></tr>
+<tr><td>PETRONAS PETRÓLEO BRASIL LTDA.</td><td>30.653.538/0005-90</td><td>12.428.82-0</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 16/23, efeitos a partir de 01.06.23.</td></tr>
+<tr><td>BW ENERGY MAROMBA DO BRASIL LTDA</td><td>04.672.503/0002-45</td><td>083.939.07-5</td></tr>
+<tr><td colspan="3">Acrescentados pelo Prot. ICMS 20/23, efeitos a partir de 04.07.23.</td></tr>
+<tr><td>EQUINOR ENERGY DO BRASIL LTDA</td><td>04.580.657/0001-26</td><td>77.271.856</td></tr>
+<tr><td>EQUINOR ENERGY DO BRASIL LTDA</td><td>04.580.657/0008-00</td><td>11.155.057</td></tr>
+<tr><td>EQUINOR BRASIL ENERGIA LTDA</td><td>04.028.583/0001-10</td><td>77.178.384</td></tr>
+<tr><td colspan="3">Acrescentados pelo Prot. ICMS 3/24, efeitos a partir de 16.02.24.</td></tr>
+<tr><td>SEACREST PETRÓLEO SPE NORTE CAPIXABA LTDA</td><td>40.875.704/0001-22</td><td>084.049.71-5</td></tr>
+<tr><td colspan="3">Acrescentados pelo Prot. ICMS 28/24, efeitos a partir de 11.07.24.</td></tr>
+<tr><td>TOTALENERGIES EP BRASIL LTDA. - FPSO - Sepetiba</td><td>02.461.767/0017-00</td><td>82.430.723 (IE “centralizadora”)</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA. - FPSO-Sepetiba</td><td>10.456.016/0053-98</td><td>87.833.248 (IE“centralizadora”)</td></tr>
+<tr><td>PETRO RIO JAGUAR PETRÓLEO S/A.</td><td>02.031.413/0009-16</td><td>12.604.130</td></tr>
+<tr><td colspan="3">Acrescentados pelo Prot. ICMS 40/24, efeitos a partir de 13.12.24.</td></tr>
+<tr><td>EQUINOR BRASIL ENERGIA LTDA.</td><td>04.028.583/0011-91</td><td>633.908.187.116</td></tr>
+<tr><td>PETROCHINA INTERNATIONAL (BRAZIL) TRADING LTDA.</td><td>21.082.216/0001-13</td><td>11.119.026</td></tr>
+<tr><td colspan="3">Acrescentados pelo Prot. ICMS 10/25, efeitos a partir de 17.04.25.</td></tr>
+<tr><td>TOTALENERGIES EP BRASIL LTDA. - FPSO-Marechal Duque de Caxias</td><td>02.461.767/0018-91</td><td>87.430.723 (IE “centralizadora”)</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA. – FPSO – Marechal Duque de Caxias</td><td>10.456.016/0054-79</td><td>87.333.248 (IE “centralizadora”)</td></tr>
+<tr><td colspan="3">Acrescentados pelo Prot. ICMS 21/25, efeitos a partir de 11.07.25.</td></tr>
+<tr><td>EXXONMOBIL EXPLORAÇÃO BRASIL LTDA.</td><td>04.033.958/0018-88</td><td>133.812.399.116</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA. – FPSO -Alexandre Gusmão</td><td>10.456.016/0055-50</td><td>87.333.248 (IE “centralizadora”)</td></tr>
+<tr><td>TOTALENERGIES EP BRASIL<br>LTDA. - FPSO-Alexandre Gusmão</td><td>02.461.767/0020-06</td><td>87.430.72-3 (IE “centralizadora”).</td></tr>
+<tr><td>PRIO FORTE S/A. - FPSO-Frade – Campo de Frade</td><td>08.926.302/0018-45</td><td>14.474.60-9</td></tr>
+<tr><td>PRIO FORTE S/A. - FPSO-Forte – Campo de Albacora Leste</td><td>08.926.302/0015-00</td><td>14.474.17-0</td></tr>
+<tr><td>PRIO FORTE S/A.</td><td>08.926.302/0001-05</td><td>78.412.05-4</td></tr>
+<tr><td>GALP ENERGIA BRASIL S/A.</td><td>16.974.249/0001-38</td><td>11.052.819</td></tr>
+<tr><td colspan="3">Acrescentados pelo Prot. ICMS 34/25, efeitos a partir de 29.09.25.</td></tr>
+<tr><td>PRIO BRAVO S/A. - FPSO-Frade – Campo de Frade</td><td>03.255.266/0002-54</td><td>78.788.00-3</td></tr>
+<tr><td>PRIO BRAVO S/A. - FPSO-Bravo – (Campos de Tubarão Martelo e Polvo</td><td>03.255.266/0006-88</td><td>12.619.73-1</td></tr>
+<tr><td>PRIO BRAVO S/A.</td><td>03.255.266/0001-73</td><td>86.093.17-0</td></tr>
+<tr><td>PERENCO PETRÓLEO E GÁS DO BRASIL LTDA</td><td>09.309.027/0004-88</td><td>11.553.11-7</td></tr>
+<tr><td>PETROGAL BRASIL S/A</td><td>03.571.723/0019-68</td><td>132.005.374.116</td></tr>
+<tr><td>PETROGAL BRASIL S/A</td><td>03.571.723/0020-00</td><td>132.005.444.118</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 5/26, efeitos a partir de 10.02.26.</td></tr>
+<tr><td>PRIO TIGRIS S.A.</td><td>06.871.406/0004-79</td><td>79.393.17-7</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 26/26, efeitos a partir de 24.02.26.</td></tr>
+<tr><td>WESTLAWN ENERGIA BRASIL LTDA. - FPSO Atlanta</td><td>53.031.967/0002-88</td><td>14.924.647</td></tr>
+<tr><td>EXXONMOBIL EXPLORACAO BRASIL LTDA.</td><td>04.033.958/0003-00</td><td>11.426.44-1</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 29/26, efeitos a partir de 01.04.26.</td></tr>
+<tr><td>CNOOC TRADING BRASIL LTDA (CTBL)</td><td>45.807.217/0001-46</td><td>15.518.93-6</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 90/26, efeitos a partir de 15.09.26.</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0850-00</td><td>100/0310334</td></tr>
+<tr></tr>
+</table>
 
 Redação anterior do Anexo Único, efeitos a até 27.09.16.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</p> </td> <td> <p>33.000.167/0004-54</p> </td> <td> <p>082.119.36-8</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0183-10</p> </td> <td> <p>78.838.418</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0088-62</p> </td> <td> <p>80.170.270</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/1072-59</p> </td> <td> <p>80.616.635</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000167/1055-58</p> </td> <td> <p>80.933.460</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0792-98</p> </td> <td> <p>81.327.971</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0094-00</p> </td> <td> <p>81.889.414</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0603-50</p> </td> <td> <p>633.030.312.114</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</p> </td> <td> <p>33.000167/0895-01</p> </td> <td> <p>633.123.979.110</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0661-29</p> </td> <td> <p>654.001.349.110</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0003-34</p> </td> <td> <p>79.202.681</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0005-04</p> </td> <td> <p>86.550.881</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0007-68</p> </td> <td> <p>86.689.146</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0009-20</p> </td> <td> <p>86.911.868</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0010-63</p> </td> <td> <p>86.911.949</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0011-44</p> </td> <td> <p>86.911.892</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0004-15</p> </td> <td> <p>352.031.080.115</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0008-49</p> </td> <td> <p>352.026.820.116</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0016-59</p> </td> <td> <p>352.031.070.110</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| PETRÓLEO BRASILEIRO S/A - PETROBRÁS | 33.000.167/0004-54 | 082.119.36-8 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0183-10 | 78.838.418 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0088-62 | 80.170.270 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/1072-59 | 80.616.635 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000167/1055-58 | 80.933.460 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0792-98 | 81.327.971 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0094-00 | 81.889.414 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0603-50 | 633.030.312.114 |
+| PETRÓLEO BRASILEIRO S/A - PETROBRÁS | 33.000167/0895-01 | 633.123.979.110 |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0661-29 | 654.001.349.110 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0003-34 | 79.202.681 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0005-04 | 86.550.881 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0007-68 | 86.689.146 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0009-20 | 86.911.868 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0010-63 | 86.911.949 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0011-44 | 86.911.892 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0004-15 | 352.031.080.115 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0008-49 | 352.026.820.116 |
+| BG E&amp;P BRASIL LTDA | 02.681.185/0016-59 | 352.031.070.110 |
 
 Redação anterior do Anexo Único, efeitos a até 19.07.16.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME   DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A - ETROBRÁS</p> </td> <td> <p>33.000.167/0004-54</p> </td> <td> <p>082.119.36-8</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – ETROBRÁS</p> </td> <td> <p>33.000.167/0183-10</p> </td> <td> <p>78.838.418</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – ETROBRÁS</p> </td> <td> <p>33.000.167/0088-62</p> </td> <td> <p>80.170.270</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – ETROBRÁS</p> </td> <td> <p>33.000.167/1072-59</p> </td> <td> <p>80.616.635</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – ETROBRÁS</p> </td> <td> <p>33.000167/1055-58</p> </td> <td> <p>80.933.460</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – ETROBRÁS</p> </td> <td> <p>33.000.167/0792-98</p> </td> <td> <p>81.327.971</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – ETROBRÁS</p> </td> <td> <p>33.000.167/0094-00</p> </td> <td> <p>81.889.414</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – ETROBRÁS</p> </td> <td> <p>33.000.167/0603-50</p> </td> <td> <p>633.030.312.114</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A - ETROBRÁS</p> </td> <td> <p>33.000167/0895-01</p> </td> <td> <p>633.123.979.110</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A –ETROBRÁS</p> </td> <td> <p>33.000.167/0661-29</p> </td> <td> <p>654.001.349.110</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| PETRÓLEO BRASILEIRO S/A - ETROBRÁS | 33.000.167/0004-54 | 082.119.36-8 |
+| PETRÓLEO BRASILEIRO S/A – ETROBRÁS | 33.000.167/0183-10 | 78.838.418 |
+| PETRÓLEO BRASILEIRO S/A – ETROBRÁS | 33.000.167/0088-62 | 80.170.270 |
+| PETRÓLEO BRASILEIRO S/A – ETROBRÁS | 33.000.167/1072-59 | 80.616.635 |
+| PETRÓLEO BRASILEIRO S/A – ETROBRÁS | 33.000167/1055-58 | 80.933.460 |
+| PETRÓLEO BRASILEIRO S/A – ETROBRÁS | 33.000.167/0792-98 | 81.327.971 |
+| PETRÓLEO BRASILEIRO S/A – ETROBRÁS | 33.000.167/0094-00 | 81.889.414 |
+| PETRÓLEO BRASILEIRO S/A – ETROBRÁS | 33.000.167/0603-50 | 633.030.312.114 |
+| PETRÓLEO BRASILEIRO S/A - ETROBRÁS | 33.000167/0895-01 | 633.123.979.110 |
+| PETRÓLEO BRASILEIRO S/A –ETROBRÁS | 33.000.167/0661-29 | 654.001.349.110 |
 
 Redação original, efeito até 20.09.2015.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</p> </td> <td> <p>33.000.167/0004-54</p> </td> <td> <p>082.119.36-8</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| PETRÓLEO BRASILEIRO S/A - PETROBRÁS | 33.000.167/0004-54 | 082.119.36-8 |
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0003-34</p> </td> <td> <p>79.202.681</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0005-04</p> </td> <td> <p>86.550.881</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0007-68</p> </td> <td> <p>86.689.146</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0009-20</p> </td> <td> <p>86.911.868</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0010-63</p> </td> <td> <p>86.911.949</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0011-44</p> </td> <td> <p>86.911.892</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0004-15</p> </td> <td> <p>352.031.080.115</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0008-49</p> </td> <td> <p>352.026.820.116</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0016-59</p> </td> <td> <p>352.031.070.110</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</p> </td> <td> <p>33.000.167/0004-54</p> </td> <td> <p>082.119.36-8</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0183-10</p> </td> <td> <p>78.838.418</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0088-62</p> </td> <td> <p>80.170.270</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/1072-59</p> </td> <td> <p>80.616.635</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000167/1055-58</p> </td> <td> <p>80.933.460</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0792-98</p> </td> <td> <p>81.327.971</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0094-00</p> </td> <td> <p>81.889.414</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0603-50</p> </td> <td> <p>633.030.312.114</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</p> </td> <td> <p>33.000167/0895-01</p> </td> <td> <p>633.123.979.110</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0661-29</p> </td> <td> <p>654.001.349.110</p> </td> </tr><tr><td> <p>REPSOL SINOPEC BRASIL S/A</p> </td> <td> <p>02.270.689/0010-90</p> </td> <td> <p>78.049.642</p> </td> </tr><tr><td> <p>REPSOL SINOPEC BRASIL S/A</p> </td> <td> <p>02.270.689/0002-80</p> </td> <td> <p>352.027.979.113</p> </td> </tr><tr><td> <p>REPSOL SINOPEC BRASIL S/A</p> </td> <td> <p>02.270.689/0018-48</p> </td> <td> <p>352.027.960.116</p> </td> </tr><tr><td> <p>REPSOL SINOPEC BRASIL S/A</p> </td> <td> <p>02.270.689/0008-76</p> </td> <td> <p>147.741.071.117</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 71/16, produzindo efeitos a partir de 26.10.16.</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0006-71</p> </td> <td> <p>082.750.84-0</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0003-29</p> </td> <td> <p>79.262.900</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 30/17, produzindo efeitos a partir de 01.05.17.</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0121-18</p> </td> <td> <p>254.131.407.110</p> </td> </tr><tr><td colspan="3"> <p>Revogados pelo Prot. ICMS 29/18, efeitos a partir 18.04.2018.</p> </td> </tr><tr><td colspan="3"> <p>Revogado.</p> </td> </tr><tr><td colspan="3"> <p>Revogado.</p> </td> </tr><tr><td colspan="3"> <p>Revogado.</p> </td> </tr><tr><td colspan="3"> <p>Redação original dada pelo Prot. ICMS 36/17, produzindo efeitos a partir de 25.07.17.</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0012-25</p> </td> <td> <p>86.910.667</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0013-06</p> </td> <td> <p>86.910.632</p> </td> </tr><tr><td> <p>BG E&amp;P BRASIL LTDA</p> </td> <td> <p>02.681.185/0014-97</p> </td> <td> <p>86.911.914</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0026-15</p> </td> <td> <p>87.271.269</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0027-04</p> </td> <td> <p>87.271.323</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0028-87</p> </td> <td> <p>87.271.277</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0029-68</p> </td> <td> <p>87.271.285</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0030-00</p> </td> <td> <p>87.271.293</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0031-82</p> </td> <td> <p>87.271.340</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0038-59</p> </td> <td> <p>352.038.386.118</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0037-78</p> </td> <td> <p>352.038.377.117</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0036-97</p> </td> <td> <p>352.038.368.116</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 29/18, efeitos a partir de 18.04.2018.</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0034-25</p> </td> <td> <p>87.271.250</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0039-30</p> </td> <td> <p>87.333.248</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 41/18, efeitos a partir de 04.07.2018.</p> </td> </tr><tr><td> <p>TOTAL E&amp;P DO BRASIL LTDA</p> </td> <td> <p>02.461.767/0006-58</p> </td> <td> <p>528.195.050.113</p> </td> </tr><tr><td colspan="3"> <p>Acrescentado pelo Prot. ICMS 64/18, efeitos a partir de 04.10.2018</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0003-09</p> </td> <td> <p>78.776.587</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0009-96</p> </td> <td> <p>79.943.410</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0010-20</p> </td> <td> <p>86.831.783</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0011-00</p> </td> <td> <p>86.985.110</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0012-91</p> </td> <td> <p>87.110.273</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0013-72</p> </td> <td> <p>87.182.401</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0008-05</p> </td> <td> <p>79.588.326</p> </td> </tr></tbody></table>
+<table>
+<tr><td>NOME DA EMPRESA</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0003-34</td><td>79.202.681</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0005-04</td><td>86.550.881</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0007-68</td><td>86.689.146</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0009-20</td><td>86.911.868</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0010-63</td><td>86.911.949</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0011-44</td><td>86.911.892</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0004-15</td><td>352.031.080.115</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0008-49</td><td>352.026.820.116</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0016-59</td><td>352.031.070.110</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</td><td>33.000.167/0004-54</td><td>082.119.36-8</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0183-10</td><td>78.838.418</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0088-62</td><td>80.170.270</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/1072-59</td><td>80.616.635</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000167/1055-58</td><td>80.933.460</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0792-98</td><td>81.327.971</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0094-00</td><td>81.889.414</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0603-50</td><td>633.030.312.114</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</td><td>33.000167/0895-01</td><td>633.123.979.110</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0661-29</td><td>654.001.349.110</td></tr>
+<tr><td>REPSOL SINOPEC BRASIL S/A</td><td>02.270.689/0010-90</td><td>78.049.642</td></tr>
+<tr><td>REPSOL SINOPEC BRASIL S/A</td><td>02.270.689/0002-80</td><td>352.027.979.113</td></tr>
+<tr><td>REPSOL SINOPEC BRASIL S/A</td><td>02.270.689/0018-48</td><td>352.027.960.116</td></tr>
+<tr><td>REPSOL SINOPEC BRASIL S/A</td><td>02.270.689/0008-76</td><td>147.741.071.117</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 71/16, produzindo efeitos a partir de 26.10.16.</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0006-71</td><td>082.750.84-0</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0003-29</td><td>79.262.900</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 30/17, produzindo efeitos a partir de 01.05.17.</td></tr>
+<tr><td>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</td><td>33.000.167/0121-18</td><td>254.131.407.110</td></tr>
+<tr><td colspan="3">Revogados pelo Prot. ICMS 29/18, efeitos a partir 18.04.2018.</td></tr>
+<tr><td colspan="3">Revogado.</td></tr>
+<tr><td colspan="3">Revogado.</td></tr>
+<tr><td colspan="3">Revogado.</td></tr>
+<tr><td colspan="3">Redação original dada pelo Prot. ICMS 36/17, produzindo efeitos a partir de 25.07.17.</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0012-25</td><td>86.910.667</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0013-06</td><td>86.910.632</td></tr>
+<tr><td>BG E&amp;P BRASIL LTDA</td><td>02.681.185/0014-97</td><td>86.911.914</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0026-15</td><td>87.271.269</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0027-04</td><td>87.271.323</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0028-87</td><td>87.271.277</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0029-68</td><td>87.271.285</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0030-00</td><td>87.271.293</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0031-82</td><td>87.271.340</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0038-59</td><td>352.038.386.118</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0037-78</td><td>352.038.377.117</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0036-97</td><td>352.038.368.116</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 29/18, efeitos a partir de 18.04.2018.</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0034-25</td><td>87.271.250</td></tr>
+<tr><td>SHELL BRASIL PETRÓLEO LTDA</td><td>10.456.016/0039-30</td><td>87.333.248</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 41/18, efeitos a partir de 04.07.2018.</td></tr>
+<tr><td>TOTAL E&amp;P DO BRASIL LTDA</td><td>02.461.767/0006-58</td><td>528.195.050.113</td></tr>
+<tr><td colspan="3">Acrescentado pelo Prot. ICMS 64/18, efeitos a partir de 04.10.2018</td></tr>
+<tr><td>PETROGAL BRASIL S/A</td><td>03.571.723/0003-09</td><td>78.776.587</td></tr>
+<tr><td>PETROGAL BRASIL S/A</td><td>03.571.723/0009-96</td><td>79.943.410</td></tr>
+<tr><td>PETROGAL BRASIL S/A</td><td>03.571.723/0010-20</td><td>86.831.783</td></tr>
+<tr><td>PETROGAL BRASIL S/A</td><td>03.571.723/0011-00</td><td>86.985.110</td></tr>
+<tr><td>PETROGAL BRASIL S/A</td><td>03.571.723/0012-91</td><td>87.110.273</td></tr>
+<tr><td>PETROGAL BRASIL S/A</td><td>03.571.723/0013-72</td><td>87.182.401</td></tr>
+<tr><td>PETROGAL BRASIL S/A</td><td>03.571.723/0008-05</td><td>79.588.326</td></tr>
+</table>

@@ -33,7 +33,11 @@ ACRÉSCIMO NO ANEXO II AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRONO
 
 R$ mil
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Órgãos</p></td><td rowspan="1" colspan="1"><p>Até Set</p></td><td rowspan="1" colspan="1"><p>Até Out</p></td><td rowspan="1" colspan="1"><p>Até Nov</p></td><td rowspan="1" colspan="1"><p>Até Dez</p></td></tr><tr><td rowspan="1" colspan="1"><p>35000 Ministério das Relações Exteriores</p></td><td rowspan="1" colspan="1"><p>120.000</p></td><td rowspan="1" colspan="1"><p>180.000</p></td><td rowspan="1" colspan="1"><p>90.000</p></td><td rowspan="1" colspan="1"><p>-</p></td></tr><tr><td rowspan="1" colspan="1"><p>39000 Ministério da Infraestrutura</p></td><td rowspan="1" colspan="1"><p>300.000</p></td><td rowspan="1" colspan="1"><p>300.000</p></td><td rowspan="1" colspan="1"><p>300.000</p></td><td rowspan="1" colspan="1"><p>-</p></td></tr><tr><td rowspan="1" colspan="1"><p>Total</p></td><td rowspan="1" colspan="1"><p>420.000</p></td><td rowspan="1" colspan="1"><p>480.000</p></td><td rowspan="1" colspan="1"><p>390.000</p></td><td rowspan="1" colspan="1"><p>-</p></td></tr></table>
+| Órgãos | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- |
+| 35000 Ministério das Relações Exteriores | 120.000 | 180.000 | 90.000 | - |
+| 39000 Ministério da Infraestrutura | 300.000 | 300.000 | 300.000 | - |
+| Total | 420.000 | 480.000 | 390.000 | - |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

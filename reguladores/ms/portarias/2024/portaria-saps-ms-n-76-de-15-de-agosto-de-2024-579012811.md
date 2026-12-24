@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DSEI</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.173038/2023-26</p></td>      <td rowspan="1" colspan="1"><p>XXX.787.111-XX</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO SILVEIRA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>1306149</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>JAVARI</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | DSEI | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.173038/2023-26 | XXX.787.111-XX | LEONARDO SILVEIRA SANTOS | 1306149 | AM | JAVARI | 08/04/2024 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DSEI</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.173038/2023-26</p></td>      <td rowspan="1" colspan="1"><p>XXX.787.111-XX</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO SILVEIRA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>5105772</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>XAVANTE</p></td>      <td rowspan="1" colspan="1"><p>09/08/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | DSEI | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.173038/2023-26 | XXX.787.111-XX | LEONARDO SILVEIRA SANTOS | 5105772 | MT | XAVANTE | 09/08/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

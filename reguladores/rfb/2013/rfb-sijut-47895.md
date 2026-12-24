@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47895/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47895/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47895"
-sha256_texto: "f11a8e4c1211b75713bb786043754f564048e87311f2c2022982509f0acecdb1"
+sha256_texto: "be77bd770906958a32a6070b6c9c93019f8bcd8c41972f0871240c90b0da67f9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 73, de 8 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>00.002.121/0001-72</p>    </td>    <td>    <p>MERCANTIL MOREIRA    CONSTRUÇÕES E TELECOMUNICAÇÕES LTDA</p>    </td>    <td>    <p>10580.730.231/2013-44</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 00.002.121/0001-72 | MERCANTIL MOREIRA CONSTRUÇÕES E TELECOMUNICAÇÕES LTDA | 10580.730.231/2013-44 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

@@ -31,7 +31,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir descrito, como Serviço de Referência para Diagnóstico e Tratamento de Lesões Precursoras do Câncer do Colo de Útero (SRC), Código de Habilitação 17.19.
 
-<table><tr></tr><tr><td><p>ESTADO</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>PORTE POPULACIONAL</p></td></tr><tr><td><p>DF</p></td><td><p>Brasília</p></td><td><p>Hospital Universitário de Brasília</p></td><td><p>0010510</p></td><td><p>Até 49.999 habitantes</p></td></tr></table>
+| ESTADO | MUNICÍPIO | ESTABELECIMENTO | CNES | PORTE POPULACIONAL |
+| --- | --- | --- | --- | --- |
+| DF | Brasília | Hospital Universitário de Brasília | 0010510 | Até 49.999 habitantes |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 5.277,72 (cinco mil, duzentos e setenta e sete reais e setenta e dois centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Distrito Federal.
 

@@ -29,11 +29,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo (UTI), Adulto, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS</p><p>16.817</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 0004294</p></td><td><p>Hospital Geral do Estado - Bahia, Secretaria de Saúde do Estado - Salvador/BA</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>48</p></td></tr></table>
+| Proposta SAIPS<br>16.817 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 0004294 | Hospital Geral do Estado - Bahia, Secretaria de Saúde do Estado - Salvador/BA |  |
+| Leito: 26.01 Adulto |  | 48 |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo (UTI), Pediátrico, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS</p><p>16.818</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 0004294</p></td><td><p>Hospital Geral do Estado - Bahia, Secretaria de Saúde do Estado - Salvador/BA</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.03 Pediátrico</p></td><td><p></p></td><td><p>08</p></td></tr></table>
+| Proposta SAIPS<br>16.818 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 0004294 | Hospital Geral do Estado - Bahia, Secretaria de Saúde do Estado - Salvador/BA |  |
+| Leito: 26.03 Pediátrico |  | 08 |
 
 **Art. 3º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/SAS/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 
@@ -51,4 +57,8 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>Proposta SAIPS</p></td><td><p>GESTÃO</p></td><td><p>LEITOS UTI TIPO II - NOVOS</p></td><td><p>VALOR CUSTEIO ANO (R$)</p></td></tr><tr><td><p>BA</p></td><td><p>SALVADOR</p></td><td><p>HOSPITAL GERAL DO ESTADO</p></td><td><p>4294</p></td><td><p>16.817</p></td><td><p>ESTADUAL</p></td><td><p>16 ADULTO</p></td><td><p>2.236.579,84</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>16.818</p></td><td><p></p></td><td><p>8 PEDIÁTRICO</p></td><td><p>1.118.289,92</p></td></tr><tr><td><p>TOTAL IMPACTO FINANCEIRO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>24</p></td><td><p>3.354.869,76</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | Proposta SAIPS | GESTÃO | LEITOS UTI TIPO II - NOVOS | VALOR CUSTEIO ANO (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | SALVADOR | HOSPITAL GERAL DO ESTADO | 4294 | 16.817 | ESTADUAL | 16 ADULTO | 2.236.579,84 |
+|  |  |  |  | 16.818 |  | 8 PEDIÁTRICO | 1.118.289,92 |
+| TOTAL IMPACTO FINANCEIRO |  |  |  | 24 | 3.354.869,76 |  |  |

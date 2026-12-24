@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5088/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5088/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5088"
-sha256_texto: "f8c6dc7de05ea4070d63c96c7b53af2e83098107f74859a11da2b7f856edcd98"
+sha256_texto: "8fe06adf9a1ae4b4eb04816f7e8bf5c50fe61ba60137d3d0aafbb6abbc85b00b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 63, de 27 de novembro de 2003
@@ -29,4 +29,18 @@ ANEXO ÚNICO
 
 Nome do veículo: Kombi Versão: standard Capacidade de transporte: 9 (nove) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (gasolina e álcool) Cilindradas: 1.584 cm³ Marca: VW Fabricante: Volkswagen do Brasil Ltda. Ano/modelo: 2004
 
-<table>   <tbody><tr>    <td>    <p> Nome do veículo: Kombi<br>     Versão: standard<br>    Capacidade de transporte: 9 (nove) pessoas sentadas, incluindo o condutor<br>    Tipo de Ignição: por centelha (gasolina e álcool)<br>    Cilindradas: 1.584 cm³<br>    Marca: VW<br>    Fabricante: Volkswagen do Brasil Ltda.<br>     Ano/modelo: 2004</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Kombi
+
+Versão: standard
+
+Capacidade de transporte: 9 (nove) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha (gasolina e álcool)
+
+Cilindradas: 1.584 cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Ltda.
+
+Ano/modelo: 2004

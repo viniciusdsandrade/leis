@@ -79,7 +79,16 @@ I - Destinado à liquidação dos processos de novação protocolados perante a 
 
 Valores em R$ 1,00
 
-<table><tr></tr><tr><td><p>INSTITUIÇÕES CREDORAS</p></td><td><p>NOVAÇÃO</p></td></tr><tr><td><p>INST PAG ESP SP (EX INST PREV EST SP) - IPESP</p></td><td><p>153.491.918,13</p></td></tr><tr><td><p>BANCO ECONÔMICO S/A</p></td><td><p>473.071.792,75</p></td></tr><tr><td><p>FUNDAÇÃO HABITACIONAL DO EXÉRCITO</p></td><td><p>4.972.620,03</p></td></tr><tr><td><p>BANCO NACIONAL S/A</p></td><td><p>1.898.434.635,19</p></td></tr><tr><td><p>COHAB POP CAMPINAS</p></td><td><p>39.575.946,42</p></td></tr><tr><td><p>CIA REGIONAL HABITAÇÕES INTERESSE SOCIAL</p></td><td><p>28.118.459,85</p></td></tr><tr><td><p>BB/NOSSA CAIXA</p></td><td><p>445.516.995,39</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3.043.182.367,76</p></td></tr></table>
+| INSTITUIÇÕES CREDORAS | NOVAÇÃO |
+| --- | --- |
+| INST PAG ESP SP (EX INST PREV EST SP) - IPESP | 153.491.918,13 |
+| BANCO ECONÔMICO S/A | 473.071.792,75 |
+| FUNDAÇÃO HABITACIONAL DO EXÉRCITO | 4.972.620,03 |
+| BANCO NACIONAL S/A | 1.898.434.635,19 |
+| COHAB POP CAMPINAS | 39.575.946,42 |
+| CIA REGIONAL HABITAÇÕES INTERESSE SOCIAL | 28.118.459,85 |
+| BB/NOSSA CAIXA | 445.516.995,39 |
+| TOTAL | 3.043.182.367,76 |
 
 II - R$ 3,4 bilhões (três bilhões e quatrocentos milhões de reais) para processos que não estejam na sequência de priorização definida para o exercício de 2019, mas sejam resultantes de acordos administrativos em curso no âmbito da Administradora, decisões judiciais e para instituições que tenham dívidas renegociadas com o FGTS garantidas por créditos perante o FCVS, observados, nesse último caso, o prazo estabelecido nos contratos de renegociação e o valor máximo de R$ 200 milhões (duzentos milhões de reais) por instituição credora.
 

@@ -45,4 +45,9 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>354850</p></td><td><p>SP</p></td><td><p>SANTOS</p></td><td><p>COMPLEXO HOSPITALAR DOS ESTIVADORES</p></td><td><p>6998704</p></td><td><p>MUNICIPAL</p></td><td><p>51.253</p></td><td><p>UTIN</p></td><td><p>26.11 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO III - UTIN III</p></td><td><p>4</p></td><td><p>594.079,84</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>51.273</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td><td><p>4</p></td><td><p>210.240,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>51.296</p></td><td><p>UCINCa</p></td><td><p>28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA)</p></td><td><p>2</p></td><td><p>98.550,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>902.869,84</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 354850 | SP | SANTOS | COMPLEXO HOSPITALAR DOS ESTIVADORES | 6998704 | MUNICIPAL | 51.253 | UTIN | 26.11 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO III - UTIN III | 4 | 594.079,84 |
+|  |  |  |  |  |  | 51.273 | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) | 4 | 210.240,00 |
+|  |  |  |  |  |  | 51.296 | UCINCa | 28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA) | 2 | 98.550,00 |
+| TOTAL | 902.869,84 |  |  |  |  |  |  |  |  |  |

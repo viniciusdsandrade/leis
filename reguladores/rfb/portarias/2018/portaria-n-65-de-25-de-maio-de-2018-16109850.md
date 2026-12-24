@@ -31,4 +31,8 @@ ANEXO ÚNICO
 
 Relação de contribuintes a serem excluídos do Programa de Recuperação Fiscal (REFIS):
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>61.191.854/0001-97</p></td><td><p>ROGER EQUIPAMENTOS INDUSTRIAIS EIRELI</p></td><td><p>13884.721486/2018-02</p></td></tr><tr><td><p>48.673.099/0001-19</p></td><td><p>FOTO UMUARAMA LTDA</p></td><td><p>13884.721487/2018-49</p></td></tr><tr><td><p>60.132.644/0001-65</p></td><td><p>GERMINAL EMPREENDIMENTOS EDUCACIONAIS LTDA - ME</p></td><td><p>13884.722920/2017-82</p></td></tr></table>
+| CNPJ | NOME | PROCESSO |
+| --- | --- | --- |
+| 61.191.854/0001-97 | ROGER EQUIPAMENTOS INDUSTRIAIS EIRELI | 13884.721486/2018-02 |
+| 48.673.099/0001-19 | FOTO UMUARAMA LTDA | 13884.721487/2018-49 |
+| 60.132.644/0001-65 | GERMINAL EMPREENDIMENTOS EDUCACIONAIS LTDA - ME | 13884.722920/2017-82 |

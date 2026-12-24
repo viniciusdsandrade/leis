@@ -31,7 +31,13 @@ Considerando o Parecer Técnico nº 1110/2020, da Coordenação-Geral de Urgênc
 
 **Art. 2º** O anexo da Portaria GM/MS nº 1.121, de 5 de maio de 2017, publicada no Diário Oficial da União nº 86, de 8 de maio de 2017, Seção 1, página 43, passa a vigorar da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Valor mensal do repasse do incentivo de custeio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>FLORIANO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>01 USB (SAMU 192)</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.125,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>FLORIANO</p></td>      <td rowspan="1" colspan="1"><p>7831668</p></td>      <td rowspan="1" colspan="1"><p>01 USA (SAMU 192)</p></td>      <td rowspan="1" colspan="1"><p>R$ 38.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL MENSAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 51.625,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>CNES</td><td>DESCRIÇÃO</td><td>Valor mensal do repasse do incentivo de custeio</td></tr>
+<tr><td>PI</td><td>FLORIANO</td><td>-</td><td>01 USB (SAMU 192)</td><td>R$ 13.125,00</td></tr>
+<tr><td>PI</td><td>FLORIANO</td><td>7831668</td><td>01 USA (SAMU 192)</td><td>R$ 38.500,00</td></tr>
+<tr><td colspan="4">TOTAL MENSAL</td><td>R$ 51.625,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

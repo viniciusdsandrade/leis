@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 SP 83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Guy Soares de Sordi, oftalmologista, CRM 60689 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 SP 83
+
+III - membro: Guy Soares de Sordi, oftalmologista, CRM 60689 - SP.
 
 **Art. 2º** Ficam excluídos da equipe de transplante habilitada no art. 10 da Portaria SAS/MS nº 1.307, de 23 de agosto de 2018, publicada no Diário Oficial da União nº 165, de 27 de agosto de 2018, Seção 1, páginas 139 e 140, os membros a seguir:
 
@@ -45,7 +47,17 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 06 MG 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Euler Pace Lasmar, nefrologista, CRM 4900 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marcus Faria Lasmar, nefrologista, CRM 35726 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Luiz Flávio Couto Giordano, nefrologista, CRM 30541 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Hemerson Paul Vieira Marques, cirurgião do aparelho digestivo, CRM 35291 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Luis Gustavo de Freitas Trindade, nefrologista, CRM 46416 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 06 MG 14
+
+II - responsável técnico: Euler Pace Lasmar, nefrologista, CRM 4900 - MG;
+
+III - membro: Marcus Faria Lasmar, nefrologista, CRM 35726 - MG;
+
+VI - membro: Luiz Flávio Couto Giordano, nefrologista, CRM 30541 - MG;
+
+IX - membro: Hemerson Paul Vieira Marques, cirurgião do aparelho digestivo, CRM 35291 - MG;
+
+X - membro: Luis Gustavo de Freitas Trindade, nefrologista, CRM 46416 - MG.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada no art. 18 da Portaria SAS/MS nº 637, de 28 de maio de 2019, publicada no Diário Oficial da União nº 104, de 31 de maio de 2019, Seção 1, páginas 62, 63 e 64, o membro a seguir:
 
@@ -53,7 +65,9 @@ RETIRADA DE ÓRGÃOS E TECIDOS
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 71 14 GO 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Jean Frederico de Araujo, cirurgião geral, CRM 11200 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 71 14 GO 03
+
+XI - membro: Jean Frederico de Araujo, cirurgião geral, CRM 11200 - GO.
 
 **Art. 4º** Fica excluído da equipe de transplante habilitada no art. 12 da Portaria SAS/MS nº 303, de 7 de março de 2019, publicada no Diário Oficial da União nº 50, de 14 de março de 2019, Seção 1, páginas 93 e 94, o membro a seguir:
 
@@ -61,7 +75,9 @@ PÂNCREAS: 24.04
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 32 13 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Elam Vasconcelos de Aquino, cirurgião geral, CRM 10484 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 32 13 CE 01
+
+II - responsável técnico: Elam Vasconcelos de Aquino, cirurgião geral, CRM 10484 - CE.
 
 **Art. 5º** Fica excluído da equipe de transplante habilitada no art. 20 da Portaria SAS/MS nº 1.578, de 3 de outubro de 2018, publicada no Diário Oficial da União nº 196, de 10 de outubro de 2018, Seção 1, páginas 63, 64 e 65, o membro a seguir:
 
@@ -69,7 +85,9 @@ RIM/PÂNCREAS: 24.05
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 31 10 CE 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Elam Vasconcelos de Aquino, cirurgião geral, CRM 10484 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 31 10 CE 04
+
+II - responsável técnico: Elam Vasconcelos de Aquino, cirurgião geral, CRM 10484 - CE.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

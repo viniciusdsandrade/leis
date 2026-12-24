@@ -23,7 +23,11 @@ O CONSELHO FEDERAL DE BIOMEDICINA - CFBM, no uso de suas atribuições que lhe c
 
 **Artigo 1º** - Homologar a 2ª Reformulação Orçamentária, exercício de 2020, do Conselho Federal de Biomedicina, conforme resumos abaixo: CONSELHO FEDERAL DE BIOMEDICINA, 2ª REFORMULAÇÃO ORÇAMENTÁRIA - EXERCÍCIO 2020.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>6.978.778,17</p></td>      <td rowspan="1" colspan="1"><p>6.478.778,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS E DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>6.978.778,17</p></td>      <td rowspan="1" colspan="1"><p>6.978.778,17</p></td>     </tr>    </tbody>   </table>
+|  | RECEITA | DESPESA |
+| --- | --- | --- |
+| RECEITAS E DESPESAS CORRENTES | 6.978.778,17 | 6.478.778,17 |
+| RECEITAS E DESPESAS DE CAPITAL |  | 500.000,00 |
+| TOTAL | 6.978.778,17 | 6.978.778,17 |
 
 SILVIO JOSÉ CECCHI
 

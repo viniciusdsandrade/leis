@@ -31,7 +31,9 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda do Estado do Esp�
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>BLEND CAFÉ LTDA</p></td>      <td rowspan="1" colspan="1"><p>16.694.082/0001-51</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 35 | BLEND CAFÉ LTDA | 16.694.082/0001-51 |
 
 ".
 

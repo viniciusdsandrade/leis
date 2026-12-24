@@ -31,7 +31,12 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GIOVANA CAROLINA BAZZO</p></td>      <td rowspan="1" colspan="1"><p>8,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JÉSSICA BASSI DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>TAMIRES GUEDES CALDEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>PRISCILA ROSA</p></td>      <td rowspan="1" colspan="1"><p>7,58</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | GIOVANA CAROLINA BAZZO | 8,94 |
+| 2º | JÉSSICA BASSI DA SILVA | 8,80 |
+| 3º | TAMIRES GUEDES CALDEIRA | 8,33 |
+| 4º | PRISCILA ROSA | 7,58 |
 
 Lista de Pessoas com Deficiência:
 

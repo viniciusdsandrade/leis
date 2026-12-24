@@ -59,7 +59,10 @@ ANEXO ÚNICO
 
 ESTABELECIMENTOS ENCOMENDANTES (MATO GROSSO)
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>I.E.</p> </td> <td> <p>C.N.P.J.</p> </td> </tr><tr><td> <p>SEMENTES SELECTA S.A.</p> </td> <td> <p>Diamantino – MT</p> </td> <td> <p>13.401.201-1</p> </td> <td> <p>00.969.790/0018-66</p> </td> </tr><tr><td> <p>SEMENTES SELECTA S.A.</p> </td> <td> <p>Querência – MT</p> </td> <td> <p>13.426.111-9</p> </td> <td> <p>00.969.790/0019-47</p> </td> </tr></tbody></table>
+| RAZÃO SOCIAL | MUNICÍPIO | I.E. | C.N.P.J. |
+| --- | --- | --- | --- |
+| SEMENTES SELECTA S.A. | Diamantino – MT | 13.401.201-1 | 00.969.790/0018-66 |
+| SEMENTES SELECTA S.A. | Querência – MT | 13.426.111-9 | 00.969.790/0019-47 |
 
 Endereço: Ave. das Palmeiras, nº 1310, Quadra 06, Lote 10, sala 05, Novo Diamantino, CEP: 78.400-000 – Diamantino – MT.
 

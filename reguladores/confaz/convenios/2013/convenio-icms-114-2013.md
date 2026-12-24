@@ -31,7 +31,10 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>CLASSIFICAÇÃO NA NBM/SH-NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Conduto</p> </td> <td> <p>7305.12.00</p> <p>7305.31.00</p> <p>7306.90.90</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Turbina hidráulica até 1.000 kW</p> <p>Turbina hidráulica de 1.000 kW até 10.000 kW</p> <p>Turbina hidráulica acima de 10.000 kW</p> </td> <td> <p>8410.11.00</p> <p>8410.12.00</p> <p>8410.13.00</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | CLASSIFICAÇÃO NA NBM/SH-NCM |
+| --- | --- | --- |
+| 1 | Conduto | 7305.12.00<br>7305.31.00<br>7306.90.90 |
+| 11 | Turbina hidráulica até 1.000 kW<br>Turbina hidráulica de 1.000 kW até 10.000 kW<br>Turbina hidráulica acima de 10.000 kW | 8410.11.00<br>8410.12.00<br>8410.13.00 |
 
 ”
 

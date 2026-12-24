@@ -23,11 +23,19 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 20.812,06 (vinte mil oitocentos e doze mil reais e seis centavos) para as seguintes dotações em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>SUPLEMENTAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.032</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE ENERGIA ELÉTRICA</p></td>      <td rowspan="1" colspan="1"><p>8.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002</p></td>      <td rowspan="1" colspan="1"><p>MÁQUINAS E EQUIPAMENTOS</p></td>      <td rowspan="1" colspan="1"><p>7.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>JUROS SOBRE EMPRÉSTIMOS</p></td>      <td rowspan="1" colspan="1"><p>5.812,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>20.812,06</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | **DESCRIÇÃO** | **SUPLEMENTAÇÃO** |
+| --- | --- | --- |
+| 6.3.1.3.02.01.032 | SERVIÇOS DE ENERGIA ELÉTRICA | 8.000,00 |
+| 6.3.2.1.03.01.002 | MÁQUINAS E EQUIPAMENTOS | 7.000,00 |
+| 6.3.1.4.01.01.001 | JUROS SOBRE EMPRÉSTIMOS | 5.812,06 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 20.812,06 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p><strong>ANULAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>MANUT. CONSERV. DOS BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>20.812,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL ANULAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>20.812,06</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | DESCRIÇÃO | **ANULAÇÃO** |
+| --- | --- | --- |
+| 6.3.1.3.02.01.030 | MANUT. CONSERV. DOS BENS IMÓVEIS | 20.812,06 |
+|  | **TOTAL ANULAÇÃO** | 20.812,06 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

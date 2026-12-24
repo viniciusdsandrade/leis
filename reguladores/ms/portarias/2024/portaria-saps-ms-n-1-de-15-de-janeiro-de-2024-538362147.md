@@ -31,4 +31,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.060702/2023-78</p></td>      <td rowspan="1" colspan="1"><p>XXX.611.412.XX</p></td>      <td rowspan="1" colspan="1"><p>ELISANGELA TATIANY CORBARI NUNES</p></td>      <td rowspan="1" colspan="1"><p>1100599</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>VILHENA</p></td>      <td rowspan="1" colspan="1"><p>15/06/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.060702/2023-78 | XXX.611.412.XX | ELISANGELA TATIANY CORBARI NUNES | 1100599 | RO | VILHENA | 15/06/2023 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51278/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51278/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51278"
-sha256_texto: "b24757b4524f4455238d2d944a0d7c0a34564689603364d1eea2e444e2b8af2a"
+sha256_texto: "ab8e6998ba03737d97d5053ec19077e2069b78f7b0ba4ca75a8cb21bc6f8a21c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VCA nº 5, de 1º de abril de 2014
@@ -27,7 +27,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM VITÓRIA DA CONQUISTA/BA, no uso da i
 
 **Art. 2º** O presente Ato Declaratório autoriza o estabelecimento supracitado a adquirir selos de controle nos termos da IN RFB 1.432/2013, bem como discrimina abaixo a relação dos produtos engarrafados e informados à Delegacia da Receita Federal em Vitória da Conquista.
 
-<table>   <tr>    <td>    <p>Produto</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Capacidade do recipiente</p>    </td>   </tr>   <tr>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Estefânia</p>    </td>    <td>    <p>50ml, 160ml, 300ml, 600ml, 670ml, 700ml</p>    </td>   </tr>   <tr>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Leão</p>    </td>    <td>    <p>50ml, 160ml, 300ml, 600ml, 670ml, 700ml</p>    </td>   </tr>   <tr>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Breguete</p>    </td>    <td>    <p>50ml, 160ml, 300ml, 600ml, 670ml, 700ml</p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade do recipiente |
+| --- | --- | --- |
+| Cachaça | Estefânia | 50ml, 160ml, 300ml, 600ml, 670ml, 700ml |
+| Cachaça | Leão | 50ml, 160ml, 300ml, 600ml, 670ml, 700ml |
+| Cachaça | Breguete | 50ml, 160ml, 300ml, 600ml, 670ml, 700ml |
 
 **Art. 3º** O estabelecimento fica obrigado a comunicar a esta Delegacia as alterações verificadas nos elementos constantes do art. 4º da IN RFB 1.432/2013, no prazo de trinta dias contados da data de sua efetivação, ou, quando for o caso, do arquivamento no registro do comércio, juntando cópia dos documentos de alteração, conforme dispõe o art. 9º da referida Instrução Normativa.
 

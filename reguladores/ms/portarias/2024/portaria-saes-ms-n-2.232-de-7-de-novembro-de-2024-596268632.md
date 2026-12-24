@@ -41,7 +41,15 @@ TRANSPLANTE DE MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 20 SP 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Secretaria de Estado da Saude de São Paulo - Instituto do Câncer do Estado de São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 46.374.500/0164-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 6123740</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Dr. Arnaldo, nº 251, Bairro: Cerqueira César, São Paulo/SP, CEP: 01.246-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 20 SP 19
+
+I - denominação: Secretaria de Estado da Saude de São Paulo - Instituto do Câncer do Estado de São Paulo
+
+II - CNPJ: 46.374.500/0164-30
+
+III - CNES: 6123740
+
+IV - endereço: Avenida Dr. Arnaldo, nº 251, Bairro: Cerqueira César, São Paulo/SP, CEP: 01.246-000.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ TRANSPLANTE DE RIM: 24.08
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 14 BA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Santa Casa de Misericórdia - Hospital Dom Pedro de Alcantara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 13.227.038/0001-43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2601680</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pofessor Edelvira de Oliveira, nº 192, Bairro: Centro, Feira de Santana/BA, CEP: 44.001-032.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 14 BA 02
+
+I - denominação: Santa Casa de Misericórdia - Hospital Dom Pedro de Alcantara
+
+II - CNPJ: 13.227.038/0001-43
+
+III - CNES: 2601680
+
+IV - endereço: Rua Pofessor Edelvira de Oliveira, nº 192, Bairro: Centro, Feira de Santana/BA, CEP: 44.001-032.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -59,7 +75,21 @@ TRANSPLANTE DE MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 20 SP 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Vanderson Geraldo Rocha, hematologista e hemoterapeuta, CRM 144445 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Eduardo Magalhães Rego, hematologista e hemoterapeuta, CMR 63577 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Fernanda Salles Seguro, hematologista e hemoterapeuta, CMR 112044 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rodrigo Costa Bonardi, hematologista e hemoterapeuta, CMR 162694 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Thales Dalessandro Meneguin Pereira, hematologista e hemoterapeuta, CMR 112136 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Ana Carolina Arrais Maia, hematologista e hemoterapeuta, CMR 150070 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Marcelo Junqueira Atanazio, hematologista e hemoterapeuta, CMR 151735 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 20 SP 20
+
+I - responsável técnico: Vanderson Geraldo Rocha, hematologista e hemoterapeuta, CRM 144445 - SP;
+
+II - membro: Eduardo Magalhães Rego, hematologista e hemoterapeuta, CMR 63577 - SP;
+
+III - membro: Fernanda Salles Seguro, hematologista e hemoterapeuta, CMR 112044 - SP;
+
+IV - membro: Rodrigo Costa Bonardi, hematologista e hemoterapeuta, CMR 162694 - SP;
+
+V - membro: Thales Dalessandro Meneguin Pereira, hematologista e hemoterapeuta, CMR 112136 - SP;
+
+VI - membro: Ana Carolina Arrais Maia, hematologista e hemoterapeuta, CMR 150070 - SP;
+
+VII - membro: Marcelo Junqueira Atanazio, hematologista e hemoterapeuta, CMR 151735 - SP.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar retirada e transplante de rim a equipe de saúde a seguir identificada:
 
@@ -67,7 +97,15 @@ TRANSPLANTE DE RIM: 24.08
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 14 BA 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gildasio da Silva Rocha Filho, nefrologista, CRM 23597-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Luana Costa Alves, nefrologista, CRM 29199-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Rodrigo Serapião Mendes, urologista, CRM 15447 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Carlos Alberto Amorim de Oliveira Filho, urologista, CRM 16449 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 14 BA 03
+
+I - responsável técnico: Gildasio da Silva Rocha Filho, nefrologista, CRM 23597-BA;
+
+II - membro: Luana Costa Alves, nefrologista, CRM 29199-BA;
+
+III - membro: Rodrigo Serapião Mendes, urologista, CRM 15447 - BA;
+
+IV - membro: Carlos Alberto Amorim de Oliveira Filho, urologista, CRM 16449 - BA.
 
 **Art. 5º** As renovações de autorizações concedidas por meio desta Portaria para equipes especializadas e estabelecimentos de saúde terão validade de 1 (um) ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

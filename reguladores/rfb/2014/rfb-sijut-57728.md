@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57728/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57728/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57728"
-sha256_texto: "066d0c17f14e284b7c072e8b6d2a290ce438b417949af0ea92533b67042eaa15"
+sha256_texto: "2df01d661390b9c140a730f519ec3332fce328dd069f300bc2fad050449637a8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 41, de 29 de outubro de 2014
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 Art. Único. Fica baixada a inscrição no CNPJ da pessoa jurídica a seguir identificada, considerada inexistente de fato nos termos da alínea “b” do inciso II do artigo 27, da Instrução Normativa RFB nº 1.470, de 30 de maio de 2014, pelo fato de não ser localizada em seu endereço constante do CNPJ, além de não serem localizados os seus 10845.724560/2014-89:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			NO CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LIBERTA  			IMPORTAÇÃO &amp; EXPORTAÇÃO LTDA - ME</p>  		</td>  		<td>  			<p>05.759.920/0001-01</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| LIBERTA IMPORTAÇÃO &amp; EXPORTAÇÃO LTDA - ME | 05.759.920/0001-01 |
 
 RENATO CESAR LEITE

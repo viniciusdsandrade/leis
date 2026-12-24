@@ -35,7 +35,9 @@ II – o item 12 do Anexo Único:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>LOCALIZAÇÃO</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Rumo Malha Norte S.A.</p> </td> <td> <p>24.962.466/0005-60</p> </td> <td> <p>28.276.356-2</p> </td> <td> <p>Chapadão do Sul - MS</p> </td> </tr></tbody></table>
+| ITEM | EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL | LOCALIZAÇÃO |
+| --- | --- | --- | --- | --- |
+| 12 | Rumo Malha Norte S.A. | 24.962.466/0005-60 | 28.276.356-2 | Chapadão do Sul - MS |
 
 ”.
 

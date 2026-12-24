@@ -45,4 +45,10 @@ GILBERTO OCCHI
 
 Central de Regulação das Urgências e Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município para o</p><p>cancelamento do repasse</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Portaria de Habilitação em Custeio</p></td><td><p>Portaria de incremento</p></td><td><p>Valor mensal do repasse</p></td></tr><tr><td><p>MG</p></td><td><p>Itaúna</p></td><td><p>6956688</p></td><td><p>CRU</p></td><td><p>PORTARIA GM/MS Nº 1.663, DE 13 DE AGOSTO DE 2008</p></td><td><p>PORTARIA Nº 1.473/GM/MS, DE 18 DE JULHO DE 2013</p></td><td><p>R$ 42.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>Itaúna</p></td><td><p>6963455</p></td><td><p>USB</p></td><td></td><td></td><td><p>R$ 13.125,00</p></td></tr><tr><td><p>MG</p></td><td><p>Itaúna</p></td><td><p>6977693</p></td><td><p>USB</p></td><td></td><td></td><td><p>R$ 13.125,00</p></td></tr><tr><td><p>MG</p></td><td><p>Itaúna</p></td><td><p>6977774</p></td><td><p>USA</p></td><td></td><td></td><td><p>R$ 38.500,00</p></td></tr><tr><td><p>Total mensal</p></td><td><p>R$ 106.750,00</p></td></tr></table>
+| UF | Município para o<br>cancelamento do repasse | CNES | Descrição | Portaria de Habilitação em Custeio | Portaria de incremento | Valor mensal do repasse |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | Itaúna | 6956688 | CRU | PORTARIA GM/MS Nº 1.663, DE 13 DE AGOSTO DE 2008 | PORTARIA Nº 1.473/GM/MS, DE 18 DE JULHO DE 2013 | R$ 42.000,00 |
+| MG | Itaúna | 6963455 | USB |  |  | R$ 13.125,00 |
+| MG | Itaúna | 6977693 | USB |  |  | R$ 13.125,00 |
+| MG | Itaúna | 6977774 | USA |  |  | R$ 38.500,00 |
+| Total mensal | R$ 106.750,00 |  |  |  |  |  |

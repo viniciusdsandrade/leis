@@ -25,7 +25,12 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 33ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>PED</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL/CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>GCU - GENERATOR CONTROL UNIT - AEL SISTEMAS</p></td>      <td rowspan="1" colspan="1"><p>AEL SISTEMAS S/A</p><p>88.031.539/0001-59</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.636/MD, DE 27 DE JUNHO DE 2014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p></p><p>GÁS NATURAL SINTÉTICO</p></td>      <td rowspan="1" colspan="1"><p>BNPETRO HOLDING BRASIL S/A</p><p>33.854.420/0001-94</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.583/GM-MD, DE 16 DE ABRIL DE 2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p></p><p>BIOCOMBUSTÍVEIS</p></td>      <td rowspan="1" colspan="1"><p>BNPETRO HOLDING BRASIL S/A</p><p>33.854.420/0001-94</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.583/GM-MD, DE 16 DE ABRIL DE 2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.</p></td>      <td rowspan="1" colspan="1"><p></p><p>PROPELENTES</p></td>      <td rowspan="1" colspan="1"><p>BNPETRO HOLDING BRASIL S/A</p><p>33.854.420/0001-94</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.583/GM-MD, DE 16 DE ABRIL DE 2020</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | PED | NOME EMPRESARIAL/CNPJ | PORTARIA DE CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 1. | GCU - GENERATOR CONTROL UNIT - AEL SISTEMAS | AEL SISTEMAS S/A<br>88.031.539/0001-59 | PORTARIA Nº 1.636/MD, DE 27 DE JUNHO DE 2014 |
+| 2. | GÁS NATURAL SINTÉTICO | BNPETRO HOLDING BRASIL S/A<br>33.854.420/0001-94 | PORTARIA Nº 1.583/GM-MD, DE 16 DE ABRIL DE 2020 |
+| 3. | BIOCOMBUSTÍVEIS | BNPETRO HOLDING BRASIL S/A<br>33.854.420/0001-94 | PORTARIA Nº 1.583/GM-MD, DE 16 DE ABRIL DE 2020 |
+| 4. | PROPELENTES | BNPETRO HOLDING BRASIL S/A<br>33.854.420/0001-94 | PORTARIA Nº 1.583/GM-MD, DE 16 DE ABRIL DE 2020 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

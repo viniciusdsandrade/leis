@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41830/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41830/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41830"
-sha256_texto: "57bcbd09aa55f931beb46124f04f898b837b793b8f4fd8d98fb4e01bd41b93df"
+sha256_texto: "d8c37c6c860b3d592c3b38ef7d3a147686714a29c8e3f2daf373f45280bf857b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 9, de 17 de abril de 2013
@@ -43,10 +43,13 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ da pessoa jurídica excluída
 
-<table>   <tr>    <td>    <p>01.658.297/0001-40 </p>    </td>    <td>    <p>ADT - Segurança Privada Ltda </p>    </td>   </tr>  </table>
+| 01.658.297/0001-40 | ADT - Segurança Privada Ltda |
+| --- | --- |
 
 CEI das pessoas físicas Contribuinte Individual excluídas
 
-<table>   <tr>    <td>    <p>42.950.024/1005-00 </p>    </td>    <td>    <p>Francisca Macedo de Assis </p>    </td>   </tr>   <tr>    <td>    <p>35.530.031/7000-00 </p>    </td>    <td>    <p>Lauro Dantas </p>    </td>   </tr>  </table>
+| 42.950.024/1005-00 | Francisca Macedo de Assis |
+| --- | --- |
+| 35.530.031/7000-00 | Lauro Dantas |
 
 Republicado por ter saído, no DOU de 9-5-2013, Seção 1, página 41, com incorreção no original.

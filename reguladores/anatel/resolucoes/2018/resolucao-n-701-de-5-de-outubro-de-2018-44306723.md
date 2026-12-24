@@ -49,11 +49,160 @@ Presidente do Conselho
 
 ANEXO I - Áreas de Tarifação do STFC
 
-<table><tr></tr><tr><td><p><strong>Área Tarifária 474: JOINVILLE (latitude: 26°18'16.00'' S longitude: 48°50'44.00'')</strong></p></td></tr><tr><td><p><strong>UF</strong></p></td><td><p><strong>MUNICÍPIO</strong></p></td><td><p><strong>CÓDIGO</strong></p></td><td><p><strong>SIGLA</strong></p></td></tr><tr><td><p>SC</p></td><td><p>ARAQUARI</p></td><td><p>47015</p></td><td><p>AQI</p></td></tr><tr><td><p>SC</p></td><td><p>BALNEARIO BARRA DO SUL</p></td><td><p>48550</p></td><td><p>BDSL</p></td></tr><tr><td><p>SC</p></td><td><p>BARRA VELHA</p></td><td><p>47024</p></td><td><p>BVH</p></td></tr><tr><td><p>SC</p></td><td><p>BELA VISTA DO TOLDO</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47279</p></td><td><p>BEVO</p></td></tr><tr><td><p>SC</p></td><td><p>CAMPO ALEGRE</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47035</p></td><td><p>CLE</p></td></tr><tr><td><p>SC</p></td><td><p>CANOINHAS</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47041</p></td><td><p>CNI</p></td></tr><tr><td><p>SC</p></td><td><p>CORUPA</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47050</p></td><td><p>COU</p></td></tr><tr><td><p>SC</p></td><td><p>GARUVA</p></td><td><p>47064</p></td><td><p>GRV</p></td></tr><tr><td><p>SC</p></td><td><p>GUARAMIRIM</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47072</p></td><td><p>GMM</p></td></tr><tr><td><p>SC</p></td><td><p>IRINEOPOLIS</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47086</p></td><td><p>IES</p></td></tr><tr><td><p>SC</p></td><td><p>ITAIOPOLIS</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47088</p></td><td><p>ILS</p></td></tr><tr><td><p>SC</p></td><td><p>ITAPOA</p></td><td><p>47307</p></td><td><p>ITH</p></td></tr><tr><td><p>SC</p></td><td><p>JARAGUA DO SUL</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47097</p></td><td><p>JGS</p></td></tr><tr><td><p>SC</p></td><td><p>JOINVILLE</p></td><td><p>47099</p></td><td><p>JVE</p></td></tr><tr><td><p>SC</p></td><td><p>MAFRA</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47109</p></td><td><p>MFA</p></td></tr><tr><td><p>SC</p></td><td><p>MAJOR VIEIRA</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47111</p></td><td><p>MJV</p></td></tr><tr><td><p>SC</p></td><td><p>MASSARANDUBA</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47115</p></td><td><p>MSB</p></td></tr><tr><td><p>SC</p></td><td><p>MONTE CASTELO</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47121</p></td><td><p>MOT</p></td></tr><tr><td><p>SC</p></td><td><p>PAPANDUVA</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47134</p></td><td><p>PPV</p></td></tr><tr><td><p>SC</p></td><td><p>RIO NEGRINHO</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47162</p></td><td><p>RIN</p></td></tr><tr><td><p><strong>PR</strong></p></td><td><p><strong>RIO NEGRO</strong></p></td><td><p><strong>41960</strong></p></td><td><p><strong>RON</strong></p></td></tr><tr><td><p>SC</p></td><td><p>SAO BENTO DO SUL</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47165</p></td><td><p>SBS</p></td></tr><tr><td><p>SC</p></td><td><p>SAO FRANCISCO DO SUL</p></td><td><p>47169</p></td><td><p>SFS</p></td></tr><tr><td><p>SC</p></td><td><p>SAO JOAO DO ITAPERIU</p></td><td><p>47376</p></td><td><p>SJIU</p></td></tr><tr><td><p>SC</p></td><td><p>SCHROEDER</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47182</p></td><td><p>SCH</p></td></tr><tr><td><p>SC</p></td><td><p>TRES BARRAS</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47195</p></td><td><p>TSB</p></td></tr><tr><td><p><strong>Área Tarifária 412: CURITIBA (latitude: 25°25'40.00'' S longitude: 49°16'23.00'')</strong></p></td></tr><tr><td><p><strong>UF</strong></p></td><td><p><strong>MUNICÍPIO</strong></p></td><td><p><strong>CÓDIGO</strong></p></td><td><p><strong>SIGLA</strong></p></td></tr><tr><td><p>PR</p></td><td><p>ADRIANOPOLIS</p></td><td><p>41005</p></td><td><p>ADP</p></td></tr><tr><td><p>PR</p></td><td><p>AGUDOS DO SUL</p></td><td><p>41012</p></td><td><p>ADU</p></td></tr><tr><td><p>PR</p></td><td><p>ALMIRANTE TAMANDARE</p></td><td><p>41015</p></td><td><p>ATT</p></td></tr><tr><td><p>PR</p></td><td><p>ARAUCARIA</p></td><td><p>41049</p></td><td><p>AUC</p></td></tr><tr><td><p>PR</p></td><td><p>BALSA NOVA</p></td><td><p>41748</p></td><td><p>BLV</p></td></tr><tr><td><p>PR</p></td><td><p>BOCAIUVA DO SUL</p></td><td><p>41092</p></td><td><p>BUV</p></td></tr><tr><td><p>PR</p></td><td><p>CAMPINA GRANDE DO SUL</p></td><td><p>41115</p></td><td><p>CKG</p></td></tr><tr><td><p>PR</p></td><td><p>CAMPO DO TENENTE</p></td><td><p>41118</p></td><td><p>CXN</p></td></tr><tr><td><p>PR</p></td><td><p>CAMPO LARGO</p></td><td><p>41119</p></td><td><p>CLG</p></td></tr><tr><td><p>PR</p></td><td><p>CAMPO MAGRO</p></td><td><p>41121</p></td><td><p>CAMG</p></td></tr><tr><td><p>PR</p></td><td><p>CERRO AZUL</p></td><td><p>41148</p></td><td><p>CRZ</p></td></tr><tr><td><p>PR</p></td><td><p>COLOMBO</p></td><td><p>41161</p></td><td><p>CBX</p></td></tr><tr><td><p>PR</p></td><td><p>CONTENDA</p></td><td><p>41167</p></td><td><p>CAK</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>41000</p></td><td><p>CTA</p></td></tr><tr><td><p>PR</p></td><td><p>DOUTOR ULYSSES</p></td><td><p>41716</p></td><td><p>DRUS</p></td></tr><tr><td><p>PR</p></td><td><p>FAZENDA RIO GRANDE</p></td><td><p>41919</p></td><td><p>FZR</p></td></tr><tr><td><p>PR</p></td><td><p>ITAPERUCU</p></td><td><p>42115</p></td><td><p>IPRU</p></td></tr><tr><td><p>PR</p></td><td><p>LAPA</p></td><td><p>41349</p></td><td><p>LPA</p></td></tr><tr><td><p>PR</p></td><td><p>MANDIRITUBA</p></td><td><p>41372</p></td><td><p>MDT</p></td></tr><tr><td><p>PR</p></td><td><p>PIEN</p></td><td><p>41484</p></td><td><p>PYE</p></td></tr><tr><td><p>PR</p></td><td><p>PINHAIS</p></td><td><p>41486</p></td><td><p>PNIS</p></td></tr><tr><td><p>PR</p></td><td><p>PIRAQUARA</p></td><td><p>41495</p></td><td><p>PQA</p></td></tr><tr><td><p>PR</p></td><td><p>QUATRO BARRAS</p></td><td><p>41527</p></td><td><p>QBS</p></td></tr><tr><td><p>PR</p></td><td><p>QUITANDINHA</p></td><td><p>41533</p></td><td><p>QDN</p></td></tr><tr><td><p>PR</p></td><td><p>RIO BRANCO DO SUL</p></td><td><p>41549</p></td><td><p>RBL</p></td></tr><tr><td><p><strong>PR</strong></p></td><td><p><strong>RIO NEGRO</strong></p></td><td><p><strong>41960</strong></p></td><td><p><strong>RON</strong></p></td></tr><tr><td><p>PR</p></td><td><p>SAO JOSE DOS PINHAIS</p></td><td><p>41585</p></td><td><p>SJP</p></td></tr><tr><td><p>PR</p></td><td><p>TIJUCAS DO SUL</p></td><td><p>41693</p></td><td><p>TJS</p></td></tr><tr><td><p>PR</p></td><td><p>TUNAS DO PARANA</p></td><td><p>41702</p></td><td><p>TKN</p></td></tr></table>
+| **Área Tarifária 474: JOINVILLE (latitude: 26°18'16.00'' S longitude: 48°50'44.00'')** |  |  |  |
+| --- | --- | --- | --- |
+| **UF** | **MUNICÍPIO** | **CÓDIGO** | **SIGLA** |
+| SC | ARAQUARI | 47015 | AQI |
+| SC | BALNEARIO BARRA DO SUL | 48550 | BDSL |
+| SC | BARRA VELHA | 47024 | BVH |
+| SC | BELA VISTA DO TOLDO<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47279 | BEVO |
+| SC | CAMPO ALEGRE<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47035 | CLE |
+| SC | CANOINHAS<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47041 | CNI |
+| SC | CORUPA<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47050 | COU |
+| SC | GARUVA | 47064 | GRV |
+| SC | GUARAMIRIM<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47072 | GMM |
+| SC | IRINEOPOLIS<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47086 | IES |
+| SC | ITAIOPOLIS<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47088 | ILS |
+| SC | ITAPOA | 47307 | ITH |
+| SC | JARAGUA DO SUL<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47097 | JGS |
+| SC | JOINVILLE | 47099 | JVE |
+| SC | MAFRA<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47109 | MFA |
+| SC | MAJOR VIEIRA<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47111 | MJV |
+| SC | MASSARANDUBA<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47115 | MSB |
+| SC | MONTE CASTELO<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47121 | MOT |
+| SC | PAPANDUVA<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47134 | PPV |
+| SC | RIO NEGRINHO<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47162 | RIN |
+| **PR** | **RIO NEGRO** | **41960** | **RON** |
+| SC | SAO BENTO DO SUL<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47165 | SBS |
+| SC | SAO FRANCISCO DO SUL | 47169 | SFS |
+| SC | SAO JOAO DO ITAPERIU | 47376 | SJIU |
+| SC | SCHROEDER<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47182 | SCH |
+| SC | TRES BARRAS<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47195 | TSB |
+| **Área Tarifária 412: CURITIBA (latitude: 25°25'40.00'' S longitude: 49°16'23.00'')** |  |  |  |
+| **UF** | **MUNICÍPIO** | **CÓDIGO** | **SIGLA** |
+| PR | ADRIANOPOLIS | 41005 | ADP |
+| PR | AGUDOS DO SUL | 41012 | ADU |
+| PR | ALMIRANTE TAMANDARE | 41015 | ATT |
+| PR | ARAUCARIA | 41049 | AUC |
+| PR | BALSA NOVA | 41748 | BLV |
+| PR | BOCAIUVA DO SUL | 41092 | BUV |
+| PR | CAMPINA GRANDE DO SUL | 41115 | CKG |
+| PR | CAMPO DO TENENTE | 41118 | CXN |
+| PR | CAMPO LARGO | 41119 | CLG |
+| PR | CAMPO MAGRO | 41121 | CAMG |
+| PR | CERRO AZUL | 41148 | CRZ |
+| PR | COLOMBO | 41161 | CBX |
+| PR | CONTENDA | 41167 | CAK |
+| PR | CURITIBA | 41000 | CTA |
+| PR | DOUTOR ULYSSES | 41716 | DRUS |
+| PR | FAZENDA RIO GRANDE | 41919 | FZR |
+| PR | ITAPERUCU | 42115 | IPRU |
+| PR | LAPA | 41349 | LPA |
+| PR | MANDIRITUBA | 41372 | MDT |
+| PR | PIEN | 41484 | PYE |
+| PR | PINHAIS | 41486 | PNIS |
+| PR | PIRAQUARA | 41495 | PQA |
+| PR | QUATRO BARRAS | 41527 | QBS |
+| PR | QUITANDINHA | 41533 | QDN |
+| PR | RIO BRANCO DO SUL | 41549 | RBL |
+| **PR** | **RIO NEGRO** | **41960** | **RON** |
+| PR | SAO JOSE DOS PINHAIS | 41585 | SJP |
+| PR | TIJUCAS DO SUL | 41693 | TJS |
+| PR | TUNAS DO PARANA | 41702 | TKN |
 
-<table><tr></tr><tr><td><p><strong>Área Tarifária 498: SAO MIGUEL DO OESTE (latitude: 26°43'31.00'' S longitude: 53°31'05.00'')</strong></p></td></tr><tr><td><p><strong>UF</strong></p></td><td><p><strong>MUNICÍPIO</strong></p></td><td><p><strong>CÓDIGO</strong></p></td><td><p><strong>SIGLA</strong></p></td></tr><tr><td><p>SC</p></td><td><p>ANCHIETA</p></td><td><p>47008</p></td><td><p>AHT</p></td></tr><tr><td><p>SC</p></td><td><p>BANDEIRANTE</p></td><td><p>47271</p></td><td><p>BANI</p></td></tr><tr><td><p>SC</p></td><td><p>BARRA BONITA</p></td><td><p>47272</p></td><td><p>BABT</p></td></tr><tr><td><p><strong>PR</strong></p></td><td><p><strong>BARRACAO</strong></p></td><td><p><strong>41959</strong></p></td><td><p><strong>BAC</strong></p></td></tr><tr><td><p>SC</p></td><td><p>BELMONTE</p></td><td><p>47280</p></td><td><p>BELM</p></td></tr><tr><td><p>SC</p></td><td><p>CAIBI</p></td><td><p>47033</p></td><td><p>CWB</p></td></tr><tr><td><p>SC</p></td><td><p>CAMPO ERE</p></td><td><p>47037</p></td><td><p>CEW</p></td></tr><tr><td><p>SC</p></td><td><p>CUNHA PORA</p></td><td><p>47052</p></td><td><p>CNP</p></td></tr><tr><td><p>SC</p></td><td><p>DESCANSO</p></td><td><p>47054</p></td><td><p>DCS</p></td></tr><tr><td><p>SC</p></td><td><p>DIONISIO CERQUEIRA</p></td><td><p>47055</p></td><td><p>DCQ</p></td></tr><tr><td><p>SC</p></td><td><p>FLOR DO SERTAO</p></td><td><p>47327</p></td><td><p>FLST</p></td></tr><tr><td><p>SC</p></td><td><p>GUARACIABA</p></td><td><p>47071</p></td><td><p>GAB</p></td></tr><tr><td><p>SC</p></td><td><p>GUARUJA DO SUL</p></td><td><p>47073</p></td><td><p>GJS</p></td></tr><tr><td><p>SC</p></td><td><p>IPORA DO OESTE</p></td><td><p>47242</p></td><td><p>IPT</p></td></tr><tr><td><p>SC</p></td><td><p>IRACEMINHA</p></td><td><p>47253</p></td><td><p>IRH</p></td></tr><tr><td><p>SC</p></td><td><p>ITAPIRANGA</p></td><td><p>47091</p></td><td><p>IPX</p></td></tr><tr><td><p>SC</p></td><td><p>MARAVILHA</p></td><td><p>47113</p></td><td><p>MVH</p></td></tr><tr><td><p>SC</p></td><td><p>MONDAI</p></td><td><p>47120</p></td><td><p>MOI</p></td></tr><tr><td><p>SC</p></td><td><p>PALMA SOLA</p></td><td><p>47132</p></td><td><p>PMX</p></td></tr><tr><td><p>SC</p></td><td><p>PALMITOS</p><p>(Redação dada pela Resolução nº 611, de 25 de abril de 2013)</p></td><td><p>47133</p></td><td><p>PLI</p></td></tr><tr><td><p>SC</p></td><td><p>PARAISO</p></td><td><p>47348</p></td><td><p>PRIO</p></td></tr><tr><td><p>SC</p></td><td><p>PRINCESA</p></td><td><p>47374</p></td><td><p>PRIC</p></td></tr><tr><td><p>SC</p></td><td><p>RIQUEZA</p></td><td><p>47231</p></td><td><p>RIQU</p></td></tr><tr><td><p>SC</p></td><td><p>ROMELANDIA</p></td><td><p>47164</p></td><td><p>RMD</p></td></tr><tr><td><p>SC</p></td><td><p>SALTINHO</p></td><td><p>47453</p></td><td><p>STHO</p></td></tr><tr><td><p>SC</p></td><td><p>SANTA HELENA</p></td><td><p>47683</p></td><td><p>STHA</p></td></tr><tr><td><p>SC</p></td><td><p>SANTA TEREZINHA DO PROGRESSO</p></td><td><p>47437</p></td><td><p>SAZA</p></td></tr><tr><td><p>SC</p></td><td><p>SAO JOAO DO OESTE</p></td><td><p>47382</p></td><td><p>SOJA</p></td></tr><tr><td><p>SC</p></td><td><p>SAO JOSE DO CEDRO</p></td><td><p>47173</p></td><td><p>SSC</p></td></tr><tr><td><p>SC</p></td><td><p>SAO MIGUEL DA BOA VISTA</p></td><td><p>47383</p></td><td><p>SMBV</p></td></tr><tr><td><p>SC</p></td><td><p>SAO MIGUEL DO OESTE</p></td><td><p>47178</p></td><td><p>SGE</p></td></tr><tr><td><p>SC</p></td><td><p>TIGRINHOS</p></td><td><p>47402</p></td><td><p>TIGR</p></td></tr><tr><td><p>SC</p></td><td><p>TUNAPOLIS</p></td><td><p>47408</p></td><td><p>TNA</p></td></tr><tr><td><p><strong>Área Tarifária 465: FRANCISCO BELTRAO (latitude: 26°04'52.00'' S longitude: 53°03'18.00'')</strong></p></td></tr><tr><td><p><strong>UF</strong></p></td><td><p><strong>MUNICÍPIO</strong></p></td><td><p><strong>CÓDIGO</strong></p></td><td><p><strong>SIGLA</strong></p></td></tr><tr><td><p>PR</p></td><td><p>AMPERE</p></td><td><p>41030</p></td><td><p>AEE</p></td></tr><tr><td><p><strong>PR</strong></p></td><td><p><strong>BARRACAO</strong></p></td><td><p><strong>41959</strong></p></td><td><p><strong>BAC</strong></p></td></tr><tr><td><p>PR</p></td><td><p>BELA VISTA DA CAROBA</p></td><td><p>41076</p></td><td><p>BLTA</p></td></tr><tr><td><p>PR</p></td><td><p>BOA ESPERANCA DO IGUACU</p></td><td><p>41087</p></td><td><p>BIG</p></td></tr><tr><td><p>PR</p></td><td><p>BOM JESUS DO SUL</p></td><td><p>41059</p></td><td><p>BMJL</p></td></tr><tr><td><p>PR</p></td><td><p>CAPANEMA</p></td><td><p>41128</p></td><td><p>CNM</p></td></tr><tr><td><p>PR</p></td><td><p>CRUZEIRO DO IGUACU</p></td><td><p>41180</p></td><td><p>CZG</p></td></tr><tr><td><p>PR</p></td><td><p>DOIS VIZINHOS</p></td><td><p>41192</p></td><td><p>DVZ</p></td></tr><tr><td><p>PR</p></td><td><p>ENEAS MARQUES</p></td><td><p>41201</p></td><td><p>EEQ</p></td></tr><tr><td><p>PR</p></td><td><p>ESPIGAO ALTO DO IGUACU</p></td><td><p>41207</p></td><td><p>ESAL</p></td></tr><tr><td><p>PR</p></td><td><p>FLOR DA SERRA DO SUL</p></td><td><p>41223</p></td><td><p>FSR</p></td></tr><tr><td><p>PR</p></td><td><p>FRANCISCO BELTRAO</p></td><td><p>41235</p></td><td><p>FNB</p></td></tr><tr><td><p>PR</p></td><td><p>ITAPEJARA D'OESTE</p></td><td><p>41307</p></td><td><p>IJR</p></td></tr><tr><td><p>PR</p></td><td><p>MANFRINOPOLIS</p></td><td><p>42306</p></td><td><p>MFNP</p></td></tr><tr><td><p>PR</p></td><td><p>MARMELEIRO</p></td><td><p>41393</p></td><td><p>MLE</p></td></tr><tr><td><p>PR</p></td><td><p>NOVA ESPERANCA DO SUDOESTE</p></td><td><p>41422</p></td><td><p>NED</p></td></tr><tr><td><p>PR</p></td><td><p>NOVA PRATA DO IGUACU</p></td><td><p>41429</p></td><td><p>NPI</p></td></tr><tr><td><p>PR</p></td><td><p>PEROLA D'OESTE</p></td><td><p>41481</p></td><td><p>PRL</p></td></tr><tr><td><p>PR</p></td><td><p>PINHAL DE SAO BENTO</p></td><td><p>41487</p></td><td><p>PBT</p></td></tr><tr><td><p>PR</p></td><td><p>PLANALTO</p></td><td><p>41499</p></td><td><p>PNT</p></td></tr><tr><td><p>PR</p></td><td><p>PRANCHITA</p></td><td><p>41517</p></td><td><p>PHA</p></td></tr><tr><td><p>PR</p></td><td><p>QUEDAS DO IGUACU</p></td><td><p>41529</p></td><td><p>QIG</p></td></tr><tr><td><p>PR</p></td><td><p>REALEZA</p></td><td><p>41536</p></td><td><p>RLZ</p></td></tr><tr><td><p>PR</p></td><td><p>RENASCENCA</p></td><td><p>41539</p></td><td><p>RNN</p></td></tr><tr><td><p>PR</p></td><td><p>SALGADO FILHO</p></td><td><p>41619</p></td><td><p>SLF</p></td></tr><tr><td><p>PR</p></td><td><p>SALTO DO LONTRA</p></td><td><p>41622</p></td><td><p>STL</p></td></tr><tr><td><p>PR</p></td><td><p>SANTA IZABEL DO OESTE</p></td><td><p>41657</p></td><td><p>SZE</p></td></tr><tr><td><p>PR</p></td><td><p>SANTO ANTONIO DO SUDOESTE</p></td><td><p>41675</p></td><td><p>SSU</p></td></tr><tr><td><p>PR</p></td><td><p>SAO JOAO</p></td><td><p>41572</p></td><td><p>SJX</p></td></tr><tr><td><p>PR</p></td><td><p>SAO JORGE D'OESTE</p></td><td><p>41579</p></td><td><p>SJD</p></td></tr><tr><td><p>PR</p></td><td><p>VERE</p></td><td><p>41724</p></td><td><p>VRE</p></td></tr></table>
+| **Área Tarifária 498: SAO MIGUEL DO OESTE (latitude: 26°43'31.00'' S longitude: 53°31'05.00'')** |  |  |  |
+| --- | --- | --- | --- |
+| **UF** | **MUNICÍPIO** | **CÓDIGO** | **SIGLA** |
+| SC | ANCHIETA | 47008 | AHT |
+| SC | BANDEIRANTE | 47271 | BANI |
+| SC | BARRA BONITA | 47272 | BABT |
+| **PR** | **BARRACAO** | **41959** | **BAC** |
+| SC | BELMONTE | 47280 | BELM |
+| SC | CAIBI | 47033 | CWB |
+| SC | CAMPO ERE | 47037 | CEW |
+| SC | CUNHA PORA | 47052 | CNP |
+| SC | DESCANSO | 47054 | DCS |
+| SC | DIONISIO CERQUEIRA | 47055 | DCQ |
+| SC | FLOR DO SERTAO | 47327 | FLST |
+| SC | GUARACIABA | 47071 | GAB |
+| SC | GUARUJA DO SUL | 47073 | GJS |
+| SC | IPORA DO OESTE | 47242 | IPT |
+| SC | IRACEMINHA | 47253 | IRH |
+| SC | ITAPIRANGA | 47091 | IPX |
+| SC | MARAVILHA | 47113 | MVH |
+| SC | MONDAI | 47120 | MOI |
+| SC | PALMA SOLA | 47132 | PMX |
+| SC | PALMITOS<br>(Redação dada pela Resolução nº 611, de 25 de abril de 2013) | 47133 | PLI |
+| SC | PARAISO | 47348 | PRIO |
+| SC | PRINCESA | 47374 | PRIC |
+| SC | RIQUEZA | 47231 | RIQU |
+| SC | ROMELANDIA | 47164 | RMD |
+| SC | SALTINHO | 47453 | STHO |
+| SC | SANTA HELENA | 47683 | STHA |
+| SC | SANTA TEREZINHA DO PROGRESSO | 47437 | SAZA |
+| SC | SAO JOAO DO OESTE | 47382 | SOJA |
+| SC | SAO JOSE DO CEDRO | 47173 | SSC |
+| SC | SAO MIGUEL DA BOA VISTA | 47383 | SMBV |
+| SC | SAO MIGUEL DO OESTE | 47178 | SGE |
+| SC | TIGRINHOS | 47402 | TIGR |
+| SC | TUNAPOLIS | 47408 | TNA |
+| **Área Tarifária 465: FRANCISCO BELTRAO (latitude: 26°04'52.00'' S longitude: 53°03'18.00'')** |  |  |  |
+| **UF** | **MUNICÍPIO** | **CÓDIGO** | **SIGLA** |
+| PR | AMPERE | 41030 | AEE |
+| **PR** | **BARRACAO** | **41959** | **BAC** |
+| PR | BELA VISTA DA CAROBA | 41076 | BLTA |
+| PR | BOA ESPERANCA DO IGUACU | 41087 | BIG |
+| PR | BOM JESUS DO SUL | 41059 | BMJL |
+| PR | CAPANEMA | 41128 | CNM |
+| PR | CRUZEIRO DO IGUACU | 41180 | CZG |
+| PR | DOIS VIZINHOS | 41192 | DVZ |
+| PR | ENEAS MARQUES | 41201 | EEQ |
+| PR | ESPIGAO ALTO DO IGUACU | 41207 | ESAL |
+| PR | FLOR DA SERRA DO SUL | 41223 | FSR |
+| PR | FRANCISCO BELTRAO | 41235 | FNB |
+| PR | ITAPEJARA D'OESTE | 41307 | IJR |
+| PR | MANFRINOPOLIS | 42306 | MFNP |
+| PR | MARMELEIRO | 41393 | MLE |
+| PR | NOVA ESPERANCA DO SUDOESTE | 41422 | NED |
+| PR | NOVA PRATA DO IGUACU | 41429 | NPI |
+| PR | PEROLA D'OESTE | 41481 | PRL |
+| PR | PINHAL DE SAO BENTO | 41487 | PBT |
+| PR | PLANALTO | 41499 | PNT |
+| PR | PRANCHITA | 41517 | PHA |
+| PR | QUEDAS DO IGUACU | 41529 | QIG |
+| PR | REALEZA | 41536 | RLZ |
+| PR | RENASCENCA | 41539 | RNN |
+| PR | SALGADO FILHO | 41619 | SLF |
+| PR | SALTO DO LONTRA | 41622 | STL |
+| PR | SANTA IZABEL DO OESTE | 41657 | SZE |
+| PR | SANTO ANTONIO DO SUDOESTE | 41675 | SSU |
+| PR | SAO JOAO | 41572 | SJX |
+| PR | SAO JORGE D'OESTE | 41579 | SJD |
+| PR | VERE | 41724 | VRE |
 
-<table><tr></tr><tr><td><p><strong>Área Tarifária 335A: MALACACHETA (latitude: 17°50'32.00'' S longitude: 42°04'36.00'')</strong></p></td></tr><tr><td><p><strong>UF</strong></p></td><td><p><strong>MUNICÍPIO</strong></p></td><td><p><strong>CÓDIGO</strong></p></td><td><p><strong>SIGLA</strong></p></td></tr><tr><td><p>MG</p></td><td><p>AGUA BOA</p></td><td><p>31008</p></td><td><p>AUB</p></td></tr><tr><td><p>MG</p></td><td><p>ANGELÂNDIA</p></td><td><p>35256</p></td><td><p>AGLD</p></td></tr><tr><td><p><strong>MG</strong></p></td><td><p><strong>ARICANDUVA</strong></p></td><td><p><strong>31909</strong></p></td><td><p><strong>ARIC</strong></p></td></tr><tr><td><p>MG</p></td><td><p>CAPELINHA</p></td><td><p>31143</p></td><td><p>CLH</p></td></tr><tr><td><p>MG</p></td><td><p>FRANCISCOPOLIS</p></td><td><p>32051</p></td><td><p>FRAI</p></td></tr><tr><td><p>MG</p></td><td><p>FREI LAGONEGRO</p></td><td><p>32054</p></td><td><p>FRLA</p></td></tr><tr><td><p>MG</p></td><td><p>JOSE RAYDAN</p></td><td><p>32108</p></td><td><p>JORA</p></td></tr><tr><td><p>MG</p></td><td><p>MALACACHETA</p></td><td><p>31449</p></td><td><p>MCH</p></td></tr><tr><td><p>MG</p></td><td><p>SANTA MARIA DO SUACUI</p></td><td><p>31776</p></td><td><p>SUI</p></td></tr><tr><td><p>MG</p></td><td><p>SAO JOSE DO JACURI</p></td><td><p>31685</p></td><td><p>SSJ</p></td></tr><tr><td><p>MG</p></td><td><p>SAO SEBASTIAO DO MARANHAO</p></td><td><p>31698</p></td><td><p>SSH</p></td></tr><tr><td><p>MG</p></td><td><p>SETUBINHA</p></td><td><p>32360</p></td><td><p>SETU</p></td></tr><tr><td><p><strong>Área Tarifária 394: ITAMARANDIBA (latitude: 17°51'26.00'' S longitude: 42°51'32.00'')</strong></p></td></tr><tr><td><p><strong>UF</strong></p></td><td><p><strong>MUNICÍPIO</strong></p></td><td><p><strong>CÓDIGO</strong></p></td><td><p><strong>SIGLA</strong></p></td></tr><tr><td><p><strong>MG</strong></p></td><td><p><strong>ARICANDUVA</strong></p></td><td><p><strong>31909</strong></p></td><td><p><strong>ARIC</strong></p></td></tr><tr><td><p>MG</p></td><td><p>CARBONITA</p></td><td><p>31153</p></td><td><p>CKB</p></td></tr><tr><td><p>MG</p></td><td><p>ITAMARANDIBA</p></td><td><p>31372</p></td><td><p>IMR</p></td></tr><tr><td><p>MG</p></td><td><p>SENADOR MODESTINO GONCALVES</p></td><td><p>31734</p></td><td><p>SSV</p></td></tr><tr><td><p>MG</p></td><td><p>TURMALINA</p></td><td><p>31819</p></td><td><p>TUR</p></td></tr><tr><td><p>MG</p></td><td><p>VEREDINHA</p></td><td><p>32387</p></td><td><p>VERD</p></td></tr></table>
+| **Área Tarifária 335A: MALACACHETA (latitude: 17°50'32.00'' S longitude: 42°04'36.00'')** |  |  |  |
+| --- | --- | --- | --- |
+| **UF** | **MUNICÍPIO** | **CÓDIGO** | **SIGLA** |
+| MG | AGUA BOA | 31008 | AUB |
+| MG | ANGELÂNDIA | 35256 | AGLD |
+| **MG** | **ARICANDUVA** | **31909** | **ARIC** |
+| MG | CAPELINHA | 31143 | CLH |
+| MG | FRANCISCOPOLIS | 32051 | FRAI |
+| MG | FREI LAGONEGRO | 32054 | FRLA |
+| MG | JOSE RAYDAN | 32108 | JORA |
+| MG | MALACACHETA | 31449 | MCH |
+| MG | SANTA MARIA DO SUACUI | 31776 | SUI |
+| MG | SAO JOSE DO JACURI | 31685 | SSJ |
+| MG | SAO SEBASTIAO DO MARANHAO | 31698 | SSH |
+| MG | SETUBINHA | 32360 | SETU |
+| **Área Tarifária 394: ITAMARANDIBA (latitude: 17°51'26.00'' S longitude: 42°51'32.00'')** |  |  |  |
+| **UF** | **MUNICÍPIO** | **CÓDIGO** | **SIGLA** |
+| **MG** | **ARICANDUVA** | **31909** | **ARIC** |
+| MG | CARBONITA | 31153 | CKB |
+| MG | ITAMARANDIBA | 31372 | IMR |
+| MG | SENADOR MODESTINO GONCALVES | 31734 | SSV |
+| MG | TURMALINA | 31819 | TUR |
+| MG | VEREDINHA | 32387 | VERD |
 
 ## ANEXO II
 
@@ -63,7 +212,11 @@ PLANO GERAL DE CÓDIGOS NACIONAIS - PGCN
 
 Alterações de Códigos Nacionais
 
-<table><tr></tr><tr><td><p><strong>UF</strong></p></td><td><p><strong>MUNICÍPIO</strong></p></td><td><p><strong>CÓDIGO NACIONAL</strong></p></td></tr><tr><td><p>PR</p></td><td><p>RIO NEGRO</p></td><td><p>47</p></td></tr><tr><td><p>PR</p></td><td><p>BARRACÃO</p></td><td><p>49</p></td></tr><tr><td><p>MG</p></td><td><p>ARICANDUVA</p></td><td><p>33</p></td></tr></table>
+| **UF** | **MUNICÍPIO** | **CÓDIGO NACIONAL** |
+| --- | --- | --- |
+| PR | RIO NEGRO | 47 |
+| PR | BARRACÃO | 49 |
+| MG | ARICANDUVA | 33 |
 
 ## ANEXO III — Regulamento sobre Áreas Locais para o Serviço Telefônico Fixo Comutado Destinado ao Uso do Público em Geral - STFC, aprovado pela Resolução nº 560, de 21 de janeiro de 2011
 
@@ -71,7 +224,36 @@ ANEXO I AO REGULAMENTO SOBRE ÁREAS LOCAIS PARA O STFC
 
 Alteração de Área Local
 
-<table><tr></tr><tr><td><p><strong>PR</strong></p></td><td><p>Área Local de Curitiba</p></td><td><p>Adrianópolis</p></td><td><p>41</p></td></tr><tr><td></td><td></td><td><p>Agudos do Sul</p></td><td></td></tr><tr><td></td><td></td><td><p>Almirante Tamandaré</p></td><td></td></tr><tr><td></td><td></td><td><p>Araucária</p></td><td></td></tr><tr><td></td><td></td><td><p>Balsa Nova</p></td><td></td></tr><tr><td></td><td></td><td><p>Bocaiúva do Sul</p></td><td></td></tr><tr><td></td><td></td><td><p>Campina Grande do Sul</p></td><td></td></tr><tr><td></td><td></td><td><p>Campo do Tenente</p></td><td></td></tr><tr><td></td><td></td><td><p>Campo Largo</p></td><td></td></tr><tr><td></td><td></td><td><p>Campo Magro</p></td><td></td></tr><tr><td></td><td></td><td><p>Cerro Azul</p></td><td></td></tr><tr><td></td><td></td><td><p>Colombo</p></td><td></td></tr><tr><td></td><td></td><td><p>Contenda</p></td><td></td></tr><tr><td></td><td></td><td><p>Curitiba</p></td><td></td></tr><tr><td></td><td></td><td><p>Doutor Ulysses</p></td><td></td></tr><tr><td></td><td></td><td><p>Fazenda Rio Grande</p></td><td></td></tr><tr><td></td><td></td><td><p>Itaperuçu</p></td><td></td></tr><tr><td></td><td></td><td><p>Lapa</p></td><td></td></tr><tr><td></td><td></td><td><p>Mandirituba</p></td><td></td></tr><tr><td></td><td></td><td><p>Piên</p></td><td></td></tr><tr><td></td><td></td><td><p>Pinhais</p></td><td></td></tr><tr><td></td><td></td><td><p>Piraquara</p></td><td></td></tr><tr><td></td><td></td><td><p>Quatro Barras</p></td><td></td></tr><tr><td></td><td></td><td><p>Quitandinha</p></td><td></td></tr><tr><td></td><td></td><td><p>Rio Branco do Sul</p></td><td></td></tr><tr><td></td><td></td><td><p><strong>Rio Negro</strong></p></td><td></td></tr><tr><td></td><td></td><td><p>São José dos Pinhais</p></td><td></td></tr><tr><td></td><td></td><td><p>Tijucas do Sul</p></td><td></td></tr><tr><td></td><td></td><td><p>Tunas do Paraná</p></td><td></td></tr></table>
+| **PR** | Área Local de Curitiba | Adrianópolis | 41 |
+| --- | --- | --- | --- |
+|  |  | Agudos do Sul |  |
+|  |  | Almirante Tamandaré |  |
+|  |  | Araucária |  |
+|  |  | Balsa Nova |  |
+|  |  | Bocaiúva do Sul |  |
+|  |  | Campina Grande do Sul |  |
+|  |  | Campo do Tenente |  |
+|  |  | Campo Largo |  |
+|  |  | Campo Magro |  |
+|  |  | Cerro Azul |  |
+|  |  | Colombo |  |
+|  |  | Contenda |  |
+|  |  | Curitiba |  |
+|  |  | Doutor Ulysses |  |
+|  |  | Fazenda Rio Grande |  |
+|  |  | Itaperuçu |  |
+|  |  | Lapa |  |
+|  |  | Mandirituba |  |
+|  |  | Piên |  |
+|  |  | Pinhais |  |
+|  |  | Piraquara |  |
+|  |  | Quatro Barras |  |
+|  |  | Quitandinha |  |
+|  |  | Rio Branco do Sul |  |
+|  |  | **Rio Negro** |  |
+|  |  | São José dos Pinhais |  |
+|  |  | Tijucas do Sul |  |
+|  |  | Tunas do Paraná |  |
 
 ## ANEXO IV — Regulamento sobre Áreas Locais para o Serviço Telefônico Fixo Comutado Destinado ao Uso do Público em Geral - STFC, aprovado pela Resolução nº 560, de 21 de janeiro de 2011
 
@@ -79,12 +261,20 @@ ANEXO II AO REGULAMENTO SOBRE ÁREAS LOCAIS PARA O STFC
 
 Exclusões de Tratamentos Locais:
 
-<table><tr></tr><tr><td><p>367) Áreas Locais: CURITIBA, PIEN, RIO NEGRO</p></td></tr><tr><td><p>416) Áreas Locais: CAMPO DO TENENTE, CURITIBA, RIO NEGRO</p></td></tr><tr><td><p>495) Áreas Locais: CURITIBA, RIO NEGRO</p></td></tr></table>
+367) Áreas Locais: CURITIBA, PIEN, RIO NEGRO
+
+416) Áreas Locais: CAMPO DO TENENTE, CURITIBA, RIO NEGRO
+
+495) Áreas Locais: CURITIBA, RIO NEGRO
 
 Inclusão de Tratamento Local:
 
-<table><tr></tr><tr><td><p><strong>UF</strong></p></td><td><p><strong>Município</strong></p></td><td><p><strong>Tratamento Local com</strong></p></td></tr><tr><td><p>PR</p></td><td><p>Rio Negro</p></td><td><p>Área Local de Curitiba</p></td></tr></table>
+| **UF** | **Município** | **Tratamento Local com** |
+| --- | --- | --- |
+| PR | Rio Negro | Área Local de Curitiba |
 
 Alteração de Tratamento Local:
 
-<table><tr></tr><tr><td><p><strong>De</strong></p></td><td><p><strong>Para</strong></p></td></tr><tr><td><p>532) Áreas Locais: BARRACAO, DIONISIO CERQUEIRA</p><p>(...)</p></td><td><p>532) Áreas Locais: BARRACAO, SÃO MIGUEL D'OESTE</p><p>(...)</p></td></tr></table>
+| **De** | **Para** |
+| --- | --- |
+| 532) Áreas Locais: BARRACAO, DIONISIO CERQUEIRA<br>(...) | 532) Áreas Locais: BARRACAO, SÃO MIGUEL D'OESTE<br>(...) |

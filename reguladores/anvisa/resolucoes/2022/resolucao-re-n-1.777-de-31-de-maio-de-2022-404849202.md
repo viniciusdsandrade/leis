@@ -27,4 +27,6 @@ PATRICIA KOTT TOMAZETT
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Suspensão</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>64.711.500/0001-14</p></td>      <td rowspan="1" colspan="1"><p>25351.816223/2021-75</p></td>      <td rowspan="1" colspan="1"><p>0077692/21-1</p></td>      <td rowspan="1" colspan="1"><p>4752923/21-7</p></td>      <td rowspan="1" colspan="1"><p>10750 - ENSAIOS CLÍNICOS - Anuência em processo do Dossiê de Desenvolvimento Clínico de Medicamento (DDCM) - Sintético</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Suspensão** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| 64.711.500/0001-14 | 25351.816223/2021-75 | 0077692/21-1 | 4752923/21-7 | 10750 - ENSAIOS CLÍNICOS - Anuência em processo do Dossiê de Desenvolvimento Clínico de Medicamento (DDCM) - Sintético |

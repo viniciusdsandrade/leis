@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55030/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55030/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55030"
-sha256_texto: "ab175b53715dee29ec017472955389272766cfceddd914847f2588ad2976425c"
+sha256_texto: "1daff55c633f9d921d04c47ebab7322bee971a61cbcc0f8d72cfc34843f41a3e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 218, de 11 de agosto de 2014
@@ -25,7 +25,11 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 **Artigo 1º** – Autorizar o fornecimento de 600 (seiscentos) selos de controle de IPI tipo vinho, cor amarelo, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa HPS PRESTAÇÃO DE SERVIÇOS DE CONSULTORIA EM COMÉRCIO EXTERIOR LTDA, CNPJ 08.114.393/0001-76, para os produtos e quantidades abaixo informados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Total  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARQUERO</p>  		</td>  		<td>  			<p>24  			cx com 12 garrafas de 750 ml</p>  		</td>  		<td>  			<p>288</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VQ</p>  		</td>  		<td>  			<p>14  			cx com 12 garrafas de 750 ml</p>  		</td>  		<td>  			<p>168</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>J.  			FERNANDO</p>  		</td>  		<td>  			<p>12  			cx com 12 garrafas de 750 ml</p>  		</td>  		<td>  			<p>144</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| ARQUERO | 24 cx com 12 garrafas de 750 ml | 288 |
+| VQ | 14 cx com 12 garrafas de 750 ml | 168 |
+| J. FERNANDO | 12 cx com 12 garrafas de 750 ml | 144 |
 
 **Artigo 2º** – O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

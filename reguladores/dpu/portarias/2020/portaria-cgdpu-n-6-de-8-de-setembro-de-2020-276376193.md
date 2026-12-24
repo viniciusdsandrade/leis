@@ -21,7 +21,17 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Unidades</p></td><td rowspan="1" colspan="1"><p>Datas</p></td></tr><tr><td rowspan="1" colspan="1"><p>Porto Velho/RO</p></td><td rowspan="1" colspan="1"><p>14 e 15 de outubro</p></td></tr><tr><td rowspan="1" colspan="1"><p>Brasília 1ª Categoria/DF</p></td><td rowspan="1" colspan="1"><p>19 e 20 de outubro</p></td></tr><tr><td rowspan="1" colspan="1"><p>Rio Branco/AC</p></td><td rowspan="1" colspan="1"><p>21 e 22 de outubro</p></td></tr><tr><td rowspan="1" colspan="1"><p>Brasília 2ª Categoria/DF</p></td><td rowspan="1" colspan="1"><p>09 e 10 de novembro</p></td></tr><tr><td rowspan="1" colspan="1"><p>Boa Vista/RR</p></td><td rowspan="1" colspan="1"><p>11 e 12 de novembro</p></td></tr><tr><td rowspan="1" colspan="1"><p>Registro/SP</p></td><td rowspan="1" colspan="1"><p>23 e 24 novembro</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sorocaba/SP</p></td><td rowspan="1" colspan="1"><p>26 e 27 novembro</p></td></tr><tr><td rowspan="1" colspan="1"><p>São José dos Campos/SP</p></td><td rowspan="1" colspan="1"><p>09 e 10 de dezembro</p></td></tr><tr><td rowspan="1" colspan="1"><p>Mogi das Cruzes/SP</p></td><td rowspan="1" colspan="1"><p>10 e 11 de dezembro</p></td></tr></table>
+| Unidades | Datas |
+| --- | --- |
+| Porto Velho/RO | 14 e 15 de outubro |
+| Brasília 1ª Categoria/DF | 19 e 20 de outubro |
+| Rio Branco/AC | 21 e 22 de outubro |
+| Brasília 2ª Categoria/DF | 09 e 10 de novembro |
+| Boa Vista/RR | 11 e 12 de novembro |
+| Registro/SP | 23 e 24 novembro |
+| Sorocaba/SP | 26 e 27 novembro |
+| São José dos Campos/SP | 09 e 10 de dezembro |
+| Mogi das Cruzes/SP | 10 e 11 de dezembro |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

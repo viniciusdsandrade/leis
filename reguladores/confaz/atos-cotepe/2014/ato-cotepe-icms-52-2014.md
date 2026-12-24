@@ -25,11 +25,25 @@ Altera o Anexo Único do Ato COTEPE ICMS 13/13, que relaciona as empresas presta
 
 **Art. 1º** Ficam acrescidos os itens 112 a 120 ao Anexo Único do Ato COTEPE ICMS 13/13, de 13 de março de 2013, com a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>DIGITAL DESIGN SERV. DE INFORMÁTICA LTDA.</p> </td> <td> <p>07.493.196/0001-42</p> </td> <td> <p>Cascavel - PR</p> </td> <td> <p>PR</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>SUPERIMAGEM TECNOLOGIA EM ELETRÔNICA LTDA.</p> </td> <td> <p>39.162.235/0001-15</p> </td> <td> <p>Angra dos Reis - RJ</p> </td> <td> <p>RJ</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>OSTARA COMUNICAÇÕES LTDA.</p> </td> <td> <p>08.022.054/0001-60</p> </td> <td> <p>Niterói - RJ</p> </td> <td> <p>RJ</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>SULAMERICANA SERVIÇO DE TELEFONIA LTDA.</p> </td> <td> <p>15.171.237/0001-02</p> </td> <td> <p>Porto Alegre - RS</p> </td> <td> <p>RS</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>Star telecom S/A</p> </td> <td> <p>18.693.899/0001-30</p> </td> <td> <p>Recife - PE</p> </td> <td> <p>PE</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>NETWORK TELECOMUNICAÇÕES LTDA.</p> </td> <td> <p>05.262.383/0001-90</p> </td> <td> <p>Limeira - SP</p> </td> <td> <p>SP</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>DATORA MOBILE TELECOMUNICAÇÕES LTDA.</p> </td> <td> <p>18.384.930/0001-51</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>SP</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>BCMG INTERNET LTDA.</p> </td> <td> <p>04.964.902/0001-07</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>SP</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>SDW TECNOLOGIA E TELECOMUNICAÇÕES</p> </td> <td> <p>03.041.675/0001-77</p> </td> <td> <p>Belo Horizonte - MG</p> </td> <td> <p>MG</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 112 | DIGITAL DESIGN SERV. DE INFORMÁTICA LTDA. | 07.493.196/0001-42 | Cascavel - PR | PR |
+| 113 | SUPERIMAGEM TECNOLOGIA EM ELETRÔNICA LTDA. | 39.162.235/0001-15 | Angra dos Reis - RJ | RJ |
+| 114 | OSTARA COMUNICAÇÕES LTDA. | 08.022.054/0001-60 | Niterói - RJ | RJ |
+| 115 | SULAMERICANA SERVIÇO DE TELEFONIA LTDA. | 15.171.237/0001-02 | Porto Alegre - RS | RS |
+| 116 | Star telecom S/A | 18.693.899/0001-30 | Recife - PE | PE |
+| 117 | NETWORK TELECOMUNICAÇÕES LTDA. | 05.262.383/0001-90 | Limeira - SP | SP |
+| 118 | DATORA MOBILE TELECOMUNICAÇÕES LTDA. | 18.384.930/0001-51 | São Paulo - SP | SP |
+| 119 | BCMG INTERNET LTDA. | 04.964.902/0001-07 | São Paulo - SP | SP |
+| 120 | SDW TECNOLOGIA E TELECOMUNICAÇÕES | 03.041.675/0001-77 | Belo Horizonte - MG | MG |
 
 **Art. 2º** Os itens 11, 15 e 45 do Anexo Único do Ato COTEPE ICMS 13/13, passam a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>BRFIBRA TELECOMUNICAÇÕES LTDA.</p> </td> <td> <p>73.972.002/0001-16</p> </td> <td> <p>Porto Alegre - RS</p> </td> <td> <p>AM, AP, BA, CE, DF, GO, MS, MT, PB, PE, PR, RJ, RN, RO, RR, RS, SE e SP</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>TRI TELECOM LTDA.</p> </td> <td> <p>07.236.167/0001-03</p> </td> <td> <p>Alvorada - RS</p> </td> <td> <p>AM, AP, MS, MT, PB, RO, RR, RS</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>GT GROUP INTERNATIONAL BRASIL TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>05.663.379/0001-33</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PR, RO, RR, RN, RS e SP</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 11 | BRFIBRA TELECOMUNICAÇÕES LTDA. | 73.972.002/0001-16 | Porto Alegre - RS | AM, AP, BA, CE, DF, GO, MS, MT, PB, PE, PR, RJ, RN, RO, RR, RS, SE e SP |
+| 15 | TRI TELECOM LTDA. | 07.236.167/0001-03 | Alvorada - RS | AM, AP, MS, MT, PB, RO, RR, RS |
+| 45 | GT GROUP INTERNATIONAL BRASIL TELECOMUNICAÇÕES LTDA | 05.663.379/0001-33 | São Paulo - SP | AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PR, RO, RR, RN, RS e SP |
 
 **Art. 3º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de dezembro de 2014.
 

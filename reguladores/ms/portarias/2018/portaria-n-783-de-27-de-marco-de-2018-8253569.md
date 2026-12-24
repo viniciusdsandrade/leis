@@ -49,8 +49,14 @@ RICARDO BARROS
 
 ## ANEXO I — HABILITAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de Habilitação</p></td><td><p>Classificação anterior da Habilitação</p></td><td><p>Nova Classificação</p><p>da Habilitação</p></td><td><p></p><p>Valor do acréscimo anual no Teto MAC</p><p></p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>CÓD</p></td><td><p>Proposta</p><p>SAIPS</p></td></tr><tr><td><p>SP</p></td><td><p>Franco da Rocha</p></td><td><p>351640</p></td><td><p>9093931</p></td><td><p>Nº 2.267 de 06/09/2017</p></td><td><p>UPA 24h</p><p>Opção V</p></td><td><p>UPA 24h</p><p>Opção VIII</p></td><td><p>R$ 900.000,00</p></td><td><p>25000.411263/ 2017-28</p></td><td><p>Municipal</p></td><td><p>82.43</p></td><td><p>16541</p></td></tr><tr><td><p></p></td><td><p>TOTAL IMPACTO ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 900.000,00</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de Habilitação | Classificação anterior da Habilitação | Nova Classificação<br>da Habilitação | Valor do acréscimo anual no Teto MAC | SIPAR | Gestão | CÓD | Proposta<br>SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Franco da Rocha | 351640 | 9093931 | Nº 2.267 de 06/09/2017 | UPA 24h<br>Opção V | UPA 24h<br>Opção VIII | R$ 900.000,00 | 25000.411263/ 2017-28 | Municipal | 82.43 | 16541 |
+|  | TOTAL IMPACTO ANUAL |  |  |  | R$ 900.000,00 |  |  |  |  |  |  |
 
 ## ANEXO II — QUALIFICAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Classificação</p><p>da Qualificação</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p></p><p>Valor do acréscimo anual no Teto MAC</p><p></p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>CÓD</p></td><td><p>Proposta</p><p>SAIPS</p></td></tr><tr><td><p>SP</p></td><td><p>Franco da Rocha</p></td><td><p>351640</p></td><td><p>9093931</p></td><td><p>UPA 24h</p><p>Opção VIII</p></td><td><p>09 (nove)</p></td><td><p>R$ 3.000.000,00</p></td><td><p>25000.028868/ 2018-32</p></td><td><p>Municipal</p></td><td><p>82.03</p></td><td><p>17846</p></td></tr><tr><td><p></p></td><td><p>TOTAL IMPACTO ANUAL</p></td><td><p></p></td><td><p></p></td><td><p>R$ R$ 3.000.000,00</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UF | Município | IBGE | CNES | Classificação<br>da Qualificação | Nº de Profissionais Médicos 24h | Valor do acréscimo anual no Teto MAC | SIPAR | Gestão | CÓD | Proposta<br>SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Franco da Rocha | 351640 | 9093931 | UPA 24h<br>Opção VIII | 09 (nove) | R$ 3.000.000,00 | 25000.028868/ 2018-32 | Municipal | 82.03 | 17846 |
+|  | TOTAL IMPACTO ANUAL |  |  | R$ R$ 3.000.000,00 |  |  |  |  |  |  |

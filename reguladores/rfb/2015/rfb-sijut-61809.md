@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61809/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61809/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61809"
-sha256_texto: "caa919b9b1a4eb07be98dfdb28d462b51bc89e1402948dcfaa5278b4d2cd5aed"
+sha256_texto: "8d883292ea6182b52bdfbf21957e2b3ca515e5feb3685acd8fe9a4c19de974f6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 33, de 6 de março de 2015
@@ -43,8 +43,11 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>03.938.424/0001-90</p>  		</td>  		<td>  			<p>09.863.366/0001-69</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.580.736/0001-30</p>  		</td>  		<td>  			<p>11.480.456/0001-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>70.064.332/0001-15</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+| 03.938.424/0001-90 | 09.863.366/0001-69 |
+| --- | --- |
+| 10.580.736/0001-30 | 11.480.456/0001-12 |
+| 70.064.332/0001-15 |  |
 
 Relação dos CPF das pessoas físicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>012.925.014-72</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+012.925.014-72

@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TK2000 SISTEMAS EVOLUIDOS LTDA</p> </td> <td> <p>083.181.99/0001-02</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0072016, nome: IMPERIUM, versão: 2016.1, código MD-5: 0C162312FAFAE72AFCF15433CC0D529B *IMPERIUM</p> </td> </tr><tr><td> <p>PROCEL INFORMATICA LTDA</p> </td> <td> <p>79.889.978/0001-06</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0052016, nome: G3 CHECKWIN, versão: 5.0, código MD-5:671719CB5196F3C9FC9F16D922E398F0 *G3CHECKWIN</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TK2000 SISTEMAS EVOLUIDOS LTDA | 083.181.99/0001-02 | Laudo de Análise Funcional de PAF-ECF número: POL0072016, nome: IMPERIUM, versão: 2016.1, código MD-5: 0C162312FAFAE72AFCF15433CC0D529B \*IMPERIUM |
+| PROCEL INFORMATICA LTDA | 79.889.978/0001-06 | Laudo de Análise Funcional de PAF-ECF número: POL0052016, nome: G3 CHECKWIN, versão: 5.0, código MD-5:671719CB5196F3C9FC9F16D922E398F0 \*G3CHECKWIN |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

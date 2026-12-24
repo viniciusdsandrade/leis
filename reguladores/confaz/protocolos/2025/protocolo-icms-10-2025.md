@@ -29,7 +29,10 @@ PROTOCOLO
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>TOTALENERGIES EP BRASIL LTDA. - FPSO-Marechal Duque de Caxias</p> </td> <td> <p>02.461.767/0018-91</p> </td> <td> <p>87.430.723 (IE “centralizadora”)</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA. – FPSO  – Marechal Duque de Caxias</p> </td> <td> <p>10.456.016/0054-79</p> </td> <td> <p>87.333.248</p> <p>(IE “centralizadora”)</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| TOTALENERGIES EP BRASIL LTDA. - FPSO-Marechal Duque de Caxias | 02.461.767/0018-91 | 87.430.723 (IE “centralizadora”) |
+| SHELL BRASIL PETRÓLEO LTDA. – FPSO – Marechal Duque de Caxias | 10.456.016/0054-79 | 87.333.248<br>(IE “centralizadora”) |
 
 ”.
 

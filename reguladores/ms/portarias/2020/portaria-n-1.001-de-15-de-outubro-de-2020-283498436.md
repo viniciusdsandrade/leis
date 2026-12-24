@@ -37,7 +37,11 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 12 SP 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXI - membro: Guilherme Vieira Soares de Carvalho, cirurgião geral, CRM 171786 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXII - membro: Robinson Poffo, cirurgião cardiovascular, CRM 133469 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 12 SP 40
+
+XXI - membro: Guilherme Vieira Soares de Carvalho, cirurgião geral, CRM 171786 - SP;
+
+XXII - membro: Robinson Poffo, cirurgião cardiovascular, CRM 133469 - SP.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 9° da Portaria nº 1.117/SAES/MS, de 24 de setembro de 2019, publicada no Diário Oficial da União nº 189, de 30 de setembro de 2019, Seção 1, páginas 99 e 100, o membro a seguir:
 
@@ -45,7 +49,9 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 07 PR 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII - membro: Giana Caroline Strack Neves, cirurgiã vascular, CRM 32452 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 07 PR 15
+
+XVIII - membro: Giana Caroline Strack Neves, cirurgiã vascular, CRM 32452 - PR.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 2° da Portaria nº 411/SAS/MS, de 27 de março de 2019, publicada no Diário Oficial da União nº 64, de 3 de abril de 2019, Seção 1, página 52, o membro a seguir:
 
@@ -53,7 +59,9 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 02 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Carlos Eduardo Ferreira, urologista, CRM 23930 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 02 PR 05
+
+XI - membro: Carlos Eduardo Ferreira, urologista, CRM 23930 - PR.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 5° da Portaria nº 1.710/SAS/MS, de 6 de novembro de 2017, publicada no Diário Oficial da União nº 224, de 23 de novembro de 2017, Seção 1, página 62, o membro a seguir:
 
@@ -61,7 +69,9 @@ CÓRNEA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 99 PR 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Michel Saleiman Abou Saab, oftalmologista, CRM 31893 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 99 PR 24
+
+XVII - membro: Michel Saleiman Abou Saab, oftalmologista, CRM 31893 - PR.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada no art. 5° da Portaria nº 1.267/SAES/MS, de 1º de novembro de 2019, publicada no Diário Oficial da União nº 215, de 6 de novembro de 2019, Seção 1, página 199, o membro a seguir:
 
@@ -69,7 +79,9 @@ CÓRNEA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 19 PR 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Thiago Jose Cavalcanti Valadao, oftalmologista, CRM 41760 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 19 PR 07
+
+VI - membro: Thiago Jose Cavalcanti Valadao, oftalmologista, CRM 41760 - PR.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

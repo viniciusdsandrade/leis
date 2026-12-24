@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46609/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46609/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46609"
-sha256_texto: "31db97bc389b423956148a6cb69f35e2572ad202666c2fb8444597319bcbfc16"
+sha256_texto: "c08fc33f09a4769d6e8e27fef5d86cac1374d84657e7ccd703e5065e8d5b19aa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 61, de 2 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão do cadastro abaixo, em razão de a Pessoa Jurídica não ter sido localizada no endereço informado no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>08.801.426/0001-56</p>    </td>    <td>    <p>LUIZ SOUZA NASCIMENTO - ME</p>    </td>    <td>    <p>10580.728283/2013-51</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 08.801.426/0001-56 | LUIZ SOUZA NASCIMENTO - ME | 10580.728283/2013-51 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

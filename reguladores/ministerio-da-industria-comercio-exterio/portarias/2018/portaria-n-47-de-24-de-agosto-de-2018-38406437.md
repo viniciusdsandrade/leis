@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "LXVIII - Resolução CAMEX nº 57, de agosto de 2018, publicada no D.O.U. de 23 de agosto de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5403.31.00</p></td><td><p>- - De raiom viscose, sem torção ou com torção não superior a 120 voltas por metro</p></td><td><p>2%</p></td><td><p>1.249 toneladas</p></td><td><p>20/09/2018 a 19/09/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Fios de raiom viscose, simples, crus, com torção não superior a 120 voltas por metro</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5403.31.00 | - - De raiom viscose, sem torção ou com torção não superior a 120 voltas por metro | 2% | 1.249 toneladas | 20/09/2018 a 19/09/2019 |
+|  | Ex 001 - Fios de raiom viscose, simples, crus, com torção não superior a 120 voltas por metro |  |  |  |
 
 .........................................................................." (NR)
 

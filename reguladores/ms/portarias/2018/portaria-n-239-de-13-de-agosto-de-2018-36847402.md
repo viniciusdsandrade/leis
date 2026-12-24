@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.007187/2017-50</p></td><td><p>FELIX RAUL RUIZ PEREZ</p></td><td><p>3503942</p></td><td><p>SP</p></td><td><p>OSASCO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.007187/2017-50 | FELIX RAUL RUIZ PEREZ | 3503942 | SP | OSASCO |

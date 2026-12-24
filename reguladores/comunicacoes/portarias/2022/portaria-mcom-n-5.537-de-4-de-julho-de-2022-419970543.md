@@ -23,18 +23,22 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES SUBSTITUTO EVENTUAL, designado por Decre
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital |
+| --- | --- | --- |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Teotônio Vilela</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>    </tbody>   </table>
+| AL | Teotônio Vilela | 30 |
+| --- | --- | --- |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital |
+| --- | --- | --- |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Teotônio Vilela</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>    </tbody>   </table>
+| AL | Teotônio Vilela | 12 |
+| --- | --- | --- |
 
 MAXIMILIANO SALVADORI MARTINHÃO

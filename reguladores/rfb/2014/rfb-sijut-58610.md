@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58610/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58610/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58610"
-sha256_texto: "5e28306b3126cdb38d6caf87e317617f6320511056960c3ec3870589da62b466"
+sha256_texto: "ca1928648bf3626f77fc08aa3fee4d07fe3467ca2f210b43eb23163613ab715a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FSA nº 28, de 25 de novembro de 2014
@@ -43,8 +43,10 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>409.147.715-15</p>  		</td>  		<td>  			<p>-</p>  		</td>  	</tr>  </table>
+| 409.147.715-15 | - |
+| --- | --- |
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>01.484.601/0001-80</p>  		</td>  		<td>  			<p>01.703.705/0001-38</p>  		</td>  	</tr>  </table>
+| 01.484.601/0001-80 | 01.703.705/0001-38 |
+| --- | --- |

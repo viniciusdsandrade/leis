@@ -53,4 +53,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>CE</p></td><td><p>Juazeiro do Norte</p></td><td><p>Centro Socioeducativo José Bezerra de Menezes</p></td><td><p>Municipal</p></td><td><p>46</p></td><td><p>R$ 8.556,00</p><p></p></td><td><p>R$ 8.556,00</p><p></p></td></tr><tr><td></td><td></td><td><p>Unidade de Semiliberdade de Juazeiro do Norte</p></td><td></td><td><p>14</p></td><td><p>R$ 3.208,50</p><p></p></td><td><p>R$ 3.208,50</p><p></p></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| CE | Juazeiro do Norte | Centro Socioeducativo José Bezerra de Menezes | Municipal | 46 | R$ 8.556,00 | R$ 8.556,00 |
+|  |  | Unidade de Semiliberdade de Juazeiro do Norte |  | 14 | R$ 3.208,50 | R$ 3.208,50 |

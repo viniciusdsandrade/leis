@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62705/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62705/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62705"
-sha256_texto: "42bd2a6e2850e40d0f7f615df58b674ba738e50cae09b3b8a8c675a7f02a9c60"
+sha256_texto: "b519ab4d8d31c81de374cf792f5d4d92c73bff0fe272dd1df15da8190a97f67d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/PPA nº 2, de 31 de março de 2015
@@ -25,7 +25,12 @@ O INSPETOR-CHEFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM PONTA PORÃ/MS, no u
 
 **Art. 1º** - Autorizar os procedimentos diferenciados aplicados à admissão temporária na hipótese prevista no inciso I, do caput do art. 2º da Instrução Normativa RFB 1361/13, quando o local da primeira entrada dos bens no País for o município de Ponta Porã/MS, nos termos do art. 48 Instrução Normativa RFB 1361, de 21 de Maio de 2013, enfatizando-se que o órgão solicitante, Federação Paranaense de Motociclismo, CNPJ 76.659.572/0001-49 , ficará responsável pelo cumprimento das exigências e formalidades estabelecidas na Instrução Normativa citada.
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tbody>  			<tr>  				<td>  					<p>Piloto</p>  				</td>  				<td>  					<p>Dados  					do Veículo</p>  				</td>  				<td>  					<p>Data  					do Evento</p>  				</td>  				<td>  					<p>Local  					do Evento</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>AGENOR  					BLANS RODRIGUES</p>  				</td>  				<td>  					<p>Moto:  					KX 250F</p>  				</td>  				<td>  					<p>11  					e 12 /04/2015</p>  				</td>  				<td>  					<p>Cascavel/PR</p>  				</td>  			</tr>  			<tr>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>Chassi:  					JKAKXMZC3FA026100</p>  				</td>  				<td>  					<p>30  					e 31 /05/2015</p>  				</td>  				<td>  					<p>Boa  					Esperança/PR</p>  				</td>  			</tr>  			<tr>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>Moto  					: KX 250F</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>Chassi:  					JKAKXMZC2FA025424</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  			</tr>  		</tbody>  	</table>
+| Piloto | Dados do Veículo | Data do Evento | Local do Evento |
+| --- | --- | --- | --- |
+| AGENOR BLANS RODRIGUES | Moto: KX 250F | 11 e 12 /04/2015 | Cascavel/PR |
+|  | Chassi: JKAKXMZC3FA026100 | 30 e 31 /05/2015 | Boa Esperança/PR |
+|  | Moto : KX 250F |  |  |
+|  | Chassi: JKAKXMZC2FA025424 |  |  |
 
 **Art. 2º** - Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

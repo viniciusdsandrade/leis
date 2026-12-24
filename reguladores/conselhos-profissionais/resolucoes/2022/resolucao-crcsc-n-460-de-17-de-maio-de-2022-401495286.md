@@ -27,7 +27,13 @@ O PLENÁRIO DO CONSELHO REGIONAL DE CONTABILIDADE DE SANTA CATARINA - CRCSC, no 
 
 **Art. 3º** Reajustar a tabela constante no art. 12º da Resolução CRCSC n.º 442/2021, publicada no DOU, Seção 1, n.º 111, páginas 254 e 255, em 16 de junho de 2021, conforme prevê o 15º da referida resolução, passando a vigorar os seguintes valores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Custeio dos Planos - Mensalidade dos EMPREGADOS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salários até R$ 3.240,17 - 10% do valor da mensalidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salários a partir de R$ 3.240,18 até R$ 5.251,31 - 20% do valor da mensalidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salários a partir de R$ 5.251,32 - 30% do valor da mensalidade</p></td>     </tr>    </tbody>   </table>
+**Custeio dos Planos - Mensalidade dos EMPREGADOS**
+
+Salários até R$ 3.240,17 - 10% do valor da mensalidade
+
+Salários a partir de R$ 3.240,18 até R$ 5.251,31 - 20% do valor da mensalidade
+
+Salários a partir de R$ 5.251,32 - 30% do valor da mensalidade
 
 **Art. 4º** Esta Resolução entra em vigor na data de sua publicação no Diário Oficial da União.
 

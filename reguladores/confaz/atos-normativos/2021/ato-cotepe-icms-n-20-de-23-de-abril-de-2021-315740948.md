@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado de
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54.</p></td>      <td rowspan="1" colspan="1"><p>PRANA PETROQUIMICA LTDA - CNPJ: 05.855.277/0002-09</p><p>IE: 256.278.008</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SANTA CATARINA</td></tr>
+<tr><td>54.</td><td>PRANA PETROQUIMICA LTDA - CNPJ: 05.855.277/0002-09<br>IE: 256.278.008</td></tr>
+</table>
 
 ".
 

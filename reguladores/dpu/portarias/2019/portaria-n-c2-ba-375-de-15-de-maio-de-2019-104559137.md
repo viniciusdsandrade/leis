@@ -31,8 +31,34 @@ GABRIEL FARIA OLIVEIRA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 29000 - Defensoria Pública da União</p></td></tr><tr><td><p>UNIDADE: 29101 - Defensoria Pública da União</p></td><td><p></p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2129</p></td><td><p>Prestação de Assistência Jurídica Gratuita pela Defensoria Pública da União</p></td><td><p>198.461</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>03 131</p></td><td><p>2129 219I</p></td><td><p>Publicidade Institucional e de Utilidade Pública</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>198.461</p></td></tr><tr><td><p>03 131</p></td><td><p>2129 219I 0001</p></td><td><p>Publicidade Institucional e de Utilidade Pública - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>198.461</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>198.461</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>198.461</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>198.461</p></td></tr></table>
+| ÓRGÃO: 29000 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 29101 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2129 | Prestação de Assistência Jurídica Gratuita pela Defensoria Pública da União | 198.461 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 131 | 2129 219I | Publicidade Institucional e de Utilidade Pública |  |  |  |  |  |  | 198.461 |
+| 03 131 | 2129 219I 0001 | Publicidade Institucional e de Utilidade Pública - Nacional |  |  |  |  |  |  | 198.461 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 198.461 |
+| TOTAL - FISCAL | 198.461 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 198.461 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 29000 - Defensoria Pública da União</p></td></tr><tr><td><p>UNIDADE: 29101 - Defensoria Pública da União</p></td><td><p></p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2129</p></td><td><p>Prestação de Assistência Jurídica Gratuita pela Defensoria Pública da União</p></td><td><p>198.461</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>03 131</p></td><td><p>2129 219I</p></td><td><p>Publicidade Institucional e de Utilidade Pública</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>198.461</p></td></tr><tr><td><p>03 131</p></td><td><p>2129 219I 0001</p></td><td><p>Publicidade Institucional e de Utilidade Pública - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>198.461</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>198.461</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>198.461</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>198.461</p></td></tr></table>
+| ÓRGÃO: 29000 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 29101 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2129 | Prestação de Assistência Jurídica Gratuita pela Defensoria Pública da União | 198.461 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 131 | 2129 219I | Publicidade Institucional e de Utilidade Pública |  |  |  |  |  |  | 198.461 |
+| 03 131 | 2129 219I 0001 | Publicidade Institucional e de Utilidade Pública - Nacional |  |  |  |  |  |  | 198.461 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 198.461 |
+| TOTAL - FISCAL | 198.461 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 198.461 |  |  |  |  |  |  |  |  |

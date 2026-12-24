@@ -35,7 +35,9 @@ Considerando o Parecer Técnico nº 1443/2019-CGURG/DAHU/SAES/MS constante do NU
 
 **Art. 1º** Fica renovada a qualificação da Unidade de Pronto Atendimento (UPA 24h) Eduardo Campos, localizada no Município de Jaboatão dos Guararapes (PE), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>260790</p></td><td><p>PE</p></td><td><p>Jaboatão dos Guararapes</p></td><td><p>7345259</p></td><td><p>Municipal</p></td><td><p>103975</p></td><td><p>Opção III</p></td><td><p>82.01 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO III</p></td><td><p>NÃO</p></td><td><p>840.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 260790 | PE | Jaboatão dos Guararapes | 7345259 | Municipal | 103975 | Opção III | 82.01 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO III | NÃO | 840.000,00 |
 
 **Parágrafo único.** A qualificação será válida por três anos, a contar de dezembro de 2019, conforme o art. 83 da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, podendo ser renovada mediante novo processo de avaliação.
 

@@ -43,4 +43,9 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS UTI COVID-19 ADULTO CÓD 2612</p></td>      <td rowspan="1" colspan="1"><p>VALOR CUSTEIO MÊS</p><p>R$</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE AUTORIZAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>210990</p></td>      <td rowspan="1" colspan="1"><p>SANTA INÊS</p></td>      <td rowspan="1" colspan="1"><p>9077413</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL REGIONAL THOMAS MARTINS</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>288.000,00</p></td>      <td rowspan="1" colspan="1"><p>GM/MS 559 26/03/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>288.000,00</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td><td>ESTABELECIMENTO</td><td>GESTÃO</td><td>Nº LEITOS UTI COVID-19 ADULTO CÓD 2612</td><td>VALOR CUSTEIO MÊS<br>R$</td><td>PORTARIA DE AUTORIZAÇÃO</td></tr>
+<tr><td>MA</td><td>210990</td><td>SANTA INÊS</td><td>9077413</td><td>HOSPITAL REGIONAL THOMAS MARTINS</td><td>E</td><td>6</td><td>288.000,00</td><td>GM/MS 559 26/03/2021</td></tr>
+<tr><td colspan="6">TOTAL</td><td>6</td><td>288.000,00</td><td></td></tr>
+</table>

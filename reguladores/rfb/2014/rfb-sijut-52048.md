@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52048/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52048/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52048"
-sha256_texto: "e97f098e0133558f9ebf51f529f2eb14017621ea63c861af3f518f76e048c764"
+sha256_texto: "cf80bb9e38576f1a97def8a234f6d8e874d340b2d5be26182448816613802682"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CCI nº 18, de 28 de abril de 2014
@@ -27,7 +27,13 @@ O Chefe da EAC-2 da Delegacia da Receita Federal do Brasil em Camaçari/BA, no u
 
 **Art. 2º** - Vincular o presente ADE ao projeto aprovado pela Portaria do Ministério de Minas e Energia (MME) nº 109, de 24/9/2012 (DOU de 25/9/2012), e ao Contrato de Obras Civis e de Fornecimento e Serviços de Transporte, Instalação, Início de Operações e Testes de Geradores de Turbina Eólica, Torres e Contrato de Equipamentos Associados, celebrado entre o interessado e a empresa CENTRAL EÓLICA BAIXA DO FEIJÃO III S/A, CNPJ nº 14.496.290/0001-10, pessoa jurídica habilitada no REIDI, conforme abaixo:
 
-<table>   <tr>    <td>    <p>Identificação do Projeto</p>    </td>    <td>    <p>EOL BAIXA DO FEIJÃO III</p>    </td>   </tr>   <tr>    <td>    <p>Localização</p>    </td>    <td>    <p>Município de Jandaíra/RN</p>    </td>   </tr>   <tr>    <td>    <p>Matrícula CEI</p>    </td>    <td>    <p>51.219.46150/78</p>    </td>   </tr>   <tr>    <td>    <p>Setor da infraestrutura favorecido</p>    </td>    <td>    <p>Energia</p>    </td>   </tr>   <tr>    <td>    <p>Tipo</p>    </td>    <td>    <p>Central Geradora Eólica</p>    </td>   </tr>   <tr>    <td>    <p>Prazo estimado para execução</p>    </td>    <td>    <p>Julho/2015</p>    </td>   </tr>  </table>
+| Identificação do Projeto | EOL BAIXA DO FEIJÃO III |
+| --- | --- |
+| Localização | Município de Jandaíra/RN |
+| Matrícula CEI | 51.219.46150/78 |
+| Setor da infraestrutura favorecido | Energia |
+| Tipo | Central Geradora Eólica |
+| Prazo estimado para execução | Julho/2015 |
 
 **Art. 3º** - O prazo para fruição do beneficio extingue-se após decorridos 5 (cinco) anos contados da data da HABILITAÇÃO da pessoa jurídica titular do projeto.
 

@@ -47,4 +47,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>310000</p></td><td><p>MG</p></td><td><p>PASSOS</p></td><td><p>SANTA CASA DE MISERICÓRDIA DE PASSOS</p></td><td><p>2775999</p></td><td><p>ESTADUAL</p></td><td><p>0801 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE CARDIOVASCULAR</p></td><td><p>188.155,89</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>0807 - LABORATÓRIO DE ELETROFISIOLOGIA, CIRURGIA CARDIOVASCULAR E PROCEDIMENTOS DE CARDIOLOGIA INTERVENCIONISTA</p></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 310000 | MG | PASSOS | SANTA CASA DE MISERICÓRDIA DE PASSOS | 2775999 | ESTADUAL | 0801 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE CARDIOVASCULAR | 188.155,89 |
+|  |  |  |  |  |  | 0807 - LABORATÓRIO DE ELETROFISIOLOGIA, CIRURGIA CARDIOVASCULAR E PROCEDIMENTOS DE CARDIOLOGIA INTERVENCIONISTA |  |

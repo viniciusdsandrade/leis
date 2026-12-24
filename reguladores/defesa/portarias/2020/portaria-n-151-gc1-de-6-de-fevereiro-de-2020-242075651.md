@@ -23,7 +23,9 @@ O COMANDANTE DA AERONÁUTICA, de acordo com o Art. 23, inciso XIV, da Estrutura 
 
 **Art. 1º** Distribuir, para o ano de 2020, o efetivo do Quadro de Sargentos da Reserva de 2ª Classe Convocados (QSCon), por graduação, conforme a tabela abaixo:
 
-<table><tr></tr><tr><td><p>Graduação</p></td><td><p>Total</p></td></tr><tr><td><p>3º Sargento</p></td><td><p>3.400</p></td></tr></table>
+| Graduação | Total |
+| --- | --- |
+| 3º Sargento | 3.400 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

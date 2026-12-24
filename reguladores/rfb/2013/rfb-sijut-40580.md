@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40580/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40580/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40580"
-sha256_texto: "f7e8a53529cf10c99b373fb29f37e41e174e4c50b23dc6847a73ef4194c5ed9e"
+sha256_texto: "7074fb473d310534aefb56a55d408642318bbf85e8c7a65e86eed80950919fa2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 78, de 25 de março de 2013
@@ -37,4 +37,8 @@ ROBSON DO COUTO ALVES
 
 ## ANEXO
 
-<table>   <tr>    <td colspan="5">    <p>Processo 10074.720661/2013-78</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>Nº do CONTRATO</p>    </td>    <td>    <p>Termo Final</p>    </td>   </tr>   <tr>    <td>    <p>40.409.542/0001-37</p>    <p>40.409.542/0002-18</p>    </td>    <td>    <p>Petróleo Brasileiro S.A.</p>    </td>    <td>    <p>Todas as áreas em que a Contratante seja    concessionária da ANP, nos termos da Lei nº 9.478/1997</p>    </td>    <td>    <p>2050.0063670.10.2</p>    <p>(afretamento)</p>    <p>2050.0063671.10.2</p>    <p>(serviços)</p>    <p>ENSCO 7500</p>    </td>    <td>    <p>06/08/2014</p>    <p>(prorrogação)</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">Processo 10074.720661/2013-78</td></tr>
+<tr><td>CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>Nº do CONTRATO</td><td>Termo Final</td></tr>
+<tr><td>40.409.542/0001-37<br>40.409.542/0002-18</td><td>Petróleo Brasileiro S.A.</td><td>Todas as áreas em que a Contratante seja concessionária da ANP, nos termos da Lei nº 9.478/1997</td><td>2050.0063670.10.2<br>(afretamento)<br>2050.0063671.10.2<br>(serviços)<br>ENSCO 7500</td><td>06/08/2014<br>(prorrogação)</td></tr>
+</table>

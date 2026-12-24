@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73886/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73886/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73886"
-sha256_texto: "1e9fa2468ae16c8061268c187a0109db499d38f2245efbd6f93e29c1a43645f6"
+sha256_texto: "bc2a82636f3b57c140b90c37ff8e39a5d6c41c463ad6b849573e4dec33628167"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/NIU nº 23, de 13 de maio de 2016
@@ -27,7 +27,12 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal - REFIS, por estarem co
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.027.697/0001-12</p>  		</td>  		<td>  			<p>CONSTRUTORA  			PEQUIA LTDA - EPP</p>  		</td>  		<td>  			<p>10735.721339/2015-05</p>  		</td>  		<td>  			<p>01/06/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>30.903.645/0001-03  			  			</p>  		</td>  		<td>  			<p>H  			M GERENCIAMENTO E SUPERVISAO DE ENGENHARIA LTDA - ME</p>  		</td>  		<td>  			<p>10735.721349/2015-32</p>  		</td>  		<td>  			<p>01/06/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>28.446.961/0001-43</p>  		</td>  		<td>  			<p>CEMOR  			CENTRO EDUCACIONAL MOREIRA RAMOS LTDA - ME</p>  		</td>  		<td>  			<p>10735.721353/2015-09</p>  		</td>  		<td>  			<p>01/06/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>68.821.925/0001-37</p>  		</td>  		<td>  			<p>ESTOQUE  			LAR COMESTIVEIS LTDA - ME</p>  		</td>  		<td>  			<p>10735.721378/2015-02</p>  		</td>  		<td>  			<p>01/06/2016</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 19.027.697/0001-12 | CONSTRUTORA PEQUIA LTDA - EPP | 10735.721339/2015-05 | 01/06/2016 |
+| 30.903.645/0001-03 | H M GERENCIAMENTO E SUPERVISAO DE ENGENHARIA LTDA - ME | 10735.721349/2015-32 | 01/06/2016 |
+| 28.446.961/0001-43 | CEMOR CENTRO EDUCACIONAL MOREIRA RAMOS LTDA - ME | 10735.721353/2015-09 | 01/06/2016 |
+| 68.821.925/0001-37 | ESTOQUE LAR COMESTIVEIS LTDA - ME | 10735.721378/2015-02 | 01/06/2016 |
 
 **Art. 2°** É facultado ao sujeito passivo, no prazo de 15 dias, contados da data de publicação desta Portaria, no Diário Oficial da União (DOU), apresentar recurso administrativo dirigido ao Delegado da Receita Federal do Brasil em Nova Iguaçu/RJ.
 

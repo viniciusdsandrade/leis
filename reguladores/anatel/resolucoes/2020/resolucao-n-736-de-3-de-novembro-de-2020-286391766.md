@@ -57,11 +57,17 @@ CONSIDERANDO o constante dos autos do processo nº 53500.044911/2018-10, resolve
 
 **Art. 8º** A Tabela II do anexo à Resolução nº 703, de 1º de novembro de 2018, passa a vigorar acrescida da seguinte linha:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa</p></td>      <td rowspan="1" colspan="1"><p>Subfaixa</p></td>      <td rowspan="1" colspan="1"><p>Total (MHz)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,5 GHz</p></td>      <td rowspan="1" colspan="1"><p>1427-1517 MHz</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>     </tr>    </tbody>   </table>
+| Faixa | Subfaixa | Total (MHz) |
+| --- | --- | --- |
+| 1,5 GHz | 1427-1517 MHz | 90 |
+| ... | ... | ... |
 
 **Art. 9º** A última linha da Tabela II do anexo à Resolução nº 703, de 1º de novembro de 2018, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa</p></td>      <td rowspan="1" colspan="1"><p>Subfaixa</p></td>      <td rowspan="1" colspan="1"><p>Total (MHz)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Somatório das subfaixas entre 1 GHz e 3 GHz</p></td>      <td rowspan="1" colspan="1"><p>665</p></td>     </tr>    </tbody>   </table>
+| Faixa | Subfaixa | Total (MHz) |
+| --- | --- | --- |
+| ... | ... | ... |
+|  | Somatório das subfaixas entre 1 GHz e 3 GHz | 665 |
 
 **Art. 10.** Esta Resolução entra em vigor em 1º de dezembro de 2020.
 
@@ -85,7 +91,26 @@ Tabela I
 
 Arranjo para uso por sistemas digitais do serviço móvel e para o serviço fixo em aplicações ponto-multiponto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Bloco</p></td>      <td rowspan="1" colspan="1"><p>Subfaixas (não pareadas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1.427 a 1.432</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>1.432 a 1.437</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>1.437 a 1.442</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>1.442 a 1.447</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>1.447 a 1.452</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>1.452 a 1.457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>1.457 a 1.462</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>1.462 a 1.467</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>1.467 a 1.472</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>1.472 a 1.477</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>1.477 a 1.482</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>1.482 a 1.487</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>1.487 a 1.492</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>1.492 a 1.497</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>1.497 a 1.502</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>1.502 a 1.507</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>1.507 a 1.512</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>1.512 a 1.517</p></td>     </tr>    </tbody>   </table>
+| Bloco | Subfaixas (não pareadas) |
+| --- | --- |
+| 1 | 1.427 a 1.432 |
+| 2 | 1.432 a 1.437 |
+| 3 | 1.437 a 1.442 |
+| 4 | 1.442 a 1.447 |
+| 5 | 1.447 a 1.452 |
+| 6 | 1.452 a 1.457 |
+| 7 | 1.457 a 1.462 |
+| 8 | 1.462 a 1.467 |
+| 9 | 1.467 a 1.472 |
+| 10 | 1.472 a 1.477 |
+| 11 | 1.477 a 1.482 |
+| 12 | 1.482 a 1.487 |
+| 13 | 1.487 a 1.492 |
+| 14 | 1.492 a 1.497 |
+| 15 | 1.497 a 1.502 |
+| 16 | 1.502 a 1.507 |
+| 17 | 1.507 a 1.512 |
+| 18 | 1.512 a 1.517 |
 
 **§ 1º** A largura de faixa ocupada não deve causar interferências prejudiciais entre blocos adjacentes.
 

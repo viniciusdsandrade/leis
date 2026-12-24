@@ -31,13 +31,23 @@ Considerando o parecer favorável da Câmara de Controle Interno do Conselho Reg
 
 SUPLEMENTA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.1.6</strong></p></td>      <td rowspan="1" colspan="1"><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01</p></td>      <td rowspan="1" colspan="1"><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Cota-parte</p></td>      <td rowspan="1" colspan="1"><p>1.800.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.800.000,00</p></td>     </tr>    </tbody>   </table>
+| **6.3.1.6** | TRIBUTÁRIAS E CONTRIBUTIVAS |  |  |
+| --- | --- | --- | --- |
+| 6.3.1.6.01 | TRIBUTÁRIAS E CONTRIBUTIVAS |  | 1.800.000,00 |
+| 6.3.1.6.01.01.001 | Cota-parte | 1.800.000,00 | 1.800.000,00 |
+|  | TOTAL |  | 1.800.000,00 |
 
 **Parágrafo único.** Os recursos utilizados para a cobertura dos créditos serão oriundos de provável excesso de arrecadação no período, em conformidade com o item II do § 1º do artigo 43 da Lei n.º 4.320/1964, conforme evidenciado no quadro abaixo.
 
 SUPLEMENTA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1</p></td>      <td rowspan="1" colspan="1"><p>RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>RECEITA DE CONTRIBUIÇÕES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>ANUIDADES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Profissionais</p></td>      <td rowspan="1" colspan="1"><p>1.400.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>Organizações Contábeis</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>1.800.000,00</strong></p></td>     </tr>    </tbody>   </table>
+| 6.2.1.1 | RECEITAS CORRENTES |  | 1.800.000,00 |
+| --- | --- | --- | --- |
+| 6.2.1.1.01 | RECEITA DE CONTRIBUIÇÕES |  | 1.800.000,00 |
+| 6.2.1.1.01.01 | ANUIDADES |  | 1.800.000,00 |
+| 6.2.1.1.01.01.001 | Profissionais | 1.400.000,00 |  |
+| 6.2.1.1.01.01.002 | Organizações Contábeis | 400.000,00 |  |
+|  | TOTAL |  | **1.800.000,00** |
 
 **Art. 2º** Esta resolução entra em vigor na data de sua publicação.
 

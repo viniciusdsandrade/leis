@@ -29,11 +29,23 @@ Art. 1°- Aprovar a abertura de crédito adicional especial ao orçamento do Con
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional Especial será utilizado recurso proveniente do Superávit Financeiro do exercício de 2021, conforme especificado abaixo:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="3"><p>SUPLEMENTAÇÃO DA RECEITAS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.3.1.9.01.01.001</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Superávit Financeiro</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>R$ 1.190.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td colspan="2"></td><td colspan="3">SUPLEMENTAÇÃO DA RECEITAS</td><td></td><td></td></tr>
+<tr><td>CONTA</td><td colspan="2"></td><td colspan="2">DESCRIÇÃO</td><td colspan="2"></td><td>VALOR</td></tr>
+<tr><td colspan="2">6.3.1.9.01.01.001</td><td colspan="2"></td><td>Superávit Financeiro</td><td colspan="2"></td><td>R$ 1.190.000,00</td></tr>
+</table>
 
 TOTAL DA SUPLEMENTAÇÃO R$ 1.190.000,00
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="4"><p>SUPLEMENTAÇÃO DA DESPESAS</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="4"><p>PROJETO</p></td>      <td rowspan="1" colspan="2"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.3.1.9.01.01.003</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>Despesas de exercício anterior 2013</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>R$ 10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.3.2.1.01.01.002</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>Reformas 5008</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>R$ 910.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>6.3.2.1.01.01.004</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>Estudos e Projetos 5008</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>R$ 110.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>6.3.2.1.03.01.003</p></td>      <td rowspan="1" colspan="4"><p>Instalações 5009</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>R$ 40.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>6.3.2.1.03.01.007</p></td>      <td rowspan="1" colspan="4"><p>Sistemas de proc. De dados 5010</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>R$ 120.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td colspan="2"></td><td colspan="4">SUPLEMENTAÇÃO DA DESPESAS</td><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td>CONTA</td><td colspan="2"></td><td colspan="3">DESCRIÇÃO</td><td colspan="4">PROJETO</td><td colspan="2">VALOR</td></tr>
+<tr><td colspan="2">6.3.1.9.01.01.003</td><td colspan="2"></td><td colspan="3">Despesas de exercício anterior 2013</td><td colspan="2"></td><td colspan="3">R$ 10.000,00</td></tr>
+<tr><td colspan="2">6.3.2.1.01.01.002</td><td colspan="2"></td><td colspan="3">Reformas 5008</td><td colspan="2"></td><td colspan="3">R$ 910.000,00</td></tr>
+<tr><td colspan="3">6.3.2.1.01.01.004</td><td colspan="2"></td><td colspan="3">Estudos e Projetos 5008</td><td colspan="2"></td><td colspan="2">R$ 110.000,00</td></tr>
+<tr><td colspan="3">6.3.2.1.03.01.003</td><td colspan="4">Instalações 5009</td><td colspan="2"></td><td colspan="3">R$ 40.000,00</td></tr>
+<tr><td colspan="3">6.3.2.1.03.01.007</td><td colspan="4">Sistemas de proc. De dados 5010</td><td colspan="2"></td><td colspan="3">R$ 120.000,00</td></tr>
+</table>
 
 TOTAL DA SUPLEMENTAÇÃO R$ 1.190.000,00
 

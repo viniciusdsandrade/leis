@@ -27,6 +27,12 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Alan de Loiola Alves</p></td>      <td rowspan="1" colspan="1"><p>9,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Maria Cecilia Olivio</p></td>      <td rowspan="1" colspan="1"><p>8,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Giovanny Simon Machado</p></td>      <td rowspan="1" colspan="1"><p>8,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Leandro Nunes</p></td>      <td rowspan="1" colspan="1"><p>8,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Cibelle Dória da Cunha Bueno</p></td>      <td rowspan="1" colspan="1"><p>7,89</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Alan de Loiola Alves | 9,55 |
+| 2º | Maria Cecilia Olivio | 8,89 |
+| 3º | Giovanny Simon Machado | 8,47 |
+| 4º | Leandro Nunes | 8,25 |
+| 5º | Cibelle Dória da Cunha Bueno | 7,89 |
 
 ELIETE WARQUEN BAHIA COSTA

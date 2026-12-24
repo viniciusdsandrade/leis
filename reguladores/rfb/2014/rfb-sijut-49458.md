@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49458/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49458/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49458"
-sha256_texto: "5b0abc23791f9b447bec4727204ff86d81a697f755a6c6b752c43745ed627a62"
+sha256_texto: "60d62e30accb4259c13c7fbbf55df7a3cdaacc42a1fe7ea9d252a812f7fd3ff8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 8, de 24 de janeiro de 2014
@@ -27,11 +27,15 @@ RESOLVE:
 
 **Art. 1º.** INCLUIR no registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF Nº    REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>Nº do    processo</p>    </td>   </tr>   <tr>    <td>    <p>104.217.690-68</p>    </td>    <td>    <p>Miguel    Pletsch</p>    </td>    <td>    <p>11020.720172/2014-95</p>    </td>   </tr>  </table>
+| CPF Nº REGISTRO | NOME | Nº do processo |
+| --- | --- | --- |
+| 104.217.690-68 | Miguel Pletsch | 11020.720172/2014-95 |
 
 **Art. 2º.** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, da seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº    REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>10A.04.387</p>    </td>    <td>    <p>Miguel    Pletsch</p>    </td>    <td>    <p>104.217.690-68</p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.04.387 | Miguel Pletsch | 104.217.690-68 |
 
 **Art. 3º** Este Ato entrará em vigor na data da sua publicação no Diário Oficial da União
 

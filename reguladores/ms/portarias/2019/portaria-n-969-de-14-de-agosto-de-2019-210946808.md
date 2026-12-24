@@ -35,7 +35,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 12 13 PR 04</p></td></tr><tr><td><p>II - denominação: Cruz Vermelha Brasileira Filial do Estado do Paraná</p></td></tr><tr><td><p>III - CNPJ: 07.404.052/0001-72</p></td></tr><tr><td><p>IV - CNES: 0015423</p></td></tr><tr><td><p>V - endereço: Avenida Vicente Machado, 1310, Bairro: Batel, Curitiba/PR, CEP: 80420-110.</p></td></tr></table>
+I - Nº do SNT: 2 12 13 PR 04
+
+II - denominação: Cruz Vermelha Brasileira Filial do Estado do Paraná
+
+III - CNPJ: 07.404.052/0001-72
+
+IV - CNES: 0015423
+
+V - endereço: Avenida Vicente Machado, 1310, Bairro: Batel, Curitiba/PR, CEP: 80420-110.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -43,7 +51,17 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 13 PR 05</p></td></tr><tr><td><p>II - responsável técnico: Giro Alberto Yoshiyasu, ortopedista e traumatologista, CRM 15346;</p></td></tr><tr><td><p>III - membro: Francisco Assis Pereira Filho, ortopedista e traumatologista, CRM 13356;</p></td></tr><tr><td><p>IV - membro: Alcione Eduardo Vercesi, ortopedista e traumatologista, CRM 13162;</p></td></tr><tr><td><p>V - membro: Pedro Grein Del Santoro, ortopedista e traumatologista, CRM 23178;</p></td></tr><tr><td><p>VI - membro:Yugo Willian Sakamoto, ortopedista e traumatologista, CRM 10685.</p></td></tr></table>
+I - Nº do SNT: 1 12 13 PR 05
+
+II - responsável técnico: Giro Alberto Yoshiyasu, ortopedista e traumatologista, CRM 15346;
+
+III - membro: Francisco Assis Pereira Filho, ortopedista e traumatologista, CRM 13356;
+
+IV - membro: Alcione Eduardo Vercesi, ortopedista e traumatologista, CRM 13162;
+
+V - membro: Pedro Grein Del Santoro, ortopedista e traumatologista, CRM 23178;
+
+VI - membro:Yugo Willian Sakamoto, ortopedista e traumatologista, CRM 10685.
 
 **Art. 3º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

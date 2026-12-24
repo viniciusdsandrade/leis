@@ -23,7 +23,11 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ruokolainen, Kalle</p></td>      <td rowspan="1" colspan="1"><p>Finlandeza</p></td>      <td rowspan="1" colspan="1"><p>University of Turku</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hanna Tuomisto</p></td>      <td rowspan="1" colspan="1"><p>Finlandeza</p></td>      <td rowspan="1" colspan="1"><p>University of Turku</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janina Keskiniva</p></td>      <td rowspan="1" colspan="1"><p>Finlandeza</p></td>      <td rowspan="1" colspan="1"><p>University of Turku</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Ruokolainen, Kalle | Finlandeza | University of Turku |
+| Hanna Tuomisto | Finlandeza | University of Turku |
+| Janina Keskiniva | Finlandeza | University of Turku |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para a localidade dos municípios de Barcelos, São Gabriel da Cachoeira, Santa Isabel do Rio Negro, Novo Airão, Manaus, Iranduba, Manacapuru, Rorainópolis, Caracaraí, Vitória do Xingu, Altamira, Brasil Novo, Anapu, Senador José Porfírio, São Félix do Xingu e Porto de Moz; com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio) SISBIO 20524-4.
 

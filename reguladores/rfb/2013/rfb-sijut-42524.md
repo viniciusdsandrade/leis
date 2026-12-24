@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42524/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42524/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42524"
-sha256_texto: "b0174c458eb6d2aa1f5b311515ec0f133c214d375ae5c8fbcebb50f65cf5a6a7"
+sha256_texto: "503db587cc568d3f36c858734c0782ca2113164d78cc11524d1cb72b3df1d84d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/POA nº 36, de 29 de maio de 2013
@@ -43,4 +43,7 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.750.309/0001-07    </p>    </td>    <td>    <p>ZANBEL    EMPREENDIMENTOS COMERCIAIS LTDA </p>    </td>   </tr>   <tr>    <td>    <p>02.247.220/0001-40    </p>    </td>    <td>    <p>GRAFICA    DESING E COMUNICAÇÃO LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>86.781.234/0001-39    </p>    </td>    <td>    <p>MONTHIESEN    LOGISTICA DE EVENTOS LTDA </p>    </td>   </tr>  </table>
+| 00.750.309/0001-07 | ZANBEL EMPREENDIMENTOS COMERCIAIS LTDA |
+| --- | --- |
+| 02.247.220/0001-40 | GRAFICA DESING E COMUNICAÇÃO LTDA - ME |
+| 86.781.234/0001-39 | MONTHIESEN LOGISTICA DE EVENTOS LTDA |

@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Itaúna/MG na Propo
 
 **Art. 1º** Fica habilitado, como Unidade de Assistência de Alta Complexidade em Oncologia (UNACON), o estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>313380</p></td><td><p>MG</p></td><td><p>ITAÚNA</p></td><td><p>HOSPITAL MANOEL GONÇALVES</p></td><td><p>2105780</p></td><td><p>MUNICIPAL</p></td><td><p>19024</p></td><td><p>17.06 - UNACON- UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM ONCOLOGIA</p></td><td><p>5.066.619,60</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 313380 | MG | ITAÚNA | HOSPITAL MANOEL GONÇALVES | 2105780 | MUNICIPAL | 19024 | 17.06 - UNACON- UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM ONCOLOGIA | 5.066.619,60 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - no montante anual de R$ 5.066.619,60 (cinco milhões, sessenta e seis mil seiscentos e dezenove reais e sessenta centavos) a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de Minas Gerais e Município de Itaúna.
 

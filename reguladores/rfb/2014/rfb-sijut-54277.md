@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54277/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54277/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54277"
-sha256_texto: "99d5383ccbbc97eefcf0e0953a161e285ce8eb0fa77fa0c7f841058b48b479ff"
+sha256_texto: "e7a9becd356d045be0e34bf2ed29be0ddb160201866ee015b2bf26be0093c562"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 181, de 7 de julho de 2014
@@ -31,7 +31,9 @@ DATA INÍCIO VIGÊNCIA: 21/05/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHRISTIAAN  			PAGE</p>  		</td>  		<td>  			<p>062.586.517-04</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| CHRISTIAAN PAGE | 062.586.517-04 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

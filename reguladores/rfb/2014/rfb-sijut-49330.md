@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49330/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49330/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49330"
-sha256_texto: "18a559039fe37fa60e5a43b02203bf1a678dc93f12db0bb6343b0221304b6413"
+sha256_texto: "9c700ef45850513c15970b21bffc3fc4c37577447ee673845214a4602d79a6dc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 9, de 20 de janeiro de 2014
@@ -45,4 +45,17 @@ ANEXO ÚNICO
 
 (Enquadramento de Bebidas para efeito de cálculo e pagamento do IPI)
 
-<table>   <tr>    <td colspan="5">    <p>CNPJ: 12.678.989/0001-76    (VINHOS DUELO LTDA) (PJ64) </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>12.678.989/0001-76 </p>    </td>    <td>    <p>MOSQUETEIROS CACAU </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>12.678.989/0001-76 </p>    </td>    <td>    <p>MOSQUETEIROS MARACUJÁ </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>12.678.989/0001-76 </p>    </td>    <td>    <p>MOSQUETEIROS TANGERINA </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>12.678.989/0001-76 </p>    </td>    <td>    <p>MOSQUETEIROS PÊSSEGO </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>12.678.989/0001-76 </p>    </td>    <td>    <p>MOSQUETEIROS MORANGO </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>12.678.989/0001-76 </p>    </td>    <td>    <p>MOSQUETEIROS MENTA </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>12.678.989/0001-76 </p>    </td>    <td>    <p>MOSQUETEIROS LIMÃO </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>12.678.989/0001-76 </p>    </td>    <td>    <p>MOSQUETEIROS MAÇÃ </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>12.678.989/0001-76 </p>    </td>    <td>    <p>MOSQUETEIROS GROSELHA </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>12.678.989/0001-76 </p>    </td>    <td>    <p>MOSQUETEIROS COCO </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>C </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 12.678.989/0001-76 (VINHOS DUELO LTDA) (PJ64)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>12.678.989/0001-76</td><td>MOSQUETEIROS CACAU</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+<tr><td>12.678.989/0001-76</td><td>MOSQUETEIROS MARACUJÁ</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+<tr><td>12.678.989/0001-76</td><td>MOSQUETEIROS TANGERINA</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+<tr><td>12.678.989/0001-76</td><td>MOSQUETEIROS PÊSSEGO</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+<tr><td>12.678.989/0001-76</td><td>MOSQUETEIROS MORANGO</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+<tr><td>12.678.989/0001-76</td><td>MOSQUETEIROS MENTA</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+<tr><td>12.678.989/0001-76</td><td>MOSQUETEIROS LIMÃO</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+<tr><td>12.678.989/0001-76</td><td>MOSQUETEIROS MAÇÃ</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+<tr><td>12.678.989/0001-76</td><td>MOSQUETEIROS GROSELHA</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+<tr><td>12.678.989/0001-76</td><td>MOSQUETEIROS COCO</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+</table>

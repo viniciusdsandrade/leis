@@ -47,48 +47,110 @@ RELAÇÃO DE EMPREENDIMENTOS:
 
 A - Programa de Restauração de Rodovias:
 
-<table><tr></tr><tr><td><p>RODOVIA</p></td><td><p>DETALHAMENTO DO TRECHO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>DF-051</p></td><td><p>EPGU - DF-003 (EPIA) a interseção de Acesso ao Guará II</p></td><td><p>1.448.870,44</p></td></tr><tr><td><p>VC-361</p></td><td><p>Acesso na VC-361 e marginal DF-480</p></td><td><p>2.580.958,81</p></td></tr><tr><td><p>TOTAL A</p></td><td><p>4.029.829,25</p></td></tr></table>
+| RODOVIA | DETALHAMENTO DO TRECHO | CUSTO (R$) |
+| --- | --- | --- |
+| DF-051 | EPGU - DF-003 (EPIA) a interseção de Acesso ao Guará II | 1.448.870,44 |
+| VC-361 | Acesso na VC-361 e marginal DF-480 | 2.580.958,81 |
+| TOTAL A | 4.029.829,25 |  |
 
 B - Programa de Implantação de Ciclovias:
 
-<table><tr></tr><tr><td><p>RODOVIA</p></td><td><p>DETALHAMENTO DO TRECHO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>DF-001(EPCT)</p></td><td><p>Entroncamento DF-170 - Entroncamento BR-010/020/030/DF-003/DF-150 (Parque Rodoviário do DER-DF) - 1ª etapa</p></td><td><p>6.778,49</p></td></tr><tr><td><p>TOTAL B</p></td><td><p>6.778,49</p></td></tr></table>
+| RODOVIA | DETALHAMENTO DO TRECHO | CUSTO (R$) |
+| --- | --- | --- |
+| DF-001(EPCT) | Entroncamento DF-170 - Entroncamento BR-010/020/030/DF-003/DF-150 (Parque Rodoviário do DER-DF) - 1ª etapa | 6.778,49 |
+| TOTAL B | 6.778,49 |  |
 
 C - Programa de Pavimentação:
 
-<table><tr></tr><tr><td><p>RODOVIA</p></td><td><p>DETALHAMENTO DO TRECHO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>DF-285</p></td><td><p>DF-285 até a interseção com a DF-100</p></td><td><p>3.705.086,48</p></td></tr><tr><td><p>DF-001</p></td><td><p>Entroncamento DF-430 ao Entroncamento DF-170 - Morada dos Pássaros</p></td><td><p>14.445.987,81</p></td></tr><tr><td><p>TOTAL C</p></td><td><p>18.161.074,29</p></td></tr></table>
+| RODOVIA | DETALHAMENTO DO TRECHO | CUSTO (R$) |
+| --- | --- | --- |
+| DF-285 | DF-285 até a interseção com a DF-100 | 3.705.086,48 |
+| DF-001 | Entroncamento DF-430 ao Entroncamento DF-170 - Morada dos Pássaros | 14.445.987,81 |
+| TOTAL C | 18.161.074,29 |  |
 
 D - Programa de Recuperação de Obras de Artes Especiais - Passarelas:
 
-<table><tr></tr><tr><td><p>RODOVIA</p></td><td><p>DETALHAMENTO DO TRECHO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>DF-001</p></td><td><p>Passarelas de responsabilidade do DER-DF</p></td><td><p>4.225.330,03</p></td></tr><tr><td><p>TOTAL D</p></td><td><p>4.225.330,03</p></td></tr></table>
+| RODOVIA | DETALHAMENTO DO TRECHO | CUSTO (R$) |
+| --- | --- | --- |
+| DF-001 | Passarelas de responsabilidade do DER-DF | 4.225.330,03 |
+| TOTAL D | 4.225.330,03 |  |
 
 E - Programa de Aquisição de Equipamentos
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO</p></td><td><p>DETALHAMENTO DOS EQUIPAMENTOS</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>EQUIPAMENTO 01</p></td><td><p>Motoniveladora</p></td><td><p>0,0</p></td></tr><tr><td><p>EQUIPAMENTO 02</p></td><td><p>Pá Mecânica 924h 1,8M3 Caterpillar</p></td><td><p>0,0</p></td></tr><tr><td><p>EQUIPAMENTO 03</p></td><td><p>Escavadeira Hidráulica</p></td><td><p>0,0</p></td></tr><tr><td><p>EQUIPAMENTO 04</p></td><td><p>Rolo Compactador Pneumático</p></td><td><p>510.000,00</p></td></tr><tr><td><p>EQUIPAMENTO 05</p></td><td><p>Rolo Compactador Tipo CG11</p></td><td><p>0,0</p></td></tr><tr><td><p>EQUIPAMENTO 06</p></td><td><p>Caminhão Espargidor de Asfalto</p></td><td><p>259.271,11</p></td></tr><tr><td><p>EQUIPAMENTO 07</p></td><td><p>Retroescavadeira</p></td><td><p>0,0</p></td></tr><tr><td><p>EQUIPAMENTO 08</p></td><td><p>Grade de Discos Hidráulica</p></td><td><p>0,0</p></td></tr><tr><td><p>EQUIPAMENTO 09</p></td><td><p>Caminhão Lubrificador</p></td><td><p>0,0</p></td></tr><tr><td><p>EQUIPAMENTO 10</p></td><td><p>Caminhão Basculante Trucado</p></td><td><p>0,0</p></td></tr><tr><td><p>EQUIPAMENTO 11</p></td><td><p>Betoneira</p></td><td><p>0,0</p></td></tr><tr><td><p>EQUIPAMENTO 12</p></td><td><p>Minicarregadeira</p></td><td><p>0,0</p></td></tr><tr><td><p>TOTAL E</p></td><td><p>769.271,11</p></td></tr></table>
+| DESCRIÇÃO | DETALHAMENTO DOS EQUIPAMENTOS | CUSTO (R$) |
+| --- | --- | --- |
+| EQUIPAMENTO 01 | Motoniveladora | 0,0 |
+| EQUIPAMENTO 02 | Pá Mecânica 924h 1,8M3 Caterpillar | 0,0 |
+| EQUIPAMENTO 03 | Escavadeira Hidráulica | 0,0 |
+| EQUIPAMENTO 04 | Rolo Compactador Pneumático | 510.000,00 |
+| EQUIPAMENTO 05 | Rolo Compactador Tipo CG11 | 0,0 |
+| EQUIPAMENTO 06 | Caminhão Espargidor de Asfalto | 259.271,11 |
+| EQUIPAMENTO 07 | Retroescavadeira | 0,0 |
+| EQUIPAMENTO 08 | Grade de Discos Hidráulica | 0,0 |
+| EQUIPAMENTO 09 | Caminhão Lubrificador | 0,0 |
+| EQUIPAMENTO 10 | Caminhão Basculante Trucado | 0,0 |
+| EQUIPAMENTO 11 | Betoneira | 0,0 |
+| EQUIPAMENTO 12 | Minicarregadeira | 0,0 |
+| TOTAL E | 769.271,11 |  |
 
 F - Programa de Construção de Passarelas
 
-<table><tr></tr><tr><td><p>RODOVIA</p></td><td><p>TRECHO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>DF-020</p></td><td><p>Km 16,0 Próximo a Associação dos Moradores do Condomínio Vivendas Nova Petrópolis</p></td><td><p>2.480.886,59</p></td></tr><tr><td><p>TOTAL F</p></td><td><p>2.480.886,59</p></td></tr></table>
+| RODOVIA | TRECHO | CUSTO (R$) |
+| --- | --- | --- |
+| DF-020 | Km 16,0 Próximo a Associação dos Moradores do Condomínio Vivendas Nova Petrópolis | 2.480.886,59 |
+| TOTAL F | 2.480.886,59 |  |
 
 G - Programa de Obras Complementares para construção de Passarelas
 
-<table><tr></tr><tr><td><p>RODOVIA</p></td><td><p>TRECHO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>DF-095</p></td><td><p>Km 9,0 e 8,0</p></td><td><p>479.440,17</p></td></tr><tr><td><p>TOTAL G</p></td><td><p>479.440,17</p></td></tr></table>
+| RODOVIA | TRECHO | CUSTO (R$) |
+| --- | --- | --- |
+| DF-095 | Km 9,0 e 8,0 | 479.440,17 |
+| TOTAL G | 479.440,17 |  |
 
 H - Programa de Construção de Pontes
 
-<table><tr></tr><tr><td><p>RODOVIA</p></td><td><p>TRECHO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>DF-079</p></td><td><p>Entre a DF-075 (EPNB) e DF-085 (EPTG)</p></td><td><p>3.055.593,88</p></td></tr><tr><td><p>TOTAL H</p></td><td><p>3.055.593,88</p></td></tr></table>
+| RODOVIA | TRECHO | CUSTO (R$) |
+| --- | --- | --- |
+| DF-079 | Entre a DF-075 (EPNB) e DF-085 (EPTG) | 3.055.593,88 |
+| TOTAL H | 3.055.593,88 |  |
 
 I - Programa de Manutenção de Equipamentos
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>Manutenção de equipamentos</p></td><td><p>937.578,00</p></td></tr><tr><td><p>Máquinas</p></td><td><p>153.293,00</p></td></tr><tr><td><p>TOTAL I</p></td><td><p>1.090.871,00</p></td></tr></table>
+| DESCRIÇÃO | CUSTO (R$) |
+| --- | --- |
+| Manutenção de equipamentos | 937.578,00 |
+| Máquinas | 153.293,00 |
+| TOTAL I | 1.090.871,00 |
 
 J - Programa de Elaboração de Projetos
 
-<table><tr></tr><tr><td><p>RODOVIA</p></td><td><p>TRECHO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>DF-075- Pistão Sul</p></td><td><p>Entre a DF-075 (EPNB) e a DF-085 (EPTG)</p></td><td><p>446.813,22</p></td></tr><tr><td><p>DF-011</p></td><td><p>Entre a DF-085 (EPTG) e o Eixo Monumental</p></td><td><p>313.386,72</p></td></tr><tr><td><p>TOTAL J</p></td><td><p>760.199,94</p></td></tr></table>
+| RODOVIA | TRECHO | CUSTO (R$) |
+| --- | --- | --- |
+| DF-075- Pistão Sul | Entre a DF-075 (EPNB) e a DF-085 (EPTG) | 446.813,22 |
+| DF-011 | Entre a DF-085 (EPTG) e o Eixo Monumental | 313.386,72 |
+| TOTAL J | 760.199,94 |  |
 
 K - Programa de Realização de Estudos e Pesquisas
 
-<table><tr></tr><tr><td><p>RODOVIA</p></td><td><p>TRECHO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>01. DF-285</p></td><td><p>BR/DF-285 KM 06 à Divisa com Estado de Minas Gerais</p></td><td><p>84.498,52</p></td></tr><tr><td><p>02. DF-001</p></td><td><p>Entroncamento DF-430 ao Entroncamento DF-170</p></td><td><p>80.658,48</p></td></tr><tr><td><p>TOTAL K</p></td><td><p>165.157,00</p></td></tr></table>
+| RODOVIA | TRECHO | CUSTO (R$) |
+| --- | --- | --- |
+| 01. DF-285 | BR/DF-285 KM 06 à Divisa com Estado de Minas Gerais | 84.498,52 |
+| 02. DF-001 | Entroncamento DF-430 ao Entroncamento DF-170 | 80.658,48 |
+| TOTAL K | 165.157,00 |  |
 
 CRONOGRAMA FINANCEIRO
 
-<table><tr></tr><tr><td><p>PROGRAMAS</p></td><td><p>1º TRIMESTRE</p></td><td><p>2º TRIMESTRE</p></td><td><p>3º</p><p>TRIMESTRE</p></td><td><p>4º</p><p>TRIMESTRE</p></td><td><p>TOTAL P/</p><p>PROGRAMA</p></td></tr><tr><td><p>A</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>2.546.016,75</p></td><td><p>1.483.812,50</p></td><td><p>4.029.829,25</p></td></tr><tr><td><p>B</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>3.389,25</p></td><td><p>3.389,24</p></td><td><p>6.778.49</p></td></tr><tr><td><p>C</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>9.080.537,15</p></td><td><p>9.080.537,14</p></td><td><p>18.161.074,29</p></td></tr><tr><td><p>D</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>617.106,48</p></td><td><p>3.608.223,55</p></td><td><p>4.225.330,03</p></td></tr><tr><td><p>E</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>769.271,11</p></td><td><p>0,0</p></td><td><p>769.271,11</p></td></tr><tr><td><p>F</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>2.064.763,71</p></td><td><p>416.122,88</p></td><td><p>2.480.886,59</p></td></tr><tr><td><p>G</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>271.691,83</p></td><td><p>201.748,34</p></td><td><p>479.440,17</p></td></tr><tr><td><p>H</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>1.527.796,94</p></td><td><p>1.527.796,94</p></td><td><p>3.055.593,88</p></td></tr><tr><td><p>I</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>370.000,00</p></td><td><p>720.871,00</p></td><td><p>1.090.871,00</p></td></tr><tr><td><p>J</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>380.099,97</p></td><td><p>380.099,97</p></td><td><p>760.199,94</p></td></tr><tr><td><p>K</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>82.578,50</p></td><td><p>82.578,50</p></td><td><p>165.157,00</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>17.713.251,69</p></td><td><p>17.511.180,06</p></td><td><p>35.224.431,75</p></td></tr></table>
+| PROGRAMAS | 1º TRIMESTRE | 2º TRIMESTRE | 3º<br>TRIMESTRE | 4º<br>TRIMESTRE | TOTAL P/<br>PROGRAMA |
+| --- | --- | --- | --- | --- | --- |
+| A | 0,0 | 0,0 | 2.546.016,75 | 1.483.812,50 | 4.029.829,25 |
+| B | 0,0 | 0,0 | 3.389,25 | 3.389,24 | 6.778.49 |
+| C | 0,0 | 0,0 | 9.080.537,15 | 9.080.537,14 | 18.161.074,29 |
+| D | 0,0 | 0,0 | 617.106,48 | 3.608.223,55 | 4.225.330,03 |
+| E | 0,0 | 0,0 | 769.271,11 | 0,0 | 769.271,11 |
+| F | 0,0 | 0,0 | 2.064.763,71 | 416.122,88 | 2.480.886,59 |
+| G | 0,0 | 0,0 | 271.691,83 | 201.748,34 | 479.440,17 |
+| H | 0,0 | 0,0 | 1.527.796,94 | 1.527.796,94 | 3.055.593,88 |
+| I | 0,0 | 0,0 | 370.000,00 | 720.871,00 | 1.090.871,00 |
+| J | 0,0 | 0,0 | 380.099,97 | 380.099,97 | 760.199,94 |
+| K | 0,0 | 0,0 | 82.578,50 | 82.578,50 | 165.157,00 |
+| TOTAL GERAL | 0,0 | 0,0 | 17.713.251,69 | 17.511.180,06 | 35.224.431,75 |

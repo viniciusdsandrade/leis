@@ -39,4 +39,13 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>BA</p></td><td><p>292860</p></td><td><p>Santo Amaro</p></td></tr><tr><td><p>MG</p></td><td><p>314950</p></td><td><p>Pequeri</p></td></tr><tr><td><p>MG</p></td><td><p>315620</p></td><td><p>Rochedo de Minas</p></td></tr><tr><td><p>MT</p></td><td><p>510620</p></td><td><p>Nova Brasilândia</p></td></tr><tr><td><p>PE</p></td><td><p>260170</p></td><td><p>Belo Jardim</p></td></tr><tr><td><p>PI</p></td><td><p>220887</p></td><td><p>Ribeira do Piauí</p></td></tr><tr><td><p>RN</p></td><td><p>240020</p></td><td><p>Açu</p></td></tr><tr><td><p>SP</p></td><td><p>352680</p></td><td><p>Lençóis Paulista</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| BA | 292860 | Santo Amaro |
+| MG | 314950 | Pequeri |
+| MG | 315620 | Rochedo de Minas |
+| MT | 510620 | Nova Brasilândia |
+| PE | 260170 | Belo Jardim |
+| PI | 220887 | Ribeira do Piauí |
+| RN | 240020 | Açu |
+| SP | 352680 | Lençóis Paulista |

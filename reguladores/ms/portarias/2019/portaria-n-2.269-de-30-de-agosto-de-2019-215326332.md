@@ -53,12 +53,24 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — Município com credenciado de UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UBSF</p></td><td><p>com Consultório Odontológico</p></td></tr><tr><td><p>AM</p></td><td><p>1301951</p></td><td><p>Itamarati</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1304401</p></td><td><p>Urucurituba</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1504505</p></td><td><p>Melgaço</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3</p></td></tr></table>
+| UF | IBGE | Município | UBSF | com Consultório Odontológico |
+| --- | --- | --- | --- | --- |
+| AM | 1301951 | Itamarati | 1 | 1 |
+| AM | 1304401 | Urucurituba | 1 | 1 |
+| PA | 1504505 | Melgaço | 1 | 1 |
+| Total | - | - | 3 |  |
 
 ## ANEXO II — Embarcações e Unidades de Apoio das UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da UBSF/ESFF</p></td><td><p>Quantidade de Unidade de Apoio</p></td><td><p>Quantidade da Embarcação de pequeno porte</p></td></tr><tr><td><p>AM</p></td><td><p>1301951</p></td><td><p>Itamarati</p></td><td><p>0001674544</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1304401</p></td><td><p>Urucurituba</p></td><td><p>0001678205</p></td><td><p>4</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | INE da UBSF/ESFF | Quantidade de Unidade de Apoio | Quantidade da Embarcação de pequeno porte |
+| --- | --- | --- | --- | --- | --- |
+| AM | 1301951 | Itamarati | 0001674544 | 4 | 2 |
+| AM | 1304401 | Urucurituba | 0001678205 | 4 | 4 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da UBSF/ESFF</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>MicrMicrocopista</p></td><td><p>Auxiliar ou Técnico de Enfer magem</p></td><td><p>Auxiliar</p><p>ou Técnico</p><p>de Saúde</p><p>Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>PA</p></td><td><p>1504505</p></td><td><p>Melgaço</p></td><td><p>0001633864</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1304401</p></td><td><p>Urucurituba</p></td><td><p>0001678205</p></td><td><p>10</p></td><td><p>2</p></td><td><p>11</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301951</p></td><td><p>Itamarati</p></td><td><p>0001674544</p></td><td><p>12</p></td><td><p>1</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | INE da UBSF/ESFF | Agente Comunitário de Saúde | MicrMicrocopista | Auxiliar ou Técnico de Enfer magem | Auxiliar<br>ou Técnico<br>de Saúde<br>Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 1504505 | Melgaço | 0001633864 | - | 2 | 1 | - | - |
+| AM | 1304401 | Urucurituba | 0001678205 | 10 | 2 | 11 | 1 | 2 |
+| AM | 1301951 | Itamarati | 0001674544 | 12 | 1 | 2 | - | 2 |

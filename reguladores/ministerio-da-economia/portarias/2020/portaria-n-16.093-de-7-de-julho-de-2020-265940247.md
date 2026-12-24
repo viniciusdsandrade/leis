@@ -35,8 +35,120 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 22000 - Ministério da Agricultura, Pecuária e Abastecimento</p></td></tr><tr><td><p>UNIDADE: 22106 - Serviço Florestal Brasileiro - SFB</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>1041</p></td><td><p>Conservação e Uso Sustentável da Biodiversidade e dos Recursos Naturais</p></td><td><p>446.599</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 541</p></td><td><p>1041 20WA</p></td><td><p>Cadastro, Recomposição e Produção Florestal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>446.599</p></td></tr><tr><td><p>18 541</p></td><td><p>1041 20WA 0001</p></td><td><p>Cadastro, Recomposição e Produção Florestal - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>446.599</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>195</p></td><td><p>446.599</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>446.599</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>446.599</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26298 - Fundo Nacional de Desenvolvimento da Educação</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>5011</p></td><td><p>Educação Básica de Qualidade</p></td><td><p>209.200.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 368</p></td><td><p>5011 20RQ</p></td><td><p>Produção, Aquisição e Distribuição de Livros e Materiais Didáticos e Pedagógicos para Educação Básica</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>104.600.000</p></td></tr><tr><td><p>12 368</p></td><td><p>5011 20RQ 0001</p></td><td><p>Produção, Aquisição e Distribuição de Livros e Materiais Didáticos e Pedagógicos para Educação Básica - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>104.600.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>142</p></td><td><p>104.600.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 368</p></td><td><p>5011 0509</p></td><td><p>Apoio ao Desenvolvimento da Educação Básica</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>104.600.000</p></td></tr><tr><td><p>12 368</p></td><td><p>5011 0509 0001</p></td><td><p>Apoio ao Desenvolvimento da Educação Básica - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>104.600.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>9</p></td><td><p>90</p></td><td><p>8</p></td><td><p>113</p></td><td><p>104.600.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>209.200.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>209.200.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32398 - Nuclebrás Equipamentos Pesados S.A. - NUCLEP</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>3001</p></td><td><p>Energia Elétrica</p></td><td><p>1.500.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 751</p></td><td><p>3001 21BE</p></td><td><p>Fabricação de equipamentos destinados a indústria de petróleo e gás, offshore e outros</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.500.000</p></td></tr><tr><td><p>25 751</p></td><td><p>3001 21BE 0001</p></td><td><p>Fabricação de equipamentos destinados a indústria de petróleo e gás, offshore e outros - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>650</p></td><td><p>1.500.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.500.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.500.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52931 - Fundo Naval</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>484.126</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 152</p></td><td><p>6012 21A0</p></td><td><p>Aprestamento das Forças</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>484.126</p></td></tr><tr><td><p>05 152</p></td><td><p>6012 21A0 0001</p></td><td><p>Aprestamento das Forças - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>484.126</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>681</p></td><td><p>484.126</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>484.126</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>484.126</p></td></tr></table>
+| ÓRGÃO: 22000 - Ministério da Agricultura, Pecuária e Abastecimento |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 22106 - Serviço Florestal Brasileiro - SFB |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 1041 | Conservação e Uso Sustentável da Biodiversidade e dos Recursos Naturais | 446.599 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 541 | 1041 20WA | Cadastro, Recomposição e Produção Florestal |  |  |  |  |  |  | 446.599 |
+| 18 541 | 1041 20WA 0001 | Cadastro, Recomposição e Produção Florestal - Nacional |  |  |  |  |  |  | 446.599 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 195 | 446.599 |
+| TOTAL - FISCAL | 446.599 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 446.599 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26298 - Fundo Nacional de Desenvolvimento da Educação |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 5011 | Educação Básica de Qualidade | 209.200.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 368 | 5011 20RQ | Produção, Aquisição e Distribuição de Livros e Materiais Didáticos e Pedagógicos para Educação Básica |  |  |  |  |  |  | 104.600.000 |
+| 12 368 | 5011 20RQ 0001 | Produção, Aquisição e Distribuição de Livros e Materiais Didáticos e Pedagógicos para Educação Básica - Nacional |  |  |  |  |  |  | 104.600.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 142 | 104.600.000 |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 12 368 | 5011 0509 | Apoio ao Desenvolvimento da Educação Básica |  |  |  |  |  |  | 104.600.000 |
+| 12 368 | 5011 0509 0001 | Apoio ao Desenvolvimento da Educação Básica - Nacional |  |  |  |  |  |  | 104.600.000 |
+|  |  |  | F | 3 | 9 | 90 | 8 | 113 | 104.600.000 |
+| TOTAL - FISCAL | 209.200.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 209.200.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32398 - Nuclebrás Equipamentos Pesados S.A. - NUCLEP |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 3001 | Energia Elétrica | 1.500.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 25 751 | 3001 21BE | Fabricação de equipamentos destinados a indústria de petróleo e gás, offshore e outros |  |  |  |  |  |  | 1.500.000 |
+| 25 751 | 3001 21BE 0001 | Fabricação de equipamentos destinados a indústria de petróleo e gás, offshore e outros - Nacional |  |  |  |  |  |  | 1.500.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 650 | 1.500.000 |
+| TOTAL - FISCAL | 1.500.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.500.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52931 - Fundo Naval |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 484.126 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 152 | 6012 21A0 | Aprestamento das Forças |  |  |  |  |  |  | 484.126 |
+| 05 152 | 6012 21A0 0001 | Aprestamento das Forças - Nacional |  |  |  |  |  |  | 484.126 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 681 | 484.126 |
+| TOTAL - FISCAL | 484.126 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 484.126 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 22000 - Ministério da Agricultura, Pecuária e Abastecimento</p></td></tr><tr><td><p>UNIDADE: 22106 - Serviço Florestal Brasileiro - SFB</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>1041</p></td><td><p>Conservação e Uso Sustentável da Biodiversidade e dos Recursos Naturais</p></td><td><p>446.599</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 541</p></td><td><p>1041 20WA</p></td><td><p>Cadastro, Recomposição e Produção Florestal</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>446.599</p></td></tr><tr><td><p>18 541</p></td><td><p>1041 20WA 0001</p></td><td><p>Cadastro, Recomposição e Produção Florestal - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>446.599</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>129</p></td><td><p>446.599</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>446.599</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>446.599</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26298 - Fundo Nacional de Desenvolvimento da Educação</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>5011</p></td><td><p>Educação Básica de Qualidade</p></td><td><p>209.200.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 368</p></td><td><p>5011 20RQ</p></td><td><p>Produção, Aquisição e Distribuição de Livros e Materiais Didáticos e Pedagógicos para Educação Básica</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>104.600.000</p></td></tr><tr><td><p>12 368</p></td><td><p>5011 20RQ 0001</p></td><td><p>Produção, Aquisição e Distribuição de Livros e Materiais Didáticos e Pedagógicos para Educação Básica - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>104.600.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>8</p></td><td><p>113</p></td><td><p>104.600.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 368</p></td><td><p>5011 0509</p></td><td><p>Apoio ao Desenvolvimento da Educação Básica</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>104.600.000</p></td></tr><tr><td><p>12 368</p></td><td><p>5011 0509 0001</p></td><td><p>Apoio ao Desenvolvimento da Educação Básica - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>104.600.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>9</p></td><td><p>90</p></td><td><p>8</p></td><td><p>142</p></td><td><p>104.600.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>209.200.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>209.200.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32398 - Nuclebrás Equipamentos Pesados S.A. - NUCLEP</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>3001</p></td><td><p>Energia Elétrica</p></td><td><p>1.500.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 751</p></td><td><p>3001 21BE</p></td><td><p>Fabricação de equipamentos destinados a indústria de petróleo e gás, offshore e outros</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.500.000</p></td></tr><tr><td><p>25 751</p></td><td><p>3001 21BE 0001</p></td><td><p>Fabricação de equipamentos destinados a indústria de petróleo e gás, offshore e outros - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>1.500.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.500.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.500.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52931 - Fundo Naval</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>6012</p></td><td><p>Defesa Nacional</p></td><td><p>484.126</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 152</p></td><td><p>6012 21A0</p></td><td><p>Aprestamento das Forças</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>484.126</p></td></tr><tr><td><p>05 152</p></td><td><p>6012 21A0 0001</p></td><td><p>Aprestamento das Forças - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>484.126</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>281</p></td><td><p>484.126</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>484.126</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>484.126</p></td></tr></table>
+| ÓRGÃO: 22000 - Ministério da Agricultura, Pecuária e Abastecimento |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 22106 - Serviço Florestal Brasileiro - SFB |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 1041 | Conservação e Uso Sustentável da Biodiversidade e dos Recursos Naturais | 446.599 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 541 | 1041 20WA | Cadastro, Recomposição e Produção Florestal |  |  |  |  |  |  | 446.599 |
+| 18 541 | 1041 20WA 0001 | Cadastro, Recomposição e Produção Florestal - Nacional |  |  |  |  |  |  | 446.599 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 129 | 446.599 |
+| TOTAL - FISCAL | 446.599 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 446.599 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26298 - Fundo Nacional de Desenvolvimento da Educação |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 5011 | Educação Básica de Qualidade | 209.200.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 12 368 | 5011 20RQ | Produção, Aquisição e Distribuição de Livros e Materiais Didáticos e Pedagógicos para Educação Básica |  |  |  |  |  |  | 104.600.000 |
+| 12 368 | 5011 20RQ 0001 | Produção, Aquisição e Distribuição de Livros e Materiais Didáticos e Pedagógicos para Educação Básica - Nacional |  |  |  |  |  |  | 104.600.000 |
+|  |  |  | F | 3 | 2 | 90 | 8 | 113 | 104.600.000 |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 12 368 | 5011 0509 | Apoio ao Desenvolvimento da Educação Básica |  |  |  |  |  |  | 104.600.000 |
+| 12 368 | 5011 0509 0001 | Apoio ao Desenvolvimento da Educação Básica - Nacional |  |  |  |  |  |  | 104.600.000 |
+|  |  |  | F | 3 | 9 | 90 | 8 | 142 | 104.600.000 |
+| TOTAL - FISCAL | 209.200.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 209.200.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32398 - Nuclebrás Equipamentos Pesados S.A. - NUCLEP |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 3001 | Energia Elétrica | 1.500.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 25 751 | 3001 21BE | Fabricação de equipamentos destinados a indústria de petróleo e gás, offshore e outros |  |  |  |  |  |  | 1.500.000 |
+| 25 751 | 3001 21BE 0001 | Fabricação de equipamentos destinados a indústria de petróleo e gás, offshore e outros - Nacional |  |  |  |  |  |  | 1.500.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 250 | 1.500.000 |
+| TOTAL - FISCAL | 1.500.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.500.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52931 - Fundo Naval |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 6012 | Defesa Nacional | 484.126 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 152 | 6012 21A0 | Aprestamento das Forças |  |  |  |  |  |  | 484.126 |
+| 05 152 | 6012 21A0 0001 | Aprestamento das Forças - Nacional |  |  |  |  |  |  | 484.126 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 281 | 484.126 |
+| TOTAL - FISCAL | 484.126 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 484.126 |  |  |  |  |  |  |  |  |

@@ -25,11 +25,22 @@ O PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA, no uso de suas atribui�
 
 **Art. 2º** - As receitas foram previstas observando o seguinte desdobramento:
 
-<table><tr></tr><tr><td><p>6.2.1.1.1.01</p></td><td><p>RECEITA CORRENTE</p></td><td><p>R$ 2.748.476,85</p></td></tr><tr><td><p>6.2.1.1.1.01.01</p></td><td><p>CONTRIBUIÇÕES</p></td><td><p>R$ 2.433.279,61</p></td></tr><tr><td><p>6.2.1.1.1.01.04</p></td><td><p>EXPLORAÇÃO DE SERVIÇOS</p></td><td><p>R$ 1.418,19</p></td></tr><tr><td><p>6.2.1.1.1.01.05</p></td><td><p>FINANCEIRAS</p></td><td><p>R$ 147.246,44</p></td></tr><tr><td><p>6.2.1.1.1.01.06</p></td><td><p>SUBVENÇOES</p></td><td><p>R$ 130.000,00</p></td></tr><tr><td><p>6.2.1.1.1.01.07</p></td><td><p>OUTRAS RECEITAS CORRENTES</p></td><td><p>R$ 36.532,61</p></td></tr><tr><td><p>6.2.1.4.01.01.001</p></td><td><p>SUPERAVIT FINANCEIRO</p></td><td><p>R$</p></td></tr><tr><td><p>TOTAL DA RECEITA</p></td><td><p>R$ 2.748.476,85</p></td></tr></table>
+| 6.2.1.1.1.01 | RECEITA CORRENTE | R$ 2.748.476,85 |
+| --- | --- | --- |
+| 6.2.1.1.1.01.01 | CONTRIBUIÇÕES | R$ 2.433.279,61 |
+| 6.2.1.1.1.01.04 | EXPLORAÇÃO DE SERVIÇOS | R$ 1.418,19 |
+| 6.2.1.1.1.01.05 | FINANCEIRAS | R$ 147.246,44 |
+| 6.2.1.1.1.01.06 | SUBVENÇOES | R$ 130.000,00 |
+| 6.2.1.1.1.01.07 | OUTRAS RECEITAS CORRENTES | R$ 36.532,61 |
+| 6.2.1.4.01.01.001 | SUPERAVIT FINANCEIRO | R$ |
+| TOTAL DA RECEITA | R$ 2.748.476,85 |  |
 
 **Art. 3º** - As despesas foram fixadas em observância ao seguinte desdobramento:
 
-<table><tr></tr><tr><td><p>6.2.2.1.1.01.01</p></td><td><p>DESPESA CORRENTE</p></td><td><p>R$ 2.743.562,14</p></td></tr><tr><td><p>6.2.2.1.1.01.02</p></td><td><p>DESPESA DE CAPITAL</p></td><td><p>R$ 4.914,71</p></td></tr><tr><td><p>TOTAL DA DESPESA</p></td><td><p>R$ 2.748.476,85</p></td></tr></table>
+| 6.2.2.1.1.01.01 | DESPESA CORRENTE | R$ 2.743.562,14 |
+| --- | --- | --- |
+| 6.2.2.1.1.01.02 | DESPESA DE CAPITAL | R$ 4.914,71 |
+| TOTAL DA DESPESA | R$ 2.748.476,85 |  |
 
 **Art.4º** - Para a abertura de créditos adicionais, conforme estabelecido no Título V da Lei Federal nº 4.230/64, será exigida, obrigatoriamente, a indicação das fontes de recursos. §1º - Fica autorizada a abertura de créditos suplementares, até o limite de 50% (cinquenta por cento) do total deste orçamento. § 2º - Fica autorizada a abertura de créditos adicionais suplementar superiores ao limite citado no parágrafo primeiro deste artigo no grupo 6.2.2.1.01.02 DESPESAS DE CAPITAL, utilizando o Superávit Financeiro de exercícios anteriores.
 

@@ -39,7 +39,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 19 PR 05</p></td></tr><tr><td><p>II - denominação: Hospital da Visão do Paraná</p></td></tr><tr><td><p>III - CNPJ: 10.143.737/0001-17</p></td></tr><tr><td><p>IV - CNES: 6466265</p></td></tr><tr><td><p>V - endereço: Avenida Rio Branco, nº 723, Bairro: Zona 05, Maringá/PR, CEP: 87.015-380.</p></td></tr></table>
+I - Nº do SNT: 2 11 19 PR 05
+
+II - denominação: Hospital da Visão do Paraná
+
+III - CNPJ: 10.143.737/0001-17
+
+IV - CNES: 6466265
+
+V - endereço: Avenida Rio Branco, nº 723, Bairro: Zona 05, Maringá/PR, CEP: 87.015-380.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,17 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 19 PR 05</p></td></tr><tr><td><p>II - responsável técnico: Laurinda Meneguetti, oftalmologista, CRM 26276;</p></td></tr><tr><td><p>III - membro: Simone Tiemi Yabiku, oftalmologista, CRM 21721;</p></td></tr><tr><td><p>IV - membro: Paulo Yoshio Takeuti, oftalmologista, CRM 15274;</p></td></tr><tr><td><p>V - membro: Ana Paula Calil Guermandi, oftalmologista, CRM 27844;</p></td></tr><tr><td><p>VI - membro: Mariann Midori Yabiku Reis, oftalmologista, CRM 30087.</p></td></tr></table>
+I - Nº do SNT: 1 11 19 PR 05
+
+II - responsável técnico: Laurinda Meneguetti, oftalmologista, CRM 26276;
+
+III - membro: Simone Tiemi Yabiku, oftalmologista, CRM 21721;
+
+IV - membro: Paulo Yoshio Takeuti, oftalmologista, CRM 15274;
+
+V - membro: Ana Paula Calil Guermandi, oftalmologista, CRM 27844;
+
+VI - membro: Mariann Midori Yabiku Reis, oftalmologista, CRM 30087.
 
 **Art. 3º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

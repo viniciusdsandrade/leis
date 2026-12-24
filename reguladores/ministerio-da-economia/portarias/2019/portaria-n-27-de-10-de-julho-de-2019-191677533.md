@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "XXXVI - Portaria SECINT nº 468, de 27 de junho de 2019, publicada no D.O.U. de 2 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3002.20.29</p></td><td><p>Outras</p></td><td><p>0%</p></td><td><p>18.000.000 de doses</p></td><td><p>01/12/2019 a 30/11/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Vacina contra o Papilomavirus Humano 6, 11, 16, 18, (recombinante), apresentada em doses ou acondicionada para venda a retalho</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3002.20.29 | Outras | 0% | 18.000.000 de doses | 01/12/2019 a 30/11/2020 |
+|  | Ex 001 - Vacina contra o Papilomavirus Humano 6, 11, 16, 18, (recombinante), apresentada em doses ou acondicionada para venda a retalho |  |  |  |
 
 ...............................................................................
 
@@ -35,7 +38,10 @@ c) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "XC - Portaria SECINT nº 468, de 27 de junho de 2019, publicada no D.O.U. de 2 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3002.20.27</p></td><td><p>Outras tríplices</p></td><td><p>0%</p></td><td><p>10.000.000 de doses</p></td><td><p>01/12/2019 a 30/11/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Vacina contra a Difteria, o Tétano e a Pertussis (acelular) - dTpa, apresentada em doses ou acondicionada para venda a retalho</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3002.20.27 | Outras tríplices | 0% | 10.000.000 de doses | 01/12/2019 a 30/11/2020 |
+|  | Ex 001 - Vacina contra a Difteria, o Tétano e a Pertussis (acelular) - dTpa, apresentada em doses ou acondicionada para venda a retalho |  |  |  |
 
 ...............................................................................
 

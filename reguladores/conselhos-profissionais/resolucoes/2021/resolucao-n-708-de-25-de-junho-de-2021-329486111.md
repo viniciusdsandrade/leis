@@ -55,7 +55,16 @@ CONSIDERANDO a Resolução/CFF nº 627 de 29 de setembro de 2016, publicada no d
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p><em>Tabela</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo Comissionado</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Salário - R$</p></td>      <td rowspan="1" colspan="1"><p>Níveis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor de Diretoria</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>4.320,00</p></td>      <td rowspan="1" colspan="1"><p>AD-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor de Diretoria</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>7.464,21</p></td>      <td rowspan="1" colspan="1"><p>AD-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor de Diretoria</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>10.436,00</p></td>      <td rowspan="1" colspan="1"><p>AD-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor de Diretoria</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>17.125,00</p></td>      <td rowspan="1" colspan="1"><p>AD-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor de Diretoria</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>22.185,00</p></td>      <td rowspan="1" colspan="1"><p>AD-5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4"><em>Tabela</em></td></tr>
+<tr><td>Cargo Comissionado</td><td>Quantidade</td><td>Salário - R$</td><td>Níveis</td></tr>
+<tr><td>Assessor de Diretoria</td><td>2</td><td>4.320,00</td><td>AD-1</td></tr>
+<tr><td>Assessor de Diretoria</td><td>3</td><td>7.464,21</td><td>AD-2</td></tr>
+<tr><td>Assessor de Diretoria</td><td>5</td><td>10.436,00</td><td>AD-3</td></tr>
+<tr><td>Assessor de Diretoria</td><td>3</td><td>17.125,00</td><td>AD-4</td></tr>
+<tr><td>Assessor de Diretoria</td><td>3</td><td>22.185,00</td><td>AD-5</td></tr>
+</table>
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua publicação.
 

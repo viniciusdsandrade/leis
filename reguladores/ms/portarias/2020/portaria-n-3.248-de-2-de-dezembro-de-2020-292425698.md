@@ -101,23 +101,128 @@ EDUARDO PAZUELLO
 
 ## ANEXO I — RECURSOS DESTINADOS À REDE DE FRIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>FUNDO</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ACRE</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>07.458.465/0001-30</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.365.900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALAGOAS</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>11.659.171/0001-43</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.131.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMAZONAS</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>06.023.708/0001-44</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.131.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMAPÁ</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>06.023.582/0001-08</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.067.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAHIA</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>05.816.630/0001-52</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.115.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEARÁ</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>74.031.865/0001-51</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.878.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISTRITO FEDERAL</p></td>      <td rowspan="1" colspan="1"><p>FUNDO DF</p></td>      <td rowspan="1" colspan="1"><p>12.116.247/0001-57</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.261.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPÍRITO SANTO</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>06.893.466/0001-40</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.836.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GOIÁS</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>00.544.963/0001-56</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.771.950,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>06.023.953/0001-51</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.579.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MINAS GERAIS</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>03.133.408/0001-20</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.236.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATO GROSSO DO SUL</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>03.517.102/0001-77</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.259.550,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATO GROSSO</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>04.441.389/0001-61</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.259.550,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARÁ</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>83.369.835/0001-40</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.070.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARAÍBA</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>03.609.595/0001-75</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.323.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PERNAMBUCO</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>11.430.018/0001-40</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.092.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PIAUÍ</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>06.206.659/0001-85</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.131.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARANÁ</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>08.597.121/0001-74</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.412.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>35.949.791/0001-85</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.815.850,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RIO GRANDE DO NORTE</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>14.031.955/0001-10</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.195.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RONDÔNIA</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>00.733.062/0001-02</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.131.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RORAIMA</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>05.370.016/0001-00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.067.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RIO GRANDE DO SUL</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>87.182.846/0001-78</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.710.950,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SANTA CATARINA</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>80.673.411/0001-87</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.964.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SERGIPE</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>04.384.829/0001-96</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.131.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>13.851.748/0001-40</p></td>      <td rowspan="1" colspan="1"><p>R$ 11.366.650,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>13.849.028/0001-40</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.131.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 59.439.950,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>FUNDO</td><td>CNPJ</td><td>VALOR TOTAL</td></tr>
+<tr><td>ACRE</td><td>FES</td><td>07.458.465/0001-30</td><td>R$ 1.365.900,00</td></tr>
+<tr><td>ALAGOAS</td><td>FES</td><td>11.659.171/0001-43</td><td>R$ 1.131.450,00</td></tr>
+<tr><td>AMAZONAS</td><td>FES</td><td>06.023.708/0001-44</td><td>R$ 1.131.450,00</td></tr>
+<tr><td>AMAPÁ</td><td>FES</td><td>06.023.582/0001-08</td><td>R$ 1.067.400,00</td></tr>
+<tr><td>BAHIA</td><td>FES</td><td>05.816.630/0001-52</td><td>R$ 3.115.800,00</td></tr>
+<tr><td>CEARÁ</td><td>FES</td><td>74.031.865/0001-51</td><td>R$ 1.878.300,00</td></tr>
+<tr><td>DISTRITO FEDERAL</td><td>FUNDO DF</td><td>12.116.247/0001-57</td><td>R$ 2.261.400,00</td></tr>
+<tr><td>ESPÍRITO SANTO</td><td>FES</td><td>06.893.466/0001-40</td><td>R$ 1.836.000,00</td></tr>
+<tr><td>GOIÁS</td><td>FES</td><td>00.544.963/0001-56</td><td>R$ 1.771.950,00</td></tr>
+<tr><td>MARANHÃO</td><td>FES</td><td>06.023.953/0001-51</td><td>R$ 1.579.800,00</td></tr>
+<tr><td>MINAS GERAIS</td><td>FES</td><td>03.133.408/0001-20</td><td>R$ 4.236.450,00</td></tr>
+<tr><td>MATO GROSSO DO SUL</td><td>FES</td><td>03.517.102/0001-77</td><td>R$ 1.259.550,00</td></tr>
+<tr><td>MATO GROSSO</td><td>FES</td><td>04.441.389/0001-61</td><td>R$ 1.259.550,00</td></tr>
+<tr><td>PARÁ</td><td>FES</td><td>83.369.835/0001-40</td><td>R$ 2.070.450,00</td></tr>
+<tr><td>PARAÍBA</td><td>FES</td><td>03.609.595/0001-75</td><td>R$ 1.323.600,00</td></tr>
+<tr><td>PERNAMBUCO</td><td>FES</td><td>11.430.018/0001-40</td><td>R$ 2.092.200,00</td></tr>
+<tr><td>PIAUÍ</td><td>FES</td><td>06.206.659/0001-85</td><td>R$ 1.131.450,00</td></tr>
+<tr><td>PARANÁ</td><td>FES</td><td>08.597.121/0001-74</td><td>R$ 2.412.450,00</td></tr>
+<tr><td>RIO DE JANEIRO</td><td>FES</td><td>35.949.791/0001-85</td><td>R$ 4.815.850,00</td></tr>
+<tr><td>RIO GRANDE DO NORTE</td><td>FES</td><td>14.031.955/0001-10</td><td>R$ 1.195.500,00</td></tr>
+<tr><td>RONDÔNIA</td><td>FES</td><td>00.733.062/0001-02</td><td>R$ 1.131.450,00</td></tr>
+<tr><td>RORAIMA</td><td>FES</td><td>05.370.016/0001-00</td><td>R$ 1.067.400,00</td></tr>
+<tr><td>RIO GRANDE DO SUL</td><td>FES</td><td>87.182.846/0001-78</td><td>R$ 2.710.950,00</td></tr>
+<tr><td>SANTA CATARINA</td><td>FES</td><td>80.673.411/0001-87</td><td>R$ 1.964.100,00</td></tr>
+<tr><td>SERGIPE</td><td>FES</td><td>04.384.829/0001-96</td><td>R$ 1.131.450,00</td></tr>
+<tr><td>SÃO PAULO</td><td>FES</td><td>13.851.748/0001-40</td><td>R$ 11.366.650,00</td></tr>
+<tr><td>TOCANTINS</td><td>FES</td><td>13.849.028/0001-40</td><td>R$ 1.131.450,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>R$ 59.439.950,00</td></tr>
+</table>
 
 ## ANEXO II — RECURSOS DESTINADOS À VIGILÂNCIA SENTINELA DE SÍNDROME GRIPAL (SG)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>FUNDO</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ACRE</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>07.458.465/0001-30</p></td>      <td rowspan="1" colspan="1"><p>R$ 56.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALAGOAS</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>11.659.171/0001-43</p></td>      <td rowspan="1" colspan="1"><p>R$ 77.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMAZONAS</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>06.023.708/0001-44</p></td>      <td rowspan="1" colspan="1"><p>R$ 42.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMAPÁ</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>06.023.582/0001-08</p></td>      <td rowspan="1" colspan="1"><p>R$ 63.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAHIA</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>05.816.630/0001-52</p></td>      <td rowspan="1" colspan="1"><p>R$ 119.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEARÁ</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>74.031.865/0001-51</p></td>      <td rowspan="1" colspan="1"><p>R$ 140.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISTRITO FEDERAL</p></td>      <td rowspan="1" colspan="1"><p>FUNDO DF</p></td>      <td rowspan="1" colspan="1"><p>12.116.247/0001-57</p></td>      <td rowspan="1" colspan="1"><p>R$ 119.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPÍRITO SANTO</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>06.893.466/0001-40</p></td>      <td rowspan="1" colspan="1"><p>R$ 140.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GOIÁS</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>00.544.963/0001-56</p></td>      <td rowspan="1" colspan="1"><p>R$ 77.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>06.023.953/0001-51</p></td>      <td rowspan="1" colspan="1"><p>R$ 42.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MINAS GERAIS</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>03.133.408/0001-20</p></td>      <td rowspan="1" colspan="1"><p>R$ 196.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATO GROSSO DO SUL</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>03.517.102/0001-77</p></td>      <td rowspan="1" colspan="1"><p>R$ 84.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATO GROSSO</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>04.441.389/0001-61</p></td>      <td rowspan="1" colspan="1"><p>R$ 133.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARÁ</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>83.369.835/0001-40</p></td>      <td rowspan="1" colspan="1"><p>R$ 35.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARAÍBA</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>03.609.595/0001-75</p></td>      <td rowspan="1" colspan="1"><p>R$ 28.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PERNAMBUCO</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>11.430.018/0001-40</p></td>      <td rowspan="1" colspan="1"><p>R$ 63.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PIAUÍ</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>06.206.659/0001-85</p></td>      <td rowspan="1" colspan="1"><p>R$ 28.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARANÁ</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>08.597.121/0001-74</p></td>      <td rowspan="1" colspan="1"><p>R$ 504.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>35.949.791/0001-85</p></td>      <td rowspan="1" colspan="1"><p>R$ 112.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RIO GRANDE DO NORTE</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>14.031.955/0001-10</p></td>      <td rowspan="1" colspan="1"><p>R$ 28.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RONDÔNIA</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>00.733.062/0001-02</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RORAIMA</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>05.370.016/0001-00</p></td>      <td rowspan="1" colspan="1"><p>R$ 35.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RIO GRANDE DO SUL</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>87.182.846/0001-78</p></td>      <td rowspan="1" colspan="1"><p>R$ 112.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SANTA CATARINA</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>80.673.411/0001-87</p></td>      <td rowspan="1" colspan="1"><p>R$ 105.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SERGIPE</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>04.384.829/0001-96</p></td>      <td rowspan="1" colspan="1"><p>R$ 63.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>13.851.748/0001-40</p></td>      <td rowspan="1" colspan="1"><p>R$ 343.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>FES</p></td>      <td rowspan="1" colspan="1"><p>13.849.028/0001-40</p></td>      <td rowspan="1" colspan="1"><p>R$ 42.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.856.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>FUNDO</td><td>CNPJ</td><td>VALOR TOTAL</td></tr>
+<tr><td>ACRE</td><td>FES</td><td>07.458.465/0001-30</td><td>R$ 56.000,00</td></tr>
+<tr><td>ALAGOAS</td><td>FES</td><td>11.659.171/0001-43</td><td>R$ 77.000,00</td></tr>
+<tr><td>AMAZONAS</td><td>FES</td><td>06.023.708/0001-44</td><td>R$ 42.000,00</td></tr>
+<tr><td>AMAPÁ</td><td>FES</td><td>06.023.582/0001-08</td><td>R$ 63.000,00</td></tr>
+<tr><td>BAHIA</td><td>FES</td><td>05.816.630/0001-52</td><td>R$ 119.000,00</td></tr>
+<tr><td>CEARÁ</td><td>FES</td><td>74.031.865/0001-51</td><td>R$ 140.000,00</td></tr>
+<tr><td>DISTRITO FEDERAL</td><td>FUNDO DF</td><td>12.116.247/0001-57</td><td>R$ 119.000,00</td></tr>
+<tr><td>ESPÍRITO SANTO</td><td>FES</td><td>06.893.466/0001-40</td><td>R$ 140.000,00</td></tr>
+<tr><td>GOIÁS</td><td>FES</td><td>00.544.963/0001-56</td><td>R$ 77.000,00</td></tr>
+<tr><td>MARANHÃO</td><td>FES</td><td>06.023.953/0001-51</td><td>R$ 42.000,00</td></tr>
+<tr><td>MINAS GERAIS</td><td>FES</td><td>03.133.408/0001-20</td><td>R$ 196.000,00</td></tr>
+<tr><td>MATO GROSSO DO SUL</td><td>FES</td><td>03.517.102/0001-77</td><td>R$ 84.000,00</td></tr>
+<tr><td>MATO GROSSO</td><td>FES</td><td>04.441.389/0001-61</td><td>R$ 133.000,00</td></tr>
+<tr><td>PARÁ</td><td>FES</td><td>83.369.835/0001-40</td><td>R$ 35.000,00</td></tr>
+<tr><td>PARAÍBA</td><td>FES</td><td>03.609.595/0001-75</td><td>R$ 28.000,00</td></tr>
+<tr><td>PERNAMBUCO</td><td>FES</td><td>11.430.018/0001-40</td><td>R$ 63.000,00</td></tr>
+<tr><td>PIAUÍ</td><td>FES</td><td>06.206.659/0001-85</td><td>R$ 28.000,00</td></tr>
+<tr><td>PARANÁ</td><td>FES</td><td>08.597.121/0001-74</td><td>R$ 504.000,00</td></tr>
+<tr><td>RIO DE JANEIRO</td><td>FES</td><td>35.949.791/0001-85</td><td>R$ 112.000,00</td></tr>
+<tr><td>RIO GRANDE DO NORTE</td><td>FES</td><td>14.031.955/0001-10</td><td>R$ 28.000,00</td></tr>
+<tr><td>RONDÔNIA</td><td>FES</td><td>00.733.062/0001-02</td><td>R$ 70.000,00</td></tr>
+<tr><td>RORAIMA</td><td>FES</td><td>05.370.016/0001-00</td><td>R$ 35.000,00</td></tr>
+<tr><td>RIO GRANDE DO SUL</td><td>FES</td><td>87.182.846/0001-78</td><td>R$ 112.000,00</td></tr>
+<tr><td>SANTA CATARINA</td><td>FES</td><td>80.673.411/0001-87</td><td>R$ 105.000,00</td></tr>
+<tr><td>SERGIPE</td><td>FES</td><td>04.384.829/0001-96</td><td>R$ 63.000,00</td></tr>
+<tr><td>SÃO PAULO</td><td>FES</td><td>13.851.748/0001-40</td><td>R$ 343.000,00</td></tr>
+<tr><td>TOCANTINS</td><td>FES</td><td>13.849.028/0001-40</td><td>R$ 42.000,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>R$ 2.856.000,00</td></tr>
+</table>
 
 ## ANEXO III — QUADRO 1 - PREVISÃO DE INVESTIMENTO NA REDE DE FRIO PARA O ANO DE 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORIENTAÇÃO INVESTIMENTO</p></td>      <td rowspan="1" colspan="1"><p>QUANT. UNIDADE(S) BENEFICIADA (S)</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO CONJUNTO DE EQUIPAMENTO POR SALA/CENTRAL</p></td>      <td rowspan="1" colspan="1"><p>QUANT. CONJUNTOS DE EQUIP. POR SALA/</p><p>CENTRAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município de100.001mil até 300mil habitantes</p></td>      <td rowspan="1" colspan="1"><p>2 salas de vacina</p></td>      <td rowspan="1" colspan="1"><p>1 Câmara refrigerada</p><p>1 Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município de 300.001mil até 400mil habitantes</p></td>      <td rowspan="1" colspan="1"><p>4 salas de vacina</p></td>      <td rowspan="1" colspan="1"><p>1 Câmara refrigerada</p><p>1 Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município com mais de 400mil habitantes</p></td>      <td rowspan="1" colspan="1"><p>6 salas de vacina</p></td>      <td rowspan="1" colspan="1"><p>1 Câmara refrigerada</p><p>1 Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centrais de Rede de Frio Municipais e/ou Regionais</p></td>      <td rowspan="1" colspan="1"><p>10 centrais por estado: regional e/ou municipal</p></td>      <td rowspan="1" colspan="1"><p>1 Câmara refrigerada</p><p>1 Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sala Vacina Estado Acre*</p></td>      <td rowspan="1" colspan="1"><p>2 salas de vacina</p></td>      <td rowspan="1" colspan="1"><p>1 Câmara refrigerada</p><p>1 Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sala Vacina Estado Roraima*</p></td>      <td rowspan="1" colspan="1"><p>4 salas de vacina</p></td>      <td rowspan="1" colspan="1"><p>1 Câmara refrigerada</p><p>1 Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sala Vacina Estado Tocantins*</p></td>      <td rowspan="1" colspan="1"><p>2 salas de vacina</p></td>      <td rowspan="1" colspan="1"><p>1 Câmara refrigerada</p><p>1 Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Central Estadual de Rede de Frio</p></td>      <td rowspan="1" colspan="1"><p>27 centrais estaduais</p></td>      <td rowspan="1" colspan="1"><p>2 Câmaras Refrigerada</p><p>3 Ar condicionado</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| ORIENTAÇÃO INVESTIMENTO | QUANT. UNIDADE(S) BENEFICIADA (S) | DESCRIÇÃO DO CONJUNTO DE EQUIPAMENTO POR SALA/CENTRAL | QUANT. CONJUNTOS DE EQUIP. POR SALA/<br>CENTRAL |
+| --- | --- | --- | --- |
+| Município de100.001mil até 300mil habitantes | 2 salas de vacina | 1 Câmara refrigerada<br>1 Computador | 1 |
+| Município de 300.001mil até 400mil habitantes | 4 salas de vacina | 1 Câmara refrigerada<br>1 Computador | 1 |
+| Município com mais de 400mil habitantes | 6 salas de vacina | 1 Câmara refrigerada<br>1 Computador | 1 |
+| Centrais de Rede de Frio Municipais e/ou Regionais | 10 centrais por estado: regional e/ou municipal | 1 Câmara refrigerada<br>1 Computador | 1 |
+| Sala Vacina Estado Acre\* | 2 salas de vacina | 1 Câmara refrigerada<br>1 Computador | 1 |
+| Sala Vacina Estado Roraima\* | 4 salas de vacina | 1 Câmara refrigerada<br>1 Computador | 1 |
+| Sala Vacina Estado Tocantins\* | 2 salas de vacina | 1 Câmara refrigerada<br>1 Computador | 1 |
+| Central Estadual de Rede de Frio | 27 centrais estaduais | 2 Câmaras Refrigerada<br>3 Ar condicionado | 1 |
 
 QUADRO 2 - DESCRIÇÃO DOS EQUIPAMENTOS DESTINADOS AOS CENTROS PARA IMUNOBIOLÓGICOS ESPECIAIS (CRIE)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>LISTA DE EQUIPAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Câmara refrigerada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Freezer</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Computador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>No break</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desfibrilador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ventilador pulmonar p/ transporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Termômetro Digital (max/min)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Termômetro a laser</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DataLogger</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cadeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Biombo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ar-condicionado</p></td>     </tr>    </tbody>   </table>
+LISTA DE EQUIPAMENTO
+
+Câmara refrigerada
+
+Freezer
+
+Computador
+
+No break
+
+Desfibrilador
+
+Maca
+
+Ventilador pulmonar p/ transporte
+
+Termômetro Digital (max/min)
+
+Termômetro a laser
+
+DataLogger
+
+Mesa
+
+Cadeira
+
+Biombo
+
+Gerador
+
+Ar-condicionado
 
 QUADRO 3 - DESCRIÇÃO DO KIT DESTINADO A VIGILÂNCIA SENTINELA DE SÍNDROME GRIPAL (SG)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CRITÉRIO/DISTRIBUIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Quant./unidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vigilância Epidemiológica Estadual de Síndrome Gripal (SG)</p></td>      <td rowspan="1" colspan="1"><p>1 Computador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vigilância Epidemiológica Municipal de Síndrome Gripal (SG)</p></td>      <td rowspan="1" colspan="1"><p>1 Computador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Saúde Sentinela de Síndrome Gripal (SG)</p></td>      <td rowspan="1" colspan="1"><p>1 Computador</p></td>     </tr>    </tbody>   </table>
+| CRITÉRIO/DISTRIBUIÇÃO | Quant./unidade |
+| --- | --- |
+| Vigilância Epidemiológica Estadual de Síndrome Gripal (SG) | 1 Computador |
+| Vigilância Epidemiológica Municipal de Síndrome Gripal (SG) | 1 Computador |
+| Unidade de Saúde Sentinela de Síndrome Gripal (SG) | 1 Computador |
 
 ## ANEXO IV — DECLARAÇÃO DE RECEBIMENTO DO EQUIPAMENTO PELA UNIDADE BENEFICIADA
 

@@ -23,6 +23,9 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 34 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      MULTIDADOS  INFORMÁTICA LTDA     </p>    </td>    <td>     <p>      63.873.079/0001-85     </p>    </td>    <td>     <p>      Rodovia BR 316 Km 0, nº 3810- Edifício     </p>     <p>      A.C. Simões, sala 602, Bairro - Castanheira     </p>     <p>      Belém - PA     </p>     <p>      CEP: 66.645.000     </p>    </td>   </tr><tr><td>     <p>      MULTIDADOS  INFORMÁTICA LTDA     </p>    </td>    <td>     <p>      63.873.079/0002-66     </p>    </td>    <td>     <p>      Av. Constantino Nery, nº 1913 A     </p>     <p>      Bairro - São Geraldo     </p>     <p>      Manaus – AM     </p>     <p>      CEP: 69.050.000     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| MULTIDADOS INFORMÁTICA LTDA | 63.873.079/0001-85 | Rodovia BR 316 Km 0, nº 3810- Edifício<br>A.C. Simões, sala 602, Bairro - Castanheira<br>Belém - PA<br>CEP: 66.645.000 |
+| MULTIDADOS INFORMÁTICA LTDA | 63.873.079/0002-66 | Av. Constantino Nery, nº 1913 A<br>Bairro - São Geraldo<br>Manaus – AM<br>CEP: 69.050.000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

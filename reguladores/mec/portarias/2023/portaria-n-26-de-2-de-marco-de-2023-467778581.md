@@ -29,4 +29,7 @@ Homologação do resultado final
 
 Área de Estudo: QUÍMICA-40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>José Guilherme Aquino Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>57,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>012</p></td>      <td rowspan="1" colspan="1"><p>Isabela Moreira Soares Diogenis</p></td>      <td rowspan="1" colspan="1"><p>54,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Nº DE INSCRIÇÃO | NOME DO CANDIDATO | PONTUAÇÃO | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 002 | José Guilherme Aquino Rodrigues | 57,20 | 1º |
+| 012 | Isabela Moreira Soares Diogenis | 54,40 | 2º |

@@ -27,7 +27,11 @@ O MINISTRO DE ESTADO DO TRABALHO E EMPREGO, no uso da atribuição que lhe confe
 
 **Art. 2º** Determinar, conforme previsto nos art. 117, 118 e 119 da Portaria MTP nº 672, de 8 de novembro de 2021, que a NR-36 e seus anexos sejam interpretados conforme o disposto na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Regulamento</p></td>      <td rowspan="1" colspan="1"><p>Tipificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NR-36</p></td>      <td rowspan="1" colspan="1"><p>NR Setorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo I</p></td>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo II</p></td>      <td rowspan="1" colspan="1"><p>Tipo 2</p></td>     </tr>    </tbody>   </table>
+| Regulamento | Tipificação |
+| --- | --- |
+| NR-36 | NR Setorial |
+| Anexo I | Tipo 1 |
+| Anexo II | Tipo 2 |
 
 **Art. 3º** Na data da entrada em vigor desta Portaria ficam revogados os seguintes dispositivos:
 
@@ -587,7 +591,11 @@ f) histórico clínico e ocupacional do trabalhador.
 
 QUADRO 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>JORNADA DE TRABALHO</p></td>      <td rowspan="1" colspan="1"><p>Tempo de tolerância para</p><p>aplicação da pausa</p></td>      <td rowspan="1" colspan="1"><p>TEMPO DE PAUSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até 6h</p></td>      <td rowspan="1" colspan="1"><p>Até 6h20</p></td>      <td rowspan="1" colspan="1"><p>20 MINUTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até 7h20</p></td>      <td rowspan="1" colspan="1"><p>Até 7h40</p></td>      <td rowspan="1" colspan="1"><p>45 MINUTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até 8h48</p></td>      <td rowspan="1" colspan="1"><p>Até 9h10</p></td>      <td rowspan="1" colspan="1"><p>60 MINUTOS</p></td>     </tr>    </tbody>   </table>
+| JORNADA DE TRABALHO | Tempo de tolerância para<br>aplicação da pausa | TEMPO DE PAUSA |
+| --- | --- | --- |
+| até 6h | Até 6h20 | 20 MINUTOS |
+| até 7h20 | Até 7h40 | 45 MINUTOS |
+| até 8h48 | Até 9h10 | 60 MINUTOS |
 
 36.13.2.1 Caso a jornada ultrapasse 6h20, excluído o tempo de troca de uniforme e de deslocamento até o setor de trabalho, deve ser observado o tempo de pausa da jornada de até 7h20.
 

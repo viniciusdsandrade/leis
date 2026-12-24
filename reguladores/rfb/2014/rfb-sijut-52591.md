@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52591/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52591/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52591"
-sha256_texto: "038af2d62efea24e2e618fa563df5ef951cf4c87acfff6869799542b873b5175"
+sha256_texto: "47c86091a83135341eae04500a5d74959743f6348bb742a07472d2b8cef38330"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/OSA nº 20, de 16 de maio de 2014
@@ -43,4 +43,6 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>04.356.859/0001-99</p>    </td>    <td>    <p>49.785.066/0001-23</p>    </td>    <td>    <p>57.235.426/0001-41</p>    </td>    <td>    <p>74.691.486/0001-98</p>    </td>   </tr>   <tr>    <td>    <p>65.426.942/0001-81</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 04.356.859/0001-99 | 49.785.066/0001-23 | 57.235.426/0001-41 | 74.691.486/0001-98 |
+| --- | --- | --- | --- |
+| 65.426.942/0001-81 |  |  |  |

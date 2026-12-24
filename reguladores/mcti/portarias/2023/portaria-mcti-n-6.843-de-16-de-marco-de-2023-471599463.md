@@ -37,8 +37,18 @@ LUCIANA BARBOSA DE OLIVEIRA SANTOS
 
 E) DEPARTAMENTO DE GESTÃO ESTRATÉGICA E INDICADORES DE CIÊNCIA E TECNOLOGIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>QTD</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DGIT</p></td>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE GESTÃO ESTRATÉGICA E INDICADORES DE CIÊNCIA E TECNOLOGIA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>QTD</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td>DGIT</td><td>DEPARTAMENTO DE GESTÃO ESTRATÉGICA E INDICADORES DE CIÊNCIA E TECNOLOGIA</td><td>1</td><td>Diretor</td><td>CCE 1.15</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 F) DEPARTAMENTO DE PLANEJAMENTO, ORÇAMENTO E ADMINISTRAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>QTD</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DPOA</p></td>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE PLANEJAMENTO, ORÇAMENTO E ADMINISTRAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>QTD</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td>DPOA</td><td>DEPARTAMENTO DE PLANEJAMENTO, ORÇAMENTO E ADMINISTRAÇÃO</td><td>1</td><td>Diretor</td><td>FCE 1.15</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>

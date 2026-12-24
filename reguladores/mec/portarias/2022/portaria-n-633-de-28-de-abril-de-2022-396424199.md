@@ -29,4 +29,10 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>29.127.245/0001-66</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO ENERGIA DO SABER</p></td>      <td rowspan="1" colspan="1"><p>São Paulo/SP</p></td>      <td rowspan="1" colspan="1"><p>23000.026378/2020-91</p></td>      <td rowspan="1" colspan="1"><p>426/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>00.834.647/0001-19</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIACAO DAS MAES E DOS AMIGOS DO CONJUNTO SAO RAIMUNDO</p></td>      <td rowspan="1" colspan="1"><p>São Luís/MA</p></td>      <td rowspan="1" colspan="1"><p>23000.000309/2021-38</p></td>      <td rowspan="1" colspan="1"><p>423/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>07.293.814/0001-00</p></td>      <td rowspan="1" colspan="1"><p>COLEGIO DAS NEVES</p></td>      <td rowspan="1" colspan="1"><p>Natal/RN</p></td>      <td rowspan="1" colspan="1"><p>23000.010374/2020-91</p></td>      <td rowspan="1" colspan="1"><p>467/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CNPJ</td><td>Nome da Entidade</td><td>Local</td><td>Nº do Processo</td><td>Nota Técnica</td></tr>
+<tr><td>1</td><td>29.127.245/0001-66</td><td>INSTITUTO ENERGIA DO SABER</td><td>São Paulo/SP</td><td>23000.026378/2020-91</td><td>426/2022</td></tr>
+<tr><td>2</td><td>00.834.647/0001-19</td><td>ASSOCIACAO DAS MAES E DOS AMIGOS DO CONJUNTO SAO RAIMUNDO</td><td>São Luís/MA</td><td>23000.000309/2021-38</td><td>423/2022</td></tr>
+<tr><td>3</td><td>07.293.814/0001-00</td><td>COLEGIO DAS NEVES</td><td>Natal/RN</td><td>23000.010374/2020-91</td><td>467/2022</td></tr>
+</table>

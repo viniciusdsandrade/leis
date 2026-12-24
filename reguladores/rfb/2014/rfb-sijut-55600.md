@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55600/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55600/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55600"
-sha256_texto: "7ec3c09cc5bc3eb99fb413fcbd87960dc58318525007703fbab30a3e0ca7593e"
+sha256_texto: "76a811c87398ab158eebc8caeda1517c5147795530c10643dc7bc88037f9d8ee"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 107, de 26 de agosto de 2014
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR no uso das
 
 **Artigo 1º.** Inapta a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por não ter sido localizada no endereço constante do CNPJ, conforme constatado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SERMAN  			MONTAGENS E MANUTENÇÃO LTDA - ME</p>  		</td>  		<td>  			<p>07.223.083/0001-72</p>  		</td>  		<td>  			<p>14094.720073/2014-38</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| SERMAN MONTAGENS E MANUTENÇÃO LTDA - ME | 07.223.083/0001-72 | 14094.720073/2014-38 |
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos pela pessoa jurídica, a partir da data de publicação deste Ato Declaratório Executivo.
 

@@ -29,7 +29,12 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LAUREN OLIVEIRA LIMA BOHNER</p></td>      <td rowspan="1" colspan="1"><p>9,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>PATRICIA PAULETTO</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA VARELA BROWN MARTINS</p></td>      <td rowspan="1" colspan="1"><p>8,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>KARIN BERRIA TOMAZELLI</p></td>      <td rowspan="1" colspan="1"><p>7,30</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | LAUREN OLIVEIRA LIMA BOHNER | 9,07 |
+| 2º | PATRICIA PAULETTO | 9,00 |
+| 3º | ANA PAULA VARELA BROWN MARTINS | 8,88 |
+| 4º | KARIN BERRIA TOMAZELLI | 7,30 |
 
 Lista de Pessoas com Deficiência:
 

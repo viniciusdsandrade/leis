@@ -25,7 +25,18 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 2ª REGIÃO FISCAL, no uso das
 
 **Art. 2º** Fica transferida a análise fiscal em conferência aduaneira das Declarações de Importação (DI) e das Declarações Únicas de Exportação (DU-E) registradas nas Unidades da RFB de despacho no âmbito da 2ªRF, para as Alfândegas da Receita Federal do Brasil no Porto de Manaus (ALF/MNS) e em Belém (ALF/BEL), conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>Quebra de Jurisdição</p></td></tr><tr><td><p>Unidade de Despacho</p></td><td><p>Unidade de Análise Fiscal</p></td></tr><tr><td><p>Alfândega da Receita Federal do Brasil no Porto de Manaus (ALF/MNS)</p></td><td><p>Alfândega da Receita Federal do Brasil no Porto de Manaus (ALF/MNS)</p></td></tr><tr><td><p>Alfândega da Receita Federal do Brasil no Aeroporto Internacional Eduardo Gomes (ALF/AEG)</p></td><td></td></tr><tr><td><p>Delegacia da Receita Federal do Brasil em Porto Velho (DRF/PVO)</p></td><td></td></tr><tr><td><p>Delegacia da Receita Federal do Brasil em Boa Vista (DRF/BVT)</p></td><td></td></tr><tr><td><p>Alfândega da Receita Federal do Brasil em Belém (ALF/BEL)</p></td><td><p>Alfândega da Receita Federal do Brasil em Belém (ALF/BEL)</p></td></tr><tr><td><p>Inspetoria da Receita Federal do Brasil no Aeroporto Internacional de Belém (IRF/AIB)</p></td><td></td></tr><tr><td><p>Delegacia da Receita Federal do Brasil em Santarém (DRF/SAN)</p></td><td></td></tr><tr><td><p>Delegacia da Receita Federal do Brasil em Macapá (DRF/MCA)</p></td><td></td></tr><tr><td><p>Inspetoria da Receita Federal do Brasil em Santana (IRF/STN)</p></td><td></td></tr></table>
+| Quebra de Jurisdição |  |
+| --- | --- |
+| Unidade de Despacho | Unidade de Análise Fiscal |
+| Alfândega da Receita Federal do Brasil no Porto de Manaus (ALF/MNS) | Alfândega da Receita Federal do Brasil no Porto de Manaus (ALF/MNS) |
+| Alfândega da Receita Federal do Brasil no Aeroporto Internacional Eduardo Gomes (ALF/AEG) |  |
+| Delegacia da Receita Federal do Brasil em Porto Velho (DRF/PVO) |  |
+| Delegacia da Receita Federal do Brasil em Boa Vista (DRF/BVT) |  |
+| Alfândega da Receita Federal do Brasil em Belém (ALF/BEL) | Alfândega da Receita Federal do Brasil em Belém (ALF/BEL) |
+| Inspetoria da Receita Federal do Brasil no Aeroporto Internacional de Belém (IRF/AIB) |  |
+| Delegacia da Receita Federal do Brasil em Santarém (DRF/SAN) |  |
+| Delegacia da Receita Federal do Brasil em Macapá (DRF/MCA) |  |
+| Inspetoria da Receita Federal do Brasil em Santana (IRF/STN) |  |
 
 **Art. 3º** Ficam instituídas as seguintes equipes regionais de despacho aduaneiro, compostas pelos Auditores-Fiscais da RFB, designados para as funções de supervisão e execução da análise fiscal a que se refere o artigo 2º, conforme relacionados nos Anexos I e II desta Portaria:
 
@@ -63,8 +74,27 @@ OMAR DE SOUZA RUBIM FILHO
 
 ## ANEXO I — Equipe Regional de Despacho Aduaneiro de Manaus
 
-<table><tr></tr><tr><td><p>Componentes</p></td></tr><tr><td><p>Dirigente - Delegado da ALF/MNS</p></td></tr><tr><td><p>Supervisão - Chefe do Serviço de Despacho Aduaneiro (Sedad) da ALF/MNS</p></td></tr><tr><td><p>Auditor-Fiscal</p></td><td><p>SIAPECAD</p></td><td><p>Lotação/Exercício</p></td><td><p>Função</p></td></tr><tr><td><p>AMANDA RAULINO DE SOUZA GUEDES</p></td><td><p>01491470</p></td><td><p>ALF/MNS</p></td><td><p>Execução</p></td></tr><tr><td><p>ANA CÉLIA DOS SANTOS OZÓRIO</p></td><td><p>02006679</p></td><td><p>ALF/MNS</p></td><td><p>Execução</p></td></tr><tr><td><p>EDSON JOSÉ DE OLIVEIRA MEDINA</p></td><td><p>00323887</p></td><td><p>ALF/MNS</p></td><td><p>Execução</p></td></tr><tr><td><p>NILSON TSUCUDA</p></td><td><p>01492591</p></td><td><p>ALF/MNS</p></td><td><p>Execução</p></td></tr><tr><td><p>LUÍS CLEBER PAIVA COSTA</p></td><td><p>01572775</p></td><td><p>ALF/AEG</p></td><td><p>Execução</p></td></tr><tr><td><p>LEONARDO MARCUZZI</p></td><td><p>00676332</p></td><td><p>ALF/AEG</p></td><td><p>Execução</p></td></tr></table>
+| Componentes |  |  |  |
+| --- | --- | --- | --- |
+| Dirigente - Delegado da ALF/MNS |  |  |  |
+| Supervisão - Chefe do Serviço de Despacho Aduaneiro (Sedad) da ALF/MNS |  |  |  |
+| Auditor-Fiscal | SIAPECAD | Lotação/Exercício | Função |
+| AMANDA RAULINO DE SOUZA GUEDES | 01491470 | ALF/MNS | Execução |
+| ANA CÉLIA DOS SANTOS OZÓRIO | 02006679 | ALF/MNS | Execução |
+| EDSON JOSÉ DE OLIVEIRA MEDINA | 00323887 | ALF/MNS | Execução |
+| NILSON TSUCUDA | 01492591 | ALF/MNS | Execução |
+| LUÍS CLEBER PAIVA COSTA | 01572775 | ALF/AEG | Execução |
+| LEONARDO MARCUZZI | 00676332 | ALF/AEG | Execução |
 
 ## ANEXO II — Equipe Regional de Despacho Aduaneiro de BELÉM
 
-<table><tr></tr><tr><td><p>Componentes</p></td></tr><tr><td><p>Dirigente - Delegado da ALF/BEL</p></td></tr><tr><td><p>Supervisão - Chefe da Seção de Despacho Aduaneiro (Sadad) da ALF/BEL</p></td></tr><tr><td><p>Auditor-Fiscal</p></td><td><p>SIAPECAD</p></td><td><p>Lotação/Exercício</p></td><td><p>Função</p></td></tr><tr><td><p>MARILZA DALMASO BRASIL DIAS</p></td><td><p>01223162</p></td><td><p>ALF/BEL</p></td><td><p>Execução</p></td></tr><tr><td><p>ARISTOTELES QUEIROZ DE VILHENA</p></td><td><p>00832958</p></td><td><p>ALF/BEL</p></td><td><p>Execução</p></td></tr><tr><td><p>AMAURY KLAUTAU DE AMORIM</p></td><td><p>00057249</p></td><td><p>IRF/BAC</p></td><td><p>Execução</p></td></tr><tr><td><p>LUIS CARLOS GURGEL DO AMARAL</p></td><td><p>02006996</p></td><td><p>IRF/BAC</p></td><td><p>Execução</p></td></tr><tr><td><p>DANIEL DA FONSECA SILVA</p></td><td><p>01816454</p></td><td><p>IRF/STN</p></td><td><p>Execução</p></td></tr></table>
+| Componentes |  |  |  |
+| --- | --- | --- | --- |
+| Dirigente - Delegado da ALF/BEL |  |  |  |
+| Supervisão - Chefe da Seção de Despacho Aduaneiro (Sadad) da ALF/BEL |  |  |  |
+| Auditor-Fiscal | SIAPECAD | Lotação/Exercício | Função |
+| MARILZA DALMASO BRASIL DIAS | 01223162 | ALF/BEL | Execução |
+| ARISTOTELES QUEIROZ DE VILHENA | 00832958 | ALF/BEL | Execução |
+| AMAURY KLAUTAU DE AMORIM | 00057249 | IRF/BAC | Execução |
+| LUIS CARLOS GURGEL DO AMARAL | 02006996 | IRF/BAC | Execução |
+| DANIEL DA FONSECA SILVA | 01816454 | IRF/STN | Execução |

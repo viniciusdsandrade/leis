@@ -53,4 +53,8 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Leitos de enfermaria clínica de retaguarda</p></td><td><p></p></td><td><p>Valor anual</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Novos</p></td><td><p>Qualificados</p></td><td><p></p></td></tr><tr><td><p>PE</p></td><td><p>261245</p></td><td><p>Santa Cruz</p></td><td><p>2714485</p></td><td><p>Hospital Municipal João Rodrigues de Souza</p></td><td><p>Municipal</p></td><td><p>3</p></td><td><p>2</p></td><td><p>403.325,00</p></td></tr><tr><td><p>Total</p></td><td><p>3</p></td><td><p>2</p></td><td><p>403.325,00</p></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | Leitos de enfermaria clínica de retaguarda |  | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Novos | Qualificados |  |
+| PE | 261245 | Santa Cruz | 2714485 | Hospital Municipal João Rodrigues de Souza | Municipal | 3 | 2 | 403.325,00 |
+| Total | 3 | 2 | 403.325,00 |  |  |  |  |  |

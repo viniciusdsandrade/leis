@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58174/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58174/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58174"
-sha256_texto: "aeedb4e71997844bb8557b5bb0d91d600a9a27e0a223446a2d84cc773c49ea00"
+sha256_texto: "921449ed99fb19015993b1f5561e94d55cfde8e0c8171e846040dbda49697b4e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MCE nº 7, de 11 de novembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM MACAÉ – RJ, no uso das atribuiçõ
 
 **Art. 1º** – Declarar Inapta a inscrição no CNPJ – Cadastro Nacional da Pessoa Jurídica, da empresa discriminada abaixo:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Inscrição</p>  		</td>  		<td>  			<p>Pessoa  			Jurídica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06.329.657/0001-83</p>  		</td>  		<td>  			<p>RIBEIRO  			&amp; PAES COMERCIO DE VEICULOS LTDA - ME</p>  		</td>  	</tr>  </table>
+| Inscrição | Pessoa Jurídica |
+| --- | --- |
+| 06.329.657/0001-83 | RIBEIRO &amp; PAES COMERCIO DE VEICULOS LTDA - ME |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

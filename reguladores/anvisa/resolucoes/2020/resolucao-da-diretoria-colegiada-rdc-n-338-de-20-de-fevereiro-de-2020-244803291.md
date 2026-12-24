@@ -491,4 +491,11 @@ CPF:
 
 MODELO DE CRONOGRAMA DETALHADO PARA APRESENTAÇÃO DE DOCUMENTOS E COMPLEMENTAÇÃO DE DADOS E PROVAS ADICIONAIS COMPROBATÓRIAS DE EFICÁCIA CLÍNICA PARA REGISTRO DE PRODUTO DE TERAPIA AVANÇADA CLASSE I OU II
 
-<table><tr></tr><tr><td><p>Ordem de Realização</p></td><td><p>Descrição do item</p><p>Conforme Ofício enviado pela Anvisa</p></td><td><p>Data em que o item estará disponível na empresa</p></td><td><p>Data do Cumprimento em Ato Único para a Anvisa</p></td></tr><tr><td><p>1. 1.</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1. 1.</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1. 1.</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1. 1.</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1. 1.</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1. 1.</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Ordem de Realização | Descrição do item<br>Conforme Ofício enviado pela Anvisa | Data em que o item estará disponível na empresa | Data do Cumprimento em Ato Único para a Anvisa |
+| --- | --- | --- | --- |
+| 1. 1. |  |  |  |
+| 1. 1. |  |  |  |
+| 1. 1. |  |  |  |
+| 1. 1. |  |  |  |
+| 1. 1. |  |  |  |
+| 1. 1. |  |  |  |

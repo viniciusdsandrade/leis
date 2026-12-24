@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51135/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51135/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51135"
-sha256_texto: "434c41e486638664a151f610708879ebd893dcb1f73249250638fc4a92e87a40"
+sha256_texto: "12986948651d95a02bc8222258eeb66fd327e494fdc19366c81389905f45cbf3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOB nº 2, de 27 de março de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das Pessoas Jurídicas excluídas
 
-<table>   <tr>    <td>    <p>03.401.712/0001-00</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>   </tr>  </table>
+| 03.401.712/0001-00 | - | - |
+| --- | --- | --- |

@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DO MINISTÉRIO DA INDÚSTRIA, C
 
 "XCIV - Resolução CAMEX nº 78, de 23 de outubro de 2018, publicada no D.O.U. de 24 de outubro de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3002.20.29</p></td><td><p>Outras</p></td><td><p>0%</p></td><td><p>4.500.000 doses</p></td><td><p>24/10/2018 a 23/10/2019</p></td></tr><tr><td></td><td><p>Ex 002 - Contra a Hepatite A</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3002.20.29 | Outras | 0% | 4.500.000 doses | 24/10/2018 a 23/10/2019 |
+|  | Ex 002 - Contra a Hepatite A |  |  |  |
 
 ..................................." (NR)
 

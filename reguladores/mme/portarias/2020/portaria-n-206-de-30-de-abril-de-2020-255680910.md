@@ -133,4 +133,7 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Eneva S.A.</p><p>Eneva Participações S.A.</p></td><td><p>CNPJ</p><p>04.423.567/0001-21</p><p>15.379.168/0001-27</p></td><td><p>Participação</p><p>88,85%</p><p>11,15%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Eneva S.A.<br>Eneva Participações S.A. | CNPJ<br>04.423.567/0001-21<br>15.379.168/0001-27 | Participação<br>88,85%<br>11,15% |

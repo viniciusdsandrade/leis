@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40893/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40893/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40893"
-sha256_texto: "d28ef7de74c76b2b3392a6bd7900d2d45acf486c6cb8d99a5ab286904d001e37"
+sha256_texto: "57bd80b04b0c4558067476b3a52d22d9f700418d298928783c1a0325732ca438"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 97, de 3 de abril de 2013
@@ -25,7 +25,11 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>DANIELE    FERNANDES PIMENTA</p>    </td>    <td>    <p>054.565.537-40</p>    </td>    <td>    <p>10074.720186/2013-30</p>    </td>   </tr>   <tr>    <td>    <p>RENÊ    GONÇALVES SANDERSON</p>    </td>    <td>    <p>014.910.277-11</p>    </td>    <td>    <p>10074.720761/2013-02</p>    </td>   </tr>   <tr>    <td>    <p>ANDERSON    GONÇALVES DA SILVA</p>    </td>    <td>    <p>052.430.457-21</p>    </td>    <td>    <p>10074.720768/2013-16</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| DANIELE FERNANDES PIMENTA | 054.565.537-40 | 10074.720186/2013-30 |
+| RENÊ GONÇALVES SANDERSON | 014.910.277-11 | 10074.720761/2013-02 |
+| ANDERSON GONÇALVES DA SILVA | 052.430.457-21 | 10074.720768/2013-16 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

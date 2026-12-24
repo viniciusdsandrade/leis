@@ -29,7 +29,8 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>V</p> </td> <td> <p>Piche, Pez, Betume e Asfalto</p> </td> <td> <p>2706.00.00 e 2714</p> </td> </tr></tbody></table>
+| V | Piche, Pez, Betume e Asfalto | 2706.00.00 e 2714 |
+| --- | --- | --- |
 
 “ .
 

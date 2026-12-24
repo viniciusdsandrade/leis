@@ -31,8 +31,26 @@ JOSÉ DE CASTRO BARRETO JÚNIOR
 
 Quadro 1 - Valores referenciais por tipo de escolas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Valor fixo por ano (VF/a) - R$ 1.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Escola</p></td>      <td rowspan="1" colspan="1"><p>Fator (F)</p></td>      <td rowspan="1" colspan="1"><p>Repasse anual (VF/a x F)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pública; da educação básica, especial e bilíngue de surdos; urbana; com UEx</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pública; da educação básica, especial e bilíngue de surdos; rural; com UEx</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Privada; de educação especial e bilíngue de surdos</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.250,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Valor fixo por ano (VF/a) - R$ 1.250,00</td></tr>
+<tr><td>Tipo de Escola</td><td>Fator (F)</td><td>Repasse anual (VF/a x F)</td></tr>
+<tr><td>Pública; da educação básica, especial e bilíngue de surdos; urbana; com UEx</td><td>1</td><td>R$ 1.250,00</td></tr>
+<tr><td>Pública; da educação básica, especial e bilíngue de surdos; rural; com UEx</td><td>2</td><td>R$ 2.500,00</td></tr>
+<tr><td>Privada; de educação especial e bilíngue de surdos</td><td>1</td><td>R$ 1.250,00</td></tr>
+</table>
 
 Quadro 2 - Valores referenciais per capita por aluno
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Valor per capita por ano (VPC/a) - R$ 20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alunos de Escola</p></td>      <td rowspan="1" colspan="1"><p>Fator (F)</p></td>      <td rowspan="1" colspan="1"><p>Repasse anual (VPC/a x F)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alunos de escolas urbanas ou rurais com UEx</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alunos de escolas urbanas sem UEx</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>R$ 40,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alunos de escolas rurais sem UEx</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>R$ 60,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alunos de escola pública da educação especial e da educação bilíngue de surdos, matriculados em classes comuns do ensino regular</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>R$ 100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alunos de escola privada de educação especial e da educação bilíngue de surdos</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>R$ 60,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alunos de escola pública de educação especial e da educação bilíngue de surdos</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>R$ 60,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alunos de escola pública com Atendimento Educacional Especializado - AEE e da educação bilíngue de surdos</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$ 20,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Valor per capita por ano (VPC/a) - R$ 20,00</td></tr>
+<tr><td>Alunos de Escola</td><td>Fator (F)</td><td>Repasse anual (VPC/a x F)</td></tr>
+<tr><td>Alunos de escolas urbanas ou rurais com UEx</td><td>1</td><td>R$ 20,00</td></tr>
+<tr><td>Alunos de escolas urbanas sem UEx</td><td>2</td><td>R$ 40,00</td></tr>
+<tr><td>Alunos de escolas rurais sem UEx</td><td>3</td><td>R$ 60,00</td></tr>
+<tr><td>Alunos de escola pública da educação especial e da educação bilíngue de surdos, matriculados em classes comuns do ensino regular</td><td>5</td><td>R$ 100,00</td></tr>
+<tr><td>Alunos de escola privada de educação especial e da educação bilíngue de surdos</td><td>3</td><td>R$ 60,00</td></tr>
+<tr><td>Alunos de escola pública de educação especial e da educação bilíngue de surdos</td><td>3</td><td>R$ 60,00</td></tr>
+<tr><td>Alunos de escola pública com Atendimento Educacional Especializado - AEE e da educação bilíngue de surdos</td><td>1</td><td>R$ 20,00</td></tr>
+</table>

@@ -25,6 +25,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedorade Bobina de Papel 
 
 II – Empresas Convertedoras:
 
-<table><tr><td>     <p>      EMPRESA     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      INSCRIÇÃO ESTADUAL     </p>    </td>   </tr><tr><td>     <p>       Gráfica Emanuel Indústria e Comércio de  Artefatos de Papel Ltda-ME     </p>    </td>    <td>     <p>       Rua: Grandiuva, nº 245 - Fundos –  Cachoeirinha RS     </p>    </td>    <td>     <p>       10.320.049/0001-85     </p>    </td>    <td>     <p>       177/0174580     </p>    </td>   </tr></table>
+| EMPRESA | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| Gráfica Emanuel Indústria e Comércio de Artefatos de Papel Ltda-ME | Rua: Grandiuva, nº 245 - Fundos – Cachoeirinha RS | 10.320.049/0001-85 | 177/0174580 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

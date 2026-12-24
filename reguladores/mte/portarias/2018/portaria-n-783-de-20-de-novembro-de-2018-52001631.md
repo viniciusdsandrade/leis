@@ -29,4 +29,13 @@ CLAUDIO SECCHIN
 
 Modelos de Registradores Eletrônicos de Ponto
 
-<table><tr></tr><tr><td><p>Número de Registro MTE</p></td><td><p>Modelo</p></td></tr><tr><td><p>498</p></td><td><p>SMARTP A</p></td></tr><tr><td><p>499</p></td><td><p>SMARTP B</p></td></tr><tr><td><p>500</p></td><td><p>SMARTP C</p></td></tr><tr><td><p>501</p></td><td><p>SMARTP D</p></td></tr><tr><td><p>502</p></td><td><p>SMARTP E</p></td></tr><tr><td><p>503</p></td><td><p>SMARTP F</p></td></tr><tr><td><p>504</p></td><td><p>SMARTP G</p></td></tr><tr><td><p>505</p></td><td><p>SMARTP H</p></td></tr></table>
+| Número de Registro MTE | Modelo |
+| --- | --- |
+| 498 | SMARTP A |
+| 499 | SMARTP B |
+| 500 | SMARTP C |
+| 501 | SMARTP D |
+| 502 | SMARTP E |
+| 503 | SMARTP F |
+| 504 | SMARTP G |
+| 505 | SMARTP H |

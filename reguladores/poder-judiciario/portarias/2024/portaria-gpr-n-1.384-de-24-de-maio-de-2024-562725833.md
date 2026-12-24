@@ -21,7 +21,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar as Funções Comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7777</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Presidência-PR</p></td>      <td rowspan="1" colspan="1"><p>FC-05 do Gabinete da Presidência-GPR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7944</p></td>      <td rowspan="1" colspan="1"><p>FC-04 da Presidência-PR</p></td>      <td rowspan="1" colspan="1"><p>FC-04 do Gabinete da Presidência-GPR</p></td>     </tr>    </tbody>   </table>
+| item | código FC | origem (nível, descrição e localização FC) | destino (nível, descrição e localização FC) |
+| --- | --- | --- | --- |
+| 1 | 7777 | FC-05 da Presidência-PR | FC-05 do Gabinete da Presidência-GPR |
+| 2 | 7944 | FC-04 da Presidência-PR | FC-04 do Gabinete da Presidência-GPR |
 
 **Art. 2º** As Funções Comissionadas remanejadas no art. 1º desta Portaria poderão ser utilizadas em qualquer área de atuação deste Tribunal de Justiça.
 

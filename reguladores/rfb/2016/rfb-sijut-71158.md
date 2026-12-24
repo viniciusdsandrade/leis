@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71158/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71158/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71158"
-sha256_texto: "44df3e2ee9b2e835935fea312a5ded0ca8ef72288ceddf478a5cc2de3f9fdca6"
+sha256_texto: "4bc45acd5a1692b2ad578dfd28a0446cca578a796901c936878a5a24223de807"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/POA nº 5, de 18 de janeiro de 2016
@@ -27,7 +27,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE-RS, no uso da atribuiç�
 
 A
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>COMPANHIA  			ESTADUAL DE GERAÇÃO E TRANSMISSÃO DE ENERGIA  			ELÉTRICA - CEEE-GT</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>92.715.812/0001-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da Matrícula</p>  		</td>  		<td>  			<p>CEI  			51.232.40712/73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do projeto</p>  		</td>  		<td>  			<p>Reforços  			em Instalações de Transmissão de Energia  			Elétrica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da portaria de aprovação do projeto</p>  		</td>  		<td>  			<p>Portaria  			MME nº 314, de 15/10/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido</p>  		</td>  		<td>  			<p>Energia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado para execução do projeto</p>  		</td>  		<td>  			<p>13/07/2015  			a 13/07/2018</p>  		</td>  	</tr>  </table>
+| Nome empresarial | COMPANHIA ESTADUAL DE GERAÇÃO E TRANSMISSÃO DE ENERGIA ELÉTRICA - CEEE-GT |
+| --- | --- |
+| CNPJ | 92.715.812/0001-31 |
+| Número da Matrícula | CEI 51.232.40712/73 |
+| Nome do projeto | Reforços em Instalações de Transmissão de Energia Elétrica |
+| Número da portaria de aprovação do projeto | Portaria MME nº 314, de 15/10/2015 |
+| Setor de infraestrutura favorecido | Energia |
+| Prazo estimado para execução do projeto | 13/07/2015 a 13/07/2018 |
 
 **Art. 2º** A habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

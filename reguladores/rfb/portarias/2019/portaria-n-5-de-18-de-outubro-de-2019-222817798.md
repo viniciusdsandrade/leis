@@ -21,7 +21,9 @@ O SUPERVISOR DA EQUIPE REGIONAL DE PARCELAMENTOS FAZENDÁRIOS, tendo em vista a 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereiro de 2000 - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>01.686.432/0001-60</p></td><td><p>Felixpress Formulários Continuos Ltda.</p></td><td><p>19613.720053/2019-89</p></td><td><p>01/11/2019</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 01.686.432/0001-60 | Felixpress Formulários Continuos Ltda. | 19613.720053/2019-89 | 01/11/2019 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,4 +29,6 @@ FELIPE PROENÇO DE OLIVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.098627/2023-18</p></td>      <td rowspan="1" colspan="1"><p>XXX.954.215-XX</p></td>      <td rowspan="1" colspan="1"><p>MAINE SANTOS CRUZ</p></td>      <td rowspan="1" colspan="1"><p>2905929</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>WENCESLAU GUIMARAES</p></td>      <td rowspan="1" colspan="1"><p>03/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.098627/2023-18 | XXX.954.215-XX | MAINE SANTOS CRUZ | 2905929 | BA | WENCESLAU GUIMARAES | 03/04/2024 |

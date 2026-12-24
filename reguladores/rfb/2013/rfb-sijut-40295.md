@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40295/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40295/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40295"
-sha256_texto: "8b97eb59161cc644e2bca6cead9c688331d081f10f9ad42397b8ae9649d8837a"
+sha256_texto: "c1edd6f23b0f18f16ee7d7619a946bc2f4a97f879ed99f11c796fa697ab9747b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 9, de 14 de março de 2013
@@ -41,8 +41,12 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes). Três parcelas
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>014.994.757-72 </p>    </td>    <td>    <p>x-x-x-x-x-x-x-x-x-x-x-x </p>    </td>    <td>    <p>x-x-x-x-x-x-x-x-x-x-x-x </p>    </td>   </tr>  </table>
+| 014.994.757-72 | x-x-x-x-x-x-x-x-x-x-x-x | x-x-x-x-x-x-x-x-x-x-x-x |
+| --- | --- | --- |
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>30.143.051/0001-33 </p>    </td>    <td>    <p>30.149.082/0001-00 </p>    </td>    <td>    <p>31.221.708/0001-04 </p>    </td>   </tr>   <tr>    <td>    <p>31.330.517/0001-72 </p>    </td>    <td>    <p>31.670.359/0001-08 </p>    </td>    <td>    <p>34.232.017/0001-96 </p>    </td>   </tr>   <tr>    <td>    <p>36.479.509/0001-06 </p>    </td>    <td>    <p>40.164.121/0001-93 </p>    </td>    <td>    <p>40.265.282/0001-73 </p>    </td>   </tr>  </table>
+| 30.143.051/0001-33 | 30.149.082/0001-00 | 31.221.708/0001-04 |
+| --- | --- | --- |
+| 31.330.517/0001-72 | 31.670.359/0001-08 | 34.232.017/0001-96 |
+| 36.479.509/0001-06 | 40.164.121/0001-93 | 40.265.282/0001-73 |

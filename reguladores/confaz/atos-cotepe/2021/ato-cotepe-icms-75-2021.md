@@ -29,7 +29,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Fazenda do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>RJ</p> </td> <td> <p>31.667.298/0001-11</p> </td> <td> <p>83.485.191</p> </td> <td> <p>TRANSHIP TRANSPORTES MARÍTIMOS LTDA</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>RJ</p> </td> <td> <p>31.667.298/0006-26</p> </td> <td> <p>87.462.870</p> </td> <td> <p>TRANSHIP TRANSPORTES MARÍTIMOS LTDA</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>RJ</p> </td> <td> <p>31.667.298/0007-07</p> </td> <td> <p>12.085.133</p> </td> <td> <p>TRANSHIP TRANSPORTES MARÍTIMOS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>3</td><td>RJ</td><td>31.667.298/0001-11</td><td>83.485.191</td><td>TRANSHIP TRANSPORTES MARÍTIMOS LTDA</td></tr>
+<tr><td>4</td><td>RJ</td><td>31.667.298/0006-26</td><td>87.462.870</td><td>TRANSHIP TRANSPORTES MARÍTIMOS LTDA</td></tr>
+<tr><td>5</td><td>RJ</td><td>31.667.298/0007-07</td><td>12.085.133</td><td>TRANSHIP TRANSPORTES MARÍTIMOS LTDA</td></tr>
+</table>
 
 ”.
 

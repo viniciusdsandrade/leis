@@ -117,7 +117,8 @@ EDUARDO FORTUNATO BIM
 
 Declaro, para fins de atendimento ao disposto no art. 4º, inciso IV, que as peças a serem exportadas possuem as seguintes características:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Peça de madeira</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Espécie vegetal (nome científico)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Dimensões (largura, comprimento e espessura)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Volume</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Tipo de beneficiamento (etapas do processamento e beneficiamento)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Peça de madeira | Espécie vegetal (nome científico) | Dimensões (largura, comprimento e espessura) | Volume | Tipo de beneficiamento (etapas do processamento e beneficiamento) |
+| --- | --- | --- | --- | --- |
 
 Local e data.
 

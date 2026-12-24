@@ -33,4 +33,6 @@ DIANA GUIMARÃES AZIN
 
 RECONHECIMENTO DE CURSO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Protocolo e-MEC</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida (cód.)</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201502983</p></td>      <td rowspan="1" colspan="1"><p>ADMINISTRAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>50 (cinquenta)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE SALESIANA DE SANTA TERESA (1155)</p></td>      <td rowspan="1" colspan="1"><p>MISSÃO SALESIANA DE MATO GROSSO</p></td>      <td rowspan="1" colspan="1"><p>Rua Dom Aquino, 1.119 - Centro - Corumbá/MS</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Protocolo e-MEC | Curso | Nº vagas totais anuais | Mantida (cód.) | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 201502983 | ADMINISTRAÇÃO | 50 (cinquenta) | FACULDADE SALESIANA DE SANTA TERESA (1155) | MISSÃO SALESIANA DE MATO GROSSO | Rua Dom Aquino, 1.119 - Centro - Corumbá/MS |

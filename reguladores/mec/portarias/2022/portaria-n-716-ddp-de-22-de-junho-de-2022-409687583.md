@@ -29,7 +29,10 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RICARDO LUIZ CAVALCANTI DE ALBUQUERQUE JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>8,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>KAMILE LEONARDI DUTRA HORSTMANN</p></td>      <td rowspan="1" colspan="1"><p>8,87</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | RICARDO LUIZ CAVALCANTI DE ALBUQUERQUE JUNIOR | 8,91 |
+| 2º | KAMILE LEONARDI DUTRA HORSTMANN | 8,87 |
 
 Lista de Pessoas com Deficiência:
 

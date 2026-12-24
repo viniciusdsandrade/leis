@@ -21,7 +21,18 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Docs for Sale/ IDFA", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 64 de 09 de janeiro de 2018, conforme abaixo discriminado e obedecendo a ordem de pontuação segundo os critérios expostos no mesmo regulamento:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS INTERNACIONAIS-2018 DOCS FOR SALE/IDFA</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Ventana Filmes LTDA - ME</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Duo2.TV Ltda</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Olé Produções LTDA - ME</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Mar Brasilis Produções Culturais e Comércio Ltda.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Documenta Produções Eireli ME</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Coisa de Cinema - Cinema e Vídeo Ltda - ME</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS INTERNACIONAIS-2018 DOCS FOR SALE/IDFA</td></tr>
+<tr><td colspan="2">RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</td></tr>
+<tr><td>1</td><td>Ventana Filmes LTDA - ME</td></tr>
+<tr><td>2</td><td>Duo2.TV Ltda</td></tr>
+<tr><td>3</td><td>Olé Produções LTDA - ME</td></tr>
+<tr><td>4</td><td>Mar Brasilis Produções Culturais e Comércio Ltda.</td></tr>
+<tr><td>5</td><td>Documenta Produções Eireli ME</td></tr>
+<tr><td colspan="2">RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</td></tr>
+<tr><td>1</td><td>Coisa de Cinema - Cinema e Vídeo Ltda - ME</td></tr>
+</table>
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

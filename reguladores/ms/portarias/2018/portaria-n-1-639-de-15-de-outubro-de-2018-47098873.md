@@ -29,7 +29,11 @@ Considerando o Ofício CIB nº 95/2018, de 18 de setembro de 2018, e a Delibera�
 
 **Art. 1º** Fica remanejado recurso do limite financeiro anual do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação- FAEC, destinado ao custeio da Nefrologia do Estado de São Paulo, conforme discriminado no quadro a seguir:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Município/Estado</p></td><td><p>Valor alterado anual (R$)</p></td></tr><tr><td><p>350000</p></td><td><p>Gestão Estadual</p></td><td><p>(60.590,40)</p></td></tr><tr><td><p>352440</p></td><td><p>Jacareí</p></td><td><p>30.295,20</p></td></tr><tr><td><p>353080</p></td><td><p>Mogi Mirim</p></td><td><p>30.295,20</p></td></tr></table>
+| Código | Município/Estado | Valor alterado anual (R$) |
+| --- | --- | --- |
+| 350000 | Gestão Estadual | (60.590,40) |
+| 352440 | Jacareí | 30.295,20 |
+| 353080 | Mogi Mirim | 30.295,20 |
 
 **Art. 2º** O remanejamento não acarretará impacto financeiro para o Ministério da Saúde.
 

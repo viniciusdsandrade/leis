@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Universitária de Cardiologia / Instituto de Cardiologia do Distrito Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 92.898.550/0006-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3276678</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Estrada Parque Contorno do Bosque, S/N, Bairro: Cruzeiro Novo, Brasília/DF, CEP: 70.673-623.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Fundação Universitária de Cardiologia / Instituto de Cardiologia do Distrito Federal
+
+II - CNPJ: 92.898.550/0006-00
+
+III - CNES: 3276678
+
+IV - endereço: Estrada Parque Contorno do Bosque, S/N, Bairro: Cruzeiro Novo, Brasília/DF, CEP: 70.673-623.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL D: 24.29
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto das Pequenas Missionarias de Maria Imaculada / Hospital e Maternidade Marieta Konder Bornhausen</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.194.990/0022-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2522691</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Marcos Konder, nº 1.111, Bairro: Centro, Itajaí/SC, CEP: 88.301-303.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Instituto das Pequenas Missionarias de Maria Imaculada / Hospital e Maternidade Marieta Konder Bornhausen
+
+II - CNPJ: 60.194.990/0022-00
+
+III - CNES: 2522691
+
+IV - endereço: Avenida Marcos Konder, nº 1.111, Bairro: Centro, Itajaí/SC, CEP: 88.301-303.
 
 **Art. 3º** Fica concedida classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +67,13 @@ NÍVEL D: 24.29
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade Santa Casa de Misericórdia de Maringá / Santa Casa de Maringá Hospital e Maternidade Maria Auxiliadora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 79.115.762/0001-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2594714</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Santos Dumont, nº 555, Bairro: Vila Operaria Z 03, Maringá/PR, CEP: 87.050-100.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade Santa Casa de Misericórdia de Maringá / Santa Casa de Maringá Hospital e Maternidade Maria Auxiliadora
+
+II - CNPJ: 79.115.762/0001-93
+
+III - CNES: 2594714
+
+IV - endereço: Rua Santos Dumont, nº 555, Bairro: Vila Operaria Z 03, Maringá/PR, CEP: 87.050-100.
 
 **Art. 4º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

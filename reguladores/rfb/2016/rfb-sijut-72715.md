@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72715/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72715/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72715"
-sha256_texto: "480950284f6400ea65fcbd4abb87c65e2e45f1fa1771677258fa5c3943c693b6"
+sha256_texto: "3906258ef38153ea4c27aadc37e6b34c3f663a3324ebcc3d7dc2c0ecb6cfe033"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 33, de 31 de março de 2016
@@ -27,7 +27,10 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das 
 
 “Art. 2º O estabelecimento supracitado está autorizado a elaborar e engarrafar os produtos abaixo discriminados, sob encomenda, para a empresa CRS BRANDS INDÚSTRIA E COMÉRCIO LTDA., CNPJ 50.930.072/0001-06 - Jundiaí - SP.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sidra  			Seca Gaseificada</p>  		</td>  		<td>  			<p>CERESER  			CIDRE</p>  		</td>  		<td>  			<p>2206.00.10</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sidra  			Suave Gaseificada</p>  		</td>  		<td>  			<p>CERESER  			CIDRE</p>  		</td>  		<td>  			<p>2206.00.10</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Sidra Seca Gaseificada | CERESER CIDRE | 2206.00.10 | não retornável | 750 ml |
+| Sidra Suave Gaseificada | CERESER CIDRE | 2206.00.10 | não retornável | 750 ml |
 
 **Art. 2º** Fica revogado o Ato Declaratório DRF/CXL nº 222, de 02 de dezembro de 2014, publicado no Diário Oficial da União de 4 de dezembro de 2014.
 

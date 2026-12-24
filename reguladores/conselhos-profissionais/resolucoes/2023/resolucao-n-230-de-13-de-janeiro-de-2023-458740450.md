@@ -25,7 +25,11 @@ O CONSELHO DE ARQUITETURA E URBANISMO DO BRASIL (CAU/BR), no exercício das comp
 
 CAU/MG - PROGRAMAÇÃO ORÇAMENTÁRIA - 2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>15.245.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>15.890.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital</p></td>      <td rowspan="1" colspan="1"><p>2.245.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital</p></td>      <td rowspan="1" colspan="1"><p>1.800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>17.690.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>17.690.000,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS | R$ | DESPESAS | R$ |
+| --- | --- | --- | --- |
+| Receita Corrente | 15.245.000,00 | Despesa Corrente | 15.890.000,00 |
+| Receita Capital | 2.245.000,00 | Despesa Capital | 1.800.000,00 |
+| Total | 17.690.000,00 | Total | 17.690.000,00 |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação.
 

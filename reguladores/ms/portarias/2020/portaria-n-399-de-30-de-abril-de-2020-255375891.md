@@ -43,4 +43,8 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 SERGIPE
 
-<table><tr></tr><tr><td><p>Resolução CIE/SE</p></td><td><p>Município/UF</p></td><td><p>Gestão</p></td><td><p>Laboratório</p></td><td><p>Número de Cadastros de DVMO/ano</p></td></tr><tr><td><p></p><p>Nº 063/2020</p></td><td><p>Sergipe</p></td><td><p>Estadual</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td></td><td><p>Marília/SP</p></td><td><p>Municipal</p></td><td><p>LIM - Laboratório de Imunologia de Marília</p><p>CNES: 5290740</p></td><td><p>-7.217</p></td></tr><tr><td></td><td><p>Maceió/AL</p></td><td><p>Municipal</p></td><td><p>Histocon</p><p>CNES: 7884672</p></td><td><p>7.217</p></td></tr></table>
+| Resolução CIE/SE | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 063/2020 | Sergipe | Estadual | - | - |
+|  | Marília/SP | Municipal | LIM - Laboratório de Imunologia de Marília<br>CNES: 5290740 | -7.217 |
+|  | Maceió/AL | Municipal | Histocon<br>CNES: 7884672 | 7.217 |

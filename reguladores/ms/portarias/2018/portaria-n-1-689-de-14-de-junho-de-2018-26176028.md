@@ -51,14 +51,33 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Municípios com mudança de tipo de ESF para ESFR.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>AM</p></td><td><p>1304401</p></td><td><p>Urucurituba</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507805</p></td><td><p>Senador José Porfírio</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507805</p></td><td><p>Senador José Porfírio</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507805</p></td><td><p>Senador José Porfírio</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1300508</p></td><td><p>Barreirinha</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>3</p></td><td><p>5</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AM | 1304401 | Urucurituba | 1 |
+| PA | 1507805 | Senador José Porfírio | 1 |
+| PA | 1507805 | Senador José Porfírio | 1 |
+| PA | 1507805 | Senador José Porfírio | 1 |
+| AM | 1300508 | Barreirinha | 1 |
+| Total | - | 3 | 5 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Número de Unidade de Apoio</p></td><td><p>Número de Embarcação</p></td></tr><tr><td><p>AM</p></td><td><p>1304401</p></td><td><p>Urucurituba</p></td><td><p>1</p></td><td><p>0000015199</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>PA</p></td><td><p>1507805</p></td><td><p>Senador José Porfírio</p></td><td><p>1</p></td><td><p>0000032158</p></td><td><p>3</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1507805</p></td><td><p>Senador José Porfírio</p></td><td><p>1</p></td><td><p>0000032123</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1507805</p></td><td><p>Senador José Porfírio</p></td><td><p>1</p></td><td><p>0000032131</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1300508</p></td><td><p>Barreirinha</p></td><td><p>1</p></td><td><p>0000007412</p></td><td><p>3</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Número de Unidade de Apoio | Número de Embarcação |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 1304401 | Urucurituba | 1 | 0000015199 | 4 | 4 |
+| PA | 1507805 | Senador José Porfírio | 1 | 0000032158 | 3 | 2 |
+| PA | 1507805 | Senador José Porfírio | 1 | 0000032123 | - | 2 |
+| PA | 1507805 | Senador José Porfírio | 1 | 0000032131 | - | 2 |
+| AM | 1300508 | Barreirinha | 1 | 0000007412 | 3 | 2 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde*</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico (Enfermagem l)</p></td><td><p>Auxiliar ou Técnico (Saúde Bucal)</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1304401</p></td><td><p>Urucurituba</p></td><td><p>1</p></td><td><p>0000015199</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1507805</p></td><td><p>Senador José Porfírio</p></td><td><p>1</p></td><td><p>0000032158</p></td><td><p>7*</p></td><td><p>3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>PA</p></td><td><p>1507805</p></td><td><p>Senador José Porfírio</p></td><td><p>1</p></td><td><p>0000032123</p></td><td><p>14*</p></td><td><p>3</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>PA</p></td><td><p>1507805</p></td><td><p>Senador José Porfírio</p></td><td><p>1</p></td><td><p>0000032131</p></td><td><p>6*</p></td><td><p>3</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1300508</p></td><td><p>Barreirinha</p></td><td><p>1</p></td><td><p>0000007412</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Agente Comunitário de Saúde\* | Microscopista | Auxiliar ou Técnico (Enfermagem l) | Auxiliar ou Técnico (Saúde Bucal) | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1304401 | Urucurituba | 1 | 0000015199 | - | - | 4 | - | 2 |
+| PA | 1507805 | Senador José Porfírio | 1 | 0000032158 | 7\* | 3 | 1 | - | - |
+| PA | 1507805 | Senador José Porfírio | 1 | 0000032123 | 14\* | 3 | - | - | - |
+| PA | 1507805 | Senador José Porfírio | 1 | 0000032131 | 6\* | 3 | 1 | - | - |
+| AM | 1300508 | Barreirinha | 1 | 0000007412 | - | - | 4 | - | 2 |
 
 \* Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo município.

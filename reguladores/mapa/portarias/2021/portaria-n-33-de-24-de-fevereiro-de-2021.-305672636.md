@@ -27,6 +27,15 @@ ANEXO I À PORTARIA Nº 33, DE 24 DE FEVEREIRO DE 2021.
 
 MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALEXANDRA DELEPIANE DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>17681</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA PAULA DA COSTA RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>18735</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDERSON MATHEUS RADONS DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>18567</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRUNA NARJANA BERNARDI</p></td>      <td rowspan="1" colspan="1"><p>18468</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIEGO MÜNCHEN PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>18894</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IGOR FERREIRA AZAMBUJA</p></td>      <td rowspan="1" colspan="1"><p>17823</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JONATAN PELISOLI FORMAGIO</p></td>      <td rowspan="1" colspan="1"><p>17891</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LEONARDO MENEGAT GAVAZZONI</p></td>      <td rowspan="1" colspan="1"><p>18885</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **NOME** | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ALEXANDRA DELEPIANE DA SILVA | 17681 | RS |
+| ANA PAULA DA COSTA RODRIGUES | 18735 | RS |
+| ANDERSON MATHEUS RADONS DE OLIVEIRA | 18567 | RS |
+| BRUNA NARJANA BERNARDI | 18468 | RS |
+| DIEGO MÜNCHEN PINHEIRO | 18894 | RS |
+| IGOR FERREIRA AZAMBUJA | 17823 | RS |
+| JONATAN PELISOLI FORMAGIO | 17891 | RS |
+| LEONARDO MENEGAT GAVAZZONI | 18885 | RS |
 
 Helena Pan Rugeri

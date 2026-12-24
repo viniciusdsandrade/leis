@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53160/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53160/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53160"
-sha256_texto: "c141d2f9568c9613b2bbee100b606610fc297f62b4f77a113dc211cb5a613bc7"
+sha256_texto: "378752551ce3ebf324595be9379b1f5eb5676d51d8ad4905f32dee67f7a867af"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 13, de 6 de junho de 2014
@@ -25,7 +25,9 @@ O Delegado da Receita Federal do Brasil em Santo Ângelo, no uso da atribuição
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>OSNEI  			ANGELO PRILL PILLON</p>  		</td>  		<td>  			<p>834.085.090-34</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| OSNEI ANGELO PRILL PILLON | 834.085.090-34 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -33,4 +33,11 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO GRANDE DO NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/1091-11</p></td>      <td rowspan="1" colspan="1"><p>20.018.054-1</p></td>      <td rowspan="1" colspan="1"><p>Petróleo Brasileiro S.A. - PETROBRAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/1049-00</p></td>      <td rowspan="1" colspan="1"><p>20.067.139-1</p></td>      <td rowspan="1" colspan="1"><p>Petróleo Brasileiro S.A. - PETROBRAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>30.759.670/0001-57</p></td>      <td rowspan="1" colspan="1"><p>20.518.207-0</p></td>      <td rowspan="1" colspan="1"><p>Potiguar E&amp;P S. A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO GRANDE DO NORTE</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>RN</td><td>33.000.167/1091-11</td><td>20.018.054-1</td><td>Petróleo Brasileiro S.A. - PETROBRAS</td></tr>
+<tr><td>2</td><td>RN</td><td>33.000.167/1049-00</td><td>20.067.139-1</td><td>Petróleo Brasileiro S.A. - PETROBRAS</td></tr>
+<tr><td>3</td><td>RN</td><td>30.759.670/0001-57</td><td>20.518.207-0</td><td>Potiguar E&amp;P S. A.</td></tr>
+</table>

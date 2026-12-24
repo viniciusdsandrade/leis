@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54057/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54057/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54057"
-sha256_texto: "40ae5d1837f39e27f34df9049e22a121d6c15e135cedb7e68d9766d4dfe217b5"
+sha256_texto: "2143c7975292d153d840d02de366dd9aff98f3093d47b9b259df24c5127fa128"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 113, de 10 de julho de 2014
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos como Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DANIEL  			D'ANDREA MOREIRA DA SILVA</p>  		</td>  		<td>  			<p>058.298.907-80</p>  		</td>  		<td>  			<p>10074.720918/2014-72</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUIZ  			CARLOS SANTOS</p>  		</td>  		<td>  			<p>612.886.247-00</p>  		</td>  		<td>  			<p>10074.720278/2014-09</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RICARDO  			RODRIGUEZ SILVA</p>  		</td>  		<td>  			<p>769.659.457-53</p>  		</td>  		<td>  			<p>10074.720368/2014-91</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| DANIEL D'ANDREA MOREIRA DA SILVA | 058.298.907-80 | 10074.720918/2014-72 |
+| LUIZ CARLOS SANTOS | 612.886.247-00 | 10074.720278/2014-09 |
+| RICARDO RODRIGUEZ SILVA | 769.659.457-53 | 10074.720368/2014-91 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

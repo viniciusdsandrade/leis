@@ -27,11 +27,18 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 I - o item 4, no campo referente ao Estado do Rio Grande do Sul:
 
-<table><tr></tr><tr><td><p>Unidade Federada: RIO GRANDE DO SUL</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>4</p></td><td><p>RS</p></td><td><p>03.146.349/0001-24</p></td><td><p>096/2760226</p></td><td><p>TRASPORTADORA SULBRASILEIRA DE GAS S/A</p></td></tr></table>
+| Unidade Federada: RIO GRANDE DO SUL |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 4 | RS | 03.146.349/0001-24 | 096/2760226 | TRASPORTADORA SULBRASILEIRA DE GAS S/A |
 
 II - os itens 4 e 5, no campo referente ao Estado de Mato Grosso do Sul:
 
-<table><tr></tr><tr><td><p>Unidade Federada: MATO GROSSO DO SUL</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>4</p></td><td><p>MS</p></td><td><p>33.000.167.0117-31</p></td><td><p>28.299.159-0</p></td><td><p>PETRÓLEO BRASILEIRO S.A - PETROBRAS</p></td></tr><tr><td><p>5</p></td><td><p>MS</p></td><td><p>33.000.167/0228-57</p></td><td><p>28.370.700-3</p></td><td><p>PETRÓLEO BRASILEIRO S.A - PETROBRAS</p></td></tr></table>
+| Unidade Federada: MATO GROSSO DO SUL |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 4 | MS | 33.000.167.0117-31 | 28.299.159-0 | PETRÓLEO BRASILEIRO S.A - PETROBRAS |
+| 5 | MS | 33.000.167/0228-57 | 28.370.700-3 | PETRÓLEO BRASILEIRO S.A - PETROBRAS |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial.
 

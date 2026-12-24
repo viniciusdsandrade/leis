@@ -25,7 +25,17 @@ O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 **Art. 1º** Fica incluída, no anexo único do Ato COTEPE/ICMS 27/18, de 27 de abril de 2018, no campo referente ao Estado do Rio de Janeiro, a seguinte empresa:
 
-<table><tr></tr><tr><td><p>RIO DE JANEIRO</p></td></tr><tr><td><p>BECKER DO BRRASIL LTDA</p><p>CNPJ: 04.736.999/0001-92 I.E: 79.539.082</p><p>RUA VISCONDE DE INHAÚMA, 134 - CONJUNTO 1034 PARTE</p><p>BAIRRO: CENTRO</p><p>CEP: 20091-007 Rio de Janeiro (RJ)</p></td></tr></table>
+RIO DE JANEIRO
+
+BECKER DO BRRASIL LTDA
+
+CNPJ: 04.736.999/0001-92 I.E: 79.539.082
+
+RUA VISCONDE DE INHAÚMA, 134 - CONJUNTO 1034 PARTE
+
+BAIRRO: CENTRO
+
+CEP: 20091-007 Rio de Janeiro (RJ)
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

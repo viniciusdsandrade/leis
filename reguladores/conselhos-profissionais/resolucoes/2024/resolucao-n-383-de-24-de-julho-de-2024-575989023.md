@@ -37,7 +37,20 @@ Da criação das Representações Regionais.
 
 **Art. 3º** - As Representações Regionais são criadas de acordo com a Mesorregiões do Estado de Minas Gerais, na seguinte forma.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mesorregião</p></td>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Número de municípios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noroeste de Minas</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Norte de Minas</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jequitinhonha</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vale do Mucuri</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triângulo Mineiro e Alto Paranaíba</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Central Mineira</p></td>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metropolitana de Belo Horizonte</p></td>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>105</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vale do Rio Doce</p></td>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>102</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Oeste de Minas</p></td>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sul e Sudoeste de Minas</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>146</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campo das Vertentes</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zona da Mata</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>142</p></td>     </tr>    </tbody>   </table>
+| Mesorregião | Código | Número de municípios |
+| --- | --- | --- |
+| Noroeste de Minas | 01 | 19 |
+| Norte de Minas | 02 | 89 |
+| Jequitinhonha | 03 | 51 |
+| Vale do Mucuri | 04 | 23 |
+| Triângulo Mineiro e Alto Paranaíba | 05 | 66 |
+| Central Mineira | 06 | 30 |
+| Metropolitana de Belo Horizonte | 07 | 105 |
+| Vale do Rio Doce | 08 | 102 |
+| Oeste de Minas | 09 | 44 |
+| Sul e Sudoeste de Minas | 10 | 146 |
+| Campo das Vertentes | 11 | 36 |
+| Zona da Mata | 12 | 142 |
 
 **Art. 4º** - As Representações Regionais funcionarão de conformidade com o disposto nesta Resolução.
 

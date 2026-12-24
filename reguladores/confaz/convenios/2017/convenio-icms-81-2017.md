@@ -33,7 +33,8 @@ I - o item 53.0 do Anexo II:
 
 “
 
-<table><tbody><tr><td> <p>53.0</p> </td> <td> <p>01.053.00</p> </td> <td> <p>8507.10</p> </td> <td> <p>Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão, exceto os classificados no CEST 01.053.01</p> </td> </tr></tbody></table>
+| 53.0 | 01.053.00 | 8507.10 | Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão, exceto os classificados no CEST 01.053.01 |
+| --- | --- | --- | --- |
 
 ”;
 
@@ -41,7 +42,8 @@ II - o item 27.0 do Anexo XXI:
 
 “
 
-<table><tbody><tr><td> <p>27.0</p> </td> <td> <p>20.027.00</p> </td> <td> <p>3307.20.10</p> </td> <td> <p>Desodorantes (desodorizantes) corporais líquidos, exceto os classificados no CEST 20.027.01</p> </td> </tr></tbody></table>
+| 27.0 | 20.027.00 | 3307.20.10 | Desodorantes (desodorizantes) corporais líquidos, exceto os classificados no CEST 20.027.01 |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -49,7 +51,8 @@ III - o item 29.0 do Anexo XXI:
 
 “
 
-<table><tbody><tr><td> <p>29.0</p> </td> <td> <p>20.029.00</p> </td> <td> <p>3307.20.90</p> </td> <td> <p>Outros desodorantes (desodorizantes) corporais, exceto os classificados no CEST 20.029.01</p> </td> </tr></tbody></table>
+| 29.0 | 20.029.00 | 3307.20.90 | Outros desodorantes (desodorizantes) corporais, exceto os classificados no CEST 20.029.01 |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -59,7 +62,8 @@ I - o item 53.1 do Anexo II:
 
 “
 
-<table><tbody><tr><td> <p>53.1</p> </td> <td> <p>01.053.01</p> </td> <td> <p>8507.10.10</p> </td> <td> <p>Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão e de capacidade inferior a 20 Ah e tensão inferior ou igual a 12 V</p> </td> </tr></tbody></table>
+| 53.1 | 01.053.01 | 8507.10.10 | Acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão e de capacidade inferior a 20 Ah e tensão inferior ou igual a 12 V |
+| --- | --- | --- | --- |
 
 ”
 
@@ -67,7 +71,8 @@ II - o item 27.1 do Anexo XXI:
 
 “
 
-<table><tbody><tr><td> <p>27.1</p> </td> <td> <p>20.027.01</p> </td> <td> <p>3307.20.10</p> </td> <td> <p>Loções e óleos desodorantes hidratantes líquidos</p> </td> </tr></tbody></table>
+| 27.1 | 20.027.01 | 3307.20.10 | Loções e óleos desodorantes hidratantes líquidos |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -75,7 +80,8 @@ III - o item 29.1 do Anexo XXI:
 
 “
 
-<table><tbody><tr><td> <p>29.1</p> </td> <td> <p>20.029.01</p> </td> <td> <p>3307.20.90</p> </td> <td> <p>Outras loções e óleos desodorantes hidratantes</p> </td> </tr></tbody></table>
+| 29.1 | 20.029.01 | 3307.20.90 | Outras loções e óleos desodorantes hidratantes |
+| --- | --- | --- | --- |
 
 ”.
 

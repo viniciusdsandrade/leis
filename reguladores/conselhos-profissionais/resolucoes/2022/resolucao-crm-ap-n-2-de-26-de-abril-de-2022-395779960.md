@@ -459,16 +459,73 @@ ANEXOS A RESOLUÇÃO 002/2022/CRMAP - PLANO DE CARGOS E SALÁRIOS
 
 ## ANEXO I — Tabela Salarial: Assistente Administrativo/Técnico em Informática/Motorista
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NIVEL</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>NIVEL</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1.933,27</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>2.601,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>1.971,94</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>2.653,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>2.011,38</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>2.707,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>2.051,60</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>2.761,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>2.092,64</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>2.816,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>2.134,49</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>2.872,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>2.177,18</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>2.930,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>2.220,72</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>2.988,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>2.265,14</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>3.048,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>2.310,44</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>3.109,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>2.356,65</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>3.171,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>2.403,78</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>3.235,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>2.451,86</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>3.299,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>2.500,89</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>3.365,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>2.550,91</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>3.433,19</p></td>     </tr>    </tbody>   </table>
+| NIVEL | VALOR | NIVEL | VALOR |
+| --- | --- | --- | --- |
+| 1 | 1.933,27 | 16 | 2.601,93 |
+| 2 | 1.971,94 | 17 | 2.653,97 |
+| 3 | 2.011,38 | 18 | 2.707,05 |
+| 4 | 2.051,60 | 19 | 2.761,19 |
+| 5 | 2.092,64 | 20 | 2.816,41 |
+| 6 | 2.134,49 | 21 | 2.872,74 |
+| 7 | 2.177,18 | 22 | 2.930,20 |
+| 8 | 2.220,72 | 23 | 2.988,80 |
+| 9 | 2.265,14 | 24 | 3.048,58 |
+| 10 | 2.310,44 | 25 | 3.109,55 |
+| 11 | 2.356,65 | 26 | 3.171,74 |
+| 12 | 2.403,78 | 27 | 3.235,17 |
+| 13 | 2.451,86 | 28 | 3.299,88 |
+| 14 | 2.500,89 | 29 | 3.365,87 |
+| 15 | 2.550,91 | 30 | 3.433,19 |
 
 ## ANEXO I — Tabela Salarial: Médico Fiscal
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NIVEL</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>NIVEL</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6.200,00</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>8.344,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>6.324,00</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>8.511,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>6.450,48</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>8.681,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>6.579,48</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>8.855,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>6.711,07</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>9.032,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>6.845,30</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>9.212,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>6.982,21</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>9.397,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>7.121,85</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>9.585,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>7.264,29</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>9.776,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>7.409,57</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>9.972,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>7.757,11</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>10.171,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>7.708,92</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>10.375,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>7.963,10</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>10.582,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>8.020,36</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>10.794,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>8.180,77</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>11.010,24</p></td>     </tr>    </tbody>   </table>
+| NIVEL | VALOR | NIVEL | VALOR |
+| --- | --- | --- | --- |
+| 1 | 6.200,00 | 16 | 8.344,38 |
+| 2 | 6.324,00 | 17 | 8.511,27 |
+| 3 | 6.450,48 | 18 | 8.681,50 |
+| 4 | 6.579,48 | 19 | 8.855,13 |
+| 5 | 6.711,07 | 20 | 9.032,23 |
+| 6 | 6.845,30 | 21 | 9.212,87 |
+| 7 | 6.982,21 | 22 | 9.397,31 |
+| 8 | 7.121,85 | 23 | 9.585,07 |
+| 9 | 7.264,29 | 24 | 9.776,78 |
+| 10 | 7.409,57 | 25 | 9.972,31 |
+| 11 | 7.757,11 | 26 | 10.171,76 |
+| 12 | 7.708,92 | 27 | 10.375,19 |
+| 13 | 7.963,10 | 28 | 10.582,70 |
+| 14 | 8.020,36 | 29 | 10.794,35 |
+| 15 | 8.180,77 | 30 | 11.010,24 |
 
 ## ANEXO II — Quantitativo de Pessoal
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico em Informática</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Motorista</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria Jurídica</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessoria Jurídica</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria Financeira e Contábil</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria Administrativa</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessoria de Comunicação</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auditoria Interna</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setor de Registro - Pessoa Física</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setor de Registro - Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setor Judicante</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setor de Serviços Gerais</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setor de Transporte</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setor de Patrimônio e Almoxarifado</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comissão Permanente de Licitação - CPL</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>     </tr>    </tbody>   </table>
+| CARGO/FUNÇÃO | QUANTIDADE |
+| --- | --- |
+| Assistente Administrativo | 15 |
+| Técnico em Informática | 01 |
+| Motorista | 02 |
+| Coordenadoria Jurídica | 01 |
+| Assessoria Jurídica | 02 |
+| Coordenadoria Financeira e Contábil | 01 |
+| Coordenadoria Administrativa | 01 |
+| Assessoria de Comunicação | 01 |
+| Auditoria Interna | 01 |
+| Setor de Registro - Pessoa Física | 01 |
+| Setor de Registro - Pessoa Jurídica | 01 |
+| Setor Judicante | 01 |
+| Setor de Serviços Gerais | 01 |
+| Setor de Transporte | 01 |
+| Setor de Patrimônio e Almoxarifado | 01 |
+| Comissão Permanente de Licitação - CPL | 03 |
 
 ## ANEXO III — Tabela Salarial de Cargos Comissionados e Funções Gratificadas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Função</p></td>      <td rowspan="1" colspan="1"><p>Simbologia</p></td>      <td rowspan="1" colspan="1"><p>Empregado Efetivo</p></td>      <td rowspan="1" colspan="1"><p>Empregado Nomeado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria Jurídica</p></td>      <td rowspan="1" colspan="1"><p>NS3</p></td>      <td rowspan="1" colspan="1"><p>8.492,78</p></td>      <td rowspan="1" colspan="1"><p>12.132,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessoria Jurídica</p></td>      <td rowspan="1" colspan="1"><p>NS1</p></td>      <td rowspan="1" colspan="1"><p>2.192,73</p></td>      <td rowspan="1" colspan="1"><p>5.132,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Financeiro e Contábil</p></td>      <td rowspan="1" colspan="1"><p>NS2</p></td>      <td rowspan="1" colspan="1"><p>7.352,34</p></td>      <td rowspan="1" colspan="1"><p>10.503,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Administrativo</p></td>      <td rowspan="1" colspan="1"><p>NS1</p></td>      <td rowspan="1" colspan="1"><p>2.192,73</p></td>      <td rowspan="1" colspan="1"><p>5.132,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessoria de Comunicação</p></td>      <td rowspan="1" colspan="1"><p>NS1</p></td>      <td rowspan="1" colspan="1"><p>2.192,73</p></td>      <td rowspan="1" colspan="1"><p>5.132,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auditoria Interna</p></td>      <td rowspan="1" colspan="1"><p>NS1</p></td>      <td rowspan="1" colspan="1"><p>2.192,73</p></td>      <td rowspan="1" colspan="1"><p>5.132,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Setor/CPL</p></td>      <td rowspan="1" colspan="1"><p>FG1</p></td>      <td rowspan="1" colspan="1"><p>1.213,20</p></td>      <td rowspan="1" colspan="1"><p>2.685,93</p></td>     </tr>    </tbody>   </table>
+| Cargo/Função | Simbologia | Empregado Efetivo | Empregado Nomeado |
+| --- | --- | --- | --- |
+| Coordenadoria Jurídica | NS3 | 8.492,78 | 12.132,54 |
+| Assessoria Jurídica | NS1 | 2.192,73 | 5.132,48 |
+| Coordenador Financeiro e Contábil | NS2 | 7.352,34 | 10.503,34 |
+| Coordenador Administrativo | NS1 | 2.192,73 | 5.132,48 |
+| Assessoria de Comunicação | NS1 | 2.192,73 | 5.132,48 |
+| Auditoria Interna | NS1 | 2.192,73 | 5.132,48 |
+| Chefe de Setor/CPL | FG1 | 1.213,20 | 2.685,93 |

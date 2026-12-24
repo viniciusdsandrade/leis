@@ -23,15 +23,45 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam excluídas do Anexo I da Resolução nº 102, de 2018, da Câmara de Comércio Exterior, as seguintes autopeças, incluídas pelos respectivos atos legais indicados:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td><td rowspan="1" colspan="1"><p>Nº Ex</p></td><td rowspan="1" colspan="1"><p>Ato Legal</p></td></tr><tr><td rowspan="1" colspan="1"><p>8505.11.00</p></td><td rowspan="1" colspan="1"><p>003</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 41, de 04/05/2020.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8523.52.10</p></td><td rowspan="1" colspan="1"><p>001</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8523.52.10</p></td><td rowspan="1" colspan="1"><p>002</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>021</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>023</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>070</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8482.91.19</p></td><td rowspan="1" colspan="1"><p>003</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8483.10.90</p></td><td rowspan="1" colspan="1"><p>003</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8483.10.90</p></td><td rowspan="1" colspan="1"><p>006</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8708.50.99</p></td><td rowspan="1" colspan="1"><p>021</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8708.50.99</p></td><td rowspan="1" colspan="1"><p>022</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8708.50.99</p></td><td rowspan="1" colspan="1"><p>023</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8708.91.00</p></td><td rowspan="1" colspan="1"><p>005</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>9401.90.90</p></td><td rowspan="1" colspan="1"><p>004</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr></table>
+| NCM | Nº Ex | Ato Legal |
+| --- | --- | --- |
+| 8505.11.00 | 003 | Resolução CAMEX n° 41, de 04/05/2020. |
+| 8523.52.10 | 001 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8523.52.10 | 002 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8412.21.90 | 021 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8412.21.90 | 023 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8412.21.90 | 070 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8482.91.19 | 003 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8483.10.90 | 003 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8483.10.90 | 006 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8708.50.99 | 021 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8708.50.99 | 022 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8708.50.99 | 023 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8708.91.00 | 005 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 9401.90.90 | 004 | Resolução CAMEX n° 102, de 17/12/2018. |
 
 **Art. 2º** Ficam excluídas do Anexo II da Resolução nº 102, de 2018, da Câmara de Comércio Exterior, as seguintes autopeças, incluídas pelos respectivos atos legais indicados:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td><td rowspan="1" colspan="1"><p>Nº Ex</p></td><td rowspan="1" colspan="1"><p>Resolução que concedeu o Ex-tarifário</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>028</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>029</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>033</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>036</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>039</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>045</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>050</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>053</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>054</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8412.21.90</p></td><td rowspan="1" colspan="1"><p>056</p></td><td rowspan="1" colspan="1"><p>Resolução CAMEX n° 102, de 17/12/2018.</p></td></tr></table>
+| NCM | Nº Ex | Resolução que concedeu o Ex-tarifário |
+| --- | --- | --- |
+| 8412.21.90 | 028 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8412.21.90 | 029 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8412.21.90 | 033 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8412.21.90 | 036 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8412.21.90 | 039 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8412.21.90 | 045 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8412.21.90 | 050 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8412.21.90 | 053 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8412.21.90 | 054 | Resolução CAMEX n° 102, de 17/12/2018. |
+| 8412.21.90 | 056 | Resolução CAMEX n° 102, de 17/12/2018. |
 
 **Art. 3º** Ficam incluídos, no Anexo I do respectivo ato legal indicado, os Ex-tarifários:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td><td rowspan="1" colspan="1"><p>Nº Ex</p></td><td rowspan="1" colspan="1"><p>Descrição</p></td><td rowspan="1" colspan="1"><p>Ato Legal</p></td></tr><tr><td rowspan="1" colspan="1"><p>8505.11.00</p></td><td rowspan="1" colspan="1"><p>005</p></td><td rowspan="1" colspan="1"><p>Imã permanente de neodímio ou outra composição de terras raras, com baixa massa e volume, para a geração de campo magnético de alta performance, do tipo usado em produto automotivo.</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8523.52.10</p></td><td rowspan="1" colspan="1"><p>008</p></td><td rowspan="1" colspan="1"><p>Transponder de comunicação por radiofrequência entre 100 e 150 KHz (RF-ID) de acionamento por aproximação para identificação de chave veicular, envolto em encapsulamento plástico.</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, 17/12/2018.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8523.52.10</p></td><td rowspan="1" colspan="1"><p>009</p></td><td rowspan="1" colspan="1"><p>Transponder de comunicação por radiofrequência entre 100 e 150 KHz (RF-ID), de acionamento por aproximação para identificação de chave veicular, envolto em encapsulamento vítreo.</p></td><td rowspan="1" colspan="1"><p>Resolução Camex nº 102, 17/12/2018.</p></td></tr></table>
+| NCM | Nº Ex | Descrição | Ato Legal |
+| --- | --- | --- | --- |
+| 8505.11.00 | 005 | Imã permanente de neodímio ou outra composição de terras raras, com baixa massa e volume, para a geração de campo magnético de alta performance, do tipo usado em produto automotivo. | Resolução Camex nº 102, 17/12/2018. |
+| 8523.52.10 | 008 | Transponder de comunicação por radiofrequência entre 100 e 150 KHz (RF-ID) de acionamento por aproximação para identificação de chave veicular, envolto em encapsulamento plástico. | Resolução Camex nº 102, 17/12/2018. |
+| 8523.52.10 | 009 | Transponder de comunicação por radiofrequência entre 100 e 150 KHz (RF-ID), de acionamento por aproximação para identificação de chave veicular, envolto em encapsulamento vítreo. | Resolução Camex nº 102, 17/12/2018. |
 
 **Art. 4º** Esta Resolução entrará em vigor na data de sua publicação, produzindo efeitos a partir de 1º de setembro de 2020.
 

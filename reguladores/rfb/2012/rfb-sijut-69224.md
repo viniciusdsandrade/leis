@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69224/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69224/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69224"
-sha256_texto: "6e5a84fcf2d0b7297ba59881ba5380d7142a7ce3b89ba897feca263516d8e6bb"
+sha256_texto: "53ff3ad9516ef90c42d2943057c90da3c0b5bf6add04fd8fc20b641e731a92f2"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/JOA nº 3, de 5 de janeiro de 2012
@@ -27,7 +27,10 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM JOAÇABA/SC, tendo em vista a compet
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>PROCESSO  				  				</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL   				</p>  			</td>  			<td>  				<p>PORTARIA  				DE EXCLUSÃO   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>79.515.904/0001-00  				  				</p>  			</td>  			<td>  				<p>10925.001.569/2010-02  				  				</p>  			</td>  			<td>  				<p>MCA  				PEÇAS E ACESSÓRIOS LTDA ME   				</p>  			</td>  			<td>  				<p>2359  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>82.827.718/0001-10  				  				</p>  			</td>  			<td>  				<p>10925.001.568/2010-50  				  				</p>  			</td>  			<td>  				<p>MERCADO  				DE TECIDOS LEON LTDA   				</p>  			</td>  			<td>  				<p>2350  				  				</p>  			</td>  		</tr>  	</table>
+| CNPJ | PROCESSO | NOME EMPRESARIAL | PORTARIA DE EXCLUSÃO |
+| --- | --- | --- | --- |
+| 79.515.904/0001-00 | 10925.001.569/2010-02 | MCA PEÇAS E ACESSÓRIOS LTDA ME | 2359 |
+| 82.827.718/0001-10 | 10925.001.568/2010-50 | MERCADO DE TECIDOS LEON LTDA | 2350 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

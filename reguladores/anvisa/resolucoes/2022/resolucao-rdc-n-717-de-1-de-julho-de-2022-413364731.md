@@ -175,8 +175,105 @@ Diretor-Presidente
 
 ## ANEXO I — LIMITES MÁXIMOS DE SUBSTÂNCIAS NA ÁGUA MINERAL NATURAL E NA ÁGUA NATURAL
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p><strong>Substância</strong></p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Classificação</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Limite máximo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Requisitos específicos</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Antimônio</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,005 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Arsênio</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,01 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Calculado como arsênio total</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Bário</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,7 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Boro</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>5 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cádmio</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,003 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cromo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,05 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Calculado como cromo total</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cobre</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cianeto</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,07 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Chumbo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,01 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Manganês</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,5 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mercúrio</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,001 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Níquel</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,02 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Nitrato</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>50 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Calculado como nitrato</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Nitrito</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,02 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Calculado como nitrito</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Selênio</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Inorgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,01 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Acrilamida</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Orgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,5 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Benzeno</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Orgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>5 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Benzopireno</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Orgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,7 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cloreto de Vinila</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Orgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>5 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1,2 Dicloroetano</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Orgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>10 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1,1 Dicloroeteno</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Orgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>30 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Diclorometano</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Orgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Estireno</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Orgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tetracloreto de Carbono</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Orgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tetracloroeteno</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Orgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>40 µg /L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Triclorobenzenos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Orgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tricloroeteno</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Orgânica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>70 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Alaclor</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Aldrin e Dieldrin</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,03 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Atrazina</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Bentazona</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>300 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Clordano (isômeros)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,2 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,4 D</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>30 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>DDT (isômeros)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Endossulfan</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Endrin</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,6 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Glifosato</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>500 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Heptacloro e Heptacloro epóxido</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,03 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Hexaclorobenzeno</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Lindano (gama-BHC)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Metolacloro</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>10 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Metoxicloro</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Molinato</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>6 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Pendimetalina</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Pentaclorofenol</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>9 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Permetrina</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Propanil</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Simazina</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Trifluralina</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Agrotóxicos</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Microcistinas</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Cianotoxinas</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1 µg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Bromato</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desinfetantes e produtos secundários</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,025 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Limite estabelecido de acordo com o desinfetante utilizado.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Clorito</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desinfetantes e produtos secundários</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,2 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Limite estabelecido de acordo com o desinfetante utilizado.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cloro livre</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desinfetantes e produtos secundários</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>5 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Limite estabelecido de acordo com o desinfetante utilizado.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Monocloramina</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desinfetantes e produtos secundários</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Limite estabelecido de acordo com o desinfetante utilizado.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,4,6 Triclorofenol</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desinfetantes e produtos secundários</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,2 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Limite estabelecido de acordo com o desinfetante utilizado.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Trihalometanos total</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Desinfetantes e produtos secundários</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,1 mg/L</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Limite estabelecido de acordo com o desinfetante utilizado.</p> 			</td> 		</tr> 	</tbody> </table>
+| **Substância** | Classificação | Limite máximo | Requisitos específicos |
+| --- | --- | --- | --- |
+| Antimônio | Inorgânica | 0,005 mg/L |  |
+| Arsênio | Inorgânica | 0,01 mg/L | Calculado como arsênio total |
+| Bário | Inorgânica | 0,7 mg/L |  |
+| Boro | Inorgânica | 5 mg/L |  |
+| Cádmio | Inorgânica | 0,003 mg/L |  |
+| Cromo | Inorgânica | 0,05 mg/L | Calculado como cromo total |
+| Cobre | Inorgânica | 1 mg/L |  |
+| Cianeto | Inorgânica | 0,07 mg/L |  |
+| Chumbo | Inorgânica | 0,01 mg/L |  |
+| Manganês | Inorgânica | 0,5 mg/L |  |
+| Mercúrio | Inorgânica | 0,001 mg/L |  |
+| Níquel | Inorgânica | 0,02 mg/L |  |
+| Nitrato | Inorgânica | 50 mg/L | Calculado como nitrato |
+| Nitrito | Inorgânica | 0,02 mg/L | Calculado como nitrito |
+| Selênio | Inorgânica | 0,01 mg/L |  |
+| Acrilamida | Orgânica | 0,5 µg/L |  |
+| Benzeno | Orgânica | 5 µg/L |  |
+| Benzopireno | Orgânica | 0,7 µg/L |  |
+| Cloreto de Vinila | Orgânica | 5 µg/L |  |
+| 1,2 Dicloroetano | Orgânica | 10 µg/L |  |
+| 1,1 Dicloroeteno | Orgânica | 30 µg/L |  |
+| Diclorometano | Orgânica | 20 µg/L |  |
+| Estireno | Orgânica | 20 µg/L |  |
+| Tetracloreto de Carbono | Orgânica | 2 µg/L |  |
+| Tetracloroeteno | Orgânica | 40 µg /L |  |
+| Triclorobenzenos | Orgânica | 20 µg/L |  |
+| Tricloroeteno | Orgânica | 70 µg/L |  |
+| Alaclor | Agrotóxicos | 20 µg/L |  |
+| Aldrin e Dieldrin | Agrotóxicos | 0,03 µg/L |  |
+| Atrazina | Agrotóxicos | 2 µg/L |  |
+| Bentazona | Agrotóxicos | 300 µg/L |  |
+| Clordano (isômeros) | Agrotóxicos | 0,2 µg/L |  |
+| 2,4 D | Agrotóxicos | 30 µg/L |  |
+| DDT (isômeros) | Agrotóxicos | 2 µg/L |  |
+| Endossulfan | Agrotóxicos | 20 µg/L |  |
+| Endrin | Agrotóxicos | 0,6 µg/L |  |
+| Glifosato | Agrotóxicos | 500 µg/L |  |
+| Heptacloro e Heptacloro epóxido | Agrotóxicos | 0,03 µg/L |  |
+| Hexaclorobenzeno | Agrotóxicos | 1 µg/L |  |
+| Lindano (gama-BHC) | Agrotóxicos | 2 µg/L |  |
+| Metolacloro | Agrotóxicos | 10 µg/L |  |
+| Metoxicloro | Agrotóxicos | 20 µg/L |  |
+| Molinato | Agrotóxicos | 6 µg/L |  |
+| Pendimetalina | Agrotóxicos | 20 µg/L |  |
+| Pentaclorofenol | Agrotóxicos | 9 µg/L |  |
+| Permetrina | Agrotóxicos | 20 µg/L |  |
+| Propanil | Agrotóxicos | 20 µg/L |  |
+| Simazina | Agrotóxicos | 2 µg/L |  |
+| Trifluralina | Agrotóxicos | 20 µg/L |  |
+| Microcistinas | Cianotoxinas | 1 µg/L |  |
+| Bromato | Desinfetantes e produtos secundários | 0,025 mg/L | Limite estabelecido de acordo com o desinfetante utilizado. |
+| Clorito | Desinfetantes e produtos secundários | 0,2 mg/L | Limite estabelecido de acordo com o desinfetante utilizado. |
+| Cloro livre | Desinfetantes e produtos secundários | 5 mg/L | Limite estabelecido de acordo com o desinfetante utilizado. |
+| Monocloramina | Desinfetantes e produtos secundários | 3 mg/L | Limite estabelecido de acordo com o desinfetante utilizado. |
+| 2,4,6 Triclorofenol | Desinfetantes e produtos secundários | 0,2 mg/L | Limite estabelecido de acordo com o desinfetante utilizado. |
+| Trihalometanos total | Desinfetantes e produtos secundários | 0,1 mg/L | Limite estabelecido de acordo com o desinfetante utilizado. |
 
 ## ANEXO II — SAIS DE GRAU ALIMENTÍCIO AUTORIZADOS PARA ADIÇÃO EM ÁGUA ADICIONADA DE SAIS E ÁGUA DO MAR DESSALINIZADA E POTÁVEL
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p><strong>Sais de grau alimentício autorizados</strong></p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Bicarbonato de cálcio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Bicarbonato de magnésio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Bicarbonato de potássio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Bicarbonato de sódio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Carbonato de cálcio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Carbonato de magnésio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Carbonato de potássio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Carbonato de sódio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cloreto de cálcio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cloreto de magnésio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cloreto de potássio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cloreto de sódio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Sulfato de cálcio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Sulfato de magnésio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Sulfato de potássio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Sulfato de sódio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Citrato de cálcio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Citrato de magnésio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Citrato de potássio</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Citrato de sódio</p> 			</td> 		</tr> 	</tbody> </table>
+**Sais de grau alimentício autorizados**
+
+Bicarbonato de cálcio
+
+Bicarbonato de magnésio
+
+Bicarbonato de potássio
+
+Bicarbonato de sódio
+
+Carbonato de cálcio
+
+Carbonato de magnésio
+
+Carbonato de potássio
+
+Carbonato de sódio
+
+Cloreto de cálcio
+
+Cloreto de magnésio
+
+Cloreto de potássio
+
+Cloreto de sódio
+
+Sulfato de cálcio
+
+Sulfato de magnésio
+
+Sulfato de potássio
+
+Sulfato de sódio
+
+Citrato de cálcio
+
+Citrato de magnésio
+
+Citrato de potássio
+
+Citrato de sódio

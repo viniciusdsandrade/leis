@@ -341,7 +341,8 @@ DEMONSTRATIVO DE LOTE DE CRÉDITOS REUNIDOS PARA ALCANCE DO VALOR MÍNIMO DE INS
 
 Informações sobre os \_\_\_\_\_\_ processos administrativos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo administrativo</p></td>      <td rowspan="1" colspan="1"><p>Auto de Infração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Processo administrativo | Auto de Infração |
+| --- | --- |
 
 Identificação do Devedor Principal:
 

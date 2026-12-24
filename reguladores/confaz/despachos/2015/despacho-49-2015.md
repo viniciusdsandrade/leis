@@ -25,6 +25,9 @@ baixado_em: 2026-11-28
 
 **Nº 049** - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p> </p> <p> </p> <p> </p> <p>ELGIN SA</p> <p> </p> <p> </p> </td> <td> <p> </p> <p>52.556.578/0008-07</p> </td> <td> <p>AV VEREADOR DANTE JORDAO STOPA,  47</p> <p>Cidade: Mogi das Cruzes –Cesar de Sousa -  SP</p> <p>CEP: 88203-90</p> </td> </tr><tr><td> <p> </p> <p>Micro Office Informática Ltda.</p> </td> <td> <p>03.866.664/0001-26</p> </td> <td> <p>R. Comendador Bento Aguiar, 26 lojas 4 a 10 – Madalena, Recife/PE</p> <p>CEP: 550720-705</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| ELGIN SA | 52.556.578/0008-07 | AV VEREADOR DANTE JORDAO STOPA, 47<br>Cidade: Mogi das Cruzes –Cesar de Sousa - SP<br>CEP: 88203-90 |
+| Micro Office Informática Ltda. | 03.866.664/0001-26 | R. Comendador Bento Aguiar, 26 lojas 4 a 10 – Madalena, Recife/PE<br>CEP: 550720-705 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

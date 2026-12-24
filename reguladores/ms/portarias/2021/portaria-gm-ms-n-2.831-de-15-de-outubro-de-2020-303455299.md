@@ -45,6 +45,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS DESABILITADOS</p></td>      <td rowspan="1" colspan="1"><p>TOTAL Nº DE LEITOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEDUZIDO (R$ ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>292740</p></td>      <td rowspan="1" colspan="1"><p>SALVADOR</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL GERAL ERNESTO SIMÕES FILHO</p></td>      <td rowspan="1" colspan="1"><p>0004073</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>TIPO II</p></td>      <td rowspan="1" colspan="1"><p>26.03 - UTI II PEDIÁTRICO</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>191.209,80</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS | TOTAL Nº DE LEITOS | VALOR A SER DEDUZIDO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 292740 | SALVADOR | HOSPITAL GERAL ERNESTO SIMÕES FILHO | 0004073 | ESTADUAL | TIPO II | 26.03 - UTI II PEDIÁTRICO | 5 | 0 | 191.209,80 |
 
 Republicada por ter saído com incorreção no DOU nº 199, de 16 de outubro de 2020, Seção 1 , página 78 .

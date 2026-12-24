@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECI MENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS EXISTENTES</p></td><td><p>Nº DE LEITO NOVO</p></td><td><p>Nº TOTAL DE LEITOS</p></td><td><p>VALOR CUSTEIO 01 (UM) LEITO NOVO (R$ ANO)</p></td></tr><tr><td><p>410550</p></td><td><p>PR</p></td><td><p>CIANORTE</p></td><td><p>FUNDA ÇÃO HOSPITA LAR DE SAÚDE</p></td><td><p>273589</p></td><td><p>MUNICIPAL</p></td><td><p>81.855</p></td><td><p>UTI</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>7</p></td><td><p>1</p></td><td><p>8</p></td><td><p>139.786,24</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECI MENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS EXISTENTES | Nº DE LEITO NOVO | Nº TOTAL DE LEITOS | VALOR CUSTEIO 01 (UM) LEITO NOVO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 410550 | PR | CIANORTE | FUNDA ÇÃO HOSPITA LAR DE SAÚDE | 273589 | MUNICIPAL | 81.855 | UTI | 26.01 - UTI II ADULTO | 7 | 1 | 8 | 139.786,24 |

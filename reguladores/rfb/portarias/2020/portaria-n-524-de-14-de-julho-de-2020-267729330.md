@@ -23,7 +23,10 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL, no uso das
 
 **Art. 1º** No Anexo Único da Portaria SRRF07 nº 245, de 20 de abril de 2020, publicada no DOU de 28 de abril de 2020, seção 1, página 30, ficam incluídas as seguintes Equipes Regionais Especializadas:
 
-<table><tr></tr><tr><td><p>EQUIPE REGIONAL</p></td><td><p>DELEGACIA DIRIGENTE</p></td></tr><tr><td><p>Equipe de Cadastro (ECAD)</p></td><td><p>DRF - Rio de Janeiro I</p></td></tr><tr><td><p>Equipe de Monitoramento de Órgãos do Poder Público (EOPP)</p></td><td><p>DRF - Rio de Janeiro I</p></td></tr></table>
+| EQUIPE REGIONAL | DELEGACIA DIRIGENTE |
+| --- | --- |
+| Equipe de Cadastro (ECAD) | DRF - Rio de Janeiro I |
+| Equipe de Monitoramento de Órgãos do Poder Público (EOPP) | DRF - Rio de Janeiro I |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

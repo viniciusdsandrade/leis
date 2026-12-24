@@ -25,7 +25,21 @@ O SECRETARIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIOR
 
 **Parágrafo único.** Os seguintes parâmetros serão adotados para as exportações colombianas para o Brasil:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PARÂMETROS</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Insumo</p></td>      <td rowspan="1" colspan="1"><p>Único</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Classificação tarifária</p></td>      <td rowspan="1" colspan="1"><p>5402.20.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Descrição do Insumo</p></td>      <td rowspan="1" colspan="1"><p>Filamentos de poliéster pré-ativado, ATBE - Alta Tenacidade Baixo Encolhimento com Alongamento à ruptura = 19% +/- 2, Encolhimento Térmico (180º, 15 min) = 4,5 +/- 0,5, exclusivos para a aplicação em tecidos de reforço para correias transportadoras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Título (DX)</p></td>      <td rowspan="1" colspan="1"><p>1100 Dtex</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Número de filamentos</p></td>      <td rowspan="1" colspan="1"><p>192 (cento e noventa e dois)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Número de torções por m2</p></td>      <td rowspan="1" colspan="1"><p>0 (zero)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Número de cabos</p></td>      <td rowspan="1" colspan="1"><p>1 (um)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Lustre</p></td>      <td rowspan="1" colspan="1"><p>Brilhante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Composição</p></td>      <td rowspan="1" colspan="1"><p>100% poliéster</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>j) Tipo</p></td>      <td rowspan="1" colspan="1"><p>Poliéster adesivo de alta tenacidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>k) Cor</p></td>      <td rowspan="1" colspan="1"><p>Cru (branco)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>l) Processo</p></td>      <td rowspan="1" colspan="1"><p>Liso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>m) Quantidade autorizada em quilogramas</p></td>      <td rowspan="1" colspan="1"><p>327.600 kg</p></td>     </tr>    </tbody>   </table>
+| **PARÂMETROS** | DESCRIÇÃO |
+| --- | --- |
+| a) Insumo | Único |
+| b) Classificação tarifária | 5402.20.00 |
+| c) Descrição do Insumo | Filamentos de poliéster pré-ativado, ATBE - Alta Tenacidade Baixo Encolhimento com Alongamento à ruptura = 19% +/- 2, Encolhimento Térmico (180º, 15 min) = 4,5 +/- 0,5, exclusivos para a aplicação em tecidos de reforço para correias transportadoras |
+| d) Título (DX) | 1100 Dtex |
+| e) Número de filamentos | 192 (cento e noventa e dois) |
+| f) Número de torções por m2 | 0 (zero) |
+| g) Número de cabos | 1 (um) |
+| h) Lustre | Brilhante |
+| i) Composição | 100% poliéster |
+| j) Tipo | Poliéster adesivo de alta tenacidade |
+| k) Cor | Cru (branco) |
+| l) Processo | Liso |
+| m) Quantidade autorizada em quilogramas | 327.600 kg |
 
 **Art. 2º** Para efeitos das operações de exportação amparadas pelo Mecanismos, a parte exportadora deverá indicar no Campo de Observações do Certificado de Origem a referência ao Mecanismo de exceção para o período disposto no art. 3º desta Portaria, nos termos do previsto no art. 3º, do Apêndice 4, do Anexo IV do ACE 72.
 

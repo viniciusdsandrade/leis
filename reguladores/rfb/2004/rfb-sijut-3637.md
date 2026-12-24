@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3637/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3637/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3637"
-sha256_texto: "72551583cf518db7d82ecd68c2f89f78819cbd536b480eee4f5432d110d57fc6"
+sha256_texto: "3139053ec9df68c5039a46326c60fbed64082aec72b8a4de9dacb3d59e0db92a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 11, de 25 de março de 2004
@@ -39,4 +39,7 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA III-M SELLETA MAÇO 09/01/2003 III-R SELLETA BOX 09/01/2003
 
-<table>   <tbody><tr>    <td>    <p>CLASSE    FISCAL</p>     </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>VERSÃO</p>    </td>    <td>     <p>VIGÊNCIA</p>    </td>    </tr>   <tr>    <td>    <p>III-M</p>    </td>    <td>     <p>SELLETA</p>    </td>    <td>    <p>MAÇO</p>    </td>    <td>    <p>09/01/2003</p>     </td>    </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>SELLETA</p>     </td>    <td>    <p>BOX</p>    </td>    <td>    <p>09/01/2003</p>    </td>    </tr>   </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III-M | SELLETA | MAÇO | 09/01/2003 |
+| III-R | SELLETA | BOX | 09/01/2003 |

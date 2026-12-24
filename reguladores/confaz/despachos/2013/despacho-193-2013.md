@@ -25,6 +25,8 @@ Publica o Credenciamento das Empresas Fabricantes-Convertedoras de Bobina de Pap
 
 **Nº 193 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE/ICMS 4/10, de 11 de março de 2010, publica os credenciamentos das Empresas Fabricantes - Convertedoras a seguir identificadas para Fabricação de Bobinas de Papel para uso em Equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p> </p> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>CEWAPEL FORMULÁRIOS LTDA-ME</p> </td> <td> <p>RUA PROFESSOR JACOB INEICHEN, 6320, BAIRRO ITOUPAVA CENTRAL  - BLUMENAU - SC</p> <p>CEP: 89069-400</p> </td> <td> <p>16.646.641/0001-58</p> </td> <td> <p>256.795.908</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| CEWAPEL FORMULÁRIOS LTDA-ME | RUA PROFESSOR JACOB INEICHEN, 6320, BAIRRO ITOUPAVA CENTRAL - BLUMENAU - SC<br>CEP: 89069-400 | 16.646.641/0001-58 | 256.795.908 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

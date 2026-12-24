@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45164/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45164/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45164"
-sha256_texto: "68b48994cd411434e7af02d3ec06191003183be2a3be8e5fd2aa50e7e22d42de"
+sha256_texto: "a18c34ec23ddbf7610e9b71c6fce2ad33b068183e316031b57e102127490e069"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 49, de 23 de agosto de 2013
@@ -37,4 +37,16 @@ FRANCISCO JOSE BRANCO PESSOA
 
 INDUSTRIA E COMERCIO DE BEBIDAS SADIBEB BEBITHON LTDA ME
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>08.391.256/0001-89</p>    </td>    <td>    <p>CERQUINHA    (recipiente não-retornável)</p>    </td>    <td>    <p>De 181ml    até 375ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>08.391.256/0001-89</p>    </td>    <td>    <p>CERQUINHA    (recipiente não-retornável)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>08.391.256/0001-89</p>    </td>    <td>    <p>CERQUINHA</p>    </td>    <td>    <p>De 376ml    até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>08.391.256/0001-89</p>    </td>    <td>    <p>HUSKY</p>    </td>    <td>    <p>De 181ml    até 375ml</p>    </td>    <td>    <p>2208.60.00</p>    </td>    <td>    <p>E</p>    </td>   </tr>   <tr>    <td>    <p>08.391.256/0001-89</p>    </td>    <td>    <p>HUSKY</p>    </td>    <td>    <p>De 376ml    até 670ml</p>    </td>    <td>    <p>2208.60.00</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>08.391.256/0001-89</p>    </td>    <td>    <p>HUSKY</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.60.00</p>    </td>    <td>    <p>L</p>    </td>   </tr>   <tr>    <td>    <p>08.391.256/0001-89</p>    </td>    <td>    <p>BLAVATSKY</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.60.00</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>08.391.256/0001-89</p>    </td>    <td>    <p>LOCOMELO    (Outras bebidas fermentadas)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>                                           G    </td>   </tr>   <tr>    <td>    <p>08.391.256/0001-89</p>    </td>    <td>    <p>EMPORIO DO    MEL</p>    </td>    <td>    <p>De 376ml    até 670ml.</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>08.391.256/0001-89</p>    </td>    <td>    <p>SOROCABANA</p>    </td>    <td>    <p>De 376ml    até 670ml.</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>K</p>    </td>   </tr>   <tr>    <td>    <p>08.391.256/0001-89</p>    </td>    <td>    <p>SOROCABANA    – CACHAÇA ENVELHECIDA</p>    </td>    <td>    <p>De 376ml    até 670ml.</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>K</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 08.391.256/0001-89 | CERQUINHA (recipiente não-retornável) | De 181ml até 375ml | 2208.40.00 | C |
+| 08.391.256/0001-89 | CERQUINHA (recipiente não-retornável) | De 671ml até 1000ml | 2208.40.00 | H |
+| 08.391.256/0001-89 | CERQUINHA | De 376ml até 670ml | 2208.40.00 | D |
+| 08.391.256/0001-89 | HUSKY | De 181ml até 375ml | 2208.60.00 | E |
+| 08.391.256/0001-89 | HUSKY | De 376ml até 670ml | 2208.60.00 | H |
+| 08.391.256/0001-89 | HUSKY | De 671ml até 1000ml | 2208.60.00 | L |
+| 08.391.256/0001-89 | BLAVATSKY | De 671ml até 1000ml | 2208.60.00 | N |
+| 08.391.256/0001-89 | LOCOMELO (Outras bebidas fermentadas) | De 671ml até 1000ml | 2206.00.90 | G |
+| 08.391.256/0001-89 | EMPORIO DO MEL | De 376ml até 670ml. | 2206.00.90 Ex 01 | G |
+| 08.391.256/0001-89 | SOROCABANA | De 376ml até 670ml. | 2206.00.90 Ex 01 | K |
+| 08.391.256/0001-89 | SOROCABANA – CACHAÇA ENVELHECIDA | De 376ml até 670ml. | 2206.00.90 Ex 01 | K |

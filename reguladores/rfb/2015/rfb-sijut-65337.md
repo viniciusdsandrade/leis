@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65337/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65337/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65337"
-sha256_texto: "189a70cd3d8d8493d2212d8f01b5eb25cc9111dab12be934ebb2f8b08bba074d"
+sha256_texto: "1abc7e1723b7df64d137f3be86aebb96185ae2341b5961b64737423eb824a7d9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 88, de 19 de junho de 2015
@@ -27,7 +27,23 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 “Art. 2º O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho   			Branco de Mesa Seco Niágara</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho   			Branco de Mesa Seco Niágara</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>1.450  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho   			Branco de Mesa Seco Niágara</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>1.450  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Bordo</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Bordo</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>1.450  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Bordo</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Suave</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Suave</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>1.450  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto  de Mesa Suave</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto  de Mesa Suave Bordo</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto  de Mesa Suave Bordo</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>1.450  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto  de Mesa Suave Bordo</p>  		</td>  		<td>  			<p>Vale  			da Italia</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Vinho Branco de Mesa Seco Niágara | Vale da Italia | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Branco de Mesa Seco Niágara | Vale da Italia | 2204.21.00 | não retornável | 1.450 ml |
+| Vinho Branco de Mesa Seco Niágara | Vale da Italia | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco | Vale da Italia | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Tinto de Mesa Seco | Vale da Italia | 2204.21.00 | não retornável | 1.450 ml |
+| Vinho Tinto de Mesa Seco | Vale da Italia | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Bordo | Vale da Italia | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Tinto de Mesa Seco Bordo | Vale da Italia | 2204.21.00 | não retornável | 1.450 ml |
+| Vinho Tinto de Mesa Seco Bordo | Vale da Italia | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Suave | Vale da Italia | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Tinto de Mesa Suave | Vale da Italia | 2204.21.00 | não retornável | 1.450 ml |
+| Vinho Tinto de Mesa Suave | Vale da Italia | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Suave Bordo | Vale da Italia | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Tinto de Mesa Suave Bordo | Vale da Italia | 2204.21.00 | não retornável | 1.450 ml |
+| Vinho Tinto de Mesa Suave Bordo | Vale da Italia | 2204.21.00 | não retornável | 750 ml |
 
 “
 

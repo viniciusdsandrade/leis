@@ -45,4 +45,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>TIPO</p></td><td><p>CRU</p></td><td><p>GESTÃO E FUNDO PARA REPASSE</p></td><td><p>PORTARIA DE HABILITAÇÃO EM CUSTEIO</p></td><td><p>PORTARIA DE QUALIFICAÇÃO</p></td><td><p>VALOR ANUAL A SER RESTABELECIDO R$</p><p></p></td><td><p>PORTARIA SUSPENSÃO</p></td></tr><tr><td><p>MA</p></td><td><p>Amarante do Maranhão</p></td><td><p>210060</p></td><td><p>6969836</p></td><td><p>USB</p></td><td><p>Imperatriz</p></td><td><p>Municipal</p></td><td><p>Portaria nº 1.158/GM/MS, de 5 de junho de 2012</p></td><td><p>Portaria nº 2.165/GM/MS, de 3 de outubro de 2014</p></td><td><p>341.936,40</p></td><td><p>Portaria nº 1.402/GM/MS, de 18 de junho de 2019</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | TIPO | CRU | GESTÃO E FUNDO PARA REPASSE | PORTARIA DE HABILITAÇÃO EM CUSTEIO | PORTARIA DE QUALIFICAÇÃO | VALOR ANUAL A SER RESTABELECIDO R$ | PORTARIA SUSPENSÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | Amarante do Maranhão | 210060 | 6969836 | USB | Imperatriz | Municipal | Portaria nº 1.158/GM/MS, de 5 de junho de 2012 | Portaria nº 2.165/GM/MS, de 3 de outubro de 2014 | 341.936,40 | Portaria nº 1.402/GM/MS, de 18 de junho de 2019 |

@@ -35,4 +35,9 @@ JUSCELINO FILHO
 
 RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Reuso de Canal</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>ALEGRE</p></td>      <td rowspan="1" colspan="1"><p>14 (quatorze)</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>SEQ-G07780</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>GUAÇUÍ</p></td>      <td rowspan="1" colspan="1"><p>15 (quinze)</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>SEQ-G07781</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>IÚNA</p></td>      <td rowspan="1" colspan="1"><p>39 (trinta e nove)</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>SEQ-G07783</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>MUNIZ FREIRE</p></td>      <td rowspan="1" colspan="1"><p>45 (quarenta e cinco)</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>SEQ-G07785</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Reuso de Canal | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| ES | ALEGRE | 14 (quatorze) | Não | SEQ-G07780 |
+| ES | GUAÇUÍ | 15 (quinze) | Não | SEQ-G07781 |
+| ES | IÚNA | 39 (trinta e nove) | Não | SEQ-G07783 |
+| ES | MUNIZ FREIRE | 45 (quarenta e cinco) | Não | SEQ-G07785 |

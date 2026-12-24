@@ -47,4 +47,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código IBGE</p></td><td><p>CNPJ vinculado do Fundo de Saúde</p></td><td><p>Tipo de Gestão</p></td><td><p>Nome do Estabelecimento</p></td><td><p>CNES</p></td><td><p>Tipo de Habilitação</p></td><td><p>Código de Habilitação</p></td><td><p>Valor anual</p></td></tr><tr><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>330455</p></td><td><p>11.715.094/0001-00</p></td><td><p>Municipal</p></td><td><p>Associação Fundo de Incentivo à Pesquisa (AFIP)</p></td><td><p>7176511</p></td><td><p>Programa de Assistência Ventilatória não Invasiva aos Portadores de Doenças Neuromusculares</p></td><td><p>20.01</p></td><td><p>R$ 1.742.400,00</p></td></tr></table>
+| UF | Município | Código IBGE | CNPJ vinculado do Fundo de Saúde | Tipo de Gestão | Nome do Estabelecimento | CNES | Tipo de Habilitação | Código de Habilitação | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Rio de Janeiro | 330455 | 11.715.094/0001-00 | Municipal | Associação Fundo de Incentivo à Pesquisa (AFIP) | 7176511 | Programa de Assistência Ventilatória não Invasiva aos Portadores de Doenças Neuromusculares | 20.01 | R$ 1.742.400,00 |

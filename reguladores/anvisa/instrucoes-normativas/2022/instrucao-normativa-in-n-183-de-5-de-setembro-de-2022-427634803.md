@@ -33,4 +33,10 @@ Diretor-Presidente
 
 Fármacos de uso oral destinados à ação local no trato gastrintestinal candidatos à bioisenção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Fármaco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Bisacodil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Homatropina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Nistatina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Pepsina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Poliestirenossulfonato de cálcio</p></td>     </tr>    </tbody>   </table>
+|  | Fármaco |
+| --- | --- |
+| 1 | Bisacodil |
+| 2 | Homatropina |
+| 3 | Nistatina |
+| 4 | Pepsina |
+| 5 | Poliestirenossulfonato de cálcio |

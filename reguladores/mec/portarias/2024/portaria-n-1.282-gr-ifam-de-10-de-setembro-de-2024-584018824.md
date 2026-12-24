@@ -21,7 +21,9 @@ O PRÓ-REITOR DE PESQUISA, PÓS-GRADUAÇÃO E INOVAÇÃO TECNOLÓGICA, no exerc�
 
 **Art. 1º** CRIAR, na Estrutura Organizacional da Pró-Reitoria de Administração do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM, o Setor, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setor de Contabilidade Aplicada ao Equilíbrio Contratual - NCAEC</p></td>      <td rowspan="1" colspan="1"><p>Coordenação Geral de Contabilidade e Custos - CGECC</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Setor de Contabilidade Aplicada ao Equilíbrio Contratual - NCAEC | Coordenação Geral de Contabilidade e Custos - CGECC | S/F |
 
 **Art. 2º** Compete ao Setor de Contabilidade Aplicada ao Equilíbrio Contratual:
 

@@ -118,17 +118,37 @@ Homologação do ECF da marca ZANTHUS, modelo IZ51, com *software* básico de ve
 
 2.5.5.1 Portas externas:
 
-<table><tr><td>           Identificação         </td>    <td>           Conector         </td>    <td>           Função         </td>   </tr><tr><td>     <p>             CN5       </p><p></p>               </td>    <td>     <p>             RJ45       </p><p></p>               </td>    <td>     <p>             Comunicação Serial RS 232       </p><p></p>               </td>   </tr><tr><td>     <p>             CN4       </p><p></p>               </td>    <td>     <p>             RJ45       </p><p></p>               </td>    <td>     <p>             Conexão com gaveta de valores       </p><p></p>               </td>   </tr></table>
+| Identificação | Conector | Função |
+| --- | --- | --- |
+| CN5 | RJ45 | Comunicação Serial RS 232 |
+| CN4 | RJ45 | Conexão com gaveta de valores |
 
 2.5.5.1. Portas internas:
 
 2.5.5.1.1. conectores:
 
-<table><tr><td>     <p>             Identificação       </p><p></p>               </td>    <td>                  Conector       <p></p>               </td>    <td>           Função         </td>   </tr><tr><td>     <p>             CN1       </p><p></p>               </td>    <td>     <p>             barra de pinos 1X6       </p><p></p>               </td>    <td>     <p>             Interface da Gaveta       </p><p></p>               </td>   </tr><tr><td>     <p>             CN2       </p><p></p>               </td>    <td>     <p>             barra de pinos 1X2       </p><p></p>               </td>    <td>     <p>             Alimentação dos reguladores de tensão               </p><p></p>                      </td>   </tr><tr><td>                  CN3       <p></p>               </td>    <td>     <p>             barra de pinos 1X3       </p><p></p>               </td>    <td>     <p>             Alimentação da                              placa controladora fiscal               </p><p></p>                      </td>   </tr><tr><td>     <p>             CN6       </p><p></p>               </td>    <td>     <p>             barra de pinos 2X5       </p><p></p>               </td>    <td>     <p>             Comunicação serial com o mecanismo    impressor       </p><p></p>               </td>   </tr><tr><td>     <p>             CN7       </p><p></p>               </td>    <td>     <p>             barra de pinos 2X17       </p><p></p>               </td>    <td>     <p>             Memória Fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>             CN8/ CN9       </p><p></p>               </td>    <td>     <p>             barra de pinos 2X4       </p><p></p>               </td>    <td>     <p>             Seleção do modo de operação (não    utilizado)       </p><p></p>               </td>   </tr><tr><td>     <p>             CN10       </p><p></p>               </td>    <td>     <p>             barra de pinos 1X4       </p><p></p>               </td>    <td>     <p>             Conexão da bateria auxiliar externa à    placa       </p><p></p>               </td>   </tr></table>
+| Identificação | Conector | Função |
+| --- | --- | --- |
+| CN1 | barra de pinos 1X6 | Interface da Gaveta |
+| CN2 | barra de pinos 1X2 | Alimentação dos reguladores de tensão |
+| CN3 | barra de pinos 1X3 | Alimentação da placa controladora fiscal |
+| CN6 | barra de pinos 2X5 | Comunicação serial com o mecanismo impressor |
+| CN7 | barra de pinos 2X17 | Memória Fiscal |
+| CN8/ CN9 | barra de pinos 2X4 | Seleção do modo de operação (não utilizado) |
+| CN10 | barra de pinos 1X4 | Conexão da bateria auxiliar externa à placa |
 
 2.5.5.1.2. jumpers:
 
-<table><tr><td>     <p>             Identificação       </p><p></p>               </td>    <td>                  Jumper       <p></p>               </td>    <td>           Função         </td>   </tr><tr><td>                  JP1       <p></p>               </td>    <td>     <p>             barra de pinos 1X3, fechado 1 com 2       </p><p></p>               </td>    <td>     <p>             Acionamento da gaveta de valores       </p><p></p>               </td>   </tr><tr><td>     <p>             JP2       </p><p></p>               </td>    <td>     <p>             barra de pinos 1X3, fechado 2 com 3       </p><p></p>               </td>    <td>     <p>             Monitora a comunicação RS232 com o PC               </p><p></p>                      </td>   </tr><tr><td>     <p>             JP3       </p><p></p>               </td>    <td>     <p>             barra de pinos 1X2, aberto       </p><p></p>               </td>    <td>     <p>             Limpa área de RAM do relógio               </p><p></p>                      </td>   </tr><tr><td>     <p>             JP4       </p><p></p>               </td>    <td>     <p>             barra de pinos 1x6       </p><p></p>               </td>    <td>     <p>             Pontos de teste da placa       </p><p></p>               </td>   </tr><tr><td>     <p>             JP5       </p><p></p>               </td>    <td>     <p>             barra de pinos 1x2, aberto       </p><p></p>               </td>    <td>     <p>             Se fechado, coloca o processador no    estado de RESET       </p><p></p>               </td>   </tr><tr><td>     <p>             JP6       </p><p></p>               </td>    <td>     <p>             Barra de pinos 2x2, fechado 1x2 e 3x4       </p><p></p>               </td>    <td>     <p>             Bateria       </p><p></p>               </td>   </tr><tr><td>     <p>             JP7       </p><p></p>               </td>    <td>     <p>             barra de pinos 1x3, fechado 2x3       </p><p></p>               </td>    <td>     <p>             Bateria       </p><p></p>               </td>   </tr><tr><td>     <p>             JP8       </p><p></p>               </td>    <td>     <p>             barra de pinos 2X4       </p><p></p>               </td>    <td>     <p>             Possui 4 funções:       </p><p></p>                <p>             (1-2) recuperação do ponto de execução    do software básico (aberto);       </p><p></p>                <p>             (3-4) preenchimento dos espaços em    branco nos documentos avulsos (aberto);       </p><p></p>                <p>             (5-6) otimização do consumo de papel    (aberto);       </p><p></p>                <p>             (7-8) intervenção técnica – MIT    (fechado).       </p><p></p>               </td>   </tr></table>
+| Identificação | Jumper | Função |
+| --- | --- | --- |
+| JP1 | barra de pinos 1X3, fechado 1 com 2 | Acionamento da gaveta de valores |
+| JP2 | barra de pinos 1X3, fechado 2 com 3 | Monitora a comunicação RS232 com o PC |
+| JP3 | barra de pinos 1X2, aberto | Limpa área de RAM do relógio |
+| JP4 | barra de pinos 1x6 | Pontos de teste da placa |
+| JP5 | barra de pinos 1x2, aberto | Se fechado, coloca o processador no estado de RESET |
+| JP6 | Barra de pinos 2x2, fechado 1x2 e 3x4 | Bateria |
+| JP7 | barra de pinos 1x3, fechado 2x3 | Bateria |
+| JP8 | barra de pinos 2X4 | Possui 4 funções:<br>(1-2) recuperação do ponto de execução do software básico (aberto);<br>(3-4) preenchimento dos espaços em branco nos documentos avulsos (aberto);<br>(5-6) otimização do consumo de papel (aberto);<br>(7-8) intervenção técnica – MIT (fechado). |
 
 2.5.6. Memória Fiscal:
 

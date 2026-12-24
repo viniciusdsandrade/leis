@@ -47,4 +47,8 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td><td><p>Nº DE LEITOS EXISTENTES</p></td><td><p>TOTAL Nº DE LEITOS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>VALOR A SER DEDUZIDO R$ ANO</p></td></tr><tr><td><p>431490</p></td><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>HOSPITAL MATERNO INFANTIL GETÚLIO VARGAS</p></td><td><p>2237822</p></td><td><p>MUNICIPAL</p></td><td><p>6</p></td><td><p>16</p></td><td><p>10</p></td><td><p>26.03 - UTI II PEDIÁTRICA</p></td><td><p>350.680,32</p></td></tr><tr><td><p>431490</p></td><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>HOSPITAL MATERNO INFANTIL GETÚLIO VARGAS</p></td><td><p>2237822</p></td><td><p>MUNICIPAL</p></td><td><p>30</p></td><td><p>30</p></td><td><p>0</p></td><td><p>26.96 - UTI I ADULTO</p></td><td><p>0,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>350.680,32</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº DE LEITOS DESABILITADOS | Nº DE LEITOS EXISTENTES | TOTAL Nº DE LEITOS | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | VALOR A SER DEDUZIDO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 431490 | RS | PORTO ALEGRE | HOSPITAL MATERNO INFANTIL GETÚLIO VARGAS | 2237822 | MUNICIPAL | 6 | 16 | 10 | 26.03 - UTI II PEDIÁTRICA | 350.680,32 |
+| 431490 | RS | PORTO ALEGRE | HOSPITAL MATERNO INFANTIL GETÚLIO VARGAS | 2237822 | MUNICIPAL | 30 | 30 | 0 | 26.96 - UTI I ADULTO | 0,00 |
+| TOTAL | 350.680,32 |  |  |  |  |  |  |  |  |  |

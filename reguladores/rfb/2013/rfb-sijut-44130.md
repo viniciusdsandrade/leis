@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44130/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44130/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44130"
-sha256_texto: "0942792af776cfcad0f052622526e44092ddd415d9af17f7a7799308e79a35b4"
+sha256_texto: "2046ec8418ef8b8a0a4b6327705fc114bd12d20728ff23bbc59273aca7dbf451"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 198, de 24 de julho de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.334.287/0001-96    </p>    </td>    <td>    <p>78.799.269/0001-77    </p>    </td>    <td>    <p>79.119.756/0001-04    </p>    </td>   </tr>   <tr>    <td>    <p>80.260.094/0001-77    </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.334.287/0001-96 | 78.799.269/0001-77 | 79.119.756/0001-04 |
+| --- | --- | --- |
+| 80.260.094/0001-77 |  |  |

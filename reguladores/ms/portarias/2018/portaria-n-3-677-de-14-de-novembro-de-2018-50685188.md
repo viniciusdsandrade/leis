@@ -37,4 +37,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Portaria de Investimento</p></td><td><p>Descrição</p></td><td><p>Gestão</p></td><td><p>NUP-SEI</p></td><td><p>Valor total do recurso de investimento repassado</p></td></tr><tr><td><p>RO</p></td><td><p>Vilhena</p></td><td><p>nº 1.351/GM/MS, de 8/9/2015</p></td><td><p>Central de Regulação das Urgências (CRU)</p></td><td><p>Municipal</p></td><td><p>25000.059008/2015-06</p></td><td><p>R$ 328.847,21</p></td></tr></table>
+| UF | Município | Portaria de Investimento | Descrição | Gestão | NUP-SEI | Valor total do recurso de investimento repassado |
+| --- | --- | --- | --- | --- | --- | --- |
+| RO | Vilhena | nº 1.351/GM/MS, de 8/9/2015 | Central de Regulação das Urgências (CRU) | Municipal | 25000.059008/2015-06 | R$ 328.847,21 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50074/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50074/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50074"
-sha256_texto: "edd60670c7deb7dfa64534024836774bbddf8fce8c1782e357f4f2166b8db49d"
+sha256_texto: "c26644cfa380454fcc2d4b1f74ae0e38704db60b11c938959bf7c56afcc0e278"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 1, de 17 de fevereiro de 2014
@@ -43,4 +43,4 @@ Duas parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimen
 
 CNPJ da pessoa jurídica excluída
 
-<table>   <tr>    <td>    <p>01.561.279/0001-45</p>    </td>   </tr>  </table>
+01.561.279/0001-45

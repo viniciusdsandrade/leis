@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Caarapó/MS na Prop
 
 **Art. 1º** Fica habilitado o Centro de Atenção Psicossocial (CAPS I) a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde (SUS).
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>500240</p></td><td><p>MS</p></td><td><p>CAARAPÓ</p></td><td><p>7257066</p></td><td><p>MUNICIPAL</p></td><td><p>62.993</p></td><td><p>CAPS I</p></td><td><p>06.16 - CAPS I</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 500240 | MS | CAARAPÓ | 7257066 | MUNICIPAL | 62.993 | CAPS I | 06.16 - CAPS I |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 339.660,00 (trezentos e trinta e nove mil e seiscentos e sessenta reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC), do Estado do Mato Grosso do Sul e Município de Caarapó.
 

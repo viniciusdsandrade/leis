@@ -112,15 +112,30 @@ III - “ALQ intra” é o coeficiente correspondente à alíquota prevista para
 
 I - quando a MVA ST original corresponder ao percentual de 38,24% (trinta e oito inteiros e vinte e quatro centésimos por cento):
 
-<table><tbody><tr><td rowspan="2"> <p>   </p><p></p>  </td> <td colspan="4"> <p> Alíquota interna na unidade federada de destino </p><p></p>  </td> </tr><tr><td> <p> 12% </p><p></p>  </td> <td> <p> 17% </p><p></p>  </td> <td> <p> 18% </p><p></p>  </td> <td> <p> 19% </p><p></p>  </td> </tr><tr><td> <p> Alíquota interestadual de 7% </p><p></p>  </td> <td> <p> 46,10% </p><p></p>  </td> <td> <p> 54,90% </p><p></p>  </td> <td> <p> 56,78% </p><p></p>  </td> <td> <p> 58,73% </p><p></p>  </td> </tr><tr><td> <p> Alíquota interestadual de 12% </p><p></p>  </td> <td> <p> 38,24% </p><p></p>  </td> <td> <p> 46,58% </p><p></p>  </td> <td> <p> 48,35% </p><p></p>  </td> <td> <p> 50,19% </p><p></p>  </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="4">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>12%</td><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>46,10%</td><td>54,90%</td><td>56,78%</td><td>58,73%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>38,24%</td><td>46,58%</td><td>48,35%</td><td>50,19%</td></tr>
+</table>
 
 II - quando a MVA ST original corresponder ao percentual de 41,38% (quarenta e um inteiros e trinta e oito centésimos por cento):
 
-<table><tbody><tr><td rowspan="2"> <p>   </p><p></p>  </td> <td colspan="4"> <p> Alíquota interna na unidade federada de destino </p><p></p>  </td> </tr><tr><td> <p> 12% </p><p></p>  </td> <td> <p> 17% </p><p></p>  </td> <td> <p> 18% </p><p></p>  </td> <td> <p> 19% </p><p></p>  </td> </tr><tr><td> <p> Alíquota interestadual de 7% </p><p></p>  </td> <td> <p> 49,41% </p><p></p>  </td> <td> <p> 58,42% </p><p></p>  </td> <td> <p> 60,34% </p><p></p>  </td> <td> <p> 62,33% </p><p></p>  </td> </tr><tr><td> <p> Alíquota interestadual de 12% </p><p></p>  </td> <td> <p> 41,38% </p><p></p>  </td> <td> <p> 49,90% </p><p></p>  </td> <td> <p> 51,72% </p><p></p>  </td> <td> <p> 53,60% </p><p></p>  </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="4">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>12%</td><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>49,41%</td><td>58,42%</td><td>60,34%</td><td>62,33%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>41,38%</td><td>49,90%</td><td>51,72%</td><td>53,60%</td></tr>
+</table>
 
 III - quando a MVA ST original corresponder ao percentual de 33% (trinta e três por cento):
 
-<table><tbody><tr><td rowspan="2"> <p>   </p><p></p>  </td> <td colspan="4"> <p> Alíquota interna na unidade federada de destino </p><p></p>  </td> </tr><tr><td> <p> 12% </p><p></p>  </td> <td> <p> 17% </p><p></p>  </td> <td> <p> 18% </p><p></p>  </td> <td> <p> 19% </p><p></p>  </td> </tr><tr><td> <p> Alíquota interestadual de 7% </p><p></p>  </td> <td> <p> 40,56% </p><p></p>  </td> <td> <p> 49,03% </p><p></p>  </td> <td> <p> 50,84% </p><p></p>  </td> <td> <p> 52,71% </p><p></p>  </td> </tr><tr><td> <p> Alíquota interestadual de 12% </p><p></p>  </td> <td> <p> 33,00% </p><p></p>  </td> <td> <p> 41,02% </p><p></p>  </td> <td> <p> 42,73% </p><p></p>  </td> <td> <p> 44,50% </p><p></p>  </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="4">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>12%</td><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>40,56%</td><td>49,03%</td><td>50,84%</td><td>52,71%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>33,00%</td><td>41,02%</td><td>42,73%</td><td>44,50%</td></tr>
+</table>
 
 IV - nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do *caput* desta cláusula.
 
@@ -170,13 +185,37 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 23/11, efeitos, em relação
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p> CÓDIGO NCM </p><p></p>  </td> <td> <p> DESCRIÇÃO </p><p></p>  </td> </tr><tr><td> <p> 30.02 </p><p></p>  </td> <td> <p> vacinas para medicina humana; outros, exceto para medicina veterinária </p><p></p>  </td> </tr><tr><td> <p> 30.03 </p><p></p>  </td> <td> <p> Medicamentos, exceto para uso veterinário </p><p></p>  </td> </tr><tr><td> <p> 30.04 </p><p></p>  </td> <td> <p> Medicamentos, exceto para uso veterinário </p><p></p>  </td> </tr><tr><td> <p> 30.05 </p><p></p>  </td> <td> <p> Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários </p><p></p>  </td> </tr><tr><td> <p> 3006.60 </p><p></p>  </td> <td> <p> Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas </p><p></p>  </td> </tr><tr><td> <p> 29.36 </p><p></p>  </td> <td> <p> Provitaminas e vitaminas </p><p></p>  </td> </tr><tr><td> <p> 9018.31 </p><p></p>  </td> <td> <p> Seringas, mesmo com agulhas </p><p></p>  </td> </tr><tr><td> <p> 9018.32.1 </p><p></p>  </td> <td> <p> Agulhas para seringas </p><p></p>  </td> </tr><tr><td> <p> 3926.90 ou </p><p></p>  <p> 9018.90.99 </p><p></p>  </td> <td> <p> Contraceptivos (dispositivos intra-uterinos - DIU) </p><p></p>  </td> </tr><tr><td> <p> 4015.11.00 </p><p></p>  <p> 4015.19.00 </p><p></p>  </td> <td> <p> Luvas cirúrgicas e luvas de procedimento </p><p></p>  </td> </tr></tbody></table>
+| CÓDIGO NCM | DESCRIÇÃO |
+| --- | --- |
+| 30.02 | vacinas para medicina humana; outros, exceto para medicina veterinária |
+| 30.03 | Medicamentos, exceto para uso veterinário |
+| 30.04 | Medicamentos, exceto para uso veterinário |
+| 30.05 | Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários |
+| 3006.60 | Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas |
+| 29.36 | Provitaminas e vitaminas |
+| 9018.31 | Seringas, mesmo com agulhas |
+| 9018.32.1 | Agulhas para seringas |
+| 3926.90 ou<br>9018.90.99 | Contraceptivos (dispositivos intra-uterinos - DIU) |
+| 4015.11.00<br>4015.19.00 | Luvas cirúrgicas e luvas de procedimento |
 
 Redação original, efeitos de 01.11.09 a 31.05.11, em relação às operações destinadas à BA, e de 01.11.09 a 13.04.11, em relação a SP.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>   </p><p></p>  </td> <td> <p>   </p><p></p>  </td> <td colspan="3"> <p> MVA (%) ORIGINAL </p><p></p>  </td> </tr><tr><td> <p> CÓDIGO NCM </p><p></p>  </td> <td> <p> DESCRIÇÃO </p><p></p>  </td> <td> <p> LISTA NEGATIVA </p><p></p>  </td> <td> <p> LISTA POSITIVA </p><p></p>  </td> <td> <p> LISTA NEUTRA </p><p></p>  </td> </tr><tr><td> <p> 30.02 </p><p></p>  </td> <td> <p> Anti-soro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para medicina humana; outros, exceto para medicina veterinária </p><p></p>  </td> <td> <p> 33,00 </p><p></p>  </td> <td> <p> 38,24 </p><p></p>  </td> <td> <p> 41,38 </p><p></p>  </td> </tr><tr><td> <p> 30.03 </p><p></p>  </td> <td> <p> Medicamentos, exceto para uso veterinário </p><p></p>  </td> <td> <p> 33,00 </p><p></p>  </td> <td> <p> 38,24 </p><p></p>  </td> <td> <p> 41,38 </p><p></p>  </td> </tr><tr><td> <p> 30.04 </p><p></p>  </td> <td> <p> Medicamentos, exceto para uso veterinário </p><p></p>  </td> <td> <p> 33,00 </p><p></p>  </td> <td> <p> 38,24 </p><p></p>  </td> <td> <p> 41,38 </p><p></p>  </td> </tr><tr><td> <p> 30.05 </p><p></p>  </td> <td> <p> Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários </p><p></p>  </td> <td colspan="3"> <p> 33,00 </p><p></p>  </td> </tr><tr><td> <p> 3006.60 </p><p></p>  </td> <td> <p> Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas </p><p></p>  </td> <td> <p> 33,00 </p><p></p>  </td> <td> <p> 38,24 </p><p></p>  </td> <td> <p> 41,38 </p><p></p>  </td> </tr><tr><td> <p> 29.36 </p><p></p>  </td> <td> <p> Provitaminas e vitaminas </p><p></p>  </td> <td colspan="3"> <p> 41,38 </p><p></p>  </td> </tr><tr><td> <p> 9018.31 </p><p></p>  </td> <td> <p> Seringas, mesmo com agulhas </p><p></p>  </td> <td colspan="3"> <p> 41,38 </p><p></p>  </td> </tr><tr><td> <p> 9018.32.1 </p><p></p>  </td> <td> <p> Agulhas para seringas </p><p></p>  </td> <td colspan="3"> <p> 41,38 </p><p></p>  </td> </tr><tr><td> <p> 3926.90 ou </p><p></p>  <p> 9018.90.99 </p><p></p>  </td> <td> <p> Contraceptivos (dispositivos intra-uterinos - DIU) </p><p></p>  </td> <td colspan="3"> <p> 41,38 </p><p></p>  </td> </tr><tr><td> <p> 4015.11.00 </p><p></p>  <p> 4015.19.00 </p><p></p>  </td> <td> <p> Luvas cirúrgicas e luvas de procedimento </p><p></p>  </td> <td colspan="3"> <p> 41,38 </p><p></p>  </td> </tr></tbody></table>
+<table>
+<tr><td></td><td></td><td colspan="3">MVA (%) ORIGINAL</td></tr>
+<tr><td>CÓDIGO NCM</td><td>DESCRIÇÃO</td><td>LISTA NEGATIVA</td><td>LISTA POSITIVA</td><td>LISTA NEUTRA</td></tr>
+<tr><td>30.02</td><td>Anti-soro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para medicina humana; outros, exceto para medicina veterinária</td><td>33,00</td><td>38,24</td><td>41,38</td></tr>
+<tr><td>30.03</td><td>Medicamentos, exceto para uso veterinário</td><td>33,00</td><td>38,24</td><td>41,38</td></tr>
+<tr><td>30.04</td><td>Medicamentos, exceto para uso veterinário</td><td>33,00</td><td>38,24</td><td>41,38</td></tr>
+<tr><td>30.05</td><td>Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários</td><td colspan="3">33,00</td></tr>
+<tr><td>3006.60</td><td>Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas</td><td>33,00</td><td>38,24</td><td>41,38</td></tr>
+<tr><td>29.36</td><td>Provitaminas e vitaminas</td><td colspan="3">41,38</td></tr>
+<tr><td>9018.31</td><td>Seringas, mesmo com agulhas</td><td colspan="3">41,38</td></tr>
+<tr><td>9018.32.1</td><td>Agulhas para seringas</td><td colspan="3">41,38</td></tr>
+<tr><td>3926.90 ou<br>9018.90.99</td><td>Contraceptivos (dispositivos intra-uterinos - DIU)</td><td colspan="3">41,38</td></tr>
+<tr><td>4015.11.00<br>4015.19.00</td><td>Luvas cirúrgicas e luvas de procedimento</td><td colspan="3">41,38</td></tr>
+</table>
 
 RETIFICAÇÃO
 
@@ -186,13 +225,15 @@ No Protocolo ICMS 105/09, de 10 de agosto de 2009, na cláusula terceira, § 1º
 
 **onde se lê:** “...
 
-<table><tbody><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>40,56%</p> </td> <td> <p>49,03%</p> </td> <td> <p>50,84%</p> </td> <td> <p>2,71%</p> </td> </tr></tbody></table>
+| Alíquota interestadual de 7% | 40,56% | 49,03% | 50,84% | 2,71% |
+| --- | --- | --- | --- | --- |
 
 ...”,
 
 **leia-se:** “...
 
-<table><tbody><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>40,56%</p> </td> <td> <p>49,03%</p> </td> <td> <p>50,84%</p> </td> <td> <p>52,71%</p> </td> </tr></tbody></table>
+| Alíquota interestadual de 7% | 40,56% | 49,03% | 50,84% | 52,71% |
+| --- | --- | --- | --- | --- |
 
 ...”.
 
@@ -206,13 +247,15 @@ No Protocolo ICMS 105/09, de 10 de agosto de 2009, na cláusula terceira, § 1º
 
 **onde se lê:** “...
 
-<table><tbody><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>40,56%</p> </td> <td> <p>49,03%</p> </td> <td> <p>50,84%</p> </td> <td> <p>2,71%</p> </td> </tr></tbody></table>
+| Alíquota interestadual de 7% | 40,56% | 49,03% | 50,84% | 2,71% |
+| --- | --- | --- | --- | --- |
 
 ...”,
 
 **leia-se:** “...
 
-<table><tbody><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>40,56%</p> </td> <td> <p>49,03%</p> </td> <td> <p>50,84%</p> </td> <td> <p>52,71%</p> </td> </tr></tbody></table>
+| Alíquota interestadual de 7% | 40,56% | 49,03% | 50,84% | 52,71% |
+| --- | --- | --- | --- | --- |
 
 ...”.
 

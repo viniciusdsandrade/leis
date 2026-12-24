@@ -113,7 +113,9 @@ ATESTADO DE CAPACIDADE TÉCNICA
 
 Declaramos, para os devidos fins, e a quem possa interessar, que a empresa [inseri aqui o nome da empresa interessada], inscrita no CNPJ/MF sob o nº \_\_.\_\_\_.\_\_\_/\_\_\_\_-\_\_, sediada na [inserir aqui endereço completo da empresa, CEP, Cidade/Estado], prestou os serviços [inserir aqui a descrição do objeto contratado nos termos do instrumento contratual] à Agência Nacional de Vigilância Sanitária, no período de \_\_/\_\_/\_\_ à \_\_/\_\_/\_\_, conforme quantidades e valores especificados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Descrição | Quantidade | Valor |
+| --- | --- | --- |
+| Total |  |  |
 
 Em conformidade com as informações prestadas pelo gestor do contrato, declaro que a referida empresa executou satisfatoriamente os serviços contratados no período aqui indicado, cabendo fazer as seguintes ressalvas\* apontadas pela Unidade Organizacional Demandante da contratação:
 
@@ -145,7 +147,9 @@ ATESTADO DE CAPACIDADE TÉCNICA
 
 Declaramos, para os devidos fins, e a quem possa interessar, que a empresa [inseri aqui o nome da empresa interessada], inscrita no CNPJ/MF sob o nº \_\_.\_\_\_.\_\_\_/\_\_\_\_-\_\_, sediada na [inserir aqui endereço completo da empresa, CEP, Cidade/Estado], prestou os serviços [inserir aqui a descrição do objeto contratado nos termos do instrumento contratual] à Agência Nacional de Vigilância Sanitária, no período de \_\_/\_\_/\_\_ à \_\_/\_\_/\_\_, conforme quantidades e valores especificados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Descrição | Quantidade | Valor |
+| --- | --- | --- |
+| Total |  |  |
 
 Em conformidade com as informações prestadas pelo gestor do contrato, declaro que a referida empresa executou satisfatoriamente os serviços contratados no período aqui indicado.
 

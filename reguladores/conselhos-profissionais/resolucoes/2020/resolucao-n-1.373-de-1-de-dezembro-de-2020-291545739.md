@@ -25,7 +25,10 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 I - 1ª Reformulação do CRMV - PI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>3.159.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.572.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.586.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.159.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.159.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 3.159.000,00 | Despesas Corrente | 1.572.500,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 0,00 | Despesas de Capital | 1.586.500,00 |
+| TOTAL | 3.159.000,00 | TOTAL | 3.159.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

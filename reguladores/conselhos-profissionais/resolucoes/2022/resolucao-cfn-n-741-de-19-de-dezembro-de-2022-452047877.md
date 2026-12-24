@@ -23,11 +23,19 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 CRN-5 - REFORMULAÇÃO ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 5.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 7.538.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 2.136.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 98.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 7.636.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 7.636.000,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 5.500.000,00 | Despesa Corrente: 7.538.000,00 |
+| Receita Capital: 2.136.000,00 | Despesa Capital: 98.000,00 |
+| TOTAL: 7.636.000,00 | TOTAL: 7.636.000,00 |
 
 CRN-8 - REFORMULAÇÃO ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 3.621.123,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 3.621.123,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.316.100,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 1.316.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 4.937.223,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 4.937.223,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.621.123,00 | Despesa Corrente: 3.621.123,00 |
+| Receita Capital: 1.316.100,00 | Despesa Capital: 1.316.100,00 |
+| TOTAL: 4.937.223,00 | TOTAL: 4.937.223,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

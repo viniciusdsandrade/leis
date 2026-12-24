@@ -35,7 +35,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 21 17 GO 01</p></td></tr><tr><td><p>II - denominação: Hospital e Maternidade Jardim América</p></td></tr><tr><td><p>III - CNPJ: 02.852.861/0001-23</p></td></tr><tr><td><p>IV - CNES: 2518406</p></td></tr><tr><td><p>V - endereço: Rua C148, nº 1.280, Bairro: Jardim América, Goiânia/GO, CEP: 74.250-010.</p></td></tr></table>
+I - Nº do SNT: 2 21 17 GO 01
+
+II - denominação: Hospital e Maternidade Jardim América
+
+III - CNPJ: 02.852.861/0001-23
+
+IV - CNES: 2518406
+
+V - endereço: Rua C148, nº 1.280, Bairro: Jardim América, Goiânia/GO, CEP: 74.250-010.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -43,7 +51,13 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 17 GO 01</p></td></tr><tr><td><p>II - responsável técnico: Yuri Vasconcelos Pinheiro, hematologista e hemoterapeuta, CRM 10219;</p></td></tr><tr><td><p>III - membro: Renatta Egido Volu, oncologista pediátrica, CRM 11602;</p></td></tr><tr><td><p>IV - membro: Rodrigo Brum Von Kruger, hematologista e hemoterapeuta, CRM 12759.</p></td></tr></table>
+I - Nº do SNT: 1 21 17 GO 01
+
+II - responsável técnico: Yuri Vasconcelos Pinheiro, hematologista e hemoterapeuta, CRM 10219;
+
+III - membro: Renatta Egido Volu, oncologista pediátrica, CRM 11602;
+
+IV - membro: Rodrigo Brum Von Kruger, hematologista e hemoterapeuta, CRM 12759.
 
 **Art. 3º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

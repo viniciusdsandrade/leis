@@ -27,7 +27,10 @@ O DIRETOR DO DEPARTAMENTO DE RADIODIFUSÃO EDUCATIVA, COMUNITÁRIA E DE FISCALIZ
 
 **Art. 2º** Estas Portarias entram em vigor na data de suas publicações.
 
-<table><tr></tr><tr><td><p>N° do Processo</p></td><td><p>Entidade</p></td><td><p>Serviço</p></td><td><p>Município</p></td><td><p>UF</p></td><td><p>Sanção</p></td><td><p>Valor (R$)</p></td><td><p>Enquadramento Legal</p></td><td><p>Portaria</p></td><td><p>Embasamento da Portaria de Multa</p></td></tr><tr><td><p>53000.009390/2013</p></td><td><p>Rádio Panema Ltda</p></td><td><p>FM</p></td><td><p>Andirá</p></td><td><p>PR</p></td><td><p>Multa</p></td><td><p>2.773,33</p></td><td><p>Art. 38, alínea "b" da Lei nº 4.117/1962.</p></td><td><p>Portaria DECEF n° 6880, de 05/12/2017</p></td><td><p>Portaria MC n° 112/2013</p><p>Portaria MC n° 858/2008</p></td></tr><tr><td><p>01250.002301/2017</p></td><td><p>Rádio E Televisão Matogrossense Ltda</p></td><td><p>TV</p></td><td><p>Rondonópoli, Sinop</p></td><td><p>MT</p></td><td><p>Multa</p></td><td><p>29.938,14</p></td><td><p>Art. 38, alínea "b" da Lei nº 4.117/1962.</p></td><td><p>Portaria DECEF n° 7020, de 05/12/2017</p></td><td><p>Portaria MC n° 112/2013</p><p>Portaria MC n° 562/2011</p></td></tr></table>
+| N° do Processo | Entidade | Serviço | Município | UF | Sanção | Valor (R$) | Enquadramento Legal | Portaria | Embasamento da Portaria de Multa |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 53000.009390/2013 | Rádio Panema Ltda | FM | Andirá | PR | Multa | 2.773,33 | Art. 38, alínea "b" da Lei nº 4.117/1962. | Portaria DECEF n° 6880, de 05/12/2017 | Portaria MC n° 112/2013<br>Portaria MC n° 858/2008 |
+| 01250.002301/2017 | Rádio E Televisão Matogrossense Ltda | TV | Rondonópoli, Sinop | MT | Multa | 29.938,14 | Art. 38, alínea "b" da Lei nº 4.117/1962. | Portaria DECEF n° 7020, de 05/12/2017 | Portaria MC n° 112/2013<br>Portaria MC n° 562/2011 |
 
 O DIRETOR DO DEPARTAMENTO DE RADIODIFUSÃO EDUCATIVA, COMUNITÁRIA E DE FISCALIZAÇÃO no uso da competência que lhe foi delegada por meio da Portaria MCTIC nº 2881, publicada no D.O.U. de 05 de junho de 2017, e tendo em vista o que consta no processo abaixo, resolve:
 
@@ -35,7 +38,11 @@ O DIRETOR DO DEPARTAMENTO DE RADIODIFUSÃO EDUCATIVA, COMUNITÁRIA E DE FISCALIZ
 
 **Art. 2º** Estas Portarias entram em vigor na data de suas publicações.
 
-<table><tr></tr><tr><td><p>N° do Processo</p></td><td><p>Entidade</p></td><td><p>Serviço</p></td><td><p>Município</p></td><td><p>UF</p></td><td><p>Sanção</p></td><td><p>Valor (R$)</p></td><td><p>Enquadramento Legal</p></td><td><p>Portaria</p></td><td><p>Embasamento da Portaria de Multa</p></td></tr><tr><td><p>53000.031228/2013</p></td><td><p>FECMANT - Fundação Educativa e Cultural de Mantena</p></td><td><p>FME</p></td><td><p>Mantena</p></td><td><p>MG</p></td><td><p>Multa</p></td><td><p>6.146,57</p></td><td><p>Art. 38, alínea "b" e "c" da Lei nº 4.117/1962.</p></td><td><p>Portaria DECEF n° 6904, de 06/12/2017</p></td><td><p>Portaria MC n° 112/2013</p><p>Portaria MC n° 562/2011</p><p>Portaria MC n° 858/2008</p></td></tr><tr><td><p>53000.031862/2013</p></td><td><p>Sistema Vanguarda de Comunicação Ltda</p></td><td><p>FM</p></td><td><p>Varginha</p></td><td><p>MG</p></td><td><p>Multa</p></td><td><p>6.652,92</p></td><td><p>Art. 38, alínea "b" da Lei nº 12.872/2013.</p></td><td><p>Portaria DECEF n° 6926, de 06/12/2017</p></td><td><p>Portaria MC n° 112/2013</p><p>Portaria MC n° 562/2011</p></td></tr><tr><td><p>53000.066699/2013</p></td><td><p>Rádio Difusora Oeste Ltda</p></td><td><p>OM</p></td><td><p>Osasco</p></td><td><p>SP</p></td><td><p>Multa</p></td><td><p>4.989,69</p></td><td><p>Art. 38, alínea "b" da Lei nº 10.610/2002.</p></td><td><p>Portaria DECEF n° 6996, de 06/12/2017</p></td><td><p>Portaria MC n° 112/2013</p><p>Portaria MC n° 562/2011</p></td></tr></table>
+| N° do Processo | Entidade | Serviço | Município | UF | Sanção | Valor (R$) | Enquadramento Legal | Portaria | Embasamento da Portaria de Multa |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 53000.031228/2013 | FECMANT - Fundação Educativa e Cultural de Mantena | FME | Mantena | MG | Multa | 6.146,57 | Art. 38, alínea "b" e "c" da Lei nº 4.117/1962. | Portaria DECEF n° 6904, de 06/12/2017 | Portaria MC n° 112/2013<br>Portaria MC n° 562/2011<br>Portaria MC n° 858/2008 |
+| 53000.031862/2013 | Sistema Vanguarda de Comunicação Ltda | FM | Varginha | MG | Multa | 6.652,92 | Art. 38, alínea "b" da Lei nº 12.872/2013. | Portaria DECEF n° 6926, de 06/12/2017 | Portaria MC n° 112/2013<br>Portaria MC n° 562/2011 |
+| 53000.066699/2013 | Rádio Difusora Oeste Ltda | OM | Osasco | SP | Multa | 4.989,69 | Art. 38, alínea "b" da Lei nº 10.610/2002. | Portaria DECEF n° 6996, de 06/12/2017 | Portaria MC n° 112/2013<br>Portaria MC n° 562/2011 |
 
 SAMIR AMANDO GRANJA NOBRE MAIA
 

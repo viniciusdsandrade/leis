@@ -53,4 +53,6 @@ RICARDO BARROS
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>RJ</p></td><td><p>São Gonçalo</p></td><td><p>CRIAAD São Gonçalo (semiliberdade)</p></td><td><p>Municipal</p></td><td><p>41</p></td><td><p>R$ 3.208,50</p></td><td><p>R$ 3.208,50</p></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| RJ | São Gonçalo | CRIAAD São Gonçalo (semiliberdade) | Municipal | 41 | R$ 3.208,50 | R$ 3.208,50 |

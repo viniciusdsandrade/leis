@@ -27,7 +27,14 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>BRASILFONE COMUNICAÇÃO LTDA</p> </td> <td> <p>08.228.429/0001-42</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>AM, AP, MS, MT, PB, RO, RR, SC e SP</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>BRFIBRA TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>73.972.002/0001-16</p> </td> <td> <p>Porto Alegre - RS</p> </td> <td> <p>AM, AP, BA, CE, DF, GO, MS, MT, PB, PE, PR, RJ, RN, RO, RR, RS, SC, SE</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>DATORA TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>39.495.486/0001-11</p> </td> <td> <p>Rio de Janeiro - RJ</p> </td> <td> <p>AM, AP, CE, DF, ES, GO, MG, MS, MT, PB, PE, PI, RJ, RN, RO, RR, RS, SC e SP</p> </td> </tr><tr><td> <p>69</p> </td> <td> <p>OTS - OPTION TELECOM SERVIÇOS DE TELECOMUNICAÇÕES LTDA.</p> </td> <td> <p>07.831.569/0001-48</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>AM, AP, MS, PB, RJ, RO e RR</p> </td> </tr><tr><td> <p>97</p> </td> <td> <p>UNIFIQUE TELECOMUNICAÇÕES S/A</p> </td> <td> <p>02.255.187/0001-08</p> </td> <td> <p>Timbó - SC</p> </td> <td> <p>AM, AP, MS, MT, PB, RO, RR, RS, SC e SP</p> </td> </tr><tr><td> <p>143</p> </td> <td> <p>EAÍ TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>08.316.162/0001-45</p> </td> <td> <p>Planalto - PR</p> </td> <td> <p>MG, PR, SC e SP</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 10 | BRASILFONE COMUNICAÇÃO LTDA | 08.228.429/0001-42 | São Paulo - SP | AM, AP, MS, MT, PB, RO, RR, SC e SP |
+| 11 | BRFIBRA TELECOMUNICAÇÕES LTDA | 73.972.002/0001-16 | Porto Alegre - RS | AM, AP, BA, CE, DF, GO, MS, MT, PB, PE, PR, RJ, RN, RO, RR, RS, SC, SE |
+| 22 | DATORA TELECOMUNICAÇÕES LTDA | 39.495.486/0001-11 | Rio de Janeiro - RJ | AM, AP, CE, DF, ES, GO, MG, MS, MT, PB, PE, PI, RJ, RN, RO, RR, RS, SC e SP |
+| 69 | OTS - OPTION TELECOM SERVIÇOS DE TELECOMUNICAÇÕES LTDA. | 07.831.569/0001-48 | São Paulo - SP | AM, AP, MS, PB, RJ, RO e RR |
+| 97 | UNIFIQUE TELECOMUNICAÇÕES S/A | 02.255.187/0001-08 | Timbó - SC | AM, AP, MS, MT, PB, RO, RR, RS, SC e SP |
+| 143 | EAÍ TELECOMUNICAÇÕES LTDA | 08.316.162/0001-45 | Planalto - PR | MG, PR, SC e SP |
 
 .”.
 
@@ -41,7 +48,10 @@ II - os itens 158 e 159 ao Anexo Único:
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>158</p> </td> <td> <p>BRASIL TELECOM COMUNICAÇÃO MULTIMÍDIA S/A</p> </td> <td> <p>02.041.460/0001-93</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>CE, RJ e SP</p> </td> </tr><tr><td> <p>159</p> </td> <td> <p>BRISANET SERVICOS DE TELECOMUNICACOES S.A.   </p> </td> <td> <p>04.601.397/0001-28</p> </td> <td> <p>Pereiro - CE</p> </td> <td> <p>CE</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 158 | BRASIL TELECOM COMUNICAÇÃO MULTIMÍDIA S/A | 02.041.460/0001-93 | São Paulo - SP | CE, RJ e SP |
+| 159 | BRISANET SERVICOS DE TELECOMUNICACOES S.A. | 04.601.397/0001-28 | Pereiro - CE | CE |
 
 .”.
 

@@ -55,8 +55,14 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Qualificação da Unidade Ampliada</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor Anual de Habilitação/ Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>BA</p></td><td><p>Salvador</p></td><td><p>292740</p></td><td><p>0004340</p></td><td><p>56973</p></td><td><p>Opção VIII, Dr. Hélio Machado</p></td><td><p>82.06</p></td><td><p>25000.127258/2018-11</p></td><td><p>R$ 3.600.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Qualificação da Unidade Ampliada | CÓD | SIPAR | Valor Anual de Habilitação/ Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Salvador | 292740 | 0004340 | 56973 | Opção VIII, Dr. Hélio Machado | 82.06 | 25000.127258/2018-11 | R$ 3.600.000,00 | Municipal |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Qualificação</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>BA</p></td><td><p>Salvador</p></td><td><p>292740</p></td><td><p>7521316</p></td><td><p>57135</p></td><td><p>Opção VIII, San Martin</p></td><td><p>82.03</p></td><td><p>25000.127258/2018-11</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td></tr><tr><td><p>BA</p></td><td><p>Salvador</p></td><td><p>292740</p></td><td><p>7476469</p></td><td><p>36656</p></td><td><p>Opção VIII, Valéria</p></td><td><p>82.03</p></td><td><p>25000.127258/2018-11</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td></tr><tr><td><p>BA</p></td><td><p>Salvador</p></td><td><p>292740</p></td><td><p>7633149</p></td><td><p>36633</p></td><td><p>Opção VIII, Vale dos Barris</p></td><td><p>82.03</p></td><td><p>25000.127258/2018-11</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Qualificação | CÓD | SIPAR | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Salvador | 292740 | 7521316 | 57135 | Opção VIII, San Martin | 82.03 | 25000.127258/2018-11 | R$ 3.000.000,00 | Municipal |
+| BA | Salvador | 292740 | 7476469 | 36656 | Opção VIII, Valéria | 82.03 | 25000.127258/2018-11 | R$ 3.000.000,00 | Municipal |
+| BA | Salvador | 292740 | 7633149 | 36633 | Opção VIII, Vale dos Barris | 82.03 | 25000.127258/2018-11 | R$ 3.000.000,00 | Municipal |

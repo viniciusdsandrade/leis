@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52670/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52670/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52670"
-sha256_texto: "52257f76de9e58d82550f7d85d72da74605747aee44a2a14454c63d0b4f47375"
+sha256_texto: "9e706ca7bba7c2f4d7573ded7402784f97006337e699e5d12385c0d5e5f0da68"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 4, de 21 de maio de 2014
@@ -43,4 +43,6 @@ ANEXO ÚNICO
 
 Relação das pessoas jurídicas (CNPJs) excluídas do Parcelamento Especial (Paes)
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>CNPJ</p>    </td>   </tr>   <tr>    <td>    <p>55.079.388/0001-50</p>    </td>    <td>    <p>71.120.547/0001-79</p>    </td>    <td>    <p>**************************</p>    </td>    <td>    <p>***************************</p>    </td>   </tr>  </table>
+| CNPJ | CNPJ | CNPJ | CNPJ |
+| --- | --- | --- | --- |
+| 55.079.388/0001-50 | 71.120.547/0001-79 | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |

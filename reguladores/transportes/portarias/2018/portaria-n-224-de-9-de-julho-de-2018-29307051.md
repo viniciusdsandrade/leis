@@ -29,7 +29,9 @@ Em caso de dúvidas, solicitamos entrar em contato pelo telefone (61) 2029-6123.
 
 Nível Superior - Brasília
 
-<table><tr></tr><tr><td><p>CARGO/POLO</p></td><td><p>INSCRIÇÃO</p></td><td><p>NOME</p></td><td><p>CLASS</p></td><td><p>CPF</p></td></tr><tr><td><p>Assistente Administrativo / Brasília-DF</p></td><td><p>1540695</p></td><td><p>MARCOS LEAL RODRIGUES*</p></td><td><p>291</p></td><td><p>71691740144</p></td></tr></table>
+| CARGO/POLO | INSCRIÇÃO | NOME | CLASS | CPF |
+| --- | --- | --- | --- | --- |
+| Assistente Administrativo / Brasília-DF | 1540695 | MARCOS LEAL RODRIGUES\* | 291 | 71691740144 |
 
 \*Obs: Candidato convocado, sub judice, em virtude de cumprimento ao Acórdão da 2ª Turma do Tribunal Regional do Trabalho da 10ª Região, nos autos do Processo Nº 0001100-41.2014.5.10.0019.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43405/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43405/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43405"
-sha256_texto: "5fd1e0a0285fb4bdb829d994245e8eb0b14bc4ecb6a441e978fd6c6f23609b83"
+sha256_texto: "7dbe24d1e41a993da3e3819c99ab2adb639f8cf5808f813fbd7185ab6f0c70c2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JNE nº 13, de 21 de junho de 2013
@@ -33,4 +33,6 @@ JOSÉ ERISON FURTADO MATIAS
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÕDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>05.054.125/0001-43</p>    </td>    <td>    <p>KARIRI</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>I</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÕDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.054.125/0001-43 | KARIRI | De 671ml até 1000ml | 2208.40.00 | I |

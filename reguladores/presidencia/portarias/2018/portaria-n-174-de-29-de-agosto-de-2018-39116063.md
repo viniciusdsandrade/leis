@@ -31,4 +31,8 @@ DAYVSON FRANKLIN DE SOUZA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>NOME DAS EMPRESAS</p><p>Nº do CNPJ ou CPF</p><p>Categoria: Pescador Profissional, Armador de Pesca ou Indústria</p></td><td><p>Nome do Barco</p><p>Nº do Título da Capitania dos Portos</p></td><td><p>Nº de Inscrição da Embarcação no R.G.P</p></td><td><p>Previsão Consumo Diesel no Períodode Janeiro a Dezembro (litros)</p></td><td><p>Previsão de valor R$</p></td></tr><tr><td><p>Frota Pesqueira em Operação no Estado Santa Catarina - SINDICATO DA INDUSTRIA DA PESCA DE ITAJAI</p></td></tr><tr><td><p>MARTINHO CÉSAR AUTH</p><p>894.647.619-20</p></td><td><p>EDSON MATHEUS</p><p>4430063656</p></td><td><p>SC00008826</p></td><td><p>104.905,37</p></td><td><p>54.015,77</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>1</p></td><td><p></p></td><td><p>104.905,37</p></td><td><p>54.015,77</p></td></tr></table>
+| NOME DAS EMPRESAS<br>Nº do CNPJ ou CPF<br>Categoria: Pescador Profissional, Armador de Pesca ou Indústria | Nome do Barco<br>Nº do Título da Capitania dos Portos | Nº de Inscrição da Embarcação no R.G.P | Previsão Consumo Diesel no Períodode Janeiro a Dezembro (litros) | Previsão de valor R$ |
+| --- | --- | --- | --- | --- |
+| Frota Pesqueira em Operação no Estado Santa Catarina - SINDICATO DA INDUSTRIA DA PESCA DE ITAJAI |  |  |  |  |
+| MARTINHO CÉSAR AUTH<br>894.647.619-20 | EDSON MATHEUS<br>4430063656 | SC00008826 | 104.905,37 | 54.015,77 |
+| TOTAL: | 1 |  | 104.905,37 | 54.015,77 |

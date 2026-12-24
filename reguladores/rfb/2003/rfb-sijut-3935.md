@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3935/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3935/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3935"
-sha256_texto: "58425c9e45efca63211c10338ba38464764c3a3f1039dfa25cdf731ab8e6cd88"
+sha256_texto: "db09984ad5a797f325e7ba77a660dced27201933104dafec45d90884ead9f9f4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 19, de 23 de abril de 2003
@@ -37,4 +37,11 @@ TABELA DE ENQUADRAMENTO DE MARCAS DE CIGARROS
 
 CLASSE FISCAL EMPRESA FABRICANTE MARCA COMERCIAL VIGÊNCIA I ITABA IND. DE TABACO BRASILEIRA LTDA. TEN Ouro - Maço 16/01/2003 I ITABA IND. DE TABACO BRASILEIRA LTDA. TEN Prata - Maço 16/01/2003 III-M ITABA IND. DE TABACO BRASILEIRA LTDA. JOY Blue - Maço 16/01/2003 III-M ITABA IND. DE TABACO BRASILEIRA LTDA. JOY Red - Maço 16/01/2003 III-R ITABA IND. DE TABACO BRASILEIRA LTDA. JOY Blue - Box 16/01/2003 III-R ITABA IND. DE TABACO BRASILEIRA LTDA. JOY Red - Box 16/01/2003
 
-<table>   <tbody><tr>    <td>     <p>CLASSE    FISCAL</p>    </td>    <td>    <p>EMPRESA FABRICANTE</p>    </td>    <td>    <p>MARCA COMERCIAL</p>     </td>    <td>    <p>VIGÊNCIA</p>    </td>    </tr>   <tr>    <td>    <p>I</p>     </td>    <td>    <p>ITABA IND. DE TABACO BRASILEIRA LTDA.</p>    </td>    <td>    <p>TEN Ouro    - Maço</p>    </td>    <td>     <p>16/01/2003</p>    </td>    </tr>   <tr>    <td>    <p>I</p>    </td>    <td>     <p>ITABA IND. DE TABACO BRASILEIRA LTDA.</p>    </td>    <td>    <p>TEN Prata - Maço</p>    </td>    <td>    <p>16/01/2003</p>     </td>    </tr>   <tr>    <td>    <p>III-M</p>    </td>    <td>    <p>ITABA    IND. DE TABACO BRASILEIRA LTDA.</p>     </td>    <td>    <p>JOY Blue - Maço</p>    </td>    <td>    <p>16/01/2003</p>    </td>    </tr>    <tr>    <td>    <p>III-M</p>    </td>    <td>    <p>ITABA IND. DE TABACO BRASILEIRA LTDA.</p>    </td>     <td>    <p>JOY Red - Maço</p>    </td>    <td>    <p>16/01/2003</p>    </td>    </tr>   <tr>     <td>    <p>III-R</p>    </td>    <td>    <p>ITABA IND. DE TABACO BRASILEIRA LTDA.</p>    </td>    <td>    <p>JOY Blue - Box</p>     </td>    <td>    <p>16/01/2003</p>    </td>    </tr>   <tr>    <td>    <p>III-R</p>     </td>    <td>    <p>ITABA IND. DE TABACO BRASILEIRA LTDA.</p>    </td>    <td>    <p>JOY Red - Box</p>    </td>    <td>     <p>16/01/2003</p>    </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | EMPRESA FABRICANTE | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- | --- |
+| I | ITABA IND. DE TABACO BRASILEIRA LTDA. | TEN Ouro - Maço | 16/01/2003 |
+| I | ITABA IND. DE TABACO BRASILEIRA LTDA. | TEN Prata - Maço | 16/01/2003 |
+| III-M | ITABA IND. DE TABACO BRASILEIRA LTDA. | JOY Blue - Maço | 16/01/2003 |
+| III-M | ITABA IND. DE TABACO BRASILEIRA LTDA. | JOY Red - Maço | 16/01/2003 |
+| III-R | ITABA IND. DE TABACO BRASILEIRA LTDA. | JOY Blue - Box | 16/01/2003 |
+| III-R | ITABA IND. DE TABACO BRASILEIRA LTDA. | JOY Red - Box | 16/01/2003 |

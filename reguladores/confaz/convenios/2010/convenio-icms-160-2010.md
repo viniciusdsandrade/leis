@@ -33,7 +33,9 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>161</p> </td> <td> <p>Piridostigmina</p> </td> <td> <p>2933.39.89</p> </td> <td> <p>Piridostigmina 60 mg (por comprimido)</p> </td> <td> <p>3003.90.79</p> <p>3004.90.69</p> </td> </tr><tr><td> <p>162</p> </td> <td> <p>Natalizumabe</p> </td> <td> <p>3002.10.99</p> </td> <td> <p>Natalizumabe 300 mg  (por frasco-ampola)</p> </td> <td> <p>3004.10.39</p> </td> </tr></tbody></table>
+| 161 | Piridostigmina | 2933.39.89 | Piridostigmina 60 mg (por comprimido) | 3003.90.79<br>3004.90.69 |
+| --- | --- | --- | --- | --- |
+| 162 | Natalizumabe | 3002.10.99 | Natalizumabe 300 mg (por frasco-ampola) | 3004.10.39 |
 
 ”
 

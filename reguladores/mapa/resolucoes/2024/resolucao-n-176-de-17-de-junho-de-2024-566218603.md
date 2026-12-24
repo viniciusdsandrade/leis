@@ -23,7 +23,12 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Dar provimento, por unanimidade na votação, aos pedidos de revisão dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.018290/2022-77</p></td>      <td rowspan="1" colspan="1"><p>Alcionir Menosso</p></td>      <td rowspan="1" colspan="1"><p>20210710091</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.010388/2021-03</p></td>      <td rowspan="1" colspan="1"><p>Dirceu Moacir Delanora</p></td>      <td rowspan="1" colspan="1"><p>20190856166</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.032088/2024-10</p></td>      <td rowspan="1" colspan="1"><p>Henrique Massafra</p></td>      <td rowspan="1" colspan="1"><p>20160480283</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.018254/2022-11</p></td>      <td rowspan="1" colspan="1"><p>Nadir Teresinha Muler</p></td>      <td rowspan="1" colspan="1"><p>20211248504</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.018290/2022-77 | Alcionir Menosso | 20210710091 | Tradicional |
+| 2 | 21066.010388/2021-03 | Dirceu Moacir Delanora | 20190856166 | Mais |
+| 3 | 21066.032088/2024-10 | Henrique Massafra | 20160480283 | Mais |
+| 4 | 21066.018254/2022-11 | Nadir Teresinha Muler | 20211248504 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

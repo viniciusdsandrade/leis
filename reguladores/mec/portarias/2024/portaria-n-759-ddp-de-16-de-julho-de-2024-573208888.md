@@ -29,6 +29,11 @@ Nº de Vagas: 01.
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Flavia Regina Panazzolo Maciel</p></td>      <td rowspan="1" colspan="1"><p>9,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Cristina Martins</p></td>      <td rowspan="1" colspan="1"><p>9,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Christine Bencciveni Franzoni</p></td>      <td rowspan="1" colspan="1"><p>8,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Maria Helena da Fonseca</p></td>      <td rowspan="1" colspan="1"><p>8,51</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Flavia Regina Panazzolo Maciel | 9,63 |
+| 2º | Cristina Martins | 9,33 |
+| 3º | Christine Bencciveni Franzoni | 8,95 |
+| 4º | Maria Helena da Fonseca | 8,51 |
 
 NILTON JORGE DE QUADRA

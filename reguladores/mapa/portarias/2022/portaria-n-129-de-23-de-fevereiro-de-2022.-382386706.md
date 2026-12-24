@@ -27,4 +27,28 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Thaddeu Gomes</p></td>      <td rowspan="1" colspan="1"><p>13706</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Angela Guedes Ben</p></td>      <td rowspan="1" colspan="1"><p>17479</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bruno Moss</p></td>      <td rowspan="1" colspan="1"><p>18164</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desirée Hellwig Brauner</p></td>      <td rowspan="1" colspan="1"><p>19992</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eduardo Henrique Soares</p></td>      <td rowspan="1" colspan="1"><p>20016</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fabrício da Silva Lagni</p></td>      <td rowspan="1" colspan="1"><p>18499</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Felipe Caccia Maciel</p></td>      <td rowspan="1" colspan="1"><p>10381</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jhenifer Toledo de Medeiros</p></td>      <td rowspan="1" colspan="1"><p>19554</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Carlos Lima Tassinari Júnior</p></td>      <td rowspan="1" colspan="1"><p>16337</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Martin Vianna Klafke</p></td>      <td rowspan="1" colspan="1"><p>19528</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Karine Calderaro Dalcin</p></td>      <td rowspan="1" colspan="1"><p>19582</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Klaus Leiria Viñas</p></td>      <td rowspan="1" colspan="1"><p>19872</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Liliane Rodrigues Pimentel</p></td>      <td rowspan="1" colspan="1"><p>19705</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luís Felipe Marques Ramos</p></td>      <td rowspan="1" colspan="1"><p>19950</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcelo Durigon Testa</p></td>      <td rowspan="1" colspan="1"><p>14970</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcelo Martins Mayer</p></td>      <td rowspan="1" colspan="1"><p>20159</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natacha Muller</p></td>      <td rowspan="1" colspan="1"><p>20052</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paulo Oliveira G. Júnior</p></td>      <td rowspan="1" colspan="1"><p>12294</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rafael Feijó da Silva</p></td>      <td rowspan="1" colspan="1"><p>19667</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo da Silva do Nascimento</p></td>      <td rowspan="1" colspan="1"><p>19887</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo Eduardo Seibt</p></td>      <td rowspan="1" colspan="1"><p>19966</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Róger Luz Costa</p></td>      <td rowspan="1" colspan="1"><p>19949</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rogher Loss Pinto</p></td>      <td rowspan="1" colspan="1"><p>20056</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| Ana Thaddeu Gomes | 13706 | RS |
+| Angela Guedes Ben | 17479 | RS |
+| Bruno Moss | 18164 | RS |
+| Desirée Hellwig Brauner | 19992 | RS |
+| Eduardo Henrique Soares | 20016 | RS |
+| Fabrício da Silva Lagni | 18499 | RS |
+| Felipe Caccia Maciel | 10381 | RS |
+| Jhenifer Toledo de Medeiros | 19554 | RS |
+| José Carlos Lima Tassinari Júnior | 16337 | RS |
+| José Martin Vianna Klafke | 19528 | RS |
+| Karine Calderaro Dalcin | 19582 | RS |
+| Klaus Leiria Viñas | 19872 | RS |
+| Liliane Rodrigues Pimentel | 19705 | RS |
+| Luís Felipe Marques Ramos | 19950 | RS |
+| Marcelo Durigon Testa | 14970 | RS |
+| Marcelo Martins Mayer | 20159 | RS |
+| Natacha Muller | 20052 | RS |
+| Paulo Oliveira G. Júnior | 12294 | RS |
+| Rafael Feijó da Silva | 19667 | RS |
+| Rodrigo da Silva do Nascimento | 19887 | RS |
+| Rodrigo Eduardo Seibt | 19966 | RS |
+| Róger Luz Costa | 19949 | RS |
+| Rogher Loss Pinto | 20056 | RS |

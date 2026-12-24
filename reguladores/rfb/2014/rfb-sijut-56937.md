@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56937/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56937/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56937"
-sha256_texto: "6d362d6e803f9a895c72117096badb65c8f6275e1809229627035a5003fbf99f"
+sha256_texto: "ada48f0910a20a5d72c84897296f4d0256122ffcec3e7cb364d186cd9e5beff8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 63, de 29 de setembro de 2014
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE-RS, no uso da atribuiç�
 
 **Art. 1º** Conceder à pessoa jurídica a seguir identificada a HABILITAÇÃO no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura – REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>COMPANHIA  			ESTADUAL DE GERAÇÃO E TRANSMISSÃO DE ENERGIA  			ELÉTRICA – CEEE-GT</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>92.715.812/0001-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do projeto</p>  		</td>  		<td>  			<p>Reforço  			na Subestação Quinta (4º Termo Aditivo ao  			Contrato de Conexão ao Sistema de Transmissão - CCT  			CEEE nº 9935818/2008, de 17 de abril de 2014) para :  			Implantação de um Módulo de Entrada de Linha  			em 69kV na Subestação Quinta para conexão à  			Subestação São José do Norte.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da portaria de aprovação do projeto</p>  		</td>  		<td>  			<p>Portaria  			do Ministério das Minas e Energia nº 184, de 24 de  			julho de 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido</p>  		</td>  		<td>  			<p>Energia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado para execução do projeto</p>  		</td>  		<td>  			<p>17/04/2014  			A 16/09/2015</p>  		</td>  	</tr>  </table>
+| Nome empresarial | COMPANHIA ESTADUAL DE GERAÇÃO E TRANSMISSÃO DE ENERGIA ELÉTRICA – CEEE-GT |
+| --- | --- |
+| CNPJ | 92.715.812/0001-31 |
+| Nome do projeto | Reforço na Subestação Quinta (4º Termo Aditivo ao Contrato de Conexão ao Sistema de Transmissão - CCT CEEE nº 9935818/2008, de 17 de abril de 2014) para : Implantação de um Módulo de Entrada de Linha em 69kV na Subestação Quinta para conexão à Subestação São José do Norte. |
+| Número da portaria de aprovação do projeto | Portaria do Ministério das Minas e Energia nº 184, de 24 de julho de 2014. |
+| Setor de infraestrutura favorecido | Energia |
+| Prazo estimado para execução do projeto | 17/04/2014 A 16/09/2015 |
 
 **Art. 2º** A habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

@@ -33,13 +33,22 @@ Considerando manifestação da Secretaria de Estado da Saúde do Maranhão, por 
 
 **Art. 1º** Fica desabilitado o número de leitos da Unidade de Tratamento Intensivo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>6970249</p></td><td><p>Serviços de Tratamento Intensivo de Imperatriz - Imperatriz/MA</p></td><td><p></p></td></tr><tr><td><p>26.01 Adulto</p></td><td><p></p></td><td><p>20</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 6970249 | Serviços de Tratamento Intensivo de Imperatriz - Imperatriz/MA |  |
+| 26.01 Adulto |  | 20 |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo - UTI Adulto tipo II, dos hospitais a seguir relacionados:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 53.454</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 9065768</p></td><td><p>Hospital Macrorregional Drª Ruth Noleto - Imperatriz/MA</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>10</p></td></tr></table>
+| Proposta SAIPS: 53.454 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 9065768 | Hospital Macrorregional Drª Ruth Noleto - Imperatriz/MA |  |
+| Leito: 26.01 Adulto |  | 10 |
 
-<table><tr></tr><tr><td><p>Proposta SAIPS 17.631</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2309254</p></td><td><p>Maternidade da COHAB Maternidade Marly Sarney - São Luís/MA</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>08</p></td></tr></table>
+| Proposta SAIPS 17.631 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2309254 | Maternidade da COHAB Maternidade Marly Sarney - São Luís/MA |  |
+| Leito: 26.01 Adulto |  | 08 |
 
 **Parágrafo único.** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no título X - Do Cuidado Progressivo ao Paciente Critico ou Grave, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

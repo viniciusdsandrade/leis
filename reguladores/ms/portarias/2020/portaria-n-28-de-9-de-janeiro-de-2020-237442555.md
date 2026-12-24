@@ -39,4 +39,8 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>PORTARIA HABILITAÇÃO EM CUSTEIO</p></td><td><p>INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$</p></td><td><p>VALOR R$ ANUAL DO INCREMENTO DE CUSTEIO EM 2013</p></td><td><p>VALOR R$ DO REPASSE A SER SUSPENSO ANUAL</p></td></tr><tr><td><p>315780</p></td><td><p>MG</p></td><td><p>Santa Luzia</p></td><td><p>6240879</p></td><td><p>Municipal</p></td><td><p>USB</p></td><td><p>Portaria nº 12/GM/MS, de 2 de janeiro de 2007</p></td><td><p>150.000,00</p></td><td><p>7.500,00</p></td><td><p>157.500,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7998961</p></td><td></td><td></td><td></td><td><p>150.000,00</p></td><td><p>7.500,00</p></td><td><p>157.500,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>315.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA HABILITAÇÃO EM CUSTEIO | INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$ | VALOR R$ ANUAL DO INCREMENTO DE CUSTEIO EM 2013 | VALOR R$ DO REPASSE A SER SUSPENSO ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 315780 | MG | Santa Luzia | 6240879 | Municipal | USB | Portaria nº 12/GM/MS, de 2 de janeiro de 2007 | 150.000,00 | 7.500,00 | 157.500,00 |
+|  |  |  | 7998961 |  |  |  | 150.000,00 | 7.500,00 | 157.500,00 |
+| TOTAL | 315.000,00 |  |  |  |  |  |  |  |  |

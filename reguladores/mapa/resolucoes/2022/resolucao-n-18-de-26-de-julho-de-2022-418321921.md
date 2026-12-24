@@ -23,7 +23,12 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º. Dar provimento ao pedido de revisão, por unanimidade na votação, dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>N° CER</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.000931/2019-31</p></td>      <td rowspan="1" colspan="1"><p>Andre Luiz Salomão Zucolli</p></td>      <td rowspan="1" colspan="1"><p>20180025686</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.003017/2020-86</p></td>      <td rowspan="1" colspan="1"><p>Moacir Paulino</p></td>      <td rowspan="1" colspan="1"><p>20152028899</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.003163/2020-10</p></td>      <td rowspan="1" colspan="1"><p>Nelio Joao Noello</p></td>      <td rowspan="1" colspan="1"><p>20180922510</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.002881/2020-61</p></td>      <td rowspan="1" colspan="1"><p>Quiteria Tassiane Von Fruhauf Machado</p></td>      <td rowspan="1" colspan="1"><p>20190961966</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | N° CER | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.000931/2019-31 | Andre Luiz Salomão Zucolli | 20180025686 | Tradicional |
+| 2 | 21066.003017/2020-86 | Moacir Paulino | 20152028899 | Mais |
+| 3 | 21066.003163/2020-10 | Nelio Joao Noello | 20180922510 | Mais |
+| 4 | 21066.002881/2020-61 | Quiteria Tassiane Von Fruhauf Machado | 20190961966 | Mais |
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
 

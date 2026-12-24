@@ -33,7 +33,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada - C
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito para realização do Componente Atenção Especializada no Processo Transexualizador - modalidade ambulatorial (Código 30.02):
 
-<table><tr></tr><tr><td><p>Nome fantasia/ Razão Social/Município</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Complexo Hospitalar de Doenças Infectocontagiosas Dr. Clementino Fraga</p></td><td><p>2399717</p></td><td><p>08.778.268/0005-94</p></td></tr></table>
+| Nome fantasia/ Razão Social/Município | CNES | CNPJ |
+| --- | --- | --- |
+| Complexo Hospitalar de Doenças Infectocontagiosas Dr. Clementino Fraga | 2399717 | 08.778.268/0005-94 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência dos recursos financeiros ao Fundo Municipal de Saúde de João Pessoa (PB), código 250750 após a apuração da produção na Base de Dados dos Sistemas de Informações do SUS, mediante processo autorizativo encaminhado pela Secretaria de Atenção à Saúde.
 

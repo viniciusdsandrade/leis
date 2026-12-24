@@ -35,4 +35,9 @@ REIVE BARROS DOS SANTOS
 
 GARANTIA FÍSICA DE ENERGIA DAS USINAS EÓLICAS
 
-<table><tr></tr><tr><td><p>Código Único de Empreendimentos de Geração (CEG) - ANEEL</p></td><td><p>Empreendimento</p></td><td><p>Potência Instalada (MW)</p></td><td><p>Garantia Física de Energia (MW médio)</p></td></tr><tr><td><p>EOL.CV.CE.035197-0.01</p></td><td><p>Garrote</p></td><td><p>23,1</p></td><td><p>10,5</p></td></tr><tr><td><p>EOL.CV.CE.035217-9.01</p></td><td><p>Santo Inácio III</p></td><td><p>29,4</p></td><td><p>13,6</p></td></tr><tr><td><p>EOL.CV.CE.031866-3.01</p></td><td><p>Santo Inácio IV</p></td><td><p>23,1</p></td><td><p>10,7</p></td></tr><tr><td><p>EOL.CV.CE.035219-5.01</p></td><td><p>São Raimundo</p></td><td><p>23,1</p></td><td><p>11,2</p></td></tr></table>
+| Código Único de Empreendimentos de Geração (CEG) - ANEEL | Empreendimento | Potência Instalada (MW) | Garantia Física de Energia (MW médio) |
+| --- | --- | --- | --- |
+| EOL.CV.CE.035197-0.01 | Garrote | 23,1 | 10,5 |
+| EOL.CV.CE.035217-9.01 | Santo Inácio III | 29,4 | 13,6 |
+| EOL.CV.CE.031866-3.01 | Santo Inácio IV | 23,1 | 10,7 |
+| EOL.CV.CE.035219-5.01 | São Raimundo | 23,1 | 11,2 |

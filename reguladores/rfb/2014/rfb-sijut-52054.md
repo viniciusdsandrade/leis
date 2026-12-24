@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52054/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52054/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52054"
-sha256_texto: "385380fcdb9783c667f0895fb03f6cf6786345762bfdd469ea3be48371662a24"
+sha256_texto: "0431c2a7da0305ed1d4131106f18554af1d60a26d85367ead26b7dfc3407b8d5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LIM nº 2, de 29 de abril de 2014
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.374.604/0001-60</p>    </td>    <td>    <p>54.845.029/0001-01</p>    </td>    <td>    <p>66.762.907/0001-04</p>    </td>   </tr>   <tr>    <td>    <p>01.829.633/0001-70</p>    </td>    <td>    <p>56.591.779/0001-11</p>    </td>    <td>    <p>67.604.652/0001-06</p>    </td>   </tr>   <tr>    <td>    <p>03.318.878/0001-68</p>    </td>    <td>    <p>60.173.572/0001-02</p>    </td>    <td>    <p>74.689.134/0001-06</p>    </td>   </tr>   <tr>    <td>    <p>44.210.797/0001-27</p>    </td>    <td>    <p>62.914.023/0001-69</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 01.374.604/0001-60 | 54.845.029/0001-01 | 66.762.907/0001-04 |
+| --- | --- | --- |
+| 01.829.633/0001-70 | 56.591.779/0001-11 | 67.604.652/0001-06 |
+| 03.318.878/0001-68 | 60.173.572/0001-02 | 74.689.134/0001-06 |
+| 44.210.797/0001-27 | 62.914.023/0001-69 |  |

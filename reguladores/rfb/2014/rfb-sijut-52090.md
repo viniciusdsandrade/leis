@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52090/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52090/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52090"
-sha256_texto: "e3ae7e8cbb6b4ec7fcebf1142944e4627ca62b8a27bf76e75411e71e2034a9b7"
+sha256_texto: "a8b70e60b760d703da212c47d3682852ed2394edf1eef18c9e1ed7b724985fcb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 9, de 13 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL EM FRANCA, no uso da(s) atribuição(ões)
 
 **Art. 1º** Fica cancelada a inscrição da pessoa física a seguir identificada, no Cadastro de Pessoas Físicas (CPF), conforme incisos I e III, do artigo 30 da IN RFB nº 1042/2010, devido à multiplicidade de inscrição para um mesmo contribuinte.
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPFs CANCELADOS</p>    </td>   </tr>   <tr>    <td>    <p>PEDRO HARUMI ISHIDA</p>    </td>    <td>    <p>416.803.338-44</p>    </td>   </tr>  </table>
+| Nome | CPFs CANCELADOS |
+| --- | --- |
+| PEDRO HARUMI ISHIDA | 416.803.338-44 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

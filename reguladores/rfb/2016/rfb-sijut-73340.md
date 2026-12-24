@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73340/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73340/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73340"
-sha256_texto: "f8b058936dff4458eacd364ef7167708058b7cae59b0a82e62e7dd304074cb25"
+sha256_texto: "d06ebb48d2406339760a4cbe91a313e11af0c2c8ae71b8b0ea9bf417dda9e3c5"
 baixado_em: "2026-10-16"
 ---
 # Portaria RFB nº 662, de 28 de abril de 2016
@@ -37,4 +37,21 @@ Delegacias da Receita Federal do Brasil de Julgamento
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Denominação</p>  		</td>  		<td>  			<p>Localidade</p>  		</td>  		<td>  			<p>UF</p>  		</td>  		<td>  			<p>Quantitativo  			de turmas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em Belém</p>  		</td>  		<td>  			<p>Belém</p>  		</td>  		<td>  			<p>PA</p>  		</td>  		<td>  			<p>5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em Belo Horizonte</p>  		</td>  		<td>  			<p>Belo  			Horizonte</p>  		</td>  		<td>  			<p>MG</p>  		</td>  		<td>  			<p>10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em Brasília</p>  		</td>  		<td>  			<p>Brasília</p>  		</td>  		<td>  			<p>DF</p>  		</td>  		<td>  			<p>7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em Campo Grande</p>  		</td>  		<td>  			<p>Campo  			Grande</p>  		</td>  		<td>  			<p>MS</p>  		</td>  		<td>  			<p>4</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em Curitiba</p>  		</td>  		<td>  			<p>Curitiba</p>  		</td>  		<td>  			<p>PR</p>  		</td>  		<td>  			<p>8</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em Florianópolis</p>  		</td>  		<td>  			<p>Florianópolis</p>  		</td>  		<td>  			<p>SC</p>  		</td>  		<td>  			<p>7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em Fortaleza</p>  		</td>  		<td>  			<p>Fortaleza</p>  		</td>  		<td>  			<p>CE</p>  		</td>  		<td>  			<p>7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em Juiz de Fora</p>  		</td>  		<td>  			<p>Juiz  			de Fora</p>  		</td>  		<td>  			<p>MG</p>  		</td>  		<td>  			<p>6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em Porto Alegre</p>  		</td>  		<td>  			<p>Porto  			Alegre</p>  		</td>  		<td>  			<p>RS</p>  		</td>  		<td>  			<p>8</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em Recife</p>  		</td>  		<td>  			<p>Recife</p>  		</td>  		<td>  			<p>PE</p>  		</td>  		<td>  			<p>8</p>  		</td>  	</tr>  	<tr>  		<td rowspan="2">  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em Ribeirão  			Preto</p>  		</td>  		<td>  			<p>Ribeirão  			Preto</p>  		</td>  		<td>  			<p>SP</p>  		</td>  		<td>  			<p>10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Campinas</p>  		</td>  		<td>  			<p>SP</p>  		</td>  		<td>  			<p>5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento no Rio de Janeiro</p>  		</td>  		<td>  			<p>Rio  			de Janeiro</p>  		</td>  		<td>  			<p>RJ</p>  		</td>  		<td>  			<p>21</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em Salvador</p>  		</td>  		<td>  			<p>Salvador</p>  		</td>  		<td>  			<p>BA</p>  		</td>  		<td>  			<p>7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Julgamento em São Paulo</p>  		</td>  		<td>  			<p>São  			Paulo</p>  		</td>  		<td>  			<p>SP</p>  		</td>  		<td>  			<p>22</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>Denominação</td><td>Localidade</td><td>UF</td><td>Quantitativo de turmas</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento em Belém</td><td>Belém</td><td>PA</td><td>5</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento em Belo Horizonte</td><td>Belo Horizonte</td><td>MG</td><td>10</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento em Brasília</td><td>Brasília</td><td>DF</td><td>7</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento em Campo Grande</td><td>Campo Grande</td><td>MS</td><td>4</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento em Curitiba</td><td>Curitiba</td><td>PR</td><td>8</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento em Florianópolis</td><td>Florianópolis</td><td>SC</td><td>7</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento em Fortaleza</td><td>Fortaleza</td><td>CE</td><td>7</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento em Juiz de Fora</td><td>Juiz de Fora</td><td>MG</td><td>6</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento em Porto Alegre</td><td>Porto Alegre</td><td>RS</td><td>8</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento em Recife</td><td>Recife</td><td>PE</td><td>8</td></tr>
+<tr><td rowspan="2">Delegacia da Receita Federal do Brasil de Julgamento em Ribeirão Preto</td><td>Ribeirão Preto</td><td>SP</td><td>10</td></tr>
+<tr><td>Campinas</td><td>SP</td><td>5</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento no Rio de Janeiro</td><td>Rio de Janeiro</td><td>RJ</td><td>21</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento em Salvador</td><td>Salvador</td><td>BA</td><td>7</td></tr>
+<tr><td>Delegacia da Receita Federal do Brasil de Julgamento em São Paulo</td><td>São Paulo</td><td>SP</td><td>22</td></tr>
+</table>

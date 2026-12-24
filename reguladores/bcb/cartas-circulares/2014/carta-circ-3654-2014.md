@@ -38,4 +38,76 @@ João Henrique de Paula Freitas Simão
 
 ANEXO À CARTA CIRCULAR Nº 3.654, DE 30 DE ABRIL DE 2014
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					                       Tipos de Cliente do Selic<br> 					_________________________________________________________________<br> 					Denominação                                               Código<br> 					_________________________________________________________________<br> 					<br> 					Banco não residente                                          006<br> 					Clube de investimento                                        027<br> 					Consórcio                                                    013 <br> 					Entidade aberta de previdência                               018 <br> 					Entidade fechada de previdência                              020<br> 					FGTS                                                         022<br> 					Fundo regulamentado pela CVM                                 025<br> 					Fundo/programa do extramercado                               026<br> 					Fundo ou entidade assemelhada não residente                  024<br> 					Operadora de plano de assistência à saúde                    028<br> 					Pessoa física                                                029<br> 					Pessoa física não residente                                  030<br> 					Pessoa física - Tesouro Direto                               054<br> 					Pessoa jurídica financeira- Vinculação/desvinculação<br> 					(transitória)                                                031<br> 					Pessoa jurídica não financeira                               033<br> 					Pessoa jurídica não financeira não residente                 034<br> 					Regime próprio de previdência social do servidor público     035<br> 					Resseguradora                                                036<br> 					Resseguradora admitida                                       037<br> 					Seguradora de saúde                                          038<br> 					Sociedade corretora ou distribuidora não residente           043<br> 					Sociedade de capitalização                                   045<br> 					Sociedade seguradora                                         051<br> 					Demais fundos                                                023<br> 					Demais investidores institucionais                           016<br> 					Demais investidores institucionais não residentes            017<br> 					Demais pessoas jurídicas financeiras não residentes          032<br> 					(Uso exclusivo do administrador do Selic)                    005<br> 					(Uso exclusivo do administrador do Selic)                    040<br> 					(Uso exclusivo do administrador do Selic)                    048<br> 					(Uso exclusivo do administrador do Selic)                    055<br> 					_________________________________________________________________</p> 				<p> 					 </p> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				 </td> 		</tr> 	</tbody> </table>
+Tipos de Cliente do Selic
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Denominação Código
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Banco não residente 006
+
+Clube de investimento 027
+
+Consórcio 013
+
+Entidade aberta de previdência 018
+
+Entidade fechada de previdência 020
+
+FGTS 022
+
+Fundo regulamentado pela CVM 025
+
+Fundo/programa do extramercado 026
+
+Fundo ou entidade assemelhada não residente 024
+
+Operadora de plano de assistência à saúde 028
+
+Pessoa física 029
+
+Pessoa física não residente 030
+
+Pessoa física - Tesouro Direto 054
+
+Pessoa jurídica financeira- Vinculação/desvinculação
+
+(transitória) 031
+
+Pessoa jurídica não financeira 033
+
+Pessoa jurídica não financeira não residente 034
+
+Regime próprio de previdência social do servidor público 035
+
+Resseguradora 036
+
+Resseguradora admitida 037
+
+Seguradora de saúde 038
+
+Sociedade corretora ou distribuidora não residente 043
+
+Sociedade de capitalização 045
+
+Sociedade seguradora 051
+
+Demais fundos 023
+
+Demais investidores institucionais 016
+
+Demais investidores institucionais não residentes 017
+
+Demais pessoas jurídicas financeiras não residentes 032
+
+(Uso exclusivo do administrador do Selic) 005
+
+(Uso exclusivo do administrador do Selic) 040
+
+(Uso exclusivo do administrador do Selic) 048
+
+(Uso exclusivo do administrador do Selic) 055
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_

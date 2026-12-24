@@ -51,4 +51,8 @@ JORGE SEIF JÚNIOR
 
 Lista de servidores designados para compor o Grupo de Trabalho - GT, com a Financeira dos Convênios nº 076/2005, Siafi 532793, processo nº 00350.003870/2005-83, celebrado com o Governo do Rio Grande do Norte - RN, e Plataforma + Brasil 744449/2010, processo nº 00350.002922/201061, celebrado com a Secretaria de Estado da Agricultura, da Pecuária e da Pesca do Rio Grande do Norte.
 
-<table><tr></tr><tr><td><p><strong>Função</strong></p></td><td><p>Departamento</p></td><td><p>Nome/Cargo</p></td><td><p>Matrícula</p></td></tr><tr><td><p>Fiscal Atividade Técnica/ Financeiro</p><p></p></td><td><p>Superintendência Federal de Agricultura Pecuária e Abastecimento no Estado do Rio Grande do Norte- RN</p></td><td><p>Fábio Henrique Miranda Felix - Analista Técnico Administrativo</p></td><td><p>2919866</p></td></tr><tr><td><p>Fiscal Atividade Técnica/ Financeiro</p></td><td><p>Departamento de Desenvolvimento e Ordenamento da Pesca - DEPOP</p></td><td><p>Alberto Furtado Martins Junior - Engenheiro de Pesca</p></td><td><p>2818742</p></td></tr><tr><td><p>Fiscal Atividade Técnica/ Financeiro</p></td><td><p>Coordenação Geral de Administração e Finanças - CGAF</p></td><td><p>Flávio Augusto Modesto e Silva - Comissionado</p></td><td><p>3088477</p></td></tr></table>
+| **Função** | Departamento | Nome/Cargo | Matrícula |
+| --- | --- | --- | --- |
+| Fiscal Atividade Técnica/ Financeiro | Superintendência Federal de Agricultura Pecuária e Abastecimento no Estado do Rio Grande do Norte- RN | Fábio Henrique Miranda Felix - Analista Técnico Administrativo | 2919866 |
+| Fiscal Atividade Técnica/ Financeiro | Departamento de Desenvolvimento e Ordenamento da Pesca - DEPOP | Alberto Furtado Martins Junior - Engenheiro de Pesca | 2818742 |
+| Fiscal Atividade Técnica/ Financeiro | Coordenação Geral de Administração e Finanças - CGAF | Flávio Augusto Modesto e Silva - Comissionado | 3088477 |

@@ -117,7 +117,12 @@ II - 5% (cinco por cento) do investimento estimado para implantação do empreen
 
 III - até 5% (cinco por cento) do investimento estimado para implantação de empreendimento, aplicada de forma progressiva, aumentando à medida que, de acordo com a fiscalização, ocorrerem atrasos injustificados superiores a 60 (sessenta) dias nos marcos do cronograma de implantação do empreendimento indicados no Quadro a seguir, e observado que:
 
-<table><tr></tr><tr><td><p>Marco do cronograma</p></td><td><p>Período de atraso</p></td><td><p>Multa editalícia/contratual</p></td></tr><tr><td></td><td></td><td><p>% do investimento</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>Início das Obras Civis das Estruturas*</p></td><td><p>&gt; 60 dias</p></td><td><p>1,25%</p></td><td><p>638.888,75</p></td></tr><tr><td><p>Início da Operação Comercial da Última Unidade Geradora</p></td><td></td><td><p>2,5% a 5,0%</p></td><td><p>1.277.777,50 a 2.555.555,00</p></td></tr><tr><td><p>Limite de Cumulação de Multas Editalícias/Contratuais</p></td><td><p>-</p></td><td><p>5,0%</p></td><td><p>2.555.555,00</p></td></tr></table>
+| Marco do cronograma | Período de atraso | Multa editalícia/contratual |  |
+| --- | --- | --- | --- |
+|  |  | % do investimento | Valor (R$) |
+| Início das Obras Civis das Estruturas\* | &gt; 60 dias | 1,25% | 638.888,75 |
+| Início da Operação Comercial da Última Unidade Geradora |  | 2,5% a 5,0% | 1.277.777,50 a 2.555.555,00 |
+| Limite de Cumulação de Multas Editalícias/Contratuais | - | 5,0% | 2.555.555,00 |
 
 \*Não se limita à infraestrutura de canteiro de obras e acessos.
 
@@ -197,8 +202,28 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Aires Watzko</p></td><td><p>CPF: 249.039.739-72</p></td></tr><tr><td><p>Representante legal: Nelson Dornelas</p></td><td><p>CPF: 401.974.419-04</p></td></tr><tr><td><p>Responsável técnico: Nelson Dornelas</p></td><td><p>CPF: 401.974.419-04</p></td></tr><tr><td><p>Contador: Davi Francisco Prazeres Júnior</p></td><td><p>CPF: 038.251.659-14</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>20.459.530,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>23.186.570,00</p></td></tr><tr><td><p>Outros</p></td><td><p>7.465.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>51.111.100,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>19.538.860,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>22.340.260,00</p></td></tr><tr><td><p>Outros</p></td><td><p>7.192.530,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>49.071.650,00</p></td></tr><tr><td><p>Período de execução do projeto: De 20 de maio de 2023 a 20 de dezembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Aires Watzko | CPF: 249.039.739-72 |
+| Representante legal: Nelson Dornelas | CPF: 401.974.419-04 |
+| Responsável técnico: Nelson Dornelas | CPF: 401.974.419-04 |
+| Contador: Davi Francisco Prazeres Júnior | CPF: 038.251.659-14 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 20.459.530,00 |
+| Serviços | 23.186.570,00 |
+| Outros | 7.465.000,00 |
+| Total (1) | 51.111.100,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 19.538.860,00 |
+| Serviços | 22.340.260,00 |
+| Outros | 7.192.530,00 |
+| Total (2) | 49.071.650,00 |
+| Período de execução do projeto: De 20 de maio de 2023 a 20 de dezembro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Cooperativa Geradora de Energia Elétrica e Desenvolvimento Santa Maria</p><p>Múltipla Participações Ltda.</p></td><td><p>CNPJ</p><p>85.937.316/0001-67</p><p>11.649.715/0001-96</p></td><td><p>Participação</p><p>50%</p><p>50%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Cooperativa Geradora de Energia Elétrica e Desenvolvimento Santa Maria<br>Múltipla Participações Ltda. | CNPJ<br>85.937.316/0001-67<br>11.649.715/0001-96 | Participação<br>50%<br>50% |

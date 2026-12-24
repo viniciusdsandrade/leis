@@ -39,7 +39,52 @@ CONTRATOS DE SEGURO
 
 Correlação às Normas Internacionais de Contabilidade - IFRS 17
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="2"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="2"><p>1 - 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="2"><p>3 - 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Combinação de contratos de seguro</p></td>      <td rowspan="1" colspan="2"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Separação dos componentes de contrato de seguro</p></td>      <td rowspan="1" colspan="2"><p>10 - 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL DE AGREGAÇÃO DE CONTRATOS DE SEGURO</p></td>      <td rowspan="1" colspan="2"><p>14 - 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO</p></td>      <td rowspan="1" colspan="2"><p>25 - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MENSURAÇÃO</p></td>      <td rowspan="1" colspan="2"><p>29 - 71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração no reconhecimento inicial</p></td>      <td rowspan="1" colspan="2"><p>32 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estimativa de fluxos de caixa futuros</p></td>      <td rowspan="1" colspan="2"><p>33 - 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa de desconto</p></td>      <td rowspan="1" colspan="2"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ajuste de risco pelo risco não financeiro</p></td>      <td rowspan="1" colspan="2"><p>37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Margem contratual de seguro</p></td>      <td rowspan="1" colspan="2"><p>38 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração subsequente</p></td>      <td rowspan="1" colspan="2"><p>40 - 46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Margem contratual de seguro</p></td>      <td rowspan="1" colspan="2"><p>43 - 46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contrato oneroso</p></td>      <td rowspan="1" colspan="2"><p>47 - 52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abordagem de alocação de prêmio</p></td>      <td rowspan="1" colspan="2"><p>53 - 59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contrato de resseguro mantido</p></td>      <td rowspan="1" colspan="2"><p>60 - 70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento</p></td>      <td rowspan="1" colspan="2"><p>62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração</p></td>      <td rowspan="1" colspan="2"><p>63 - 68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abordagem de alocação de prêmio para contrato de resseguro mantido</p></td>      <td rowspan="1" colspan="2"><p>69 - 70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contrato de investimento com características de participação discricionária</p></td>      <td rowspan="1" colspan="2"><p>71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MODIFICAÇÃO E DESRECONHECIMENTO</p></td>      <td rowspan="1" colspan="2"><p>72 - 77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modificação de contrato de seguro</p></td>      <td rowspan="1" colspan="2"><p>72 - 73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desreconhecimento</p></td>      <td rowspan="1" colspan="2"><p>74 - 77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APRESENTAÇÃO NO BALANÇO PATRIMONIAL</p></td>      <td rowspan="1" colspan="2"><p>78 - 79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO E APRESENTAÇÃO DA DEMONSTRAÇÃO DO RESULTADO</p></td>      <td rowspan="1" colspan="2"><p>80 - 92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado de seguro</p></td>      <td rowspan="1" colspan="2"><p>83 - 86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita ou despesa financeira com seguro</p></td>      <td rowspan="1" colspan="2"><p>87 - 92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="2"><p>93 - 132</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Explicação de valores reconhecidos</p></td>      <td rowspan="1" colspan="2"><p>97 - 116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita ou despesa financeira com seguro</p></td>      <td rowspan="1" colspan="2"><p>110 - 113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor de transição</p></td>      <td rowspan="1" colspan="2"><p>114 - 116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamentos significativos na aplicação deste pronunciamento</p></td>      <td rowspan="1" colspan="2"><p>117 - 120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza e extensão de riscos decorrentes de contratos dentro do alcance deste pronunciamento</p></td>      <td rowspan="1" colspan="2"><p>121 - 132</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Todos os tipos de risco - concentração de risco</p></td>      <td rowspan="1" colspan="2"><p>127</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Seguro e risco de mercado - análise de sensibilidade</p></td>      <td rowspan="1" colspan="2"><p>128 - 129</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Risco de seguro - desenvolvimento de sinistros</p></td>      <td rowspan="1" colspan="2"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Risco de crédito - outras informações</p></td>      <td rowspan="1" colspan="2"><p>131</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Risco de liquidez - outras informações</p></td>      <td rowspan="1" colspan="2"><p>132</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice A - Definição de termos</p></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice B - Orientação de aplicação</p></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice C - Data de vigência e transição</p></td>      <td rowspan="1" colspan="2"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Sumário</td><td colspan="2">Item</td></tr>
+<tr><td>OBJETIVO</td><td colspan="2">1 - 2</td></tr>
+<tr><td>ALCANCE</td><td colspan="2">3 - 13</td></tr>
+<tr><td>Combinação de contratos de seguro</td><td colspan="2">9</td></tr>
+<tr><td>Separação dos componentes de contrato de seguro</td><td colspan="2">10 - 13</td></tr>
+<tr><td>NÍVEL DE AGREGAÇÃO DE CONTRATOS DE SEGURO</td><td colspan="2">14 - 24</td></tr>
+<tr><td>RECONHECIMENTO</td><td colspan="2">25 - 28</td></tr>
+<tr><td>MENSURAÇÃO</td><td colspan="2">29 - 71</td></tr>
+<tr><td>Mensuração no reconhecimento inicial</td><td colspan="2">32 - 40</td></tr>
+<tr><td>Estimativa de fluxos de caixa futuros</td><td colspan="2">33 - 35</td></tr>
+<tr><td>Taxa de desconto</td><td colspan="2">36</td></tr>
+<tr><td>Ajuste de risco pelo risco não financeiro</td><td colspan="2">37</td></tr>
+<tr><td>Margem contratual de seguro</td><td colspan="2">38 - 40</td></tr>
+<tr><td>Mensuração subsequente</td><td colspan="2">40 - 46</td></tr>
+<tr><td>Margem contratual de seguro</td><td colspan="2">43 - 46</td></tr>
+<tr><td>Contrato oneroso</td><td colspan="2">47 - 52</td></tr>
+<tr><td>Abordagem de alocação de prêmio</td><td colspan="2">53 - 59</td></tr>
+<tr><td>Contrato de resseguro mantido</td><td colspan="2">60 - 70</td></tr>
+<tr><td>Reconhecimento</td><td colspan="2">62</td></tr>
+<tr><td>Mensuração</td><td colspan="2">63 - 68</td></tr>
+<tr><td>Abordagem de alocação de prêmio para contrato de resseguro mantido</td><td colspan="2">69 - 70</td></tr>
+<tr><td>Contrato de investimento com características de participação discricionária</td><td colspan="2">71</td></tr>
+<tr><td>MODIFICAÇÃO E DESRECONHECIMENTO</td><td colspan="2">72 - 77</td></tr>
+<tr><td>Modificação de contrato de seguro</td><td colspan="2">72 - 73</td></tr>
+<tr><td>Desreconhecimento</td><td colspan="2">74 - 77</td></tr>
+<tr><td>APRESENTAÇÃO NO BALANÇO PATRIMONIAL</td><td colspan="2">78 - 79</td></tr>
+<tr><td>RECONHECIMENTO E APRESENTAÇÃO DA DEMONSTRAÇÃO DO RESULTADO</td><td colspan="2">80 - 92</td></tr>
+<tr><td>Resultado de seguro</td><td colspan="2">83 - 86</td></tr>
+<tr><td>Receita ou despesa financeira com seguro</td><td colspan="2">87 - 92</td></tr>
+<tr><td>DIVULGAÇÃO</td><td colspan="2">93 - 132</td></tr>
+<tr><td>Explicação de valores reconhecidos</td><td colspan="2">97 - 116</td></tr>
+<tr><td>Receita ou despesa financeira com seguro</td><td colspan="2">110 - 113</td></tr>
+<tr><td>Valor de transição</td><td colspan="2">114 - 116</td></tr>
+<tr><td>Julgamentos significativos na aplicação deste pronunciamento</td><td colspan="2">117 - 120</td></tr>
+<tr><td>Natureza e extensão de riscos decorrentes de contratos dentro do alcance deste pronunciamento</td><td colspan="2">121 - 132</td></tr>
+<tr><td>Todos os tipos de risco - concentração de risco</td><td colspan="2">127</td></tr>
+<tr><td>Seguro e risco de mercado - análise de sensibilidade</td><td colspan="2">128 - 129</td></tr>
+<tr><td>Risco de seguro - desenvolvimento de sinistros</td><td colspan="2">130</td></tr>
+<tr><td>Risco de crédito - outras informações</td><td colspan="2">131</td></tr>
+<tr><td>Risco de liquidez - outras informações</td><td colspan="2">132</td></tr>
+<tr><td>Apêndice A - Definição de termos</td><td colspan="2"></td></tr>
+<tr><td>Apêndice B - Orientação de aplicação</td><td colspan="2"></td></tr>
+<tr><td>Apêndice C - Data de vigência e transição</td><td colspan="2"></td></tr>
+</table>
 
 Objetivo
 

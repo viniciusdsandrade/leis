@@ -55,4 +55,8 @@ IV - às operações interestaduais destinadas a contribuinte detentor de regime
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p><strong>Item </strong></p> </td> <td> <p><strong>Descrição das mercadorias </strong></p> </td> <td> <p><strong>NCM/SH </strong></p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Tijolos e blocos para construção, tijoleiras, tapa-vigas e produtos semelhantes, de cerâmica.  </p> </td> <td> <p>6904</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Telhas, elementos de chaminés, condutores de fumaça, ornamentos arquitetônicos, de cerâmica, e outros produtos cerâmicos para construção civil.  </p> </td> <td> <p>6905</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Tubos, calhas ou algerozes e acessórios para canalizações, de cerâmica.  </p> </td> <td> <p>6906.00.00</p> </td> </tr></tbody></table>
+| **Item** | **Descrição das mercadorias** | **NCM/SH** |
+| --- | --- | --- |
+| 1 | Tijolos e blocos para construção, tijoleiras, tapa-vigas e produtos semelhantes, de cerâmica. | 6904 |
+| 2 | Telhas, elementos de chaminés, condutores de fumaça, ornamentos arquitetônicos, de cerâmica, e outros produtos cerâmicos para construção civil. | 6905 |
+| 3 | Tubos, calhas ou algerozes e acessórios para canalizações, de cerâmica. | 6906.00.00 |

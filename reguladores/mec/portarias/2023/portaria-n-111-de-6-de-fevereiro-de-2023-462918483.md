@@ -21,6 +21,14 @@ O Pró-Reitor de Desenvolvimento de Pessoas, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 04/2022, publicado no DOU de 21/07/2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Faculdade de Arquitetura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Coordenação Acadêmica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Desenho e Meios de Representação e Expressão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.070248/22-92</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Ana Paula Carvalho Pereira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Rafael Goffinet de Almeida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Manuella Araújo de Souza</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Faculdade de Arquitetura |
+| --- | --- |
+| Departamento: Coordenação Acadêmica | Área de Conhecimento: Desenho e Meios de Representação e Expressão |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo: 23066.070248/22-92 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | Ana Paula Carvalho Pereira |
+| 2º | Rafael Goffinet de Almeida |
+| 3º | Manuella Araújo de Souza |
 
 JEILSON BARRETO ANDRADE

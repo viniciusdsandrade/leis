@@ -29,7 +29,10 @@ Considerando os termos da Instrução Normativa nº 99, de 30 de dezembro de 201
 
 **Art. 1º.** Julgar procedentes os seguintes pedidos de regularização ocupacional, pelo atendimento aos critérios de elegibilidade ao Programa Nacional de Reforma Agrária (PNRA):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>Lote</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Assentamento</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Requerente(s)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000.095922/2025-82</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Terra Livre</p></td>      <td rowspan="1" colspan="1"><p>Nova Laranjeiras</p></td>      <td rowspan="1" colspan="1"><p>Marilene Cristina Ribeiro da Cilva e Valdinei Inacio da Cilva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000.184054/2019-66</p></td>      <td rowspan="1" colspan="1"><p>304</p></td>      <td rowspan="1" colspan="1"><p>Marcos Freire</p></td>      <td rowspan="1" colspan="1"><p>Rio Bonito do Iguaçu</p></td>      <td rowspan="1" colspan="1"><p>Lucas Negri Mendes</p></td>     </tr>    </tbody>   </table>
+| Processo Administrativo | Lote | Projeto de Assentamento | Município | Requerente(s) |
+| --- | --- | --- | --- | --- |
+| 54000.095922/2025-82 | 01 | Terra Livre | Nova Laranjeiras | Marilene Cristina Ribeiro da Cilva e Valdinei Inacio da Cilva |
+| 54000.184054/2019-66 | 304 | Marcos Freire | Rio Bonito do Iguaçu | Lucas Negri Mendes |
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
 

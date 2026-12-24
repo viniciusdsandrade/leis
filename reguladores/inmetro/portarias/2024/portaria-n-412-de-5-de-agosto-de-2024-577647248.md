@@ -25,7 +25,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 2º** A bolsa terá vigência inicial de até 12 (doze) meses, a contar de 01 de agosto de 2024, admitida 1 (uma) renovação por igual período, não ultrapassando o limite máximo de 24 (vinte e quatro) meses conforme previsto em norma vigente e, condicionada à disponibilidade orçamentária e financeira do Inmetro.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BOLSISTA</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL DA BOLSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mylena Kathleen Mosqueira de Assis</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>     </tr>    </tbody>   </table>
+| BOLSISTA | NÍVEL DA BOLSA |
+| --- | --- |
+| Mylena Kathleen Mosqueira de Assis | DCT-4 100% |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

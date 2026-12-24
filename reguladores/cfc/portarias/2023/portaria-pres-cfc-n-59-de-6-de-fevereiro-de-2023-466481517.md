@@ -25,13 +25,46 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribui
 
 SUPLEMENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>865.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>865.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>270.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>270.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.002</p></td>      <td rowspan="1" colspan="1"><p>Serviço de assessoria e consultoria</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>Manutenção e conserv. dos bens imóveis</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.037</p></td>      <td rowspan="1" colspan="1"><p>Serviços de internet</p></td>      <td rowspan="1" colspan="1"><p>40.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5</p></td>      <td rowspan="1" colspan="1"><p>Transferências correntes</p></td>      <td rowspan="1" colspan="1"><p>335.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5.01.01</p></td>      <td rowspan="1" colspan="1"><p>Subvenções</p></td>      <td rowspan="1" colspan="1"><p>335.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Subvenções</p></td>      <td rowspan="1" colspan="1"><p>335.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>260.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01</p></td>      <td rowspan="1" colspan="1"><p>Demais despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>260.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.003</p></td>      <td rowspan="1" colspan="1"><p>Despesas de exercícios anteriores</p></td>      <td rowspan="1" colspan="1"><p>260.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>865.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>865.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>865.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>270.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>270.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.002</td><td>Serviço de assessoria e consultoria</td><td>30.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.030</td><td>Manutenção e conserv. dos bens imóveis</td><td>200.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.037</td><td>Serviços de internet</td><td>40.000,00</td></tr>
+<tr><td>6.3.1.5</td><td>Transferências correntes</td><td>335.000,00</td></tr>
+<tr><td>6.3.1.5.01.01</td><td>Subvenções</td><td>335.000,00</td></tr>
+<tr><td>6.3.1.5.01.01.001</td><td>Subvenções</td><td>335.000,00</td></tr>
+<tr><td>6.3.1.9</td><td>Outras despesas correntes</td><td>260.000,00</td></tr>
+<tr><td>6.3.1.9.01.01</td><td>Demais despesas correntes</td><td>260.000,00</td></tr>
+<tr><td>6.3.1.9.01.01.003</td><td>Despesas de exercícios anteriores</td><td>260.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>865.000,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
 ANULAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>865.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>270.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>270.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>270.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.001</p></td>      <td rowspan="1" colspan="1"><p>Serviço de auditoria e perícia</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>Serviços de tecnologia da informação</p></td>      <td rowspan="1" colspan="1"><p>40.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.011</p></td>      <td rowspan="1" colspan="1"><p>Seleção, treinamento e org/aplicação de exames</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>Loc. De bens móveis, máquinas e equip.</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>595.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências de capital</p></td>      <td rowspan="1" colspan="1"><p>595.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4.01.01</p></td>      <td rowspan="1" colspan="1"><p>Transferências de capital</p></td>      <td rowspan="1" colspan="1"><p>595.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Auxílios</p></td>      <td rowspan="1" colspan="1"><p>595.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>865.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>865.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>270.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>270.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>270.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.001</td><td>Serviço de auditoria e perícia</td><td>30.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.005</td><td>Serviços de tecnologia da informação</td><td>40.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.011</td><td>Seleção, treinamento e org/aplicação de exames</td><td>100.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.026</td><td>Loc. De bens móveis, máquinas e equip.</td><td>100.000,00</td></tr>
+<tr><td>6.3.2</td><td>Despesas de capital</td><td>595.000,00</td></tr>
+<tr><td>6.3.2.4</td><td>Transferências de capital</td><td>595.000,00</td></tr>
+<tr><td>6.3.2.4.01.01</td><td>Transferências de capital</td><td>595.000,00</td></tr>
+<tr><td>6.3.2.4.01.01.001</td><td>Auxílios</td><td>595.000,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>865.000,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor em 6 de fevereiro de 2023.
 

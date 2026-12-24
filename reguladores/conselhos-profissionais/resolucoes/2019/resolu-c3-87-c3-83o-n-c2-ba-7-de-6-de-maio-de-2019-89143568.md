@@ -25,7 +25,10 @@ CONSIDERANDO o decidido na 29 ª Reunião Plenária, do XVII Plenário do Consel
 
 **Art. 1º** - Aprovar a Primeira Reformulação Orçamentária do Conselho Regional de Psicologia - 02ª Região, para o exercício de 2019, conforme o que segue:
 
-<table><tr></tr><tr><td><p>Receitas Correntes</p></td><td><p>3.872.866,43</p></td><td><p>Despesas Correntes</p></td><td><p>3.872.866,43</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>0,0</p></td><td><p>Despesas de Capital</p></td><td><p>0,0</p></td></tr><tr><td><p>TOTAL DA RECEITA</p></td><td><p>3.872.866,43</p></td><td><p>TOTAL DA DESPESA</p></td><td><p>3.872.866,43</p></td></tr></table>
+| Receitas Correntes | 3.872.866,43 | Despesas Correntes | 3.872.866,43 |
+| --- | --- | --- | --- |
+| Receitas de Capital | 0,0 | Despesas de Capital | 0,0 |
+| TOTAL DA RECEITA | 3.872.866,43 | TOTAL DA DESPESA | 3.872.866,43 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

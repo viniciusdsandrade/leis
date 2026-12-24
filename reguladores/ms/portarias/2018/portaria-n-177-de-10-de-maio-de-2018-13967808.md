@@ -29,4 +29,8 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.013245/2018-65</p></td><td><p>JOSE GERALDO DIAS DE CASTRO</p></td><td><p>3101192</p></td><td><p>MG</p></td><td><p>UBERABA</p></td></tr><tr><td><p>25000.057912/2018-11</p></td><td><p>ANTONIO CARLOS BATISTA DOURADO</p></td><td><p>2901451</p></td><td><p>BA</p></td><td><p>IRECE</p></td></tr><tr><td><p>25000.011752/2018-64</p></td><td><p>DIEGO ABDALIS BANASCO SOBERAO</p></td><td><p>2300066</p></td><td><p>CE</p></td><td><p>IPU</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.013245/2018-65 | JOSE GERALDO DIAS DE CASTRO | 3101192 | MG | UBERABA |
+| 25000.057912/2018-11 | ANTONIO CARLOS BATISTA DOURADO | 2901451 | BA | IRECE |
+| 25000.011752/2018-64 | DIEGO ABDALIS BANASCO SOBERAO | 2300066 | CE | IPU |

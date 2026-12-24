@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 05 MG 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital João XXIII.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 19.843.929/0013-44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0026921</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Avenida Prof. Alfredo Balena, n° 400, Bairro: Santa Efigênia, Belo Horizonte/MG, CEP: 30.130-100.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 05 MG 03
+
+I - Denominação: Hospital João XXIII.
+
+II - CNPJ: 19.843.929/0013-44
+
+III - CNES: 0026921
+
+IV - Endereço: Avenida Prof. Alfredo Balena, n° 400, Bairro: Santa Efigênia, Belo Horizonte/MG, CEP: 30.130-100.
 
 **Art. 2º** A prorrogação concedida por meio desta portaria terá validade de 90 (noventa) dias.
 

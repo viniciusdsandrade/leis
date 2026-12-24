@@ -27,7 +27,9 @@ A Pró-reitora de Pós-Graduação e Pesquisa da Universidade Federal de Juiz de
 
 1.1.1 - Seleção nº. 12: Enfermagem - Processo nº 23071.909690/2024-10 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Não houve candidatos classificados</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| - | Não houve candidatos classificados | - |
 
 2 - Edital nº 014/2024 - PROPP - Seleção de Professor Visitante
 
@@ -35,7 +37,12 @@ A Pró-reitora de Pós-Graduação e Pesquisa da Universidade Federal de Juiz de
 
 2.1.1 - Seleção nº. 13: Departamento de Física - Processo nº 23071.943288/2023-75 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º.</p></td>      <td rowspan="1" colspan="1"><p>JULIANO CASAGRADE DENARDIN</p></td>      <td rowspan="1" colspan="1"><p>9,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º.</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ HUMBERTO DE ARAUJO</p></td>      <td rowspan="1" colspan="1"><p>7,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º.</p></td>      <td rowspan="1" colspan="1"><p>MARTÍN GUSTAVO RICHARTE</p></td>      <td rowspan="1" colspan="1"><p>7,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º.</p></td>      <td rowspan="1" colspan="1"><p>GEORGIA MARIA AMARAL JUNQUEIRA</p></td>      <td rowspan="1" colspan="1"><p>5,65</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º. | JULIANO CASAGRADE DENARDIN | 9,99 |
+| 2º. | JOSÉ HUMBERTO DE ARAUJO | 7,40 |
+| 3º. | MARTÍN GUSTAVO RICHARTE | 7,32 |
+| 4º. | GEORGIA MARIA AMARAL JUNQUEIRA | 5,65 |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação no Boletim de serviço Eletrônico da UFJF.
 

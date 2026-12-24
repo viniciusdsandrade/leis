@@ -59,4 +59,8 @@ JOAO GABBARDO DOS REIS
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>SERRA PRETA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE SERRA PRETA</p></td><td><p>36000257717201900</p></td><td><p>30510016</p></td><td><p>400.000,00</p></td><td><p>400.000,00</p></td><td><p>1030220152E900029</p></td></tr><tr><td><p>PE</p></td><td><p>BREJO DA MADRE DE DEUS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DO BREJO DA MADRE DE DEUS</p></td><td><p>36000261916201900</p></td><td><p>28850001</p></td><td><p>78.400,00</p></td><td><p>78.400,00</p></td><td><p>1030220152E900026</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>478.400,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | SERRA PRETA | FUNDO MUNICIPAL DE SAUDE DE SERRA PRETA | 36000257717201900 | 30510016 | 400.000,00 | 400.000,00 | 1030220152E900029 |
+| PE | BREJO DA MADRE DE DEUS | FUNDO MUNICIPAL DE SAUDE DO BREJO DA MADRE DE DEUS | 36000261916201900 | 28850001 | 78.400,00 | 78.400,00 | 1030220152E900026 |
+| TOTAL | 2 PROPOSTAS |  | 478.400,00 |  |  |  |  |

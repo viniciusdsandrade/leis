@@ -49,4 +49,6 @@ Secretário Especial do Programa de Parcerias de Investimentos da Secretaria-Ger
 
 CRONOGRAMA DOS PROJETOS
 
-<table><tr></tr><tr><td><p>PROJETO</p></td><td><p>ESTIMATIVA DE EDITAL PUBLICADO</p></td><td><p>ESTIMATIVA DE LEILÃO</p></td></tr><tr><td><p>Instalações de transmissão de energia elétrica, objeto do Leilão de Transmissão nº 2, de 2018, da Aneel</p></td><td><p>2º trimestre/2018</p></td><td><p>2º trimestre/2018</p></td></tr></table>
+| PROJETO | ESTIMATIVA DE EDITAL PUBLICADO | ESTIMATIVA DE LEILÃO |
+| --- | --- | --- |
+| Instalações de transmissão de energia elétrica, objeto do Leilão de Transmissão nº 2, de 2018, da Aneel | 2º trimestre/2018 | 2º trimestre/2018 |

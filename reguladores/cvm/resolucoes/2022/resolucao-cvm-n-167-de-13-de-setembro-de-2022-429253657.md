@@ -39,7 +39,17 @@ Conteúdo do Formulário de Referência - Pessoa Natural - Art. 17, I
 
 (informações prestadas com base nas posições de 31 de dezembro)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>...........................................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Conhecimento e experiência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...........................................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.2 Indicar o setor de atuação e o exame de certificação realizado para fins do art. 3º, III, desta Resolução</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3 Fornecer outras informações que julgue relevantes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>..........................................................................." (NR)</p></td>     </tr>    </tbody>   </table>
+...........................................................................
+
+3. Conhecimento e experiência
+
+...........................................................................
+
+3.2 Indicar o setor de atuação e o exame de certificação realizado para fins do art. 3º, III, desta Resolução
+
+3.3 Fornecer outras informações que julgue relevantes
+
+..........................................................................." (NR)
 
 "ANEXO E À RESOLUÇÃO CVM Nº 21, DE 25 DE FEVEREIRO DE 2021
 
@@ -47,7 +57,17 @@ Conteúdo do Formulário de Referência - Pessoa Jurídica - Art. 17, II
 
 (informações prestadas com base nas posições de 31 de dezembro)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>...........................................................................</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Recursos humanos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...........................................................................</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d. indicar o setor de atuação dos diretores responsáveis pela administração de carteiras de valores mobiliários e os respectivos exames de certificação realizados para fins do art. 3º, III, c/c art. 4º, III, desta Resolução</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e. lista das pessoas naturais que são registradas na CVM como administradores de carteiras de valores mobiliários e que atuem exclusivamente como prepostos, empregados ou sócios da empresa, bem como seus respectivos setores de atuação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>..........................................................................." (NR)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+...........................................................................
+
+3. Recursos humanos
+
+...........................................................................
+
+d. indicar o setor de atuação dos diretores responsáveis pela administração de carteiras de valores mobiliários e os respectivos exames de certificação realizados para fins do art. 3º, III, c/c art. 4º, III, desta Resolução
+
+e. lista das pessoas naturais que são registradas na CVM como administradores de carteiras de valores mobiliários e que atuem exclusivamente como prepostos, empregados ou sócios da empresa, bem como seus respectivos setores de atuação
+
+..........................................................................." (NR)
 
 **Art. 2º** Esta Resolução entra em vigor em 3 de outubro de 2022.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48470/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48470/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48470"
-sha256_texto: "23c9294ef8b4141a6ac66a5d9b7f2e817d79d8324438dad0e57d508bf1de33f2"
+sha256_texto: "083022a7bc137b117ea213c5d2dffb61e7374b35f42097eecd733ca4fccb0334"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 16, de 2 de dezembro de 2013
@@ -43,4 +43,8 @@ Uma parcela sem recolhimento ou com recolhimento parcial, sem parcelas vincendas
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>01.027.694/0001-13 </p>    </td>    <td>    <p>GMB GRAFICA E EDITORA LTDA    ME </p>    </td>   </tr>   <tr>    <td>    <p>10.390.649/0001-10 </p>    </td>    <td>    <p>FRANCISCO JARBAS OLIVEIRA ALMEIDA    ME</p>    </td>   </tr>   <tr>    <td>    <p>35.053.933/0001-21 </p>    </td>    <td>    <p>MARIA DEUZARINA SOARES PAIVA    ME </p>    </td>   </tr>  </table>
+| CNPJ | NOME |
+| --- | --- |
+| 01.027.694/0001-13 | GMB GRAFICA E EDITORA LTDA ME |
+| 10.390.649/0001-10 | FRANCISCO JARBAS OLIVEIRA ALMEIDA ME |
+| 35.053.933/0001-21 | MARIA DEUZARINA SOARES PAIVA ME |

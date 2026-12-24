@@ -21,11 +21,22 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Piripá</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>048</p></td><td><p>13/04/2020</p></td><td><p>59051.008511/2020-79</p></td></tr><tr><td><p>CE</p></td><td><p>Novo Oriente</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>022</p></td><td><p>07/04/2020</p></td><td><p>59051.008471/2020-65</p></td></tr><tr><td><p>CE</p></td><td><p>Quixeramobim</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>4.707</p></td><td><p>06/04/2020</p></td><td><p>59051.008470/2020-11</p></td></tr><tr><td><p>GO</p></td><td><p>Jataí</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>3.689</p></td><td><p>30/03/2020</p></td><td><p>59051.008442/2020-01</p></td></tr><tr><td><p>RJ</p></td><td><p>Rio Bonito</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>327</p></td><td><p>09/04/2020</p></td><td><p>59051.008481/2020-09</p></td></tr><tr><td><p>RN</p></td><td><p>Apodi</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>218</p></td><td><p>24/03/2020</p></td><td><p>59051.008466/2020-52</p></td></tr><tr><td><p>SP</p></td><td><p>Terra Roxa</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>14</p></td><td><p>13/04/2020</p></td><td><p>59051.008512/2020-13</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Piripá | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 048 | 13/04/2020 | 59051.008511/2020-79 |
+| CE | Novo Oriente | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 022 | 07/04/2020 | 59051.008471/2020-65 |
+| CE | Quixeramobim | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 4.707 | 06/04/2020 | 59051.008470/2020-11 |
+| GO | Jataí | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 3.689 | 30/03/2020 | 59051.008442/2020-01 |
+| RJ | Rio Bonito | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 327 | 09/04/2020 | 59051.008481/2020-09 |
+| RN | Apodi | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 218 | 24/03/2020 | 59051.008466/2020-52 |
+| SP | Terra Roxa | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 14 | 13/04/2020 | 59051.008512/2020-13 |
 
 **Art. 2º** Reconhecer a Situação de Emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Barra</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>015</p></td><td><p>24/03/2020</p></td><td><p>59051.008440/2020-12</p></td></tr><tr><td><p>BA</p></td><td><p>Conceição do Coité</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>2667</p></td><td><p>16/03/2020</p></td><td><p>59051.008493/2020-25</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Barra | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 015 | 24/03/2020 | 59051.008440/2020-12 |
+| BA | Conceição do Coité | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 2667 | 16/03/2020 | 59051.008493/2020-25 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

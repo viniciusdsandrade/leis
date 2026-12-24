@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42212/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42212/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42212"
-sha256_texto: "63553a41c12d38639c34d5f097ba459ed1fbae5c5f46220707ebc3384a6b66c7"
+sha256_texto: "354e720427fa714a92871ddc46dcfd51d8470f823a4d602c79a3af6dba1d5b79"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 78, de 20 de maio de 2013
@@ -25,6 +25,8 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1 Autorizar o fornecimento de 534(quinhentos e trinta e quatro) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Quantidade de Unidades</p>    </td>   </tr>   <tr>    <td>    <p>THE GLENLIVET CANISTER CORK 18    YO</p>    </td>    <td>    <p>Caixas de 6 garrafas de 1 litro, 40 GL, idade    18 anos</p>    </td>    <td>    <p>534</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| THE GLENLIVET CANISTER CORK 18 YO | Caixas de 6 garrafas de 1 litro, 40 GL, idade 18 anos | 534 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

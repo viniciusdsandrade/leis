@@ -33,7 +33,13 @@ NÍVEL C: 24.28
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Universitário Evangélico de Curitiba</p></td></tr><tr><td><p>II - CNPJ: 76.575.604/0002-09</p></td></tr><tr><td><p>III - CNES: 0015245</p></td></tr><tr><td><p>IV - endereço: Alameda Augusto Stellfeld, n° 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.</p></td></tr></table>
+I - denominação: Hospital Universitário Evangélico de Curitiba
+
+II - CNPJ: 76.575.604/0002-09
+
+III - CNES: 0015245
+
+IV - endereço: Alameda Augusto Stellfeld, n° 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5282/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5282/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5282"
-sha256_texto: "f8b6028e1a026defccf8a2541be387f90438edb3163a8625e90ab0734cba9764"
+sha256_texto: "392642c921f529f1f8bfe1135a7cdd852b780059dfabc431bb907bbf25253628"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Sufis nº 77, de 20 de julho de 2009
@@ -27,7 +27,10 @@ O SUBSECRETÁRIO DE FISCALIZAÇÃO DA SECRETARIA DA RECEITA FEDERAL DO BRASIL SU
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III-R Rígida Free Fresh Mix 05/02/2009 III-R Rígida Free Citric Mix 05/02/2009
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal</p>          <div>          </div>        </td>        <td>          <p>Embalagem</p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial</p>          <div>          </div>        </td>        <td>          <p>Versão</p>          <div>          </div>        </td>        <td>          <p>Vigência</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R</p>          <div>          </div>        </td>        <td>          <p>Rígida</p>          <div>          </div>        </td>        <td>          <p>Free                    </p>          <div>          </div>        </td>        <td>          <p>Fresh           Mix                    </p>          <div>          </div>        </td>        <td>          <p>05/02/2009</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R</p>          <div>          </div>        </td>        <td>          <p>Rígida</p>          <div>          </div>        </td>        <td>          <p>Free                    </p>          <div>          </div>        </td>        <td>          <p>Citric           Mix                    </p>          <div>          </div>        </td>        <td>          <p>05/02/2009</p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | Free | Fresh Mix | 05/02/2009 |
+| III-R | Rígida | Free | Citric Mix | 05/02/2009 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

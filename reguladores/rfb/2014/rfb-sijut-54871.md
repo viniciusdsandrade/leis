@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54871/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54871/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54871"
-sha256_texto: "caf3d9dd9d7e4d3358dec32f7b93a195f075f3b8854dd0bac8e9d11b0f807788"
+sha256_texto: "ec98e8fa9a427a3914091104bac7388ce560d023df7e905170b8a4201299550e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 134, de 4 de agosto de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU-PR, no uso das atribui
 
 **Art. 1º.** Baixada a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ abaixo identificada, por inexistência de fato, nos termos do art. 27, inciso II, alínea “b”, da IN RFB nº 1.470/2014 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DOBLE  			V. TELECOMUNICACOES LTDA-ME</p>  		</td>  		<td>  			<p>03.277.625/0001-93</p>  		</td>  		<td>  			<p>10945.720742/2012-91</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| DOBLE V. TELECOMUNICACOES LTDA-ME | 03.277.625/0001-93 | 10945.720742/2012-91 |
 
 **Art. 2º** O presente ADE entra em vigor na data de sua publicação.
 

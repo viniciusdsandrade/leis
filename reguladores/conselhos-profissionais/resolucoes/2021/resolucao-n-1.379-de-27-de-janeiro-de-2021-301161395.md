@@ -27,7 +27,10 @@ Considerando a deliberação tomada pelo Plenário do CFMV durante a sua CCCXLII
 
 I - 1ª Reformulação do CFMV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>38.338.618,62</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>38.197.960,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>34.506.700,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>34.647.358,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>72.845.318,62</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>72.845.318,62</p></td>     </tr>    </tbody>   </table>
+| Receitas Correntes | 38.338.618,62 | Despesas Correntes | 38.197.960,00 |
+| --- | --- | --- | --- |
+| Receitas de Capital | 34.506.700,00 | Despesas de Capital | 34.647.358,62 |
+| TOTAL | 72.845.318,62 | TOTAL | 72.845.318,62 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

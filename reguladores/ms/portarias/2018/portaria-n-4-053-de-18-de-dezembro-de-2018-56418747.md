@@ -37,7 +37,9 @@ Considerando a Portaria nº 855/SAS/MS, de 22 de agosto de 2012, que inclui na t
 
 **Art. 1º** Fica habilitada a Unidade de Acolhimento Adulto - UAA no Município a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Tipo</p></td><td><p>Plano Interno</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Código do IBGE</p></td><td><p>Gestão do serviço</p></td><td><p>Valor do custeio/ano</p></td><td><p>Processo SAIPS</p></td></tr><tr><td><p>MG</p></td><td><p>Muriaé</p></td><td><p>UAA</p></td><td><p>RSM - CRACK</p></td><td><p>7789025</p></td><td><p>11.273.981/0001-67</p></td><td><p>314390</p></td><td><p>Municipal</p></td><td><p>R$ 300.000,00</p></td><td><p>36974</p></td></tr></table>
+| UF | Município | Tipo | Plano Interno | CNES | CNPJ | Código do IBGE | Gestão do serviço | Valor do custeio/ano | Processo SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Muriaé | UAA | RSM - CRACK | 7789025 | 11.273.981/0001-67 | 314390 | Municipal | R$ 300.000,00 | 36974 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 300.000,00 (trezentos mil reais) a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC, do Estado de Minas Gerais e Município de Muriaé.
 
