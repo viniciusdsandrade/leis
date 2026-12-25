@@ -1,3 +1,4 @@
+{"edicao": "DOM-5292-20-01-2011", "especie": "LEI", "motivo": "o art. 15 não aparece", "numero": "7955"}
 {"edicao": "DOM-5293-21-01-2011", "especie": "DECRETO", "motivo": "o art. 9 não aparece", "numero": "21550"}
 {"edicao": "DOM-5295-25-01-2011", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "21552"}
 {"edicao": "DOM-5296-26-01-2011", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "21255"}
@@ -70,7 +71,9 @@
 {"edicao": "DOM-5353-21-04-2011", "especie": "DECRETO", "motivo": "o art. 1 não aparece", "numero": "21685"}
 {"edicao": "DOM-5353-21-04-2011", "especie": "DECRETO", "motivo": "o art. 1 não aparece", "numero": "21686"}
 {"edicao": "DOM-5353-21-04-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21687"}
+{"edicao": "DOM-5353-21-04-2011", "especie": "DECRETO", "motivo": "o art. 2 não aparece", "numero": "21690"}
 {"edicao": "DOM-5356-28-04-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "217"}
+{"edicao": "DOM-5357-29-04-2011", "especie": "DECRETO", "motivo": "só se lê uma data, 2011-04-02, e ela está longe da edição, 2011-04-29", "numero": "21705"}
 {"edicao": "DOM-5361-05-05-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "217"}
 {"edicao": "DOM-5361-05-05-2011", "especie": "DECRETO", "motivo": "sem data", "numero": "21709"}
 {"edicao": "DOM-5362-06-05-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21711"}
@@ -89,6 +92,9 @@
 {"edicao": "DOM-5368-14-05-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "21"}
 {"edicao": "DOM-5369-17-05-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "21"}
 {"edicao": "DOM-5370-18-05-2011", "especie": "LEI", "motivo": "sem data", "numero": "7958"}
+{"edicao": "DOM-5370-18-05-2011", "especie": "LEI", "motivo": "falta o cargo de uma assinatura", "numero": "7960"}
+{"edicao": "DOM-5370-18-05-2011", "especie": "LEI", "motivo": "sem a assinatura do prefeito", "numero": "7966"}
+{"edicao": "DOM-5370-18-05-2011", "especie": "LEI", "motivo": "sem o art. 1º", "numero": "7976"}
 {"edicao": "DOM-5370-18-05-2011", "especie": "LEI", "motivo": "sem a assinatura do prefeito", "numero": "7978"}
 {"edicao": "DOM-5371-19-05-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "2176"}
 {"edicao": "DOM-5372-20-05-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "21"}
@@ -107,7 +113,11 @@
 {"edicao": "DOM-5382-03-06-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21802"}
 {"edicao": "DOM-5382-03-06-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21803"}
 {"edicao": "DOM-5382-03-06-2011", "especie": "DECRETO", "motivo": "a epígrafe diz 2011-06-12, e o fecho, 2011-06-02", "numero": "21804"}
+{"edicao": "DOM-5384-07-06-2011", "especie": "LEI", "motivo": "falta o cargo de uma assinatura", "numero": "7984"}
+{"edicao": "DOM-5384-07-06-2011", "especie": "LEI", "motivo": "sem a assinatura do prefeito", "numero": "7985"}
+{"edicao": "DOM-5384-07-06-2011", "especie": "LEI", "motivo": "falta o cargo de uma assinatura", "numero": "7987"}
 {"edicao": "DOM-5384-07-06-2011", "especie": "LEI", "motivo": "falta o cargo de uma assinatura", "numero": "7993"}
+{"edicao": "DOM-5384-07-06-2011", "especie": "LEI", "motivo": "pouco legível: 92% das palavras estão no léxico", "numero": "7994"}
 {"edicao": "DOM-5385-08-06-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21811"}
 {"edicao": "DOM-5388-11-06-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "21820"}
 {"edicao": "DOM-5390-15-06-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "2182"}
@@ -129,21 +139,25 @@
 {"edicao": "DOM-5401-02-07-2011", "especie": "DECRETO", "motivo": "o art. 2 não aparece", "numero": "21871"}
 {"edicao": "DOM-5401-02-07-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "21872"}
 {"edicao": "DOM-5401-02-07-2011", "especie": "DECRETO", "motivo": "pouco legível: 92% das palavras estão no léxico", "numero": "21873"}
+{"edicao": "DOM-5403-06-07-2011", "especie": "LEI", "motivo": "pouco legível: 92% das palavras estão no léxico", "numero": "8008"}
 {"edicao": "DOM-5403-06-07-2011", "especie": "DECRETO", "motivo": "a epígrafe diz 2011-07-25, e o fecho, 2011-07-05", "numero": "21879"}
+{"edicao": "DOM-5404-07-07-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21880"}
 {"edicao": "DOM-5404-07-07-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21882"}
 {"edicao": "DOM-5404-07-07-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21881"}
 {"edicao": "DOM-5404-07-07-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21883"}
 {"edicao": "DOM-5404-07-07-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "21885"}
 {"edicao": "DOM-5404-07-07-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21886"}
-{"edicao": "DOM-5404-07-07-2011", "especie": "DECRETO", "motivo": "dois atos no mesmo texto", "numero": "21888"}
+{"edicao": "DOM-5404-07-07-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "21888"}
 {"edicao": "DOM-5404-07-07-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "21891"}
 {"edicao": "DOM-5404-07-07-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "21893"}
 {"edicao": "DOM-5404-07-07-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21897"}
 {"edicao": "DOM-5406-09-07-2011", "especie": "LEI", "motivo": "pouco legível: 92% das palavras estão no léxico", "numero": "8023"}
+{"edicao": "DOM-5406-09-07-2011", "especie": "LEI", "motivo": "o número da epígrafe não se lê", "numero": "024"}
 {"edicao": "DOM-5406-09-07-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "21898"}
 {"edicao": "DOM-5406-09-07-2011", "especie": "DECRETO", "motivo": "o art. 2 não aparece", "numero": "21901"}
 {"edicao": "DOM-5407-12-07-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "21"}
 {"edicao": "DOM-5407-12-07-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "21904"}
+{"edicao": "DOM-5408-13-07-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21905"}
 {"edicao": "DOM-5408-13-07-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21906"}
 {"edicao": "DOM-5408-13-07-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "21908"}
 {"edicao": "DOM-5408-13-07-2011", "especie": "DECRETO", "motivo": "dois atos no mesmo texto", "numero": "21913"}
@@ -151,14 +165,19 @@
 {"edicao": "DOM-5409-14-07-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21915"}
 {"edicao": "DOM-5409-14-07-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "21916"}
 {"edicao": "DOM-5409-14-07-2011", "especie": "DECRETO", "motivo": "pouco legível: 91% das palavras estão no léxico", "numero": "21917"}
+{"edicao": "DOM-5410-15-07-2011", "especie": "LEI", "motivo": "sem a assinatura do prefeito", "numero": "8030"}
 {"edicao": "DOM-5410-15-07-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21918"}
 {"edicao": "DOM-5410-15-07-2011", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "21919"}
+{"edicao": "DOM-5412-19-07-2011", "especie": "LEI", "motivo": "falta o cargo de uma assinatura", "numero": "8035"}
+{"edicao": "DOM-5412-19-07-2011", "especie": "LEI", "motivo": "sem data", "numero": "8036"}
+{"edicao": "DOM-5412-19-07-2011", "especie": "LEI", "motivo": "só se lê uma data, 2010-07-18, e ela está longe da edição, 2011-07-19", "numero": "8037"}
 {"edicao": "DOM-5413-20-07-2011", "especie": "LEI", "motivo": "sem o art. 1º", "numero": "8038"}
 {"edicao": "DOM-5413-20-07-2011", "especie": "LEI", "motivo": "sem o art. 1º", "numero": "8042"}
+{"edicao": "DOM-5413-20-07-2011", "especie": "LEI", "motivo": "pouco legível: 87% das palavras estão no léxico", "numero": "8050"}
 {"edicao": "DOM-5414-21-07-2011", "especie": "DECRETO", "motivo": "o art. 3 não aparece", "numero": "21926"}
 {"edicao": "DOM-5415-22-07-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "21"}
 {"edicao": "DOM-5417-26-07-2011", "especie": "DECRETO", "motivo": "só se lê uma data, 2011-07-08, e ela está longe da edição, 2011-07-26", "numero": "21898"}
-{"edicao": "DOM-5418-27-07-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "21244"}
+{"edicao": "DOM-5418-27-07-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "21944"}
 {"edicao": "DOM-5419-28-07-2011", "especie": "DECRETO", "motivo": "pouco legível: 91% das palavras estão no léxico", "numero": "21947"}
 {"edicao": "DOM-5420-29-07-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21951"}
 {"edicao": "DOM-5420-29-07-2011", "especie": "DECRETO", "motivo": "a epígrafe diz 2011-07-28, e o fecho, 2011-07-01", "numero": "21952"}
@@ -166,6 +185,7 @@
 {"edicao": "DOM-5420-29-07-2011", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "21954"}
 {"edicao": "DOM-5420-29-07-2011", "especie": "DECRETO", "motivo": "sem data", "numero": "21955"}
 {"edicao": "DOM-5422-02-08-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "21"}
+{"edicao": "DOM-5423-03-08-2011", "especie": "DECRETO", "motivo": "o art. 3 não aparece", "numero": "21961"}
 {"edicao": "DOM-5425-05-08-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "319"}
 {"edicao": "DOM-5426-06-08-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21975"}
 {"edicao": "DOM-5426-06-08-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21976"}
@@ -174,6 +194,7 @@
 {"edicao": "DOM-5428-10-08-2011", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "21292"}
 {"edicao": "DOM-5428-10-08-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21995"}
 {"edicao": "DOM-5429-11-08-2011", "especie": "LEI", "motivo": "sem o art. 1º", "numero": "8057"}
+{"edicao": "DOM-5429-11-08-2011", "especie": "LEI", "motivo": "falta o cargo de uma assinatura", "numero": "8060"}
 {"edicao": "DOM-5430-12-08-2011", "especie": "LEI", "motivo": "sem data", "numero": "8008"}
 {"edicao": "DOM-5430-12-08-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "21998"}
 {"edicao": "DOM-5430-12-08-2011", "especie": "DECRETO", "motivo": "a epígrafe diz 2011-08-01, e o fecho, 2011-08-11", "numero": "21999"}
@@ -199,6 +220,7 @@
 {"edicao": "DOM-5443-31-08-2011", "especie": "DECRETO", "motivo": "o valor em algarismos não é o por extenso", "numero": "22056"}
 {"edicao": "DOM-5443-31-08-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22057"}
 {"edicao": "DOM-5443-31-08-2011", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22058"}
+{"edicao": "DOM-5444-01-09-2011", "especie": "LEI", "motivo": "o art. 4 não aparece", "numero": "8067"}
 {"edicao": "DOM-5448-07-09-2011", "especie": "DECRETO", "motivo": "o valor em algarismos não é o por extenso", "numero": "22071"}
 {"edicao": "DOM-5448-07-09-2011", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22075"}
 {"edicao": "DOM-5450-10-09-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "22082"}
@@ -211,7 +233,7 @@
 {"edicao": "DOM-5450-10-09-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "22"}
 {"edicao": "DOM-5450-10-09-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "22"}
 {"edicao": "DOM-5450-10-09-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "22093"}
-{"edicao": "DOM-5450-10-09-2011", "especie": "DECRETO", "motivo": "dois atos no mesmo texto", "numero": "22095"}
+{"edicao": "DOM-5450-10-09-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "22095"}
 {"edicao": "DOM-5450-10-09-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "22098"}
 {"edicao": "DOM-5450-10-09-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22099"}
 {"edicao": "DOM-5450-10-09-2011", "especie": "DECRETO", "motivo": "a epígrafe diz 2011-09-02, e o fecho, 2011-09-09", "numero": "22100"}
@@ -228,6 +250,7 @@
 {"edicao": "DOM-5456-20-09-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "22125"}
 {"edicao": "DOM-5458-22-09-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22130"}
 {"edicao": "DOM-5458-22-09-2011", "especie": "DECRETO", "motivo": "a epígrafe diz 2011-09-02, e o fecho, 2011-09-21", "numero": "22129"}
+{"edicao": "DOM-5459-23-09-2011", "especie": "LEI", "motivo": "sem data", "numero": "8080"}
 {"edicao": "DOM-5459-23-09-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22134"}
 {"edicao": "DOM-5460-24-09-2011", "especie": "DECRETO", "motivo": "pouco legível: 91% das palavras estão no léxico", "numero": "22144"}
 {"edicao": "DOM-5462-28-09-2011", "especie": "DECRETO", "motivo": "o art. 1 não aparece", "numero": "22148"}
@@ -245,12 +268,13 @@
 {"edicao": "DOM-5471-11-10-2011", "especie": "DECRETO", "motivo": "dois atos no mesmo texto", "numero": "22186"}
 {"edicao": "DOM-5471-11-10-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "22"}
 {"edicao": "DOM-5471-11-10-2011", "especie": "DECRETO", "motivo": "sem data", "numero": "22190"}
-{"edicao": "DOM-5472-12-10-2011", "especie": "DECRETO", "motivo": "sem data", "numero": "22126"}
+{"edicao": "DOM-5472-12-10-2011", "especie": "DECRETO", "motivo": "sem data", "numero": "22196"}
 {"edicao": "DOM-5472-12-10-2011", "especie": "DECRETO", "motivo": "só se lê uma data, 2011-10-01, e ela está longe da edição, 2011-10-12", "numero": "22197"}
 {"edicao": "DOM-5474-15-10-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22202"}
 {"edicao": "DOM-5474-15-10-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "2220"}
 {"edicao": "DOM-5475-18-10-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "22208"}
 {"edicao": "DOM-5475-18-10-2011", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22209"}
+{"edicao": "DOM-5476-19-10-2011", "especie": "LEI", "motivo": "sem data", "numero": "8104"}
 {"edicao": "DOM-5476-19-10-2011", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22213"}
 {"edicao": "DOM-5477-20-10-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22216"}
 {"edicao": "DOM-5477-20-10-2011", "especie": "DECRETO", "motivo": "o art. 1 não aparece", "numero": "22220"}
@@ -312,13 +336,13 @@
 {"edicao": "DOM-5494-18-11-2011", "especie": "DECRETO", "motivo": "a epígrafe diz 2011-11-07, e o fecho, 2011-11-17", "numero": "22338"}
 {"edicao": "DOM-5495-19-11-2011", "especie": "LEI COMPLEMENTAR", "motivo": "sem data", "numero": "54"}
 {"edicao": "DOM-5495-19-11-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "22"}
-{"edicao": "DOM-5496-22-11-2011", "especie": "DECRETO", "motivo": "sem data", "numero": "22246"}
+{"edicao": "DOM-5496-22-11-2011", "especie": "DECRETO", "motivo": "sem data", "numero": "22346"}
 {"edicao": "DOM-5496-22-11-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22350"}
 {"edicao": "DOM-5496-22-11-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "3235"}
 {"edicao": "DOM-5496-22-11-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22352"}
 {"edicao": "DOM-5496-22-11-2011", "especie": "DECRETO", "motivo": "pouco legível: 92% das palavras estão no léxico", "numero": "22353"}
 {"edicao": "DOM-5497-23-11-2011", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "22"}
-{"edicao": "DOM-5497-23-11-2011", "especie": "DECRETO", "motivo": "o valor em algarismos não é o por extenso", "numero": "22353"}
+{"edicao": "DOM-5497-23-11-2011", "especie": "DECRETO", "motivo": "o valor em algarismos não é o por extenso", "numero": "22363"}
 {"edicao": "DOM-5497-23-11-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22368"}
 {"edicao": "DOM-5497-23-11-2011", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22369"}
 {"edicao": "DOM-5497-23-11-2011", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "22370"}
@@ -409,7 +433,11 @@
 {"edicao": "DOM-5548-04-02-2012", "especie": "DECRETO", "motivo": "sem data", "numero": "22589"}
 {"edicao": "DOM-5548-04-02-2012", "especie": "DECRETO", "motivo": "sem data", "numero": "22590"}
 {"edicao": "DOM-5549-07-02-2012", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "22"}
+{"edicao": "DOM-5549-07-02-2012", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "22"}
+{"edicao": "DOM-5551-09-02-2012", "especie": "DECRETO", "motivo": "a epígrafe diz 2012-02-29, e o fecho, 2012-02-08", "numero": "22600"}
+{"edicao": "DOM-5552-10-02-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22606"}
 {"edicao": "DOM-5552-10-02-2012", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22607"}
+{"edicao": "DOM-5553-11-02-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22608"}
 {"edicao": "DOM-5554-14-02-2012", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22615"}
 {"edicao": "DOM-5555-15-02-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22618"}
 {"edicao": "DOM-5556-16-02-2012", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22619"}
@@ -420,6 +448,7 @@
 {"edicao": "DOM-5557-17-02-2012", "especie": "DECRETO", "motivo": "a epígrafe diz 2012-02-06, e o fecho, 2012-02-16", "numero": "22631"}
 {"edicao": "DOM-5561-29-02-2012", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22635"}
 {"edicao": "DOM-5561-29-02-2012", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22636"}
+{"edicao": "DOM-5561-29-02-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22637"}
 {"edicao": "DOM-5561-29-02-2012", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22641"}
 {"edicao": "DOM-5562-01-03-2012", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22643"}
 {"edicao": "DOM-5562-01-03-2012", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22644"}
@@ -427,17 +456,24 @@
 {"edicao": "DOM-5564-03-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22646"}
 {"edicao": "DOM-5564-03-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22648"}
 {"edicao": "DOM-5564-03-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22647"}
+{"edicao": "DOM-5564-03-03-2012", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "2265"}
+{"edicao": "DOM-5565-06-03-2012", "especie": "DECRETO", "motivo": "sem data", "numero": "22658"}
 {"edicao": "DOM-5567-08-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22668"}
 {"edicao": "DOM-5567-08-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22669"}
+{"edicao": "DOM-5567-08-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22670"}
 {"edicao": "DOM-5567-08-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22674"}
 {"edicao": "DOM-5567-08-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22676"}
+{"edicao": "DOM-5568-09-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22682"}
 {"edicao": "DOM-5568-09-03-2012", "especie": "DECRETO", "motivo": "sem data", "numero": "22683"}
+{"edicao": "DOM-5568-09-03-2012", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "22684"}
 {"edicao": "DOM-5569-10-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22685"}
 {"edicao": "DOM-5569-10-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22687"}
 {"edicao": "DOM-5569-10-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22686"}
 {"edicao": "DOM-5569-10-03-2012", "especie": "DECRETO", "motivo": "pouco legível: 90% das palavras estão no léxico", "numero": "22688"}
 {"edicao": "DOM-5569-10-03-2012", "especie": "DECRETO", "motivo": "falta o cargo de uma assinatura", "numero": "22690"}
 {"edicao": "DOM-5569-10-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22689"}
+{"edicao": "DOM-5569-10-03-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22692"}
+{"edicao": "DOM-5571-14-03-2012", "especie": "DECRETO", "motivo": "sem data", "numero": "22697"}
 {"edicao": "DOM-5573-16-03-2012", "especie": "DECRETO", "motivo": "a epígrafe diz 2012-03-05, e o fecho, 2012-03-15", "numero": "22705"}
 {"edicao": "DOM-5574-17-03-2012", "especie": "DECRETO", "motivo": "sem data", "numero": "22707"}
 {"edicao": "DOM-5575-20-03-2012", "especie": "DECRETO", "motivo": "pouco legível: 91% das palavras estão no léxico", "numero": "22709"}
@@ -446,6 +482,7 @@
 {"edicao": "DOM-5577-22-03-2012", "especie": "DECRETO", "motivo": "sem data", "numero": "22719"}
 {"edicao": "DOM-5577-22-03-2012", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "22"}
 {"edicao": "DOM-5577-22-03-2012", "especie": "DECRETO", "motivo": "a epígrafe diz 2012-03-21, e o fecho, 2009-03-21", "numero": "22722"}
+{"edicao": "DOM-5579-24-03-2012", "especie": "DECRETO", "motivo": "o valor em algarismos não é o por extenso", "numero": "72728"}
 {"edicao": "DOM-5580-27-03-2012", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "37"}
 {"edicao": "DOM-5583-30-03-2012", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "22734"}
 {"edicao": "DOM-5585-03-04-2012", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "22"}
@@ -461,7 +498,9 @@
 {"edicao": "DOM-5591-13-04-2012", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "22"}
 {"edicao": "DOM-5591-13-04-2012", "especie": "DECRETO", "motivo": "sem a assinatura do prefeito", "numero": "22768"}
 {"edicao": "DOM-5592-14-04-2012", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "22"}
+{"edicao": "DOM-5592-14-04-2012", "especie": "DECRETO", "motivo": "sem data", "numero": "22773"}
 {"edicao": "DOM-5593-17-04-2012", "especie": "DECRETO", "motivo": "a epígrafe diz 2012-04-19, e o fecho, 2012-04-16", "numero": "22778"}
+{"edicao": "DOM-5593-17-04-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22779"}
 {"edicao": "DOM-5593-17-04-2012", "especie": "DECRETO", "motivo": "a epígrafe diz 2012-04-06, e o fecho, 2012-04-16", "numero": "22782"}
 {"edicao": "DOM-5594-18-04-2012", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "22"}
 {"edicao": "DOM-5594-18-04-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22785"}
@@ -479,6 +518,7 @@
 {"edicao": "DOM-5604-04-05-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22828"}
 {"edicao": "DOM-5606-08-05-2012", "especie": "LEI", "motivo": "pouco legível: 90% das palavras estão no léxico", "numero": "8259"}
 {"edicao": "DOM-5606-08-05-2012", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "2283"}
+{"edicao": "DOM-5606-08-05-2012", "especie": "DECRETO", "motivo": "sem o art. 1º", "numero": "22838"}
 {"edicao": "DOM-5607-09-05-2012", "especie": "DECRETO", "motivo": "o número da epígrafe não se lê", "numero": "278"}
 {"edicao": "DOM-5609-11-05-2012", "especie": "LEI", "motivo": "pouco legível: 88% das palavras estão no léxico", "numero": "8276"}
 {"edicao": "DOM-5609-11-05-2012", "especie": "LEI", "motivo": "sem a assinatura do prefeito", "numero": "8278"}
@@ -492,32 +532,27 @@
 {"edicao": "DOM-5613-17-05-2012", "especie": "LEI", "motivo": "pouco legível: 91% das palavras estão no léxico", "numero": "8292"}
 {"edicao": "DOM-5613-17-05-2012", "especie": "LEI", "motivo": "falta o cargo de uma assinatura", "numero": "8294"}
 {"edicao": "DOM-5613-17-05-2012", "especie": "DECRETO", "motivo": "dois atos no mesmo texto", "numero": "22875"}
-{"edicao": "DOM-5305-08-02-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21573"}
-{"edicao": "DOM-5347-13-04-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21573"}
-{"edicao": "DOM-5433-17-08-2011", "especie": "LEI", "motivo": "o número não combina com os das edições vizinhas", "numero": "3065"}
-{"edicao": "DOM-5514-20-12-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "22384"}
-{"edicao": "DOM-5428-10-08-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21290"}
-{"edicao": "DOM-5428-10-08-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21293"}
-{"edicao": "DOM-5482-27-10-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "22025"}
-{"edicao": "DOM-5470-08-10-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21184"}
-{"edicao": "DOM-5547-03-02-2012", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "22272"}
-{"edicao": "DOM-5515-21-12-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "32120"}
-{"edicao": "DOM-5403-06-07-2011", "especie": "LEI", "motivo": "o número não combina com os das edições vizinhas", "numero": "3017"}
 {"edicao": "DOM-5442-30-08-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "22252"}
-{"edicao": "DOM-5497-23-11-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "72364"}
-{"edicao": "DOM-5425-05-08-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21272"}
-{"edicao": "DOM-5386-09-06-2011", "especie": "LEI", "motivo": "o número não combina com os das edições vizinhas", "numero": "1995"}
-{"edicao": "DOM-5424-04-08-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21266"}
-{"edicao": "DOM-5428-10-08-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21221"}
-{"edicao": "DOM-5477-20-10-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "22219"}
-{"edicao": "DOM-5491-11-11-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "22219"}
-{"edicao": "DOM-5413-20-07-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21224"}
-{"edicao": "DOM-5418-27-07-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21245"}
-{"edicao": "DOM-5420-29-07-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21249"}
 {"edicao": "DOM-5329-18-03-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21262"}
 {"edicao": "DOM-5423-03-08-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21262"}
-{"edicao": "DOM-5483-28-10-2011", "especie": "LEI", "motivo": "o número não combina com os das edições vizinhas", "numero": "3121"}
+{"edicao": "DOM-5305-08-02-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21573"}
+{"edicao": "DOM-5347-13-04-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21573"}
+{"edicao": "DOM-5515-21-12-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "32120"}
+{"edicao": "DOM-5428-10-08-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21290"}
+{"edicao": "DOM-5403-06-07-2011", "especie": "LEI", "motivo": "o número não combina com os das edições vizinhas", "numero": "3009"}
+{"edicao": "DOM-5482-27-10-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "22025"}
+{"edicao": "DOM-5428-10-08-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21291"}
+{"edicao": "DOM-5420-29-07-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21249"}
 {"edicao": "DOM-5420-29-07-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21248"}
+{"edicao": "DOM-5386-09-06-2011", "especie": "LEI", "motivo": "o número não combina com os das edições vizinhas", "numero": "1995"}
+{"edicao": "DOM-5433-17-08-2011", "especie": "LEI", "motivo": "o número não combina com os das edições vizinhas", "numero": "3065"}
+{"edicao": "DOM-5547-03-02-2012", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "22272"}
+{"edicao": "DOM-5406-09-07-2011", "especie": "LEI", "motivo": "o número não combina com os das edições vizinhas", "numero": "3025"}
+{"edicao": "DOM-5514-20-12-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "22384"}
+{"edicao": "DOM-5413-20-07-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21224"}
+{"edicao": "DOM-5428-10-08-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21293"}
+{"edicao": "DOM-5425-05-08-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21272"}
+{"edicao": "DOM-5470-08-10-2011", "especie": "DECRETO", "motivo": "o número não combina com os das edições vizinhas", "numero": "21184"}
 {"edicao": "DOM-5355-27-04-2011", "especie": "DECRETO", "motivo": "o cargo de uma assinatura não se lê", "numero": "21697"}
 {"edicao": "DOM-5390-15-06-2011", "especie": "DECRETO", "motivo": "o cargo de uma assinatura não se lê", "numero": "21828"}
 {"edicao": "DOM-5391-16-06-2011", "especie": "DECRETO", "motivo": "o cargo de uma assinatura não se lê", "numero": "21830"}

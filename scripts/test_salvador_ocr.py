@@ -154,6 +154,22 @@ class Numeros(unittest.TestCase):
             self.assertEqual(o.numero_de(especie, lido), certo)
 
 
+    def test_lei_grudada_no_n(self):
+        texto = "LEIN° 7.962/2011\n\nRenova o reconhecimento.\n\nO PREFEITO MUNICIPAL DO SALVADOR,\n\nconforme disposto na\nLei n° 5.391/1998"
+        self.assertEqual([a[:2] for a in o.atos(texto)], [("LEI", "7962")])
+
+    def test_pela_ordem_da_edicao(self):
+        def lidos(*numeros):
+            return [n for _, n, _ in o.pela_ordem([("LEI", n, None) for n in numeros])]
+        self.assertEqual(lidos("7958", "1959", "1960", "7961"), ["7958", "7959", "7960", "7961"])
+        self.assertEqual(lidos("22600", "22621", "22602"), ["22600", "22601", "22602"])
+        self.assertEqual(lidos("21716", "21719", "21718"), ["21716", "21719", "21718"])  # perto do certo: pode ser só a ordem na página
+        self.assertEqual(lidos("7958", "1859", "7960"), ["7958", "1859", "7960"])  # dois algarismos diferentes
+
+    def test_epigrafe_com_o_numero_corrigido(self):
+        self.assertEqual(o.epigrafe_limpa("LEI Nº 3.017/2011\n\nInstitui", ("LEI", "8017"), "2011-07-05"), "LEI Nº 8.017/2011\n\nInstitui")
+
+
 class Datas(unittest.TestCase):
     def test_com_sujeira(self):
         for lida, certa in (("08.. de maia. ...... de 2012", "2012-05-08"), ("07 de I maio de 2012", "2012-05-07"), ("1 6de abril de 2012", "2012-04-16"), ("de.. de 2012", None)):
