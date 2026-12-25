@@ -124,6 +124,7 @@ estados/test_ac.py
 estados/test_anexos_fonte.py
 estados/test_ap.py
 estados/test_avisos_fonte.py
+estados/test_ba_diario.py
 estados/test_ba_numero_epigrafe.py
 estados/test_cadastros_repetidos_pr.py
 estados/test_ce.py

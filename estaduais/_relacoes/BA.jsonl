@@ -1381,6 +1381,12 @@
 {"norma":"BA/decretos/2026/decreto-no-24820-de-17-de-setembro-de-2026","altera":{"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24829-de-23-de-setembro-de-2026","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24879-de-09-de-outubro-de-2026","altera":{"BA/decretos/2026/decreto-no-24833-de-28-de-setembro-de-2026":["Art. 1, Caput"],"BA/decretos/2026/decreto-no-24834-de-28-de-setembro-de-2026":[]}}
+{"norma":"BA/decretos/2026/decreto-no-24925-de-24-de-novembro-de-2026","altera":{"BA/decretos/2016/decreto-no-16970-de-19-de-agosto-de-2016":[]}}
+{"norma":"BA/decretos/2026/decreto-no-24942-de-07-de-dezembro-de-2026","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Anexo 1","Art. 53","Art. 94","Art. 107-J","Art. 135","Art. 269, Inciso XIV","Art. 131"],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":["Art. 3-H","Art. 7-C, Inciso II"]}}
+{"norma":"BA/decretos/2026/decreto-no-24966-de-09-de-dezembro-de-2026","altera":{"BA/decretos/2026/decreto-no-24595-de-12-de-junho-de-2026":["Art. 1"]},"acrescenta":{"BA/decretos/2026/decreto-no-24595-de-12-de-junho-de-2026":["Anexo III"]}}
+{"norma":"BA/decretos/2026/decreto-no-25008-de-11-de-dezembro-de-2026","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2026/decreto-no-25019-de-18-de-dezembro-de-2026","altera":{"BA/decretos/2025/decreto-no-23903-de-04-de-agosto-de-2025":["Art. 1"]},"acrescenta":{"BA/decretos/2025/decreto-no-23903-de-04-de-agosto-de-2025":["Anexo VII"]}}
+{"norma":"BA/decretos/2026/decreto-no-25020-de-18-de-dezembro-de-2026","altera":{"BA/decretos/2026/decreto-no-24367-de-23-de-fevereiro-de-2026":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/emendas-constitucionais/1990/emenda-constitucional-no-01-de-05-de-julho-de-1990","altera":{"BA/constituicao/1989/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989":["Art. 161, Inciso VIII"]}}
 {"norma":"BA/emendas-constitucionais/1991/emenda-constitucional-no-02-de-12-de-junho-de-1991","altera":{"BA/constituicao/1989/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989":["Art. 226, Inciso V"]}}
 {"norma":"BA/emendas-constitucionais/1991/emenda-constitucional-no-03-de-02-de-dezembro-de-1991","altera":{"BA/constituicao/1989/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989":["Art. 104"]}}
@@ -1451,6 +1457,7 @@
 {"norma":"BA/leis-complementares/2024/lei-complementar-no-57-de-08-de-julho-de-2024","altera":{"BA/leis-complementares/2006/lei-complementar-no-26-de-28-de-junho-de-2006":["Art. 2","Art. 7","Art. 90","Art. 265","Anexo I"]}}
 {"norma":"BA/leis-complementares/2025/lei-complementar-no-59-de-23-de-dezembro-de-2025","altera":{"BA/leis-complementares/2009/lei-complementar-no-34-de-06-de-fevereiro-de-2009":["Art. 71"],"BA/leis-complementares/2017/lei-complementar-no-43-de-25-de-outubro-de-2017":["Art. 9"],"BA/leis-complementares/2003/lei-complementar-no-19-de-23-de-julho-de-2003":["Art. 7"]},"revoga":{"BA/leis-complementares/2017/lei-complementar-no-43-de-25-de-outubro-de-2017":["Art. 23"]}}
 {"norma":"BA/leis-complementares/2026/lei-complementar-no-60-de-17-de-agosto-de-2026","altera":{"BA/leis-complementares/1991/lei-complementar-no-006-de-06-de-dezembro-de-1991":["Art. 15, Parágrafo Único","Art. 17","Art. 72, Caput"]},"revoga":{"BA/leis-complementares/1991/lei-complementar-no-006-de-06-de-dezembro-de-1991":["Art. 16"]}}
+{"norma":"BA/leis-complementares/2026/lei-complementar-no-61-de-17-de-dezembro-de-2026","altera":{"BA/leis-complementares/2022/lei-complementar-no-53-de-31-deagosto-de-2022":[]}}
 {"norma":"BA/leis-delegadas/1983/ld-no-32-de-03-de-marco-de-1983","altera":{"BA/leis-ordinarias/1980/lei-no-3858-de-03-de-novembro-de-1980":["Art. 8"]},"revoga":{"BA/leis-ordinarias/1980/lei-no-3858-de-03-de-novembro-de-1980":["Art. 7, Inciso VI"]}}
 {"norma":"BA/leis-delegadas/1983/ld-no-43-de-17-de-marco-de-1983","revoga":{"BA/leis-ordinarias/1966/lei-no-2360-de-08-de-agosto-de-1966":["Art. 8"]}}
 {"norma":"BA/leis-delegadas/1983/ld-no-45-de-26-de-abril-de-1983","altera":{"BA/leis-ordinarias/1976/lei-no-3509-de-04-de-outubro-de-1976":["Art. 7"]}}
@@ -2611,6 +2618,9 @@
 {"norma":"BA/leis-ordinarias/2026/lei-no-15173-de-18-de-junho-de-2026","revoga":{"BA/leis-ordinarias/2015/lei-no-13223-de-12-de-janeiro-de-2015":[""]}}
 {"norma":"BA/leis-ordinarias/2026/lei-no-15174-de-19-de-junho-de-2026","altera":{"BA/leis-ordinarias/2008/lei-no-11352-de-23-de-dezembro-de-2008":[]}}
 {"norma":"BA/leis-ordinarias/2026/lei-no-15176-de-25-de-junho-de-2026","revoga":{"BA/leis-ordinarias/2003/lei-no-8647-de-29-de-julho-de-2003":[""]}}
+{"norma":"BA/leis-ordinarias/2026/lei-no-15228-de-03-de-dezembro-de-2026","acrescenta":{"BA/leis-ordinarias/1997/lei-no-7029-de-31-de-janeiro-de-1997":["Art. 2-A"]}}
+{"norma":"BA/leis-ordinarias/2026/lei-no-15245-de-15-de-dezembro-de-2026","altera":{"BA/leis-ordinarias/2025/lei-no-14935-de-26-de-junho-de-2025":[]}}
+{"norma":"BA/leis-ordinarias/2026/lei-no-15246-de-17-de-dezembro-de-2026","revoga":{"BA/leis-ordinarias/2020/lei-no-14249-de-18-de-fevereiro-de-2020":[""]}}
 {"norma":"BA/portarias/2015/portaria-casa-civil-no-18-de-27-de-fevereiro-de-2015","revoga":{"BA/portarias/2015/portaria-casa-civil-no-05-de-09-de-janeiro-de-2015":[""],"BA/portarias/2015/portaria-casa-civil-no-06-de-09-de-janeiro-de-2015":[""]}}
 {"norma":"BA/portarias/2019/portaria-casa-civil-no-04-de-29-de-janeiro-de-2019","revoga":{"BA/portarias/2018/portaria-casa-civil-no-31-de-16-de-agosto-de-2018":[""]}}
 {"norma":"BA/portarias/2019/portaria-casa-civil-no-17-de-11-de-julho-de-2019","altera":{"BA/portarias/2019/portaria-casa-civil-no-12-de-17-de-abril-de-2019":["Art. 1, Inciso I"]}}
