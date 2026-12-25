@@ -46,7 +46,7 @@ ESPECIES = {"LEI COMPLEMENTAR": ("leis-complementares", "Lei Complementar", "LC"
 FIM = "\x1e"  # onde as assinaturas de um ato acabam
 # a camada do PDF pode errar tudo menos o nome do ato
 EPIGRAFE_NA_CAMADA = re.compile(r"(?m)^\W{0,3}(?:LEI(?: COMPLEMENTAR)?|DECRETO)\b[^\n]{0,8}\d")
-EPIGRAFE = re.compile(r"(?m)^\W{0,3}(LEI COMPLEMENTAR|LEI|DECRETO) +[NM][^\d\n]{0,5}(\d\d?\. \d{3}|\d[\d.,]{1,6})(?=\D|$)([^\n]*)")
+EPIGRAFE = re.compile(r"(?m)^\W{0,3}(LEI COMPLEMENTAR|LEI|DECRETO) *[NM][^\d\n]{0,5}(\d\d?\. \d{3}|\d[\d.,]{1,6})(?=\D|$)([^\n]*)")
 PREFEITO = re.compile(r"(?mi)^\W{0,3}(?:Vice-)?Prefeit[oa](?:,? em exerc[íi]cio)?\W{0,3}$")
 FECHO = re.compile(r"(?i)\bGABINETE D[OE] PREFEITO\b.{0,60}?\bem\b(.{8,60}?\d{4})")
 DATA = re.compile(r"(?i)(\d(?: ?\d)?)\s?[ºo°ª]?[\s.,_-]*de[\s.,_-]*(?:[Il|] )?([a-zç]{4,9})[\s.,_-]*de[\s.,_-]*(20\d\d)")
@@ -275,6 +275,26 @@ def atos(texto):
         ato = re.sub(r"\A\W+", "", bloco)
         lista.append((m[1], numero_de(m[1], m[2]), data_por_extenso(m[3]), ato))
     return lista
+
+
+def pela_ordem(lista):
+    """Os atos com o número mal lido em um algarismo corrigido pela ordem da edição: entre a Lei 7.958 e a 7.961, a "1.959" e a "1.960" são a 7.959
+    e a 7.960. Só vale quando os dois vizinhos dão exatamente a conta e o número lido está a 10 ou mais do certo: perto dele, pode ser só o ato que
+    saiu fora de ordem na página."""
+    certos = list(lista)
+    for especie in {a[0] for a in lista}:
+        postos = [i for i, a in enumerate(lista) if a[0] == especie]
+        numeros = [lista[i][1] for i in postos]
+        for p, antes in enumerate(numeros):
+            for q in range(p + 2, len(numeros)):
+                if antes and numeros[q] and int(numeros[q]) - int(antes) == q - p:
+                    esperados = [str(int(antes) + k) for k in range(1, q - p)]
+                    lidos = numeros[p + 1:q]
+                    if all(e == n or len(e) == len(n) and sum(x != y for x, y in zip(e, n)) == 1 and abs(int(e) - int(n)) >= 10 for e, n in zip(esperados, lidos)):
+                        for k, e in enumerate(esperados, p + 1):
+                            certos[postos[k]] = (especie, e, *lista[postos[k]][2:])
+                    break
+    return certos
 
 
 # --- o Markdown ---
@@ -716,7 +736,7 @@ def da_edicao(edicao, pasta, lexico):
         return []
     texto, tabelas = texto_da_edicao(lida, camada(os.path.join(pasta, edicao["titulo"] + ".pdf")), lexico)
     saida = []
-    for especie, numero, na_epigrafe, ato in atos(texto):
+    for especie, numero, na_epigrafe, ato in pela_ordem(atos(texto)):
         corpo = para_md(ato.split(FIM)[0], tabelas, lexico=lexico)
         saida.append((especie, numero, *conferir(especie, numero, na_epigrafe, corpo, edicao, lexico), corpo))
     return saida
@@ -732,7 +752,7 @@ def epigrafe_limpa(corpo, chave, data):
         corpo = f"{primeira}\n\n{resto}"
     primeira = re.sub(r" de[ .,_\\'’-]+(?=\d)| de[.,_\\'’-]+ *(?=[a-zç])", " de ", re.sub(r"(?<=\d)[ .,_\\'’-]{2,}(?=de )", " ", primeira)).strip(" '\"’|")
     corpo = f"{primeira}\n\n{resto}"
-    if re.match(r"DECRETO Nº \d\d\.\d{3},? de \d{1,2}º? de [a-zç]+ de \d{4}\.?$|LEI(?: COMPLEMENTAR)? Nº [\d.]+ ?/ ?\d{4}\.?$", primeira):
+    if re.match(r"DECRETO Nº \d\d\.\d{3},? de \d{1,2}º? de [a-zç]+ de \d{4}\.?$|LEI(?: COMPLEMENTAR)? Nº [\d.]+ ?/ ?\d{4}\.?$", primeira) and re.sub(r"\D", "", primeira).startswith(numero):
         return corpo
     com_ponto = f"{int(numero):,}".replace(",", ".") if len(numero) > 3 else numero
     limpa = (f"DECRETO Nº {com_ponto} de {data[8:]} de {MESES[int(data[5:7]) - 1]} de {data[:4]}" if especie == "DECRETO" else f"{especie} Nº {com_ponto}/{data[:4]}")
