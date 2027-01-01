@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto nº 22048/, de 17/05/2023"
+titulo: "Decreto nº 22048, de 17/05/2023"
 uf: "BA"
 tipo: "Decreto"
-numero: "22048/"
+numero: "22048"
 data: 2023-05-17
 ementa: "Define as regras de cálculo do Índice de Melhoria da Educação - IMED, estabelecido na Lei Complementar nº 53, de 31 de agosto de 2022, na forma que indica."
 publicacao: "DOE quinta-feira, 18 de Maio de 2023"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-22048-de-17-de-maio-de-2023"
 baixado_em: 2026-10-16
+observacao_fonte: "A fonte dá o número 22048/; a epígrafe do texto dá 22.048."
 revogada: null
 ---
-# Decreto nº 22048/, de 17/05/2023
+# Decreto nº 22048, de 17/05/2023
 
 DECRETO Nº 22.048 DE 17 DE MAIO DE 2023
 

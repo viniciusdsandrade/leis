@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto nº 20019, de 06/01/2022"
+titulo: "Decreto nº 21019, de 06/01/2022"
 uf: "BA"
 tipo: "Decreto"
-numero: "20019"
+numero: "21019"
 data: 2022-01-06
 ementa: "Homologa o Decreto Municipal de \"Situação de Emergência” que indica."
 publicacao: "DOE sexta-feira, 7 de Janeiro de 2022"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-20019-de-06-de-janeiro-de-2022"
+observacao_fonte: "A fonte dá o número 20019; o sumário do DOE de 07/01/2022 e os decretos vizinhos dão 21019."
 baixado_em: 2026-10-16
 revogada: null
 ---
-# Decreto nº 20019, de 06/01/2022
+# Decreto nº 21019, de 06/01/2022
 
 DECRETO Nº 20.019 DE 06 DE JANEIRO DE 2022
 

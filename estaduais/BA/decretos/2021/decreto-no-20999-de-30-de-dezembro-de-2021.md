@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto nº 20999', de 30/12/2021"
+titulo: "Decreto nº 20999, de 30/12/2021"
 uf: "BA"
 tipo: "Decreto"
-numero: "20999'"
+numero: "20999"
 data: 2021-12-30
 ementa: "Homologa o Decreto Municipal de \"Situação de Emergência” que indica."
 publicacao: "DOE sexta-feira, 31 de Dezembro de 2021"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-20999-de-30-de-dezembro-de-2021"
 baixado_em: 2026-10-16
+observacao_fonte: "A fonte dá o número 20999'; a epígrafe do texto dá 20.999."
 revogada: null
 ---
-# Decreto nº 20999', de 30/12/2021
+# Decreto nº 20999, de 30/12/2021
 
 DECRETO Nº 20.999 DE 30 DE DEZEMBRO DE 2021
 

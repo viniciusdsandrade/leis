@@ -34,16 +34,16 @@ estado, município e órgão, e os anos sem nenhuma norma.
 
 ## O acervo
 
-Em 24/12/2026 eram **1.681.219 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 01/01/2027 eram **1.682.549 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 549.273 | 92,4% |
-| 2 | Infralegal e jurisprudência | 934.328 | 39,9% |
+| 1 | Legislação federal e leis estaduais | 549.274 | 92,4% |
+| 2 | Infralegal e jurisprudência | 935.657 | 39,9% |
 | 3 | Direito municipal | 197.618 | 1,8% |
-| | **Total** | **1.681.219** | |
+| | **Total** | **1.682.549** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre

@@ -1,20 +1,20 @@
 # Progresso
 
-Gerado em 24/12/2026 21:17:02 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 01/01/2027 01:32:59 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.681.219 documentos · 1.521.848 / ~12.915.029 nas séries com meta (11.8%) · 29.897 sem meta**
+**1.682.549 documentos · 1.523.178 / ~12.915.029 nas séries com meta (11.8%) · 29.897 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 86.233 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 86.287 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
 Planalto, Senado, Câmara e assembleias.
 
-549.273 documentos · 542.814 / ~587.430 nas séries com meta (92.4%) · 0 sem meta
+549.274 documentos · 542.815 / ~587.430 nas séries com meta (92.4%) · 0 sem meta
 
 ### Constituição Federal
 
@@ -80,14 +80,14 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 ### Leis estaduais e distritais
 
-334.622 documentos · 328.192 / ~347.467 nas séries com meta (94.5%) · 0 sem meta
+334.623 documentos · 328.193 / ~347.467 nas séries com meta (94.5%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | ✅ | Constituições estaduais e Lei Orgânica do DF | 27 | 27 | `estaduais/*/constituicao`, `estaduais/*/lei-organica` | Assembleias e Casas Civis |
 | 🟦 | Constituições estaduais históricas | 15 | 40 | `estaduais/*/constituicoes-historicas` | Assembleias |
 | ✅ | Emendas constitucionais estaduais | 2.243 | 2.200 | `estaduais/*/emendas-constitucionais` | Assembleias |
-| 🟦 | Leis ordinárias estaduais | 311.471 | 330.000 | `estaduais/*/leis-ordinarias` | 19 scripts, uma fonte por UF |
+| 🟦 | Leis ordinárias estaduais | 311.472 | 330.000 | `estaduais/*/leis-ordinarias` | 19 scripts, uma fonte por UF |
 | 🟦 | Leis complementares estaduais | 13.279 | 14.000 | `estaduais/*/leis-complementares` | 19 scripts, uma fonte por UF |
 | ✅ | Decretos-leis e leis delegadas estaduais | 5.532 | 600 | `estaduais/*/decretos-lei`, `estaduais/*/leis-delegadas`, `estaduais/*/decretos-lei-complementares` | Assembleias |
 | ✅ | Leis promulgadas, constitucionais e emendas à Lei Orgânica | 2.055 | 600 | `estaduais/*/leis-promulgadas`, `estaduais/*/leis-constitucionais`, `estaduais/*/emendas-lei-organica` | Assembleias |
@@ -96,7 +96,7 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-934.328 documentos · 795.254 / ~1.994.886 nas séries com meta (39.9%) · 16.059 sem meta
+935.657 documentos · 796.583 / ~1.994.886 nas séries com meta (39.9%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -289,7 +289,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Decretos dos governadores
 
-488.435 documentos · 482.765 / ~1.519.588 nas séries com meta (31.8%) · 0 sem meta
+489.764 documentos · 484.094 / ~1.519.588 nas séries com meta (31.9%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -297,7 +297,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | 🟦 | Alagoas (AL) | 1 | 152.455 | `estaduais/AL/decretos` | Diário Oficial |
 | ⬜️ | Amazonas (AM) | 0 | 56.487 | `estaduais/AM/decretos` | Diário Oficial (por matéria desde 2020) e SILT, da SEFAZ (tributários e concessivos) |
 | ⬜️ | Amapá (AP) | 0 | 150.000 | `estaduais/AP/decretos` | Diário Oficial |
-| 🟦 | Bahia (BA) | 23.738 | 63.713 | `estaduais/BA/decretos` | Legisla Bahia, da Casa Civil |
+| 🟦 | Bahia (BA) | 25.067 | 63.713 | `estaduais/BA/decretos` | Legisla Bahia, da Casa Civil |
 | ⬜️ | Ceará (CE) | 0 | 37.635 | `estaduais/CE/decretos` | Diário Oficial |
 | ✅ | Distrito Federal (DF) | 49.969 | 49.556 | `estaduais/DF/decretos` | SINJ-DF |
 | ⬜️ | Espírito Santo (ES) | 0 | 36.084 | `estaduais/ES/decretos` | Diário Oficial (por matéria) |

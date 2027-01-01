@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto nº 20440', de 30/04/2021"
+titulo: "Decreto nº 20440, de 30/04/2021"
 uf: "BA"
 tipo: "Decreto"
-numero: "20440'"
+numero: "20440"
 data: 2021-04-30
 ementa: "Homologa o Decreto Municipal de \"Situação de Emergência” que indica."
 publicacao: "DOE sábado, 1 de Maio de 2021"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-20440-de-30-de-abril-de-2021"
 baixado_em: 2026-10-16
+observacao_fonte: "A fonte dá o número 20440'; a epígrafe do texto dá 20.440."
 revogada: null
 ---
-# Decreto nº 20440', de 30/04/2021
+# Decreto nº 20440, de 30/04/2021
 
 DECRETO Nº 20.440 DE 30 DE ABRIL DE 2021
 

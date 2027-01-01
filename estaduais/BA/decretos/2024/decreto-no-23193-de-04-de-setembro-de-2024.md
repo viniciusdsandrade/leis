@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto nº 23193, de 04/09/2024"
+titulo: "Decreto nº 23193, de 04/11/2024"
 uf: "BA"
 tipo: "Decreto"
 numero: "23193"
-data: 2024-09-04
+data: 2024-11-04
 ementa: "Homologa o Decreto Municipal de \"Situação de Emergência” que indica."
 publicacao: "DOE quarta-feira, 4 de Setembro de 2024"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-23193-de-04-de-setembro-de-2024"
+observacao_fonte: "A fonte dá a data 2024-09-04; a retificação do DOE de 06/11/2024 manda ler 2024-11-04."
 baixado_em: 2026-10-16
 revogada: null
 ---
-# Decreto nº 23193, de 04/09/2024
+# Decreto nº 23193, de 04/11/2024
 
 DECRETO Nº 23.193 DE 04 DE SETEMBRO DE 2024
 

@@ -1,16 +1,17 @@
 ---
-titulo: "Decreto nº 12, de 27/07/2010"
+titulo: "Decreto nº 12287, de 27/07/2010"
 uf: "BA"
 tipo: "Decreto"
-numero: "12"
+numero: "12287"
 data: 2010-07-27
 ementa: "Homologa o Decreto Municipal nº 3.277, de 09 de julho de 2010, que prorrogou o prazo de declaração da \"Situação de Emergência\" no Município de Lauro de Freitas."
 publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-12-287-de-27-de-julho-de-2010"
 baixado_em: 2026-10-16
+observacao_fonte: "A fonte dá o número 12; a epígrafe do texto dá 12. 287."
 ---
-# Decreto nº 12, de 27/07/2010
+# Decreto nº 12287, de 27/07/2010
 
 DECRETO Nº 12. 287 DE 27 DE JULHO DE 2010
 
