@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº s/n, de 04/01/2017"
+titulo: "Lei Ordinária nº 13650, de 04/01/2017"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: ""
+numero: "13650"
 data: 2017-01-04
 ementa: "Declara de utilidade pública a Sociedade Filarmônica 19 de Março com sede e foro no município de Santo Amaro."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-13650-de-04-de-janeiro-de-2017"
+observacao_fonte: "A fonte não dá o número; a epígrafe do texto dá 13.650."
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº s/n, de 04/01/2017
+# Lei Ordinária nº 13650, de 04/01/2017
 
 LEI Nº. 13.650 DE 04 DE JANEIRO DE 2017
 

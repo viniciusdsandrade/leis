@@ -61,7 +61,7 @@ REPUBLICACAO = re.compile(r"(?i)rep(?:\b|ublica)")  # no título: "Dec16957rep",
 RETIFICACAO = re.compile(r"(?i)(?<![a-z])(?:re[a-z]{1,3}i(?:fi)?ca|errata|ret(?![a-z]))")  # no título; "RET. DEC. NUMERADO", "Refticação_Dec18428", "Dec23193_retificação"
 ATE_A_EDICAO = 6  # dias, no máximo, entre a assinatura e a edição, quando é a edição que decide entre duas datas
 ATRASO_MAXIMO = 15  # dias; acima disso, ou a data está errada ou é uma republicação
-DA_SERIE = re.compile(r"(?:decreto|lei|lei-complementar)-no-([\d-]+?)-de-")  # o nome do arquivo; "decreto-financeiro-no-" é outra série
+DA_SERIE = re.compile(r"(?:decreto|lei|lei-complementar)-(?:no|n-o|ndeg|n)-?([\d-]+?)-de-")  # o nome do arquivo: "lei-no13668-de-", "lei-ndeg-14858-de-"; "decreto-financeiro-no-" é outra série
 AMOSTRA = 50  # das normas que o acervo já tem, vem uma em cada tantas, para comparar os dois textos
 SALTO_MAXIMO = 400  # acima disso a numeração recomeçou ou o número do cabeçalho está errado
 rede = RedeConformeRobots(rps=0.2, headers={"User-Agent": "Mozilla/5.0 (compatible; coletor/1.0)"})
@@ -87,19 +87,29 @@ def ler_sumario(pagina):
     return materias
 
 
-def datas_do_acervo(pasta):
-    """{número: {datas}} das normas da pasta com número inteiro e data, só da série em curso: o número de um decreto de hoje pode ser também o de
-    um decreto dos anos 1970 ou o de um decreto financeiro, que tem numeração própria."""
-    datas = collections.defaultdict(set)
-    for raiz, _, arquivos in os.walk(os.path.join(comum.RAIZ_ESTADUAIS, UF, pasta)):
-        for a in arquivos:
+def da_serie(pasta):
+    """(número, data, caminho) das normas da pasta com número inteiro e data, em ordem de ano. Se o campo `numero` está vazio, vale o da epígrafe."""
+    for raiz, _, arquivos in sorted(os.walk(os.path.join(comum.RAIZ_ESTADUAIS, UF, pasta))):
+        for a in sorted(arquivos):
             if not DA_SERIE.match(a):
                 continue
             with open(os.path.join(raiz, a), encoding="utf-8") as f:
-                cab = f.read(6000).split("\n---\n")[0]
-            numero, data = re.search(r'(?m)^numero: "?(\d[\d.]*)"?\s*$', cab), re.search(r'(?m)^data: "?(\d{4}-\d\d-\d\d)', cab)
-            if numero and data and (dia := dt.date.fromisoformat(data[1])) >= COMECO - dt.timedelta(370):
-                datas[inteiro(numero[1])].add(dia)
+                cab, _, corpo = f.read(6000).partition("\n---\n")
+            numero, data = re.search(r'(?m)^numero: "?([^"\n]*)"?\s*$', cab), re.search(r'(?m)^data: "?(\d{4}-\d\d-\d\d)', cab)
+            numero = numero[1].strip() if numero else ""
+            if not numero and (epigrafe := EPIGRAFE.search(corpo)) and PASTAS[" ".join(epigrafe[1].upper().split())] == pasta:
+                numero = epigrafe[2]
+            if data and re.fullmatch(r"\d[\d. ]*", numero):
+                yield inteiro(numero), dt.date.fromisoformat(data[1]), os.path.join(raiz, a)
+
+
+def datas_do_acervo(pasta):
+    """{número: {datas}} das normas da pasta, só da série em curso: o número de um decreto de hoje pode ser também o de um decreto dos anos 1970 ou o de
+    um decreto financeiro, que tem numeração própria."""
+    datas = collections.defaultdict(set)
+    for numero, dia, _ in da_serie(pasta):
+        if dia >= COMECO - dt.timedelta(370):
+            datas[numero].add(dia)
     return datas
 
 
@@ -525,8 +535,7 @@ def registrar_pendencias(com_imagem):
 
 def ler_e_gravar(a, faltam, acervo, dias):
     conta, falhas, normas, com_imagem = collections.Counter(), [], {}, []
-    no_acervo = {(pasta, re.sub(r"\D", "", m[1])): os.path.join(raiz, x) for pasta in TIPOS for raiz, _, arquivos in sorted(os.walk(os.path.join(comum.RAIZ_ESTADUAIS, UF, pasta)))
-                 for x in arquivos for m in [DA_SERIE.match(x)] if m}  # em ordem de ano: do número repetido fica o mais novo
+    no_acervo = {(pasta, numero): caminho for pasta in TIPOS for numero, _, caminho in da_serie(pasta)}  # do número repetido fica o mais novo
     lidos, retificacoes = ler_guardadas(a.pasta, dias, conta, falhas)
     retificar(lidos, retificacoes)
     certas = {(pasta, n): max(ds) for pasta, do_tipo in acervo.items() for n, ds in do_tipo.items()}
@@ -542,7 +551,7 @@ def ler_e_gravar(a, faltam, acervo, dias):
             continue
         if numero not in faltam[tipo]:
             conta["já no acervo"] += 1
-            caminho = no_acervo.get((tipo, str(numero)))
+            caminho = no_acervo.get((tipo, numero))
             if caminho and a.comparar and len(x["ato"][3]) < 30000:
                 print(f"{igual_ao_acervo(x['ato'], caminho):.4f} {os.path.basename(caminho)} {x['id']} {motivo_de(x)}", flush=True)
             continue
