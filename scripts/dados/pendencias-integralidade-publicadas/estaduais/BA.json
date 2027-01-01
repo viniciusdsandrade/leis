@@ -1,0 +1,1860 @@
+{
+  "data": "2027-01-01",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "estaduais/BA/decretos/2015/decreto-no-16385-de-26-de-outubro-de-2015.md",
+      "sha256_md": "da319c07bd8984d00b1f5bfc747807f0c5e84cad3a5c1cef15a10f6ddfdb3528",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 5 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/22630",
+        "sha256_fonte": "e1d2a824f6191c77783dbb050c2fe4367098c7e8e206c017db16ca7df065a4f7",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/107",
+            "arquivo": "imagem-107.jpg",
+            "sha256": "7771b26e45f9bafd0e91f553d8f02846e781c776df51ca275cc0135ad244e853"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/108",
+            "arquivo": "imagem-108.gif",
+            "sha256": "079127105fd25d900828f5e24610990636a175ecc6822a1acc1acc6194027840"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/109",
+            "arquivo": "imagem-109.gif",
+            "sha256": "d48477a4e9dd1f52530790000014de3868fe9ff0ef98bec92440fa24328c7fd6"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/110",
+            "arquivo": "imagem-110.gif",
+            "sha256": "4946a90c98793af268b758caa95c02b7003a622a1ba1f3701997a2c50421602f"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/111",
+            "arquivo": "imagem-111.gif",
+            "sha256": "fde1b1c63dc3b6866f4fcd26ca34b5ae10cab3bf39553196df929d11e00b55d7"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2016/decreto-no-16593-de-18-de-fevereiro-de-2016.md",
+      "sha256_md": "4b0da65c7d2c5b5fa5e3606519b2b85c6b8eeeaf3e43823e3365c42e81f8f34f",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/45898",
+        "sha256_fonte": "649d60601c57f9f8ffe07df44d9c1630f15f2f8d767691bac752ea7c5e7123a4",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/268",
+            "arquivo": "imagem-268.jpg",
+            "sha256": "a5fdc1c1e68a1cb57e46ab5435d7111759e0ae91e9b2de466224bc38c16e9928"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2016/decreto-no-16812-de-30-de-junho-de-2016.md",
+      "sha256_md": "70dfd7e1c8172943217963d14236889690f256d781785bacbaaee95b214f1d15",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 3 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/75821",
+        "sha256_fonte": "38bb8322f1646f9938bf1ce3791b4dde5ffe2506fce5940dfe8dd49badb33452",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/534",
+            "arquivo": "imagem-534.gif",
+            "sha256": "ba7d78c3634961ce7876aa5acb2723751dd3a66bc44a2b4aa08d43d259cd0173"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/535",
+            "arquivo": "imagem-535.gif",
+            "sha256": "731d41ecd4f27a3e8d8604b70510e0624f6fd8cbdc7ea168231be0ab6dace5c7"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/536",
+            "arquivo": "imagem-536.jpg",
+            "sha256": "84ad997a835d259c4104f44d20d12b3285686900a40bb4400e3295d230822328"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2016/decreto-no-17194-de-21-de-novembro-de-2016.md",
+      "sha256_md": "52a1b56f637410cebef2f8aff5aade60621123098bf528e3e4c92a32835af245",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/109637",
+        "sha256_fonte": "18f6fbc6f967c78651b7f6da780d6bd7e484485fe8e52059ade6461025a38fb2",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/767",
+            "arquivo": "imagem-767.jpg",
+            "sha256": "f0d9a5caeb1fe33d649a9acbd0e17edb9335b82e16f984cc6804886fea9a41d5"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2017/decreto-no-17382-de-01-de-fevereiro-de-2017.md",
+      "sha256_md": "9942dbce406a20af9106b774c464422b8f23f3565657cb5c9cafc925f6a4aaa8",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/125572",
+        "sha256_fonte": "0119895f56ec3eda1058cf9c880f6aba303230f0028428b78d9ba1ece12742e8",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/942",
+            "arquivo": "imagem-942.png",
+            "sha256": "6ffe2befdfe149abc8fbcfc942510ae157ca3e9150bc826b65e710ff43e6a1e9"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2017/decreto-no-17593-de-09-de-maio-de-2017.md",
+      "sha256_md": "574342b5b3012d02f7ba271ae1ec4f4b5357da1a3af228582a6aa8cedb52d2ed",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 4 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/148053",
+        "sha256_fonte": "00f14e9766a24681a9107a84ebd7b473eed48089005fd90cb79faf6c7f890129",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1181",
+            "arquivo": "imagem-1181.png",
+            "sha256": "3b8ba7683df5b7d1961c3952c6a6ad4a9abd8f46273cfc95807429441bdb2d37"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1182",
+            "arquivo": "imagem-1182.png",
+            "sha256": "5ddd8b2985d3446aee641d03f259f98f9b14506b8dbc7a02b09b875ecb6d2853"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1183",
+            "arquivo": "imagem-1183.png",
+            "sha256": "63466a0f90b3c77d3d02481d68c0bba495d342e2bb34c274e509a0949b464444"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1184",
+            "arquivo": "imagem-1184.png",
+            "sha256": "66d99fa6c0f0f9b61ce500d3ef40855c21e984e9647d324c134f0015289d33ff"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2017/decreto-no-17627-de-05-de-junho-de-2017.md",
+      "sha256_md": "a005b788ee13b47d292cdfa53a3535f5e2c1cad1a4113a3b939d3e185ead5c51",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 25 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/155320",
+        "sha256_fonte": "323d04b86e81bf4fa0561712ae5793b99fec4eaa040dd1c7e43f394567048d8a",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1238",
+            "arquivo": "imagem-1238.png",
+            "sha256": "ddaa44325a7bac796ea96caa9bcfbad10374115ce52a8ee460fccea419866c8e"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1239",
+            "arquivo": "imagem-1239.png",
+            "sha256": "e3ba0b9be3d26c4f03d33dfc0829bbde8e55d3057e19f16c2abe3edf90b3be4f"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1240",
+            "arquivo": "imagem-1240.png",
+            "sha256": "8a19da77718224cd9983065522de22c7598176002d90a19868ee7632d70e5912"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1241",
+            "arquivo": "imagem-1241.png",
+            "sha256": "ba7dc434ad7a8a5c7bfa6b96f1fa0c393dfb1414c06f473ff0f0a1c497f00b2c"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1242",
+            "arquivo": "imagem-1242.png",
+            "sha256": "b726f7516452d2c64b3885b8e2b96f51698d300f9a6207c2fbf9fe5235e0f5f5"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1243",
+            "arquivo": "imagem-1243.png",
+            "sha256": "be698552261747db3f1091b49d221ea20d9a9801955e49f3aa386da77a020ef7"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1244",
+            "arquivo": "imagem-1244.png",
+            "sha256": "9706da77cbff24d7e6b35326a33653bb2cbda51591409619fc3713e73806b8ca"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1245",
+            "arquivo": "imagem-1245.png",
+            "sha256": "e8ec693b32438104a40c6e61486ab1322dcc530c56c076b51f7cafaf3482f426"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1246",
+            "arquivo": "imagem-1246.png",
+            "sha256": "dbf07ad2f012a3d4c6d78ca763e3cf5310f800289e6db846f09961d63b7f2f9e"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1247",
+            "arquivo": "imagem-1247.png",
+            "sha256": "d033185304d9f888a95073a7033800255aac78fc6a537442bb088a13b07f026b"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1248",
+            "arquivo": "imagem-1248.png",
+            "sha256": "2cb4358fc4794990671f78f744f12c73589b28d099cd61dd784dacc86b278ff3"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1249",
+            "arquivo": "imagem-1249.png",
+            "sha256": "e59e1243614e06a65f1c09ba889369f5b50aba56547557419d27894ac35eae87"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1250",
+            "arquivo": "imagem-1250.png",
+            "sha256": "61588ab12932f75a93fe2f5df41a32ecd45d88e350ddb597edc080bfa9803135"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1251",
+            "arquivo": "imagem-1251.png",
+            "sha256": "eb83854ebacb0bf573beb1fda6636373354060adbd0e411fa131f3037866cf49"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1252",
+            "arquivo": "imagem-1252.png",
+            "sha256": "f4da0d23149d1e6da61830e917898abc9cb759a899e0dd8f70e6a0169356798b"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1253",
+            "arquivo": "imagem-1253.png",
+            "sha256": "fed351a5aea19c24666bad2bc6f7ccf0c42badde09b61d11eeab866c28a5ce7b"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1254",
+            "arquivo": "imagem-1254.png",
+            "sha256": "da25a4b7edf6c7f0db877679f42eb36a4a5159cc4a2c004c449f362e9920a297"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1255",
+            "arquivo": "imagem-1255.png",
+            "sha256": "10810a8ea25c710bfd72568555a96d99121de75e21afea9dfa8ad4e7c40bafea"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1256",
+            "arquivo": "imagem-1256.png",
+            "sha256": "425135affc191129b110db6c701d54a4b29c74c5424d7c2f258cfca6d5e1f7e0"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1257",
+            "arquivo": "imagem-1257.png",
+            "sha256": "f89e2a51a20797fca6563d7d35f30abf7477d75a71413a7cc89aad7c29fcb39f"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1258",
+            "arquivo": "imagem-1258.png",
+            "sha256": "9b5a680da9008bce1e13f97d5992c42837c35fba73f18808d9ec8d8a71ce3f2b"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1259",
+            "arquivo": "imagem-1259.png",
+            "sha256": "b4aa6e7bd0419c3919d04e59365de8bc2d28eecfaefc050406fd821ac5ed669e"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1260",
+            "arquivo": "imagem-1260.png",
+            "sha256": "d25c311fc1df5e401b61128d806726af01a67cd09cd86f46a754e67d5b00f49b"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1261",
+            "arquivo": "imagem-1261.png",
+            "sha256": "6348e196232468cdd9c9fb09ceea7254a49c732d9ffd84283ca88d3ae9dc1b07"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1262",
+            "arquivo": "imagem-1262.png",
+            "sha256": "7cbd03d2b9041766f2224d3bb4f7c438e4694950d6544fa7b822dc000a347fa3"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2017/decreto-no-17738-de-14-de-julho-de-2017.md",
+      "sha256_md": "57c9f8384ce65d1bc38fcf3ff086c623e581d975c7fd4319916f3b34bc322160",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 2 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/165332",
+        "sha256_fonte": "44f5becd21764e19e9fd7c5c9460cc2903b7ff26cd5f66e1b4926c13bcbe8c88",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1317",
+            "arquivo": "imagem-1317.png",
+            "sha256": "f0b53c08b7b9a0c7c9c2a4446be3f7928be61e98f04f4ad723b634e6ea53b4f7"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1318",
+            "arquivo": "imagem-1318.png",
+            "sha256": "d7ad6a5264c2d025d5c1eae12547392d3a7dea1132e38e7834cffe52006fb4c1"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2017/decreto-no-18079-de-19-de-dezembro-de-2017.md",
+      "sha256_md": "32ab22e6811229a542b3b214efb342407e52b0406f3e8f2a61ecd4814a73b79d",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/207880",
+        "sha256_fonte": "e3b88b19c01931120627fe33bff4f935f12c420227429f252c9e26c2a6aab353",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1492",
+            "arquivo": "imagem-1492.gif",
+            "sha256": "041e4ee0afba937a1887f2ade959f5ad2280e9fc5917c136bad300526220a4f3"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2018/decreto-no-18166-de-12-de-janeiro-de-2018.md",
+      "sha256_md": "c71f3821545c1469db10dea28ac995ae8abcfdfcbc1d15bbdb4cf837fe825bd3",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 2 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/212844",
+        "sha256_fonte": "76613471fabfba8244230db79413dd8b44275e326e627401b084e86583480abb",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1549",
+            "arquivo": "imagem-1549.jpg",
+            "sha256": "6bdf4b2a7085da18e7911da66a4207d119d99dac0386016e91c86f3f028dba86"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1550",
+            "arquivo": "imagem-1550.jpg",
+            "sha256": "64f123347645573d32c57d34468fed22a91f90014d9cb2fa0c76194f78e61752"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2018/decreto-no-18803-de-20-de-dezembro-de-2018.md",
+      "sha256_md": "6578f21fabcc19c5659b6af0d4079d60b15588753b4cee73141170211cdc6da9",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/301950",
+        "sha256_fonte": "9e6f3a3f14b79b14f32589d9b7a04306733006cdd508aa6211787c0ad29304a6",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/1998",
+            "arquivo": "imagem-1998.gif",
+            "sha256": "e668b51daf9ef96959beae98a96ddf1bfa8666c208560b4abc1346580283fd85"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2019/decreto-no-19349-de-27-de-novembro-de-2019.md",
+      "sha256_md": "2a8d5399edca755e4f8a48c1f9974f20dd2b183e2ce96b79cc927a40d3cfc707",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 17 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+        "sha256_fonte": "67cbe1c289d6f58defe41ccad47f1e3bcd3935081c10d37e0d55b34cb5dbf000",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 4,
+            "dimensoes": "580x365"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 5,
+            "dimensoes": "603x433"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 6,
+            "dimensoes": "134x292"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 6,
+            "dimensoes": "215x410"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 7,
+            "dimensoes": "515x337"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 7,
+            "dimensoes": "173x287"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 8,
+            "dimensoes": "265x426"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 9,
+            "dimensoes": "240x288"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 9,
+            "dimensoes": "326x415"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 10,
+            "dimensoes": "337x468"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 11,
+            "dimensoes": "249x325"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 11,
+            "dimensoes": "335x383"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 12,
+            "dimensoes": "305x390"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 13,
+            "dimensoes": "315x400"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 14,
+            "dimensoes": "411x526"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 16,
+            "dimensoes": "584x403"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/417749",
+            "pagina": 16,
+            "dimensoes": "572x407"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2020/decreto-no-19479-de-28-de-fevereiro-de-2020.md",
+      "sha256_md": "f15f59468eaca078362b467980da1c8d0e90ba911e814439e3e4a428a24e8fcc",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/449277",
+        "sha256_fonte": "058f59f062bca2c4d235e9c415b31aeee9d1f4cc8275afb3ec07b56da7972e5c",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/449277",
+            "pagina": 7,
+            "dimensoes": "758x1067"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2021/decreto-no-20453-de-05-de-maio-de-2021.md",
+      "sha256_md": "f5cf698490fee3247f17de716d877e01eca3ef0ea43740986c7f76dc244d476b",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "A matéria do Diário traz 28 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581264",
+        "sha256_fonte": "bb182f6b36eaf42b8ee0843dbfa31b13698921c35c07c58a5519fc0197e114bd",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581258",
+            "pagina": 1,
+            "dimensoes": "1166x1649"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581258",
+            "pagina": 2,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581258",
+            "pagina": 3,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581258",
+            "pagina": 4,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581258",
+            "pagina": 5,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581258",
+            "pagina": 6,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581260",
+            "pagina": 1,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581260",
+            "pagina": 2,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581260",
+            "pagina": 3,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581260",
+            "pagina": 4,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581260",
+            "pagina": 5,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581260",
+            "pagina": 6,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581261",
+            "pagina": 1,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581261",
+            "pagina": 2,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581261",
+            "pagina": 3,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581261",
+            "pagina": 4,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581261",
+            "pagina": 5,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581261",
+            "pagina": 6,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581263",
+            "pagina": 1,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581263",
+            "pagina": 2,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581263",
+            "pagina": 3,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581263",
+            "pagina": 4,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581263",
+            "pagina": 5,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581263",
+            "pagina": 6,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581262",
+            "pagina": 1,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581262",
+            "pagina": 2,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581262",
+            "pagina": 3,
+            "dimensoes": "1181x1670"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/581262",
+            "pagina": 4,
+            "dimensoes": "1181x1670"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2021/decreto-no-20499-de-28-de-maio-de-2021.md",
+      "sha256_md": "2b11112a0b20c03097b4322fc3e29eb69786e85aea19b756f282ec05fa61d9ca",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/589125",
+        "sha256_fonte": "f3e24a8fe5bdfe64a81153c0ef22c1401205e888ca45bbad1adc5f5556725dbf",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3090",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2021/decreto-no-20777-de-06-de-outubro-de-2021.md",
+      "sha256_md": "c5ea55c1b2994e025c84c264171c220805663c6b74d2cb3d7b8a110068e29138",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 3 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 3 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/634829",
+        "sha256_fonte": "603e603ba51b4a04b5e36d7f40dd3b8912cb8ba7490bd4906a5d8ee5c9f7f4e5",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3345",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3346",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3347",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2021/decreto-no-20814-de-18-de-outubro-de-2021.md",
+      "sha256_md": "cb18f04ec6830ecba86341916ca9c17584281ccea4418586bfa82e68717a72dd",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/638992",
+        "sha256_fonte": "93c4846e0b87037a33d799786a29ad92661c4c43f3c0a09595d97e502ac8f20b",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/638992",
+            "pagina": 2,
+            "dimensoes": "545x614"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2021/decreto-no-20912-de-26-de-novembro-de-2021.md",
+      "sha256_md": "8d2f353513e69e1c8813b0d746f2c567886431c702d678d79644cf8550802d5c",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 3 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 3 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/654659",
+        "sha256_fonte": "31084966cd86ae4fb7024c96855e8ef060588ce73e95929bc62eaf0a763640bc",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3392",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3393",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3394",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2021/decreto-no-20980-de-14-de-dezembro-de-2021.md",
+      "sha256_md": "b15d7a8aa96e8a2c7dd3d9fe6e5eefea718bed9c3003e9a6702e9cf73d36819a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/662146",
+        "sha256_fonte": "ba20c8ecf3fc6c79412e4b1849a86fbefbc79e142c1b96069a57ee31f6de206a",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3426",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2021/decreto-no-20988-de-20-de-dezembro-de-2021.md",
+      "sha256_md": "f43af4f85e6fa22c98e602cdaccf49ac9c6aef5a90ec9d140d09bf0d4a3d79de",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/664803",
+        "sha256_fonte": "69f36d95956bd1e0382d23e3df3a31cc5b79730d930d2747e5d6bb9b11ef1ae3",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3431",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2022/decreto-no-21166-de-16-de-fevereiro-de-2022.md",
+      "sha256_md": "e8132694ab73051950ee0c038459ae9e7675db943d55423202573ed9f85ebd5b",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "A matéria do Diário traz 25 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+        "sha256_fonte": "bbb6413c397b05417131ba7f2b2c0f59c73fef702102104e0ad7b7fa0d56bf71",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 5,
+            "dimensoes": "321x788"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 5,
+            "dimensoes": "312x788"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 5,
+            "dimensoes": "303x87"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 5,
+            "dimensoes": "303x389"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 5,
+            "dimensoes": "303x389"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 6,
+            "dimensoes": "571x353"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 6,
+            "dimensoes": "321x427"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 6,
+            "dimensoes": "303x87"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 6,
+            "dimensoes": "303x389"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 7,
+            "dimensoes": "312x430"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 7,
+            "dimensoes": "246x190"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 7,
+            "dimensoes": "651x312"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 7,
+            "dimensoes": "173x98"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 7,
+            "dimensoes": "171x186"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 7,
+            "dimensoes": "530x362"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 7,
+            "dimensoes": "403x383"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 7,
+            "dimensoes": "315x217"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 7,
+            "dimensoes": "70x384"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 7,
+            "dimensoes": "714x196"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 8,
+            "dimensoes": "1184x173"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 8,
+            "dimensoes": "767x615"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 8,
+            "dimensoes": "156x156"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 8,
+            "dimensoes": "824x201"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 9,
+            "dimensoes": "695x976"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/683602",
+            "pagina": 10,
+            "dimensoes": "849x1198"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2022/decreto-no-21347-de-25-de-abril-de-2022.md",
+      "sha256_md": "d8bc8bf2e22f7fa5ee8cb58af1f9ff96223f72a45627b365db050212916e49e2",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 55 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 55 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/707835",
+        "sha256_fonte": "7d9a9c9e80905bb01dd4e1fd2334cca18e16dba49935a0cdbdb14837b3e165aa",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3636",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3637",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3638",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3639",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3640",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3641",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3642",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3643",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3644",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3645",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3646",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3647",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3648",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3649",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3650",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3651",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3652",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3653",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3654",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3655",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3656",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3657",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3658",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3659",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3660",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3661",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3662",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3663",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3664",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3665",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3666",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3667",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3668",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3669",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3670",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3671",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3672",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3673",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3674",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3675",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3676",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3677",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3678",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3679",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3680",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3681",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3682",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3683",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3684",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3685",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3686",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3687",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3688",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3689",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/3690",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2022/decreto-no-21799-de-26-de-dezembro-de-2022.md",
+      "sha256_md": "e411cd7e694f250890e8e7ae0a891c2ea122044f7712b03c67af31490aecc802",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/805899",
+        "sha256_fonte": "e71fd2bd8b50d1263f2448df5146175d9a09b0722ca048522659a6fb6aceafc5",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/4387",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2023/decreto-no-21932-de-02-de-marco-de-2023.md",
+      "sha256_md": "b71cb7ea194b4927b6b96d973ba32b1fbace494a9f2cc689559a3a91c9c35364",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 3 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 3 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/827695",
+        "sha256_fonte": "d007a8706a207f6971d39bcc6bc515492b48991c9bfd2e07e3ef2c724d57c1c8",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/4597",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/4598",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/4599",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2023/decreto-no-21976-de-28-de-marco-de-2023.md",
+      "sha256_md": "84455f5d3a7de2196863c404ef60d40f5990d2e9da4e00a8998a796b0e895ca2",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 5 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 5 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/838273",
+        "sha256_fonte": "c9d947b931625a23c7fd1beb4bbc62aa59dc9f0ad932d983d3f067101616e37a",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/4664",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/4665",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/4666",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/4667",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/4668",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2023/decreto-no-22115-de-21-de-junho-de-2023.md",
+      "sha256_md": "c2d9eff4eceb66c0a65d8223fa770df4f861fd9589ae36669f92b53fde25a5e8",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/872766",
+        "sha256_fonte": "90cb361ed8d8445f44017c58b42faf44a9e5b7cc058c7ff6a954018057037661",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/5094",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2023/decreto-no-22116-de-21-de-junho-de-2023.md",
+      "sha256_md": "136fed25c297c72f581ae24427d74f2ddd3724684a0c36ed54489046d04b3a51",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/872767",
+        "sha256_fonte": "27bc9827e6119bba53f25c89875d0a28f345701bae65a68c838f204efde2fe2e",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/5095",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2023/decreto-no-22413-de-28-de-novembro-de-2023.md",
+      "sha256_md": "f354a268cd8fd23977bb54ee7f2184187641ed9c8a0c4fe62efdbba0c25ab078",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 3 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/935891",
+        "sha256_fonte": "c5042c9e8c423869c93092f5527384bae6b2f85a777f9e68255e2de0f46f4cf7",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/935891",
+            "pagina": 24,
+            "dimensoes": "986x655"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/935891",
+            "pagina": 28,
+            "dimensoes": "769x293"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/935891",
+            "pagina": 28,
+            "dimensoes": "1239x796"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2023/decreto-no-22496-de-26-de-dezembro-de-2023.md",
+      "sha256_md": "ecbc6546f7c776e447369b0ecda506024076cca1f4f61941a8b358a54952982e",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/947905",
+        "sha256_fonte": "7498b4016016324acd21ef682d6263a4c136ce35a0927182fc38cb32b7ab3173",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/5996",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-22647-de-01-de-marco-de-2024.md",
+      "sha256_md": "2aa349f6c81a7b752397bed91ce0763ea3f8c3e291d4358df73e97646c1fcff1",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/971037",
+        "sha256_fonte": "a3757f6bf67847ecb9f290b91d4ca189b891fc9a951ccaa31b1589c10e5e5e83",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/6366",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-22648-de-01-de-marco-de-2024.md",
+      "sha256_md": "a4639471213c94ce81aba6fec0ff221f676b667bfc5b56f734e3e5fffbcb7798",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/971038",
+        "sha256_fonte": "406e057c9b3242277f5597d5adda524ce374d01cfaf062191943c1cfbbcd7921",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/6367",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-22649-de-01-de-marco-de-2024.md",
+      "sha256_md": "3f8b104433da012b4183056cc2ae51e54c03f0e1c74f0d1e8ad17ce4f7998710",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/971039",
+        "sha256_fonte": "ffb53ebd81eaa01d56c13fa87e8dec607bf53da10c3d26ab56ff771861655745",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/6368",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-22661-de-05-de-marco-de-2024.md",
+      "sha256_md": "836548f8a0663bd68c5ea10db14479564935ccae11866f46d472c1958d584f3d",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/972549",
+        "sha256_fonte": "c8f8f92276d29c7a29064f3e561fa9595c57e5776bf050183d2357eaa5e07992",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/972549",
+            "pagina": 2,
+            "dimensoes": "230x519"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-22780-de-22-de-abril-de-2024.md",
+      "sha256_md": "84e5e21a7a820948a08098167cb89e40a1b869ed552556728d29bd8a98d71881",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/991973",
+        "sha256_fonte": "897c924d3c27c6cfb2892bd72b61d3a3516717e1abc0a9e41d394b512efc8106",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/6609",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-22870-de-10-de-junho-de-2024.md",
+      "sha256_md": "7e9f9b3bdc7cb37dac01b4deb579413f5de116b6fe14bd7cdcc6156336e04f54",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "A matéria do Diário traz 5 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1012183",
+        "sha256_fonte": "e2c2de1828d807f3523e8b313e478def866c24d8fc087ca4e92c40c72828aeca",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1012183",
+            "pagina": 2,
+            "dimensoes": "246x272"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1012183",
+            "pagina": 2,
+            "dimensoes": "266x509"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1012183",
+            "pagina": 3,
+            "dimensoes": "239x348"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1012183",
+            "pagina": 3,
+            "dimensoes": "245x191"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1012183",
+            "pagina": 4,
+            "dimensoes": "244x435"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-22934-de-26-de-julho-de-2024.md",
+      "sha256_md": "95b18a77978518fb32c3880b49d39a59beab907b0971c2ce36c454726dcebb1a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 4 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 4 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1031183",
+        "sha256_fonte": "8a7b32eda05536641e5e39e362470685f42a2d96395e82c1ac5ad2790189d39d",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/6990",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/6991",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/6992",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/6993",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-22951-de-07-de-agosto-de-2024.md",
+      "sha256_md": "65a740cffe04b5ceafe30569e81a4f1967f76e5ecc96e2503c75e5dbb15f595f",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1035516",
+        "sha256_fonte": "d379a26cc439381265fbc502bc2a1b93f88cdc2544ed3553d05a700df3ec57a8",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/7059",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-22981-de-12-de-agosto-de-2024.md",
+      "sha256_md": "9bacf445bff3af61c8f56d66694fe84f94cbd9420ca891dd764c2d6ceafaf88c",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 6 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 6 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1037354",
+        "sha256_fonte": "ed1d7a11a889579ee0375928565c10a3decd793e94d7bda6eb8036a79a7e9de9",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/7069",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/7070",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/7071",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/7072",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/7073",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/7074",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-23131-de-09-de-outubro-de-2024.md",
+      "sha256_md": "20b6e5b8c46dda0d1c7bbd1064f5b6ee014cc86e4d4b91ae2554fd97efb9c660",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1059379",
+        "sha256_fonte": "4c285101b387b8b8ada9d1e115d9503a39ac486fee277d17419f106b4141c2a9",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1059379",
+            "pagina": 2,
+            "dimensoes": "867x1237"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-23278-de-09-de-dezembro-de-2024.md",
+      "sha256_md": "e5179c126b97042c6685a6370141e12b65af0b83fd454a350b69ad7f62f46257",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1082284",
+        "sha256_fonte": "8cf78b9e4115669da489839acdf81bf86f52efcf698a4307b5e9a0cee33529ea",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1082284",
+            "pagina": 2,
+            "dimensoes": "233x178"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-23279-de-09-de-dezembro-de-2024.md",
+      "sha256_md": "aec7ce029ffe860a0e3634af7e585a8893707a19a48ec5aa3a5c867a8424120a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1082285",
+        "sha256_fonte": "992cde219a05bd7972945157040c2d82f64f2d2636f509a14c19f2579d689f83",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1082285",
+            "pagina": 2,
+            "dimensoes": "257x455"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-23280-de-09-de-dezembro-de-2024.md",
+      "sha256_md": "b76a425a25ec45f980bbf079396caac497e5237c394f1e3006edce4db981cbc0",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1082286",
+        "sha256_fonte": "38fe220caf6fd98cab20d0a2f76518a37f2bf00468ff05e6f13992e48d03c5c7",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1082286",
+            "pagina": 2,
+            "dimensoes": "228x128"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-23305-de-27-de-dezembro-de-2024.md",
+      "sha256_md": "14ee78693f6c32fa09b9a973b8211a60c455e2c2305ae25d0274ceb1ca04a64e",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 2 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1089200",
+        "sha256_fonte": "854ffe1b0951134462071d62fc241e1a2b4cbb6ff3f2b6b51f99b4f9f5dc41e1",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1089200",
+            "pagina": 2,
+            "dimensoes": "249x399"
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1089200",
+            "pagina": 3,
+            "dimensoes": "254x319"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2024/decreto-no-23306-de-27-de-dezembro-de-2024.md",
+      "sha256_md": "0d91b3c6ff9bda165cd987ab8be7bf121ca3864a33cbcbfe8f258f77971f8c2b",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem.",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1089201",
+        "sha256_fonte": "66f04d025e22553361b0b2b0b9bda4e0a7faccc3a912577d92ab5ef75bf263a3",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1089201",
+            "pagina": 2,
+            "dimensoes": "226x172"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2025/decreto-no-23368-de-20-de-janeiro-de-2025.md",
+      "sha256_md": "862b06528611351c5ba71b4d58566233ee2f9a6beab2bd81efea23bfd90564d1",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1095104",
+        "sha256_fonte": "e40b58b9e2014280384f525a0d073f83d885a13e5eee6e9121417c9a2ebf1e75",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/8200",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2025/decreto-no-23477-de-21-de-fevereiro-de-2025.md",
+      "sha256_md": "111b87335688765cd47083abf40681e29d7a52695a9d9a82c79e9400ca1bd661",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1109171",
+        "sha256_fonte": "56783dcd882363d6ece31ad40a191e2ff68ed2dc313a266fe203b2285b17d5ff",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/8364",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2025/decreto-no-23480-de-25-de-fevereiro-de-2025.md",
+      "sha256_md": "d834c4cb86398f5372695723ccb0a039b0e6c9d8d24775c3fe132ff5a091c022",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1110593",
+        "sha256_fonte": "9c08048a33baa13c127453e5dd30cbeb67772ff19d8b2801e32f896539c83072",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/8485",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2025/decreto-no-24237-de-23-de-dezembro-de-2025.md",
+      "sha256_md": "a89f59ad9f61396f4a0e75ef1b50e5009723b70bb60b0722328200c325e0e87c",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1231395",
+        "sha256_fonte": "aca963a518b087c0fbe717a1634b14bb095bce66be96557741536f048c663c36",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/9168",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2026/decreto-no-24296-de-28-de-janeiro-de-2026.md",
+      "sha256_md": "c2c1e89576182271fad52cd8de3f273a7a3cc7672319fb4b83565491d9d77ec1",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1241075",
+        "sha256_fonte": "3a9a39bce819ae72ce1d689bea38266b3dee0fdea15b8ac2c14b41ae6f91cef4",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/9206",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2026/decreto-no-24299-de-28-de-janeiro-de-2026.md",
+      "sha256_md": "872d961b1d92863eb7c551d7dcac428b4d3d943d40b9e22af1724a18186639f4",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1241081",
+        "sha256_fonte": "0be149cd51dfccc3e031992145fa51ee69a38f82e2282b41c8b7de60ae53d7b6",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/9207",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2026/decreto-no-24410-de-04-de-marco-de-2026.md",
+      "sha256_md": "4037233ea1c0798b2eb9a7fa280b22be2d92dfb657605f0fccfa50096e88908a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 4 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 4 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1253968",
+        "sha256_fonte": "7f8722e4d1b5f6750183483b326931c38acba785a020a85a4fae5a7f49a84a70",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/9321",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/9322",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/9323",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/9324",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2026/decreto-no-24446-de-25-de-marco-de-2026.md",
+      "sha256_md": "8b91be79ff2708776c6f7fe6ad1e332c018ca861ced59777b947dc3e7f095c59",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1262855",
+        "sha256_fonte": "f946deb4d44baef2205075fb751f4ba496a22bb9dd9a3037196c457f38eae8a5",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/9387",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2026/decreto-no-24493-de-14-de-abril-de-2026.md",
+      "sha256_md": "2c922d2457eb31c4949da3bde2e86924a0ebc05ac0583fa79c8ecdc6d06bc09f",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 4 trechos em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 4 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1270713",
+        "sha256_fonte": "731c8045c946bba7096274271fc0f642c44bb4674fb219fdeaa7a85d52185e48",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/9494",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/9495",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/9496",
+            "http": 404
+          },
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/9497",
+            "http": 404
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/BA/decretos/2026/decreto-no-25058-de-30-de-dezembro-de-2026.md",
+      "sha256_md": "a3bd0fea70d880a4b87802c7179785bc3b22f17516f88678707d60272456de33",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A matéria do Diário traz 1 trecho em imagem, quase sempre a tabela ou o modelo do anexo, que a transcrição não tem. O site não entrega mais 1 dessas imagens (HTTP 404).",
+      "evidencia": {
+        "fonte": "https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1381208",
+        "sha256_fonte": "e480f4620a97e16006037e4072726b3d81bb65239316e639988c1c35a141ffa3",
+        "regra": "scripts/estados/ba_diario.py: ler_materia",
+        "detectado_por": "scripts/estados/ba_diario.py, 2027-01-01",
+        "imagens": [
+          {
+            "url": "https://dool.egba.ba.gov.br/apifront/portal/materia_imagens/imagem/10301",
+            "http": 404
+          }
+        ]
+      }
+    }
+  ]
+}

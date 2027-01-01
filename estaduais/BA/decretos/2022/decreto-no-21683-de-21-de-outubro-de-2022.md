@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto nº 21683', de 21/10/2022"
+titulo: "Decreto nº 21683, de 21/10/2022"
 uf: "BA"
 tipo: "Decreto"
-numero: "21683'"
+numero: "21683"
 data: 2022-10-21
 ementa: "Altera o Decreto nº 20.121, de 25 de novembro de 2020, na forma que indica."
 publicacao: "DOE sábado, 22 de Outubro de 2022"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-21683-de-21-de-outubro-de-2022"
 baixado_em: 2026-10-16
+observacao_fonte: "A fonte dá o número 21683'; a epígrafe do texto dá 21.683."
 revogada: null
 ---
-# Decreto nº 21683', de 21/10/2022
+# Decreto nº 21683, de 21/10/2022
 
 DECRETO Nº 21.683 DE 21 DE OUTUBRO DE 2022
 

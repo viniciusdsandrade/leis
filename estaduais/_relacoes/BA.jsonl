@@ -596,10 +596,12 @@
 {"norma":"BA/decretos/2015/decreto-no-16183-de-01-de-julho-de-2015","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":[]}}
 {"norma":"BA/decretos/2015/decreto-no-16192-de-08-de-julho-de-2015","altera":{"BA/decretos/2015/decreto-no-16075-de-14-de-maio-de-2015":[]}}
 {"norma":"BA/decretos/2015/decreto-no-16212-de-15-de-julho-de-2015","altera":{"BA/decretos/2015/decreto-no-16014-de-20-de-marco-de-2015":["Art. 6"]}}
+{"norma":"BA/decretos/2015/decreto-no-16262-de-04-de-agosto-de-2015","altera":{"BA/decretos/2014/decreto-no-15668-de-18-de-novembro-de-2014":["Art. 2, Caput","Art. 3","Art. 6","Art. 7","Art. 9"]}}
 {"norma":"BA/decretos/2015/decreto-no-16271-de-12-de-agosto-de-2015","altera":{"BA/decretos/1997/decreto-no-6861-de-09-de-outubro-de-1997":["Art. 4, § 1"]}}
 {"norma":"BA/decretos/2015/decreto-no-16272-de-12-de-agosto-de-2015","altera":{"BA/decretos/2015/decreto-no-16266-de-10-de-agosto-de-2015":["Art. 2"]}}
 {"norma":"BA/decretos/2015/decreto-no-16284-de-18-de-agosto-de-2015","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2015/decreto-no-16290-de-24-de-agosto-de-2015","altera":{"BA/decretos/2014/decreto-no-15805-de-30-de-dezembro-de-2014":["Art. 80, § 1"]}}
+{"norma":"BA/decretos/2015/decreto-no-16293-de-26-de-agosto-de-2015","altera":{"BA/decretos/2014/decreto-no-15159-de-28-de-maio-de-2014":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2015/decreto-no-16298-de-27-de-agosto-de-2015","altera":{"BA/decretos/2012/decreto-no-14227-de-10-de-dezembro-de-2012":["Art. 1","Art. 7"]}}
 {"norma":"BA/decretos/2015/decreto-no-16309-de-14-de-setembro-de-2015","altera":{"BA/decretos/2014/decreto-no-15011-de-26-de-marco-de-2014":[]}}
 {"norma":"BA/decretos/2015/decreto-no-16310-de-14-de-setembro-de-2015","altera":{"BA/decretos/2015/decreto-no-16037-de-17-de-abril-de-2015":[]}}
@@ -616,8 +618,14 @@
 {"norma":"BA/decretos/2015/decreto-no-16419-de-16-de-novembro-de-2015","altera":{"BA/decretos/2013/decreto-no-14646-de-19-de-julho-de-2013":["Anexo Único"]}}
 {"norma":"BA/decretos/2015/decreto-no-16424-de-20-de-novembro-de-2015","altera":{"BA/decretos/2015/decreto-no-16418-de-16-de-novembro-de-2015":["Art. 2"]}}
 {"norma":"BA/decretos/2015/decreto-no-16434-de-26-de-novembro-de-2015","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1995/decreto-no-4316-de-19-de-junho-de-1995":[]}}
+{"norma":"BA/decretos/2015/decreto-no-16456-de-09-de-dezembro-de-2015","revoga":{"BA/decretos/2015/decreto-no-16446-de-27-de-novembro-de-2015":[""]}}
+{"norma":"BA/decretos/2015/decreto-no-16457-de-09-de-dezembro-de-2015","revoga":{"BA/decretos/2015/decreto-no-16447-de-27-de-novembro-de-2015":[""]}}
 {"norma":"BA/decretos/2015/decreto-no-16470-de-16-de-dezembro-de-2015","altera":{"BA/decretos/2014/decreto-no-15801-de-29-de-dezembro-de-2014":["Art. 1"]}}
+{"norma":"BA/decretos/2015/decreto-no-16499-de-23-de-dezembro-de-2015","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2015/decreto-no-16517-de-29-de-dezembro-de-2015","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":["Art. 2"]}}
+{"norma":"BA/decretos/2015/decreto-no-16520-de-30-de-dezembro-de-2015","acrescenta":{"BA/decretos/2003/decreto-no-8799-de-03-de-dezembro-de-2003":["Art. 5-A"]}}
+{"norma":"BA/decretos/2016/decreto-no-16568-de-12-de-fevereiro-de-2016","revoga":{"BA/decretos/2015/decreto-no-16276-de-13-de-agosto-de-2015":[""]}}
+{"norma":"BA/decretos/2016/decreto-no-16577-de-17-de-fevereiro-de-2016","altera":{"BA/decretos/2016/decreto-no-16539-de-18-de-janeiro-de-2016":["Anexo Único"]}}
 {"norma":"BA/decretos/2016/decreto-no-16578-de-17-de-fevereiro-de-2016","altera":{"BA/decretos/2015/decreto-no-16339-de-02-de-outubro-de-2015":[]}}
 {"norma":"BA/decretos/2016/decreto-no-16592-de-18-de-fevereiro-de-2016","revoga":{"BA/decretos/2014/decreto-no-15037-de-08-de-abril-de-2014":[""]}}
 {"norma":"BA/decretos/2016/decreto-no-16597-de-23-de-fevereiro-de-2016","altera":{"BA/decretos/1981/decreto-no-28383-de-06-de-novembro-de-1981":["Art. 1, Caput"]}}
@@ -625,18 +633,30 @@
 {"norma":"BA/decretos/2016/decreto-no-16652-de-21-de-marco-de-2016","altera":{"BA/decretos/2010/decreto-no-12120-de-11-de-maio-de-2010":["Art. 1, Caput","Art. 2, § 1","Art. 3"]}}
 {"norma":"BA/decretos/2016/decreto-no-16660-de-28-de-marco-de-2016","altera":{"BA/decretos/2014/decreto-no-15219-de-30-de-junho-de-2014":["Art. 16, § 2"]}}
 {"norma":"BA/decretos/2016/decreto-no-16679-de-04-de-abril-de-2016","altera":{"BA/decretos/2007/decreto-no-10436-de-31-de-agosto-de-2007":["Art. 4, Parágrafo Único","Art. 5"]}}
+{"norma":"BA/decretos/2016/decreto-no-16689-de-19-de-abril-de-2016","revoga":{"BA/decretos/2015/decreto-no-16503-de-28-de-dezembro-de-2015":[""]}}
+{"norma":"BA/decretos/2016/decreto-no-16718-de-11-de-maio-de-2016","altera":{"BA/decretos/2015/decreto-no-16385-de-26-de-outubro-de-2015":[]}}
 {"norma":"BA/decretos/2016/decreto-no-16720-de-12-de-maio-de-2016","altera":{"BA/decretos/1979/decreto-no-26602-de-09-de-janeiro-de-1979":[]},"acrescenta":{"BA/decretos/1979/decreto-no-26602-de-09-de-janeiro-de-1979":["Art. 2, Parágrafo Único"]}}
 {"norma":"BA/decretos/2016/decreto-no-16722-de-12-de-maio-de-2016","altera":{"BA/decretos/2014/decreto-no-15806-de-30-de-dezembro-de-2014":["Anexo Único"]}}
 {"norma":"BA/decretos/2016/decreto-no-16732-de-19-de-maio-de-2016","altera":{"BA/decretos/2014/decreto-no-15805-de-30-de-dezembro-de-2014":["Art. 55"]}}
-{"norma":"BA/decretos/2016/decreto-no-16739-de-25-de-maio-de-2016","altera":{"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":["Art. 2"]}}
+{"norma":"BA/decretos/2016/decreto-no-16738-de-20-de-maio-de-2016","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":["Anexo Único"],"BA/decretos/2009/decreto-no-11872-de-04-de-dezembro-de-2009":["Art. 1, § 1"],"BA/decretos/2014/decreto-no-15044-de-10-de-abril-de-2014":[]},"acrescenta":{"BA/decretos/2009/decreto-no-11872-de-04-de-dezembro-de-2009":["Art. 1-A"]},"revoga":{"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":["Art. 2, Caput"]}}
+{"norma":"BA/decretos/2016/decreto-no-16739-de-25-de-maio-de-2016","altera":{"BA/decretos/2016/decreto-no-16738-de-20-de-maio-de-2016":["Art. 1","Art. 2, Inciso IX"],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":["Art. 2"]}}
+{"norma":"BA/decretos/2016/decreto-no-16744-de-25-de-maio-de-2016","altera":{"BA/decretos/2015/decreto-no-16520-de-30-de-dezembro-de-2015":["Art. 2","Art. 3","Art. 5"]}}
 {"norma":"BA/decretos/2016/decreto-no-16745-de-25-de-maio-de-2016","altera":{"BA/decretos/2015/decreto-no-16521-de-30-de-dezembro-de-2015":["Art. 2, § 3"]}}
+{"norma":"BA/decretos/2016/decreto-no-16760-de-07-de-junho-de-2016","altera":{"BA/decretos/2015/decreto-no-16522-de-30-de-dezembro-de-2015":[]}}
 {"norma":"BA/decretos/2016/decreto-no-16761-de-07-de-junho-de-2016","regulamenta":{"BA/leis-ordinarias/2015/lei-no-13459-de-10-de-dezembro-de-2015":[]}}
+{"norma":"BA/decretos/2016/decreto-no-16777-de-09-de-junho-de-2016","revoga":{"BA/decretos/2012/decreto-no-13577-de-09-de-janeiro-de-2012":["Anexo II"]}}
 {"norma":"BA/decretos/2016/decreto-no-16785-de-14-de-junho-de-2016","altera":{"BA/decretos/2016/decreto-no-16655-de-22-de-marco-de-2016":[]}}
+{"norma":"BA/decretos/2016/decreto-no-16811-de-30-de-junho-de-2016","altera":{"BA/decretos/2016/decreto-no-16786-de-14-de-junho-de-2016":[]}}
+{"norma":"BA/decretos/2016/decreto-no-16848-de-12-de-julho-de-2016","altera":{"BA/decretos/2015/decreto-no-16522-de-30-de-dezembro-de-2015":[]}}
 {"norma":"BA/decretos/2016/decreto-no-16849-de-14-de-julho-de-2016","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[]}}
 {"norma":"BA/decretos/2016/decreto-no-16851-de-14-de-julho-de-2016","altera":{"BA/decretos/2012/decreto-no-13967-de-07-de-maio-de-2012":[]}}
 {"norma":"BA/decretos/2016/decreto-no-16853-de-14-de-julho-de-2016","altera":{"BA/decretos/2008/decreto-no-10944-de-03-de-marco-de-2008":["Art. 7"]}}
+{"norma":"BA/decretos/2016/decreto-no-16872-de-26-de-julho-de-2016","revoga":{"BA/decretos/2015/decreto-no-16431-de-25-de-novembro-de-2015":[""]}}
+{"norma":"BA/decretos/2016/decreto-no-16887-de-27-de-julho-de-2016","revoga":{"BA/decretos/2016/decreto-no-16612-de-26-de-fevereiro-de-2016":[""]}}
 {"norma":"BA/decretos/2016/decreto-no-16902-de-04-de-agosto-de-2016","altera":{"BA/decretos/2006/decreto-no-10008-de-24-de-maio-de-2006":["Art. 3"]}}
+{"norma":"BA/decretos/2016/decreto-no-16906-de-04-de-agosto-de-2016","revoga":{"BA/decretos/2016/decreto-no-16628-de-07-de-marco-de-2016":[""]}}
 {"norma":"BA/decretos/2016/decreto-no-16963-de-17-de-agosto-de-2016","altera":{"BA/leis-ordinarias/2006/lei-no-10431-de-20-de-dezembro-de-2006":[]}}
+{"norma":"BA/decretos/2016/decreto-no-16967-de-18-de-agosto-de-2016","revoga":{"BA/decretos/2016/decreto-no-16684-de-08-de-abril-de-2016":[""]}}
 {"norma":"BA/decretos/2016/decreto-no-16969-de-18-de-agosto-de-2016","altera":{"BA/decretos/2008/decreto-no-10944-de-03-de-marco-de-2008":[],"BA/decretos/2015/decreto-no-15986-de-06-de-marco-de-2015":[]}}
 {"norma":"BA/decretos/2016/decreto-no-16970-de-19-de-agosto-de-2016","regulamenta":{"BA/leis-ordinarias/2016/lei-no-13564-de-20-de-junho-de-2016":[]}}
 {"norma":"BA/decretos/2016/decreto-no-16983-de-24-de-agosto-de-2016","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1995/decreto-no-4316-de-19-de-junho-de-1995":["Art. 1-A, Inciso II"],"BA/decretos/2016/decreto-no-16970-de-19-de-agosto-de-2016":["Art. 6"]},"acrescenta":{"BA/decretos/2016/decreto-no-16970-de-19-de-agosto-de-2016":["Art. 2, Parágrafo Único"]}}
@@ -645,64 +665,101 @@
 {"norma":"BA/decretos/2016/decreto-no-17030-de-14-de-setembro-de-2016","altera":{"BA/decretos/2002/decreto-no-8188-de-22-de-marco-de-2002":["Art. 1","Art. 2","Art. 3"]}}
 {"norma":"BA/decretos/2016/decreto-no-17035-de-22-de-setembro-de-2016","altera":{"BA/decretos/2009/decreto-no-11451-de-04-de-marco-de-2009":[]}}
 {"norma":"BA/decretos/2016/decreto-no-17036-de-22-de-setembro-de-2016","altera":{"BA/decretos/2003/decreto-no-8552-de-05-de-junho-de-2003":[]}}
+{"norma":"BA/decretos/2016/decreto-no-17043-de-28-de-setembro-de-2016","revoga":{"BA/decretos/1999/decreto-no-7547-de-24-de-marco-de-1999":[""]}}
 {"norma":"BA/decretos/2016/decreto-no-17067-de-30-de-setembro-de-2016","altera":{"BA/decretos/2014/decreto-no-15135-de-15-de-maio-de-2014":["Art. 1, Parágrafo Único"]}}
 {"norma":"BA/decretos/2016/decreto-no-17164-de-04-de-novembro-de-2016","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":["Art. 5"],"BA/decretos/2016/decreto-no-16970-de-19-de-agosto-de-2016":["Art. 3"]},"acrescenta":{"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":["Art. 2, § 9"]}}
 {"norma":"BA/decretos/2016/decreto-no-17190-de-16-de-novembro-de-2016","regulamenta":{"BA/leis-ordinarias/2015/lei-no-13459-de-10-de-dezembro-de-2015":[]}}
 {"norma":"BA/decretos/2016/decreto-no-17191-de-16-de-novembro-de-2016","regulamenta":{"BA/leis-ordinarias/2015/lei-no-13458-de-10-de-dezembro-de-2015":[]}}
 {"norma":"BA/decretos/2016/decreto-no-17224-de-25-de-novembro-de-2016","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2016/decreto-no-17246-de-01-de-dezembro-de-2016","revoga":{"BA/decretos/2016/decreto-no-16539-de-18-de-janeiro-de-2016":[""]}}
 {"norma":"BA/decretos/2016/decreto-no-17298-de-26-de-dezembro-de-2016","altera":{"BA/decretos/2012/decreto-no-13914-de-12-de-abril-de-2012":["Art. 2-A"]}}
 {"norma":"BA/decretos/2016/decreto-no-17303-de-27-de-dezembro-de-2016","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2016/decreto-no-17304-de-27-de-dezembro-de-2016","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":["Art. 2, Inciso II-A"]},"acrescenta":{"BA/decretos/1995/decreto-no-4316-de-19-de-junho-de-1995":["Art. 1-A, Parágrafo Único"]},"revoga":{"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":["Art. 3-B","Art. 3-I"]}}
+{"norma":"BA/decretos/2017/decreto-no-17339-de-10-de-janeiro-de-2017","revoga":{"BA/decretos/2016/decreto-no-17250-de-05-de-dezembro-de-2016":[""]}}
+{"norma":"BA/decretos/2017/decreto-no-17363-de-27-de-janeiro-de-2017","altera":{"BA/decretos/2016/decreto-no-17091-de-05-de-outubro-de-2016":["Art. 26, Inciso I"]},"revoga":{"BA/decretos/2016/decreto-no-17091-de-05-de-outubro-de-2016":["Art. 26, § 4"]}}
 {"norma":"BA/decretos/2017/decreto-no-17365-de-30-de-janeiro-de-2017","altera":{"BA/decretos/2015/decreto-no-16192-de-08-de-julho-de-2015":["Anexo Único"]}}
+{"norma":"BA/decretos/2017/decreto-no-17378-de-01-de-fevereiro-de-2017","altera":{"BA/decretos/2014/decreto-no-15806-de-30-de-dezembro-de-2014":["Art. 1","Art. 2","Art. 3"]}}
 {"norma":"BA/decretos/2017/decreto-no-17448-de-22-de-fevereiro-de-2017","revoga":{"BA/decretos/2011/decreto-no-13212-de-24-de-agosto-de-2011":[""]}}
+{"norma":"BA/decretos/2017/decreto-no-17454-de-23-de-fevereiro-de-2017","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17505-de-20-de-marco-de-2017","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2017/decreto-no-17517-de-22-de-marco-de-2017","revoga":{"BA/decretos/2017/decreto-no-17462-de-02-de-marco-de-2017":[""]}}
 {"norma":"BA/decretos/2017/decreto-no-17522-de-23-de-marco-de-2017","regulamenta":{"BA/leis-ordinarias/2016/lei-no-13595-de-01-de-dezembro-de-2016":[]}}
+{"norma":"BA/decretos/2017/decreto-no-17547-de-05-de-abril-de-2017","revoga":{"BA/decretos/2017/decreto-no-17514-de-21-de-marco-de-2017":[""]}}
 {"norma":"BA/decretos/2017/decreto-no-17548-de-05-de-abril-de-2017","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17567-de-17-de-abril-de-2017","regulamenta":{"BA/leis-ordinarias/2017/lei-no-13714-de-22-de-fevereiro-de-2017":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17589-de-02-de-maio-de-2017","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17596-de-10-de-maio-de-2017","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2017/decreto-no-17609-de-18-de-maio-de-2017","altera":{"BA/decretos/2016/decreto-no-17300-de-26-de-dezembro-de-2016":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17622-de-29-de-maio-de-2017","regulamenta":{"BA/leis-ordinarias/2015/lei-no-13222-de-12-de-janeiro-de-2015":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17662-de-12-de-junho-de-2017","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[]},"acrescenta":{"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":["Art. 3-G, § 5"],"BA/decretos/2014/decreto-no-15352-de-08-de-agosto-de-2014":["Art. 2, § 2"]}}
+{"norma":"BA/decretos/2017/decreto-no-17667-de-22-de-junho-de-2017","altera":{"BA/decretos/2013/decreto-no-14654-de-24-de-julho-de-2013":[]},"acrescenta":{"BA/decretos/2013/decreto-no-14654-de-24-de-julho-de-2013":["Anexo III"]}}
+{"norma":"BA/decretos/2017/decreto-no-17721-de-12-de-julho-de-2017","revoga":{"BA/decretos/2016/decreto-no-16878-de-26-de-julho-de-2016":[""]}}
 {"norma":"BA/decretos/2017/decreto-no-17734-de-13-de-julho-de-2017","altera":{"BA/decretos/2017/decreto-no-17611-de-18-de-maio-de-2017":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17741-de-14-de-julho-de-2017","altera":{"BA/decretos/2017/decreto-no-17537-de-29-de-marco-de-2017":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17814-de-04-de-agosto-de-2017","altera":{"BA/decretos/2015/decreto-no-16016-de-24-de-marco-de-2015":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2017/decreto-no-17815-de-04-de-agosto-de-2017","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1995/decreto-no-4316-de-19-de-junho-de-1995":["Art. 1"],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":["Art. 2"],"BA/decretos/2010/decreto-no-12469-de-22-de-novembro-de-2010":["Art. 2, § 3"]}}
+{"norma":"BA/decretos/2017/decreto-no-17817-de-07-de-agosto-de-2017","revoga":{"BA/decretos/2016/decreto-no-16680-de-05-de-abril-de-2016":[""],"BA/decretos/2016/decreto-no-16685-de-08-de-abril-de-2016":[""]}}
 {"norma":"BA/decretos/2017/decreto-no-17841-de-10-de-agosto-de-2017","altera":{"BA/decretos/2017/decreto-no-17611-de-18-de-maio-de-2017":["Art. 2, Caput"]}}
+{"norma":"BA/decretos/2017/decreto-no-17850-de-10-de-agosto-de-2017","altera":{"BA/decretos/2013/decreto-no-14654-de-24-de-julho-de-2013":["Art. 1"]},"revoga":{"BA/decretos/2017/decreto-no-17667-de-22-de-junho-de-2017":[""]}}
 {"norma":"BA/decretos/2017/decreto-no-17878-de-22-de-agosto-de-2017","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2017/decreto-no-17898-de-24-de-agosto-de-2017","revoga":{"BA/decretos/2017/decreto-no-17543-de-05-de-abril-de-2017":[""]}}
+{"norma":"BA/decretos/2017/decreto-no-17921-de-04-de-setembro-de-2017","altera":{"BA/leis-ordinarias/2006/lei-no-10431-de-20-de-dezembro-de-2006":[]}}
+{"norma":"BA/decretos/2017/decreto-no-17936-de-06-de-setembro-de-2017","altera":{"BA/leis-ordinarias/2006/lei-no-10431-de-20-de-dezembro-de-2006":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17941-de-18-de-setembro-de-2017","altera":{"BA/decretos/2017/decreto-no-17852-de-14-de-agosto-de-2017":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17945-de-20-de-setembro-de-2017","altera":{"BA/decretos/2017/decreto-no-17611-de-18-de-maio-de-2017":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17946-de-20-de-setembro-de-2017","altera":{"BA/decretos/2009/decreto-no-11571-de-03-de-junho-de-2009":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17959-de-29-de-setembro-de-2017","altera":{"BA/decretos/2007/decreto-no-10453-de-13-de-setembro-de-2007":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17963-de-29-de-setembro-de-2017","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17965-de-06-de-outubro-de-2017","altera":{"BA/decretos/2003/decreto-no-8799-de-03-de-dezembro-de-2003":["Art. 4","Art. 5"],"BA/decretos/2015/decreto-no-16521-de-30-de-dezembro-de-2015":[]}}
+{"norma":"BA/decretos/2017/decreto-no-17969-de-11-de-outubro-de-2017","altera":{"BA/decretos/2017/decreto-no-17951-de-22-de-setembro-de-2017":["Anexo Único"]}}
 {"norma":"BA/decretos/2017/decreto-no-17973-de-17-de-outubro-de-2017","altera":{"BA/decretos/2013/decreto-no-14497-de-24-de-maio-de-2013":["Anexo Único"]}}
 {"norma":"BA/decretos/2017/decreto-no-17988-de-26-de-outubro-de-2017","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2017/decreto-no-17993-de-30-de-outubro-de-2017","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2017/decreto-no-18004-de-13-de-novembro-de-2017","revoga":{"BA/decretos/2016/decreto-no-16602-de-24-de-fevereiro-de-2016":[""]}}
 {"norma":"BA/decretos/2017/decreto-no-18008-de-21-de-novembro-de-2017","altera":{"BA/decretos/2009/decreto-no-11878-de-09-de-dezembro-de-2009":[]}}
 {"norma":"BA/decretos/2017/decreto-no-18010-de-24-de-novembro-de-2017","regulamenta":{"BA/leis-ordinarias/2017/lei-no-13803-de-23-de-novembro-de-2017":[]}}
 {"norma":"BA/decretos/2017/decreto-no-18085-de-21-de-dezembro-de-2017","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":[],"BA/decretos/2017/decreto-no-17711-de-05-de-julho-de-2017":[]}}
 {"norma":"BA/decretos/2018/decreto-no-18116-de-03-de-janeiro-de-2018","altera":{"BA/decretos/2017/decreto-no-18006-de-14-de-novembro-de-2017":["Art. 1","Anexo Único"]}}
 {"norma":"BA/decretos/2018/decreto-no-18204-de-22-de-janeiro-de-2018","altera":{"BA/decretos/2017/decreto-no-17622-de-29-de-maio-de-2017":[]}}
+{"norma":"BA/decretos/2018/decreto-no-18216-de-26-de-janeiro-de-2018","revoga":{"BA/decretos/2016/decreto-no-17222-de-25-de-novembro-de-2016":[""]}}
+{"norma":"BA/decretos/2018/decreto-no-18218-de-26-de-janeiro-de-2018","altera":{"BA/leis-ordinarias/2006/lei-no-10431-de-20-de-dezembro-de-2006":[]}}
+{"norma":"BA/decretos/2018/decreto-no-18219-de-26-de-janeiro-de-2018","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2018/decreto-no-18236-de-20-de-fevereiro-de-2018","altera":{"BA/decretos/2015/decreto-no-16448-de-27-de-novembro-de-2015":[]}}
 {"norma":"BA/decretos/2018/decreto-no-18237-de-20-de-fevereiro-de-2018","altera":{"BA/decretos/2017/decreto-no-17549-de-05-de-abril-de-2017":["Art. 1, Parágrafo Único"]}}
 {"norma":"BA/decretos/2018/decreto-no-18256-de-06-de-marco-de-2018","altera":{"BA/decretos/2007/decreto-no-10431-de-24-de-agosto-de-2007":["Art. 10, Inciso IV","Art. 5","Art. 12"]}}
 {"norma":"BA/decretos/2018/decreto-no-18277-de-20-de-marco-de-2018","altera":{"BA/decretos/2017/decreto-no-17591-de-04-de-maio-de-2017":[]}}
 {"norma":"BA/decretos/2018/decreto-no-18278-de-20-de-marco-de-2018","altera":{"BA/decretos/1997/decreto-no-6437-de-23-de-maio-de-1997":[]}}
 {"norma":"BA/decretos/2018/decreto-no-18281-de-23-de-marco-de-2018","altera":{"BA/leis-ordinarias/2006/lei-no-10431-de-20-de-dezembro-de-2006":[]}}
 {"norma":"BA/decretos/2018/decreto-no-18282-de-23-de-marco-de-2018","altera":{"BA/decretos/2013/decreto-no-14414-de-12-de-abril-de-2013":[]}}
+{"norma":"BA/decretos/2018/decreto-no-18285-de-23-de-marco-de-2018","altera":{"BA/decretos/2017/decreto-no-17664-de-13-de-junho-de-2017":[]}}
+{"norma":"BA/decretos/2018/decreto-no-18286-de-23-de-marco-de-2018","revoga":{"BA/decretos/2016/decreto-no-16595-de-19-de-fevereiro-de-2016":[""]}}
 {"norma":"BA/decretos/2018/decreto-no-18288-de-27-de-marco-de-2018","altera":{"BA/decretos/2018/decreto-no-18270-de-16-de-marco-de-2018":["Anexo Único"]}}
 {"norma":"BA/decretos/2018/decreto-no-18292-de-28-de-marco-de-2018","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]},"acrescenta":{"BA/decretos/2017/decreto-no-17711-de-05-de-julho-de-2017":["Art. 3, Parágrafo Único"]}}
 {"norma":"BA/decretos/2018/decreto-no-18293-de-04-de-abril-de-2018","altera":{"BA/decretos/2015/decreto-no-16301-de-27-de-agosto-de-2015":[]}}
 {"norma":"BA/decretos/2018/decreto-no-18295-de-06-de-abril-de-2018","altera":{"BA/decretos/2017/decreto-no-18110-de-27-de-dezembro-de-2017":[]}}
 {"norma":"BA/decretos/2018/decreto-no-18323-de-20-de-abril-de-2018","altera":{"BA/decretos/2017/decreto-no-18111-de-27-de-dezembro-de-2017":[]}}
+{"norma":"BA/decretos/2018/decreto-no-18327-de-23-de-abril-de-2018","altera":{"BA/decretos/2018/decreto-no-18208-de-25-de-janeiro-de-2018":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2018/decreto-no-18330-de-27-de-abril-de-2018","altera":{"BA/decretos/2018/decreto-no-18326-de-20-de-abril-de-2018":["Art. 1"]}}
 {"norma":"BA/decretos/2018/decreto-no-18354-de-27-de-abril-de-2018","altera":{"BA/decretos/2016/decreto-no-17251-de-05-de-dezembro-de-2016":[]}}
 {"norma":"BA/decretos/2018/decreto-no-18384-de-11-de-maio-de-2018","altera":{"BA/decretos/2017/decreto-no-17782-de-31-de-julho-de-2017":["Art. 1"]}}
 {"norma":"BA/decretos/2018/decreto-no-18390-de-16-de-maio-de-2018","altera":{"BA/decretos/2017/decreto-no-18111-de-27-de-dezembro-de-2017":["Art. 4, § 1"]}}
 {"norma":"BA/decretos/2018/decreto-no-18406-de-22-de-maio-de-2018","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2018/decreto-no-18421-de-28-de-maio-de-2018","altera":{"BA/decretos/2013/decreto-no-14645-de-19-de-julho-de-2013":["Art. 1, Caput","Art. 2","Anexo Único"]}}
+{"norma":"BA/decretos/2018/decreto-no-18462-de-15-de-junho-de-2018","revoga":{"BA/decretos/2016/decreto-no-16872-de-26-de-julho-de-2016":[""]}}
+{"norma":"BA/decretos/2018/decreto-no-18473-de-03-de-julho-de-2018","revoga":{"BA/decretos/2015/decreto-no-16440-de-26-de-novembro-de-2015":[""]}}
+{"norma":"BA/decretos/2018/decreto-no-18489-de-12-de-julho-de-2018","revoga":{"BA/decretos/2016/decreto-no-17306-de-28-de-dezembro-de-2016":[""]}}
+{"norma":"BA/decretos/2018/decreto-no-18527-de-26-de-julho-de-2018","revoga":{"BA/decretos/2016/decreto-no-17219-de-24-de-novembro-de-2016":[""]}}
 {"norma":"BA/decretos/2018/decreto-no-18536-de-07-de-agosto-de-2018","altera":{"BA/decretos/2014/decreto-no-15104-de-07-de-maio-de-2014":["Art. 1","Art. 2","Anexo Único"]}}
 {"norma":"BA/decretos/2018/decreto-no-18543-de-08-de-agosto-de-2018","altera":{"BA/decretos/2017/decreto-no-17552-de-06-de-abril-de-2017":["Art. 1"]}}
+{"norma":"BA/decretos/2018/decreto-no-18571-de-23-de-agosto-de-2018","altera":{"BA/decretos/2015/decreto-no-16406-de-13-de-novembro-de-2015":[]}}
+{"norma":"BA/decretos/2018/decreto-no-18582-de-31-de-agosto-de-2018","altera":{"BA/decretos/2016/decreto-no-17029-de-14-de-setembro-de-2016":[]}}
+{"norma":"BA/decretos/2018/decreto-no-18618-de-11-de-outubro-de-2018","revoga":{"BA/decretos/2018/decreto-no-18372-de-04-de-maio-de-2018":[""]}}
+{"norma":"BA/decretos/2018/decreto-no-18622-de-11-de-outubro-de-2018","revoga":{"BA/decretos/2016/decreto-no-17309-de-29-de-dezembro-de-2016":[""]}}
+{"norma":"BA/decretos/2018/decreto-no-18653-de-25-de-outubro-de-2018","revoga":{"BA/decretos/2018/decreto-no-18583-de-31-de-agosto-de-2018":[""]}}
 {"norma":"BA/decretos/2018/decreto-no-18656-de-29-de-outubro-de-2018","altera":{"BA/decretos/2016/decreto-no-16970-de-19-de-agosto-de-2016":["Art. 6"]}}
+{"norma":"BA/decretos/2018/decreto-no-18660-de-31-de-outubro-de-2018","altera":{"BA/decretos/2016/decreto-no-17091-de-05-de-outubro-de-2016":["Art. 22, Caput","Art. 24, Caput"]}}
+{"norma":"BA/decretos/2018/decreto-no-18727-de-26-de-novembro-de-2018","revoga":{"BA/decretos/2016/decreto-no-17221-de-25-de-novembro-de-2016":[""]}}
+{"norma":"BA/decretos/2018/decreto-no-18729-de-27-de-novembro-de-2018","altera":{"BA/decretos/2018/decreto-no-18470-de-29-de-junho-de-2018":["Art. 1","Art. 14, Caput"]}}
 {"norma":"BA/decretos/2018/decreto-no-18730-de-29-de-novembro-de-2018","altera":{"BA/decretos/2009/decreto-no-11568-de-03-de-junho-de-2009":[]}}
 {"norma":"BA/decretos/2018/decreto-no-18766-de-06-de-dezembro-de-2018","revoga":{"BA/decretos/2011/decreto-no-13306-de-22-de-setembro-de-2011":["Art. 1"]}}
 {"norma":"BA/decretos/2018/decreto-no-18794-de-14-de-dezembro-de-2018","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":[]}}
@@ -711,32 +768,57 @@
 {"norma":"BA/decretos/2018/decreto-no-18822-de-27-de-dezembro-de-2018","altera":{"BA/decretos/2018/decreto-no-18801-de-20-de-dezembro-de-2018":[]}}
 {"norma":"BA/decretos/2019/decreto-no-18825-de-02-de-janeiro-de-2019","regulamenta":{"BA/leis-ordinarias/2001/lei-no-7990-de-27-de-dezembro-de-2001":["Art. 92, Inciso V"]}}
 {"norma":"BA/decretos/2019/decreto-no-18862-de-17-de-janeiro-de-2019","altera":{"BA/decretos/2017/decreto-no-18111-de-27-de-dezembro-de-2017":[]},"revoga":{"BA/decretos/2017/decreto-no-18111-de-27-de-dezembro-de-2017":["Art. 4, § 3"]}}
+{"norma":"BA/decretos/2019/decreto-no-18874-de-28-de-janeiro-de-2019","revoga":{"BA/decretos/2015/decreto-no-16406-de-13-de-novembro-de-2015":[""]}}
+{"norma":"BA/decretos/2019/decreto-no-18883-de-29-de-janeiro-de-2019","revoga":{"BA/decretos/2016/decreto-no-16620-de-03-de-marco-de-2016":[""]}}
+{"norma":"BA/decretos/2019/decreto-no-18903-de-08-de-fevereiro-de-2019","regulamenta":{"BA/leis-ordinarias/2001/lei-no-7990-de-27-de-dezembro-de-2001":["Art. 18"]}}
+{"norma":"BA/decretos/2019/decreto-no-18947-de-11-de-marco-de-2019","revoga":{"BA/decretos/2018/decreto-no-18688-de-08-de-novembro-de-2018":[""]}}
+{"norma":"BA/decretos/2019/decreto-no-18948-de-11-de-marco-de-2019","revoga":{"BA/decretos/2018/decreto-no-18698-de-12-de-novembro-de-2018":[""]}}
 {"norma":"BA/decretos/2019/decreto-no-18958-de-13-de-marco-de-2019","altera":{"BA/decretos/2017/decreto-no-17552-de-06-de-abril-de-2017":["Art. 1"]}}
+{"norma":"BA/decretos/2019/decreto-no-18961-de-13-de-marco-de-2019","revoga":{"BA/decretos/2018/decreto-no-18817-de-21-de-dezembro-de-2018":[""]}}
+{"norma":"BA/decretos/2019/decreto-no-18962-de-13-de-marco-de-2019","revoga":{"BA/decretos/2018/decreto-no-18714-de-19-de-novembro-de-2018":[""]}}
+{"norma":"BA/decretos/2019/decreto-no-18966-de-15-de-marco-de-2019","revoga":{"BA/decretos/2018/decreto-no-18689-de-08-de-novembro-de-2018":[""]}}
+{"norma":"BA/decretos/2019/decreto-no-18967-de-15-de-marco-de-2019","revoga":{"BA/decretos/2018/decreto-no-18722-de-22-de-novembro-de-2018":[""]}}
+{"norma":"BA/decretos/2019/decreto-no-18968-de-15-de-marco-de-2019","revoga":{"BA/decretos/2018/decreto-no-18690-de-08-de-novembro-de-2018":[""]}}
+{"norma":"BA/decretos/2019/decreto-no-18969-de-15-de-marco-de-2019","revoga":{"BA/decretos/2018/decreto-no-18704-de-19-de-novembro-de-2018":[""]}}
+{"norma":"BA/decretos/2019/decreto-no-18986-de-27-de-marco-de-2019","altera":{"BA/decretos/2019/decreto-no-18864-de-21-de-janeiro-de-2019":["Art. 1"]}}
+{"norma":"BA/decretos/2019/decreto-no-18990-de-29-de-marco-de-2019","altera":{"BA/decretos/2019/decreto-no-18889-de-31-de-janeiro-de-2019":["Art. 1, Caput"]}}
+{"norma":"BA/decretos/2019/decreto-no-18996-de-02-de-abril-de-2019","altera":{"BA/decretos/2019/decreto-no-18866-de-21-de-janeiro-de-2019":["Art. 1"]}}
 {"norma":"BA/decretos/2019/decreto-no-18999-de-02-de-abril-de-2019","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2019/decreto-no-19020-de-02-de-maio-de-2019","revoga":{"BA/decretos/2017/decreto-no-17619-de-25-de-maio-de-2017":[""]}}
+{"norma":"BA/decretos/2019/decreto-no-19024-de-03-de-maio-de-2019","altera":{"BA/decretos/2018/decreto-no-18471-de-29-de-junho-de-2018":["Art. 2","Art. 6","Art. 19","Art. 4"]},"revoga":{"BA/decretos/2018/decreto-no-18471-de-29-de-junho-de-2018":["Art. 19, § 1"]}}
 {"norma":"BA/decretos/2019/decreto-no-19025-de-06-de-maio-de-2019","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":["Art. 6, § 1","Art. 7-D"]}}
+{"norma":"BA/decretos/2019/decreto-no-19027-de-06-de-maio-de-2019","revoga":{"BA/decretos/2017/decreto-no-17485-de-13-de-marco-de-2017":[""]}}
 {"norma":"BA/decretos/2019/decreto-no-19048-de-29-de-maio-de-2019","altera":{"BA/decretos/2017/decreto-no-17974-de-17-de-outubro-de-2017":["Art. 1, Caput","Anexo I"]}}
+{"norma":"BA/decretos/2019/decreto-no-19055-de-30-de-maio-de-2019","altera":{"BA/decretos/2018/decreto-no-18470-de-29-de-junho-de-2018":["Art. 2","Art. 5","Art. 7","Art. 5, § 1","Art. 7, Caput","Art. 9","Art. 10","Art. 12","Art. 14","Art. 16"]}}
 {"norma":"BA/decretos/2019/decreto-no-19061-de-31-de-maio-de-2019","altera":{"BA/decretos/2019/decreto-no-18832-de-08-de-janeiro-de-2019":["Art. 1"]}}
 {"norma":"BA/decretos/2019/decreto-no-19082-de-06-de-junho-de-2019","altera":{"BA/decretos/2010/decreto-no-12228-de-01-de-julho-de-2010":[]},"revoga":{"BA/decretos/2010/decreto-no-12228-de-01-de-julho-de-2010":["Art. 2, Inciso IX"]}}
 {"norma":"BA/decretos/2019/decreto-no-19083-de-06-de-junho-de-2019","regulamenta":{"BA/leis-ordinarias/2011/lei-no-12056-de-07-de-janeiro-de-2011":[]}}
+{"norma":"BA/decretos/2019/decreto-no-19093-de-12-de-junho-de-2019","revoga":{"BA/decretos/2018/decreto-no-18764-de-03-de-dezembro-de-2018":[""]}}
 {"norma":"BA/decretos/2019/decreto-no-19105-de-25-de-junho-de-2019","altera":{"BA/decretos/2015/decreto-no-16324-de-23-de-setembro-de-2015":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2019/decreto-no-19107-de-26-de-junho-de-2019","altera":{"BA/decretos/2015/decreto-no-16340-de-02-de-outubro-de-2015":["Art. 1, Caput"]}}
+{"norma":"BA/decretos/2019/decreto-no-19109-de-26-de-junho-de-2019","altera":{"BA/decretos/2019/decreto-no-18864-de-21-de-janeiro-de-2019":["Art. 1"]},"revoga":{"BA/decretos/2019/decreto-no-18864-de-21-de-janeiro-de-2019":["Anexo XIV"]}}
 {"norma":"BA/decretos/2019/decreto-no-19110-de-28-de-junho-de-2019","altera":{"BA/decretos/2015/decreto-no-16221-de-24-de-julho-de-2015":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2019/decreto-no-19116-de-03-de-julho-de-2019","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2019/decreto-no-19118-de-04-de-julho-de-2019","altera":{"BA/decretos/2018/decreto-no-18658-de-30-de-outubro-2018":["Art. 1"]}}
 {"norma":"BA/decretos/2019/decreto-no-19128-de-09-de-julho-de-2019","altera":{"BA/decretos/2017/decreto-no-17817-de-07-de-agosto-de-2017":[]}}
 {"norma":"BA/decretos/2019/decreto-no-19142-de-25-de-julho-de-2019","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/2018/decreto-no-18431-de-04-de-junho-de-2018":["Art. 1"]}}
 {"norma":"BA/decretos/2019/decreto-no-19143-de-25-de-julho-de-2019","altera":{"BA/decretos/2018/decreto-no-18802-de-20-de-dezembro-de-2018":[]}}
+{"norma":"BA/decretos/2019/decreto-no-19147-de-31-de-julho-de-2019","revoga":{"BA/decretos/2018/decreto-no-18499-de-19-de-julho-de-2018":[""]}}
 {"norma":"BA/decretos/2019/decreto-no-19183-de-23-de-agosto-de-2019","altera":{"BA/decretos/2019/decreto-no-19154-de-01-de-agosto-de-2019":["Art. 3, § 3"]}}
 {"norma":"BA/decretos/2019/decreto-no-19184-de-23-de-agosto-de-2019","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]},"revoga":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 394"]}}
 {"norma":"BA/decretos/2019/decreto-no-19190-de-27-de-agosto-de-2019","altera":{"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":["Art. 3-G, Caput"]},"revoga":{"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":["Art. 3-G, § 5"]}}
 {"norma":"BA/decretos/2019/decreto-no-19205-de-30-de-agosto-de-2019","altera":{"BA/decretos/2011/decreto-no-13341-de-07-de-outubro-de-2011":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2019/decreto-no-19206-de-30-de-agosto-de-2019","altera":{"BA/decretos/2016/decreto-no-16668-de-30-de-marco-de-2016":[]}}
+{"norma":"BA/decretos/2019/decreto-no-19209-de-30-de-agosto-de-2019","altera":{"BA/decretos/2019/decreto-no-18903-de-08-de-fevereiro-de-2019":["Art. 5","Art. 6"]}}
+{"norma":"BA/decretos/2019/decreto-no-19228-de-11-de-setembro-de-2019","revoga":{"BA/decretos/2019/decreto-no-19028-de-06-de-maio-de-2019":[""]}}
 {"norma":"BA/decretos/2019/decreto-no-19233-de-12-de-setembro-de-2019","altera":{"BA/decretos/2019/decreto-no-19012-de-17-de-abril-de-2019":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2019/decreto-no-19238-de-13-de-setembro-de-2019","altera":{"BA/decretos/2013/decreto-no-14389-de-05-de-abril-de-2013":["Art. 4"]}}
 {"norma":"BA/decretos/2019/decreto-no-19250-de-17-de-setembro-de-2019","altera":{"BA/decretos/2017/decreto-no-17721-de-12-de-julho-de-2017":["Art. 1, Caput","Anexo II"]}}
 {"norma":"BA/decretos/2019/decreto-no-19251-de-17-de-setembro-de-2019","altera":{"BA/decretos/2016/decreto-no-16771-de-08-de-junho-de-2016":["Anexo I"]}}
+{"norma":"BA/decretos/2019/decreto-no-19252-de-17-de-setembro-de-2019","regulamenta":{"BA/leis-ordinarias/2005/lei-no-9433-de-01-de-marco-de-2005":["Art. 33"]}}
 {"norma":"BA/decretos/2019/decreto-no-19257-de-19-de-setembro-de-2019","altera":{"BA/decretos/2018/decreto-no-18413-de-24-de-maio-de-2018":["Art. 1"]}}
 {"norma":"BA/decretos/2019/decreto-no-19268-de-27-de-setembro-de-2019","altera":{"BA/decretos/2017/decreto-no-17866-de-17-de-agosto-de-2017":["Art. 1","Anexo Único"]}}
+{"norma":"BA/decretos/2019/decreto-no-19269-de-01-de-outubro-de-2019","altera":{"BA/decretos/2016/decreto-no-16771-de-08-de-junho-de-2016":["Art. 1, Caput","Anexo I"]}}
 {"norma":"BA/decretos/2019/decreto-no-19274-de-04-de-outubro-de-2019","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2019/decreto-no-19275-de-09-de-outubro-de-2019","altera":{"BA/decretos/2008/decreto-no-10968-de-14-de-marco-de-2008":[]}}
 {"norma":"BA/decretos/2019/decreto-no-19286-de-10-de-outubro-de-2019","altera":{"BA/decretos/2019/decreto-no-19236-de-12-de-setembro-de-2019":["Art. 1","Anexo Único"]}}
@@ -744,21 +826,29 @@
 {"norma":"BA/decretos/2019/decreto-no-19298-de-22-de-outubro-de-2019","revoga":{"BA/decretos/2003/decreto-no-8450-de-12-de-fevereiro-de-2003":[""]}}
 {"norma":"BA/decretos/2019/decreto-no-19311-de-06-de-novembro-de-2019","altera":{"BA/decretos/2019/decreto-no-19192-de-29-de-agosto-de-2019":["Anexo VII"]}}
 {"norma":"BA/decretos/2019/decreto-no-19317-de-08-de-novembro-de-2019","altera":{"BA/decretos/2019/decreto-no-19172-de-16-de-agosto-de-2019":["Art. 1"]}}
+{"norma":"BA/decretos/2019/decreto-no-19322-de-11-de-novembro-de-2019","altera":{"BA/decretos/2018/decreto-no-18790-de-14-de-dezembro-de-2018":["Art. 1, Caput","Anexo XV"],"BA/decretos/2019/decreto-no-18864-de-21-de-janeiro-de-2019":["Art. 1, Caput","Anexo VII"]}}
+{"norma":"BA/decretos/2019/decreto-no-19324-de-12-de-novembro-de-2019","altera":{"BA/decretos/2018/decreto-no-18716-de-21-de-novembro-de-2018":["Art. 14"]},"revoga":{"BA/decretos/2018/decreto-no-18716-de-21-de-novembro-de-2018":["Art. 7, § 4"]}}
 {"norma":"BA/decretos/2019/decreto-no-19327-de-14-de-novembro-de-2019","altera":{"BA/decretos/2010/decreto-no-12120-de-11-de-maio-de-2010":[]}}
 {"norma":"BA/decretos/2019/decreto-no-19338-de-20-de-novembro-de-2019","altera":{"BA/decretos/2019/decreto-no-19161-de-12-de-agosto-de-2019":["Art. 1","Anexo Único"]}}
 {"norma":"BA/decretos/2019/decreto-no-19348-de-27-de-novembro-de-2019","altera":{"BA/decretos/2009/decreto-no-11464-de-12-de-marco-de-2009":[]},"revoga":{"BA/decretos/2009/decreto-no-11464-de-12-de-marco-de-2009":["Art. 3, § 2"]}}
+{"norma":"BA/decretos/2019/decreto-no-19358-de-04-de-dezembro-de-2019","revoga":{"BA/decretos/2019/decreto-no-19113-de-03-de-julho-de-2019":[""]}}
 {"norma":"BA/decretos/2019/decreto-no-19367-de-12-de-dezembro-de-2019","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/2009/decreto-no-11872-de-04-de-dezembro-de-2009":[],"BA/decretos/2018/decreto-no-18802-de-20-de-dezembro-de-2018":[]},"revoga":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 2, § 9"]}}
 {"norma":"BA/decretos/2019/decreto-no-19368-de-13-de-dezembro-de-2019","altera":{"BA/decretos/2019/decreto-no-19356-de-03-de-dezembro-de-2019":["Anexo Único"]}}
 {"norma":"BA/decretos/2019/decreto-no-19374-de-16-de-dezembro-de-2019","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2019/decreto-no-19375-de-19-de-dezembro-de-2019","altera":{"BA/decretos/2018/decreto-no-18470-de-29-de-junho-de-2018":["Art. 2"]}}
 {"norma":"BA/decretos/2019/decreto-no-19376-de-19-de-dezembro-de-2019","altera":{"BA/decretos/2017/decreto-no-18071-de-18-de-dezembro-de-2017":[]},"revoga":{"BA/decretos/2017/decreto-no-18071-de-18-de-dezembro-de-2017":["Art. 5, § 2"]}}
+{"norma":"BA/decretos/2019/decreto-no-19379-de-19-de-dezembro-de-2019","revoga":{"BA/decretos/2016/decreto-no-16713-de-10-de-maio-de-2016":[""]}}
 {"norma":"BA/decretos/2019/decreto-no-19384-de-20-de-dezembro-de-2019","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1995/decreto-no-4316-de-19-de-junho-de-1995":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[],"BA/decretos/2017/decreto-no-18071-de-18-de-dezembro-de-2017":["Art. 5, § 2","Art. 6, § 3"]}}
 {"norma":"BA/decretos/2020/decreto-no-19421-de-24-de-janeiro-de-2020","altera":{"BA/decretos/2019/decreto-no-19235-de-12-de-setembro-de-2019":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2020/decreto-no-19451-de-04-de-fevereiro-de-2020","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2020/decreto-no-19454-de-05-de-fevereiro-de-2020","altera":{"BA/decretos/2017/decreto-no-17552-de-06-de-abril-de-2017":["Art. 1"]}}
+{"norma":"BA/decretos/2020/decreto-no-19464-de-10-de-fevereiro-de-2020","revoga":{"BA/decretos/2019/decreto-no-18927-de-20-de-fevereiro-de-2019":[""]}}
 {"norma":"BA/decretos/2020/decreto-no-19484-de-03-de-marco-de-2020","altera":{"BA/decretos/2018/decreto-no-18650-de-24-de-outubro-de-2018":["Anexo Único"]}}
 {"norma":"BA/decretos/2020/decreto-no-19500-de-04-de-marco-de-2020","regulamenta":{"BA/leis-ordinarias/2018/lei-no-14038-de-20-de-dezembro-de-2018":[]}}
+{"norma":"BA/decretos/2020/decreto-no-19526-de-13-de-marco-de-2020","altera":{"BA/decretos/2018/decreto-no-18428-de-30-de-maio-de-2018":[]}}
 {"norma":"BA/decretos/2020/decreto-no-19532-de-17-de-marco-de-2020","altera":{"BA/decretos/2020/decreto-no-19529-de-16-de-marco-de-2020":["Art. 7"]}}
-{"norma":"BA/decretos/2020/decreto-no-19552-de-20-de-marco-de-2020","regulamenta":{"BA/leis-ordinarias/2001/lei-no-7990-de-27-de-dezembro-de-2001":["Art. 18"]}}
+{"norma":"BA/decretos/2020/decreto-no-19544-de-18-de-marco-de-2020","revoga":{"BA/decretos/2019/decreto-no-19280-de-10-de-outubro-de-2019":[""]}}
+{"norma":"BA/decretos/2020/decreto-no-19552-de-20-de-marco-de-2020","revoga":{"BA/decretos/2019/decreto-no-18903-de-08-de-fevereiro-de-2019":[""]},"regulamenta":{"BA/leis-ordinarias/2001/lei-no-7990-de-27-de-dezembro-de-2001":["Art. 18"]}}
 {"norma":"BA/decretos/2020/decreto-no-19566-de-23-de-marco-de-2020","altera":{"BA/decretos/2017/decreto-no-17983-de-24-de-outubro-de-2017":["Art. 3, Inciso III"]},"revoga":{"BA/decretos/2017/decreto-no-17983-de-24-de-outubro-de-2017":["Art. 3, Inciso II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19570-de-24-de-marco-de-2020","altera":{"BA/decretos/2020/decreto-no-19529-de-16-de-marco-de-2020":["Art. 2"]},"revoga":{"BA/decretos/2020/decreto-no-19550-de-19-de-marco-de-2020":["Art. 4"]}}
 {"norma":"BA/decretos/2020/decreto-no-19598-de-30-de-marco-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo Único"]}}
@@ -773,7 +863,9 @@
 {"norma":"BA/decretos/2020/decreto-no-19632-de-13-de-abril-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo Único"]}}
 {"norma":"BA/decretos/2020/decreto-no-19635-de-14-de-abril-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Art. 9","Art. 11","Art. 12","Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19636-de-14-de-abril-de-2020","regulamenta":{"BA/leis-ordinarias/2020/lei-no-14258-de-13-de-abril-de-2020":[]}}
+{"norma":"BA/decretos/2020/decreto-no-19638-de-14-de-abril-de-2020","altera":{"BA/decretos/2020/decreto-no-19528-de-16-de-marco-de-2020":["Art. 1, § 3"]}}
 {"norma":"BA/decretos/2020/decreto-no-19639-de-15-de-abril-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
+{"norma":"BA/decretos/2020/decreto-no-19643-de-16-de-abril-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19644-de-17-de-abril-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I"]}}
 {"norma":"BA/decretos/2020/decreto-no-19649-de-20-de-abril-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19652-de-22-de-abril-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
@@ -784,6 +876,7 @@
 {"norma":"BA/decretos/2020/decreto-no-19667-de-29-de-abril-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19669-de-30-de-abril-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19673-de-04-de-maio-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
+{"norma":"BA/decretos/2020/decreto-no-19675-de-04-de-maio-de-2020","revoga":{"BA/decretos/2019/decreto-no-19329-de-14-de-novembro-de-2019":[""]}}
 {"norma":"BA/decretos/2020/decreto-no-19678-de-05-de-maio-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19679-de-06-de-maio-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19681-de-07-de-maio-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
@@ -823,6 +916,7 @@
 {"norma":"BA/decretos/2020/decreto-no-19755-de-16-de-junho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19760-de-17-de-junho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19764-de-18-de-junho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
+{"norma":"BA/decretos/2020/decreto-no-19765-de-18-de-junho-de-2020","revoga":{"BA/decretos/2018/decreto-no-18286-de-23-de-marco-de-2018":[""]}}
 {"norma":"BA/decretos/2020/decreto-no-19768-de-19-de-junho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19769-de-22-de-junho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19770-de-23-de-junho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
@@ -841,6 +935,7 @@
 {"norma":"BA/decretos/2020/decreto-no-19796-de-01-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19772-de-24-de-junho-de-2020":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2020/decreto-no-19802-de-02-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19804-de-02-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19779-de-26-de-junho-de-2020":["Art. 1, Caput"]}}
+{"norma":"BA/decretos/2020/decreto-no-19808-de-02-de-julho-de-2020","altera":{"BA/decretos/2019/decreto-no-18874-de-28-de-janeiro-de-2019":[]}}
 {"norma":"BA/decretos/2020/decreto-no-19809-de-03-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19814-de-06-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19815-de-07-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
@@ -853,6 +948,7 @@
 {"norma":"BA/decretos/2020/decreto-no-19827-de-10-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19810-de-03-de-julho-de-2020":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2020/decreto-no-19830-de-13-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19831-de-13-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19829-de-10-de-julho-de-2020":[]}}
+{"norma":"BA/decretos/2020/decreto-no-19833-de-14-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19834-de-14-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19829-de-10-de-julho-de-2020":[]}}
 {"norma":"BA/decretos/2020/decreto-no-19836-de-15-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19837-de-15-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19772-de-24-de-junho-de-2020":["Art. 1, Caput"]}}
@@ -869,6 +965,7 @@
 {"norma":"BA/decretos/2020/decreto-no-19860-de-24-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19713-de-20-de-maio-de-2020":["Art. 3, Caput"],"BA/decretos/2020/decreto-no-19780-de-26-de-junho-de-2020":[]}}
 {"norma":"BA/decretos/2020/decreto-no-19862-de-24-de-julho-de-2020","revoga":{"BA/decretos/1991/decreto-no-019-de-12-de-abril-de-1991":["Art. 3","Art. 4","Art. 5","Art. 6","Art. 7"]}}
 {"norma":"BA/decretos/2020/decreto-no-19864-de-27-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
+{"norma":"BA/decretos/2020/decreto-no-19865-de-28-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19881-de-29-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19885-de-30-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19889-de-31-de-julho-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
@@ -876,7 +973,10 @@
 {"norma":"BA/decretos/2020/decreto-no-19893-de-04-de-agosto-de-2020","altera":{"BA/decretos/2020/decreto-no-19892-de-03-de-agosto-de-2020":[]}}
 {"norma":"BA/decretos/2020/decreto-no-19894-de-05-de-agosto-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19895-de-05-de-agosto-de-2020","altera":{"BA/decretos/2020/decreto-no-19882-de-29-de-julho-de-2020":["Art. 1","Art. 2"]}}
+{"norma":"BA/decretos/2020/decreto-no-19897-de-05-de-agosto-de-2020","altera":{"BA/decretos/2019/decreto-no-19252-de-17-de-setembro-de-2019":[]},"revoga":{"BA/decretos/2019/decreto-no-19252-de-17-de-setembro-de-2019":["Art. 11, § 1"]}}
 {"norma":"BA/decretos/2020/decreto-no-19898-de-05-de-agosto-de-2020","altera":{"BA/decretos/2011/decreto-no-12678-de-16-de-marco-de-2011":["Art. 5"]},"revoga":{"BA/decretos/2011/decreto-no-12678-de-16-de-marco-de-2011":["Art. 5, Caput"]}}
+{"norma":"BA/decretos/2020/decreto-no-19899-de-05-de-agosto-de-2020","revoga":{"BA/decretos/2019/decreto-no-19074-de-05-de-junho-de-2019":[""]}}
+{"norma":"BA/decretos/2020/decreto-no-19900-de-05-de-agosto-de-2020","altera":{"BA/decretos/2018/decreto-no-18428-de-30-de-maio-de-2018":[]}}
 {"norma":"BA/decretos/2020/decreto-no-19901-de-06-de-agosto-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19902-de-07-de-agosto-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19903-de-10-de-agosto-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
@@ -907,6 +1007,7 @@
 {"norma":"BA/decretos/2020/decreto-no-19977-de-08-de-setembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19981-de-09-de-setembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-19983-de-10-de-setembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
+{"norma":"BA/decretos/2020/decreto-no-19985-de-11-de-setembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19528-de-16-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2020/decreto-no-19992-de-14-de-setembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2020/decreto-no-19996-de-15-de-setembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Anexo I","Anexo II"]}}
 {"norma":"BA/decretos/2020/decreto-no-20002-de-17-de-setembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19658-de-23-de-abril-de-2020":["Art. 1, Caput","Anexo Único"]}}
@@ -914,10 +1015,13 @@
 {"norma":"BA/decretos/2020/decreto-no-20008-de-23-de-setembro-de-2020","altera":{"BA/decretos/2016/decreto-no-17156-de-21-de-outubro-de-2016":["Art. 2, § 1"]}}
 {"norma":"BA/decretos/2020/decreto-no-20009-de-23-de-setembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19552-de-20-de-marco-de-2020":[]},"acrescenta":{"BA/decretos/2020/decreto-no-19552-de-20-de-marco-de-2020":["Art. 4-A"]}}
 {"norma":"BA/decretos/2020/decreto-no-20010-de-24-de-setembro-de-2020","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 270, Inciso XVI"]}}
+{"norma":"BA/decretos/2020/decreto-no-20012-de-25-de-setembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2020/decreto-no-20013-de-25-de-setembro-de-2020","regulamenta":{"BA/leis-ordinarias/2014/lei-no-13182-de-06-de-junho-de-2014":["Art. 34, Parágrafo Único"]}}
 {"norma":"BA/decretos/2020/decreto-no-20055-de-09-de-outubro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2020/decreto-no-20058-de-14-de-outubro-de-2020","altera":{"BA/decretos/2020/decreto-no-19529-de-16-de-marco-de-2020":[],"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]},"revoga":{"BA/decretos/2020/decreto-no-19529-de-16-de-marco-de-2020":["Art. 2"],"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Art. 4"]}}
-{"norma":"BA/decretos/2020/decreto-no-20067-de-23-de-outubro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
+{"norma":"BA/decretos/2020/decreto-no-20067-de-23-de-outubro-de-2020","altera":{"BA/decretos/2020/decreto-no-19528-de-16-de-marco-de-2020":["Art. 1"],"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
+{"norma":"BA/decretos/2020/decreto-no-20069-de-23-de-outubro-de-2020","revoga":{"BA/decretos/2017/decreto-no-17937-de-12-de-setembro-de-2017":[""]}}
+{"norma":"BA/decretos/2020/decreto-no-20073-de-27-de-outubro-de-2020","altera":{"BA/decretos/2020/decreto-no-19528-de-16-de-marco-de-2020":["Anexo Único"]}}
 {"norma":"BA/decretos/2020/decreto-no-20077-de-29-de-outubro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2020/decreto-no-20078-de-29-de-outubro-de-2020","altera":{"BA/decretos/2007/decreto-no-10668-de-11-de-dezembro-de-2007":[]},"revoga":{"BA/decretos/2007/decreto-no-10668-de-11-de-dezembro-de-2007":["Art. 4","Art. 5","Art. 6","Art. 7","Art. 8","Art. 9","Art. 10"]}}
 {"norma":"BA/decretos/2020/decreto-no-20087-de-06-de-novembro-de-2020","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Anexo 1","Art. 161-B"]},"revoga":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 265, § 1"]}}
@@ -926,7 +1030,7 @@
 {"norma":"BA/decretos/2020/decreto-no-20128-de-01-de-dezembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2020/decreto-no-20130-de-03-de-dezembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2020/decreto-no-20131-de-04-de-dezembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
-{"norma":"BA/decretos/2020/decreto-no-20135-de-07-de-dezembro-de-2020","altera":{"BA/decretos/2005/decreto-no-9519-de-18-de-agosto-de-2005":["Art. 1"]}}
+{"norma":"BA/decretos/2020/decreto-no-20135-de-07-de-dezembro-de-2020","altera":{"BA/decretos/2005/decreto-no-9519-de-18-de-agosto-de-2005":["Art. 1"]},"revoga":{"BA/decretos/2020/decreto-no-20068-de-23-de-outubro-de-2020":[""]}}
 {"norma":"BA/decretos/2020/decreto-no-20136-de-07-de-dezembro-de-2020","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/2009/decreto-no-11872-de-04-de-dezembro-de-2009":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[]},"revoga":{"BA/decretos/2009/decreto-no-11872-de-04-de-dezembro-de-2009":["Art. 1, Inciso VIII"]}}
 {"norma":"BA/decretos/2020/decreto-no-20137-de-07-de-dezembro-de-2020","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Anexo 1"],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":[]},"revoga":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 377, § 2"]}}
 {"norma":"BA/decretos/2020/decreto-no-20142-de-11-de-dezembro-de-2020","altera":{"BA/decretos/2019/decreto-no-19353-de-29-de-novembro-de-2019":["Anexo Único"]}}
@@ -936,9 +1040,11 @@
 {"norma":"BA/decretos/2020/decreto-no-20147-de-15-de-dezembro-de-2020","altera":{"BA/leis-ordinarias/2006/lei-no-10434-de-22-de-dezembro-de-2006":[],"BA/leis-ordinarias/1993/lei-no-6455-de-25-de-janeiro-de-1993":[]}}
 {"norma":"BA/decretos/2020/decreto-no-20149-de-16-de-dezembro-de-2020","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2020/decreto-no-20155-de-23-de-dezembro-de-2020","altera":{"BA/decretos/2017/decreto-no-18005-de-13-de-novembro-de-2017":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2020/decreto-no-20161-de-28-de-dezembro-de-2020","revoga":{"BA/decretos/2020/decreto-no-19650-de-20-de-abril-de-2020":[""]}}
 {"norma":"BA/decretos/2020/decreto-no-20164-de-28-de-dezembro-de-2020","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/2018/decreto-no-18802-de-20-de-dezembro-de-2018":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20165-de-04-de-janeiro-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20169-de-06-de-janeiro-de-2021","altera":{"BA/decretos/2020/decreto-no-19998-de-15-de-setembro-de-2020":["Anexo Único"]}}
+{"norma":"BA/decretos/2021/decreto-no-20171-de-11-de-janeiro-de-2021","altera":{"BA/decretos/2020/decreto-no-19655-de-23-de-abril-de-2020":["Anexo III"]}}
 {"norma":"BA/decretos/2021/decreto-no-20183-de-15-de-janeiro-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20198-de-29-de-janeiro-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20205-de-05-de-fevereiro-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
@@ -946,15 +1052,19 @@
 {"norma":"BA/decretos/2021/decreto-no-20230-de-15-de-fevereiro-de-2021","regulamenta":{"BA/leis-ordinarias/2012/lei-no-12575-de-26-de-abril-de-2012":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20234-de-17-de-fevereiro-de-2021","altera":{"BA/decretos/2021/decreto-no-20233-de-16-de-fevereiro-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20235-de-19-de-fevereiro-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20239-de-19-de-fevereiro-de-2021","altera":{"BA/decretos/2021/decreto-no-20233-de-16-de-fevereiro-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20253-de-25-de-fevereiro-de-2021","altera":{"BA/decretos/2021/decreto-no-20240-de-21-de-fevereiro-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20256-de-26-de-fevereiro-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20257-de-26-de-fevereiro-de-2021","altera":{"BA/decretos/2021/decreto-no-20254-de-25-de-fevereiro-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20258-de-26-de-fevereiro-de-2021","regulamenta":{"BA/leis-ordinarias/2021/lei-no-14306-de-12-de-fevereiro-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20280-de-05-de-marco-de-2021","altera":{"BA/decretos/2021/decreto-no-20260-de-02-de-marco-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20285-de-06-de-marco-de-2021","altera":{"BA/decretos/2021/decreto-no-20260-de-02-de-marco-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20286-de-07-de-marco-de-2021","altera":{"BA/decretos/2021/decreto-no-20260-de-02-de-marco-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20287-de-07-de-marco-de-2021","altera":{"BA/decretos/2021/decreto-no-20279-de-05-de-marco-de-2021":["Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20288-de-07-de-marco-de-2021","altera":{"BA/decretos/2021/decreto-no-20260-de-02-de-marco-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20291-de-09-de-marco-de-2021","altera":{"BA/decretos/2021/decreto-no-20185-de-20-de-janeiro-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20307-de-12-de-marco-de-2021","altera":{"BA/decretos/2014/decreto-no-15634-de-06-de-novembro-de-2014":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20308-de-12-de-marco-de-2021","altera":{"BA/decretos/2015/decreto-no-16296-de-26-de-agosto-de-2015":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20310-de-12-de-marco-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20315-de-18-de-marco-de-2021","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 264"]}}
 {"norma":"BA/decretos/2021/decreto-no-20317-de-18-de-marco-de-2021","altera":{"BA/decretos/2015/decreto-no-16417-de-16-de-novembro-de-2015":["Art. 7"]}}
@@ -964,56 +1074,95 @@
 {"norma":"BA/decretos/2021/decreto-no-20327-de-22-de-marco-de-2021","altera":{"BA/decretos/2021/decreto-no-20311-de-14-de-marco-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20333-de-24-de-marco-de-2021","altera":{"BA/decretos/2021/decreto-no-20311-de-14-de-marco-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20340-de-25-de-marco-de-2021","altera":{"BA/decretos/2020/decreto-no-19392-de-07-de-janeiro-de-2020":["Art. 1, Caput","Art. 2","Anexo Único"]}}
+{"norma":"BA/decretos/2021/decreto-no-20345-de-26-de-marco-de-2021","altera":{"BA/decretos/2021/decreto-no-20330-de-23-de-marco-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20348-de-28-de-marco-de-2021","altera":{"BA/decretos/2021/decreto-no-20311-de-14-de-marco-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20350-de-30-de-marco-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20356-de-30-de-marco-de-2021","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 264"]}}
 {"norma":"BA/decretos/2021/decreto-no-20357-de-01-de-abril-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20369-de-04-de-abril-de-2021","altera":{"BA/decretos/2021/decreto-no-20358-de-01-de-abril-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20380-de-07-de-abril-de-2021","altera":{"BA/decretos/2020/decreto-no-19420-de-23-de-janeiro-de-2020":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20381-de-07-de-abril-de-2021","altera":{"BA/decretos/2020/decreto-no-19462-de-10-de-fevereiro-de-2020":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2021/decreto-no-20386-de-11-de-abril-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20387-de-11-de-abril-de-2021","altera":{"BA/decretos/2021/decreto-no-20358-de-01-de-abril-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20393-de-12-de-abril-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":["Art. 9, Inciso I"]}}
+{"norma":"BA/decretos/2021/decreto-no-20394-de-13-de-abril-de-2021","altera":{"BA/decretos/2021/decreto-no-20393-de-12-de-abril-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20399-de-16-de-abril-de-2021","altera":{"BA/decretos/2007/decreto-no-10436-de-31-de-agosto-de-2007":["Art. 5"]}}
+{"norma":"BA/decretos/2021/decreto-no-20427-de-23-de-abril-de-2021","revoga":{"BA/decretos/2020/decreto-no-19576-de-26-de-marco-de-2020":[""]}}
+{"norma":"BA/decretos/2021/decreto-no-20428-de-25-de-abril-de-2021","altera":{"BA/decretos/2021/decreto-no-20400-de-18-de-abril-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20441-de-02-de-maio-de-2021","altera":{"BA/decretos/2021/decreto-no-20400-de-18-de-abril-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20442-de-03-de-maio-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20448-de-04-de-maio-de-2021","altera":{"BA/decretos/2021/decreto-no-20400-de-18-de-abril-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20460-de-09-de-maio-de-2021","altera":{"BA/decretos/2021/decreto-no-20400-de-18-de-abril-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20461-de-10-de-maio-de-2021","altera":{"BA/decretos/2020/decreto-no-20005-de-21-de-setembro-de-2020":["Art. 26"]}}
+{"norma":"BA/decretos/2021/decreto-no-20464-de-11-de-maio-de-2021","altera":{"BA/decretos/2021/decreto-no-20432-de-27-de-abril-de-2021":[],"BA/decretos/2021/decreto-no-20400-de-18-de-abril-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20465-de-13-de-maio-de-2021","altera":{"BA/decretos/2021/decreto-no-20237-de-19-de-fevereiro-de-2021":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2021/decreto-no-20474-de-16-de-maio-de-2021","altera":{"BA/decretos/2021/decreto-no-20400-de-18-de-abril-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20481-de-23-de-maio-de-2021","altera":{"BA/decretos/2021/decreto-no-20400-de-18-de-abril-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20492-de-26-de-maio-de-2021","altera":{"BA/decretos/2019/decreto-no-19362-de-06-de-dezembro-de-2019":["Art. 3"]}}
+{"norma":"BA/decretos/2021/decreto-no-20505-de-31-de-maio-de-2021","altera":{"BA/decretos/2021/decreto-no-20400-de-18-de-abril-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20506-de-01-de-junho-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20516-de-07-de-junho-de-2021","altera":{"BA/decretos/2021/decreto-no-20400-de-18-de-abril-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20517-de-07-de-junho-de-2021","altera":{"BA/decretos/2021/decreto-no-20504-de-29-de-maio-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20529-de-10-de-junho-de-2021","altera":{"BA/decretos/2021/decreto-no-20450-de-05-de-maio-de-2021":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2021/decreto-no-20541-de-14-de-junho-de-2021","altera":{"BA/decretos/2021/decreto-no-20400-de-18-de-abril-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20542-de-14-de-junho-de-2021","altera":{"BA/decretos/2021/decreto-no-20504-de-29-de-maio-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20543-de-14-de-junho-de-2021","altera":{"BA/decretos/2021/decreto-no-20518-de-07-de-junho-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20548-de-15-de-junho-de-2021","altera":{"BA/decretos/2021/decreto-no-20498-de-28-de-maio-de-2021":["Art. 1, Caput","Art. 2","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20551-de-16-de-junho-de-2021","altera":{"BA/decretos/2021/decreto-no-20544-de-14-de-junho-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20562-de-25-de-junho-de-2021","altera":{"BA/decretos/2021/decreto-no-20544-de-14-de-junho-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20571-de-29-de-junho-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20572-de-01-de-julho-de-2021","altera":{"BA/decretos/2020/decreto-no-19505-de-10-de-marco-de-2020":["Art. 1","Art. 2","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20575-de-02-de-julho-de-2021","altera":{"BA/decretos/2021/decreto-no-20570-de-28-de-junho-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20578-de-06-de-julho-de-2021","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 270"]}}
 {"norma":"BA/decretos/2021/decreto-no-20579-de-06-de-julho-de-2021","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Anexo I"],"BA/decretos/2018/decreto-no-18289-de-27-de-marco-de-2018":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20587-de-09-de-julho-de-2021","altera":{"BA/decretos/2017/decreto-no-17552-de-06-de-abril-de-2017":["Art. 1"],"BA/decretos/2017/decreto-no-17927-de-04-de-setembro-de-2017":["Art. 1"]},"acrescenta":{"BA/decretos/2017/decreto-no-17927-de-04-de-setembro-de-2017":["Anexo XII"]},"revoga":{"BA/decretos/2017/decreto-no-17552-de-06-de-abril-de-2017":["Anexo XII"]}}
 {"norma":"BA/decretos/2021/decreto-no-20595-de-12-de-julho-de-2021","altera":{"BA/decretos/2021/decreto-no-20574-de-01-de-julho-de-2021":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2021/decreto-no-20600-de-16-de-julho-de-2021","revoga":{"BA/decretos/2021/decreto-no-20488-de-24-de-maio-de-2021":[""]}}
+{"norma":"BA/decretos/2021/decreto-no-20601-de-16-de-julho-de-2021","revoga":{"BA/decretos/2021/decreto-no-20512-de-01-de-junho-de-2021":[""]}}
 {"norma":"BA/decretos/2021/decreto-no-20604-de-20-de-julho-de-2021","altera":{"BA/decretos/2020/decreto-no-19551-de-20-de-marco-de-2020":["Art. 4-A"]}}
+{"norma":"BA/decretos/2021/decreto-no-20606-de-22-de-julho-de-2021","altera":{"BA/decretos/2020/decreto-no-19461-de-10-de-fevereiro-de-2020":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20612-de-22-de-julho-de-2021","altera":{"BA/decretos/2021/decreto-no-20585-de-08-de-julho-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20615-de-26-de-julho-de-2021","revoga":{"BA/decretos/2020/decreto-no-19548-de-18-de-marco-de-2020":[""]}}
 {"norma":"BA/decretos/2021/decreto-no-20621-de-05-de-agosto-de-2021","altera":{"BA/decretos/2019/decreto-no-19262-de-24-de-setembro-de-2019":["Art. 6","Art. 7","Art. 13"]}}
 {"norma":"BA/decretos/2021/decreto-no-20624-de-05-de-agosto-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20626-de-06-de-agosto-de-2021","revoga":{"BA/decretos/2020/decreto-no-19490-de-03-de-marco-de-2020":[""]}}
+{"norma":"BA/decretos/2021/decreto-no-20627-de-09-de-agosto-de-2021","revoga":{"BA/decretos/2020/decreto-no-19460-de-10-de-fevereiro-de-2020":[""]}}
 {"norma":"BA/decretos/2021/decreto-no-20630-de-12-de-agosto-de-2021","altera":{"BA/decretos/2005/decreto-no-9534-de-01-de-setembro-de-2005":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20634-de-12-de-agosto-de-2021","revoga":{"BA/decretos/2021/decreto-no-20184-de-19-de-janeiro-de-2021":[""]}}
+{"norma":"BA/decretos/2021/decreto-no-20641-de-12-de-agosto-de-2021","revoga":{"BA/decretos/2016/decreto-no-17300-de-26-de-dezembro-de-2016":[""],"BA/decretos/2017/decreto-no-17608-de-18-de-maio-de-2017":[""],"BA/decretos/2017/decreto-no-17609-de-18-de-maio-de-2017":[""]}}
+{"norma":"BA/decretos/2021/decreto-no-20652-de-16-de-agosto-de-2021","revoga":{"BA/decretos/2020/decreto-no-19505-de-10-de-marco-de-2020":[""]}}
+{"norma":"BA/decretos/2021/decreto-no-20653-de-17-de-agosto-de-2021","revoga":{"BA/decretos/2021/decreto-no-20511-de-01-de-junho-de-2021":[""]}}
 {"norma":"BA/decretos/2021/decreto-no-20656-de-17-de-agosto-de-2021","altera":{"BA/decretos/2021/decreto-no-20589-de-09-de-julho-de-2021":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20659-de-23-de-agosto-de-2021","altera":{"BA/decretos/2015/decreto-no-15986-de-06-de-marco-de-2015":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20669-de-26-de-agosto-de-2021","altera":{"BA/decretos/2016/decreto-no-17091-de-05-de-outubro-de-2016":["Art. 24"]}}
 {"norma":"BA/decretos/2021/decreto-no-20684-de-30-de-agosto-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20685-de-30-de-agosto-de-2021","altera":{"BA/decretos/2021/decreto-no-20658-de-20-de-agosto-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20702-de-09-de-setembro-de-2021","altera":{"BA/decretos/2020/decreto-no-20160-de-23-de-dezembro-de-2020":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20703-de-09-de-setembro-de-2021","regulamenta":{"BA/leis-ordinarias/2021/lei-no-14310-de-24-de-marco-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20704-de-11-de-setembro-de-2021","altera":{"BA/decretos/2021/decreto-no-20658-de-20-de-agosto-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20713-de-16-de-setembro-de-2021","revoga":{"BA/decretos/2021/decreto-no-20178-de-12-de-janeiro-de-2021":[""]}}
 {"norma":"BA/decretos/2021/decreto-no-20737-de-21-de-setembro-de-2021","altera":{"BA/decretos/2021/decreto-no-20658-de-20-de-agosto-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20738-de-22-de-setembro-de-2021","altera":{"BA/decretos/2021/decreto-no-20588-de-09-de-julho-de-2021":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20752-de-28-de-setembro-de-2021","altera":{"BA/decretos/2020/decreto-no-19586-de-27-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20757-de-01-de-outubro-de-2021","altera":{"BA/decretos/2021/decreto-no-20658-de-20-de-agosto-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20768-de-04-de-outubro-de-2021","revoga":{"BA/decretos/2020/decreto-no-19535-de-18-de-marco-de-2020":[""],"BA/decretos/2020/decreto-no-19564-de-23-de-marco-de-2020":[""]}}
+{"norma":"BA/decretos/2021/decreto-no-20769-de-04-de-outubro-de-2021","altera":{"BA/decretos/2021/decreto-no-20660-de-23-de-agosto-de-2021":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20774-de-06-de-outubro-de-2021","altera":{"BA/decretos/2016/decreto-no-17157-de-26-de-outubro-de-2016":["Art. 2"],"BA/decretos/2016/decreto-no-17158-de-26-de-outubro-de-2016":["Art. 2"]}}
 {"norma":"BA/decretos/2021/decreto-no-20799-de-15-de-outubro-de-2021","altera":{"BA/decretos/2021/decreto-no-20707-de-14-de-setembro-de-2021":["Art. 1, Parágrafo Único","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20813-de-18-de-outubro-de-2021","altera":{"BA/decretos/2021/decreto-no-20780-de-08-de-outubro-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20816-de-25-de-outubro-de-2021","altera":{"BA/decretos/2018/decreto-no-18270-de-16-de-marco-de-2018":["Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20817-de-26-de-outubro-de-2021","altera":{"BA/decretos/2021/decreto-no-20780-de-08-de-outubro-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20818-de-26-de-outubro-de-2021","altera":{"BA/decretos/2020/decreto-no-20005-de-21-de-setembro-de-2020":["Art. 1","Art. 35"]}}
-{"norma":"BA/decretos/2021/decreto-no-20822-de-26-de-outubro-de-2021","altera":{"BA/decretos/2021/decreto-no-20660-de-23-de-agosto-de-2021":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2021/decreto-no-20822-de-26-de-outubro-de-2021","altera":{"BA/decretos/2021/decreto-no-20660-de-23-de-agosto-de-2021":["Art. 1, Caput","Anexo Único"]},"revoga":{"BA/decretos/2021/decreto-no-20769-de-04-de-outubro-de-2021":[""]}}
 {"norma":"BA/decretos/2021/decreto-no-20837-de-29-de-outubro-de-2021","altera":{"BA/decretos/2021/decreto-no-20780-de-08-de-outubro-de-2021":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20838-de-29-de-outubro-de-2021","revoga":{"BA/decretos/2021/decreto-no-20666-de-25-de-agosto-de-2021":[""]}}
 {"norma":"BA/decretos/2021/decreto-no-20847-de-03-de-novembro-de-2021","altera":{"BA/decretos/2020/decreto-no-19693-de-13-de-maio-de-2020":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2021/decreto-no-20848-de-03-de-novembro-de-2021","altera":{"BA/decretos/2020/decreto-no-19718-de-21-de-maio-de-2020":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2021/decreto-no-20855-de-04-de-novembro-de-2021","altera":{"BA/decretos/2020/decreto-no-19429-de-29-de-janeiro-de-2020":["Art. 1, Caput","Art. 2","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20863-de-08-de-novembro-de-2021","altera":{"BA/decretos/2016/decreto-no-16567-de-12-de-fevereiro-de-2016":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2021/decreto-no-20864-de-08-de-novembro-de-2021","altera":{"BA/decretos/2021/decreto-no-20683-de-27-de-agosto-de-2021":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20868-de-09-de-novembro-de-2021","altera":{"BA/decretos/2021/decreto-no-20780-de-08-de-outubro-de-2021":["Art. 1"]}}
+{"norma":"BA/decretos/2021/decreto-no-20869-de-10-de-novembro-de-2021","revoga":{"BA/decretos/2021/decreto-no-20237-de-19-de-fevereiro-de-2021":[""]}}
 {"norma":"BA/decretos/2021/decreto-no-20884-de-11-de-novembro-de-2021","altera":{"BA/decretos/2020/decreto-no-20090-de-10-de-novembro-de-2020":["Art. 1, Caput","Art. 2","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20889-de-16-de-novembro-de-2021","altera":{"BA/decretos/2021/decreto-no-20778-de-06-de-outubro-de-2021":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20890-de-16-de-novembro-de-2021","altera":{"BA/decretos/2021/decreto-no-20699-de-09-de-setembro-de-2021":["Art. 1, Caput","Anexo Único"]}}
@@ -1027,13 +1176,18 @@
 {"norma":"BA/decretos/2021/decreto-no-20939-de-01-de-dezembro-de-2021","altera":{"BA/decretos/2020/decreto-no-20059-de-16-de-outubro-de-2020":["Art. 1, Parágrafo Único"]}}
 {"norma":"BA/decretos/2021/decreto-no-20968-de-09-de-dezembro-de-2021","altera":{"BA/decretos/2021/decreto-no-20907-de-25-de-novembro-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20970-de-09-de-dezembro-de-2021","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2021/decreto-no-20980-de-14-de-dezembro-de-2021","revoga":{"BA/decretos/2020/decreto-no-20060-de-19-de-outubro-de-2020":[""]}}
 {"norma":"BA/decretos/2021/decreto-no-20982-de-20-de-dezembro-de-2021","altera":{"BA/decretos/2021/decreto-no-20907-de-25-de-novembro-de-2021":[]}}
 {"norma":"BA/decretos/2021/decreto-no-20992-de-23-de-dezembro-de-2021","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":["Art. 7-B, § 4"],"BA/decretos/2021/decreto-no-20668-de-26-de-agosto-de-2021":["Art. 1"]}}
-{"norma":"BA/decretos/2021/decreto-no-20994-de-27-de-dezembro-de-2021","altera":{"BA/decretos/2021/decreto-no-20971-de-09-de-dezembro-de-2021":["Art. 3"]}}
+{"norma":"BA/decretos/2021/decreto-no-20994-de-27-de-dezembro-de-2021","altera":{"BA/decretos/2021/decreto-no-20971-de-09-de-dezembro-de-2021":["Art. 3"]},"revoga":{"BA/decretos/2021/decreto-no-20993-de-26-de-dezembro-de-2021":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21010-de-03-de-janeiro-de-2022","altera":{"BA/decretos/2021/decreto-no-20907-de-25-de-novembro-de-2021":[]}}
+{"norma":"BA/decretos/2022/decreto-no-21011-de-04-de-janeiro-de-2022","revoga":{"BA/decretos/2020/decreto-no-19461-de-10-de-fevereiro-de-2020":[""]}}
+{"norma":"BA/decretos/2022/decreto-no-21012-de-04-de-janeiro-de-2022","revoga":{"BA/decretos/2021/decreto-no-20870-de-10-de-novembro-de-2021":[""]}}
+{"norma":"BA/decretos/2022/decreto-no-21018-de-04-de-janeiro-de-2022","revoga":{"BA/decretos/2020/decreto-no-19907-de-11-de-agosto-de-2020":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21041-de-13-de-janeiro-de-2022","altera":{"BA/decretos/2016/decreto-no-17251-de-05-de-dezembro-de-2016":["Art. 15"]}}
 {"norma":"BA/decretos/2022/decreto-no-21042-de-13-de-janeiro-de-2022","altera":{"BA/decretos/2020/decreto-no-19551-de-20-de-marco-de-2020":[]}}
 {"norma":"BA/decretos/2022/decreto-no-21044-de-13-de-janeiro-de-2022","altera":{"BA/decretos/2022/decreto-no-21027-de-10-de-janeiro-de-2022":[]}}
+{"norma":"BA/decretos/2022/decreto-no-21047-de-17-de-janeiro-de-2022","revoga":{"BA/decretos/2020/decreto-no-20003-de-17-de-setembro-de-2020":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21048-de-17-de-janeiro-de-2022","altera":{"BA/decretos/2021/decreto-no-20903-de-24-de-novembro-de-2021":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21067-de-20-de-janeiro-de-2022","altera":{"BA/decretos/2022/decreto-no-21027-de-10-de-janeiro-de-2022":[]}}
 {"norma":"BA/decretos/2022/decreto-no-21111-de-03-de-fevereiro-de-2022","altera":{"BA/decretos/2022/decreto-no-21027-de-10-de-janeiro-de-2022":[]}}
@@ -1043,24 +1197,33 @@
 {"norma":"BA/decretos/2022/decreto-no-21160-de-15-de-fevereiro-de-2022","altera":{"BA/decretos/2020/decreto-no-19640-de-15-de-abril-de-2020":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2022/decreto-no-21195-de-25-de-fevereiro-de-2022","altera":{"BA/decretos/2022/decreto-no-21027-de-10-de-janeiro-de-2022":[]}}
 {"norma":"BA/decretos/2022/decreto-no-21196-de-28-de-fevereiro-de-2022","regulamenta":{"BA/leis-ordinarias/2021/lei-no-14312-de-03-de-maio-de-2021":[]}}
+{"norma":"BA/decretos/2022/decreto-no-21216-de-04-de-marco-de-2022","revoga":{"BA/decretos/2021/decreto-no-20265-de-02-de-marco-de-2021":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21236-de-15-de-marco-de-2022","altera":{"BA/decretos/2021/decreto-no-20861-de-04-de-novembro-de-2021":["Anexo Único"]}}
+{"norma":"BA/decretos/2022/decreto-no-21259-de-24-de-marco-de-2022","revoga":{"BA/decretos/2020/decreto-no-19765-de-18-de-junho-de-2020":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21262-de-24-de-marco-de-2022","altera":{"BA/decretos/2021/decreto-no-20661-de-23-de-agosto-de-2021":["Art. 1","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21263-de-24-de-marco-de-2022","altera":{"BA/decretos/2021/decreto-no-20981-de-16-de-dezembro-de-2021":["Art. 1, Parágrafo Único"]}}
+{"norma":"BA/decretos/2022/decreto-no-21267-de-25-de-marco-de-2022","altera":{"BA/decretos/2021/decreto-no-20401-de-18-de-abril-de-2021":[]}}
 {"norma":"BA/decretos/2022/decreto-no-21271-de-25-de-marco-de-2022","altera":{"BA/decretos/2021/decreto-no-20513-de-01-de-junho-de-2021":["Art. 1, Caput","Art. 2","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21273-de-29-de-marco-de-2022","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Anexo I"],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[]}}
 {"norma":"BA/decretos/2022/decreto-no-21285-de-30-de-marco-de-2022","altera":{"BA/decretos/2021/decreto-no-20703-de-09-de-setembro-de-2021":["Art. 4, Parágrafo Único","Art. 8, § 2"]}}
 {"norma":"BA/decretos/2022/decreto-no-21295-de-02-de-abril-de-2022","altera":{"BA/decretos/2022/decreto-no-21247-de-18-de-marco-de-2022":[]}}
 {"norma":"BA/decretos/2022/decreto-no-21312-de-12-de-abril-de-2022","altera":{"BA/decretos/2008/decreto-no-11175-de-18-de-agosto-de-2008":[],"BA/decretos/2014/decreto-no-15806-de-30-de-dezembro-de-2014":[]}}
+{"norma":"BA/decretos/2022/decreto-no-21313-de-12-de-abril-de-2022","revoga":{"BA/decretos/2021/decreto-no-20768-de-04-de-outubro-de-2021":[""]}}
+{"norma":"BA/decretos/2022/decreto-no-21322-de-13-de-abril-de-2022","revoga":{"BA/decretos/2020/decreto-no-19528-de-16-de-marco-de-2020":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21323-de-14-de-abril-de-2022","altera":{"BA/decretos/2022/decreto-no-21260-de-24-de-marco-de-2022":["Art. 1","Art. 2"]}}
 {"norma":"BA/decretos/2022/decreto-no-21324-de-14-de-abril-de-2022","altera":{"BA/decretos/2021/decreto-no-20618-de-27-de-julho-de-2021":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21330-de-14-de-abril-de-2022","altera":{"BA/decretos/2015/decreto-no-16417-de-16-de-novembro-de-2015":[]},"revoga":{"BA/decretos/2015/decreto-no-16417-de-16-de-novembro-de-2015":["Art. 7, Inciso II"]}}
 {"norma":"BA/decretos/2022/decreto-no-21350-de-27-de-abril-de-2022","altera":{"BA/decretos/2021/decreto-no-20892-de-18-de-novembro-de-2021":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2022/decreto-no-21356-de-28-de-abril-de-2022","altera":{"BA/decretos/2019/decreto-no-19245-de-17-de-setembro-de-2019":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2022/decreto-no-21385-de-13-de-maio-de-2022","revoga":{"BA/decretos/2022/decreto-no-21257-de-18-de-marco-de-2022":[""]}}
+{"norma":"BA/decretos/2022/decreto-no-21390-de-13-de-maio-de-2022","revoga":{"BA/decretos/2021/decreto-no-20791-de-08-de-outubro-de-2021":[""]}}
+{"norma":"BA/decretos/2022/decreto-no-21391-de-13-de-maio-de-2022","revoga":{"BA/decretos/2021/decreto-no-20718-de-16-de-setembro-de-2021":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21415-de-24-de-maio-de-2022","altera":{"BA/decretos/2022/decreto-no-21310-de-11-de-abril-de-2022":[]}}
 {"norma":"BA/decretos/2022/decreto-no-21443-de-08-de-junho-de-2022","altera":{"BA/decretos/2022/decreto-no-21243-de-15-de-marco-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21448-de-09-de-junho-de-2022","altera":{"BA/decretos/2021/decreto-no-20318-de-18-de-marco-de-2021":["Art. 1"]}}
 {"norma":"BA/decretos/2022/decreto-no-21455-de-13-de-junho-de-2022","altera":{"BA/decretos/2019/decreto-no-18978-de-20-de-marco-de-2019":["Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21469-de-22-de-junho-de-2022","regulamenta":{"BA/leis-ordinarias/2021/lei-no-14359-de-26-de-agosto-de-2021":[]}}
+{"norma":"BA/decretos/2022/decreto-no-21480-de-30-de-junho-de-2022","revoga":{"BA/decretos/2022/decreto-no-21382-de-11-de-maio-de-2022":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21494-de-04-de-julho-de-2022","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2022/decreto-no-21495-de-05-de-julho-de-2022","altera":{"BA/decretos/2022/decreto-no-21390-de-13-de-maio-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21507-de-15-de-julho-de-2022","altera":{"BA/decretos/2017/decreto-no-18004-de-13-de-novembro-de-2017":["Art. 1, Parágrafo Único","Art. 2"]}}
@@ -1068,17 +1231,22 @@
 {"norma":"BA/decretos/2022/decreto-no-21517-de-21-de-julho-de-2022","altera":{"BA/decretos/2022/decreto-no-21218-de-04-de-marco-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21524-de-25-de-julho-de-2022","altera":{"BA/decretos/2022/decreto-no-21365-de-05-de-maio-de-2022":["Art. 1"]}}
 {"norma":"BA/decretos/2022/decreto-no-21534-de-01-de-agosto-de-2022","altera":{"BA/decretos/2022/decreto-no-21305-de-06-de-abril-de-2022":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2022/decreto-no-21541-de-02-de-agosto-de-2022","revoga":{"BA/decretos/2017/decreto-no-17794-de-01-de-agosto-de-2017":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21554-de-09-de-agosto-de-2022","altera":{"BA/decretos/2022/decreto-no-21453-de-10-de-junho-de-2022":["Art. 2"]}}
+{"norma":"BA/decretos/2022/decreto-no-21561-de-10-de-agosto-de-2022","revoga":{"BA/decretos/2020/decreto-no-19520-de-12-de-marco-de-2020":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21577-de-19-de-agosto-de-2022","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2022/decreto-no-21578-de-19-de-agosto-de-2022","altera":{"BA/decretos/2018/decreto-no-18802-de-20-de-dezembro-de-2018":[]}}
 {"norma":"BA/decretos/2022/decreto-no-21583-de-22-de-agosto-de-2022","altera":{"BA/decretos/2022/decreto-no-21500-de-11-de-julho-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21602-de-30-de-agosto-de-2022","altera":{"BA/decretos/2022/decreto-no-21447-de-08-de-junho-de-2022":["Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21605-de-01-de-setembro-de-2022","altera":{"BA/decretos/2021/decreto-no-20937-de-30-de-novembro-de-2021":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2022/decreto-no-21608-de-02-de-setembro-de-2022","revoga":{"BA/decretos/2020/decreto-no-19419-de-23-de-janeiro-de-2020":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21609-de-02-de-setembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21355-de-28-de-abril-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21610-de-02-de-setembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21501-de-11-de-julho-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21613-de-05-de-setembro-de-2022","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2022/decreto-no-21617-de-12-de-setembro-de-2022","altera":{"BA/decretos/2021/decreto-no-20938-de-30-de-novembro-de-2021":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21618-de-12-de-setembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21344-de-20-de-abril-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21619-de-12-de-setembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21465-de-21-de-junho-de-2022":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2022/decreto-no-21620-de-12-de-setembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21497-de-05-de-julho-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21627-de-16-de-setembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21541-de-02-de-agosto-de-2022":[]}}
 {"norma":"BA/decretos/2022/decreto-no-21628-de-22-de-setembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21339-de-19-de-abril-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21629-de-23-de-setembro-de-2022","regulamenta":{"BA/leis-ordinarias/2022/lei-no-14485-de-21-de-setembro-de-2022":[]}}
@@ -1091,7 +1259,9 @@
 {"norma":"BA/decretos/2022/decreto-no-21673-de-20-de-outubro-de-2022","altera":{"BA/decretos/2022/decreto-no-21458-de-13-de-junho-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21674-de-20-de-outubro-de-2022","altera":{"BA/decretos/2022/decreto-no-21504-de-13-de-julho-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21683-de-21-de-outubro-de-2022","altera":{"BA/decretos/2020/decreto-no-20121-de-25-de-novembro-de-2020":["Art. 1","Art. 2","Anexo Único"]}}
+{"norma":"BA/decretos/2022/decreto-no-21684-de-21-de-outubro-de-2022","altera":{"BA/decretos/2022/decreto-no-21520-de-21-de-julho-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21687-de-21-de-outubro-de-2022","altera":{"BA/decretos/2022/decreto-no-21510-de-15-de-julho-de-2022":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2022/decreto-no-21699-de-25-de-outubro-de-2022","revoga":{"BA/decretos/2022/decreto-no-21180-de-18-de-fevereiro-de-2022":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21707-de-04-de-novembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21422-de-27-de-maio-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21735-de-23-de-novembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21469-de-22-de-junho-de-2022":["Art. 4, § 4"]}}
 {"norma":"BA/decretos/2022/decreto-no-21742-de-23-de-novembro-de-2022","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
@@ -1102,8 +1272,11 @@
 {"norma":"BA/decretos/2022/decreto-no-21791-de-20-de-dezembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21222-de-04-de-marco-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21796-de-23-de-dezembro-de-2022","revoga":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 268, Inciso XLVIII"],"BA/decretos/2022/decreto-no-21494-de-04-de-julho-de-2022":["Art. 1"]}}
 {"norma":"BA/decretos/2022/decreto-no-21808-de-28-de-dezembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21301-de-06-de-abril-de-2022":["Art. 1","Anexo Único"]}}
+{"norma":"BA/decretos/2022/decreto-no-21809-de-28-de-dezembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21352-de-27-de-abril-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2022/decreto-no-21823-de-28-de-dezembro-de-2022","revoga":{"BA/decretos/2022/decreto-no-21436-de-06-de-junho-de-2022":[""]}}
+{"norma":"BA/decretos/2022/decreto-no-21824-de-28-de-dezembro-de-2022","revoga":{"BA/decretos/2022/decreto-no-21641-de-04-de-outubro-de-2022":[""]}}
 {"norma":"BA/decretos/2022/decreto-no-21831-de-29-de-dezembro-de-2022","revoga":{"BA/decretos/2022/decreto-no-21530-de-29-de-julho-de-2022":[""]}}
+{"norma":"BA/decretos/2022/decreto-no-21849-de-30-de-dezembro-de-2022","altera":{"BA/decretos/2022/decreto-no-21795-de-22-de-dezembro-de-2022":[]},"revoga":{"BA/decretos/2022/decreto-no-21795-de-22-de-dezembro-de-2022":["Art. 5"]}}
 {"norma":"BA/decretos/2023/decreto-no-21864-de-06-de-janeiro-de-2023","altera":{"BA/decretos/1981/decreto-no-28383-de-06-de-novembro-de-1981":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2023/decreto-no-21865-de-06-de-janeiro-de-2023","altera":{"BA/decretos/1997/decreto-no-6861-de-09-de-outubro-de-1997":["Art. 4, § 1"]}}
 {"norma":"BA/decretos/2023/decreto-no-21869-de-16-de-janeiro-de-2023","altera":{"BA/decretos/2022/decreto-no-21527-de-26-de-julho-de-2022":["Art. 1, Caput","Anexo Único"]}}
@@ -1112,6 +1285,7 @@
 {"norma":"BA/decretos/2023/decreto-no-21883-de-31-de-janeiro-de-2023","altera":{"BA/decretos/2021/decreto-no-20967-de-09-de-dezembro-de-2021":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2023/decreto-no-21884-de-31-de-janeiro-de-2023","altera":{"BA/decretos/2022/decreto-no-21409-de-16-de-maio-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2023/decreto-no-21885-de-31-de-janeiro-de-2023","altera":{"BA/decretos/2022/decreto-no-21606-de-01-de-setembro-de-2022":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2023/decreto-no-21910-de-16-de-fevereiro-de-2023","revoga":{"BA/decretos/2019/decreto-no-18883-de-29-de-janeiro-de-2019":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-21911-de-23-de-fevereiro-de-2023","altera":{"BA/decretos/2022/decreto-no-21033-de-11-de-janeiro-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2023/decreto-no-21936-de-08-de-marco-de-2023","altera":{"BA/decretos/2022/decreto-no-21764-de-06-de-dezembro-de-2022":["Art. 1"]}}
 {"norma":"BA/decretos/2023/decreto-no-21937-de-08-de-marco-de-2023","altera":{"BA/decretos/2022/decreto-no-21765-de-06-de-dezembro-de-2022":["Art. 1"]}}
@@ -1119,6 +1293,9 @@
 {"norma":"BA/decretos/2023/decreto-no-21967-de-21-de-marco-de-2023","altera":{"BA/decretos/2011/decreto-no-12964-de-21-de-junho-de-2011":[]}}
 {"norma":"BA/decretos/2023/decreto-no-21968-de-21-de-marco-de-2023","altera":{"BA/decretos/2017/decreto-no-18111-de-27-de-dezembro-de-2017":[]}}
 {"norma":"BA/decretos/2023/decreto-no-21969-de-21-de-marco-de-2023","altera":{"BA/decretos/2017/decreto-no-18071-de-18-de-dezembro-de-2017":[]}}
+{"norma":"BA/decretos/2023/decreto-no-21970-de-21-de-marco-de-2023","altera":{"BA/decretos/2022/decreto-no-21785-de-15-de-dezembro-de-2022":["Art. 1, Caput"]},"acrescenta":{"BA/decretos/2022/decreto-no-21785-de-15-de-dezembro-de-2022":["Anexo II"]}}
+{"norma":"BA/decretos/2023/decreto-no-21974-de-28-de-marco-de-2023","revoga":{"BA/decretos/2022/decreto-no-21795-de-22-de-dezembro-de-2022":[""]}}
+{"norma":"BA/decretos/2023/decreto-no-21977-de-04-de-abril-de-2023","revoga":{"BA/decretos/2022/decreto-no-21389-de-13-de-maio-de-2022":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-21980-de-12-de-abril-de-2023","altera":{"BA/decretos/2022/decreto-no-21284-de-30-de-marco-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2023/decreto-no-21993-de-20-de-abril-de-2023","altera":{"BA/decretos/2022/decreto-no-21558-de-09-de-agosto-de-2022":["Anexo Único"]}}
 {"norma":"BA/decretos/2023/decreto-no-21994-de-20-de-abril-de-2023","altera":{"BA/decretos/2022/decreto-no-21719-de-08-de-novembro-de-2022":["Art. 1"]}}
@@ -1131,37 +1308,54 @@
 {"norma":"BA/decretos/2023/decreto-no-22035-de-16-de-maio-de-2023","altera":{"BA/decretos/2022/decreto-no-21548-de-04-de-agosto-de-2022":["Art. 1","Anexo Único"]}}
 {"norma":"BA/decretos/2023/decreto-no-22047-de-17-de-maio-de-2023","regulamenta":{"BA/leis-ordinarias/2002/lei-no-8261-de-29-de-maio-de-2002":["Art. 82"]}}
 {"norma":"BA/decretos/2023/decreto-no-22052-de-18-de-maio-de-2023","altera":{"BA/decretos/2023/decreto-no-22046-de-16-de-maio-de-2023":["Art. 4"]}}
+{"norma":"BA/decretos/2023/decreto-no-22054-de-19-de-maio-de-2023","altera":{"BA/decretos/2016/decreto-no-17091-de-05-de-outubro-de-2016":["Art. 24"]}}
+{"norma":"BA/decretos/2023/decreto-no-22058-de-30-de-maio-de-2023","altera":{"BA/decretos/2023/decreto-no-21881-de-20-de-janeiro-de-2023":["Art. 1","Art. 2"]}}
 {"norma":"BA/decretos/2023/decreto-no-22063-de-31-de-maio-de-2023","altera":{"BA/decretos/2022/decreto-no-21741-de-23-de-novembro-de-2022":["Anexo Único"]}}
+{"norma":"BA/decretos/2023/decreto-no-22084-de-02-de-junho-de-2023","altera":{"BA/decretos/2018/decreto-no-18470-de-29-de-junho-de-2018":["Art. 7, § 2"]}}
 {"norma":"BA/decretos/2023/decreto-no-22085-de-02-de-junho-de-2023","altera":{"BA/decretos/2023/decreto-no-22012-de-28-de-abril-de-2023":["Art. 10"]}}
 {"norma":"BA/decretos/2023/decreto-no-22087-de-06-de-junho-de-2023","altera":{"BA/decretos/2016/decreto-no-16988-de-25-de-agosto-de-2016":[]}}
 {"norma":"BA/decretos/2023/decreto-no-22088-de-09-de-junho-de-2023","altera":{"BA/decretos/2020/decreto-no-19392-de-07-de-janeiro-de-2020":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2023/decreto-no-22089-de-09-de-junho-de-2023","altera":{"BA/decretos/2022/decreto-no-21680-de-20-de-outubro-de-2022":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2023/decreto-no-22090-de-09-de-junho-de-2023","regulamenta":{"BA/leis-ordinarias/2023/lei-no-14566-de-16-de-maio-de-2023":[]}}
 {"norma":"BA/decretos/2023/decreto-no-22109-de-21-de-junho-de-2023","altera":{"BA/decretos/2017/decreto-no-17611-de-18-de-maio-de-2017":["Art. 3"]}}
+{"norma":"BA/decretos/2023/decreto-no-22110-de-21-de-junho-de-2023","revoga":{"BA/decretos/2022/decreto-no-21520-de-21-de-julho-de-2022":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-22118-de-26-de-junho-de-2023","altera":{"BA/decretos/2022/decreto-no-21344-de-20-de-abril-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2023/decreto-no-22121-de-26-de-junho-de-2023","revoga":{"BA/decretos/2011/decreto-no-12964-de-21-de-junho-de-2011":["Art. 1, § 1"]}}
+{"norma":"BA/decretos/2023/decreto-no-22122-de-26-de-junho-de-2023","revoga":{"BA/decretos/2022/decreto-no-21617-de-12-de-setembro-de-2022":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-22133-de-11-de-julho-de-2023","altera":{"BA/decretos/2022/decreto-no-21144-de-11-de-fevereiro-de-2022":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2023/decreto-no-22134-de-11-de-julho-de-2023","altera":{"BA/decretos/2022/decreto-no-21355-de-28-de-abril-de-2022":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2023/decreto-no-22141-de-14-de-julho-de-2023","altera":{"BA/leis-ordinarias/2000/lei-no-7597-de-07-de-fevereiro-de-2000":[]}}
+{"norma":"BA/decretos/2023/decreto-no-22142-de-14-de-julho-de-2023","revoga":{"BA/decretos/2019/decreto-no-19208-de-30-de-agosto-de-2019":[""]}}
+{"norma":"BA/decretos/2023/decreto-no-22143-de-14-de-julho-de-2023","revoga":{"BA/decretos/2022/decreto-no-21621-de-12-de-setembro-de-2022":[""]}}
+{"norma":"BA/decretos/2023/decreto-no-22144-de-14-de-julho-de-2023","revoga":{"BA/decretos/2022/decreto-no-21657-de-11-de-outubro-de-2022":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-22187-de-26-de-julho-de-2023","altera":{"BA/decretos/2022/decreto-no-21301-de-06-de-abril-de-2022":[]}}
+{"norma":"BA/decretos/2023/decreto-no-22191-de-31-de-julho-de-2023","revoga":{"BA/decretos/2022/decreto-no-21829-de-28-de-dezembro-de-2022":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-22196-de-02-de-agosto-de-2023","altera":{"BA/decretos/2022/decreto-no-21662-de-14-de-outubro-de-2022":["Art. 1"]}}
 {"norma":"BA/decretos/2023/decreto-no-22197-de-02-de-agosto-de-2023","altera":{"BA/decretos/2022/decreto-no-21635-de-27-de-setembro-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2023/decreto-no-22198-de-02-de-agosto-de-2023","altera":{"BA/decretos/2022/decreto-no-21298-de-06-de-abril-de-2022":["Art. 1, Caput"]}}
+{"norma":"BA/decretos/2023/decreto-no-22211-de-03-de-agosto-de-2023","altera":{"BA/decretos/2022/decreto-no-21562-de-10-de-agosto-de-2022":["Art. 1"]}}
+{"norma":"BA/decretos/2023/decreto-no-22214-de-15-de-agosto-de-2023","revoga":{"BA/decretos/2022/decreto-no-21497-de-05-de-julho-de-2022":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-22215-de-15-de-agosto-de-2023","altera":{"BA/decretos/2022/decreto-no-21038-de-12-de-janeiro-de-2022":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2023/decreto-no-22216-de-15-de-agosto-de-2023","altera":{"BA/decretos/2022/decreto-no-21187-de-21-de-fevereiro-de-2022":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2023/decreto-no-22217-de-15-de-agosto-de-2023","altera":{"BA/decretos/2022/decreto-no-21818-de-28-de-dezembro-de-2022":["Art. 1, Caput"]}}
+{"norma":"BA/decretos/2023/decreto-no-22223-de-15-de-agosto-de-2023","revoga":{"BA/decretos/2022/decreto-no-21352-de-27-de-abril-de-2022":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-22235-de-17-de-agosto-de-2023","altera":{"BA/decretos/2009/decreto-no-11832-de-09-de-novembro-de-2009":["Art. 15"]}}
 {"norma":"BA/decretos/2023/decreto-no-22240-de-25-de-agosto-de-2023","regulamenta":{"BA/leis-ordinarias/2022/lei-no-14521-de-15-de-dezembro-de-2022":["Art. 19"]}}
 {"norma":"BA/decretos/2023/decreto-no-22241-de-25-de-agosto-de-2023","altera":{"BA/decretos/2022/decreto-no-21654-de-07-de-outubro-de-2022":["Art. 1"]}}
+{"norma":"BA/decretos/2023/decreto-no-22260-de-04-de-setembro-de-2023","revoga":{"BA/decretos/2019/decreto-no-18874-de-28-de-janeiro-de-2019":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-22261-de-05-de-setembro-de-2023","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 268"]}}
 {"norma":"BA/decretos/2023/decreto-no-22262-de-05-de-setembro-de-2023","altera":{"BA/decretos/2018/decreto-no-18802-de-20-de-dezembro-de-2018":[]},"revoga":{"BA/decretos/2018/decreto-no-18802-de-20-de-dezembro-de-2018":["Art. 2-B"]}}
 {"norma":"BA/decretos/2023/decreto-no-22263-de-05-de-setembro-de-2023","altera":{"BA/decretos/2022/decreto-no-21685-de-21-de-outubro-de-2022":["Art. 1"]}}
 {"norma":"BA/decretos/2023/decreto-no-22264-de-05-de-setembro-de-2023","altera":{"BA/decretos/2023/decreto-no-22057-de-29-de-maio-de-2023":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2023/decreto-no-22267-de-06-de-setembro-de-2023","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2023/decreto-no-22284-de-15-de-setembro-de-2023","revoga":{"BA/decretos/2022/decreto-no-21401-de-16-de-maio-de-2022":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-22290-de-27-de-setembro-de-2023","altera":{"BA/decretos/2022/decreto-no-21320-de-12-de-abril-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2023/decreto-no-22291-de-27-de-setembro-de-2023","altera":{"BA/decretos/2022/decreto-no-21597-de-29-de-agosto-de-2022":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2023/decreto-no-22294-de-28-de-setembro-de-2023","altera":{"BA/decretos/2017/decreto-no-17817-de-07-de-agosto-de-2017":["Art. 11, Inciso IV","Art. 17"]}}
+{"norma":"BA/decretos/2023/decreto-no-22309-de-03-de-outubro-de-2023","revoga":{"BA/decretos/2023/decreto-no-21935-de-03-de-marco-de-2023":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-22315-de-10-de-outubro-de-2023","altera":{"BA/decretos/2022/decreto-no-21145-de-11-de-fevereiro-de-2022":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2023/decreto-no-22322-de-11-de-outubro-de-2023","altera":{"BA/decretos/2022/decreto-no-21070-de-24-de-janeiro-de-2022":["Art. 10"]}}
+{"norma":"BA/decretos/2023/decreto-no-22323-de-11-de-outubro-de-2023","altera":{"BA/decretos/2023/decreto-no-22260-de-04-de-setembro-de-2023":[]}}
 {"norma":"BA/decretos/2023/decreto-no-22325-de-11-de-outubro-de-2023","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2023/decreto-no-22327-de-16-de-outubro-de-2023","regulamenta":{"BA/leis-ordinarias/2021/lei-no-14315-de-17-de-junho-de-2021":[]}}
 {"norma":"BA/decretos/2023/decreto-no-22328-de-17-de-outubro-de-2023","altera":{"BA/decretos/2023/decreto-no-22231-de-15-de-agosto-de-2023":["Art. 1"]}}
@@ -1175,7 +1369,9 @@
 {"norma":"BA/decretos/2023/decreto-no-22366-de-07-de-novembro-de-2023","altera":{"BA/decretos/2022/decreto-no-21680-de-20-de-outubro-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2023/decreto-no-22377-de-09-de-novembro-de-2023","altera":{"BA/decretos/2023/decreto-no-22254-de-28-de-agosto-de-2023":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2023/decreto-no-22378-de-09-de-novembro-de-2023","altera":{"BA/decretos/2023/decreto-no-22327-de-16-de-outubro-de-2023":[]}}
+{"norma":"BA/decretos/2023/decreto-no-22394-de-21-de-novembro-de-2023","revoga":{"BA/decretos/2016/decreto-no-16762-de-07-de-junho-de-2016":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-22415-de-30-de-novembro-de-2023","altera":{"BA/decretos/2023/decreto-no-21956-de-17-de-marco-de-2023":["Art. 1, Caput","Anexo I"]}}
+{"norma":"BA/decretos/2023/decreto-no-22416-de-01-de-dezembro-de-2023","revoga":{"BA/decretos/2023/decreto-no-21966-de-21-de-marco-de-2023":[""]}}
 {"norma":"BA/decretos/2023/decreto-no-22435-de-07-de-dezembro-de-2023","altera":{"BA/decretos/2023/decreto-no-22184-de-26-de-julho-de-2023":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2023/decreto-no-22451-de-14-de-dezembro-de-2023","altera":{"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[]}}
 {"norma":"BA/decretos/2023/decreto-no-22452-de-14-de-dezembro-de-2023","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Anexo 1"]}}
@@ -1197,6 +1393,7 @@
 {"norma":"BA/decretos/2024/decreto-no-22595-de-02-de-fevereiro-de-2024","altera":{"BA/decretos/2018/decreto-no-18715-de-20-de-novembro-de-2018":[]}}
 {"norma":"BA/decretos/2024/decreto-no-22596-de-02-de-fevereiro-de-2024","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2024/decreto-no-22616-de-02-de-fevereiro-de-2024","revoga":{"BA/decretos/2022/decreto-no-21649-de-05-de-outubro-de-2022":[""]}}
+{"norma":"BA/decretos/2024/decreto-no-22623-de-07-de-fevereiro-de-2024","revoga":{"BA/decretos/2018/decreto-no-18470-de-29-de-junho-de-2018":["Art. 2, § 7"]}}
 {"norma":"BA/decretos/2024/decreto-no-22626-de-16-de-fevereiro-de-2024","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2024/decreto-no-22634-de-19-de-fevereiro-de-2024","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2024/decreto-no-22639-de-23-de-fevereiro-de-2024","altera":{"BA/decretos/2022/decreto-no-21759-de-01-de-dezembro-de-2022":["Art. 1, Caput"]}}
@@ -1204,36 +1401,51 @@
 {"norma":"BA/decretos/2024/decreto-no-22670-de-22-de-marco-de-2024","altera":{"BA/decretos/2022/decreto-no-21785-de-15-de-dezembro-de-2022":["Art. 1, Caput","Anexo II"]}}
 {"norma":"BA/decretos/2024/decreto-no-22671-de-22-de-marco-de-2024","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Anexo 1"],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[]}}
 {"norma":"BA/decretos/2024/decreto-no-22672-de-22-de-marco-de-2024","altera":{"BA/decretos/2016/decreto-no-17305-de-28-de-dezembro-de-2016":[]}}
+{"norma":"BA/decretos/2024/decreto-no-22685-de-25-de-marco-de-2024","revoga":{"BA/decretos/2015/decreto-no-16283-de-17-de-agosto-de-2015":[""]}}
+{"norma":"BA/decretos/2024/decreto-no-22700-de-26-de-marco-de-2024","revoga":{"BA/decretos/2023/decreto-no-22256-de-30-de-agosto-de-2023":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-22728-de-05-de-abril-de-2024","altera":{"BA/decretos/2022/decreto-no-21338-de-19-de-abril-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2024/decreto-no-22745-de-16-de-abril-de-2024","altera":{"BA/decretos/2023/decreto-no-22355-de-20-de-outubro-de-2023":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2024/decreto-no-22774-de-19-de-abril-de-2024","altera":{"BA/decretos/2019/decreto-no-19262-de-24-de-setembro-de-2019":["Art. 6"]}}
 {"norma":"BA/decretos/2024/decreto-no-22781-de-24-de-abril-de-2024","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 271"]}}
 {"norma":"BA/decretos/2024/decreto-no-22801-de-29-de-abril-de-2024","altera":{"BA/decretos/2023/decreto-no-22091-de-09-de-junho-de-2023":["Art. 2","Art. 4"]}}
 {"norma":"BA/decretos/2024/decreto-no-22804-de-30-de-abril-de-2024","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2024/decreto-no-22819-de-14-de-maio-de-2024","revoga":{"BA/decretos/2024/decreto-no-22815-de-13-de-maio-de-2024":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-22829-de-23-de-maio-de-2024","altera":{"BA/decretos/2009/decreto-no-11850-de-23-de-novembro-de-2009":[]}}
+{"norma":"BA/decretos/2024/decreto-no-22830-de-23-de-maio-de-2024","altera":{"BA/decretos/2019/decreto-no-19337-de-14-de-novembro-de-2019":[]}}
+{"norma":"BA/decretos/2024/decreto-no-22831-de-23-de-maio-de-2024","altera":{"BA/decretos/2012/decreto-no-13561-de-02-de-janeiro-de-2012":[]},"revoga":{"BA/decretos/2017/decreto-no-17817-de-07-de-agosto-de-2017":["Art. 11, Inciso III"]}}
+{"norma":"BA/decretos/2024/decreto-no-22832-de-23-de-maio-de-2024","revoga":{"BA/decretos/2022/decreto-no-21598-de-29-de-agosto-de-2022":[""]}}
+{"norma":"BA/decretos/2024/decreto-no-22833-de-23-de-maio-de-2024","revoga":{"BA/decretos/2023/decreto-no-22247-de-25-de-agosto-de-2023":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-22834-de-23-de-maio-de-2024","revoga":{"BA/decretos/2023/decreto-no-22305-de-28-de-setembro-de-2023":[""]}}
+{"norma":"BA/decretos/2024/decreto-no-22837-de-23-de-maio-de-2024","revoga":{"BA/decretos/2022/decreto-no-21259-de-24-de-marco-de-2022":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-22839-de-24-de-maio-de-2024","altera":{"BA/decretos/2023/decreto-no-21972-de-21-de-marco-de-2023":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2024/decreto-no-22840-de-24-de-maio-de-2024","altera":{"BA/decretos/2023/decreto-no-22228-de-15-de-agosto-de-2023":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2024/decreto-no-22841-de-24-de-maio-de-2024","altera":{"BA/decretos/2024/decreto-no-22612-de-02-de-fevereiro-de-2024":["Anexo Único"]}}
+{"norma":"BA/decretos/2024/decreto-no-22842-de-24-de-maio-de-2024","altera":{"BA/decretos/2024/decreto-no-22701-de-26-de-marco-de-2024":["Art. 1, Parágrafo Único","Anexo Único"]}}
 {"norma":"BA/decretos/2024/decreto-no-22849-de-24-de-maio-de-2024","regulamenta":{"BA/leis-ordinarias/2024/lei-no-14724-de-17-de-maio-de-2024":[]}}
 {"norma":"BA/decretos/2024/decreto-no-22863-de-10-de-junho-de-2024","regulamenta":{"BA/leis-ordinarias/1994/lei-no-6677-de-26-de-setembro-de-1994":["Art. 73, Inciso III","Art. 76"],"BA/leis-ordinarias/2001/lei-no-7990-de-27-de-dezembro-de-2001":["Art. 92, Inciso V"]}}
 {"norma":"BA/decretos/2024/decreto-no-22874-de-13-de-junho-de-2024-0","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
-{"norma":"BA/decretos/2024/decreto-no-22875-de-13-de-junho-de-2024","altera":{"BA/decretos/2018/decreto-no-18784-de-07-de-dezembro-de-2018":["Art. 1"]}}
+{"norma":"BA/decretos/2024/decreto-no-22875-de-13-de-junho-de-2024","altera":{"BA/decretos/2018/decreto-no-18784-de-07-de-dezembro-de-2018":["Art. 1"]},"revoga":{"BA/decretos/2021/decreto-no-20969-de-09-de-dezembro-de-2021":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-22876-de-13-de-junho-de-2024","altera":{"BA/decretos/2023/decreto-no-22266-de-05-de-setembro-de-2023":["Art. 1"]}}
+{"norma":"BA/decretos/2024/decreto-no-22878-de-14-de-junho-de-2024","altera":{"BA/decretos/2017/decreto-no-17951-de-22-de-setembro-de-2017":["Art. 4","Art. 9"]}}
 {"norma":"BA/decretos/2024/decreto-no-22879-de-14-de-junho-de-2024","altera":{"BA/decretos/2019/decreto-no-19337-de-14-de-novembro-de-2019":[]}}
 {"norma":"BA/decretos/2024/decreto-no-22881-de-14-de-junho-de-2024","altera":{"BA/decretos/2022/decreto-no-21039-de-12-de-janeiro-de-2022":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2024/decreto-no-22882-de-14-de-junho-de-2024","revoga":{"BA/decretos/2023/decreto-no-22446-de-13-de-dezembro-de-2023":[""],"BA/decretos/2023/decreto-no-22447-de-13-de-dezembro-de-2023":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-22885-de-20-de-junho-de-2024","regulamenta":{"BA/leis-ordinarias/2023/lei-no-14634-de-28-de-novembro-de-2023":["Art. 21"]}}
 {"norma":"BA/decretos/2024/decreto-no-22886-de-20-de-junho-de-2024","regulamenta":{"BA/leis-ordinarias/2023/lei-no-14634-de-28-de-novembro-de-2023":["Art. 68"]}}
 {"norma":"BA/decretos/2024/decreto-no-22888-de-26-de-junho-de-2024","regulamenta":{"BA/leis-ordinarias/2023/lei-no-14634-de-28-de-novembro-de-2023":["Art. 72"]}}
 {"norma":"BA/decretos/2024/decreto-no-22889-de-27-de-junho-de-2024","altera":{"BA/decretos/2018/decreto-no-18283-de-23-de-marco-de-2018":["Art. 4, Caput"]}}
 {"norma":"BA/decretos/2024/decreto-no-22890-de-27-de-junho-de-2024","altera":{"BA/decretos/2022/decreto-no-21820-de-28-de-dezembro-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2024/decreto-no-22891-de-27-de-junho-de-2024","altera":{"BA/decretos/2024/decreto-no-22603-de-02-de-fevereiro-de-2024":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2024/decreto-no-22900-de-09-de-julho-de-2024","altera":{"BA/decretos/2017/decreto-no-18111-de-27-de-dezembro-de-2017":[]}}
 {"norma":"BA/decretos/2024/decreto-no-22901-de-09-de-julho-de-2024","altera":{"BA/decretos/2023/decreto-no-21987-de-12-de-abril-de-2023":[]}}
 {"norma":"BA/decretos/2024/decreto-no-22902-de-09-de-julho-de-2024","revoga":{"BA/decretos/2023/decreto-no-22308-de-28-de-setembro-de-2023":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-22914-de-09-de-julho-de-2024","revoga":{"BA/decretos/2019/decreto-no-19259-de-19-de-setembro-de-2019":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-22916-de-10-de-julho-de-2024","altera":{"BA/decretos/2015/decreto-no-16075-de-14-de-maio-de-2015":["Anexo Único"]}}
 {"norma":"BA/decretos/2024/decreto-no-22919-de-11-de-julho-de-2024","altera":{"BA/decretos/2011/decreto-no-12964-de-21-de-junho-de-2011":[]}}
 {"norma":"BA/decretos/2024/decreto-no-22920-de-11-de-julho-de-2024","altera":{"BA/decretos/2024/decreto-no-22674-de-22-de-marco-de-2024":[]}}
+{"norma":"BA/decretos/2024/decreto-no-22928-de-25-de-julho-de-2024","altera":{"BA/decretos/2024/decreto-no-22863-de-10-de-junho-de-2024":["Art. 2"]}}
 {"norma":"BA/decretos/2024/decreto-no-22930-de-26-de-julho-de-2024","altera":{"BA/decretos/2011/decreto-no-13296-de-16-de-setembro-de-2011":["Art. 3"]}}
+{"norma":"BA/decretos/2024/decreto-no-22935-de-30-de-julho-de-2024","regulamenta":{"BA/leis-ordinarias/2023/lei-no-14636-de-28-de-novembro-de-2023":[]}}
 {"norma":"BA/decretos/2024/decreto-no-22938-de-07-de-agosto-de-2024","revoga":{"BA/decretos/2021/decreto-no-20603-de-20-de-julho-de-2021":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-22978-de-12-de-agosto-de-2024","revoga":{"BA/decretos/2024/decreto-no-22567-de-17-de-janeiro-de-2024":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-22979-de-12-de-agosto-de-2024","altera":{"BA/decretos/2023/decreto-no-22307-de-28-de-setembro-de-2023":["Art. 1, Caput","Anexo Único"]}}
@@ -1248,24 +1460,30 @@
 {"norma":"BA/decretos/2024/decreto-no-23112-de-09-de-outubro-de-2024","altera":{"BA/decretos/2023/decreto-no-21957-de-17-de-marco-de-2023":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2024/decreto-no-23113-de-09-de-outubro-de-2024","regulamenta":{"BA/leis-ordinarias/2023/lei-no-14634-de-28-de-novembro-de-2023":["Art. 48, § 1","Art. 49","Art. 50, Caput","Art. 51, § 4","Art. 55, § 3","Art. 57, § 2","Art. 59, Caput"]}}
 {"norma":"BA/decretos/2024/decreto-no-23116-de-09-de-outubro-de-2024","revoga":{"BA/decretos/2017/decreto-no-17952-de-22-de-setembro-de-2017":[""]}}
+{"norma":"BA/decretos/2024/decreto-no-23132-de-10-de-outubro-de-2024","revoga":{"BA/decretos/2015/decreto-no-15986-de-06-de-marco-de-2015":[""],"BA/decretos/2018/decreto-no-18489-de-12-de-julho-de-2018":[""]}}
+{"norma":"BA/decretos/2024/decreto-no-23168-de-24-de-outubro-de-2024","altera":{"BA/decretos/2024/decreto-no-22848-de-24-de-maio-de-2024":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2024/decreto-no-23204-de-06-de-novembro-de-2024","regulamenta":{"BA/leis-ordinarias/2021/lei-no-14341-de-10-de-agosto-de-2021":[]}}
 {"norma":"BA/decretos/2024/decreto-no-23206-de-06-de-novembro-de-2024","altera":{"BA/decretos/2023/decreto-no-21862-de-01-de-janeiro-de-2023":["Art. 8"]}}
+{"norma":"BA/decretos/2024/decreto-no-23207-de-06-de-novembro-de-2024","revoga":{"BA/decretos/2015/decreto-no-16489-de-23-de-dezembro-de-2015":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-23208-de-08-de-novembro-de-2024","altera":{"BA/decretos/2009/decreto-no-11415-de-27-de-janeiro-de-2009":[]}}
 {"norma":"BA/decretos/2024/decreto-no-23209-de-08-de-novembro-de-2024","altera":{"BA/decretos/2009/decreto-no-11832-de-09-de-novembro-de-2009":[]},"revoga":{"BA/decretos/2009/decreto-no-11832-de-09-de-novembro-de-2009":["Art. 77, § 1"]}}
 {"norma":"BA/decretos/2024/decreto-no-23232-de-19-de-novembro-de-2024","altera":{"BA/decretos/2024/decreto-no-22766-de-16-de-abril-de-2024":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2024/decreto-no-23248-de-26-de-novembro-de-2024","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Anexo 1"],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":[],"BA/decretos/2013/decreto-no-14500-de-28-de-maio-de-2013":[],"BA/decretos/2019/decreto-no-19190-de-27-de-agosto-de-2019":[]},"revoga":{"BA/decretos/1995/decreto-no-4316-de-19-de-junho-de-1995":["Art. 8"]}}
 {"norma":"BA/decretos/2024/decreto-no-23249-de-26-de-novembro-de-2024","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[]}}
+{"norma":"BA/decretos/2024/decreto-no-23254-de-06-de-dezembro-de-2024","altera":{"BA/decretos/2024/decreto-no-23132-de-10-de-outubro-de-2024":["Art. 2"]}}
 {"norma":"BA/decretos/2024/decreto-no-23258-de-09-de-dezembro-de-2024","altera":{"BA/decretos/2022/decreto-no-21597-de-29-de-agosto-de-2022":["Art. 1, Caput"]}}
 {"norma":"BA/decretos/2024/decreto-no-23259-de-09-de-dezembro-de-2024","altera":{"BA/decretos/2024/decreto-no-22712-de-28-de-marco-de-2024":["Art. 3"]}}
 {"norma":"BA/decretos/2024/decreto-no-23260-de-09-de-dezembro-de-2024","revoga":{"BA/decretos/2023/decreto-no-21910-de-16-de-fevereiro-de-2023":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-23287-de-17-de-dezembro-de-2024","regulamenta":{"BA/leis-ordinarias/2024/lei-no-14800-de-17-de-dezembro-de-2024":[]}}
 {"norma":"BA/decretos/2024/decreto-no-23290-de-26-de-dezembro-de-2024","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2024/decreto-no-23291-de-26-de-dezembro-de-2024","altera":{"BA/decretos/2024/decreto-no-22645-de-23-de-fevereiro-de-2024":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2024/decreto-no-23317-de-27-de-dezembro-de-2024","revoga":{"BA/decretos/2024/decreto-no-22861-de-06-de-junho-de-2024":[""]}}
 {"norma":"BA/decretos/2024/decreto-no-23318-de-27-de-dezembro-de-2024","altera":{"BA/decretos/2016/decreto-no-17251-de-05-de-dezembro-de-2016":[]},"revoga":{"BA/decretos/2016/decreto-no-17251-de-05-de-dezembro-de-2016":["Art. 35"]}}
 {"norma":"BA/decretos/2024/decreto-no-23319-de-27-de-dezembro-de-2024","altera":{"BA/decretos/2022/decreto-no-21528-de-26-de-julho-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23332-de-02-de-janeiro-de-2025","altera":{"BA/decretos/2024/decreto-no-22874-de-13-de-junho-de-2024-0":["Art. 2, Caput"]}}
 {"norma":"BA/decretos/2025/decreto-no-23334-de-06-de-janeiro-de-2025","altera":{"BA/decretos/2024/decreto-no-23148-de-11-de-outubro-de-2024":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23335-de-06-de-janeiro-de-2025","revoga":{"BA/decretos/2021/decreto-no-20683-de-27-de-agosto-de-2021":[""]}}
+{"norma":"BA/decretos/2025/decreto-no-23344-de-09-de-janeiro-de-2025","altera":{"BA/decretos/2024/decreto-no-22888-de-26-de-junho-de-2024":[]}}
 {"norma":"BA/decretos/2025/decreto-no-23363-de-20-de-janeiro-de-2025","altera":{"BA/decretos/2019/decreto-no-19353-de-29-de-novembro-de-2019":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23364-de-20-de-janeiro-de-2025","altera":{"BA/decretos/2022/decreto-no-21404-de-16-de-maio-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23365-de-20-de-janeiro-de-2025","altera":{"BA/decretos/2024/decreto-no-22756-de-16-de-abril-de-2024":["Art. 1, Caput","Anexo Único"]}}
@@ -1282,31 +1500,51 @@
 {"norma":"BA/decretos/2025/decreto-no-23427-de-10-de-fevereiro-de-2025","regulamenta":{"BA/leis-ordinarias/2023/lei-no-14634-de-28-de-novembro-de-2023":["Art. 40"]}}
 {"norma":"BA/decretos/2025/decreto-no-23462-de-20-de-fevereiro-de-2025","altera":{"BA/decretos/2024/decreto-no-22862-de-06-de-junho-de-2024":["Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23472-de-20-de-fevereiro-de-2025","altera":{"BA/decretos/2025/decreto-no-23428-de-10-de-fevereiro-de-2025":["Art. 3"]}}
+{"norma":"BA/decretos/2025/decreto-no-23477-de-21-de-fevereiro-de-2025","altera":{"BA/decretos/2024/decreto-no-22768-de-16-de-abril-de-2024":["Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23478-de-25-de-fevereiro-de-2025","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 297-A"]}}
 {"norma":"BA/decretos/2025/decreto-no-23479-de-25-de-fevereiro-de-2025","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
+{"norma":"BA/decretos/2025/decreto-no-23480-de-25-de-fevereiro-de-2025","altera":{"BA/decretos/2024/decreto-no-22768-de-16-de-abril-de-2024":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23504-de-10-de-marco-de-2025","altera":{"BA/decretos/2001/decreto-no-7899-de-05-de-fevereiro-de-2001":["Art. 18"]}}
 {"norma":"BA/decretos/2025/decreto-no-23505-de-10-de-marco-de-2025","altera":{"BA/decretos/2024/decreto-no-22933-de-26-de-julho-de-2024":["Art. 4"]}}
 {"norma":"BA/decretos/2025/decreto-no-23507-de-12-de-marco-de-2025","altera":{"BA/decretos/2023/decreto-no-22170-de-18-de-julho-de-2023":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2025/decreto-no-23517-de-17-de-marco-de-2025","altera":{"BA/decretos/2023/decreto-no-22413-de-28-de-novembro-de-2023":["Art. 1"]}}
 {"norma":"BA/decretos/2025/decreto-no-23542-de-24-de-marco-de-2025","altera":{"BA/decretos/2025/decreto-no-23384-de-21-de-janeiro-de-2025":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2025/decreto-no-23543-de-24-de-marco-de-2025","revoga":{"BA/decretos/2015/decreto-no-16296-de-26-de-agosto-de-2015":[""]}}
 {"norma":"BA/decretos/2025/decreto-no-23555-de-31-de-marco-de-2025","altera":{"BA/decretos/2024/decreto-no-23100-de-20-de-setembro-de-2024":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23569-de-31-de-marco-de-2025","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2025/decreto-no-23591-de-15-de-abril-de-2025","altera":{"BA/decretos/2025/decreto-no-23459-de-13-de-fevereiro-de-2025":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23592-de-16-de-abril-de-2025","altera":{"BA/decretos/2021/decreto-no-20372-de-05-de-abril-de-2021":["Anexo Único"]}}
+{"norma":"BA/decretos/2025/decreto-no-23605-de-17-de-abril-de-2025","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Anexo 1"]},"revoga":{"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":["Art. 5-E, Inciso I"]}}
+{"norma":"BA/decretos/2025/decreto-no-23622-de-24-de-abril-de-2025","regulamenta":{"BA/leis-ordinarias/2024/lei-no-14727-de-28-de-maio-de-2024":[]}}
+{"norma":"BA/decretos/2025/decreto-no-23657-de-09-de-maio-de-2025","revoga":{"BA/decretos/2019/decreto-no-19252-de-17-de-setembro-de-2019":[""]}}
+{"norma":"BA/decretos/2025/decreto-no-23662-de-09-de-maio-de-2025","revoga":{"BA/decretos/2020/decreto-no-19440-de-30-de-janeiro-de-2020":[""]}}
+{"norma":"BA/decretos/2025/decreto-no-23715-de-23-de-maio-de-2025","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":[],"BA/decretos/2025/decreto-no-23481-de-25-de-fevereiro-de-2025":[]},"revoga":{"BA/decretos/2025/decreto-no-23481-de-25-de-fevereiro-de-2025":["Art. 1, § 1"]}}
 {"norma":"BA/decretos/2025/decreto-no-23716-de-23-de-maio-de-2025","altera":{"BA/decretos/2024/decreto-no-23012-de-22-de-agosto-de-2024":["Art. 1, Caput"]}}
+{"norma":"BA/decretos/2025/decreto-no-23726-de-29-de-maio-de-2025","revoga":{"BA/decretos/2024/decreto-no-23282-de-10-de-dezembro-de-2024":[""]}}
 {"norma":"BA/decretos/2025/decreto-no-23758-de-30-de-maio-de-2025","altera":{"BA/decretos/2010/decreto-no-12311-de-09-de-agosto-de-2010":[]}}
 {"norma":"BA/decretos/2025/decreto-no-23759-de-30-de-maio-de-2025","altera":{"BA/decretos/2023/decreto-no-22170-de-18-de-julho-de-2023":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23770-de-04-de-junho-de-2025","altera":{"BA/decretos/2016/decreto-no-16988-de-25-de-agosto-de-2016":[]},"revoga":{"BA/decretos/2016/decreto-no-16988-de-25-de-agosto-de-2016":["Art. 22, § 1"]}}
+{"norma":"BA/decretos/2025/decreto-no-23784-de-05-de-junho-de-2025","altera":{"BA/decretos/2003/decreto-no-8569-de-18-de-junho-de-2003":[]}}
 {"norma":"BA/decretos/2025/decreto-no-23785-de-05-de-junho-de-2025","revoga":{"BA/decretos/2011/decreto-no-12964-de-21-de-junho-de-2011":[""]},"regulamenta":{"BA/leis-ordinarias/2010/lei-no-11902-de-20-de-abril-de-2010":[]}}
+{"norma":"BA/decretos/2025/decreto-no-23787-de-17-de-junho-de-2025","altera":{"BA/decretos/2008/decreto-no-11229-de-06-de-outubro-de-2008":["Art. 2"]}}
+{"norma":"BA/decretos/2025/decreto-no-23788-de-17-de-junho-de-2025","altera":{"BA/decretos/2009/decreto-no-11879-de-10-de-dezembro-de-2009":[]}}
+{"norma":"BA/decretos/2025/decreto-no-23790-de-17-de-junho-de-2025","altera":{"BA/decretos/2023/decreto-no-22260-de-04-de-setembro-de-2023":[]}}
 {"norma":"BA/decretos/2025/decreto-no-23814-de-27-de-junho-de-2025","revoga":{"BA/decretos/2022/decreto-no-21407-de-16-de-maio-de-2022":[""]}}
+{"norma":"BA/decretos/2025/decreto-no-23815-de-27-de-junho-de-2025","altera":{"BA/decretos/2016/decreto-no-17091-de-05-de-outubro-de-2016":["Art. 23, Inciso IV","Art. 24, § 7"]}}
 {"norma":"BA/decretos/2025/decreto-no-23816-de-27-de-junho-de-2025","altera":{"BA/decretos/2024/decreto-no-22574-de-23-de-janeiro-de-2024":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2025/decreto-no-23817-de-27-de-junho-de-2025","altera":{"BA/decretos/2024/decreto-no-22847-de-24-de-maio-de-2024":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23818-de-27-de-junho-de-2025","altera":{"BA/decretos/2024/decreto-no-23287-de-17-de-dezembro-de-2024":["Art. 7, Caput"]}}
 {"norma":"BA/decretos/2025/decreto-no-23837-de-22-de-julho-de-2025","revoga":{"BA/decretos/2025/decreto-no-23515-de-12-de-marco-de-2025":[""]}}
+{"norma":"BA/decretos/2025/decreto-no-23878-de-24-de-julho-de-2025","altera":{"BA/decretos/2025/decreto-no-23543-de-24-de-marco-de-2025":[]}}
 {"norma":"BA/decretos/2025/decreto-no-23887-de-30-de-julho-de-2025","altera":{"BA/decretos/2021/decreto-no-20920-de-29-de-novembro-de-2021":["Art. 1"]}}
+{"norma":"BA/decretos/2025/decreto-no-23888-de-30-de-julho-de-2025","altera":{"BA/decretos/2023/decreto-no-22402-de-21-de-novembro-de-2023":["Art. 1","Anexo II"]}}
 {"norma":"BA/decretos/2025/decreto-no-23908-de-07-de-agosto-de-2025","altera":{"BA/decretos/2008/decreto-no-11229-de-06-de-outubro-de-2008":["Art. 2"]}}
+{"norma":"BA/decretos/2025/decreto-no-23909-de-07-de-agosto-de-2025","altera":{"BA/decretos/2023/decreto-no-22260-de-04-de-setembro-de-2023":[]}}
 {"norma":"BA/decretos/2025/decreto-no-23921-de-18-de-agosto-de-2025","altera":{"BA/decretos/2022/decreto-no-21478-de-29-de-junho-de-2022":["Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23922-de-18-de-agosto-de-2025","altera":{"BA/decretos/2024/decreto-no-22808-de-30-de-abril-de-2024":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23923-de-18-de-agosto-de-2025","altera":{"BA/decretos/2025/decreto-no-23445-de-11-de-fevereiro-de-2025":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-23924-de-18-de-agosto-de-2025","altera":{"BA/decretos/2025/decreto-no-23458-de-13-de-fevereiro-de-2025":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2025/decreto-no-23946-de-26-de-agosto-de-2025","altera":{"BA/decretos/2016/decreto-no-17029-de-14-de-setembro-de-2016":[]}}
 {"norma":"BA/decretos/2025/decreto-no-23947-de-26-de-agosto-de-2025","regulamenta":{"BA/leis-ordinarias/2021/lei-no-14312-de-03-de-maio-de-2021":["Art. 21"]}}
 {"norma":"BA/decretos/2025/decreto-no-23959-de-01-de-setembro-de-2025","altera":{"BA/decretos/2025/decreto-no-23925-de-18-de-agosto-de-2025":["Art. 4","Art. 5"]}}
 {"norma":"BA/decretos/2025/decreto-no-23964-de-03-de-setembro-de-2025","altera":{"BA/decretos/2025/decreto-no-23949-de-26-de-agosto-de-2025":["Art. 1"]}}
@@ -1314,6 +1552,7 @@
 {"norma":"BA/decretos/2025/decreto-no-23988-de-11-de-setembro-de-2025","altera":{"BA/decretos/2025/decreto-no-23564-de-31-de-marco-de-2025":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-24009-de-23-de-setembro-de-2025","altera":{"BA/decretos/2025/decreto-no-23933-de-18-de-agosto-de-2025":["Art. 1"]}}
 {"norma":"BA/decretos/2025/decreto-no-24011-de-23-de-setembro-de-2025","regulamenta":{"BA/leis-ordinarias/2025/lei-no-14981-de-22-de-setembro-de-2025":[]}}
+{"norma":"BA/decretos/2025/decreto-no-24012-de-23-de-setembro-de-2025","revoga":{"BA/decretos/2023/decreto-no-21954-de-16-de-marco-de-2023":[""]}}
 {"norma":"BA/decretos/2025/decreto-no-24037-de-03-de-outubro-de-2025","altera":{"BA/decretos/2020/decreto-no-19496-de-04-de-marco-de-2020":["Art. 17, § 2","Art. 21"],"BA/decretos/2020/decreto-no-19497-de-04-de-marco-de-2020":[],"BA/decretos/2020/decreto-no-19498-de-04-de-marco-de-2020":["Art. 10, § 2","Art. 14"],"BA/decretos/2022/decreto-no-21069-de-24-de-janeiro-de-2022":["Art. 4, § 2","Art. 9","Art. 19"],"BA/decretos/2022/decreto-no-21072-de-24-de-janeiro-de-2022":["Art. 4, § 3","Art. 9","Art. 19"]}}
 {"norma":"BA/decretos/2025/decreto-no-24038-de-08-de-outubro-de-2025","regulamenta":{"BA/leis-ordinarias/2025/lei-no-14878-de-24-de-fevereiro-de-2025":[]}}
 {"norma":"BA/decretos/2025/decreto-no-24039-de-08-de-outubro-de-2025","revoga":{"BA/decretos/2024/decreto-no-22865-de-10-de-junho-de-2024":[""]}}
@@ -1322,29 +1561,40 @@
 {"norma":"BA/decretos/2025/decreto-no-24047-de-13-de-outubro-de-2025","altera":{"BA/decretos/2025/decreto-no-23401-de-22-de-janeiro-de-2025":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-24048-de-13-de-outubro-de-2025","revoga":{"BA/decretos/2025/decreto-no-23608-de-23-de-abril-de-2025":[""]}}
 {"norma":"BA/decretos/2025/decreto-no-24049-de-13-de-outubro-de-2025","altera":{"BA/decretos/2025/decreto-no-23868-de-22-de-julho-de-2025":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2025/decreto-no-24057-de-13-de-outubro-de-2025","altera":{"BA/decretos/2009/decreto-no-11850-de-23-de-novembro-de-2009":["Art. 12"]}}
 {"norma":"BA/decretos/2025/decreto-no-24058-de-15-de-outubro-de-2025","revoga":{"BA/decretos/2023/decreto-no-21952-de-13-de-marco-de-2023":[""]}}
+{"norma":"BA/decretos/2025/decreto-no-24067-de-17-de-outubro-de-2025","altera":{"BA/decretos/2024/decreto-no-22685-de-25-de-marco-de-2024":[]}}
 {"norma":"BA/decretos/2025/decreto-no-24073-de-23-de-outubro-de-2025","altera":{"BA/decretos/2023/decreto-no-22284-de-15-de-setembro-de-2023":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-24083-de-28-de-outubro-de-2025","regulamenta":{"BA/leis-ordinarias/2015/lei-no-13222-de-12-de-janeiro-de-2015":["Art. 2-A"]}}
 {"norma":"BA/decretos/2025/decreto-no-24101-de-13-de-novembro-de-2025","altera":{"BA/decretos/2023/decreto-no-22269-de-06-de-setembro-de-2023":["Art. 1"]}}
 {"norma":"BA/decretos/2025/decreto-no-24104-de-13-de-novembro-de-2025","revoga":{"BA/decretos/2005/decreto-no-9440-de-31-de-maio-de-2005":[""]}}
 {"norma":"BA/decretos/2025/decreto-no-24141-de-24-de-novembro-de-2025","altera":{"BA/decretos/2017/decreto-no-17817-de-07-de-agosto-de-2017":[],"BA/decretos/2012/decreto-no-13561-de-02-de-janeiro-de-2012":["Art. 3"]}}
+{"norma":"BA/decretos/2025/decreto-no-24150-de-26-de-novembro-de-2025","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[]},"revoga":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 384","Art. 385"]}}
 {"norma":"BA/decretos/2025/decreto-no-24155-de-01-de-dezembro-de-2025","altera":{"BA/decretos/2025/decreto-no-23353-de-10-de-janeiro-de-2025":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2025/decreto-no-24165-de-04-de-dezembro-de-2025","altera":{"BA/decretos/2025/decreto-no-23737-de-29-de-maio-de-2025":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2025/decreto-no-24197-de-11-de-dezembro-de-2025","altera":{"BA/decretos/2023/decreto-no-21909-de-16-de-fevereiro-de-2023":[]}}
+{"norma":"BA/decretos/2025/decreto-no-24217-de-17-de-dezembro-de-2025","altera":{"BA/decretos/2025/decreto-no-24143-de-26-de-novembro-de-2025":[]}}
+{"norma":"BA/decretos/2025/decreto-no-24234-de-23-de-dezembro-de-2025","revoga":{"BA/decretos/2018/decreto-no-18661-de-31-de-outubro-de-2018":[""]}}
 {"norma":"BA/decretos/2025/decreto-no-24236-de-23-de-dezembro-de-2025","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 267"]},"revoga":{"BA/decretos/2022/decreto-no-21521-de-21-de-julho-de-2022":["Art. 1"]}}
 {"norma":"BA/decretos/2025/decreto-no-24238-de-23-de-dezembro-de-2025","revoga":{"BA/decretos/2008/decreto-no-11073-de-27-de-maio-de-2008":[""]},"regulamenta":{"BA/leis-ordinarias/2024/lei-no-14799-de-13-de-dezembro-de-2024":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24258-de-09-de-janeiro-de-2026","altera":{"BA/decretos/2025/decreto-no-23903-de-04-de-agosto-de-2025":["Art. 1"]}}
 {"norma":"BA/decretos/2026/decreto-no-24263-de-13-de-janeiro-de-2026","altera":{"BA/decretos/2025/decreto-no-23590-de-15-de-abril-de-2025":["Art. 4"]}}
+{"norma":"BA/decretos/2026/decreto-no-24264-de-13-de-janeiro-de-2026","altera":{"BA/decretos/2025/decreto-no-24232-de-23-de-dezembro-de-2025":["Art. 1"]}}
 {"norma":"BA/decretos/2026/decreto-no-24271-de-20-de-janeiro-de-2026","altera":{"BA/decretos/2020/decreto-no-20132-de-07-de-dezembro-de-2020":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24276-de-27-de-janeiro-de-2026","altera":{"BA/decretos/2024/decreto-no-22766-de-16-de-abril-de-2024":["Art. 1, Caput"],"BA/decretos/2024/decreto-no-22776-de-19-de-abril-de-2024":["Anexo Único"]}}
 {"norma":"BA/decretos/2026/decreto-no-24277-de-27-de-janeiro-de-2026","altera":{"BA/decretos/2024/decreto-no-23100-de-20-de-setembro-de-2024":["Art. 1, Caput","Anexo Único"]},"revoga":{"BA/decretos/2025/decreto-no-23555-de-31-de-marco-de-2025":[""]}}
 {"norma":"BA/decretos/2026/decreto-no-24306-de-02-de-fevereiro-de-2026","altera":{"BA/leis-ordinarias/2006/lei-no-10431-de-20-de-dezembro-de-2006":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24308-de-02-de-fevereiro-de-2026","altera":{"BA/decretos/2024/decreto-no-22975-de-09-de-agosto-de-2024":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2026/decreto-no-24316-de-02-de-fevereiro-de-2026","revoga":{"BA/decretos/2021/decreto-no-20462-de-10-de-maio-de-2021":[""]}}
+{"norma":"BA/decretos/2026/decreto-no-24317-de-02-de-fevereiro-de-2026","revoga":{"BA/decretos/2015/decreto-no-16295-de-26-de-agosto-de-2015":[""]}}
 {"norma":"BA/decretos/2026/decreto-no-24318-de-02-de-fevereiro-de-2026","regulamenta":{"BA/leis-ordinarias/2023/lei-no-14634-de-28-de-novembro-de-2023":["Art. 59"]}}
 {"norma":"BA/decretos/2026/decreto-no-24330-de-02-de-fevereiro-de-2026","altera":{"BA/decretos/2025/decreto-no-23336-de-06-de-janeiro-de-2025":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2026/decreto-no-24358-de-11-de-fevereiro-de-2026","altera":{"BA/decretos/2026/decreto-no-24305-de-30-de-janeiro-de-2026":[]},"revoga":{"BA/decretos/2026/decreto-no-24305-de-30-de-janeiro-de-2026":["Art. 3"]}}
 {"norma":"BA/decretos/2026/decreto-no-24375-de-02-de-marco-de-2026","altera":{"BA/decretos/2017/decreto-no-17611-de-18-de-maio-de-2017":["Art. 2"]},"regulamenta":{"BA/leis-ordinarias/2012/lei-no-12618-de-28-de-dezembro-de-2012":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24398-de-02-de-marco-de-2026","altera":{"BA/decretos/2021/decreto-no-20981-de-16-de-dezembro-de-2021":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24401-de-04-de-marco-de-2026","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 277-C","Art. 287"],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[],"BA/decretos/2018/decreto-no-18802-de-20-de-dezembro-de-2018":[]},"revoga":{"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":["Art. 5-E"]}}
 {"norma":"BA/decretos/2026/decreto-no-24402-de-04-de-marco-de-2026","altera":{"BA/decretos/2025/decreto-no-23353-de-10-de-janeiro-de-2025":["Anexo Único"]},"revoga":{"BA/decretos/2025/decreto-no-23353-de-10-de-janeiro-de-2025":["Art. 2"],"BA/decretos/2025/decreto-no-24155-de-01-de-dezembro-de-2025":[""]}}
+{"norma":"BA/decretos/2026/decreto-no-24412-de-04-de-marco-de-2026","altera":{"BA/decretos/2024/decreto-no-22981-de-12-de-agosto-de-2024":["Anexo Único"]}}
 {"norma":"BA/decretos/2026/decreto-no-24414-de-10-de-marco-de-2026","altera":{"BA/decretos/1979/decreto-no-26730-de-04-de-maio-de-1979":["Art. 2"]}}
 {"norma":"BA/decretos/2026/decreto-no-24425-de-16-de-marco-de-2026","regulamenta":{"BA/leis-ordinarias/2024/lei-no-14762-de-13-de-agosto-de-2024":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24438-de-23-de-marco-de-2026","altera":{"BA/decretos/2025/decreto-no-24236-de-23-de-dezembro-de-2025":["Art. 2"]}}
@@ -1352,6 +1602,7 @@
 {"norma":"BA/decretos/2026/decreto-no-24444-de-25-de-marco-de-2026","altera":{"BA/decretos/2025/decreto-no-24245-de-23-de-dezembro-de-2025":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2026/decreto-no-24465-de-27-de-marco-de-2026","altera":{"BA/decretos/2022/decreto-no-21541-de-02-de-agosto-de-2022":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24470-de-02-de-abril-de-2026","revoga":{"BA/decretos/2022/decreto-no-21406-de-16-de-maio-de-2022":[""]}}
+{"norma":"BA/decretos/2026/decreto-no-24504-de-27-de-abril-de-2026","altera":{"BA/decretos/2023/decreto-no-21909-de-16-de-fevereiro-de-2023":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24509-de-06-de-maio-de-2026","altera":{"BA/decretos/2021/decreto-no-20398-de-15-de-abril-de-2021":["Art. 1, Caput","Anexo XLVIII"]}}
 {"norma":"BA/decretos/2026/decreto-no-24510-de-06-de-maio-de-2026","altera":{"BA/decretos/2024/decreto-no-22754-de-16-de-abril-de-2024":["Anexo Único"]}}
 {"norma":"BA/decretos/2026/decreto-no-24511-de-06-de-maio-de-2026","altera":{"BA/decretos/2025/decreto-no-23868-de-22-de-julho-de-2025":["Art. 1, Caput","Anexo Único"]}}
@@ -1359,6 +1610,7 @@
 {"norma":"BA/decretos/2026/decreto-no-24545-de-25-de-maio-de-2026","altera":{"BA/decretos/2020/decreto-no-19862-de-24-de-julho-de-2020":["Art. 4"]}}
 {"norma":"BA/decretos/2026/decreto-no-24546-de-25-de-maio-de-2026","altera":{"BA/decretos/2026/decreto-no-24469-de-01-de-abril-de-2026":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24553-de-29-de-maio-de-2026","altera":{"BA/decretos/2025/decreto-no-24236-de-23-de-dezembro-de-2025":[]}}
+{"norma":"BA/decretos/2026/decreto-no-24555-de-29-de-maio-de-2026","revoga":{"BA/decretos/2018/decreto-no-18216-de-26-de-janeiro-de-2018":[""]}}
 {"norma":"BA/decretos/2026/decreto-no-24556-de-03-de-junho-de-2026","regulamenta":{"BA/leis-ordinarias/2026/lei-no-15165-de-29-de-maio-de-2026":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24557-de-03-de-junho-de-2026","altera":{"BA/decretos/2022/decreto-no-21624-de-12-de-setembro-de-2022":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2026/decreto-no-24558-de-03-de-junho-de-2026","altera":{"BA/decretos/2023/decreto-no-21972-de-21-de-marco-de-2023":["Art. 1, Caput","Anexo Único"]}}
@@ -1367,13 +1619,20 @@
 {"norma":"BA/decretos/2026/decreto-no-24575-de-11-de-junho-de-2026","altera":{"BA/decretos/2026/decreto-no-24364-de-23-de-fevereiro-de-2026":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2026/decreto-no-24620-de-17-de-junho-de-2026","altera":{"BA/decretos/2025/decreto-no-23785-de-05-de-junho-de-2025":["Art. 7, Caput"]}}
 {"norma":"BA/decretos/2026/decreto-no-24622-de-18-de-junho-de-2026","regulamenta":{"BA/leis-ordinarias/2014/lei-no-12932-de-07-de-janeiro-de-2014":[]}}
-{"norma":"BA/decretos/2026/decreto-no-24623-de-19-de-junho-de-2026","regulamenta":{"BA/leis-ordinarias/2026/lei-no-15167-de-29-de-maio-de-2026":[]}}
+{"norma":"BA/decretos/2026/decreto-no-24623-de-19-de-junho-de-2026","revoga":{"BA/decretos/2023/decreto-no-22090-de-09-de-junho-de-2023":[""]},"regulamenta":{"BA/leis-ordinarias/2026/lei-no-15167-de-29-de-maio-de-2026":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24638-de-29-de-junho-de-2026","regulamenta":{"BA/leis-ordinarias/2025/lei-no-14877-de-14-de-fevereiro-de-2025":["Art. 2, Inciso VIII"]}}
 {"norma":"BA/decretos/2026/decreto-no-24639-de-29-de-junho-de-2026","altera":{"BA/decretos/2026/decreto-no-24540-de-13-de-maio-de-2026":["Art. 7"]}}
 {"norma":"BA/decretos/2026/decreto-no-24640-de-03-de-julho-de-2026","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Art. 268"]}}
 {"norma":"BA/decretos/2026/decreto-no-24647-de-08-de-julho-de-2026","altera":{"BA/decretos/2025/decreto-no-23861-de-22-de-julho-de-2025":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2026/decreto-no-24668-de-16-de-julho-de-2026","revoga":{"BA/decretos/2023/decreto-no-21959-de-17-de-marco-de-2023":[""]}}
+{"norma":"BA/decretos/2026/decreto-no-24680-de-22-de-julho-de-2026","revoga":{"BA/decretos/2023/decreto-no-21887-de-31-de-janeiro-de-2023":[""]}}
+{"norma":"BA/decretos/2026/decreto-no-24681-de-22-de-julho-de-2026","revoga":{"BA/decretos/2024/decreto-no-22613-de-02-de-fevereiro-de-2024":[""]}}
+{"norma":"BA/decretos/2026/decreto-no-24682-de-22-de-julho-de-2026","revoga":{"BA/decretos/2025/decreto-no-23376-de-20-de-janeiro-de-2025":[""]}}
+{"norma":"BA/decretos/2026/decreto-no-24683-de-22-de-julho-de-2026","revoga":{"BA/decretos/2025/decreto-no-23516-de-12-de-marco-de-2025":[""]}}
 {"norma":"BA/decretos/2026/decreto-no-24684-de-22-de-julho-de-2026","altera":{"BA/decretos/2026/decreto-no-24450-de-25-de-marco-de-2026":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2026/decreto-no-24700-de-30-de-julho-de-2026","altera":{"BA/decretos/2022/decreto-no-21704-de-27-de-outubro-de-2022":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2026/decreto-no-24722-de-07-de-agosto-de-2026","revoga":{"BA/decretos/2026/decreto-no-24706-de-30-de-julho-de-2026":[""]}}
+{"norma":"BA/decretos/2026/decreto-no-24727-de-18-de-agosto-de-2026","revoga":{"BA/decretos/2021/decreto-no-20298-de-11-de-marco-de-2021":[""]}}
 {"norma":"BA/decretos/2026/decreto-no-24728-de-18-de-agosto-de-2026","altera":{"BA/decretos/2026/decreto-no-24565-de-03-de-junho-de-2026":["Art. 1, Parágrafo Único"]}}
 {"norma":"BA/decretos/2026/decreto-no-24776-de-31-de-agosto-de-2026","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24777-de-31-de-agosto-de-2026","altera":{"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[]}}
@@ -1381,12 +1640,15 @@
 {"norma":"BA/decretos/2026/decreto-no-24820-de-17-de-setembro-de-2026","altera":{"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24829-de-23-de-setembro-de-2026","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24879-de-09-de-outubro-de-2026","altera":{"BA/decretos/2026/decreto-no-24833-de-28-de-setembro-de-2026":["Art. 1, Caput"],"BA/decretos/2026/decreto-no-24834-de-28-de-setembro-de-2026":[]}}
+{"norma":"BA/decretos/2026/decreto-no-24883-de-16-de-outubro-de-2026","altera":{"BA/decretos/2022/decreto-no-21521-de-21-de-julho-de-2022":["Art. 1"]},"revoga":{"BA/decretos/2025/decreto-no-24236-de-23-de-dezembro-de-2025":["Art. 2, Inciso II"]}}
+{"norma":"BA/decretos/2026/decreto-no-24884-de-16-de-outubro-de-2026","altera":{"BA/decretos/2025/decreto-no-23876-de-22-de-julho-de-2025":["Art. 1"]}}
 {"norma":"BA/decretos/2026/decreto-no-24925-de-24-de-novembro-de-2026","altera":{"BA/decretos/2016/decreto-no-16970-de-19-de-agosto-de-2016":[]}}
 {"norma":"BA/decretos/2026/decreto-no-24942-de-07-de-dezembro-de-2026","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Anexo 1","Art. 53","Art. 94","Art. 107-J","Art. 135","Art. 269, Inciso XIV","Art. 131"],"BA/decretos/1997/decreto-no-6734-de-09-de-setembro-de-1997":[],"BA/decretos/2000/decreto-no-7799-de-09-de-maio-de-2000":["Art. 3-H","Art. 7-C, Inciso II"]}}
 {"norma":"BA/decretos/2026/decreto-no-24966-de-09-de-dezembro-de-2026","altera":{"BA/decretos/2026/decreto-no-24595-de-12-de-junho-de-2026":["Art. 1"]},"acrescenta":{"BA/decretos/2026/decreto-no-24595-de-12-de-junho-de-2026":["Anexo III"]}}
 {"norma":"BA/decretos/2026/decreto-no-25008-de-11-de-dezembro-de-2026","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2026/decreto-no-25019-de-18-de-dezembro-de-2026","altera":{"BA/decretos/2025/decreto-no-23903-de-04-de-agosto-de-2025":["Art. 1"]},"acrescenta":{"BA/decretos/2025/decreto-no-23903-de-04-de-agosto-de-2025":["Anexo VII"]}}
 {"norma":"BA/decretos/2026/decreto-no-25020-de-18-de-dezembro-de-2026","altera":{"BA/decretos/2026/decreto-no-24367-de-23-de-fevereiro-de-2026":["Art. 1, Caput","Anexo Único"]}}
+{"norma":"BA/decretos/2026/decreto-no-25052-de-29-de-dezembro-de-2026","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Anexo 1"],"BA/decretos/2022/decreto-no-21830-de-28-de-dezembro-de-2022":["Art. 1"],"BA/decretos/2023/decreto-no-22056-de-29-de-maio-de-2023":["Art. 1"],"BA/decretos/2024/decreto-no-22874-de-13-de-junho-de-2024-0":["Art. 2, Caput"],"BA/decretos/2026/decreto-no-24669-de-16-de-julho-de-2026":[]}}
 {"norma":"BA/emendas-constitucionais/1990/emenda-constitucional-no-01-de-05-de-julho-de-1990","altera":{"BA/constituicao/1989/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989":["Art. 161, Inciso VIII"]}}
 {"norma":"BA/emendas-constitucionais/1991/emenda-constitucional-no-02-de-12-de-junho-de-1991","altera":{"BA/constituicao/1989/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989":["Art. 226, Inciso V"]}}
 {"norma":"BA/emendas-constitucionais/1991/emenda-constitucional-no-03-de-02-de-dezembro-de-1991","altera":{"BA/constituicao/1989/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989":["Art. 104"]}}
