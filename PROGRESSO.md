@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 01/01/2027 01:32:59 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 01/01/2027 01:58:07 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.682.549 documentos · 1.523.178 / ~12.915.029 nas séries com meta (11.8%) · 29.897 sem meta**
+**1.682.548 documentos · 1.523.177 / ~12.915.029 nas séries com meta (11.8%) · 29.897 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -96,7 +96,7 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-935.657 documentos · 796.583 / ~1.994.886 nas séries com meta (39.9%) · 16.059 sem meta
+935.656 documentos · 796.582 / ~1.994.886 nas séries com meta (39.9%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -289,7 +289,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Decretos dos governadores
 
-489.764 documentos · 484.094 / ~1.519.588 nas séries com meta (31.9%) · 0 sem meta
+489.763 documentos · 484.093 / ~1.519.588 nas séries com meta (31.9%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -297,7 +297,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | 🟦 | Alagoas (AL) | 1 | 152.455 | `estaduais/AL/decretos` | Diário Oficial |
 | ⬜️ | Amazonas (AM) | 0 | 56.487 | `estaduais/AM/decretos` | Diário Oficial (por matéria desde 2020) e SILT, da SEFAZ (tributários e concessivos) |
 | ⬜️ | Amapá (AP) | 0 | 150.000 | `estaduais/AP/decretos` | Diário Oficial |
-| 🟦 | Bahia (BA) | 25.067 | 63.713 | `estaduais/BA/decretos` | Legisla Bahia, da Casa Civil |
+| 🟦 | Bahia (BA) | 25.066 | 63.713 | `estaduais/BA/decretos` | Legisla Bahia, da Casa Civil |
 | ⬜️ | Ceará (CE) | 0 | 37.635 | `estaduais/CE/decretos` | Diário Oficial |
 | ✅ | Distrito Federal (DF) | 49.969 | 49.556 | `estaduais/DF/decretos` | SINJ-DF |
 | ⬜️ | Espírito Santo (ES) | 0 | 36.084 | `estaduais/ES/decretos` | Diário Oficial (por matéria) |

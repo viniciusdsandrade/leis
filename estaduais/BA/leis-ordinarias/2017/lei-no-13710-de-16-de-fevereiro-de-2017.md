@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº s/n, de 16/02/2017"
+titulo: "Lei Ordinária nº 13710, de 16/02/2017"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: ""
+numero: "13710"
 data: 2017-02-16
 ementa: "Declara de utilidade pública a Associação dos Moradores da Região da Serra Torta de Dentro, com sede e foro no município de Itororó."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-13710-de-16-de-fevereiro-de-2017"
+observacao_fonte: "A fonte não dá o número; a epígrafe do texto dá 13.710."
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº s/n, de 16/02/2017
+# Lei Ordinária nº 13710, de 16/02/2017
 
 LEI Nº. 13.710 DE 16 DE FEVEREIRO DE 2017
 

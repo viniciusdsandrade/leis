@@ -266,6 +266,25 @@ class Materia(unittest.TestCase):
         self.assertIn("não é a do fecho", motivo(DECRETO.replace("em 18 de", "em 17 de")))
 
 
+class Acervo(unittest.TestCase):
+    """O que o coletor toma por já guardado."""
+    def test_nomes_fora_do_padrao_e_numero_vazio(self):
+        normas = {"decretos/2020/decreto-n-o-19991-de-11-de-setembro-de-2020.md": ("19991", "2020-09-11", ""),
+                  "decretos/2020/decreto-financeiro-no-19992-de-11-de-setembro-de-2020.md": ("19992", "2020-09-11", ""),
+                  "decretos/2018/decreto-no-18116-de-03-de-janeiro-de-2018.md": ("18116A", "2018-01-03", "DECRETO Nº 18.116-A DE 03 DE JANEIRO DE 2018"),
+                  "leis-ordinarias/2017/lei-no13668-de-04-de-janeiro-de-2017.md": ("", "2017-01-04", "LEI Nº.13.668 DE 04 DE JANEIRO DE 2017"),
+                  "leis-ordinarias/2025/lei-ndeg-14858-de-12-de-fevereiro-de-2025.md": ("14858", "2025-02-12", ""),
+                  "leis-ordinarias/2024/lei-n-14663-de-09-de-abril-de-2024.md": ("14.663", "2024-04-09", ""),
+                  "leis-ordinarias/2024/lei-no-14665-de-09-de-abril-de-2024.md": ("", "2024-04-09", "DECRETO Nº 14.665 DE 09 DE ABRIL DE 2024")}
+        with tempfile.TemporaryDirectory() as raiz, mock.patch.object(b.comum, "RAIZ_ESTADUAIS", raiz):
+            for caminho, (numero, data, epigrafe) in normas.items():
+                os.makedirs(os.path.dirname(f"{raiz}/BA/{caminho}"), exist_ok=True)
+                with open(f"{raiz}/BA/{caminho}", "w", encoding="utf-8") as f:
+                    f.write(f'---\nnumero: "{numero}"\ndata: {data}\n---\n# X\n\n{epigrafe}\n')
+            self.assertEqual(b.datas_do_acervo("decretos"), {19991: {dt.date(2020, 9, 11)}})
+            self.assertEqual(b.datas_do_acervo("leis-ordinarias"), {13668: {dt.date(2017, 1, 4)}, 14663: {dt.date(2024, 4, 9)}, 14858: {dt.date(2025, 2, 12)}})
+
+
 class Lote(unittest.TestCase):
     """O coletor de ponta a ponta, com o Diário guardado em disco."""
     def decreto(self, numero, corpo="", data="18 DE DEZEMBRO DE 2018"):

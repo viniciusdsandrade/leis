@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº s/n, de 04/01/2017"
+titulo: "Lei Ordinária nº 13648, de 04/01/2017"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: ""
+numero: "13648"
 data: 2017-01-04
 ementa: "Declara de utilidade pública a Federação Baiana de Esportes e Lazer - FEBEL com sede e foro no município de Camaçari."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-13648-de-04-de-janeiro-de-2017"
+observacao_fonte: "A fonte não dá o número; a epígrafe do texto dá 13.648."
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº s/n, de 04/01/2017
+# Lei Ordinária nº 13648, de 04/01/2017
 
 LEI Nº. 13.648 DE 04 DE JANEIRO DE 2017
 

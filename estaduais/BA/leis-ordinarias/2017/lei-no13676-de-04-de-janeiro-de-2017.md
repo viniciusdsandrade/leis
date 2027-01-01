@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº s/n, de 04/01/2017"
+titulo: "Lei Ordinária nº 13676, de 04/01/2017"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: ""
+numero: "13676"
 data: 2017-01-04
 ementa: "Declara de utilidade pública a Associação Comunitária dos Pequenos Agricultores da Vila Canaã com sede e foro no município de com sede no município de Tapiramutá e foro na Comarca de Mundo Novo."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no13676-de-04-de-janeiro-de-2017"
+observacao_fonte: "A fonte não dá o número; a epígrafe do texto dá 13.676."
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº s/n, de 04/01/2017
+# Lei Ordinária nº 13676, de 04/01/2017
 
 LEI Nº.13.676 DE 04 DE JANEIRO DE 2017
 
